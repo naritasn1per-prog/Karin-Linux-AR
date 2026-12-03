@@ -1,0 +1,45 @@
+
+name: Karin Android Build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build Karin APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: platform-tools
+
+      - name: Install Build Tools
+        run: sdkmanager "build-tools;29.0.3"
+
+      - name: Grant permissions
+        run: chmod +x gradlew
+
+      - name: Build APK
+        run: bash ./gradlew :android:assembleDebug --stacktrace
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Karin-Android-APK
+          path: android/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 7
