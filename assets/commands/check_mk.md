@@ -4,7 +4,7 @@ IT infrastructure monitoring tool
 
 # TLDR
 
-**Check a host manually**
+**تحقق من المضيف يدويا**
 
 ```cmk -nv [hostname]```
 

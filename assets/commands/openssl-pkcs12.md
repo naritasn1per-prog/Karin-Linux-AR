@@ -40,7 +40,7 @@ creates and parses PKCS#12 files
 > ملف المخرجات.
 
 **-inkey** _file_
-> Private key file.
+> ملف المفتاح الخاص.
 
 **-certfile** _file_
 > Additional certificates.

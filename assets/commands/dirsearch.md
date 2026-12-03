@@ -12,7 +12,7 @@ web path brute-force scanner for content discovery
 
 ```dirsearch -u [https://example.com] -w [path/to/wordlist.txt]```
 
-**Scan with specific extensions**
+**مسح مع ملحقات محددة**
 
 ```dirsearch -u [https://example.com] -e [php,html,js]```
 

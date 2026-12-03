@@ -77,7 +77,7 @@ Free the space used by **cached update data**
 > Enable/disable automatic updates
 
 **clean**
-> Remove cached files
+> إزالة الملفات المخزنة مؤقتا
 
 # PARAMETERS
 

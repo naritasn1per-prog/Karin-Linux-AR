@@ -28,7 +28,7 @@ Display images and videos in terminal
 
 ```timg -pk [path/to/image.png]```
 
-**Display with specific dimensions**
+**عرض مع أبعاد محددة**
 
 ```timg -g [80x24] [path/to/image.png]```
 

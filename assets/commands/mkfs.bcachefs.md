@@ -116,7 +116,7 @@ Force creation even if the device **already contains a filesystem**
 > Enable POSIX ACL support
 
 **--usrquota**
-> Enable user quotas
+> تمكين حصص المستخدم
 
 **--grpquota**
 > Enable group quotas

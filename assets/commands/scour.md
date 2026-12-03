@@ -47,7 +47,7 @@ Optimize and clean SVG files
 > Remove unreferenced ID attributes
 
 **--enable-comment-stripping**
-> Remove all comments
+> إزالة جميع التعليقات
 
 **--shorten-ids**
 > Replace IDs with shorter versions

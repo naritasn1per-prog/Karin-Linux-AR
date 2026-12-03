@@ -8,7 +8,7 @@ KDE Plasma screenshot capture tool
 
 ```spectacle```
 
-**Capture full screen**
+**التقاط ملء الشاشة**
 
 ```spectacle -f```
 
@@ -52,10 +52,10 @@ KDE Plasma screenshot capture tool
 > Rectangular region.
 
 **-d**, **--delay** _SECS_
-> Delay in seconds.
+> تأخير في ثوان.
 
 **-o**, **--output** _FILE_
-> Save to file.
+> احفظ إلى ملف.
 
 **-c**, **--clipboard**
 > نسخ إلى الحافظة.

@@ -32,7 +32,7 @@ Run command with **custom file limit**
 > Maximum number of processes
 
 **-s, --stack _limit_**
-> Maximum stack size
+> الحد الأقصى لحجم المكدس
 
 **-v, --as _limit_**
 > Maximum virtual memory size

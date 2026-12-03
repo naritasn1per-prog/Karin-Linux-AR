@@ -16,7 +16,7 @@ Python dependency management with virtual environments
 
 ```pipenv install```
 
-**Activate virtual environment**
+**تفعيل البيئة الافتراضية**
 
 ```pipenv shell```
 

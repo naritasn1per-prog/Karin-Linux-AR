@@ -53,7 +53,7 @@ JUCE audio framework project manager
 > Generate a project from a PIP file. Module paths are optional and override the global paths.
 
 **--status** _FILE_
-> Show project status.
+> إظهار حالة المشروع.
 
 **--set-global-search-path** _OS KEY PATH_
 > Set module path.

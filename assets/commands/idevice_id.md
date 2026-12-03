@@ -12,7 +12,7 @@ lists connected iOS device identifiers
 
 ```idevice_id```
 
-**List in simple mode**
+**قائمة في وضع بسيط**
 
 ```idevice_id -l -n```
 

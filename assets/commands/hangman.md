@@ -8,7 +8,7 @@ classic word-guessing game
 
 ```hangman```
 
-**Use custom word list**
+**استخدم قائمة الكلمات المخصصة**
 
 ```hangman -w [wordlist.txt]```
 

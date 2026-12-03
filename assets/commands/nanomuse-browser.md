@@ -65,7 +65,7 @@ POST a body, or switch the **profile**, then close
 > Press a key, for example **Enter**.
 
 **scroll** **up**|**down**
-> Scroll the page.
+> مرر الصفحة.
 
 **back**
 > Go back one page.
@@ -83,7 +83,7 @@ POST a body, or switch the **profile**, then close
 > How the browser presents itself. The profile name may be omitted when only the size or user agent changes.
 
 **close**
-> Close the browser.
+> أغلق المتصفح.
 
 # DESCRIPTION
 

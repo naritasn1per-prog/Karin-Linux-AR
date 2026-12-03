@@ -31,7 +31,7 @@ Filter PO files for translation errors
 # PARAMETERS
 
 **-t**, **--test** _test_
-> Test to run.
+> اختبار لتشغيل.
 
 **-l**, **--language** _lang_
 > Target language.

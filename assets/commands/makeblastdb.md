@@ -37,7 +37,7 @@ creates BLAST databases from FASTA sequences
 > nucl (nucleotide) or prot (protein).
 
 **-out** _name_
-> Database name prefix.
+> بادئة اسم قاعدة البيانات.
 
 **-title** _title_
 > Database title.
@@ -49,7 +49,7 @@ creates BLAST databases from FASTA sequences
 > Taxonomy mapping file.
 
 **-hash_index**
-> Create hash index.
+> إنشاء فهرس التجزئة.
 
 # DESCRIPTION
 

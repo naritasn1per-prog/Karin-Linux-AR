@@ -4,7 +4,7 @@ provides information about lintian tags
 
 # TLDR
 
-**Show tag information**
+**أظهر معلومات العلامة**
 
 ```lintian-info [tag-name]```
 

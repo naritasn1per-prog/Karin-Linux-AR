@@ -8,7 +8,7 @@ Erlang runtime system and interactive shell
 
 ```erl```
 
-**Run with module**
+**تشغيل مع وحدة**
 
 ```erl -s [module] [function]```
 

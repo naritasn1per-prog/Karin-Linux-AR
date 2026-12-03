@@ -16,7 +16,7 @@ workload orchestrator by HashiCorp
 
 ```nomad job status [job_name]```
 
-**Stop a job**
+**أوقف وظيفة**
 
 ```nomad job stop [job_name]```
 

@@ -45,7 +45,7 @@ _COMMAND_
 > Clone repository.
 
 **pull-request**
-> Create pull request.
+> إنشاء طلب سحب.
 
 **fork**
 > Fork repository.

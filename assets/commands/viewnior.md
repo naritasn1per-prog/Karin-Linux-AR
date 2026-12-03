@@ -4,7 +4,7 @@ Simple and fast image viewer
 
 # TLDR
 
-**Open an image file**
+**افتح ملف صورة**
 
 ```viewnior [path/to/image.jpg]```
 

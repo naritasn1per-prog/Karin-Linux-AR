@@ -23,7 +23,7 @@ shows why a package is installed
 # PARAMETERS
 
 _PACKAGE_
-> Package to explain.
+> حزمة لشرح.
 
 **--json**
 > JSON output format.

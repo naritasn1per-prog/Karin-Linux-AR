@@ -74,7 +74,7 @@ Initialize a Terraform working directory
 > Duration to retry acquiring a state lock. Default is **0s**.
 
 **-no-color**
-> Disable color codes in the output.
+> عطّل رموز الألوان في المخرجات.
 
 **-json**
 > Enable machine-readable JSON output.

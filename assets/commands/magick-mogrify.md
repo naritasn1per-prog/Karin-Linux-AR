@@ -34,7 +34,7 @@ modifies images in place
 > Resize images.
 
 **-format** _format_
-> Convert to format.
+> تحويل إلى تنسيق.
 
 **-quality** _value_
 > Set output quality.

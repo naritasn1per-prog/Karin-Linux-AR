@@ -57,7 +57,7 @@ command-line JSON viewer with vim-like navigation
 > يعرض أرقام الأسطر.
 
 **-N**, **--no-line-numbers**
-> Hide line numbers.
+> إخفاء أرقام الأسطر.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.
@@ -83,7 +83,7 @@ command-line JSON viewer with vim-like navigation
 > Toggle collapse of current node.
 
 **c**
-> Collapse all nodes.
+> اطوِ كل العقد.
 
 **e**
 > Expand all nodes.

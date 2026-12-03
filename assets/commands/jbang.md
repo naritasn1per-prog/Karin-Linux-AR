@@ -20,7 +20,7 @@ runs Java programs as scripts without build tools
 
 ```jbang edit [script.java]```
 
-**Install as command**
+**تثبيت كأمر**
 
 ```jbang app install [script.java]```
 

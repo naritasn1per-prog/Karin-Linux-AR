@@ -16,11 +16,11 @@ CLI for React Native project scaffolding and code generation
 
 ```npx ignite-cli generate component [Header]```
 
-**Generate a screen**
+**توليد شاشة**
 
 ```npx ignite-cli generate screen [Login]```
 
-**Generate a model**
+**توليد نموذج**
 
 ```npx ignite-cli generate model [User]```
 

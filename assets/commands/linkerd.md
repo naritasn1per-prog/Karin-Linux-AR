@@ -82,7 +82,7 @@ CLI for Linkerd, a lightweight service mesh for Kubernetes
 > Install observability extension.
 
 **viz dashboard**
-> Open web dashboard.
+> افتح لوحة معلومات الويب.
 
 **viz stat**
 > Display traffic statistics.

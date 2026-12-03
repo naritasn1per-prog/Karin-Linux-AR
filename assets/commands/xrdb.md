@@ -32,7 +32,7 @@ Manage X server resource database
 > Display current resources
 
 **-remove**
-> Remove all resources
+> إزالة جميع الموارد
 
 **-symbols**
 > Print preprocessor symbols

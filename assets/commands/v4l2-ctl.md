@@ -65,10 +65,10 @@ Capture **video stream**
 > List all available controls
 
 **-C, --get-ctrl**
-> Get control value
+> الحصول على قيمة التحكم
 
 **-c, --set-ctrl**
-> Set control value
+> ضبط قيمة التحكم
 
 **--set-fmt-video**
 > Set video capture format (width, height, pixelformat)

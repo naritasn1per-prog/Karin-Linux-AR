@@ -81,7 +81,7 @@ Operation is similar to ftp(1) and smbclient(1).
 > Move resource
 
 **edit** _file_
-> Edit file in place
+> حرر الملف في مكانه
 
 # CONFIGURATION
 

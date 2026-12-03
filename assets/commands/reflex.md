@@ -57,7 +57,7 @@ Run commands when files change
 > ملف الإعدادات.
 
 **--all**
-> Match all files.
+> تطابق كل الملفات.
 
 **--decoration** _MODE_
 > Output decoration.

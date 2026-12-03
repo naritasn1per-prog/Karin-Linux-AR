@@ -12,7 +12,7 @@ creates and runs pods
 
 ```kubectl run [pod-name] --image=[busybox] -it --rm -- [/bin/sh]```
 
-**Run with port**
+**تشغيل مع المنفذ**
 
 ```kubectl run [pod-name] --image=[nginx] --port=[80]```
 
@@ -24,7 +24,7 @@ creates and runs pods
 
 ```kubectl run [pod-name] --image=[nginx] --dry-run=client -o yaml```
 
-**Run with command**
+**تشغيل مع الأمر**
 
 ```kubectl run [pod-name] --image=[busybox] -- [echo hello]```
 

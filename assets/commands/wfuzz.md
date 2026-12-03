@@ -24,7 +24,7 @@ Web application fuzzing tool
 
 ```wfuzz -c --hl 0 -z file,[wordlist.txt] "[http://target/FUZZ]"```
 
-**Multiple fuzz points**
+**نقاط زغب متعددة**
 
 ```wfuzz -c -z file,[users.txt] -z file,[passwords.txt] "[http://target/?u=FUZ2Z&p=FUZZ]"```
 
@@ -41,13 +41,13 @@ Web application fuzzing tool
 > Color output.
 
 **--hc** _CODES_
-> Hide response codes.
+> إخفاء رموز الاستجابة.
 
 **--hl** _LINES_
 > Hide by line count.
 
 **--hw** _WORDS_
-> Hide by word count.
+> إخفاء من قبل كلمة العد.
 
 **--hh** _CHARS_
 > Hide by char count.

@@ -8,7 +8,7 @@ Fast port scanner written in Rust
 
 ```rustscan -a [target]```
 
-**Scan with port range**
+**مسح مع نطاق المنفذ**
 
 ```rustscan -a [target] -r [1-1000]```
 
@@ -20,7 +20,7 @@ Fast port scanner written in Rust
 
 ```rustscan -a [target] -- -sV -sC```
 
-**Set batch size**
+**ضبط حجم الدُفعة**
 
 ```rustscan -a [target] -b [1000]```
 

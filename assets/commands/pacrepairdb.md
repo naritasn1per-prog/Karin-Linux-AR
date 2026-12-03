@@ -44,7 +44,7 @@ Display **help**
 > Update database entries without extracting or removing packages
 
 **--dbpath=**_path_
-> Set an alternate database path.
+> تعيين مسار قاعدة بيانات بديل.
 
 **--debug**
 > Display additional debugging information.

@@ -37,7 +37,7 @@ infrastructure monitoring system that tracks hosts, services, and network
 > يشغّل البرنامج كخدمة في الخلفية.
 
 **-s**
-> Show scheduling information.
+> اعرض معلومات الجدولة.
 
 **-p** _FILE_
 > Specify precached objects file.

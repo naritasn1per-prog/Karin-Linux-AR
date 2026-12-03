@@ -63,13 +63,13 @@ Purge configuration left behind by **already-removed** packages
 # COMMANDS
 
 **update**
-> Update package lists
+> تحديث قوائم الحزم
 
 **install**
 > تثبيت أو ترقية حزمة
 
 **purge**
-> Remove package and configuration
+> إزالة الحزمة والتكوين
 
 **daily-upgrade**
 > Update and dist-upgrade

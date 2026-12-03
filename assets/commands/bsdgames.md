@@ -48,13 +48,13 @@ Collection of classic BSD Unix text-based games
 > Classic snake games.
 
 **hangman**
-> Word guessing game.
+> لعبة تخمين الكلمات.
 
 **hack**
 > Precursor to NetHack roguelike.
 
 **backgammon**
-> Classic board game.
+> لعبة لوح كلاسيكية.
 
 **battlestar**
 > Space-themed text adventure.

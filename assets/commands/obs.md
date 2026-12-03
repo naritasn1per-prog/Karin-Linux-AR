@@ -20,7 +20,7 @@ OBS Studio, an open-source streaming and recording program
 
 ```obs --startstreaming```
 
-**Start virtual camera**
+**ابدأ كاميرا افتراضية**
 
 ```obs --startvirtualcam```
 
@@ -39,7 +39,7 @@ OBS Studio, an open-source streaming and recording program
 # PARAMETERS
 
 **--scene** _NAME_
-> Start with scene.
+> ابدأ بالمشهد.
 
 **--profile** _NAME_
 > Use profile.
@@ -63,7 +63,7 @@ OBS Studio, an open-source streaming and recording program
 > Start minimized to system tray.
 
 **--studio-mode**
-> Enable studio mode.
+> تمكين وضع الاستوديو.
 
 **--multi**, **-m**
 > Allow multiple instances without warning.

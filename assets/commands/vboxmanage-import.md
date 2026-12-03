@@ -12,7 +12,7 @@ Import VMs from OVF/OVA files or the cloud
 
 ```vboxmanage import [file.ova] --dry-run```
 
-**Import with new name**
+**استيراد باسم جديد**
 
 ```vboxmanage import [file.ova] --vsys=0 --vmname=[newname]```
 

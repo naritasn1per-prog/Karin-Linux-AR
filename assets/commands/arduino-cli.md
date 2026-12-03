@@ -28,7 +28,7 @@ Official command-line tool for Arduino development
 
 ```arduino-cli core install [arduino:avr]```
 
-**Search for a library**
+**البحث عن مكتبة**
 
 ```arduino-cli lib search [servo]```
 

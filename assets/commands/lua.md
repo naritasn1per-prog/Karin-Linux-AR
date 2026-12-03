@@ -44,7 +44,7 @@ _ARGS_
 > Execute string.
 
 **-i**
-> Interactive mode after script.
+> الوضع التفاعلي بعد السيناريو.
 
 **-l** _MODULE_
 > Require module.

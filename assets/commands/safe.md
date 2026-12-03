@@ -4,7 +4,7 @@ Simplified CLI for HashiCorp Vault
 
 # TLDR
 
-**Write a secret**
+**اكتب سرًا**
 
 ```safe set [secret/path] [key]=[value]```
 

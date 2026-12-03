@@ -24,11 +24,11 @@ Python dependency management and packaging tool
 
 ```poetry remove [package]```
 
-**Run a command**
+**تشغيل أمر**
 
 ```poetry run [command]```
 
-**Activate virtual environment**
+**تفعيل البيئة الافتراضية**
 
 ```poetry shell```
 

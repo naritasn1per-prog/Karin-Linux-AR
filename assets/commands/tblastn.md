@@ -8,7 +8,7 @@ Protein query to nucleotide database search
 
 ```tblastn -query [protein.fasta] -db [nt_database]```
 
-**Search with a specific output format**
+**البحث مع تنسيق إخراج محدد**
 
 ```tblastn -query [protein.fasta] -db [database] -outfmt [6]```
 

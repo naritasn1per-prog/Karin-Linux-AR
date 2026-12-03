@@ -20,7 +20,7 @@ Scan Kubernetes clusters for issues
 
 ```popeye -o json```
 
-**Save report to file**
+**احفظ التقرير إلى ملف**
 
 ```popeye --save --out [dir]```
 

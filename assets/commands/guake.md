@@ -73,7 +73,7 @@ Open the **preferences** window
 > Add a new tab, optionally with working directory set to DIR.
 
 **-s**, **--select-tab** _INDEX_
-> Select tab by index.
+> اختر علامة التبويب حسب الفهرس.
 
 **-e**, **--execute-command** _CMD_
 > Execute an arbitrary command in a new tab.

@@ -43,7 +43,7 @@ Set up and control zram devices
 > Set number of compression streams
 
 **-r, --reset**
-> Reset the device
+> إعادة تعيين الجهاز
 
 **-o, --output _list_**
 > Define output columns

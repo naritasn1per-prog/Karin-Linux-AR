@@ -16,7 +16,7 @@ file format used by libpcap for storing network packet data
 
 ```tcpdump -i [eth0] -w [capture.pcap]```
 
-**Filter and read**
+**تصفية وقراءة**
 
 ```tcpdump -r [capture.pcap] 'port 80'```
 

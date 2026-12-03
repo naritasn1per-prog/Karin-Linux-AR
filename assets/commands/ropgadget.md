@@ -45,7 +45,7 @@ Find ROP gadgets in binary executables
 > Find string in binary.
 
 **--re** _REGEX_
-> Filter by regex.
+> تصفية بواسطة ريجيكس.
 
 **--ropchain**
 > Generate ROP chain.

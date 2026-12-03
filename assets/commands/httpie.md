@@ -56,7 +56,7 @@ _method_
 > Form data.
 
 **--headers**, **-h**
-> Print only headers.
+> اطبع ترويسات فقط.
 
 **--body**, **-b**
 > Print only body.

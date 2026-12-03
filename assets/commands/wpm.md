@@ -16,7 +16,7 @@ Terminal typing speed test
 
 ```wpm -d [60]```
 
-**Set word count**
+**ضبط كلمة عد**
 
 ```wpm -w [50]```
 

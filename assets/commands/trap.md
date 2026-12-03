@@ -47,7 +47,7 @@ _command_
 > Reset signal to default behavior
 
 **''** _signal_
-> Ignore the signal
+> تجاهل الإشارة
 
 # DESCRIPTION
 

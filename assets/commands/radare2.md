@@ -104,7 +104,7 @@ Reverse engineering and binary analysis framework
 > Do not load user settings or projects from ~/.radare2rc.
 
 **-p** _project_
-> Set project file.
+> ضبط مشروع ملفّ.
 
 **-P** _file_
 > Apply rapatch file and quit.
@@ -151,7 +151,7 @@ Reverse engineering and binary analysis framework
 > Seek to address.
 
 **V**
-> Enter visual mode.
+> أدخل الوضع المرئي.
 
 **VV**
 > Enter graph mode.

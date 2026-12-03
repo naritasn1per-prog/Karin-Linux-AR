@@ -45,7 +45,7 @@ Generate rainbow tables for password cracking
 > Reduction chain length.
 
 **chain_num**
-> Number of chains.
+> عدد السلاسل.
 
 **part_index**
 > Part index.

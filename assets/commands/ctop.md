@@ -55,7 +55,7 @@ ctop is particularly useful for DevOps workflows, debugging performance issues, 
 > إنهاء التنفيذ
 
 **s**
-> Select sort field
+> انتقِ فرز حقل
 
 **r**
 > Reverse sort order

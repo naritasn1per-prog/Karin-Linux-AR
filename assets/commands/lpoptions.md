@@ -4,11 +4,11 @@ display or set printer options and defaults
 
 # TLDR
 
-**Show default options**
+**اعرض الخيارات المبدئية**
 
 ```lpoptions```
 
-**Show printer options**
+**اعرض خيارات الطابعة**
 
 ```lpoptions -p [printer] -l```
 

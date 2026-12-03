@@ -28,7 +28,7 @@ kotlin compiler
 
 ```java -jar [output.jar]```
 
-**Evaluate a script**
+**تقييم نص برمجي**
 
 ```kotlinc -script [script.kts]```
 

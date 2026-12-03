@@ -38,7 +38,7 @@ Fast disk-efficient Node.js package manager
 > تثبيت جميع التبعيات.
 
 **add** _PACKAGE_
-> Add a package.
+> إضافة حزمة.
 
 **-D**, **--save-dev**
 > Save as dev dependency.

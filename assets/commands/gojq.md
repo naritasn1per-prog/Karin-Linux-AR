@@ -8,7 +8,7 @@ Pure Go implementation of jq JSON processor
 
 ```cat [file.json] | gojq .```
 
-**Extract a field**
+**استخراج حقل**
 
 ```cat [file.json] | gojq '.[field]'```
 

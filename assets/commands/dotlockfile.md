@@ -8,7 +8,7 @@ mailbox-style file locking utility
 
 ```dotlockfile [file.lock]```
 
-**Create with retry**
+**إنشاء مع إعادة المحاولة**
 
 ```dotlockfile -r [5] [file.lock]```
 

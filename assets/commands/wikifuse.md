@@ -95,7 +95,7 @@ Print the **package version**
 > OpenAI model for passage ordering (default `gpt-4o-mini`).
 
 **--version**
-> Print the installed version and exit.
+> طباعة النسخة المثبتة والخروج.
 
 **--help**
 > Show help for the group or a subcommand.

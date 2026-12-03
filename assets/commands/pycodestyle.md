@@ -43,7 +43,7 @@ Check Python code against PEP 8 style
 # PARAMETERS
 
 **--ignore** _CODES_
-> Skip error codes.
+> رموز خطأ تخطي.
 
 **--select** _CODES_
 > Show only error codes.
@@ -61,7 +61,7 @@ Check Python code against PEP 8 style
 > Show error statistics.
 
 **--count**
-> Print total errors.
+> طباعة مجموع الأخطاء.
 
 **--config** _FILE_
 > ملف الإعدادات.
@@ -84,7 +84,7 @@ Check Python code against PEP 8 style
 > Whitespace errors.
 
 **E3xx**
-> Blank line errors.
+> أخطاء سطر فارغ.
 
 **E4xx**
 > Import errors.

@@ -62,7 +62,7 @@ Restart **gracefully** without dropping connections
 > Display comprehensive status via mod_status (requires lynx)
 
 **configtest**
-> Validate syntax in configuration files
+> التحقق من صحة بناء الجملة في ملفات التكوين
 
 **-t**
 > Test configuration file syntax

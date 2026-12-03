@@ -12,7 +12,7 @@ Switch branches or restore working tree files
 
 ```git checkout -b [new-branch]```
 
-**Restore a file**
+**استعادة ملف**
 
 ```git checkout -- [file.txt]```
 

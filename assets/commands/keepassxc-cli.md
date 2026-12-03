@@ -16,7 +16,7 @@ command-line interface for KeePassXC password manager
 
 ```keepassxc-cli clip [database.kdbx] [entry]```
 
-**Add new entry**
+**إضافة إدخال جديد**
 
 ```keepassxc-cli add [database.kdbx] [entry]```
 

@@ -28,7 +28,7 @@ interactive disk usage analyzer with an ncurses interface
 
 ```ncdu -f [scan.json]```
 
-**Enable file deletion**
+**مكّن حذف الملف**
 
 ```ncdu [/path] && ncdu```
 

@@ -54,7 +54,7 @@ VNC server for existing X displays
 > Set VNC password
 
 **-rfbauth _file_**
-> Use password file
+> استخدم ملف كلمة المرور
 
 **-rfbport _port_**
 > Set VNC port (default: 5900)

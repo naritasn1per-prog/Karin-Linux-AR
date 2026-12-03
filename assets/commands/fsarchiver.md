@@ -24,7 +24,7 @@ filesystem backup and restore tool
 
 ```sudo fsarchiver savefs -z9 [archive.fsa] [/dev/sda1]```
 
-**Save with encryption**
+**حفظ مع التشفير**
 
 ```sudo fsarchiver savefs -c [password] [archive.fsa] [/dev/sda1]```
 

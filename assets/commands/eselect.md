@@ -72,7 +72,7 @@ The tool's modular design means each aspect of system configuration is handled b
 > Display current setting.
 
 **help**
-> Show module help.
+> اعرض مساعدة الوحدة النمطية.
 
 **update**
 > Refresh configuration if unset or invalid.

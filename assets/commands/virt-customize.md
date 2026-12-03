@@ -12,7 +12,7 @@ Customize VM disk images offline
 
 ```virt-customize -a [image.qcow2] --install [nginx,vim]```
 
-**Upload file to image**
+**تحميل الملف إلى الصورة**
 
 ```virt-customize -a [image.qcow2] --upload [local.conf]:[/etc/app.conf]```
 
@@ -49,7 +49,7 @@ Customize VM disk images offline
 > Set root password.
 
 **--password** _user:method:arg_
-> Set user password.
+> ضبط مستخدم كلمة مرور.
 
 **--install** _packages_
 > Install packages (comma-separated).
@@ -58,7 +58,7 @@ Customize VM disk images offline
 > يزيل الحزم.
 
 **--update**
-> Update all packages.
+> تحديث جميع الحزم.
 
 **--upload** _local:remote_
 > Upload file to image.

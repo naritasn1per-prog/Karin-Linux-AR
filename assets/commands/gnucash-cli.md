@@ -20,7 +20,7 @@ command-line interface for GnuCash reports and quotes
 
 ```gnucash-cli --report list```
 
-**Run a report**
+**تشغيل تقرير**
 
 ```gnucash-cli --report run --name "[Balance Sheet]" [file.gnucash]```
 

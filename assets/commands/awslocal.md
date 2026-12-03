@@ -12,7 +12,7 @@ AWS CLI wrapper for LocalStack
 
 ```awslocal s3 ls```
 
-**Create a local bucket**
+**إنشاء دلو محلي**
 
 ```awslocal s3 mb s3://[my-bucket]```
 

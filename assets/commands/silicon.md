@@ -20,7 +20,7 @@ Generate beautiful source code images
 
 ```silicon --theme [Dracula] [source.rs] -o [code.png]```
 
-**Add line numbers**
+**إضافة أرقام الأسطر**
 
 ```silicon --line-number [source.rs] -o [code.png]```
 
@@ -70,7 +70,7 @@ Generate beautiful source code images
 > يعرض أرقام الأسطر.
 
 **--line-offset** _NUM_
-> Start line number.
+> رقم خط البداية.
 
 **--highlight-lines** _RANGE_
 > Highlight specific lines.
@@ -97,7 +97,7 @@ Generate beautiful source code images
 > Disable rounded corners.
 
 **--no-window-controls**
-> Hide window buttons.
+> إخفاء أزرار النافذة.
 
 # DESCRIPTION
 

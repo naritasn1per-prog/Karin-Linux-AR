@@ -4,7 +4,7 @@ Uptime monitoring CLI with alerting support
 
 # TLDR
 
-**Monitor a website**
+**مراقبة موقع على شبكة الانترنت**
 
 ```updo monitor [https://example.com]```
 

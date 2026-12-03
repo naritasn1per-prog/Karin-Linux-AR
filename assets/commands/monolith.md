@@ -24,7 +24,7 @@ saves complete webpages as single HTML files
 
 ```monolith -u "[Mozilla/5.0...]" [https://example.com] -o [page.html]```
 
-**Save from local file**
+**حفظ من ملف محلي**
 
 ```monolith [file:///path/to/page.html] -o [output.html]```
 

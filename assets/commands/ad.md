@@ -37,7 +37,7 @@ Adaptable modal text editor
 > Load and execute an edit script from a file
 
 **-c**, **--config** _path_
-> Use a custom configuration file
+> استخدم ملف تكوين مخصص
 
 **--default-config**
 > Override user config and use defaults

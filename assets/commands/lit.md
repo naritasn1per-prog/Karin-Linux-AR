@@ -16,7 +16,7 @@ LLVM's integrated tester
 
 ```lit -v [tests/]```
 
-**Show all output**
+**أظهر كل المخرجات**
 
 ```lit -a [tests/]```
 
@@ -41,7 +41,7 @@ _TESTS_
 > يعرض مخرجات مفصّلة.
 
 **-a**
-> Show all output.
+> أظهر كل المخرجات.
 
 **-j** _N_
 > عدد الوظائف الموازية.

@@ -35,7 +35,7 @@ Add or update a NuGet package reference in a project
 # PARAMETERS
 
 **-v**, **--version** _version_
-> Specific version to install.
+> نسخة محددة لتثبيت.
 
 **--prerelease**
 > Allow prerelease packages to be installed.

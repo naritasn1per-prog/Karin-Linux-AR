@@ -4,11 +4,11 @@ transfers data to/from MaxCompute
 
 # TLDR
 
-**Upload data to table**
+**ارفع البيانات إلى الجدول**
 
 ```odps tunnel upload [file] [project.table]```
 
-**Download table data**
+**تحميل بيانات الجدول**
 
 ```odps tunnel download [project.table] [output]```
 
@@ -16,7 +16,7 @@ transfers data to/from MaxCompute
 
 ```odps tunnel upload [file] [project.table/pt=value]```
 
-**Show tunnel status**
+**أظهر حالة النفق**
 
 ```odps tunnel show```
 
@@ -30,10 +30,10 @@ transfers data to/from MaxCompute
 > Upload data to table.
 
 **download** _TABLE_ _FILE_
-> Download table data.
+> تنزيل بيانات الجدول.
 
 **show**
-> Show tunnel status.
+> أظهر حالة النفق.
 
 **-fd** _DELIMITER_
 > محرف الفصل بين الحقول.

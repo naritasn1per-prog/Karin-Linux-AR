@@ -49,7 +49,7 @@ This enables debugging production issues without stopping the application or add
 > Watch before method execution
 
 **-e**
-> Watch on exception
+> مشاهدة على استثناء
 
 **-s**
 > Watch on success return

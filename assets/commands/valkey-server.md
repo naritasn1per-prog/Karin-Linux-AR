@@ -8,7 +8,7 @@ In-memory key-value data store server
 
 ```valkey-server```
 
-**Start with configuration file**
+**ابدأ بملف التكوين**
 
 ```valkey-server [/etc/valkey/valkey.conf]```
 
@@ -16,7 +16,7 @@ In-memory key-value data store server
 
 ```valkey-server --port [6379]```
 
-**Start with password**
+**ابدأ بكلمة المرور**
 
 ```valkey-server --requirepass [password]```
 
@@ -102,7 +102,7 @@ In-memory key-value data store server
 > Number of I/O threads for improved performance (default: 1, disabled).
 
 **--cluster-enabled** _yes|no_
-> Enable cluster mode.
+> مكّن عنقود نمط.
 
 **--dbfilename** _file_
 > Filename for the RDB snapshot (default: dump.rdb).

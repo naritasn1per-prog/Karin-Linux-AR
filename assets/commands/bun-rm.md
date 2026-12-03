@@ -23,7 +23,7 @@ Alias for removing packages from a project
 # PARAMETERS
 
 **-g**, **--global**
-> Remove from global packages.
+> إزالة من الحزم العالمية.
 
 # DESCRIPTION
 

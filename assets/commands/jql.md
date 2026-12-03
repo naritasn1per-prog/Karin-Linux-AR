@@ -8,7 +8,7 @@ JSON query language tool written in Rust
 
 ```cat [data.json] | jql '"name"'```
 
-**Extract nested field**
+**استخراج حقل متداخلة**
 
 ```cat [data.json] | jql '"users".[0]."name"'```
 

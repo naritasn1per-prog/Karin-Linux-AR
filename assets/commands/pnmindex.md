@@ -4,7 +4,7 @@ Create thumbnail contact sheets from images
 
 # TLDR
 
-**Create image index**
+**أنشئ فهرس صور**
 
 ```pnmindex [image1.pnm] [image2.pnm] [image3.pnm] > [index.pnm]```
 

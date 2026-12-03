@@ -43,7 +43,7 @@ Run **interactively**
 # PARAMETERS
 
 **-a, --all**
-> Run all test steps
+> تشغيل جميع خطوات الاختبار
 
 **-l, --last**
 > Use the last run
@@ -67,7 +67,7 @@ Run **interactively**
 > Prepare the provisioned system for testing (install packages, apply roles)
 
 **execute**
-> Run the tests
+> تشغيل الاختبارات
 
 **report**
 > Generate test reports

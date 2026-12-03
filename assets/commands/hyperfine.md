@@ -88,7 +88,7 @@ command-line benchmarking tool that measures command execution time
 > Export to Markdown.
 
 **--show-output**
-> Show command output.
+> أظهر مخرجات الأوامر.
 
 **--style** _type_
 > Output style: auto, full, basic, nocolor, color, none.

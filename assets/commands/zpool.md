@@ -8,7 +8,7 @@ Manage ZFS storage pools
 
 ```zpool list```
 
-**Show pool status**
+**اعرض حالة المسبح**
 
 ```zpool status [pool]```
 
@@ -28,11 +28,11 @@ Manage ZFS storage pools
 
 ```sudo zpool scrub [pool]```
 
-**Import a pool**
+**استيراد تجمع**
 
 ```sudo zpool import [pool]```
 
-**Export a pool**
+**تصدير بركة**
 
 ```sudo zpool export [pool]```
 

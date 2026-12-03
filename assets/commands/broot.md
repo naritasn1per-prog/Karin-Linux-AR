@@ -55,7 +55,7 @@ Start in **specific directory**
 > Show only directories (no files)
 
 **-h, --hidden**
-> Show hidden files and directories
+> اعرض الملفات المخفية والدلائل
 
 **-d, --dates**
 > Display file modification dates

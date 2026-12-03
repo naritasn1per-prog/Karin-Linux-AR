@@ -4,7 +4,7 @@ track data files with DVC
 
 # TLDR
 
-**Track a file**
+**تتبع ملف**
 
 ```dvc add [data.csv]```
 

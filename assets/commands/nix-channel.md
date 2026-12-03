@@ -12,7 +12,7 @@ manages Nix channel subscriptions
 
 ```nix-channel --add [https://nixos.org/channels/nixpkgs-unstable] [nixpkgs]```
 
-**Update all channels**
+**تحديث جميع القنوات**
 
 ```nix-channel --update```
 

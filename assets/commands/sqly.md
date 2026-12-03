@@ -8,7 +8,7 @@ Execute SQL against CSV, TSV, JSON, Parquet, and Excel files
 
 ```sqly [user.csv]```
 
-**Run a query directly**
+**تشغيل استعلام مباشرة**
 
 ```sqly --sql "[SELECT * FROM user WHERE age > 30]" [user.csv]```
 

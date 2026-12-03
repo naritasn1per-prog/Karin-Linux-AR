@@ -4,7 +4,7 @@ main configuration file for BIND, the most widely used DNS server software
 
 # TLDR
 
-**Basic options block**
+**كتلة الخيارات الأساسية**
 
 ```options { directory "/var/named"; };```
 
@@ -33,7 +33,7 @@ main configuration file for BIND, the most widely used DNS server software
 > Zone definition block.
 
 **acl**
-> Access control list.
+> قائمة التحكم في الوصول.
 
 **logging**
 > Logging configuration.

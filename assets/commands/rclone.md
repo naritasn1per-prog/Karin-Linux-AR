@@ -67,7 +67,7 @@ Sync files to and from cloud storage
 > Check if source and destination match
 
 **delete**
-> Remove files in path
+> إزالة الملفات في المسار
 
 **--dry-run**, **-n**
 > Preview changes without executing

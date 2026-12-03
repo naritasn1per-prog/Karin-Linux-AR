@@ -28,7 +28,7 @@ PHAR Installation and Verification
 
 ```phive outdated```
 
-**Remove a tool**
+**إزالة أداة**
 
 ```phive remove [phpunit]```
 

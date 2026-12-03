@@ -20,7 +20,7 @@ DOS to Unix line ending converter (Cygwin alias of dos2unix)
 
 ```d2u -k [file.txt]```
 
-**Convert files quietly**
+**تحويل الملفات بهدوء**
 
 ```d2u -q [file.txt]```
 

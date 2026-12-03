@@ -8,11 +8,11 @@ Copy files from index to working directory
 
 ```git checkout-index -a```
 
-**Copy specific file**
+**انسخ ملفًا محددًا**
 
 ```git checkout-index [file]```
 
-**Copy with force**
+**نسخ مع القوة**
 
 ```git checkout-index -f [file]```
 

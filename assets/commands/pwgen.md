@@ -63,7 +63,7 @@ pwgen is commonly used for creating initial passwords, generating secrets for sc
 > Include at least one capital letter.
 
 **-A**, **--no-capitalize**
-> No capital letters.
+> لا حروف كبيرة.
 
 **-0**, **--no-numerals**
 > No numbers.

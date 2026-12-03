@@ -12,7 +12,7 @@ upgrade everything on a system with a single command
 
 ```topgrade --only [system] --only [brew]```
 
-**Skip specific steps**
+**تخطي خطوات محددة**
 
 ```topgrade --disable [flatpak] --disable [snap]```
 

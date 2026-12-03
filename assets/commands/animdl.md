@@ -41,7 +41,7 @@ The tool emphasizes speed and reliability, with parallel downloading capabilitie
 # PARAMETERS
 
 **search** _query_
-> Search for anime
+> البحث عن أنيمي
 
 **stream** _query_
 > Stream anime episodes

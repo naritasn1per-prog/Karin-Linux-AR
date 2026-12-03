@@ -20,7 +20,7 @@ SQL query builder for Node
 
 ```npx knex migrate:rollback```
 
-**Create seed file**
+**إنشاء ملف البذور**
 
 ```npx knex seed:make [seed_name]```
 

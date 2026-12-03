@@ -33,7 +33,7 @@ The installation root is determined by the `--root` flag, the `CARGO_INSTALL_ROO
 # PARAMETERS
 
 **-p**, **--package** _spec_
-> Package to uninstall
+> حزمة لإلغاء تثبيت
 
 **--bin** _name_
 > Only uninstall specified binary

@@ -8,7 +8,7 @@ Install Sailfish OS emulator images
 
 ```sfdk emulator list --available```
 
-**Install an emulator**
+**تثبيت محاكي**
 
 ```sfdk emulator install [emulator_name]```
 

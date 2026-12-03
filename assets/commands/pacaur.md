@@ -73,7 +73,7 @@ Synchronize and update only **AUR packages**
 > يعرض معلومات الحزمة
 
 **-c**, **--clean**
-> Remove old packages from cache
+> إزالة الحزم القديمة من ذاكرة التخزين المؤقت
 
 **--devel**
 > Consider development packages during upgrade

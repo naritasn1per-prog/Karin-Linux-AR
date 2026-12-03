@@ -69,7 +69,7 @@ List packages that **can be upgraded**
 > Remove specified packages
 
 **purge package**
-> Remove packages and their configuration files
+> إزالة الحزم وملفات التكوين الخاصة بهم
 
 **autoremove**
 > Remove packages that were automatically installed but are no longer needed

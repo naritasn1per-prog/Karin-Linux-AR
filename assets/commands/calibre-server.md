@@ -16,7 +16,7 @@ Serve ebook libraries over the network
 
 ```calibre-server --enable-auth --userdb [users.sqlite] [/path/to/library]```
 
-**Manage user accounts**
+**إدارة حسابات المستخدمين**
 
 ```calibre-server --manage-users --userdb [users.sqlite]```
 

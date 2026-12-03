@@ -12,7 +12,7 @@ Encrypt or sign files into a GPG archive (deprecated)
 
 ```gpg-zip --encrypt --output [archive.gpg] --gpg-args "-r [recipient]" [directory]```
 
-**Decrypt an archive**
+**فك تشفير أرشيف**
 
 ```gpg-zip --decrypt [archive.gpg]```
 

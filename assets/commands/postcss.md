@@ -57,7 +57,7 @@ Transform CSS with JavaScript plugins
 > Generate source maps.
 
 **--replace**
-> Replace input files.
+> استبدل ملفات الإدخال.
 
 **--no-map**
 > Disable source maps.

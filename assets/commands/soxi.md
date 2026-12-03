@@ -12,7 +12,7 @@ Display audio file format information
 
 ```soxi -D [audio.wav]```
 
-**Show sample rate**
+**اعرض معدل العينة**
 
 ```soxi -r [audio.wav]```
 
@@ -20,7 +20,7 @@ Display audio file format information
 
 ```soxi -c [audio.wav]```
 
-**Show bit depth**
+**أظهر عمق البت**
 
 ```soxi -b [audio.wav]```
 
@@ -28,7 +28,7 @@ Display audio file format information
 
 ```soxi -e [audio.wav]```
 
-**Show file type**
+**اعرض نوع الملف**
 
 ```soxi -t [audio.wav]```
 

@@ -8,7 +8,7 @@ manages SSH and GPG agent processes
 
 ```eval $(keychain --eval [id_rsa])```
 
-**Add multiple keys**
+**إضافة مفاتيح متعددة**
 
 ```eval $(keychain --eval [id_rsa] [id_ed25519])```
 

@@ -86,7 +86,7 @@ Amazon Route 53 DNS management tool
 > Confirm destructive operations without prompting.
 
 **--dry-run**
-> Preview changes without applying them.
+> معاينة التغييرات دون تطبيقها.
 
 **--full**
 > Export fully-qualified domain names.

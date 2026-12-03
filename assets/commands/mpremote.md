@@ -12,15 +12,15 @@ microPython remote control tool
 
 ```mpremote exec "[print('hello')]"```
 
-**Copy file to device**
+**انسخ الملف إلى الجهاز**
 
 ```mpremote cp [local.py] :[remote.py]```
 
-**Copy file from device**
+**نسخ الملف من الجهاز**
 
 ```mpremote cp :[remote.py] [local.py]```
 
-**Run script on device**
+**تشغيل البرنامج النصي على الجهاز**
 
 ```mpremote run [script.py]```
 

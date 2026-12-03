@@ -4,11 +4,11 @@ waveform viewer for digital simulation results
 
 # TLDR
 
-**Open waveform file**
+**افتح ملف الموجي**
 
 ```gtkwave [dump.vcd]```
 
-**Open with save file**
+**افتح مع حفظ الملف**
 
 ```gtkwave [dump.vcd] [signals.gtkw]```
 

@@ -68,7 +68,7 @@ Show the diff **side by side** in color
 > Output at most _NUM_ print columns: _auto_ (default), _columns_ or a number
 
 **-h**, **--help**
-> Show help text
+> أظهر نص المساعدة
 
 # DESCRIPTION
 

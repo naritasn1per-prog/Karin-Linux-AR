@@ -4,7 +4,7 @@ compile Go packages and dependencies
 
 # TLDR
 
-**Build current package**
+**بناء الحزمة الحالية**
 
 ```go build```
 

@@ -12,7 +12,7 @@ command-line tool for working with colors
 
 ```pastel color ["#ff5500"]```
 
-**Convert color format**
+**تحويل تنسيق اللون**
 
 ```pastel format hsl ["#ff5500"]```
 
@@ -28,7 +28,7 @@ command-line tool for working with colors
 
 ```pastel pick```
 
-**Lighten a color**
+**تفتيح لون**
 
 ```pastel lighten [0.2] [blue]```
 
@@ -58,7 +58,7 @@ command-line tool for working with colors
 > Generate gradient between colors.
 
 **mix** _COLOR1_ _COLOR2_
-> Mix two colors.
+> مزيج اثنين من الألوان.
 
 **lighten** _AMOUNT_ _COLOR_
 > Lighten color (0.0-1.0).
@@ -85,7 +85,7 @@ command-line tool for working with colors
 > Generate random color.
 
 **paint** _COLOR_ _TEXT_
-> Print colored text.
+> طباعة النص الملون.
 
 **--number** _N_
 > Number of colors to generate.

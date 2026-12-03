@@ -106,7 +106,7 @@ GTK dialog tool for shell scripts
 > Close dialog when progress reaches 100%.
 
 **--button** _label:action_
-> Add custom button.
+> إضافة زر مخصص.
 
 **--separator** _char_
 > Set output field separator.

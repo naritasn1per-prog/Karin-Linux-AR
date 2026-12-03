@@ -8,7 +8,7 @@ displays supplementary help topics
 
 ```gcloud topic```
 
-**View specific topic**
+**عرض موضوع محدد**
 
 ```gcloud topic [configurations]```
 

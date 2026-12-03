@@ -63,13 +63,13 @@ In interactive mode, the interface supports arrow key navigation, vim-style keyb
 # INTERACTIVE CONTROLS
 
 **Arrow Up / k**
-> Move selection up
+> نقل التحديد لأعلى
 
 **Arrow Down / j**
-> Move selection down
+> انقل التحديد لأسفل
 
 **Enter / l**
-> Select current item
+> انتقِ الحالي عنصر
 
 **Escape / q / h**
 > Go back or exit

@@ -24,7 +24,7 @@ Convert HTML pages to images
 
 ```wkhtmltoimage --quality [85] [input.html] [output.jpg]```
 
-**Crop the output**
+**اقتصاص الإخراج**
 
 ```wkhtmltoimage --crop-x [10] --crop-y [10] --crop-w [800] --crop-h [600] [input.html] [output.png]```
 

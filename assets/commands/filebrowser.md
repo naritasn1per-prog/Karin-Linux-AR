@@ -44,7 +44,7 @@ web-based file management interface
 > منفذ الاستماع.
 
 **-d**, **--database** _file_
-> Database file path.
+> مسار ملف قاعدة البيانات.
 
 **-c**, **--config** _file_
 > مسار ملف الإعدادات.

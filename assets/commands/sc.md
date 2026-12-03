@@ -57,13 +57,13 @@ Terminal-based spreadsheet calculator
 > Enter edit mode for current cell
 
 **=**
-> Enter a formula
+> أدخل صيغة
 
 **x**
 > Delete current cell contents
 
 **dd**
-> Delete entire row
+> احذف الصف بأكمله
 
 **yy**
 > Yank (copy) row

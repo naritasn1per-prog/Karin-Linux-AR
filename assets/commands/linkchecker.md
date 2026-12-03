@@ -44,7 +44,7 @@ _URL_
 > Maximum recursion depth.
 
 **--check-extern**
-> Check external links.
+> تحقق من الروابط الخارجية.
 
 **-o** _TYPE_
 > Output type (text, html, csv, xml).

@@ -46,7 +46,7 @@ The terminal remains locked until the user authenticates. The away message is vi
 > Specify an alternative configuration file instead of ~/.awayrc
 
 **-F**, **--norcfile**
-> Ignore user configuration file
+> تجاهل ملف تكوين المستخدم
 
 **-m**, **--message**
 > Treat the remainder of the command line as the message

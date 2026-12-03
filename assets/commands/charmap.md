@@ -4,7 +4,7 @@ Unicode character map browser
 
 # TLDR
 
-**Open character map**
+**افتح خريطة الأحرف**
 
 ```charmap```
 

@@ -4,7 +4,7 @@ high-performance L4/L7 proxy and service mesh data plane
 
 # TLDR
 
-**Start with configuration file**
+**ابدأ بملف التكوين**
 
 ```envoy -c [/path/to/config.yaml]```
 
@@ -63,7 +63,7 @@ high-performance L4/L7 proxy and service mesh data plane
 > Log level: trace, debug, info, warning, error, critical, off.
 
 **--log-path** _path_
-> Path to log file.
+> مسار إلى سجل ملف.
 
 **--log-format** _format_
 > Log message format string.

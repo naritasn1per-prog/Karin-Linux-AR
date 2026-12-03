@@ -48,7 +48,7 @@ Legacy TCP/IP packet crafting and analysis tool, the predecessor to hping3
 > UDP mode.
 
 **-8**, **--scan** _range_
-> Port scan mode.
+> وضع مسح المنفذ.
 
 **-S**, **--syn**
 > Set TCP SYN flag.

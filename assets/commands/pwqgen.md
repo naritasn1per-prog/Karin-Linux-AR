@@ -8,7 +8,7 @@ Create secure dictionary-based passphrases
 
 ```pwqgen```
 
-**Generate with specific word count**
+**توليد مع عدد الكلمات محددة**
 
 ```pwqgen random=5```
 

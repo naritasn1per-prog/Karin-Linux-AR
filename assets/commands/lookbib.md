@@ -23,7 +23,7 @@ interactively searches bibliographic databases for groff/troff refer
 # PARAMETERS
 
 **-i** _string_
-> Index file suffix.
+> لاحقة ملف الفهرس.
 
 **-t** _n_
 > Truncate keys to n characters.

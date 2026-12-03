@@ -42,7 +42,7 @@ Configuration file for the shadow password suite
 > Maximum days a password may be used. If not specified, -1 is assumed, which disables the restriction.
 
 **PASS_MIN_DAYS**
-> Minimum days between changes.
+> الحد الأدنى من الأيام بين التغييرات.
 
 **PASS_MIN_LEN**
 > Minimum password length (ignored if PAM is used; see pam_pwquality instead).

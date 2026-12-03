@@ -8,7 +8,7 @@ text-based web browser
 
 ```lynx [https://example.com]```
 
-**Browse local file**
+**تصفح الملف المحلي**
 
 ```lynx [file.html]```
 
@@ -50,7 +50,7 @@ _URL_
 > URL or file to browse.
 
 **-dump**
-> Output page as text.
+> صفحة الإخراج كنص.
 
 **-source**
 > Output page source.

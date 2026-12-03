@@ -16,7 +16,7 @@ outputs transactions from the journal
 
 ```hledger print -b [2024-01-01] -e [2024-12-31]```
 
-**Print with cost**
+**طباعة مع التكلفة**
 
 ```hledger print --cost```
 

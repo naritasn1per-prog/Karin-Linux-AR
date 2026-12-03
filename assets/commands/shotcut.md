@@ -12,7 +12,7 @@ Free cross-platform video editor
 
 ```shotcut [project.mlt]```
 
-**Open video file**
+**افتح ملف الفيديو**
 
 ```shotcut [video.mp4]```
 

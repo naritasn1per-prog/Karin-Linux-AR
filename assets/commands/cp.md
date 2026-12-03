@@ -79,7 +79,7 @@ The command is a fundamental tool for file management on Unix systems.
 > Treat destination as a normal file
 
 **--backup**[=_CONTROL_]
-> Backup existing files
+> نسخ احتياطي للملفات الموجودة
 
 **-d**
 > Same as --no-dereference --preserve=links

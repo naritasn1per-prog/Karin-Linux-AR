@@ -32,7 +32,7 @@ SoftMaker Office spreadsheet
 
 **_file_**
 
-> Workbook to open.
+> كتاب العمل لفتح.
 
 **-disableopengl**
 

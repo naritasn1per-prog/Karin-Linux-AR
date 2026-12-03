@@ -32,7 +32,7 @@ user-friendly HTTP client
 
 ```http --verbose [url]```
 
-**Use a named session**
+**استخدم جلسة مسماة**
 
 ```http --session=[name] [url]```
 

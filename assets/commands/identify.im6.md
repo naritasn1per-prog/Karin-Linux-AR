@@ -16,7 +16,7 @@ ImageMagick 6 version of identify
 
 ```identify.im6 -format "%wx%h" [image]```
 
-**Quick ping mode**
+**وضع بينغ سريعة**
 
 ```identify.im6 -ping [image.jpg]```
 

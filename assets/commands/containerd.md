@@ -16,7 +16,7 @@ industry-standard container runtime daemon
 
 ```sudo containerd --log-level debug```
 
-**Generate default configuration**
+**توليد التكوين الافتراضي**
 
 ```containerd config default > [/etc/containerd/config.toml]```
 

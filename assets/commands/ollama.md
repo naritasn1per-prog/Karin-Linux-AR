@@ -16,7 +16,7 @@ runs large language models locally
 
 ```ollama list```
 
-**Pull a model**
+**سحب نموذج**
 
 ```ollama pull [mistral]```
 
@@ -28,7 +28,7 @@ runs large language models locally
 
 ```ollama ps```
 
-**Remove a model**
+**إزالة نموذج**
 
 ```ollama rm [model_name]```
 

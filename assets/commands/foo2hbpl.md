@@ -12,7 +12,7 @@ pbmraw to HBPL2 converter for Dell and Xerox printers
 
 ```foo2hbpl2-wrapper [file.ps] > [output.prn]```
 
-**Convert with specific resolution**
+**تحويل مع قرار محدد**
 
 ```foo2hbpl2 -r[1200x600] < [input.pbm] > [output.hbpl]```
 

@@ -8,7 +8,7 @@ blocks until conditions are met
 
 ```kubectl wait --for=condition=Ready pod/[pod-name]```
 
-**Wait for deletion**
+**انتظر الحذف**
 
 ```kubectl wait --for=delete pod/[pod-name]```
 

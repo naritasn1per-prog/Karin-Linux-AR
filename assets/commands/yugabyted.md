@@ -8,7 +8,7 @@ Manage YugabyteDB distributed SQL clusters
 
 ```yugabyted start```
 
-**Start with specific data directory**
+**ابدأ بدليل بيانات محدد**
 
 ```yugabyted start --base_dir=[/data/yb]```
 

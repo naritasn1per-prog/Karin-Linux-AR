@@ -12,7 +12,7 @@ fast mail indexing and searching tool for Maildir and MH mailboxes
 
 ```mairix s:[search term]```
 
-**Search by sender**
+**البحث عن طريق المرسل**
 
 ```mairix f:[sender@example.com]```
 
@@ -24,7 +24,7 @@ fast mail indexing and searching tool for Maildir and MH mailboxes
 
 ```mairix s:[report] f:[boss] d:[1m-]```
 
-**Search body content**
+**محتوى جسم البحث**
 
 ```mairix b:[keyword]```
 

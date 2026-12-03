@@ -63,7 +63,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **restart**
 
-> Restart the service.
+> إعادة تشغيل الخدمة.
 
 **status**
 
@@ -111,7 +111,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **extractors delete** \<extractor_id\>
 
-> Remove an extractor.
+> إزالة مستخرج.
 
 **jobs create**
 

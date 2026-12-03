@@ -4,7 +4,7 @@ Faster experimental Homebrew alternative written in Rust
 
 # TLDR
 
-**Install one or more packages**
+**تثبيت حزمة واحدة أو أكثر**
 
 ```zb install [ripgrep] [jq]```
 

@@ -4,7 +4,7 @@ prints the local or global prefix path
 
 # TLDR
 
-**Show local prefix**
+**أظهر البادئة المحلية**
 
 ```npm prefix```
 

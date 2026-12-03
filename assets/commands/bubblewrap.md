@@ -61,7 +61,7 @@ Bubblewrap is used as the foundation for Flatpak's sandboxing and can be used di
 > Create new devtmpfs at destination.
 
 **--symlink** _src_ _dest_
-> Create symbolic link.
+> إنشاء رابط رمزي.
 
 **--unshare-all**
 > Unshare all possible namespaces.
@@ -73,7 +73,7 @@ Bubblewrap is used as the foundation for Flatpak's sandboxing and can be used di
 > Create new PID namespace.
 
 **--unshare-net**
-> Create new network namespace.
+> إنشاء مساحة اسم شبكة جديدة.
 
 **--unshare-ipc**
 > Create new IPC namespace.

@@ -40,7 +40,7 @@ Clone a package repository over **HTTPS**
 > Switch to a specific version/branch
 
 **web**
-> Open repository in web browser
+> مستودع مفتوح في متصفح الويب
 
 **clean**
 > Remove untracked files from the working tree

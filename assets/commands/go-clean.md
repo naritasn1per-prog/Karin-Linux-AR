@@ -12,7 +12,7 @@ remove Go build artifacts and cached data
 
 ```go clean -cache```
 
-**Clean test cache**
+**مخبأ اختبار نظيف**
 
 ```go clean -testcache```
 
@@ -24,7 +24,7 @@ remove Go build artifacts and cached data
 
 ```go clean -cache -testcache -modcache```
 
-**Clean fuzz test cache**
+**مخبأ اختبار زغب نظيفة**
 
 ```go clean -fuzzcache```
 

@@ -8,7 +8,7 @@ Ruby build automation and task runner
 
 ```rake -T```
 
-**Run the default task**
+**تشغيل المهمة الافتراضية**
 
 ```rake```
 

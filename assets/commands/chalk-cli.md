@@ -8,7 +8,7 @@ terminal string styling with colors and formatting
 
 ```chalk red "Hello World"```
 
-**Apply multiple styles**
+**تطبيق أنماط متعددة**
 
 ```chalk red bold "Important text"```
 

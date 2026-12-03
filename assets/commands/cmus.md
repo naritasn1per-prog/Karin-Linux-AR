@@ -85,7 +85,7 @@ cmus features gapless playback, ReplayGain support, and can be controlled remote
 > إنهاء التنفيذ
 
 **:add** _path_
-> Add files to library
+> إضافة ملفات إلى المكتبة
 
 **/**_query_
 > Search

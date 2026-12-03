@@ -12,7 +12,7 @@ HTML coverage report generator from lcov trace files
 
 ```genhtml --title "[Coverage Report]" [coverage.info] -o [html_output]```
 
-**Show branch coverage**
+**إظهار تغطية الفرع**
 
 ```genhtml --branch-coverage [coverage.info] -o [html_output]```
 

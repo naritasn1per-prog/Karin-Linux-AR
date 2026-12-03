@@ -48,7 +48,7 @@ Kendra indexes documents from various data sources including S3, SharePoint, Sal
 > Create a new search index
 
 **delete-index**
-> Delete an index
+> احذف فهرسا
 
 **list-indices**
 > List all indexes

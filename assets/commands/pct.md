@@ -59,7 +59,7 @@ LXC container management tool for Proxmox VE
 > Modify container configuration
 
 **start** _vmid_
-> Start a container
+> ابدأ حاوية
 
 **stop** _vmid_
 > أوقف الحاوية

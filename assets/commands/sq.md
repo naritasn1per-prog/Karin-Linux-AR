@@ -73,7 +73,7 @@ Modern Sequoia OpenPGP command-line tool
 > Emit binary OpenPGP data instead of ASCII-armored output.
 
 **--force**
-> Overwrite existing output files.
+> الكتابة فوق ملفات الإخراج الموجودة.
 
 # DESCRIPTION
 

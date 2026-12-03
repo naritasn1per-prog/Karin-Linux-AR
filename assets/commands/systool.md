@@ -53,7 +53,7 @@ Show a single named **attribute** for a device
 > Show the value of a single named attribute for the requested resource.
 
 **-d**
-> Show only devices.
+> إظهار الأجهزة فقط.
 
 **-D**
 > Show only drivers.

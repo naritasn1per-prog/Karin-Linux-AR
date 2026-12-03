@@ -4,7 +4,7 @@ traces dependency relationships
 
 # TLDR
 
-**Show dependency path**
+**أظهر مسار التبعية**
 
 ```nix why-depends nixpkgs#[package] nixpkgs#[dependency]```
 

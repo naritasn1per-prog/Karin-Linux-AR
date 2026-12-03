@@ -4,7 +4,7 @@ manage group membership
 
 # TLDR
 
-**Add user to group**
+**إضافة مستخدم إلى المجموعة**
 
 ```sudo groupmems -g [group] -a [user]```
 
@@ -30,7 +30,7 @@ manage group membership
 > Target group name. Required for superuser; regular users operate on their primary group.
 
 **-a**, **--add** _USER_
-> Add user to group.
+> إضافة مستخدم إلى المجموعة.
 
 **-d**, **--delete** _USER_
 > Delete user from group.

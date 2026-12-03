@@ -8,7 +8,7 @@ Resume paused pueue tasks or groups
 
 ```pueue start [task_id]```
 
-**Start all tasks**
+**ابدأ كل المهام**
 
 ```pueue start --all```
 
@@ -27,7 +27,7 @@ Resume paused pueue tasks or groups
 # PARAMETERS
 
 **--all**, **-a**
-> Start all tasks.
+> ابدأ جميع المهام.
 
 **--group**, **-g** _name_
 > Start specific group.

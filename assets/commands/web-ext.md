@@ -39,7 +39,7 @@ Firefox WebExtension development tool
 # PARAMETERS
 
 **run**
-> Run in browser.
+> تشغيل في المتصفح.
 
 **build**
 > Package extension.

@@ -29,7 +29,7 @@ Display **help**
 > Display output with colors
 
 **-h** _HOST_
-> Filter by host
+> تصفية حسب المضيف
 
 **-p** _PORT_
 > تصفية حسب المنفذ

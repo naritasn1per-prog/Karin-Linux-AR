@@ -28,7 +28,7 @@ Extract information from binary files
 
 ```rabin2 -S [binary]```
 
-**Show entry point**
+**اعرض نقطة الدخول**
 
 ```rabin2 -e [binary]```
 

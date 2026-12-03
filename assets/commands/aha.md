@@ -24,7 +24,7 @@ Convert ANSI escape sequences to HTML
 
 ```command | aha --css style.css --word-wrap > output.html```
 
-**Use pink background**
+**استخدم خلفية وردية**
 
 ```command | aha --pink > output.html```
 

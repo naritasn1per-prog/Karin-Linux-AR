@@ -4,11 +4,11 @@ Sui blockchain command-line interface
 
 # TLDR
 
-**Start local network**
+**بدء الشبكة المحلية**
 
 ```sui start```
 
-**Create new address**
+**أنشئ عنواناً جديداً**
 
 ```sui client new-address ed25519```
 
@@ -35,7 +35,7 @@ Sui blockchain command-line interface
 # PARAMETERS
 
 **start**
-> Start local network.
+> بدء الشبكة المحلية.
 
 **client**
 > Client operations.

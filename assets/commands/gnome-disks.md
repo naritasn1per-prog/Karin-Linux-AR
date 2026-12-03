@@ -12,7 +12,7 @@ graphical disk management utility
 
 ```gnome-disks --block-device [/dev/sda]```
 
-**Restore disk image**
+**استعادة صورة القرص**
 
 ```gnome-disks --restore-disk-image [image.img]```
 
@@ -26,7 +26,7 @@ graphical disk management utility
 > Open the specified block device (e.g. /dev/sda).
 
 **--restore-disk-image** _FILE_
-> Restore disk image.
+> استعادة صورة القرص.
 
 **--format-device**
 > Open the format dialog for the specified block device (used with --block-device).

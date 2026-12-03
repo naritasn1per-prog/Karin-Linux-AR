@@ -8,7 +8,7 @@ improves MySQL security after installation
 
 ```mysql_secure_installation```
 
-**Run with socket**
+**تشغيل مع مأخذ**
 
 ```mysql_secure_installation --socket=[/var/run/mysqld/mysqld.sock]```
 

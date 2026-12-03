@@ -27,7 +27,7 @@ Repair XFS filesystem
 > Repair dangerously (allow repair on mounted FS)
 
 **-m** _MAXMEM_
-> Maximum memory usage
+> الحد الأقصى لاستخدام الذاكرة
 
 # DESCRIPTION
 

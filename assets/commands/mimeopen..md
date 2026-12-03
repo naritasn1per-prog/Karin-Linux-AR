@@ -4,7 +4,7 @@ open files by mimetype
 
 # TLDR
 
-**Open file with default application**
+**افتح الملف مع التطبيق الافتراضي**
 
 ```mimeopen [file.pdf]```
 

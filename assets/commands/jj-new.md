@@ -4,7 +4,7 @@ creates a new change in the repository
 
 # TLDR
 
-**Create new change**
+**إنشاء تغيير جديد**
 
 ```jj new```
 

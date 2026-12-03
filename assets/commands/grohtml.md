@@ -12,7 +12,7 @@ Groff HTML output driver
 
 ```grohtml [file] > output.html```
 
-**Generate with images**
+**توليد مع الصور**
 
 ```groff -Thtml -P-i [file.roff] > output.html```
 

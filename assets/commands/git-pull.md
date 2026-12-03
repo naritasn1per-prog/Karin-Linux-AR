@@ -20,7 +20,7 @@ Fetch and integrate remote changes
 
 ```git pull --rebase```
 
-**Pull all remotes**
+**اسحب جميع أجهزة التحكم عن بعد**
 
 ```git pull --all```
 

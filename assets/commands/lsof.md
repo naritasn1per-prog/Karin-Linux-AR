@@ -8,7 +8,7 @@ lists open files
 
 ```lsof```
 
-**Files opened by user**
+**الملفات التي فتحها المستخدم**
 
 ```lsof -u [username]```
 
@@ -16,7 +16,7 @@ lists open files
 
 ```lsof -p [pid]```
 
-**Files using port**
+**الملفات باستخدام المنفذ**
 
 ```lsof -i :[port]```
 
@@ -24,7 +24,7 @@ lists open files
 
 ```lsof -i```
 
-**Files in directory**
+**الملفات في الدليل**
 
 ```lsof +D [/path/to/dir]```
 
@@ -63,7 +63,7 @@ _FILES_
 > Network connections.
 
 **+D** _DIR_
-> Files in directory.
+> الملفات في الدليل.
 
 **-c** _COMMAND_
 > Files opened by processes whose command name starts with _COMMAND_.

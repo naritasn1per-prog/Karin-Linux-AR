@@ -59,7 +59,7 @@ This tool is more powerful than the standard adb install/uninstall commands, off
 > Enable a disabled package
 
 **disable** _package_
-> Disable a package
+> عطّل حزمة
 
 **grant** _package_ _permission_
 > Grant a permission to a package

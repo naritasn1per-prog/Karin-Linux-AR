@@ -4,7 +4,7 @@ processes gcov code coverage data
 
 # TLDR
 
-**Capture coverage data**
+**بيانات تغطية التقاط**
 
 ```lcov --capture --directory [.] --output-file [coverage.info]```
 

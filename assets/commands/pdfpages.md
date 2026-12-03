@@ -16,7 +16,7 @@ LaTeX package for including external PDF documents
 
 ```\includepdf[nup=2x2]{[document.pdf]}```
 
-**Include all pages**
+**تضمين جميع الصفحات**
 
 ```\includepdf[pages=-]{[document.pdf]}```
 

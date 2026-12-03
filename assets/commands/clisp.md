@@ -28,7 +28,7 @@ ANSI Common Lisp implementation
 
 ```clisp -q```
 
-**Set memory limits**
+**تعيين حدود الذاكرة**
 
 ```clisp -m [100MB]```
 

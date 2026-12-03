@@ -4,7 +4,7 @@ open Go issue tracker with system info
 
 # TLDR
 
-**Open bug report page**
+**افتح صفحة تقرير العلل**
 
 ```go bug```
 

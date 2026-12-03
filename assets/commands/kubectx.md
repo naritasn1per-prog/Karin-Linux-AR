@@ -35,7 +35,7 @@ switches between Kubernetes contexts quickly
 # PARAMETERS
 
 _CONTEXT_
-> Context to switch to.
+> السياق إلى التحول إلى.
 
 **-**
 > Switch to previous context.

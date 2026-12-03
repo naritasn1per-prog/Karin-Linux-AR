@@ -8,7 +8,7 @@ Lightweight YAML and JSON processor
 
 ```yq '.[key]' [file.yaml]```
 
-**Read a nested value**
+**اقرأ قيمة متداخلة**
 
 ```yq '.[parent].[child]' [file.yaml]```
 
@@ -20,7 +20,7 @@ Lightweight YAML and JSON processor
 
 ```yq -p=json [file.json]```
 
-**Edit a file in place**
+**حرر ملف في مكانه**
 
 ```yq -i '.[key] = "value"' [file.yaml]```
 

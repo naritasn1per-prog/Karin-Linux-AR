@@ -8,7 +8,7 @@ Terminal typing speed trainer
 
 ```typeinc```
 
-**Practice with file**
+**الممارسة مع الملف**
 
 ```typeinc [text.txt]```
 

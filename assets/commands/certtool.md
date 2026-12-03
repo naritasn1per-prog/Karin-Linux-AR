@@ -45,7 +45,7 @@ The tool supports the full PKI workflow: generating private keys, creating self-
 > Generate a self-signed certificate
 
 **-q, --generate-request**
-> Generate a certificate signing request
+> توليد طلب توقيع شهادة
 
 **--generate-certificate**
 > Generate a certificate from CSR

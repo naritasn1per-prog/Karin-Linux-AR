@@ -51,7 +51,7 @@ Integrated development environment for Qt
 > Settings directory.
 
 **-pid** _PID_
-> Attach to process.
+> إرفاق إلى عملية.
 
 **-lastsession**
 > Restore last session.

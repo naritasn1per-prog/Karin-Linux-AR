@@ -26,7 +26,7 @@ create new Fossil repository
 > Set admin username.
 
 **--project-name** _name_
-> Set project name.
+> تعيين اسم المشروع.
 
 **--project-desc** _text_
 > Set project description.

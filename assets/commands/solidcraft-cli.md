@@ -113,7 +113,7 @@ The desktop binary is **solidcraft** (AppImage, .deb, .rpm, Flatpak, Snap). This
 > Loading timings as JSON lines.
 
 **crashes** **list**|**show**|**replay**|**dir**|**clear**
-> Local crash records.
+> سجلات تحطم محلية.
 
 **licences**, **licenses**
 > SolidCraft's licence and third-party licences.

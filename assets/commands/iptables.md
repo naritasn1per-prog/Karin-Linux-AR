@@ -100,7 +100,7 @@ Add a **NAT masquerade** rule
 > Expand numbers (display exact packet and byte counters)
 
 **-i, --in-interface name**
-> Input interface name
+> اسم واجهة الإدخال
 
 **-o, --out-interface name**
 > Output interface name

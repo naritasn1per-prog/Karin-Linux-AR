@@ -60,7 +60,7 @@ localhost tunneling service for public URL access
 > Use this authentication token instead of the stored one.
 
 **--domain** _DOMAIN_
-> Use a custom domain.
+> استخدم نطاق مخصص.
 
 **--server** _SERVER_
 > Connect to a specific Expose server.

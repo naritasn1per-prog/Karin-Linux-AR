@@ -101,7 +101,7 @@ Processes serialize with an flock on `<run dir>/<device>.i2c.lock`. The SMBus wa
 > PMBus identification and telemetry.
 
 **levels**
-> Pin levels only.
+> مستويات دبوس فقط.
 
 # CAVEATS
 

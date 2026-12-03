@@ -12,7 +12,7 @@ manages IP subnets within OpenStack networks
 
 ```openstack subnet create --network [network] --subnet-range [192.168.1.0/24] [subnet_name]```
 
-**Show subnet details**
+**اعرض تفاصيل الشبكة الفرعية**
 
 ```openstack subnet show [subnet_name]```
 

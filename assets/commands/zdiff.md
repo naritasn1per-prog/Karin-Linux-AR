@@ -16,7 +16,7 @@ Compare gzip-compressed files line-by-line
 
 ```zdiff -c [file1.gz] [file2.gz]```
 
-**Compare side by side**
+**قارن جنبا إلى جنب**
 
 ```zdiff -y [file1.gz] [file2.gz]```
 

@@ -16,7 +16,7 @@ command-line client for Google Drive
 
 ```gdrive files download [file_id]```
 
-**Create a folder**
+**أنشئ مجلداً**
 
 ```gdrive files mkdir [foldername]```
 

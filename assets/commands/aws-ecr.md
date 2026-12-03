@@ -69,7 +69,7 @@ ECR provides private repositories with IAM-based access control, automatic image
 > Initiate vulnerability scanning
 
 **describe-image-scan-findings**
-> Get scan results
+> الحصول على نتائج المسح الضوئي
 
 **put-replication-configuration**
 > Configure cross-region replication

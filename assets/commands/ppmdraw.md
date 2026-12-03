@@ -8,7 +8,7 @@ Draw shapes and text on PPM images
 
 ```ppmdraw -script "[line 0 0 100 100]" [input.ppm] > [output.ppm]```
 
-**Use script file**
+**استخدم ملف البرنامج النصي**
 
 ```ppmdraw -scriptfile [commands.txt] [input.ppm] > [output.ppm]```
 

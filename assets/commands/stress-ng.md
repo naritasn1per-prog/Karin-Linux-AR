@@ -82,7 +82,7 @@ Advanced system stress testing framework
 > Run stressors sequentially.
 
 **--all** _N_
-> Run all stressors.
+> تشغيل جميع الضغوطات.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ Directory and DNS brute-forcing tool
 
 ```gobuster vhost -u [https://example.com] -w [wordlist.txt]```
 
-**With file extensions**
+**مع ملحقات الملفات**
 
 ```gobuster dir -u [https://example.com] -w [wordlist.txt] -x [php,html,txt]```
 

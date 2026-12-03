@@ -16,7 +16,7 @@ Official GitLab CLI tool
 
 ```glab mr list```
 
-**View a merge request**
+**اعرض طلب الدمج**
 
 ```glab mr view [number]```
 

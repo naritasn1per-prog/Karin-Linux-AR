@@ -4,7 +4,7 @@ renders text as a PBM bitmap image
 
 # TLDR
 
-**Create text image**
+**إنشاء صورة نصية**
 
 ```pbmtext "[Hello World]" > [output.pbm]```
 

@@ -12,7 +12,7 @@ interactive toplevel for OCaml, a statically-typed functional programming
 
 ```ocaml [script.ml]```
 
-**Run with library**
+**تشغيل مع المكتبة**
 
 ```ocaml -I +[str] str.cma [script.ml]```
 
@@ -24,11 +24,11 @@ interactive toplevel for OCaml, a statically-typed functional programming
 
 ```ocaml -init [.ocamlinit]```
 
-**Include library path**
+**تضمين مسار المكتبة**
 
 ```ocaml -I [/path/to/lib]```
 
-**Run with profiling**
+**تشغيل مع التنميط**
 
 ```ocaml -p [script.ml]```
 
@@ -80,7 +80,7 @@ interactive toplevel for OCaml, a statically-typed functional programming
 > Load bytecode library.
 
 **#directory "path";;**
-> Add to search path.
+> أضف إلى مسار البحث.
 
 **#show identifier;;**
 > Show type/module info.

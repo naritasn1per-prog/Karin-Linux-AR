@@ -16,7 +16,7 @@ Control file system page cache
 
 ```vmtouch -e [file]```
 
-**Lock in memory**
+**قفل في الذاكرة**
 
 ```vmtouch -l [file]```
 
@@ -41,7 +41,7 @@ Control file system page cache
 > Evict from cache.
 
 **-l**
-> Lock in memory.
+> قفل في الذاكرة.
 
 **-v**
 > يعرض مخرجات مفصّلة.

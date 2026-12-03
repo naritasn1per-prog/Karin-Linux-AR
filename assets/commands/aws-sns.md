@@ -32,7 +32,7 @@ Manage Simple Notification Service topics and subscriptions.
 
 ```aws sns list-subscriptions-by-topic --topic-arn [arn:aws:sns:region:account:topic-name]```
 
-**Delete a topic**
+**حذف موضوع**
 
 ```aws sns delete-topic --topic-arn [arn:aws:sns:region:account:topic-name]```
 

@@ -16,7 +16,7 @@ interactive process viewer and system monitor
 
 ```htop -F [string]```
 
-**Start with tree view**
+**ابدأ مع عرض شجرة**
 
 ```htop -t```
 

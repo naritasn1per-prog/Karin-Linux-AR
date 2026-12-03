@@ -4,7 +4,7 @@ subscribes to MQTT topics and prints received messages
 
 # TLDR
 
-**Subscribe to topic**
+**اشترك في الموضوع**
 
 ```mosquitto_sub -t [sensors/temperature]```
 

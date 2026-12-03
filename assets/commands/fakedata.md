@@ -8,7 +8,7 @@ test data generator for development
 
 ```fakedata --generators```
 
-**Generate fake names**
+**توليد أسماء وهمية**
 
 ```fakedata name```
 

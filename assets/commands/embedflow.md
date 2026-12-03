@@ -142,7 +142,7 @@ Print the **CLI version**
 > Emit machine-readable JSON from **doctor**, **economics**, and **registry** subcommands.
 
 **--version**
-> Print the package version and exit.
+> طباعة النسخة حزمة والخروج.
 
 # DESCRIPTION
 

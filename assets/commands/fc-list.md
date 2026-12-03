@@ -20,7 +20,7 @@ list available fonts
 
 ```fc-list :spacing=mono family```
 
-**Show font file paths**
+**اعرض مسارات ملف الخط**
 
 ```fc-list : file family```
 

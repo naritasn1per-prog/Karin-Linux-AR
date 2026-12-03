@@ -16,7 +16,7 @@ Apply patches to files and the index
 
 ```git apply --stat [patch.diff]```
 
-**Reverse a patch**
+**عكس التصحيح**
 
 ```git apply --reverse [patch.diff]```
 
@@ -28,7 +28,7 @@ Apply patches to files and the index
 
 ```git apply --reject [patch.diff]```
 
-**Apply to subdirectory**
+**تطبيق إلى الدليل الفرعي**
 
 ```git apply --directory=[modules/subdir] [patch.diff]```
 
@@ -51,7 +51,7 @@ _PATCHES_
 > Apply patch in reverse.
 
 **--cached**
-> Apply to index only.
+> تنطبق على الفهرس فقط.
 
 **--3way**, **-3**
 > Attempt 3-way merge if patch does not apply cleanly. Implies --index.

@@ -54,7 +54,7 @@ The tool handles various compression methods used in historical ARC files, inclu
 > Print file contents
 
 **v**
-> View with details
+> عرض مع التفاصيل
 
 # CAVEATS
 

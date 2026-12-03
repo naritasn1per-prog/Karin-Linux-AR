@@ -39,7 +39,7 @@ libcamera provides a modern camera stack for Linux, replacing older V4L2-only ap
 > Select camera by index
 
 **--list-controls**
-> Show camera controls
+> اعرض عناصر تحكم الكاميرا
 
 **--capture** [_frames_]
 > Capture specified number of frames (0 for unlimited)

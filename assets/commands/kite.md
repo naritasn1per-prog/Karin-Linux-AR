@@ -27,7 +27,7 @@ was an AI-powered code completion engine
 # PARAMETERS
 
 **status**
-> Check service status.
+> تحقق من حالة الخدمة.
 
 **start**
 > Start Kite engine.

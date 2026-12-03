@@ -44,7 +44,7 @@ interactive Ruby shell
 > Suppress prompt.
 
 **--simple-prompt**
-> Use simple prompt.
+> استخدم موجه بسيط.
 
 **--inf-ruby-mode**
 > Emacs inf-ruby compatibility.

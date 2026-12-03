@@ -16,7 +16,7 @@ hybrid mobile app development framework
 
 ```cordova build```
 
-**Build for a specific platform**
+**بناء لمنصة محددة**
 
 ```cordova build [android]```
 
@@ -32,7 +32,7 @@ hybrid mobile app development framework
 
 ```cordova plugin list```
 
-**Remove a platform**
+**إزالة منصة**
 
 ```cordova platform remove [ios]```
 

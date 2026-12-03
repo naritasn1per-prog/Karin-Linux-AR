@@ -32,7 +32,7 @@ Terminal-based graphical activity monitor
 
 ```gotop --no-cpu```
 
-**Use specific network interface**
+**استخدم واجهة شبكة محددة**
 
 ```gotop -i [eth0]```
 

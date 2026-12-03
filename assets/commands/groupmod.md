@@ -28,7 +28,7 @@ Change the **group ID**
 > Allow non-unique GID
 
 **-p**, **--password** _PASSWORD_
-> Set encrypted group password
+> تعيين كلمة سر المجموعة المشفرة
 
 **-a**, **--append**
 > With **-U**, append the given users to the group's existing members instead of replacing the list

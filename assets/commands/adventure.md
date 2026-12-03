@@ -36,7 +36,7 @@ The game features treasure hunting, puzzle solving, and exploration of a fantast
 # PARAMETERS
 
 **-r**
-> Restore a previously saved game
+> استعادة لعبة تم حفظها مسبقًا
 
 # CAVEATS
 

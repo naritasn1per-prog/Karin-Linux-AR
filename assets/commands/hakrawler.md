@@ -8,7 +8,7 @@ fast web crawler for gathering URLs and JavaScript file references
 
 ```echo "[https://example.com]" | hakrawler```
 
-**Crawl with depth**
+**الزحف مع العمق**
 
 ```echo "[https://example.com]" | hakrawler -d [3]```
 

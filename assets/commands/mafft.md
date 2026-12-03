@@ -46,7 +46,7 @@ high-performance multiple sequence alignment program
 > عدد خيوط التنفيذ.
 
 **--add** _file_
-> Add to alignment.
+> أضف إلى المحاذاة.
 
 **--retree** _n_
 > Number of tree-building iterations in progressive alignment. 1 is fast, 2 is default.

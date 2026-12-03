@@ -8,7 +8,7 @@ Debug gitignore patterns and ignored files
 
 ```git check-ignore [file.txt]```
 
-**Show matching rule**
+**اعرض قاعدة المطابقة**
 
 ```git check-ignore -v [file.txt]```
 
@@ -31,7 +31,7 @@ Debug gitignore patterns and ignored files
 # PARAMETERS
 
 _PATHSPEC_
-> File paths to check.
+> مسارات الملفات للتحقق.
 
 **-v**, **--verbose**
 > Show source and pattern.

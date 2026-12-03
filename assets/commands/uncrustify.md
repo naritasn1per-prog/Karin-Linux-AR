@@ -24,7 +24,7 @@ Configurable multi-language source code formatter
 
 ```uncrustify -c [config.cfg] -l [CPP] -f [source.cpp]```
 
-**Generate default configuration**
+**توليد التكوين الافتراضي**
 
 ```uncrustify --show-config > [uncrustify.cfg]```
 

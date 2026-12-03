@@ -63,10 +63,10 @@ _target_
 > Display the contents of a remote file.
 
 **--get** _file_
-> Download a file.
+> تنزيل ملف.
 
 **--put** _local_file_ _remote_file_
-> Upload a file.
+> رفع ملف.
 
 # DESCRIPTION
 

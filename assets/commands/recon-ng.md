@@ -20,11 +20,11 @@ Web reconnaissance and OSINT framework
 
 ```marketplace install [module_name]```
 
-**Load a module**
+**تحميل وحدة نمطية**
 
 ```modules load [module_name]```
 
-**Show module options**
+**اعرض خيارات الوحدة**
 
 ```options list```
 

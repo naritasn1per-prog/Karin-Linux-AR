@@ -12,7 +12,7 @@ Read tree information into index
 
 ```git read-tree -m [base] [ours] [theirs]```
 
-**Read with prefix**
+**قراءة مع البادئة**
 
 ```git read-tree --prefix=[dir/] [tree-ish]```
 

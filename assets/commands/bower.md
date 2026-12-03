@@ -58,7 +58,7 @@ The tool was popular for front-end dependency management but is now deprecated i
 > Create bower.json
 
 **--save**
-> Add to dependencies
+> إضافة إلى التبعيات
 
 **--save-dev**
 > Add to devDependencies

@@ -37,13 +37,13 @@ The tool is popular on Ubuntu and provides an accessible interface for managing 
 # PARAMETERS
 
 **-S** _name_
-> Create named session
+> إنشاء جلسة مسمّاة
 
 **-ls**
 > List sessions
 
 **-r**
-> Reattach to session
+> إعادة إرفاق إلى الدورة
 
 **-d**
 > Detach session

@@ -24,7 +24,7 @@ AI coding agent for complex multi-file tasks
 
 ```plandex tell -a -c "[fix the authentication bug]"```
 
-**View plan history**
+**عرض تاريخ الخطة**
 
 ```plandex log```
 

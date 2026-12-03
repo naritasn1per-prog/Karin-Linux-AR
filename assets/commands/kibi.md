@@ -8,7 +8,7 @@ Text editor in less than 1024 lines of Rust
 
 ```kibi [path/to/file]```
 
-**Create a new file**
+**أنشئ ملفا جديدا**
 
 ```kibi```
 

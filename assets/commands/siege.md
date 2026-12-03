@@ -91,7 +91,7 @@ HTTP load testing and benchmarking tool
 > Log a marker message before stats; useful for identifying test runs
 
 **-R**, **--rc** _file_
-> Use alternative configuration file
+> استخدم ملف التكوين البديل
 
 **--no-follow**
 > Do not follow 3xx redirects

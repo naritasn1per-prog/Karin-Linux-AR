@@ -71,7 +71,7 @@ Set **LED** state
 > Force DPMS state immediately
 
 **b [volume [pitch [duration]]]**
-> Set bell parameters
+> ضبط معلمات الجرس
 
 **b on|off**
 > Enable or disable bell

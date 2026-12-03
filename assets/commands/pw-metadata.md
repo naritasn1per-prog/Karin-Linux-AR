@@ -16,7 +16,7 @@ Show the entries of a **named object**
 
 ```pw-metadata --name [settings] [0]```
 
-**Read one property**
+**قراءة خاصية واحدة**
 
 ```pw-metadata --name [settings] [0] [log.level]```
 

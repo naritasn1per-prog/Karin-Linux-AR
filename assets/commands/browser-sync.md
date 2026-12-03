@@ -4,7 +4,7 @@ Live-reloading development server with browser synchronization
 
 # TLDR
 
-**Start server in current directory**
+**خادم ابدأ في المجلد الحالي**
 
 ```browser-sync start --server```
 
@@ -28,7 +28,7 @@ Live-reloading development server with browser synchronization
 
 ```browser-sync init```
 
-**Send reload event**
+**إرسال حدث إعادة التحميل**
 
 ```browser-sync reload```
 

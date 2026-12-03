@@ -36,7 +36,7 @@ F-Droid repository management tool
 
 ```fdroid lint [app.id]```
 
-**Check for app updates**
+**تحقق من تحديثات التطبيق**
 
 ```fdroid checkupdates [app.id]```
 

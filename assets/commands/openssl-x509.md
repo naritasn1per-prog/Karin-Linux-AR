@@ -16,7 +16,7 @@ multi-purpose certificate utility
 
 ```openssl x509 -in [cert.pem] -outform DER -out [cert.der]```
 
-**Check expiration date**
+**تحقق من تاريخ انتهاء الصلاحية**
 
 ```openssl x509 -in [certificate.crt] -enddate -noout```
 

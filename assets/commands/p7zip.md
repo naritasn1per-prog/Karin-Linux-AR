@@ -49,7 +49,7 @@ unix port of 7-Zip, providing high-ratio compression
 > Extract with full paths.
 
 **e**
-> Extract to current directory.
+> استخراج إلى المجلد الحالي.
 
 **l**
 > يسرد محتويات الأرشيف.

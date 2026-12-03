@@ -4,11 +4,11 @@ Kill LSF batch jobs
 
 # TLDR
 
-**Kill a specific job**
+**قتل وظيفة محددة**
 
 ```bkill [job_id]```
 
-**Kill all your jobs**
+**اقتل كل وظائفك**
 
 ```bkill 0```
 

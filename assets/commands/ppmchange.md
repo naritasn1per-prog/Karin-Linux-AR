@@ -4,7 +4,7 @@ Replace specific colors in PPM images
 
 # TLDR
 
-**Change specific color**
+**تغيير لون معين**
 
 ```ppmchange [oldcolor] [newcolor] [input.ppm] > [output.ppm]```
 

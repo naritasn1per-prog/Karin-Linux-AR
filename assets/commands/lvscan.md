@@ -56,7 +56,7 @@ scans and lists all logical volumes in all volume groups
 > Suppress output and log messages.
 
 **-t**, **--test**
-> Run in test mode without updating metadata.
+> تشغيل في وضع الاختبار دون تحديث البيانات الوصفية.
 
 **-v**, **--verbose**
 > Increase verbosity (repeat 1-4 times).

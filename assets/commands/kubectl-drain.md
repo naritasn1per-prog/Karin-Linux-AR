@@ -35,7 +35,7 @@ evicts pods from a node for maintenance
 # PARAMETERS
 
 _NODE_
-> Node name to drain.
+> اسم العقدة لاستنزاف.
 
 **--ignore-daemonsets**
 > Ignore DaemonSet pods.

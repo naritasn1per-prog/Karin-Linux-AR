@@ -8,7 +8,7 @@ Receive a btrfs send stream and recreate subvolumes on a destination filesystem
 
 ```btrfs receive [/path/to/destination]```
 
-**Receive from a file**
+**تلقي من ملف**
 
 ```btrfs receive -f [backup.send] [/path/to/destination]```
 

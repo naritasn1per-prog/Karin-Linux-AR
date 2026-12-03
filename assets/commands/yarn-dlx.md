@@ -8,7 +8,7 @@ Run packages without installing
 
 ```yarn dlx [create-react-app] [my-app]```
 
-**Run a specific package version**
+**تشغيل إصدار حزمة محددة**
 
 ```yarn dlx [gatsby]@[4.0.0] new [my-site]```
 

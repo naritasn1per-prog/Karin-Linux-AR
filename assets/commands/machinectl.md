@@ -58,7 +58,7 @@ Show machine **status**
 > Stop a running machine
 
 **poweroff NAME**
-> Power off a machine
+> السلطة قبالة آلة
 
 **reboot NAME**
 > Reboot a machine

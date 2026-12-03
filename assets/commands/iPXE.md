@@ -8,7 +8,7 @@ open-source network boot firmware
 
 ```dhcp && chain [http://server/boot.ipxe]```
 
-**Boot specific kernel**
+**التمهيد نواة محددة**
 
 ```kernel [http://server/vmlinuz] initrd=initrd.img```
 

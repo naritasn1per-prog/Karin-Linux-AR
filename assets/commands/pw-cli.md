@@ -40,13 +40,13 @@ Display **help**
 > Create a new node
 
 **destroy _id_**
-> Destroy an object
+> تدمير كائن
 
 **enum-params _id_ _param_**
 > Enumerate object parameters
 
 **set-param _id_ _param_ _value_**
-> Set object parameter
+> ضبط كائن معلمة
 
 # PARAMETERS
 

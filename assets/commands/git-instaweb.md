@@ -20,7 +20,7 @@ Browse repository via web interface
 
 ```git instaweb --local```
 
-**Stop the web server**
+**أوقف خادم الويب**
 
 ```git instaweb --stop```
 

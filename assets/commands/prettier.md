@@ -35,7 +35,7 @@ Opinionated multi-language code formatter
 # PARAMETERS
 
 _FILES_
-> Files to format.
+> الملفات إلى تنسيق.
 
 **--write**
 > تحرير الملفات في مكانها.

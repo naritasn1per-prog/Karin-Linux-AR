@@ -16,7 +16,7 @@ list Docker images on the system
 
 ```docker image ls -q```
 
-**Filter by reference**
+**تصفية حسب المرجع**
 
 ```docker image ls [repository]```
 

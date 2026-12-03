@@ -16,7 +16,7 @@ Display RCS file revision history
 
 ```rlog -r[1.1:1.5] [file.c]```
 
-**Show by date**
+**عرض حسب التاريخ**
 
 ```rlog -d"[>2024-01-01]" [file.c]```
 

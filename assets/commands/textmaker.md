@@ -32,7 +32,7 @@ SoftMaker Office word processor
 
 **_file_**
 
-> Document to open.
+> الوثيقة لفتح.
 
 **-disableopengl**
 

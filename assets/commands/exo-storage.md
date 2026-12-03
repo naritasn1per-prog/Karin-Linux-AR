@@ -41,7 +41,7 @@ Exoscale S3-compatible object storage management
 > Create (make) a bucket.
 
 **rb**
-> Remove a bucket.
+> أزل دلواً.
 
 **upload**
 > Upload files to a bucket.
@@ -50,7 +50,7 @@ Exoscale S3-compatible object storage management
 > Download files from a bucket.
 
 **delete**
-> Delete an object.
+> احذف كائنا.
 
 **show**
 > Show bucket or object details.

@@ -68,7 +68,7 @@ A settings GUI is available via **--show-settings** for interactive configuratio
 > Set display font
 
 **--font-color COLOR**
-> Set font color
+> ضبط لون الخط
 
 **--opacity VALUE**
 > Set window opacity (0.0 to 1.0)

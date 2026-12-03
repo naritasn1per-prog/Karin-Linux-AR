@@ -20,7 +20,7 @@ creates mathematical animations
 
 ```manim --format gif [script.py] [SceneName]```
 
-**Save last frame**
+**احفظ الإطار الأخير**
 
 ```manim -s [script.py] [SceneName]```
 

@@ -44,7 +44,7 @@ Connect to a specific **port**
 # COMMANDS
 
 **:j #channel**
-> Join a channel
+> انضم إلى قناة
 
 **:l #channel**
 > Leave (part) a channel

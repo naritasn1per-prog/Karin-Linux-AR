@@ -16,7 +16,7 @@ Extensible shell with functional programming features
 
 ```es [script.es]```
 
-**Start without initialization**
+**ابدأ بدون تهيئة**
 
 ```es -p```
 

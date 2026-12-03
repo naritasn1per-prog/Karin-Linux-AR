@@ -58,7 +58,7 @@ Arguments after `--` are passed directly to the test harness rather than to Carg
 > Run documentation tests only
 
 **--lib**
-> Test library only
+> مكتبة الاختبار فقط
 
 **--bins**
 > Test all binaries
@@ -70,7 +70,7 @@ Arguments after `--` are passed directly to the test harness rather than to Carg
 > Test all benchmarks
 
 **--all-targets**
-> Test all targets
+> اختبار جميع الأهداف
 
 **-p**, **--package** _spec_
 > Test specified packages

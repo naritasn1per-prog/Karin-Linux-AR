@@ -35,7 +35,7 @@ JavaScript test framework
 # PARAMETERS
 
 _FILES_
-> Test files to run.
+> اختبار الملفات لتشغيل.
 
 **--watch**
 > Watch for changes.

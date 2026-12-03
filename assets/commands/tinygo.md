@@ -50,7 +50,7 @@ Common workflows use **tinygo flash** to compile and write firmware to a board, 
 
 **test**
 
-> Run package tests.
+> تشغيل اختبارات حزمة.
 
 **version**
 

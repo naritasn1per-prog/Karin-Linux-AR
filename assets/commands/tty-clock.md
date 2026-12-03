@@ -50,7 +50,7 @@ Terminal digital clock
 > Set clock color (0=black, 1=red, 2=green, 3=yellow, 4=blue, 5=magenta, 6=cyan, 7=white).
 
 **-b**
-> Enable bold font.
+> مكّن الخط الغامق.
 
 **-t**
 > Use 12-hour (AM/PM) time format.

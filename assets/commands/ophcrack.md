@@ -61,7 +61,7 @@ windows password cracker that uses rainbow tables to recover passwords from LM
 > Disable audit mode (default)
 
 **-A**
-> Enable audit mode
+> تمكين وضع التدقيق
 
 **-b**
 > Disable bruteforce

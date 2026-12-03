@@ -39,7 +39,7 @@ Keep only **debug** information
 # PARAMETERS
 
 **-s, --strip-all**
-> Remove all symbols
+> إزالة جميع الرموز
 
 **-g, -S, -d, --strip-debug**
 > Remove debugging symbols only

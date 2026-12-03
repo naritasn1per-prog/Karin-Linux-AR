@@ -16,7 +16,7 @@ High-performance data transfer for Azure Storage
 
 ```azcopy sync [path/to/directory] "https://[account].blob.core.windows.net/[container]?[SAS_token]"```
 
-**Copy between storage accounts**
+**نسخ بين حسابات التخزين**
 
 ```azcopy copy "https://[source].blob.core.windows.net/[container]?[SAS]" "https://[dest].blob.core.windows.net/[container]?[SAS]" --recursive```
 

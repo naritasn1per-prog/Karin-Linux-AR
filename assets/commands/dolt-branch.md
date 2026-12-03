@@ -32,7 +32,7 @@ List, create, or delete database branches
 
 ```dolt branch -m [new_name]```
 
-**Copy a branch**
+**انسخ فرع**
 
 ```dolt branch -c [old_name] [new_name]```
 

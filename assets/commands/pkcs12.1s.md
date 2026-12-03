@@ -45,7 +45,7 @@ Create and parse PKCS#12 certificate bundles
 > No certificates.
 
 **-nokeys**
-> No private keys.
+> لا مفاتيح خاصة.
 
 **-cacerts**
 > Output CA certificates only.

@@ -33,7 +33,7 @@ Switch between Qt installation versions
 > Print environment settings.
 
 **-run-tool=**_tool_
-> Run specific tool.
+> تشغيل أداة محددة.
 
 **-qt=**_version_
 > Select Qt version.

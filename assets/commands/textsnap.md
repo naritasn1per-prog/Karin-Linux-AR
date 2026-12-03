@@ -20,7 +20,7 @@ CPU-only OCR for screenshots, images, and webpages
 
 ```textsnap```
 
-**Write output to a specific file**
+**اكتب الإخراج إلى ملف معين**
 
 ```textsnap [image.png] -o [out.txt]```
 

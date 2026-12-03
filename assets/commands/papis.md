@@ -8,7 +8,7 @@ command-line bibliography manager
 
 ```papis add [document.pdf]```
 
-**Add with metadata**
+**إضافة مع البيانات الوصفية**
 
 ```papis add --set author "[Name]" --set title "[Title]" [document.pdf]```
 

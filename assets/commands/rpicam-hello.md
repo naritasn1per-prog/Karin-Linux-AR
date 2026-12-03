@@ -56,7 +56,7 @@ Use **custom tuning** file for camera sensor
 > Flip the image horizontally or vertically
 
 **--rotation** _0|180_
-> Rotate the image
+> تدوير الصورة
 
 **-c**, **--config** _file_
 > Read options from a file

@@ -69,13 +69,13 @@ Create an **admin user**
 > Flush the cache storage, including entries not created by Magento.
 
 **cache:status**
-> Show cache status.
+> اعرض حالة ذاكرة التخزين المؤقت.
 
 **cache:enable** _TYPE_
-> Enable cache types.
+> مكّن ذاكرة التخزين المؤقت أنواع.
 
 **cache:disable** _TYPE_
-> Disable cache types.
+> عطّل أنواع المخبأ.
 
 **indexer:reindex** [_INDEXER_...]
 > Reindex all or the given indexers.

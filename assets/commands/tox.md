@@ -43,7 +43,7 @@ Automate Python testing across versions
 # PARAMETERS
 
 **-e** _ENVLIST_, **--envlist** _ENVLIST_
-> Environments to run.
+> البيئات لتشغيل.
 
 **-r**, **--recreate**
 > Recreate virtual environments.

@@ -85,7 +85,7 @@ _SUBCOMMAND_
 > Number of nodes in a node pool.
 
 **--text**
-> Output in plain text format.
+> الإخراج في شكل نص عادي.
 
 **--json**
 > يعرض المخرجات بتنسيق JSON.

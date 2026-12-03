@@ -12,7 +12,7 @@ Search the Arch Linux Wiki from the terminal
 
 ```arch-wiki -o [search_term]```
 
-**Search in a specific language**
+**البحث بلغة معينة**
 
 ```arch-wiki -l [de] [search_term]```
 

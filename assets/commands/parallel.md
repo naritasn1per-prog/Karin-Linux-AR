@@ -24,7 +24,7 @@ runs jobs in parallel, utilizing multiple CPU cores
 
 ```parallel [convert {1} {2}] ::: [*.jpg] ::: [--resize 50%]```
 
-**Run on remote hosts**
+**تشغيل على المضيفين البعيد**
 
 ```parallel -S [host1,host2] [command] ::: [args]```
 

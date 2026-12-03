@@ -75,10 +75,10 @@ manage repository issues and bug reports
 > Repository.
 
 **-a**, **--assignee** _user_
-> Filter by assignee.
+> تصفية بواسطة المحال إليه.
 
 **-l**, **--label** _label_
-> Filter by label.
+> تصفية حسب التسمية.
 
 **-s**, **--state** _state_
 > Filter by state.

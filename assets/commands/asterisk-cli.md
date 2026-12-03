@@ -20,7 +20,7 @@ Interactive console for managing the Asterisk PBX server
 
 ```asterisk -rx "dialplan reload"```
 
-**Show active calls**
+**أظهر المكالمات النشطة**
 
 ```asterisk -rx "core show channels"```
 

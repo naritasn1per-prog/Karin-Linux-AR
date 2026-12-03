@@ -16,7 +16,7 @@ Interactive grep with editor integration
 
 ```vgrep -s "[pattern]"```
 
-**Show specific result**
+**أظهر نتيجة محددة**
 
 ```vgrep --show [index]```
 

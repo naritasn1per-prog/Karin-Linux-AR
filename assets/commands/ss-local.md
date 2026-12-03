@@ -42,7 +42,7 @@ Shadowsocks local SOCKS5 proxy client
 > Remote server hostname or IP.
 
 **-p** _PORT_
-> Remote server port.
+> منفذ الخادم البعيد.
 
 **-l** _PORT_
 > Local SOCKS5 listening port.

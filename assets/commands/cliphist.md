@@ -49,7 +49,7 @@ To automatically capture clipboard entries as they are copied, run `wl-paste --w
 > Delete a specific entry
 
 **wipe**
-> Delete all entries
+> احذف كل الإدخالات
 
 # CAVEATS
 

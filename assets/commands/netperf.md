@@ -20,7 +20,7 @@ measures network throughput and latency
 
 ```netperf -H [hostname] -l [30]```
 
-**Specify message size**
+**حدّد حجم الرسالة**
 
 ```netperf -H [hostname] -- -m [1024]```
 

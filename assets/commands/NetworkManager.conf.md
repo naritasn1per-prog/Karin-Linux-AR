@@ -16,7 +16,7 @@ main configuration file for NetworkManager
 
 ```[device]\nwifi.scan-rand-mac-address=no```
 
-**Set hostname mode**
+**ضبط اسم المضيف نمط**
 
 ```[main]\nhostname-mode=dhcp```
 

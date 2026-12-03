@@ -20,7 +20,7 @@ Output information on each reference with custom formatting
 
 ```git for-each-ref --format='%(refname:short) %(objectname:short)' refs/heads```
 
-**Sort by date**
+**رتّب حسب التاريخ**
 
 ```git for-each-ref --sort=-committerdate refs/heads```
 

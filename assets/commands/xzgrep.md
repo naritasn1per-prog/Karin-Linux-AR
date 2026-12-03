@@ -59,7 +59,7 @@ Search xz compressed files with grep
 > Suppress filename prefix on output.
 
 **-H**
-> Always print filename prefix.
+> دائما طباعة اسم الملف البادئة.
 
 # DESCRIPTION
 

@@ -15,7 +15,7 @@ Terminal-based interactive SSH manager
 # KEYBINDINGS
 
 **/**
-> Toggle search bar.
+> تبديل شريط البحث.
 
 **Up/Down** or **j/k**
 > Navigate servers.

@@ -8,7 +8,7 @@ Download and launch Tor Browser
 
 ```torbrowser-launcher```
 
-**Open settings dialog**
+**افتح حوار الإعدادات**
 
 ```torbrowser-launcher --settings```
 

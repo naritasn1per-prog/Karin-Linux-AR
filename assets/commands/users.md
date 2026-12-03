@@ -8,7 +8,7 @@ List currently logged-in usernames
 
 ```users```
 
-**From specific file**
+**من ملف محدد**
 
 ```users [/var/log/wtmp]```
 

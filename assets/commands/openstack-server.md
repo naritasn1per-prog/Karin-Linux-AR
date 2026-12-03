@@ -54,13 +54,13 @@ manages compute instances in OpenStack clouds
 > List servers.
 
 **create** _name_
-> Create new server.
+> أنشئ خادماً جديداً.
 
 **delete** _name_
 > Delete server.
 
 **show** _name_
-> Show server details.
+> أظهر تفاصيل الخادم.
 
 **start** _name_
 > Start server.

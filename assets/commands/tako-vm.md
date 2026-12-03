@@ -36,7 +36,7 @@ Run untrusted code in isolated Docker containers
 
 ```curl -X POST http://localhost:8000/execute -H "Content-Type: application/json" -d '{"code": "print(1 + 1)"}'```
 
-**Check server health**
+**تحقق من صحة الخادم**
 
 ```tako-vm status```
 

@@ -16,7 +16,7 @@ Format Rust source code automatically
 
 ```rustfmt --check [main.rs]```
 
-**Format with backup**
+**تنسيق مع النسخ الاحتياطي**
 
 ```rustfmt --backup [main.rs]```
 

@@ -16,7 +16,7 @@ Terminal typing test with language modes
 
 ```ttyper -l [rust]```
 
-**Use custom word file**
+**استخدم ملف كلمة مخصص**
 
 ```ttyper -c [/path/to/wordlist.txt]```
 
@@ -35,7 +35,7 @@ Terminal typing test with language modes
 # PARAMETERS
 
 **-w**, **--words** _count_
-> Number of words to include in the test.
+> عدد الكلمات التي يجب تضمينها في الاختبار.
 
 **-l**, **--language** _lang_
 > Use words from specified programming language.

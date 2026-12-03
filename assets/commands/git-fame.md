@@ -4,7 +4,7 @@ Generate contribution statistics by author
 
 # TLDR
 
-**Show line statistics**
+**اعرض إحصائيات الخطوط**
 
 ```git fame```
 

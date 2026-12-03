@@ -40,7 +40,7 @@ updates resource fields
 > تعيين حدود الموارد.
 
 **serviceaccount** _RESOURCE_ _SA_
-> Set service account.
+> تعيين حساب الخدمة.
 
 **selector** _RESOURCE_ _LABELS_
 > Set selector.

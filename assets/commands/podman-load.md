@@ -23,7 +23,7 @@ Load container images from archives
 # PARAMETERS
 
 **-i**, **--input** _FILE_
-> Input archive file.
+> ملف أرشيف الإدخال.
 
 **-q**, **--quiet**
 > يحجب المخرجات.

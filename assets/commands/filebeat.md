@@ -93,7 +93,7 @@ lightweight log shipper for Elastic Stack
 > Path to data directory.
 
 **--path.logs** _PATH_
-> Path to log files.
+> مسار إلى سجل ملفات.
 
 **--strict.perms**
 > Enforce strict permission checking on config files (default: true).

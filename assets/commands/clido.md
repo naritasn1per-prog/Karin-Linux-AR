@@ -12,7 +12,7 @@ command-line todo list manager
 
 ```clido add "[task description]"```
 
-**Complete a task**
+**أكمل مهمة**
 
 ```clido done [task_id]```
 

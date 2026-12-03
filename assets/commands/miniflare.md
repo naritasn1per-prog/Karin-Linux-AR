@@ -4,7 +4,7 @@ simulator for Cloudflare Workers
 
 # TLDR
 
-**Start local worker**
+**بدء عامل محلي**
 
 ```miniflare [worker.js]```
 

@@ -51,7 +51,7 @@ reformats C source code according to specified style guidelines
 > Linux kernel style.
 
 **-ts** _N_
-> Set tab size.
+> ضبط لسان حجم.
 
 **-i** _N_
 > Set indentation level.

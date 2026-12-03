@@ -66,7 +66,7 @@ Show **connection status**
 > Terminate the active VPN connection (you stay signed in).
 
 **status**
-> Show current connection status.
+> اعرض حالة الاتصال الحالية.
 
 **servers**
 > List available servers.

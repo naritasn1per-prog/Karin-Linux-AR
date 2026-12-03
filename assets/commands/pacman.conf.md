@@ -12,7 +12,7 @@ configuration file for pacman, the Arch Linux package manager
 
 ```ParallelDownloads = 5```
 
-**Enable color output**
+**تمكين إخراج اللون**
 
 ```Color```
 
@@ -20,7 +20,7 @@ configuration file for pacman, the Arch Linux package manager
 
 ```IgnorePkg = [package]```
 
-**Add custom repository**
+**إضافة مستودع مخصص**
 
 ```[custom]\nServer = https://example.com/$repo/$arch```
 

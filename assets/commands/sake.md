@@ -51,7 +51,7 @@ Task runner for local and remote hosts via SSH
 > يطبع سكربت الإكمال التلقائي للصدفة.
 
 **--all**
-> Target all servers.
+> استهدفوا كل الخوادم.
 
 **--tags** _TAG_
 > Target servers matching one or more tags.

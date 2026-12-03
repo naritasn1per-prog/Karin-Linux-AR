@@ -43,7 +43,7 @@ create isolated conda environments
 > Clone an existing environment.
 
 **-c**, **--channel** _channel_
-> Additional channel to search for packages.
+> قناة إضافية للبحث عن الحزم.
 
 **-y**, **--yes**
 > Don't ask for confirmation.

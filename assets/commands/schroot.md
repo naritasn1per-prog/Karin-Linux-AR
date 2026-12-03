@@ -55,7 +55,7 @@ Start **interactive shell** as specific user
 > Run in all available chroots.
 
 **--begin-session**
-> Start new session.
+> ابدأ جلسة جديدة.
 
 **--run-session**
 > Connect to existing session.
@@ -76,7 +76,7 @@ Start **interactive shell** as specific user
 > Show less output.
 
 **-v**, **--verbose**
-> Show more output.
+> أظهر المزيد من المخرجات.
 
 # DESCRIPTION
 

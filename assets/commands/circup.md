@@ -16,7 +16,7 @@ Package manager for CircuitPython libraries
 
 ```circup install [library_name]```
 
-**Uninstall a library**
+**إلغاء تثبيت مكتبة**
 
 ```circup uninstall [library_name]```
 
@@ -41,10 +41,10 @@ Package manager for CircuitPython libraries
 > Update libraries on the device.
 
 **install**
-> Install a library.
+> تثبيت مكتبة.
 
 **uninstall**
-> Remove a library.
+> إزالة مكتبة.
 
 **show**
 > Show outdated libraries.

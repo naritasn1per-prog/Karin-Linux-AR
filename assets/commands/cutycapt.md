@@ -78,7 +78,7 @@ WebKit web page to image converter
 > HTTP proxy
 
 **--header** _name:value_
-> Custom request header
+> ترويسة طلب مخصصة
 
 **--method** get|post|put
 > HTTP method

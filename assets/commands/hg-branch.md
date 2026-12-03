@@ -16,7 +16,7 @@ manages named branches in Mercurial
 
 ```hg branches```
 
-**Switch to a branch**
+**التبديل إلى فرع**
 
 ```hg update [branch-name]```
 
@@ -28,7 +28,7 @@ manages named branches in Mercurial
 
 ```hg branch -C```
 
-**Close current branch**
+**إغلاق الفرع الحالي**
 
 ```hg commit --close-branch -m "[message]"```
 

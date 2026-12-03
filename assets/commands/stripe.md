@@ -16,7 +16,7 @@ Stripe payment platform developer CLI
 
 ```stripe listen --forward-to [localhost:3000/webhook]```
 
-**Trigger test event**
+**حدث اختبار الزناد**
 
 ```stripe trigger [payment_intent.succeeded]```
 

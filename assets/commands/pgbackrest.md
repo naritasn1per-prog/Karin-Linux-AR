@@ -12,7 +12,7 @@ Reliable PostgreSQL backup and restore tool
 
 ```pgbackrest --stanza=[name] check```
 
-**Create a full backup**
+**إنشاء نسخة احتياطية كاملة**
 
 ```pgbackrest --stanza=[name] --type=full backup```
 

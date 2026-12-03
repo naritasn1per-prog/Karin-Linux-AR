@@ -24,7 +24,7 @@ image difference detection and comparison
 
 ```compare -compose src [image1.png] [image2.png] [diff.png]```
 
-**Use specific channel**
+**استخدم قناة محددة**
 
 ```compare -channel red [image1.png] [image2.png] [diff.png]```
 

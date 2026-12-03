@@ -56,7 +56,7 @@ Use **lower resolution** for faster margin detection
 > Turn on restricted mode (safer for web use)
 
 **--verbose**
-> Print additional processing information
+> طباعة معلومات معالجة إضافية
 
 **--debug**
 > Enable debug mode with more output

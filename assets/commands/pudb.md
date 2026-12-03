@@ -12,7 +12,7 @@ Full-screen console Python debugger
 
 ```pudb [script.py] [arg1] [arg2]```
 
-**Start at breakpoint**
+**ابدأ عند نقطة التوقف**
 
 ```python -m pudb [script.py]```
 

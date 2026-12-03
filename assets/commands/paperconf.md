@@ -16,7 +16,7 @@ displays paper size information
 
 ```paperconf -h```
 
-**Show specific paper**
+**اعرض ورقة محددة**
 
 ```paperconf -p [a4]```
 

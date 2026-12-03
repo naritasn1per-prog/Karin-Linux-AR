@@ -53,7 +53,7 @@ The tool is designed for authorized security assessments and bug bounty hunting.
 > مخرجات بتنسيق JSON.
 
 **-all**
-> Use all sources.
+> استخدام جميع المصادر.
 
 **-active**
 > Verify active subdomains.

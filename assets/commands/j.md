@@ -12,7 +12,7 @@ autojump shell function for quick directory navigation
 
 ```jc [pattern]```
 
-**Open directory in file manager**
+**افتح الدليل في مدير الملفات**
 
 ```jo [pattern]```
 

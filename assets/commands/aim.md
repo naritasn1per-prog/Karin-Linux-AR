@@ -8,7 +8,7 @@ Command-line download/upload tool with resume
 
 ```aim [https://domain.com/file.tar.gz] .```
 
-**Upload a local file**
+**رفع ملف محلي**
 
 ```aim [local.file] [https://domain.com/destination.file]```
 

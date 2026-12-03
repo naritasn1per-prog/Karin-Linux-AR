@@ -34,7 +34,7 @@ _FILES_
 > Input files.
 
 **-h** _HEADER_
-> Page header text.
+> نص ترويسة الصفحة.
 
 **-NUM**
 > عدد الأعمدة.

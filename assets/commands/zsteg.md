@@ -8,7 +8,7 @@ Detect steganography in PNG and BMP images
 
 ```zsteg [image.png]```
 
-**Check all channels**
+**تحقق من جميع القنوات**
 
 ```zsteg -a [image.png]```
 
@@ -35,7 +35,7 @@ Detect steganography in PNG and BMP images
 # PARAMETERS
 
 **-a**, **--all**
-> Check all methods.
+> تحقق من جميع الأساليب.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

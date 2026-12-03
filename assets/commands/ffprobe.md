@@ -16,7 +16,7 @@ multimedia stream analyzer
 
 ```ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 [file.mp4]```
 
-**Get video resolution**
+**الحصول على دقة الفيديو**
 
 ```ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 [file.mp4]```
 

@@ -8,7 +8,7 @@ applies mathematical functions
 
 ```pamfunc -multiplier=[1.5] [input.pam] > [output.pam]```
 
-**Add to pixel values**
+**أضف إلى قيم البكسل**
 
 ```pamfunc -adder=[50] [input.pam] > [output.pam]```
 
@@ -29,7 +29,7 @@ _FILE_
 > Multiply values.
 
 **-adder** _VALUE_
-> Add to values.
+> أضف إلى القيم.
 
 **-power** _EXPONENT_
 > Apply power function.

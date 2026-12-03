@@ -8,7 +8,7 @@ hardware capture device support for ffmpeg
 
 ```ffmpeg -devices```
 
-**Capture from webcam**
+**التقاط من كاميرا ويب**
 
 ```ffmpeg -f v4l2 -i [/dev/video0] [output.mp4]```
 

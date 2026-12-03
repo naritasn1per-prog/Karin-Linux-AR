@@ -32,7 +32,7 @@ simple command-line journal application for recording daily thoughts
 
 ```jrnl -from "[2024-01-01]" -to "[2024-01-31]"```
 
-**Edit the last entry**
+**تحرير الإدخال الأخير**
 
 ```jrnl --edit -1```
 

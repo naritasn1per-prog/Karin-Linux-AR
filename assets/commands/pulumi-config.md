@@ -8,7 +8,7 @@ Manage Pulumi stack configuration values
 
 ```pulumi config set [key] [value]```
 
-**Set secret value**
+**تعيين قيمة سرية**
 
 ```pulumi config set --secret [key] [value]```
 

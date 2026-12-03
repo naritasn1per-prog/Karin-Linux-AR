@@ -34,7 +34,7 @@ Edit libvirt domain XML configuration
 > Edit existing configuration
 
 **--add-device**
-> Add a new device
+> إضافة جهاز جديد
 
 **--update**
 > Apply changes to running VM

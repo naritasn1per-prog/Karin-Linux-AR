@@ -76,7 +76,7 @@ The companion **nubx** command runs package binaries from the registry or from l
 > Add one or more packages to the project.
 
 **nub remove** _package_
-> Remove a package from the project.
+> إزالة حزمة من المشروع.
 
 **nub update**
 > Update project dependencies.

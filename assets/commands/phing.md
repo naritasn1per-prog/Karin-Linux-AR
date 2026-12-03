@@ -4,7 +4,7 @@ PHP build tool based on Apache Ant
 
 # TLDR
 
-**Run default target**
+**تشغيل الهدف الافتراضي**
 
 ```phing```
 

@@ -20,7 +20,7 @@ dynamic tiling Wayland compositor with smooth animations, eye-candy
 
 ```hyprctl dispatch [workspace] [3]```
 
-**Get active window**
+**الحصول على نافذة نشطة**
 
 ```hyprctl activewindow```
 

@@ -84,7 +84,7 @@ SQLite database manipulation CLI and library
 > Drop table.
 
 **add-column** _DB_ _TABLE_ _COL_ [_TYPE_]
-> Add column to table.
+> إضافة عمود إلى جدول.
 
 **indexes** _DB_ [_TABLE_]
 > List indexes.
@@ -99,7 +99,7 @@ SQLite database manipulation CLI and library
 > Input is newline-delimited JSON.
 
 **--pk** _COLUMN_
-> Primary key column.
+> عمود المفتاح الأساسي.
 
 **--json**
 > يعرض المخرجات بتنسيق JSON.

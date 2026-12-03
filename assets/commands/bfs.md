@@ -56,7 +56,7 @@ The tool is compatible with GNU find but uses a different traversal strategy.
 > Execute command
 
 **-delete**
-> Delete matched files
+> حذف الملفات المتطابقة
 
 **-depth**
 > Process directory contents before directory

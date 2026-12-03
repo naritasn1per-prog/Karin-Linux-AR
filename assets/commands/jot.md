@@ -12,7 +12,7 @@ generates sequential or random data
 
 ```jot [10] [1] [100]```
 
-**Generate with step**
+**توليد مع الخطوة**
 
 ```jot - [1] [100] [5]```
 

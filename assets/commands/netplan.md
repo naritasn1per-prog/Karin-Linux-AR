@@ -77,7 +77,7 @@ Display **current status**
 > Timeout for try command before rollback [default: 120].
 
 **--config-file** _path_
-> Use a specific configuration file.
+> استخدم ملف تكوين معين.
 
 # CONFIGURATION
 

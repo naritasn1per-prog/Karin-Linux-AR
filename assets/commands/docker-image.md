@@ -24,11 +24,11 @@ manage Docker images
 
 ```docker image inspect [image]```
 
-**Show image history**
+**أظهر محفوظات الصور**
 
 ```docker image history [image]```
 
-**Remove unused images**
+**إزالة الصور غير المستخدمة**
 
 ```docker image prune```
 
@@ -57,7 +57,7 @@ manage Docker images
 > Display detailed information.
 
 **history**
-> Show image layers.
+> أظهر طبقات الصورة.
 
 **tag**
 > Create image tag.

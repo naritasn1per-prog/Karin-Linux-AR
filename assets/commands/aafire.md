@@ -16,7 +16,7 @@ ASCII art fire animation
 
 ```aafire -driver slang```
 
-**Display with specific dimensions**
+**عرض مع أبعاد محددة**
 
 ```aafire -width [80] -height [25]```
 

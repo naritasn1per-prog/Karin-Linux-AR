@@ -8,7 +8,7 @@ Interactive SIP traffic analyzer
 
 ```sngrep```
 
-**Capture on interface**
+**التقاط على واجهة**
 
 ```sngrep -d [eth0]```
 

@@ -56,7 +56,7 @@ _FILES_
 > Duplex: 1=off, 2=long edge, 3=short edge.
 
 **-s** _CODE_
-> Input slot code.
+> رمز فتحة الإدخال.
 
 **-t**
 > Draft mode (every other pixel white).

@@ -16,7 +16,7 @@ provides configuration information for building against LLVM
 
 ```llvm-config --ldflags```
 
-**Show library names**
+**اعرض أسماء المكتبات**
 
 ```llvm-config --libs```
 

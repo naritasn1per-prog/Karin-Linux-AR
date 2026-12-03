@@ -12,7 +12,7 @@ Supabase local development and deployment CLI
 
 ```supabase start```
 
-**Stop local services**
+**إيقاف الخدمات المحلية**
 
 ```supabase stop```
 
@@ -49,7 +49,7 @@ Supabase local development and deployment CLI
 > Start local stack.
 
 **stop**
-> Stop local stack.
+> أوقفوا المكدس المحلي.
 
 **link**
 > Link to remote project.

@@ -51,7 +51,7 @@ Pattern-matching text search utility
 # PARAMETERS
 
 _PATTERN_
-> Regular expression pattern to match.
+> نمط تعبير منتظم لمطابقة.
 
 _FILES_
 > الملفات للبحث.

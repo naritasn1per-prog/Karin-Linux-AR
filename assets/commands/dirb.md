@@ -68,7 +68,7 @@ It is commonly used in penetration testing to find unlinked content, backup file
 > Ignore responses with this HTTP code.
 
 **-o** _file_
-> Save output to disk.
+> احفظ الإخراج إلى القرص.
 
 **-p** _proxy_[_:port_]
 > Use this proxy (default port: 1080).

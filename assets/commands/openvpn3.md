@@ -61,7 +61,7 @@ next-generation OpenVPN client for Linux, providing a D-Bus based architecture
 > Disconnect the session
 
 **-R**, **--restart**
-> Restart the session
+> إعادة بدء الجلسة
 
 **-P**, **--pause**
 > Pause the session

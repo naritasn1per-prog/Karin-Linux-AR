@@ -40,7 +40,7 @@ Use **specific shell**
 > Start login shell
 
 **-s, --shell _shell_**
-> Use specific shell
+> استخدم صدفة محددة
 
 **-p, --preserve-environment**
 > Keep environment variables

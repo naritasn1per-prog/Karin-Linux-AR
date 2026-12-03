@@ -20,7 +20,7 @@ Terminal user interface for Reddit
 
 ```tuir -l [post-url]```
 
-**Use different theme**
+**استخدم سمة مختلفة**
 
 ```tuir --theme [molokai]```
 

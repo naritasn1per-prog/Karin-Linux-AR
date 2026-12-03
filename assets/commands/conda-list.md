@@ -20,7 +20,7 @@ installed packages viewer
 
 ```conda list --revisions```
 
-**Export to file**
+**تصدير إلى ملف**
 
 ```conda list --export > [packages.txt]```
 

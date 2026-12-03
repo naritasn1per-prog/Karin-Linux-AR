@@ -93,7 +93,7 @@ _COMMAND_
 > Target platforms (comma-separated).
 
 **-c**, **--config** _file_
-> Path to a configuration file.
+> المسار إلى ملف التكوين.
 
 **-m**, **--mirror** _url_
 > Mirror for tool downloads instead of github.com.

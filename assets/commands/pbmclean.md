@@ -29,10 +29,10 @@ _FILE_
 > Minimum neighbor count.
 
 **-black**
-> Clean black pixels.
+> بكسلات سوداء نظيفة.
 
 **-white**
-> Clean white pixels.
+> البيكسلات البيضاء النظيفة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ Python web microframework CLI
 
 ```flask run --debug```
 
-**Run on a specific host and port**
+**تشغيل على مضيف معين وميناء**
 
 ```flask run --host [0.0.0.0] --port [8080]```
 

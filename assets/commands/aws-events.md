@@ -28,7 +28,7 @@ Manage Amazon EventBridge rules and event routing
 
 ```aws events put-targets --rule [rule_name] --targets Id=1,Arn=[arn:aws:lambda:region:account:function:name]```
 
-**Disable a rule**
+**عطّل قاعدة**
 
 ```aws events disable-rule --name [rule_name]```
 

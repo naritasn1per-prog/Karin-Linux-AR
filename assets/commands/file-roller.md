@@ -4,7 +4,7 @@ GNOME graphical archive manager
 
 # TLDR
 
-**Open archive manager**
+**افتح مدير الأرشيف**
 
 ```file-roller```
 
@@ -34,7 +34,7 @@ _ARCHIVES_
 > Archive files to open.
 
 **--extract-here**
-> Extract to current directory.
+> استخراج إلى المجلد الحالي.
 
 **--extract-to** _DIR_
 > Extract to specified directory.

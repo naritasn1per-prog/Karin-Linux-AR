@@ -16,7 +16,7 @@ Re-queue failed or completed pueue tasks
 
 ```pueue restart --all-failed```
 
-**Restart in place**
+**إعادة التشغيل في المكان**
 
 ```pueue restart --in-place [task_id]```
 
@@ -39,7 +39,7 @@ Re-queue failed or completed pueue tasks
 > Restart as stashed.
 
 **-g**, **--group** _name_
-> Filter by group.
+> تصفية حسب المجموعة.
 
 # DESCRIPTION
 

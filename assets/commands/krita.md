@@ -37,7 +37,7 @@ _FILES_
 > Export mode.
 
 **--export-filename** _FILE_
-> Export output file.
+> ملف إخراج التصدير.
 
 **--nosplash**
 > Disable splash screen.

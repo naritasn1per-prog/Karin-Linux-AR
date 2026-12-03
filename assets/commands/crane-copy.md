@@ -8,7 +8,7 @@ copy container images between registries
 
 ```crane copy [source_image] [destination_image]```
 
-**Copy with all tags**
+**نسخ مع جميع العلامات**
 
 ```crane copy --all-tags [source_repo] [destination_repo]```
 

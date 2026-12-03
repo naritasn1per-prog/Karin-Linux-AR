@@ -12,7 +12,7 @@ generates Go code from OpenAPI 3
 
 ```oapi-codegen -generate client -package [api] [spec.yaml] > [client.go]```
 
-**Generate types only**
+**توليد أنواع فقط**
 
 ```oapi-codegen -generate types -package [api] [spec.yaml] > [types.go]```
 

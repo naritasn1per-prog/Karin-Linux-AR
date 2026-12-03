@@ -8,7 +8,7 @@ minimal privilege escalation tool
 
 ```doas [command]```
 
-**Run a command as another user**
+**تشغيل أمر كمستخدم آخر**
 
 ```doas -u [username] [command]```
 
@@ -16,7 +16,7 @@ minimal privilege escalation tool
 
 ```doas -s```
 
-**Start a shell as another user**
+**ابدأ صدفة كمستخدم آخر**
 
 ```doas -u [username] -s```
 

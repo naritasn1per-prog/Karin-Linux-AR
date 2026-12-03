@@ -58,7 +58,7 @@ Tag-based file organization system
 > Mount a FUSE virtual filesystem organized by tags.
 
 **rename** _old_ _new_
-> Rename a tag.
+> إعادة تسمية علامة.
 
 **delete** _tag_
 > Delete a tag and all its file associations.

@@ -8,7 +8,7 @@ Create solid color PPM images
 
 ```ppmmake [color] [width] [height] > [output.ppm]```
 
-**Create red image**
+**إنشاء أحمر صورة**
 
 ```ppmmake red 100 100 > [red.ppm]```
 

@@ -12,7 +12,7 @@ Customizable Chromium-based web browser (stable channel)
 
 ```vivaldi-stable [https://example.com]```
 
-**Open with a specific profile**
+**افتح مع ملف تعريف محدد**
 
 ```vivaldi-stable --profile-directory=[test]```
 

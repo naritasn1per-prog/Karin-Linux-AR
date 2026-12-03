@@ -8,7 +8,7 @@ Report heap allocations reachable from marked Go functions
 
 ```noalloc```
 
-**Check one package**
+**تحقق حزمة واحدة**
 
 ```noalloc [./pkg]```
 

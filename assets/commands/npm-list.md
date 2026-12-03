@@ -50,7 +50,7 @@ displays the dependency tree of installed packages
 > Development dependencies only.
 
 **--all**
-> Show all packages.
+> عرض كل الحزم.
 
 # DESCRIPTION
 

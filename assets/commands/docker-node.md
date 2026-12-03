@@ -49,7 +49,7 @@ manage Docker Swarm cluster nodes
 > Display detailed node information.
 
 **update**
-> Update a node.
+> تحديث عقدة.
 
 **promote**
 > Promote nodes to manager.

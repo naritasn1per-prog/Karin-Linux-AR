@@ -20,7 +20,7 @@ Manage Bluetooth devices interactively
 
 ```bluetoothctl devices```
 
-**Pair with a device**
+**زوج مع جهاز**
 
 ```bluetoothctl pair [MAC_address]```
 

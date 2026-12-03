@@ -4,7 +4,7 @@ minimal detachable terminal session manager
 
 # TLDR
 
-**Create new session**
+**إنشاء جلسة جديدة**
 
 ```dtach -c [/tmp/session.sock] [command]```
 

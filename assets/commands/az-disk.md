@@ -36,7 +36,7 @@ Manage Azure managed disks
 
 ```az disk revoke-access --name [MyDisk] --resource-group [MyResourceGroup]```
 
-**Delete a managed disk**
+**احذف قرصاً مُداراً**
 
 ```az disk delete --name [MyDisk] --resource-group [MyResourceGroup] --yes```
 

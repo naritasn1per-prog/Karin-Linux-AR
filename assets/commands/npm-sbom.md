@@ -47,7 +47,7 @@ Generate a Software Bill of Materials for the project
 > Use package-lock.json only, ignoring node_modules.
 
 **--workspace** _name_
-> Run in the context of a specific workspace.
+> تشغيل في سياق مساحة عمل محددة.
 
 **--workspaces**
 > Run for all configured workspaces.

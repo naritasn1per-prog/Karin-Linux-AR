@@ -79,7 +79,7 @@ Secret and credential scanner for code
 > Only scan matching paths.
 
 **--exclude-paths** _FILE_
-> Skip matching paths.
+> تخطي مسارات مطابقة.
 
 **--include-detectors** _LIST_
 > Only use specified detectors.

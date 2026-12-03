@@ -16,7 +16,7 @@ downloads galleries from nhentai
 
 ```nhentai --id [123456] --cbz```
 
-**Search for content**
+**البحث عن المحتوى**
 
 ```nhentai --search "[query]"```
 

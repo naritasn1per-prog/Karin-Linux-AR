@@ -16,7 +16,7 @@ Apply Terraform infrastructure changes
 
 ```terraform apply -auto-approve```
 
-**Apply with a variable**
+**تطبيق مع متغير**
 
 ```terraform apply -var="[key]=[value]"```
 
@@ -65,7 +65,7 @@ Apply Terraform infrastructure changes
 > Duration to retry acquiring a state lock. Default is **0s**.
 
 **-no-color**
-> Disable color codes in the output.
+> عطّل رموز الألوان في المخرجات.
 
 **-json**
 > Enable machine-readable JSON output. Implies **-input=false**.

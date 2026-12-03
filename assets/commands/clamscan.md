@@ -62,7 +62,7 @@ clamscan supports recursive directory scanning, pattern-based file inclusion and
 > Move infected files to directory
 
 **--copy**=_dir_
-> Copy infected files to directory
+> نسخ الملفات المصابة إلى الدليل
 
 **-l** _file_, **--log**=_file_
 > Write scan report to file

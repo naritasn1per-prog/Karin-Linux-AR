@@ -20,7 +20,7 @@ Display ZFS pool event log
 
 ```zpool events -f```
 
-**Clear event log**
+**امسح سجل الأحداث**
 
 ```zpool events -c```
 

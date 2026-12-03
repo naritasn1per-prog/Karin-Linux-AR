@@ -37,7 +37,7 @@ _COMMAND_
 > Run as specified user.
 
 **-i**
-> Run login shell.
+> تشغيل صدفة تسجيل الدخول.
 
 **-l**
 > List allowed commands.

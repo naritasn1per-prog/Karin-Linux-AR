@@ -23,7 +23,7 @@ Compile CUPS PPD printer driver files
 # PARAMETERS
 
 _SOURCE_
-> Driver source file.
+> ملف مصدر السائق.
 
 **-d** _DIR_
 > مجلد المخرجات.

@@ -68,7 +68,7 @@ Cross-shell customizable prompt in Rust
 > Generate completions.
 
 **bug-report**
-> Generate bug report.
+> توليد تقرير علة.
 
 **--help**
 > يعرض المساعدة.

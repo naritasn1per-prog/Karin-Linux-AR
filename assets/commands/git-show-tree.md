@@ -4,7 +4,7 @@ Display a decorated graph of commits across all branches
 
 # TLDR
 
-**Show branch tree**
+**اعرض شجرة الفرع**
 
 ```git show-tree```
 

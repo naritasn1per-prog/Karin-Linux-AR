@@ -40,7 +40,7 @@ Show **date format**
 > Print category names
 
 **-k, --keyword-name**
-> Print keyword names
+> طباعة أسماء الكلمات الرئيسية
 
 **-m, --charmaps**
 > List available character maps

@@ -20,7 +20,7 @@ Execute files and package scripts
 
 ```bun run```
 
-**Evaluate code string**
+**قيّم سلسلة التعليمات البرمجية**
 
 ```bun run --eval "[console.log('hello')]"```
 

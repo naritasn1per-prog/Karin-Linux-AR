@@ -8,7 +8,7 @@ LLVM optimizer
 
 ```opt [input.bc] -o [output.bc]```
 
-**Run specific pass**
+**تشغيل تمريرة محددة**
 
 ```opt -mem2reg [input.bc] -o [output.bc]```
 

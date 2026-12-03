@@ -62,7 +62,7 @@ Install with `go install github.com/plimsollmark/plimsoll/cmd/plimsoll-clients@l
 > Replace a caller's token, keeping id and permissions. Exactly one of **-token-stdout** or **-token-stdin**. The new token must differ
 
 **revoke** **-file** _path_ **-id** _name_
-> Remove a caller
+> إزالة المتصل
 
 # PARAMETERS
 

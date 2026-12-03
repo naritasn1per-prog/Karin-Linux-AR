@@ -48,7 +48,7 @@ Read from **stdin**
 > Release modifier key
 
 **-P** _KEY_
-> Press a named key
+> اضغط على مفتاح مسمى
 
 **-p** _KEY_
 > Release a named key

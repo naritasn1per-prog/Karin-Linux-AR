@@ -19,7 +19,7 @@ benchmarks various fsync methods
 # PARAMETERS
 
 **-f**, **--filename** _file_
-> Test file path.
+> مسار ملف الاختبار.
 
 **-s**, **--secs-per-test** _n_
 > Seconds per test.

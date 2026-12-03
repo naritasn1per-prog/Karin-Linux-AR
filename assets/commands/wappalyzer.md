@@ -32,7 +32,7 @@ Identify technologies used on websites
 
 ```webanalyze -update```
 
-**Scan multiple hosts from file**
+**مسح مضيفين متعددين من الملف**
 
 ```webanalyze -hosts [urls.txt] -output json```
 

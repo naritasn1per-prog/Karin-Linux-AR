@@ -24,7 +24,7 @@ Libvirt virtualization management CLI
 
 ```virsh destroy [vm-name]```
 
-**Connect to console**
+**الاتصال بوحدة التحكم**
 
 ```virsh console [vm-name]```
 

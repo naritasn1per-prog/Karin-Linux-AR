@@ -39,10 +39,10 @@ Control Omnibus GitLab services
 # SUBCOMMANDS
 
 **start**
-> Start all services.
+> ابدأ جميع الخدمات.
 
 **stop**
-> Stop all services.
+> أوقفوا جميع الخدمات.
 
 **restart**
 > Restart all services.

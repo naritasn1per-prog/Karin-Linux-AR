@@ -12,11 +12,11 @@ Universal command-line audio processor
 
 ```sox [file1.wav] [file2.wav] [output.wav]```
 
-**Change sample rate**
+**تغيير معدل العينة**
 
 ```sox [input.wav] -r [44100] [output.wav]```
 
-**Mix to mono**
+**مزيج إلى مونو**
 
 ```sox [input.wav] [output.wav] channels 1```
 
@@ -52,10 +52,10 @@ The tool supports many audio formats and provides extensive processing capabilit
 > Sample rate.
 
 **-c** _channels_
-> Number of channels.
+> عدد القنوات.
 
 **-b** _bits_
-> Sample size in bits.
+> حجم العينة في بت.
 
 **-e** _encoding_
 > Sample encoding.

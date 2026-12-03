@@ -20,11 +20,11 @@ Run commands on multiple hosts in parallel
 
 ```pssh -h [hosts.txt] -t [30] -i "[command]"```
 
-**Copy file to hosts**
+**نسخ الملف إلى المضيفين**
 
 ```pscp -h [hosts.txt] [local_file] [/remote/path]```
 
-**Copy file from hosts**
+**نسخ الملف من المضيفين**
 
 ```pslurp -h [hosts.txt] [/remote/file] [local_dir]```
 

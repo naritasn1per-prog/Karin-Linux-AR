@@ -8,7 +8,7 @@ Search and download torrents from your terminal
 
 ```torrra```
 
-**Search for torrents**
+**البحث عن السيول**
 
 ```torrra search "[arch linux iso]"```
 

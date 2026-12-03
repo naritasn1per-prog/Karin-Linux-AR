@@ -38,7 +38,7 @@ terminal-based Matrix digital rain effect
 > Enable asynchronous scrolling mode
 
 **-b**
-> Bold characters on
+> شخصيات جريئة على
 
 **-B**
 > All bold characters (overrides -b)

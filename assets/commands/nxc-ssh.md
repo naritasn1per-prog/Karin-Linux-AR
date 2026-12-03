@@ -8,7 +8,7 @@ tests SSH credentials and executes commands
 
 ```nxc ssh [192.168.1.0/24] -u [user] -p [password]```
 
-**Test with key file**
+**اختبار مع ملف مفتاح**
 
 ```nxc ssh [target] -u [user] --key-file [id_rsa]```
 
@@ -16,7 +16,7 @@ tests SSH credentials and executes commands
 
 ```nxc ssh [target] -u [user] -p [password] -x [id]```
 
-**Test password list**
+**قائمة كلمات المرور للاختبار**
 
 ```nxc ssh [target] -u [user] -p [passwords.txt]```
 

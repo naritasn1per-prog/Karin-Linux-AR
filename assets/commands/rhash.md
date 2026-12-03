@@ -20,7 +20,7 @@ Calculate and verify file checksums
 
 ```rhash -c [hashfile.sha256]```
 
-**Create hash file**
+**إنشاء ملف التجزئة**
 
 ```rhash --sha256 [file] -o [file.sha256]```
 

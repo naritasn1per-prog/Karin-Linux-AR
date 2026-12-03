@@ -8,7 +8,7 @@ deletes files from MS-DOS filesystems
 
 ```mdel [a:file.txt]```
 
-**Delete multiple files**
+**حذف ملفات متعددة**
 
 ```mdel [a:*.bak]```
 

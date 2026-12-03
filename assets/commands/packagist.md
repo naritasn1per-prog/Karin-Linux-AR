@@ -20,7 +20,7 @@ main repository for PHP packages used by Composer
 
 ```composer browse [vendor/package]```
 
-**Browse on web**
+**تصفح على شبكة الإنترنت**
 
 ```xdg-open https://packagist.org/packages/[vendor/package]```
 

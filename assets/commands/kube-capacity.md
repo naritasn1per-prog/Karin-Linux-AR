@@ -40,7 +40,7 @@ provides a simple view of Kubernetes resource requests, limits, and utilization
 > Show utilization percentages.
 
 **--namespace** _name_
-> Filter by namespace.
+> تصفية حسب مساحة الاسم.
 
 **--node-labels** _selector_
 > Filter by node labels.

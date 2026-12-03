@@ -122,7 +122,7 @@ Vim-like dual-pane file manager
 > Select file.
 
 **za**
-> Toggle hidden files.
+> تبديل مخفي ملفات.
 
 # DESCRIPTION
 

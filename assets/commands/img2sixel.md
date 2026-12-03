@@ -40,7 +40,7 @@ _FILE_
 > Output height in pixels.
 
 **-p** _COLORS_
-> Number of colors.
+> عدد الألوان.
 
 **-d** _DIFFUSION_
 > Dithering method.

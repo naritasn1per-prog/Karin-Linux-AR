@@ -8,7 +8,7 @@ Auto-install missing LaTeX packages
 
 ```texliveonfly [document.tex]```
 
-**Use specific engine**
+**استخدم محرك محدد**
 
 ```texliveonfly --compiler=[pdflatex] [document.tex]```
 

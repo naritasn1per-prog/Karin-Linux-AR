@@ -8,7 +8,7 @@ creates composite images from multiple images arranged in a grid
 
 ```magick montage [*.jpg] [output.png]```
 
-**Set tile layout**
+**تعيين تخطيط البلاط**
 
 ```magick montage -tile [3x3] [*.jpg] [output.png]```
 

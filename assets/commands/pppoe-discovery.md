@@ -29,7 +29,7 @@ Discover PPPoE access concentrators
 > يعرض مخرجات مفصّلة.
 
 **-S** _NAME_
-> Service name filter.
+> فلتر اسم الخدمة.
 
 **-A** _NAME_
 > AC name filter.

@@ -64,7 +64,7 @@ Supports GCC, Clang, MSVC and similar compilers for C, C++, Objective-C, CUDA, a
 > Zero statistics counters.
 
 **-C**, **--clear**
-> Clear entire cache.
+> مسح ذاكرة التخزين المؤقت بأكملها.
 
 **-M**, **--max-size** _size_
 > Set maximum cache size (e.g., 5G, 500M).

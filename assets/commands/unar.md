@@ -24,7 +24,7 @@ Universal multi-format archive extractor
 
 ```unar -D [archive.tar.gz]```
 
-**List contents only**
+**محتويات القائمة فقط**
 
 ```lsar [archive.7z]```
 

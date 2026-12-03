@@ -117,7 +117,7 @@ Reclaim disk space by **emptying the downloaded .deb cache**
 # CONFIGURATION
 
 **/etc/apt/sources.list**
-> Package source repositories.
+> مستودعات مصدر الحزمة.
 
 **/etc/apt/apt.conf**
 > Main APT configuration file.

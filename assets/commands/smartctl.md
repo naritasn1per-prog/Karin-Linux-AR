@@ -36,7 +36,7 @@ Monitor and control SMART disk health data
 
 ```smartctl -s on /dev/[sda]```
 
-**Scan for drives**
+**مسح لمحركات الأقراص**
 
 ```smartctl --scan```
 

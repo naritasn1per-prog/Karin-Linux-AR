@@ -27,10 +27,10 @@ Screen backlight brightness control
 # PARAMETERS
 
 **-get**
-> Show current level.
+> أظهر المستوى الحالي.
 
 **-set** _VAL_
-> Set to percentage.
+> تعيين إلى النسبة المئوية.
 
 **-inc** _VAL_
 > Increase by amount.

@@ -33,7 +33,7 @@ Create shared memory with specific **permissions**
 > Create semaphore set with specified number of elements
 
 **-Q**, **--queue**
-> Create message queue
+> أنشئ قائمة انتظار الرسائل
 
 **-p**, **--mode** _MODE_
 > Set permissions (octal, default 0644)

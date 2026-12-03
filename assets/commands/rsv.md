@@ -8,7 +8,7 @@ Fast CLI toolkit for CSV, TXT, and Excel files
 
 ```rsv head [data.csv]```
 
-**Head with limit**
+**رئيس مع الحد**
 
 ```rsv head -n [5] [data.csv]```
 
@@ -40,7 +40,7 @@ Fast CLI toolkit for CSV, TXT, and Excel files
 
 ```rsv excel2csv [data.xlsx]```
 
-**Format as table**
+**تنسيق كجدول**
 
 ```rsv table [data.csv]```
 

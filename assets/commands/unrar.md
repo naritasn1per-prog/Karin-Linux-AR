@@ -74,7 +74,7 @@ Extract RAR archive files
 > Exclude files.
 
 **-n** _PATTERN_
-> Include only files.
+> تضمين الملفات فقط.
 
 **-v**
 > List verbosely.

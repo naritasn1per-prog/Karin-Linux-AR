@@ -45,7 +45,7 @@ clifm runs on Linux, BSD, macOS, and even VT100 terminals, making it one of the 
 > Use specified profile
 
 **-S**, **--stealth-mode**
-> Leave no trace
+> لا تترك أي أثر
 
 **-p** _path_
 > Set starting path
@@ -54,7 +54,7 @@ clifm runs on Linux, BSD, macOS, and even VT100 terminals, making it one of the 
 > Run command and exit
 
 **-w** _workspace_
-> Start in workspace
+> ابدأ في مساحة العمل
 
 **--no-cd-auto**
 > Disable auto-cd

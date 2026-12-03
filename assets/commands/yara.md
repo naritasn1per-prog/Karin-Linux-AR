@@ -24,7 +24,7 @@ Pattern matching for malware detection
 
 ```yara -m [rules.yar] [file]```
 
-**Multiple rule files**
+**ملفات قواعد متعددة**
 
 ```yara [rules1.yar] [rules2.yar] [file]```
 

@@ -56,7 +56,7 @@ control utility for Knot DNS server
 > مسار ملف الإعدادات.
 
 **-s** _path_
-> Control socket path.
+> مسار مقبس التحكم.
 
 **-t** _seconds_
 > Control timeout.

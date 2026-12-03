@@ -48,7 +48,7 @@ _OUTPUT_
 > Overwrite the input file in place.
 
 **-d** _DIRECTORY_
-> Write output files to the specified directory.
+> اكتب ملفات الإخراج إلى الدليل المحدد.
 
 **-rem** _CHUNK_
 > Remove a specified ancillary chunk. Use **alla** to remove all text chunks, or **allb** to remove all non-critical chunks.

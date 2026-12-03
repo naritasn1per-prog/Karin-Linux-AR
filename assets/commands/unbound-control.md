@@ -84,7 +84,7 @@ Remote control interface for Unbound DNS resolver
 > مسار ملف الإعدادات.
 
 **-s** _server_
-> Server address to connect to.
+> عنوان الخادم للاتصال به.
 
 **-q**
 > الوضع الصامت.

@@ -12,7 +12,7 @@ creates BitTorrent metainfo files
 
 ```mktorrent -a [http://tracker.example.com/announce] [directory/]```
 
-**Create with multiple trackers**
+**إنشاء مع تعقب متعددة**
 
 ```mktorrent -a [tracker1] -a [tracker2] [file]```
 
@@ -24,7 +24,7 @@ creates BitTorrent metainfo files
 
 ```mktorrent -l [20] [file]```
 
-**Add web seed**
+**إضافة ويب البذور**
 
 ```mktorrent -w [http://example.com/file] -a [tracker] [file]```
 
@@ -50,7 +50,7 @@ creates BitTorrent metainfo files
 > Tracker announce URL.
 
 **-o** _FILE_
-> Output torrent file.
+> ملف سيل الإخراج.
 
 **-p**
 > Private torrent (no DHT/PEX).

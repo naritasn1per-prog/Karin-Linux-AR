@@ -56,7 +56,7 @@ The system supports multiple languages and voices, and can be extended with new 
 > Output type (riff, aiff, etc.).
 
 **--server**
-> Run as server.
+> تشغيل كخادم.
 
 **--heap** _size_
 > Heap size in bytes.

@@ -16,7 +16,7 @@ Search inside PDFs, archives, and documents
 
 ```rga --type pdf [pattern]```
 
-**Search with context**
+**البحث مع السياق**
 
 ```rga -C [3] [pattern]```
 
@@ -54,7 +54,7 @@ Search inside PDFs, archives, and documents
 > Show adapters.
 
 **--rga-cache-max-blob-len** _SIZE_
-> Max cache size.
+> ماكس حجم ذاكرة التخزين المؤقت.
 
 **-l**, **--files-with-matches**
 > Filenames only.

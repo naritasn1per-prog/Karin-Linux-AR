@@ -49,10 +49,10 @@ creates and processes certificate signing requests
 > Output certificate instead of CSR.
 
 **-newkey** _type:bits_
-> Generate new key.
+> توليد مفتاح جديد.
 
 **-key** _file_
-> Use existing key.
+> استخدم المفتاح الموجود.
 
 **-keyout** _file_
 > ملف مفتاح الإخراج.

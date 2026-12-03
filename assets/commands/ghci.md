@@ -34,7 +34,7 @@ _FILES_
 > Haskell files to load.
 
 **:load** _FILE_
-> Load a module.
+> تحميل وحدة نمطية.
 
 **:reload**
 > Reload current modules.

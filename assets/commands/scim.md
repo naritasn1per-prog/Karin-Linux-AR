@@ -12,7 +12,7 @@ Terminal spreadsheet with vim keybindings
 
 ```scim --txtdelim="," [file.csv]```
 
-**Start with file**
+**ابدأ مع الملف**
 
 ```scim [file.xlsx]```
 

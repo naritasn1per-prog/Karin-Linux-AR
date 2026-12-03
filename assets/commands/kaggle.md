@@ -28,7 +28,7 @@ CLI for Kaggle, a data science competition platform
 
 ```kaggle models download -m [owner/model-name/framework/variation]```
 
-**Create new dataset**
+**إنشاء مجموعة بيانات جديدة**
 
 ```kaggle datasets create -p [path/to/dataset]```
 

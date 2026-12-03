@@ -16,7 +16,7 @@ Ruby behavior-driven development testing framework
 
 ```rspec [spec/models/user_spec.rb:25]```
 
-**Run with tag**
+**تشغيل مع العلامة**
 
 ```rspec --tag [focus]```
 
@@ -46,7 +46,7 @@ Ruby behavior-driven development testing framework
 > تنسيق المخرجات.
 
 **--tag** _TAG_
-> Run tagged examples.
+> تشغيل الموسومة أمثلة.
 
 **--only-failures**
 > Run previously failed.

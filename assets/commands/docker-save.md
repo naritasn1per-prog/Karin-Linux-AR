@@ -20,7 +20,7 @@ save Docker images to tar archives
 
 ```docker save -o [images.tar] [image1] [image2]```
 
-**Save specific tag**
+**احفظ وسماً محدداً**
 
 ```docker save -o [image.tar] [image]:[tag]```
 

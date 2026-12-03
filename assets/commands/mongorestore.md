@@ -16,7 +16,7 @@ restores MongoDB data from mongodump output
 
 ```mongorestore --host=[hostname] --port=[27017] [dump/]```
 
-**Restore with drop**
+**استعادة مع قطرة**
 
 ```mongorestore --drop [dump/]```
 

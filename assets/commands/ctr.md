@@ -53,7 +53,7 @@ Unlike Docker CLI, ctr is designed for debugging and direct containerd interacti
 > Pull an image
 
 **images push** _ref_
-> Push an image
+> دفع صورة
 
 **images tag** _source_ _target_
 > Tag an image

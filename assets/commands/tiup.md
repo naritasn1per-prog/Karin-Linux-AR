@@ -32,7 +32,7 @@ TiDB component and cluster manager
 
 ```mysql -h [127.0.0.1] -P [4000] -u root```
 
-**Install a component**
+**تثبيت مكون**
 
 ```tiup install tidb:v[7.1.0]```
 
@@ -54,7 +54,7 @@ TiDB component and cluster manager
 > Install a TiUP component.
 
 **update** _component_
-> Update a component.
+> تحديث مكون.
 
 **list**
 > List available components.

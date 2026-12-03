@@ -20,11 +20,11 @@ command-line interface for LastPass password manager
 
 ```lpass ls```
 
-**Search for entries**
+**البحث عن الإدخالات**
 
 ```lpass show -G [pattern]```
 
-**Add a new password**
+**إضافة كلمة مرور جديدة**
 
 ```lpass add [Folder/sitename]```
 

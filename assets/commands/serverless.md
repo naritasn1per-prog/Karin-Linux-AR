@@ -4,7 +4,7 @@ Deploy serverless functions to cloud providers
 
 # TLDR
 
-**Create new service**
+**إنشاء خدمة جديدة**
 
 ```serverless create --template [aws-nodejs] --name [my-service]```
 
@@ -43,7 +43,7 @@ Deploy serverless functions to cloud providers
 # PARAMETERS
 
 **create**
-> Create new service.
+> إنشاء خدمة جديدة.
 
 **deploy**
 > Deploy service.

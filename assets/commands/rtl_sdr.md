@@ -28,7 +28,7 @@ Capture raw radio samples with RTL-SDR dongle
 
 ```rtl_sdr -d [0] -f [100M] [capture.bin]```
 
-**Direct sampling mode**
+**وضع أخذ العينات المباشرة**
 
 ```rtl_sdr -f [3M] -D [2] [capture.bin]```
 
@@ -48,7 +48,7 @@ Capture raw radio samples with RTL-SDR dongle
 > Gain (0 for auto).
 
 **-n** _SAMPLES_
-> Number of samples.
+> عدد العينات.
 
 **-p** _PPM_
 > Frequency correction.

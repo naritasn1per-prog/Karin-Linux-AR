@@ -55,7 +55,7 @@ Java Archive tool
 # PARAMETERS
 
 **-c**, **--create**
-> Create new archive.
+> إنشاء أرشيف جديد.
 
 **-x**, **--extract**
 > Extract archive.

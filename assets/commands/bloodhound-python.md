@@ -16,7 +16,7 @@ Collect Active Directory data for BloodHound analysis
 
 ```bloodhound-python -d [domain.local] -u [username] --hashes [LM:NT] -ns [dc_ip] -c all```
 
-**Output to zip file**
+**إخراج إلى ملف مضغوط**
 
 ```bloodhound-python -d [domain.local] -u [username] -p [password] -c all --zip```
 

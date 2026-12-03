@@ -36,7 +36,7 @@ The tool excels at simple editing tasks like cutting commercials, applying filte
 > Load video file
 
 **--save** _file_
-> Save output file
+> احفظ ملف الإخراج
 
 **--video-codec** _codec_
 > Set video codec (copy, x264, xvid, etc.)

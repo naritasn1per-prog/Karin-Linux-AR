@@ -20,7 +20,7 @@ Manage remote repository connections
 
 ```git remote rename [old] [new]```
 
-**Show remote details**
+**اعرض التفاصيل البعيدة**
 
 ```git remote show [origin]```
 

@@ -12,7 +12,7 @@ manage Docker daemon connection contexts
 
 ```docker context show```
 
-**Create a new context**
+**إنشاء سياق جديد**
 
 ```docker context create [name] --docker "host=ssh://[user@host]"```
 
@@ -41,10 +41,10 @@ manage Docker daemon connection contexts
 > Print current context.
 
 **create**
-> Create a new context.
+> خلق سياق جديد.
 
 **use**
-> Set current context.
+> ضبط السياق الحالي.
 
 **rm**
 > Remove contexts.
@@ -53,13 +53,13 @@ manage Docker daemon connection contexts
 > Display detailed information.
 
 **update**
-> Update a context.
+> تحديث السياق.
 
 **export**
-> Export a context.
+> تصدير سياق.
 
 **import**
-> Import a context.
+> استيراد سياق.
 
 # DESCRIPTION
 

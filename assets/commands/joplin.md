@@ -12,7 +12,7 @@ open-source note-taking application supporting Markdown
 
 ```joplin mknote "[Note Title]"```
 
-**Create a new notebook**
+**أنشئ دفتر ملاحظات جديد**
 
 ```joplin mkbook "[Notebook Name]"```
 
@@ -28,7 +28,7 @@ open-source note-taking application supporting Markdown
 
 ```joplin edit "[note title]"```
 
-**Search for notes**
+**البحث عن الملاحظات**
 
 ```joplin search "[query]"```
 
@@ -36,7 +36,7 @@ open-source note-taking application supporting Markdown
 
 ```joplin sync```
 
-**Add a tag to a note**
+**إضافة علامة إلى ملاحظة**
 
 ```joplin tag add "[tag]" "[note title]"```
 
@@ -50,13 +50,13 @@ open-source note-taking application supporting Markdown
 > إنشاء ملاحظة جديدة.
 
 **mkbook** _name_
-> Create new notebook.
+> إنشاء دفتر ملاحظات جديد.
 
 **ls** [_path_]
 > List notebooks or notes.
 
 **edit** _note_
-> Edit note in editor.
+> تحرير ملاحظة في المحرر.
 
 **cat** _note_
 > Display note content.

@@ -117,7 +117,7 @@ fast parallel disk usage analyzer
 > Go to top.
 
 **G**
-> Go to bottom.
+> اذهب إلى القاع.
 
 **Ctrl+c** or **q**
 > إنهاء التنفيذ.

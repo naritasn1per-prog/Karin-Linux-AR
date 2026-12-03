@@ -41,7 +41,7 @@ Print **globals**
 > Exclude specified interface/events. May be specified multiple times.
 
 **-M** _FILE_
-> Write keymap to file
+> اكتب خريطة المفاتيح إلى ملف
 
 **-g**
 > Print Wayland globals

@@ -16,7 +16,7 @@ mySQL server daemon
 
 ```mysqld --datadir=[/var/lib/mysql]```
 
-**Run in safe mode**
+**تشغيل في الوضع الآمن**
 
 ```mysqld_safe```
 

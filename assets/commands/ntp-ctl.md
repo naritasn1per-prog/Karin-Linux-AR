@@ -30,7 +30,7 @@ controls OpenNTPD
 > Show information type.
 
 **status**
-> Display sync status.
+> عرض حالة المزامنة.
 
 **peers**
 > Display configured peers.

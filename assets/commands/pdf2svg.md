@@ -12,7 +12,7 @@ converts PDF files to Scalable Vector Graphics format
 
 ```pdf2svg [input.pdf] [output.svg] [2]```
 
-**Convert all pages**
+**تحويل كل الصفحات**
 
 ```pdf2svg [input.pdf] [output_%d.svg] all```
 
@@ -32,7 +32,7 @@ converts PDF files to Scalable Vector Graphics format
 > Page number (1-indexed).
 
 **all**
-> Convert all pages.
+> تحويل كل الصفحات.
 
 # DESCRIPTION
 

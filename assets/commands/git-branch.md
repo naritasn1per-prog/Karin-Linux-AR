@@ -20,7 +20,7 @@ List, create, rename, and delete branches
 
 ```git branch [branch_name] && git checkout [branch_name]```
 
-**Delete a local branch**
+**احذف فرع محلي**
 
 ```git branch -d [branch_name]```
 
@@ -65,7 +65,7 @@ List, create, rename, and delete branches
 > Force rename even if target name exists.
 
 **-c**, **--copy**
-> Copy a branch.
+> انسخ فرعاً.
 
 **-u**, **--set-upstream-to**=_UPSTREAM_
 > Set upstream tracking branch.

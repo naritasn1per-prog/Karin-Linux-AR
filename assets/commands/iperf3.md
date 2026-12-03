@@ -24,7 +24,7 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 
 ```iperf3 -c [server_ip] -u```
 
-**Use multiple parallel streams**
+**استخدم تيارات متوازية متعددة**
 
 ```iperf3 -c [server_ip] -P [4]```
 
@@ -82,7 +82,7 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 > Buffer/packet size.
 
 **-w**, **--window** _n[KMG]_
-> Socket buffer size.
+> حجم المخزن المؤقت المقبس.
 
 **-B**, **--bind** _addr_
 > Bind to specific address.

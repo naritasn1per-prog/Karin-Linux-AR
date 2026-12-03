@@ -64,7 +64,7 @@ Display GTK dialogs from shell scripts
 > Allow only directory selection
 
 **--separator _char_**
-> Set output separator
+> تعيين فاصل الإخراج
 
 # DESCRIPTION
 

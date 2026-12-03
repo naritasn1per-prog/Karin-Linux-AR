@@ -73,7 +73,7 @@ Attach a **device** to a profile
 > Copy a profile to a new name
 
 **rename _old_ _new_**
-> Rename a profile
+> إعادة تسمية ملف تعريف
 
 **assign _instance_ _profiles_**
 > Set the profiles for an instance (comma-separated list)

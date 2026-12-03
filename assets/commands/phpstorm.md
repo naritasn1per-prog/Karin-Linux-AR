@@ -47,7 +47,7 @@ launches PhpStorm IDE
 > Wait until closed.
 
 **diff**
-> Compare two files.
+> قارن بين ملفين.
 
 **inspect**
 > Run code inspection.

@@ -31,7 +31,7 @@ command-line D-Bus method invocation and signaling
 # PARAMETERS
 
 **--session**
-> Send to session bus.
+> إرسال إلى حافلة الجلسة.
 
 **--system**
 > Send to system bus.

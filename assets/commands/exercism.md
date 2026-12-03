@@ -20,7 +20,7 @@ CLI for Exercism coding practice platform
 
 ```exercism tracks```
 
-**Show workspace path**
+**اعرض مساحة العمل المسار**
 
 ```exercism workspace```
 

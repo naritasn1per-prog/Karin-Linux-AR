@@ -102,7 +102,7 @@ command-line tool for inspecting and converting Apache Parquet files
 > Number of records to print (head, cat).
 
 **-c**, **--column**, **--columns** _names_
-> Columns to read.
+> الأعمدة للقراءة.
 
 **-o**, **--output** _file_
 > ملف المخرجات.

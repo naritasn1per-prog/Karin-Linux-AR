@@ -40,7 +40,7 @@ The tool includes a proxy for traffic interception, scanner for automated vulner
 > Start with default configuration settings
 
 **--project-file** _file_
-> Open a specific project file
+> افتح ملف مشروع محدد
 
 **--config-file** _file_
 > Load configuration from file

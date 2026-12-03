@@ -24,7 +24,7 @@ terminal file manager
 
 ```nnn -c```
 
-**Open with editor**
+**افتح مع المحرر**
 
 ```nnn -e```
 

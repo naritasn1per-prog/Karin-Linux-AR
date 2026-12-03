@@ -47,7 +47,7 @@ Archive and compress files
 # PARAMETERS
 
 **-c**, **--create**
-> Create a new archive
+> أنشئ أرشيفاً جديداً
 
 **-x**, **--extract**
 > استخراج الملفات من الأرشيف

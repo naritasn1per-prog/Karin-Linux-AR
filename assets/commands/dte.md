@@ -59,7 +59,7 @@ The editor is written in C with minimal dependencies, making it suitable for res
 > Search
 
 **Ctrl+G**
-> Go to line
+> إذهب إلى السطر
 
 **Ctrl+W**
 > Close buffer

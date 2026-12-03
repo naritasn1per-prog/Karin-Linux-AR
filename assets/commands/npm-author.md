@@ -8,7 +8,7 @@ configuration sets default author for new packages
 
 ```npm config set init-author-name "[Your Name]"```
 
-**Set author email**
+**تعيين البريد الإلكتروني للمؤلف**
 
 ```npm config set init-author-email "[email@example.com]"```
 

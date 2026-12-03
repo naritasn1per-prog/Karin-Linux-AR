@@ -48,7 +48,7 @@ Set **reserved blocks** percentage
 > Set error behavior (continue, remount-ro, panic)
 
 **-E EXTENDED-OPTIONS**
-> Set extended options
+> تعيين خيارات موسعة
 
 **-f**
 > Force operation on filesystems with errors

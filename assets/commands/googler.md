@@ -34,7 +34,7 @@ _QUERY_
 > Search terms.
 
 **-n** _NUM_
-> Number of results.
+> عدد النتائج.
 
 **-N**, **--news**
 > Search news.

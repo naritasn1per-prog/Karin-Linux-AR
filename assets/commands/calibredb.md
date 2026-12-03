@@ -8,7 +8,7 @@ Command-line interface to the Calibre ebook database
 
 ```calibredb list```
 
-**Add book to library**
+**إضافة كتاب إلى المكتبة**
 
 ```calibredb add [book.epub]```
 
@@ -16,7 +16,7 @@ Command-line interface to the Calibre ebook database
 
 ```calibredb remove [23,34,57-85]```
 
-**Search for books**
+**البحث عن الكتب**
 
 ```calibredb search "[title:keyword]"```
 

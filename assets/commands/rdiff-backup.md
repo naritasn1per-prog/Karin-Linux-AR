@@ -43,10 +43,10 @@ Reverse differential backup with file history
 # PARAMETERS
 
 **-r**, **--restore-as-of** _TIME_
-> Restore from time.
+> استعادة من الزمن.
 
 **--list-increments**
-> Show backup history.
+> أظهر تاريخ النسخ الاحتياطي.
 
 **--remove-older-than** _TIME_
 > Delete old increments.

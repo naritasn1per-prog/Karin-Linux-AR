@@ -38,7 +38,7 @@ _GOAL_
 > IDEA plugin goal.
 
 **idea**
-> Generate all files.
+> توليد كل الملفات.
 
 **module**
 > Generate module file.

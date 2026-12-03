@@ -36,7 +36,7 @@ stack-based interactive programming language
 > Data stack size.
 
 **-r** _size_
-> Return stack size.
+> عودة حجم كومة.
 
 _file_
 > Forth source file to load.

@@ -12,7 +12,7 @@ Run Linux distributions in containers with host integration
 
 ```distrobox list```
 
-**Enter a container**
+**أدخل حاوية**
 
 ```distrobox enter [mycontainer]```
 
@@ -52,7 +52,7 @@ Run Linux distributions in containers with host integration
 > List containers created with distrobox.
 
 **rm**
-> Remove a container.
+> إزالة حاوية.
 
 **stop**
 > Stop a running container.

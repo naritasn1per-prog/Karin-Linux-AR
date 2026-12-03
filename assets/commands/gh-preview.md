@@ -8,7 +8,7 @@ Preview GitHub-flavored Markdown in a browser
 
 ```gh markdown-preview [README.md]```
 
-**Preview in dark mode**
+**معاينة في الوضع المظلم**
 
 ```gh markdown-preview --dark-mode [file.md]```
 

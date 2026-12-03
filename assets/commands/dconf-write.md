@@ -43,7 +43,7 @@ Changes take effect immediately for applications monitoring the dconf database. 
 # PARAMETERS
 
 _key_
-> Full path to the key
+> المسار الكامل إلى المفتاح
 
 _value_
 > Value in GVariant format

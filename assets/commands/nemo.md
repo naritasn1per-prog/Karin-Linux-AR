@@ -31,7 +31,7 @@ Open with specific **window size**
 # PARAMETERS
 
 **--tabs**
-> Open directories in tabs instead of windows
+> افتح الدلائل في علامات التبويب بدلاً من النوافذ
 
 **--geometry _WxH_**
 > Set initial window size (width x height)

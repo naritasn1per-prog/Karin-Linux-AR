@@ -40,7 +40,7 @@ checks PostgreSQL database corruption using Access Method verification
 > Check specific table.
 
 **-i**, **--index** _index_
-> Check specific index.
+> تحقق من فهرس معين.
 
 **-s**, **--schema** _schema_
 > Check tables and indexes in the specified schema only.

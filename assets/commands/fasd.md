@@ -28,7 +28,7 @@ frecency-based file and directory navigation
 
 ```fasd -si [pattern]```
 
-**Add path to database**
+**إضافة مسار إلى قاعدة البيانات**
 
 ```fasd -A [path]```
 
@@ -63,10 +63,10 @@ The tool integrates with the shell to track cd and file access, enabling fast na
 > Match directories only.
 
 **-f**
-> Match files only.
+> ملفات المباراة فقط.
 
 **-r**
-> Match by rank only.
+> مباراة حسب الرتبة فقط.
 
 **-t**
 > Match by recency only.

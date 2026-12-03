@@ -8,7 +8,7 @@ manages distribution tags for packages
 
 ```npm dist-tag ls [package-name]```
 
-**Add tag to version**
+**أضف وسم إلى الإصدار**
 
 ```npm dist-tag add [package]@[version] [tag]```
 

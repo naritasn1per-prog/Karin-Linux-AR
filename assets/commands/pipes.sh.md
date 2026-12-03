@@ -24,7 +24,7 @@ Animated pipes terminal screensaver
 
 ```pipes.sh -t [0]```
 
-**No bold colors**
+**لا ألوان جريئة**
 
 ```pipes.sh -B```
 

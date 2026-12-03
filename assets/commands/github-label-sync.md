@@ -8,7 +8,7 @@ Synchronize GitHub repository labels from a config file
 
 ```github-label-sync --labels [labels.json] [owner/repo]```
 
-**Preview changes without applying them**
+**معاينة التغييرات دون تطبيقها**
 
 ```github-label-sync --dry-run --labels [labels.json] [owner/repo]```
 

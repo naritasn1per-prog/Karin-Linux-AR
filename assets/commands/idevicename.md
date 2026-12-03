@@ -4,11 +4,11 @@ gets or sets the name of an iOS device
 
 # TLDR
 
-**Get device name**
+**احصل على اسم الجهاز**
 
 ```idevicename```
 
-**Set device name**
+**تعيين اسم الجهاز**
 
 ```idevicename "New Name"```
 

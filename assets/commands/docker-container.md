@@ -80,7 +80,7 @@ Docker container management commands
 > Restart one or more containers.
 
 **rename**
-> Rename a container.
+> إعادة تسمية حاوية.
 
 **prune**
 > Remove all stopped containers.

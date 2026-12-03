@@ -85,7 +85,7 @@ Allow a slow call **longer than the default timeout**
 > Method to call
 
 **--signal** _INTERFACE.SIGNAL_
-> Signal to emit
+> إشارة إلى تنبعث منها
 
 # DESCRIPTION
 

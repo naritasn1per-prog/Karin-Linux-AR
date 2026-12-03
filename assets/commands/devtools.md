@@ -12,7 +12,7 @@ Arch Linux package building scripts
 
 ```testing-x86_64-build```
 
-**Build staging package**
+**بناء حزمة التدريج**
 
 ```staging-x86_64-build```
 
@@ -28,7 +28,7 @@ Arch Linux package building scripts
 
 ```arch-nspawn [/path/to/chroot/root] [command]```
 
-**Sign a package**
+**وقع حزمة**
 
 ```signpkg [package.pkg.tar.zst]```
 

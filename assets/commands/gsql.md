@@ -8,7 +8,7 @@ TigerGraph graph database query shell
 
 ```gsql```
 
-**Run query from file**
+**تشغيل استعلام من ملف**
 
 ```gsql [query.gsql]```
 
@@ -20,7 +20,7 @@ TigerGraph graph database query shell
 
 ```gsql -g [mygraph]```
 
-**Run as user**
+**تشغيل كمستخدم**
 
 ```gsql -u [username] -p [password]```
 

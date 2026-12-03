@@ -12,7 +12,7 @@ sends desktop notifications
 
 ```notify-send -u [critical] "[Alert]" "[System error]"```
 
-**Set expiration time**
+**تعيين وقت انتهاء الصلاحية**
 
 ```notify-send -t [5000] "[Title]" "[Message]"```
 

@@ -65,7 +65,7 @@ _parent.csv a.csv b.csv_
 > Render a diff as HTML.
 
 **trim** _source.csv_
-> Trim a table.
+> تقليم طاولة.
 
 **copy** _in.csv out.tsv_
 > Copy and convert between table formats.

@@ -54,7 +54,7 @@ Highly configurable modal text editor
 > Recovery mode (recover from swap file)
 
 **-p**
-> Open files in tabs
+> افتح الملفات في الألسنة
 
 **-o**
 > Open files in horizontal splits

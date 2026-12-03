@@ -8,11 +8,11 @@ Insert records into GNU recutils databases
 
 ```recins -f [Name] -v "[John]" -f [Email] -v "[john@example.com]" [file.rec]```
 
-**Insert with type**
+**إدراج مع نوع**
 
 ```recins -t [Contact] -f [Name] -v "[Jane]" [file.rec]```
 
-**Insert from template**
+**إدراج من قالب**
 
 ```echo "Name: John" | recins [file.rec]```
 
@@ -42,7 +42,7 @@ Insert records into GNU recutils databases
 > Set record descriptor.
 
 **-S**, **--sort** _field_
-> Sort after insert.
+> فرز بعد إدراج.
 
 # DESCRIPTION
 

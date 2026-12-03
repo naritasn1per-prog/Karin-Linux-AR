@@ -88,7 +88,7 @@ YouTube video knowledge engine with transcripts and vision
 > Display a wiki page
 
 **wiki search** _query_
-> Search wiki content
+> بحث محتوى ويكي
 
 **wiki toc**
 > Show wiki table of contents

@@ -40,7 +40,7 @@ A nested X server that runs as a client window
 > Number of screens to create.
 
 **-depth** _n_
-> Default color depth.
+> عمق اللون الافتراضي.
 
 **-fullscreen**
 > Run fullscreen on the parent display.

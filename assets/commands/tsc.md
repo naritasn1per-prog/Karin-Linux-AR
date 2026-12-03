@@ -24,7 +24,7 @@ TypeScript to JavaScript compiler
 
 ```tsc --target [ES2020] [file.ts]```
 
-**Output to a specific directory**
+**إخراج إلى دليل محدد**
 
 ```tsc --outDir [dist] [file.ts]```
 

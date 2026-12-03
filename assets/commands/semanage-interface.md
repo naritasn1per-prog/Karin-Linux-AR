@@ -38,7 +38,7 @@ List only **customized** definitions
 > List interface type definitions
 
 **-a**, **--add**
-> Add new definition
+> إضافة تعريف جديد
 
 **-d**, **--delete**
 > Delete definition
@@ -53,7 +53,7 @@ List only **customized** definitions
 > Show only local customizations
 
 **-D**, **--deleteall**
-> Remove all local customizations
+> إزالة جميع التخصيصات المحلية
 
 **-E**, **--extract**
 > Extract customizable commands for use in a transaction

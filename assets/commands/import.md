@@ -24,7 +24,7 @@ ImageMagick utility for capturing X Window screenshots
 
 ```import -crop [640x480+100+100] screenshot.png```
 
-**Set image format**
+**ضبط تنسيق الصورة**
 
 ```import screenshot.[jpg|png|gif]```
 

@@ -12,7 +12,7 @@ Terminal email client based on Mutt
 
 ```neomutt -f [/path/to/mailbox]```
 
-**Send an email**
+**إرسال بريد إلكتروني**
 
 ```echo "[body]" | neomutt -s "[subject]" [recipient@example.com]```
 

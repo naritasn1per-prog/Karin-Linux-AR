@@ -16,7 +16,7 @@ open-source voxel game engine and sandbox game similar to Minecraft
 
 ```minetest --gameid [minetest_game]```
 
-**Run in terminal mode**
+**تشغيل في وضع المحطة الطرفية**
 
 ```minetest --terminal```
 
@@ -27,7 +27,7 @@ open-source voxel game engine and sandbox game similar to Minecraft
 # PARAMETERS
 
 **--address** _host_
-> Server address to connect to.
+> عنوان الخادم للاتصال به.
 
 **--port** _port_
 > Server port (default 30000).

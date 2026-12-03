@@ -12,7 +12,7 @@ creates device files in /dev
 
 ```MAKEDEV [sda]```
 
-**Create all devices**
+**إنشاء كل الأجهزة**
 
 ```MAKEDEV generic```
 

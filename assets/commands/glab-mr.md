@@ -8,11 +8,11 @@ Manage GitLab merge requests from the command line
 
 ```glab mr list```
 
-**Create merge request**
+**إنشاء طلب دمج**
 
 ```glab mr create```
 
-**View merge request**
+**اعرض طلب الدمج**
 
 ```glab mr view [number]```
 

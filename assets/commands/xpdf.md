@@ -28,7 +28,7 @@ Lightweight X11 PDF viewer
 
 ```xpdf -rv [document.pdf]```
 
-**Remote control mode**
+**وضع التحكم عن بعد**
 
 ```xpdf -remote [name] [document.pdf]```
 
@@ -57,7 +57,7 @@ Lightweight X11 PDF viewer
 > Window geometry.
 
 **-rv**
-> Reverse video mode.
+> وضع الفيديو العكسي.
 
 **-papercolor** _COLOR_
 > Paper background color.
@@ -86,7 +86,7 @@ Lightweight X11 PDF viewer
 > Zoom in/out.
 
 **z**
-> Zoom to page.
+> تكبير إلى الصفحة.
 
 **w**
 > Zoom to width.

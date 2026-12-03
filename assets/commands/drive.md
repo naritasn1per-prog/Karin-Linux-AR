@@ -20,7 +20,7 @@ command-line client for Google Drive
 
 ```drive list```
 
-**Pull all changes**
+**اسحب كل التغييرات**
 
 ```drive pull -all```
 

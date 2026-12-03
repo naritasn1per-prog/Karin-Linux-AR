@@ -28,7 +28,7 @@ Fast and friendly HTTP client
 
 ```xh -b [https://api.example.com/users]```
 
-**Show only headers**
+**أظهر ترويسات فقط**
 
 ```xh -h [https://api.example.com/users]```
 
@@ -61,7 +61,7 @@ Fast and friendly HTTP client
 > Save response to file.
 
 **-f**, **--form**
-> Send form data.
+> إرسال بيانات النموذج.
 
 **-j**, **--json**
 > Send JSON data (default for POST).

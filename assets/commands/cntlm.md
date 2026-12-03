@@ -64,7 +64,7 @@ In addition to HTTP proxying, cntlm provides SOCKS5 proxy support and TCP/IP tun
 > ملف الإعدادات
 
 **-l** _[addr:]port_
-> Listen on port
+> الاستماع على المنفذ
 
 **-O** _[addr:]port_
 > Enable SOCKS5 proxy

@@ -37,7 +37,7 @@ Display commit history
 > Show branch graph.
 
 **--all**
-> Show all branches.
+> اعرض جميع الفروع.
 
 **-n** _NUM_
 > Limit to N commits.
@@ -49,7 +49,7 @@ Display commit history
 > Show commits since date.
 
 **--stat**
-> Show changed files.
+> اعرض الملفات المُغيّرة.
 
 **-p**, **--patch**
 > Show diffs.

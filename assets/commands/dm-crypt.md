@@ -54,7 +54,7 @@ Linux disk encryption subsystem
 > Add new passphrase/keyfile.
 
 **luksRemoveKey** _device_
-> Remove a passphrase.
+> أزل عبارة مرور.
 
 **luksHeaderBackup** _device_
 > Backup LUKS header.

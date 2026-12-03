@@ -20,7 +20,7 @@ Unofficial Bitwarden CLI password manager
 
 ```rbw get --full [entry-name]```
 
-**Get a specific field**
+**الحصول على حقل معين**
 
 ```rbw get --field username [entry-name]```
 
@@ -85,7 +85,7 @@ Unofficial Bitwarden CLI password manager
 > قائمة بجميع الإدخالات.
 
 **add** _NAME_
-> Add a new entry.
+> إضافة إدخال جديد.
 
 **edit** _NAME_
 > Modify an existing entry.

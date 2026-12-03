@@ -43,10 +43,10 @@ displays memory statistics for NUMA systems
 > Show original format.
 
 **-s** _node_
-> Sort by node.
+> ترتيب حسب العقدة.
 
 **-z**
-> Skip zero values.
+> تخطي قيم الصفر.
 
 # DESCRIPTION
 

@@ -57,7 +57,7 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 > List running JupyterLab servers.
 
 **jupyter lab stop** _port_
-> Stop server on port.
+> أوقف الخادم على المنفذ.
 
 **jupyter lab path**
 > Show JupyterLab paths.

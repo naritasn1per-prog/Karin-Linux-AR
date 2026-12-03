@@ -12,7 +12,7 @@ performs passive OS fingerprinting
 
 ```p0f -r [capture.pcap]```
 
-**Write to log file**
+**اكتب إلى سجل ملف**
 
 ```p0f -i [eth0] -o [log.txt]```
 

@@ -51,7 +51,7 @@ clang-format integrates with most major editors and CI/CD pipelines. The **--dry
 # PARAMETERS
 
 **-i**
-> Edit files in place
+> تحرير الملفات في المكان
 
 **--style**=_style_
 > Coding style (LLVM, Google, Chromium, Mozilla, WebKit, Microsoft, file)

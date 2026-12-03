@@ -46,7 +46,7 @@ compresses files using multiple processors
 > يفك الضغط.
 
 **-k**, **--keep**
-> Keep original file.
+> احتفظ بالملف الأصلي.
 
 **-c**, **--stdout**
 > يكتب إلى الإخراج القياسي stdout.

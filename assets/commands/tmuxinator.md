@@ -76,7 +76,7 @@ Automate tmux session configuration
 > يعرض الإصدار.
 
 **-p** _FILE_
-> Use project file.
+> استخدم ملف المشروع.
 
 **-n** _NAME_
 > Override session name.

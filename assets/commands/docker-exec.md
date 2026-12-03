@@ -49,7 +49,7 @@ execute commands in a running container
 > تعيين متغيرات البيئة.
 
 **--env-file** _file_
-> Read environment variables from a file.
+> قراءة متغيرات البيئة من ملف.
 
 **--detach-keys** _sequence_
 > Override the key sequence for detaching from the container.

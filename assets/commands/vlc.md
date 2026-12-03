@@ -49,7 +49,7 @@ Cross-platform multimedia player and streamer
 > Loop playlist
 
 **--repeat**, **-R**
-> Repeat current item
+> كرر العنصر الحالي
 
 **--random**, **-Z**
 > Random playback
@@ -58,7 +58,7 @@ Cross-platform multimedia player and streamer
 > Set volume (0-1024, 256 = 100%)
 
 **--play-and-exit**
-> Exit after playing
+> الخروج بعد اللعب
 
 **--start-time** _N_
 > Start at N seconds

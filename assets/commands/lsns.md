@@ -57,7 +57,7 @@ List **persistent** namespaces only
 > استخدام تنسيق المخرجات الخام
 
 **-n, --noheadings**
-> Do not print headers
+> لا تطبع ترويسات
 
 **-u, --notruncate**
 > Do not truncate text in columns

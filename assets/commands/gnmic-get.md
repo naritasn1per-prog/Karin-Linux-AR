@@ -16,7 +16,7 @@ retrieve configuration or state from gNMI devices
 
 ```gnmic get -a [router:57400] --path [/interfaces] --path [/system]```
 
-**Get with type**
+**الحصول على مع نوع**
 
 ```gnmic get -a [router:57400] --path [/interfaces] --type config```
 

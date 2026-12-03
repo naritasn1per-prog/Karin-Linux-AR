@@ -16,7 +16,7 @@ PAM configuration file that sets resource limits for users and groups
 
 ```[username] hard as [4194304]```
 
-**Set for all users**
+**تعيين لجميع المستخدمين**
 
 ```* soft nproc [1024]```
 

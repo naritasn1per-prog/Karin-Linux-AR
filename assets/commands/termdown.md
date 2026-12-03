@@ -8,7 +8,7 @@ Terminal countdown timer and stopwatch
 
 ```termdown [5m]```
 
-**Countdown to time**
+**العد التنازلي إلى الوقت**
 
 ```termdown [14:30]```
 
@@ -46,7 +46,7 @@ Terminal countdown timer and stopwatch
 > Text to display at end of countdown.
 
 **-b**
-> Blink at zero.
+> طرفة في الصفر.
 
 **-v** _VOICE_, **--voice** _VOICE_
 > Spoken countdown using text-to-speech (requires espeak on Linux or say on macOS).

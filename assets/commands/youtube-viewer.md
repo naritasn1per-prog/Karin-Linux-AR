@@ -24,7 +24,7 @@ Terminal YouTube search and playback client
 
 ```youtube-viewer --player=[vlc] [query]```
 
-**Search for channels**
+**البحث عن القنوات**
 
 ```youtube-viewer -sc [channel_name]```
 

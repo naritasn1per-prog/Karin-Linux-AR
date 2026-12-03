@@ -72,7 +72,7 @@ Jupyter notebooks, consoles, and previews in the terminal
 > Logging verbosity (`debug`, `info`, `warning`, `error`).
 
 **--log-file** _FILE_
-> Path to a log file.
+> المسار إلى ملف سجل.
 
 **--host** _HOST_ (hub)
 > Bind address for the SSH hub.
@@ -111,7 +111,7 @@ Per-app configuration can be set via environment variables prefixed with the app
 > Insert cell above / below.
 
 **dd**
-> Delete current cell.
+> احذف الخلية الحالية.
 
 **y** / **m** / **r**
 > Change cell type to code / markdown / raw.

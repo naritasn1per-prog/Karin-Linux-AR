@@ -8,7 +8,7 @@ Simplistic interactive filtering tool
 
 ```ls | peco```
 
-**Filter with query**
+**تصفية مع استعلام**
 
 ```history | peco --query "[pattern]"```
 
@@ -30,7 +30,7 @@ Simplistic interactive filtering tool
 > Initial query string.
 
 **--prompt** _STRING_
-> Custom prompt string.
+> سلسلة نص موجه مخصصة.
 
 **--layout** _TYPE_
 > Display layout: top-down or bottom-up. Default is top-down.

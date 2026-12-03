@@ -28,7 +28,7 @@ Static security scanner for IaC
 
 ```terrascan scan -o json```
 
-**Skip specific rules**
+**تخطي قواعد محددة**
 
 ```terrascan scan --skip-rules "[AC_AWS_001,AC_AWS_002]"```
 

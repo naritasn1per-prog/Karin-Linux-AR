@@ -4,11 +4,11 @@ Extract WPA handshakes from capture files
 
 # TLDR
 
-**Clean capture file**
+**ملف التقاط نظيف**
 
 ```wpaclean [output.cap] [input.cap]```
 
-**Clean multiple files**
+**تنظيف ملفات متعددة**
 
 ```wpaclean [output.cap] [file1.cap] [file2.cap]```
 
@@ -22,7 +22,7 @@ _output_
 > Cleaned output file.
 
 _input_
-> Input capture files.
+> ملفات التقاط الإدخال.
 
 # DESCRIPTION
 

@@ -65,7 +65,7 @@ Common subcommands and flags (password-store–compatible where applicable):
 > Edit an entry in $EDITOR.
 
 **ls**, **list**
-> Show the store tree.
+> اعرض شجرة المتجر.
 
 **rm**, **remove** _name_
 > حذف إدخال.

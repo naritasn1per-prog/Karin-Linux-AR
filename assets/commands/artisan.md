@@ -118,7 +118,7 @@ Laravel's command-line interface for PHP development tasks.
 > Increase verbosity of output
 
 **--quiet**, **-q**
-> Suppress all output
+> قمع كل الإخراج
 
 **--no-interaction**, **-n**
 > Do not ask any interactive questions

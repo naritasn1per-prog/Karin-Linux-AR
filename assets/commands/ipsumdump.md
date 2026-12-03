@@ -50,7 +50,7 @@ summarizes network traffic by extracting and displaying selected
 > Output destination IP address
 
 **--sport**
-> Output source port
+> منفذ مصدر الإخراج
 
 **--dport**
 > Output destination port

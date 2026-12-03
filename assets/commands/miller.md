@@ -16,7 +16,7 @@ like awk, sed, cut, join, and sort for name-indexed data such as CSV
 
 ```mlr --csv cut -f [name,age] [file.csv]```
 
-**Sort by field**
+**فرز حسب الحقل**
 
 ```mlr --csv sort -f [age] [file.csv]```
 

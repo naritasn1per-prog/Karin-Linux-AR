@@ -4,7 +4,7 @@ Garbage-collect and analyze a PostgreSQL database
 
 # TLDR
 
-**Vacuum a database**
+**فراغ قاعدة بيانات**
 
 ```vacuumdb [database]```
 

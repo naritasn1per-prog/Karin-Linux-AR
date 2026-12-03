@@ -8,7 +8,7 @@ Multiplayer space combat game
 
 ```xpilot```
 
-**Connect to a specific server**
+**اتصل بخادم معين**
 
 ```xpilot -join [server_address]```
 
@@ -60,7 +60,7 @@ Multiplayer space combat game
 > Define custom ship appearance using shape string.
 
 **-geometry** _WxH+X+Y_
-> Set window geometry.
+> ضبط هندسة النافذة.
 
 **-fps** _n_
 > Target frames per second.

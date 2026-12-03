@@ -79,7 +79,7 @@ Behat allows teams to describe application behavior in plain language that devel
 > Run only the specified test suite
 
 **-p, --profile** _value_
-> Use a specific configuration profile
+> استخدم ملف تعريف تكوين معين
 
 **-c, --config** _value_
 > Use a specific configuration file (default: behat.yml or behat.yml.dist)

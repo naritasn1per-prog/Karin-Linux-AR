@@ -78,7 +78,7 @@ Extensions are installed per-user and can have different versions than what is b
 > Path or URL to wheel file.
 
 **--version** _version_
-> Specific version to install.
+> نسخة محددة لتثبيت.
 
 **--yes**
 > Do not prompt for confirmation.

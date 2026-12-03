@@ -12,7 +12,7 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 
 ```mitmdump -p [8888]```
 
-**Save traffic to file**
+**حفظ حركة المرور إلى ملف**
 
 ```mitmdump -w [traffic.mitm]```
 
@@ -20,7 +20,7 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 
 ```mitmdump -r [traffic.mitm]```
 
-**Run with script**
+**تشغيل مع البرنامج النصي**
 
 ```mitmdump -s [script.py]```
 

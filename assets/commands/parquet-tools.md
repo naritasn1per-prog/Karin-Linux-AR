@@ -46,7 +46,7 @@ inspects Apache Parquet files
 > Print file contents.
 
 **head**
-> Print first rows.
+> اطبع الصفوف الأولى.
 
 **schema**
 > Show schema.
@@ -58,7 +58,7 @@ inspects Apache Parquet files
 > Count rows.
 
 **column-index**
-> Show column index.
+> أظهر فهرس العمود.
 
 **-n** _N_
 > Number of rows.

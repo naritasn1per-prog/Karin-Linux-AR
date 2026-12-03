@@ -4,7 +4,7 @@ add images to manifest index
 
 # TLDR
 
-**Add image to index**
+**إضافة صورة إلى الفهرس**
 
 ```crane index append -t [index:tag] -m [image:tag]```
 

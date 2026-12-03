@@ -16,7 +16,7 @@ gcloud CLI configuration management
 
 ```gcloud config get [project]```
 
-**Unset a property**
+**ألغِ تعيين خاصية**
 
 ```gcloud config unset [compute/zone]```
 
@@ -57,7 +57,7 @@ gcloud CLI configuration management
 > Print the value of a property from the active configuration.
 
 **unset** _SECTION/PROPERTY_ [**--installation**]
-> Clear a property.
+> أخلوا العقار.
 
 **list** [_SECTION/PROPERTY_] [**--all**]
 > Show properties of the active configuration. **--all** includes unset properties.

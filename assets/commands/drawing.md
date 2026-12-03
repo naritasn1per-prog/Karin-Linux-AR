@@ -34,7 +34,7 @@ Drawing supports common image formats including PNG, JPEG, and BMP, making it su
 > افتح الملفات في نافذة جديدة
 
 _files_
-> Image files to open
+> ملفات الصور لفتحها
 
 # CAVEATS
 

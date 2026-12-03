@@ -68,7 +68,7 @@ Build native mobile apps using React
 > Build the native app without running it.
 
 **log-android**, **log-ios**
-> Show device logs.
+> اعرض سجلات الجهاز.
 
 **--simulator** _NAME_
 > Target iOS simulator.

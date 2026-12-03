@@ -12,7 +12,7 @@ Launch with the **API token** taken from the environment
 
 ```BRAINDROP_API_TOKEN=[token] braindrop```
 
-**Use a custom theme**
+**استخدم سمة مخصصة**
 
 ```braindrop --theme [textual-dark]```
 

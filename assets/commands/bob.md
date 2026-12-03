@@ -12,7 +12,7 @@ Manage and switch between Neovim versions
 
 ```bob install nightly```
 
-**Switch to a version**
+**التبديل إلى إصدار**
 
 ```bob use [stable]```
 

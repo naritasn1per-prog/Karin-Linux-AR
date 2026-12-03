@@ -16,7 +16,7 @@ Visual arts programming language and IDE
 
 ```processing-java --sketch=[path] --export```
 
-**Build without running**
+**بناء دون تشغيل**
 
 ```processing-java --sketch=[path] --build```
 

@@ -12,7 +12,7 @@ configures Bluetooth devices
 
 ```hciconfig [hci0]```
 
-**Bring interface up**
+**جلب واجهة تصل**
 
 ```sudo hciconfig [hci0] up```
 
@@ -72,7 +72,7 @@ The tool manages Bluetooth adapter state, visibility, and various parameters lik
 > Set local name.
 
 **class** _class_
-> Set device class.
+> ضبط فئة الجهاز.
 
 **auth**
 > Enable authentication.

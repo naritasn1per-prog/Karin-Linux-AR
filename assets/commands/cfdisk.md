@@ -52,7 +52,7 @@ Use arrow keys to navigate, Enter to select:
 > Write changes to disk
 
 **Quit**
-> Exit without writing
+> الخروج دون كتابة
 
 **Sort**
 > Sort partitions by start sector

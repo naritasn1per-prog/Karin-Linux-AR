@@ -32,7 +32,7 @@ GnuPG 2 encryption and digital signatures
 
 ```gpg2 --armor --export [keyid] > [public.asc]```
 
-**Import a key**
+**استيراد مفتاح**
 
 ```gpg2 --import [public.asc]```
 
@@ -77,7 +77,7 @@ GnuPG 2 encryption and digital signatures
 > List private keys.
 
 **--export** _keyid_
-> Export public key.
+> تصدير المفتاح العام.
 
 **--import** _file_
 > Import keys.

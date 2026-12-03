@@ -16,7 +16,7 @@ Extract Windows password hashes for auditing
 
 ```pwdump [target] > [hashes.txt]```
 
-**With specific user**
+**مع مستخدم معين**
 
 ```pwdump [target] -u [administrator] -p [password]```
 

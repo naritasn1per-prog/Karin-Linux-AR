@@ -8,11 +8,11 @@ Manage ZeroTier virtual network connections
 
 ```sudo zerotier-cli status```
 
-**Join a network**
+**انضم إلى شبكة**
 
 ```sudo zerotier-cli join [network_id]```
 
-**Leave a network**
+**اترك شبكة**
 
 ```sudo zerotier-cli leave [network_id]```
 
@@ -93,10 +93,10 @@ Manage ZeroTier virtual network connections
 > List joined moons (custom roots)
 
 **orbit** _world_id_ _seed_
-> Join a moon
+> انضم إلى القمر
 
 **deorbit** _world_id_
-> Leave a moon
+> اترك القمر
 
 # DESCRIPTION
 

@@ -59,7 +59,7 @@ Temporarily save uncommitted changes for later
 > Apply without removing.
 
 **pop**
-> Apply and remove.
+> تطبيق وإزالة.
 
 **drop**
 > Remove a stash.

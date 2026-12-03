@@ -24,11 +24,11 @@ manages network ports in OpenStack Neutron
 
 ```openstack port set --security-group [group] [port_name]```
 
-**Show port details**
+**أظهر تفاصيل المنفذ**
 
 ```openstack port show [port_name]```
 
-**Delete a port**
+**احذف منفذا**
 
 ```openstack port delete [port_name]```
 
@@ -42,7 +42,7 @@ manages network ports in OpenStack Neutron
 > List ports.
 
 **create** _name_
-> Create a port.
+> إنشاء ميناء.
 
 **set** _port_
 > Change port properties.
@@ -51,7 +51,7 @@ manages network ports in OpenStack Neutron
 > Remove port properties.
 
 **show** _port_
-> Show port details.
+> أظهر تفاصيل المنفذ.
 
 **delete** _port_
 > Delete a port.

@@ -12,7 +12,7 @@ Debian package build tool
 
 ```dpkg-buildpackage -us -uc```
 
-**Build binary only**
+**بناء ثنائي فقط**
 
 ```dpkg-buildpackage -b```
 

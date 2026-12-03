@@ -8,7 +8,7 @@ Remove shell command aliases
 
 ```unalias [name]```
 
-**Remove all aliases**
+**إزالة جميع الأسماء المستعارة**
 
 ```unalias -a```
 

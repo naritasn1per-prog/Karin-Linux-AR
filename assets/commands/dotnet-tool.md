@@ -20,11 +20,11 @@
 
 ```dotnet tool uninstall -g [tool-name]```
 
-**Install local tool**
+**تثبيت أداة محلية**
 
 ```dotnet tool install [tool-name]```
 
-**Restore local tools**
+**استعادة الأدوات المحلية**
 
 ```dotnet tool restore```
 

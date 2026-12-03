@@ -4,7 +4,7 @@ Simple command-line tool for tracking time
 
 # TLDR
 
-**Start tracking time**
+**بدء تتبع الوقت**
 
 ```zeit track --project [myproject] --task "[coding]"```
 

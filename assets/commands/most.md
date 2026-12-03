@@ -12,7 +12,7 @@ paging program for viewing text files, designed as an alternative
 
 ```most [file1] [file2]```
 
-**Open in binary mode**
+**افتح في الوضع الثنائي**
 
 ```most -b [file]```
 

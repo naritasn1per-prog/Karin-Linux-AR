@@ -61,7 +61,7 @@ Report running process status
 > Select by PID.
 
 **-u** _USER_
-> Select by user.
+> اختر من قبل المستخدم.
 
 **--forest**
 > Process tree.

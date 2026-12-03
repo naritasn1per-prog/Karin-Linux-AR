@@ -31,7 +31,7 @@ With no argument, **hntui** starts the interface. **hntui update** checks GitHub
 # KEY BINDINGS
 
 **j**, **k**, **Down**, **Up**
-> Move the cursor.
+> حرّك المؤشر.
 
 **gg**, **G**
 > Jump to the first or last row.

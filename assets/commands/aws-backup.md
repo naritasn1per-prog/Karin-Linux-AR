@@ -72,7 +72,7 @@ The service integrates with **AWS Organizations** for centralized backup policie
 > Modify an existing backup plan
 
 **delete-backup-plan**
-> Remove a backup plan
+> إزالة خطة احتياطية
 
 **list-backup-plans**
 > List all backup plans

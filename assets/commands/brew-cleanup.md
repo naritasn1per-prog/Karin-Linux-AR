@@ -28,7 +28,7 @@ Remove outdated downloads and old package versions
 
 ```brew cleanup -s```
 
-**Delete entire cache**
+**احذف ذاكرة التخزين المؤقت بالكامل**
 
 ```rm -rf "$(brew --cache)"```
 

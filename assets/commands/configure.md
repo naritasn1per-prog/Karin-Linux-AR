@@ -75,7 +75,7 @@ The script probes for compilers, libraries, headers, and system features, storin
 > Cross-compile for target.
 
 **--build=** _triplet_
-> Build system type.
+> بناء نوع النظام.
 
 **--help**
 > Show available options.

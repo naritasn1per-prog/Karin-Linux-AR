@@ -12,7 +12,7 @@ Graphical interface for Bitcoin Core
 
 ```bitcoin-qt -testnet```
 
-**Start with specific data directory**
+**ابدأ بدليل بيانات محدد**
 
 ```bitcoin-qt -datadir=[/path/to/data]```
 

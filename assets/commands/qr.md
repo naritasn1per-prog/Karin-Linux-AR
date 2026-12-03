@@ -23,7 +23,7 @@ Generate QR codes from the command line
 # PARAMETERS
 
 _TEXT_
-> Text to encode.
+> النص المراد ترميزه.
 
 **--output** _FILE_
 > ملف المخرجات.

@@ -4,7 +4,7 @@ Terminal note taking with journals, tasks, and Zettelkasten
 
 # TLDR
 
-**Add a journal entry**
+**إضافة إدخال دفتر اليومية**
 
 ```nkt log [journal_name]```
 

@@ -32,7 +32,7 @@ Command-line note-taking, bookmarking, and knowledge base
 
 ```nb bookmark "[https://example.com]"```
 
-**Show a note**
+**اعرض ملاحظة**
 
 ```nb show [1]```
 

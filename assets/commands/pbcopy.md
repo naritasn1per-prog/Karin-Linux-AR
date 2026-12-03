@@ -20,7 +20,7 @@ copies standard input to the macOS clipboard
 
 ```pbpaste```
 
-**Paste to file**
+**لصق إلى ملف**
 
 ```pbpaste > [file.txt]```
 

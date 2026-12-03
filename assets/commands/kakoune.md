@@ -20,7 +20,7 @@ Modal text editor with multiple selections as a core concept
 
 ```kak -s [session_name] [path/to/file]```
 
-**Connect to an existing session**
+**الاتصال بجلسة موجودة**
 
 ```kak -c [session_name]```
 
@@ -38,7 +38,7 @@ Modal text editor with multiple selections as a core concept
 > Start a named session
 
 **-c** _SESSION_
-> Connect to an existing session
+> الاتصال بجلسة موجودة
 
 **-f** _COMMANDS_
 > Run commands on stdin (filter mode)

@@ -8,7 +8,7 @@ exposes your localhost to the world through a public URL
 
 ```lt --port [3000]```
 
-**Use custom subdomain**
+**استخدم نطاق فرعي مخصص**
 
 ```lt --port [3000] --subdomain [myapp]```
 

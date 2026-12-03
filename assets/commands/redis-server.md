@@ -8,7 +8,7 @@ In-memory data structure store and cache server
 
 ```redis-server```
 
-**Start with a configuration file**
+**ابدأ بملف التكوين**
 
 ```redis-server [/path/to/redis.conf]```
 

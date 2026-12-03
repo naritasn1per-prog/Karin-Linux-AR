@@ -39,10 +39,10 @@ Pipe live streams to media players
 # PARAMETERS
 
 **-p** _PLAYER_, **--player** _PLAYER_
-> Player to use.
+> لاعب لاستخدام.
 
 **-a** _ARGS_, **--player-args** _ARGS_
-> Arguments for player.
+> الحجج للاعب.
 
 **-o** _FILE_, **--output** _FILE_
 > Record to file.

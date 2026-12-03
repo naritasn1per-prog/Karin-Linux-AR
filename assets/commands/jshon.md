@@ -12,7 +12,7 @@ parses JSON in shell scripts
 
 ```echo '{"name":"test"}' | jshon -e name -u```
 
-**Get array element**
+**احصل على عنصر الصفيف**
 
 ```echo '[1,2,3]' | jshon -e 0```
 

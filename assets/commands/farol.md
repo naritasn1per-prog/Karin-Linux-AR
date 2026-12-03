@@ -84,7 +84,7 @@ DD_API_KEY=... DD_APP_KEY=... farol usage
 > Use this **.farol.json** instead of the nearest one.
 
 **--verbose**
-> More log output.
+> المزيد من إخراج السجل.
 
 **--cache-dir** _DIR_
 > Analysis cache. The default is **~/.cache/farol**, or the directory in this variable when it is set:

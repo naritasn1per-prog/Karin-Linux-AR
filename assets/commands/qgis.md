@@ -8,7 +8,7 @@ Open-source Geographic Information System
 
 ```qgis```
 
-**Open a specific project file**
+**افتح ملف مشروع محدد**
 
 ```qgis --project [path/to/project.qgs]```
 

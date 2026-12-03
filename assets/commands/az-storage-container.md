@@ -4,7 +4,7 @@ Manage Azure Blob Storage containers
 
 # TLDR
 
-**Create a container**
+**إنشاء حاوية**
 
 ```az storage container create -n [container-name] --account-name [account]```
 

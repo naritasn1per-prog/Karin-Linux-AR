@@ -8,7 +8,7 @@ Open-source image editor for photo retouching and graphic design
 
 ```gimp```
 
-**Open an image**
+**افتح صورة**
 
 ```gimp [image.png]```
 
@@ -20,7 +20,7 @@ Open-source image editor for photo retouching and graphic design
 
 ```gimp -i -b '(gimp-quit 0)'```
 
-**Start without splash**
+**ابدأ بدون دفقة**
 
 ```gimp --no-splash```
 

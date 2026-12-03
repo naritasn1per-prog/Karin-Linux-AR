@@ -12,7 +12,7 @@ disassembler and debugger for analyzing binary executables
 
 ```ida -T [binary]```
 
-**Batch mode analysis**
+**تحليل وضع دفعة**
 
 ```ida -B [binary]```
 

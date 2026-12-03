@@ -8,7 +8,7 @@ Search inside ZIP archives
 
 ```zipgrep [pattern] [archive.zip]```
 
-**Search specific file**
+**ابحث في ملف محدد**
 
 ```zipgrep [pattern] [archive.zip] [file.txt]```
 
@@ -51,7 +51,7 @@ Search inside ZIP archives
 > List files only.
 
 **-h**
-> No filename prefix.
+> لا اسم ملف بادئة.
 
 **-v**
 > Invert match.

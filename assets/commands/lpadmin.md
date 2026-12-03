@@ -24,7 +24,7 @@ configures CUPS printers
 
 ```lpadmin -p [printer] -o [option=value]```
 
-**Add network printer**
+**إضافة شبكة طابعة**
 
 ```lpadmin -p [printer] -v ipp://[host]/printers/[name] -m everywhere```
 

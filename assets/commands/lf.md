@@ -16,7 +16,7 @@ terminal file manager
 
 ```lf -command "[set hidden]"```
 
-**Print selected files**
+**اطبع الملفات المنتقاة**
 
 ```lf -print-selection```
 

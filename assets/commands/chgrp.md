@@ -46,7 +46,7 @@ All files in Linux belong to both an owner and a group. While **chown** changes 
 > Report only when a change is made (like verbose but quieter)
 
 **-f, --silent, --quiet**
-> Suppress most error messages
+> قمع معظم رسائل الخطأ
 
 **-v, --verbose**
 > Output a diagnostic for every file processed

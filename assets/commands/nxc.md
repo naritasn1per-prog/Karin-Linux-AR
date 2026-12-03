@@ -34,7 +34,7 @@ _PROTOCOL_
 > Protocol module (smb, ssh, ldap, etc.).
 
 _TARGET_
-> Target host or file.
+> المضيف المستهدف أو الملف.
 
 **-u** _USER_
 > اسم المستخدم.

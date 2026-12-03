@@ -16,7 +16,7 @@ Compute Express Link device management utility
 
 ```cxl list -R```
 
-**Show device health**
+**إظهار الجهاز الصحة**
 
 ```cxl list -H```
 

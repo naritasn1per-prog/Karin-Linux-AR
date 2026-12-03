@@ -102,7 +102,7 @@ create, edit, and optimize GIF images and animations
 > Dither when the colormap changes. Methods include **floyd-steinberg** (default), **atkinson**, **ordered**, **halftone**, **ro64**, **o3**, **o4**, **o8**.
 
 **--rotate-90**, **--rotate-180**, **--rotate-270**
-> Rotate the image.
+> قم بتدوير الصورة.
 
 **--flip-horizontal**, **--flip-vertical**
 > Flip the image.

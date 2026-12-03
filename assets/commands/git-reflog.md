@@ -20,7 +20,7 @@ Record and recover reference movements
 
 ```git reflog expire --expire=[90.days] --all```
 
-**Delete specific entry**
+**حذف إدخال محدد**
 
 ```git reflog delete HEAD@{2}```
 
@@ -49,7 +49,7 @@ Record and recover reference movements
 > Date format.
 
 **-n** _NUM_
-> Limit entries shown.
+> إدخالات الحدّ الموضّحة.
 
 **--help**
 > يعرض معلومات المساعدة.

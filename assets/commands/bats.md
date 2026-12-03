@@ -112,7 +112,7 @@ Uses standard bash test operators:
 > Load helper library
 
 **skip** [_reason_]
-> Skip current test
+> تخطي الاختبار الحالي
 
 # CAVEATS
 

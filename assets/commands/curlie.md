@@ -47,7 +47,7 @@ _url_
 > Target URL
 
 **key=value**
-> String data field
+> حقل بيانات السلسلة
 
 **key:=value**
 > Raw JSON data field

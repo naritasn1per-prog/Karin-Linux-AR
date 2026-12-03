@@ -32,7 +32,7 @@ controls Particle IoT devices
 
 ```particle call [device_name] [function] [arg]```
 
-**Get device variable**
+**الحصول على متغير الجهاز**
 
 ```particle get [device_name] [variable]```
 
@@ -71,7 +71,7 @@ controls Particle IoT devices
 > Call device function.
 
 **get**
-> Get device variable.
+> الحصول على متغير الجهاز.
 
 **device**
 > Add, rename or remove devices with **add**, **rename** and **remove**.

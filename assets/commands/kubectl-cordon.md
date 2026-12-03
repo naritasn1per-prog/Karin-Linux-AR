@@ -12,7 +12,7 @@ marks a node as unschedulable
 
 ```kubectl cordon [node1] [node2]```
 
-**Cordon with selector**
+**كوردون مع محدد**
 
 ```kubectl cordon -l [key=value]```
 

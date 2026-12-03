@@ -28,7 +28,7 @@ create and start containers from images
 
 ```docker run --rm [image]```
 
-**Run with custom name**
+**تشغيل مع اسم مخصص**
 
 ```docker run --name [container_name] [image]```
 
@@ -70,7 +70,7 @@ create and start containers from images
 > عدد وحدات المعالجة المركزية.
 
 **--network** _network_
-> Connect to network.
+> الاتصال بالشبكة.
 
 **--restart** _policy_
 > Restart policy: no, always, unless-stopped, on-failure.

@@ -32,7 +32,7 @@ Ethernet bridge frame filtering firewall
 
 ```sudo ebtables -P FORWARD DROP```
 
-**Save rules to file**
+**حفظ القواعد إلى ملف**
 
 ```sudo ebtables-save > [rules.txt]```
 
@@ -43,7 +43,7 @@ Ethernet bridge frame filtering firewall
 # PARAMETERS
 
 **-L**, **--list**
-> List all rules.
+> قائمة بجميع القواعد.
 
 **-A** _chain_
 > Append rule to chain.

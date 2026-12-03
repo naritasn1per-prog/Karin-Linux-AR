@@ -31,7 +31,7 @@ manages Kafka topics
 # PARAMETERS
 
 **--create**
-> Create new topic.
+> إنشاء موضوع جديد.
 
 **--list**
 > List all topics.

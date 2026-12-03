@@ -16,7 +16,7 @@ authenticates with an npm registry
 
 ```npm login --scope=@[myorg]```
 
-**Check login status**
+**تحقق من حالة تسجيل الدخول**
 
 ```npm whoami```
 

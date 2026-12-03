@@ -60,7 +60,7 @@ Modernized self-contained LaTeX engine
 > Keep .aux, .log, etc.
 
 **--keep-logs**
-> Keep log files.
+> احتفظ بملفات السجل.
 
 **--only-cached**
 > Don't download packages.

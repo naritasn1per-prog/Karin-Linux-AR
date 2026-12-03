@@ -8,7 +8,7 @@ AI agent framework with built-in tools
 
 ```pip install bondai```
 
-**Start an interactive chat session**
+**ابدأ جلسة دردشة تفاعلية**
 
 ```bondai```
 

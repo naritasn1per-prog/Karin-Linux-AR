@@ -4,7 +4,7 @@ Command-line interface for the chrony NTP daemon
 
 # TLDR
 
-**Check synchronization status**
+**تحقق من حالة التزامن**
 
 ```chronyc tracking```
 

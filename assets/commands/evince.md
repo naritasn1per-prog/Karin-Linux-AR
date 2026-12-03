@@ -59,7 +59,7 @@ Jump to a **named destination** inside the document
 > Open at page with label
 
 **-w, --preview**
-> Run in preview mode
+> تشغيل في وضع المعاينة
 
 # DESCRIPTION
 

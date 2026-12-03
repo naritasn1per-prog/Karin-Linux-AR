@@ -20,7 +20,7 @@ performs API endpoint discovery
 
 ```kr scan [url] -w [list] -x [50]```
 
-**Filter status codes**
+**رموز حالة الفلتر**
 
 ```kr scan [url] -w [list] --fail-status-codes 404,400```
 
@@ -40,7 +40,7 @@ _TARGET_
 > Assetnote knowledge base.
 
 **-H** _HEADER_
-> Add request header.
+> أضف ترويسة الطلب.
 
 **-x** _N_
 > Concurrent requests.

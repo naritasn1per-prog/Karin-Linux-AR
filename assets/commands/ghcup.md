@@ -65,7 +65,7 @@ Universal installer for the Haskell toolchain
 > Interactive interface.
 
 **whereis**
-> Show tool location.
+> أظهر موقع الأداة.
 
 **run**
 > Run a command with a specific toolchain version.

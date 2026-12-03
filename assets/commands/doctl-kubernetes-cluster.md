@@ -44,7 +44,7 @@ manage DigitalOcean Kubernetes clusters
 > Get cluster details.
 
 **delete**
-> Delete a cluster.
+> احذف عنقوداً.
 
 **kubeconfig**
 > Manage kubeconfig.

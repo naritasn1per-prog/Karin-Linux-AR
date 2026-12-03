@@ -32,7 +32,7 @@ creates presentations from Markdown
 
 ```marp --theme [theme.css] [slides.md] -o [output.html]```
 
-**Start server mode**
+**ابدأ الخادم نمط**
 
 ```marp -s [slides/]```
 
@@ -74,7 +74,7 @@ creates presentations from Markdown
 > Export presenter notes as a text file.
 
 **-p**, **--preview**
-> Open preview window.
+> افتح نافذة المعاينة.
 
 **-s**, **--server** _dir_
 > Start server mode for on-demand conversion.

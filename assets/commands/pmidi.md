@@ -32,7 +32,7 @@ _FILE_
 > List available ports.
 
 **-d** _SECONDS_
-> Delay before playing.
+> تأخير قبل اللعب.
 
 **--help**
 > يعرض المساعدة.

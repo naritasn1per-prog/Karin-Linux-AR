@@ -4,7 +4,7 @@ the Ripper, a password security auditing tool
 
 # TLDR
 
-**Crack password file**
+**ملف كلمة مرور الكراك**
 
 ```john [hashes.txt]```
 
@@ -47,7 +47,7 @@ _PASSWORD_FILES_
 > Hash format (md5crypt, sha256, etc.).
 
 **--incremental**
-> Brute force mode.
+> وضع القوة الغاشمة.
 
 **--restore**
 > Resume previous session.

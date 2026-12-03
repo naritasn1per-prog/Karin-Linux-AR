@@ -4,7 +4,7 @@ lightweight file manager
 
 # TLDR
 
-**Open file manager**
+**افتح مدير الملفات**
 
 ```pcmanfm```
 

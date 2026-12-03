@@ -8,7 +8,7 @@ removes files using GVFS
 
 ```gvfs-rm [file]```
 
-**Remove remote file**
+**إزالة الملف البعيد**
 
 ```gvfs-rm smb://server/share/file.txt```
 

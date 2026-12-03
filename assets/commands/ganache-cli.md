@@ -12,7 +12,7 @@ command-line Ethereum test blockchain
 
 ```ganache-cli -p [8545]```
 
-**Start with specific accounts**
+**ابدأ بحسابات محددة**
 
 ```ganache-cli -a [10]```
 
@@ -42,7 +42,7 @@ command-line Ethereum test blockchain
 > رقم المنفذ.
 
 **-a**, **--accounts** _num_
-> Number of accounts.
+> عدد الحسابات.
 
 **-m**, **--mnemonic** _phrase_
 > HD wallet mnemonic.

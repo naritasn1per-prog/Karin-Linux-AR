@@ -48,7 +48,7 @@ The command typically requires root privileges to change ownership to other user
 > Affect symbolic links instead of targets
 
 **-f**, **--silent**, **--quiet**
-> Suppress most error messages
+> قمع معظم رسائل الخطأ
 
 **--from=**_current_owner_[:_current_group_]
 > Change only if current owner and/or group matches
@@ -77,7 +77,7 @@ The command typically requires root privileges to change ownership to other user
 > Change user owner only
 
 **user:group**
-> Change user and group
+> تغيير المستخدم والمجموعة
 
 **user:**
 > Change user and set group to user's login group

@@ -8,7 +8,7 @@ Multi-pod Kubernetes log tailing
 
 ```stern [pod-query]```
 
-**Tail with namespace**
+**ذيل مع مساحة الاسم**
 
 ```stern -n [namespace] [pod-query]```
 
@@ -64,7 +64,7 @@ Multi-pod Kubernetes log tailing
 > Label selector.
 
 **--tail** _N_
-> Lines per container.
+> خطوط لكل حاوية.
 
 # DESCRIPTION
 

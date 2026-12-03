@@ -24,7 +24,7 @@ GNOME remote desktop viewer
 
 ```vinagre -f [vnc://hostname]```
 
-**Connect in new window**
+**الاتصال في نافذة جديدة**
 
 ```vinagre -n [vnc://hostname]```
 

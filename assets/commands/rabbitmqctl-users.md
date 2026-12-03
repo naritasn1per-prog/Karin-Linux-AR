@@ -20,7 +20,7 @@ Manage RabbitMQ users and permissions
 
 ```rabbitmqctl change_password [username] [new_password]```
 
-**Set user tags**
+**تعيين علامات المستخدم**
 
 ```rabbitmqctl set_user_tags [username] [administrator]```
 

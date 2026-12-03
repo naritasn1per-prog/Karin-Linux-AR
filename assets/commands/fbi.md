@@ -40,7 +40,7 @@ Useful for viewing images on headless servers or minimal systems.
 > Slideshow delay between images
 
 **-a**, **--autozoom**
-> Scale to fit screen
+> مقياس لتناسب الشاشة
 
 **-h**, **--help**
 > يعرض المساعدة

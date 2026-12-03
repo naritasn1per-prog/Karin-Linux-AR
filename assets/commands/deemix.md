@@ -8,7 +8,7 @@ download tool for Deezer music streaming service
 
 ```deemix [https://www.deezer.com/track/12345]```
 
-**Download an album**
+**تحميل ألبوم**
 
 ```deemix [https://www.deezer.com/album/12345]```
 

@@ -8,15 +8,15 @@ provision and manage Docker hosts on virtual machines
 
 ```docker-machine ls```
 
-**Create a machine**
+**إنشاء آلة**
 
 ```docker-machine create --driver [virtualbox] [name]```
 
-**Start a machine**
+**ابدأ تشغيل آلة**
 
 ```docker-machine start [name]```
 
-**Stop a machine**
+**أوقف آلة**
 
 ```docker-machine stop [name]```
 
@@ -45,13 +45,13 @@ provision and manage Docker hosts on virtual machines
 > Create a machine.
 
 **start**
-> Start a machine.
+> شغل آلة.
 
 **stop**
-> Stop a machine.
+> أوقف آلة.
 
 **rm**
-> Remove a machine.
+> إزالة آلة.
 
 **ssh**
 > SSH into machine.

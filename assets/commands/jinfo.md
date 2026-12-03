@@ -24,7 +24,7 @@ prints and modifies Java VM configuration
 
 ```jinfo -flag -[PrintGC] [pid]```
 
-**Print all flags**
+**طباعة جميع الأعلام**
 
 ```jinfo -flags [pid]```
 

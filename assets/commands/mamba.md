@@ -76,7 +76,7 @@ _COMMAND_
 > Environment name.
 
 **-c** _CHANNEL_
-> Additional channel to search for packages.
+> قناة إضافية للبحث عن الحزم.
 
 **-y**, **--yes**
 > Do not ask for confirmation.

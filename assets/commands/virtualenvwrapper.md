@@ -36,7 +36,7 @@ Convenience wrappers for virtualenv
 
 ```rmvirtualenv [envname]```
 
-**Copy an environment**
+**نسخ بيئة**
 
 ```cpvirtualenv [source] [dest]```
 

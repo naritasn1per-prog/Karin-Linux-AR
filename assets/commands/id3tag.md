@@ -4,7 +4,7 @@ command-line tool for writing ID3 tags to MP3 files
 
 # TLDR
 
-**Set song title**
+**تعيين عنوان الأغنية**
 
 ```id3tag -s "[title]" [file.mp3]```
 

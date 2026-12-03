@@ -8,11 +8,11 @@ WiFi security auditing tool using social engineering
 
 ```fluxion```
 
-**Run with language**
+**تشغيل مع اللغة**
 
 ```fluxion -l [en]```
 
-**Restore from session**
+**استعادة من الدورة**
 
 ```fluxion --restore```
 

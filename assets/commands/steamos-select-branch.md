@@ -31,7 +31,7 @@ Switch to **bleeding edge**
 # PARAMETERS
 
 **-c**
-> View current branch
+> عرض الفرع الحالي
 
 **-l**
 > List all available branches

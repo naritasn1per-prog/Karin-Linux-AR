@@ -4,7 +4,7 @@ Sui blockchain wallet and transaction client
 
 # TLDR
 
-**Check active address**
+**تحقق من العنوان النشط**
 
 ```sui client active-address```
 

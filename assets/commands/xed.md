@@ -43,7 +43,7 @@ Go to **line** number
 > افتح في نافذة جديدة
 
 **--new-document**
-> Open new document
+> افتح مستند جديد
 
 # DESCRIPTION
 

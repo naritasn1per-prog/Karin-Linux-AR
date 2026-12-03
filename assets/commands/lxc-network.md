@@ -80,7 +80,7 @@ Configuration keys such as **ipv4.address**, **ipv4.nat**, **ipv4.dhcp**, **ipv6
 > حذف شبكة.
 
 **rename** _network_ _new-name_
-> Rename a network.
+> إعادة تسمية شبكة.
 
 **edit** _network_
 > Edit the network configuration as YAML.

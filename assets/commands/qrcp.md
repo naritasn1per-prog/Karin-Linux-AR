@@ -46,7 +46,7 @@ Open QR code in **browser**
 > Use specific port number
 
 **-i**, **--interface** _iface_
-> Use specific network interface
+> استخدم واجهة شبكة محددة
 
 **-z**, **--zip**
 > Compress files before transfer

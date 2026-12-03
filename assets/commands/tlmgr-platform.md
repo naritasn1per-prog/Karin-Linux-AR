@@ -52,7 +52,7 @@ Manage TeX Live platform binaries
 > Switch back to auto detection.
 
 **--dry-run**
-> Print the actions without installing anything.
+> طباعة الإجراءات دون تثبيت أي شيء.
 
 # DESCRIPTION
 

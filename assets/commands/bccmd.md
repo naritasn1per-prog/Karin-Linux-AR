@@ -75,7 +75,7 @@ The tool is part of the BlueZ Bluetooth stack and provides low-level access to C
 > Get local Bluetooth clock
 
 **rand**
-> Get random number
+> الحصول على رقم عشوائي
 
 **keylen** _handle_
 > Get current crypt key length

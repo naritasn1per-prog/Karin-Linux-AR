@@ -8,7 +8,7 @@ finds duplicate code in PHP projects
 
 ```phpcpd [src/]```
 
-**Set minimum lines**
+**حدّد الحد الأدنى للخطوط**
 
 ```phpcpd --min-lines [10] [src/]```
 

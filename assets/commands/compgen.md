@@ -68,7 +68,7 @@ generate completion matches in bash
 > Generate group names.
 
 **-j**
-> Generate job names.
+> توليد أسماء الوظائف.
 
 **-k**
 > Generate shell reserved words (keywords).

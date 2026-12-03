@@ -49,7 +49,7 @@ _text_
 > Bot configuration section to load.
 
 **-l, --load** _FILE_
-> Use a different configuration file.
+> استخدم ملف تكوين مختلف.
 
 **--id** _CHAT_ID_
 > Override the chat ID from the loaded configuration.
@@ -76,16 +76,16 @@ _text_
 > Send without a notification.
 
 **-p, --photo** _FILE_
-> Send a picture.
+> أرسل صورة.
 
 **-d, --doc** _FILE_
-> Send a document.
+> أرسل وثيقة.
 
 **--audio**, **--video**, **--anim**, **--voice**, **--sticker** _FILE_
 > Send that type of media file. Mutually exclusive with each other and with **--photo** and **--doc**.
 
 **--loc** _LAT,LON_
-> Send a location.
+> أرسل موقع.
 
 **--thumb** _FILE_
 > Thumbnail image for audio or video messages.

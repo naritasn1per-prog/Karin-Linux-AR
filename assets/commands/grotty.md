@@ -4,7 +4,7 @@ Groff terminal output driver
 
 # TLDR
 
-**Display in terminal**
+**العرض في المحطة الطرفية**
 
 ```groff -Tutf8 [file.roff]```
 

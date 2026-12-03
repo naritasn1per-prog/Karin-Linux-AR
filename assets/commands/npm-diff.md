@@ -32,7 +32,7 @@ shows differences between package versions or between local package and registry
 > Number of lines of context to show (default 3).
 
 **--diff-ignore-all-space**
-> Ignore whitespace when comparing lines.
+> تجاهل الفراغ الأبيض عند مقارنة الأسطر.
 
 **--diff-no-prefix**
 > Omit source and destination prefixes from output.

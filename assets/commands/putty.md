@@ -12,7 +12,7 @@ SSH and Telnet terminal emulator
 
 ```putty -ssh -P [2222] [user@host]```
 
-**Load saved session**
+**حمّل الجلسة المحفوظة**
 
 ```putty -load "[session_name]"```
 

@@ -50,7 +50,7 @@ Archives contain multiple files with a table of contents for quick access. Unlik
 > Create/update archive index (ranlib)
 
 **t**
-> Table of contents
+> جدول المحتويات
 
 **x**
 > Extract files

@@ -4,7 +4,7 @@ downloads course materials from TU Berlin's ISIS/Moodle platform
 
 # TLDR
 
-**Download all courses**
+**تحميل جميع الدورات**
 
 ```isisdl```
 
@@ -16,7 +16,7 @@ downloads course materials from TU Berlin's ISIS/Moodle platform
 
 ```isisdl -l```
 
-**Download with sync**
+**تحميل مع مزامنة**
 
 ```isisdl -s```
 

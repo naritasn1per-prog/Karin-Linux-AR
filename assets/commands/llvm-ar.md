@@ -37,7 +37,7 @@ archiver for creating and manipulating static library archives
 > Create archive without warning.
 
 **s**
-> Create archive index.
+> إنشاء فهرس الأرشيف.
 
 **t**
 > يسرد محتويات الأرشيف.

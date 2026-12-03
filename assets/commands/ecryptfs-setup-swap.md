@@ -4,7 +4,7 @@ encrypted swap configuration
 
 # TLDR
 
-**Setup encrypted swap**
+**إعداد مبادلة مشفرة**
 
 ```ecryptfs-setup-swap```
 

@@ -70,7 +70,7 @@ This centralized approach to core dump management makes it much easier to track 
 > تصفية حسب وقت البدء
 
 **-U, --until TIME**
-> Filter by end time
+> تصفية حسب وقت النهاية
 
 **-r, --reverse**
 > Show newest entries first

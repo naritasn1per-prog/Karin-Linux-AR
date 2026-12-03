@@ -24,7 +24,7 @@ JavaScript task runner for automating development workflows
 
 ```gulp --gulpfile [path/gulpfile.js]```
 
-**Run in silent mode**
+**تشغيل في الوضع الصامت**
 
 ```gulp --silent```
 

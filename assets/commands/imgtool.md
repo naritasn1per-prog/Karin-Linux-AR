@@ -30,7 +30,7 @@ _COMMAND_
 > العملية المطلوب تنفيذها.
 
 **create**
-> Create signed image.
+> إنشاء صورة موقعة.
 
 **sign**
 > Sign existing image.

@@ -35,7 +35,7 @@ lightweight package manager for embedded Linux systems
 # PARAMETERS
 
 **update**
-> Update package list.
+> تحديث قائمة الحزم.
 
 **install** _package_
 > يثبّت الحزمة.
@@ -56,7 +56,7 @@ lightweight package manager for embedded Linux systems
 > اعرض معلومات الحزمة.
 
 **status** _package_
-> Show package status.
+> أظهر حالة الحزمة.
 
 **download** _package_
 > Download without installing.

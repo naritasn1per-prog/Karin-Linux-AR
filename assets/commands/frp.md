@@ -20,7 +20,7 @@ Fast reverse proxy for NAT traversal
 
 ```frpc reload -c [frpc.toml]```
 
-**Show proxy status**
+**اعرض حالة الوكيل**
 
 ```frpc status -c [frpc.toml]```
 

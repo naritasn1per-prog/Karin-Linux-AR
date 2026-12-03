@@ -30,7 +30,7 @@ Create .gitignore files from templates
 > List all available templates
 
 **-s, --search** _QUERY_
-> Search for templates
+> البحث عن القوالب
 
 **-a, --append**
 > Append to existing .gitignore

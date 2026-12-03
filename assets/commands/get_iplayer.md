@@ -4,11 +4,11 @@ BBC iPlayer TV and radio downloader
 
 # TLDR
 
-**Search for programs**
+**البحث عن برامج**
 
 ```get_iplayer "[search term]"```
 
-**Download a program**
+**تحميل برنامج**
 
 ```get_iplayer --get [index_number]```
 

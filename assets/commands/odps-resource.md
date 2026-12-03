@@ -4,7 +4,7 @@ manage MaxCompute (ODPS) resources
 
 # TLDR
 
-**List all resources in the current project**
+**قائمة بجميع الموارد في المشروع الحالي**
 
 ```list resources;```
 

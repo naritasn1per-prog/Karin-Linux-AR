@@ -74,7 +74,7 @@ Trace IPv6 packet route to host
 > Number of probes per hop (default: 3)
 
 **-s** _src_
-> Use specified source address
+> استخدم عنوان المصدر المحدد
 
 **-i** _interface_
 > Send packets through the specified interface

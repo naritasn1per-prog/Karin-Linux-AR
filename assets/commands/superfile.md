@@ -41,7 +41,7 @@ Pretty fancy and modern terminal file manager
 # PARAMETERS
 
 **--config-file**, **-c** _PATH_
-> Use a different configuration file.
+> استخدم ملف تكوين مختلف.
 
 **--hotkey-file**, **-hf** _PATH_
 > Use a different hotkey configuration file.

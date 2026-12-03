@@ -8,7 +8,7 @@ Wikipedia summaries from the terminal
 
 ```wikit [topic]```
 
-**Multiple word query**
+**استعلام كلمة متعددة**
 
 ```wikit "[linux kernel]"```
 
@@ -24,7 +24,7 @@ Wikipedia summaries from the terminal
 
 ```wikit -a [topic]```
 
-**Disable line breaks**
+**عطّل فواصل الخطوط**
 
 ```wikit -n [topic]```
 
@@ -44,7 +44,7 @@ Wikipedia summaries from the terminal
 > Full article.
 
 **-n**, **--line**
-> No line breaks.
+> لا يوجد فواصل خطوط.
 
 **-d**, **--disambig**
 > Show disambiguation.

@@ -12,7 +12,7 @@ Digital clock for the terminal
 
 ```tock -C [4] -W [3] -H [2]```
 
-**Custom date format**
+**تنسيق تاريخ مخصص**
 
 ```tock -f "[%A, %B %d]"```
 

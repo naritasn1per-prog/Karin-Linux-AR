@@ -36,10 +36,10 @@ Git-powered terminal todo manager
 > Set priority: low, medium, high, critical
 
 **-t, --tag** _TAG_
-> Add tag to task
+> أضف وسم إلى المهمة
 
 **-n, --note** _NOTE_
-> Add note to task
+> إضافة ملاحظة إلى المهمة
 
 **--due** _DATE_
 > Set due date (YYYY-MM-DD)

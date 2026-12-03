@@ -90,7 +90,7 @@ The tool is designed for monorepos and projects requiring strict dependency mana
 > Remote cache URL
 
 **--disk_cache** _path_
-> Disk cache location
+> موقع ذاكرة التخزين المؤقت للقرص
 
 **--compilation_mode** (_-c_) _mode_
 > Compilation mode: fastbuild, dbg, or opt

@@ -55,7 +55,7 @@ command-line interface for Hugging Face Hub
 > Download files from the Hub.
 
 **upload** _repo_ [_local_path_] [_path_in_repo_]
-> Upload files or folders to a repository.
+> تحميل الملفات أو المجلدات إلى مستودع.
 
 **upload-large-folder** _repo_ _local_path_
 > Upload a large folder with resumable chunked uploads.

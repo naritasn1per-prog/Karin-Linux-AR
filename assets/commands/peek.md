@@ -36,7 +36,7 @@ simple animated GIF screen recorder for Linux
 > Select window to record.
 
 **--fullscreen**
-> Record full screen.
+> سجل ملء الشاشة.
 
 **--delay** _seconds_
 > Delay before recording.

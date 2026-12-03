@@ -57,7 +57,7 @@ Query Void Linux package information
 > Show detailed package information.
 
 **-l**
-> List all installed packages.
+> قائمة كل الحزم المثبتة.
 
 **-m**
 > List explicitly installed packages (not dependencies).

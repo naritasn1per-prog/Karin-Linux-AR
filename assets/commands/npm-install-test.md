@@ -4,7 +4,7 @@ runs npm install followed by npm test
 
 # TLDR
 
-**Install and test**
+**تثبيت واختبار**
 
 ```npm install-test```
 

@@ -12,7 +12,7 @@ Create, list, and manage tags
 
 ```git tag [name]```
 
-**Create annotated tag**
+**إنشاء مشروح العلامة**
 
 ```git tag -a [name] -m "[message]"```
 
@@ -43,13 +43,13 @@ Create, list, and manage tags
 # PARAMETERS
 
 **-a**, **--annotate**
-> Create annotated tag.
+> إنشاء علامة مشروحة.
 
 **-m**, **--message** _msg_
 > Tag message.
 
 **-s**, **--sign**
-> Create signed tag.
+> أنشئ علامة موقعة.
 
 **-d**, **--delete**
 > Delete tag.

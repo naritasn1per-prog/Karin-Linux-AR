@@ -12,7 +12,7 @@ privacy-focused Firefox fork with enhanced security defaults
 
 ```librewolf [https://example.com]```
 
-**Open in private browsing mode**
+**افتح في وضع التصفح الخاص**
 
 ```librewolf --private-window```
 

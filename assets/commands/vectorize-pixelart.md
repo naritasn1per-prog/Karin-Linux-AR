@@ -4,7 +4,7 @@ Convert pixel art to SVG vectors
 
 # TLDR
 
-**Convert pixel art**
+**تحويل فن بكسل**
 
 ```vectorize-pixelart [input.png] [output.svg]```
 

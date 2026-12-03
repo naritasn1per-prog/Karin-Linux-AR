@@ -24,7 +24,7 @@ mycroft AI's open-source text-to-speech engine
 
 ```mimic -t "[text]" -o [output.wav]```
 
-**Adjust speech rate**
+**ضبط معدل الكلام**
 
 ```mimic -t "[text]" --setf duration_stretch=[1.5]```
 

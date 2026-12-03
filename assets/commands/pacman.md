@@ -50,7 +50,7 @@ List **orphan** packages
 > Synchronize packages from remote repositories
 
 **-R, --remove**
-> Remove packages from the system
+> إزالة الحزم من النظام
 
 **-Q, --query**
 > Query the local package database

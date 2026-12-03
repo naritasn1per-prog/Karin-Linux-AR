@@ -24,7 +24,7 @@ Synced queryable shell history with context
 
 ```hishtory export```
 
-**Show sync and configuration status**
+**اعرض حالة المزامنة والتكوين**
 
 ```hishtory status```
 
@@ -52,13 +52,13 @@ History is **end-to-end encrypted** with AES-GCM and can be synced across all yo
 > Install and configure hishtory
 
 **query** _term_
-> Search shell history
+> ابحث في تأريخ الصدفة
 
 **export**
 > Export all history entries
 
 **status**
-> Show sync and configuration status
+> اعرض حالة المزامنة والتكوين
 
 **config-set** _key_ _value_
 > Set a configuration option

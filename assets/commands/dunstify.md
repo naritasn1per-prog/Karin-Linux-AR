@@ -20,7 +20,7 @@ desktop notification sender for dunst
 
 ```dunstify -t [5000] "[message]"```
 
-**Add action button**
+**إضافة زر إجراء**
 
 ```dunstify -A "[action,label]" "[message]"```
 
@@ -59,7 +59,7 @@ desktop notification sender for dunst
 > Replace notification with ID.
 
 **-A**, **--action** _action,label_
-> Add action button.
+> زر إضافة إجراء.
 
 **-C**, **--close** _id_
 > Close notification by ID.

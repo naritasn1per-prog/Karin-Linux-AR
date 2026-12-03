@@ -24,7 +24,7 @@ Create new GitHub repositories
 
 ```gh repo create [name] --template [owner/template]```
 
-**Clone after creating**
+**استنساخ بعد إنشاء**
 
 ```gh repo create [name] --clone```
 
@@ -51,7 +51,7 @@ Create new GitHub repositories
 > Create from local directory.
 
 **--template** _repo_
-> Create from template.
+> إنشاء من قالب.
 
 **--clone**
 > Clone after creating.

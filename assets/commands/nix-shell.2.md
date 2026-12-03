@@ -4,7 +4,7 @@ provides ad-hoc development environments
 
 # TLDR
 
-**Quick package shell**
+**حزمة سريعة صدفة**
 
 ```nix-shell -p [package]```
 

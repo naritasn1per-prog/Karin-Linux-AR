@@ -79,7 +79,7 @@ Pluggable natural language linter
 > يعطّل تلوين المخرجات.
 
 **--quiet**
-> Report errors only.
+> الإبلاغ عن الأخطاء فقط.
 
 **--no-textlintrc**
 > Disable .textlintrc loading.

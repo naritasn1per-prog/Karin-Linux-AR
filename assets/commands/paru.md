@@ -46,7 +46,7 @@ Download **PKGBUILD** from AUR
 > Synchronize packages from repositories
 
 **-R, --remove**
-> Remove packages from the system
+> إزالة الحزم من النظام
 
 **-Q, --query**
 > Query the local package database

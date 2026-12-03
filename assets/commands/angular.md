@@ -20,7 +20,7 @@ CLI for building Angular web applications
 
 ```ng generate component [component-name]```
 
-**Generate a service**
+**توليد خدمة**
 
 ```ng generate service [service-name]```
 

@@ -37,7 +37,7 @@ List directory contents in long format
 > Human readable.
 
 **-t**
-> Sort by time.
+> فرز حسب الوقت.
 
 **-r**
 > Reverse order.

@@ -62,7 +62,7 @@ clamdscan requires a running clamd daemon and inherits most scan settings from t
 > Move infected files to directory
 
 **--copy** _dir_
-> Copy infected files to directory
+> نسخ الملفات المصابة إلى الدليل
 
 **-m**, **--multiscan**
 > Parallel scanning using multiple threads

@@ -64,7 +64,7 @@ DuckDuckGo search from the command line
 > Route traffic through HTTP proxy.
 
 **--unsafe**
-> Disable safe search.
+> تعطيل البحث الآمن.
 
 **--json**
 > Output results as JSON; implies --noprompt.

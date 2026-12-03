@@ -20,15 +20,15 @@ reproducible development environments on any infrastructure
 
 ```devpod ssh [workspace_name]```
 
-**Stop a workspace**
+**أوقف مساحة عمل**
 
 ```devpod stop [workspace_name]```
 
-**Delete a workspace**
+**احذف مساحة عمل**
 
 ```devpod delete [workspace_name]```
 
-**Add a provider**
+**إضافة مزود**
 
 ```devpod provider add [kubernetes]```
 

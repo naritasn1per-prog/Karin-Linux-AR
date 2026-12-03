@@ -20,7 +20,7 @@ Reset current HEAD to a specified state
 
 ```git reset --hard [commit]```
 
-**Reset to upstream**
+**إعادة تعيين إلى المنبع**
 
 ```git reset --hard @{u}```
 

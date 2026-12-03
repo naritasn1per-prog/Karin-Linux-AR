@@ -4,7 +4,7 @@ manages MaxCompute (ODPS) project resources
 
 # TLDR
 
-**List all resources in the current project**
+**قائمة بجميع الموارد في المشروع الحالي**
 
 ```odpscmd resource list```
 

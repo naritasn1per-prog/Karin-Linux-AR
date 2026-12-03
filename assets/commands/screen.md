@@ -36,7 +36,7 @@ Terminal multiplexer with persistent sessions
 
 ```Ctrl+a S```
 
-**Kill current window**
+**اقتل النافذة الحالية**
 
 ```Ctrl+a k```
 

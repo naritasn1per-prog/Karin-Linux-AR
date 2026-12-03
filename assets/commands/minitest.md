@@ -34,7 +34,7 @@ testing framework for Ruby that provides a complete suite of testing facilities
 > يعرض مخرجات مفصّلة.
 
 **--name** _pattern_
-> Run matching tests.
+> تشغيل اختبارات مطابقة.
 
 **--seed** _n_
 > Random seed.

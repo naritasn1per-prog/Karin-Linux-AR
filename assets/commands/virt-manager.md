@@ -78,7 +78,7 @@ Stop SPICE from **redirecting USB devices automatically**
 > Disable automatic USB redirection via SPICE
 
 **--version**
-> Show program version and exit
+> أظهر إصدار البرنامج والخروج
 
 # DESCRIPTION
 

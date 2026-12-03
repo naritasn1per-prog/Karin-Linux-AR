@@ -20,7 +20,7 @@ Check a Rust package for errors without compiling
 
 ```cargo check -p [package]```
 
-**Check all targets**
+**تحقق من جميع الأهداف**
 
 ```cargo check --all-targets```
 
@@ -61,7 +61,7 @@ Check a Rust package for errors without compiling
 > Check library only
 
 **--bins**
-> Check all binaries
+> تحقق من كل الثنائيات
 
 **--tests**
 > Check test targets

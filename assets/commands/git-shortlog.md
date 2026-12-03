@@ -37,7 +37,7 @@ _REVISION-RANGE_
 > Show counts only.
 
 **-n**, **--numbered**
-> Sort by count.
+> فرز حسب العد.
 
 **-e**, **--email**
 > Show email addresses.

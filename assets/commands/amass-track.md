@@ -35,7 +35,7 @@ Note that **track** is a legacy subcommand. In Amass v4 it was moved out of the 
 # PARAMETERS
 
 **-d** _domain_
-> Domain to track
+> المجال لتعقب
 
 **-since** _date_
 > Compare against enumerations since date

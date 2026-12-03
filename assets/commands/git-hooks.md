@@ -12,7 +12,7 @@ Scripts triggered at Git workflow points
 
 ```ls .git/hooks/*.sample```
 
-**Enable sample hook**
+**تمكين عينة هوك**
 
 ```mv .git/hooks/pre-commit.sample .git/hooks/pre-commit```
 

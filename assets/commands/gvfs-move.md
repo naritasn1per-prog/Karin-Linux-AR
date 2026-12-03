@@ -8,11 +8,11 @@ moves files using GVFS
 
 ```gvfs-move [source] [destination]```
 
-**Move to remote**
+**انقل إلى البعيد**
 
 ```gvfs-move [local-file] smb://server/share/```
 
-**Move with progress**
+**تحرك مع التقدم**
 
 ```gvfs-move -p [source] [destination]```
 

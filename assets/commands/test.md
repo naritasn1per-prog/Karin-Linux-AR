@@ -124,7 +124,7 @@ _INT1_ **-lt** _INT2_
 > Less than.
 
 _INT1_ **-le** _INT2_
-> Less than or equal.
+> أقل من أو يساوي.
 
 _INT1_ **-gt** _INT2_
 > Greater than.

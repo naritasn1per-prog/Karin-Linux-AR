@@ -24,7 +24,7 @@ package installation manager
 
 ```conda install [package1] [package2] [package3]```
 
-**Install without confirmation**
+**تثبيت بدون تأكيد**
 
 ```conda install -y [package_name]```
 

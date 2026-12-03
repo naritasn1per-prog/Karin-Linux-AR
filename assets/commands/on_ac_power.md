@@ -12,7 +12,7 @@ tests whether the system is running on AC power
 
 ```on_ac_power && backup.sh```
 
-**Check exit code**
+**تحقق من رمز الخروج**
 
 ```on_ac_power; echo $?```
 

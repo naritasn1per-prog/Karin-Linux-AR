@@ -90,19 +90,19 @@ terminal-based SQL IDE supporting multiple database backends
 > Execute query (alternative).
 
 **Ctrl+o**
-> Open query file.
+> افتح ملف الاستعلام.
 
 **Ctrl+s**
-> Save query to file.
+> احفظ الاستعلام إلى ملف.
 
 **F1-F10**
 > Switch between query tabs.
 
 **Ctrl+n**
-> New query tab.
+> علامة تبويب للاستعلام جديد.
 
 **Ctrl+w**
-> Close current tab.
+> أغلق اللسان الحالي.
 
 **Ctrl+e**
 > Export results.

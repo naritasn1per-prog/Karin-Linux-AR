@@ -51,7 +51,7 @@ Open with a **password-protected** document
 > Invert colors (recolor mode).
 
 **/**
-> Search for text.
+> البحث عن نص.
 
 **n/N**
 > Search next/previous result.

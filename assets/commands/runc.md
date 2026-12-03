@@ -93,7 +93,7 @@ The tool provides low-level container runtime functionality, used by Docker, con
 > Display container events (OOM, CPU, memory, I/O stats).
 
 **update** _id_
-> Update container resource constraints.
+> تحديث قيود موارد الحاويات.
 
 **checkpoint** _id_
 > Checkpoint a running container.

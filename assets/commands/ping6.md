@@ -61,7 +61,7 @@ sends ICMPv6 echo requests to IPv6 hosts
 > Flood mode.
 
 **-t** _TTL_
-> Time to live.
+> حان وقت العيش.
 
 **-w** _DEADLINE_
 > مهلة في ثوان.

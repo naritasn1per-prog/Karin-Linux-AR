@@ -16,7 +16,7 @@ computer algebra system for symbolic mathematics
 
 ```maxima -b [script.mac]```
 
-**Use quiet mode**
+**استخدم الوضع الهادئ**
 
 ```maxima -q```
 
@@ -64,7 +64,7 @@ computer algebra system for symbolic mathematics
 > Display Lisp invocation in maxima wrapper script.
 
 **--version**
-> Display the installed version.
+> عرض النسخة المثبتة.
 
 # DESCRIPTION
 

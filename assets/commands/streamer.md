@@ -24,11 +24,11 @@ Capture video from V4L devices
 
 ```streamer -o [frame000.jpeg] -t [00:10] -r [5]```
 
-**Record with audio**
+**سجل مع الصوت**
 
 ```streamer -o [video.avi] -f mjpeg -F stereo -t [01:00]```
 
-**Set color depth**
+**تعيين عمق اللون**
 
 ```streamer -b [24] -o [image.jpeg]```
 

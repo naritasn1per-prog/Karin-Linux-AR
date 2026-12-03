@@ -42,7 +42,7 @@ Measure for specific **duration**
 > Generate CSV report
 
 **--iteration _num_**
-> Number of iterations
+> عدد التكرارات
 
 # DESCRIPTION
 

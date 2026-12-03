@@ -24,7 +24,7 @@ Set X11 window transparency
 
 ```transset --dec [0.1]```
 
-**Apply to all windows**
+**تنطبق على جميع النوافذ**
 
 ```transset -a [0.9]```
 
@@ -50,7 +50,7 @@ Set X11 window transparency
 > Decrease opacity by specified amount.
 
 **-a**, **--all**
-> Apply to all windows.
+> تنطبق على جميع النوافذ.
 
 **-p**, **--point**
 > Select window under pointer (default).

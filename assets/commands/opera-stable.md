@@ -27,7 +27,7 @@ Open with a **specific profile**
 # PARAMETERS
 
 **--private**
-> Open in private browsing mode
+> افتح في وضع التصفح الخاص
 
 **--new-window**
 > Open URL in a new window

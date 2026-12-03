@@ -27,7 +27,7 @@ Specify **device**
 # PARAMETERS
 
 **--nodisplay**
-> Disable video window
+> عطّل نافذة الفيديو
 
 **--raw**
 > Print barcode data without type

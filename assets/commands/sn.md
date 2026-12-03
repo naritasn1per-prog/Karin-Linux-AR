@@ -4,7 +4,7 @@
 
 # TLDR
 
-**Create key pair**
+**إنشاء زوج مفاتيح**
 
 ```sn -k [keypair.snk]```
 
@@ -34,7 +34,7 @@
 > توليد زوج المفاتيح.
 
 **-p** _IN OUT_
-> Extract public key.
+> استخراج المفتاح العام.
 
 **-t** _FILE_
 > Show token.

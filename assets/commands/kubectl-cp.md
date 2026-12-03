@@ -16,7 +16,7 @@ copies files and directories between local filesystem and containers in pods
 
 ```kubectl cp [localfile] [pod-name]:[path] -c [container]```
 
-**Copy entire directory**
+**انسخ الدليل بالكامل**
 
 ```kubectl cp [localdir] [pod-name]:[/remote/dir]```
 

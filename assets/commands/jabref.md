@@ -16,7 +16,7 @@ open-source bibliography reference manager
 
 ```jabref -i [refs.ris]```
 
-**Export to a file**
+**تصدير إلى ملف**
 
 ```jabref -i [library.bib] -o [output.html]```
 

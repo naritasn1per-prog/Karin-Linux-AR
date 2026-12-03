@@ -55,10 +55,10 @@ System backup and restore using snapshots
 > Create a new snapshot (even if not scheduled).
 
 **--restore**
-> Restore a snapshot.
+> استعادة لقطة.
 
 **--delete**
-> Delete a snapshot.
+> احذف لقطة.
 
 **--delete-all**
 > Delete all snapshots.

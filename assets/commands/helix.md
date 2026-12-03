@@ -44,7 +44,7 @@ _FILES_
 > Check for potential setup problems; _CATEGORY_ can be a language name, or one of clipboard, languages, all-languages, all.
 
 **--tutor**
-> Open the interactive tutorial.
+> افتح البرنامج التعليمي التفاعلي.
 
 **-g**, **--grammar** {**fetch**|**build**}
 > Fetch or build the tree-sitter grammars listed in languages.toml.

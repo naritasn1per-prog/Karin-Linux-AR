@@ -12,7 +12,7 @@ fast static site generator written in Go
 
 ```hugo```
 
-**Create new content**
+**إنشاء محتوى جديد**
 
 ```hugo new content [posts/my-post.md]```
 

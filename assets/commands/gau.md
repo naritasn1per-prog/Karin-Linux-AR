@@ -20,7 +20,7 @@ URL fetcher from multiple archive sources
 
 ```gau --subs [example.com]```
 
-**Filter by date**
+**تصفية حسب التاريخ**
 
 ```gau --from [202201] --to [202212] [example.com]```
 

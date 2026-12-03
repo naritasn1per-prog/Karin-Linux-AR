@@ -68,7 +68,7 @@ _REVSETS_
 > Number of lines of context to show.
 
 **-w**, **--ignore-all-space**
-> Ignore whitespace when comparing lines.
+> تجاهل الفراغ الأبيض عند مقارنة الأسطر.
 
 **-b**, **--ignore-space-change**
 > Ignore changes in amount of whitespace when comparing lines.

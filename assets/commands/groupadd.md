@@ -39,10 +39,10 @@ Create group with **initial members**
 > Allow creation with duplicate GID
 
 **-p, --password PASSWORD**
-> Set encrypted group password
+> تعيين كلمة سر المجموعة المشفرة
 
 **-r, --system**
-> Create a system group
+> إنشاء مجموعة نظام
 
 **-U, --users USER1,USER2**
 > Add users as group members

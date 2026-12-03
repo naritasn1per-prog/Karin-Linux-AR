@@ -144,7 +144,7 @@ Print the **version**
 > Half-move window for a deep pass (end exclusive).
 
 **--multipv** _N_
-> Lines to keep.
+> خطوط للحفاظ على.
 
 **--nodes** _N_
 > Per-position node budget.

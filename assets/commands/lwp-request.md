@@ -24,11 +24,11 @@ command-line HTTP client from the LWP suite
 
 ```lwp-request -f [https://example.com/redirect]```
 
-**Use specific method**
+**استخدم طريقة محددة**
 
 ```lwp-request -m [DELETE] [https://api.example.com/resource]```
 
-**Set custom header**
+**ضبط ترويسة مخصصة**
 
 ```lwp-request -H 'Authorization: Bearer [token]' [https://api.example.com/]```
 

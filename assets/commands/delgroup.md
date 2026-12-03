@@ -16,7 +16,7 @@ remove groups from the system
 
 ```sudo delgroup --system [groupname]```
 
-**Delete only if empty**
+**احذف فقط إذا كان فارغا**
 
 ```sudo delgroup --only-if-empty [groupname]```
 

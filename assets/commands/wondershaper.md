@@ -12,11 +12,11 @@ Simple network bandwidth limiter
 
 ```wondershaper clear [eth0]```
 
-**Show current limits**
+**اعرض حدود الحالي**
 
 ```wondershaper [eth0]```
 
-**Using long options**
+**استخدام خيارات طويلة**
 
 ```wondershaper -a [eth0] -d [1024] -u [512]```
 

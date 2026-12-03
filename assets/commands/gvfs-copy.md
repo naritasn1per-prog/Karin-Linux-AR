@@ -4,7 +4,7 @@ Copy files using the GVFS virtual file system (removed, use gio copy)
 
 # TLDR
 
-**Copy a local file**
+**انسخ ملف محلي**
 
 ```gvfs-copy [source] [destination]```
 

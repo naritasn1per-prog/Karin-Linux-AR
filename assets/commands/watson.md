@@ -28,7 +28,7 @@ Command-line time tracking tool
 
 ```watson report```
 
-**Edit last entry**
+**حرّر آخر إدخال**
 
 ```watson edit```
 
@@ -64,7 +64,7 @@ Command-line time tracking tool
 > Cancel current.
 
 **add**
-> Add past entry.
+> إضافة إدخال الماضي.
 
 **remove**
 > Delete entry.

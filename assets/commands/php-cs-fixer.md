@@ -8,7 +8,7 @@ Automatically fix PHP coding standards issues
 
 ```php-cs-fixer fix```
 
-**Fix specific file**
+**إصلاح ملف معين**
 
 ```php-cs-fixer fix [file.php]```
 

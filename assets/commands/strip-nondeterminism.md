@@ -8,7 +8,7 @@ Remove non-deterministic data for reproducible builds
 
 ```strip-nondeterminism [file]```
 
-**Strip with type**
+**قطاع مع نوع**
 
 ```strip-nondeterminism --type [zip] [file.zip]```
 

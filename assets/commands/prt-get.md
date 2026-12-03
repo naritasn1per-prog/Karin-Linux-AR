@@ -140,7 +140,7 @@ Show **info** about a package
 > List locked packages
 
 **isinst**
-> Check if a package is installed
+> تحقق مما إذا كانت الحزمة مثبتة
 
 **current**
 > Print the installed version of a package
@@ -169,7 +169,7 @@ Show **info** about a package
 > Ignore MD5 mismatches
 
 **-uf**
-> Update the footprint
+> تحديث البصمة
 
 **-um**
 > Update the md5sum
@@ -226,7 +226,7 @@ Show **info** about a package
 > Run pre-install, post-install or both scripts if present
 
 **--config**=_file_
-> Use alternative configuration file
+> استخدم ملف التكوين البديل
 
 **--config-set**=_string_, **--config-append**=_string_, **--config-prepend**=_string_
 > Replace, append to or prepend to the configuration for this run

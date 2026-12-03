@@ -29,7 +29,7 @@ Command-line file transfer between computers with end-to-end encryption
 > Receive files using the temporary password displayed by the sender.
 
 **serve**
-> Run a relay server.
+> تشغيل خادم التتابع.
 
 **-r**, **--relay** _ADDRESS_
 > Specify a custom relay server address.

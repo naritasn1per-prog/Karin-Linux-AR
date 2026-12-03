@@ -46,7 +46,7 @@ Unmount with the FUSE helper
 
 **-h**
 
-> Print help and exit
+> طباعة المساعدة والخروج
 
 **-o** _opts_
 

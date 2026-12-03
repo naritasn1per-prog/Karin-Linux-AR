@@ -12,7 +12,7 @@ converts PAM/PNM images to TGA format
 
 ```pamtotga -cmap [input.pam] > [output.tga]```
 
-**Convert as monochrome**
+**تحويل كأحادي اللون**
 
 ```pamtotga -mono [input.pam] > [output.tga]```
 

@@ -8,7 +8,7 @@ Map gamepad inputs to keyboard and mouse
 
 ```antimicrox```
 
-**Start with a specific profile**
+**ابدأ بملف تعريف محدد**
 
 ```antimicrox --profile [path/to/profile.gamecontroller.amgp]```
 

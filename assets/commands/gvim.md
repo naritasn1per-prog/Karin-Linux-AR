@@ -48,7 +48,7 @@ _FILES_
 > Open files in horizontal splits.
 
 **-O**
-> Open files in vertical splits.
+> افتح الملفات في انقسامات عمودية.
 
 **-R**
 > وضع القراءة فقط.

@@ -46,7 +46,7 @@ transfers files via OBEX protocol
 > Put/upload file.
 
 **-s**
-> Search for devices.
+> البحث عن الأجهزة.
 
 **--help**
 > يعرض معلومات المساعدة.

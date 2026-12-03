@@ -82,7 +82,7 @@ Sequelize ORM migration and model CLI
 > إنشاء ملف البذور.
 
 **db:seed:all**
-> Run all seeds.
+> تشغيل جميع البذور.
 
 **db:seed:undo**
 > Undo the most recent seed, or a specific one with **--seed**.

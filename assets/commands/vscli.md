@@ -8,7 +8,7 @@ CLI/TUI for launching VS Code dev containers
 
 ```vscli open```
 
-**Open a specific project directory**
+**افتح دليل مشروع محدد**
 
 ```vscli open [path/to/project]```
 

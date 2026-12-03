@@ -59,7 +59,7 @@ command-line interface for Google Calendar
 > Monthly calendar view.
 
 **add**
-> Add an event.
+> إضافة حدث.
 
 **quick**
 > Quick add event.
@@ -68,10 +68,10 @@ command-line interface for Google Calendar
 > Search events.
 
 **delete**
-> Delete an event.
+> حذف حدث.
 
 **edit**
-> Edit an event.
+> تحرير حدث.
 
 **import**
 > Import events from an ics/vcal file.
@@ -88,7 +88,7 @@ command-line interface for Google Calendar
 > Event title.
 
 **--when** _time_
-> Event start time.
+> وقت بدء الحدث.
 
 **--duration** _minutes_
 > Event duration.

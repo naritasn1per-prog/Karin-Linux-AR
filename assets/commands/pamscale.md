@@ -20,7 +20,7 @@ resizes PAM/PNM images using high-quality resampling
 
 ```pamscale -xsize [800] [input.pam] > [output.pam]```
 
-**High quality scaling**
+**تحجيم عالي الجودة**
 
 ```pamscale -filter=lanczos [0.5] [input.pam] > [output.pam]```
 

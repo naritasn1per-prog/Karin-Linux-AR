@@ -4,7 +4,7 @@ Create a new Pulumi project from template
 
 # TLDR
 
-**Create new project interactively**
+**إنشاء مشروع جديد بشكل تفاعلي**
 
 ```pulumi new```
 

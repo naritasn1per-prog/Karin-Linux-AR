@@ -12,7 +12,7 @@ TUI tool for Docker container management
 
 ```pocker update```
 
-**Force an update**
+**فرض تحديث**
 
 ```pocker update --force```
 

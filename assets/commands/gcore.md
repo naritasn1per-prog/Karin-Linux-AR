@@ -4,7 +4,7 @@ generates process core dumps
 
 # TLDR
 
-**Generate core dump**
+**توليد تفريغ الأساسية**
 
 ```gcore [pid]```
 

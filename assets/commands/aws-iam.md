@@ -48,7 +48,7 @@ IAM is global (not region-specific) and provides fine-grained access control thr
 > Create a new IAM user
 
 **delete-user**
-> Remove a user
+> إزالة مستخدم
 
 **create-access-key**
 > Generate access key credentials
@@ -75,7 +75,7 @@ IAM is global (not region-specific) and provides fine-grained access control thr
 > List all IAM users
 
 **get-user**
-> Get user details
+> الحصول على تفاصيل المستخدم
 
 **simulate-principal-policy**
 > Test policy permissions

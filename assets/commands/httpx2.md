@@ -45,7 +45,7 @@ Use **HTTP/2** if the server supports it (needs the **http2** extra)
 > Query parameter. Repeatable.
 
 **-c** _TEXT_, **--content** _TEXT_
-> Raw request body.
+> هيئة طلب الخام.
 
 **-d** _NAME_ _VALUE_, **--data** _NAME_ _VALUE_
 > Form field in the request body. Repeatable.

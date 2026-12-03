@@ -30,7 +30,7 @@ _FILE_
 > Orca file to open.
 
 **--bpm** _BPM_
-> Beats per minute.
+> دقات في الدقيقة.
 
 **--portmidi-list**
 > List MIDI devices.

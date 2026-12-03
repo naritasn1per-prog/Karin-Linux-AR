@@ -4,7 +4,7 @@ sends commands to Kodi media center
 
 # TLDR
 
-**Send an action**
+**إرسال إجراء**
 
 ```kodi-send --action="[PlayPause]"```
 

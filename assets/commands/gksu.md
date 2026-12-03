@@ -56,7 +56,7 @@ Ask gksu to **print the password** to stdout
 > Disable locking of the keyboard, mouse, and focus while asking for the password
 
 **-P**, **--prompt**
-> Ask the user before grabbing the keyboard and mouse
+> اسأل المستخدم قبل الاستيلاء على لوحة المفاتيح والماوس
 
 **-m**, **--message** _MSG_
 > Custom message in password dialog

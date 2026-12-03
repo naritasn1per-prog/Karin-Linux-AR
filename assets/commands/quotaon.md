@@ -34,7 +34,7 @@ Enable disk quota enforcement on filesystems
 > Enable all filesystems in /etc/fstab.
 
 **-u**
-> Enable user quotas.
+> تمكين حصص المستخدم.
 
 **-g**
 > Enable group quotas.
@@ -43,7 +43,7 @@ Enable disk quota enforcement on filesystems
 > وضع المخرجات المفصّلة.
 
 **-p**
-> Print status only.
+> حالة الطباعة فقط.
 
 **-f**
 > Force enable.

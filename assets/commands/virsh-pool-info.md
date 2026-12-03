@@ -8,7 +8,7 @@ Display storage pool details
 
 ```virsh pool-info [pool]```
 
-**Show sizes in bytes**
+**اعرض الأحجام بالبايت**
 
 ```virsh pool-info [pool] --bytes```
 

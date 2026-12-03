@@ -92,7 +92,7 @@ By default it prints a table with one row per user. Output columns and format ca
 > Print all available columns.
 
 **-p**, **--pwd**
-> Show password status information.
+> اعرض كلمة مرور حالة معلومات.
 
 **-r**, **--raw**
 > Raw, unformatted output.

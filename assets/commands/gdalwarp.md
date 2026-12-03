@@ -69,7 +69,7 @@ image mosaicing, reprojection, and warping utility
 > Crop output extent to cutline boundary.
 
 **-overwrite**
-> Overwrite existing output file.
+> الكتابة فوق ملف الإخراج الموجود.
 
 **-multi**
 > Use multithreaded warping.

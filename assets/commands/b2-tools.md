@@ -50,7 +50,7 @@ Official Backblaze B2 cloud storage command-line tool
 > Create a bucket (allPrivate or allPublic).
 
 **bucket delete** _name_
-> Delete a bucket.
+> احذف دلو.
 
 **sync** _source_ _destination_
 > Synchronize files between local and B2 or between B2 buckets.

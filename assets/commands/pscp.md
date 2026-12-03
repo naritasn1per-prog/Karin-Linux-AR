@@ -4,7 +4,7 @@ PuTTY secure file copy client
 
 # TLDR
 
-**Copy file to remote**
+**انسخ الملف إلى بعيد**
 
 ```pscp [file] [user]@[host]:[path]```
 
@@ -16,7 +16,7 @@ PuTTY secure file copy client
 
 ```pscp -r [directory] [user]@[host]:[path]```
 
-**Use specific key**
+**استخدم مفتاح محدد**
 
 ```pscp -i [key.ppk] [file] [user]@[host]:[path]```
 

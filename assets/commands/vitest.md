@@ -88,7 +88,7 @@ Vite-native JavaScript testing framework
 > Update snapshot files (accepts a boolean, new, all or none).
 
 **-w**, **--watch**
-> Enable watch mode.
+> مكّن راقب نمط.
 
 **--run**
 > Disable watch mode.

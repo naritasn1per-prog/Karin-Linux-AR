@@ -29,7 +29,7 @@ terminal minesweeper game
 > عدد الأعمدة.
 
 **-m**, **--mines** _N_
-> Number of mines.
+> عدد الألغام.
 
 **-%**, **--percent** _N_
 > Set mines as percentage of board squares.

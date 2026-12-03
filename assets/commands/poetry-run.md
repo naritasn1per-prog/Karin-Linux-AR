@@ -12,7 +12,7 @@ Execute commands in virtual environment
 
 ```poetry run python [script.py]```
 
-**Run installed tool**
+**تشغيل أداة مثبتة**
 
 ```poetry run pytest```
 

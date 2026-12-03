@@ -16,7 +16,7 @@ JACK audio server daemon
 
 ```jackd -R -d alsa```
 
-**Use specific device**
+**استخدم جهازاً محدداً**
 
 ```jackd -d alsa -d [hw:0]```
 
@@ -43,7 +43,7 @@ JACK audio server daemon
 > Frames per period (buffer size).
 
 **-n** _periods_
-> Number of periods.
+> عدد الفترات.
 
 **-P**
 > Playback only.

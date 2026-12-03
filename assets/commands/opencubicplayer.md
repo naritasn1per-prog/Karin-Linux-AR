@@ -8,7 +8,7 @@ Text-based audio player and music visualizer
 
 ```ocp```
 
-**Play a music file**
+**تشغيل ملف موسيقى**
 
 ```ocp [path/to/file]```
 

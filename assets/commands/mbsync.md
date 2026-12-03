@@ -12,7 +12,7 @@ synchronizes IMAP mailboxes with local Maildir folders
 
 ```mbsync [channel]```
 
-**Sync specific group**
+**مزامنة مجموعة محددة**
 
 ```mbsync [group]```
 

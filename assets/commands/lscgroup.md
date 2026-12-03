@@ -16,7 +16,7 @@ lists cgroups in the system
 
 ```lscgroup [cpu:/mygroup]```
 
-**Show all controllers**
+**اعرض كل وحدات التحكم**
 
 ```lscgroup -a```
 

@@ -24,11 +24,11 @@ manages virtual networks in OpenStack Neutron
 
 ```openstack network show [network_name]```
 
-**Rename a network**
+**إعادة تسمية شبكة**
 
 ```openstack network set --name [new_name] [network_name]```
 
-**Delete a network**
+**حذف شبكة**
 
 ```openstack network delete [network_name]```
 

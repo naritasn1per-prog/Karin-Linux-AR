@@ -41,10 +41,10 @@ orchestrates application deployment and management
 > Deploy charm.
 
 **add-machine**
-> Add machine to model.
+> إضافة آلة إلى نموذج.
 
 **status**
-> Show model status.
+> أظهر حالة النموذج.
 
 **add-relation** _APP1_ _APP2_
 > Connect applications.

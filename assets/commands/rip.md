@@ -4,7 +4,7 @@ a safe and ergonomic alternative to rm
 
 # TLDR
 
-**Delete file safely**
+**حذف الملف بأمان**
 
 ```rip [file.txt]```
 

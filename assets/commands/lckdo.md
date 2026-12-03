@@ -4,11 +4,11 @@ runs commands with file locking
 
 # TLDR
 
-**Run with lock**
+**تشغيل مع قفل**
 
 ```lckdo [/var/lock/mylock] [command]```
 
-**Wait for lock**
+**انتظر القفل**
 
 ```lckdo -W [lockfile] [command]```
 

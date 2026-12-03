@@ -52,7 +52,7 @@ Fast code formatter and linter for JavaScript, TypeScript, and CSS
 > Format source files.
 
 **lint**
-> Lint source files.
+> ملفات مصدر الوبر.
 
 **ci**
 > Check for CI environments (stricter mode).

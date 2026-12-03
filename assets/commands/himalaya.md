@@ -16,7 +16,7 @@ CLI to manage emails
 
 ```himalaya message write```
 
-**Reply to an email**
+**الرد على رسالة بريد إلكتروني**
 
 ```himalaya message reply [id]```
 

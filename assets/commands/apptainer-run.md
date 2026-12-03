@@ -46,7 +46,7 @@ Execute the default runscript of a container.
 > Bind mount a host path into the container.
 
 **--overlay**, **-o** _image_
-> Use an overlay image for a writable layer.
+> استخدم صورة تراكب لطبقة قابلة للكتابة.
 
 **--writable**, **-w**
 > Make the container filesystem read-write (default is read-only).

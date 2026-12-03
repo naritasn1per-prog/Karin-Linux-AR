@@ -54,7 +54,7 @@ The tool helps troubleshoot printing issues and monitor job queues.
 > Show jobs.
 
 **-p** [_printers_]
-> Show printer status.
+> أظهر حالة الطابعة.
 
 **-r**
 > Show scheduler running.
@@ -63,7 +63,7 @@ The tool helps troubleshoot printing issues and monitor job queues.
 > Show summary.
 
 **-t**
-> Show all status.
+> إظهار كل الحالة.
 
 **-u** [_users_]
 > Show user jobs.

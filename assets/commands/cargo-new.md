@@ -8,7 +8,7 @@ Create a new Cargo package
 
 ```cargo new [project_name]```
 
-**Create new library**
+**إنشاء مكتبة جديدة**
 
 ```cargo new [project_name] --lib```
 

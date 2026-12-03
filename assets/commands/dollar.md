@@ -34,7 +34,7 @@ shell expansion operator for variables and commands
 # PARAMETERS
 
 **${var}**
-> Value of variable.
+> قيمة المتغير.
 
 **${var:-default}**
 > Use default if var is unset or empty.

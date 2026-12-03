@@ -12,7 +12,7 @@ checks PostgreSQL server connection readiness
 
 ```pg_isready -h [host] -p [port]```
 
-**Check with timeout**
+**تحقق مع المهلة**
 
 ```pg_isready -t [seconds]```
 

@@ -64,7 +64,7 @@ displays hardware topology including CPUs, caches, memory, and I/O devices
 > Merge identical objects.
 
 **--no-legend**
-> Hide the legend.
+> إخفاء الأسطورة.
 
 **--no-caches**
 > Hide cache information.

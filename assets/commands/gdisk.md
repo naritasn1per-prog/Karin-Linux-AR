@@ -15,7 +15,7 @@ Start the **interactive** partition manipulator
 # INTERACTIVE COMMANDS
 
 **?**
-> Open help menu
+> افتح قائمة المساعدة
 
 **p**
 > Print partition table

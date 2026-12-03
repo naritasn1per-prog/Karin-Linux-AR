@@ -69,7 +69,7 @@ Batch process RAW photos from the command line
 > Fast-export mode (reduced quality, faster processing).
 
 **-Y**
-> Overwrite existing output files.
+> الكتابة فوق ملفات الإخراج الموجودة.
 
 **-h**, **-?**
 > يعرض المساعدة.

@@ -20,7 +20,7 @@ list fonts from X font server
 
 ```fslsfonts -server [hostname:7100]```
 
-**Show font columns**
+**اعرض أعمدة الخط**
 
 ```fslsfonts -C```
 

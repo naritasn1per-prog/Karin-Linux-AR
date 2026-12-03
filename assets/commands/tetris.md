@@ -24,7 +24,7 @@ Terminal-based Tetris game
 
 ```tetris connect [hostname]:[port]```
 
-**Set terminal width**
+**تعيين عرض المحطة الطرفية**
 
 ```tetris -w [80]```
 

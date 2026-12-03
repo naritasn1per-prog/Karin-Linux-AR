@@ -76,7 +76,7 @@ eBPF-based network analysis and tracing tool
 > Filter by comma-separated remote IPs.
 
 **--container-id** _ID_, **--container-name** _NAME_
-> Filter by container.
+> تصفية بواسطة حاوية.
 
 **--pod-name** _NAME.NAMESPACE_
 > Filter by Kubernetes pod.

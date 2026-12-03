@@ -31,7 +31,7 @@ Record terminal sessions as GIFs
 # PARAMETERS
 
 **new** _FILE_
-> Create tape file.
+> إنشاء ملف الشريط.
 
 **validate** _FILE_
 > Check tape syntax.

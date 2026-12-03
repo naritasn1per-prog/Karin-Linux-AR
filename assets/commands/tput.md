@@ -20,7 +20,7 @@ Query and set terminal capabilities
 
 ```tput sgr0```
 
-**Clear the screen**
+**امسح الشاشة**
 
 ```tput clear```
 
@@ -54,7 +54,7 @@ Query and set terminal capabilities
 # COMMON CAPABILITIES
 
 **bold**
-> Enable bold mode
+> مكّن الوضع الجريء
 
 **dim**
 > Enable half-bright/dim mode

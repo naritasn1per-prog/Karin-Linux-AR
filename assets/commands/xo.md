@@ -57,7 +57,7 @@ Opinionated JavaScript and TypeScript linter
 > Print the effective ESLint config for the given file.
 
 **--reporter** _name_
-> Reporter to use.
+> مراسل لاستخدامها.
 
 **--config** _path_
 > Path to an XO configuration file.

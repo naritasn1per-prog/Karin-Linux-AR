@@ -59,7 +59,7 @@ Fast cross-platform conda package manager
 > تثبيت جميع التبعيات.
 
 **run** _task_
-> Run a project task.
+> تشغيل مهمة المشروع.
 
 **shell**
 > Activate environment shell.

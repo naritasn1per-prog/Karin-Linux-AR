@@ -26,7 +26,7 @@ _FILES_
 > Input POD files.
 
 **-section** _NAME_
-> Section to extract.
+> قسم لاستخراج.
 
 # DESCRIPTION
 

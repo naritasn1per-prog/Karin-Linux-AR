@@ -16,7 +16,7 @@ run commands when files change
 
 ```ls [main.go] | entr -r [go run main.go]```
 
-**Run once and exit**
+**تشغيل مرة واحدة والخروج**
 
 ```ls [config.yml] | entr -p [./deploy.sh]```
 

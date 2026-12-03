@@ -4,7 +4,7 @@ Linter for English prose style
 
 # TLDR
 
-**Check a text file**
+**تحقق من ملف نصي**
 
 ```proselint [document.txt]```
 
@@ -62,7 +62,7 @@ The tool draws on advice from style guides and editorial best practices, providi
 > Print current configuration.
 
 **--dump-default-config**
-> Print default configuration.
+> اطبع التكوين الافتراضي.
 
 **-v**, **--version**
 > يعرض الإصدار.

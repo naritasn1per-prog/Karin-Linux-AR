@@ -8,7 +8,7 @@ animated ASCII art bonsai tree generator
 
 ```cbonsai```
 
-**Live animation mode**
+**وضع الرسوم المتحركة الحية**
 
 ```cbonsai --live```
 

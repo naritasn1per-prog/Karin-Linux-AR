@@ -81,7 +81,7 @@ manages Lima Linux virtual machines
 > Clone an instance.
 
 **rename** _old_ _new_
-> Rename an instance.
+> إعادة تسمية مثيل.
 
 **snapshot** _subcommand_
 > Manage instance snapshots (apply, create, delete, list).

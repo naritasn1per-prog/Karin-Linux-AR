@@ -20,7 +20,7 @@ display text output
 
 ```echo $[PATH]```
 
-**Write text to a file**
+**اكتب نصاً إلى ملف**
 
 ```echo "[content]" > [file.txt]```
 

@@ -24,7 +24,7 @@ Descriptive statistics calculator for CSV columns
 
 ```csvstat --freq -c [column] [data.csv]```
 
-**Show data types**
+**اعرض أنواع البيانات**
 
 ```csvstat --type [data.csv]```
 

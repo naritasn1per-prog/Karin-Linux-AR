@@ -24,7 +24,7 @@ Laravel local development environment for macOS
 
 ```valet share-tool [ngrok]```
 
-**Share site publicly**
+**مشاركة الموقع علنا**
 
 ```valet share```
 

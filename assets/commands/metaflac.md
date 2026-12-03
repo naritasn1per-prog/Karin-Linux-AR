@@ -4,7 +4,7 @@ command-line FLAC metadata editor
 
 # TLDR
 
-**List all metadata**
+**قائمة بجميع البيانات الوصفية**
 
 ```metaflac --list [file.flac]```
 

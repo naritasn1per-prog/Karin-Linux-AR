@@ -8,7 +8,7 @@ VirusTotal command-line interface
 
 ```vt scan file [file]```
 
-**Get file report**
+**الحصول على تقرير الملف**
 
 ```vt file [hash]```
 

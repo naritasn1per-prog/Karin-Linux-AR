@@ -12,11 +12,11 @@ Zsh enhanced text output built-in
 
 ```print -u2 "Error"```
 
-**Print array elements**
+**اطبع عناصر الصفيف**
 
 ```print -l ${array[@]}```
 
-**Print with format**
+**طباعة مع تنسيق**
 
 ```print -f "%s: %d\n" "Count" [5]```
 

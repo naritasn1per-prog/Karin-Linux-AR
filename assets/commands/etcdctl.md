@@ -39,7 +39,7 @@ command-line client for etcd key-value store
 # PARAMETERS
 
 **put** _key_ _value_
-> Set key to value.
+> تعيين مفتاح إلى قيمة.
 
 **get** _key_
 > Get key value.

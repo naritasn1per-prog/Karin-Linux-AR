@@ -36,7 +36,7 @@ Generate beautiful images of source code
 
 ```carbon-now [file.js] --preset [my-preset]```
 
-**Specific line range**
+**نطاق خط محدد**
 
 ```carbon-now [file.py] --start [5] --end [15]```
 
@@ -78,7 +78,7 @@ The tool uses a headless browser (Playwright) to render images through the Carbo
 > Copy image to clipboard
 
 **--open-in-browser**
-> Open in browser instead of saving
+> افتح في المتصفح بدلاً من الحفظ
 
 **--config** _path_
 > Use a different, local config file (read-only)

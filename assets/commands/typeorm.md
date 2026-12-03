@@ -8,7 +8,7 @@ TypeORM database migration and entity CLI
 
 ```typeorm init --name [my-project] --database [postgres]```
 
-**Create an entity file**
+**أنشئ ملف كيان**
 
 ```typeorm entity:create [path/to/entity/Name]```
 

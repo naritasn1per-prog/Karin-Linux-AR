@@ -8,7 +8,7 @@ Check PolicyKit authorization for actions
 
 ```pkcheck --action-id [org.freedesktop.action] --process [pid]```
 
-**Check with user**
+**تحقق مع المستخدم**
 
 ```pkcheck --action-id [action] --user [username]```
 

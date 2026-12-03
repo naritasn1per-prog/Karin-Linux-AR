@@ -65,7 +65,7 @@ modify configuration on gNMI devices
 > Define a full replace in one flag, using the `:::` delimiter.
 
 **--delete** _PATH_
-> Path to delete.
+> مسار إلى حذف.
 
 **--dry-run**
 > Build and print the SetRequest without sending it to the target.

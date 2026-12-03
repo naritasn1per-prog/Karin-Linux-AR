@@ -61,7 +61,7 @@ Ruby on Rails web application framework CLI
 > Remove files created by a generator
 
 **db:migrate**
-> Run pending database migrations
+> تشغيل انتظار قاعدة بيانات الترحيلات
 
 **db:create**
 > Create the database

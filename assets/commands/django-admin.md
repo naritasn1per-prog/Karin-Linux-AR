@@ -57,7 +57,7 @@ _COMMAND_
 > Apply migrations.
 
 **createsuperuser**
-> Create admin user.
+> إنشاء مستخدم مشرف.
 
 **shell**
 > Open interactive Python shell with Django context.

@@ -36,7 +36,7 @@ Manage Pocket read-later service from terminal
 > Archive an item.
 
 **delete** _id_
-> Delete an item.
+> احذف عنصر.
 
 **search** _query_
 > Search saved items.

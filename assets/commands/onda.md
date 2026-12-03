@@ -41,7 +41,7 @@ Privacy-minded internet radio terminal UI
 > Toggle favorite on the selected station.
 
 **F**
-> Show favorites list.
+> اعرض قائمة المفضلة.
 
 **s**
 > Stop playback.

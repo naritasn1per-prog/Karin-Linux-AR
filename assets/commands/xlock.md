@@ -12,7 +12,7 @@ Lock X display with screensaver
 
 ```xlock -mode [blank]```
 
-**Lock with message**
+**قفل مع رسالة**
 
 ```xlock -message "[Away from desk]"```
 

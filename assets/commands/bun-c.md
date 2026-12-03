@@ -12,7 +12,7 @@ Scaffold new projects from templates (alias of bun create)
 
 ```bun c [github-user/repo] [destination]```
 
-**Create without installing dependencies**
+**إنشاء دون تثبيت التبعيات**
 
 ```bun c [template] [destination] --no-install```
 

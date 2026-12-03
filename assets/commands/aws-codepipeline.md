@@ -8,7 +8,7 @@ Manage continuous delivery pipelines on AWS.
 
 ```aws codepipeline start-pipeline-execution --name [MyPipeline]```
 
-**Start with variables**
+**ابدأ بالمتغيرات**
 
 ```aws codepipeline start-pipeline-execution --name [MyPipeline] --variables name=VERSION,value=1.0.0```
 

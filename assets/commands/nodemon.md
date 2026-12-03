@@ -48,7 +48,7 @@ _SCRIPT_
 > Directories to watch.
 
 **--ignore** _PATTERN_
-> Patterns to ignore.
+> أنماط لتجاهل.
 
 **--exec** _CMD_
 > Execution command.

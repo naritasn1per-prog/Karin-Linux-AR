@@ -12,7 +12,7 @@ Send raw SCSI commands to devices
 
 ```sg_raw -r [36] [/dev/sg0] [12 00 00 00 24 00]```
 
-**Send with data out**
+**إرسال مع البيانات خارج**
 
 ```sg_raw -s [size] -i [file] [/dev/sg0] [command]```
 
@@ -20,7 +20,7 @@ Send raw SCSI commands to devices
 
 ```sg_raw -v [/dev/sg0] [command]```
 
-**Show binary response**
+**اعرض ثنائي استجابة**
 
 ```sg_raw -b [/dev/sg0] [command]```
 

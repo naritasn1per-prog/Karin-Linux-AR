@@ -118,7 +118,7 @@ Requires **Node.js 20+**. MIT licensed. The package ships no product telemetry; 
 
 **-v**, **--version**
 
-> Print the installed version and exit.
+> طباعة النسخة المثبتة والخروج.
 
 **--no-refresh** / **GRAFT_NO_REFRESH=1**
 

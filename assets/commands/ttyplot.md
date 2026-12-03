@@ -54,7 +54,7 @@ Plot with **two values** (dual plot)
 > Enable dual/two value plotting mode
 
 **-c COLOR**
-> Set the plot color
+> اضبط لون المؤامرة
 
 **-e**
 > Exit when stdin closes

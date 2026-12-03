@@ -4,7 +4,7 @@ Gradle project scaffolding generator
 
 # TLDR
 
-**Create new project interactively**
+**إنشاء مشروع جديد بشكل تفاعلي**
 
 ```gradle init```
 

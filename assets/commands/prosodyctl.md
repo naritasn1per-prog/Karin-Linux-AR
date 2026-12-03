@@ -58,10 +58,10 @@ Control and manage the Prosody XMPP server
 > يعيد تحميل الإعدادات.
 
 **adduser** _JID_
-> Create user account.
+> إنشاء حساب المستخدم.
 
 **deluser** _JID_
-> Delete user account.
+> حذف حساب المستخدم.
 
 **passwd** _JID_
 > Change password.

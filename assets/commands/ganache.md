@@ -12,7 +12,7 @@ personal Ethereum blockchain for development
 
 ```ganache -p [8545]```
 
-**Start with specific accounts**
+**ابدأ بحسابات محددة**
 
 ```ganache -a [20]```
 

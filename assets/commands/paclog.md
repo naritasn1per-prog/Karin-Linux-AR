@@ -70,7 +70,7 @@ Reconstruct the **installed package list** from the log
 > List packages that are currently installed according to log
 
 **--after _date_**
-> Show entries after specified date
+> اعرض الإدخالات بعد التاريخ المحدد
 
 **--before _date_**
 > Show entries before specified date

@@ -28,7 +28,7 @@ Cloud-native HTTP reverse proxy
 
 ```traefik --api.dashboard=true```
 
-**Check health status**
+**تحقق من الحالة الصحية**
 
 ```traefik healthcheck```
 

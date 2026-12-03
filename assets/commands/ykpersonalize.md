@@ -48,7 +48,7 @@ Configure YubiKey authentication slots
 > Current access code to unlock.
 
 **-oaccess=** _code_
-> Set new access code.
+> تعيين رمز وصول جديد.
 
 **-ochal-resp**
 > Enable challenge-response mode.

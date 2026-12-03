@@ -63,7 +63,7 @@ convert ASCII art diagrams to graphics
 > Output as SVG instead of PNG.
 
 **-t**, **--tabs** _n_
-> Tab size for input.
+> حجم لسان للإدخال.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

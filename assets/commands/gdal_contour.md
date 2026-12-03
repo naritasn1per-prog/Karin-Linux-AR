@@ -34,7 +34,7 @@ _INPUT_
 > Input elevation raster (DEM).
 
 _OUTPUT_
-> Output vector file.
+> ملف متجه الإخراج.
 
 **-a** _NAME_
 > Attribute name for elevation.

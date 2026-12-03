@@ -4,7 +4,7 @@ List files locked with git lock
 
 # TLDR
 
-**Show locked files**
+**اعرض الملفات المقفلة**
 
 ```git locked```
 

@@ -52,7 +52,7 @@ Display **help**
 > Set an alternate configuration file path.
 
 **--dbpath=**_path_
-> Set an alternate database path.
+> تعيين مسار قاعدة بيانات بديل.
 
 **--root=**_path_
 > Set an alternate installation root.

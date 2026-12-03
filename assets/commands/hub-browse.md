@@ -8,7 +8,7 @@ opens the GitHub repository page in your web browser
 
 ```hub browse```
 
-**Open issues page**
+**صفحة القضايا المفتوحة**
 
 ```hub browse -- issues```
 

@@ -8,7 +8,7 @@ Create fade transition between images
 
 ```ppmfade -f [first.ppm] -l [last.ppm]```
 
-**Fade to black**
+**تتلاشى إلى الأسود**
 
 ```ppmfade -f [image.ppm] -mode black```
 

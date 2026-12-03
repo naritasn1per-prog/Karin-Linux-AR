@@ -4,7 +4,7 @@ Azure Functions development CLI
 
 # TLDR
 
-**Create new function**
+**إنشاء جديد الدالة**
 
 ```func new```
 
@@ -34,7 +34,7 @@ _COMMAND_
 > Operation: new, start, deploy, init, etc.
 
 **new**
-> Create new function.
+> إنشاء جديد الدالة.
 
 **start**
 > Start local Functions host.

@@ -37,7 +37,7 @@ X Window System font server
 > TCP port to listen on (default: 7100).
 
 **-daemon**
-> Fork to background.
+> شوكة إلى الخلفية.
 
 **-droppriv**
 > Drop root privileges after startup.

@@ -12,7 +12,7 @@ Permanently empty the trash
 
 ```trash-empty [days]```
 
-**Skip the confirmation prompt**
+**تخطي موجه التأكيد**
 
 ```trash-empty -f```
 

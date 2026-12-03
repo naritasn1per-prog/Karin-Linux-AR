@@ -23,7 +23,7 @@ Remove packages from a project
 # PARAMETERS
 
 **-g**, **--global**
-> Remove from global packages.
+> إزالة من الحزم العالمية.
 
 **-d**, **--dev**
 > Remove from devDependencies.

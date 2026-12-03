@@ -8,7 +8,7 @@ mounts disk images on iOS devices
 
 ```ideviceimagemounter [DeveloperDiskImage.dmg]```
 
-**Mount with signature**
+**جبل مع توقيع**
 
 ```ideviceimagemounter [DeveloperDiskImage.dmg] [DeveloperDiskImage.dmg.signature]```
 

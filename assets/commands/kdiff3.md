@@ -16,7 +16,7 @@ file and directory comparison and merge tool
 
 ```kdiff3 [dir1] [dir2]```
 
-**Merge with output**
+**دمج مع الإخراج**
 
 ```kdiff3 [base] [file1] [file2] -o [merged]```
 

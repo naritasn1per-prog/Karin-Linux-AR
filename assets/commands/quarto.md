@@ -88,7 +88,7 @@ Scientific and technical publishing system
 > Cache code execution results.
 
 **--port** _NUM_
-> Preview server port.
+> معاينة خادم منفذ.
 
 **--browser**
 > يفتح في المتصفح.

@@ -8,7 +8,7 @@ Add solid color borders to PNM images
 
 ```pnmmargin [10] [input.pnm] > [output.pnm]```
 
-**Add colored border**
+**إضافة حدود ملونة**
 
 ```pnmmargin -color [blue] [20] [input.pnm] > [output.pnm]```
 

@@ -4,7 +4,7 @@ Send Telegram messages and files from the shell
 
 # TLDR
 
-**Send a text message**
+**إرسال رسالة نصية**
 
 ```telegram "Hello, World."```
 
@@ -28,7 +28,7 @@ Send Telegram messages and files from the shell
 
 ```telegram -i [photo.png]```
 
-**Send a video**
+**إرسال فيديو**
 
 ```telegram -V [video.mp4]```
 
@@ -70,7 +70,7 @@ Create a bot with **@BotFather**, message the bot once from your client, then di
 
 **-V** *video*
 
-> Send a video file.
+> إرسال ملف فيديو.
 
 **-M**
 

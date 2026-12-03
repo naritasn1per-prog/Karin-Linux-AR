@@ -73,7 +73,7 @@ _COMMAND_
 > Garbage-collect unused cache files.
 
 **remote add** _NAME_ _URL_
-> Add remote storage.
+> إضافة التخزين عن بعد.
 
 **config** _OPTION_ [_VALUE_]
 > Get or set DVC configuration options.

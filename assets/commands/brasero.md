@@ -12,7 +12,7 @@ GNOME disc burning application
 
 ```brasero --audio```
 
-**Open a data project**
+**افتح مشروع بيانات**
 
 ```brasero --data```
 
@@ -20,7 +20,7 @@ GNOME disc burning application
 
 ```brasero --project [project.brasero]```
 
-**Copy a disc**
+**انسخ قرصا**
 
 ```brasero --copy [/dev/sr0]```
 

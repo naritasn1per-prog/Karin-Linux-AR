@@ -12,7 +12,7 @@ Display project dependency tree
 
 ```uv tree --depth [n]```
 
-**Show inverted tree**
+**اعرض شجرة مقلوب**
 
 ```uv tree --invert```
 

@@ -8,7 +8,7 @@ Visualize molecular 3D structures
 
 ```pymol```
 
-**Open structure file**
+**افتح ملف الهيكل**
 
 ```pymol [structure.pdb]```
 
@@ -16,7 +16,7 @@ Visualize molecular 3D structures
 
 ```pymol [script.pml]```
 
-**Command line mode**
+**نمط سطر الأوامر**
 
 ```pymol -c [script.pml]```
 
@@ -46,7 +46,7 @@ Visualize molecular 3D structures
 > Run Python script.
 
 **-e**
-> Exit after script.
+> الخروج بعد السيناريو.
 
 # DESCRIPTION
 

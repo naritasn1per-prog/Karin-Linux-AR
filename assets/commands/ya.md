@@ -8,11 +8,11 @@ Yazi file manager CLI companion
 
 ```ya pkg add [owner/repo]```
 
-**Update all installed packages**
+**تحديث جميع الحزم المثبتة**
 
 ```ya pkg upgrade```
 
-**Delete a package**
+**احذف حزمة**
 
 ```ya pkg delete [owner/repo]```
 

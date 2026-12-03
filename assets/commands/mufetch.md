@@ -12,7 +12,7 @@ Neofetch-style music info display for the terminal
 
 ```mufetch search -t "[track name]"```
 
-**Search for an artist**
+**البحث عن فنان**
 
 ```mufetch search -a "[artist name]"```
 

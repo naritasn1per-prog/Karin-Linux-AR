@@ -90,7 +90,7 @@ Dynamic instrumentation toolkit for developers and security researchers
 > Seconds to wait before terminating in quiet mode
 
 **-o** _FILE_, **--output** _FILE_
-> Output to log file
+> إخراج إلى سجل ملف
 
 **--pause**
 > Leave main thread paused after spawning program

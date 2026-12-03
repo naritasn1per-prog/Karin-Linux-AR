@@ -76,10 +76,10 @@ disk usage display with color-coded graphs
 > Do not print "mounted on".
 
 **-n**
-> Do not print header.
+> لا تطبع ترويسة.
 
 **-o**
-> Show mount options.
+> اعرض خيارات جبل.
 
 **-p** _fsname_
 > Filter by filesystem name (prefix with - to exclude).

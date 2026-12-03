@@ -8,11 +8,11 @@ Interact with Sigstore transparency log
 
 ```rekor-cli upload --artifact [file] --signature [file.sig] --public-key [key.pub]```
 
-**Search by artifact**
+**البحث عن طريق القطع الأثرية**
 
 ```rekor-cli search --artifact [file]```
 
-**Search by email**
+**البحث عن طريق البريد الإلكتروني**
 
 ```rekor-cli search --email [user@example.com]```
 
@@ -39,7 +39,7 @@ Interact with Sigstore transparency log
 # PARAMETERS
 
 **upload**
-> Add entry to log.
+> إضافة إدخال إلى سجل.
 
 **search**
 > Search entries.

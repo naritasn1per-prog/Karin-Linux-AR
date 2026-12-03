@@ -87,7 +87,7 @@ Query and manage files using a SQL-like language
 > The `ls -l` mode string, e.g. `-rwxr-x---`.
 
 **size**
-> Size in bytes.
+> الحجم في بايت.
 
 **permissions**
 > Octal permission bits such as `644` (only `=` and `!=`).

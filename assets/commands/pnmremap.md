@@ -26,7 +26,7 @@ _FILE_
 > ملف PNM للإدخال.
 
 **-mapfile** _FILE_
-> Color palette image.
+> صورة لوحة الألوان.
 
 **-floyd**
 > Use Floyd-Steinberg dithering.

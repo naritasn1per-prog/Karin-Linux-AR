@@ -4,7 +4,7 @@ Google Cloud Platform diagnostics tool
 
 # TLDR
 
-**Run lint checks**
+**تشغيل الشيكات الوبر**
 
 ```gcpdiag lint --project [project_id]```
 

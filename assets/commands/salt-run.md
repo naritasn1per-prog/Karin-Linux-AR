@@ -20,7 +20,7 @@ Execute Salt runner modules on the master
 
 ```salt-run jobs.lookup_jid [job_id]```
 
-**Check minion versions**
+**تحقق إصدارات مينيون**
 
 ```salt-run manage.versions```
 

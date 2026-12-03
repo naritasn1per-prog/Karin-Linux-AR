@@ -32,7 +32,7 @@ Create and manage RAR compressed archives
 
 ```rar t [archive.rar]```
 
-**Add recovery record**
+**إضافة سجل الاسترداد**
 
 ```rar a -rr[5%] [archive.rar] [files]```
 

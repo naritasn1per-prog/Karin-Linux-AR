@@ -8,7 +8,7 @@ runs programs from Nix packages
 
 ```nix run nixpkgs#[hello]```
 
-**Run from flake**
+**تشغيل من تقشر**
 
 ```nix run [.#default]```
 

@@ -28,7 +28,7 @@ Scala programming language interpreter and REPL
 
 ```scala -J-Xmx[2g] [script.scala]```
 
-**Run in explain mode**
+**تشغيل في وضع شرح**
 
 ```scala -explain [script.scala]```
 

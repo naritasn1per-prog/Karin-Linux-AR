@@ -4,7 +4,7 @@ Dovecot mail server administration tool
 
 # TLDR
 
-**Show mailbox status**
+**اعرض حالة صندوق البريد**
 
 ```doveadm mailbox status -u [user@example.com] all '*'```
 
@@ -48,7 +48,7 @@ The tool handles tasks like mailbox maintenance, message search and manipulation
 > Target user for operation.
 
 **-A**
-> Apply to all users.
+> تنطبق على جميع المستخدمين.
 
 **-D**
 > يفعّل مخرجات تصحيح الأخطاء.

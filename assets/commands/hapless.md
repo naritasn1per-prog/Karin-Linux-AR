@@ -4,7 +4,7 @@ Run and manage background processes
 
 # TLDR
 
-**Run a command in the background**
+**تشغيل أمر في الخلفية**
 
 ```hap run [command]```
 
@@ -45,7 +45,7 @@ The tool provides a convenient overview of all tracked processes with their curr
 # PARAMETERS
 
 **run** _command_
-> Run a command in the background
+> تشغيل أمر في الخلفية
 
 **status** _id_
 > Show status of a specific process

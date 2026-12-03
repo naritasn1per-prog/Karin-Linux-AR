@@ -58,7 +58,7 @@ Open in a **new window**
 > Browse filesystem as root (polkit authentication)
 
 **trash://**
-> View trash contents
+> عرض محتويات سلة المهملات
 
 **recent://**
 > View recently accessed files

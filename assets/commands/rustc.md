@@ -89,7 +89,7 @@ rustc uses LLVM for code generation, providing excellent optimization and suppor
 > Rust edition (2015, 2018, 2021, 2024).
 
 **--test**
-> Build a test harness.
+> بناء تسخير اختبار.
 
 **--print** _info_
 > Print compiler information (e.g., target-list, cfg, sysroot).

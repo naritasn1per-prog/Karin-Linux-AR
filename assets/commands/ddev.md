@@ -8,7 +8,7 @@ Docker-based local development environment manager
 
 ```ddev start```
 
-**Stop the project**
+**أوقف المشروع**
 
 ```ddev stop```
 
@@ -36,7 +36,7 @@ Docker-based local development environment manager
 
 ```ddev exec [command]```
 
-**Show project status**
+**اعرض حالة المشروع**
 
 ```ddev describe```
 
@@ -78,7 +78,7 @@ Docker-based local development environment manager
 > Import a database dump.
 
 **export-db**
-> Export the database.
+> تصدير قاعدة البيانات.
 
 **describe**
 > Show project details.

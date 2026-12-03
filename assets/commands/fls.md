@@ -31,7 +31,7 @@ list files and directories from disk images
 # PARAMETERS
 
 _IMAGE_
-> Disk image file.
+> ملف صورة القرص.
 
 _INODE_
 > Starting inode (default: root).

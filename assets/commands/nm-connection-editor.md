@@ -12,11 +12,11 @@ graphical editor for NetworkManager connections
 
 ```nm-connection-editor -e [connection_uuid]```
 
-**Create new connection**
+**إنشاء اتصال جديد**
 
 ```nm-connection-editor -c```
 
-**Create specific type**
+**إنشاء نوع مُحدّد**
 
 ```nm-connection-editor -t [wifi]```
 

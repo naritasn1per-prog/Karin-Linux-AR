@@ -8,7 +8,7 @@ system container and virtual machine manager
 
 ```incus admin init```
 
-**Launch a container**
+**إطلاق حاوية**
 
 ```incus launch images:ubuntu/22.04 [container-name]```
 

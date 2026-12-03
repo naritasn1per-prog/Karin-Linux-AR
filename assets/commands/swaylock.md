@@ -8,7 +8,7 @@ Screen locker for Sway Wayland compositor
 
 ```swaylock```
 
-**With solid color**
+**مع لون صلب**
 
 ```swaylock -c [1a1a2e]```
 

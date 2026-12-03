@@ -4,7 +4,7 @@ open-source cryptocurrency trading bot
 
 # TLDR
 
-**Start the bot**
+**ابدأ تشغيل البوت**
 
 ```octobot```
 

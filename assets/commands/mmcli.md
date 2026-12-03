@@ -54,7 +54,7 @@ command-line interface for ModemManager, a DBus-powered daemon that provides
 > Disable the specified modem
 
 **-r, --reset**
-> Reset the modem
+> إعادة تعيين المودم
 
 **--factory-reset _code_**
 > Reset modem to factory state with unlock code
@@ -72,7 +72,7 @@ command-line interface for ModemManager, a DBus-powered daemon that provides
 > Delete SMS message
 
 **-S, --scan-modems**
-> Scan for new modems
+> امسح بحثاً عن مودمات جديدة
 
 **--output-json**
 > يعرض المخرجات بتنسيق JSON

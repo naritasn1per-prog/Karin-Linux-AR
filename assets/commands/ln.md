@@ -4,11 +4,11 @@ creates links between files
 
 # TLDR
 
-**Create symbolic link**
+**إنشاء رابط رمزي**
 
 ```ln -s [target] [linkname]```
 
-**Create hard link**
+**إنشاء رابط الثابت**
 
 ```ln [target] [linkname]```
 

@@ -8,7 +8,7 @@ Watch source files and run Cargo commands on changes
 
 ```cargo watch```
 
-**Watch and run tests**
+**مشاهدة وتشغيل الاختبارات**
 
 ```cargo watch -x test```
 

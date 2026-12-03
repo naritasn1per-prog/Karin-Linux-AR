@@ -27,10 +27,10 @@ Backup tool for databases and files
 # PARAMETERS
 
 **perform**
-> Run backup task
+> تشغيل مهمة النسخ الاحتياطي
 
 **list**
-> List all backups
+> قائمة بجميع النسخ الاحتياطية
 
 **restore** _ID_
 > استعادة من النسخ الاحتياطي

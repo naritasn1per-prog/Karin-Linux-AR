@@ -40,7 +40,7 @@ SteamOS system and hardware management tool
 
 ```steamosctl switch-to-desktop-mode```
 
-**Get the device model**
+**الحصول على طراز الجهاز**
 
 ```steamosctl get-device-model```
 

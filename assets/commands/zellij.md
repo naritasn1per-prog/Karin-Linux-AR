@@ -41,7 +41,7 @@ Modern terminal workspace multiplexer
 > Use specified layout file
 
 **-l**, **--layout-path** _path_
-> Path to layout file
+> مسار إلى ملف تخطيط
 
 **-c**, **--config** _file_
 > Path to config file
@@ -64,7 +64,7 @@ Modern terminal workspace multiplexer
 > Kill specified session
 
 **kill-all-sessions**
-> Kill all sessions
+> قتل جميع الجلسات
 
 **setup**
 > Setup wizard and shell integration

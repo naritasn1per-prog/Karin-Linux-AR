@@ -74,7 +74,7 @@ This command is useful in CI/CD pipelines and pre-commit hooks for catching mani
 > Manifest is valid.
 
 **1**
-> Manifest is invalid.
+> مانيفيست غير صالح.
 
 # CAVEATS
 

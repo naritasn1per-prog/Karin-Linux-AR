@@ -4,7 +4,7 @@ Install and run Python CLI tools
 
 # TLDR
 
-**Run a tool without installing**
+**تشغيل أداة دون تثبيت**
 
 ```uv tool run [tool]```
 
@@ -32,7 +32,7 @@ Install and run Python CLI tools
 
 ```uv tool upgrade --all```
 
-**Uninstall a tool**
+**إلغاء تثبيت أداة**
 
 ```uv tool uninstall [tool]```
 

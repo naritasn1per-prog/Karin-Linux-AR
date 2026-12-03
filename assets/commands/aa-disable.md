@@ -36,7 +36,7 @@ A symbolic link to the profile is created in **/etc/apparmor.d/disable/**, which
 > Specifies the directory containing AppArmor profiles; defaults to /etc/apparmor.d
 
 **--no-reload**
-> Do not reload the profile after modifying it
+> لا تقم بإعادة تحميل الملف الشخصي بعد تعديله
 
 # CAVEATS
 

@@ -38,7 +38,7 @@ Screenshot, screencast, and image operations on the command line
 > يزيد مستوى تفصيل السجل.
 
 **-q**, **--quiet**
-> Do not show output.
+> لا تظهر الإخراج.
 
 **-c**, **--config** _FILE_
 > Set the configuration file.

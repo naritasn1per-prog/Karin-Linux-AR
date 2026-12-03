@@ -12,7 +12,7 @@ Simple serial device terminal emulator
 
 ```tio -b [115200] [/dev/ttyUSB0]```
 
-**Connect with settings**
+**الاتصال مع الإعدادات**
 
 ```tio -b [9600] -d [8] -s [1] -p [none] [/dev/ttyUSB0]```
 

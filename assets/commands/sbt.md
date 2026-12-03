@@ -86,7 +86,7 @@ Key features include **incremental compilation** (only recompiling changed files
 > Compile main sources
 
 **test**
-> Run all tests
+> تشغيل جميع الاختبارات
 
 **run**
 > Run the main class

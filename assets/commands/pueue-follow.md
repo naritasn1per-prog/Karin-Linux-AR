@@ -12,7 +12,7 @@ Stream pueue task output in real-time
 
 ```pueue follow```
 
-**Follow with lines**
+**اتبع مع خطوط**
 
 ```pueue follow --lines [50] [task_id]```
 

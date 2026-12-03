@@ -32,7 +32,7 @@ AI-powered shell assistant using large language models
 
 ```sgpt --repl [temp]```
 
-**Use specific role**
+**استخدام دور محدد**
 
 ```sgpt --role [code] "[question]"```
 
@@ -77,7 +77,7 @@ AI-powered shell assistant using large language models
 > إنشاء دور مخصص.
 
 **--show-role** _NAME_
-> Show a role.
+> اظهار دور.
 
 **-lr**, **--list-roles**
 > List roles.

@@ -8,7 +8,7 @@ Extensible RSS/Atom feed reader for Emacs
 
 ```M-x elfeed```
 
-**Update all feeds**
+**تحديث جميع الأعلاف**
 
 ```M-x elfeed-update```
 

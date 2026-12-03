@@ -16,7 +16,7 @@ describes image format and characteristics
 
 ```identify -format "%wx%h" [image.jpg]```
 
-**Check multiple images**
+**تحقق من صور متعددة**
 
 ```identify [*.png]```
 

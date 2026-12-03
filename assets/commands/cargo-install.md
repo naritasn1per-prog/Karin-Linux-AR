@@ -70,10 +70,10 @@ Build and install Rust binary crates
 > يسرد الحزم المثبّتة
 
 **--bins**
-> Install all binaries
+> تثبيت جميع الثنائيات
 
 **--examples**
-> Install all examples
+> تثبيت جميع الأمثلة
 
 **--no-track**
 > Don't save tracking information

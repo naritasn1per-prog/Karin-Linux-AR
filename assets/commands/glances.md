@@ -8,7 +8,7 @@ cross-platform system monitoring tool
 
 ```glances```
 
-**Web server mode**
+**وضع خادم الويب**
 
 ```glances -w```
 
@@ -45,13 +45,13 @@ cross-platform system monitoring tool
 > Connect to server.
 
 **-s**, **--server**
-> Start server mode.
+> ابدأ نمط الخادم.
 
 **-t** _SECONDS_
 > Refresh time.
 
 **--export** _FORMAT_
-> Export to format.
+> تصدير إلى تنسيق.
 
 **-p** _PORT_, **--port** _PORT_
 > TCP port for client/server/web mode (default: 61209).

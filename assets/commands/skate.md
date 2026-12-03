@@ -4,7 +4,7 @@ Personal command-line key-value store
 
 # TLDR
 
-**Set a value**
+**اضبط قيمة**
 
 ```skate set [key] [value]```
 

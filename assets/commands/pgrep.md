@@ -73,7 +73,7 @@ searches for processes by name or attributes, returning their PIDs
 > Match real user ID.
 
 **-g** _GROUP_, **--pgroup** _GROUP_
-> Match process group.
+> مجموعة عملية المباراة.
 
 **-G** _GROUP_, **--group** _GROUP_
 > Match real group ID.

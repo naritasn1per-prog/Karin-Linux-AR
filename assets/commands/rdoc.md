@@ -20,7 +20,7 @@ Generate Ruby documentation from source code
 
 ```rdoc -o [doc/] [lib/]```
 
-**Show help for class**
+**اعرض مساعدة لـ صنف**
 
 ```ri [Array]```
 

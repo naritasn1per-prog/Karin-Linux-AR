@@ -87,7 +87,7 @@ Unified code quality linting and formatting
 > Authenticate with the Trunk platform, or log out.
 
 **version**
-> Output the version.
+> إخراج النسخة.
 
 **-a**, **--all**
 > Check or format all files in the repository, not just changed files.

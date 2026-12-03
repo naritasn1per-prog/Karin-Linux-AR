@@ -55,7 +55,7 @@ Draw graphs in the terminal
 > String appended to all data points.
 
 **--no-labels**
-> Hide label column.
+> إخفاء عمود التسمية.
 
 **--no-values**
 > Hide values at end of bars.

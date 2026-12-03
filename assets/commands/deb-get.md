@@ -84,7 +84,7 @@ Supports popular applications like Chrome, Discord, Slack, VS Code, and many oth
 > يزيل الحزمة
 
 **purge** _package_
-> Remove package and configuration
+> إزالة الحزمة والتكوين
 
 **reinstall** _package_
 > Reinstall package

@@ -69,7 +69,7 @@ The tool simplifies software installation and maintenance on Unix-like systems.
 > Check system for problems
 
 **cleanup**
-> Remove old versions
+> إزالة الإصدارات القديمة
 
 # CONCEPTS
 

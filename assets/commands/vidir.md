@@ -16,7 +16,7 @@ Edit filenames in a text editor
 
 ```vidir [path/to/directory/]```
 
-**Use specific editor**
+**استخدم محررًا محددًا**
 
 ```EDITOR=[vim] vidir```
 

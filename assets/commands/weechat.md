@@ -16,7 +16,7 @@ Extensible terminal-based chat client
 
 ```/join [#channel]```
 
-**Send private message**
+**إرسال رسالة خاصة**
 
 ```/msg [nickname] [message]```
 

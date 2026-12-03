@@ -55,7 +55,7 @@ Display a **progress bar** (gauge)
 > Display yes/no dialog
 
 **--inputbox** _text_ _height_ _width_ [_init_]
-> Text input dialog
+> حوار إدخال النص
 
 **--passwordbox** _text_ _height_ _width_
 > Password input (hidden text)
@@ -67,7 +67,7 @@ Display a **progress bar** (gauge)
 > Multiple choice checklist
 
 **--radiolist** _text_ _height_ _width_ _list-height_ [_tag_ _item_ _status_]...
-> Radio button list
+> قائمة زر راديو راديو
 
 **--gauge** _text_ _height_ _width_ _percent_
 > Progress bar

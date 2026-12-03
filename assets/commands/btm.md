@@ -41,7 +41,7 @@ The tool offers an alternative to htop and top with modern features and aestheti
 > Hide time graph
 
 **-t**, **--default_time_value** _ms_
-> Default time range
+> النطاق الزمني الافتراضي
 
 **-c**, **--config** _path_
 > ملف الإعدادات

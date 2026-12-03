@@ -24,7 +24,7 @@ DocBook Authoring and Publishing Suite
 
 ```daps -d [DC-file] epub```
 
-**Show document status**
+**اعرض حالة المستند**
 
 ```daps -d [DC-file] status```
 

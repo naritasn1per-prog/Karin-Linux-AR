@@ -59,7 +59,7 @@ Manage SELinux file context labeling rules
 > Modify an existing rule.
 
 **-D**, **--deleteall**
-> Remove all local customizations.
+> إزالة جميع التخصيصات المحلية.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.

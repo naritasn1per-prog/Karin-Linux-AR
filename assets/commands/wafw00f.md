@@ -46,7 +46,7 @@ Web Application Firewall detection tool
 > يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Print the current version and exit.
+> طباعة النسخة الحالية والخروج.
 
 **-v**, **--verbose**
 > Enable verbosity. Can be repeated (e.g. **-vv**) for more detail.

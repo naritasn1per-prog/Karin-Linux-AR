@@ -34,7 +34,7 @@ compiles message catalog files from human-readable PO format to binary MO
 > ملف المخرجات.
 
 **-c**, **--check**
-> Check for errors.
+> تحقق من الأخطاء.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

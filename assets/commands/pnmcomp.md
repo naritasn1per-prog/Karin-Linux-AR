@@ -8,7 +8,7 @@ Composite PNM images with transparency
 
 ```pnmcomp [overlay.pnm] [background.pnm] > [output.pnm]```
 
-**With alpha mask**
+**مع قناع ألفا**
 
 ```pnmcomp -alpha=[mask.pgm] [overlay.pnm] [background.pnm] > [output.pnm]```
 

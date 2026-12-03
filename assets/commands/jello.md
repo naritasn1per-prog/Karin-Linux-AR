@@ -16,7 +16,7 @@ Filter JSON and JSON Lines data using Python expressions
 
 ```cat [data.json] | jello '[x for x in _ if x["age"] > 30]'```
 
-**Get nested value**
+**احصل على قيمة متداخلة**
 
 ```cat [data.json] | jello '_.users[0].email'```
 

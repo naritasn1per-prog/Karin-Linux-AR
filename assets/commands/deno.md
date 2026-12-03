@@ -20,7 +20,7 @@ secure runtime for JavaScript and TypeScript
 
 ```deno repl```
 
-**Run remote script**
+**تشغيل البرنامج النصي البعيد**
 
 ```deno run [https://example.com/script.ts]```
 

@@ -16,7 +16,7 @@ Restore working tree files or unstage changes
 
 ```git restore --staged [file]```
 
-**Restore all files**
+**استعادة جميع الملفات**
 
 ```git restore .```
 
@@ -43,7 +43,7 @@ Restore working tree files or unstage changes
 # PARAMETERS
 
 **--source** _tree_
-> Restore from tree.
+> استعادة من الشجرة.
 
 **-s** _tree_
 > Short for --source.

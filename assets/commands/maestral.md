@@ -16,7 +16,7 @@ lightweight Dropbox client for Linux and macOS
 
 ```maestral stop```
 
-**Show sync status**
+**اعرض حالة المزامنة**
 
 ```maestral status```
 

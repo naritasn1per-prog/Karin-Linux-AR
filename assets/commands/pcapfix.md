@@ -16,7 +16,7 @@ repairs corrupted packet captures
 
 ```pcapfix -v [corrupted.pcap]```
 
-**Deep scan mode**
+**وضع المسح العميق**
 
 ```pcapfix -d [corrupted.pcap]```
 

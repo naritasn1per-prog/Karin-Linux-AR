@@ -8,11 +8,11 @@ Backup TeX Live packages
 
 ```tlmgr backup [package]```
 
-**Backup all packages**
+**النسخ الاحتياطي لجميع الحزم**
 
 ```tlmgr backup --all```
 
-**Backup to directory**
+**النسخ الاحتياطي إلى الدليل**
 
 ```tlmgr backup --backupdir [/path/to/backup] [package]```
 

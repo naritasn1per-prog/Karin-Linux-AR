@@ -20,7 +20,7 @@ Runit logging daemon with auto-rotation
 
 ```svlogd [/var/log/service1] [/var/log/service2]```
 
-**Set buffer length**
+**تعيين طول المخزن المؤقت**
 
 ```svlogd -b [8192] [/var/log/myservice]```
 

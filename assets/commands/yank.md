@@ -4,7 +4,7 @@ Interactively select and copy terminal output
 
 # TLDR
 
-**Select and copy**
+**اختر وانسخ**
 
 ```echo "[text]" | yank```
 

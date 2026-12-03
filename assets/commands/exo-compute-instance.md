@@ -8,7 +8,7 @@ Exoscale virtual machine lifecycle management
 
 ```exo compute instance list```
 
-**Create an instance**
+**إنشاء مثيل**
 
 ```exo compute instance create [name] --zone [ch-gva-2] --template [Linux Ubuntu]```
 
@@ -16,7 +16,7 @@ Exoscale virtual machine lifecycle management
 
 ```exo compute instance show [name]```
 
-**Start an instance**
+**ابدأ مثيل**
 
 ```exo compute instance start [name]```
 
@@ -42,7 +42,7 @@ Exoscale virtual machine lifecycle management
 > List instances.
 
 **create**
-> Create an instance.
+> إنشاء مثيل.
 
 **show**
 > Show instance details.

@@ -32,7 +32,7 @@ official CLI for interacting with Box cloud storage
 
 ```box files:download [file_id] --destination [path/to/dir]```
 
-**Create a subfolder**
+**أنشئ مجلدا فرعيا**
 
 ```box folders:create [parent_id] "[folder_name]"```
 

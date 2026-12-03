@@ -18,7 +18,7 @@ Display the installed Pulumi CLI version
 > Colorize output. Choices: `always`, `never`, `raw`, `auto` (default: `auto`).
 
 **--non-interactive**
-> Disable interactive mode for all commands.
+> عطّل الوضع التفاعلي لكل الأوامر.
 
 **--logflow**
 > Flow log settings to child processes such as plugins.

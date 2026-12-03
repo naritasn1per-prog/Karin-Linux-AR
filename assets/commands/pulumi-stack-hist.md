@@ -4,7 +4,7 @@ Alias for stack deployment history
 
 # TLDR
 
-**Show stack history**
+**أظهر تأريخ المكدس**
 
 ```pulumi stack history```
 

@@ -55,7 +55,7 @@ standalone Ethereum account manager and transaction signer
 > Remove a credential for a keystore file.
 
 **newaccount**
-> Create a new account.
+> أنشئ حساب جديد.
 
 **gendoc**
 > Generate documentation about the JSON-RPC format.

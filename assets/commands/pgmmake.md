@@ -8,7 +8,7 @@ creates a solid color PGM grayscale image of specified dimensions
 
 ```pgmmake [0.5] [100] [100] > [gray.pgm]```
 
-**Create white image**
+**إنشاء صورة بيضاء**
 
 ```pgmmake 1.0 [200] [150] > [white.pgm]```
 

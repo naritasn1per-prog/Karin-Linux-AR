@@ -8,7 +8,7 @@ checks authorization permissions
 
 ```kubectl auth can-i [create] [pods]```
 
-**Check as user**
+**تحقق كمستخدم**
 
 ```kubectl auth can-i [delete] [deployments] --as [user@example.com]```
 
@@ -16,11 +16,11 @@ checks authorization permissions
 
 ```kubectl auth can-i [get] [secrets] -n [namespace]```
 
-**List all permissions**
+**قائمة كل الأذونات**
 
 ```kubectl auth can-i --list```
 
-**Check all namespaces**
+**تحقق من كل مساحات الأسماء**
 
 ```kubectl auth can-i [get] [pods] --all-namespaces```
 

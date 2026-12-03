@@ -44,7 +44,7 @@ processes RSA keys
 > Output public key.
 
 **-pubin**
-> Input is public key.
+> المدخلات هي المفتاح العام.
 
 **-text**
 > Print components.

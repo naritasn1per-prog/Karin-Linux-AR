@@ -16,7 +16,7 @@ converts a PGM grayscale image to a PPM color image
 
 ```pgmtoppm [black]-[blue] [input.pgm] > [output.ppm]```
 
-**Use color map file**
+**استخدم ملف خريطة اللون**
 
 ```pgmtoppm -map [colormap.ppm] [input.pgm] > [output.ppm]```
 
@@ -32,7 +32,7 @@ converts a PGM grayscale image to a PPM color image
 > Color name or black-white range (e.g., "red", "black-blue").
 
 **-map** _file_
-> Color map file.
+> ملف خريطة اللون.
 
 # DESCRIPTION
 

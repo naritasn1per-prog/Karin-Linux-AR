@@ -28,7 +28,7 @@ adds an OCR text layer to scanned PDFs, making them searchable and selectable
 
 ```ocrmypdf --force-ocr [input.pdf] [output.pdf]```
 
-**Skip pages with text**
+**تخطي الصفحات مع النص**
 
 ```ocrmypdf --skip-text [input.pdf] [output.pdf]```
 

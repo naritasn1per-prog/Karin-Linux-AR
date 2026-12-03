@@ -32,7 +32,7 @@ Team-oriented password manager compatible with pass
 
 ```gopass find [query]```
 
-**Sync with remote**
+**مزامنة مع البعيد**
 
 ```gopass sync```
 

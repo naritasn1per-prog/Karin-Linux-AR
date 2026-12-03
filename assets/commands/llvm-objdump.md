@@ -12,7 +12,7 @@ displays information about object files
 
 ```llvm-objdump -x [file]```
 
-**Show section headers**
+**أظهر ترويسات القسم**
 
 ```llvm-objdump -h [file]```
 

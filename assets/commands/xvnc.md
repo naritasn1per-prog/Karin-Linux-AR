@@ -8,7 +8,7 @@ VNC-accessible virtual X server
 
 ```Xvnc :1```
 
-**Start with specific geometry**
+**ابدأ بهندسة محددة**
 
 ```Xvnc :1 -geometry [1280x1024]```
 

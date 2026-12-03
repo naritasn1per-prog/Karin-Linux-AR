@@ -4,7 +4,7 @@ Static analysis tool for shell scripts
 
 # TLDR
 
-**Check a shell script**
+**تحقق من نص برمجي صدفة**
 
 ```shellcheck [script.sh]```
 

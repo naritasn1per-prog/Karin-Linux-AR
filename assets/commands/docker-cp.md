@@ -4,11 +4,11 @@ copy files between containers and the host
 
 # TLDR
 
-**Copy file from container to host**
+**نسخ الملف من الحاوية إلى المضيف**
 
 ```docker cp [container]:[/path/to/file] [/local/path]```
 
-**Copy file from host to container**
+**نسخ الملف من المضيف إلى الحاوية**
 
 ```docker cp [/local/file] [container]:[/path/in/container]```
 

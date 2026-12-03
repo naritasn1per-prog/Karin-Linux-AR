@@ -46,7 +46,7 @@ By default it searches **PATH** for **firecracker**. Build with Go 1.23+ (**go b
 
 **--kernel-opts=**_cmdline_
 
-> Kernel command line.
+> سطر أوامر النواة.
 
 **--root-drive=**_path_[:ro|:rw]
 

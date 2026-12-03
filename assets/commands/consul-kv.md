@@ -24,7 +24,7 @@ distributed key-value store management
 
 ```consul kv get -recurse [prefix/]```
 
-**Export all keys**
+**صدّر الكل مفاتيح**
 
 ```consul kv export [prefix/] > [backup.json]```
 

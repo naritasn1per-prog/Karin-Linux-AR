@@ -20,7 +20,7 @@ enhanced shell history browser
 
 ```hstr -n [pattern]```
 
-**Add current binding**
+**إضافة الحالي ملزم**
 
 ```hstr --show-configuration >> ~/.bashrc```
 

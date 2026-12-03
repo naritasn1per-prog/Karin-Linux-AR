@@ -4,7 +4,7 @@ provides fast file synchronization and network forwarding for development
 
 # TLDR
 
-**Create sync session**
+**أنشئ جلسة مزامنة**
 
 ```mutagen sync create [/local/path] [user@host:/remote/path]```
 
@@ -61,7 +61,7 @@ provides fast file synchronization and network forwarding for development
 > Flush pending changes.
 
 **sync terminate** _SESSION_
-> End sync session.
+> جلسة مزامنة نهاية.
 
 **forward create** _LOCAL_ _REMOTE_
 > Create port forwarding.

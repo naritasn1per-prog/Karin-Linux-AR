@@ -37,7 +37,7 @@ Terminal-based typing speed test
 > Read words from a custom newline-separated file.
 
 **-n** _COUNT_
-> Number of words to include in the test.
+> عدد الكلمات التي يجب تضمينها في الاختبار.
 
 **-p**, **--punctuation**
 > Include punctuation in generated text.

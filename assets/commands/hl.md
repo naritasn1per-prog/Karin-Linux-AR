@@ -20,7 +20,7 @@ Fast log viewer and processor for JSON and logfmt
 
 ```hl -P [path/to/logfile]```
 
-**Filter by time range**
+**تصفية حسب النطاق الزمني**
 
 ```hl --since "[2024-01-01]" --until "[2024-01-02]" [path/to/logfile]```
 

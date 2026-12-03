@@ -8,7 +8,7 @@ terminal UI for Kubernetes
 
 ```k9s```
 
-**Start in namespace**
+**ابدأ في مساحة الاسم**
 
 ```k9s -n [namespace]```
 
@@ -35,7 +35,7 @@ terminal UI for Kubernetes
 # PARAMETERS
 
 **-n** _NAMESPACE_
-> Start in namespace.
+> ابدأ في مساحة الاسم.
 
 **--context** _NAME_
 > Kubernetes context.

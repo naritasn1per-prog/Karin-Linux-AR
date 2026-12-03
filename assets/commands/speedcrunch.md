@@ -8,7 +8,7 @@ High-precision scientific calculator
 
 ```speedcrunch```
 
-**Open session file**
+**ملف جلسة مفتوحة**
 
 ```speedcrunch [session.sch]```
 

@@ -20,7 +20,7 @@ command-line client for MPD
 
 ```mpc prev```
 
-**Add file to playlist**
+**إضافة ملف إلى قائمة التشغيل**
 
 ```mpc add [path/to/song.mp3]```
 
@@ -40,7 +40,7 @@ command-line client for MPD
 
 ```mpc seek [+10]```
 
-**Toggle repeat mode**
+**تبديل تكرار نمط**
 
 ```mpc repeat```
 
@@ -110,7 +110,7 @@ command-line client for MPD
 > Add a song to the playlist.
 
 **clear**
-> Clear the playlist.
+> امسح قائمة التشغيل.
 
 **playlist**
 > Print the current playlist.

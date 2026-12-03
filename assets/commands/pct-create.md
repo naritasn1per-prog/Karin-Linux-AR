@@ -61,7 +61,7 @@ Create and **start** immediately
 > Root password for the container
 
 **--net**_N_ _config_
-> Network interface configuration
+> تكوين واجهة الشبكة
 
 **--cores** _number_
 > Number of CPU cores assigned to the container (default: all available cores)

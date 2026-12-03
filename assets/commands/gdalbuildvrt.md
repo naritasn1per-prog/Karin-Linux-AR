@@ -4,11 +4,11 @@ creates virtual raster mosaics
 
 # TLDR
 
-**Create virtual mosaic**
+**إنشاء فسيفساء افتراضية**
 
 ```gdalbuildvrt [output.vrt] [input1.tif] [input2.tif]```
 
-**Create from file list**
+**إنشاء من قائمة الملفات**
 
 ```gdalbuildvrt -input_file_list [files.txt] [output.vrt]```
 
@@ -16,7 +16,7 @@ creates virtual raster mosaics
 
 ```gdalbuildvrt -resolution [average] [output.vrt] [*.tif]```
 
-**Create with overwrite**
+**إنشاء مع الكتابة فوق**
 
 ```gdalbuildvrt -overwrite [output.vrt] [*.tif]```
 

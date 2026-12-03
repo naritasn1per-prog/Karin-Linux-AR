@@ -16,7 +16,7 @@ Unix pager designed for tables and PostgreSQL output
 
 ```pspg --tsv < [file.tsv]```
 
-**Open a file directly**
+**افتح ملفاً مباشرة**
 
 ```pspg -f [file.txt]```
 
@@ -100,7 +100,7 @@ Unix pager designed for tables and PostgreSQL output
 > Hide bottom and top bars.
 
 **--no-cursor**
-> Hide row cursor.
+> إخفاء صف مؤشر.
 
 **--no-scrollbar**
 > Hide scrollbar.

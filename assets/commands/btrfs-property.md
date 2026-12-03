@@ -40,7 +40,7 @@ Different object types support different properties. The list command shows what
 > List available properties and descriptions
 
 **get**
-> Get property values
+> احصل على قيم العقارات
 
 **set**
 > تعيين قيمة خاصية

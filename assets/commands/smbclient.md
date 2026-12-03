@@ -83,7 +83,7 @@ Connect with username and **password**
 > Download file from share
 
 **put** _local_ [_remote_]
-> Upload file to share
+> تحميل الملف للمشاركة
 
 **ls** [_pattern_]
 > List directory contents
@@ -98,7 +98,7 @@ Connect with username and **password**
 > Create remote directory
 
 **rm** _file_
-> Delete remote file
+> احذف الملف البعيد
 
 **exit**
 > Close connection

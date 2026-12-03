@@ -49,7 +49,7 @@ Minimalist suckless WebKit web browser
 > Specify cookie file.
 
 **-d**
-> Disable disk cache.
+> تعطيل ذاكرة التخزين المؤقت القرص.
 
 **-e** _winid_
 > Embed into window with given ID.

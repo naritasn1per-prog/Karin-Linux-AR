@@ -37,7 +37,7 @@ displays information about previously executed commands from process
 > تصفية حسب المستخدم.
 
 **--tty** _name_
-> Filter by terminal.
+> تصفية حسب المحطة الطرفية.
 
 **-f** _file_
 > Use specific accounting file.

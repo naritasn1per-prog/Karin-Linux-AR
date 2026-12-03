@@ -52,7 +52,7 @@ _FILES_
 > Scale to fit without cropping (may leave borders).
 
 **--bg-center** _IMAGE_
-> Center image without scaling.
+> صورة مركز دون تحجيم.
 
 **--bg-tile** _IMAGE_
 > Tile image across screen.
@@ -61,7 +61,7 @@ _FILES_
 > Limit window size.
 
 **-Z**, **--auto-zoom**
-> Zoom to fit window.
+> تكبير لتناسب النافذة.
 
 **-r**, **--recursive**
 > يعالج المجلدات الفرعية تكراريًا.

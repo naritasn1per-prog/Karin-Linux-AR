@@ -73,7 +73,7 @@ Multi-threaded system benchmark tool
 > Maximum number of events (default: 0, unlimited).
 
 **--file-total-size** _SIZE_
-> Total file size.
+> إجمالي حجم الملف.
 
 **--file-test-mode** _MODE_
 > I/O mode (seqwr, seqrd, rndrw, etc.).

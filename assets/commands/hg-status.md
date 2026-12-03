@@ -24,7 +24,7 @@ displays the state of files in the working directory
 
 ```hg status --change [rev]```
 
-**Show clean files**
+**اعرض ملفات نظيفة**
 
 ```hg status -c```
 

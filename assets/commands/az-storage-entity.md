@@ -28,11 +28,11 @@ Manage entities in Azure Table Storage
 
 ```az storage entity merge --table-name [MyTable] --entity PartitionKey=[pk] RowKey=[rk] Property=[newvalue] --account-name [mystorageaccount]```
 
-**Replace an entity**
+**استبدال كيان**
 
 ```az storage entity replace --table-name [MyTable] --entity PartitionKey=[pk] RowKey=[rk] Property=[newvalue] --account-name [mystorageaccount]```
 
-**Delete an entity**
+**حذف كيان**
 
 ```az storage entity delete --table-name [MyTable] --partition-key [pk] --row-key [rk] --account-name [mystorageaccount]```
 

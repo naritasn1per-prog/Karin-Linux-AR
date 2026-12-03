@@ -51,7 +51,7 @@ Running a full node contributes to Bitcoin network decentralization and allows t
 > Use signet network
 
 **-regtest**
-> Regression test mode
+> وضع اختبار الانحدار
 
 **-prune=**_n_
 > Enable pruning (keep only N MB)

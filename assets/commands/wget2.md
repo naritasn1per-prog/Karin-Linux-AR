@@ -20,7 +20,7 @@ Next-generation recursive metalink/file/website downloader
 
 ```wget2 -r [https://example.com]```
 
-**Mirror a website**
+**مرآة موقع على شبكة الإنترنت**
 
 ```wget2 -m [https://example.com]```
 
@@ -46,7 +46,7 @@ Next-generation recursive metalink/file/website downloader
 > Save to specified output filename.
 
 **-c**, **--continue**
-> Resume a partially downloaded file.
+> استئناف ملف تم تنزيله جزئيًا.
 
 **-r**, **--recursive**
 > Recursive download.

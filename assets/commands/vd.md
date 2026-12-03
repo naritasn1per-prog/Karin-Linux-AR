@@ -154,7 +154,7 @@ Terminal-based data exploration spreadsheet
 > Open the Sheets sheet to switch between open sheets.
 
 **e**
-> Edit current cell.
+> حرّر الخلية الحالية.
 
 **U**/**R**
 > Undo/redo the last modification.

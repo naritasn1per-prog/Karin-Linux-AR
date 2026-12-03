@@ -40,7 +40,7 @@ The editor emphasized community packages and Git integration.
 > افتح في نافذة جديدة
 
 **-a**, **--add**
-> Add to current window
+> اضف الى النافذة الحالية
 
 **-w**, **--wait**
 > Wait for window to close
@@ -49,7 +49,7 @@ The editor emphasized community packages and Git integration.
 > Run in development mode
 
 **--safe**
-> Disable all packages
+> عطّل كل الحزم
 
 **--package** _name_
 > Run with package loaded

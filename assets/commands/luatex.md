@@ -31,7 +31,7 @@ extended TeX engine with embedded Lua scripting
 # PARAMETERS
 
 **--fmt** _format_
-> Format file to use.
+> تنسيق ملف إلى استخدام.
 
 **--output-format** _fmt_
 > pdf or dvi.

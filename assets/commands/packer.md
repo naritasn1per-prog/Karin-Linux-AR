@@ -20,7 +20,7 @@ HashiCorp's tool for creating machine images across multiple platforms
 
 ```packer fmt [template.pkr.hcl]```
 
-**Build with variables**
+**بناء مع المتغيرات**
 
 ```packer build -var "[key]=[value]" [template.pkr.hcl]```
 

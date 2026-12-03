@@ -45,10 +45,10 @@ analyzes PDF file structure
 > Select object by ID.
 
 **-t** _TYPE_
-> Filter by type.
+> تصفية حسب النوع.
 
 **-f**
-> Apply stream filters.
+> تطبيق تيار مرشحات.
 
 **-d** _FILE_
 > Dump stream to file.

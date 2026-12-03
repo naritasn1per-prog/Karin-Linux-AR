@@ -24,7 +24,7 @@ creates temporary disposable emails
 
 ```mailsy delete```
 
-**Get current address**
+**احصل على العنوان الحالي**
 
 ```mailsy me```
 
@@ -44,13 +44,13 @@ _COMMAND_
 > Check for new messages.
 
 **list**
-> List all messages.
+> قائمة بجميع الرسائل.
 
 **read** _ID_
 > Read specific message.
 
 **delete**
-> Delete email address.
+> حذف عنوان البريد الإلكتروني.
 
 **me**
 > اعرض العنوان الحالي.

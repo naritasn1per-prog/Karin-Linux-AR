@@ -12,7 +12,7 @@ pushes changes to Git remotes
 
 ```jj git push --bookmark [name]```
 
-**Push all bookmarks**
+**دفع جميع الإشارات المرجعية**
 
 ```jj git push --all```
 

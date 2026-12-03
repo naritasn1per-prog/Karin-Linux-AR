@@ -16,7 +16,7 @@ read, write, and edit meta information in files
 
 ```exiftool [/path/to/directory]```
 
-**Remove all metadata**
+**إزالة جميع البيانات الوصفية**
 
 ```exiftool -all= [image.jpg]```
 

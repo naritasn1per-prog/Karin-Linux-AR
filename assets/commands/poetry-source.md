@@ -4,7 +4,7 @@ Manage package repository sources
 
 # TLDR
 
-**Add package source**
+**إضافة مصدر الحزمة**
 
 ```poetry source add [name] [url]```
 

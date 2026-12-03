@@ -4,7 +4,7 @@ creates and uses PAR2 files for data recovery
 
 # TLDR
 
-**Create recovery files**
+**إنشاء ملفات الاسترداد**
 
 ```par2 create [backup.par2] [files]```
 

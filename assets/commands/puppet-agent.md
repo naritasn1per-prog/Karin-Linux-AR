@@ -4,7 +4,7 @@ Apply configuration from Puppet server
 
 # TLDR
 
-**Run agent once**
+**تشغيل وكيل مرة واحدة**
 
 ```puppet agent --test```
 

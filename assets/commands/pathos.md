@@ -36,7 +36,7 @@ The tool is designed to clean up PATH variables that accumulate in shell resourc
 > Delete the directory at the cursor position.
 
 **S**
-> Save all changes.
+> حفظ جميع التغييرات.
 
 **q**
 > Quit without saving.

@@ -32,7 +32,7 @@ declarative development environments with Nix
 
 ```devenv update```
 
-**Run project tests**
+**تشغيل اختبارات المشروع**
 
 ```devenv test```
 

@@ -16,7 +16,7 @@ dynamic linker/loader
 
 ```LD_DEBUG=libs [program]```
 
-**Show search paths**
+**اعرض مسارات البحث**
 
 ```ldconfig -p```
 

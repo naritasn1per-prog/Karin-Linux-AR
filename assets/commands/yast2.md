@@ -12,7 +12,7 @@ SUSE system configuration tool
 
 ```sudo yast2 --ncurses```
 
-**Open specific module**
+**افتح وحدة محددة**
 
 ```sudo yast2 [sw_single]```
 

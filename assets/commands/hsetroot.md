@@ -24,7 +24,7 @@ sets the X11 root window background
 
 ```hsetroot -add "[#1a1b26]" -add "[#24283b]" -gradient [0]```
 
-**Set with cover mode**
+**تعيين مع وضع الغطاء**
 
 ```hsetroot -cover [wallpaper.jpg]```
 

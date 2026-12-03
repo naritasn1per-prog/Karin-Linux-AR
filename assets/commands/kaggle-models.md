@@ -20,7 +20,7 @@ manages Kaggle machine learning models from the command line
 
 ```kaggle models init -p [path]```
 
-**Create a new model**
+**إنشاء نموذج جديد**
 
 ```kaggle models create -p [path]```
 

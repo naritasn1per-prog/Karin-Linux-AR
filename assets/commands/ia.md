@@ -91,7 +91,7 @@ _COMMAND_
 > Manage flags on items.
 
 **simplelists** (sl)
-> Manage simple lists.
+> إدارة القوائم البسيطة.
 
 **account** (ac)
 > Manage an archive.org account (requires admin privileges).

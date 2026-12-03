@@ -12,7 +12,7 @@ edge browser for Linux
 
 ```microsoft-edge [https://example.com]```
 
-**Open in private mode**
+**افتح في الوضع الخاص**
 
 ```microsoft-edge --inprivate```
 

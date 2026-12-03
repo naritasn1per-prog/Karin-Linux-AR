@@ -8,11 +8,11 @@ runs the "start" script defined in package
 
 ```npm start```
 
-**Start with arguments**
+**ابدأ مع الحجج**
 
 ```npm start -- [args]```
 
-**Start in silent mode**
+**ابدأ في الوضع الصامت**
 
 ```npm start --silent```
 

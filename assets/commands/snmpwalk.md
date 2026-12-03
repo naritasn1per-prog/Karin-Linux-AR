@@ -24,7 +24,7 @@ Walk SNMP MIB trees retrieving all values
 
 ```snmpwalk -v2c -c [public] [host] system```
 
-**Output values only**
+**قيم المخرجات فقط**
 
 ```snmpwalk -Oqv -v2c -c [public] [host] [oid]```
 

@@ -106,7 +106,7 @@ controls a running PulseAudio sound server from the command line
 > Load a PulseAudio module
 
 **unload-module** _INDEX|NAME_
-> Unload a module
+> تفريغ وحدة نمطية
 
 **set-card-profile** _CARD_ _PROFILE_
 > Change sound card profile

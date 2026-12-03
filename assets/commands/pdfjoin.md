@@ -12,7 +12,7 @@ joins PDF files
 
 ```pdfjoin -o [output.pdf] [file1.pdf] [file2.pdf]```
 
-**Join specific pages**
+**انضم إلى صفحات محددة**
 
 ```pdfjoin [file.pdf] [1-5] [file2.pdf] [2,4,6]```
 

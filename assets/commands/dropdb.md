@@ -4,7 +4,7 @@ remove a PostgreSQL database
 
 # TLDR
 
-**Drop a database**
+**إسقاط قاعدة بيانات**
 
 ```dropdb [database_name]```
 

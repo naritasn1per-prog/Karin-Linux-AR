@@ -16,7 +16,7 @@ ethereum development environment
 
 ```npx hardhat test```
 
-**Start local node**
+**ابدأ العقدة المحلية**
 
 ```npx hardhat node```
 

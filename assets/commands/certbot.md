@@ -57,7 +57,7 @@ Certificates are valid for 90 days. The renew command should be run regularly (t
 > Revoke a certificate
 
 **delete**
-> Delete a certificate
+> احذف شهادة
 
 **certificates**
 > List installed certificates
@@ -74,10 +74,10 @@ Certificates are valid for 90 days. The renew command should be run regularly (t
 > Use nginx plugin
 
 **--apache**
-> Use apache plugin
+> استخدم ملحق أباتشي
 
 **--dry-run**
-> Test without saving
+> اختبار دون حفظ
 
 **--standalone**
 > Use built-in web server for validation

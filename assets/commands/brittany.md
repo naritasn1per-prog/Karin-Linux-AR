@@ -56,7 +56,7 @@ The formatter uses ghc-exactprint as the parser, supporting full GHC Haskell inc
 > استخدم ملف تكوين محدد
 
 **--no-user-config**
-> Ignore user configuration file
+> تجاهل ملف تكوين المستخدم
 
 # CONFIGURATION
 

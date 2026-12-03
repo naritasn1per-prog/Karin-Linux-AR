@@ -59,10 +59,10 @@ Jobs can be commands, scripts, or interactive sessions. The scheduler matches jo
 > Run interactively
 
 **-o, --output** _file_
-> Standard output file
+> ملف الإخراج القياسي
 
 **-e, --error** _file_
-> Standard error file
+> ملف خطأ قياسي
 
 **-R** _resource_
 > Resource requirements string

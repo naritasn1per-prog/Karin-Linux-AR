@@ -8,7 +8,7 @@ builds raster overview pyramids
 
 ```gdaladdo [image.tif]```
 
-**Build specific levels**
+**بناء مستويات محددة**
 
 ```gdaladdo [image.tif] [2] [4] [8] [16]```
 

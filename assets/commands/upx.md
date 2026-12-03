@@ -68,7 +68,7 @@ Ultimate Packer for eXecutables
 > List compression info.
 
 **-k**
-> Keep backup file.
+> احتفظ بملف النسخ الاحتياطي.
 
 **-o** _FILE_
 > يرسل المخرجات إلى ملف.

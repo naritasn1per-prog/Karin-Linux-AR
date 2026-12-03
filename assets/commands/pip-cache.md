@@ -4,7 +4,7 @@ Inspect and manage pip's wheel cache
 
 # TLDR
 
-**Show cache directory**
+**اعرض دليل ذاكرة التخزين المؤقت**
 
 ```pip cache dir```
 

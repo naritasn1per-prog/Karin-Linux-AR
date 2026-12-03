@@ -54,7 +54,7 @@ AWS ECS terminal dashboard (like k9s for ECS)
 > يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-l**, **--log-file** _FILE_
-> Custom log file path.
+> مسار ملف سجل مخصص.
 
 **-j**, **--json**
 > Output logs in JSON format.

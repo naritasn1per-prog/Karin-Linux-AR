@@ -4,11 +4,11 @@ local ad blocker that works by modifying /etc/hosts
 
 # TLDR
 
-**Enable ad blocking**
+**تمكين حجب الإعلانات**
 
 ```sudo maza start```
 
-**Disable ad blocking**
+**عطّل حجب الإعلانات**
 
 ```sudo maza stop```
 

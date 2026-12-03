@@ -73,7 +73,7 @@ Delete the **downloaded archives**
 > يزيل الحزم
 
 **purge _packages_**
-> Remove packages and their configuration files
+> إزالة الحزم وملفات التكوين الخاصة بهم
 
 **update**
 > Update package list from repositories
@@ -111,7 +111,7 @@ Delete the **downloaded archives**
 > Download packages without installing
 
 **--no-install-recommends**
-> Do not install recommended packages
+> لا تقم بتثبيت الحزم الموصى بها
 
 **--install-suggests**
 > Also install suggested packages

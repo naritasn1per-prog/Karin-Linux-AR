@@ -68,7 +68,7 @@ Validate WebAssembly binary files
 > Enable extended constant expressions.
 
 **--enable-all**
-> Enable all features.
+> تمكين جميع الميزات.
 
 **--disable-mutable-globals**
 > Disable import/export mutable globals.

@@ -20,7 +20,7 @@ XMLStarlet command-line XML toolkit
 
 ```xml tr [transform.xsl] [file.xml]```
 
-**Edit in place**
+**حرر في المكان**
 
 ```xml ed -u "[//node]" -v "[value]" [file.xml]```
 

@@ -65,7 +65,7 @@ Private certificate authority server
 > Request a new certificate.
 
 **renew** _crt_ _key_
-> Renew a certificate.
+> تجديد شهادة.
 
 **revoke** [_serial_|_crt_]
 > Revoke a certificate.

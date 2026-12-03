@@ -27,7 +27,7 @@ AI-powered image upscaling with GPU acceleration
 # PARAMETERS
 
 **-i** _path_
-> Input image file.
+> ملف صورة الإدخال.
 
 **-o** _path_
 > إخراج صورة ملفّ.

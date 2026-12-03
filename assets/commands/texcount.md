@@ -50,7 +50,7 @@ Count words in LaTeX documents
 > يعرض مخرجات مفصّلة.
 
 **-inc**
-> Include input files.
+> تضمين ملفات الإدخال.
 
 # DESCRIPTION
 

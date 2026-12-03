@@ -28,7 +28,7 @@ MongoDB database server daemon
 
 ```mongod --config [/etc/mongod.conf]```
 
-**Run as replica set**
+**تشغيل كمجموعة طبق الاصل**
 
 ```mongod --replSet [rs0]```
 
@@ -120,7 +120,7 @@ MongoDB database server daemon
 > Cleanly terminate the running **mongod**. Requires **--dbpath**. Linux only.
 
 **--quiet**
-> Limit log output.
+> حدّي من مخرجات السجل.
 
 **-v**, **--verbose**
 > Increase verbosity. Repeat for more, up to **-vvvvv**.

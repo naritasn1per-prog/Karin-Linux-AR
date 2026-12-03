@@ -45,13 +45,13 @@ View Slurm job queue status
 > Filter by job state (pending, running, etc.)
 
 **-l, --long**
-> Long output format
+> تنسيق المخرجات طويل
 
 **-o, --format _format_**
 > تخصيص تنسيق المخرجات
 
 **-S, --sort _field_**
-> Sort output by field
+> فرز الإخراج حسب الحقل
 
 # DESCRIPTION
 

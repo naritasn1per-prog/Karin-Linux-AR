@@ -8,7 +8,7 @@ Modify index entries for tracked files
 
 ```git update-index --assume-unchanged [file]```
 
-**Mark file as changed**
+**علّم الملف كما تم تغييره**
 
 ```git update-index --no-assume-unchanged [file]```
 
@@ -20,7 +20,7 @@ Modify index entries for tracked files
 
 ```git update-index --refresh```
 
-**Add file to index**
+**إضافة ملف إلى الفهرس**
 
 ```git update-index --add [file]```
 
@@ -51,7 +51,7 @@ Modify index entries for tracked files
 > Clear skip-worktree.
 
 **--add**
-> Add file to index.
+> أضف ملف إلى الفهرس.
 
 **--remove**
 > Remove file from index.

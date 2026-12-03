@@ -8,7 +8,7 @@ SonarQube static code analysis scanner
 
 ```sonar-scanner```
 
-**With project key**
+**مع مفتاح المشروع**
 
 ```sonar-scanner -Dsonar.projectKey=[myproject]```
 

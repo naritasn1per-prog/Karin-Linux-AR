@@ -93,7 +93,7 @@ The tool is officially maintained by Microsoft and replaces the deprecated Azure
 > Queue service only
 
 **azurite-table**
-> Table service only
+> خدمة الطاولة فقط
 
 # CONNECTION STRINGS
 

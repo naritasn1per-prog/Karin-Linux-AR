@@ -34,13 +34,13 @@ creates Kubernetes resources from files or command-line input
 > Create from file or URL.
 
 **namespace** _name_
-> Create a namespace.
+> إنشاء مساحة اسم.
 
 **deployment** _name_
 > Create a deployment.
 
 **secret** _type_ _name_
-> Create a secret.
+> خلق سر.
 
 **configmap** _name_
 > Create a configmap.

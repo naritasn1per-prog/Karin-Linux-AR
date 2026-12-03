@@ -77,7 +77,7 @@ The term **snapshot** was used until version 1.6.0; starting with 1.6.0 the proj
 > يطبع الإصدار.
 
 **--license**
-> Print the license.
+> طباعة الرخصة.
 
 **--diagnostics**
 > Print diagnostic information for bug reports.

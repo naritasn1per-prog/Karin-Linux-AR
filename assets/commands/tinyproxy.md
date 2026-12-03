@@ -65,7 +65,7 @@ Signals can control the running daemon: SIGHUP triggers garbage collection on co
 > Main configuration file specifying listening port, allowed clients, log settings, upstream proxies, filtering rules, and access control lists.
 
 **-c** _file_
-> Use an alternate configuration file at runtime.
+> استخدم ملف تكوين بديل في وقت التشغيل.
 
 # CAVEATS
 

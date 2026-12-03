@@ -64,7 +64,7 @@ ethtool works directly with network device drivers, exposing hardware-specific c
 > Set link speed in Mbps
 
 **duplex** _half|full_
-> Set duplex mode
+> ضبط وضع الدوبلكس
 
 **autoneg** _on|off_
 > Enable/disable auto-negotiation

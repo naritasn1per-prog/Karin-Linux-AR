@@ -28,7 +28,7 @@ Shell loop with conditional execution
 
 ```[command] | while IFS= read -r line; do echo "$line"; done```
 
-**Loop with break**
+**حلقة مع كسر**
 
 ```while true; do if [condition]; then break; fi; done```
 

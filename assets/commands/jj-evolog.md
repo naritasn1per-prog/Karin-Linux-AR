@@ -4,7 +4,7 @@ shows the evolution history of a change
 
 # TLDR
 
-**Show evolution log**
+**اعرض سجل التطور**
 
 ```jj evolog```
 

@@ -68,10 +68,10 @@ Launch MOC in a **specific directory**
 > Toggle between play and pause states
 
 **-f, --next**
-> Play next song
+> تشغيل الأغنية التالية
 
 **-r, --previous**
-> Play previous song
+> تشغيل الأغنية السابقة
 
 **-q, --enqueue**
 > Add files to queue without starting interface
@@ -80,7 +80,7 @@ Launch MOC in a **specific directory**
 > Append files, directories, or playlists
 
 **-c, --clear**
-> Clear the playlist
+> امسح قائمة التشغيل
 
 **-k _N_, --seek _N_**
 > Seek forward/backward by N seconds (use +/- prefix)

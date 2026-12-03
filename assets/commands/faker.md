@@ -4,11 +4,11 @@ localized fake data generation library CLI
 
 # TLDR
 
-**Generate fake name**
+**توليد اسم مزيف**
 
 ```faker name```
 
-**Generate fake email**
+**توليد بريد إلكتروني مزيف**
 
 ```faker email```
 

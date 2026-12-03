@@ -16,7 +16,7 @@ Perform pixel arithmetic on PNM images
 
 ```pnmarith -multiply [image1.pnm] [image2.pnm] > [result.pnm]```
 
-**Take minimum values**
+**خذ القيم الدنيا**
 
 ```pnmarith -minimum [image1.pnm] [image2.pnm] > [result.pnm]```
 

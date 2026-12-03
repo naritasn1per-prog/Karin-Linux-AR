@@ -4,7 +4,7 @@ Versatile NTP time synchronization suite
 
 # TLDR
 
-**Check synchronization status**
+**تحقق من حالة التزامن**
 
 ```chronyc tracking```
 

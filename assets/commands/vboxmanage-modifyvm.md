@@ -93,7 +93,7 @@ Configure VirtualBox VM settings
 > MAC address of the adapter.
 
 **--cable-connected**_N_=**on**|**off**
-> Virtual cable state.
+> دولة الكابل الظاهري.
 
 **--clipboard-mode**=**disabled**|**hosttoguest**|**guesttohost**|**bidirectional**
 > Clipboard sharing. Requires Guest Additions.

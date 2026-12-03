@@ -46,7 +46,7 @@ Securely erase disks with multi-pass methods
 > Print the version number
 
 **-h**, **--help**
-> Print a help summary
+> طباعة ملخص مساعدة
 
 **-v**, **--verbose**
 > Log more messages (debugging)

@@ -46,7 +46,7 @@ Count lines, words, and bytes in files
 > Print line count
 
 **-w**, **--words**
-> Print word count
+> طباعة عدد الكلمات
 
 **-c**, **--bytes**
 > Print byte count

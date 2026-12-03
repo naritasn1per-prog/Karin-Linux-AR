@@ -145,7 +145,7 @@ AI-powered agentic coding CLI from Augment Code
 > يعرض معلومات المساعدة.
 
 **--version**
-> Display the installed version.
+> عرض النسخة المثبتة.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ free, open-source office productivity suite including word processor
 
 # TLDR
 
-**Open a document**
+**افتح مستند**
 
 ```libreoffice [path/to/document]```
 

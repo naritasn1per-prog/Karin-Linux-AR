@@ -16,7 +16,7 @@ Simplified curl wrapper for downloading
 
 ```wcurl -c [url]```
 
-**With output name**
+**مع اسم الإخراج**
 
 ```wcurl -o [filename] [url]```
 

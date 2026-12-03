@@ -12,7 +12,7 @@ python workflow engine for building complex pipelines of batch jobs
 
 ```luigi --module [mymodule] [MyTask] --[param]=[value]```
 
-**Run local scheduler**
+**تشغيل جدولة محلية**
 
 ```luigid```
 

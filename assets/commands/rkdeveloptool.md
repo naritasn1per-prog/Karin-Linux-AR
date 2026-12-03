@@ -44,7 +44,7 @@ Flash firmware to Rockchip devices via USB
 > Write image at offset.
 
 **rl** _OFFSET SIZE FILE_
-> Read to file.
+> قراءة إلى ملف.
 
 **rfi**
 > Read flash info.

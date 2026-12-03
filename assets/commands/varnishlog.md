@@ -12,7 +12,7 @@ Display Varnish HTTP request logs
 
 ```varnishlog -i [ReqURL]```
 
-**Filter by query**
+**تصفية حسب الاستعلام**
 
 ```varnishlog -q "[RespStatus == 500]"```
 

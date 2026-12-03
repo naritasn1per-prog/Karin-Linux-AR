@@ -8,7 +8,7 @@ Display GIF images and animations in an X11 window
 
 ```gifview [image.gif]```
 
-**View with animation**
+**عرض مع الرسوم المتحركة**
 
 ```gifview -a [image.gif]```
 

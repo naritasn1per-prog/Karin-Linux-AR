@@ -8,7 +8,7 @@ Open-source machine emulator and virtualizer
 
 ```qemu-system-x86_64 -hda [disk.img]```
 
-**Run with memory**
+**تشغيل مع الذاكرة**
 
 ```qemu-system-x86_64 -m [2048] -hda [disk.img]```
 

@@ -20,7 +20,7 @@ Manage Azure resource locks
 
 ```az lock show --name [MyLock] --resource-group [MyResourceGroup]```
 
-**Delete a lock**
+**احذف قفل**
 
 ```az lock delete --name [MyLock] --resource-group [MyResourceGroup]```
 
@@ -35,7 +35,7 @@ Manage Azure resource locks
 # SUBCOMMANDS
 
 **create**
-> Create a lock.
+> إنشاء قفل.
 
 **delete**
 > Delete a lock.

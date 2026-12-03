@@ -16,7 +16,7 @@ Suite of command-line CSV processing tools
 
 ```csvcut -c [col1,col2] [data.csv]```
 
-**Sort by a column**
+**رتّب حسب عمود**
 
 ```csvsort -c [column] [data.csv]```
 

@@ -4,7 +4,7 @@ sets or resets simulated GPS location on iOS devices
 
 # TLDR
 
-**Set device location**
+**تعيين موقع الجهاز**
 
 ```idevicesetlocation -- [latitude] [longitude]```
 

@@ -77,7 +77,7 @@ The tool is designed for security research, penetration testing, and network ana
 > Network reconnaissance
 
 **net.probe**
-> Active host discovery
+> اكتشاف المضيف النشط
 
 **arp.spoof**
 > ARP spoofing attacks

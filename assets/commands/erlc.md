@@ -68,7 +68,7 @@ The compiler supports various options for optimization, debugging, and include p
 > يعرض مخرجات مفصّلة.
 
 **-pa** _path_
-> Add code path.
+> أضف مسار الكود.
 
 # CAVEATS
 

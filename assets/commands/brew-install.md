@@ -4,7 +4,7 @@ Install packages via Homebrew
 
 # TLDR
 
-**Install a formula**
+**تثبيت صيغة**
 
 ```brew install [formula]```
 

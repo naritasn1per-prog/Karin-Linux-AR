@@ -86,7 +86,7 @@ Display directory contents in tree format
 > Print username
 
 **-g**
-> Print group name
+> اطبع اسم المجموعة
 
 **-I** _pattern_
 > يستبعد الملفات المطابقة للنمط

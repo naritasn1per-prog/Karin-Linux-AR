@@ -4,7 +4,7 @@ development server with live reload
 
 # TLDR
 
-**Start server in current directory**
+**خادم ابدأ في المجلد الحالي**
 
 ```live-server```
 
@@ -24,7 +24,7 @@ development server with live reload
 
 ```live-server --watch=[src/,public/]```
 
-**Disable browser open**
+**عطّل المتصفّح مفتوح**
 
 ```live-server --no-browser```
 

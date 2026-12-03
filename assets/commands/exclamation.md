@@ -79,7 +79,7 @@ Words are numbered from **0**, and are separated from the event by a colon. The 
 > The first argument. Same as **:1**.
 
 **:$**
-> The last argument.
+> الحجة الأخيرة.
 
 **:%**
 > The word matched by the most recent **?string?** search.

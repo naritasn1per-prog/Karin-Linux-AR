@@ -49,7 +49,7 @@ _DIRECTORY_
 > Create bare repository.
 
 **--mirror**
-> Create mirror clone.
+> خلق مرآة استنساخ.
 
 **--single-branch**
 > Clone only one branch.

@@ -8,7 +8,7 @@ human-friendly alternative to cut and awk
 
 ```echo "one two three" | choose 0```
 
-**Select third field**
+**اختر الحقل الثالث**
 
 ```echo "a b c d e" | choose 2```
 

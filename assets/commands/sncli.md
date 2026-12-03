@@ -24,7 +24,7 @@ Terminal client for Simplenote
 
 ```sncli -t "[My Note Title]" create```
 
-**Edit a note by key**
+**تحرير ملاحظة بواسطة مفتاح**
 
 ```sncli -k [note_key] edit```
 

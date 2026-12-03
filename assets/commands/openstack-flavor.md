@@ -50,7 +50,7 @@ manages instance flavors in OpenStack
 > List flavors (public only by default).
 
 **show** _flavor_
-> Show flavor details.
+> اعرض تفاصيل النكهة.
 
 **create** _name_
 > Create flavor.

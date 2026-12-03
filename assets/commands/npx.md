@@ -4,7 +4,7 @@ executes npm packages
 
 # TLDR
 
-**Run package command**
+**تشغيل أمر الحزمة**
 
 ```npx [package-name]```
 
@@ -48,7 +48,7 @@ _ARGS_
 > Don't install missing.
 
 **-p** _PKG_
-> Package to install.
+> حزمة لتثبيت.
 
 **-c** _CMD_
 > Command to run.

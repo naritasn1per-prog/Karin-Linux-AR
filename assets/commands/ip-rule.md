@@ -43,13 +43,13 @@ Add rule based on **destination** address
 # PARAMETERS
 
 **add** [_selector_] [_action_]
-> Add a new rule
+> إضافة قاعدة جديدة
 
 **delete** [_selector_]
 > Remove a rule
 
 **flush**
-> Delete all rules
+> احذف كل القواعد
 
 **save**
 > Output rules to stdout (for backup)

@@ -34,10 +34,10 @@ List files in index and working tree
 > Show staged files (default).
 
 **--modified**, **-m**
-> Show modified files.
+> اعرض الملفات المعدلة.
 
 **--deleted**, **-d**
-> Show deleted files.
+> اعرض الملفات المحذوفة.
 
 **--others**, **-o**
 > Show untracked files.

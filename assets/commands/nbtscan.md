@@ -20,7 +20,7 @@ scans networks for NetBIOS name information
 
 ```nbtscan -h [192.168.1.0/24]```
 
-**Show all names**
+**عرض جميع الأسماء**
 
 ```nbtscan -f [192.168.1.0/24]```
 

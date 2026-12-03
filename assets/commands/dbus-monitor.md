@@ -12,7 +12,7 @@ D-Bus message bus monitoring and debugging tool
 
 ```dbus-monitor --system```
 
-**Filter by interface**
+**تصفية حسب الواجهة**
 
 ```dbus-monitor "interface='[org.freedesktop.Notifications]'"```
 

@@ -24,7 +24,7 @@ Run Postman collections from the command line
 
 ```newman run [collection.json] -n [10]```
 
-**Run with data file**
+**تشغيل مع ملف البيانات**
 
 ```newman run [collection.json] -d [data.csv]```
 

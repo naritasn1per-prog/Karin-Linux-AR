@@ -8,7 +8,7 @@ Terminal-based ncurses Sudoku game (nudoku)
 
 ```nudoku```
 
-**Start with a specific difficulty**
+**ابدأ بصعوبة محددة**
 
 ```nudoku -d [hard]```
 
@@ -38,7 +38,7 @@ Terminal-based ncurses Sudoku game (nudoku)
 > Set difficulty level (easy, normal, hard)
 
 **-c**
-> Do not use colors
+> لا تستخدم الألوان
 
 **-r**
 > استئناف آخر لعبة المحفوظة
@@ -76,10 +76,10 @@ Terminal-based ncurses Sudoku game (nudoku)
 > Enter a number in current cell
 
 **x**, **Delete** or **Backspace**
-> Clear current cell
+> امسح الخلية الحالية
 
 **c**
-> Check the solution
+> تحقق من الحل
 
 **H**
 > Get a hint
@@ -91,10 +91,10 @@ Terminal-based ncurses Sudoku game (nudoku)
 > Undo previous action
 
 **G**
-> Save the game
+> حفظ اللعبة
 
 **N**
-> Start a new puzzle
+> ابدأ لغز جديد
 
 **S**
 > Solve the puzzle

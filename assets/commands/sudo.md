@@ -8,7 +8,7 @@ Execute commands with elevated privileges
 
 ```sudo [command]```
 
-**Run a command as another user**
+**تشغيل أمر كمستخدم آخر**
 
 ```sudo -u [username] [command]```
 
@@ -16,7 +16,7 @@ Execute commands with elevated privileges
 
 ```sudo -i```
 
-**Start a shell as another user**
+**ابدأ صدفة كمستخدم آخر**
 
 ```sudo -u [username] -s```
 

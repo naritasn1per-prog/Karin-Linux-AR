@@ -8,7 +8,7 @@ Generate memorable XKCD-style passphrases
 
 ```xkcdpass```
 
-**Generate with specific word count**
+**توليد مع عدد الكلمات محددة**
 
 ```xkcdpass -n [6]```
 
@@ -39,7 +39,7 @@ Generate memorable XKCD-style passphrases
 # PARAMETERS
 
 **-n** _COUNT_
-> Number of words.
+> عدد الكلمات.
 
 **-d** _DELIM_
 > Delimiter between words.
@@ -54,7 +54,7 @@ Generate memorable XKCD-style passphrases
 > الحد الأدنى لطول الكلمة.
 
 **--max** _N_
-> Maximum word length.
+> الحد الأقصى لطول الكلمة.
 
 **--valid-chars** _CHARS_
 > Valid characters regex.

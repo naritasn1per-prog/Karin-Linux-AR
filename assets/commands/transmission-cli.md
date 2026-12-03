@@ -4,7 +4,7 @@ Command-line BitTorrent downloader
 
 # TLDR
 
-**Download a torrent**
+**تحميل سيل**
 
 ```transmission-cli [path/to/file.torrent]```
 

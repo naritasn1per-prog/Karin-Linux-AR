@@ -24,7 +24,7 @@ Node.js process daemon and monitor
 
 ```forever restart [app.js]```
 
-**Start with log files**
+**ابدأ بملفات السجل**
 
 ```forever start -l [forever.log] -o [out.log] -e [err.log] [app.js]```
 

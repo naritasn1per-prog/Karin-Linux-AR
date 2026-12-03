@@ -45,7 +45,7 @@ Opinionated code formatter for Snakemake workflow files
 > Show changes.
 
 **-l**, **--line-length** _N_
-> Max line length.
+> ماكس طول الخط.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

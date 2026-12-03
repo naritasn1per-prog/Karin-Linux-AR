@@ -90,7 +90,7 @@ Matches are peer-to-peer over the iroh networking library, with no central game 
 > Pick up items.
 
 **h** / **m**
-> Use a medkit.
+> استخدمي ميدكيت.
 
 **t**
 > Throw a grenade.

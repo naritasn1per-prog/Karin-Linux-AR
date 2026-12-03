@@ -12,7 +12,7 @@ Linux kernel manager and activity monitor
 
 ```kmon -t [ms]```
 
-**Set the main color**
+**اضبط اللون الرئيسي**
 
 ```kmon -c [color]```
 

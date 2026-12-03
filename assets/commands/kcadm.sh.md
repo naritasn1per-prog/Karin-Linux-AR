@@ -24,7 +24,7 @@ Log in with a **service account** client secret
 
 ```kcadm.sh get users -r [realm] -q username=[user] --fields id,username,email```
 
-**Update a user**
+**تحديث المستخدم**
 
 ```kcadm.sh update users/[id] -r [realm] -s email=[email]```
 
@@ -59,7 +59,7 @@ Log in with a **service account** client secret
 > Get one or more resources.
 
 **update** _ENDPOINT_
-> Update a resource.
+> تحديث مورد.
 
 **delete** _ENDPOINT_
 > حذف مورد.

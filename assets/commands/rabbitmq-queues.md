@@ -27,7 +27,7 @@ Inspect and manage RabbitMQ queues
 # PARAMETERS
 
 **list**
-> List all queues.
+> قائمة بجميع الطوابير.
 
 **info** _queue_
 > Show queue information.

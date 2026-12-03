@@ -12,11 +12,11 @@ Search bzip2 files for fixed string patterns
 
 ```bzfgrep -i "[string]" [path/to/file.bz2]```
 
-**Print line numbers with matches**
+**طباعة أرقام الأسطر مع المباريات**
 
 ```bzfgrep -n "[string]" [path/to/file.bz2]```
 
-**Search multiple compressed files**
+**بحث في ملفات مضغوطة متعددة**
 
 ```bzfgrep "[string]" [file1.bz2] [file2.bz2]```
 

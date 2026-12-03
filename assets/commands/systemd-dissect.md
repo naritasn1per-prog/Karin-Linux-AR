@@ -50,10 +50,10 @@ Inspect and mount disk images
 > Detach image from loopback device
 
 **-x, --copy-from**
-> Copy files from image
+> نسخ الملفات من الصورة
 
 **-a, --copy-to**
-> Copy files to image
+> نسخ الملفات إلى صورة
 
 **--root-hash _hash_**
 > Specify dm-verity root hash

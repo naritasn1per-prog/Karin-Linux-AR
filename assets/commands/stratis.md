@@ -54,7 +54,7 @@ Managed pool-based Linux storage
 > Remove a pool (requires no filesystems)
 
 **pool rename** _old_ _new_
-> Rename a pool
+> إعادة تسمية بركة
 
 **pool stop** **--name** _pool_
 > Tear down the storage stack but keep all metadata

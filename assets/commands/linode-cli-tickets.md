@@ -16,7 +16,7 @@ manages Linode support tickets
 
 ```linode-cli tickets create --summary "[Issue summary]" --description "[Details]"```
 
-**Reply to ticket**
+**الرد على التذكرة**
 
 ```linode-cli tickets reply [ticket_id] --description "[Reply text]"```
 
@@ -30,13 +30,13 @@ manages Linode support tickets
 > List support tickets.
 
 **view** _id_
-> View ticket details.
+> عرض تفاصيل التذكرة.
 
 **create**
 > Create support ticket.
 
 **reply** _id_
-> Reply to ticket.
+> الرد على التذكرة.
 
 **--summary** _text_
 > Ticket summary.

@@ -61,7 +61,7 @@ JavaScript toolchain version manager
 > Run tool.
 
 **which** _TOOL_
-> Show tool path.
+> أظهر مسار الأداة.
 
 **setup**
 > Configure shell.

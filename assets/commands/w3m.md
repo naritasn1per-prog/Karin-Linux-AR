@@ -66,7 +66,7 @@ w3m handles both HTTP and HTTPS, supports basic authentication, and can work wit
 > Monochrome mode.
 
 **-B**
-> Open bookmark file.
+> افتح ملف الإشارة المرجعية.
 
 **-m**
 > Use mouse in certain terminals.

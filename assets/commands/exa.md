@@ -61,7 +61,7 @@ _FILES_
 > فرز حسب الحقل.
 
 **-h**, **--header**
-> Show header row.
+> اعرض صف ترويسة.
 
 **--icons**
 > Show file icons.

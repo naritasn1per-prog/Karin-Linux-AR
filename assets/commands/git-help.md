@@ -8,11 +8,11 @@ Display documentation for Git commands
 
 ```git help [commit]```
 
-**Open in web browser**
+**افتح في متصفح الويب**
 
 ```git help --web [rebase]```
 
-**Show all commands**
+**أظهر كل الأوامر**
 
 ```git help --all```
 

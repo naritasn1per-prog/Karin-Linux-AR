@@ -4,11 +4,11 @@ stop printer from processing jobs
 
 # TLDR
 
-**Disable a printer**
+**عطّل طابعة**
 
 ```cupsdisable [printer_name]```
 
-**Disable with reason**
+**تعطيل مع سبب**
 
 ```cupsdisable -r "[maintenance]" [printer_name]```
 

@@ -47,7 +47,7 @@ console font and character map loader
 > Select font height (1 to 31) when loading a codepage file or a default font.
 
 **-d**, **--default-font**
-> Load default font.
+> تحميل الخط الافتراضي.
 
 **-M**, **--old-acm** _file_
 > Save the previous ACM to a file.

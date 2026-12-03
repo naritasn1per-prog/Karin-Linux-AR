@@ -24,11 +24,11 @@ Text-based console interface for the Deluge BitTorrent client
 
 ```deluge-console "resume [torrent_id]"```
 
-**Remove a torrent**
+**إزالة سيل**
 
 ```deluge-console "rm [torrent_id]"```
 
-**Show torrent details**
+**اعرض تفاصيل التورنت**
 
 ```deluge-console "info -v [torrent_id]"```
 

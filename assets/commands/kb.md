@@ -20,7 +20,7 @@ Minimalist command line knowledge base manager
 
 ```kb grep "[pattern]"```
 
-**View a specific note**
+**عرض ملاحظة محددة**
 
 ```kb view "[title]"```
 
@@ -28,7 +28,7 @@ Minimalist command line knowledge base manager
 
 ```kb edit "[title]"```
 
-**Delete a note**
+**احذف ملاحظة**
 
 ```kb delete "[title]"```
 

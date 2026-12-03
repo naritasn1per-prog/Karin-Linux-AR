@@ -24,7 +24,7 @@ Search GitHub for repositories, code, issues, and more
 
 ```gh search commits [query]```
 
-**Search with filters**
+**البحث مع الفلاتر**
 
 ```gh search repos [query] --language [python] --stars "[>100]"```
 

@@ -39,7 +39,7 @@ Daemonless container engine for OCI containers
 # PARAMETERS
 
 **run**
-> Run a container.
+> تشغيل حاوية.
 
 **ps**
 > List containers.

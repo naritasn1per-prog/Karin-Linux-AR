@@ -8,7 +8,7 @@ list available logs in Cloud Logging
 
 ```gcloud logging logs list```
 
-**List with limit**
+**قائمة مع الحد**
 
 ```gcloud logging logs list --limit [10]```
 

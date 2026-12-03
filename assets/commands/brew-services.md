@@ -24,7 +24,7 @@ Manage background services for Homebrew packages
 
 ```brew services run [postgresql]```
 
-**Stop all services**
+**أوقف جميع الخدمات**
 
 ```brew services stop --all```
 

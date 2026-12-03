@@ -12,7 +12,7 @@ detect secrets accidentally committed to repositories
 
 ```detect-secrets scan > [.secrets.baseline]```
 
-**Audit baseline file**
+**ملف خط الأساس لمراجعة الحسابات**
 
 ```detect-secrets audit [.secrets.baseline]```
 

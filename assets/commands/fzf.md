@@ -8,7 +8,7 @@ general-purpose command-line fuzzy finder
 
 ```find . -type f | fzf```
 
-**Select with preview**
+**حدد مع المعاينة**
 
 ```fzf --preview 'cat {}'```
 

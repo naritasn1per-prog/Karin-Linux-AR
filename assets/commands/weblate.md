@@ -28,7 +28,7 @@ Weblate translation management client
 
 ```wlc push [project/component]```
 
-**Show component stats**
+**اعرض احصائيات المكوّن**
 
 ```wlc stats [project/component]```
 

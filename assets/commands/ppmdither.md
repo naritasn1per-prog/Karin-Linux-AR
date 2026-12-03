@@ -26,13 +26,13 @@ _FILE_
 > ملف PPM للإدخال.
 
 **-red** _N_
-> Red channel levels.
+> مستويات القناة الحمراء.
 
 **-green** _N_
 > Green channel levels.
 
 **-blue** _N_
-> Blue channel levels.
+> مستويات القناة الزرقاء.
 
 **-fs**
 > Floyd-Steinberg dithering.

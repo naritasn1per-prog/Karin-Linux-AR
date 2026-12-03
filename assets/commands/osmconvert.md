@@ -16,7 +16,7 @@ converts and filters OpenStreetMap data files
 
 ```osmconvert [input.pbf] -b=[lon1,lat1,lon2,lat2] -o=[output.pbf]```
 
-**Filter by polygon**
+**تصفية حسب المضلع**
 
 ```osmconvert [input.pbf] -B=[polygon.poly] -o=[output.pbf]```
 

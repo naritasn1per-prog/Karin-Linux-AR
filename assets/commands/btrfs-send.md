@@ -8,7 +8,7 @@ Generate a stream of btrfs subvolume changes for backup and replication
 
 ```btrfs send [/path/to/snapshot]```
 
-**Send to a file**
+**أرسل إلى ملف**
 
 ```btrfs send [/path/to/snapshot] -f [backup.send]```
 

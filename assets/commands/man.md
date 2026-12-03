@@ -35,19 +35,19 @@ displays manual pages
 # PARAMETERS
 
 _PAGE_
-> Manual page name.
+> اسم الصفحة اليدوي.
 
 _SECTION_
 > Section number (1-9).
 
 **-k** _KEYWORD_
-> Search by keyword.
+> البحث عن طريق الكلمة الرئيسية.
 
 **-a**
 > Show all matching pages.
 
 **-w**
-> Show file location.
+> أظهر موقع الملف.
 
 **-f** _NAME_
 > Display short description (equivalent to whatis).

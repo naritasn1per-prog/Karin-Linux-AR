@@ -16,11 +16,11 @@ Manage GitHub Actions workflows from the command line
 
 ```gh workflow run [workflow-name]```
 
-**Enable a workflow**
+**مكّن سير عمل**
 
 ```gh workflow enable [workflow-name]```
 
-**Disable a workflow**
+**عطّل سير عمل**
 
 ```gh workflow disable [workflow-name]```
 
@@ -55,7 +55,7 @@ Manage GitHub Actions workflows from the command line
 > Enable a workflow.
 
 **disable** _WORKFLOW_
-> Disable a workflow.
+> عطّل سير العمل.
 
 **-r** _REF_, **--ref** _REF_
 > Branch or tag for workflow run.

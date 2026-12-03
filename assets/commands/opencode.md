@@ -8,7 +8,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 
 ```opencode```
 
-**Open a specific project directory**
+**افتح دليل مشروع محدد**
 
 ```opencode [path/to/project]```
 

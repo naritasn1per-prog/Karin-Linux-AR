@@ -55,7 +55,7 @@ _FILES_
 > File extensions to check.
 
 **--ignore** _PATTERNS_
-> Paths to skip.
+> مسارات للتخطي.
 
 **--help**
 > يعرض المساعدة.

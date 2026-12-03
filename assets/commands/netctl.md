@@ -4,11 +4,11 @@ arch Linux's network profile manager
 
 # TLDR
 
-**Start a profile**
+**ابدأ ملف تعريف**
 
 ```sudo netctl start [profile]```
 
-**Stop a profile**
+**أوقف ملف تعريف**
 
 ```sudo netctl stop [profile]```
 
@@ -20,7 +20,7 @@ arch Linux's network profile manager
 
 ```netctl list```
 
-**Check profile status**
+**تحقق من حالة الملف الشخصي**
 
 ```netctl status [profile]```
 

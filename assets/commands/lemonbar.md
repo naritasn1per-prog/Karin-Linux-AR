@@ -38,7 +38,7 @@ lightweight bar based on XCB
 > Bar geometry (WxH+X+Y).
 
 **-b**
-> Dock bar at bottom.
+> شريط قفص الاتهام في القاع.
 
 **-f** _font_
 > Font specification.

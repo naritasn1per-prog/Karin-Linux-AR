@@ -4,7 +4,7 @@ build and execute .NET projects
 
 # TLDR
 
-**Run current project**
+**تشغيل المشروع الحالي**
 
 ```dotnet run```
 
@@ -35,7 +35,7 @@ build and execute .NET projects
 # PARAMETERS
 
 **--project** _PATH_
-> Project to run.
+> المشروع لتشغيل.
 
 **-c**, **--configuration** _CONFIG_
 > Build configuration.

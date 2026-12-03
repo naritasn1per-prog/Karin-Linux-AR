@@ -46,7 +46,7 @@ Import a **VPN** connection from file
 > List connections or show details of a specific connection
 
 **up id|uuid**
-> Activate a connection
+> تفعيل اتصال
 
 **down id|uuid**
 > Deactivate a connection

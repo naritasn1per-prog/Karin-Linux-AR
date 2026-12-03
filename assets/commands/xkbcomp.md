@@ -53,7 +53,7 @@ Compile XKB keyboard descriptions
 > Set verbosity level (0-10).
 
 **-w** _level_
-> Set warning level.
+> حدد مستوى التحذير.
 
 **-dflts**
 > Compute defaults for missing components.

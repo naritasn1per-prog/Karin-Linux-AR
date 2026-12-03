@@ -12,7 +12,7 @@ generates password hashes suitable for /etc/shadow or similar uses
 
 ```mkpasswd -m sha-512 [password]```
 
-**Generate with salt**
+**توليد مع الملح**
 
 ```mkpasswd -S [salt] [password]```
 

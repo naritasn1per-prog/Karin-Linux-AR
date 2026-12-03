@@ -16,7 +16,7 @@ Establish Proton VPN connections
 
 ```protonvpn connect --city "[New York]"```
 
-**Connect to a specific server**
+**اتصل بخادم معين**
 
 ```protonvpn connect [CH#242]```
 

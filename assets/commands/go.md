@@ -4,7 +4,7 @@ Go programming language toolchain
 
 # TLDR
 
-**Run a program**
+**تشغيل برنامج**
 
 ```go run [main.go]```
 
@@ -58,7 +58,7 @@ Go programming language toolchain
 > Compile and install packages.
 
 **generate**
-> Run code generators.
+> تشغيل مولدات رمز.
 
 **clean**
 > Remove build cache and binaries.

@@ -45,7 +45,7 @@ Query XML documents with XPath
 > Define namespace prefix.
 
 **-T**
-> Text output mode.
+> وضع إخراج النص.
 
 # DESCRIPTION
 

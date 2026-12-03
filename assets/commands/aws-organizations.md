@@ -87,7 +87,7 @@ The management account (formerly master) creates and controls the organization. 
 > Remove policy from a target.
 
 **describe-account**
-> Get account details.
+> الحصول على تفاصيل الحساب.
 
 **--parent-id** _id_
 > Root or OU identifier.

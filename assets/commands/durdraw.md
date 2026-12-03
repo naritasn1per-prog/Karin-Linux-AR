@@ -70,7 +70,7 @@ _FILENAME_
 > Set canvas width.
 
 **-H**, **--height** _N_
-> Set canvas height.
+> تعيين ارتفاع قماش.
 
 **-m**, **--max**
 > Use the largest canvas that fits the terminal.

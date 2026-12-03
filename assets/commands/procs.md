@@ -16,7 +16,7 @@ Modern Rust-based process viewer
 
 ```procs --watch```
 
-**Show tree view**
+**اعرض عرض الشجرة**
 
 ```procs --tree```
 
@@ -82,7 +82,7 @@ Modern Rust-based process viewer
 > Color theme.
 
 **--no-header**
-> Hide column headers.
+> اخف ترويسات الأعمدة.
 
 # DESCRIPTION
 

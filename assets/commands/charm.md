@@ -59,10 +59,10 @@ Encrypted cloud storage and key-value database
 > Delete a key-value pair.
 
 **crypt encrypt** _file_
-> Encrypt a file.
+> تشفير ملف.
 
 **crypt decrypt** _file_
-> Decrypt a file.
+> فك تشفير ملف.
 
 **sync**
 > Synchronize with Charm Cloud.

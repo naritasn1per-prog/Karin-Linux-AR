@@ -55,7 +55,7 @@ converts HTML files to PDF or PostScript
 > Footer format.
 
 **--title**
-> Include title page.
+> تضمين صفحة العنوان.
 
 **--toc**
 > Include table of contents.

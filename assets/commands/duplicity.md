@@ -28,7 +28,7 @@ encrypted bandwidth-efficient backup tool
 
 ```duplicity verify [backup_url] [/path/to/source]```
 
-**Remove old backups**
+**إزالة النسخ الاحتياطية القديمة**
 
 ```duplicity remove-older-than [60D] [backup_url]```
 

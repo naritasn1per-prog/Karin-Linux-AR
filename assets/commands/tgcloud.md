@@ -16,11 +16,11 @@ Manage TigerGraph Cloud instances
 
 ```tgcloud solution create```
 
-**Start a solution**
+**ابدأ الحل**
 
 ```tgcloud solution start [solution_id]```
 
-**Stop a solution**
+**أوقفوا الحل**
 
 ```tgcloud solution stop [solution_id]```
 
@@ -28,7 +28,7 @@ Manage TigerGraph Cloud instances
 
 ```tgcloud solution terminate [solution_id]```
 
-**Backup a solution**
+**النسخ الاحتياطي الحل**
 
 ```tgcloud backup create [solution_id]```
 

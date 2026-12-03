@@ -4,7 +4,7 @@ CLI for managing development containers
 
 # TLDR
 
-**Build a dev container**
+**بناء حاوية ديف**
 
 ```devcontainer build --workspace-folder [.]```
 

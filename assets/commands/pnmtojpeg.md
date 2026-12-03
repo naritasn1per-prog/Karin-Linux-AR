@@ -8,7 +8,7 @@ Convert PNM images to JPEG format
 
 ```pnmtojpeg [input.pnm] > [output.jpg]```
 
-**Convert with quality**
+**تحويل مع الجودة**
 
 ```pnmtojpeg -quality [85] [input.pnm] > [output.jpg]```
 

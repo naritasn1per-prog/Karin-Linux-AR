@@ -16,7 +16,7 @@ comprehensive suite for network MITM attacks
 
 ```ettercap -Tq -i [eth0]```
 
-**Use text interface**
+**استخدم واجهة النص**
 
 ```ettercap -T```
 

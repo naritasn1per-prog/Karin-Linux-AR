@@ -52,7 +52,7 @@ C/C++ cross-platform package manager
 > إزالة حزمة مثبتة.
 
 **list**
-> List all installed packages.
+> قائمة كل الحزم المثبتة.
 
 **update**
 > Update vcpkg itself and refresh the package catalog.

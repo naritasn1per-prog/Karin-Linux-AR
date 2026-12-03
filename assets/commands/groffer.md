@@ -4,7 +4,7 @@ Universal groff document viewer
 
 # TLDR
 
-**View man page**
+**عرض صفحة الرجل**
 
 ```groffer [man-page]```
 
@@ -40,7 +40,7 @@ _FILES_
 > Output as PostScript.
 
 **--tty**
-> Output to terminal.
+> الإخراج إلى المحطة الطرفية.
 
 **--x**
 > Display in X window.

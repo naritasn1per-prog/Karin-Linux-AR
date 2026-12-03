@@ -8,7 +8,7 @@ Generate fake X11 input events
 
 ```xte 'key [Return]'```
 
-**Type a string**
+**اكتب سلسلة**
 
 ```xte 'str [Hello World]'```
 

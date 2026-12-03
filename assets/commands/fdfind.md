@@ -43,7 +43,7 @@ fast and user-friendly file finder
 # PARAMETERS
 
 **-e**, **--extension** _ext_
-> Filter by extension.
+> تصفية بواسطة التمديد.
 
 **-t**, **--type** _type_
 > Filter by type (f, d, l, x).

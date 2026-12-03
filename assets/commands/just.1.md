@@ -8,7 +8,7 @@ command runner that reads recipes from a justfile
 
 ```just```
 
-**Run specific recipe**
+**تشغيل وصفة محددة**
 
 ```just [recipe]```
 
@@ -20,7 +20,7 @@ command runner that reads recipes from a justfile
 
 ```just --list```
 
-**Show recipe source**
+**اعرض مصدر الوصفة**
 
 ```just --show [recipe]```
 

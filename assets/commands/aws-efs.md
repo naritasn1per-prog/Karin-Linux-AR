@@ -24,7 +24,7 @@ Manage Amazon Elastic File System resources
 
 ```aws efs describe-mount-targets --file-system-id [fs-xxxxxxxx]```
 
-**Delete a file system**
+**حذف نظام الملفات**
 
 ```aws efs delete-file-system --file-system-id [fs-xxxxxxxx]```
 

@@ -72,7 +72,7 @@ _COMMAND_
 > Import configuration.
 
 **user:login**, **uli**
-> Generate login link.
+> توليد رابط تسجيل الدخول.
 
 **sql:dump**
 > Export database to a SQL file.

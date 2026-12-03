@@ -50,7 +50,7 @@ Beyond everyday staging and committing, lazygit makes Git's more advanced operat
 > Custom git directory.
 
 **-w** _path_, **--work-tree** _path_
-> Custom work tree.
+> شجرة العمل المخصصة.
 
 **-c**, **--config**
 > Print default config.

@@ -28,7 +28,7 @@ Python memory profiler that tracks allocations
 
 ```memray run --native [script.py]```
 
-**Generate tree view**
+**توليد عرض شجرة**
 
 ```memray tree [output.bin]```
 

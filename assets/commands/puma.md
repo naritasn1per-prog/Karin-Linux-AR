@@ -16,7 +16,7 @@ Concurrent Ruby web server
 
 ```puma -p [3000]```
 
-**Start with workers**
+**ابدأ مع العمال**
 
 ```puma -w [4]```
 

@@ -40,7 +40,7 @@ Use a specific **profile**
 > Don't close window after command exits
 
 **--new-tab**
-> Open a new tab in existing window
+> افتح لسانا جديدا في نافذة موجودة
 
 **--background-mode**
 > Run in background, Ctrl+Shift+F12 brings to front
@@ -52,16 +52,16 @@ Use a specific **profile**
 > Run in separate process
 
 **--show-tabbar**
-> Show the tab bar
+> أظهر شريط الألسنة
 
 **--hide-tabbar**
-> Hide the tab bar
+> إخفاء شريط اللسان
 
 **--show-menubar**
-> Show the menu bar
+> اعرض شريط القوائم
 
 **--hide-menubar**
-> Hide the menu bar
+> إخفاء شريط القائمة
 
 **--fullscreen**
 > يبدأ في وضع ملء الشاشة

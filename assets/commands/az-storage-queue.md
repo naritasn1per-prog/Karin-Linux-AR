@@ -4,7 +4,7 @@ Manage Azure Queue Storage and messages
 
 # TLDR
 
-**Create a queue**
+**إنشاء قائمة انتظار**
 
 ```az storage queue create --name [myqueue] --account-name [mystorageaccount]```
 

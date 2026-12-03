@@ -52,7 +52,7 @@ command-line interface for Mullvad VPN, a privacy-focused VPN service
 > Reconnect to VPN.
 
 **status**
-> Show current connection status.
+> اعرض حالة الاتصال الحالية.
 
 **account** _subcommand_
 > Manage account (login, logout, get, set).

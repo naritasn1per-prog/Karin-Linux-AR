@@ -16,11 +16,11 @@ Go toolchain telemetry management
 
 ```gotelemetry off```
 
-**Set to local mode**
+**ضبط إلى محلي نمط**
 
 ```gotelemetry local```
 
-**View collected data**
+**عرض البيانات التي تم جمعها**
 
 ```gotelemetry view```
 

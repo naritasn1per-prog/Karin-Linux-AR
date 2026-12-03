@@ -41,7 +41,7 @@ CSV row filter by column values
 > Exact string to search for.
 
 **-r** _REGEX_, **--regex** _REGEX_
-> Regular expression pattern to match.
+> نمط تعبير منتظم لمطابقة.
 
 **-f** _FILE_, **--file** _FILE_
 > File containing values to match (one per line).

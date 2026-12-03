@@ -4,7 +4,7 @@ Add commands to the pueue task queue
 
 # TLDR
 
-**Add command to queue**
+**إضافة أمر إلى قائمة الانتظار**
 
 ```pueue add [command]```
 
@@ -16,7 +16,7 @@ Add commands to the pueue task queue
 
 ```pueue add -g [group] [command]```
 
-**Add with delay**
+**إضافة مع تأخير**
 
 ```pueue add --delay "10min" [command]```
 
@@ -34,7 +34,7 @@ Add commands to the pueue task queue
 > Start immediately.
 
 **-g**, **--group** _name_
-> Add to group.
+> إضافة إلى المجموعة.
 
 **--delay** _duration_
 > Delay before starting.

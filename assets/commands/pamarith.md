@@ -20,7 +20,7 @@ performs arithmetic operations on two PAM/PNM images
 
 ```pamarith -difference [image1.pam] [image2.pam] > [result.pam]```
 
-**Minimum of images**
+**الحد الأدنى من الصور**
 
 ```pamarith -minimum [image1.pam] [image2.pam] > [result.pam]```
 

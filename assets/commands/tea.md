@@ -85,10 +85,10 @@ Gitea command-line client
 > Add comments to issues or pull requests
 
 **open**
-> Open repository in web browser
+> مستودع مفتوح في متصفح الويب
 
 **clone**
-> Clone a repository
+> استنسخ مستودعا
 
 # PARAMETERS
 

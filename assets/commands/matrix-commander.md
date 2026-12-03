@@ -8,7 +8,7 @@ CLI client for the Matrix communication protocol
 
 ```matrix-commander --login password```
 
-**Send text message**
+**إرسال رسالة نصية**
 
 ```matrix-commander -m "[message]" -r "[!roomid:server]"```
 
@@ -38,7 +38,7 @@ CLI client for the Matrix communication protocol
 > Login (password, sso).
 
 **-m**, **--message** _text_
-> Send text message.
+> إرسال رسالة نصية.
 
 **-r**, **--room** _id_
 > Target room ID.

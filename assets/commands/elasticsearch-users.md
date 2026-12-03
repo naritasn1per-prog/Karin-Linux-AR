@@ -8,7 +8,7 @@ Manage file-based Elasticsearch users
 
 ```elasticsearch-users list```
 
-**Add a user**
+**إضافة مستخدم**
 
 ```elasticsearch-users useradd [username] -p [password] -r [roles]```
 
@@ -35,10 +35,10 @@ Manage file-based Elasticsearch users
 # SUBCOMMANDS
 
 **useradd**
-> Add a user.
+> إضافة مستخدم.
 
 **userdel**
-> Delete a user.
+> حذف مستخدم.
 
 **passwd**
 > Change password.

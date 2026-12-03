@@ -72,7 +72,7 @@ WhatsApp CLI for local sync, search, and messaging
 > List all groups
 
 **groups rename** **--jid** _group_jid_ **--name** _new_name_
-> Rename a group
+> إعادة تسمية مجموعة
 
 **doctor**
 > Run diagnostics on the local store

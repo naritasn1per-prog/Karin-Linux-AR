@@ -37,7 +37,7 @@ _COMMAND_
 > Pair with device.
 
 **validate**
-> Check pairing status.
+> تحقق من حالة الإقران.
 
 **unpair**
 > Remove pairing.

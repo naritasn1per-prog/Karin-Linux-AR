@@ -16,7 +16,7 @@ Test NAT traversal and external addressing
 
 ```stun -v [stun.example.com]```
 
-**Local port binding**
+**ميناء محلي ملزم**
 
 ```stun -L [54321] [stun.example.com]```
 

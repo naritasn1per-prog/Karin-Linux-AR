@@ -71,7 +71,7 @@ Quit when the timer **reaches zero**
 > Add minutes to a timer.
 
 **-H**, **--hours** _n_
-> Add hours to a timer.
+> إضافة ساعات إلى جهاز توقيت.
 
 **-k**, **--kill**
 > Exit when the timer finishes.

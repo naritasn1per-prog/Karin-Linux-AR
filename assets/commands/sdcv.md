@@ -24,7 +24,7 @@ Console dictionary using StarDict format
 
 ```sdcv -e [word]```
 
-**Use data directory**
+**استخدم دليل البيانات**
 
 ```sdcv --data-dir [/path/to/dicts] [word]```
 

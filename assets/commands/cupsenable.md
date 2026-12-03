@@ -4,7 +4,7 @@ resume printer job processing
 
 # TLDR
 
-**Enable a printer**
+**مكّن طابعة**
 
 ```cupsenable [printer_name]```
 

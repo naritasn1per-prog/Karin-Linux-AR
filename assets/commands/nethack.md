@@ -4,7 +4,7 @@ classic roguelike dungeon exploration game
 
 # TLDR
 
-**Start new game**
+**ابدأ لعبة جديدة**
 
 ```nethack```
 
@@ -16,7 +16,7 @@ classic roguelike dungeon exploration game
 
 ```nethack -r [Elf]```
 
-**Restore saved game**
+**استعادة اللعبة المحفوظة**
 
 ```nethack -u [playername]```
 

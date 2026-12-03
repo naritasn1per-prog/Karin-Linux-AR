@@ -8,7 +8,7 @@ Modern tree replacement with editor integration
 
 ```tre```
 
-**Show with hidden**
+**إظهار مع مخفي**
 
 ```tre -a```
 

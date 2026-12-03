@@ -4,7 +4,7 @@ splits a PDF into individual pages
 
 # TLDR
 
-**Extract all pages**
+**استخراج جميع الصفحات**
 
 ```pdfseparate [document.pdf] [output_%d.pdf]```
 

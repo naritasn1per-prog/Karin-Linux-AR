@@ -8,7 +8,7 @@ color scheme configurator for ls
 
 ```dircolors```
 
-**Use a specific database file**
+**استخدم ملف قاعدة بيانات معين**
 
 ```dircolors [/path/to/dircolors.db]```
 

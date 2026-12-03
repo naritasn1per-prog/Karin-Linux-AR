@@ -49,7 +49,7 @@ Fast JavaScript dependency manager
 > Add a package to project dependencies.
 
 **remove** _package_
-> Remove a package from the project.
+> إزالة حزمة من المشروع.
 
 **upgrade** [_package_]
 > Upgrade packages to their latest version based on version range.

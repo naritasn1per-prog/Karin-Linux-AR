@@ -38,7 +38,7 @@ Set **working directory**
 > Execute command in terminal
 
 **--tabs=TAB1,TAB2,...**
-> Open with named tabs
+> افتح مع علامات التبويب المسماة
 
 **--title=TITLE**
 > Set window title

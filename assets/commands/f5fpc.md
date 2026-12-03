@@ -16,7 +16,7 @@ F5 BIG-IP SSL VPN client
 
 ```sudo f5fpc -o```
 
-**Connect with username and password**
+**الاتصال مع اسم المستخدم وكلمة المرور**
 
 ```sudo f5fpc -s -t [https://host.example.com] -u [username] -p [password]```
 

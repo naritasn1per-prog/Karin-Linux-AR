@@ -20,7 +20,7 @@ encrypted file sharing client
 
 ```ffsend download [url]```
 
-**Delete uploaded file**
+**حذف الملف الذي تم تحميله**
 
 ```ffsend delete [url]```
 
@@ -40,7 +40,7 @@ _COMMAND_
 > Download from share link.
 
 **delete** _URL_
-> Delete uploaded file.
+> حذف الملف الذي تم تحميله.
 
 **-p** _PASSWORD_, **--password** _PASSWORD_
 > Protect with password.

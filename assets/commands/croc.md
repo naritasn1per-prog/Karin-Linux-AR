@@ -8,7 +8,7 @@ secure file transfer tool
 
 ```croc send [file]```
 
-**Send multiple files**
+**إرسال ملفات متعددة**
 
 ```croc send [file1] [file2] [file3]```
 
@@ -24,11 +24,11 @@ secure file transfer tool
 
 ```croc send --code [my-secret-code] [file]```
 
-**Use custom relay**
+**استخدم مرحل مخصص**
 
 ```croc --relay [relay.example.com:9009] send [file]```
 
-**Run relay server**
+**تشغيل خادم التتابع**
 
 ```croc relay```
 
@@ -51,7 +51,7 @@ Features include resumable transfers (if interrupted, transfers can continue fro
 > Send files or folders
 
 **relay**
-> Run a relay server
+> تشغيل خادم التتابع
 
 # PARAMETERS
 

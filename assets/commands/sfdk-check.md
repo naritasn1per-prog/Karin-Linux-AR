@@ -12,7 +12,7 @@ Perform quality checks on Sailfish OS projects
 
 ```sfdk check --list-suites```
 
-**Also run unit tests**
+**أيضا تشغيل اختبارات وحدة**
 
 ```sfdk check --levels +unit```
 

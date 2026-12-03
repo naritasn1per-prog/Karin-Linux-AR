@@ -12,7 +12,7 @@ Manage passwords and secrets from the terminal
 
 ```bw unlock```
 
-**List all items**
+**قائمة بجميع العناصر**
 
 ```bw list items```
 

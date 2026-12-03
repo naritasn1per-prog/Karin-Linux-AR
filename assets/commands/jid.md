@@ -57,7 +57,7 @@ interactive JSON query tool
 > Clear entire query line.
 
 **Ctrl+f** / **Right**
-> Move cursor forward.
+> حرّك المؤشر للأمام.
 
 **Ctrl+b** / **Left**
 > Move cursor backward.
@@ -66,7 +66,7 @@ interactive JSON query tool
 > Jump to start of line.
 
 **Ctrl+e** / **End**
-> Jump to end of line.
+> القفز إلى نهاية الخط.
 
 **Ctrl+n** / **Down**
 > Next suggestion.
@@ -78,7 +78,7 @@ interactive JSON query tool
 > Accept and output result.
 
 **Ctrl+c**
-> Exit without output.
+> الخروج دون الإخراج.
 
 # QUERY SYNTAX
 

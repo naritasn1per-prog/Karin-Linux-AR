@@ -105,7 +105,7 @@ Configuration is read from **~/.config/tig/config** or **~/.tigrc**. Colors, key
 > Navigate up/down
 
 **Enter**
-> Open selected item
+> افتح العنصر المحدد
 
 **q**
 > Quit or close current view

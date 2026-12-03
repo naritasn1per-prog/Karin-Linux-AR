@@ -41,7 +41,7 @@ _FILES_
 > Open the first given file at line _N_.
 
 **--tutor**
-> Open the interactive tutorial.
+> افتح البرنامج التعليمي التفاعلي.
 
 **--health** [_CATEGORY_]
 > Check for setup problems; _CATEGORY_ can be a language name, or clipboard, languages, all-languages, all.

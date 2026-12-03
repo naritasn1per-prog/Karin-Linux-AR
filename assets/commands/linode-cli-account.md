@@ -84,7 +84,7 @@ Manage Linode (Akamai) account information and billing
 > يعرض المخرجات بتنسيق JSON.
 
 **--text**
-> Output in plain text format.
+> الإخراج في شكل نص عادي.
 
 **--pretty**
 > Pretty-print JSON output.

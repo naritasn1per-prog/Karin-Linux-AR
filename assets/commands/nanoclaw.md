@@ -12,7 +12,7 @@ Self-hosted AI assistant that runs each agent in its own container
 
 ```/add-telegram```
 
-**Show the host status**
+**اعرض حالة المضيف**
 
 ```ncl status```
 

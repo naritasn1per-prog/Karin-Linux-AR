@@ -35,7 +35,7 @@ Generate decorative pattern images
 > Argyle pattern.
 
 **-argyle2**
-> Argyle with lines.
+> أرجيل مع خطوط.
 
 **-poles**
 > Barber pole stripes.

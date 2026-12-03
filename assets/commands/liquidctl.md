@@ -12,11 +12,11 @@ controls liquid coolers and RGB devices
 
 ```liquidctl initialize```
 
-**Set pump speed**
+**تعيين سرعة مضخة**
 
 ```liquidctl set pump speed [50]```
 
-**Set fan curve**
+**تعيين منحنى مروحة**
 
 ```liquidctl set fan speed 20 30 30 50 40 70 50 100```
 

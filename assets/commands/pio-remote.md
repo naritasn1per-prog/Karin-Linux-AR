@@ -4,7 +4,7 @@ enables remote development with PlatformIO
 
 # TLDR
 
-**Start remote agent**
+**ابدأ وكيل بعيد**
 
 ```pio remote agent start```
 

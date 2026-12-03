@@ -12,7 +12,7 @@ Create container image from filesystem tarball
 
 ```podman import [https://example.com/rootfs.tar] [image]```
 
-**Import with changes**
+**استيراد مع تغييرات**
 
 ```podman import --change "CMD [/bin/bash]" [file.tar] [image]```
 
@@ -26,7 +26,7 @@ _PATH_
 > Tarball path or URL.
 
 _REFERENCE_
-> Image name and tag.
+> اسم الصورة والعلامة.
 
 **--change** _INSTRUCTION_
 > Apply Dockerfile instruction.

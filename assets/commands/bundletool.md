@@ -122,7 +122,7 @@ The tool is used by Android Studio, the Android Gradle plugin, and Google Play t
 > Add metadata for local feature module (dynamic delivery) testing.
 
 **--overwrite**
-> Overwrite existing output file.
+> الكتابة فوق ملف الإخراج الموجود.
 
 **--aapt2** _path_
 > Path to a custom AAPT2 binary.

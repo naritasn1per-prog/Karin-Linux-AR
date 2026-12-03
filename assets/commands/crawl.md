@@ -16,7 +16,7 @@ roguelike dungeon exploration game
 
 ```crawl -seed [12345]```
 
-**Play in console mode**
+**اللعب في وضع وحدة التحكم**
 
 ```crawl -console```
 
@@ -35,7 +35,7 @@ roguelike dungeon exploration game
 # PARAMETERS
 
 **-name** _name_
-> Set character name.
+> تعيين اسم الحرف.
 
 **-species** _species_
 > Choose starting species.
@@ -56,7 +56,7 @@ roguelike dungeon exploration game
 > Start in Sprint mode.
 
 **-tutorial**
-> Start the tutorial.
+> ابدأ البرنامج التعليمي.
 
 **-morgue** _dir_
 > Directory for morgue files.

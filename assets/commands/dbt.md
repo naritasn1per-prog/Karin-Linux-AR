@@ -8,7 +8,7 @@ data transformation workflow tool for analytics engineering
 
 ```dbt init [project_name]```
 
-**Run all models**
+**تشغيل جميع النماذج**
 
 ```dbt run```
 

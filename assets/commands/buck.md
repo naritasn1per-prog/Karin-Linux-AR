@@ -4,11 +4,11 @@ Fast multi-language build system
 
 # TLDR
 
-**Build a target**
+**بناء هدف**
 
 ```buck build //[path/to:target]```
 
-**Run a binary target**
+**تشغيل هدف ثنائي**
 
 ```buck run //[path/to:target]```
 

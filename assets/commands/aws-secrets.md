@@ -43,7 +43,7 @@ Store and manage secrets securely
 # PARAMETERS
 
 **create-secret**
-> Create a new secret.
+> إنشاء سر جديد.
 
 **get-secret-value**
 > Retrieve the encrypted value of a secret.

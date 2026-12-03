@@ -16,7 +16,7 @@ load generation and benchmarking tool for Redis and Memcached
 
 ```memtier_benchmark -s [host] --key-pattern=S:S```
 
-**Set data size**
+**ضبط حجم البيانات**
 
 ```memtier_benchmark -s [host] -d [128]```
 

@@ -20,7 +20,7 @@ Create a **high-priority** task
 
 ```tb -t [Fix issue 42] p:3```
 
-**Create a note**
+**أنشئ ملاحظة**
 
 ```tb -n [Remember to call John]```
 
@@ -48,7 +48,7 @@ Create a **high-priority** task
 
 ```tb -d [1] [2]```
 
-**Search for items**
+**البحث عن العناصر**
 
 ```tb -f [keyword]```
 
@@ -76,7 +76,7 @@ Create a **high-priority** task
 > Toggle completion status of tasks
 
 **-b**, **--begin** _ids_
-> Start or pause tasks
+> بدء أو إيقاف المهام مؤقتا
 
 **-s**, **--star** _ids_
 > Star or unstar items

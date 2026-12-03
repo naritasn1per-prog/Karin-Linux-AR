@@ -47,7 +47,7 @@ The tool is essential for Rust development and comes bundled with Rust.
 > Compile project
 
 **run**
-> Build and run
+> بناء وتشغيل
 
 **test**
 > Run tests

@@ -27,7 +27,7 @@ disassembles
 # PARAMETERS
 
 **--assembly**
-> Show assembly table.
+> اعرض طاولة التجميع.
 
 **--typedef**
 > Show type definitions.

@@ -30,7 +30,7 @@ Specify **login command**
 > Specify the virtual terminal to use
 
 **--mouse**
-> Enable mouse support
+> تمكين دعم الماوس
 
 **-l**, **--login** _COMMAND_
 > Specify the login command to execute

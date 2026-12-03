@@ -43,7 +43,7 @@ _FILE_
 > Syntax highlighting mode.
 
 **-wordwrap**
-> Enable word wrap.
+> مكّن كلمة التفاف.
 
 **-help**
 > يعرض معلومات المساعدة.

@@ -20,7 +20,7 @@ Test Video4Linux2 driver API compliance
 
 ```v4l2-compliance -f```
 
-**Test color formats**
+**تنسيقات ألوان الاختبار**
 
 ```v4l2-compliance -c```
 

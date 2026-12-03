@@ -16,7 +16,7 @@ Set the default Rust toolchain
 
 ```rustup default [1.70.0]```
 
-**Show current default**
+**اعرض الحالي افتراضي**
 
 ```rustup default```
 

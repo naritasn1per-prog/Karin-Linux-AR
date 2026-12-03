@@ -12,11 +12,11 @@ shows account balances from the journal
 
 ```hledger balance assets```
 
-**Show with hierarchy**
+**أظهر مع التسلسل الهرمي**
 
 ```hledger balance --tree```
 
-**Show flat list**
+**اعرض قائمة مسطحة**
 
 ```hledger balance --flat```
 

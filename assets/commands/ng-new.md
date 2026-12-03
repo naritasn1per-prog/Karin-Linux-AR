@@ -24,7 +24,7 @@ creates a new Angular workspace and generates an initial application
 
 ```ng new [my-app] --skip-git```
 
-**Create without installing dependencies**
+**إنشاء دون تثبيت التبعيات**
 
 ```ng new [my-app] --skip-install```
 

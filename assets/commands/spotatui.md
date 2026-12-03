@@ -276,7 +276,7 @@ Placeholders: **%a** artist, **%b** album, **%t** track, **%p** playlist, **%h**
 
 **-f, --format** _FORMAT_
 
-> One line per item.
+> سطر واحد لكل بند.
 
 # OTHER COMMANDS
 

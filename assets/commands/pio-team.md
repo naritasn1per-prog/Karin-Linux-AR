@@ -36,10 +36,10 @@ Manage PlatformIO organization teams and members
 > List teams in organization.
 
 **add** _team_ _user_
-> Add team member.
+> إضافة عضو فريق.
 
 **remove** _team_ _user_
-> Remove team member.
+> إزالة عضو الفريق.
 
 **update** _team_
 > Update a team's **--name** or **--description**.

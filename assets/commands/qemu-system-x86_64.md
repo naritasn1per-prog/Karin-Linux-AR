@@ -20,7 +20,7 @@ Emulate x86_64 systems with QEMU
 
 ```qemu-system-x86_64 -enable-kvm -m [4G] -hda [disk.qcow2]```
 
-**Boot with network**
+**التمهيد مع الشبكة**
 
 ```qemu-system-x86_64 -hda [disk.qcow2] -nic user,hostfwd=tcp::2222-:22```
 

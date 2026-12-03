@@ -76,7 +76,7 @@ Convert source code to syntax-highlighted output
 > Set tab width (default: 8).
 
 **--title** _string_
-> Set document title.
+> تعيين عنوان المستند.
 
 **--css** _file_
 > Use CSS file for HTML output.

@@ -24,7 +24,7 @@ mozilla's VPN client
 
 ```mozillavpn servers```
 
-**Login to account**
+**تسجيل الدخول إلى الحساب**
 
 ```mozillavpn login```
 

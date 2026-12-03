@@ -73,7 +73,7 @@ List only **customized** mappings
 > Select an alternate SELinux policy store to manage.
 
 **-D**, **--deleteall**
-> Remove all local customizations.
+> إزالة جميع التخصيصات المحلية.
 
 **-E**, **--extract**
 > Extract customizable commands, for use within a transaction.

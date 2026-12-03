@@ -16,7 +16,7 @@ Clojure CLI with readline support
 
 ```clj -X [namespace/function]```
 
-**Add dependency alias**
+**إضافة اسم مستعار التبعية**
 
 ```clj -A:[alias]```
 

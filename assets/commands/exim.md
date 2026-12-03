@@ -8,7 +8,7 @@ flexible Mail Transfer Agent
 
 ```exim -q```
 
-**Send test message**
+**إرسال رسالة الاختبار**
 
 ```echo "Test" | exim [user@example.com]```
 

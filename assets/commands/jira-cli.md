@@ -73,7 +73,7 @@ The tool uses Jira's REST API and supports both Jira Cloud and Jira Server. Conf
 > Open issue in browser
 
 **me**
-> Print current user
+> طباعة المستخدم الحالي
 
 # CAVEATS
 

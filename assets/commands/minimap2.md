@@ -44,7 +44,7 @@ versatile sequence aligner for DNA and RNA sequences
 > عدد خيوط التنفيذ.
 
 **-d** _file_
-> Save index to file.
+> احفظ الفهرس إلى ملف.
 
 **-o** _file_
 > ملف المخرجات.

@@ -69,7 +69,7 @@ bjobs is part of IBM Spectrum LSF, a workload management platform for scheduling
 > Show only recently finished jobs.
 
 **-l**
-> Long format with detailed information.
+> تنسيق طويل مع معلومات مفصلة.
 
 **-p**
 > Show pending jobs only, with the reasons they were not dispatched.

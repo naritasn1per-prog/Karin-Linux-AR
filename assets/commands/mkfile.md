@@ -4,11 +4,11 @@ creates files of specified size
 
 # TLDR
 
-**Create file of size**
+**إنشاء ملف من الحجم**
 
 ```mkfile [100m] [filename]```
 
-**Create sparse file**
+**إنشاء ملف متفرق**
 
 ```mkfile -n [1g] [filename]```
 

@@ -4,7 +4,7 @@ Transfer files between Tailscale devices
 
 # TLDR
 
-**Send file to device**
+**إرسال الملف إلى الجهاز**
 
 ```tailscale file cp [file] [device]:```
 
@@ -29,7 +29,7 @@ Transfer files between Tailscale devices
 > Receive pending files.
 
 **--wait**
-> Wait for files.
+> انتظر الملفات.
 
 # DESCRIPTION
 

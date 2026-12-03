@@ -24,7 +24,7 @@ command-line client for the Pangolin tunneled reverse proxy and VPN platform
 
 ```sudo pangolin service install client --id [client_id] --secret [client_secret] --endpoint [https://pangolin.example.com]```
 
-**Stop the connection**
+**أوقف الاتصال**
 
 ```pangolin down```
 

@@ -12,7 +12,7 @@ Edit pcap packet headers
 
 ```tcprewrite --srcipmap=[192.168.1.0/24:10.0.0.0/24] --dstipmap=[192.168.2.0/24:10.0.1.0/24] -i [input.pcap] -o [output.pcap]```
 
-**Rewrite port numbers**
+**أعد كتابة أرقام المنافذ**
 
 ```tcprewrite --portmap=[80:8080,443:8443] -i [input.pcap] -o [output.pcap]```
 

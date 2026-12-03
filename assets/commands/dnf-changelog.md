@@ -33,7 +33,7 @@ Changelogs are maintained by package maintainers and provide insight into what h
 # PARAMETERS
 
 **--since** _date_
-> Show entries after specified date
+> اعرض الإدخالات بعد التاريخ المحدد
 
 **--count** _n_
 > Show last n entries

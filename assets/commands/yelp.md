@@ -4,7 +4,7 @@ GNOME desktop help browser
 
 # TLDR
 
-**Open help browser**
+**افتح متصفح المساعدة**
 
 ```yelp```
 
@@ -20,7 +20,7 @@ GNOME desktop help browser
 
 ```yelp [info:bash]```
 
-**Open local file**
+**افتح ملف محلي**
 
 ```yelp [file:///usr/share/doc/package/manual.html]```
 

@@ -56,7 +56,7 @@ List servers across **all tenants** (admin)
 > Attach a network interface to a VM
 
 **--nic net-id=_id_**
-> Network to attach
+> شبكة لإرفاق
 
 **--image _id_**
 > Image ID to boot from

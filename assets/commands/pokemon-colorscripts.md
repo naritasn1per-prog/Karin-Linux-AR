@@ -12,7 +12,7 @@ Display Pokemon ANSI art in terminal
 
 ```pokemon-colorscripts -n [pikachu]```
 
-**Display with name**
+**عرض مع الاسم**
 
 ```pokemon-colorscripts -r --no-title```
 

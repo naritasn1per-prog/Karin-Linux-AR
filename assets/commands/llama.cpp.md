@@ -12,7 +12,7 @@ port of Meta's LLaMA model to C/C++ for efficient CPU and GPU inference
 
 ```./main -m [model.gguf] -p "[Your prompt here]"```
 
-**Set context size**
+**ضبط حجم السياق**
 
 ```./main -m [model.gguf] -c [4096] -p "[prompt]"```
 

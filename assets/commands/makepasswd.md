@@ -51,7 +51,7 @@ generates random passwords suitable for user accounts
 > Maximum length.
 
 **--string** _CHARS_
-> Characters to use.
+> شخصيات لاستخدامها.
 
 **--crypt**
 > Output DES-crypted password.

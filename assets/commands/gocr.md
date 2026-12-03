@@ -8,7 +8,7 @@ Optical character recognition program
 
 ```gocr [image.pbm]```
 
-**Set recognition mode**
+**ضبط وضع التعرف**
 
 ```gocr -m [mode] [image.pbm]```
 

@@ -4,11 +4,11 @@ Open-source programmer for TL866II+, TL866A, TL866CS, and T48 devices
 
 # TLDR
 
-**Read chip to file**
+**قراءة رقاقة إلى ملف**
 
 ```minipro -p [AT24C256] -r [output.bin]```
 
-**Write file to chip**
+**اكتب الملف إلى رقاقة**
 
 ```minipro -p [AT24C256] -w [firmware.bin]```
 
@@ -24,7 +24,7 @@ Open-source programmer for TL866II+, TL866A, TL866CS, and T48 devices
 
 ```minipro -l```
 
-**Search for chip**
+**البحث عن رقاقة**
 
 ```minipro -L [AT24]```
 
@@ -46,10 +46,10 @@ Open-source programmer for TL866II+, TL866A, TL866CS, and T48 devices
 > Specify chip/device.
 
 **-r** _FILE_
-> Read chip to file.
+> قراءة رقاقة إلى ملف.
 
 **-w** _FILE_
-> Write file to chip.
+> اكتب ملفاً إلى رقاقة.
 
 **-E**
 > Erase chip.

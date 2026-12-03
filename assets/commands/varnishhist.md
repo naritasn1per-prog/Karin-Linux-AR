@@ -12,11 +12,11 @@ Live Varnish request latency histogram
 
 ```varnishhist -n [instance_name]```
 
-**Read from log file**
+**قراءة من ملف السجل**
 
 ```varnishhist -r [/var/log/varnish.log]```
 
-**Set update delay**
+**تعيين تأخير التحديث**
 
 ```varnishhist -d [2]```
 

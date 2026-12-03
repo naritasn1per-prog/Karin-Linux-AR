@@ -16,7 +16,7 @@ Install prebuilt Rust binaries from crates.io
 
 ```cargo binstall --only-signed [package]```
 
-**Install without confirmation**
+**تثبيت بدون تأكيد**
 
 ```cargo binstall -y [package]```
 

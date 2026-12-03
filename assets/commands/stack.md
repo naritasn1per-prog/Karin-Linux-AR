@@ -36,7 +36,7 @@ Haskell build tool and project manager
 
 ```stack update```
 
-**Show project paths**
+**اعرض مسارات المشروع**
 
 ```stack path```
 

@@ -8,7 +8,7 @@ CLI for Istio, a service mesh that provides traffic management
 
 ```istioctl install```
 
-**Install with specific profile**
+**تثبيت مع ملف تعريف محدد**
 
 ```istioctl install --set profile=[demo]```
 

@@ -8,7 +8,7 @@ tests numbers for primality or generates prime numbers
 
 ```openssl prime [number]```
 
-**Check hex number**
+**تحقق رقم عرافة**
 
 ```openssl prime -hex [hex-number]```
 

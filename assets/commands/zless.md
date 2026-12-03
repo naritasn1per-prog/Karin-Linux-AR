@@ -54,7 +54,7 @@ All parameters and commands available in **less** are also available in zless, i
 > Go to first line.
 
 **G**
-> Go to last line.
+> اذهب إلى السطر الأخير.
 
 **q**
 > إنهاء التنفيذ.

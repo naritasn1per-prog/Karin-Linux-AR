@@ -12,7 +12,7 @@ Create Python virtual environments
 
 ```uv venv --python [3.11]```
 
-**Create in specific directory**
+**إنشاء في دليل محدد**
 
 ```uv venv [path]```
 

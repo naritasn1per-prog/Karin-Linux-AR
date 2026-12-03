@@ -49,7 +49,7 @@ Manage GitHub secrets
 > Create or update a secret.
 
 **delete** _NAME_
-> Delete a secret.
+> حذف سر.
 
 **--org** _ORGNAME_
 > Target organization secrets.

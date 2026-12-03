@@ -53,7 +53,7 @@ The tool uses a domain-command structure where domains include node (windows), d
 > Get or set configuration options
 
 **rule**
-> Manage window rules
+> إدارة قواعد النافذة
 
 **query**
 > Query tree state

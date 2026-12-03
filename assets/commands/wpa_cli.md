@@ -86,10 +86,10 @@ Show connection **status**
 > Set network parameter
 
 **enable_network ID**
-> Enable a network
+> تمكين شبكة
 
 **disable_network ID**
-> Disable a network
+> عطّل شبكة
 
 **select_network ID**
 > Select and enable a network, disabling others

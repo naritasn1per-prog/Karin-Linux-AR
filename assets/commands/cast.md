@@ -12,7 +12,7 @@ Ethereum blockchain interaction tool from Foundry
 
 ```cast call [0x...contract] "balanceOf(address)" [0x...holder] --rpc-url [rpc_url]```
 
-**Send a transaction**
+**إرسال معاملة**
 
 ```cast send [0x...contract] "transfer(address,uint256)" [0x...to] [amount] --rpc-url [rpc_url] --private-key [0x...]```
 

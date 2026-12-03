@@ -16,7 +16,7 @@ Show the working tree status
 
 ```git status -sb```
 
-**Show ignored files**
+**اعرض الملفات المتجاهلة**
 
 ```git status --ignored```
 

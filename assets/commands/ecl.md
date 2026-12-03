@@ -24,7 +24,7 @@ Embeddable Common Lisp interpreter
 
 ```ecl -shell [script.lisp]```
 
-**Start without initialization**
+**ابدأ بدون تهيئة**
 
 ```ecl -norc```
 

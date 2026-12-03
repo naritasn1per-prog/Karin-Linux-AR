@@ -12,7 +12,7 @@ Automatically commit changes when files are modified
 
 ```gitwatch -m "[Auto commit]" [path]```
 
-**Watch and push**
+**مشاهدة ودفع**
 
 ```gitwatch -r [remote] -b [branch] [path]```
 

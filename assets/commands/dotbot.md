@@ -16,7 +16,7 @@ dotfiles bootstrapping automation tool
 
 ```dotbot -v -c [install.conf.yaml]```
 
-**Use specific plugin**
+**استخدم ملحق محدد**
 
 ```dotbot -p [plugin.py] -c [install.conf.yaml]```
 

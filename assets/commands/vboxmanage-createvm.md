@@ -16,7 +16,7 @@ Create new VirtualBox virtual machines
 
 ```vboxmanage createvm --name=[vmname] --ostype=[Ubuntu_64] --default --register```
 
-**Create in folder**
+**أنشئ في مجلد**
 
 ```vboxmanage createvm --name=[vmname] --basefolder=[path] --register```
 

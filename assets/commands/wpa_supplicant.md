@@ -16,7 +16,7 @@ WPA/WPA2 wireless network authentication
 
 ```wpa_supplicant -i [wlan0] -c [config.conf] -B```
 
-**Use specific driver**
+**استخدم برنامج تشغيل محدد**
 
 ```wpa_supplicant -i [wlan0] -c [config.conf] -D [nl80211]```
 

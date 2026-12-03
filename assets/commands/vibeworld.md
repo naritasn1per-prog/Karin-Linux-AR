@@ -64,7 +64,7 @@ Voice chat is built into the binary (ALSA on Linux, CoreAudio on macOS). Incomin
 > Back out, all the way to space.
 
 **c**
-> Open city chat.
+> دردشة المدينة المفتوحة.
 
 **C**
 > Open the corners directory or found a corner.

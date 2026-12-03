@@ -75,7 +75,7 @@ Uptime record tracking daemon
 > Show all records.
 
 **-b**
-> Sort by boot time.
+> ترتيب حسب وقت التمهيد.
 
 **-w**
 > Wide output format.

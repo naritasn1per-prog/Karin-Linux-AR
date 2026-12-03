@@ -16,7 +16,7 @@ Cross-platform shell and scripting language
 
 ```pwsh -File [script.ps1]```
 
-**Run without profile**
+**تشغيل بدون ملف تعريف**
 
 ```pwsh -NoProfile```
 
@@ -52,7 +52,7 @@ Cross-platform shell and scripting language
 > Don't load profile scripts.
 
 **-NoLogo**, **-nol**
-> Hide startup banner.
+> إخفاء بدء التشغيل لافتة.
 
 **-NonInteractive**, **-noni**
 > Don't prompt for input.
@@ -79,7 +79,7 @@ Cross-platform shell and scripting language
 > Set initial working directory.
 
 **-Login**, **-l**
-> Run as login shell.
+> تشغيل كصدفة تسجيل الدخول.
 
 **-Version**, **-v**
 > يعرض الإصدار.

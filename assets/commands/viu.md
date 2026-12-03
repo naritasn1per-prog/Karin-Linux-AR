@@ -45,7 +45,7 @@ Display images in the terminal
 > ارتفاع المخرجات.
 
 **-b**, **--blocks**
-> Use full blocks.
+> استخدم الكتل الكاملة.
 
 **-t**, **--transparent**
 > Transparent background.

@@ -16,7 +16,7 @@ list containers on the system
 
 ```docker container ls --format "{{.Names}}: {{.Status}}"```
 
-**Filter by status**
+**تصفية حسب الحالة**
 
 ```docker container ls -f status=[running|exited|paused]```
 

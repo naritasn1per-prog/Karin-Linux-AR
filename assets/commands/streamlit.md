@@ -60,7 +60,7 @@ Build data web apps from Python scripts
 > Server address.
 
 **--server.headless** _BOOL_
-> Run without browser.
+> تشغيل بدون متصفح.
 
 **--browser.serverAddress** _ADDR_
 > Browser server address.

@@ -8,7 +8,7 @@ Rename files and replace text with patterns
 
 ```repren --rename --from "[old]" --to "[new]" [files]```
 
-**Replace in files**
+**استبدل في الملفات**
 
 ```repren --from "[search]" --to "[replace]" [files]```
 

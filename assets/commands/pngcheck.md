@@ -45,7 +45,7 @@ _FILE_
 > Verbose mode; show details of each chunk.
 
 **-c**
-> Colorize text output.
+> تلوين إخراج النص.
 
 **-f**
 > Force continuation after major errors.

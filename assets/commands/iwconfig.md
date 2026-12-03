@@ -20,7 +20,7 @@ Configure and display wireless network interface parameters
 
 ```iwconfig [wlan0] mode [Managed]```
 
-**Set the channel**
+**ضبط القناة**
 
 ```iwconfig [wlan0] channel [6]```
 

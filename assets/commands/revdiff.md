@@ -94,7 +94,7 @@ TUI for reviewing diffs with inline annotations
 > Disable all colors and syntax highlighting
 
 **--no-status-bar**
-> Hide the status bar
+> اخف شريط الحالة
 
 **--no-confirm-discard**
 > Skip confirmation when discarding annotations

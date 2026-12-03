@@ -8,7 +8,7 @@ robust toolkit for cryptographic operations, SSL/TLS protocols
 
 ```openssl genrsa -out [private.key] [2048]```
 
-**Generate a certificate signing request**
+**توليد طلب توقيع شهادة**
 
 ```openssl req -new -key [private.key] -out [request.csr]```
 

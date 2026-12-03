@@ -20,7 +20,7 @@ prints files to a printer
 
 ```lp -o sides=two-sided-long-edge [file]```
 
-**Print specific pages**
+**طباعة صفحات محددة**
 
 ```lp -o page-ranges=[1-5] [file]```
 

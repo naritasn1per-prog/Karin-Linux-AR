@@ -4,7 +4,7 @@ simple command-line note-taking application
 
 # TLDR
 
-**Create new note**
+**إنشاء ملاحظة جديدة**
 
 ```notes new "[note title]"```
 

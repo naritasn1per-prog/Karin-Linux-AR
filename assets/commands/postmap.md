@@ -16,7 +16,7 @@ Create and query Postfix lookup tables
 
 ```postmap -q [key] [/etc/postfix/virtual]```
 
-**Show all entries**
+**اعرض كل الإدخالات**
 
 ```postmap -s [/etc/postfix/virtual]```
 
@@ -30,7 +30,7 @@ Create and query Postfix lookup tables
 > Query for key.
 
 **-s**
-> Show all entries.
+> اعرض كل الإدخالات.
 
 **-d** _key_
 > Delete key.

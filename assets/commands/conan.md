@@ -8,7 +8,7 @@ C/C++ package manager for all platforms
 
 ```conan install [.]```
 
-**Install with specific profile**
+**تثبيت مع ملف تعريف محدد**
 
 ```conan install [.] --profile=[release]```
 
@@ -57,7 +57,7 @@ Conan uses a decentralized repository model similar to Git, where teams can host
 > Build and create package from recipe
 
 **build**
-> Build package locally
+> بناء حزمة محليا
 
 **search**
 > يبحث عن الحزم

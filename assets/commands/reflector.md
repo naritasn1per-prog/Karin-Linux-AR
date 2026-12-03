@@ -31,7 +31,7 @@ Display **help**
 # PARAMETERS
 
 **-c, --country _country_**
-> Filter by country
+> تصفية حسب البلد
 
 **-p, --protocol _proto_**
 > Filter by protocol (http, https, ftp)

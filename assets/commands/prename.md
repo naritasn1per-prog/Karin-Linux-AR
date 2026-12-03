@@ -51,7 +51,7 @@ Rename files using Perl expressions
 > Null-separated input.
 
 **-e** _EXPR_
-> Expression to apply.
+> التعبير لتطبيق.
 
 **-E** _EXPR_
 > Like -e but without warnings.

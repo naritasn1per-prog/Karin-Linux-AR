@@ -112,7 +112,7 @@ chmod u=rwx,g=rx,o= private_script
 # SPECIAL MODES
 
 **Setuid (4000):**
-> Run as file owner
+> تشغيل كمالك الملف
 
 **Setgid (2000):**
 > Run as file group or inherit directory group

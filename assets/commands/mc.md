@@ -12,7 +12,7 @@ Midnight Commander, a visual file manager
 
 ```mc [dir1] [dir2]```
 
-**Black and white mode**
+**وضع أبيض وأسود**
 
 ```mc -b```
 
@@ -59,7 +59,7 @@ _PATH1_ _PATH2_
 > Start the internal viewer on the specified file.
 
 **-s**, **--slow**
-> Slow terminal mode.
+> وضع المحطة الطرفية البطيء.
 
 **-u**, **--nosubshell**
 > Disable concurrent subshell.

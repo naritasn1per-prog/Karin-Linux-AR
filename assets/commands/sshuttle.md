@@ -4,7 +4,7 @@ Transparent VPN-like tunnel over a plain SSH connection
 
 # TLDR
 
-**Tunnel all traffic**
+**نفق جميع حركة المرور**
 
 ```sshuttle -r [user@host] 0/0```
 

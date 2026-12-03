@@ -4,7 +4,7 @@ Extract Microsoft cabinet archives
 
 # TLDR
 
-**Extract cabinet file**
+**استخراج ملف مجلس الوزراء**
 
 ```cabextract [file.cab]```
 

@@ -16,7 +16,7 @@ High-performance hex dumper
 
 ```fasthex -s 1KiB -n 512 [path/to/file]```
 
-**Display with colors**
+**عرض مع الألوان**
 
 ```fasthex --color=always [path/to/file]```
 

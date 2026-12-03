@@ -36,7 +36,7 @@ Peer-to-peer encrypted chat over Bluetooth LE in the terminal
 
 ```/leave```
 
-**Block a user**
+**احجب مستخدم**
 
 ```/block @[username]```
 

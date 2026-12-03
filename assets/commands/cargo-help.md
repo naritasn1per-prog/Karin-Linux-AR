@@ -20,7 +20,7 @@ Display help for Cargo commands
 
 ```cargo --list --verbose```
 
-**Explain error code**
+**شرح رمز الخطأ**
 
 ```cargo --explain [E0004]```
 

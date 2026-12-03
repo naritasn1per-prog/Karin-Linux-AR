@@ -16,7 +16,7 @@ self-hosted Platform-as-a-Service powered by Docker
 
 ```dokku apps:list```
 
-**View app logs**
+**عرض سجلات التطبيق**
 
 ```dokku logs [app_name]```
 

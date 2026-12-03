@@ -43,7 +43,7 @@ Swift language compiler and package manager
 # PARAMETERS
 
 **build**
-> Build the package.
+> بناء الحزمة.
 
 **run** [_TARGET_]
 > Build and run.

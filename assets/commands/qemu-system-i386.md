@@ -8,7 +8,7 @@ Emulate 32-bit x86 systems with QEMU
 
 ```qemu-system-i386 -cdrom [image.iso] -boot d```
 
-**Boot disk with memory**
+**قرص التمهيد مع الذاكرة**
 
 ```qemu-system-i386 -m [512M] -hda [disk.img]```
 

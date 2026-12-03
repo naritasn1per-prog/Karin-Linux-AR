@@ -64,7 +64,7 @@ Snowflake cloud data warehouse CLI client
 > Run SQL file.
 
 **-r**, **--rolename** _ROLE_
-> Default role to use.
+> الدور الافتراضي للاستخدام.
 
 **-c**, **--connection** _NAME_
 > Use a named connection from config file.

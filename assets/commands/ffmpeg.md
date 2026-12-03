@@ -60,7 +60,7 @@ multimedia conversion and processing tool
 > Target audio bitrate (e.g. 128k).
 
 **-r** _FPS_
-> Output frame rate.
+> معدل إطار الإخراج.
 
 **-s** _WxH_
 > Set output frame size (e.g. 1280x720).

@@ -64,7 +64,7 @@ Display **version** information
 > Main configuration file specifying SOCKS port, relay settings, hidden services, bridge configuration, and logging options.
 
 **-f** _file_
-> Use an alternate configuration file at runtime.
+> استخدم ملف تكوين بديل في وقت التشغيل.
 
 # CAVEATS
 

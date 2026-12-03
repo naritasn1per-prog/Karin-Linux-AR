@@ -79,10 +79,10 @@ The monitor mode (`-m`) is particularly useful for debugging CEC communication i
 > Use specific CEC device
 
 **-p** _addr_
-> Set physical address
+> تعيين عنوان فعلي
 
 **-o** _addr_
-> Set logical address
+> عيّن عنوان منطقي
 
 # CAVEATS
 

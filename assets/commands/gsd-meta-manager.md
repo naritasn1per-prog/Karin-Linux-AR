@@ -94,7 +94,7 @@ _TARGET_
 > Add an existing project (alias, then path).
 
 **c**
-> Create a new project.
+> إنشاء مشروع جديد.
 
 **d**
 > Remove the selected project from the registry after confirmation.

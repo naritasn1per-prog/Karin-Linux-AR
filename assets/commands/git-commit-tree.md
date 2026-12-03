@@ -8,7 +8,7 @@ Create a commit object from a tree
 
 ```echo "[message]" | git commit-tree [tree_hash]```
 
-**Create with parent**
+**إنشاء مع الوالد**
 
 ```echo "[message]" | git commit-tree [tree] -p [parent]```
 

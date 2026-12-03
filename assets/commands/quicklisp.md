@@ -12,7 +12,7 @@ Library manager for Common Lisp
 
 ```(ql:quickload "system-name")```
 
-**Search for systems**
+**البحث عن الأنظمة**
 
 ```(ql:system-apropos "keyword")```
 

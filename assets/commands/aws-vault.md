@@ -56,7 +56,7 @@ The tool provides defense-in-depth security for AWS credentials and enables easy
 > Remove credentials from keychain
 
 **rotate** _profile_
-> Rotate access keys
+> تدوير مفاتيح الوصول
 
 **export** _profile_
 > Export credentials as environment variables.

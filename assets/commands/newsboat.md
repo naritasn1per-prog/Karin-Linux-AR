@@ -74,13 +74,13 @@ terminal RSS/Atom feed reader forked from Newsbeuter
 # KEYBOARD SHORTCUTS
 
 **r**
-> Reload current feed.
+> إعادة تحميل تغذية الحالية.
 
 **R**
 > أعد تحميل كلّ التلقيمات.
 
 **Enter**
-> Open selected item.
+> افتح عنصر مُنتقى.
 
 **o**
 > يفتح في المتصفح.

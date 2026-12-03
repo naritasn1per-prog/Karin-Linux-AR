@@ -28,7 +28,7 @@ network performance measurement tool
 
 ```nuttcp -r [server_ip]```
 
-**Use multiple parallel streams**
+**استخدم تيارات متوازية متعددة**
 
 ```nuttcp -N [4] [server_ip]```
 

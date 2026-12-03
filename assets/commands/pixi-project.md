@@ -4,7 +4,7 @@ Manage Pixi project settings and platforms
 
 # TLDR
 
-**Add a platform**
+**إضافة منصة**
 
 ```pixi project platform add [platform]```
 

@@ -20,7 +20,7 @@ Build Xcode projects from command line
 
 ```xcodebuild -workspace [App.xcworkspace] -scheme [SchemeName]```
 
-**Create an archive**
+**إنشاء أرشيف**
 
 ```xcodebuild archive -scheme [SchemeName] -archivePath [path/to/App.xcarchive]```
 

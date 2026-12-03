@@ -20,7 +20,7 @@ D programming language reference compiler
 
 ```dmd -c [file.d]```
 
-**Include import paths**
+**تضمين مسارات الاستيراد**
 
 ```dmd -I[/path/to/imports] [file.d]```
 
@@ -51,7 +51,7 @@ _FILE_
 > Compile only (no link).
 
 **-I**_PATH_
-> Add import path.
+> إضافة استيراد المسار.
 
 **-w**
 > تمكين جميع التحذيرات.

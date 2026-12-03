@@ -36,7 +36,7 @@ Environment snapshot and diff tool
 > List all saved snapshots
 
 **delete** _NAME_
-> Delete a snapshot
+> احذف لقطة
 
 **--format** _FORMAT_
 > Output format: text, json, yaml (default: text)

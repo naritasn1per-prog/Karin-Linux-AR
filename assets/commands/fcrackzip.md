@@ -44,7 +44,7 @@ Security research and recovery tool for forgotten passwords.
 > Use brute-force mode
 
 **-D, --dictionary**
-> Use dictionary mode
+> استخدم وضع القاموس
 
 **-l, --length** _min-max_
 > Password length range

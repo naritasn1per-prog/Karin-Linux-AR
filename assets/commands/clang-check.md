@@ -47,7 +47,7 @@ Apply **fix-it** suggestions to the source file
 > Pretty-print the AST.
 
 **-analyze**
-> Run static analysis.
+> تشغيل التحليل الثابت.
 
 **-ast-dump-filter** _name_
 > Filter AST dump/print to only nodes with a matching qualified name.

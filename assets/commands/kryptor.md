@@ -44,7 +44,7 @@ Modern file encryption and signing tool
 
 **-g**, **--generate**
 
-> Create key pairs.
+> إنشاء أزواج المفاتيح.
 
 **-s**, **--sign** / **-v**, **--verify**
 

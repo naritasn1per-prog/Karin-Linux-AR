@@ -24,7 +24,7 @@ list the IP routing tables in a column-formatted view
 
 ```routel main [10.0.0.0/8]```
 
-**Show the local table**
+**اعرض الجدول المحلي**
 
 ```routel [local]```
 

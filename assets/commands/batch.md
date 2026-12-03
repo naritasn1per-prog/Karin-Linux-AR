@@ -42,7 +42,7 @@ Unlike **at**, which runs commands at a specific time, **batch** waits for favor
 > Use the specified queue (a single letter). batch defaults to queue **b**.
 
 **-V**
-> Print the version number to standard error and exit.
+> طباعة رقم الإصدار إلى الخطأ القياسي والخروج.
 
 When no **-f** file is given, commands are read from standard input. Press Ctrl-D to end input when entering commands interactively.
 

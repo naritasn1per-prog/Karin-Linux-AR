@@ -50,7 +50,7 @@ Search **PeerTube**
 > Download instead of play
 
 **-A, --select-all**
-> Select all results
+> حدد جميع النتائج
 
 **--trending**
 > Show trending videos

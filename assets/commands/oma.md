@@ -83,7 +83,7 @@ Free the **download cache**
 # PARAMETERS
 
 **install** _package_
-> Install one or more packages
+> تثبيت حزمة واحدة أو أكثر
 
 **remove** _package_
 > Remove one or more packages

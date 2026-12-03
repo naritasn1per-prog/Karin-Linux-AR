@@ -28,7 +28,7 @@ Find and handle duplicate files efficiently
 
 ```rdfind -dryrun true [directory]```
 
-**Output results file**
+**ملف نتائج الإخراج**
 
 ```rdfind -outputname [results.txt] [directory]```
 
@@ -51,7 +51,7 @@ Find and handle duplicate files efficiently
 > Simulate only.
 
 **-ignoreempty** _BOOL_
-> Ignore empty files.
+> تجاهل الملفات الفارغة.
 
 **-removeidentinode** _BOOL_
 > Remove same inode files.

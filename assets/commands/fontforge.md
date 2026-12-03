@@ -8,7 +8,7 @@ comprehensive font editor for creating and modifying fonts
 
 ```fontforge```
 
-**Open font file**
+**افتح ملف الخط**
 
 ```fontforge [font.ttf]```
 
@@ -31,7 +31,7 @@ comprehensive font editor for creating and modifying fonts
 # PARAMETERS
 
 _FILES_
-> Font files to open.
+> ملفات الخط لفتحها.
 
 **-c** _SCRIPT_
 > Execute script command.

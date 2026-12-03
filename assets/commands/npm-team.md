@@ -16,7 +16,7 @@ manages organization teams
 
 ```npm team destroy [@org:team]```
 
-**Add user to team**
+**إضافة مستخدم إلى الفريق**
 
 ```npm team add [@org:team] [user]```
 

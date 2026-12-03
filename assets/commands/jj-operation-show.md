@@ -38,7 +38,7 @@ _OPERATION_
 > Operation to inspect, compared to its parent(s). Default: `@` (the current operation).
 
 **-p**, **--patch**
-> Show a patch of modifications to changes.
+> إظهار رقعة من التعديلات على التغييرات.
 
 **-s**, **--summary**
 > For each path, show only whether it was modified, added, or deleted.

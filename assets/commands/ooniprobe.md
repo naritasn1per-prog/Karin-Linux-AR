@@ -35,7 +35,7 @@ detects internet censorship and network interference
 # PARAMETERS
 
 **run**
-> Run network tests.
+> تشغيل اختبارات الشبكة.
 
 **list**
 > List tests or results.

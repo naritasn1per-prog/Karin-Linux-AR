@@ -40,7 +40,7 @@ Google App Engine management commands
 
 ```gcloud app versions list```
 
-**Delete a version**
+**احذف إصدارة**
 
 ```gcloud app versions delete [version-id] --service=[service]```
 

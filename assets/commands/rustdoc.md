@@ -16,7 +16,7 @@ Generate documentation from Rust source code
 
 ```rustdoc -o [docs] [lib.rs]```
 
-**Document with tests**
+**وثيقة مع الاختبارات**
 
 ```rustdoc --test [lib.rs]```
 

@@ -40,7 +40,7 @@ command-line client for the **aptdaemon** package management service
 
 ```aptdcon --fix-depends```
 
-**Add a repository**
+**إضافة مستودع**
 
 ```aptdcon --add-repository "[deb http://example.com/debian stable main]"```
 

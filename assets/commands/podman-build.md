@@ -24,7 +24,7 @@ Build container images from Containerfiles
 
 ```podman build --target [stage_name] -t [image:tag] [path]```
 
-**Build for a specific platform**
+**بناء لمنصة محددة**
 
 ```podman build --platform [linux/arm64] -t [image:tag] [path]```
 

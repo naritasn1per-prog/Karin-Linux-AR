@@ -12,7 +12,7 @@ manages the npm package cache
 
 ```npm cache verify```
 
-**Show cache location**
+**أظهر موقع المخبأ**
 
 ```npm cache ls```
 

@@ -16,7 +16,7 @@ converts web pages to desktop apps
 
 ```pake [url] --icon [icon.png]```
 
-**Package for specific platform**
+**حزمة لمنصة محددة**
 
 ```pake [url] --targets [macos|linux|windows]```
 

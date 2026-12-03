@@ -4,7 +4,7 @@ Fast Rust-based static site generator
 
 # TLDR
 
-**Create a new site**
+**إنشاء موقع جديد**
 
 ```zola init [site_name]```
 

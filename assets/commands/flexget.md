@@ -4,7 +4,7 @@ multipurpose media automation tool
 
 # TLDR
 
-**Run all tasks**
+**تشغيل جميع المهام**
 
 ```flexget execute```
 
@@ -24,7 +24,7 @@ multipurpose media automation tool
 
 ```flexget daemon stop```
 
-**Show task status**
+**اعرض حالة المهمة**
 
 ```flexget status```
 

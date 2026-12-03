@@ -4,7 +4,7 @@ creates PBM images
 
 # TLDR
 
-**Create white bitmap**
+**إنشاء صورة نقطية بيضاء**
 
 ```pbmmake -white [100] [100] > [white.pbm]```
 

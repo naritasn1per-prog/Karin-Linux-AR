@@ -46,7 +46,7 @@ Interactive terminal HTTP client
 > Set multipart form data.
 
 **-c**, **--config** _FILE_
-> Use the specified configuration file.
+> استخدم ملف التكوين المحدد.
 
 **--insecure**
 > يتجاوز التحقّق من شهادة TLS.

@@ -47,7 +47,7 @@ The tool supports multiple key sources including AWS KMS, GCP KMS, Azure Key Vau
 > Decrypt file.
 
 **-r**, **--rotate**
-> Rotate data key.
+> تدوير مفتاح البيانات.
 
 **-i**, **--in-place**
 > تعديل الملف في مكانه.

@@ -81,7 +81,7 @@ Automated SQL injection detection tool
 > Enumerate columns
 
 **--dump**
-> Dump table entries
+> إدخالات جدول تفريغ
 
 **-D** _DB_
 > Target database

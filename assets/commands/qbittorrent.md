@@ -8,7 +8,7 @@ Open-source BitTorrent client with web interface
 
 ```qbittorrent```
 
-**Open torrent file**
+**افتح ملف التورنت**
 
 ```qbittorrent [file.torrent]```
 

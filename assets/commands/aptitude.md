@@ -126,7 +126,7 @@ Purge **configuration files** left behind by removed packages
 > Mark package as manually installed
 
 **-s**, **--simulate**
-> Preview changes without applying them
+> معاينة التغييرات دون تطبيقها
 
 **-y**, **--assume-yes**
 > Skip confirmation prompts

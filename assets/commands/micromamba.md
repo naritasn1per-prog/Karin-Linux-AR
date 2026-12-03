@@ -73,7 +73,7 @@ tiny, statically linked reimplementation of the conda package manager
 > Search for packages.
 
 **clean**
-> Clean package cache.
+> مخبأ حزمة نظيفة.
 
 **-n** _NAME_, **--name** _NAME_
 > Environment name.

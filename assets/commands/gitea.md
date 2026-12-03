@@ -28,7 +28,7 @@ Self-hosted Git service with web interface
 
 ```gitea dump```
 
-**Run pending database migrations**
+**تشغيل انتظار قاعدة بيانات الترحيلات**
 
 ```gitea migrate```
 

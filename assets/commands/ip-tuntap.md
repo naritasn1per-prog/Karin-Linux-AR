@@ -44,7 +44,7 @@ Create device with **owner and group**
 > List existing TUN/TAP devices.
 
 **dev** _NAME_, **name** _NAME_
-> Name of the device.
+> اسم الجهاز.
 
 **mode** _tun|tap_
 > Device mode: tun (layer 3, IP packets) or tap (layer 2, Ethernet frames).

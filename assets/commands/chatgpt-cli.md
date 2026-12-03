@@ -16,7 +16,7 @@ command-line interface for ChatGPT
 
 ```chatgpt -m [gpt-4] "[prompt]"```
 
-**Set system prompt**
+**تعيين موجه النظام**
 
 ```chatgpt -s "[You are a helpful assistant]" "[prompt]"```
 

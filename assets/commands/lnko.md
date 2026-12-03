@@ -12,7 +12,7 @@ Simple stow-like dotfile linker
 
 ```lnko link -d [~/dotfiles] -t [~] [package_name]```
 
-**Unlink a package**
+**فك ارتباط حزمة**
 
 ```lnko unlink [package_name]```
 

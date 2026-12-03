@@ -41,7 +41,7 @@ Run via **Docker**
 > SVG source base path.
 
 **-o**, **--out** _PATH_
-> Output base path.
+> مسار قاعدة الإخراج.
 
 **-f**, **--force**
 > Force regeneration (skip modification time check).

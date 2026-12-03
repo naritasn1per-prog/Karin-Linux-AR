@@ -12,7 +12,7 @@ Equation description to graphic image converter
 
 ```echo "[equation]" | eqn2graph --format [svg]```
 
-**Set font size**
+**ضبط حجم الخط**
 
 ```echo "[equation]" | eqn2graph -s [14]```
 

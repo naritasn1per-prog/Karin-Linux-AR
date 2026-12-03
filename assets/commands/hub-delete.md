@@ -12,7 +12,7 @@ deletes a GitHub repository
 
 ```hub delete [organization]/[name]```
 
-**Skip the confirmation prompt**
+**تخطي موجه التأكيد**
 
 ```hub delete -y [user]/[name]```
 

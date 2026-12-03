@@ -16,11 +16,11 @@ Mail indexer and searcher for Maildir
 
 ```mu find [from:john subject:report]```
 
-**View a message**
+**عرض رسالة**
 
 ```mu view [path/to/message]```
 
-**Search with a specific output format**
+**البحث مع تنسيق إخراج محدد**
 
 ```mu find --format=links [query]```
 

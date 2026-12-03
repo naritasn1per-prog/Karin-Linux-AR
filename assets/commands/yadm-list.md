@@ -8,7 +8,7 @@ List yadm tracked dotfiles
 
 ```yadm list```
 
-**List with attributes**
+**قائمة مع سمات**
 
 ```yadm list -a```
 

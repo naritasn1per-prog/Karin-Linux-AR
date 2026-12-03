@@ -16,7 +16,7 @@ Virtual framebuffer X server
 
 ```Xvfb :1 -screen 0 [1280x1024x24] -screen 1 [800x600x16]```
 
-**Use shared memory**
+**استخدم الذاكرة المشتركة**
 
 ```Xvfb :99 -shmem -screen 0 [1024x768x24]```
 

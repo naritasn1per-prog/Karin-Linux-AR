@@ -8,7 +8,7 @@ checks Debian packages for policy compliance
 
 ```lintian [package.deb]```
 
-**Check changes file**
+**تحقق من ملف التغييرات**
 
 ```lintian [package.changes]```
 

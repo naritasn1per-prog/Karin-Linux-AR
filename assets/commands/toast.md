@@ -87,7 +87,7 @@ Defaults can be remapped or unbound in `~/.config/toast/config.json`. `Cmd` is a
 > Find and replace in the current file.
 
 **Ctrl+G**
-> Go to line.
+> إذهب إلى الخط.
 
 **Ctrl+Shift+M**
 > Toggle Markdown preview.

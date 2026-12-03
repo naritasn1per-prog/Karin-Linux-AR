@@ -73,10 +73,10 @@ terminal-based IRC client known for its scriptability, themability
 > Disconnect from current server.
 
 **/join** _#channel_
-> Join a channel.
+> انضم إلى قناة.
 
 **/part** [_#channel_]
-> Leave a channel.
+> اترك قناة.
 
 **/msg** _nick message_
 > Send private message.
@@ -91,7 +91,7 @@ terminal-based IRC client known for its scriptability, themability
 > Switch to window number.
 
 **/wc**
-> Close current window.
+> أغلق النافذة الحالية.
 
 **/names**
 > List users in channel.

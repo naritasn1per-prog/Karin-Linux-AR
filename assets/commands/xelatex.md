@@ -39,7 +39,7 @@ Unicode-aware LaTeX to PDF compiler
 # PARAMETERS
 
 **-output-directory** _DIR_
-> Write output files to the specified directory.
+> اكتب ملفات الإخراج إلى الدليل المحدد.
 
 **-jobname** _NAME_
 > Set the output file base name.
@@ -57,7 +57,7 @@ Unicode-aware LaTeX to PDF compiler
 > Generate SyncTeX data for editor synchronization.
 
 **-halt-on-error**
-> Stop processing at the first error.
+> توقف عن المعالجة عند الخطأ الأول.
 
 **-file-line-error**
 > Show file name and line number in error messages.

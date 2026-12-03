@@ -32,7 +32,7 @@ displays repository commit history
 
 ```hg log -u [username]```
 
-**Search for a keyword**
+**البحث عن كلمة رئيسية**
 
 ```hg log -k [keyword]```
 
@@ -60,7 +60,7 @@ _FILE_
 > Show revisions matching a date spec.
 
 **-C**, **--copies**
-> Show copied files.
+> اعرض الملفات المنسوخة.
 
 **-k**, **--keyword** _TEXT_
 > Case-insensitive search in descriptions, user names and changed file names. Repeatable.

@@ -16,7 +16,7 @@ manipulates PDF pages using LaTeX and pdfpages
 
 ```pdfjam --angle [90] [input.pdf] -o [output.pdf]```
 
-**Two pages per sheet**
+**صفحتان لكل ورقة**
 
 ```pdfjam --nup 2x1 [input.pdf] -o [output.pdf]```
 
@@ -57,7 +57,7 @@ manipulates PDF pages using LaTeX and pdfpages
 > الاتجاه الأفقي.
 
 **--frame** _true|false_
-> Frame around pages.
+> الإطار حول الصفحات.
 
 **--delta** _X Y_
 > Offset adjustment.

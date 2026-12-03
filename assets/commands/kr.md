@@ -8,7 +8,7 @@ krypton CLI for SSH key management
 
 ```kr pair```
 
-**Show paired devices**
+**اعرض الأجهزة المقترنة**
 
 ```kr devices```
 
@@ -40,7 +40,7 @@ krypton CLI for SSH key management
 > Generate SSH key on phone.
 
 **add** _HOST_
-> Add key to host.
+> إضافة مفتاح إلى المضيف.
 
 **unpair**
 > Remove device pairing.

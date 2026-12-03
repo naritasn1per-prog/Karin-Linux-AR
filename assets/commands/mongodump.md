@@ -52,7 +52,7 @@ creates binary exports of MongoDB databases
 > منفذ الخادم.
 
 **--db**, **-d** _DATABASE_
-> Database to dump.
+> قاعدة بيانات إلى تفريغ.
 
 **--collection**, **-c** _COLL_
 > Collection to dump.

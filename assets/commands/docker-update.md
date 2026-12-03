@@ -20,7 +20,7 @@ dynamically update container resource limits
 
 ```docker update --memory [1g] [container1] [container2]```
 
-**Remove memory limit**
+**إزالة حد الذاكرة**
 
 ```docker update --memory [0] [container]```
 

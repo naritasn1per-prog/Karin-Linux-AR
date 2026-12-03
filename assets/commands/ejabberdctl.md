@@ -16,7 +16,7 @@ ejabberd XMPP server control utility
 
 ```ejabberdctl status```
 
-**Register new user**
+**تسجيل مستخدم جديد**
 
 ```ejabberdctl register [user] [domain] [password]```
 

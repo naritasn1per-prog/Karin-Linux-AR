@@ -16,7 +16,7 @@ GNOME window manager
 
 ```mutter --wayland```
 
-**Run in nested mode**
+**تشغيل في وضع متداخل**
 
 ```mutter --nested```
 

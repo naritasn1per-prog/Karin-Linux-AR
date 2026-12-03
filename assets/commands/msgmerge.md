@@ -20,7 +20,7 @@ Merge two Uniforum style PO files
 
 ```msgmerge --previous [old.po] [new.pot] -o [merged.po]```
 
-**Backup before update**
+**النسخ الاحتياطي قبل التحديث**
 
 ```msgmerge -U --backup=numbered [file.po] [template.pot]```
 

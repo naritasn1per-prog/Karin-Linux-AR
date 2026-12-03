@@ -28,7 +28,7 @@ Filter TSV files by column values
 
 ```tsv-filter --ge [2]:[10] --le [2]:[100] [file.tsv]```
 
-**Match any condition**
+**تطابق أي شرط**
 
 ```tsv-filter --or --str-eq [1]:[a] --str-eq [1]:[b] [file.tsv]```
 
@@ -86,7 +86,7 @@ Filter TSV files by column values
 > Add a field marking whether each record passed, rather than filtering.
 
 **--help-verbose**
-> Print detailed help.
+> طباعة مساعدة مفصلة.
 
 # DESCRIPTION
 

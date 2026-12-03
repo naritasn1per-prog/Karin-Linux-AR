@@ -60,7 +60,7 @@ It can be used as a system-wide **PAGER** replacement.
 > Follow all files simultaneously.
 
 **-w**
-> Wrap long lines.
+> لف خطوط طويلة.
 
 **--tab-width** _n_
 > Tab stop width (default 8).

@@ -63,7 +63,7 @@ fdupes can operate across multiple directories, finding duplicates within and be
 > With -d, delete without prompting.
 
 **-S**, **--size**
-> Show size of duplicate files.
+> إظهار حجم الملفات المكررة.
 
 **-m**, **--summarize**
 > Show summary statistics.
@@ -75,7 +75,7 @@ fdupes can operate across multiple directories, finding duplicates within and be
 > Exclude empty files.
 
 **-H**, **--hardlinks**
-> Treat hard links as duplicates.
+> تعامل مع الروابط الصلبة كنسخ مكررة.
 
 **-f**, **--omitfirst**
 > Omit first file in each set.

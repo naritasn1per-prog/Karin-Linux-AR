@@ -24,7 +24,7 @@ Exoscale identity and access management
 
 ```exo iam role create [role-name] --policy [policy.json]```
 
-**Show role details**
+**إظهار تفاصيل الدور**
 
 ```exo iam role show [role-name]```
 

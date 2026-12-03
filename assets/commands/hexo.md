@@ -4,7 +4,7 @@ fast, simple static blog framework
 
 # TLDR
 
-**Create new blog**
+**إنشاء مدونة جديدة**
 
 ```hexo init [blog-name]```
 

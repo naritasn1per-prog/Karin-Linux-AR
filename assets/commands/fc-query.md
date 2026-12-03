@@ -4,7 +4,7 @@ extract font file information
 
 # TLDR
 
-**Query font file**
+**استعلام عن ملف الخط**
 
 ```fc-query [font.ttf]```
 
@@ -12,7 +12,7 @@ extract font file information
 
 ```fc-query --format '%{family}\n' [font.ttf]```
 
-**List all properties**
+**قائمة بجميع الخصائص**
 
 ```fc-query --format '%{=unparse}\n' [font.ttf]```
 

@@ -67,7 +67,7 @@ multimedia packager from the GPAC framework
 > Split file at time intervals.
 
 **-split-size** _KB_
-> Split file by size.
+> تقسيم الملف حسب الحجم.
 
 **-dash** _ms_
 > Create DASH segments with duration in ms.

@@ -8,7 +8,7 @@ terminal Space Invaders game
 
 ```ninvaders```
 
-**Set skill level**
+**تعيين مستوى المهارة**
 
 ```ninvaders -l [5]```
 

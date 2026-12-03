@@ -20,7 +20,7 @@ legacy command-line client for the OpenStack Image service (Glance)
 
 ```glance image-download [image-id] --file [output.qcow2]```
 
-**Update an image**
+**تحديث صورة**
 
 ```glance image-update [image-id] --name [new-name]```
 

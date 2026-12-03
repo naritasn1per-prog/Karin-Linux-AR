@@ -65,7 +65,7 @@ CLI tool for compressing images via TinyPNG API
 > Delay between retry attempts (default: 1s).
 
 **-c**, **--config-file** _PATH_
-> Path to a configuration file.
+> المسار إلى ملف التكوين.
 
 # DESCRIPTION
 

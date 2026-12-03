@@ -4,7 +4,7 @@ Manage ordered series of patches
 
 # TLDR
 
-**Create new patch**
+**إنشاء جديد رقعة**
 
 ```quilt new [patch_name.patch]```
 
@@ -16,7 +16,7 @@ Manage ordered series of patches
 
 ```quilt push```
 
-**Remove current patch**
+**إزالة التصحيح الحالي**
 
 ```quilt pop```
 

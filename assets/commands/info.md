@@ -12,11 +12,11 @@ reads documentation in GNU's texinfo format
 
 ```info```
 
-**Go to specific node**
+**انتقل إلى عقدة محددة**
 
 ```info -n "[node_name]" [command]```
 
-**Search in manuals**
+**البحث في كتيبات**
 
 ```info --apropos=[keyword]```
 

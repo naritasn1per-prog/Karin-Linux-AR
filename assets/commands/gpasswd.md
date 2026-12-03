@@ -39,7 +39,7 @@ Name the group's **administrators**
 # PARAMETERS
 
 **-a**, **--add** _USER_
-> Add user to the group
+> إضافة مستخدم إلى المجموعة
 
 **-d**, **--delete** _USER_
 > Remove user from the group

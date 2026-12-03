@@ -24,7 +24,7 @@ Compile a Rust package and its dependencies
 
 ```cargo build --features [feature1,feature2]```
 
-**Build all features**
+**بناء جميع الميزات**
 
 ```cargo build --all-features```
 
@@ -67,10 +67,10 @@ Debug builds compile faster but run slower. Release builds are optimized but tak
 > Build library only
 
 **--bins**
-> Build all binaries
+> بناء جميع الثنائيات
 
 **--examples**
-> Build all examples
+> بناء جميع الأمثلة
 
 **--target** _triple_
 > Build for target platform

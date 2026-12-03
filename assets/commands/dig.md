@@ -90,7 +90,7 @@ The command has largely replaced older tools like nslookup.
 > Service locator
 
 **ANY**
-> All available records
+> جميع السجلات المتاحة
 
 # WORKFLOW
 

@@ -16,7 +16,7 @@ Raspberry Pi GPIO pin control utility
 
 ```gpio mode [pin] [in|out|pwm]```
 
-**Read all pins**
+**قراءة جميع دبابيس**
 
 ```gpio readall```
 

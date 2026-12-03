@@ -76,7 +76,7 @@ extracts detailed information about the hardware configuration of the machine
 > Exclude timing information from output
 
 **-enable TEST**
-> Enable specific test
+> مكّن إختبار معيّن
 
 **-disable TEST**
 > Disable specific test

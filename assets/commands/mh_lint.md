@@ -34,7 +34,7 @@ _FILES_
 > MATLAB files to check.
 
 **--all**
-> Enable all checks.
+> تمكين جميع الشيكات.
 
 **--list**
 > List available checks.

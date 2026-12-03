@@ -8,7 +8,7 @@ Encrypt and store secrets in a Git repository
 
 ```git secret init```
 
-**Add user by email**
+**إضافة مستخدم عن طريق البريد الإلكتروني**
 
 ```git secret tell [user@email.com]```
 

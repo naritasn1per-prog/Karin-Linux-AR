@@ -40,13 +40,13 @@ Manage GitHub project boards and work items
 > إنشاء مشروع.
 
 **copy**
-> Copy a project.
+> انسخ مشروع.
 
 **edit**
 > Edit project settings.
 
 **close**
-> Close a project.
+> أغلق مشروع.
 
 **delete**
 > حذف مشروع.

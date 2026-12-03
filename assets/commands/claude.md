@@ -133,7 +133,7 @@ AI-powered agentic coding assistant CLI
 > Switch between available models.
 
 **/compact**
-> Manually compress conversation history.
+> ضغط يدويا تاريخ المحادثة.
 
 **/cost**
 > Display session cost information.

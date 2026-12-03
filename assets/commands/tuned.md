@@ -16,7 +16,7 @@ Dynamic system performance tuning daemon
 
 ```tuned-adm list```
 
-**Show active profile**
+**اعرض ملف التعريف النشط**
 
 ```tuned-adm active```
 

@@ -30,7 +30,7 @@ _PASSWD_
 > Password file path.
 
 _SHADOW_
-> Shadow file path.
+> مسار ملف الظل.
 
 **-r**
 > وضع القراءة فقط.

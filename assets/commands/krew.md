@@ -32,7 +32,7 @@ plugin manager for kubectl, the Kubernetes command-line tool
 
 ```kubectl krew upgrade [plugin-name]```
 
-**Uninstall a plugin**
+**إلغاء تثبيت ملحق**
 
 ```kubectl krew uninstall [plugin-name]```
 

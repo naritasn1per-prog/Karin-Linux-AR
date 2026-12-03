@@ -35,7 +35,7 @@ lightweight minimalist web browser
 # PARAMETERS
 
 _URL_
-> Web address to open.
+> عنوان الويب لفتح.
 
 _FILE_
 > Local HTML file to open.

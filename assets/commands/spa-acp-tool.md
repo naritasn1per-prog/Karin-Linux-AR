@@ -72,13 +72,13 @@ List available **devices**
 > List available profiles
 
 **set-profile, spr** _id_
-> Set active profile
+> ضبط نشط التوصيف
 
 **list-ports, lp** [_id_]
 > List available ports
 
 **set-port, sp** _id_
-> Set active port
+> ضبط المنفذ النشط
 
 **list-devices, ld** [_id_]
 > List available devices

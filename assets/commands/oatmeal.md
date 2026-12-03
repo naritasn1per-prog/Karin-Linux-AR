@@ -4,7 +4,7 @@ Terminal UI for chatting with large language models
 
 # TLDR
 
-**Start a chat session**
+**ابدأ جلسة دردشة**
 
 ```oatmeal```
 

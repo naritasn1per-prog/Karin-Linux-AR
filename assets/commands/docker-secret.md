@@ -20,7 +20,7 @@ manage sensitive data in Docker Swarm
 
 ```docker secret inspect [name]```
 
-**Remove a secret**
+**إزالة سر**
 
 ```docker secret rm [name]```
 

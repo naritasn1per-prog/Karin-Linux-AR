@@ -4,7 +4,7 @@ Classic X11 Tab Window Manager
 
 # TLDR
 
-**Start window manager**
+**ابدأ مدير النوافذ**
 
 ```twm```
 

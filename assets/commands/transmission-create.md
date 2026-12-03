@@ -8,7 +8,7 @@ Create BitTorrent torrent files
 
 ```transmission-create -o [output.torrent] -t [http://tracker.example.com/announce] [file_or_directory]```
 
-**Create with multiple trackers**
+**إنشاء مع تعقب متعددة**
 
 ```transmission-create -o [output.torrent] -t [tracker1] -t [tracker2] [file_or_directory]```
 

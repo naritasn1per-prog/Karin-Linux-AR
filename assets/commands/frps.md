@@ -36,7 +36,7 @@ _COMMAND_
 > Bind port for client connections.
 
 **--dashboard_port** _PORT_
-> Web dashboard port.
+> منفذ لوحة معلومات الويب.
 
 **--token** _STRING_
 > Authentication token.

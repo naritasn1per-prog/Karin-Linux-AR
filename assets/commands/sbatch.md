@@ -36,7 +36,7 @@ Request **multiple nodes**
 > Number of nodes
 
 **--ntasks _n_**
-> Number of tasks
+> عدد المهام
 
 **--cpus-per-task _n_**
 > CPUs per task

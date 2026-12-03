@@ -4,7 +4,7 @@ convert text files to PostScript for printing
 
 # TLDR
 
-**Print file to default printer**
+**اطبع الملف إلى طابعة افتراضية**
 
 ```enscript [file]```
 
@@ -54,7 +54,7 @@ convert text files to PostScript for printing
 > Page header.
 
 **-C**
-> Print line numbers.
+> طباعة أرقام الأسطر.
 
 **-f** _font_
 > Body font.

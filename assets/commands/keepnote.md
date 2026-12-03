@@ -12,7 +12,7 @@ note-taking application
 
 ```keepnote [notebook_path]```
 
-**Open specific page**
+**افتح صفحة محددة**
 
 ```keepnote [notebook_path] --page [page_id]```
 
@@ -26,7 +26,7 @@ _NOTEBOOK_
 > Path to notebook directory.
 
 **--page** _ID_
-> Open specific page.
+> افتح صفحة محددة.
 
 **--version**
 > يعرض الإصدار.

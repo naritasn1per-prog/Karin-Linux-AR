@@ -4,7 +4,7 @@ GTK+ webcam viewer and capture application
 
 # TLDR
 
-**Start webcam viewer**
+**ابدأ كاميرا ويب المشاهد**
 
 ```guvcview```
 

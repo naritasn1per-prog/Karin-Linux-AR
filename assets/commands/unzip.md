@@ -20,7 +20,7 @@ Extract files from ZIP archives
 
 ```unzip [archive.zip] [file1.txt] [file2.txt]```
 
-**Extract with pattern**
+**استخراج مع نمط**
 
 ```unzip [archive.zip] "*.txt"```
 

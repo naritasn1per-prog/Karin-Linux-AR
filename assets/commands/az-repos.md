@@ -53,13 +53,13 @@ Manage Azure DevOps Git repositories and pull requests
 > Show repository details.
 
 **create**
-> Create a repository.
+> إنشاء مستودع.
 
 **delete**
 > Delete a repository.
 
 **update**
-> Update a repository.
+> تحديث مستودع.
 
 **pr list**
 > List pull requests.

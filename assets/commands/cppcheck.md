@@ -32,7 +32,7 @@ Static analysis tool for C/C++
 
 ```cppcheck --suppress=uninitvar [file.cpp]```
 
-**Use multiple cores**
+**استخدام النوى متعددة**
 
 ```cppcheck -j [4] [src/]```
 

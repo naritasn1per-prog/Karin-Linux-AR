@@ -4,11 +4,11 @@ schedules files to be added to the repository on the next commit
 
 # TLDR
 
-**Add a specific file**
+**إضافة ملف معين**
 
 ```hg add [file]```
 
-**Add all new files**
+**إضافة كل الملفات الجديدة**
 
 ```hg add```
 

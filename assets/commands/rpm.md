@@ -69,7 +69,7 @@ Show **changelog**
 > List files in package
 
 **-p, --package _file_**
-> Query package file
+> ملف حزمة الاستعلام
 
 **--force**
 > Force operation

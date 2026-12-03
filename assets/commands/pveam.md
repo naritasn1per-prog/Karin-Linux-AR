@@ -47,7 +47,7 @@ List what has **already been downloaded**
 > List templates in specified storage
 
 **remove**, **r** _volume_
-> Remove a template
+> إزالة قالب
 
 **--section** _section_
 > Filter available templates by section (system, turnkeylinux, mail)

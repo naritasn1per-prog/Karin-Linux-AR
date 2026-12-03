@@ -8,7 +8,7 @@ Configure YubiKey device settings
 
 ```ykman config info```
 
-**Set lock code**
+**ضبط رمز القفل**
 
 ```ykman config set-lock-code```
 

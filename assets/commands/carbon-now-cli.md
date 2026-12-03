@@ -28,7 +28,7 @@ Generate beautiful images of source code
 
 ```carbon-now [file.js] --save-to [~/Pictures]```
 
-**Open in browser instead of saving**
+**افتح في المتصفح بدلاً من الحفظ**
 
 ```carbon-now [file.js] --open-in-browser```
 

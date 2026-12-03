@@ -46,7 +46,7 @@ _URL_OR_ID_
 > Treat the positional argument strictly as a file ID (deprecated: now inferred automatically).
 
 **--continue**, **-c**
-> Resume a partially downloaded file.
+> استئناف ملف تم تنزيله جزئيًا.
 
 **--format** _FMT_
 > Export format for Google Docs/Sheets/Slides (e.g. docx, xlsx, pptx, pdf).

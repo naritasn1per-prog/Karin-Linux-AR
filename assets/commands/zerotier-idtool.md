@@ -24,7 +24,7 @@ Manage ZeroTier cryptographic identities
 
 ```zerotier-idtool validate [identity.secret]```
 
-**Sign a file**
+**وقع ملفا**
 
 ```zerotier-idtool sign [identity.secret] [file] > [file.sig]```
 

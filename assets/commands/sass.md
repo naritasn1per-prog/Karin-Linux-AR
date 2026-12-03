@@ -45,7 +45,7 @@ Compile Sass and SCSS stylesheets to CSS
 > Output style: expanded, compressed.
 
 **--source-map**
-> Generate source map.
+> توليد خريطة المصدر.
 
 **--no-source-map**
 > Disable source maps.

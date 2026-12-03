@@ -24,7 +24,7 @@ Command-line task and todo manager
 
 ```task add [description] due:[tomorrow]```
 
-**Add task with tags**
+**إضافة مهمة مع العلامات**
 
 ```task add [description] +[work] +[urgent]```
 

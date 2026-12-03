@@ -19,7 +19,7 @@ Request rescue mode **without waiting** for completion
 # PARAMETERS
 
 **--no-block**
-> Return immediately without waiting
+> العودة فوراً دون انتظار
 
 # DESCRIPTION
 

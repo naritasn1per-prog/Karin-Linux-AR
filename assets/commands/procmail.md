@@ -8,7 +8,7 @@ Mail delivery agent with recipe-based filtering
 
 ```procmail < [email.txt]```
 
-**Test recipe file**
+**ملف وصفة الاختبار**
 
 ```procmail -m [VERBOSE=on] [recipe] < [email.txt]```
 

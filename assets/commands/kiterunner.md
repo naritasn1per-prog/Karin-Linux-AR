@@ -8,7 +8,7 @@ discovers API endpoints through context-aware scanning
 
 ```kr scan [url] -w [wordlist.txt]```
 
-**Brute force endpoints**
+**نقاط نهاية القوة الغاشمة**
 
 ```kr brute [url] -w [wordlist.txt]```
 

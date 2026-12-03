@@ -4,7 +4,7 @@ automated penetration testing framework
 
 # TLDR
 
-**Port scan a target**
+**ميناء مسح هدف**
 
 ```nettacker -i [target.com] -m port_scan```
 

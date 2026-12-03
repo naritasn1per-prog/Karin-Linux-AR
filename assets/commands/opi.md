@@ -45,7 +45,7 @@ _query_
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Show the program version and exit.
+> اعرض إصدار البرنامج و الخروج.
 
 **-n**
 > Non-interactive: do not prompt; accept the default/first matching action.

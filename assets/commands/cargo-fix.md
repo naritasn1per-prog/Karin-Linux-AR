@@ -4,7 +4,7 @@ Automatically fix compiler warnings in Rust code
 
 # TLDR
 
-**Fix all warnings**
+**إصلاح جميع التحذيرات**
 
 ```cargo fix```
 
@@ -71,7 +71,7 @@ Automatically fix compiler warnings in Rust code
 > Activate all available features.
 
 **--no-default-features**
-> Do not activate the default feature.
+> لا تقم بتنشيط الميزة الافتراضية.
 
 **-F**, **--features** _features_
 > Space or comma-separated list of features to activate.

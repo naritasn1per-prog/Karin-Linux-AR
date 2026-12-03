@@ -8,7 +8,7 @@ Convert scamper warts files to pcap format
 
 ```sc_warts2pcap [input.warts] > [output.pcap]```
 
-**Write output to a specific file**
+**اكتب الإخراج إلى ملف معين**
 
 ```sc_warts2pcap -o [output.pcap] [input.warts]```
 

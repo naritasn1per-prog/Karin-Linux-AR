@@ -8,7 +8,7 @@ command-line interface for nftables packet filtering
 
 ```sudo nft list ruleset```
 
-**Add a table**
+**إضافة جدول**
 
 ```sudo nft add table inet [filter]```
 

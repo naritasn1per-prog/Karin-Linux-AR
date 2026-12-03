@@ -44,7 +44,7 @@ Stable Diffusion image generation CLI
 > Negative prompt to guide away from.
 
 **-o**, **--output** _FILE_
-> Output image path.
+> إخراج صورة المسار.
 
 **--steps** _N_
 > Number of sampling steps (default: 20).

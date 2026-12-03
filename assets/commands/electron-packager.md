@@ -8,7 +8,7 @@ Package Electron apps for distribution
 
 ```electron-packager [.] [app_name]```
 
-**Package for specific platform**
+**حزمة لمنصة محددة**
 
 ```electron-packager [.] [app_name] --platform=[darwin] --arch=[x64]```
 

@@ -8,7 +8,7 @@ Launch xterm with Unicode UTF-8 support
 
 ```uxterm```
 
-**Start with specific geometry**
+**ابدأ بهندسة محددة**
 
 ```uxterm -geometry [80x24]```
 

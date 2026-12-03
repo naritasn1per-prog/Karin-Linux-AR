@@ -16,7 +16,7 @@ Run and test HTTP requests with plain text
 
 ```hurl --verbose [path/to/file.hurl]```
 
-**Run with a variable**
+**تشغيل مع متغير**
 
 ```hurl --variable [name]=[value] [path/to/file.hurl]```
 

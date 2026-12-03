@@ -35,7 +35,7 @@ manages access levels for published packages on the npm registry
 # PARAMETERS
 
 **public**
-> Make package public.
+> اجعل الطرد علنياً.
 
 **restricted**
 > Make package private.
@@ -44,7 +44,7 @@ manages access levels for published packages on the npm registry
 > Grant team access.
 
 **revoke**
-> Remove team access.
+> إزالة وصول الفريق.
 
 **ls-packages**
 > List packages for user/team.

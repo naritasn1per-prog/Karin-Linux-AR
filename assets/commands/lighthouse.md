@@ -38,7 +38,7 @@ google's automated web auditing tool
 > Output format (html, json, csv).
 
 **--output-path** _file_
-> Path to save report.
+> المسار إلى حفظ التقرير.
 
 **--only-categories** _list_
 > Categories to audit.

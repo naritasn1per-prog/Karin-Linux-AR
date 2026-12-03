@@ -73,7 +73,7 @@ controls PulseAudio and PipeWire volume from the command line
 > Select source (input).
 
 **--default-source**
-> Use default source.
+> استخدم المصدر الافتراضي.
 
 **--list-sinks**
 > List available sinks.

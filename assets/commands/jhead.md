@@ -74,7 +74,7 @@ Set **EXIF date to file** date
 > Delete thumbnail from EXIF header
 
 **-dc**
-> Delete comment field
+> احذف حقل التعليق
 
 **-te FILE**
 > Transfer EXIF header from another file

@@ -8,7 +8,7 @@ python WSGI HTTP server for Unix
 
 ```gunicorn [myapp:app]```
 
-**Run on a specific host and port**
+**تشغيل على مضيف معين وميناء**
 
 ```gunicorn --bind [0.0.0.0:8000] [myapp:app]```
 

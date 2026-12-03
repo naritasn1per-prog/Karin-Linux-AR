@@ -36,7 +36,7 @@ Common tasks include:
 > Set default paper size (a4 or letter)
 
 **formats**  
-> Rebuild format files
+> إعادة بناء ملفات تنسيق
 
 **hyphen**  
 > Manage hyphenation patterns

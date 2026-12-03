@@ -51,7 +51,7 @@ official command-line interface for Hugging Face Hub
 > Download files from the Hub to local cache.
 
 **upload** _repo_id_ _local_path_ _path_in_repo_
-> Upload files or folders to a repository.
+> تحميل الملفات أو المجلدات إلى مستودع.
 
 **repo create** _repo_id_
 > Create a new repository on the Hub.

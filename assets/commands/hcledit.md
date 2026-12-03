@@ -12,7 +12,7 @@ Command-line editor for HCL2 configuration files
 
 ```cat [file.hcl] | hcledit attribute set [resource.foo.bar.attr] '["val"]'```
 
-**Update file in place**
+**تحديث الملف في مكانه**
 
 ```hcledit attribute set [resource.foo.bar.attr] '["val"]' -f [file.hcl] -u```
 
@@ -24,7 +24,7 @@ Command-line editor for HCL2 configuration files
 
 ```cat [file.hcl] | hcledit block list```
 
-**Get a block**
+**احصل على كتلة**
 
 ```cat [file.hcl] | hcledit block get [resource.foo.bar]```
 

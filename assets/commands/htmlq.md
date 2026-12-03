@@ -12,7 +12,7 @@ extracts data from HTML using CSS selectors
 
 ```htmlq -a href [a.link] < [page.html]```
 
-**Get text content**
+**احصل على محتوى نصي**
 
 ```htmlq -t [p] < [page.html]```
 

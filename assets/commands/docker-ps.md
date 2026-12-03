@@ -28,7 +28,7 @@ list Docker containers and their status
 
 ```docker ps -f status=[running|exited|paused]```
 
-**Show container sizes**
+**اعرض أحجام الحاويات**
 
 ```docker ps -s```
 

@@ -16,7 +16,7 @@ Natural language interface for the command line
 
 ```betty [find me all files that contain california]```
 
-**Check current time**
+**تحقق من الوقت الحالي**
 
 ```betty [what time is it]```
 

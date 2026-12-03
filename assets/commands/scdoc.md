@@ -4,7 +4,7 @@ Generate man pages from simple markup
 
 # TLDR
 
-**Generate man page**
+**توليد صفحة رجل**
 
 ```scdoc < [input.scd] > [output.1]```
 

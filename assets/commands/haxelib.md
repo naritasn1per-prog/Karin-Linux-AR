@@ -20,7 +20,7 @@ Package manager for the Haxe programming language
 
 ```haxelib update [library]```
 
-**Update all installed libraries**
+**تحديث جميع المكتبات المثبتة**
 
 ```haxelib update```
 
@@ -32,7 +32,7 @@ Package manager for the Haxe programming language
 
 ```haxelib search [query]```
 
-**Remove a library**
+**إزالة مكتبة**
 
 ```haxelib remove [library]```
 

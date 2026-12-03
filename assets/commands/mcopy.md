@@ -12,7 +12,7 @@ copies files to/from MS-DOS filesystems
 
 ```mcopy [a:file.txt] [.]```
 
-**Copy multiple files**
+**نسخ ملفات متعددة**
 
 ```mcopy [*.txt] [a:]```
 

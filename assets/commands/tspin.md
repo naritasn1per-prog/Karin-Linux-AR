@@ -8,7 +8,7 @@ Log file syntax highlighter and viewer
 
 ```tspin [logfile.log]```
 
-**Tail and highlight**
+**الذيل وتسليط الضوء**
 
 ```tspin -f [logfile.log]```
 

@@ -8,7 +8,7 @@ fast-paced terminal real-time strategy game
 
 ```curseofwar```
 
-**Start with a specific difficulty**
+**ابدأ بصعوبة محددة**
 
 ```curseofwar -d [5]```
 

@@ -8,11 +8,11 @@ manages Linode Object Storage
 
 ```linode-cli object-storage keys-list```
 
-**Create access key**
+**إنشاء مفتاح الوصول**
 
 ```linode-cli object-storage keys-create --label [my-key]```
 
-**Delete access key**
+**احذف مفتاح الوصول**
 
 ```linode-cli object-storage keys-delete [key_id]```
 

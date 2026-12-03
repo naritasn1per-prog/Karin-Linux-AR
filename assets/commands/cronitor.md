@@ -32,7 +32,7 @@ cron job monitoring service CLI
 
 ```cronitor ping [monitor-key] --complete```
 
-**Start web dashboard**
+**ابدأ لوحة معلومات الويب**
 
 ```cronitor dash --port [9000]```
 
@@ -65,7 +65,7 @@ cron job monitoring service CLI
 > View monitor status.
 
 **dash**
-> Start web dashboard.
+> ابدأ لوحة تحكم الويب.
 
 **configure**
 > Save configuration.

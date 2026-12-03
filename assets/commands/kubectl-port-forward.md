@@ -8,7 +8,7 @@ forwards local ports to a pod, service, or deployment
 
 ```kubectl port-forward [pod-name] [8080]:[80]```
 
-**Forward to service**
+**إلى الأمام إلى الخدمة**
 
 ```kubectl port-forward svc/[service-name] [8080]:[80]```
 

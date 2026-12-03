@@ -8,7 +8,7 @@ Shell parentheses for subshells, arrays, and arithmetic
 
 ```(cd [/tmp] && [command])```
 
-**Create an array**
+**أنشئ صفيف**
 
 ```array=([one] [two] [three])```
 

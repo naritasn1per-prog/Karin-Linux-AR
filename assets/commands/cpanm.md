@@ -24,7 +24,7 @@ Zero-configuration CPAN installer
 
 ```cpanm [git://github.com/user/repo.git]```
 
-**Uninstall a module**
+**إلغاء تثبيت وحدة نمطية**
 
 ```cpanm -U [Module::Name]```
 

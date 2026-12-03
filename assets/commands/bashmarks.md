@@ -49,7 +49,7 @@ The tool adds convenient shell functions for managing and navigating to bookmark
 > Delete bookmark
 
 **p** _name_
-> Print bookmark path
+> اطبع مسار الإشارة المرجعية
 
 # FEATURES
 

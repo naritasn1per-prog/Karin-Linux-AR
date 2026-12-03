@@ -24,7 +24,7 @@ Search websites from the command line
 
 ```surfraw -p google [query]```
 
-**Search with browser**
+**البحث مع المتصفح**
 
 ```surfraw -browser=[firefox] google [query]```
 
@@ -51,7 +51,7 @@ Search websites from the command line
 > Use graphical browser.
 
 **-t**, **--text**
-> Use text browser.
+> استخدم متصفح النص.
 
 # ELVI (SEARCH ENGINES)
 

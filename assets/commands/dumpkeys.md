@@ -24,7 +24,7 @@ console keyboard translation table dumper
 
 ```dumpkeys -n```
 
-**Save keymap to file**
+**احفظ خريطة المفاتيح إلى ملف**
 
 ```dumpkeys > [keymap.map]```
 

@@ -41,7 +41,7 @@ imports data into MongoDB
 > Collection name.
 
 **--file** _FILE_
-> Input file path.
+> مسار ملف الإدخال.
 
 **--type** _TYPE_
 > File type (json, csv, tsv).

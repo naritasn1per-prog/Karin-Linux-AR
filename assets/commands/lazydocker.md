@@ -62,7 +62,7 @@ terminal UI for managing Docker containers, images, volumes, and networks
 > Restart container.
 
 **a**
-> Attach to container.
+> إرفاق إلى الحاوية.
 
 **m**
 > View container logs.

@@ -20,7 +20,7 @@ fast duplicate file finder and remover
 
 ```jdupes -r -dN [path/to/directory]```
 
-**Show duplicate sizes**
+**اعرض الأحجام المكررة**
 
 ```jdupes -r -S [path/to/directory]```
 
@@ -58,7 +58,7 @@ fast duplicate file finder and remover
 > Show debug/diagnostic output.
 
 **-S**, **--size**
-> Show size of duplicate files.
+> إظهار حجم الملفات المكررة.
 
 **-m**, **--summarize**
 > Print summary of duplicate statistics.
@@ -70,7 +70,7 @@ fast duplicate file finder and remover
 > اتبع الروابط الرمزية.
 
 **-H**, **--hardlinks**
-> Treat hard links as duplicates.
+> تعامل مع الروابط الصلبة كنسخ مكررة.
 
 **-n**, **--noempty**
 > Exclude zero-length files.

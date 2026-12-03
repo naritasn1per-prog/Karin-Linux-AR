@@ -8,7 +8,7 @@ Show logged-in users and activity
 
 ```w```
 
-**Show without header**
+**اعرض بدون ترويسة**
 
 ```w -h```
 

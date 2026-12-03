@@ -8,7 +8,7 @@ Generate highly customizable changelogs from commits
 
 ```git cliff```
 
-**Generate since tag**
+**توليد منذ وسم**
 
 ```git cliff --tag [v1.0.0]```
 

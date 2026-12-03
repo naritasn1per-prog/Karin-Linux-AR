@@ -34,7 +34,7 @@ Open a **serial line**
 > Increase/decrease font size
 
 **Ctrl+Shift+Home**
-> Reset font size
+> إعادة تعيين حجم الخط
 
 **Ctrl+Shift+c**
 > نسخ إلى الحافظة

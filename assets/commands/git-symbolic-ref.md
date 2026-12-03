@@ -12,7 +12,7 @@ Read and modify symbolic references like HEAD
 
 ```git symbolic-ref HEAD refs/heads/main```
 
-**Get short name**
+**الحصول على اسم قصير**
 
 ```git symbolic-ref --short HEAD```
 
@@ -33,7 +33,7 @@ _REF_
 > Target ref to set.
 
 **--short**
-> Show short name.
+> أظهر الاسم المختصر.
 
 **-d**, **--delete**
 > Delete symbolic ref.

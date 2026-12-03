@@ -63,7 +63,7 @@ Static analysis tool for PHP type safety
 > Generate baseline file.
 
 **--use-baseline** _FILE_
-> Use baseline file.
+> استخدم ملف خط الأساس.
 
 **--ignore-baseline**
 > Ignore baseline.

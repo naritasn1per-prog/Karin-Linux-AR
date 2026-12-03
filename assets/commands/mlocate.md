@@ -44,13 +44,13 @@ finds files by searching a pre-built database rather than scanning
 > Print count only.
 
 **-e**, **--existing**
-> Only existing files.
+> الملفات الموجودة فقط.
 
 **-b**, **--basename**
 > Match basename only.
 
 **-r**, **--regexp**
-> Use regex pattern.
+> استخدم نمط ريجكس.
 
 **-d** _path_
 > Use specific database.

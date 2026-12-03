@@ -24,7 +24,7 @@ voxel game engine and sandbox game
 
 ```luanti --world [/path/to/world]```
 
-**Set player name**
+**تعيين اسم اللاعب**
 
 ```luanti --name [playername]```
 
@@ -58,7 +58,7 @@ voxel game engine and sandbox game
 > World name in worlds directory.
 
 **--game**, **--gameid** _ID_
-> Game to use.
+> لعبة لاستخدام.
 
 **--name** _NAME_
 > Player name.

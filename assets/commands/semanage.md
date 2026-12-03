@@ -81,7 +81,7 @@ SELinux persistent policy management tool
 > Manage InfiniBand end port type definitions.
 
 **-a**, **--add**
-> Add a new record.
+> أضف رقماً قياسياً جديداً.
 
 **-m**, **--modify**
 > Modify an existing record.

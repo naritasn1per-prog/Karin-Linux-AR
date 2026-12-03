@@ -28,7 +28,7 @@ elegant PHP testing framework
 
 ```pest --watch```
 
-**Show test list**
+**اعرض قائمة الاختبار**
 
 ```pest --list-tests```
 

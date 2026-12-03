@@ -12,7 +12,7 @@ CLI for Flux v1 GitOps tool
 
 ```fluxctl list-images --workload=[namespace:deployment/name]```
 
-**Release new image**
+**الافراج عن صورة جديدة**
 
 ```fluxctl release --workload=[namespace:deployment/name] --update-image=[image:tag]```
 

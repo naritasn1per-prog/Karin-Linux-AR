@@ -12,7 +12,7 @@ updates the working directory to a specific revision
 
 ```hg update -r [revision]```
 
-**Update to branch**
+**تحديث إلى فرع**
 
 ```hg update [branch-name]```
 

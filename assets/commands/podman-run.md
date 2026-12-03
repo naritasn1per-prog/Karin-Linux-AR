@@ -28,7 +28,7 @@ Create and start containers from images
 
 ```podman run --name [mycontainer] [image]```
 
-**Run with environment variable**
+**تشغيل مع متغير البيئة**
 
 ```podman run -e [VAR=value] [image]```
 

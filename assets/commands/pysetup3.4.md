@@ -12,7 +12,7 @@ Deprecated Python 3.4 package installer
 
 ```pysetup3.4 list```
 
-**Run setup command**
+**تشغيل أمر الإعداد**
 
 ```pysetup3.4 run [command]```
 
@@ -29,10 +29,10 @@ Deprecated Python 3.4 package installer
 > Display the metadata of a project.
 
 **install**
-> Install a project.
+> تثبيت مشروع.
 
 **remove**
-> Remove a project.
+> إزالة مشروع.
 
 **search**
 > Search for a project in the indexes.

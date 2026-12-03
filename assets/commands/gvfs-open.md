@@ -16,7 +16,7 @@ opens files and URIs with their default applications (removed, use gio open)
 
 ```gvfs-open smb://server/share/document.docx```
 
-**Open directory in file manager**
+**افتح الدليل في مدير الملفات**
 
 ```gvfs-open [directory]```
 

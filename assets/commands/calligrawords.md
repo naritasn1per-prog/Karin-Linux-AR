@@ -8,7 +8,7 @@ Word processor from Calligra suite
 
 ```calligrawords```
 
-**Open a document file**
+**افتح ملف مستند**
 
 ```calligrawords [document.odt]```
 

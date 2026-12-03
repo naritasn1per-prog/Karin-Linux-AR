@@ -28,7 +28,7 @@ Quick Google answers from the terminal
 
 ```tuxi -q [search_terms]```
 
-**Search in a specific language**
+**البحث بلغة معينة**
 
 ```tuxi -l LANG_[language_code] [search_terms]```
 

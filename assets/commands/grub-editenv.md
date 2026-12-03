@@ -29,7 +29,7 @@ Display all GRUB **environment variables**
 > Set a variable to a value
 
 **unset** _NAME_
-> Remove a variable
+> إزالة متغير
 
 **create**
 > Create a new empty environment file

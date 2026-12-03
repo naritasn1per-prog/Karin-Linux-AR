@@ -36,7 +36,7 @@ _FILE_
 > Strict submission checks.
 
 **--year** _YEAR_
-> Set copyright year.
+> تعيين سنة حقوق الطبع والنشر.
 
 **--nowarn** _WARN_
 > Disable specific warning.

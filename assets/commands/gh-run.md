@@ -52,7 +52,7 @@ Manage GitHub Actions workflow runs
 > Filter by workflow name.
 
 **--branch** _BRANCH_
-> Filter by branch.
+> تصفية حسب الفرع.
 
 **--failed**
 > Only rerun failed jobs.

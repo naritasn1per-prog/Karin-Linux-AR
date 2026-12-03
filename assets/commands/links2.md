@@ -8,7 +8,7 @@ Web browser with both text and graphics mode support
 
 ```links2 -g [https://example.com]```
 
-**Browse in text mode**
+**تصفح في وضع النص**
 
 ```links2 [https://example.com]```
 

@@ -8,7 +8,7 @@ shows client and server versions
 
 ```kubectl version```
 
-**Client version only**
+**إصدار العميل فقط**
 
 ```kubectl version --client```
 

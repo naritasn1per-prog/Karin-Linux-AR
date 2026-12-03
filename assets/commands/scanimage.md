@@ -69,7 +69,7 @@ Scan a specific **area**
 > Set brightness level
 
 **--contrast value**
-> Set contrast level
+> تعيين مستوى التباين
 
 **-b, --batch**
 > Enable batch scanning mode

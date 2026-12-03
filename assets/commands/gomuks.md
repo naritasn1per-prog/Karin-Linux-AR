@@ -75,16 +75,16 @@ The client is designed for users who prefer terminal-based workflows and need Ma
 # COMMANDS
 
 **/join** _#room:server_
-> Join a room
+> انضم إلى غرفة
 
 **/part**
 > Leave current room
 
 **/nick** _name_
-> Change display name
+> تغيير اسم العرض
 
 **/me** _action_
-> Send action message
+> إرسال رسالة الإجراء
 
 **/react** _emoji_
 > React to message

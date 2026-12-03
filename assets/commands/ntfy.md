@@ -16,7 +16,7 @@ simple pub-sub push notification service
 
 ```ntfy publish --tags "[warning,skull]" [topic] "[message]"```
 
-**Subscribe to a topic**
+**اشترك في موضوع**
 
 ```ntfy subscribe [topic]```
 

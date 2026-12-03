@@ -12,7 +12,7 @@ Perl regular expressions reference
 
 ```perldoc perlreref```
 
-**View regex tutorial**
+**عرض البرنامج التعليمي ريجكس**
 
 ```perldoc perlretut```
 

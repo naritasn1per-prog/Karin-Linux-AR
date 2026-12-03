@@ -62,7 +62,7 @@ zstd supports dictionary compression for small files, parallel compression, and 
 > Decompress files.
 
 **-k**, **--keep**
-> Keep source files.
+> احتفظ بملفات المصدر.
 
 **-c**, **--stdout**
 > يكتب إلى الإخراج القياسي stdout.

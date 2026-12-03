@@ -47,7 +47,7 @@ Developed by Google as part of their Container Tools suite, container-diff helps
 # COMMANDS
 
 **analyze**
-> Analyze single image
+> تحليل صورة واحدة
 
 **diff**
 > قارن صورتين

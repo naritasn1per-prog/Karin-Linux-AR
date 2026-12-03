@@ -4,7 +4,7 @@ Cancel an ongoing Pulumi stack update
 
 # TLDR
 
-**Cancel current update**
+**إلغاء التحديث الحالي**
 
 ```pulumi cancel```
 

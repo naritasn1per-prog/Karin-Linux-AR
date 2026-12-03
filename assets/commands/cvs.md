@@ -28,7 +28,7 @@ Concurrent Versions System for version control
 
 ```cvs log [filename]```
 
-**Create a branch**
+**إنشاء فرع**
 
 ```cvs tag -b [branch_name]```
 

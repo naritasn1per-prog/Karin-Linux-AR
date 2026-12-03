@@ -37,7 +37,7 @@ Display **help**
 > Number of concurrent sockets
 
 **-w**, **--workers** _NUM_
-> Number of workers
+> عدد العمال
 
 **-n**, **--nosslcheck**
 > Do not verify SSL certificates

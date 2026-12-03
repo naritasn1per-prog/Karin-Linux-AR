@@ -71,7 +71,7 @@ Show **statistics**
 > Force turbo boost behavior (always, never, auto)
 
 **--config=PATH**
-> Use a custom configuration file
+> استخدم ملف تكوين مخصص
 
 **--debug**
 > Show debug information

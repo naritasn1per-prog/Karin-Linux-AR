@@ -4,7 +4,7 @@ behavior-driven development test runner
 
 # TLDR
 
-**Run all features**
+**تشغيل جميع الميزات**
 
 ```cucumber```
 

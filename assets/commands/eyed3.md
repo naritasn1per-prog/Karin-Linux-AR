@@ -60,7 +60,7 @@ Useful for organizing music libraries and batch tagging MP3 collections.
 > Set release year.
 
 **-c, --comment** _text_
-> Add a comment.
+> أضف تعليقاً.
 
 **--add-image** _path:type[:description]_
 > Add an image (APIC frame); TYPE from `--list-image-types` (e.g. FRONT_COVER).

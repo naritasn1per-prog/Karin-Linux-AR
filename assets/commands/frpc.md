@@ -43,7 +43,7 @@ _COMMAND_
 > Reload configuration without restart.
 
 **status**
-> Show proxy status.
+> أظهر حالة الوكيل.
 
 **-v**, **--version**
 > يعرض الإصدار.

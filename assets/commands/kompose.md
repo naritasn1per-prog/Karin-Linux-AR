@@ -8,7 +8,7 @@ converts Docker Compose files to Kubernetes resources
 
 ```kompose convert```
 
-**Convert specific file**
+**تحويل ملف معين**
 
 ```kompose convert -f [docker-compose.yml]```
 
@@ -24,7 +24,7 @@ converts Docker Compose files to Kubernetes resources
 
 ```kompose convert --json --stdout```
 
-**Convert with replicas**
+**تحويل مع النسخ المتماثلة**
 
 ```kompose convert --replicas [3]```
 

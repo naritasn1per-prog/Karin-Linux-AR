@@ -28,7 +28,7 @@ Animated Wayland wallpaper daemon
 
 ```swww kill```
 
-**Set wallpaper with a transition effect**
+**تعيين خلفية مع تأثير الانتقال**
 
 ```swww img --transition-type [wipe] --transition-duration [1] [path/to/image]```
 

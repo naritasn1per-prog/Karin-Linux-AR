@@ -24,7 +24,7 @@ Print network interface information
 
 ```trawl -l```
 
-**Show one interface**
+**اعرض واجهة واحدة**
 
 ```trawl [eth0]```
 

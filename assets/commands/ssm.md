@@ -8,7 +8,7 @@ Simple SSH manager for organizing server connections
 
 ```ssm list```
 
-**Filter the list**
+**تصفية القائمة**
 
 ```ssm list -f [pattern]```
 

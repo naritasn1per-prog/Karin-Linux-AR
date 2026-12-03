@@ -47,7 +47,7 @@ _PATHS_
 > الحد الأدنى لحجم الملف.
 
 **--max** _SIZE_
-> Maximum file size.
+> الحد الأقصى لحجم الملف.
 
 **--format** _FORMAT_
 > Output format: default, fdupes, csv, json.

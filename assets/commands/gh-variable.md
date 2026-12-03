@@ -16,11 +16,11 @@ Manage GitHub Actions configuration variables
 
 ```gh variable set [name] < [file]```
 
-**Delete a variable**
+**احذف متغير**
 
 ```gh variable delete [name]```
 
-**Get a variable value**
+**احصل على قيمة متغيرة**
 
 ```gh variable get [name]```
 
@@ -49,7 +49,7 @@ Manage GitHub Actions configuration variables
 > Set a variable.
 
 **delete**
-> Delete a variable.
+> احذف متغير.
 
 **get**
 > Get a single variable.
@@ -60,7 +60,7 @@ Manage GitHub Actions configuration variables
 > Variable value.
 
 **-R**, **--repo** _owner/repo_
-> Select a repository.
+> اختر مستودع.
 
 **-o**, **--org** _name_
 > Set or list variables for an organization.

@@ -83,7 +83,7 @@ searches for text patterns in PDF files, similar to grep but for PDFs
 > Print the filename with each match (default when searching multiple files).
 
 **-h**, **--no-filename**
-> Suppress filename prefix in output.
+> قمع اسم الملف البادئة في الإخراج.
 
 **-Z**, **--null**
 > Use a null byte instead of a colon to separate the filename from the rest of the output line. Useful for filenames containing colons or spaces.
@@ -160,7 +160,7 @@ The **--unac** option is useful when PDFs use typographic ligatures or accented 
 > No matches were found.
 
 **2**
-> An error occurred.
+> حدث خطأ.
 
 # CAVEATS
 

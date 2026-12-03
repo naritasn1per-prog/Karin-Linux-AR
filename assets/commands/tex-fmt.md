@@ -31,7 +31,7 @@ Fast LaTeX source code formatter
 # PARAMETERS
 
 **-w**
-> Write in place.
+> اكتب في المكان.
 
 **--check**
 > Check only.

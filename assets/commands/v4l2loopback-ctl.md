@@ -64,7 +64,7 @@ Control v4l2 loopback devices
 > Number of buffers in the queue.
 
 **-w** _w_, **--max-width** _w_
-> Maximum frame width.
+> أقصى عرض الإطار.
 
 **-h** _h_, **--max-height** _h_
 > Maximum frame height.

@@ -4,11 +4,11 @@ system fact gathering tool for Puppet
 
 # TLDR
 
-**Show all facts**
+**اظهار كل الحقائق**
 
 ```facter```
 
-**Show specific fact**
+**اظهار حقيقة محددة**
 
 ```facter [os.family]```
 

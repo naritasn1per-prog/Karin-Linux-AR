@@ -12,7 +12,7 @@ shows resource and field documentation
 
 ```kubectl explain [pod.spec]```
 
-**Explain nested field**
+**اشرح الحقل المتداخل**
 
 ```kubectl explain [pod.spec.containers]```
 

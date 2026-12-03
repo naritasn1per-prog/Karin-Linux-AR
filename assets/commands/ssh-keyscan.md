@@ -4,7 +4,7 @@ Gather SSH public host keys from servers
 
 # TLDR
 
-**Scan host for keys**
+**مسح المضيف للمفاتيح**
 
 ```ssh-keyscan [hostname]```
 
@@ -16,7 +16,7 @@ Gather SSH public host keys from servers
 
 ```ssh-keyscan -t ed25519 [hostname]```
 
-**Scan multiple hosts from file**
+**مسح مضيفين متعددين من الملف**
 
 ```ssh-keyscan -f [hosts_file]```
 

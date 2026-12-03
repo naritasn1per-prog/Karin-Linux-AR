@@ -41,10 +41,10 @@ java HotSpot Serviceability Agent debugger
 > GUI HotSpot debugger.
 
 **jstack**
-> Print stack traces.
+> طباعة آثار كومة.
 
 **jmap**
-> Memory map tool.
+> أداة خريطة الذاكرة.
 
 **jinfo**
 > Configuration info.

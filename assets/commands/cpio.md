@@ -64,7 +64,7 @@ cpio is the preferred format for Linux initial ramdisk images because of its sim
 > Create archive from file list
 
 **Copy-in (-i):**
-> Extract from archive
+> مقتطف من الأرشيف
 
 **Pass-through (-p):**
 > Copy files without archiving

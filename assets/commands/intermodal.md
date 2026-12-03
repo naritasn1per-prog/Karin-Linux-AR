@@ -4,7 +4,7 @@ Command-line BitTorrent metainfo utility
 
 # TLDR
 
-**Create a torrent file**
+**إنشاء ملف تورنت**
 
 ```imdl torrent create --input [path/to/content]```
 

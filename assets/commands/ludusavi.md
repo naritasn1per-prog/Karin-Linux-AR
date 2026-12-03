@@ -12,7 +12,7 @@ backs up and restores video game save data
 
 ```ludusavi backup --by-title "[Game Name]"```
 
-**Restore all backups**
+**استعادة جميع النسخ الاحتياطية**
 
 ```ludusavi restore```
 

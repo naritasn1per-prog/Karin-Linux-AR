@@ -123,7 +123,7 @@ Plan, run, and verify coding-agent tasks from a goal
 > Start a task now, ignoring dependencies.
 
 **run-task** _id_
-> Run only one task.
+> تشغيل مهمة واحدة فقط.
 
 **retry** _id_
 > Re-run a failed task.

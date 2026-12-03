@@ -61,7 +61,7 @@ high-level, high-performance programming language for technical computing
 > Suppress startup banner.
 
 **-i**
-> Interactive mode after script.
+> الوضع التفاعلي بعد السيناريو.
 
 **-L**, **--load** _file_
 > Load file at startup.

@@ -8,7 +8,7 @@ Visualize and analyze profiling data
 
 ```pprof -http=[localhost:8080] [profile.pb.gz]```
 
-**Show top functions**
+**اعرض أعلى الدوال**
 
 ```pprof -top [profile.pb.gz]```
 

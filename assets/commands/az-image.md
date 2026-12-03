@@ -20,7 +20,7 @@ Manage custom virtual machine images in Azure
 
 ```az image show --name [MyImage] --resource-group [MyResourceGroup]```
 
-**Update image tags**
+**تحديث علامات الصورة**
 
 ```az image update --name [MyImage] --resource-group [MyResourceGroup] --tags [env=prod]```
 

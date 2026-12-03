@@ -43,7 +43,7 @@ lightweight notification daemon for desktops
 # PARAMETERS
 
 **-config** _file_
-> Use the specified configuration file.
+> استخدم ملف التكوين المحدد.
 
 **-print**
 > Print notifications to stdout instead of displaying them.

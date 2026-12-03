@@ -46,7 +46,7 @@ manages the initial RAM filesystem on Debian-based systems
 > يعرض مخرجات مفصّلة.
 
 **-b** _directory_
-> Set boot directory.
+> ضبط دليل الإقلاع.
 
 # CONFIGURATION
 

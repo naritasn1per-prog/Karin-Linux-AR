@@ -8,7 +8,7 @@ tool for creating glamorous shell scripts
 
 ```gum input --placeholder "Enter name"```
 
-**Choose from options**
+**اختر من بين الخيارات**
 
 ```gum choose "Option 1" "Option 2" "Option 3"```
 
@@ -20,7 +20,7 @@ tool for creating glamorous shell scripts
 
 ```gum style --foreground 212 "Styled text"```
 
-**Spin while running**
+**تدور أثناء تشغيل**
 
 ```gum spin --title "Loading" -- sleep 5```
 

@@ -8,7 +8,7 @@ search Docker Hub for container images
 
 ```docker search [term]```
 
-**Search with limit**
+**البحث مع الحد**
 
 ```docker search --limit [25] [term]```
 
@@ -20,7 +20,7 @@ search Docker Hub for container images
 
 ```docker search -f is-automated=true [term]```
 
-**Filter by stars**
+**تصفية حسب النجوم**
 
 ```docker search -f stars=[100] [term]```
 

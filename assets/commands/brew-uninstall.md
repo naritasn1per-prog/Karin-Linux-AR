@@ -4,7 +4,7 @@ Remove an installed Homebrew package
 
 # TLDR
 
-**Uninstall a formula**
+**إلغاء تثبيت صيغة**
 
 ```brew uninstall [formula]```
 

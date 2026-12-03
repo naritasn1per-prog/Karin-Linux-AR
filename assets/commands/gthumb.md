@@ -4,15 +4,15 @@ GNOME image viewer and browser
 
 # TLDR
 
-**Open image browser**
+**افتح متصفح الصور**
 
 ```gthumb```
 
-**Open specific folder**
+**افتح مجلداً محدداً**
 
 ```gthumb [/path/to/photos]```
 
-**Open specific image**
+**افتح صورة محددة**
 
 ```gthumb [image.jpg]```
 
@@ -20,7 +20,7 @@ GNOME image viewer and browser
 
 ```gthumb --slideshow [folder]```
 
-**Import from camera**
+**استيراد من الكاميرا**
 
 ```gthumb --import-photos```
 

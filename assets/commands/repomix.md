@@ -12,7 +12,7 @@ Pack repository into AI-friendly format
 
 ```repomix [path/to/repo]```
 
-**Custom output file**
+**ملف الإخراج مخصص**
 
 ```repomix -o [output.txt]```
 

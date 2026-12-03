@@ -12,7 +12,7 @@ load testing tool for web applications
 
 ```jmeter -n -t [test.jmx]```
 
-**Run with log output**
+**تشغيل مع إخراج السجل**
 
 ```jmeter -n -t [test.jmx] -l [results.jtl]```
 
@@ -20,7 +20,7 @@ load testing tool for web applications
 
 ```jmeter -n -t [test.jmx] -l [results.jtl] -e -o [report/]```
 
-**Run with properties**
+**تشغيل مع الخصائص**
 
 ```jmeter -n -t [test.jmx] -J[threads=100]```
 

@@ -16,7 +16,7 @@ Terminal word processor for focused writing
 
 ```wordgrinder --import=[file.txt]```
 
-**Export to format**
+**تصدير إلى تنسيق**
 
 ```wordgrinder --export=[output.html]```
 

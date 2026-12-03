@@ -20,11 +20,11 @@ command-line client for MariaDB database server
 
 ```mariadb -u [user] -p [database] < [script.sql]```
 
-**Connect with socket**
+**الاتصال مع مأخذ**
 
 ```mariadb -S [/var/run/mysqld/mysqld.sock] -u [user] -p```
 
-**Export query to file**
+**تصدير الاستعلام إلى ملف**
 
 ```mariadb -u [user] -p -e "[SELECT * FROM table]" [database] > [output.txt]```
 

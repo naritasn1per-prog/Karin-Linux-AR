@@ -12,7 +12,7 @@ Query library compiler and linker flags
 
 ```pkg-config --libs [library]```
 
-**Get all flags**
+**احصل على جميع الأعلام**
 
 ```pkg-config --cflags --libs [library]```
 

@@ -12,7 +12,7 @@ queries the OpenNTPD daemon for synchronization status
 
 ```ntpctl -s peers```
 
-**Show all sensors**
+**اعرض كلّ أجهزة الاستشعار**
 
 ```ntpctl -s sensors```
 
@@ -30,10 +30,10 @@ queries the OpenNTPD daemon for synchronization status
 > Show synchronization status.
 
 **-s peers**
-> Show peer status.
+> أظهر حالة النظير.
 
 **-s sensors**
-> Show sensor status.
+> أظهر حالة المستشعر.
 
 **-s all**
 > Show all information.

@@ -4,7 +4,7 @@ command correction suggester
 
 # TLDR
 
-**Fix previous command**
+**إصلاح الأمر السابق**
 
 ```fuck```
 

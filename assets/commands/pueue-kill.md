@@ -16,7 +16,7 @@ Send signals to running pueue tasks
 
 ```pueue kill --group [group_name]```
 
-**Send specific signal**
+**إرسال إشارة محددة**
 
 ```pueue kill --signal [SIGTERM] [task_id]```
 

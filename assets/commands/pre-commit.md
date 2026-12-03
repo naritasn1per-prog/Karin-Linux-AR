@@ -16,7 +16,7 @@ Manage multi-language git hook scripts
 
 ```pre-commit run [hook_id]```
 
-**Update hook versions**
+**تحديث إصدارات هوك**
 
 ```pre-commit autoupdate```
 

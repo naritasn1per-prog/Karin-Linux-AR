@@ -12,7 +12,7 @@ Mozilla email and calendar client
 
 ```thunderbird -compose "[to='email@example.com',subject='Hello']"```
 
-**Open profile manager**
+**افتح مدير الملف الشخصي**
 
 ```thunderbird -ProfileManager```
 
@@ -28,7 +28,7 @@ Mozilla email and calendar client
 
 ```thunderbird -mail```
 
-**Open address book**
+**دفتر العناوين المفتوح**
 
 ```thunderbird -addressbook```
 

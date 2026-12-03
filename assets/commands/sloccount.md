@@ -16,7 +16,7 @@ Count source lines and estimate effort
 
 ```sloccount --duplicates [src/]```
 
-**Wide output format**
+**تنسيق المخرجات على نطاق واسع**
 
 ```sloccount --wide [src/]```
 

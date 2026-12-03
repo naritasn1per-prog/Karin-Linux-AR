@@ -12,7 +12,7 @@ return low-level information on Docker objects
 
 ```docker inspect [image]```
 
-**Get specific field**
+**الحصول على حقل معين**
 
 ```docker inspect -f '{{.State.Status}}' [container]```
 

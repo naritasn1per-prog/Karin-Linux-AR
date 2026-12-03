@@ -33,7 +33,7 @@ current stable IT infrastructure monitoring system
 > يشغّل البرنامج كخدمة في الخلفية.
 
 **-s**
-> Show scheduling information.
+> اعرض معلومات الجدولة.
 
 **-p**
 > Show pending events.

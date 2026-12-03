@@ -16,7 +16,7 @@ simple text editor
 
 ```nano -v [file.txt]```
 
-**Enable line numbers**
+**مكّن أرقام الأسطر**
 
 ```nano -l [file.txt]```
 
@@ -24,11 +24,11 @@ simple text editor
 
 ```nano -w [file.txt]```
 
-**Open with backup**
+**فتح مع النسخ الاحتياطي**
 
 ```nano -B [file.txt]```
 
-**Set tab size**
+**اضبط حجم اللسان**
 
 ```nano -T [4] [file.txt]```
 

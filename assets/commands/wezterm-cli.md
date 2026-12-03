@@ -44,7 +44,7 @@ WezTerm terminal control CLI
 > Serial port connection.
 
 **cli spawn**
-> Create new tab.
+> أنشئ لسانا جديدا.
 
 **cli split-pane**
 > Split current pane.

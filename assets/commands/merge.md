@@ -37,7 +37,7 @@ _FILE2_
 > Common ancestor file.
 
 _FILE3_
-> File with changes.
+> الملف مع التغييرات.
 
 **-p**
 > Print to stdout.

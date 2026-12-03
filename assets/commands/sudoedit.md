@@ -16,7 +16,7 @@ Safely edit files with elevated privileges
 
 ```sudoedit [/etc/file1] [/etc/file2]```
 
-**Edit as another user**
+**تحرير كمستخدم آخر**
 
 ```sudoedit -u [username] [file]```
 
@@ -27,10 +27,10 @@ Safely edit files with elevated privileges
 # PARAMETERS
 
 **-u**, **--user** _USER_
-> Edit as user.
+> تحرير كمستخدم.
 
 **-g**, **--group** _GROUP_
-> Edit with group.
+> تحرير مع مجموعة.
 
 **-H**
 > Set HOME.

@@ -80,7 +80,7 @@ Print the **effective configuration**
 
 **repo info** _owner/name_
 
-> Show one repository.
+> اعرض مستودع واحد.
 
 **repo policy get** _owner/name_
 
@@ -92,7 +92,7 @@ Print the **effective configuration**
 
 **repo policy clear** _owner/name_
 
-> Delete the policy.
+> حذف السياسة.
 
 **repo settings show** _owner/name_
 
@@ -144,7 +144,7 @@ Print the **effective configuration**
 
 **wal show** _owner/name_ _seq_
 
-> Print one log entry.
+> طباعة إدخال سجل واحد.
 
 **wal materialize --at-seq** _N_ **--out** _PATH_ _owner/name_
 

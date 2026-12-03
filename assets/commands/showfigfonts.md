@@ -4,11 +4,11 @@ Preview available FIGlet fonts
 
 # TLDR
 
-**Show all fonts**
+**اعرض كل الخطوط**
 
 ```showfigfonts```
 
-**Show specific text**
+**اعرض نصّاً محدداً**
 
 ```showfigfonts "[Hello]"```
 

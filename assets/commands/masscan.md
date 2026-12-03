@@ -4,7 +4,7 @@ fastest asynchronous Internet port scanner
 
 # TLDR
 
-**Scan single port**
+**مسح منفذ واحد**
 
 ```sudo masscan [192.168.1.0/24] -p [80]```
 
@@ -71,7 +71,7 @@ The tool is designed for large-scale network reconnaissance during authorized se
 > ملف الإعدادات.
 
 **--wait** _seconds_
-> Wait after sending.
+> انتظر بعد الإرسال.
 
 # CAVEATS
 

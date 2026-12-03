@@ -52,7 +52,7 @@ _DOMAINS_
 > Uninstall local CA.
 
 **-key-file** _FILE_
-> Key output file.
+> ملف إخراج المفتاح.
 
 **-cert-file** _FILE_
 > Certificate output file.

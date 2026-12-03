@@ -20,7 +20,7 @@ patch file statistics generator
 
 ```diffstat -p [1] [patch.diff]```
 
-**Show as a table**
+**اعرض كطاولة**
 
 ```diffstat -t [patch.diff]```
 

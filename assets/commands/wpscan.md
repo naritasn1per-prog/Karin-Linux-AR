@@ -24,7 +24,7 @@ WordPress security vulnerability scanner
 
 ```wpscan --url [https://example.com] -e ap,at,u```
 
-**Password brute force**
+**كلمة المرور القوة الغاشمة**
 
 ```wpscan --url [https://example.com] -U [admin] -P [passwords.txt]```
 

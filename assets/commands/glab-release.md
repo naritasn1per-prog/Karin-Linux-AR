@@ -12,7 +12,7 @@ Manage GitLab project releases
 
 ```glab release create [tag]```
 
-**Create with notes**
+**إنشاء مع الملاحظات**
 
 ```glab release create [tag] -N "[notes]"```
 

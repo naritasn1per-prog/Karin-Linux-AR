@@ -20,7 +20,7 @@ high-performance DNS stub resolver for bulk lookups
 
 ```massdns -r [resolvers.txt] -t [MX] [domains.txt]```
 
-**Simple output format**
+**تنسيق إخراج بسيط**
 
 ```massdns -r [resolvers.txt] -t A -o S [domains.txt]```
 

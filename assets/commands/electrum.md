@@ -56,10 +56,10 @@ Lightweight Bitcoin wallet with SPV verification
 > Select user interface (qt, text)
 
 **-s**, **--server** _HOST:PORT:PROTOCOL_
-> Set server address
+> تعيين عنوان الخادم
 
 **-p**, **--proxy** _TYPE:HOST:PORT_
-> Set proxy server
+> تعيين خادم الوكيل
 
 **-v**, **--verbose**
 > Show debugging information

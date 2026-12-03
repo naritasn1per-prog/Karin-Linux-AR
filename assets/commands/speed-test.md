@@ -12,7 +12,7 @@ Measure internet connection speed
 
 ```speed-test --json```
 
-**Output in bytes**
+**الإخراج في بايت**
 
 ```speed-test --bytes```
 

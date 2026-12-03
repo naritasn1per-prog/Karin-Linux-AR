@@ -28,7 +28,7 @@ LibreOffice suite launcher and converter
 
 ```soffice --calc```
 
-**Start in safe mode**
+**ابدأ في الوضع الآمن**
 
 ```soffice --safe-mode```
 
@@ -54,7 +54,7 @@ LibreOffice suite launcher and converter
 > Start Impress.
 
 **--safe-mode**
-> Safe mode start.
+> الوضع الآمن ابدأ.
 
 **--outdir** _DIR_
 > مجلد المخرجات.

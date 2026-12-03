@@ -30,7 +30,7 @@ Run unit tests for PlatformIO projects
 > Test environment.
 
 **-f**, **--filter** _pattern_
-> Test filter pattern.
+> نمط مرشح الاختبار.
 
 **-i**, **--ignore** _pattern_
 > Ignore tests matching pattern.

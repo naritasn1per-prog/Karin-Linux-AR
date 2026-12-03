@@ -60,7 +60,7 @@ checks the registry for newer versions of installed packages
 > Run the command within the named workspace(s).
 
 **-ws**, **--workspaces**
-> Run across all configured workspaces.
+> تشغيل عبر جميع مساحات العمل التي تم تكوينها.
 
 **--include-workspace-root**
 > Include the workspace root when running with --workspaces.

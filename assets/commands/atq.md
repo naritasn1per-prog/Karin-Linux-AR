@@ -35,7 +35,7 @@ This is equivalent to **at -l**.
 > Use the specified **strftime**-style format for the date and time shown in the listing.
 
 **-V**
-> Print the version number to standard error and exit.
+> طباعة رقم الإصدار إلى الخطأ القياسي والخروج.
 
 # OUTPUT FORMAT
 

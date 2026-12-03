@@ -75,7 +75,7 @@ lightweight PDF, XPS, and EPUB viewer
 > Zoom in/out.
 
 **W**
-> Fit page width.
+> تناسب عرض الصفحة.
 
 **H**
 > Fit page height.
@@ -90,10 +90,10 @@ lightweight PDF, XPS, and EPUB viewer
 > Previous page.
 
 **_number_ g**
-> Go to page number.
+> اذهب إلى رقم الصفحة.
 
 **G**
-> Go to last page.
+> اذهب إلى الصفحة الأخيرة.
 
 **/**
 > Search forward.

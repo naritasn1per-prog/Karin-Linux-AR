@@ -31,7 +31,7 @@ Open-source game engine and editor
 # PARAMETERS
 
 _SCENE_
-> Scene file to open.
+> ملف المشهد لفتحه.
 
 **--path** _DIR_
 > Project directory.

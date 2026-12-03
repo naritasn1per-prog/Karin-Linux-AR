@@ -8,7 +8,7 @@ sends and reads email
 
 ```mail -s "[Subject]" [recipient@example.com]```
 
-**Send with body**
+**إرسال مع الجسم**
 
 ```echo "[message]" | mail -s "[Subject]" [recipient@example.com]```
 
@@ -50,7 +50,7 @@ _RECIPIENTS_
 > BCC recipients.
 
 **-f** _FILE_
-> Read from mailbox.
+> اقرأ من صندوق البريد.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -44,7 +44,7 @@ VirtualBox command-line management interface
 
 ```vboxmanage snapshot [vmname] take [snapname]```
 
-**Restore a snapshot**
+**استعادة لقطة**
 
 ```vboxmanage snapshot [vmname] restore [snapname]```
 

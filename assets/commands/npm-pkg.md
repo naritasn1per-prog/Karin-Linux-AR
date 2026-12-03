@@ -20,7 +20,7 @@ manipulates package
 
 ```npm pkg get [name] [version]```
 
-**Set nested field**
+**تعيين حقل متداخل**
 
 ```npm pkg set [scripts.test]="[jest]"```
 

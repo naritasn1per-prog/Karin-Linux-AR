@@ -12,7 +12,7 @@ testing framework for Ansible roles
 
 ```molecule test```
 
-**Create test instances**
+**إنشاء مثيلات الاختبار**
 
 ```molecule create```
 

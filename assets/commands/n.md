@@ -61,7 +61,7 @@ _VERSION_
 > Run with specific version.
 
 **prune**
-> Remove old versions.
+> إزالة الإصدارات القديمة.
 
 **--help**
 > يعرض معلومات المساعدة.

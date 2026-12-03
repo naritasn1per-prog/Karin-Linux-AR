@@ -24,7 +24,7 @@ Wallet server and CLI for managing Cardano wallets
 
 ```cardano-wallet address list --id [wallet_id]```
 
-**Create a transaction**
+**إنشاء معاملة**
 
 ```cardano-wallet transaction create --id [wallet_id] --payment [addr1...@amount]```
 
@@ -59,7 +59,7 @@ Wallets are restored from 15 or 24-word recovery phrases following BIP39/CIP11 s
 > Get wallet details.
 
 **wallet delete**
-> Delete a wallet.
+> احذف محفظة.
 
 **address list**
 > List wallet addresses.

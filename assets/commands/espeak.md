@@ -42,7 +42,7 @@ _WORDS_
 > Text to speak.
 
 **-f** _FILE_
-> Read text from file.
+> قراءة النص من الملف.
 
 **-v** _VOICE_
 > Voice name or language.

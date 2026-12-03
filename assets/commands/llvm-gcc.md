@@ -49,7 +49,7 @@ Modern equivalent using **clang**
 > Add a directory to the header search path.
 
 **-L** _directory_
-> Add a directory to the library search path.
+> إضافة دليل إلى مسار البحث في المكتبة.
 
 **-l**_name_
 > Link with library _name_.

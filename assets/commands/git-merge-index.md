@@ -8,7 +8,7 @@ Run merge program for unmerged files
 
 ```git merge-index [merge-program] -a```
 
-**Merge specific file**
+**دمج ملفّ معيّن**
 
 ```git merge-index [merge-program] [file]```
 

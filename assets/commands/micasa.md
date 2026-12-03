@@ -12,7 +12,7 @@ Terminal UI for home management and maintenance tracking
 
 ```micasa --demo```
 
-**Use a specific database file**
+**استخدم ملف قاعدة بيانات معين**
 
 ```micasa [path/to/house.db]```
 

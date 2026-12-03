@@ -66,7 +66,7 @@ _HOST_
 > Set TTL for the portscan module (default 2 seconds).
 
 **-o** _FILE_
-> Save output to file.
+> احفظ الإخراج إلى ملف.
 
 **-i**
 > Perform Internet number whois lookup.

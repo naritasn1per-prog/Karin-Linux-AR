@@ -60,7 +60,7 @@ node Package Manager
 
 ```npm uninstall [package]```
 
-**Publish a package**
+**انشر حزمة**
 
 ```npm publish```
 

@@ -8,7 +8,7 @@ creates a base backup of a PostgreSQL cluster
 
 ```pg_basebackup -D [backup_dir] -h [host] -U [user]```
 
-**Backup with progress**
+**النسخ الاحتياطي مع التقدم**
 
 ```pg_basebackup -D [backup_dir] -P```
 

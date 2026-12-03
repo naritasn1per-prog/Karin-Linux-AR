@@ -54,7 +54,7 @@ execute a command in a running container
 > تعيين متغيرات البيئة.
 
 **--env-file** _file_
-> Read environment variables from a file.
+> قراءة متغيرات البيئة من ملف.
 
 **-d**, **--detach**
 > Run command in the background.

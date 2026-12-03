@@ -8,7 +8,7 @@ interactive Elixir shell
 
 ```iex```
 
-**Start with project**
+**ابدأ مع المشروع**
 
 ```iex -S mix```
 
@@ -50,7 +50,7 @@ _FILE_
 > Short node name.
 
 **--name** _NAME_
-> Full node name.
+> اسم العقدة الكامل.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -36,7 +36,7 @@ measures network bandwidth between two endpoints
 
 ```iperf -c [server_ip] -p [5001]```
 
-**Report at intervals**
+**تقرير على فترات**
 
 ```iperf -c [server_ip] -i [1]```
 

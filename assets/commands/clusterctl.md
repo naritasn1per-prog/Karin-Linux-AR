@@ -100,7 +100,7 @@ clusterctl also supports moving Cluster API resources between management cluster
 > Target namespace for providers
 
 **--core** _provider_
-> Core provider version
+> إصدار مزود الأساسية
 
 # CONFIGURATION
 

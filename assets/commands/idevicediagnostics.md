@@ -12,7 +12,7 @@ Interact with the diagnostics interface of an iOS device
 
 ```idevicediagnostics shutdown```
 
-**Put device to sleep**
+**وضع الجهاز للنوم**
 
 ```idevicediagnostics sleep```
 
@@ -48,13 +48,13 @@ Interact with the diagnostics interface of an iOS device
 > Print IORegistry of device, optionally by plane (IODeviceTree, IOPower, IOService). iOS 5+ only.
 
 **restart**
-> Restart the device.
+> أعد تشغيل الجهاز.
 
 **shutdown**
 > Shut down the device.
 
 **sleep**
-> Put device to sleep.
+> ضع الجهاز في وضع النوم.
 
 # PARAMETERS
 

@@ -16,7 +16,7 @@ IPython-enhanced Python debugger
 
 ```python -m ipdb -c continue [script.py]```
 
-**Run until exception**
+**تشغيل حتى استثناء**
 
 ```ipdb.pm()```
 

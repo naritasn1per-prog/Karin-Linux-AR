@@ -96,7 +96,7 @@ Solana blockchain command-line interface
 > Show account contents.
 
 **address**
-> Get your public key.
+> احصل على مفتاحك العام.
 
 **program deploy**
 > Deploy a Solana program.
@@ -111,7 +111,7 @@ Solana blockchain command-line interface
 > Get information about the current epoch.
 
 **slot**
-> Get current slot.
+> احصل على فتحة الحالية.
 
 **block-height**
 > Get current block height.

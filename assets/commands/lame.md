@@ -16,7 +16,7 @@ high-quality MP3 encoder
 
 ```lame -V [2] [input.wav] [output.mp3]```
 
-**High quality preset**
+**جودة عالية مسبقا**
 
 ```lame --preset extreme [input.wav] [output.mp3]```
 

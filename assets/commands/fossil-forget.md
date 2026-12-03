@@ -4,7 +4,7 @@ untrack files without deleting them
 
 # TLDR
 
-**Forget a file**
+**انس ملف**
 
 ```fossil forget [file]```
 

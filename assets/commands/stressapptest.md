@@ -8,7 +8,7 @@ Google memory and hardware stress tester
 
 ```stressapptest -s [60]```
 
-**With specific memory**
+**مع ذاكرة محددة**
 
 ```stressapptest -M [1024] -s [60]```
 

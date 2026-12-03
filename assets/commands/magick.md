@@ -84,7 +84,7 @@ The tool supports over 200 image formats and provides extensive transformation c
 > Blur the image.
 
 **-sharpen** _radius_x_sigma_
-> Sharpen the image.
+> شحذ الصورة.
 
 **-auto-orient**
 > Adjust orientation based on EXIF data.

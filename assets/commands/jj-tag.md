@@ -8,7 +8,7 @@ manages tags in a Jujutsu repository
 
 ```jj tag list```
 
-**Create a tag**
+**أنشئ وسماً**
 
 ```jj tag set [tagname]```
 

@@ -31,7 +31,7 @@ Display disk usage and quota limits
 # PARAMETERS
 
 _USER_
-> User to check.
+> المستخدم للتحقق.
 
 **-u**
 > User quota.

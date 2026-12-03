@@ -24,7 +24,7 @@ open repository pages in web browser
 
 ```gh browse --releases```
 
-**Open specific branch**
+**فتح فرع محدد**
 
 ```gh browse --branch [branch_name]```
 

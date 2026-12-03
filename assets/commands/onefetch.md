@@ -32,7 +32,7 @@ command-line Git information tool that displays repository summary with ASCII
 
 ```onefetch --output json```
 
-**Use custom image**
+**استخدم صورة مخصصة**
 
 ```onefetch --image [/path/to/image.png]```
 
@@ -64,10 +64,10 @@ command-line Git information tool that displays repository summary with ASCII
 > Hide specified info fields.
 
 **--no-bold**
-> Disable bold text.
+> عطّل النص الغامق.
 
 **--no-color-palette**
-> Hide color palette.
+> إخفاء لوحة الألوان.
 
 **--number-of-authors** _NUM_
 > Number of authors to display.

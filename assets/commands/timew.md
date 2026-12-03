@@ -24,7 +24,7 @@ Tag-based time interval tracking
 
 ```timew summary :week```
 
-**Continue last task**
+**تابع المهمة الأخيرة**
 
 ```timew continue```
 
@@ -51,7 +51,7 @@ Tag-based time interval tracking
 > Resume last.
 
 **track**
-> Add past time.
+> أضف الوقت الماضي.
 
 **:day**
 > Today filter.

@@ -26,7 +26,7 @@ launches MPI parallel programs
 > Number of processes.
 
 **--hostfile** _file_
-> File with host list.
+> ملف مع قائمة المضيف.
 
 **--host** _hosts_
 > Comma-separated hosts.

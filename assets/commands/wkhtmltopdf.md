@@ -28,7 +28,7 @@ Convert HTML pages to PDF
 
 ```wkhtmltopdf --disable-javascript [input.html] [output.pdf]```
 
-**Add header and footer**
+**إضافة ترويسة وتذييل**
 
 ```wkhtmltopdf --header-center "[title]" --footer-center "[page]/[topage]" [input.html] [output.pdf]```
 

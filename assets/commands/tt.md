@@ -85,7 +85,7 @@ Custom themes and word lists can be placed in **~/.tt/themes** and **~/.tt/words
 # KEY BINDINGS
 
 **Escape**
-> Restart current test
+> إعادة تشغيل الاختبار الحالي
 
 **Ctrl+C**
 > Exit

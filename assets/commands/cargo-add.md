@@ -12,7 +12,7 @@ Add dependencies to a Rust project
 
 ```cargo add [serde@1.0]```
 
-**Add with features**
+**إضافة مع الميزات**
 
 ```cargo add [tokio] --features [full]```
 

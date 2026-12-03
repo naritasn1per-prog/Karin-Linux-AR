@@ -120,7 +120,7 @@ simple, user-friendly text editor originally developed as the composer
 > Spell check
 
 **Ctrl+C**
-> Show cursor position
+> أظهر موضع المؤشر
 
 **Ctrl+Y**
 > Previous page

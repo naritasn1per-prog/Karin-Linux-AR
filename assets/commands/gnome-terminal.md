@@ -27,7 +27,7 @@ Set the **title** of the new tab
 # PARAMETERS
 
 **--tab**
-> Open a new tab in existing window
+> افتح لسانا جديدا في نافذة موجودة
 
 **--window**
 > افتح نافذة جديدة

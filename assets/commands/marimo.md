@@ -4,7 +4,7 @@ reactive Python notebook that stores notebooks as pure Python files
 
 # TLDR
 
-**Create new notebook**
+**أنشئ دفتر ملاحظات جديد**
 
 ```marimo edit [notebook.py]```
 
@@ -16,7 +16,7 @@ reactive Python notebook that stores notebooks as pure Python files
 
 ```marimo run [notebook.py]```
 
-**Run with custom port**
+**تشغيل مع منفذ مخصص**
 
 ```marimo run --port [8080] [notebook.py]```
 

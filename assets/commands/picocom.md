@@ -16,7 +16,7 @@ minimal serial port terminal emulator
 
 ```picocom -f h [/dev/ttyUSB0]```
 
-**Connect with parity**
+**تواصل مع التكافؤ**
 
 ```picocom -y e [/dev/ttyUSB0]```
 

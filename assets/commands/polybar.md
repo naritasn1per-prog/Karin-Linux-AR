@@ -74,7 +74,7 @@ Customizable status bar for X11 window managers
 > Memory usage.
 
 **internal/date**
-> Date and time.
+> التاريخ والوقت.
 
 **internal/volume** / **internal/pulseaudio**
 > Audio volume control.

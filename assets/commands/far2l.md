@@ -81,7 +81,7 @@ Print **version**
 > Load plugins from cache only.
 
 **-m**
-> Do not load macros.
+> لا تقم بتحميل وحدات الماكرو.
 
 **-ma**
 > Do not run auto-start macros.
@@ -137,7 +137,7 @@ Print **version**
 > Copy.
 
 **F6**
-> Move or rename.
+> نقل أو إعادة تسمية.
 
 **F7**
 > Create directory.

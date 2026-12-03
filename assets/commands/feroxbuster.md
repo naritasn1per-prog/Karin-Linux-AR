@@ -12,7 +12,7 @@ fast recursive web content discovery tool
 
 ```feroxbuster --url [https://example.com] --wordlist [path/to/wordlist.txt]```
 
-**Scan with specific extensions**
+**مسح مع ملحقات محددة**
 
 ```feroxbuster --url [https://example.com] --extensions [php,html,txt]```
 

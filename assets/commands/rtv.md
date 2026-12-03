@@ -12,7 +12,7 @@ Browse Reddit in the terminal
 
 ```rtv -s [linux]```
 
-**Open user page**
+**افتح صفحة المستخدم**
 
 ```rtv -s /u/[username]```
 

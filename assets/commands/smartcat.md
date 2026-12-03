@@ -38,7 +38,7 @@ _PROMPT_
 > Instruction for processing the input.
 
 **-c**, **--config** _NAME_
-> Use a named prompt template.
+> استخدم قالب موجه مسمى.
 
 **-m**, **--model** _NAME_
 > Model or API to use.

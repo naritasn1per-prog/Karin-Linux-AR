@@ -4,7 +4,7 @@ Secure and simple terminal sharing
 
 # TLDR
 
-**Share your terminal**
+**شارك المحطة الطرفية الخاصة بك**
 
 ```warp open [session-name]```
 

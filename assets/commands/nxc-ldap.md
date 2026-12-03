@@ -85,7 +85,7 @@ _TARGET_
 > Get domain SID.
 
 **--pass-pol**
-> Get password policy.
+> احصل على سياسة كلمة المرور.
 
 **--gmsa**
 > Enumerate Group Managed Service Accounts.

@@ -45,7 +45,7 @@ open-source system for processing and editing 3D triangular meshes
 > ملف السجل.
 
 **-om** _mask_
-> Output mask options.
+> خيارات قناع الإخراج.
 
 # DESCRIPTION
 

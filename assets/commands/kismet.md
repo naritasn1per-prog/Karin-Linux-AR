@@ -53,7 +53,7 @@ Wireless network detector, sniffer, and intrusion detection system
 > يستخدم ملف إعدادات بديلًا.
 
 **-n**, **--no-logging**
-> Disable all logging.
+> عطّل كلّ قطع الأشجار.
 
 **-T** _TYPES_, **--log-types** _TYPES_
 > Override the log types to generate (e.g., kismet, pcapng).

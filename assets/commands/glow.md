@@ -20,7 +20,7 @@ terminal markdown renderer
 
 ```glow -w [80] [file.md]```
 
-**Browse local files**
+**تصفح الملفات المحلية**
 
 ```glow```
 

@@ -64,7 +64,7 @@ Lightsail offers instances, containers, managed databases, object storage, load 
 > Stop a running instance
 
 **reboot-instance**
-> Restart an instance
+> إعادة تشغيل مثيل
 
 **create-instance-snapshot**
 > إنشاء لقطة احتياطية

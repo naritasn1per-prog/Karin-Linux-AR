@@ -84,7 +84,7 @@ Manage Apple iOS simulators
 > Clone an existing device.
 
 **rename** _device_ _name_
-> Rename a device.
+> إعادة تسمية جهاز.
 
 **delete** _device_...|**unavailable**|**all**
 > Delete simulators, those unsupported by the current Xcode, or all of them.

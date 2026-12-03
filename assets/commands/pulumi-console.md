@@ -32,7 +32,7 @@ Open Pulumi web console in browser
 > Control colorized output (always, never, raw, auto). Default is auto.
 
 **--non-interactive**
-> Disable interactive mode for all commands.
+> عطّل الوضع التفاعلي لكل الأوامر.
 
 # DESCRIPTION
 

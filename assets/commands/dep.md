@@ -44,7 +44,7 @@ _COMMAND_
 > Ensure dependencies are satisfied.
 
 **-add** _PACKAGE_
-> Add a dependency.
+> إضافة التبعية.
 
 **-update** [_PACKAGE_]
 > يحدّث التبعيات.

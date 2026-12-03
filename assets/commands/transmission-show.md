@@ -12,7 +12,7 @@ Display torrent file metadata
 
 ```transmission-show -m [file.torrent]```
 
-**Show file list**
+**اعرض قائمة الملفات**
 
 ```transmission-show -f [file.torrent]```
 

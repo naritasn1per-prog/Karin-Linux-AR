@@ -32,7 +32,7 @@ A2A Protocol client TUI and CLI
 
 ```handler --output json task list --server [name]```
 
-**Cancel a task**
+**إلغاء مهمة**
 
 ```handler task cancel [task_id] --server [name]```
 

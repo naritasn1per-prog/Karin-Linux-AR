@@ -52,13 +52,13 @@ The tool supports animated text effects and real-time command execution, making 
 > Jump to start
 
 **e/E**
-> Jump to end
+> القفز إلى النهاية
 
 **l/L**
-> Reload current file
+> أعد تحميل الملف الحالي
 
 **c/C**
-> Open command line
+> افتح سطر الأوامر
 
 **q/Q**
 > إنهاء التنفيذ

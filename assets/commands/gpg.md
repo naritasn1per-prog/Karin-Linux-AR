@@ -49,7 +49,7 @@ GNU Privacy Guard encryption and signing tool
 > Decrypt data (default if input looks encrypted)
 
 **-s**, **--sign**
-> Make a signature
+> اصنع توقيعا
 
 **--verify**
 > Verify a signature

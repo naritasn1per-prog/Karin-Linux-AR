@@ -4,7 +4,7 @@ puts an iOS device into recovery mode
 
 # TLDR
 
-**Enter recovery mode**
+**أدخل وضع الاسترداد**
 
 ```ideviceenterrecovery [udid]```
 

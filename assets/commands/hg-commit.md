@@ -20,7 +20,7 @@ saves changes to the repository as a new changeset
 
 ```hg commit --amend```
 
-**Close a branch**
+**إغلاق فرع**
 
 ```hg commit --close-branch -m "[message]"```
 

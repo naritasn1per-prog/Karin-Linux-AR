@@ -8,7 +8,7 @@ displays information about logged-in users
 
 ```pinky```
 
-**Show specific user**
+**أظهر مستخدماً محدداً**
 
 ```pinky [username]```
 

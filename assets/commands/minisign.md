@@ -16,7 +16,7 @@ creates and verifies signatures
 
 ```minisign -Vm [file] -p [pubkey.pub]```
 
-**Sign with comment**
+**التوقيع مع التعليق**
 
 ```minisign -Sm [file] -c "[Signed by me]"```
 
@@ -34,7 +34,7 @@ creates and verifies signatures
 > Generate a new key pair.
 
 **-S**
-> Sign a file.
+> وقع على ملف.
 
 **-V**
 > Verify a signature.

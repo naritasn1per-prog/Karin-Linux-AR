@@ -49,7 +49,7 @@ Set specific **root hash**
 > Run the migration steps even when not in a chroot
 
 **-h**, **--help**
-> Show usage and exit
+> أظهر الاستخدام والخروج
 
 # DESCRIPTION
 

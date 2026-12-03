@@ -27,7 +27,7 @@ Paste one PNM image onto another
 # PARAMETERS
 
 **from**
-> Image to paste.
+> الصورة للصق.
 
 **x**, **y**
 > Position in target image.

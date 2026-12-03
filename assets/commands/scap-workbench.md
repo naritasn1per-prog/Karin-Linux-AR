@@ -12,7 +12,7 @@ GUI for SCAP security compliance scanning
 
 ```scap-workbench [/usr/share/xml/scap/ssg/content/ssg-rhel8-ds.xml]```
 
-**Open with a specific profile**
+**افتح مع ملف تعريف محدد**
 
 ```scap-workbench --profile [xccdf_org.ssgproject.content_profile_pci-dss]```
 

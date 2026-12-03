@@ -31,7 +31,7 @@ Print **release and codename**
 # PARAMETERS
 
 **-a, --all**
-> Print all available information
+> طباعة جميع المعلومات المتاحة
 
 **-d, --description**
 > Print distribution description

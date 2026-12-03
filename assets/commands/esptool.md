@@ -16,7 +16,7 @@ Espressif chip firmware flashing utility
 
 ```esptool --port [/dev/ttyUSB0] erase-flash```
 
-**Read flash to file**
+**قراءة فلاش إلى ملف**
 
 ```esptool --port [/dev/ttyUSB0] read-flash 0 0x400000 [backup.bin]```
 
@@ -35,7 +35,7 @@ Espressif chip firmware flashing utility
 # PARAMETERS
 
 **--port** _port_, **-p** _port_
-> Serial port device.
+> جهاز المنفذ التسلسلي.
 
 **--baud** _rate_, **-b** _rate_
 > Baud rate (default 115200).

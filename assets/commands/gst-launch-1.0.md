@@ -4,7 +4,7 @@ build and run GStreamer multimedia pipelines
 
 # TLDR
 
-**Play a video file**
+**تشغيل ملف فيديو**
 
 ```gst-launch-1.0 filesrc location=[video.mp4] ! decodebin ! autovideosink```
 

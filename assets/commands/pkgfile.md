@@ -67,7 +67,7 @@ Print **unformatted output** for scripts
 > المطابقة دون تمييز حالة الأحرف
 
 **-v, --verbose**
-> Show package version
+> اعرض إصدار الحزمة
 
 **-R, --repo** _repo_
 > Search specific repository

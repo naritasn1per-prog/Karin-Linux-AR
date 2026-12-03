@@ -8,7 +8,7 @@ Validate and normalize Git reference names
 
 ```git check-ref-format [refs/heads/branch]```
 
-**Check branch name**
+**تحقق من اسم الفرع**
 
 ```git check-ref-format --branch [name]```
 

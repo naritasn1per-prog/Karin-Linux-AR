@@ -43,7 +43,7 @@ copier stores metadata about template answers in the generated project, enabling
 # COMMANDS
 
 **copy** _template_ _destination_
-> Create new project from template
+> إنشاء مشروع جديد من قالب
 
 **update**
 > Update project from template
@@ -66,7 +66,7 @@ copier stores metadata about template answers in the generated project, enabling
 > Preview without creating files
 
 **--skip** _path_
-> Skip specific paths
+> تخطي مسارات محددة
 
 **--force**
 > Overwrite without prompting

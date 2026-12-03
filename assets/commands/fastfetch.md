@@ -20,11 +20,11 @@ fast customizable system information display
 
 ```fastfetch --logo none```
 
-**Use specific logo**
+**استخدم شعارًا محددًا**
 
 ```fastfetch --logo [arch]```
 
-**Use small logo**
+**استخدم شعار صغير**
 
 ```fastfetch --logo-type small```
 

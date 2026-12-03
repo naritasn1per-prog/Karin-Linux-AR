@@ -49,7 +49,7 @@ extremely fast lossless compression algorithm
 > Compress (default).
 
 **-k**, **--keep**
-> Keep source file.
+> احتفظ بملف المصدر.
 
 **-c**, **--stdout**
 > يكتب إلى الإخراج القياسي stdout.

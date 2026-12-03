@@ -4,7 +4,7 @@ fast link checker
 
 # TLDR
 
-**Check links in file**
+**تحقق من الروابط في الملف**
 
 ```lychee [README.md]```
 
@@ -44,7 +44,7 @@ _INPUTS_
 > Output format (plain, json, markdown).
 
 **--offline**
-> Skip network checks.
+> تخطي الشيكات الشبكة.
 
 **--cache**
 > Use cache for results.

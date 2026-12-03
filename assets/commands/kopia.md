@@ -32,7 +32,7 @@ fast, secure backup tool with encryption, deduplication, and compression
 
 ```kopia repository status```
 
-**Set retention policy**
+**تعيين سياسة الاحتفاظ**
 
 ```kopia policy set --keep-latest [10] --keep-daily [7] [/path/to/backup]```
 

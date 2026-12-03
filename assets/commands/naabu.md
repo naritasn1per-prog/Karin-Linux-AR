@@ -46,7 +46,7 @@ fast port scanner written in Go
 > Target to scan.
 
 **-list** _FILE_
-> File with targets.
+> ملف مع الأهداف.
 
 **-p** _PORTS_
 > Ports to scan.

@@ -41,7 +41,7 @@ Used for dedicated Factorio servers and automated testing.
 # PARAMETERS
 
 **--create** _file_
-> Create new save file
+> أنشئ ملف حفظ جديد
 
 **--start-server** _file_
 > Start server with save file

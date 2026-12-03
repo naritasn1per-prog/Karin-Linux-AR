@@ -12,7 +12,7 @@ manage Docker system resources and disk usage
 
 ```docker system df -v```
 
-**Remove unused data**
+**إزالة البيانات غير المستخدمة**
 
 ```docker system prune```
 

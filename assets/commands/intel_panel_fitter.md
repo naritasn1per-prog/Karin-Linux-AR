@@ -12,7 +12,7 @@ controls the hardware scaler for Intel GPUs
 
 ```sudo intel_panel_fitter -p [0]```
 
-**Enable panel fitting**
+**تمكين لوحة المناسب**
 
 ```sudo intel_panel_fitter -e```
 

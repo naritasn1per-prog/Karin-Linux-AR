@@ -16,7 +16,7 @@ manage repository and global settings
 
 ```dolt config --list```
 
-**Get specific value**
+**احصل على قيمة محددة**
 
 ```dolt config --get user.name```
 

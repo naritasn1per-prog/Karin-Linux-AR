@@ -43,10 +43,10 @@ Query library compile and link flags
 > Package version.
 
 **--list-all**
-> List all packages.
+> قائمة بجميع الحزم.
 
 **--variable** _name_
-> Get variable value.
+> الحصول على قيمة متغيرة.
 
 **--print-requires**
 > Show dependencies.

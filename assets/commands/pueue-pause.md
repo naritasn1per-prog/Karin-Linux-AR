@@ -4,7 +4,7 @@ Pause pueue task queue processing
 
 # TLDR
 
-**Pause all tasks**
+**أوقف كل المهام مؤقتاً**
 
 ```pueue pause```
 

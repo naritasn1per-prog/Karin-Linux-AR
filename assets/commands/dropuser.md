@@ -4,7 +4,7 @@ PostgreSQL user removal utility
 
 # TLDR
 
-**Drop a user**
+**إسقاط مستخدم**
 
 ```dropuser [username]```
 

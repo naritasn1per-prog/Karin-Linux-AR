@@ -8,7 +8,7 @@ TUI for the Slurm workload manager
 
 ```turm```
 
-**Show only your jobs**
+**اعرض فقط وظائفك**
 
 ```turm --me```
 

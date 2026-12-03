@@ -61,7 +61,7 @@ _COMMAND_
 > Start dev server.
 
 **link**
-> Link to site.
+> رابط إلى الموقع.
 
 **--help**
 > يعرض معلومات المساعدة.

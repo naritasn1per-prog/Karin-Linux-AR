@@ -24,7 +24,7 @@ modern media player based on MPlayer and mplayer2
 
 ```mpv --loop [video.mp4]```
 
-**Set start time**
+**ضبط وقت البدء**
 
 ```mpv --start=[00:01:30] [video.mp4]```
 

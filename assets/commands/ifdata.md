@@ -28,7 +28,7 @@ retrieves network interface information in a script-friendly format
 
 ```ifdata -e [eth0]```
 
-**Get network address**
+**الحصول على عنوان الشبكة**
 
 ```ifdata -pN [eth0]```
 

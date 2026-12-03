@@ -30,7 +30,7 @@ _FILES_
 > Python files or directories to check
 
 **--version**
-> Show program version and exit
+> أظهر إصدار البرنامج والخروج
 
 **-h**, **--help**
 > Show help message and exit

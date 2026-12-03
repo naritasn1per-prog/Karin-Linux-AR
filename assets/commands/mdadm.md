@@ -43,13 +43,13 @@ Show **details**
 # PARAMETERS
 
 **--create** _device_
-> Create a new array
+> أنشئ صفيف جديد
 
 **--assemble** _device_
 > Assemble a previously created array
 
 **--stop** _device_
-> Stop an active array
+> أوقف صفيف نشط
 
 **--detail** _device_
 > Display detailed information about an array

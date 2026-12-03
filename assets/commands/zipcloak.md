@@ -12,7 +12,7 @@ Encrypt or decrypt ZIP archives
 
 ```zipcloak -d [archive.zip]```
 
-**Encrypt with output**
+**تشفير مع الإخراج**
 
 ```zipcloak -O [encrypted.zip] [archive.zip]```
 
@@ -30,7 +30,7 @@ Encrypt or decrypt ZIP archives
 > Decrypt archive.
 
 **-O** _FILE_
-> Output to new file.
+> إخراج إلى ملف جديد.
 
 **-q**, **--quiet**
 > الوضع الصامت.

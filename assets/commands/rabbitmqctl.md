@@ -24,7 +24,7 @@ Command-line tool for managing RabbitMQ
 
 ```rabbitmqctl add_user [username] [password]```
 
-**Set user permissions**
+**تعيين أذونات المستخدم**
 
 ```rabbitmqctl set_permissions [username] ".*" ".*" ".*"```
 

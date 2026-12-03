@@ -8,7 +8,7 @@ Manage gitignore entries
 
 ```git ignore [pattern]```
 
-**Add multiple patterns**
+**إضافة أنماط متعددة**
 
 ```git ignore "*.log" "*.tmp"```
 

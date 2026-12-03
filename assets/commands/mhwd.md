@@ -62,13 +62,13 @@ Show **hardware** information
 > List installed drivers
 
 **-i, --install pci|usb DRIVER**
-> Install a driver
+> تثبيت برنامج تشغيل
 
 **-ic, --installcustom pci|usb PATH**
 > Install a custom driver config
 
 **-r, --remove pci|usb DRIVER**
-> Remove a driver
+> إزالة سائق
 
 **-a, --auto pci|usb free|nonfree HWCLASS**
 > Auto-install best driver (0300 for graphics)

@@ -33,7 +33,7 @@ _IMAGE_
 > Force removal.
 
 **-a**, **--all**
-> Remove all images.
+> إزالة جميع الصور.
 
 **--ignore**
 > Ignore missing images.

@@ -42,7 +42,7 @@ _SUBCOMMAND_
 > Volume operation.
 
 **list**
-> List all volumes.
+> قائمة بجميع المجلدات.
 
 **create**
 > Create new volume.

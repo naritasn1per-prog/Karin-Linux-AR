@@ -12,7 +12,7 @@ file carving and data recovery tool
 
 ```foremost -t [jpg,png,pdf] -i [disk.img]```
 
-**Recover from device**
+**استرداد من الجهاز**
 
 ```sudo foremost -i [/dev/sda1] -o [output_dir]```
 

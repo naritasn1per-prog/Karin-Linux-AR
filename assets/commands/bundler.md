@@ -12,7 +12,7 @@ Ruby dependency manager
 
 ```bundle add [gem]```
 
-**Update all gems**
+**تحديث جميع الأحجار الكريمة**
 
 ```bundle update```
 
@@ -28,7 +28,7 @@ Ruby dependency manager
 
 ```bundle init```
 
-**Show installed gems**
+**اعرض الأحجار الكريمة المثبتة**
 
 ```bundle list```
 

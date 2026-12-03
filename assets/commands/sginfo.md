@@ -60,7 +60,7 @@ Access SCSI device mode page information
 > Display error recovery page.
 
 **-f**
-> Display format page.
+> صفحة تنسيق العرض.
 
 **-g**
 > Display geometry page.

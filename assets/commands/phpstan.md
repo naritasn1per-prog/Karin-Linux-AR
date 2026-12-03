@@ -69,7 +69,7 @@ performs static analysis on PHP code, finding bugs without running the code
 > عطّل شريط التقدّم.
 
 **clear-result-cache**
-> Clear analysis cache.
+> مخبأ تحليل واضح.
 
 # DESCRIPTION
 

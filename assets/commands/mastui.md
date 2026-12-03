@@ -8,7 +8,7 @@ Modern Mastodon TUI client for the terminal
 
 ```mastui```
 
-**Add another account**
+**إضافة حساب آخر**
 
 ```mastui --add-account```
 
@@ -31,7 +31,7 @@ Modern Mastodon TUI client for the terminal
 # PARAMETERS
 
 **--add-account**
-> Add a new account.
+> إضافة حساب جديد.
 
 **--debug**
 > يفعّل تسجيل معلومات تصحيح الأخطاء.

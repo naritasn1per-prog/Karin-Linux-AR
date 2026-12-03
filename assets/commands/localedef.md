@@ -33,7 +33,7 @@ Display **help**
 > Locale definition input file
 
 **-f, --charmap FILE**
-> Character map file
+> ملف خريطة الحرف
 
 **-c, --force**
 > Create output even with warnings

@@ -8,7 +8,7 @@ Add progress bars to command pipelines
 
 ```cat [file] | tqdm --bytes | wc -l```
 
-**With estimated total**
+**مع المجموع المقدر**
 
 ```cat [file] | tqdm --total [1000] | process```
 

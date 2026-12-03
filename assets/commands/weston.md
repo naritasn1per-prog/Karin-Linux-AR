@@ -85,7 +85,7 @@ Reference Wayland compositor
 > Initial output height (windowed backends).
 
 **--scale**=_factor_
-> Output scale factor.
+> عامل مقياس الناتج.
 
 **-h**, **--help**
 > يعرض رسالة المساعدة.

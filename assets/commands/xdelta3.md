@@ -24,7 +24,7 @@ VCDIFF binary delta encoding
 
 ```xdelta3 printdelta [patch.xd3]```
 
-**Decode without source**
+**فك شفرة بدون مصدر**
 
 ```xdelta3 -d [patch.xd3] [output_file]```
 

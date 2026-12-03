@@ -4,7 +4,7 @@ project-to-project reference adder
 
 # TLDR
 
-**Add project reference**
+**إضافة مرجع المشروع**
 
 ```dotnet add reference [../Other/Other.csproj]```
 

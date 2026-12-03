@@ -32,7 +32,7 @@ create and start a new container
 
 ```docker container run --rm [image]```
 
-**Run with environment variable**
+**تشغيل مع متغير البيئة**
 
 ```docker container run -e [VAR=value] [image]```
 

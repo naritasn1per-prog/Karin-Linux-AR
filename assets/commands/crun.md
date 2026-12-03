@@ -59,7 +59,7 @@ fast OCI container runtime
 > Execute a command in a running container.
 
 **delete** _ID_
-> Delete a container.
+> حذف حاوية.
 
 **kill** _ID_ [_SIGNAL_]
 > Send a signal to the container's init process.
@@ -80,7 +80,7 @@ fast OCI container runtime
 > Show the processes running in a container.
 
 **update** _ID_
-> Update container resource constraints.
+> تحديث قيود موارد الحاويات.
 
 **spec**
 > Create a new OCI bundle specification.

@@ -4,7 +4,7 @@ captures screenshots of websites at specified viewport sizes
 
 # TLDR
 
-**Screenshot a website**
+**لقطة شاشة موقع على شبكة الانترنت**
 
 ```pageres [https://example.com]```
 

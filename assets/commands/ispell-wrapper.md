@@ -30,7 +30,7 @@ provides a unified interface to various spell checkers
 > Specify spell checker (aspell, hunspell, ispell).
 
 **-d** _DICT_
-> Dictionary to use.
+> القاموس لاستخدام.
 
 **-a**
 > Pipe mode.

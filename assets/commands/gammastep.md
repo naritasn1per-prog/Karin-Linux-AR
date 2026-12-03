@@ -47,7 +47,7 @@ screen color temperature adjuster
 > One-shot mode with temperature.
 
 **-x**
-> Reset and exit.
+> إعادة تعيين والخروج.
 
 **-g** _R:G:B_
 > Additional gamma correction to apply.

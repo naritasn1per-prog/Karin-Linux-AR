@@ -16,7 +16,7 @@ Display or set the system's NIS/YP domain name
 
 ```sudo domainname -F [/etc/nisdomain]```
 
-**Clear domain name**
+**امسح اسم المجال**
 
 ```sudo domainname ""```
 

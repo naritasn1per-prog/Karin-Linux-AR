@@ -48,7 +48,7 @@ Upload images to various image hosting services
 > List available plugins or uploaders.
 
 **install** _plugin_
-> Install a plugin.
+> تثبيت ملحق.
 
 **uninstall** _plugin_
 > أزل ملحق.
@@ -66,7 +66,7 @@ Upload images to various image hosting services
 > يفعّل وضع تصحيح الأخطاء.
 
 **-s**, **--silent**
-> Enable silent mode.
+> مكّن وضع صامت.
 
 **-c** _path_, **--config** _path_
 > Set a custom config file path.

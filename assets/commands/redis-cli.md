@@ -24,11 +24,11 @@ Command-line interface for Redis servers
 
 ```redis-cli [command] [arguments]```
 
-**Get a key value**
+**احصل على قيمة مفتاح**
 
 ```redis-cli GET [key]```
 
-**Set a key value**
+**تعيين قيمة مفتاح**
 
 ```redis-cli SET [key] "[value]"```
 

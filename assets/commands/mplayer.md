@@ -39,7 +39,7 @@ powerful media player
 # PARAMETERS
 
 _FILE_
-> Media file to play.
+> ملف الوسائط للعب.
 
 **-fs**
 > Fullscreen mode.
@@ -48,7 +48,7 @@ _FILE_
 > سائق إخراج الصوت.
 
 **-vo** _DRIVER_
-> Video output driver.
+> سائق إخراج الفيديو.
 
 **-loop** _N_
 > Loop count (0=infinite).

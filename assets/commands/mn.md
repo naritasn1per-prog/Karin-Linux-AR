@@ -12,7 +12,7 @@ micronaut CLI for scaffolding applications and generating code
 
 ```mn create-app [com.example.myapp] --features [postgres,hibernate-jpa]```
 
-**Create a function**
+**أنشئ دالة**
 
 ```mn create-function [com.example.myfunction]```
 
@@ -70,7 +70,7 @@ micronaut CLI for scaffolding applications and generating code
 > Generate scheduled job.
 
 **create-test** _name_
-> Generate test class.
+> توليد فئة الاختبار.
 
 **feature-diff**
 > Compare feature differences.

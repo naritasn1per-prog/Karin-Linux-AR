@@ -24,7 +24,7 @@ synchronizes IMAP mailboxes with local Maildir storage
 
 ```offlineimap -q```
 
-**Sync once and exit**
+**مزامنة مرة واحدة والخروج**
 
 ```offlineimap -o```
 
@@ -32,7 +32,7 @@ synchronizes IMAP mailboxes with local Maildir storage
 
 ```offlineimap -c [/path/to/config]```
 
-**Show folder list**
+**اعرض قائمة المجلدات**
 
 ```offlineimap --info```
 

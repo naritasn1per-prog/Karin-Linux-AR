@@ -24,7 +24,7 @@ manages PlatformIO libraries (deprecated, use pio pkg)
 
 ```pio lib uninstall [PubSubClient]```
 
-**Update all installed libraries**
+**تحديث جميع المكتبات المثبتة**
 
 ```pio lib update```
 

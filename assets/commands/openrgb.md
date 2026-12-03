@@ -12,7 +12,7 @@ Open source RGB lighting control
 
 ```openrgb -l```
 
-**Set color on device**
+**ضبط اللون على الجهاز**
 
 ```openrgb -d [0] -c [FF0000]```
 

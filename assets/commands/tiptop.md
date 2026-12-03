@@ -47,7 +47,7 @@ Top-like display backed by hardware performance counters
 > Show one line per thread instead of per process.
 
 **-i**
-> Include idle tasks.
+> تضمين المهام الخمول.
 
 **-K**
 > Count kernel-mode events (needs **perf_event_paranoid <= 1** or root).

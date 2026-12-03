@@ -164,7 +164,7 @@ Start the **HTTP API** and browser app
 
 **--version**
 
-> Print the package version and exit.
+> طباعة النسخة حزمة والخروج.
 
 # CAVEATS
 

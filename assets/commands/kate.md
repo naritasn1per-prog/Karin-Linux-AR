@@ -53,7 +53,7 @@ KDE Advanced Text Editor, a feature-rich text editor with syntax
 > Read document from stdin.
 
 **-e**, **--encoding** _name_
-> Set file encoding.
+> ضبط ملف ترميز.
 
 **--tempfile**
 > Delete file after closing.

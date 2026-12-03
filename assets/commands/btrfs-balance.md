@@ -4,7 +4,7 @@ Redistribute data across btrfs devices
 
 # TLDR
 
-**Show balance status**
+**أظهر حالة الرصيد**
 
 ```sudo btrfs balance status [/mnt/data]```
 

@@ -49,7 +49,7 @@ PHP Extension and Application Repository manager
 > Package information.
 
 **channel-discover**
-> Add new channel.
+> أضف قناة جديدة.
 
 # DESCRIPTION
 

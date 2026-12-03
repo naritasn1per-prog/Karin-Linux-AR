@@ -16,7 +16,7 @@ fast web fuzzer written in Go
 
 ```ffuf -u [https://target.com/FUZZ] -w [wordlist.txt] -fc [404]```
 
-**Match response size**
+**حجم استجابة المطابقة**
 
 ```ffuf -u [https://target.com/FUZZ] -w [wordlist.txt] -ms [1234]```
 

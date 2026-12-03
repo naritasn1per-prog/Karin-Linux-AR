@@ -8,7 +8,7 @@ JDBC command-line client for Apache Hive
 
 ```beeline -u jdbc:hive2://[localhost]:10000/[default]```
 
-**Connect with username and password**
+**الاتصال مع اسم المستخدم وكلمة المرور**
 
 ```beeline -u jdbc:hive2://[localhost]:10000/[default] -n [username] -p [password]```
 

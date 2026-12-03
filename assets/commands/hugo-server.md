@@ -20,7 +20,7 @@ starts a local development server with live reload
 
 ```hugo server --bind 0.0.0.0```
 
-**Disable live reload**
+**عطّل إعادة التحميل الحي**
 
 ```hugo server --disableLiveReload```
 

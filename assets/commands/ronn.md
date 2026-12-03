@@ -12,11 +12,11 @@ Convert markdown to man pages and HTML
 
 ```ronn --html [file.ronn]```
 
-**Convert to both**
+**تحويل إلى كليهما**
 
 ```ronn --roff --html [file.ronn]```
 
-**Preview in browser**
+**معاينة في المتصفح**
 
 ```ronn --server [file.ronn]```
 

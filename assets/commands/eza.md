@@ -43,7 +43,7 @@ _FILES_
 > Display as tree structure.
 
 **--level** _N_
-> Tree depth limit.
+> حد عمق الشجرة.
 
 **--git**
 > Show git status for each file.
@@ -52,7 +52,7 @@ _FILES_
 > Display file type icons.
 
 **-h**, **--header**
-> Show column headers.
+> أظهر ترويسات الأعمدة.
 
 **--sort** _FIELD_
 > Sort by: name, size, modified, accessed, created.

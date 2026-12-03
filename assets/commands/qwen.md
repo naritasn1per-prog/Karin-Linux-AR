@@ -69,7 +69,7 @@ Open-source AI coding agent for the terminal
 > Automatically approve all tool calls.
 
 **-s**, **--sandbox**
-> Enable sandbox mode.
+> تمكين وضع صندوق الرمل.
 
 **--include-directories** _DIRS_
 > Add directories to the workspace.

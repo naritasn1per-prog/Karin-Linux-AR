@@ -4,7 +4,7 @@ tezos blockchain client
 
 # TLDR
 
-**Get account balance**
+**احصل على رصيد الحساب**
 
 ```octez-client get balance for [address]```
 
@@ -16,7 +16,7 @@ tezos blockchain client
 
 ```octez-client gen keys [alias]```
 
-**Show account address**
+**أظهر عنوان الحساب**
 
 ```octez-client show address [alias]```
 

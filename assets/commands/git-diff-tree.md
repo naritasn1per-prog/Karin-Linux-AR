@@ -4,7 +4,7 @@ Compare content of tree objects
 
 # TLDR
 
-**Compare two trees**
+**قارن بين شجرتين**
 
 ```git diff-tree [tree1] [tree2]```
 

@@ -20,7 +20,7 @@ Text-based interface for BitTorrent clients
 
 ```tewi --host [192.168.1.10] --port [9091]```
 
-**Use a specific configuration profile**
+**استخدم ملف تعريف تكوين معين**
 
 ```tewi --profile [myprofile]```
 

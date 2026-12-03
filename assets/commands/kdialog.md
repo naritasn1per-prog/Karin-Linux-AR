@@ -86,7 +86,7 @@ Show **progress bar** dialog
 > Set dialog window title
 
 **--icon ICON**
-> Set dialog icon
+> ضبط أيقونة الحوار
 
 # CAVEATS
 

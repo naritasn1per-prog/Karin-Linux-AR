@@ -46,7 +46,7 @@ GPU-accelerated terminal emulator
 > Start terminal with command.
 
 **cli spawn**
-> Open new tab.
+> افتح لسان جديد.
 
 **cli split-pane**
 > Split current pane.

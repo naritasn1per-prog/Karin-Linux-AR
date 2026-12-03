@@ -29,7 +29,7 @@ _FILES_
 > Output format string.
 
 **-V**, **--version**
-> Show the program version and exit.
+> اعرض إصدار البرنامج و الخروج.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

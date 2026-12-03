@@ -12,7 +12,7 @@ command-line tool for reconfiguring PulseAudio at runtime
 
 ```pacmd list-sources```
 
-**Set default sink**
+**ضبط افتراضي بالوعة**
 
 ```pacmd set-default-sink [sink_name]```
 

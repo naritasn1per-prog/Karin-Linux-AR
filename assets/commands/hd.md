@@ -4,7 +4,7 @@ displays file contents in hexadecimal format
 
 # TLDR
 
-**Display file in hex**
+**عرض الملف في عرافة**
 
 ```hd [file]```
 
@@ -37,7 +37,7 @@ _FILE_
 > Number of bytes to display.
 
 **-s** _OFFSET_
-> Skip offset bytes.
+> تخطي إزاحة البايتات.
 
 **-b**
 > One-byte octal display.

@@ -58,7 +58,7 @@ Find duplicate files and filesystem lint
 > Configure output handler.
 
 **-s**, **--size** _RANGE_
-> Filter by file size.
+> تصفية حسب حجم الملف.
 
 **-d**, **--max-depth** _N_
 > Maximum directory depth.

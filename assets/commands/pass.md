@@ -8,7 +8,7 @@ simple password manager that stores passwords in GPG-encrypted files organized
 
 ```pass init [gpg-id]```
 
-**List all passwords**
+**قائمة بجميع كلمات المرور**
 
 ```pass```
 
@@ -32,11 +32,11 @@ simple password manager that stores passwords in GPG-encrypted files organized
 
 ```pass insert [folder/name]```
 
-**Edit a password**
+**تحرير كلمة مرور**
 
 ```pass edit [folder/name]```
 
-**Remove a password**
+**إزالة كلمة مرور**
 
 ```pass rm [folder/name]```
 

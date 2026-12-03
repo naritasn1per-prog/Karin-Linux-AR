@@ -28,7 +28,7 @@ Distributed version control system
 
 ```bk changes```
 
-**Get all user files**
+**الحصول على جميع ملفات المستخدم**
 
 ```bk -U get```
 

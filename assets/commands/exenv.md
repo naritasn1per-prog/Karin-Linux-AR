@@ -12,7 +12,7 @@ Elixir version manager
 
 ```exenv install --list```
 
-**Install a version**
+**تثبيت إصدار**
 
 ```exenv install [1.14.0]```
 
@@ -45,10 +45,10 @@ Elixir version manager
 > اعرض النسخة الحالية.
 
 **install**
-> Install a version.
+> تثبيت إصدار.
 
 **uninstall**
-> Uninstall a version.
+> إلغاء تثبيت إصدار.
 
 **global**
 > Set global version.

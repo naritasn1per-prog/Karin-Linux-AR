@@ -4,7 +4,7 @@ PulseAudio Volume Control
 
 # TLDR
 
-**Open volume control**
+**التحكم في مستوى الصوت المفتوح**
 
 ```pavucontrol```
 

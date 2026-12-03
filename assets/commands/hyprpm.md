@@ -67,7 +67,7 @@ plugin manager for Hyprland, a dynamic tiling Wayland compositor
 > Remove the entire hyprpm cache, built plugins, hyprpm settings and headers.
 
 **-h**, **--help**
-> Show the help menu.
+> اعرض قائمة المساعدة.
 
 **-v**, **--verbose**
 > يفعّل التسجيل المفصّل.

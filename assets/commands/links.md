@@ -85,13 +85,13 @@ View page **source** code
 > Go back/forward in history
 
 **Enter**
-> Follow selected link
+> اتبع الرابط المحدد
 
 **g**
 > Go to URL
 
 **/**
-> Search text on page
+> نص البحث في الصفحة
 
 **Esc**
 > Open menu

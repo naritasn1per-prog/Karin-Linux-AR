@@ -40,7 +40,7 @@ Fewer sampling **steps** (4, 6, or 8; 6 is the default)
 
 **--output** _file_
 
-> File to write
+> ملف للكتابة
 
 **--image** _path_
 

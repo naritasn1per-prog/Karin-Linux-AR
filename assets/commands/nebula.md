@@ -47,7 +47,7 @@ scalable overlay networking tool for connecting hosts across networks
 > اختبار التكوين والخروج.
 
 **-print-default**
-> Print default configuration.
+> اطبع التكوين الافتراضي.
 
 **-version**
 > يعرض معلومات الإصدار.

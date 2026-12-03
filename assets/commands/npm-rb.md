@@ -4,7 +4,7 @@ Rebuild packages with native addons
 
 # TLDR
 
-**Rebuild all packages**
+**أعد بناء كل الحزم**
 
 ```npm rb```
 

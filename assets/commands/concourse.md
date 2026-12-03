@@ -12,7 +12,7 @@ container-based continuous integration server
 
 ```concourse web --postgres-host [localhost] --postgres-user [concourse] --postgres-password [password]```
 
-**Start a worker node**
+**ابدأ عقدة عامل**
 
 ```concourse worker --work-dir [/var/lib/concourse/worker] --tsa-host [127.0.0.1:2222]```
 

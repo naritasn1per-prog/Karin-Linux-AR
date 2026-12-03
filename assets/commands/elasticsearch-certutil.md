@@ -117,7 +117,7 @@ Elasticsearch TLS certificate generator
 > يعرض مخرجات مفصّلة.
 
 **-h**, **--help**
-> Show all command parameters.
+> أظهر كل معلمات الأوامر.
 
 # DESCRIPTION
 

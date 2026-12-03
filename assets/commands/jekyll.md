@@ -24,7 +24,7 @@ static site generator
 
 ```JEKYLL_ENV=production jekyll build```
 
-**Build with drafts**
+**بناء مع المسودات**
 
 ```jekyll serve --drafts```
 

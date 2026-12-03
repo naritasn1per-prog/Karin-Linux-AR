@@ -4,7 +4,7 @@ Manage Azure Table Storage tables
 
 # TLDR
 
-**Create a table**
+**إنشاء جدول**
 
 ```az storage table create --name [mytable] --account-name [mystorageaccount]```
 
@@ -35,10 +35,10 @@ Manage Azure Table Storage tables
 # SUBCOMMANDS
 
 **create**
-> Create a table.
+> إنشاء طاولة.
 
 **delete**
-> Delete a table.
+> احذف طاولة.
 
 **list**
 > List tables in a storage account.

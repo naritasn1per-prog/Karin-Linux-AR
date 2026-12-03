@@ -69,7 +69,7 @@ converts PDF pages to various image and vector formats using the Cairo
 > Last page.
 
 **-scale-to** _SIZE_
-> Scale to pixel size.
+> مقياس لحجم بكسل.
 
 **-x** _N_
 > X-offset.

@@ -28,7 +28,7 @@ goals manage Maven dependencies
 
 ```mvn dependency:tree -Dverbose```
 
-**Filter tree by scope**
+**شجرة تصفية حسب النطاق**
 
 ```mvn dependency:tree -Dscope=[compile]```
 

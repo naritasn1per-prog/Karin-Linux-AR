@@ -28,7 +28,7 @@ run a program with a changed process state
 
 ```chpst -o [1000] [command]```
 
-**Set nice level**
+**تعيين مستوى لطيف**
 
 ```chpst -n [10] [command]```
 

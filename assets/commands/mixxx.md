@@ -34,7 +34,7 @@ _FILE_
 > Music file to load.
 
 **--fullScreen**
-> Start full screen.
+> بدء ملء الشاشة.
 
 **--settingsPath** _DIR_
 > مجلد الإعدادات.

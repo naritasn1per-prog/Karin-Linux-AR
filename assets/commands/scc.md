@@ -32,7 +32,7 @@ Fast source code line counter
 
 ```scc -w```
 
-**Show by file**
+**عرض حسب الملف**
 
 ```scc --by-file```
 

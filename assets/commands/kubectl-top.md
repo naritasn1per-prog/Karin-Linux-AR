@@ -46,7 +46,7 @@ displays resource usage for nodes or pods
 > حيّز أسماء Kubernetes.
 
 **-A**, **--all-namespaces**
-> Show all namespaces.
+> اعرض كل مساحات الأسماء.
 
 # DESCRIPTION
 

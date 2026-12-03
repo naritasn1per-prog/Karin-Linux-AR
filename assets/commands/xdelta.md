@@ -31,10 +31,10 @@ Binary delta compression and patching
 # PARAMETERS
 
 **delta**
-> Create delta file.
+> إنشاء ملف دلتا.
 
 **patch**
-> Apply delta file.
+> تطبيق ملف دلتا.
 
 **info**
 > Show patch info.

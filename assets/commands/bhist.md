@@ -58,7 +58,7 @@ bhist is part of IBM Spectrum LSF, a workload management platform used in HPC (H
 > Show both finished and unfinished jobs. Overrides **-d**, **-p**, **-s** and **-r**.
 
 **-d**
-> Show finished jobs.
+> اعرض الوظائف المنتهية.
 
 **-e**
 > Show exited jobs.
@@ -73,7 +73,7 @@ bhist is part of IBM Spectrum LSF, a workload management platform used in HPC (H
 > Show suspended jobs.
 
 **-l**
-> Long format with detailed information.
+> تنسيق طويل مع معلومات مفصلة.
 
 **-b**
 > Brief format.

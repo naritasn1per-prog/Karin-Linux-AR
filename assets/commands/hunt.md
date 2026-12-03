@@ -12,7 +12,7 @@ multiplayer terminal game where players hunt each other in a maze
 
 ```hunt -h [hostname]```
 
-**Use specific name**
+**استخدم اسمًا محددًا**
 
 ```hunt -n [playername]```
 

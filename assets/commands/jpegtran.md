@@ -35,7 +35,7 @@ Crop and save to **specific file**
 # PARAMETERS
 
 **-flip** _horizontal|vertical_
-> Mirror the image
+> مرآة الصورة
 
 **-rotate** _90|180|270_
 > Rotate clockwise by specified degrees

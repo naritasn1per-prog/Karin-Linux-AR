@@ -20,7 +20,7 @@ creates Matroska files
 
 ```mkvmerge -o [output.mkv] --default-track-flag [0:1] [input.mkv]```
 
-**Split by size**
+**تقسيم حسب الحجم**
 
 ```mkvmerge -o [output.mkv] --split [700M] [input.mkv]```
 

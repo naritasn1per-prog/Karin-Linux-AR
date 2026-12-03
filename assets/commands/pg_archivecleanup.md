@@ -12,7 +12,7 @@ removes old WAL archive files no longer needed by standby servers
 
 ```pg_archivecleanup -n [archive_dir] [oldest_kept_wal]```
 
-**Clean with extension**
+**نظيفة مع التمديد**
 
 ```pg_archivecleanup -x .gz [archive_dir] [oldest_kept_wal]```
 

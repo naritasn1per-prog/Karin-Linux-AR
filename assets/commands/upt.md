@@ -47,7 +47,7 @@ Unified command interface for native package managers
 # PARAMETERS
 
 **install**
-> Install a package.
+> تثبيت حزمة.
 
 **remove**, **uninstall**
 > يزيل حزمة.

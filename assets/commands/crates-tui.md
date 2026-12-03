@@ -42,7 +42,7 @@ The interface allows users to navigate through search results, view crate metada
 > Quit the application
 
 **/**
-> Enter search mode
+> أدخل وضع البحث
 
 # CAVEATS
 

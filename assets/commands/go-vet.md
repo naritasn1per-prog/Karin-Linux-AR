@@ -4,7 +4,7 @@ Static analysis for Go source code
 
 # TLDR
 
-**Check current package**
+**تحقق من الحزمة الحالية**
 
 ```go vet```
 
@@ -12,7 +12,7 @@ Static analysis for Go source code
 
 ```go vet [package]```
 
-**Check all packages**
+**تحقق من جميع الحزم**
 
 ```go vet ./...```
 
@@ -31,7 +31,7 @@ Static analysis for Go source code
 # PARAMETERS
 
 _PACKAGES_
-> Packages to check.
+> حزم للتحقق.
 
 **-json**
 > مخرجات بتنسيق JSON.

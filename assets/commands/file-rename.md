@@ -20,7 +20,7 @@ Perl regex-based file renaming
 
 ```file-rename 's/ /_/g' [files]```
 
-**Add prefix to files**
+**إضافة بادئة إلى الملفات**
 
 ```file-rename 's/^/prefix_/' [files]```
 

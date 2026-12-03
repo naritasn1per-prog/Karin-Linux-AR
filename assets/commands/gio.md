@@ -71,7 +71,7 @@ Mark a launcher **trusted** so it can be run
 # PARAMETERS
 
 **open** _FILE_
-> Open file with default application
+> افتح الملف مع التطبيق الافتراضي
 
 **list** _DIR_
 > List contents of directory
@@ -101,7 +101,7 @@ Mark a launcher **trusted** so it can be run
 > Get or set MIME type handler
 
 **mount** _LOCATION_
-> Mount a location
+> جبل موقع
 
 # DESCRIPTION
 

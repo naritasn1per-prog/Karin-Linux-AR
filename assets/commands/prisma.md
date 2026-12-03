@@ -70,7 +70,7 @@ Node.js ORM with type-safe database access
 > Run a local Prisma Postgres instance.
 
 **studio**
-> Open visual editor.
+> افتح محرر مرئي.
 
 **format**
 > Format schema file.

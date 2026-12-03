@@ -12,7 +12,7 @@ official Go implementation of Ethereum protocol
 
 ```geth --syncmode [snap]```
 
-**Start with console**
+**ابدأ مع وحدة التحكم**
 
 ```geth console```
 
@@ -20,7 +20,7 @@ official Go implementation of Ethereum protocol
 
 ```geth attach```
 
-**Create new account**
+**إنشاء حساب جديد**
 
 ```geth account new```
 

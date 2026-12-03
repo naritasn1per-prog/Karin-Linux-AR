@@ -16,7 +16,7 @@ Force-close X11 windows by clicking
 
 ```xkill -frame```
 
-**Show button to use**
+**أظهر الزر للاستخدام**
 
 ```xkill -button any```
 

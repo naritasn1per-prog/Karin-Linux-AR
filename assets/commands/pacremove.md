@@ -31,13 +31,13 @@ Remove without saving **.pacsave** backups
 # PARAMETERS
 
 **--cascade**
-> Uninstall all installed packages that depend on a package being uninstalled.
+> إلغاء تثبيت جميع الحزم المثبتة التي تعتمد على حزمة يجري إلغاء تثبيت.
 
 **--recursive**
 > Uninstall dependencies of removed packages that no other package requires.
 
 **--unneeded**
-> Do not uninstall packages required by an installed package.
+> لا تقم بإلغاء تثبيت الحزم المطلوبة بواسطة حزمة مثبتة.
 
 **--no-backup**
 > Do not save .pacsave backups.

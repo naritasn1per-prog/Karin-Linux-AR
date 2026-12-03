@@ -12,7 +12,7 @@ Distributed bug tracker embedded in git
 
 ```git bug ls```
 
-**Show bug details**
+**اعرض تفاصيل العلة**
 
 ```git bug show [bug-id]```
 
@@ -39,13 +39,13 @@ Distributed bug tracker embedded in git
 # PARAMETERS
 
 **add** [**-t** _title_] [**-m** _message_]
-> Create a new bug.
+> إنشاء حشرة جديدة.
 
 **ls**, **list**
 > List bugs.
 
 **show** _ID_
-> Show bug details.
+> أظهر تفاصيل العلة.
 
 **comment** _ID_
 > Add comment to bug.
@@ -66,7 +66,7 @@ Distributed bug tracker embedded in git
 > Mark a bug as closed.
 
 **open** _ID_
-> Reopen a closed bug.
+> أعد فتح حشرة مغلقة.
 
 **user**
 > List, create, or adopt identities.

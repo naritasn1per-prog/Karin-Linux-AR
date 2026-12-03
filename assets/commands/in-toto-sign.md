@@ -4,7 +4,7 @@ adds cryptographic signatures to in-toto metadata files
 
 # TLDR
 
-**Sign a link file**
+**وقع على ملف رابط**
 
 ```in-toto-sign -k [key.pem] -f [link_file]```
 

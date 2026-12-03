@@ -16,7 +16,7 @@ Modern HTTP benchmarking tool
 
 ```wrk -t [4] -c [100] -d [10s] --latency [http://localhost:8080/]```
 
-**Add custom headers**
+**إضافة ترويسات مخصصة**
 
 ```wrk -H "Authorization: Bearer [token]" [http://localhost:8080/]```
 

@@ -27,13 +27,13 @@
 # PARAMETERS
 
 **write**
-> Write to flash.
+> اكتب إلى فلاش.
 
 **read**
-> Read from flash.
+> اقرأ من فلاش.
 
 **erase**
-> Erase all flash.
+> محو كل فلاش.
 
 **reset**
 > Reset chip.

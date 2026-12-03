@@ -46,7 +46,7 @@ _COMMAND_
 > Update gems.
 
 **search** _TERM_
-> Search for gems.
+> البحث عن الأحجار الكريمة.
 
 **-v** _VERSION_
 > Specify version.

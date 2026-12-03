@@ -20,7 +20,7 @@ Interactive grep with TUI for browsing results
 
 ```igrep --hidden "[pattern]"```
 
-**Filter by file type**
+**تصفية حسب نوع الملف**
 
 ```igrep -t [rust] "[pattern]"```
 

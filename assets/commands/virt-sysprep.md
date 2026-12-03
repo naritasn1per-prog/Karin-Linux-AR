@@ -31,7 +31,7 @@ Set **hostname** and machine-id
 # PARAMETERS
 
 **-a, --add** _IMAGE_
-> Add disk image
+> إضافة صورة القرص
 
 **-d, --domain** _VM_
 > Specify VM by name

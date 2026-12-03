@@ -16,7 +16,7 @@ converts Markdown documents to PDF
 
 ```markdown2pdf -p [input.md] --theme [github] -o [output.pdf]```
 
-**Add page numbers**
+**إضافة أرقام الصفحات**
 
 ```markdown2pdf -p [input.md] --page-numbers -o [output.pdf]```
 

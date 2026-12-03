@@ -70,7 +70,7 @@ VS Code extension manager CLI
 > List known publishers.
 
 **delete-publisher** _NAME_
-> Delete a publisher.
+> حذف ناشر.
 
 **unpublish** [_EXTENSION_]
 > Remove an extension from the Marketplace.

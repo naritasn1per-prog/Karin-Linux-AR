@@ -37,7 +37,7 @@ Lightweight XMPP/Jabber chat server
 > أوقف الخادم.
 
 **restart**
-> Restart the server.
+> أعد تشغيل الخادم.
 
 **status**
 > أظهر حالة الخادم.

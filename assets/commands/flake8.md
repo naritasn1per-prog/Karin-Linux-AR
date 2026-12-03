@@ -12,7 +12,7 @@ Python code linter and style checker
 
 ```flake8 [src/]```
 
-**Show specific errors**
+**أظهر أخطاء محددة**
 
 ```flake8 --select=[E,W] [file.py]```
 

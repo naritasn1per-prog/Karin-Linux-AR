@@ -16,7 +16,7 @@ remove unused packages and cached files
 
 ```conda clean --packages```
 
-**Remove index cache**
+**إزالة ذاكرة التخزين المؤقت للفهرس**
 
 ```conda clean --index-cache```
 

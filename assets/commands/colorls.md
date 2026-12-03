@@ -58,7 +58,7 @@ enhanced ls with colors and icons
 > Show only directories.
 
 **-f**, **--files**
-> Show only files.
+> اعرض الملفات فقط.
 
 **-s**, **--sort-size**
 > ترتيب حسب حجم الملف.
@@ -79,7 +79,7 @@ enhanced ls with colors and icons
 > Sort directories first.
 
 **--sf**, **--sort-files**
-> Sort files first.
+> فرز الملفات أولاً.
 
 **-h**, **--human-readable**
 > Show file sizes in human-readable format (K, M, G).

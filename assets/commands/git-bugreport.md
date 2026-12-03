@@ -4,7 +4,7 @@ Generate diagnostic information for reporting Git bugs
 
 # TLDR
 
-**Generate bug report**
+**توليد تقرير علة**
 
 ```git bugreport```
 

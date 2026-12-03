@@ -12,11 +12,11 @@ Low-level Bluetooth adapter management tool
 
 ```btmgmt info```
 
-**Use specific adapter**
+**استخدم محول محدد**
 
 ```btmgmt -i [hci0] info```
 
-**Power on adapter**
+**السلطة على محول**
 
 ```btmgmt power on```
 

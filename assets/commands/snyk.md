@@ -8,7 +8,7 @@ Find and fix security vulnerabilities
 
 ```snyk test```
 
-**Test specific file**
+**اختبار ملف معين**
 
 ```snyk test --file=[package.json]```
 

@@ -42,13 +42,13 @@ Generate documentation from reStructuredText
 > Output format builder.
 
 **-E**
-> Rebuild all files.
+> إعادة بناء جميع الملفات.
 
 **-a**
 > Rebuild changed files.
 
 **-W**
-> Warnings as errors.
+> التحذيرات كأخطاء.
 
 **-v**
 > يعرض مخرجات مفصّلة.

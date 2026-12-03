@@ -16,7 +16,7 @@ Graphical Git client GUI
 
 ```git cola --amend```
 
-**Open specific dialog**
+**افتح حوارًا محددًا**
 
 ```git cola stash```
 

@@ -38,7 +38,7 @@ Show as **percentages**
 > Show memory usage per user
 
 **--userfilter _user_**
-> Filter by username
+> تصفية حسب اسم المستخدم
 
 **--system**
 > Show system-wide memory information

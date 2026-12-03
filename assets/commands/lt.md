@@ -20,7 +20,7 @@ lists directory contents as a tree
 
 ```lt -L [2]```
 
-**Show file details**
+**اعرض تفاصيل الملف**
 
 ```lt -l```
 

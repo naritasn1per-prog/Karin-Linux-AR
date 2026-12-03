@@ -54,7 +54,7 @@ _CONFIG-FILE_
 > Parse source without rendering.
 
 **version**
-> Show version data.
+> اعرض بيانات الإصدارة.
 
 **--force**
 > Rebuild from scratch.

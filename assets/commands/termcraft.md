@@ -72,7 +72,7 @@ TERMCRAFT_EXPERIMENTAL_GAME_MASTER=1 termcraft --help
 > Print saved worlds.
 
 **world play** _ID_
-> Play a saved world.
+> العب عالماً محفوظاً.
 
 **world serve** _ID_ [_ADDRESS_]
 > Serve a saved world. The default address is **127.0.0.1:25565**.

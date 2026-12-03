@@ -8,7 +8,7 @@ Switch between branches
 
 ```git switch [branch]```
 
-**Create and switch**
+**إنشاء والتبديل**
 
 ```git switch -c [new_branch]```
 
@@ -54,7 +54,7 @@ Switch between branches
 > Force switch.
 
 **--guess**
-> Guess remote branch.
+> خمن فرع بعيد.
 
 **--no-guess**
 > Don't guess remote.
