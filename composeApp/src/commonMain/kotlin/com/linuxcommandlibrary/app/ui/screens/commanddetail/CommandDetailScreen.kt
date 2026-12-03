@@ -250,6 +250,8 @@ private fun CommandSectionColumn(
                 "ENVIRONMENT", "ENVIRONMENT VARIABLES" -> "متغيرات البيئة"
                 "WORKFLOW" -> "خطوات العمل"
                 "FEATURES" -> "الميزات"
+                "BEHAVIOR" -> "السلوك"
+                "COMMON USES" -> "الاستخدامات الشائعة"
                 "PREVIEW" -> "معاينة"
                 "OUTPUT" -> "المخرجات"
                 "OUTPUT FORMAT", "OUTPUT FORMATS" -> "تنسيقات المخرجات"

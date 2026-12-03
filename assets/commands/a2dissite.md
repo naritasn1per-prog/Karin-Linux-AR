@@ -1,18 +1,18 @@
 # TAGLINE
 
-disable an Apache2 virtual host
+يعطّل مضيفًا افتراضيًا في Apache2
 
 # TLDR
 
-**Disable** a virtual host
+**تعطيل** مضيف افتراضي
 
 ```sudo a2dissite [virtual_host]```
 
-Don't show **informative messages**
+إخفاء **الرسائل الإعلامية**
 
 ```sudo a2dissite -q [virtual_host]```
 
-Disable a virtual host and **purge** all traces from the internal state database
+تعطيل مضيف افتراضي و**إزالة** جميع آثاره من قاعدة بيانات الحالة الداخلية
 
 ```sudo a2dissite -p [virtual_host]```
 
@@ -22,28 +22,28 @@ Disable a virtual host and **purge** all traces from the internal state database
 
 # DESCRIPTION
 
-**a2dissite** is a Debian-specific utility that disables Apache2 virtual host configurations by removing symbolic links from **/etc/apache2/sites-enabled**. Site configuration files remain in **/etc/apache2/sites-available** and can be re-enabled later.
+**a2dissite** أداة خاصة بتوزيعة Debian، تعطّل إعدادات مضيف Apache2 الافتراضي بحذف الروابط الرمزية من **/etc/apache2/sites-enabled**. تبقى ملفات إعدادات الموقع في **/etc/apache2/sites-available** ويمكن تفعيلها مجددًا لاحقًا.
 
-The tool silently succeeds if the specified site is already disabled. After disabling a site, Apache must be restarted or reloaded for changes to take effect.
+إذا كان الموقع المحدّد معطّلًا بالفعل، ينجح الأمر دون طباعة رسالة. بعد التعطيل، يجب إعادة تشغيل Apache أو إعادة تحميله كي تدخل التغييرات حيّز التنفيذ.
 
 # PARAMETERS
 
 **-q, --quiet**
-> Don't show informative messages
+> يخفي الرسائل الإعلامية
 
 **-m, --maintmode**
-> Enables maintainer mode; the program invocation is effectuated automatically by a maintainer script
+> يفعّل وضع صيانة الحزمة، بحيث يستدعي سكربت الصيانة البرنامج تلقائيًا
 
 **-p, --purge**
-> When disabling a site, purge all traces from the internal state database
+> يزيل جميع الآثار من قاعدة بيانات الحالة الداخلية عند تعطيل الموقع
 
 # CAVEATS
 
-This utility is **Debian-specific** and not available on other Linux distributions. Site changes require an Apache restart or reload to take effect.
+هذه الأداة **خاصة بتوزيعة Debian** ولا تتوفر في توزيعات Linux الأخرى. تتطلب تغييرات الموقع إعادة تشغيل Apache أو إعادة تحميله حتى تدخل حيّز التنفيذ.
 
 # HISTORY
 
-Created as part of the Apache2 package for **Debian GNU/Linux**. Part of the a2ensite/a2dissite family of utilities for managing Apache virtual hosts.
+أُنشئت الأداة ضمن حزمة Apache2 لنظام **Debian GNU/Linux**. وهي جزء من مجموعة الأدوات a2ensite/a2dissite لإدارة مضيفي Apache الافتراضيين.
 
 # INSTALL
 

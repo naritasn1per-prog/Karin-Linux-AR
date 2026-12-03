@@ -1,14 +1,14 @@
 # TAGLINE
 
-htop-style monitor for AI coding agent sessions
+مراقب جلسات وكلاء البرمجة بالذكاء الاصطناعي على غرار htop
 
 # TLDR
 
-**Monitor** agent sessions
+**مراقبة** جلسات الوكلاء
 
 ```abtop```
 
-**Install** via cargo or install script
+**التثبيت** عبر cargo أو سكربت التثبيت
 
 ```cargo install abtop```
 
@@ -18,15 +18,15 @@ htop-style monitor for AI coding agent sessions
 
 # DESCRIPTION
 
-**abtop** watches local AI coding agent processes (e.g. Claude Code, Codex CLI): sessions, token/context usage, rate limits, and related ports—in a live TUI similar in spirit to **htop**. Useful when juggling multiple agent terminals.
+**abtop** يراقب عمليات وكلاء البرمجة بالذكاء الاصطناعي التي تعمل محليًا، مثل Claude Code وCodex CLI. يعرض الجلسات واستهلاك الرموز والسياق وحدود المعدّل والمنافذ ذات الصلة في واجهة نصية لحظية شبيهة بـ**htop**. يفيد عند متابعة عدة طرفيات للوكلاء في الوقت نفسه.
 
 # PARAMETERS
 
-Interactive TUI after launch. Optional flags select refresh intervals and filters—**abtop --help**.
+تظهر واجهة نصية تفاعلية بعد التشغيل. تتيح الخيارات ضبط فترات التحديث وعوامل التصفية. لعرضها، استخدم **abtop --help**.
 
 # CAVEATS
 
-Depends on how agents expose metrics; not all tools report tokens the same way. Process introspection may need permissions on locked-down systems.
+يعتمد العمل على طريقة إتاحة القياسات في كل وكيل، فالأدوات لا تعرض عدد الرموز بالطريقة نفسها. وقد يتطلب فحص العمليات أذونات إضافية على الأنظمة المقيّدة.
 
 # INSTALL
 

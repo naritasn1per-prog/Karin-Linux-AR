@@ -1,8 +1,13 @@
 [
   "assets/commands/2048.md",
   "assets/commands/3d-ascii-viewer.md",
+  "assets/commands/a2disconf.md",
+  "assets/commands/a2dissite.md",
+  "assets/commands/a2enconf.md",
   "assets/commands/a2p.md",
   "assets/commands/abduco.md",
+  "assets/commands/abrt.md",
+  "assets/commands/abtop.md",
   "assets/commands/basename.md",
   "assets/commands/clear.md",
   "assets/commands/dirname.md",
