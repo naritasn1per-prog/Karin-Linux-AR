@@ -12,7 +12,7 @@ import com.linuxcommandlibrary.app.ui.AppIcons
 actual val showRateAppButton: Boolean = true
 actual val showFastScrollBar: Boolean = true
 actual val shareButtonIcon: ImageVector = AppIcons.Share
-actual val shareButtonDescription: String = "Share"
+actual val shareButtonDescription: String = "مشاركة"
 
 @Composable
 actual fun rememberOpenAppAction(): (String) -> Unit {

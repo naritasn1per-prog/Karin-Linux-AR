@@ -89,7 +89,7 @@ fun LicensesScreen(onBack: () -> Unit) {
 @Composable
 private fun AppLicenseHeader() {
     Column {
-        LicenseRow(Licenses.app, subtitle = "Version ${Version.APP_VERSION}")
+        LicenseRow(Licenses.app, subtitle = "الإصدار ${Version.APP_VERSION}")
         HorizontalDivider(
             modifier = Modifier.padding(horizontal = 16.dp),
             color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.12f),

@@ -88,7 +88,7 @@ fun SearchContent(
                 .background(MaterialTheme.colorScheme.background),
         ) {
             Text(
-                text = "404 command not found",
+                text = "لم يُعثر على الأمر (404)",
                 textAlign = TextAlign.Center,
                 modifier = Modifier
                     .align(Alignment.Center)

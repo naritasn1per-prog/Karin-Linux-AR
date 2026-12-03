@@ -1,10 +1,10 @@
 # TAGLINE
 
-Print current effective username
+يطبع اسم المستخدم الفعلي الحالي
 
 # TLDR
 
-**Print the current username**
+**طباعة اسم المستخدم الحالي**
 
 ```whoami```
 
@@ -15,24 +15,24 @@ Print current effective username
 # PARAMETERS
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 
-**whoami** prints the username associated with the current effective user ID. It's equivalent to **id -un**.
+**whoami** يطبع اسم المستخدم المرتبط بمعرّف المستخدم الفعلي الحالي. وهو مكافئ للأمر **id -un**.
 
-This is useful in scripts to determine which user is running the script, especially when the script might be run via sudo or after using su to switch users.
+يفيد ذلك في السكربتات لتحديد المستخدم الذي ينفّذ السكربت، خصوصًا عند احتمال تشغيله عبر sudo أو بعد تبديل المستخدم بواسطة su.
 
-Unlike **who am i** which shows the login name from utmp, **whoami** shows the effective user ID name, which may differ after sudo or su.
+يعرض الأمر **who am i** اسم تسجيل الدخول من utmp، بينما يعرض **whoami** الاسم المرتبط بمعرّف المستخدم الفعلي، وقد يختلف الاسمان بعد استخدام sudo أو su.
 
 # CAVEATS
 
-After **sudo**, whoami shows the target user (usually root), not the original user. Use **logname** or **who am i** to get the original login name.
+بعد استخدام **sudo**، يعرض whoami اسم المستخدم الهدف، وهو عادةً root، بدلًا من المستخدم الأصلي. استخدم **logname** أو **who am i** لمعرفة اسم تسجيل الدخول الأصلي.
 
-The command shows the **effective** user ID. In setuid programs, this may differ from the real user ID.
+يعرض الأمر اسم المستخدم المرتبط بمعرّف المستخدم **الفعلي**. وقد يختلف هذا المعرّف عن معرّف المستخدم الحقيقي في برامج setuid.
 
 # INSTALL
 

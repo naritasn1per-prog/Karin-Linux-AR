@@ -1,18 +1,18 @@
 # TAGLINE
 
-Display current working directory path
+يعرض مسار مجلد العمل الحالي
 
 # TLDR
 
-**Print working directory**
+**طباعة مسار مجلد العمل**
 
 ```pwd```
 
-**Print physical path (no symlinks)**
+**طباعة المسار الفعلي دون الروابط الرمزية**
 
 ```pwd -P```
 
-**Print logical path (with symlinks)**
+**طباعة المسار المنطقي مع الروابط الرمزية**
 
 ```pwd -L```
 
@@ -23,24 +23,24 @@ Display current working directory path
 # PARAMETERS
 
 **-L**
-> Logical path (follow symlinks).
+> يعرض المسار المنطقي مع الإبقاء على الروابط الرمزية.
 
 **-P**
-> Physical path (resolve symlinks).
+> يعرض المسار الفعلي بعد حلّ الروابط الرمزية.
 
 # DESCRIPTION
 
-**pwd** prints the absolute path of the current working directory. It is one of the most basic shell commands, used to confirm your location in the filesystem when navigating between directories.
+**pwd** يطبع المسار المطلق لمجلد العمل الحالي. وهو من أوامر الصدفة الأساسية، ويُستخدم للتحقق من موقعك في نظام الملفات أثناء التنقّل بين المجلدات.
 
-The **-P** flag resolves symbolic links to display the physical path, while **-L** (the default in most shells) preserves symbolic link components in the path. Both a shell built-in version and a standalone binary from GNU coreutils exist; the built-in is used by default in interactive shells.
+يحلّ الخيار **-P** الروابط الرمزية لعرض المسار الفعلي، بينما يُبقي **-L**، وهو الافتراضي في معظم الصدفات، مكوّنات الروابط الرمزية في المسار. يتوفر الأمر مدمجًا في الصدفة وبرنامجًا تنفيذيًا مستقلًا ضمن GNU coreutils، وتستخدم الصدفات التفاعلية الأمر المدمج افتراضيًا.
 
 # CAVEATS
 
-Shell built-in and external command. Behavior may differ.
+يتوفر أمرًا مدمجًا في الصدفة وأمرًا خارجيًا، وقد يختلف سلوكهما.
 
 # HISTORY
 
-pwd is a **classic Unix** command for directory display.
+أمر pwd من أوامر **Unix** التقليدية لعرض مسار المجلد.
 
 # INSTALL
 
