@@ -39,7 +39,7 @@ android {
     // Compose 1.13 (BOM 2026.11.01) AARs require compile SDK 37.1.
     compileSdkMinor = 1
     defaultConfig {
-        applicationId = "com.inspiredandroid.linuxcommandbibliotheca"
+        applicationId = "com.karin.linux.ar"
         minSdk =
             libs.versions.android.minSdk
                 .get()
