@@ -76,3 +76,5 @@ python3 localization/batch-draft-ar.py /work/batch.json /work/drafts.json \
 ```
 
 يمكن التحقق من اتساق دفعات المحتوى وتوليد تقرير التغطية بتشغيل `python3 localization/localize-ar.py` بعد الاستيراد، دون بناء Android. شغّل بناء Android بعد تجميع مجموعة تغييرات تستحق اختبار التطبيق.
+
+لإعادة المحاولة بسرعة أكبر على المعالج، يمكن تحويل نموذج Marian محليًا وتكميمه إلى int8 باستخدام `ct2-transformers-converter`. في نموذج Helsinki-NLP المحوّل، احفظ ناتج التحويل في مجلد `model/` داخلي، وملف `source.spm` باسم `sentencepiece.model`، وملف `target.spm` باسمه. مرّر المجلد الأعلى إلى `--fallback-model` مع `--retry-errors`. يحفظ النظام هوية نموذج المحاولة لكل سطر فاشل كي لا يكرر المحاولة بالمحرك نفسه دون داعٍ.

@@ -110,11 +110,17 @@ def engine(model, workers, token_budget, beam):
     tokenizer = SentencePieceProcessor(model_file=str(model / "sentencepiece.model"))
     target_model = model / "target.spm"
     decoder = SentencePieceProcessor(model_file=str(target_model)) if target_model.is_file() else tokenizer
+    model_config = model / "model/config.json"
+    config = json.loads(model_config.read_text()) if model_config.is_file() else {}
+    marian_eos = target_model.is_file() and not config.get("add_source_eos", False)
     translator = Translator(str(model / "model"), device="cpu", compute_type="int8",
                             inter_threads=workers, intra_threads=1)
 
     def translate(lines):
         encoded = [tokenizer.encode(line, out_type=str) for line in lines]
+        if marian_eos:
+            for tokens in encoded:
+                tokens.append(config.get("eos_token", "</s>"))
         output = translator.translate_batch(
             encoded, max_batch_size=token_budget, batch_type="tokens", beam_size=beam,
             max_input_length=0, max_decoding_length=512, asynchronous=True,
