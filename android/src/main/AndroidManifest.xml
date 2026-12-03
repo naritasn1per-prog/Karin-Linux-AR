@@ -5,7 +5,7 @@
     <application
         android:name=".LinuxApplication"
         android:allowBackup="false"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@drawable/karin_icon"
         android:label="Karin Linux"
         android:supportsRtl="true"
         android:theme="@style/Theme.AppCompat.DayNight.NoActionBar">
