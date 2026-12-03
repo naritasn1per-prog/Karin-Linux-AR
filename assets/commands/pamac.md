@@ -125,7 +125,7 @@ graphical and command-line package manager for Arch-based
 > With remove, only remove packages not required by others.
 
 **-i**, **--installed**
-> Limit search or list to installed packages.
+> حد البحث أو القائمة إلى الحزم المثبتة.
 
 **-e**, **--explicitly-installed**
 > List explicitly installed packages.

@@ -79,7 +79,7 @@ GNU Ubiquitous Intelligent Language for Extensions
 > Compile source files automatically (default).
 
 **--no-auto-compile**
-> Disable automatic source file compilation.
+> عطّل تجميع ملف المصدر التلقائي.
 
 **--listen**[=_P_]
 > Listen on port or socket P for remote REPL connections.

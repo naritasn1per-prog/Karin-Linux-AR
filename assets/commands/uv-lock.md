@@ -31,7 +31,7 @@ Resolve and lock project dependencies
 # PARAMETERS
 
 **--upgrade**
-> Allow all packages to be upgraded to their latest compatible versions.
+> السماح بترقية جميع الحزم إلى أحدث إصداراتها المتوافقة.
 
 **--upgrade-package** _pkg_
 > Allow a specific package to be upgraded.

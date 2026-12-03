@@ -39,7 +39,7 @@ Command-line client for Review Board code review
 # PARAMETERS
 
 **post**
-> Create or update a review request with local changes
+> إنشاء أو تحديث طلب مراجعة مع التغييرات المحلية
 
 **patch**
 > Apply the diff from a review request to the local tree

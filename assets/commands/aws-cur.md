@@ -40,7 +40,7 @@ Reports can be configured with different time granularities (hourly, daily, mont
 > Create a new cost and usage report definition
 
 **describe-report-definitions**
-> List all report definitions in the account
+> قائمة بجميع تعريفات التقرير في الحساب
 
 **modify-report-definition**
 > Update an existing report definition

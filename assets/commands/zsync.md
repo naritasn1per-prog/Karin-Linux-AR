@@ -8,11 +8,11 @@ Partial differential file downloader over HTTP
 
 ```zsync [http://example.com/path/to/file.zsync]```
 
-**Use a local file as seed for differential download**
+**استخدم ملفًا محليًا كبذور للتنزيل التفاضلي**
 
 ```zsync -i [path/to/existing_file] [http://example.com/path/to/file.zsync]```
 
-**Save downloaded file with a specific name**
+**حفظ الملف الذي تم تنزيله باسم معين**
 
 ```zsync -o [path/to/output_file] [http://example.com/path/to/file.zsync]```
 
@@ -20,7 +20,7 @@ Partial differential file downloader over HTTP
 
 ```zsync -k [path/to/saved.zsync] [http://example.com/path/to/file.zsync]```
 
-**Download in quiet mode without progress bar**
+**تحميل في وضع هادئ دون شريط التقدم**
 
 ```zsync -q [http://example.com/path/to/file.zsync]```
 

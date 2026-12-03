@@ -39,7 +39,7 @@ Since version 5.0 the engine and collection are separated: **enum** drives the c
 # PARAMETERS
 
 **enum**
-> Interface with the engine to perform asset discovery and network mapping.
+> واجهة مع المحرك لإجراء اكتشاف الأصول ورسم خرائط الشبكة.
 
 **subs**
 > Analyze and present discovered subdomains from the graph database.
@@ -48,10 +48,10 @@ Since version 5.0 the engine and collection are separated: **enum** drives the c
 > Find associations between discovered assets.
 
 **track**
-> Identify newly discovered assets over time.
+> تحديد الأصول المكتشفة حديثا مع مرور الوقت.
 
 **viz**
-> Generate graph visualizations of collected data.
+> توليد تصورات الرسم البياني للبيانات التي تم جمعها.
 
 **-d** _domain_
 > Target domain names (comma-separated).

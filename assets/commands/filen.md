@@ -12,11 +12,11 @@ end-to-end encrypted cloud storage CLI
 
 ```filen ls -l [/Documents]```
 
-**Upload a file or directory to the cloud**
+**تحميل ملف أو دليل إلى السحابة**
 
 ```filen upload [local_path] [/cloud/path]```
 
-**Download a file or directory from the cloud**
+**تنزيل ملف أو دليل من السحابة**
 
 ```filen download [/cloud/path] [local_destination]```
 
@@ -80,7 +80,7 @@ end-to-end encrypted cloud storage CLI
 > نسخ ملف أو دليل.
 
 **stat** _PATH_
-> Display information about a file or directory.
+> عرض معلومات حول ملف أو دليل.
 
 **cat**, **head**, **tail**, **touch**, **write**, **edit**, **open**, **tree**, **du**, **search**, **versions**
 > Further file operations.

@@ -54,7 +54,7 @@ _FILES_
 > Rules to enable (comma-separated, e.g., tag-pair,attr-lowercase=true).
 
 **-R**, **--rulesdir** _PATH_
-> Load custom rules from file or folder.
+> حمّل قواعد مخصصة من الملف أو المجلد.
 
 **-l**, **--list**
 > إظهار جميع القواعد المتاحة.

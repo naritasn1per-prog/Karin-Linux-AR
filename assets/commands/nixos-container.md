@@ -94,7 +94,7 @@ Run **one command** inside it
 > Open an interactive root shell in the container
 
 **update _name_**
-> Rebuild container after configuration changes
+> إعادة بناء الحاوية بعد تغييرات التكوين
 
 **--config-file _path_**
 > Nix configuration file for the container

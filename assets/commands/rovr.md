@@ -4,7 +4,7 @@ Post-modern terminal file manager with plugin support
 
 # TLDR
 
-**Open the file manager in the current directory**
+**افتح مدير الملفات في المجلد الحالي**
 
 ```rovr```
 

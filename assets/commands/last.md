@@ -62,7 +62,7 @@ View **failed logins** (requires root)
 > Display IP addresses instead of hostnames
 
 **-n, --limit NUM**
-> Show only the specified number of lines
+> اعرض فقط العدد المحدد من الأسطر
 
 **-R, --nohostname**
 > لا تعرض الحقل اسم المضيف

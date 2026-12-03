@@ -67,7 +67,7 @@ _PACKAGES_
 > Print the remove commands that would be executed, but do not run them.
 
 **-x**
-> Print remove commands as they are executed.
+> طباعة إزالة الأوامر كما يتم تنفيذها.
 
 _build flags_
 > Accepts the flags shared by go build. See **go help build**.

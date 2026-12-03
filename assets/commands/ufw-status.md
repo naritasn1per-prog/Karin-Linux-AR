@@ -23,7 +23,7 @@ List rules with **numbers** (needed before deleting by number)
 # PARAMETERS
 
 **status**
-> Print firewall activity and the current rule set.
+> طباعة نشاط جدار الحماية ومجموعة القواعد الحالية.
 
 **numbered**
 > Include a number for each user rule (use with **ufw delete** _N_).

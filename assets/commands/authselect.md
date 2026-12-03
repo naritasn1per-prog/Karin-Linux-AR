@@ -52,7 +52,7 @@ Configure system authentication sources via profiles
 > Show currently selected profile and features
 
 **select** _profile_ [_features_]
-> Activate a profile with optional features
+> تفعيل ملف تعريف مع ميزات اختيارية
 
 **enable-feature** _feature_
 > Enable a feature on the current profile
@@ -98,7 +98,7 @@ Configure system authentication sources via profiles
 # COMMON FEATURES
 
 **with-mkhomedir**
-> Automatically create home directories on first login
+> إنشاء أدلة المنزل تلقائيا عند تسجيل الدخول الأول
 
 **with-fingerprint**
 > مكّن مصادقة بصمة الإصبع

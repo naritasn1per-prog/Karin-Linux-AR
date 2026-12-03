@@ -90,7 +90,7 @@ Exactly one command must be given (except in **mktexfmt** mode). Configuration i
 > Do not update ls-R files
 
 **--no-strict**
-> Exit successfully even if a format fails to build
+> الخروج بنجاح حتى إذا فشل تنسيق في البناء
 
 **--version**, **--help**
 > اعرض الإصدار أو المساعدة والخروج

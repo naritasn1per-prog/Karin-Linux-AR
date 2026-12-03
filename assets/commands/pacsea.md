@@ -44,7 +44,7 @@ TUI package searcher for Arch Linux repositories and AUR
 
 ```pacsea -s [query] --json```
 
-**Preview operations without making changes**
+**معاينة العمليات دون إجراء تغييرات**
 
 ```pacsea --dry-run```
 
@@ -91,7 +91,7 @@ TUI package searcher for Arch Linux repositories and AUR
 > Remove all cache files (dependencies, files, services, sandbox) and exit.
 
 **--dry-run**
-> Preview operations without making actual changes.
+> معاينة العمليات دون إجراء تغييرات فعلية.
 
 **-v**, **--verbose**
 > Enable verbose output (equivalent to `--log-level debug`).

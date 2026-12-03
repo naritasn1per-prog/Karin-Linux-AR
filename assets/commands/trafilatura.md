@@ -59,10 +59,10 @@ Extract main text content from web pages
 > استبعاد التعليقات من الاستخراج.
 
 **--no-tables**
-> Exclude table elements from extraction.
+> استبعاد عناصر الجدول من الاستخراج.
 
 **--with-metadata**
-> Extract and include metadata in output.
+> استخراج وتشمل البيانات الوصفية في الإخراج.
 
 **--precision**
 > Favor extraction precision (less noise, less text).

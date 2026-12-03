@@ -8,7 +8,7 @@ Convert source code to syntax-highlighted output
 
 ```source-highlight -i [file.java] -o [file.html]```
 
-**Highlight with automatic language detection**
+**تسليط الضوء مع الكشف التلقائي عن اللغة**
 
 ```source-highlight [file.py]```
 

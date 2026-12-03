@@ -36,10 +36,10 @@ Create thumbnail contact sheets from images
 > Maximum number of colors in the output image. Default: 256.
 
 **-title** _title_
-> Add a title string at the top of the image.
+> أضف سلسلة عنوان في أعلى الصورة.
 
 **-black**
-> Use black background with white labels instead of the default white background with black labels.
+> استخدم الخلفية السوداء مع التسميات البيضاء بدلاً من الخلفية البيضاء الافتراضية مع التسميات السوداء.
 
 **-noquant**
 > Disable color quantization. By default, colors are reduced for PPM input.

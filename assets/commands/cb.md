@@ -46,7 +46,7 @@ The tool performs lexical formatting without full syntactic analysis, adjusting 
 > Split lines that are longer than _length_
 
 **-V**
-> Print version information to standard error
+> طباعة معلومات الإصدار إلى خطأ قياسي
 
 # CAVEATS
 

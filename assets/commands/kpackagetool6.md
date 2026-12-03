@@ -57,7 +57,7 @@ Install, list, and remove KDE Plasma 6 packages
 > List installed packages of the given type.
 
 **-s**, **--show** _NAME_
-> Show information about an installed package.
+> إظهار معلومات حول حزمة مثبتة.
 
 **-g**, **--global**
 > Operate on global (system-wide) packages.

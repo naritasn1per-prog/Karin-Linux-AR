@@ -64,7 +64,7 @@ Display **help**
 > ابدأ عملية الترقية
 
 **--auto**
-> Automatically upgrade to latest version
+> الترقية تلقائيا إلى أحدث إصدار
 
 **--auto-smallupdate**
 > Automatically apply patches without upgrading the DSM version

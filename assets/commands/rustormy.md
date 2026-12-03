@@ -82,7 +82,7 @@ Neofetch-inspired weather CLI with ASCII art
 > Show wind direction in degrees instead of arrows.
 
 **--align-right**
-> Align labels to the right in text output.
+> محاذاة التسميات إلى اليمين في إخراج النص.
 
 **-l**, **--live**
 > Enable live mode with periodic updates. Press **q**, **Esc** or **Ctrl+C** to quit, **r** to refresh.

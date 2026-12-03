@@ -82,7 +82,7 @@ command-line webcam image capture
 # CONFIGURATION
 
 **~/.fswebcam**
-> Optional configuration file for default settings.
+> ملف التكوين الاختياري للإعدادات الافتراضية.
 
 # DESCRIPTION
 

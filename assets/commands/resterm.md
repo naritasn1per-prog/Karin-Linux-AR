@@ -110,7 +110,7 @@ Terminal API client for HTTP, GraphQL, gRPC, WebSocket, and SSE
 > Check for newer releases.
 
 **--update**
-> Download and install the latest version.
+> قم بتنزيل وتثبيت أحدث إصدار.
 
 # DESCRIPTION
 

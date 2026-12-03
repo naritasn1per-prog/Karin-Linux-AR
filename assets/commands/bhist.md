@@ -100,7 +100,7 @@ bhist is part of IBM Spectrum LSF, a workload management platform used in HPC (H
 > اعرض الوظائف مع مطابقة الاسم.
 
 **-Jd** _description_
-> Show jobs with matching job description.
+> إظهار الوظائف مع مطابقة الوصف الوظيفي.
 
 **-P** _project_
 > Show jobs in a specific project.

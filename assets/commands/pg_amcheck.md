@@ -20,7 +20,7 @@ checks PostgreSQL database corruption using Access Method verification
 
 ```pg_amcheck -d [database] --heapallindexed```
 
-**Check using multiple parallel connections**
+**تحقق باستخدام اتصالات متوازية متعددة**
 
 ```pg_amcheck --all --jobs [4]```
 

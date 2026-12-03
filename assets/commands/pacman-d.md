@@ -12,7 +12,7 @@ short form of **pacman --database**, which operates on the package database
 
 ```sudo pacman -D --asexplicit [package]```
 
-**Check the local database for consistency**
+**تحقق من قاعدة البيانات المحلية للتأكد من الاتساق**
 
 ```pacman -Dk```
 

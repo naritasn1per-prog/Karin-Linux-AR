@@ -16,7 +16,7 @@ Convert Perl POD documentation to HTML
 
 ```pod2html --css=[style.css] --infile=[file.pod] --outfile=[file.html]```
 
-**Convert without generating a table of contents**
+**تحويل دون توليد جدول المحتويات**
 
 ```pod2html --noindex --infile=[file.pod] --outfile=[file.html]```
 
@@ -77,7 +77,7 @@ Convert Perl POD documentation to HTML
 > Recurse into subdirectories specified by **--podpath**.
 
 **--quiet** / **--verbose**
-> Suppress warnings or show progress messages.
+> قمع التحذيرات أو إظهار رسائل التقدم.
 
 **--poderrors** / **--nopoderrors**
 > Include or omit a POD errors section in the output.

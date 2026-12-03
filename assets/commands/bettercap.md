@@ -36,7 +36,7 @@ The tool is designed for security research, penetration testing, and network ana
 > Network interface to bind to; if empty the default interface is auto-selected
 
 **-caplet** _file_
-> Read commands from this file and run them in the interactive session
+> قراءة الأوامر من هذا الملف وتشغيلها في الجلسة التفاعلية
 
 **-eval** _code_
 > Run one or more commands (separated by ;) in the interactive session
@@ -57,7 +57,7 @@ The tool is designed for security research, penetration testing, and network ana
 > Alternative base path for caplets
 
 **-no-history**
-> Disable the interactive session history file
+> عطّل ملف محفوظات الجلسة التفاعلية
 
 **-no-colors**
 > تعطيل تأثيرات لون الإخراج

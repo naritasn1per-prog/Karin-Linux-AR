@@ -45,7 +45,7 @@ The tool supports various image formats and can produce colored output using ANS
 # PARAMETERS
 
 **-C**, **--color**
-> Display with colors from the original image
+> عرض مع الألوان من الصورة الأصلية
 
 **-b**, **--braille**
 > Use Braille characters instead of ASCII
@@ -63,7 +63,7 @@ The tool supports various image formats and can produce colored output using ANS
 > Custom character string (darkest to lightest)
 
 **-d** _width_,_height_, **--dimensions** _width_,_height_
-> Set width and height in character lengths
+> تعيين العرض والارتفاع في أطوال الأحرف
 
 **-W** _width_, **--width** _width_
 > Set width; height calculated by aspect ratio

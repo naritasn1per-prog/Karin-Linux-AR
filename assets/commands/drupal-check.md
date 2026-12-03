@@ -31,7 +31,7 @@ Drupal code deprecation checker
 # PARAMETERS
 
 _PATH_...
-> One or more directories or files to analyze.
+> واحد أو أكثر من الدلائل أو الملفات لتحليلها.
 
 **-d**, **--deprecations**
 > Check for deprecated API usage (default behavior).

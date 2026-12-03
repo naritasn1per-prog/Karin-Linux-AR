@@ -39,7 +39,7 @@ Scala artifact fetcher and application launcher
 # PARAMETERS
 
 **install** _APP_
-> Install an application from the default channels.
+> تثبيت تطبيق من القنوات الافتراضية.
 
 **launch** _COORDS_
 > Launch an application by Maven coordinates.

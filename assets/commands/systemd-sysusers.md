@@ -38,7 +38,7 @@ Specify **root directory**
 > Print what would be done without making changes
 
 **--cat-config**
-> Show the contents of all configuration files
+> اعرض محتويات كل ملفات التهيئة
 
 **--root=PATH**
 > Operate on an alternative filesystem root

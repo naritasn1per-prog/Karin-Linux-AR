@@ -45,7 +45,7 @@ Execute commands from a **file** at a specific time
 # PARAMETERS
 
 **-f file**
-> Read commands from file instead of standard input
+> قراءة الأوامر من الملف بدلا من الإدخال القياسي
 
 **-l**
 > List all queued jobs (alias for atq)

@@ -35,7 +35,7 @@ terminal pager program used to view the contents of text files one
 # PARAMETERS
 
 **-N**, **--LINE-NUMBERS**
-> Display line numbers at the beginning of each line
+> عرض أرقام الأسطر في بداية كل سطر
 
 **-S**, **--chop-long-lines**
 > Chop long lines instead of wrapping
@@ -47,7 +47,7 @@ terminal pager program used to view the contents of text files one
 > Ignore case in searches unconditionally
 
 **-F**, **--quit-if-one-screen**
-> Exit immediately if entire file fits on first screen
+> الخروج فورا إذا كان الملف بأكمله يناسب على الشاشة الأولى
 
 **-R**, **--RAW-CONTROL-CHARS**
 > Output raw control characters (preserves colors)

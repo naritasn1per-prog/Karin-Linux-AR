@@ -67,7 +67,7 @@ Show **held** packages
 > Show list of packages marked as install
 
 **showremove**
-> Show list of packages marked for removal
+> اعرض قائمة الحزم التي تم وضع علامة عليها للإزالة
 
 **showpurge**
 > Show list of packages marked for purge

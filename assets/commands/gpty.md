@@ -105,7 +105,7 @@ Print **version** and protocol
 > Inject text into every terminal pane that carries one of the given tags.
 
 **concept list**
-> List concept triggers and whether each is enabled.
+> مشغلات مفهوم القائمة وما إذا كان كل منها مفعلا.
 
 **concept toggle** _NAME_
 > تمكين أو تعطيل مفهوم بالاسم.

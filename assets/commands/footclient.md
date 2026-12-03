@@ -39,7 +39,7 @@ client for foot terminal server
 # PARAMETERS
 
 **-D**, **--working-directory**=_DIR_
-> Start terminal in specified directory.
+> ابدأ المحطة الطرفية في الدليل المحدد.
 
 **-T**, **--title**=_TITLE_
 > Set initial window title.

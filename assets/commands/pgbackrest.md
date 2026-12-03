@@ -76,7 +76,7 @@ Reliable PostgreSQL backup and restore tool
 > Apply retention policies, removing old backups and archived WAL.
 
 **repo-ls**, **repo-get**
-> List or fetch files directly from the repository.
+> قائمة أو جلب الملفات مباشرة من المستودع.
 
 **server**, **server-ping**, **start**, **stop**
 > Manage the pgBackRest server (used with TLS-based remote repositories).
@@ -97,7 +97,7 @@ Reliable PostgreSQL backup and restore tool
 > Path to alternative pgbackrest.conf.
 
 **--config-path** _dir_
-> Base directory for configuration files.
+> قاعدة دليل لـ تشكيل ملفات.
 
 **--repo** _N_
 > Select a specific repository when multiple are configured.

@@ -82,7 +82,7 @@ Install a package without prompts, keeping build files
 > Update pacstall and needed scripts, optionally from a specific fork and branch.
 
 **-Up**, **--upgrade**
-> Upgrade packages that have a newer version.
+> ترقية الحزم التي تحتوي على إصدار أحدث.
 
 **-L**, **--list**
 > يسرد الحزم المثبّتة.

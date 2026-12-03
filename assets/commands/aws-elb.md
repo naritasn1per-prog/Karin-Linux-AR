@@ -113,7 +113,7 @@ Classic Load Balancers support sticky sessions, SSL termination, and integration
 > Associate security groups with a VPC load balancer.
 
 **add-tags**
-> Add or overwrite tags on a load balancer.
+> إضافة أو الكتابة فوق علامات على موازن تحميل.
 
 **remove-tags**
 > إزالة العلامات من موازن التحميل.

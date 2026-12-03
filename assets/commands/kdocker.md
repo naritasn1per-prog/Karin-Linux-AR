@@ -53,7 +53,7 @@ allows any application to be docked to the system tray
 > Wait the specified number of seconds before docking.
 
 **-t**
-> Remove the tray icon when the application window is closed.
+> إزالة أيقونة الدرج عند إغلاق نافذة التطبيق.
 
 **-q**
 > عطّل رسائل بالون الإشعارات.

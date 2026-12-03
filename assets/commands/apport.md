@@ -48,7 +48,7 @@ When enabled, apport registers itself as the kernel's core dump handler, interce
 > Main configuration file. Set enabled=1 (the upstream default) to collect crash reports or enabled=0 to disable. Override once with **sudo service apport start force_start=1**.
 
 **/var/crash/**
-> Directory where crash report files are stored.
+> دليل حيث يتم تخزين ملفات تقرير الانهيار.
 
 # RELATED COMMANDS
 

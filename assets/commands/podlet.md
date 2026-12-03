@@ -68,7 +68,7 @@ Target a **specific Podman Quadlet version**
 > Override the generated file name (no extension). Default is taken from the image or object name.
 
 **--overwrite**
-> Replace existing files when writing to disk.
+> استبدل الملفات الموجودة عند الكتابة على القرص.
 
 **-s**, **--split-options** _QUADLET_OPTION,..._
 > Emit listed Quadlet keys as repeated lines instead of joining them. Allowed keys include `AddCapability`, `After`, `Annotation`, `Before`, `Environment`, `Label`, `WantedBy`, and the other values listed in `podlet --help`.

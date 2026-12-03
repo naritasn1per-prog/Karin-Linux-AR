@@ -101,7 +101,7 @@ _COMMAND_
 > Download complete mirrors of small repos.
 
 **import**
-> Extract application metadata from a source repository.
+> استخراج البيانات الوصفية التطبيق من مستودع مصدر.
 
 **readmeta**
 > قراءة والتحقق من صحة البيانات الوصفية.

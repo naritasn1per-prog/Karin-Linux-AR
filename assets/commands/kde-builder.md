@@ -83,7 +83,7 @@ Install the **Plasma login session** files
 > Stop the build before or after the given project.
 
 **--no-stop-on-failure**
-> Continue building other projects if one fails.
+> مواصلة بناء مشاريع أخرى إذا فشل واحد.
 
 **--rebuild-failures**
 > Build only the projects that failed in the previous run.
@@ -98,7 +98,7 @@ Install the **Plasma login session** files
 > Only install the Plasma login session files.
 
 **--dependency-tree** _PROJECT_
-> Print the dependency tree of a project.
+> طباعة شجرة التبعية للمشروع.
 
 **--rc-file** _FILE_
 > Use a different config file.

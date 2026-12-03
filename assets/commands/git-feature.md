@@ -8,7 +8,7 @@ Create and manage feature branches with standardized workflow
 
 ```git feature [feature_name]```
 
-**Create feature branch with remote tracking**
+**إنشاء فرع ميزة مع تتبع عن بعد**
 
 ```git feature [feature_name] -r [origin]```
 

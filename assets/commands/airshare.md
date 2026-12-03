@@ -57,16 +57,16 @@ _FILES_
 > Send text content directly. Enclose multiple words in quotes.
 
 **-u**, **--upload**
-> Host a receiving server to accept uploaded files.
+> استضافة خادم استقبال لقبول الملفات التي تم تحميلها.
 
 **-cs**, **--clip-send**
 > Send clipboard contents as text.
 
 **-cr**, **--clip-receive**
-> Receive content and copy it to the clipboard.
+> تلقي المحتوى ونسخه إلى الحافظة.
 
 **-fp**, **--file-path**
-> Send files whose paths have been copied to the clipboard.
+> إرسال الملفات التي تم نسخ مساراتها إلى الحافظة.
 
 **--version**
 > يعرض معلومات الإصدار.

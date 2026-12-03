@@ -60,7 +60,7 @@ Show **specific** fields
 > Specify which fields to display. Prefix with `+` to append, `-` to remove, `#` to compact empty fields. Use `-o help` to list available fields.
 
 **-S**, **--select** _criteria_
-> Filter output rows matching selection criteria.
+> تصفية إخراج الصفوف مطابقة معايير الاختيار.
 
 **-O**, **--sort** _fields_
 > Sort output by specified fields. Prefix with `-` for reverse order.

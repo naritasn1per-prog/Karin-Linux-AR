@@ -45,7 +45,7 @@ Features describe behavior in Given/When/Then format that both developers and st
 # PARAMETERS
 
 **-t**, **--tags** _expr_
-> Run scenarios matching tag expression.
+> تشغيل سيناريوهات مطابقة تعبير العلامة.
 
 **-f**, **--format** _type_
 > Output format (pretty, progress, html, json).

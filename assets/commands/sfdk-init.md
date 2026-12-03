@@ -46,7 +46,7 @@ Initialize new Sailfish OS projects
 > List the valid project types with their builders.
 
 **--force**
-> Run even if the current directory is not empty.
+> تشغيل حتى لو كان المجلد الحالي ليس فارغا.
 
 _name_
 > Project name, used e.g. as the main package name. Defaults to the directory name.

@@ -39,7 +39,7 @@ Trust a gateway by its **certificate SHA256 sum**
 > Trust gateway certificate with this SHA256 fingerprint
 
 **--user-cert=**_file_
-> Client certificate file for authentication
+> ملف شهادة العميل للمصادقة
 
 **--user-key=**_file_
 > ملف مفتاح العميل الخاص

@@ -87,7 +87,7 @@ Official command-line tool for Arduino development
 > أنشئ ملف تكوين افتراضي
 
 **core upgrade**
-> Upgrade all installed board platforms to the latest version
+> ترقية جميع منصات المجلس المثبتة إلى أحدث إصدار
 
 **-b**, **--fqbn** _string_
 > Fully Qualified Board Name (e.g., arduino:avr:uno)

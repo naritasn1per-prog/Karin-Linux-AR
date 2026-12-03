@@ -12,7 +12,7 @@ Print network interface information
 
 ```trawl -n```
 
-**Filter interface names by regular expression**
+**تصفية أسماء واجهة بواسطة التعبير العادي**
 
 ```trawl -f [eth]```
 

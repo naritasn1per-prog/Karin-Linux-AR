@@ -51,7 +51,7 @@ Evaluate conditional expressions
 > True if file exists and is a regular file.
 
 **-d** _FILE_
-> True if file exists and is a directory.
+> صحيح إذا كان الملف موجود وهو دليل.
 
 **-r** _FILE_
 > صحيح إذا كان الملف قابل للقراءة.

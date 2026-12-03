@@ -20,7 +20,7 @@ Resolve symbolic links and canonical paths
 
 ```readlink -m [path]```
 
-**Print each resolved path on a new line**
+**اطبع كل مسار تم حله على سطر جديد**
 
 ```readlink -f [path1] [path2]```
 

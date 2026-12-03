@@ -39,7 +39,7 @@ Number files, **sorted** by creation time
 # PARAMETERS
 
 **-H**, **--include-hidden**
-> Include files that start with a period.
+> تضمين الملفات التي تبدأ بفترة.
 
 **-f**, **--filter** _expr_
 > Python expression that determines which files to skip. Can be repeated.

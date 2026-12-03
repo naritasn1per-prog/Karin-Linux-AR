@@ -52,7 +52,7 @@ List with specific **encoding**
 > Save embedded file by its filename
 
 **-saveall**
-> Save all embedded files using their original names
+> حفظ جميع الملفات المضمنة باستخدام أسمائهم الأصلية
 
 **-o PATH**
 > Set output file name or directory for saved files

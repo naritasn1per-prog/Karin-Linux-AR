@@ -22,7 +22,7 @@ Create bootable **partition** (no format)
 > Format entire device and make bootable (wipes all data)
 
 **-p**, **--partition**
-> Use existing partition without erasing other partitions
+> استخدم التقسيم الموجود دون محو الأقسام الأخرى
 
 **--target-filesystem** _FS_, **--tgt-fs** _FS_
 > Target partition filesystem: FAT or NTFS (device mode only)

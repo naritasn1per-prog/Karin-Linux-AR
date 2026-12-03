@@ -65,7 +65,7 @@ Manage Azure Queue Storage and messages
 > Set user-defined metadata on the queue.
 
 **policy create / delete / list / show / update**
-> Manage stored access policies for the queue.
+> إدارة سياسات الوصول المخزنة لقائمة الانتظار.
 
 **message put / get / peek / delete / update / clear**
 > Manage queue messages. These live under **az storage message**, not **az storage queue**.

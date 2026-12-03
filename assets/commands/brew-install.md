@@ -67,7 +67,7 @@ After installation, cleanup runs automatically for installed formulae or every 3
 > Print detailed build information
 
 **-s, --build-from-source**
-> Compile formula from source instead of using a bottle
+> تجميع الصيغة من المصدر بدلا من استخدام زجاجة
 
 **--force-bottle**
 > Install from a bottle even if it would not normally be used

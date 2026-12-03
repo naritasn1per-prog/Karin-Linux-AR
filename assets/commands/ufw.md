@@ -77,7 +77,7 @@ Allow **routed** traffic between interfaces
 > Show detailed status with logging and default policies
 
 **status numbered**
-> Show rules with line numbers for deletion
+> اعرض القواعد مع أرقام الأسطر للحذف
 
 **--dry-run**
 > إظهار التغييرات دون تطبيقها
@@ -94,7 +94,7 @@ Allow **routed** traffic between interfaces
 > كتلة مطابقة حركة المرور بصمت
 
 **reject**
-> Block matching traffic and notify sender
+> احجب حركة المرور المطابقة واخطر المرسل
 
 **limit**
 > Rate-limit connections (blocks after 6+ attempts in 30 seconds)
@@ -142,7 +142,7 @@ Allow **routed** traffic between interfaces
 > Show rules as they were added on the command line
 
 **show listening**
-> Show listening ports and associated rules
+> اعرض منافذ الاستماع والقواعد المرتبطة بها
 
 **show builtins**
 > Show default built-in rules

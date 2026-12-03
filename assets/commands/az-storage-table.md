@@ -50,7 +50,7 @@ Manage Azure Table Storage tables
 > Generate a shared access signature for a table.
 
 **policy create / delete / list / show / update**
-> Manage stored access policies for a table.
+> إدارة سياسات الوصول المخزنة لجدول.
 
 **stats**
 > Retrieve replication statistics for the Table service (requires RA-GRS).

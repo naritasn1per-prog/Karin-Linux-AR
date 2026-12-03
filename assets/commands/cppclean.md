@@ -12,7 +12,7 @@ C++ unused code and header finder
 
 ```cppclean [file1.cpp] [file2.cpp]```
 
-**Include additional header search paths**
+**تضمين مسارات بحث رأس إضافية**
 
 ```cppclean --include-path [/path/to/includes] [source/]```
 

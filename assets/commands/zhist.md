@@ -95,7 +95,7 @@ These bindings are installed by **zhist init**:
 > احذف الإدخال المحدد.
 
 **ctrl-x**
-> Delete all entries with the same command.
+> حذف جميع الإدخالات بنفس الأمر.
 
 **tab**
 > Accept and leave the command on the line.

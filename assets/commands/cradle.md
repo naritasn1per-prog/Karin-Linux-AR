@@ -49,7 +49,7 @@ CLI for the Cradle PHP framework
 > Start a PHP server. Use `-h` for the host and `-p` for the port.
 
 **update**
-> Update all packages to their latest version.
+> تحديث جميع الحزم إلى أحدث إصدار لها.
 
 **connect** _NAME_
 > Connect to a server defined in `config/deploy.php`.

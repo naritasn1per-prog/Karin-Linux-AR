@@ -47,7 +47,7 @@ Display torrent file metadata
 > Print detailed list of files with paths and sizes.
 
 **-c**, **--comment**
-> Print the comment field from metadata.
+> طباعة حقل التعليق من البيانات الوصفية.
 
 **-t**, **--tracker**
 > Print list of tracker URLs.

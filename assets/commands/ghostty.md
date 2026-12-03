@@ -53,7 +53,7 @@ GPU-accelerated terminal emulator with modern features
 # PARAMETERS
 
 **-e** _command_
-> Execute command instead of the default shell.
+> تنفيذ الأمر بدلاً من الصدفة الافتراضية.
 
 **-o** _option=value_
 > Override a configuration option.
@@ -98,7 +98,7 @@ GPU-accelerated terminal emulator with modern features
 > Show current configuration with all resolved values.
 
 **+validate**
-> Validate configuration file for errors.
+> التحقق من صحة ملف التكوين للأخطاء.
 
 **+crash-report**
 > Show details of the most recent crash.

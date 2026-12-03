@@ -78,7 +78,7 @@ _FILES_
 > Run an interactive demo.
 
 **-enc**, **--encoding** _ENCODING_
-> Encoding to use when reading the log files.
+> الترميز لاستخدامها عند قراءة ملفات السجل.
 
 **--timestamp_format** _FORMAT_
 > One or more custom strptime-style timestamp formats to recognize.

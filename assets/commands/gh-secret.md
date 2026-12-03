@@ -32,7 +32,7 @@ Manage GitHub secrets
 
 ```gh secret list --org [orgname]```
 
-**Set a secret for a specific application**
+**تعيين سر لتطبيق معين**
 
 ```gh secret set [SECRET_NAME] --app [actions|codespaces|dependabot]```
 

@@ -68,7 +68,7 @@ The tool is particularly effective for large files on servers that don't rate-li
 > لا تستخدم أي خادم وكيل.
 
 **--no-clobber**, **-c**
-> Skip the download if a file with the same name already exists.
+> تخطي التنزيل إذا كان الملف الذي يحمل نفس الاسم موجودًا بالفعل.
 
 **--insecure**, **-k**
 > Do not verify the SSL certificate.

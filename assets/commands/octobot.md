@@ -59,7 +59,7 @@ open-source cryptocurrency trading bot
 > Specify backtesting data files (requires `-b`).
 
 **-wdr**, **--whole-data-range**
-> Use the entire dataset instead of the common overlap when backtesting.
+> استخدام مجموعة البيانات بأكملها بدلا من التداخل المشترك عند باكتستينغ.
 
 **-ebt**, **--enable-backtesting-timeout**
 > Limit backtesting run to 30 minutes.

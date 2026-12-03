@@ -71,7 +71,7 @@ _OLD_FILE_ _NEW_FILE_
 > Shorthand for **--format json**.
 
 **--web**
-> Open results in a local browser viewer.
+> افتح النتائج في عارض متصفح محلي.
 
 **--port** _PORT_
 > Port for the web viewer (default: **7890**; the next free port is used if taken).

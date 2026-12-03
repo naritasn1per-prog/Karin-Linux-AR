@@ -76,7 +76,7 @@ Capture a region **straight to the clipboard**
 > Include window border in capture (default)
 
 **--clipboard, -c**
-> Copy screenshot to clipboard instead of saving
+> انسخ لقطة الشاشة إلى الحافظة بدلاً من الحفظ
 
 # DESCRIPTION
 

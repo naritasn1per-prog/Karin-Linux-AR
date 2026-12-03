@@ -4,7 +4,7 @@ ICU character encoding converter and transliterator
 
 # TLDR
 
-**Convert file from one encoding to another**
+**تحويل ملف من ترميز إلى آخر**
 
 ```uconv -f [ISO-8859-1] -t [UTF-8] [input.txt] -o [output.txt]```
 

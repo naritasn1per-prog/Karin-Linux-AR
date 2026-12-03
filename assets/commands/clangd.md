@@ -16,7 +16,7 @@ C/C++ language server for IDE features
 
 ```clangd --background-index --clang-tidy```
 
-**Reduce memory pressure on large projects**
+**تقليل ضغط الذاكرة على المشاريع الكبيرة**
 
 ```clangd --pch-storage=memory -j=[4]```
 

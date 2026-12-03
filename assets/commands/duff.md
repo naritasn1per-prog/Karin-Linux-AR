@@ -12,7 +12,7 @@ duplicate file finder
 
 ```duff -r [directory]```
 
-**Compare files from multiple directories**
+**مقارنة الملفات من أدلة متعددة**
 
 ```duff -r [dir1] [dir2] [dir3]```
 

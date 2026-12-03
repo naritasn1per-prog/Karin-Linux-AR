@@ -66,7 +66,7 @@ Translated nucleotide to nucleotide search
 > الشفرة الوراثية لترجمة الاستعلام.
 
 **-db_gencode** _code_
-> Genetic code for database translation.
+> الشفرة الوراثية لترجمة قاعدة البيانات.
 
 **-strand** _strand_
 > Query strand(s) to search: both, plus, minus.

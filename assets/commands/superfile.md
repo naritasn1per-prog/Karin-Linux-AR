@@ -16,7 +16,7 @@ Pretty fancy and modern terminal file manager
 
 ```spf [/path/one] [/path/two]```
 
-**Print configuration and data file paths**
+**طباعة التكوين ومسارات ملف البيانات**
 
 ```spf path-list```
 
@@ -44,7 +44,7 @@ Pretty fancy and modern terminal file manager
 > استخدم ملف تكوين مختلف.
 
 **--hotkey-file**, **-hf** _PATH_
-> Use a different hotkey configuration file.
+> استخدم ملف تهيئة مفتاح هوت كي مختلف.
 
 **--chooser-file**, **-cf** _PATH_
 > Write the path of opened files to this file and exit.

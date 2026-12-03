@@ -34,7 +34,7 @@ Synchronize GitHub repository labels from a config file
 > Path or URL to the JSON labels configuration file.
 
 **-d**, **--dry-run**
-> Calculate the required changes without applying them.
+> احسب التغييرات المطلوبة دون تطبيقها.
 
 **-a**, **--allow-added-labels**
 > Don't delete labels found on the repo that aren't listed in the config.

@@ -51,7 +51,7 @@ Start in **Plan mode** for read-only exploration
 > Output format for non-interactive runs.
 
 **-c**, **--continue**
-> Resume the most recent session in the current directory.
+> استئناف أحدث جلسة في المجلد الحالي.
 
 **-S**, **--session** [_ID_]
 > Resume a previous session; without an ID a session picker opens.

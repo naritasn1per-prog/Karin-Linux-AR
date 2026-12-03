@@ -89,7 +89,7 @@ Brokers can be deployed in **single-instance** mode for development or **active/
 > List revisions of a configuration
 
 **update-configuration**
-> Update a configuration with a new revision
+> تحديث التكوين مع تنقيح جديد
 
 **create-user**
 > Create a new ActiveMQ user on a broker
@@ -107,7 +107,7 @@ Brokers can be deployed in **single-instance** mode for development or **active/
 > Get details of an ActiveMQ user
 
 **create-tags** / **delete-tags** / **list-tags**
-> Manage resource tags on brokers and configurations
+> إدارة علامات الموارد على السماسرة والتكوينات
 
 # CAVEATS
 

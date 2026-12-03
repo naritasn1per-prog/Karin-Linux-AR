@@ -32,7 +32,7 @@ Convert vector geospatial data between formats
 
 ```ogr2ogr -append -f "PostgreSQL" PG:"dbname=[db]" [input.shp]```
 
-**Select specific fields and rename the output layer**
+**حدد حقولًا محددة وأعد تسمية طبقة الإخراج**
 
 ```ogr2ogr -select [name,population] -nln [cities] [output.gpkg] [input.shp]```
 
@@ -100,7 +100,7 @@ _SRC_DATASOURCE_
 > Continue processing after a failure, skipping the failed feature.
 
 **-progress**
-> Display a progress bar on the terminal.
+> عرض شريط تقدم على المحطة الطرفية.
 
 **-gt** _N_
 > Group N features per transaction (default 20000). Increase for better performance with database drivers.

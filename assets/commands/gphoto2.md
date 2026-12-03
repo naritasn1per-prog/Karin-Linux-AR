@@ -46,7 +46,7 @@ Command-line client for digital cameras via libgphoto2
 > كشف الكاميرات المرفقة بالنظام.
 
 **--list-cameras**
-> Print list of all supported camera models.
+> طباعة قائمة بجميع نماذج الكاميرا المدعومة.
 
 **--list-ports**
 > Print list of supported port types.
@@ -58,7 +58,7 @@ Command-line client for digital cameras via libgphoto2
 > Force a specific camera model.
 
 **-L**, **--list-files**
-> List files in the current folder on the camera.
+> قائمة الملفات في المجلد الحالي على الكاميرا.
 
 **-f** _FOLDER_, **--folder** _FOLDER_
 > Switch to specified folder on the camera.
@@ -103,13 +103,13 @@ Command-line client for digital cameras via libgphoto2
 > Specify an output filename template (supports _%n_, _%C_, _%f_, etc.).
 
 **--stdout**
-> Write downloaded data to standard output instead of a file.
+> اكتب البيانات التي تم تنزيلها إلى الإخراج القياسي بدلاً من ملف.
 
 **--list-config**
 > List all camera configuration entries.
 
 **--get-config** _NAME_
-> Print the current value of a configuration entry.
+> اطبع القيمة الحالية لمدخل التكوين.
 
 **--set-config** _NAME=VALUE_
 > Set a configuration entry (e.g. _iso=400_, _shutterspeed=1/125_).

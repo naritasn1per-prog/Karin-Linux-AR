@@ -24,7 +24,7 @@ Fast recursive text search tool
 
 ```rg -l "[pattern]"```
 
-**Search including hidden files and directories**
+**البحث بما في ذلك الملفات والدلائل المخفية**
 
 ```rg --hidden "[pattern]"```
 

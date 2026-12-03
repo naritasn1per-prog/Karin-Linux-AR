@@ -39,7 +39,7 @@ inspects and manages files in a Jujutsu repository
 # PARAMETERS
 
 **annotate** _PATH_
-> Show the source change for each line of a file.
+> أظهر تغيير المصدر لكل سطر من ملف.
 
 **chmod** _MODE_ _FILESETS_...
 > Set or clear the executable bit. _MODE_ is **x** (executable) or **n** (non-executable).

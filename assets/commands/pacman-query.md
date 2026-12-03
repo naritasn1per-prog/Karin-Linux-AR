@@ -56,7 +56,7 @@ List **upgradable** packages
 > Filter to packages installed as dependencies
 
 **-t, --unrequired**
-> Filter to packages not required by any other package
+> تصفية إلى الحزم لا تتطلبها أي حزمة أخرى
 
 **-o, --owns** _file_
 > Search for the package that owns the specified file
@@ -71,7 +71,7 @@ List **upgradable** packages
 > Filter to packages not found in sync databases (AUR packages)
 
 **-n, --native**
-> Filter to packages found in sync databases
+> تصفية إلى الحزم وجدت بوصة مزامنة قواعد البيانات
 
 **-u, --upgrades**
 > Filter to out-of-date packages

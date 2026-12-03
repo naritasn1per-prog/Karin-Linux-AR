@@ -76,7 +76,7 @@ Python CLI for the GitLab API
 > Comma-separated list of fields to display.
 
 **-c**, **--config-file** _FILE_
-> Use a specific configuration file instead of the default search path.
+> استخدم ملف تكوين معين بدلاً من مسار البحث الافتراضي.
 
 **-g**, **--gitlab** _NAME_
 > GitLab instance to use, as defined in the configuration file.

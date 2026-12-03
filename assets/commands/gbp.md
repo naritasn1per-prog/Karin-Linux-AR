@@ -8,7 +8,7 @@ Git integration for Debian package building
 
 ```gbp import-dsc [path/to/package.dsc]```
 
-**Build the package using the default builder**
+**بناء الحزمة باستخدام منشئ الافتراضي**
 
 ```gbp buildpackage -jauto -us -uc```
 

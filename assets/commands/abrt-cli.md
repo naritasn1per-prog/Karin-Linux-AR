@@ -63,7 +63,7 @@ Crash information includes identifiers, timestamps, package names, crash reasons
 > Analyze and report problems in batch.
 
 **auto-report** [**on**|**off**]
-> Enable or disable automatic reporting of detected problems.
+> تمكين أو تعطيل الإبلاغ التلقائي عن المشاكل المكتشفة.
 
 **-v**, **--verbose**
 > يزيد مستوى تفصيل المخرجات.

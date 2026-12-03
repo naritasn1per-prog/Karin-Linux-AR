@@ -87,7 +87,7 @@ w3m handles both HTTP and HTTPS, supports basic authentication, and can work wit
 > Specify document input character encoding.
 
 **-O** _encoding_
-> Specify output character encoding for dump.
+> حدّد مخرجات حرف ترميز لـ تفريغ.
 
 **-o** _option=value_
 > Set configuration option.

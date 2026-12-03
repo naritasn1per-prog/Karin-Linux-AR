@@ -76,7 +76,7 @@ hybrid mobile app development framework
 > بناء في وضع الإفراج.
 
 **--device**
-> Deploy to connected device instead of emulator.
+> نشر إلى جهاز متصل بدلا من المحاكي.
 
 # DESCRIPTION
 

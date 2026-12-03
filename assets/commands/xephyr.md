@@ -24,7 +24,7 @@ Nested X server in a window
 
 ```Xephyr -resizeable :1```
 
-**Allow any client and do not reset when the last one exits**
+**السماح لأي عميل وعدم إعادة تعيين عند خروج آخر واحد**
 
 ```Xephyr -ac -noreset -screen [1280x720] :1```
 

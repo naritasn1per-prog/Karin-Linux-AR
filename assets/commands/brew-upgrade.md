@@ -95,7 +95,7 @@ Unless **$HOMEBREW_NO_INSTALL_CLEANUP** is set, **brew cleanup** will then be ru
 > Fetch the upstream repository to detect if the HEAD installation of the formula is outdated. Otherwise, the repository's HEAD will only be checked for updates when a new stable or development version has been released.
 
 **-s**, **--build-from-source**
-> Compile formula from source even if a bottle is available.
+> تجميع الصيغة من المصدر حتى لو كانت زجاجة متوفرة.
 
 **--force-bottle**
 > Install from a bottle if it exists for the current or newest version of macOS, even if it would not normally be used for installation.

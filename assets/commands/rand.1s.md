@@ -37,7 +37,7 @@ Generate cryptographically secure random bytes
 > Output random bytes encoded in base64
 
 **-out** _file_
-> Write output to file instead of standard output
+> اكتب الإخراج إلى ملف بدلاً من الإخراج القياسي
 
 **-rand** _file_
 > Use specified file(s) as additional random seed source

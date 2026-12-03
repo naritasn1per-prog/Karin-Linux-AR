@@ -46,7 +46,7 @@ Launch Zed code editor from terminal
 > إنشاء مساحة عمل جديدة.
 
 **-a**, **--add**
-> Add files to the currently open workspace.
+> إضافة ملفات إلى مساحة العمل المفتوحة حاليًا.
 
 **-e**, **--existing**
 > Open in an existing Zed window.
@@ -61,7 +61,7 @@ Launch Zed code editor from terminal
 > Run Zed in the foreground, useful for debugging.
 
 **--user-data-dir** _dir_
-> Set a custom directory for all user data.
+> تعيين دليل مخصص لجميع بيانات المستخدم.
 
 **--dev-container**
 > Open the project in a dev container.

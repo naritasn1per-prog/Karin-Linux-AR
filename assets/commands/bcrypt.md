@@ -36,10 +36,10 @@ By default bcrypt compresses each input file before encryption, removes the inpu
 > Print output to standard out (implies **-r**).
 
 **-r**
-> Do not remove input files after processing.
+> لا تقم بإزالة ملفات الإدخال بعد المعالجة.
 
 **-c**
-> Do not compress files before encryption.
+> لا تقم بضغط الملفات قبل التشفير.
 
 **-s** _N_
 > Overwrite input files with random data _N_ times before deleting (default 3).

@@ -94,7 +94,7 @@ Open-source AI coding agent with iOS and Android device previews
 > Start a headless MobileCode server.
 
 **web**
-> Start the server and open the web interface.
+> بدء الخادم وفتح واجهة الويب.
 
 **attach** _url_
 > Connect the TUI to a running server (for example **http://localhost:4096**).

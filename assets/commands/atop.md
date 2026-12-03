@@ -39,7 +39,7 @@ Display the number of **processes for each user**
 # PARAMETERS
 
 **-m**
-> Display memory consumption for each process
+> عرض استهلاك الذاكرة لكل عملية
 
 **-d**
 > عرض معلومات القرص
@@ -63,7 +63,7 @@ Display the number of **processes for each user**
 > Display averages per second instead of per interval
 
 **-r file**
-> Read raw data from file instead of live system
+> قراءة البيانات الخام من الملف بدلا من نظام الحية
 
 **-w file**
 > Write raw data to file for later analysis

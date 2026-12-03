@@ -92,7 +92,7 @@ Only **rank** hot functions
 
 **disable** [_id_]
 
-> Remove one port and restore the original code.
+> إزالة منفذ واحد واستعادة الرمز الأصلي.
 
 **disable** **--all**
 

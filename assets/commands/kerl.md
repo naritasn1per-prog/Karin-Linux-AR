@@ -73,7 +73,7 @@ manages multiple Erlang/OTP installations
 > Print path of active or named installation.
 
 **active**
-> Print the currently active installation.
+> طباعة التثبيت النشط حاليا.
 
 **cleanup** _NAME_
 > Remove compilation artifacts for a build.

@@ -40,7 +40,7 @@ manage the rollout of deployments, daemonsets, and statefulsets
 
 ```kubectl rollout restart deployment/[name]```
 
-**Restart deployments matching a label selector**
+**إعادة تشغيل عمليات النشر مطابقة محدد التسمية**
 
 ```kubectl rollout restart deployment --selector=[app=nginx]```
 

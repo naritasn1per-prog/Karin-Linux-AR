@@ -76,7 +76,7 @@ _PATH_
 > Show at most N files per directory.
 
 **--expand-level** _N_
-> Initial expansion depth in interactive mode.
+> عمق التوسع الأولي في الوضع التفاعلي.
 
 **--sort** _KEY_
 > Sort entries by `name` (default), `size`, `accessed`, `created`, `modified` or `extension`.

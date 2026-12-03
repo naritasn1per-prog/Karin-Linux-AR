@@ -50,7 +50,7 @@ controls Particle IoT devices
 > Save or revoke the access token for the CLI session.
 
 **list**
-> List your devices with their functions and variables.
+> قائمة الأجهزة الخاصة بك مع وظائفها والمتغيرات.
 
 **flash**
 > Flash firmware to a device, over the air or with **--local** over USB.

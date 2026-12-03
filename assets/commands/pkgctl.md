@@ -73,7 +73,7 @@ Display **pkgctl version** information
 > Update the pacman database as the final release step
 
 **diff**
-> Compare package files using different modes
+> قارن ملفات الحزمة باستخدام أوضاع مختلفة
 
 **issue**
 > Work with GitLab packaging issues

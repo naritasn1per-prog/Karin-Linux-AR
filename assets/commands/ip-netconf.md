@@ -38,7 +38,7 @@ Show only **IPv6** configuration
 > Show network configuration (default if omitted)
 
 **dev NAME**
-> Show configuration for specific interface
+> اعرض تشكيل لواجهة محددة
 
 **help**
 > يعرض معلومات المساعدة

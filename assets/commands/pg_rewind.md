@@ -4,7 +4,7 @@ synchronize a PostgreSQL data directory with another copy
 
 # TLDR
 
-**Rewind target against a running source server**
+**هدف الترجيع ضد خادم مصدر قيد التشغيل**
 
 ```pg_rewind -D [target_dir] --source-server="host=[host] user=[rewind_user] dbname=[postgres]"```
 
@@ -44,7 +44,7 @@ synchronize a PostgreSQL data directory with another copy
 > libpq connection string for a running source server.
 
 **-n**, **--dry-run**
-> Perform all work without modifying the target directory.
+> تنفيذ جميع الأعمال دون تعديل الدليل الهدف.
 
 **-N**, **--no-sync**
 > Return without waiting for changes to be flushed to disk.

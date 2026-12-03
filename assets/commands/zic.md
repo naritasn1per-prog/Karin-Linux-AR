@@ -53,7 +53,7 @@ Compile timezone data files
 > Output backward-compatibility data. "fat" generates extra entries for older software. "slim" keeps files small (default).
 
 **-r** _@lo/@hi_
-> Limit output to timestamps in the given range.
+> حد الإخراج إلى الطوابع الزمنية في النطاق المعطى.
 
 **-D**
 > Do not create ancestor directories of output files.

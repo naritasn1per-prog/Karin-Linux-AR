@@ -57,7 +57,7 @@ configure cupsd.conf options for the CUPS scheduler
 > Enable or disable printing from any address, including the Internet.
 
 **--share-printers** / **--no-share-printers**
-> Enable or disable sharing of local printers with other computers.
+> تمكين أو تعطيل مشاركة الطابعات المحلية مع أجهزة الكمبيوتر الأخرى.
 
 **--user-cancel-any** / **--no-user-cancel-any**
 > Allow or prevent users from cancelling jobs owned by other users.

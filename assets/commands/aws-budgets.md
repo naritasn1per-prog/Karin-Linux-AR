@@ -39,7 +39,7 @@ Manage cost budgets and spending alerts.
 # PARAMETERS
 
 **create-budget**
-> Create a new budget with optional notifications
+> إنشاء ميزانية جديدة مع إشعارات اختيارية
 
 **describe-budgets**
 > قائمة بجميع الميزانيات لحساب

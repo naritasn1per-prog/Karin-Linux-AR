@@ -45,7 +45,7 @@ compiles Java source files into bytecode class files that run on the Java
 # PARAMETERS
 
 **-d** _DIR_
-> Output directory for compiled class files.
+> دليل الإخراج لملفات الفئة المجمعة.
 
 **-cp**, **-classpath** _PATH_
 > Classpath for finding user class files and libraries.

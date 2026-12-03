@@ -66,7 +66,7 @@ kubernetes command-line tool
 > Create a resource imperatively.
 
 **edit** _TYPE_ _NAME_
-> Edit a resource in your default editor.
+> تحرير مورد في محرر الافتراضي الخاص بك.
 
 **-n**, **--namespace** _NAMESPACE_
 > حيّز الأسماء المستهدف.

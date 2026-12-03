@@ -56,7 +56,7 @@ The tool is the counterpart to smali, together forming a complete assembler/disa
 > Numeric API level of the file being disassembled.
 
 **-j**, **--jobs** _num_
-> Number of threads for parallel processing.
+> عدد الخيوط للمعالجة المتوازية.
 
 **-b**, **--bootclasspath**, **--bcp** _classpath_
 > Colon-separated files to include in the bootclasspath when analyzing the dex file.

@@ -56,7 +56,7 @@ Lint, format, and manage Protocol Buffer files
 > Check for breaking API changes.
 
 **generate**
-> Generate code using configured plugins.
+> توليد رمز باستخدام المكوّنات الإضافية المُهيّأة.
 
 **format**
 > Format Protobuf files.

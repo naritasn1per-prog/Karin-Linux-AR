@@ -61,7 +61,7 @@ Utility-first CSS framework CLI
 > Create a tailwind.config.js file
 
 **init --full**
-> Create configuration with all default values
+> أنشئ تكوينًا مع كل القيم الافتراضية
 
 # DESCRIPTION
 

@@ -82,7 +82,7 @@ Build books and documentation from Markdown
 > List remote versions available on NPM.
 
 **fetch** _version_
-> Download and install a specific version.
+> قم بتنزيل وتثبيت إصدار معين.
 
 **current**
 > Display the currently activated version.

@@ -69,7 +69,7 @@ system container and virtual machine manager
 > Run command in instance.
 
 **shell** _name_
-> Open an interactive shell in an instance.
+> افتح صدفة تفاعلية في مثيل.
 
 **info** _name_
 > Show detailed instance configuration and state.

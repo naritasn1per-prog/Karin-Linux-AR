@@ -16,7 +16,7 @@ Set X11 window transparency
 
 ```transset -t```
 
-**Increase transparency of clicked window**
+**زيادة شفافية النافذة التي تم النقر عليها**
 
 ```transset --inc [0.1]```
 

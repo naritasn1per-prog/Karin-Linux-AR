@@ -93,7 +93,7 @@ Distributed **ninox** runners can expose read-only capabilities from environment
 > Runs the dashboard, database, and optional embedding services together
 
 **/connections** in the UI
-> Stores encrypted credentials for monitoring connectors
+> يخزن بيانات الاعتماد المشفرة لرصد الموصلات
 
 # CAVEATS
 

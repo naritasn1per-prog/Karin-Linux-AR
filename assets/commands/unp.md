@@ -39,7 +39,7 @@ Shell frontend for uncompressing/unpacking tools
 # PARAMETERS
 
 **-f**
-> Continue even if program availability checks fail or directory collision occurs.
+> استمر حتى إذا فشلت عمليات التحقق من توفر البرنامج أو حدث تصادم في الدليل.
 
 **-u**
 > Extract into a subdirectory named after the archive. For Debian packages, extracts data.tar.gz and control.tar.gz separately.
@@ -51,7 +51,7 @@ Shell frontend for uncompressing/unpacking tools
 > Show the list of supported formats.
 
 **-n**, **--dry-run**
-> Display the calculated commands without running them.
+> عرض الأوامر المحسوبة دون تشغيلها.
 
 **-v**
 > يزيد مستوى تفصيل المخرجات.

@@ -75,7 +75,7 @@ Custom color palettes can be specified using standard ANSI colors or truecolor. 
 > Force the specified file-format parser (e.g. elf, pe)
 
 **--show-palette**
-> Print the active color palette and exit
+> اطبع لوحة الألوان النشطة واخرج
 
 # CAVEATS
 

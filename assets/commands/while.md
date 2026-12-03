@@ -53,7 +53,7 @@ Common patterns include reading files line by line with **read**, implementing r
 > Exit N levels of nested loops.
 
 **continue**
-> Skip remaining commands and start next iteration.
+> تخطي الأوامر المتبقية وابدأ التكرار التالي.
 
 **continue** _N_
 > Continue at the Nth enclosing loop.

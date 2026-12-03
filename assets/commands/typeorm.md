@@ -71,7 +71,7 @@ TypeORM database migration and entity CLI
 > List all migrations with their execution status.
 
 **schema:sync**
-> Synchronize the database schema with entities.
+> مزامنة مخطط قاعدة البيانات مع الكيانات.
 
 **schema:log**
 > Show the queries schema:sync would run.
@@ -89,7 +89,7 @@ TypeORM database migration and entity CLI
 > Show local and global TypeORM versions.
 
 **-d** _PATH_
-> Path to the data source configuration.
+> المسار إلى تكوين مصدر البيانات.
 
 # DESCRIPTION
 

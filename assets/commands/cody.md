@@ -38,7 +38,7 @@ Sourcegraph Cody AI coding assistant CLI
 > Message to send to Cody.
 
 **--context-file** _path_
-> Include a local file as context for the query.
+> تضمين ملف محلي كسياق للاستعلام.
 
 **--context-repo** _repository_
 > Include a remote repository as context (e.g. github.com/owner/repo). Sourcegraph Enterprise only.

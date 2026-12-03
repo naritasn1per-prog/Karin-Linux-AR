@@ -36,7 +36,7 @@ _DEPENDENCY_
 > Show all paths instead of just a shortest one.
 
 **--precise**
-> Show the files in each parent that cause the dependency.
+> إظهار الملفات في كل من الوالدين التي تسبب التبعية.
 
 **--derivation**
 > Work on store derivations to explain build-time dependencies.

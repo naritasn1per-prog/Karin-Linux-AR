@@ -61,13 +61,13 @@ The tool operates in-place by default, modifying the original file, but can crea
 > Conversion mode: **ascii** (the default), **7bit**, **iso**, or **mac**.
 
 **-k**, **--keepdate**
-> Give the output file the same timestamp as the input file.
+> إعطاء ملف الإخراج نفس الطابع الزمني كملف الإدخال.
 
 **-s**, **--safe**
 > Skip binary files. This is the default.
 
 **-f**, **--force**
-> Convert a file even if it looks binary.
+> تحويل ملف حتى لو كان يبدو ثنائي.
 
 **-F**, **--follow-symlink**
 > Follow symbolic links and convert their targets.

@@ -77,7 +77,7 @@ Filter TSV files by column values
 > Print only a count of matched lines.
 
 **-H**, **--header**
-> Treat the first line of each file as a header.
+> تعامل مع السطر الأول من كل ملف كرأس.
 
 **-d**, **--delimiter** _CHR_
 > Field delimiter (default: TAB).

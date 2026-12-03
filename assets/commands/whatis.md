@@ -37,7 +37,7 @@ Display descriptions in a **specific language**
 > Do not trim output to terminal width
 
 **-r**, **--regex**
-> Interpret name as a regular expression
+> تفسير الاسم كتعبير عادي
 
 **-w**, **--wildcard**
 > Interpret name as a shell glob pattern

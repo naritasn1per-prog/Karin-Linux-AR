@@ -111,7 +111,7 @@ scalable build system for monorepos
 > Disable the local build cache for the run.
 
 **--no-remote-cache-read**, **--no-remote-cache-write**
-> Disable reading from or writing to the remote cache.
+> تعطيل القراءة من أو الكتابة إلى ذاكرة التخزين المؤقت البعيد.
 
 **--no-pantsd**
 > Run without the pantsd daemon.

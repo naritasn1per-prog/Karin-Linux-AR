@@ -35,7 +35,7 @@ Once mounted, the archive contents can be accessed like a normal directory. This
 > Do not save changes to the archive when unmounting
 
 **-o nobackup**
-> Do not create a backup before modifying the archive
+> لا تقم بإنشاء نسخة احتياطية قبل تعديل الأرشيف
 
 **-f**
 > Run in foreground (do not daemonize)

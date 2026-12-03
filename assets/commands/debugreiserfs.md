@@ -47,7 +47,7 @@ _DEVICE_
 > Print journal header only.
 
 **-1** _BLOCK_
-> Print information about specific block.
+> طباعة معلومات حول كتلة محددة.
 
 **-S**
 > Scan partition for reiserfs filesystem.

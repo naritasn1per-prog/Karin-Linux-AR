@@ -64,7 +64,7 @@ List containers matching a **regex filter**
 > حاوية واحدة لكل خط
 
 **--filter** _regex_
-> Filter container names by regular expression
+> تصفية أسماء الحاويات حسب التعبير العادي
 
 **-?, --help**
 > يعرض معلومات المساعدة

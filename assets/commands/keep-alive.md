@@ -32,7 +32,7 @@ Cross-platform utility to prevent system from sleeping
 
 ```keepalive --while [zoom]```
 
-**Stop when the battery drops to a percentage**
+**توقف عندما تنخفض البطارية إلى نسبة مئوية**
 
 ```keepalive -d [4h] -b [20]```
 

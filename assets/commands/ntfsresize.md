@@ -4,7 +4,7 @@ resizes NTFS filesystems without data loss
 
 # TLDR
 
-**Show current size and minimum shrinkable size**
+**اعرض الحالي حجم و الحد الأدنى قابل للتقلص حجم**
 
 ```sudo ntfsresize --info /dev/[sda1]```
 

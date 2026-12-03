@@ -49,7 +49,7 @@ Manage Pulumi ESC environments and secrets
 > Open and evaluate an environment, displaying resolved values.
 
 **get** _name_ _key_
-> Get a specific value from an environment.
+> الحصول على قيمة محددة من بيئة.
 
 **set** _name_ _key_ _value_
 > Set a value in an environment.
@@ -64,7 +64,7 @@ Manage Pulumi ESC environments and secrets
 > Remove an environment.
 
 **run** _name_ **--** _command_
-> Run a command with environment variables set.
+> تشغيل أمر مع مجموعة متغيرات البيئة.
 
 **version-tag** _name_
 > Manage environment version tags.

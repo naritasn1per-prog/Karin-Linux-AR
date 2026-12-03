@@ -50,7 +50,7 @@ creates and restores backups of iOS devices running iOS 4 and later
 > تمكين أو تعطيل تشفير النسخ الاحتياطي.
 
 **changepw** [_OLD_] [_NEW_]
-> Change backup password on target device.
+> تغيير كلمة المرور الاحتياطية على الجهاز المستهدف.
 
 **cloud** on|off
 > Enable or disable cloud use (requires iCloud account).
@@ -67,7 +67,7 @@ creates and restores backups of iOS devices running iOS 4 and later
 > Use backup data from device specified by UDID.
 
 **-i**, **--interactive**
-> Request passwords interactively on the command line.
+> طلب كلمات السر بشكل تفاعلي على سطر الأوامر.
 
 **-n**, **--network**
 > الاتصال بجهاز الشبكة.

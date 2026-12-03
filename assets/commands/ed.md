@@ -52,7 +52,7 @@ _FILE_
 > Suppress diagnostics, byte counts and the '!' prompt: the usual choice for scripts.
 
 **-E**, **--extended-regexp**
-> Use extended regular expressions instead of basic ones.
+> استخدم تعبيرات عادية ممتدة بدلاً من التعبيرات الأساسية.
 
 **-G**, **--traditional**
 > Run in compatibility mode with the traditional Unix ed.

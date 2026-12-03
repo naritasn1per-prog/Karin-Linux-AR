@@ -43,7 +43,7 @@ Untag with **verbose** output
 # PARAMETERS
 
 **--all**
-> Untag all versions of the package in this tag.
+> أزل وسم كل إصدارات الحزمة في هذه العلامة.
 
 **--non-latest**
 > Untag all versions except the latest.

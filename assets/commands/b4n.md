@@ -83,7 +83,7 @@ Configuration is stored in **$HOME/.b4n/** with the following structure:
 > Stores filter and search history per Kubernetes context, as well as the last used namespace and resource kind.
 
 **logs/**
-> Daily application log files for debugging.
+> ملفات سجل التطبيق اليومي لتصحيح الأخطاء.
 
 Key configuration options in **config.yaml** include **logs.lines** (number of retrieved log lines, default 800), **logs.timestamps** (show timestamps in logs, default true), **mouse** (enable mouse support, default true), **theme** (active theme name), **contexts** (per-cluster highlight colors), **aliases** (command palette shortcuts), and **key_bindings** (custom key mappings supporting Ctrl, Alt, and function keys).
 

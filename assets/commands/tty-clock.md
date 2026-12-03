@@ -80,7 +80,7 @@ Terminal digital clock
 > Set redraw delay in seconds (default: 1).
 
 **-a** _nsdelay_
-> Additional nanosecond delay between redraws.
+> تأخير نانو ثانية إضافية بين إعادة رسم.
 
 **-i**
 > Display clock information (version, compiled options).

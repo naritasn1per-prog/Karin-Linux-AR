@@ -34,7 +34,7 @@ LLVM bitcode disassembler
 > Output file name. If omitted, input filename with .ll extension is used.
 
 **-f**, **--force**
-> Enable binary output on terminals and overwrite existing output files.
+> تمكين الإخراج الثنائي على المحطات والكتابه فوق ملفات الإخراج الموجودة.
 
 **--show-annotations**
 > أظهر الشروح في الإخراج.

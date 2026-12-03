@@ -16,7 +16,7 @@ Server-side Swift web framework toolbox
 
 ```vapor new [ProjectName] -n```
 
-**Create project in a specific output directory**
+**إنشاء مشروع في دليل إخراج محدد**
 
 ```vapor new [ProjectName] --output [path/to/directory]```
 

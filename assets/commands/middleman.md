@@ -81,7 +81,7 @@ Open an **interactive console** with the app loaded
 > Address the preview server binds to.
 
 **-d**, **--daemon**
-> Run the preview server in the background.
+> تشغيل خادم المعاينة في الخلفية.
 
 **-e**, **--environment** _ENV_
 > Environment (default development for server and console, production for build).

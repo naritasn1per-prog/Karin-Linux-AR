@@ -39,7 +39,7 @@ saves and restores KDE Plasma desktop customizations
 # PARAMETERS
 
 **-s**, **--save** _NAME_
-> Save current configuration as named profile
+> احفظ التشكيل الحالي كملف شخصي مسمى
 
 **-a**, **--apply** _NAME_
 > Apply a saved profile

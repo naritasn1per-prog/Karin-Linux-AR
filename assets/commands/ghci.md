@@ -61,7 +61,7 @@ _FILES_
 > Exit GHCi.
 
 **-i** _DIR1:...:DIRn_
-> Add directories to the source file search path.
+> إضافة الدلائل إلى مسار البحث عن الملف المصدر.
 
 **--help**
 > يعرض معلومات المساعدة.

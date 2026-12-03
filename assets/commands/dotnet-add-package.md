@@ -47,13 +47,13 @@ Add or update a NuGet package reference in a project
 > NuGet package source URI to use during restore.
 
 **-n**, **--no-restore**
-> Add reference without performing a restore preview and compatibility check.
+> إضافة مرجع دون إجراء معاينة الاستعادة والتحقق من التوافق.
 
 **--package-directory** _dir_
 > Directory to restore packages to.
 
 **--interactive**
-> Allow the command to stop and wait for user input or action.
+> السماح للأمر بالتوقف وانتظار إدخال المستخدم أو الإجراء.
 
 # DESCRIPTION
 

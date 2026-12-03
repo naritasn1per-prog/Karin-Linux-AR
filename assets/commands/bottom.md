@@ -66,7 +66,7 @@ Cross-platform graphical system and process monitor
 > Use a color scheme (default, gruvbox, nord, etc.).
 
 **--mem_as_value**
-> Show memory usage as values rather than percentages.
+> إظهار استخدام الذاكرة كقيم بدلاً من النسب المئوية.
 
 **--battery**
 > Show battery widget.

@@ -55,7 +55,7 @@ Autonomous AI assistant infrastructure written in Zig
 > Listen port for the gateway (default: 3000).
 
 **onboard**
-> Configuration wizard for initial setup.
+> معالج التكوين للإعداد الأولي.
 
 **--api-key** _KEY_
 > Set API key directly during onboarding.

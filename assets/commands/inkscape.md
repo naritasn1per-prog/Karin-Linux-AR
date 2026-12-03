@@ -74,13 +74,13 @@ professional vector graphics editor
 > Export as plain SVG without Inkscape-specific namespaces.
 
 **-T**, **--export-text-to-path**
-> Convert text objects to paths on export.
+> تحويل كائنات النص إلى مسارات على التصدير.
 
 **--actions** _ACTIONS_
 > Execute semicolon-separated actions for batch processing.
 
 **--shell**
-> Enter interactive command line shell mode.
+> أدخل نمط صدفة سطر الأوامر التفاعلي.
 
 **--batch-process**
 > Process files and close without GUI.

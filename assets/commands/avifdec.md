@@ -49,7 +49,7 @@ The tool is part of libavif and enables viewing and converting AVIF images to mo
 > Number of worker threads, or 'all' for all cores (default: all)
 
 **-i**, **--info**
-> Display image information instead of saving to disk
+> عرض معلومات الصورة بدلاً من الحفظ على القرص
 
 **--png-compress** _level_
 > PNG compression level, 0-9 (0=none, 9=max)

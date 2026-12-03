@@ -50,13 +50,13 @@ checks installed packages for missing files, broken dependencies and modificatio
 > Also check the packages' dependencies.
 
 **--depends**
-> Check that all dependencies are satisfied.
+> تحقق من أن جميع التبعيات راضية.
 
 **--opt-depends**
-> Check that all optional dependencies are satisfied.
+> تحقق من أن جميع التبعيات الاختيارية راضية.
 
 **--files**
-> Check package files against the local database.
+> تحقق من ملفات الحزمة مقابل قاعدة البيانات المحلية.
 
 **--file-properties**
 > Check package files against MTREE data (type, permissions, ownership, size, mtime, link target).

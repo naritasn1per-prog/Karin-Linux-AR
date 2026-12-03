@@ -41,7 +41,7 @@ Remove volumes that **no container uses**
 > List volumes. **list** is an alias of **ls**.
 
 **inspect** _volume_...
-> Print detailed information about one or more volumes.
+> طباعة معلومات مفصلة عن مجلد واحد أو أكثر.
 
 **export** _volume_
 > Write the volume contents as a tar archive. **-o** sets the output file.

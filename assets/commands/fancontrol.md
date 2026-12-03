@@ -30,7 +30,7 @@ The daemon continuously monitors hardware temperature sensors and adjusts PWM-co
 # CONFIGURATION
 
 **/etc/fancontrol**
-> Main configuration file with the following key variables:
+> ملف التكوين الرئيسي مع المتغيرات الرئيسية التالية:
 
 **FCTEMPS**
 > Maps PWM outputs to temperature sensors.

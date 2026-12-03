@@ -36,7 +36,7 @@ _FILES_
 > Start without showing the splash screen.
 
 **-g**, **--geometry** _WIDTHxHEIGHT+XOFF+YOFF_
-> Set the size and position of the first window.
+> قم بتعيين حجم وموضع النافذة الأولى.
 
 **-L** _LOCALE_, **--locale** _LOCALE_
 > Set locale.

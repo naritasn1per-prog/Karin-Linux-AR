@@ -38,7 +38,7 @@ Modern Sequoia OpenPGP command-line tool
 > Generate, modify, and inspect OpenPGP keys.
 
 **encrypt**
-> Encrypt data for one or more recipients.
+> تشفير البيانات لمستلم واحد أو أكثر.
 
 **decrypt**
 > فك تشفير البيانات باستخدام مفتاح سري.

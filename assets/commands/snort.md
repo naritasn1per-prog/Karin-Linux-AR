@@ -82,7 +82,7 @@ Snort can operate inline as an IPS to actively block detected threats, or passiv
 > Main configuration file defining network variables, preprocessors, output plugins, and rule paths.
 
 **/etc/snort/rules/**
-> Directory containing detection rule files loaded by the configuration.
+> دليل يحتوي على ملفات قواعد الكشف المحملة بواسطة التكوين.
 
 # CAVEATS
 

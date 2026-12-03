@@ -4,7 +4,7 @@ Fish shell function that opens files with the default application
 
 # TLDR
 
-**Open a file with its default application**
+**افتح ملفًا بتطبيقه الافتراضي**
 
 ```open [file]```
 

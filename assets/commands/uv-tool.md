@@ -46,7 +46,7 @@ Install and run Python CLI tools
 > Run a tool in a temporary isolated environment. Alias: **uvx**.
 
 **install** _tool_
-> Install a tool globally in an isolated virtual environment.
+> تثبيت أداة على مستوى العالم في بيئة افتراضية معزولة.
 
 **uninstall** _tool_
 > Remove an installed tool and its environment.
@@ -70,7 +70,7 @@ Install and run Python CLI tools
 > Specify the package to install or run the command from.
 
 **--with** _package_
-> Include additional packages in the tool environment.
+> تضمين حزم إضافية في بيئة الأداة.
 
 **--python** _version_
 > Specify the Python interpreter or version to use.

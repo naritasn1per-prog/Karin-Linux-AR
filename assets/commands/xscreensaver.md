@@ -62,7 +62,7 @@ X11 screen saver and locker
 > قم بتشغيل شاشة التوقف على الفور.
 
 **-deactivate**
-> Turn off the screensaver if it is active.
+> قم بإيقاف تشغيل شاشة التوقف إذا كانت نشطة.
 
 **-lock**
 > Lock the screen immediately.
@@ -71,7 +71,7 @@ X11 screen saver and locker
 > Switch to screensaver number n.
 
 **-next**
-> Switch to the next screensaver in the cycle.
+> التبديل إلى شاشة التوقف القادمة في الدورة.
 
 **-prev**
 > التبديل إلى شاشة التوقف السابقة.

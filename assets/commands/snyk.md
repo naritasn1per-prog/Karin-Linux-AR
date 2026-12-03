@@ -46,7 +46,7 @@ Find and fix security vulnerabilities
 > Test project for vulnerabilities.
 
 **monitor**
-> Record project snapshot for monitoring.
+> سجل لقطة المشروع للرصد.
 
 **container test** _IMAGE_
 > Test container image.

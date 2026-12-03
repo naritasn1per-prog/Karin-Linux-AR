@@ -68,7 +68,7 @@ fast HTTP toolkit for probing web servers
 > Only show responses matching the given status codes (e.g. `-mc 200,301`).
 
 **-fc**, **-filter-code** _CODES_
-> Exclude responses matching the given status codes.
+> استبعاد الردود المطابقة لرموز الحالة المعطاة.
 
 **-t**, **-threads** _N_
 > Number of concurrent threads (default 50).

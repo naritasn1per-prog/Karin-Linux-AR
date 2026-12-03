@@ -83,7 +83,7 @@ Most commands follow a `namespace:verb` naming scheme, where the namespace is th
 > Run a one-off command in a new container from the app's image.
 
 **enter** _app_ [_process_]
-> Open a shell inside a running container.
+> فتح صدفة داخل حاوية قيد التشغيل.
 
 **postgres:create** _service_ / **postgres:link** _service_ _app_
 > Create a database service and expose its credentials to an app. Equivalents exist for `mysql`, `redis`, `mongo`, and others, each from its own plugin.

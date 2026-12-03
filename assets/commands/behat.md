@@ -64,7 +64,7 @@ Behat allows teams to describe application behavior in plain language that devel
 > Write output to a file or directory
 
 **--snippets-for** _value_
-> Generate step definition snippets for undefined steps
+> توليد مقتطفات تعريف خطوة للخطوات غير المحددة
 
 **--append-snippets**
 > Append generated snippets to context files

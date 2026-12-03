@@ -88,7 +88,7 @@ Monitor all your coding agent sessions from one terminal
 > List and reopen sessions for the current directory; **--yolo** reopens in YOLO mode
 
 **latest**
-> Resume the most recent session in the current directory
+> استئناف أحدث جلسة في المجلد الحالي
 
 **search** _query_
 > Search transcripts of file-based agents with highlighted snippets

@@ -65,7 +65,7 @@ Ruby documentation generator
 > Show the object diff of two gems or .yardoc files.
 
 **config**
-> View or edit the global configuration.
+> عرض أو تحرير التكوين العالمي.
 
 **display**
 > Display a formatted object.

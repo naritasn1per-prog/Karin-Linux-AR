@@ -88,7 +88,7 @@ shell expansion operator for variables and commands
 > Positional parameters.
 
 **$@**
-> All positional parameters as separate words.
+> جميع المعلمات الموضعية ككلمات منفصلة.
 
 **$***
 > All positional parameters as a single word.

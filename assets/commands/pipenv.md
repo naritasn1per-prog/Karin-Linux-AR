@@ -4,7 +4,7 @@ Python dependency management with virtual environments
 
 # TLDR
 
-**Create virtual environment and install packages**
+**إنشاء بيئة افتراضية وتثبيت الحزم**
 
 ```pipenv install [requests]```
 

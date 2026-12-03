@@ -52,7 +52,7 @@ Berkshelf ensures consistent cookbook versions across development, testing, and 
 > Install cookbooks into the local cache based on Berksfile.lock
 
 **update**
-> Update one or all cookbook dependencies
+> تحديث واحد أو كل تبعيات كتاب الطبخ
 
 **upload**
 > Upload resolved cookbooks to the Chef Infra Server

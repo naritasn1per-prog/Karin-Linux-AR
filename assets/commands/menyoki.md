@@ -62,7 +62,7 @@ Screenshot, screencast, and image operations on the command line
 > Edit an image. Supports --grayscale, --invert, --convert, --crop, --resize, --rotate, --flip, --blur, --hue, --contrast, --brightness.
 
 **analyze**
-> Analyze an image and print its properties.
+> تحليل صورة وطباعة خصائصها.
 
 **view**
 > View an image in the terminal.

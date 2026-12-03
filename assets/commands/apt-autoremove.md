@@ -34,7 +34,7 @@ Answer **yes** to every prompt
 > Delete system configuration files of the packages that are removed. Files in home directories are kept.
 
 **-s**, **--simulate**
-> Show the removal plan and change nothing.
+> اعرض خطة الإزالة ولا تغير شيئًا.
 
 **-y**, **--yes**
 > Assume yes to prompts.

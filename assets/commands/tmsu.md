@@ -61,7 +61,7 @@ Tag-based file organization system
 > إعادة تسمية علامة.
 
 **delete** _tag_
-> Delete a tag and all its file associations.
+> حذف علامة وجميع رابطات الملفات الخاصة بها.
 
 **merge** _tags_ _target_
 > Merge multiple tags into a single tag.

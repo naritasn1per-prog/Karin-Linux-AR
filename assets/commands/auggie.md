@@ -112,13 +112,13 @@ AI-powered agentic coding CLI from Augment Code
 > إرفاق صورة إلى موجه.
 
 **--shell** _SHELL_
-> Set the shell to use for command execution.
+> ضبط صدفة إلى استخدام ل أمر تنفيذ.
 
 **--startup-script** _SCRIPT_
 > Inline script to run before each command.
 
 **--startup-script-file** _PATH_
-> Path to a script file to run before each command.
+> المسار إلى ملف نصي للتشغيل قبل كل أمر.
 
 **--mcp**
 > Run auggie as an MCP tool server.

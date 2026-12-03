@@ -30,7 +30,7 @@ Open database console for Rails application
 > Specify the Rails environment (development, test, production)
 
 **--database**, **--db** _name_
-> Connect to a specific database when multiple databases are configured
+> اتصل بقاعدة بيانات محددة عند تكوين قواعد بيانات متعددة
 
 **-p**, **--include-password**
 > Automatically provide the password from database.yml

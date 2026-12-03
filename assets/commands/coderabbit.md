@@ -40,7 +40,7 @@ AI-powered code review tool for the terminal
 # PARAMETERS
 
 **--plain**
-> Output detailed feedback in plain text format.
+> إخراج ردود الفعل التفصيلية في شكل نص عادي.
 
 **--prompt-only**
 > Show minimal output optimized for AI agents.

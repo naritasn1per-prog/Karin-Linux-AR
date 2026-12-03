@@ -106,7 +106,7 @@ With no arguments and a graphical display, **timekpra** opens the Timekpr-nExT C
 > Count time while the session is locked or another user is active.
 
 **--sethidetrayicon** _user_ {**true**|**false**}
-> Hide the client tray icon and most notifications.
+> إخفاء أيقونة علبة العميل ومعظم الإخطارات.
 
 **--setplaytimeenabled** _user_ {**true**|**false**}
 > Enable PlayTime (per-process limits) for this user. A separate master switch in the daemon config must also be on.

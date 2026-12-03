@@ -70,7 +70,7 @@ The tool shows network names, encryption types, signal strength, channel, MAC ad
 > Output formats: pcap, ivs, csv, gps, kismet, netxml
 
 **-r** _file_
-> Read from capture file instead of live capture
+> قراءة من ملف التقاط بدلا من التقاط الحية
 
 # CAVEATS
 

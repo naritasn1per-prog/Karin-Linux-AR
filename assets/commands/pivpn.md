@@ -68,7 +68,7 @@ Run a command for one protocol when **both** are installed
 > Re-enable a disabled client.
 
 **debug, -d**
-> Generate debug output for troubleshooting.
+> توليد إخراج التصحيح لاستكشاف الأخطاء وإصلاحها.
 
 **update, -up**
 > Update the PiVPN scripts.

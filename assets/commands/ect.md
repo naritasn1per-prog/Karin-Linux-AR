@@ -69,7 +69,7 @@ _FILES_
 > Multithread the deflate stage; optionally pin to _N_ threads.
 
 **--mt-file**[=_N_]
-> Process multiple input files in parallel.
+> معالجة ملفات الإدخال المتعددة بالتوازي.
 
 **-help**
 > يعرض معلومات المساعدة.

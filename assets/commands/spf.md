@@ -39,7 +39,7 @@ Modern terminal file manager
 # PARAMETERS
 
 **-c**, **--config-file** _path_
-> Use a custom configuration file instead of the default
+> استخدم ملف تكوين مخصص بدلاً من الافتراضي
 
 **-hf**, **--hotkey-file** _path_
 > استخدم ملف هوتكي مخصص
@@ -63,7 +63,7 @@ Modern terminal file manager
 > يعرض رسالة المساعدة
 
 **path-list**, **pl**
-> Print paths of all configuration files
+> طباعة مسارات جميع ملفات التكوين
 
 **debug-info**, **di**
 > Print debug information

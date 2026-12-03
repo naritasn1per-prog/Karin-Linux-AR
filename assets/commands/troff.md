@@ -56,7 +56,7 @@ GNU roff typesetting processor
 > Search directory for font files.
 
 **-i**
-> Read standard input after processing files.
+> قراءة المدخلات القياسية بعد معالجة الملفات.
 
 **-m** _name_
 > Include macro package (e.g., **man**, **ms**, **me**, **mom**).

@@ -67,7 +67,7 @@ Calculate and verify file checksums
 > Calculate all supported hashes.
 
 **--list-hashes**
-> Display names of supported hash functions.
+> عرض أسماء وظائف التجزئة المدعومة.
 
 **-c**, **--check**
 > Verify hashes from file.

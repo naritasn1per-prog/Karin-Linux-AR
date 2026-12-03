@@ -76,7 +76,7 @@ Registered skills live in a local index (the "skillhouse"). The typical flow is 
 > Overwrite an existing hatched agent.
 
 **--dry-run**
-> Preview the output without writing files.
+> معاينة الإخراج دون كتابة الملفات.
 
 # CAVEATS
 

@@ -78,7 +78,7 @@ Spotify audio comes from one of three places: spotatui itself, registered as its
 
 **-c, --config** _PATH_
 
-> Read this configuration file instead of the default.
+> اقرأ ملف التكوين هذا بدلاً من الافتراضي.
 
 **-t, --tick-rate** _MS_
 

@@ -12,7 +12,7 @@ TUI for searching, adding, and installing cargo crates
 
 ```cargo seek -s [query]```
 
-**Search within a specific project directory**
+**البحث ضمن دليل مشروع محدد**
 
 ```cargo seek [path/to/project]```
 

@@ -67,7 +67,7 @@ C/C++ cross-platform package manager
 > Remove system-wide integration.
 
 **export** _package_ **--zip**|**--nuget**
-> Export installed packages to a portable format.
+> تصدير الحزم المثبتة إلى تنسيق محمول.
 
 **help** [_topic_]
 > Display help on a specific command or topic.

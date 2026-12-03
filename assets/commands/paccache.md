@@ -16,7 +16,7 @@ cache cleaning utility for pacman, the Arch Linux package manager
 
 ```paccache -d```
 
-**Remove all cached versions of uninstalled packages**
+**إزالة جميع الإصدارات المخبأة من الحزم غير المثبتة**
 
 ```sudo paccache -ruk0```
 

@@ -44,7 +44,7 @@ Go static analysis tool
 > Output diagnostics in JSON format.
 
 **-vettool** _prog_
-> Select a different analysis tool with alternative or additional checks.
+> حدد أداة تحليل مختلفة مع شيكات بديلة أو إضافية.
 
 **-c** _int_
 > Display offending line with this many lines of context.

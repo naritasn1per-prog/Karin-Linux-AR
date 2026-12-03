@@ -56,7 +56,7 @@ Everything runs on the local machine: by default the dashboard serves on **127.0
 > أوقف خدمة الخلفية.
 
 **status**
-> Report whether the service is running.
+> الإبلاغ عما إذا كانت الخدمة قيد التشغيل.
 
 **restart**
 > Stop and restart the service.

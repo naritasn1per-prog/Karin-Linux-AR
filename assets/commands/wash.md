@@ -12,7 +12,7 @@ wasmCloud development and management CLI
 
 ```wash build```
 
-**Start development server with hot reload**
+**بدء خادم التطوير مع إعادة تحميل الساخنة**
 
 ```wash dev```
 

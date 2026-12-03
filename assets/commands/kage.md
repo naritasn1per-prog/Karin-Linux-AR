@@ -36,7 +36,7 @@ Because pages are saved after rendering rather than as raw HTML, sites that buil
 > Render a website with headless Chrome and save a static, JavaScript-free mirror to a local folder.
 
 **serve** [_dir_]
-> Start a local web server to preview a previously cloned folder.
+> ابدأ تشغيل خادم ويب محلي لمعاينة مجلد تم استنساخه مسبقًا.
 
 **pack** _mirror-dir_
 > Compress a mirror directory into a ZIM file or a self-contained binary.

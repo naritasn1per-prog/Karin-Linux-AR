@@ -45,7 +45,7 @@ manage database cluster users
 > Create a database user. New users are given a role of normal and an automatically-generated password.
 
 **get**
-> Retrieve details about a database user.
+> استرجاع تفاصيل حول مستخدم قاعدة بيانات.
 
 **delete**
 > Delete a database user.

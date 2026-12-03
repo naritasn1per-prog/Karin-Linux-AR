@@ -47,7 +47,7 @@ _OPERATION_
 > Show a histogram of the changes.
 
 **-G**, **--no-graph**
-> Flat list of modified changes instead of a graph.
+> قائمة مسطحة من التغييرات المعدلة بدلا من الرسم البياني.
 
 **-T**, **--template** _TEMPLATE_
 > Render the operation with a template expression.

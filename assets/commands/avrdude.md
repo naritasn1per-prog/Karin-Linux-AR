@@ -69,7 +69,7 @@ The tool is essential for Arduino development and embedded systems work with AVR
 > Force operation, override signature and init checks
 
 **-t**
-> Enter interactive terminal mode for manual memory operations
+> أدخل وضع الطرفية التفاعلية لعمليات الذاكرة اليدوية
 
 # MEMORY OPERATIONS
 

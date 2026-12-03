@@ -43,7 +43,7 @@ Lightweight Ruby HTML template compiler
 # PARAMETERS
 
 **-s**, **--stdin**
-> Read input from standard input instead of a file
+> قراءة المدخلات من المدخلات القياسية بدلا من ملف
 
 **-c**, **--compile**
 > Compile template to Ruby code without executing

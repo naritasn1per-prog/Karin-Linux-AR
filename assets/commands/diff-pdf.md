@@ -34,7 +34,7 @@ visual PDF comparison tool
 > Output the visual difference to a PDF file.
 
 **--view**
-> Open the comparison in an interactive viewer window.
+> افتح المقارنة في نافذة المشاهد التفاعلية.
 
 **-m**, **--mark-differences**
 > Additionally mark differences on left-side pages with a rectangle.

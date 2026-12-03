@@ -44,7 +44,7 @@ Efficient AI coding agent CLI
 > Authenticate against the configured AI provider.
 
 **history**
-> List previous tasks and resume any of them.
+> اذكر المهام السابقة واستأنف أي منها.
 
 # DESCRIPTION
 

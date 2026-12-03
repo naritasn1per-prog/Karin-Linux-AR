@@ -59,7 +59,7 @@ Hacker News client for the terminal
 > Disable marking submissions as read.
 
 **-t**, **--hide-indent**
-> Hide indentation guide bars in comments.
+> إخفاء أشرطة دليل المسافة البادئة في التعليقات.
 
 **-n**, **--nerdfonts**
 > Enable Nerd Fonts icons.

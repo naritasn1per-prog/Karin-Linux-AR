@@ -60,7 +60,7 @@ Steganography tool for hiding data within images
 > Display supported input image formats.
 
 **writeformats**
-> Display supported output image formats.
+> عرض تنسيقات صور الإخراج المدعومة.
 
 **-mf**, **--messagefile** _file_
 > Message file to embed (reads from stdin if omitted).

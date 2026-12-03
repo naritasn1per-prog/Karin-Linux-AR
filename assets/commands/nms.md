@@ -16,7 +16,7 @@ Recreate the on-screen decryption effect from the movie Sneakers
 
 ```echo "[text]" | nms -f green```
 
-**Clear the screen before and restore it after**
+**امسح الشاشة قبل واستعادتها بعد**
 
 ```ls -l | nms -c```
 

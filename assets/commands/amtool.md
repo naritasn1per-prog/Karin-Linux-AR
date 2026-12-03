@@ -39,7 +39,7 @@ Manage Prometheus Alertmanager from the command line
 # PARAMETERS
 
 **alert query**
-> View and search through current alerts.
+> عرض والبحث من خلال التنبيهات الحالية.
 
 **alert add**
 > Add a new alert to Alertmanager.

@@ -64,7 +64,7 @@ command-line interface for Hugging Face Hub
 > Create a new repository on the Hub.
 
 **scan-cache**
-> Scan and report on the local cache directory.
+> مسح وتقرير على دليل ذاكرة التخزين المؤقت المحلي.
 
 **delete-cache**
 > Interactively delete unused cache revisions.
@@ -84,7 +84,7 @@ command-line interface for Hugging Face Hub
 > Repository type: model, dataset, or space (default: model).
 
 **--local-dir** _path_
-> Download to a specific local directory instead of cache.
+> قم بالتنزيل إلى دليل محلي محدد بدلاً من ذاكرة التخزين المؤقت.
 
 **--include** _pattern_
 > Glob pattern for files to include in download.

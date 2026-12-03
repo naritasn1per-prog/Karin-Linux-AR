@@ -40,7 +40,7 @@ Open Pomodoro timer for the command line
 
 **finish** / **break** / **cancel**
 
-> Complete or abort the current interval.
+> أكمل أو أجهض الفاصل الزمني الحالي.
 
 Configuration is typically under the XDG config home; see upstream README for **POMODORO_*** environment variables.
 

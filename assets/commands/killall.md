@@ -66,7 +66,7 @@ sends a signal to all processes running the specified command
 > Don't complain if no processes were killed.
 
 **-r**, **--regexp**
-> Interpret names as extended regular expressions.
+> تفسير الأسماء كتعبيرات عادية ممتدة.
 
 **-s**, **--signal** _signal_
 > Send specified signal (name or number).

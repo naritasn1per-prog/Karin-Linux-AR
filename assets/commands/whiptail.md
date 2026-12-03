@@ -109,7 +109,7 @@ Display a **progress bar** (gauge)
 > Direct output to given file descriptor instead of stderr
 
 **--textbox** _file_ _height_ _width_
-> Display contents of a file in a scrollable box
+> عرض محتويات ملف في مربع قابل للتمرير
 
 **--infobox** _text_ _height_ _width_
 > Display message without waiting for input

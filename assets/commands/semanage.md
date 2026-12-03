@@ -48,7 +48,7 @@ SELinux persistent policy management tool
 > Manage port type definitions.
 
 **interface**
-> Manage network interface type definitions.
+> إدارة تعريفات نوع واجهة الشبكة.
 
 **node**
 > إدارة تعريفات نوع عقدة الشبكة.

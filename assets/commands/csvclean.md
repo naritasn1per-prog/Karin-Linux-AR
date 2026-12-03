@@ -55,7 +55,7 @@ _FILE_
 > Enable all error reporting checks.
 
 **--join-short-rows**
-> Merge consecutive short rows into a single row.
+> دمج صفوف قصيرة متتالية في صف واحد.
 
 **--separator** _SEPARATOR_
 > String used to join short rows (default: newline).

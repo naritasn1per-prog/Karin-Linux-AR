@@ -80,10 +80,10 @@ APT-like package manager for Slackware
 > Remove packages no longer available from configured sources (used with --remove or --dist-upgrade)
 
 **--reinstall**
-> Install a package even if it is already installed
+> تثبيت حزمة حتى لو تم تثبيته بالفعل
 
 **--download-only**, **-d**
-> Download packages without installing them
+> تنزيل الحزم دون تثبيتها
 
 **--simulate**, **-s**
 > Simulate the operation without installing or downloading anything

@@ -37,7 +37,7 @@ updates the description of a change
 > Revision(s) to describe. Defaults to `@` (the current change).
 
 **--stdin**
-> Read the description from standard input.
+> اقرأ الوصف من المدخلات القياسية.
 
 **--edit**
 > Force opening the editor even when a message is supplied.

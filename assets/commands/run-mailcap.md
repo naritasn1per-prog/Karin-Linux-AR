@@ -38,7 +38,7 @@ Run with **debug** information
 > Action to perform: view, cat, compose, composetyped, edit, print. The cat action uses only copiousoutput rules and sends output to stdout.
 
 **--debug**
-> Display diagnostic output for troubleshooting
+> عرض الإخراج التشخيصي لاستكشاف الأخطاء وإصلاحها
 
 **--nopager**
 > Ignore copiousoutput directive and send output directly to stdout

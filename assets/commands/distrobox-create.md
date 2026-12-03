@@ -49,7 +49,7 @@ Create non-interactively, **pulling the image** and installing extra packages
 > Non-interactive; pull images without asking
 
 **-ap, --additional-packages** _packages_
-> Additional packages to install during initial setup
+> حزم إضافية لتثبيت أثناء الإعداد الأولي
 
 **--volume** _spec_
 > Additional volume to mount into the container

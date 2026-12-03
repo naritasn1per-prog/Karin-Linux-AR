@@ -72,7 +72,7 @@ Show the **active toolchain** versions
 > إزالة الحزم من التبعيات.
 
 **update**, **up**
-> Update packages to their latest versions.
+> تحديث الحزم إلى أحدث إصداراتها.
 
 **dev**
 > Start the Vite development server with HMR. Powered by Vite and Rolldown.

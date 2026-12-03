@@ -30,7 +30,7 @@ terminal UI for managing Docker containers, images, volumes, and networks
 > Path to a Docker Compose config file or lazydocker config file.
 
 **--no-live**
-> Disable live update of container stats.
+> عطّل التحديث الحيّ لإحصائيات الحاوية.
 
 **-v**, **--version**
 > يطبع معلومات الإصدار.

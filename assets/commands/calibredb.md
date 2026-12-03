@@ -76,7 +76,7 @@ Command-line interface to the Calibre ebook database
 > Export books to the filesystem with associated files.
 
 **add_format**
-> Attach an ebook file format to an existing book.
+> إرفاق تنسيق ملف الكتاب الاليكتروني إلى كتاب موجود.
 
 **remove_format**
 > إزالة تنسيق معين من كتاب.
@@ -94,7 +94,7 @@ Command-line interface to the Calibre ebook database
 > Validate library filesystem integrity.
 
 **clone**
-> Create a new empty library with identical custom columns and settings.
+> إنشاء مكتبة فارغة جديدة مع أعمدة مخصصة متطابقة والإعدادات.
 
 **embed_metadata**
 > Update book file metadata from database records.
@@ -106,13 +106,13 @@ Command-line interface to the Calibre ebook database
 > Perform full-text searches across library content.
 
 **list_categories**
-> Report on the categories in the database.
+> تقرير عن الفئات في قاعدة البيانات.
 
 **saved_searches**
 > List, add, or remove saved searches.
 
 **add_custom_column**, **custom_columns**, **remove_custom_column**, **set_custom**
-> Manage custom columns and their values.
+> إدارة الأعمدة المخصصة وقيمها.
 
 **virtual_libraries**
 > List, add, rename, or remove virtual libraries.

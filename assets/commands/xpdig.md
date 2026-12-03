@@ -52,7 +52,7 @@ TUI to explore Crossplane traces like k9s
 > Command that generates the JSON trace (default: crossplane resource trace -o json).
 
 **--short**
-> Show short result columns for small screens.
+> اعرض أعمدة النتائج القصيرة للشاشات الصغيرة.
 
 **--nw**, **--no-watch**
 > Disable the automatic resource watcher.

@@ -46,7 +46,7 @@ Flask session cookie manipulation and cracking
 > Automatically fetch the session cookie from the given URL.
 
 **--secret**, **-S** _key_
-> Secret key used to sign or verify a cookie.
+> المفتاح السري المستخدم لتوقيع أو التحقق من ملف تعريف ارتباط.
 
 **--wordlist** _file_
 > Wordlist file to use for brute-forcing the secret key.

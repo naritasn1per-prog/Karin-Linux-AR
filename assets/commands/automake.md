@@ -50,7 +50,7 @@ Automake provides portable makefiles that work across Unix-like systems.
 > Apply the stricter GNU Gnits standards.
 
 **-i**, **--ignore-deps**
-> Disable generation of automatic dependency tracking.
+> تعطيل جيل من تتبع الاعتماد التلقائي.
 
 # WORKFLOW
 

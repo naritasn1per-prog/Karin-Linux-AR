@@ -109,7 +109,7 @@ Firebase platform management CLI
 > Project configuration including hosting rules, function settings, and database rules.
 
 **.firebaserc**
-> Project aliases and active project selection.
+> أسماء مستعارة للمشروع واختيار المشروع النشط.
 
 # DESCRIPTION
 

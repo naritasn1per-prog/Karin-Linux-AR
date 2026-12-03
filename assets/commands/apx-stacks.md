@@ -45,16 +45,16 @@ User-created stack configurations are stored in **~/.local/share/apx/stacks**. S
 # SUBCOMMANDS
 
 **new**
-> Create a new stack configuration interactively
+> إنشاء تكوين كومة جديدة بشكل تفاعلي
 
 **update**
-> Modify an existing stack configuration
+> تعديل تكوين كومة موجود
 
 **list**
 > Display all available stack configurations
 
 **show**
-> Show information about a specific stack
+> اعرض معلومات حول كومة محددة
 
 **rm**
 > إزالة تكوين كومة
@@ -86,7 +86,7 @@ User-created stack configurations are stored in **~/.local/share/apx/stacks**. S
 > Remove the stack without asking for confirmation (used by rm)
 
 **-i, --input** _path_
-> Path to the stack configuration file to import
+> المسار إلى ملف تكوين المكدس لاستيراد
 
 **-o, --output** _path_
 > Path for the exported stack file (defaults to current directory)

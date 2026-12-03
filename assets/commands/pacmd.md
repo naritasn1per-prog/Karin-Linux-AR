@@ -71,7 +71,7 @@ command-line tool for reconfiguring PulseAudio at runtime
 > Move a playback stream to another sink.
 
 **move-source-output** _idx_ _source_
-> Move a recording stream to another source.
+> انقل دفق تسجيل إلى مصدر آخر.
 
 **load-module** _name_ [_args_]
 > Load a PulseAudio module.

@@ -41,7 +41,7 @@ Neofetch-like country information fetcher
 > Print information about all countries.
 
 **--list-countries**
-> Print a list of all available country names and codes.
+> طباعة قائمة بجميع أسماء ورموز البلدان المتاحة.
 
 **--select** _FIELD..._
 > Select which fields to show: area, flag, emoji, continent, population, tlds, languages, currencies, neighbours, establishment-date, iso-code, driving-side, capital, dialing-code, palette, color.

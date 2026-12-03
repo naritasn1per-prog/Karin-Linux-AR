@@ -38,7 +38,7 @@ dynamic firewall daemon for Linux
 > Set log level to debug and run in foreground.
 
 **--debug-gc**
-> Enable garbage collector leak information.
+> تمكين معلومات تسرب جامع القمامة.
 
 **--nofork**
 > Do not fork into background (stay in foreground).
@@ -50,7 +50,7 @@ dynamic firewall daemon for Linux
 > Path to system configuration directory.
 
 **--default-config** _DIR_
-> Path to default configuration directory.
+> المسار إلى دليل التكوين الافتراضي.
 
 **-h**, **--help**
 > يعرض رسالة المساعدة.

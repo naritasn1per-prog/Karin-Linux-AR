@@ -4,7 +4,7 @@ CMake test driver program
 
 # TLDR
 
-**Run all tests in current build directory**
+**تشغيل جميع الاختبارات في دليل البناء الحالي**
 
 ```ctest```
 

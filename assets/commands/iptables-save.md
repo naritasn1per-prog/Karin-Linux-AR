@@ -33,7 +33,7 @@ Print **specific table**
 > Write output to file instead of stdout
 
 **-c, --counters**
-> Include packet and byte counters in output
+> تضمين عدادات الحزمة والبايت في الإخراج
 
 # CAVEATS
 

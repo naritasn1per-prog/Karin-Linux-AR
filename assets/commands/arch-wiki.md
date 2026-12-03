@@ -31,7 +31,7 @@ Search the Arch Linux Wiki from the terminal
 # PARAMETERS
 
 **-o**, **--open**
-> Open the first result in the default web browser.
+> افتح النتيجة الأولى في متصفح الويب الافتراضي.
 
 **-l**, **--lang** _code_
 > Search in a specific language (e.g., de, es, fr, ja).

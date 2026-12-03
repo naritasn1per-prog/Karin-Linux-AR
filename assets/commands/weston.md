@@ -32,7 +32,7 @@ Reference Wayland compositor
 
 ```weston -S [wayland-1]```
 
-**Start with specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```weston -c [path/to/weston.ini]```
 

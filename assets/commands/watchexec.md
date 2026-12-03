@@ -70,7 +70,7 @@ Run commands on file system changes
 > Ignore changes while command is running.
 
 **--postpone**
-> Wait for first change before running command.
+> انتظر التغيير الأول قبل تشغيل الأمر.
 
 **--no-vcs-ignore**
 > Don't use .gitignore files.

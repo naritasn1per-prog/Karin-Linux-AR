@@ -53,7 +53,7 @@ flash drive capacity tester
 > Write to the full raw device (device must be unmounted).
 
 **-L**, **--low-memory**
-> Optimize operation for systems with limited memory.
+> تحسين التشغيل للأنظمة ذات الذاكرة المحدودة.
 
 **-s** _OFFSET_, **--start-offset**=_OFFSET_
 > Starting offset in bytes from device beginning.

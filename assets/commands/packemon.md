@@ -34,7 +34,7 @@ TUI tool for generating and monitoring network packets
 > Monitor packets received and sent on the specified interface.
 
 **generator**, **gen**, **g**
-> Generate and send arbitrary network packets.
+> توليد وإرسال حزم الشبكة التعسفي.
 
 **interfaces**, **intfs**, **i**
 > List available network interfaces.

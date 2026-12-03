@@ -37,7 +37,7 @@ Local search across coding agent session history
 > Full-text search across indexed sessions and events.
 
 **--file** _PATH_
-> Restrict search to sessions that touched the given file.
+> تقييد البحث إلى الجلسات التي لمست الملف المعطى.
 
 **--term** _TERM_
 > Add an additional search term (repeatable).

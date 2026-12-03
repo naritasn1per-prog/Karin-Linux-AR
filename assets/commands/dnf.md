@@ -115,7 +115,7 @@ Empty the **caches**
 > Automatically answer yes to prompts
 
 **--refresh**
-> Set metadata as expired before running command
+> اضبط البيانات الوصفية كانتهاء صلاحية قبل تشغيل الأمر
 
 # CONFIGURATION
 

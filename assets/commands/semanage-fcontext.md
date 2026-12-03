@@ -24,7 +24,7 @@ Manage SELinux file context labeling rules
 
 ```sudo semanage fcontext -a -e /[path/to/ref] /[path/to/target]```
 
-**Modify an existing rule to change the type**
+**تعديل قاعدة موجودة لتغيير النوع**
 
 ```sudo semanage fcontext -m -t [httpd_sys_rw_content_t] '/srv/www(/.*)?'```
 

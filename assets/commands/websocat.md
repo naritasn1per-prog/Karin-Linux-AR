@@ -46,7 +46,7 @@ WebSocket client and server for the terminal
 > Simple WebSocket server mode on specified port.
 
 **-b**, **--binary**
-> Send and receive binary frames instead of text.
+> إرسال واستقبال إطارات ثنائية بدلا من النص.
 
 **-n**, **--no-close**
 > Don't send close frame, disconnect abruptly.

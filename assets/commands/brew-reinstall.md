@@ -44,7 +44,7 @@ Uninstall and reinstall a Homebrew package
 > Compile formula from source even if a bottle exists.
 
 **--debug** **-d**
-> Enable debugging mode during installation.
+> تمكين وضع التصحيح أثناء التثبيت.
 
 **--interactive** **-i**
 > Open an interactive shell for debugging the build.

@@ -42,7 +42,7 @@ open-source AI coding assistant for terminals
 > Direct prompt to process without entering interactive mode
 
 **-c**, **--command** _FILE_
-> Path to a file containing initial commands to execute
+> المسار إلى ملف يحتوي على أوامر أولية لتنفيذها
 
 **-w**, **--workflow** _FILE_
 > Path to a file containing the workflow to execute

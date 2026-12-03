@@ -12,7 +12,7 @@ Display information about PHP's compile-time configuration
 
 ```php-config --extension-dir```
 
-**Show the header file include directory**
+**اعرض ملف الرأس تضمين الدليل**
 
 ```php-config --include-dir```
 
@@ -58,7 +58,7 @@ Display information about PHP's compile-time configuration
 > Default directory where extensions are installed and loaded from.
 
 **--include-dir**
-> Directory prefix where header files are installed.
+> بادئة الدليل حيث يتم تثبيت ملفات رأس.
 
 **--php-binary**
 > Full path to the PHP CLI or CGI binary.

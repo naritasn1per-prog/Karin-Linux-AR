@@ -48,10 +48,10 @@ Start with **Wayland** backend
 > Check configuration file for errors (default: ~/.config/qtile/config.py)
 
 **top**
-> Show current resource usage information
+> اعرض معلومات استخدام الموارد الحالية
 
 **run-cmd**
-> Launch a program with specific options
+> إطلاق برنامج مع خيارات محددة
 
 **cmd-obj**
 > Execute a command object method

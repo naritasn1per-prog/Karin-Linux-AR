@@ -49,7 +49,7 @@ Fast and powerful SSL/TLS server scanning tool
 > Test for specific TLS version support.
 
 **--certinfo**
-> Retrieve and analyze server certificate.
+> استرجاع وتحليل شهادة الخادم.
 
 **--heartbleed**
 > Test for OpenSSL Heartbleed vulnerability.

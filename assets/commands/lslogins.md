@@ -116,7 +116,7 @@ By default it prints a table with one row per user. Output columns and format ca
 > يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Show help and the list of supported columns.
+> اعرض المساعدة وقائمة الأعمدة المدعومة.
 
 # CAVEATS
 

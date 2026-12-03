@@ -95,7 +95,7 @@ _PATH_
 > Print a comma-separated list of module dependencies, suitable for **jlink --add-modules**.
 
 **--ignore-missing-deps**
-> Ignore missing dependencies instead of failing.
+> تجاهل التبعيات المفقودة بدلاً من الفشل.
 
 **--missing-deps**
 > Find missing dependencies.

@@ -81,7 +81,7 @@ Manage entities in Azure Table Storage
 > Space-separated list of properties to return.
 
 **--num-results** _N_
-> Number of entities returned per service request.
+> عدد الكيانات التي تم إرجاعها لكل طلب خدمة.
 
 **--marker** _NEXTPK=... NEXTRK=..._
 > Continuation marker for paged queries.

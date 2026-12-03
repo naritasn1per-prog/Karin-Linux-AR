@@ -63,7 +63,7 @@ command-line HTML5 validation tool using the Nu Html Checker
 > Also validate CSS files (matches *.html and *.css by default).
 
 **--config** _file_
-> Read options from a configuration file.
+> قراءة الخيارات من ملف التكوين.
 
 # DESCRIPTION
 

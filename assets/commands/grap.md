@@ -36,7 +36,7 @@ _FILE_
 > Use the graph's default line thickness.
 
 **-R**
-> Do not load the default macro startup file.
+> لا تقم بتحميل ملف بدء التشغيل الماكرو الافتراضي.
 
 **--help**
 > يعرض معلومات المساعدة.

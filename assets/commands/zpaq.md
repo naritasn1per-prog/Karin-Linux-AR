@@ -58,7 +58,7 @@ Journaling archiver with high compression
 > Destination directory for extraction
 
 **-all**
-> Include hidden files and empty directories
+> تضمين الملفات المخفية والدلائل الفارغة
 
 **-not** _pattern_
 > يستبعد الملفات المطابقة للنمط

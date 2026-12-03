@@ -51,7 +51,7 @@ _search_
 > Write progressively to the output file (default: False).
 
 **--limit** _N_
-> Maximum number of pages to load per engine.
+> الحد الأقصى لعدد الصفحات المراد تحميلها لكل محرك.
 
 **--engines** _NAME_...
 > Engines to request (default: full list).

@@ -93,7 +93,7 @@ Manage GitHub releases and distribution assets
 > Abort release if the given tag does not exist in the remote repository.
 
 **--notes-start-tag** _tag_
-> Tag to use as the starting point for generating release notes.
+> العلامة لاستخدامها كنقطة انطلاق لتوليد ملاحظات الإصدار.
 
 **--discussion-category** _name_
 > Start a discussion in the specified category.

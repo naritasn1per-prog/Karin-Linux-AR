@@ -82,7 +82,7 @@ Low false-positive source code spell checker
 > Do not respect ignore files from parent directories.
 
 **--binary**
-> Also check binary files as if they were text.
+> أيضا التحقق من الملفات الثنائية كما لو كانت نص.
 
 **--no-unicode**
 > Restrict identifiers to ASCII.

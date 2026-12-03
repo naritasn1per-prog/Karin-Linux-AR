@@ -33,7 +33,7 @@ Snippets can be created from files or stdin, organized into folders, and copied 
 # CONFIGURATION
 
 **$XDG_CONFIG_HOME/nap/config.yaml**
-> Configuration file for snippet storage location and behavior.
+> ملف التكوين لموقع التخزين المقتطف والسلوك.
 
 # CAVEATS
 

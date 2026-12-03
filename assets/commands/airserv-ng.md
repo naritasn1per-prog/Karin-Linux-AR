@@ -4,7 +4,7 @@ Wireless card server for remote access over TCP/IP
 
 # TLDR
 
-**Start the wireless server on an interface with a specific channel and port**
+**بدء تشغيل الخادم اللاسلكي على واجهة مع قناة محددة ومنفذ**
 
 ```sudo airserv-ng -d [wlan0mon] -c [6] -p [666]```
 

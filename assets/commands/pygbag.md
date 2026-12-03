@@ -90,7 +90,7 @@ Package Pygame games for web browsers
 > Override the prebuilt runtime version path.
 
 **--cdn** _URL_
-> Website to cache the runtime locally from.
+> موقع على شبكة الإنترنت إلى مخبأ وقت التشغيل محليا من.
 
 **--cache** _DIR_
 > md5-based URL cache directory.

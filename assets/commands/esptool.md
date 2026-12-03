@@ -56,7 +56,7 @@ Espressif chip firmware flashing utility
 > Read the MAC address.
 
 **write-flash** _addr_ _file_
-> Write a binary to flash at the given address.
+> اكتب ثنائيًا للوميض على العنوان المعطى.
 
 **read-flash** _addr_ _size_ _file_
 > Read flash contents to a file.

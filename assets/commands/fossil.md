@@ -93,7 +93,7 @@ distributed version control with integrated project management
 > SQLite database file containing repository, wiki, tickets, and all metadata.
 
 **~/.fossil**
-> User settings and global ignore patterns.
+> إعدادات المستخدم وأنماط تجاهل عالمية.
 
 # DESCRIPTION
 

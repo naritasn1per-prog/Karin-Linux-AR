@@ -91,7 +91,7 @@ auto-reloading GHCi daemon for rapid Haskell development
 > Reverse the output order. Works best with **--no-height-limit**.
 
 **--no-height-limit**
-> Disable the height limit and print all messages.
+> عطّل حد الارتفاع وطباعة كل الرسائل.
 
 **--height**=_N_
 > Number of lines to use. Defaults to the console height.

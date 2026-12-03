@@ -52,7 +52,7 @@ Authentication and authorization server with multi-factor support
 > Database storage management and migrations.
 
 **access-control** check-policy
-> Test access control rules against requests.
+> اختبار قواعد التحكم في الوصول ضد الطلبات.
 
 **build-info**
 > Display build information.

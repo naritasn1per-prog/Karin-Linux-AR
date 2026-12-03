@@ -16,7 +16,7 @@ Translate text to Morse code
 
 ```morse -d "[.... . .-.. .-.. ---]"```
 
-**Read text from a file instead of arguments**
+**قراءة النص من ملف بدلا من الحجج**
 
 ```morse -e [file.txt]```
 

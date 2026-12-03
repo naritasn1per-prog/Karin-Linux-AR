@@ -69,7 +69,7 @@ Show **deployment status**
 > Handle client-side initramfs regeneration
 
 **cleanup**
-> Remove pending deployments and cached data
+> إزالة عمليات النشر المعلقة والبيانات المخزنة مؤقتًا
 
 **db** _subcommand_
 > RPM database operations (diff, list, version)

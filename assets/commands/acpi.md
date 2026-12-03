@@ -78,7 +78,7 @@ By default, it displays battery information. Additional flags enable viewing the
 > Display when (dis)charge will complete
 
 **-i, --details**
-> Provide battery capacity and temperature trip points
+> توفير سعة البطارية ونقاط رحلة درجة الحرارة
 
 **-f, --fahrenheit**
 > Use Fahrenheit instead of Celsius

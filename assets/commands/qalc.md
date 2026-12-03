@@ -54,7 +54,7 @@ _EXPRESSION_
 > Set the number base for results.
 
 **-c**, **--color**
-> Use colors to highlight expressions and results.
+> استخدم الألوان لتسليط الضوء على التعبيرات والنتائج.
 
 **-i**, **--interactive**
 > ابدأ في الوضع التفاعلي.

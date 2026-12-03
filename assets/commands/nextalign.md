@@ -43,7 +43,7 @@ _fasta_
 > Comma-separated list of gene names to use. Defaults to all genes in the gene map.
 
 **-O**, **--output-all** _dir_
-> Write all output files to a directory.
+> اكتب كل ملفات الإخراج إلى دليل.
 
 **-n**, **--output-basename** _name_
 > Base filename for files written with **--output-all** (default: nextalign).
@@ -67,7 +67,7 @@ _fasta_
 > Number of threads (default: all CPU cores).
 
 **--include-reference**
-> Include reference sequence in output alignment.
+> تضمين التسلسل المرجعي في محاذاة المخرجات.
 
 **--in-order**
 > Output sequences in the same order as input.

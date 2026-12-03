@@ -69,7 +69,7 @@ Neo4j Cypher query language shell
 > Exit on first error when processing a file.
 
 **--fail-at-end**
-> Report all errors after processing a file.
+> الإبلاغ عن جميع الأخطاء بعد معالجة ملف.
 
 **--change-password**
 > تغيير كلمة مرور المستخدم والخروج.

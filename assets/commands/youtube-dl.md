@@ -46,7 +46,7 @@ Download videos from YouTube and other sites
 > Video format code. Use **-F** to list available formats.
 
 **-F**, **--list-formats**
-> List all available formats for the video.
+> قائمة بجميع الأشكال المتاحة للفيديو.
 
 **-o**, **--output** _template_
 > Output filename template with variables like %(title)s, %(ext)s.

@@ -20,7 +20,7 @@ Open-source STM32 programming toolset
 
 ```st-info --probe```
 
-**Flash with reset before and after programming**
+**فلاش مع إعادة تعيين قبل وبعد البرمجة**
 
 ```st-flash --reset write [firmware.bin] 0x08000000```
 
@@ -71,16 +71,16 @@ Open-source STM32 programming toolset
 > يعرض معلومات الإصدار.
 
 **--probe** (st-info)
-> Display information about connected programmer and target.
+> عرض معلومات حول مبرمج متصل والهدف.
 
 **--chipid** (st-info)
 > Display chip ID of connected target.
 
 **--descr** (st-info)
-> Display description of connected target.
+> عرض وصف الهدف المتصل.
 
 **--flash** (st-info)
-> Display amount of flash memory available.
+> عرض كمية الذاكرة فلاش المتاحة.
 
 **--sram** (st-info)
 > Display amount of SRAM available.

@@ -52,7 +52,7 @@ The tool integrates with git, can automatically commit changes, and understands 
 > Disable automatic commits
 
 **--dark-mode**
-> Use colors for dark terminal background
+> استخدم الألوان لخلفية المحطة الطرفية المظلمة
 
 **--light-mode**
 > Use colors for light terminal background

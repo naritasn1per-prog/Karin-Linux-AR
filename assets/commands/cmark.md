@@ -64,7 +64,7 @@ CommonMark Markdown parser and renderer
 > Wrap text at N columns (default 0, no wrap). Only affects commonmark and man output.
 
 **--sourcepos**
-> Include source position information in output.
+> تضمين معلومات موقف المصدر في الإخراج.
 
 # DESCRIPTION
 

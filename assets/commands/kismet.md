@@ -77,7 +77,7 @@ Wireless network detector, sniffer, and intrusion detection system
 > Disable the ncurses wrapper, producing plain text output. Useful for scripts and services.
 
 **--no-line-wrap**
-> Disable line wrapping in terminal messages.
+> عطّل التفاف الخط في الرسائل الطرفية.
 
 **--no-plugins**
 > Do not load plugins. Useful when debugging a crashing plugin.
@@ -86,7 +86,7 @@ Wireless network detector, sniffer, and intrusion detection system
 > Enable debug mode: disables crash/backtrace handlers and the ncurses wrapper, for use under GDB.
 
 **--silent**
-> Do not print status messages to the console after startup.
+> لا تقم بطباعة رسائل الحالة إلى وحدة التحكم بعد بدء التشغيل.
 
 **--daemonize**
 > Fork to the background and run as a daemon.

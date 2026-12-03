@@ -49,7 +49,7 @@ Unlike higher-level MIDI sequencers, amidi doesn't interpret MIDI timing or song
 > Send the raw MIDI commands in file to the port (e.g., a .syx file)
 
 **-r** _file_, **--receive=**_file_
-> Receive data from the port and write it to file
+> تلقي البيانات من المنفذ وكتابتها إلى ملف
 
 **-S** _hex_, **--send-hex=**_hex_
 > Send the bytes given as hexadecimal numbers to the port

@@ -72,7 +72,7 @@ Create an NTFS filesystem with a specific **cluster size**
 > Disable content indexing on the volume
 
 **-n, --no-action**
-> Simulate formatting without writing changes
+> محاكاة التنسيق دون كتابة التغييرات
 
 **-q, --quiet**
 > Suppress non-error output

@@ -52,7 +52,7 @@ The tool intercepts or parses make command output, extracting compiler invocatio
 > Use full paths for source files.
 
 **--command-style**
-> Use command string instead of arguments array.
+> استخدم سلسلة الأوامر بدلاً من صفيف الوسيطات.
 
 **-S**, **--strict**
 > Exit with error on parse failures.

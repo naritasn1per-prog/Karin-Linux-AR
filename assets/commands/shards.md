@@ -28,7 +28,7 @@ Crystal language dependency manager
 
 ```shards list```
 
-**Install without development dependencies**
+**تثبيت دون تبعيات التنمية**
 
 ```shards install --production```
 
@@ -61,7 +61,7 @@ Crystal language dependency manager
 > Show installed shards and their versions.
 
 **outdated**
-> List dependencies that have newer versions available.
+> تبعيات القائمة التي لديها إصدارات أحدث متاحة.
 
 **version**
 > Print the current shard version from shard.yml.

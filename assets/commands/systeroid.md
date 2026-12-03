@@ -49,7 +49,7 @@ Powerful alternative to sysctl with TUI
 > Display parameters in a tree hierarchy.
 
 **-r**, **--pattern** _REGEX_
-> Filter parameters matching a regex pattern.
+> مرشح المعلمات مطابقة نمط ريجيكس.
 
 **-E**, **--explain**
 > Show the kernel documentation for a parameter.
@@ -58,7 +58,7 @@ Powerful alternative to sysctl with TUI
 > Output format (default or json).
 
 **-p**, **--load** _FILE_
-> Load parameter values from a configuration file.
+> تحميل قيم المعلمة من ملف التكوين.
 
 **-q**, **--quiet**
 > يحجب المخرجات العادية.

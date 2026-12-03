@@ -52,10 +52,10 @@ Apache Subversion version control client
 > Put files and directories under version control.
 
 **delete** (**del**, **rm**)
-> Remove files and directories from version control.
+> إزالة الملفات والدلائل من التحكم في الإصدار.
 
 **commit** (**ci**)
-> Send changes from your working copy to the repository.
+> إرسال التغييرات من نسخة العمل الخاصة بك إلى المستودع.
 
 **status** (**st**)
 > Print the status of working copy files and directories.
@@ -79,7 +79,7 @@ Apache Subversion version control client
 > نقل أو إعادة تسمية ملف أو دليل.
 
 **info**
-> Display information about a local or remote item.
+> عرض معلومات حول عنصر محلي أو بعيد.
 
 **blame** (**annotate**)
 > Show author and revision information inline for each line.

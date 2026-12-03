@@ -8,7 +8,7 @@ Manage macOS developer tool directories
 
 ```xcode-select --install```
 
-**Print the current developer directory path**
+**اطبع مسار دليل المطور الحالي**
 
 ```xcode-select -p```
 
@@ -38,7 +38,7 @@ Manage macOS developer tool directories
 > Install the command line developer tools (opens installer dialog)
 
 **-p**, **--print-path**
-> Print path to the currently selected developer directory
+> اطبع المسار إلى دليل المطور المحدد حاليا
 
 **-s** _path_, **--switch** _path_
 > Set the active developer directory to the specified path (requires sudo)

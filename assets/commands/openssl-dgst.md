@@ -16,7 +16,7 @@ perform message digest operations
 
 ```openssl dgst -sha256 -r [file]```
 
-**Calculate hash and write output to a file**
+**احسب تجزئة واكتب الإخراج إلى ملف**
 
 ```openssl dgst -sha256 -out [hash.txt] [file]```
 
@@ -45,7 +45,7 @@ perform message digest operations
 > Sign the digest using the private key in the specified file.
 
 **-verify** _keyfile_
-> Verify the signature using the public key in the specified file.
+> تحقق من التوقيع باستخدام المفتاح العمومي في الملف المحدد.
 
 **-prverify** _keyfile_
 > Verify the signature using the private key in the specified file.

@@ -65,7 +65,7 @@ Core node software for the Cardano blockchain network
 > Path to the operational certificate for stake pool
 
 **--non-producing-node**
-> Start as a relay node even if credentials are specified
+> ابدأ كعقدة تتابع حتى إذا تم تحديد بيانات الاعتماد
 
 **--validate-db**
 > Validate all database files on startup

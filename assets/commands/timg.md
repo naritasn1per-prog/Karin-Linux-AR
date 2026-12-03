@@ -45,7 +45,7 @@ Display images and videos in terminal
 > Pixelation mode: h (half blocks), q (quarter blocks), k (kitty protocol), i (iTerm2 protocol), s (sixel).
 
 **--grid**=_cols_
-> Arrange images in a grid with specified number of columns.
+> ترتيب الصور في شبكة مع عدد محدد من الأعمدة.
 
 **--loops**=_num_
 > Number of animation loops. -1 for infinite, default is 1 for videos, infinite for GIFs.

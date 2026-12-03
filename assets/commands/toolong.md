@@ -27,7 +27,7 @@ View, tail, merge, and search log files
 # PARAMETERS
 
 **--merge**
-> Merge multiple log files by timestamp.
+> دمج ملفات سجل متعددة حسب الطابع الزمني.
 
 **--tail**
 > ابدأ في نهاية الملف.

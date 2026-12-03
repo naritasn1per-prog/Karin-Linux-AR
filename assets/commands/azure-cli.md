@@ -77,7 +77,7 @@ The package can be installed via pip, OS package managers, or standalone install
 > Sign in to or out of Azure.
 
 **az account**
-> Manage subscriptions and the active context.
+> إدارة الاشتراكات والسياق النشط.
 
 **az group**
 > Manage resource groups.

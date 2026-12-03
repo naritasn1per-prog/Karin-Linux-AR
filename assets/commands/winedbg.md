@@ -61,7 +61,7 @@ _wpid_
 > In default mode, execute _string_ as a debugger command and exit (for example **info proc**).
 
 **--exec** _filename_
-> Set the executable name without starting it.
+> اضبط الاسم التنفيذي دون البدء به.
 
 **--file** _filename_
 > Execute debugger commands from _filename_ and exit.

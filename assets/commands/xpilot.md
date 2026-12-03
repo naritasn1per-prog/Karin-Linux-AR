@@ -54,7 +54,7 @@ Multiplayer space combat game
 > Query and list available servers on the network.
 
 **-port** _n_
-> Use specified port number for server connection.
+> استخدم رقم المنفذ المحدد لاتصال الخادم.
 
 **-shipShape** _shape_
 > Define custom ship appearance using shape string.

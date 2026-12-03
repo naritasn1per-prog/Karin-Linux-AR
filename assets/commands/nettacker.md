@@ -108,7 +108,7 @@ automated penetration testing framework
 > Find and scan subdomains.
 
 **-d**, **--skip-service-discovery**
-> Skip service discovery and run modules directly.
+> تخطي اكتشاف الخدمة وتشغيل وحدات مباشرة.
 
 **-H**, **--add-http-header** _HEADER_
 > Add a custom HTTP header to requests.

@@ -24,7 +24,7 @@ discovers IPP printers and services on the local network using DNS-SD
 
 ```ippfind -T [5]```
 
-**Find printers with specific capabilities**
+**البحث عن الطابعات مع قدرات محددة**
 
 ```ippfind --txt-key '[pdl]' --txt-value '[*pdf*]'```
 

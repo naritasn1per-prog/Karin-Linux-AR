@@ -101,7 +101,7 @@ Platform to author, schedule, and monitor data workflows
 > Manage users and roles (provided by the FAB provider, apache-airflow-providers-fab)
 
 **config**
-> View and manage configuration settings
+> عرض إعدادات التكوين وإدارتها
 
 **providers**
 > Display information about installed providers

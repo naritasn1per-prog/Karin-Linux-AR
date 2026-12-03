@@ -89,7 +89,7 @@ Force creation even if the device **already contains a filesystem**
 > Device or label to prefer for foreground (synchronous) writes
 
 **--background_target=_target_**
-> Device or label to move data to in the background
+> جهاز أو تسمية لنقل البيانات إلى في الخلفية
 
 **--promote_target=_target_**
 > Device or label to promote data to on read (SSD caching tier)

@@ -72,7 +72,7 @@ Display **help**
 > Skip silent automatic upgrades for default releases if the current bootloader is newer than the minimum auto-update version.
 
 **-y**
-> Install an older bootloader without confirmation.
+> تثبيت محمل الإقلاع الأقدم دون تأكيد.
 
 **-h**
 > يعرض المساعدة.

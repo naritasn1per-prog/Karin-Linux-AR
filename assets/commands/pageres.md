@@ -95,7 +95,7 @@ captures screenshots of websites at specified viewport sizes
 > HTTP basic auth password.
 
 **--transparent**
-> Use a transparent background instead of white.
+> استخدم خلفية شفافة بدلاً من الأبيض.
 
 **--darkMode**
 > Emulate the user's dark color scheme preference.

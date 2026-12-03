@@ -54,7 +54,7 @@ Just-In-Time Compiler for the Lua Language
 > Control LuaJIT optimizations. -O0 disables all optimizations, -O (default) is equivalent to -O3.
 
 **-i**
-> Run in interactive mode after executing the script or code.
+> تشغيل في الوضع التفاعلي بعد تنفيذ البرنامج النصي أو التعليمات البرمجية.
 
 **-v**
 > Show LuaJIT version.

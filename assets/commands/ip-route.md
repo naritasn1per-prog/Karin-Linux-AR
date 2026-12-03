@@ -118,7 +118,7 @@ Show specific **table**
 > Work with a specific routing table
 
 **src** _address_
-> Preferred source address for traffic to this destination
+> عنوان المصدر المفضل لحركة المرور إلى هذه الوجهة
 
 **metric** _number_
 > Route priority; lower values are preferred

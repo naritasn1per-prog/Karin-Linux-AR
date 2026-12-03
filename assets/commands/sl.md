@@ -45,7 +45,7 @@ Steam locomotive animation for typo correction
 > Display a smaller (little) locomotive
 
 **-F**
-> The locomotive flies across the screen
+> القاطرة تطير عبر الشاشة
 
 **-c**
 > Show C51 locomotive instead of the default D51

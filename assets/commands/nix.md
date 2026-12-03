@@ -44,7 +44,7 @@ package manager CLI
 
 ```nix repl```
 
-**Start a temporary shell with a package**
+**ابدأ صدفة مؤقتة مع حزمة**
 
 ```nix shell nixpkgs#[package]```
 

@@ -73,7 +73,7 @@ Next-generation recursive metalink/file/website downloader
 > Quiet mode, suppress output.
 
 **-P** _DIR_
-> Save files to specified directory prefix.
+> احفظ الملفات إلى بادئة الدليل المحددة.
 
 **--no-clobber**
 > Do not overwrite existing files or truncate partial files.

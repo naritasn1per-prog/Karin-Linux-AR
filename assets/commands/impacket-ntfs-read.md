@@ -47,10 +47,10 @@ _volume_
 > List files in the current directory
 
 **cd** _path_
-> Change the current directory on the volume
+> تغيير المجلد الحالي على وحدة التخزين
 
 **pwd**
-> Show the current directory on the volume
+> اعرض المجلد الحالي على وحدة التخزين
 
 **cat** _file_
 > طباعة محتويات ملف
@@ -59,7 +59,7 @@ _volume_
 > Hexdump the contents of a file
 
 **get** _file_
-> Copy a file from the volume to the local directory
+> انسخ ملف من وحدة التخزين إلى الدليل المحلي
 
 **lcd** _path_
 > تغيير الدليل المحلي

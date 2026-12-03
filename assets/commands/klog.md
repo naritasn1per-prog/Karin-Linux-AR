@@ -60,7 +60,7 @@ Install from https://klog.jotaen.net (prebuilt binaries and packages). The CLI i
 
 **today**
 
-> Show or work with the current day record.
+> إظهار أو العمل مع سجل اليوم الحالي.
 
 **track** [*duration*]
 

@@ -123,7 +123,7 @@ Unified code quality linting and formatting
 > Explicitly set the upstream branch for change detection (auto-detected by default).
 
 **--no-progress**
-> Suppress progress reporting during checks.
+> قمع الإبلاغ عن التقدم أثناء الشيكات.
 
 **--ci**
 > Run in non-interactive mode designed for CI environments.

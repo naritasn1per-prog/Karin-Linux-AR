@@ -62,7 +62,7 @@ Batch rename utility for developers
 > Do not print the map table to stdout.
 
 **-t**, **--test**
-> Run in test mode without renaming actual files.
+> تشغيل في وضع الاختبار دون إعادة تسمية الملفات الفعلية.
 
 **-w**, **--overwrite**
 > Overwrite output files. Otherwise a '_' is prepended to the filename.

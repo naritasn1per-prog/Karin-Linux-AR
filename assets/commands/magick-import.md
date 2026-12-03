@@ -40,7 +40,7 @@ captures screenshots from X11 displays
 > Crop the captured image to specified size and offset.
 
 **-frame**
-> Include window manager frame in capture.
+> تضمين إطار مدير النافذة في الالتقاط.
 
 **-screen**
 > Capture the entire screen instead of a single window.

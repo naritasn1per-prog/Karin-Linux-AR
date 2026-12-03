@@ -24,7 +24,7 @@ Script-based 3D CAD modeler for parametric design
 
 ```openscad --preview -o [output.png] [model.scad]```
 
-**Export with camera angle and image size**
+**تصدير مع زاوية الكاميرا وحجم الصورة**
 
 ```openscad -o [output.png] --camera [0,0,0,25,0,35,500] --imgsize [1920,1080] [model.scad]```
 

@@ -12,7 +12,7 @@ Create pull request from the command line
 
 ```git pull-request -m "[title]"```
 
-**Create a pull request targeting a specific base branch**
+**إنشاء طلب سحب يستهدف فرع قاعدة معين**
 
 ```git pull-request -b [base_branch]```
 

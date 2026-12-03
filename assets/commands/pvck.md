@@ -66,7 +66,7 @@ Repair only **PV header and label**
 > Answer yes to all prompts automatically.
 
 **-t**, **--test**
-> Run in test mode without making changes.
+> تشغيل في وضع الاختبار دون إجراء تغييرات.
 
 # DESCRIPTION
 

@@ -65,7 +65,7 @@ Set **usage** and an **expiration** date
 > Expiration time in ISO 8601, such as `YYYY-MM-DDTHH:MM:SSZ`.
 
 **--replace**
-> Replace a key that already has this fingerprint.
+> استبدل مفتاحًا يحتوي بالفعل على بصمة الإصبع هذه.
 
 **--show-id**
 > On **list**, print key IDs.

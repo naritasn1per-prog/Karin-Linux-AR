@@ -100,7 +100,7 @@ GCC is the standard compiler on most Unix-like systems and supports extensive op
 > يعرض مخرجات مفصّلة.
 
 **-static**
-> Prevent linking with shared libraries.
+> منع الربط مع المكتبات المشتركة.
 
 # CAVEATS
 

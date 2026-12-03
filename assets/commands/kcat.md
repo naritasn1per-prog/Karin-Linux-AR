@@ -62,7 +62,7 @@ generic non-JVM producer and consumer for Apache Kafka
 > Starting offset (beginning, end, stored, or numeric; negative counts from end).
 
 **-e**
-> Exit after consuming the last message.
+> الخروج بعد استهلاك الرسالة الأخيرة.
 
 **-q**
 > Quiet mode, no informational output.

@@ -47,7 +47,7 @@ _OUTPUT_
 > Number of decoding threads.
 
 **--frame** _N_
-> Extract specific frame from animation.
+> استخراج إطار معين من الرسوم المتحركة.
 
 **--jpeg**
 > Reconstruct exact JPEG if losslessly recompressed.

@@ -39,7 +39,7 @@ Expressive CSS preprocessor compiler
 # PARAMETERS
 
 **-o**, **--out** _dir_
-> Output to specified directory or file.
+> الإخراج إلى دليل أو ملف محدد.
 
 **-w**, **--watch**
 > Watch files for changes and recompile.

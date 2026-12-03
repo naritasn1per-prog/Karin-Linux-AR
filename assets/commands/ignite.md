@@ -45,7 +45,7 @@ CLI for React Native project scaffolding and code generation
 > Generate a component, screen, model, or navigator from templates.
 
 **doctor**
-> Check the local development environment for common issues.
+> تحقق من بيئة التنمية المحلية للقضايا المشتركة.
 
 **remove-demo**
 > Remove the demo/example code from a project generated with Ignite.

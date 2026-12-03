@@ -57,7 +57,7 @@ main configuration file for NetworkManager
 > Whether devices listed in /etc/network/interfaces are managed by NetworkManager (true/false).
 
 **[connection]**
-> Default values for connection properties.
+> القيم الافتراضية لخصائص الاتصال.
 
 **[device]**
 > Per-device persistent configuration.

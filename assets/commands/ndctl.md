@@ -42,7 +42,7 @@ List namespace with **verbose information**
 > Create a new namespace with specified mode
 
 **destroy-namespace**
-> Remove or reset namespace to initial state
+> إزالة أو إعادة تعيين مساحة الاسم إلى الحالة الأولية
 
 **check-namespace**
 > تحقق من مساحة الاسم من أجل الاتساق

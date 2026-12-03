@@ -41,10 +41,10 @@ VCDIFF binary delta encoding
 > Decompress the input. Also set by **-d**.
 
 **printdelta**
-> Print information about the entire delta.
+> طباعة معلومات عن الدلتا بأكملها.
 
 **printhdr**
-> Print information about the first window.
+> طباعة معلومات حول النافذة الأولى.
 
 **printhdrs**
 > طباعة معلومات عن جميع النوافذ.

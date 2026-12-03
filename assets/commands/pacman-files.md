@@ -44,10 +44,10 @@ List package **names** only
 > List files owned by the specified package
 
 **-x, --regex**
-> Interpret the search pattern as a regular expression
+> تفسير نمط البحث كتعبير منتظم
 
 **-q, --quiet**
-> Show only package names without repository
+> اعرض فقط أسماء الحزم بدون مستودع
 
 # CAVEATS
 

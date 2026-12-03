@@ -57,7 +57,7 @@ Install a **package file**
 > Interpret following targets as packages to remove.
 
 **--sysupgrade**
-> Upgrade all installed packages to the latest available versions.
+> ترقية جميع الحزم المثبتة إلى أحدث الإصدارات المتاحة.
 
 **--file**
 > Interpret following targets as local package files to install.
@@ -117,10 +117,10 @@ Install a **package file**
 > Set all prompt dispositions to their all or yes value and set **--no-confirm**.
 
 **--dbonly**
-> Make changes to the database without extracting or removing files.
+> إجراء تغييرات على قاعدة البيانات دون استخراج أو إزالة الملفات.
 
 **--config=**_file_
-> Use an alternate pacman configuration file.
+> استخدم ملف تكوين باكمان بديل.
 
 **--dbpath=**_path_
 > استخدم مسار قاعدة بيانات بديل.

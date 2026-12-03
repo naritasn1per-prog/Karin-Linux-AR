@@ -44,7 +44,7 @@ Show a single named **attribute** for a device
 > Show information for a specific module.
 
 **-a**
-> Show attributes of the requested resource.
+> إظهار سمات المورد المطلوب.
 
 **-v**
 > Show all attributes with values.

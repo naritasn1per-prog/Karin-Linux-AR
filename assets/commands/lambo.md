@@ -52,7 +52,7 @@ _NAME_
 > اسم المشروع.
 
 **-e**, **--editor** _EDITOR_
-> Editor command to run in the project directory after creation.
+> أمر المحرر للتشغيل في دليل المشروع بعد الإنشاء.
 
 **-p**, **--path** _PATH_
 > Directory in which to create the project.

@@ -67,7 +67,7 @@ COPR build system client
 > Create a new COPR project (requires at least one --chroot).
 
 **modify** _PROJECT_
-> Modify settings of an existing project.
+> تعديل إعدادات مشروع قائم.
 
 **delete** _PROJECT_
 > حذف مشروع.

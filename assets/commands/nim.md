@@ -73,7 +73,7 @@ _COMMAND_
 > Enable release optimizations.
 
 **-d:danger**
-> Disable all runtime checks for maximum speed.
+> تعطيل جميع الشيكات وقت التشغيل لأقصى سرعة.
 
 **-o:**_FILE_
 > Set the output filename.

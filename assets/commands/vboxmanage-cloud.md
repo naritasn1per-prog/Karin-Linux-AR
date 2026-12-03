@@ -46,7 +46,7 @@ Manage cloud instances from VirtualBox
 > Manage cloud images.
 
 **network** **setup**|**create**|**update**|**delete**|**info**
-> Set up and manage cloud network environments.
+> إعداد وإدارة بيئات الشبكة السحابية.
 
 # DESCRIPTION
 

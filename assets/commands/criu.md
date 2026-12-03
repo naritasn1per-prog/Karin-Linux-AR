@@ -38,7 +38,7 @@ Checkpoint and restore running processes in userspace
 > PID of the root task to dump.
 
 **-D**, **--images-dir** _dir_
-> Directory where image files are stored or read from.
+> دليل حيث يتم تخزين ملفات الصور أو قراءتها من.
 
 **-W**, **--work-dir** _dir_
 > Directory for log and working files (defaults to the images directory).

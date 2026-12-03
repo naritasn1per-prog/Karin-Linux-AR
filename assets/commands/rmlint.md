@@ -8,7 +8,7 @@ Find duplicate files and filesystem lint
 
 ```rmlint [/path/to/directory]```
 
-**Find duplicates and generate removal script**
+**البحث عن التكرارات وتوليد البرنامج النصي إزالة**
 
 ```rmlint [/path/to/directory]```
 

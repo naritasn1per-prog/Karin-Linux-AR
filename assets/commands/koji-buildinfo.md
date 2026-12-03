@@ -26,7 +26,7 @@ _BuildID_or_NVR_
 > Build ID number or Name-Version-Release string
 
 **--changelog**
-> Include changelog information in output
+> تضمين معلومات سجل التغيير في الإخراج
 
 **-h**, **--help**
 > يعرض رسالة المساعدة

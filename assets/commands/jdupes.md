@@ -61,7 +61,7 @@ fast duplicate file finder and remover
 > إظهار حجم الملفات المكررة.
 
 **-m**, **--summarize**
-> Print summary of duplicate statistics.
+> طباعة ملخص للإحصاءات المكررة.
 
 **-L**, **--linkhard**
 > Replace duplicates with hard links.

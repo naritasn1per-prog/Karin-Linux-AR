@@ -28,7 +28,7 @@ Search inside ZIP archives
 
 ```zipgrep -l [pattern] [archive.zip]```
 
-**Search but exclude files in subdirectories**
+**البحث ولكن استبعاد الملفات في الدلائل الفرعية**
 
 ```zipgrep [pattern] [archive.zip] *.[ch] -x */*```
 

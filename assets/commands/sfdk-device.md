@@ -20,7 +20,7 @@ List and access registered Sailfish OS devices
 
 ```sfdk device exec -t [command]```
 
-**Select the device used by other commands**
+**حدد الجهاز المستخدم بواسطة الأوامر الأخرى**
 
 ```sfdk config device=[device_name]```
 

@@ -77,7 +77,7 @@ _INSTALLABLE_
 > Pass arguments to Nix functions.
 
 **--debugger**
-> Start an interactive debugger if evaluation fails.
+> ابدأ مصحح أخطاء تفاعلي إذا فشل التقييم.
 
 **--help**
 > يعرض معلومات المساعدة.

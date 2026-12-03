@@ -33,7 +33,7 @@ _project_
 > Target build configuration.
 
 **--port** _port_
-> Port for the development server used during testing.
+> منفذ لخادم التطوير المستخدم أثناء الاختبار.
 
 **--dev-server-target** _target_
 > Dev server target to run tests against.

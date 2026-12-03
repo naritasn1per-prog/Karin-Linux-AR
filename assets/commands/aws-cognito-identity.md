@@ -104,7 +104,7 @@ The service issues unique identity IDs and vends temporary AWS credentials throu
 > اسم لتجمع الهوية.
 
 **--allow-unauthenticated-identities**
-> Enable guest access without authentication.
+> تمكين وصول الضيف دون مصادقة.
 
 **--no-allow-unauthenticated-identities**
 > عطّل دخول الضيوف.

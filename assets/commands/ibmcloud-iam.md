@@ -70,7 +70,7 @@ manages IBM Cloud Identity and Access Management
 > إدارة عضوية مجموعة الوصول.
 
 **access-group-policy-create** _GROUP_NAME_
-> Attach an access policy to an access group.
+> إرفاق سياسة الوصول إلى مجموعة الوصول.
 
 **user-policies** _USER_NAME_
 > List all access policies of a user.

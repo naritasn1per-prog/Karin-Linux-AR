@@ -79,13 +79,13 @@ Display X11 window information
 > Display the window and border shape extents.
 
 **-frame**
-> Consider window manager frames when manually selecting windows.
+> ضع في اعتبارك إطارات مدير النوافذ عند اختيار النوافذ يدويًا.
 
 **-metric**
 > Display dimensions in millimeters as well as number of pixels.
 
 **-english**
-> Display dimensions in inches as well as number of pixels.
+> عرض الأبعاد في بوصة وكذلك عدد من بكسل.
 
 **-all**
 > Show all available information.

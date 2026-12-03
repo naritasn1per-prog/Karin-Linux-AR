@@ -8,7 +8,7 @@ Extract whole tarballs from .tar.lrz files
 
 ```lrzuntar [archive.tar.lrz]```
 
-**Extract to a specific output directory**
+**مقتطف إلى دليل إخراج محدد**
 
 ```lrzuntar -O [output_directory] [archive.tar.lrz]```
 

@@ -53,7 +53,7 @@ For decryption, age identities at `~/.passage/identities` (or `$PASSAGE_IDENTITI
 Common subcommands and flags (password-store–compatible where applicable):
 
 **-c**, **--clip**
-> Copy the secret to the clipboard instead of printing.
+> انسخ السر إلى الحافظة بدلاً من الطباعة.
 
 **insert** [_-m_ | _--multiline_] _name_
 > Add or overwrite an entry. `-m` for multiline.

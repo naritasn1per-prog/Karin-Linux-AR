@@ -56,7 +56,7 @@ Show **driver** in use
 > Read current frequency directly from hardware (root only)
 
 **-l, --hwlimits**
-> Show minimum and maximum hardware frequency limits
+> إظهار الحد الأدنى والحد الأقصى لحدود تردد الأجهزة
 
 **-d, --driver**
 > Show the active cpufreq kernel driver

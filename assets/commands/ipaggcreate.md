@@ -109,7 +109,7 @@ creates IP address aggregates from network traffic dumps or pcap files
 > Write output to file instead of stdout
 
 **-b**, **--binary**
-> Write output in a compressed binary format
+> كتابة الإخراج في تنسيق ثنائي مضغوط
 
 **-w**, **--write-tcpdump** _FILE_
 > Also write processed packets to a tcpdump file, or stdout with a single dash

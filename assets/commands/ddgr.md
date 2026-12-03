@@ -70,7 +70,7 @@ DuckDuckGo search from the command line
 > Output results as JSON; implies --noprompt.
 
 **--np**, **--noprompt**
-> Search and exit without interactive prompt.
+> البحث والخروج دون موجه التفاعلية.
 
 **--colors**=_COLORS_
 > Set custom output color scheme.

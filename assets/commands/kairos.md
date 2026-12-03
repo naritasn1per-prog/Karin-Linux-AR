@@ -56,7 +56,7 @@ List every command
 
 **keys create** _name_
 
-> Create a secret key for application code
+> إنشاء مفتاح سري لرمز التطبيق
 
 **actions define** _name_ **--data** _@file_
 

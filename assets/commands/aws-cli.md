@@ -46,7 +46,7 @@ Unified command-line interface for Amazon Web Services.
 > Interactive setup for credentials and default region.
 
 **--profile** _name_
-> Use named profile from credentials file.
+> استخدم ملف التعريف المسمى من ملف بيانات الاعتماد.
 
 **--region** _region_
 > Override the default region.

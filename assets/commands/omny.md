@@ -40,7 +40,7 @@ Inside the TUI the number keys switch views (**1** dashboard, **2** file manager
 
 **-c** _file_, **--config** _file_
 
-> Use the given configuration file instead of the default.
+> استخدم ملف التكوين المعطى بدلاً من الافتراضي.
 
 **-t** _theme_, **--theme** _theme_
 

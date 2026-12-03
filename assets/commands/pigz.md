@@ -4,7 +4,7 @@ compresses files using multiple processors
 
 # TLDR
 
-**Compress file using multiple processors**
+**ضغط ملف باستخدام معالجات متعددة**
 
 ```pigz [file]```
 

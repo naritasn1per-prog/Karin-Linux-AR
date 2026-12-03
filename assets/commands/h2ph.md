@@ -42,7 +42,7 @@ _HEADERFILES_
 > Create symbolic links for duplicate output files instead of separate copies.
 
 **-D** _DIR_
-> Search the specified directory for included header files.
+> ابحث في الدليل المحدد عن ملفات رأس المضمنة.
 
 **-e**
 > If an error is encountered during conversion, output file names and continue parsing.

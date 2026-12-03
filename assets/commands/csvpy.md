@@ -48,13 +48,13 @@ _FILE_
 > Input file is tab-delimited. Overrides **-d**.
 
 **-q** _CHAR_, **--quotechar** _CHAR_
-> Character used to quote strings in the input file.
+> حرف مُستخدَم إلى اقتبس سلاسل بوصة دَخْل ملفّ.
 
 **-u** _0|1|2|3_, **--quoting** _0|1|2|3_
 > Input quoting style: 0 minimal, 1 all, 2 non-numeric, 3 none.
 
 **-b**, **--no-doublequote**
-> Whether double quotes are doubled in the input file.
+> ما إذا كانت علامات الاقتباس المزدوجة مضاعفة في ملف الإدخال.
 
 **-p** _CHAR_, **--escapechar** _CHAR_
 > Character that escapes the delimiter with **--quoting 3** or the quote character with **--no-doublequote**.

@@ -50,7 +50,7 @@ Events for specific **IP**
 > تصفية حسب عنوان المصدر الأصلي
 
 **-d, --orig-dst** _address_
-> Filter by original destination address
+> تصفية حسب عنوان الوجهة الأصلي
 
 **-p, --proto** _protocol_
 > Filter by protocol (tcp, udp, icmp)

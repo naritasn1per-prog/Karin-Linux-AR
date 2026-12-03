@@ -64,7 +64,7 @@ lock-free cloud backup with deduplication
 > Show differences between snapshots.
 
 **cat** _file_ [_-r revision_]
-> Print contents of a file from a snapshot.
+> طباعة محتويات ملف من لقطة.
 
 **-encrypt**
 > تمكين التشفير للمستودع.

@@ -48,7 +48,7 @@ Convert PAM images to PNG format
 > Add tEXt chunks from a text file.
 
 **-verbose**
-> Print detailed progress information to standard error.
+> طباعة معلومات التقدم التفصيلية إلى خطأ قياسي.
 
 # DESCRIPTION
 

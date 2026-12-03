@@ -19,7 +19,7 @@ Calculate a **specific expression**
 # PARAMETERS
 
 **-s**, **--solve** _expression_
-> Calculate the given expression and display the result.
+> احسب التعبير المعطى واعرض النتيجة.
 
 **--version**
 > يعرض معلومات الإصدار

@@ -23,7 +23,7 @@ TUI packet visualizer, tcpdump for humans
 # PARAMETERS
 
 **-i** _INTERFACE_
-> Network interface to capture packets from.
+> واجهة الشبكة لالتقاط الحزم من.
 
 **-r** _FILE_
 > Read packets from a pcap file.

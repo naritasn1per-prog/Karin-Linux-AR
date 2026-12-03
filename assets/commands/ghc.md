@@ -51,7 +51,7 @@ _FILES_
 > تمكين التحسين القياسي.
 
 **-O2**
-> Enable aggressive optimization with additional passes.
+> تمكين التحسين العدواني مع تمريرات إضافية.
 
 **-O0**
 > Disable optimization (default).

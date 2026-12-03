@@ -68,7 +68,7 @@ Deprecated Arch Linux AUR helper
 > Manage .pac* configuration files.
 
 **--stats**
-> Show statistics about installed packages.
+> إظهار إحصائيات حول الحزم المثبتة.
 
 **-Rs** _PACKAGE_
 > Remove a package and its unneeded dependencies.

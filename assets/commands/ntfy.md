@@ -20,7 +20,7 @@ simple pub-sub push notification service
 
 ```ntfy subscribe [topic]```
 
-**Subscribe and execute command on message**
+**الاشتراك وتنفيذ الأمر على الرسالة**
 
 ```ntfy subscribe [topic] "[command]"```
 

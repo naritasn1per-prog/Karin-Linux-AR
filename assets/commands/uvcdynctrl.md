@@ -76,7 +76,7 @@ Control UVC webcam dynamic settings
 > حفظ حالة التحكم في الجهاز إلى ملف.
 
 **-L**, **--load** _FILE_
-> Load device control state from a file.
+> تحميل حالة التحكم في الجهاز من ملف.
 
 **-v**, **--verbose**
 > يفعّل المخرجات المفصّلة.

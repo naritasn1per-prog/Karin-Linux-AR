@@ -102,7 +102,7 @@ Common operations include searching for packages by name or description, inspect
 > Show a short listing of every package in the cache
 
 **unmet**
-> Show a summary of all unmet dependencies in the cache
+> أظهر ملخصاً لجميع التبعيات غير الملباة في ذاكرة التخزين المؤقت
 
 **-f, --full**
 > Print full package records when searching
@@ -114,7 +114,7 @@ Common operations include searching for packages by name or description, inspect
 > Print only Depends and Pre-Depends relations (for use with depends and unmet)
 
 **--installed**
-> Limit output to currently installed packages
+> حدّي المخرجات إلى الحزم المثبتة حالياً
 
 **--recurse**
 > Make depends and rdepends recursive

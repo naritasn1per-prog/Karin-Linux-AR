@@ -64,7 +64,7 @@ Execute a command within an Apptainer container.
 > Clean environment before running container.
 
 **--env** _VAR=value_
-> Set environment variable in container.
+> تعيين متغير البيئة في الحاوية.
 
 **--env-file** _file_
 > Load environment variables from file.

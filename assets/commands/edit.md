@@ -12,7 +12,7 @@ MIME-type aware file editor launcher
 
 ```edit [text/html]:[filename]```
 
-**Show the editor command without running it**
+**أظهر أمر المحرر دون تشغيله**
 
 ```edit --norun [filename]```
 

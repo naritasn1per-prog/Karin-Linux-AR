@@ -71,7 +71,7 @@ Programmable, tmux-compatible terminal multiplexer
 > Detach (do not attach the terminal to the new session).
 
 **-c** _DIR_
-> Set the working directory for a new session or window.
+> ضبط دليل العمل لجلسة جديدة أو نافذة.
 
 # DESCRIPTION
 

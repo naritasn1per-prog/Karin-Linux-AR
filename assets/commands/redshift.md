@@ -48,7 +48,7 @@ Adjust screen color temperature for eye comfort
 > Set screen brightness (0.1-1.0)
 
 **-O** _temp_
-> Set specific color temperature immediately
+> ضبط درجة حرارة اللون محددة على الفور
 
 **-o**
 > One-shot mode; set temperature and exit

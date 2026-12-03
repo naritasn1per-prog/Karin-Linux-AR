@@ -65,7 +65,7 @@ Virtual framebuffer X server
 # XVFB-RUN OPTIONS
 
 **-a**, **--auto-servernum**
-> Find available display number automatically.
+> العثور على رقم العرض المتاح تلقائيا.
 
 **-s** _args_
 > Arguments to pass to Xvfb.

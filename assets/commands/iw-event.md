@@ -39,7 +39,7 @@ It runs until interrupted, making it useful for watching what happens during con
 > Prefix each event with a timestamp relative to the previous event.
 
 **-f**
-> Include frequency information in the event output.
+> تضمين معلومات التردد في مخرجات الحدث.
 
 # INSTALL
 

@@ -70,7 +70,7 @@ Display audio file format information
 > Set verbosity level.
 
 **-T**
-> Total duration when multiple files are given.
+> المدة الإجمالية عندما يتم إعطاء ملفات متعددة.
 
 # DESCRIPTION
 

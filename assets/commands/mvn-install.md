@@ -39,7 +39,7 @@ Build project and install artifact to local Maven repository
 # PARAMETERS
 
 **-DskipTests**
-> Skip test execution but still compile tests.
+> تخطي تنفيذ الاختبار ولكن لا يزال تجميع الاختبارات.
 
 **-Dmaven.test.skip=true**
 > Skip test compilation and execution entirely.

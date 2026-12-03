@@ -56,7 +56,7 @@ _FILES_
 > CI mode. Suppresses the overall report and only reports metric violations.
 
 **--ignore-justifications-with-tickets**
-> Ignore any justifications in code that mention a ticket reference.
+> تجاهل أي مبررات في التعليمات البرمجية التي تذكر مرجع تذكرة.
 
 **--ignore-pragmas**
 > Disable special treatment of MISS_HIT pragmas (comments starting with `% mh:`).

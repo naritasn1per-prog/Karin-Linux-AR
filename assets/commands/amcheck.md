@@ -54,7 +54,7 @@ Verify Amanda backup configuration before a run
 > Send results via email to the address specified in amanda.conf
 
 **-M** _address_
-> Send results to the specified email address
+> إرسال النتائج إلى عنوان البريد الإلكتروني المحدد
 
 **-w**
 > Enable a more thorough tape check that overwrites the tape label

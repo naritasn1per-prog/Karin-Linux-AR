@@ -39,7 +39,7 @@ Interactive TeX Live Manager session
 > Leave the shell. EOF does the same.
 
 **restart**
-> Restart the shell with the original command line.
+> أعد تشغيل الصدفة مع سطر الأوامر الأصلي.
 
 **load** [_local_|_remote_]
 > Explicitly load the local or remote TLPDB.

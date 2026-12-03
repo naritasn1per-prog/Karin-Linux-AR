@@ -78,7 +78,7 @@ _INSTALLABLES_
 > Evaluate and print the result recursively.
 
 **:e** _expr_
-> Open a package or function in the editor.
+> افتح حزمة أو وظيفة في المحرر.
 
 **:t** _expr_
 > وصف نوع النتيجة.

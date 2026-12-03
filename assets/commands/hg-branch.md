@@ -42,7 +42,7 @@ manages named branches in Mercurial
 > Set branch name even if shadowing an existing branch.
 
 **-C**, **--clean**
-> Reset branch name to parent branch name.
+> إعادة تعيين اسم الفرع إلى اسم الفرع الأم.
 
 # DESCRIPTION
 

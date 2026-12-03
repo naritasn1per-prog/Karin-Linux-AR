@@ -121,7 +121,7 @@ pikman handles privilege escalation internally and must **not** be run with sudo
 > اعرض سجلات مدير الحزم
 
 **run**
-> Run a command inside a managed container
+> تشغيل أمر داخل حاوية مدارة
 
 **upgrades**
 > List the available upgrades on native and Flatpak targets (**--json** for JSON output)

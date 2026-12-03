@@ -16,7 +16,7 @@ PHAR Installation and Verification
 
 ```phive install --copy --target [/usr/local/bin] [phpunit]```
 
-**Show installed tools and available updates**
+**إظهار الأدوات المثبتة والتحديثات المتاحة**
 
 ```phive status```
 
@@ -46,7 +46,7 @@ PHAR Installation and Verification
 > Install a PHAR tool, optionally pinning to a version constraint (e.g. **@^9.5**).
 
 **update** [_TOOL_...]
-> Update one or more installed tools to their latest compatible versions.
+> قم بتحديث أداة واحدة أو أكثر من الأدوات المثبتة إلى أحدث إصداراتها المتوافقة.
 
 **remove** _TOOL_
 > Uninstall a tool and delete its PHAR.

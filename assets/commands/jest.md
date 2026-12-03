@@ -12,7 +12,7 @@ JavaScript testing framework with focus on simplicity
 
 ```npx jest [path/to/test.js]```
 
-**Run tests whose name matches a pattern**
+**اختبارات التشغيل التي يتطابق اسمها مع نمط**
 
 ```npx jest -t "[pattern]"```
 
@@ -96,7 +96,7 @@ The tool features snapshot testing, parallel execution in worker processes, and 
 > Stop after the first (or _n_) failing test suites.
 
 **--verbose**
-> Display individual test results with the test hierarchy.
+> عرض نتائج الاختبار الفردية مع التسلسل الهرمي للاختبار.
 
 **--silent**
 > Suppress console output from tests.
@@ -114,7 +114,7 @@ The tool features snapshot testing, parallel execution in worker processes, and 
 > Report handles that prevent Jest from exiting.
 
 **--passWithNoTests**
-> Exit successfully when no tests are found.
+> الخروج بنجاح عندما لا يتم العثور على اختبارات.
 
 **--shard** _n_/_total_
 > Run only one shard of the test suite.

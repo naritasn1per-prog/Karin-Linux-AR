@@ -74,7 +74,7 @@ Keep **full** logs and journals
 > Collect from a system mounted at this path.
 
 **--tmp-dir** _DIRECTORY_
-> Write the archive and temporary files here.
+> اكتب الأرشيف والملفات المؤقتة هنا.
 
 **--threads** _THREADS_
 > Worker threads. The default is **4**.

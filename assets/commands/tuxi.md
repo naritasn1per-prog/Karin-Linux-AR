@@ -24,7 +24,7 @@ Quick Google answers from the terminal
 
 ```tuxi -u [search_terms]```
 
-**Suppress suggestions and show results only**
+**قمع الاقتراحات وتظهر النتائج فقط**
 
 ```tuxi -q [search_terms]```
 

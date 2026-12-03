@@ -97,7 +97,7 @@ zero-configuration web application bundler
 > Path prefix for absolute URLs.
 
 **--no-cache**
-> Disable reading from the filesystem cache.
+> عطّل القراءة من ذاكرة التخزين المؤقت لنظام الملفات.
 
 **--cache-dir** _dir_
 > Set cache directory (default: .parcel-cache).

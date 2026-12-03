@@ -52,7 +52,7 @@ Debug bare-metal ARM firmware interactively.
 > Read symbols from the specified file.
 
 **--args**
-> Pass remaining arguments to the program.
+> تمرير الحجج المتبقية إلى البرنامج.
 
 # COMMON GDB COMMANDS
 

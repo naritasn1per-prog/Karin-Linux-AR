@@ -68,7 +68,7 @@ _COMMAND_
 > Manage local CLI configuration.
 
 **--context** _name_
-> Use a specific context instead of the active one.
+> استخدم سياقًا محددًا بدلاً من السياق النشط.
 
 **-o**, **--output** _format_
 > Output format: table, json, or yaml.

@@ -20,7 +20,7 @@ gcloud CLI configuration management
 
 ```gcloud config unset [compute/zone]```
 
-**List all properties in the active configuration**
+**قائمة بجميع الخصائص في التكوين النشط**
 
 ```gcloud config list```
 

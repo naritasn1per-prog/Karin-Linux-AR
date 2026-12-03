@@ -67,7 +67,7 @@ Show **disk usage** of a bucket
 > Copy, move or remove objects.
 
 **mirror**
-> Synchronize objects between directories and buckets.
+> مزامنة الكائنات بين الدلائل والدلاء.
 
 **cat** / **head** / **pipe**
 > Print object contents, or stream stdin to an object.
@@ -76,7 +76,7 @@ Show **disk usage** of a bucket
 > Search for objects.
 
 **diff**
-> List differences between two buckets or directories.
+> قائمة الاختلافات بين اثنين من الدلاء أو الدلائل.
 
 **du**
 > تلخيص استخدام القرص.

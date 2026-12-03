@@ -44,7 +44,7 @@ creates a new GitHub repository and adds it as a remote
 > Repository homepage URL.
 
 **-o**, **--browse**
-> Open the new repository in a web browser.
+> افتح المستودع الجديد في متصفح ويب.
 
 **-c**, **--copy**
 > Copy the new repository URL to the clipboard instead of printing.

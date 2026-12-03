@@ -45,7 +45,7 @@ creates a new Angular workspace and generates an initial application
 # PARAMETERS
 
 _NAME_
-> Name for the new workspace and initial project.
+> اسم لمساحة العمل الجديدة والمشروع الأولي.
 
 **--routing**
 > Enable routing in the initial application (default: true). Use **--no-routing** to disable.

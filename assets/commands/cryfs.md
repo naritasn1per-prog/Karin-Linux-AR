@@ -35,7 +35,7 @@ cryptographic filesystem for cloud storage
 # PARAMETERS
 
 _CIPHER_DIR_
-> Directory where encrypted data is stored.
+> دليل حيث يتم تخزين البيانات المشفرة.
 
 _MOUNT_POINT_
 > Directory where the decrypted filesystem is mounted.

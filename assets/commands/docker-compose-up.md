@@ -39,10 +39,10 @@ start compose services
 # PARAMETERS
 
 **-d**, **--detach**
-> Run containers in the background and print container names.
+> تشغيل الحاويات في الخلفية وطباعة أسماء الحاويات.
 
 **--build**
-> Build images before starting containers.
+> بناء الصور قبل بدء الحاويات.
 
 **--no-build**
 > Don't build images even if they are missing.

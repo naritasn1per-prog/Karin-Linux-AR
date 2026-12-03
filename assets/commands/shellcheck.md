@@ -69,7 +69,7 @@ Static analysis tool for shell scripts
 > Colorize output (auto, always, never).
 
 **--wiki-link-count** _n_
-> Include wiki links for first n warnings.
+> تضمين روابط ويكي للتحذيرات ن الأولى.
 
 # DESCRIPTION
 

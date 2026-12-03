@@ -52,7 +52,7 @@ Google Python code formatter
 > Recursively format files in directories
 
 **-p**, **--parallel**
-> Run formatting in parallel for multiple files
+> تشغيل التنسيق بالتوازي لملفات متعددة
 
 **-s**, **--style** _style_
 > Style: pep8, google, chromium, facebook, or path to config file

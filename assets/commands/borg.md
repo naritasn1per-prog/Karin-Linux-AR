@@ -67,7 +67,7 @@ The tool provides security, efficiency, and reliability for local and remote bac
 > Delete archive
 
 **prune**
-> Delete old archives by retention policy
+> حذف المحفوظات القديمة عن طريق سياسة الاحتفاظ
 
 **compact**
 > Free repository space freed by prune or delete (run after pruning)

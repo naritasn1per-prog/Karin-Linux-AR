@@ -64,10 +64,10 @@ Omit the **first boot report** and show only active devices
 > Display extended statistics
 
 **-k**
-> Display statistics in kilobytes per second
+> عرض الإحصاءات بالكيلوبايت في الثانية
 
 **-m**
-> Display statistics in megabytes per second
+> عرض الإحصاءات بالميغابايت في الثانية
 
 **-N**
 > Display registered device mapper names (LVM)

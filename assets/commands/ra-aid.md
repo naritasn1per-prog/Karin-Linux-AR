@@ -91,7 +91,7 @@ AI-powered autonomous development companion
 > Maximum recursion depth for agent operations (default: 100).
 
 **--show-cost**
-> Display cost information as the agent works.
+> عرض معلومات التكلفة كما يعمل الوكيل.
 
 **--track-cost**, **--no-track-cost**
 > Enable or disable tracking of token usage and costs (default: off).
@@ -112,7 +112,7 @@ AI-powered autonomous development companion
 > Directory for the project database and logs (default: `.ra-aid` in the working directory).
 
 **--wipe-project-memory**
-> Delete the project database before starting.
+> احذف قاعدة بيانات المشروع قبل البدء.
 
 **--log-mode** _console|file_
 > Show all logs on the console, or log to file with only warnings on the console (default: file).

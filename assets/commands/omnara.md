@@ -66,7 +66,7 @@ Hosted API requests go to `https://api.omnara.com/v1` and browser login uses `ht
 > Show or save defaults. **--org**, **--project**, **--api-url**, and **--issuer-url** write those keys. Changing **--org** clears the saved project. **config select** interactively chooses an organization and project (needs a terminal).
 
 **whoami**
-> Print the authenticated user and their organizations.
+> طباعة المستخدم المصادق عليه ومنظماته.
 
 **agents** (alias **agent**)
 > Launch and manage agents. Subcommands: **list**, **get** _agent-id_, **launch**, **update** _agent-id_, **cancel** _agent-id_, **archive** _agent-id_, **mcp-add** _agent-id_, **chat** [_agent-id_], **input** _agent-id_, **events**, **interactions**. **launch** takes **--file**, **--source**, **--config**, and/or **--profile**, plus **--name** and **--message**. **chat** needs an interactive terminal. **input** sends **--message** or **--content-blocks**; **--delivery-mode** is `queued` or `steering`. **events list** / **events stream** read the timeline; **stream** accepts **--after-sequence** and **--deltas**. **cancel** stops the current turn; **archive** retires the agent (no unarchive). Agent activity state is running, waiting on interaction, idle, or archived.

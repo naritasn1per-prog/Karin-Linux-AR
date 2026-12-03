@@ -24,7 +24,7 @@ command for Helix editor
 
 ```hx --tutor```
 
-**Split all given files into vertical windows**
+**تقسيم جميع الملفات المعطاة إلى نوافذ عمودية**
 
 ```hx --vsplit [file1] [file2]```
 

@@ -47,7 +47,7 @@ SFTP connection handler of FileZilla
 > Login with specified password (insecure).
 
 **-i** _keyfile_
-> Private key file for user authentication.
+> ملف المفتاح الخاص لمصادقة المستخدم.
 
 **-b** _file_
 > Use specified batch file.

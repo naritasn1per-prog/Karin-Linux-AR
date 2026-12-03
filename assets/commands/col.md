@@ -45,7 +45,7 @@ Originally designed for printing formatted text on line printers and simple term
 > Enable half-forward line feeds (normally deferred to the following line)
 
 **-h, --tabs**
-> Convert multiple spaces to tab characters
+> تحويل مسافات متعددة إلى أحرف علامة التبويب
 
 **-l, --lines NUM**
 > Set memory buffer to at least NUM lines (default: 128)
@@ -54,7 +54,7 @@ Originally designed for printing formatted text on line printers and simple term
 > Allow unrecognized control sequences to pass through unchanged
 
 **-x, --spaces**
-> Output multiple spaces instead of tabs
+> إخراج مسافات متعددة بدلاً من علامات التبويب
 
 **-H, --help**
 > Display help information and exit

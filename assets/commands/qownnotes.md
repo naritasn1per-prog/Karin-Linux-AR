@@ -45,7 +45,7 @@ Plain-text markdown note-taking with cloud sync
 > Run with a different context for settings and internal files. Useful for troubleshooting without losing current settings.
 
 **--clear-settings**
-> Clear all settings before starting the application.
+> مسح جميع الإعدادات قبل بدء التطبيق.
 
 **--dump-settings**
 > Print a dump of current settings and environment in GitHub Markdown format, then exit.

@@ -24,7 +24,7 @@ disassemble Java class files
 
 ```javap -cp [lib.jar] [com.example.ClassName]```
 
-**Show line number and local variable tables**
+**اعرض رقم السطر وجداول المتغيرات المحلية**
 
 ```javap -l [ClassName]```
 
@@ -64,7 +64,7 @@ _CLASS_
 > Show all classes and members including private.
 
 **-protected**
-> Show only protected and public classes and members.
+> إظهار الطبقات المحمية والعامة فقط والأعضاء.
 
 **-public**
 > Show only public classes and members.

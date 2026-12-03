@@ -89,7 +89,7 @@ The host directory is mounted at the same absolute path inside the sandbox. That
 > Run a command in a sandbox. The default working directory is the primary workspace. Detached exec is not supported.
 
 **stop** _sandbox_...
-> Stop one or more sandboxes without deleting them.
+> إيقاف واحد أو أكثر من صناديق الرمل دون حذفها.
 
 **rm** [**-f**] _sandbox_...
 > Remove one or more sandboxes. Prompts for confirmation. **--force** skips the prompt and allows removal while a session, SSH connection, or SFTP transfer is active.

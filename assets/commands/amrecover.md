@@ -67,7 +67,7 @@ extract
 > تغيير الدليل داخل النسخة الاحتياطية
 
 **ls**
-> List contents of current backup directory with dates
+> قائمة محتويات الحالي النسخ الاحتياطي الدليل مع التواريخ
 
 **add** _pattern_
 > Add files or directories to restore list (supports wildcards)

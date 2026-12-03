@@ -39,7 +39,7 @@ scans for security vulnerabilities
 # PARAMETERS
 
 **fix**
-> Automatically install compatible updates to fix vulnerabilities.
+> تثبيت التحديثات المتوافقة تلقائيا لإصلاح نقاط الضعف.
 
 **--force**
 > Force updates to latest version, even with breaking changes.

@@ -53,7 +53,7 @@ plain text accounting tool
 > Show transaction register with running total.
 
 **print**
-> Print journal entries in standard format.
+> طباعة إدخالات دفتر اليومية في شكل قياسي.
 
 **add**
 > Add a transaction interactively.

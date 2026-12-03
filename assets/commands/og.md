@@ -78,7 +78,7 @@ The binary is crate feature **tui** of the **open-geocode** package. From a clon
 > Delete leftovers of a stopped build and start over.
 
 **--download**
-> Download the extract again even when one is already on disk.
+> قم بتنزيل المستخلص مرة أخرى حتى عندما يكون واحد بالفعل على القرص.
 
 **--openaddresses**
 > Merge OpenAddresses points for the countries the Pack covers, skipping points OpenStreetMap already has. Needs an OpenAddresses API token in the environment variable **OA** **TOKEN** (those two words joined with an underscore). Data sets whose licence forbids commercial use, or forbids serving them at all, are left out.

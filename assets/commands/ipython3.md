@@ -47,7 +47,7 @@ enhanced interactive Python shell
 > ينفّذ الأمر.
 
 **--pdb**
-> Enable automatic debugger on exceptions.
+> تمكين مصحح الأخطاء التلقائي على الاستثناءات.
 
 **--matplotlib** _backend_
 > Configure matplotlib backend.

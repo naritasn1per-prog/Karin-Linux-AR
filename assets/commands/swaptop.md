@@ -8,7 +8,7 @@ Real-time swap usage monitor for the terminal
 
 ```swaptop```
 
-**Run with elevated permissions for full visibility**
+**تشغيل مع أذونات مرتفعة لرؤية كاملة**
 
 ```sudo -E swaptop```
 

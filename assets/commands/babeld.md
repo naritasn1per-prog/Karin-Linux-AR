@@ -36,7 +36,7 @@ The daemon implements the Babel routing protocol (RFC 8966) and is suitable for 
 > Configuration file (repeatable).
 
 **-C** _statement_
-> Provide configuration via command line.
+> توفير التكوين عبر سطر الأوامر.
 
 **-d** _level_
 > Debug level (0-3).
@@ -78,7 +78,7 @@ The daemon implements the Babel routing protocol (RFC 8966) and is suitable for 
 > Kernel routing table for route insertion.
 
 **-w**
-> Treat all interfaces as wireless by default.
+> تعامل مع جميع الواجهات على أنها لاسلكية افتراضيًا.
 
 **-s**
 > Disable split-horizon on wired interfaces.

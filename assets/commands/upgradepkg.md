@@ -44,7 +44,7 @@ Upgrade under another **root** directory
 > Install package if not already present
 
 **--reinstall**
-> Upgrade even if the exact same package is already installed
+> الترقية حتى لو تم تثبيت نفس الحزمة بالضبط بالفعل
 
 **--dry-run**
 > Report what would be installed or upgraded without making changes

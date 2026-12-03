@@ -4,7 +4,7 @@ Upload a package to the npm registry
 
 # TLDR
 
-**Publish the package in the current directory**
+**انشر الحزمة في المجلد الحالي**
 
 ```npm publish```
 

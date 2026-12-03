@@ -64,7 +64,7 @@ displays an income statement showing revenues and expenses for the report
 > Omit the final total row.
 
 **--sort-amount**
-> Sort by amount instead of account name.
+> رتّب حسب المبلغ بدلاً من اسم الحساب.
 
 **--output-format** _fmt_
 > Output format (txt, html, csv, tsv, json).

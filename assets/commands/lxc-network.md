@@ -95,7 +95,7 @@ Configuration keys such as **ipv4.address**, **ipv4.nat**, **ipv4.dhcp**, **ipv6
 > Remove a configuration key.
 
 **attach** _network_ _instance_ [_device_] [_interface_]
-> Attach a network interface to an instance.
+> إرفاق واجهة شبكة إلى مثيل.
 
 **detach** _network_ _instance_ [_device_]
 > Detach a network interface from an instance.

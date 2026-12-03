@@ -52,7 +52,7 @@ A nested X server that runs as a client window
 > Window name for the nested server.
 
 **-sss**
-> Enable separate screen saver for each screen.
+> تمكين شاشة منفصلة التوقف لكل شاشة.
 
 **-sync**
 > Synchronize window and graphics operations with the parent server. Useful for debugging but significantly slows performance.

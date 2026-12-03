@@ -4,7 +4,7 @@ Introduction to user commands (man page section 1)
 
 # TLDR
 
-**Read the introduction to user commands**
+**قراءة مقدمة لأوامر المستخدم**
 
 ```man intro```
 

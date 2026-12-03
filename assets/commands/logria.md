@@ -33,7 +33,7 @@ CLI tool for real-time log aggregation and analysis
 > Disable command history disk cache.
 
 **-m**, **--mindless**
-> Disable variable polling rate based on incoming message rate.
+> تعطيل معدل الاقتراع المتغير بناءً على معدل الرسائل الواردة.
 
 **-d**, **--docs**
 > Print documentation.

@@ -62,7 +62,7 @@ Copy-on-write Debian package builder
 > Package mirror URL.
 
 **--save-after-login**
-> Save changes made during login session.
+> احفظ التغييرات التي أجريت أثناء جلسة تسجيل الدخول.
 
 # DESCRIPTION
 

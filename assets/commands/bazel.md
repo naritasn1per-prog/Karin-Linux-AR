@@ -69,7 +69,7 @@ The tool is designed for monorepos and projects requiring strict dependency mana
 > Fetch external dependencies
 
 **coverage** _target_
-> Generate code coverage report for tests
+> توليد تقرير تغطية رمز للاختبارات
 
 **version**
 > Print Bazel version

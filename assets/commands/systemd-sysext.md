@@ -67,7 +67,7 @@ Manage system extension images
 > Do not pipe output into a pager.
 
 **--no-legend**
-> Do not print column headers and footer hints.
+> لا تطبع رؤوس الأعمدة وتلميحات التذييل.
 
 **--json=** _MODE_
 > Output as JSON (short, pretty, or off).

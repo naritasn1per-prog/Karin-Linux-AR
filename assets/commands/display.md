@@ -59,7 +59,7 @@ _FILE_
 > منع تعديلات الصورة.
 
 **-verbose**
-> Print detailed information about the image.
+> طباعة معلومات مفصلة عن الصورة.
 
 **-help**
 > يعرض معلومات المساعدة.

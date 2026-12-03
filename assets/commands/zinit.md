@@ -55,7 +55,7 @@ Fast Zsh plugin manager with Turbo mode
 > Set modifiers for the next zinit command (compile, wait, pick, etc.).
 
 **update** [_plugin_|_--all_]
-> Update specified plugin or all plugins.
+> حدّث المكوّن الإضافي المحدّد أو كل المكوّنات الإضافية.
 
 **delete** _plugin_
 > أزل ملحق.

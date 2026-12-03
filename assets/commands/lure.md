@@ -46,7 +46,7 @@ Community package manager for all Linux distros
 > Install a package from LURE repos. Packages not found in LURE are forwarded to the system package manager.
 
 **remove**, **rm**
-> Remove a package via the system package manager.
+> إزالة حزمة عبر مدير حزمة النظام.
 
 **upgrade**, **up**
 > Upgrade installed LURE packages using rpmvercmp version comparison.

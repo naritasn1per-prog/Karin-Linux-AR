@@ -71,7 +71,7 @@ Print a **full trace** when evaluation fails
 > Build configuration without activating
 
 **build-vm**
-> Build and open configuration in virtual machine
+> بناء وفتح التكوين في الجهاز الظاهري
 
 **dry-build**
 > Show what would be built

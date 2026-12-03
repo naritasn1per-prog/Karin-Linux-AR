@@ -60,7 +60,7 @@ _CONFIG-FILE_
 > إعادة البناء من الصفر.
 
 **--only-version** _VERSION_
-> Restrict build to the specified version only.
+> تقييد البناء إلى الإصدار المحدد فقط.
 
 **--no-progress**
 > عطّل شريط التقدّم.

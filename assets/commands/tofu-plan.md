@@ -45,7 +45,7 @@ Preview OpenTofu infrastructure changes
 > Update state without proposing changes.
 
 **-refresh=false**
-> Skip syncing state with remote objects.
+> تخطى حالة المزامنة مع الكائنات البعيدة.
 
 **-parallelism** _n_
 > Limit concurrent operations (default: 10).

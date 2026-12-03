@@ -73,7 +73,7 @@ It is organized in three tiers feeding the belief graph: deterministic logic for
 > Build communication profiles from sent messages, or show one person's patterns.
 
 **draft** [**--to** _name_] [**--context** _text_]
-> Generate a message in the learned voice.
+> توليد رسالة في الصوت المتعلم.
 
 **extract**
 > Extract beliefs from observations using an LLM.

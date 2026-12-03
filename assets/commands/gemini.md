@@ -124,7 +124,7 @@ _PROMPT_
 > Clear the screen and conversation context, starting a new session
 
 **/resume**
-> Browse and resume previous conversations
+> تصفح واستئناف المحادثات السابقة
 
 **/stats**
 > اعرض إحصائيات استخدام الجلسة

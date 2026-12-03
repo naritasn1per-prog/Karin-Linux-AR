@@ -61,7 +61,7 @@ simple, user-friendly text editor originally developed as the composer
 > Enable Goto command in file browser
 
 **-k**
-> Cut from cursor to end of line instead of whole line
+> قطع من المؤشر إلى نهاية السطر بدلا من خط كامل
 
 **-m**
 > Enable mouse support (in xterm)

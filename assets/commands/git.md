@@ -67,7 +67,7 @@ Distributed version control system for tracking code changes
 > List, create, or delete branches.
 
 **merge**
-> Join two or more development histories together.
+> انضم إلى تاريخين أو أكثر من تاريخ التنمية معًا.
 
 **rebase**
 > Reapply commits on top of another base tip.

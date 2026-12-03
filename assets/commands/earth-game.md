@@ -47,7 +47,7 @@ You maintain a character profile (values, strengths, purpose), quests with a sin
 # PARAMETERS
 
 **init**
-> Create local storage without overwriting an existing database
+> إنشاء تخزين محلي دون الكتابة فوق قاعدة بيانات موجودة
 
 **character** **show**|**edit**
 > View or edit personal profile fields

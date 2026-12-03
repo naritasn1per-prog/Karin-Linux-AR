@@ -48,7 +48,7 @@ Show **date format**
 # LOCALE CATEGORIES
 
 **LC_CTYPE**
-> Character classification and case conversion
+> تصنيف الأحرف وتحويل الحالة
 
 **LC_COLLATE**
 > String collation order

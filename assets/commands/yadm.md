@@ -74,7 +74,7 @@ Git-based dotfiles manager
 > تحميل التغييرات إلى مستودع بعيد
 
 **pull**
-> Download changes from remote repository
+> تنزيل التغييرات من المستودع البعيد
 
 **list** [**-a**]
 > List managed files (-a for all)

@@ -52,7 +52,7 @@ Stage changes in the working directory for next commit
 > Interactively choose hunks to stage from each file.
 
 **-i**, **--interactive**
-> Enter interactive mode for selecting files to stage.
+> أدخل الوضع التفاعلي لاختيار الملفات إلى المرحلة.
 
 **-f**, **--force**
 > Allow adding ignored files.

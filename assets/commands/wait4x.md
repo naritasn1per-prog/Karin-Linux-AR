@@ -16,7 +16,7 @@ Wait for services to become available
 
 ```wait4x tcp [127.0.0.1:5432] [127.0.0.1:6379] [127.0.0.1:27017]```
 
-**Wait for a service and then run a command**
+**انتظر خدمة ثم قم بتشغيل أمر**
 
 ```wait4x tcp [localhost:3306] -- [./start-app.sh]```
 

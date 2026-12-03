@@ -35,7 +35,7 @@ Display **help**
 # PARAMETERS
 
 **--section-list**
-> List all sections in the configuration file
+> قائمة بجميع الأقسام في ملف التكوين
 
 **--section** _name_
 > Query directives only from the specified section

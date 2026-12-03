@@ -46,7 +46,7 @@ _packages_
 > Install the project at _PATH_ in editable mode.
 
 **--force-reinstall**
-> Reinstall even when the package is already up to date.
+> إعادة تثبيت حتى عندما الحزمة بالفعل حتى الآن.
 
 **--no-cache-dir**
 > Do not use pip's download cache.

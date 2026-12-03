@@ -83,7 +83,7 @@ Manage Azure DevOps Git repositories and pull requests
 > Add, list, or remove pull request reviewers.
 
 **pr work-item**
-> Link or unlink work items to a pull request.
+> ربط أو فك ارتباط عناصر العمل إلى طلب سحب.
 
 **policy**
 > Manage branch policies (approver-count, build, comment-required, and more).

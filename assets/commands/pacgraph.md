@@ -46,7 +46,7 @@ Change the **background**
 > Produce SVG output only (no PNG)
 
 **-c**, **--console**
-> Print summary to console instead of generating graph
+> طباعة ملخص إلى وحدة التحكم بدلا من توليد الرسم البياني
 
 **-f**, **--file** _path_
 > Output filename (without extension)

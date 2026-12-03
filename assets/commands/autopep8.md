@@ -87,7 +87,7 @@ The tool integrates with editors and CI pipelines to enforce consistent Python s
 > Maximum number of additional formatting passes (default: infinite until no more changes).
 
 **--hang-closing**
-> Hang the closing bracket instead of matching indentation of the opening line.
+> شنق قوس الإغلاق بدلا من مطابقة المسافة البادئة من خط الافتتاح.
 
 **--exit-code**
 > Return exit code 2 when changes were made with `--diff` or `--in-place`.
@@ -96,7 +96,7 @@ The tool integrates with editors and CI pipelines to enforce consistent Python s
 > Specify a custom global configuration file for pycodestyle rules.
 
 **--ignore-local-config**
-> Skip reading local configuration files.
+> تخطي قراءة ملفات التكوين المحلية.
 
 **--version**
 > يعرض رقم الإصدار ثم ينهي التنفيذ.

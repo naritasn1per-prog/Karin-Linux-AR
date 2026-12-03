@@ -41,7 +41,7 @@ environment specification exporter
 > Only include packages explicitly requested, omitting transitive dependencies.
 
 **-c**, **--channel** _channel_
-> Additional channel to include in the export.
+> قناة إضافية لتضمينها في التصدير.
 
 **--override-channels**
 > Do not include channels from .condarc.

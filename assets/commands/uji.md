@@ -104,7 +104,7 @@ Print the **version**
 > Offer the model only these tools, separated by commas.
 
 **--append-prompt** _TEXT_
-> Add the text to the end of the system prompt.
+> إضافة النص إلى نهاية موجه النظام.
 
 **--title** _TEXT_
 > Title the session. The default is the first line of the prompt.

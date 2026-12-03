@@ -52,7 +52,7 @@ Show **media** names along with matching files
 > البحث وطباعة ملخصات حزمة.
 
 **--description**
-> Search and print package descriptions.
+> البحث وطباعة أوصاف الحزمة.
 
 **--provides**, **--requires**, **--recommends**, **--conflicts**, **--obsoletes**
 > Search and print the corresponding dependency tags.

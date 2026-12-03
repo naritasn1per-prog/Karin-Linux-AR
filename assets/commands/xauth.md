@@ -64,7 +64,7 @@ X11 authorization credential management
 > Extract entries in numeric format for non-binary transmission.
 
 **merge** _FILE_...
-> Read and merge authorization entries from files.
+> قراءة ودمج إدخالات التفويض من الملفات.
 
 **nmerge** _FILE_...
 > Merge entries in numeric format.

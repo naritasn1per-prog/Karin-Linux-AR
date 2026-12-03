@@ -212,7 +212,7 @@ With no command, **rdst** opens a numbered menu of these commands. **rdst** _COM
 
 **--stdin**
 
-> Read the statement from standard input.
+> قراءة البيان من المدخلات القياسية.
 
 **--hash** _HASH_, **--name** _NAME_
 

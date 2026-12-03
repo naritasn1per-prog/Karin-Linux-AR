@@ -54,7 +54,7 @@ Manage TigerGraph Cloud instances
 > ابدأ أو أوقف الحل.
 
 **solution terminate** _id_
-> Permanently delete a solution and its data.
+> حذف الحل وبياناته بشكل دائم.
 
 **backup create** _id_ / **backup list** _id_ / **backup restore** _id_
 > Manage solution backups.

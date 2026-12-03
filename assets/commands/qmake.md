@@ -90,7 +90,7 @@ Generate build files for Qt projects
 > Use an alternative **.qmake.cache** file or skip it entirely.
 
 **-nodepend**
-> Disable automatic dependency generation.
+> تعطيل توليد التبعية التلقائي.
 
 **-help**
 > Display help information (single-dash form is canonical).

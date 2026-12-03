@@ -83,7 +83,7 @@ _CONTEXT_
 > Attach a filesystem mount (e.g., **type=cache** or **type=secret**) to RUN commands.
 
 **--env** _KEY=VAL_
-> Set an environment variable on the resulting image.
+> تعيين متغير البيئة على الصورة الناتجة.
 
 **-m**, **--memory** _LIMIT_
 > Limit memory available to RUN containers during the build.

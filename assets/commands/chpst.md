@@ -50,7 +50,7 @@ Environment directories (used with **-e**) contain files named for environment v
 > Set UID and GID before running command.
 
 **-e** _directory_
-> Set environment variables from files in directory.
+> تعيين متغيرات البيئة من الملفات في الدليل.
 
 **-m** _bytes_
 > Limit data segment, stack, and locked memory.

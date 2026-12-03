@@ -49,7 +49,7 @@ package manager for Kubernetes
 > Upgrade a release to a new chart version or values.
 
 **uninstall** _release_
-> Uninstall a release and its resources.
+> إلغاء تثبيت الإفراج ومواردها.
 
 **list**
 > List deployed releases.
@@ -79,7 +79,7 @@ package manager for Kubernetes
 > Specify values file for chart configuration.
 
 **--set** _key=value_
-> Set individual values on the command line.
+> تعيين القيم الفردية على سطر الأوامر.
 
 **--dry-run**
 > Simulate an install/upgrade without applying changes.

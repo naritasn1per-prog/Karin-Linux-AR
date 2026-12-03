@@ -64,7 +64,7 @@ Restart a stream with a **preferred leader** node
 > Restart a stream including all of its replicas. Accepts **--preferred-leader-node** to place the leader on a specific node.
 
 **list_stream_connections** [_connectioninfoitem_...]
-> Return stream protocol connection statistics.
+> إحصائيات اتصال بروتوكول تيار العودة.
 
 **list_stream_consumers** [**-p** _vhost_] [_consumerinfoitem_...]
 > Return consumers attached to a stream.

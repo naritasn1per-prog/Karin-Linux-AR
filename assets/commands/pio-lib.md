@@ -62,7 +62,7 @@ manages PlatformIO libraries (deprecated, use pio pkg)
 > Show library statistics.
 
 **-d**, **--storage-dir** _dir_
-> Manage custom library storage directory.
+> إدارة دليل تخزين مكتبة مخصصة.
 
 **-g**, **--global**
 > Work with global PlatformIO library storage.

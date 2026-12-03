@@ -63,10 +63,10 @@ Most modules follow the same shape: **-c/--check** reports problems without touc
 > Regenerate the Packages index for a binary package host
 
 **world**
-> Check and fix the world file for invalid entries
+> تحقق من ملف العالم وإصلاحه لإدخالات غير صالحة
 
 **-c, --check**
-> Report problems without changing anything
+> الإبلاغ عن المشاكل دون تغيير أي شيء
 
 **-C, --clean**
 > Clean old entries (logs module)

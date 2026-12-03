@@ -39,7 +39,7 @@ Changelogs are maintained by package maintainers and provide insight into what h
 > Show last n entries
 
 **--upgrades**
-> Show only new entries for available upgrades
+> اعرض الإدخالات الجديدة فقط للترقيات المتاحة
 
 **--help-cmd**
 > يعرض المساعدة

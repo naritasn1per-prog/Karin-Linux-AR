@@ -35,7 +35,7 @@ Open in a **new window**
 # PARAMETERS
 
 **--new-window**
-> Open a new window instead of using existing instance
+> افتح نافذة جديدة بدلاً من استخدام مثيل موجود
 
 **--select**
 > Select specified file or directory in parent folder

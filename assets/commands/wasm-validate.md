@@ -92,7 +92,7 @@ Validate WebAssembly binary files
 > Disable reference types (externref).
 
 **--no-debug-names**
-> Ignore debug names in the binary file.
+> تجاهل أسماء التصحيح في الملف الثنائي.
 
 **--ignore-custom-section-errors**
 > تجاهل الأخطاء في الأقسام المخصصة.

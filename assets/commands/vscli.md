@@ -38,7 +38,7 @@ CLI/TUI for launching VS Code dev containers
 > Open a project in VS Code. Auto-detects dev container configuration. Defaults to current directory.
 
 **recent**
-> Open an interactive list of recently used workspaces.
+> افتح قائمة تفاعلية بمساحات العمل المستخدمة مؤخرًا.
 
 # PARAMETERS
 

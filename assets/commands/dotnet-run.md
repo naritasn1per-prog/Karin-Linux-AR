@@ -67,7 +67,7 @@ build and execute .NET projects
 # CONFIGURATION
 
 **Properties/launchSettings.json**
-> Configures launch profiles with environment variables and application arguments.
+> يهيئ ملفات تعريف الإطلاق مع متغيرات البيئة وحجج التطبيق.
 
 # DESCRIPTION
 

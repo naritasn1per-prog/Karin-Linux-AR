@@ -46,7 +46,7 @@ Terminal client for Simplenote
 > Do not perform a server sync on startup.
 
 **-r**, **--regex**
-> Treat search string as a regular expression.
+> تعامل مع سلسلة البحث كتعبير عادي.
 
 **-k** _KEY_, **--key** _KEY_
 > Specify note key for commands that operate on a single note.

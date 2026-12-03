@@ -40,13 +40,13 @@ During packaging, the Cargo.toml manifest is normalized: workspace inheritance i
 > List files that would be included
 
 **--no-verify**
-> Skip extraction and build verification
+> تخطي استخراج وبناء التحقق
 
 **--allow-dirty**
 > Allow uncommitted VCS changes
 
 **--no-metadata**
-> Ignore warnings about missing metadata
+> تجاهل التحذيرات حول البيانات الوصفية المفقودة
 
 **--exclude-lockfile**
 > Don't include Cargo.lock

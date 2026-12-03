@@ -24,7 +24,7 @@ converts Markdown documents to PDF
 
 ```markdown2pdf -u [https://example.com/readme.md] -o [output.pdf]```
 
-**Preview the effective configuration without rendering**
+**معاينة التكوين الفعال دون تقديم**
 
 ```markdown2pdf -p [input.md] --dry-run```
 
@@ -62,7 +62,7 @@ converts Markdown documents to PDF
 > Show what would be rendered without writing a PDF.
 
 **--print-effective-config**
-> Print the merged configuration and exit.
+> اطبع التشكيل المدمج و اخرج.
 
 **--verbose**
 > يفعّل المخرجات المفصّلة.

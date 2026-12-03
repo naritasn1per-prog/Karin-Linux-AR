@@ -12,11 +12,11 @@ Create a new PostgreSQL database
 
 ```createdb [dbname]```
 
-**Create a database with a specific owner**
+**إنشاء قاعدة بيانات مع مالك معين**
 
 ```createdb -O [owner] [dbname]```
 
-**Create a database with a specific encoding**
+**إنشاء قاعدة بيانات مع ترميز معين**
 
 ```createdb -E [UTF8] [dbname]```
 

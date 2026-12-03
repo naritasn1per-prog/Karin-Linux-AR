@@ -38,7 +38,7 @@ mail header extraction and manipulation tool
 > Extract specific header.
 
 **-X** _header_
-> Extract header with continuation lines.
+> استخراج رأس مع خطوط استمرار.
 
 **-a** _header_
 > Add header if not present.

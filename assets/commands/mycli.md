@@ -76,7 +76,7 @@ _DATABASE_
 > Output results in table format (batch mode).
 
 **--auto-vertical-output**
-> Automatically switch to vertical output when result is wider than terminal.
+> التبديل تلقائيا إلى الإخراج الرأسي عندما تكون النتيجة أوسع من المحطة.
 
 **-d** _DSN_
 > Use DSN configured in the [alias_dsn] section of myclirc file.

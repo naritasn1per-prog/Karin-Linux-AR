@@ -38,7 +38,7 @@ Modern watch command with time machine feature
 > Precise timing mode
 
 **-s**, **--skip-empty-diffs**
-> Skip updates when output has not changed
+> تخطي التحديثات عندما لم يتغير الإخراج
 
 # DESCRIPTION
 

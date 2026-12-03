@@ -67,7 +67,7 @@ unzip is part of the InfoZip project and is the standard ZIP extraction tool on 
 > Extract to specified directory.
 
 **-o**
-> Overwrite existing files without prompt.
+> الكتابة فوق الملفات الموجودة دون موجه.
 
 **-n**
 > Never overwrite existing files.

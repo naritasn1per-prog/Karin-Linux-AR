@@ -23,7 +23,7 @@ Remove shell command aliases
 # PARAMETERS
 
 **-a**
-> Remove all alias definitions from the current shell execution environment.
+> إزالة جميع التعاريف الاسم المستعار من بيئة تنفيذ شل الحالية.
 
 _name_
 > One or more alias names to remove.

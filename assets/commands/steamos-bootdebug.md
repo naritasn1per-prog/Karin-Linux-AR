@@ -79,7 +79,7 @@ Configure SteamOS chainloader and kernel boot debugging
 > Enable kernel debug for **only the next boot**, then automatically revert.
 
 **kernel-quiet** [_image_]
-> Restore the standard silent kernel boot.
+> استعادة التمهيد نواة صامتة القياسية.
 
 **-h**, **--help**, **help**
 > يعرض معلومات الاستخدام.

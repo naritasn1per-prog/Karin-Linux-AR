@@ -43,7 +43,7 @@ Gleam programming language compiler and build tool
 # PARAMETERS
 
 **new** _NAME_
-> Create a new project with standard directory structure.
+> إنشاء مشروع جديد مع هيكل الدليل القياسي.
 
 **build**
 > Compile the project and its dependencies.

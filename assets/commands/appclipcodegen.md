@@ -38,7 +38,7 @@ Generate and validate Apple App Clip Codes
 > Generate an App Clip Code SVG file
 
 **suggest**
-> Validate color combinations and get suggestions
+> التحقق من صحة تركيبات الألوان والحصول على اقتراحات
 
 **templates**
 > List the default color pairs with their index and hex values

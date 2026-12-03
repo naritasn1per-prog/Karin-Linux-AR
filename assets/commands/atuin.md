@@ -79,10 +79,10 @@ It records additional context like exit status, duration, working directory, and
 > Output shell setup code for bash, zsh, fish, or nu.
 
 **doctor**
-> Run diagnostics to check for common issues with the installation.
+> تشغيل التشخيص للتحقق من القضايا المشتركة مع التثبيت.
 
 **info**
-> Display system and configuration information.
+> نظام العرض ومعلومات التكوين.
 
 **dotfiles**
 > Manage and sync shell aliases and environment variables.

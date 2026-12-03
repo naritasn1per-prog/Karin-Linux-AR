@@ -62,7 +62,7 @@ _target_
 > Screenshot the login prompt if Network Level Authentication is disabled.
 
 **--screenshot**
-> Take a screenshot after a successful login.
+> التقط لقطة شاشة بعد تسجيل دخول ناجح.
 
 **--screentime** _seconds_
 > Time to wait for the desktop image (default 5).

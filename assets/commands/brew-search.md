@@ -51,7 +51,7 @@ Without arguments, it lists all locally available formulae.
 > Search only casks (GUI applications)
 
 **--desc**
-> Include package descriptions in search
+> تضمين أوصاف الحزمة في البحث
 
 **--json**
 > يطبع النتائج بتنسيق JSON

@@ -4,7 +4,7 @@ Install Python CLI apps in isolated environments
 
 # TLDR
 
-**Install application in isolated environment**
+**تثبيت التطبيق في بيئة معزولة**
 
 ```pipx install [httpie]```
 
@@ -43,7 +43,7 @@ Install Python CLI apps in isolated environments
 # PARAMETERS
 
 **install** _PACKAGE_
-> Install package in isolated environment.
+> تثبيت حزمة في بيئة معزولة.
 
 **run** _PACKAGE_ [_args_]
 > Run app in temporary environment.

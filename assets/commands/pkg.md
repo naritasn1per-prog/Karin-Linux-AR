@@ -56,7 +56,7 @@ FreeBSD binary package manager
 > تحديث كتالوج المستودع البعيد.
 
 **upgrade**
-> Upgrade installed packages to latest available versions.
+> ترقية الحزم المثبتة إلى أحدث الإصدارات المتاحة.
 
 **delete** _PACKAGE_
 > يزيل حزمة.
@@ -68,7 +68,7 @@ FreeBSD binary package manager
 > Audit installed packages for known security vulnerabilities. -F fetches the latest database.
 
 **lock** _PACKAGE_
-> Lock a package to prevent modification or deletion.
+> قفل حزمة لمنع التعديل أو الحذف.
 
 **unlock** _PACKAGE_
 > Unlock a previously locked package.

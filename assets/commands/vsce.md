@@ -91,7 +91,7 @@ VS Code extension manager CLI
 > Force use of npm or Yarn for dependency installation.
 
 **--skip-duplicate**
-> Skip publishing when the same version already exists.
+> تخطي النشر عندما يكون نفس الإصدار موجودًا بالفعل.
 
 # DESCRIPTION
 

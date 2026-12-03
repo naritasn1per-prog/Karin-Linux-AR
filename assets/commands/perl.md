@@ -94,7 +94,7 @@ _PROGRAM_
 > تشغيل البرنامج تحت مصحح الأخطاء.
 
 **-v**
-> Print version and configuration summary.
+> طباعة الإصدار وملخص التكوين.
 
 # DESCRIPTION
 

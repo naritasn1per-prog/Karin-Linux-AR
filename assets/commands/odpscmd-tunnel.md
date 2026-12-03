@@ -65,7 +65,7 @@ Bulk data transfer for MaxCompute tables
 > تضمين صف ترويسة في الإخراج.
 
 **-limit** _NUM_
-> Limit the number of records to download.
+> الحد من عدد السجلات للتحميل.
 
 **-dbr** _BOOL_
 > Discard bad records instead of failing.

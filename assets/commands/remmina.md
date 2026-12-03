@@ -34,7 +34,7 @@ Remote desktop client application
 > Connect to a desktop described in a file or a supported URI (RDP, VNC, SSH, SPICE).
 
 **-e**, **--edit** _file_
-> Open and edit a connection profile file.
+> افتح ملف ملف تعريف الاتصال وحرره.
 
 **-n**, **--new**
 > Create a new connection profile.

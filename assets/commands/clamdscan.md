@@ -65,7 +65,7 @@ clamdscan requires a running clamd daemon and inherits most scan settings from t
 > نسخ الملفات المصابة إلى الدليل
 
 **-m**, **--multiscan**
-> Parallel scanning using multiple threads
+> المسح المتوازي باستخدام خيوط متعددة
 
 **-i**, **--infected**
 > Only print infected files

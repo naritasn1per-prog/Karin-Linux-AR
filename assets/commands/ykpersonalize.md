@@ -28,7 +28,7 @@ Configure YubiKey authentication slots
 
 ```ykpersonalize -1 -a[hex_key]```
 
-**Set access code to protect configuration**
+**تعيين رمز الوصول لحماية التكوين**
 
 ```ykpersonalize -oaccess=[hex_code]```
 

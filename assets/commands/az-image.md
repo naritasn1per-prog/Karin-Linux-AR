@@ -38,7 +38,7 @@ Manage custom virtual machine images in Azure
 > Copy a managed image to other regions (requires extension).
 
 **create**
-> Create a custom virtual machine image from managed disks or snapshots.
+> إنشاء صورة آلة افتراضية مخصصة من الأقراص المدارة أو لقطات.
 
 **delete**
 > احذف صورة.

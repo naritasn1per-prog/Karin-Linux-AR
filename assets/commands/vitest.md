@@ -121,7 +121,7 @@ Vite-native JavaScript testing framework
 > Worker pool, such as forks or threads (default: forks).
 
 **--maxWorkers** _n_
-> Maximum number or percentage of workers.
+> الحد الأقصى لعدد أو نسبة العمال.
 
 **--retry** _times_
 > Retry failing tests (default: 0).

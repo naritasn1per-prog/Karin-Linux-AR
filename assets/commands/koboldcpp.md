@@ -77,7 +77,7 @@ Local AI text generation server and inference engine
 > Run performance benchmarking mode
 
 **--flashattention**
-> Enable flash attention for improved performance
+> تمكين الانتباه فلاش لتحسين الأداء
 
 **--smartcontext**
 > Enable smart context handling to reduce reprocessing

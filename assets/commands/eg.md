@@ -31,7 +31,7 @@ Command-line tool for useful command examples
 # PARAMETERS
 
 **--list**
-> List all available commands with examples.
+> قائمة بجميع الأوامر المتاحة مع أمثلة.
 
 **--color**
 > Colorize output.

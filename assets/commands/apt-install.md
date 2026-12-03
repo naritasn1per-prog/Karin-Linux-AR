@@ -57,7 +57,7 @@ If the specified package is already installed, the command will upgrade it to th
 > لا تقم بتثبيت الحزم الموصى بها
 
 **-d, --download-only**
-> Download packages but do not install them
+> تحميل حزم ولكن لا تثبيتها
 
 **-f, --fix-broken**
 > Attempt to correct a system with broken dependencies

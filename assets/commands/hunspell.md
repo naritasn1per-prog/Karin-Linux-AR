@@ -52,7 +52,7 @@ _FILES_
 > Print only correct words or lines.
 
 **-L**
-> Print lines containing misspelled words.
+> خطوط الطباعة التي تحتوي على كلمات مكتوبة خطأ.
 
 **-H**
 > Input is HTML/SGML.

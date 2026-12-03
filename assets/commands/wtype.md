@@ -54,7 +54,7 @@ Read from **stdin**
 > Release a named key
 
 **-d** _MS_
-> Delay between keystrokes in milliseconds
+> التأخير بين ضربات المفاتيح في ميلي ثانية
 
 **-s** _MS_
 > Sleep before next option (for complex sequences)

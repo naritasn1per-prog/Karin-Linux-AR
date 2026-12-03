@@ -8,7 +8,7 @@ generates man pages from program --help and --version output
 
 ```help2man [program] > [program.1]```
 
-**Generate with a specific man page section number**
+**توليد مع رجل محدد رقم قسم الصفحة**
 
 ```help2man -s [1] [program] > [program.1]```
 

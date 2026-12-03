@@ -8,7 +8,7 @@ View compressed files with less pager
 
 ```zless [file.gz]```
 
-**View multiple compressed files sequentially**
+**عرض ملفات مضغوطة متعددة بالتتابع**
 
 ```zless [file1.gz] [file2.gz]```
 

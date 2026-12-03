@@ -57,7 +57,7 @@ open-source voxel game engine and sandbox game similar to Minecraft
 > Run as a dedicated server (headless).
 
 **--map-dir** _path_
-> World map directory when running as server.
+> دليل خريطة العالم عند تشغيل كخادم.
 
 **--logfile** _file_
 > Log to file (in addition to console).

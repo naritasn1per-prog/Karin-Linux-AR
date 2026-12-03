@@ -73,7 +73,7 @@ Ruby on Rails web application framework CLI
 > Create database, load schema, and seed data
 
 **db:prepare**
-> Create and migrate the database if needed
+> إنشاء وترحيل قاعدة البيانات إذا لزم الأمر
 
 **db:rollback**
 > Revert the most recent migration

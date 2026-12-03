@@ -56,7 +56,7 @@ Display **statistics** after building the database
 > Make LANG the default source language
 
 **-p**, **--prune** _NAMES_
-> Exclude the named files and directories
+> استبعاد الملفات والدلائل المسماة
 
 **--files0-from** _FILE_
 > Tokenize only the files named in FILE, NUL-terminated

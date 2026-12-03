@@ -135,7 +135,7 @@ The project is experimental. The license is Apache 2.0.
 > عمليات الكتابة كتلة.
 
 **--search**
-> Enable the web search tool for this session.
+> تمكين أداة البحث على شبكة الإنترنت لهذه الجلسة.
 
 **--provider-idle-timeout** _MS_
 > Idle timeout, in milliseconds, while waiting for provider stream events. A positive integer up to 2147483647, or **disabled** / **off**. Tool runs and confirmation prompts do not count.

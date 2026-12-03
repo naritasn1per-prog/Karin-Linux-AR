@@ -12,7 +12,7 @@ Execute Git commands across multiple repositories
 
 ```git bulk --addworkspace [name] [path]```
 
-**Add the current directory as a workspace**
+**إضافة المجلد الحالي كمساحة عمل**
 
 ```git bulk --addcurrent [name]```
 
@@ -47,16 +47,16 @@ Execute Git commands across multiple repositories
 > Register a workspace with a logical name and root directory path. All repositories under the root directory are included. Optionally use **--from** _url-or-file_ to clone repositories directly into the workspace.
 
 **--removeworkspace** _name_
-> Remove the registered workspace with the given name.
+> إزالة مساحة العمل المسجلة مع الاسم المعطى.
 
 **--addcurrent** _name_
-> Add the current directory as a workspace.
+> إضافة المجلد الحالي كمساحة عمل.
 
 **--purge**
 > Remove all defined repository locations.
 
 **--listall**
-> List all registered workspaces and their paths.
+> قائمة جميع مساحات العمل المسجلة ومساراتها.
 
 # DESCRIPTION
 

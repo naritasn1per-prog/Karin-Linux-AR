@@ -72,7 +72,7 @@ Google memory and hardware stress tester
 > Use warm copy (memory copy with cache warming).
 
 **-A**
-> Run in degraded mode on incompatible systems.
+> تشغيل في وضع المتدهورة على أنظمة غير متوافقة.
 
 # DESCRIPTION
 

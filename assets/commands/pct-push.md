@@ -29,7 +29,7 @@ Push with **executable permissions**
 > المسار إلى ملف محلي على المضيف
 
 **destination**
-> Destination path inside the container to write to
+> مسار الوجهة داخل الحاوية للكتابة إلى
 
 **--user** _name|id_
 > Owner user name or id. When using a name, it must exist inside the container

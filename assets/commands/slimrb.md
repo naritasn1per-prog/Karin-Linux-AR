@@ -43,7 +43,7 @@ Compile Slim templates to HTML
 # PARAMETERS
 
 **-s**, **--stdin**
-> Read input from standard input instead of a file.
+> قراءة المدخلات من المدخلات القياسية بدلا من ملف.
 
 **-c**, **--compile**
 > Compile only, printing Ruby code without running it.

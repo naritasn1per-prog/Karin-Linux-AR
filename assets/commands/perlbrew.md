@@ -82,7 +82,7 @@ manages multiple Perl installations in user space
 > Install cpanminus.
 
 **install-multiple**
-> Install multiple versions and flavors.
+> تثبيت إصدارات ونكهات متعددة.
 
 **self-upgrade**
 > Upgrade perlbrew itself.

@@ -43,7 +43,7 @@ By default the command prompts for confirmation before deleting. Use **/f** to s
 > Delete the key's default (unnamed) value.
 
 **/va**
-> Delete all values under the key while leaving the key and its subkeys intact.
+> احذف كل القيم الموجودة تحت المفتاح مع ترك المفتاح ومفاتيحه الفرعية سليمة.
 
 **/f**
 > Force the deletion without a confirmation prompt.

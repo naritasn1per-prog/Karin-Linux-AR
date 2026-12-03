@@ -16,7 +16,7 @@ JavaScript task runner for automating development workflows
 
 ```gulp --tasks```
 
-**Run multiple tasks in series instead of parallel**
+**تشغيل مهام متعددة في سلسلة بدلا من موازية**
 
 ```gulp [task1] [task2] --series```
 

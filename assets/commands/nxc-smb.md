@@ -86,7 +86,7 @@ performs SMB protocol operations for security testing
 > List users currently logged on to the target.
 
 **--pass-pol**
-> Retrieve the effective password policy.
+> استرجاع سياسة كلمة المرور الفعالة.
 
 **--sam**
 > Dump the local SAM hash database (requires admin).

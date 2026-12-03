@@ -84,7 +84,7 @@ Command-line client for Atlassian Jira
 > List project versions (releases).
 
 **me**
-> Show the currently authenticated user.
+> اعرض المستخدم المصادق عليه حاليا.
 
 **open**
 > Open an issue in the default web browser.

@@ -53,7 +53,7 @@ Use **custom tuning** file for camera sensor
 > Set the preview window dimensions
 
 **--hflip**, **--vflip**
-> Flip the image horizontally or vertically
+> قلب الصورة أفقيا أو عموديا
 
 **--rotation** _0|180_
 > تدوير الصورة

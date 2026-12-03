@@ -73,7 +73,7 @@ Syntax-aware prose linter
 > Report paths relative to the current directory.
 
 **--sort**
-> Sort output by file path and line number.
+> فرز الإخراج حسب مسار الملف ورقم السطر.
 
 **--ignore-syntax**
 > Treat all input as plain text (skip syntax-aware parsing).
@@ -87,7 +87,7 @@ Syntax-aware prose linter
 # SUBCOMMANDS
 
 **sync**
-> Download and install packages declared in the configuration.
+> تنزيل الحزم المعلنة في التكوين وتثبيتها.
 
 **ls-config**
 > Print the active configuration as JSON.
@@ -99,7 +99,7 @@ Syntax-aware prose linter
 > Print readability and other metrics for the given file.
 
 **ls-vars**
-> Print the supported environment variables.
+> طباعة متغيرات البيئة المدعومة.
 
 # DESCRIPTION
 

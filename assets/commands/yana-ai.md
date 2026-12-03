@@ -77,7 +77,7 @@ Yana Studio, Yana Desktop, and Yana Web are separate GUI apps. This command is t
 > Interactive wizard (engine, profile, guards). The canonical implementation is Python; **yana-rt init** is a simpler flag-driven alternative
 
 **verify** [_target_]
-> Check that safety hooks are wired and active
+> تحقق من أن خطافات السلامة سلكية ونشطة
 
 **chat** [**--provider** _p_] [**--model** _name_] [**--system** _text_] [**--resume** _id_] [**--verbose**] [**--no-sandbox**]
 > Interactive REPL through **yana-rt**. With no **--provider**, uses `ANTHROPIC_API_KEY`, else `OPENAI_API_KEY`, else local Ollama. A missing cloud key exits; it does not silently switch providers. **run_command** still needs interactive approval

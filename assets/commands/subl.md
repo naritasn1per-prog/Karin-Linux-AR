@@ -47,7 +47,7 @@ Sublime Text command-line launcher
 # PARAMETERS
 
 **-n**, **--new-window**
-> Open a new window instead of reusing an existing instance.
+> افتح نافذة جديدة بدلاً من إعادة استخدام مثيل موجود.
 
 **-a**, **--add**
 > Add folders to the current window instead of opening a new window.
@@ -56,7 +56,7 @@ Sublime Text command-line launcher
 > Wait for the files to be closed before returning. Useful for version control editors.
 
 **-b**, **--background**
-> Open files without activating the application window.
+> فتح الملفات دون تفعيل نافذة التطبيق.
 
 **--project** _project_
 > Load a specific .sublime-project or .sublime-workspace file.

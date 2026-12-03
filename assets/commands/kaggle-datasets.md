@@ -64,7 +64,7 @@ Upload a **new version**
 > Download metadata to **dataset-metadata.json**, or push local edits with **--update**.
 
 **status** _DATASET_
-> Show the processing status of a dataset.
+> اعرض حالة معالجة مجموعة البيانات.
 
 **delete** _DATASET_
 > Delete a dataset.

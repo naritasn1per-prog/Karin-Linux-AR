@@ -27,13 +27,13 @@ Trash CLI tool written in Go
 # PARAMETERS
 
 _FILES_
-> Files or directories to move to trash.
+> الملفات أو الدلائل للانتقال إلى سلة المهملات.
 
 **-r**, **--restore**
 > Interactively select and restore files from trash.
 
 **-l**, **--list**
-> List all files currently in the trash.
+> قائمة كل الملفات الموجودة حاليا في سلة المهملات.
 
 **--empty**
 > Permanently delete all files in the trash.

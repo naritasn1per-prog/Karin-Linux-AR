@@ -47,7 +47,7 @@ The tool provides similar interface to md5sum and sha256sum but with much better
 > Keyed hashing mode; reads a 32-byte key from stdin.
 
 **--derive-key** _context_
-> Key derivation mode using the given context string.
+> نمط اشتقاق المفتاح باستخدام سلسلة السياق المعطاة.
 
 **-l**, **--length** _bytes_
 > Output length in bytes before hex encoding (default: 32).

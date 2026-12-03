@@ -73,7 +73,7 @@ The tool communicates with the ASU server to request a build matching the device
 > Display the JSON blob for the ASU build request.
 
 **dump**
-> Collect all resources and dump internal data structures.
+> جمع جميع الموارد و تفريغ هياكل البيانات الداخلية.
 
 # PARAMETERS
 

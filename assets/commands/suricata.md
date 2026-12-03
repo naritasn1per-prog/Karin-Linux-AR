@@ -76,7 +76,7 @@ Network intrusion detection and prevention engine
 > يعرض معلومات الإصدار.
 
 **--user** _user_
-> Run as specified user after initialization.
+> تشغيل كمستخدم محدد بعد التهيئة.
 
 **--group** _group_
 > Run as specified group after initialization.

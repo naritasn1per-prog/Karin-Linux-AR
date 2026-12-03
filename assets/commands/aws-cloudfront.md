@@ -55,7 +55,7 @@ Manage content delivery network distributions and caching.
 > Create a new CloudFront distribution
 
 **get-distribution**
-> Get distribution configuration and status
+> احصل على تكوين التوزيع والحالة
 
 **list-distributions**
 > List all distributions in the account

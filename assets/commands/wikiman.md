@@ -66,7 +66,7 @@ Offline documentation search engine
 > اعرض عمود المصدر في النتائج.
 
 **-R**
-> Print raw output without interactive selection.
+> طباعة الإخراج الخام دون اختيار تفاعلي.
 
 **-S**
 > List available sources and exit.

@@ -70,7 +70,7 @@ Written in Rust, bitchat-tui runs on Linux, macOS, and Windows.
 > Show connection information and current status.
 
 **/clear**
-> Clear all messages from the current conversation view.
+> امسح كل الرسائل من طريقة عرض المحادثة الحالية.
 
 **/exit**
 > Quit the application.
@@ -82,7 +82,7 @@ Written in Rust, bitchat-tui runs on Linux, macOS, and Windows.
 > Start a direct message with a user, optionally sending an initial message.
 
 **/reply**
-> Quick reply to the last person who sent you a private message.
+> الرد السريع على آخر شخص أرسل لك رسالة خاصة.
 
 **/j** **#**_channel_ [_password_]
 > Join a channel, optionally with a password.
@@ -97,7 +97,7 @@ Written in Rust, bitchat-tui runs on Linux, macOS, and Windows.
 > Transfer channel ownership (owner only).
 
 **/channels**
-> List all channels you have discovered or joined.
+> قم بإدراج جميع القنوات التي اكتشفتها أو انضممت إليها.
 
 **/online**, **/w**
 > List visible network users.

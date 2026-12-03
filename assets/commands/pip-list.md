@@ -66,7 +66,7 @@ List installed Python packages with versions
 > Restrict to packages in specified installation path.
 
 **--exclude-editable**
-> Exclude editable packages from output.
+> استبعاد الحزم القابلة للتحرير من الإخراج.
 
 **--include-editable**
 > تضمين حزم قابلة للتحرير في الإخراج.

@@ -94,7 +94,7 @@ Written in C++, auracle focuses on AUR queries rather than full package manageme
 > Sort search and info results descending by key
 
 **--literal**
-> Treat search terms as literal strings rather than regular expressions
+> تعامل مع مصطلحات البحث كسلاسل حرفية بدلاً من التعبيرات العادية
 
 **-r**, **--recurse**
 > Recursively follow and process dependencies (used with `clone` and `update`)

@@ -50,7 +50,7 @@ Use **-i** to inspect available qualities and stream ids, then **-f** to pick on
 
 **-p**
 
-> Download a playlist instead of a single item.
+> قم بتنزيل قائمة تشغيل بدلاً من عنصر واحد.
 
 **-n** *int*
 

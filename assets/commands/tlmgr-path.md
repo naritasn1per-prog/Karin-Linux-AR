@@ -12,7 +12,7 @@ Link TeX Live programs into system directories
 
 ```sudo tlmgr path remove```
 
-**Show the directory used for executables**
+**اعرض الدليل المستخدم للملفات التنفيذية**
 
 ```tlmgr option sys_bin```
 

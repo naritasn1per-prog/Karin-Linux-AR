@@ -27,7 +27,7 @@ High-precision scientific calculator with physical units
 # PARAMETERS
 
 **-e** _EXPRESSION_
-> Evaluate an expression and print the result.
+> تقييم التعبير وطباعة النتيجة.
 
 **--no-prelude**
 > Do not load the standard prelude (math functions, constants, unit definitions).

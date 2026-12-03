@@ -58,7 +58,7 @@ The tool is particularly effective for backing up large files with small changes
 > Save indexed files as a named backup set.
 
 **restore** **-C** _target_ _backup-path_
-> Restore files from a backup to the target directory.
+> استعادة الملفات من نسخة احتياطية إلى الدليل الهدف.
 
 **ls** [_backup_]
 > List backups or files within a backup.

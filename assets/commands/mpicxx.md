@@ -68,7 +68,7 @@ compiles MPI C++ programs
 > Add directory to the include search path.
 
 **-L** _dir_
-> Add directory to the library search path.
+> إضافة دليل إلى مسار البحث في المكتبة.
 
 **-l** _library_
 > Link against the specified library.

@@ -81,7 +81,7 @@ Scan a specific **area**
 > يفعّل المخرجات المفصّلة
 
 **-A, --all-options**
-> List all available options for the device
+> قائمة بجميع الخيارات المتاحة للجهاز
 
 # CAVEATS
 

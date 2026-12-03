@@ -4,7 +4,7 @@ streams torrents directly
 
 # TLDR
 
-**Stream a torrent to the default player**
+**دفق سيل إلى المشغل الافتراضي**
 
 ```peerflix "[magnet_link]"```
 

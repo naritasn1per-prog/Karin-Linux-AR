@@ -39,7 +39,7 @@ Query and filter GNU recutils database records
 # PARAMETERS
 
 **-e** _expression_
-> Select records matching the expression
+> اختر السجلات المطابقة للتعبير
 
 **-t** _type_
 > Select records of specified type only

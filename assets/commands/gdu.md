@@ -55,7 +55,7 @@ Fast disk usage analyzer with interactive TUI
 > Comma-separated paths to ignore.
 
 **-I**, **--ignore-dirs-pattern** _regex_
-> Ignore paths matching the given regular expression.
+> تجاهل المسارات المطابقة للتعبير العادي المعطى.
 
 **-m**, **--max-cores** _n_
 > Set the maximum number of CPU cores to use.

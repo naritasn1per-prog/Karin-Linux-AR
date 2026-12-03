@@ -47,7 +47,7 @@ The companion tool cfssljson extracts certificates and keys from cfssl's JSON ou
 # COMMANDS
 
 **gencert**
-> Generate new key and signed certificate
+> توليد مفتاح جديد وشهادة موقعة
 
 **sign**
 > Sign a certificate signing request

@@ -55,7 +55,7 @@ The tool can convert between formats, display model information, extract embedde
 > Display statistics and structure of a 3D model.
 
 **listext**
-> List all known import file extensions.
+> قائمة كل ملحقات ملفات الاستيراد المعروفة.
 
 **listexport**
 > قائمة جميع صيغ التصدير المدعومة.

@@ -63,10 +63,10 @@ Manage GitHub Actions configuration variables
 > اختر مستودع.
 
 **-o**, **--org** _name_
-> Set or list variables for an organization.
+> تعيين أو قائمة المتغيرات لمنظمة.
 
 **-e**, **--env** _name_
-> Set or list variables for an environment.
+> تعيين أو قائمة المتغيرات لبيئة.
 
 **-v**, **--visibility** _scope_
 > Set visibility for an organization variable: all, private, or selected.

@@ -8,7 +8,7 @@ generate kernel module dependency files
 
 ```depmod```
 
-**Generate for a specific kernel version**
+**توليد لنسخة نواة محددة**
 
 ```depmod [6.8.0-generic]```
 

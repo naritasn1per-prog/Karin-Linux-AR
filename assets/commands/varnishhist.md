@@ -38,7 +38,7 @@ Live Varnish request latency histogram
 > Specify varnishd instance name.
 
 **-r** _file_
-> Read log from file instead of shared memory.
+> قراءة السجل من الملف بدلاً من الذاكرة المشتركة.
 
 **-d** _delay_
 > Delay between updates in seconds (default: 1).

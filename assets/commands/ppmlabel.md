@@ -41,7 +41,7 @@ Add text labels to PPM images
 > Read label commands from a file, one per line.
 
 **-x** _pixels_
-> Horizontal position of the label from the left edge.
+> الموضع الأفقي للتسمية من الحافة اليسرى.
 
 **-y** _pixels_
 > Vertical position of the label baseline from the top edge.

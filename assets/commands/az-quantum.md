@@ -105,7 +105,7 @@ Manage Azure Quantum workspaces and jobs
 > Execution engine (target) for the job, for example `ionq.simulator`. Configure a default with **az quantum target set**.
 
 **--job-input-file**
-> Path to the program or circuit file to submit.
+> المسار إلى البرنامج أو ملف الدائرة لتقديم.
 
 **--job-input-format**
 > Format of the input file, for example `ionq.circuit.v1` or `qir.v1`.

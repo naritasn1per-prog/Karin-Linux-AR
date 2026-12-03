@@ -70,7 +70,7 @@ Visual Studio Code editor launcher
 > List all installed extensions.
 
 **--disable-extensions**
-> Disable all installed extensions for this session.
+> عطّل كلّ الامتدادات المثبتة لهذه الجلسة.
 
 **--user-data-dir** _DIR_
 > Specify the directory for user data.

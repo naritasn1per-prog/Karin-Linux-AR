@@ -48,7 +48,7 @@ _FILES_
 > Convert image to the specified format (e.g., png, gif, tiff). Output files are written alongside originals with a new extension.
 
 **-path** _DIRECTORY_
-> Write output files to the specified directory instead of overwriting originals.
+> اكتب ملفات الإخراج إلى الدليل المحدد بدلاً من الكتابة فوق النسخ الأصلية.
 
 **-rotate** _DEGREES_
 > Rotate image by the given number of degrees clockwise.

@@ -52,7 +52,7 @@ configuration file for pacman, the Arch Linux package manager
 > What **pacman -Sc** removes: **KeepInstalled** (default) and/or **KeepCurrent**.
 
 **Color**
-> Enable color output when writing to a terminal.
+> تمكين إخراج اللون عند الكتابة إلى محطة طرفية.
 
 **ParallelDownloads**
 > Number of concurrent download streams. If unset, downloads are sequential.

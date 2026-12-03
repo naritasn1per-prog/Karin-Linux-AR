@@ -30,7 +30,7 @@ Display **help**
 > Display only objects of the specified type (e.g., pu for processing units)
 
 **-p, --physical**
-> Display physical indexes instead of logical indexes
+> عرض الفهارس المادية بدلاً من الفهارس المنطقية
 
 **-l, --logical**
 > Display logical indexes (default)

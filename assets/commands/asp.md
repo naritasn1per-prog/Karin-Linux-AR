@@ -75,7 +75,7 @@ Retrieve Arch Linux package build files
 > List source files for the given package.
 
 **untrack** _package_
-> Remove remote tracking branch from local repository.
+> إزالة فرع التتبع عن بعد من المستودع المحلي.
 
 **disk-usage**
 > Report approximate disk usage for locally tracked packages.

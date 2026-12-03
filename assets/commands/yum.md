@@ -77,7 +77,7 @@ Find which package **provides** a file
 > List available updates without installing them.
 
 **reinstall** _package_
-> Reinstall the current version of a package.
+> أعد تثبيت الإصدار الحالي من الحزمة.
 
 **downgrade** _package_
 > Downgrade a package to an earlier version.
@@ -134,7 +134,7 @@ Find which package **provides** a file
 > Exclude packages by name or glob.
 
 **--skip-broken**
-> Skip packages with dependency problems.
+> تخطي الحزم مع مشاكل التبعية.
 
 **--downloadonly**
 > تنزيل الحزم دون تثبيتها.
@@ -152,10 +152,10 @@ Find which package **provides** a file
 > Limit updates to packages with security advisories.
 
 **--showduplicates**
-> Show all versions in list and search output.
+> اعرض كل الإصدارات في القائمة ومخرجات البحث.
 
 **--enablerepo=**_repo_
-> Temporarily enable a specific repository.
+> تمكين مستودع معين مؤقتًا.
 
 **--disablerepo=**_repo_
 > Temporarily disable a specific repository.

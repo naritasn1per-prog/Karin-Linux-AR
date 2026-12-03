@@ -46,7 +46,7 @@ Command-line download/upload tool with resume
 > Navigate remote directories with fuzzy search before downloading
 
 **-s**, **--silent**
-> Do not show the progress meter or error messages
+> لا تظهر التقدم متر أو رسائل الخطأ
 
 **-u**, **--update**
 > Self-update the binary in place

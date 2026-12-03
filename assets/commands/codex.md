@@ -60,7 +60,7 @@ OpenAI terminal-based coding agent
 > Grant additional directories write access
 
 **--image**, **-i** _PATH_
-> Attach image files to the initial prompt
+> إرفاق ملفات الصور إلى موجه الأولية
 
 **--oss**
 > Use local open-source model via Ollama

@@ -62,7 +62,7 @@ read, write, and edit meta information in files
 > يعالج المجلدات ومجلداتها الفرعية تكراريًا.
 
 **-overwrite_original**
-> Overwrite file instead of creating backup.
+> الكتابة فوق الملف بدلا من إنشاء النسخ الاحتياطي.
 
 **-d** _fmt_
 > Set date/time output format (strftime syntax).
@@ -98,7 +98,7 @@ read, write, and edit meta information in files
 > Output in RDF/XML format.
 
 **-p** _FMT_
-> Print output in custom format using tag names.
+> طباعة الإخراج في تنسيق مخصص باستخدام أسماء العلامات.
 
 **-if** _EXPR_
 > Conditionally process files using Perl expression.

@@ -20,7 +20,7 @@ Generate PHP API documentation from source code
 
 ```phpdox -g```
 
-**Generate a skeleton configuration file**
+**توليد ملف تكوين هيكل عظمي**
 
 ```phpdox --skel > [phpdox.xml]```
 

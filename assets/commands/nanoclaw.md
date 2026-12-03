@@ -65,7 +65,7 @@ Self-hosted AI assistant that runs each agent in its own container
 > Coding agent skill that installs a channel adapter (Slack, WhatsApp, Telegram, Discord, Signal, Matrix, and more).
 
 **/customize**, **/debug**
-> Coding agent skills for guided changes and troubleshooting.
+> مهارات وكيل الترميز للتغييرات الموجهة واستكشاف الأخطاء وإصلاحها.
 
 # DESCRIPTION
 

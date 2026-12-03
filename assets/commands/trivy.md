@@ -24,7 +24,7 @@ Comprehensive security vulnerability scanner
 
 ```trivy image --format json [image_name]```
 
-**Only show critical and high vulnerabilities**
+**إظهار نقاط الضعف الحرجة والعالية فقط**
 
 ```trivy image --severity CRITICAL,HIGH [image_name]```
 
@@ -43,7 +43,7 @@ Comprehensive security vulnerability scanner
 # PARAMETERS
 
 **image**, **i**
-> Scan a container image for vulnerabilities.
+> مسح صورة حاوية لنقاط الضعف.
 
 **filesystem**, **fs**
 > Scan a local filesystem or directory.

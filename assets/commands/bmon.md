@@ -45,7 +45,7 @@ The tool provides both a graphical TUI display and text output options suitable 
 > Interval for rate calculations (default: 1.0)
 
 **-r, --read** _file_
-> Read input from file instead of live data
+> قراءة المدخلات من الملف بدلا من البيانات الحية
 
 **-o, --output** _format_
 > Output format: ascii, curses, format, null

@@ -41,7 +41,7 @@ Terminal Matrix falling code animation
 > Foreground color (green, red, blue, white, yellow, cyan, magenta, black).
 
 **-a**
-> Asynchronous scrolling where each column moves independently.
+> التمرير غير المتزامن حيث يتحرك كل عمود بشكل مستقل.
 
 **-b**
 > Use only bold characters.

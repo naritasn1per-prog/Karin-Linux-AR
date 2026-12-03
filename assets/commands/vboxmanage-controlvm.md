@@ -92,7 +92,7 @@ Add a **NAT port forward** on adapter 1
 > Send raw keyboard scancodes.
 
 **keyboardputfile** _file_
-> Send the contents of a file as keyboard input.
+> إرسال محتويات ملف كمدخل لوحة المفاتيح.
 
 **screenshotpng** _file_ [_display_]
 > Capture screen to a PNG file.

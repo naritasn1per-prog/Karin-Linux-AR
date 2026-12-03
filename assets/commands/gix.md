@@ -69,7 +69,7 @@ Pure Rust Git implementation CLI
 > List commits in the repository, optionally limited to those changing a path.
 
 **diff**
-> Print all changes between two objects.
+> طباعة كل التغييرات بين كائنين.
 
 **blame** _path_
 > إلقاء اللوم على خطوط في ملف.

@@ -42,7 +42,7 @@ _termname_
 > Terminal type(s) to display or compare.
 
 **-d**
-> Show differences between two terminal descriptions.
+> اعرض الاختلافات بين وصفين طرفيين.
 
 **-c**
 > Show common capabilities between two terminals.

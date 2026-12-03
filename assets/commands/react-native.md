@@ -62,7 +62,7 @@ Build native mobile apps using React
 > تحقق من بيئة التطوير.
 
 **info**
-> Show environment and project information.
+> إظهار البيئة ومعلومات المشروع.
 
 **build-android**, **build-ios**
 > Build the native app without running it.

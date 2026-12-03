@@ -110,7 +110,7 @@ The tool maintains a database of known malware signatures and file checksums, co
 > Database directory containing malware signatures, file property hashes, and known-good checksums used for comparison during scans.
 
 **/var/log/rkhunter.log**
-> Default log file where scan results and warnings are recorded.
+> ملف السجل الافتراضي حيث يتم تسجيل نتائج المسح والتحذيرات.
 
 # CAVEATS
 

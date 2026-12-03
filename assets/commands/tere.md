@@ -8,7 +8,7 @@ Terminal file explorer for fast directory navigation
 
 ```cd "$(tere)"```
 
-**Use filter mode to show only matching items**
+**استخدم وضع الفلتر لإظهار العناصر المطابقة فقط**
 
 ```cd "$(tere --filter-search)"```
 
@@ -61,7 +61,7 @@ Terminal file explorer for fast directory navigation
 > Match consecutive characters from start of name.
 
 **-N**, **--normal-search-anywhere**
-> Match consecutive characters anywhere in name.
+> تطابق الشخصيات المتتالية في أي مكان في الاسم.
 
 **--files** _MODE_
 > File display mode: ignore (default), hide, or match.

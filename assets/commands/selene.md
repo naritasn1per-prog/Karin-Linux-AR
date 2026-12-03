@@ -88,7 +88,7 @@ Fast Lua linter written in Rust
 > Update the Roblox standard library definition.
 
 **upgrade-std**
-> Upgrade standard library format to the latest version.
+> ترقية تنسيق المكتبة القياسية إلى أحدث إصدار.
 
 **help**
 > Print help for selene or a specific subcommand.

@@ -67,7 +67,7 @@ Fast pre-commit hook manager written in Rust
 > Populate a Git template directory so newly cloned repos pick up hooks automatically.
 
 **try-repo** _repo_ [**--ref** _ref_]
-> Try a hook repository without modifying the project configuration.
+> جرّب مستودع الخطاف دون تعديل تكوين المشروع.
 
 **util yaml-to-toml** [_path_]
 > Convert _.pre-commit-config.yaml_ into the native _prek.toml_ format.

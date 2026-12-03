@@ -16,7 +16,7 @@ manage Docker system resources and disk usage
 
 ```docker system prune```
 
-**Remove all unused data including volumes**
+**إزالة جميع البيانات غير المستخدمة بما في ذلك وحدات التخزين**
 
 ```docker system prune -a --volumes```
 

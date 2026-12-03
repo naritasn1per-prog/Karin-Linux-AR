@@ -51,7 +51,7 @@ Batch convert camera RAW photos
 > Output file name, for a single input. Use - for stdout.
 
 **--overwrite**
-> Overwrite existing files without asking.
+> الكتابة فوق الملفات الموجودة دون أن يطلب.
 
 **--wb**=_camera|auto_
 > White balance setting.
@@ -78,7 +78,7 @@ Batch convert camera RAW photos
 > Extract the embedded preview image instead of converting.
 
 **--silent**
-> Do not display messages during conversion.
+> لا تعرض الرسائل أثناء التحويل.
 
 # DESCRIPTION
 

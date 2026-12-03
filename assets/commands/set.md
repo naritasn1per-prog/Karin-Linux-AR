@@ -84,7 +84,7 @@ Set shell options and positional parameters
 > Enable privileged mode
 
 **-t** (**onecmd**)
-> Exit after reading and executing one command
+> الخروج بعد قراءة وتنفيذ أمر واحد
 
 **-u** (**nounset**)
 > Treat unset variables as an error during expansion

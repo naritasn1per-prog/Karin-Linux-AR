@@ -29,7 +29,7 @@ Run a **specified command** inside the bottle
 > ابدأ صدفة تسجيل الدخول داخل الزجاجة
 
 **-c**, **--command** _COMMAND_
-> Run a command inside the bottle and exit
+> تشغيل أمر داخل الزجاجة والخروج
 
 **-u**, **--user** _USER_
 > Run as specified user (default: current user)

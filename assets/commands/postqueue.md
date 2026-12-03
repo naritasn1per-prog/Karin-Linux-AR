@@ -16,7 +16,7 @@ Manage the Postfix mail queue
 
 ```postqueue -s [example.com]```
 
-**Schedule immediate delivery of a specific message**
+**جدولة التسليم الفوري لرسالة محددة**
 
 ```postqueue -i [queue_id]```
 
@@ -49,7 +49,7 @@ Manage the Postfix mail queue
 > Enable verbose logging for debugging. Multiple -v options increase verbosity.
 
 **-c** _dir_
-> Use the specified configuration directory instead of the default.
+> استخدم دليل التكوين المحدد بدلاً من الافتراضي.
 
 # DESCRIPTION
 

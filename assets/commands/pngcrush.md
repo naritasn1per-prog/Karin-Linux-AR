@@ -57,7 +57,7 @@ _OUTPUT_
 > Try all 148 filter/compression combinations for maximum reduction.
 
 **-reduce**
-> Reduce color depth and bit depth where possible without data loss.
+> تقليل عمق اللون وعمق البتات حيثما أمكن دون فقدان البيانات.
 
 **-l** _LEVEL_
 > Set zlib compression level (0 = no compression, 9 = maximum).

@@ -58,10 +58,10 @@ Clone files are compressed tar archives containing package lists and APT source 
 > Restore a clone file while attempting to upgrade packages to a new distribution release.
 
 **show-diff** _source_ [**--destination** _path_]
-> Show the difference between a clone file and the system.
+> إظهار الفرق بين ملف استنساخ والنظام.
 
 **info** _source_
-> Display information about a clone file.
+> عرض معلومات حول ملف استنساخ.
 
 # PARAMETERS
 

@@ -59,7 +59,7 @@ manages IBM Cloud Container Registry
 > List namespaces in the targeted account.
 
 **namespace-rm** _NAME_
-> Delete a namespace and the images in it.
+> حذف مساحة الاسم والصور الموجودة فيه.
 
 **image-list** (alias **images**)
 > List tagged images. **--restrict** limits to a namespace/repository, **-q** prints only repository:tag, **--no-trunc** shows full digests.
@@ -83,7 +83,7 @@ manages IBM Cloud Container Registry
 > Delete all untagged images.
 
 **trash-list**, **image-restore** _IMAGE_
-> List images in the trash and restore one.
+> قائمة الصور في سلة المهملات واستعادة واحدة.
 
 **vulnerability-assessment** (alias **va**) _IMAGE_...
 > Show the Vulnerability Advisor report for images.
@@ -95,7 +95,7 @@ manages IBM Cloud Container Registry
 > Show or set storage and pull-traffic quotas.
 
 **plan**, **plan-upgrade**
-> Show or upgrade the registry service plan.
+> إظهار أو ترقية خطة خدمة السجل.
 
 **info**
 > Show the registry domain and account.

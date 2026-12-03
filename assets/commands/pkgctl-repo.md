@@ -58,7 +58,7 @@ Clone a package repository over **HTTPS**
 > Clone all existing packages, useful for cache warming
 
 **--switch _version_**
-> Switch to a specific version after cloning
+> التبديل إلى إصدار معين بعد الاستنساخ
 
 **-j**, **--jobs _n_**
 > Run up to N jobs in parallel

@@ -128,7 +128,7 @@ _path_
 > Latent connections, bridges, and capability clusters.
 
 **features**
-> Identify product features from code structure.
+> تحديد ميزات المنتج من بنية التعليمات البرمجية.
 
 **patterns**
 > Match the graph against a set of architecture patterns.

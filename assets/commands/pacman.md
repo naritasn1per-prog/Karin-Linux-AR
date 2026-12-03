@@ -88,7 +88,7 @@ List **orphan** packages
 > Remove packages and all dependent packages
 
 **-n, --nosave**
-> Remove configuration files during removal
+> إزالة ملفات التكوين أثناء الإزالة
 
 **-w, --downloadonly**
 > Download packages without installing

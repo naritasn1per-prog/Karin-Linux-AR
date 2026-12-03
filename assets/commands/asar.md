@@ -58,7 +58,7 @@ The format allows Electron to read files directly from the archive without extra
 > Exclude hidden (dotfile) files from the archive
 
 **--ordering** _file_
-> Pack files in the order listed in the given file
+> حزم الملفات بالترتيب المدرج في الملف المعطى
 
 # CAVEATS
 

@@ -68,7 +68,7 @@ Polkadot blockchain node
 > Specify bootstrap nodes.
 
 **purge-chain**
-> Remove the entire local chain database.
+> إزالة قاعدة بيانات السلسلة المحلية بأكملها.
 
 **key**
 > Key management utilities (generate, insert, inspect).

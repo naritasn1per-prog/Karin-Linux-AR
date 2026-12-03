@@ -45,13 +45,13 @@ Mozilla email and calendar client
 > Start with the specified profile.
 
 **-ProfileManager**
-> Open the profile manager to create or select profiles.
+> افتح مدير الملف الشخصي لإنشاء أو تحديد ملفات تعريف.
 
 **-safe-mode**
 > Start in safe mode with all extensions disabled for troubleshooting.
 
 **-mail**
-> Open the mail client and check for new messages.
+> افتح عميل البريد وتحقق من الرسائل الجديدة.
 
 **-addressbook**
 > افتح دفتر العناوين.

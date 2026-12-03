@@ -43,7 +43,7 @@ advanced clipboard manager
 # PARAMETERS
 
 **show**
-> Show the main clipboard history window.
+> اعرض نافذة تاريخ الحافظة الرئيسية.
 
 **hide**
 > اخفِ النافذة الرئيسية.

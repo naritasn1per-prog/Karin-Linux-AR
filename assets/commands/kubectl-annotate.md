@@ -30,7 +30,7 @@ adds or updates annotations on Kubernetes resources
 > Allow overwriting existing annotations.
 
 **--all**
-> Select all resources of specified type.
+> اختر كل الموارد من النوع المحدد.
 
 **--selector** _selector_
 > Label selector for filtering.

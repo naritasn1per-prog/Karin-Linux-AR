@@ -60,7 +60,7 @@ Unicode-aware LaTeX to PDF compiler
 > توقف عن المعالجة عند الخطأ الأول.
 
 **-file-line-error**
-> Show file name and line number in error messages.
+> اعرض اسم الملف ورقم السطر في رسائل الخطأ.
 
 **-no-pdf**
 > Generate XDV (XeTeX DeVice-independent) output rather than PDF.
@@ -69,7 +69,7 @@ Unicode-aware LaTeX to PDF compiler
 > Use CMD as the XDV-to-PDF driver instead of the default xdvipdfmx.
 
 **-8bit**
-> Make all characters printable by default.
+> اجعل جميع الأحرف قابلة للطباعة افتراضيًا.
 
 **--help**
 > يعرض معلومات المساعدة.

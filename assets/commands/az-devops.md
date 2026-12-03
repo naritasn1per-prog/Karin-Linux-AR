@@ -86,7 +86,7 @@ Manage Azure DevOps organizations and projects
 > Set credentials for a particular organization.
 
 **logout**
-> Clear credentials for a particular organization.
+> أوراق اعتماد واضحة لمنظمة معينة.
 
 **invoke**
 > Invoke a request for any DevOps REST API.

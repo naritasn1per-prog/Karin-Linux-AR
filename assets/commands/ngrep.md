@@ -8,7 +8,7 @@ network grep
 
 ```ngrep -q "[pattern]"```
 
-**Search on a specific interface and port**
+**البحث على واجهة محددة وميناء**
 
 ```ngrep -d [eth0] "[pattern]" port [80]```
 

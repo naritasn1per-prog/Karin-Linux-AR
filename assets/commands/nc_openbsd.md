@@ -16,7 +16,7 @@ OpenBSD rewrite of netcat for TCP/UDP connections and port scanning
 
 ```nc.openbsd -zv [host] [20-30]```
 
-**Keep listening after client disconnects**
+**استمر في الاستماع بعد قطع اتصال العميل**
 
 ```nc.openbsd -k -l [port]```
 
@@ -119,7 +119,7 @@ _PORT_
 > Enable RFC 2385 TCP MD5 signature option.
 
 **-s** _sourceaddr_
-> Set the source address to send packets from.
+> تعيين عنوان المصدر لإرسال الحزم من.
 
 **-T** _keyword_
 > Change the IPv4 TOS or IPv6 traffic class value.

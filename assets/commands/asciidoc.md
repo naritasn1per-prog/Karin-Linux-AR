@@ -54,7 +54,7 @@ Convert AsciiDoc markup to HTML and DocBook
 > استخدم ملف تكوين إضافي
 
 **-e**, **--no-conf**
-> Exclude implicitly loaded configuration files
+> استبعاد ملفات التكوين المحملة ضمنيا
 
 **-n**, **--section-numbers**
 > Auto-number section titles

@@ -42,7 +42,7 @@ _FILE_
 > File containing dc commands to execute.
 
 **-e** _EXPR_, **--expression** _EXPR_
-> Evaluate expression from command line.
+> تقييم التعبير من سطر الأوامر.
 
 **-f** _FILE_, **--file** _FILE_
 > قراءة الأوامر من الملف.

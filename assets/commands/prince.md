@@ -39,7 +39,7 @@ Convert HTML and CSS to PDF documents
 > Input format (auto, xml, html and others).
 
 **--input-list** _file_
-> Read the list of input files from a file.
+> اقرأ قائمة ملفات الإدخال من ملف.
 
 **--baseurl** _url_
 > Base URL for resolving relative links.

@@ -66,7 +66,7 @@ Terminal email client based on Mutt
 > Specify a file to be embedded in the message body.
 
 **-l** _FILE_
-> Write debugging output to this file instead of the default.
+> اكتب مخرجات تصحيح الأخطاء إلى هذا الملف بدلاً من الافتراضي.
 
 **-m** _TYPE_
 > Set the default mailbox format (mbox, MMDF, MH, or Maildir).

@@ -38,7 +38,7 @@ Local memory of successful coding-agent tasks, served back as short pointers
 > Create **~/.musclememory**. The default port is **8080** and the default namespace is **default**.
 
 **start**
-> Start the local service in the background.
+> ابدأ الخدمة المحلية في الخلفية.
 
 **stop**
 > Stop that service.
@@ -53,7 +53,7 @@ Local memory of successful coding-agent tasks, served back as short pointers
 > Open the sign-in page. **--no-browser** prints the link.
 
 **export** _SKILL_ **--to** _codex_|_claude_
-> Write a ready skill as a skill file for that agent.
+> اكتب مهارة جاهزة كملف مهارة لهذا الوكيل.
 
 **serve** [**--host** _ADDR_] [**--port** _N_]
 > Serve the REST API and Streamable HTTP on this process. The default bind is **127.0.0.1:8080**.
@@ -71,7 +71,7 @@ Local memory of successful coding-agent tasks, served back as short pointers
 > Mint an API key and print it once. Tenant and namespace default to the local config. The default label is **agent** and the default permissions are **read,write**.
 
 **migrate**
-> Apply database migrations from settings.
+> تطبيق عمليات ترحيل قاعدة البيانات من الإعدادات.
 
 **reindex** **--namespace** _NAME_
 > Rebuild the index for one namespace. This needs the API key in the environment.

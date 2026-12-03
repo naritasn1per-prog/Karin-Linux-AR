@@ -58,7 +58,7 @@ Preview infrastructure changes before deployment
 > Override a config value for this preview.
 
 **--message** _text_
-> Optional message recorded with the update.
+> رسالة اختيارية مسجلة مع التحديث.
 
 **--show-replacement-steps**
 > Show the underlying create/delete steps that make up a replacement.

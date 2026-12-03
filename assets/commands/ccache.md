@@ -70,7 +70,7 @@ Supports GCC, Clang, MSVC and similar compilers for C, C++, Objective-C, CUDA, a
 > Set maximum cache size (e.g., 5G, 500M).
 
 **-F**, **--max-files** _count_
-> Set maximum number of files in the cache.
+> ضبط الحد الأقصى لعدد الملفات في ذاكرة التخزين المؤقت.
 
 **-p**, **--show-config**
 > Show current configuration with origins.

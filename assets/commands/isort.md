@@ -62,7 +62,7 @@ sorts Python imports alphabetically and separates them into sections
 > Explicit path to the settings file or directory (overrides auto-detection).
 
 **-v**, **--verbose**
-> Print detailed output about processing.
+> طباعة إخراج مفصل حول المعالجة.
 
 **-q**, **--quiet**
 > Only show errors.

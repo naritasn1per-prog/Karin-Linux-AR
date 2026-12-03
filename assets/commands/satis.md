@@ -55,7 +55,7 @@ Static Composer repository generator
 > Remove a repository URL from the configuration.
 
 **purge** [_file_] [_output-dir_] [_dry-run_]
-> Delete archives that are no longer referenced.
+> حذف المحفوظات التي لم تعد مرجعية.
 
 **--repository-url** _URL_
 > Only update the repository at the given URL (**build**, repeatable).

@@ -51,7 +51,7 @@ Convert PNM images to PCL-XL printer format
 > Force grayscale rendering.
 
 **-colorok**
-> Allow color output even on printers that report no color support.
+> اسمح بإخراج الألوان حتى على الطابعات التي تبلغ عن عدم وجود دعم للألوان.
 
 **-jobsetup=**_FILE_
 > Prepend the contents of _FILE_ as a PCL-XL job-setup prologue.

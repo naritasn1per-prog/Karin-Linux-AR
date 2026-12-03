@@ -39,7 +39,7 @@ Destroy Terraform-managed infrastructure
 # PARAMETERS
 
 **-auto-approve**
-> Skip the interactive confirmation prompt
+> تخطي موجه التأكيد التفاعلي
 
 **-target=**_RESOURCE_
 > Destroy only the specified resource and its dependencies. Can be specified multiple times.

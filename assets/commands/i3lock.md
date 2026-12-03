@@ -4,7 +4,7 @@ Improved screen locker
 
 # TLDR
 
-**Lock the screen with a white background**
+**قفل الشاشة مع خلفية بيضاء**
 
 ```i3lock```
 
@@ -20,7 +20,7 @@ Improved screen locker
 
 ```i3lock -t -i [path/to/image.png]```
 
-**Lock without showing the unlock indicator**
+**قفل دون إظهار مؤشر فتح**
 
 ```i3lock -u```
 
@@ -60,7 +60,7 @@ Improved screen locker
 > Disable the unlock indicator circle shown when typing.
 
 **-f**, **--show-failed-attempts**
-> Show the number of failed authentication attempts.
+> اعرض عدد محاولات المصادقة الفاشلة.
 
 **-p** _win|default_, **--pointer** _win|default_
 > Control mouse pointer visibility. "default" shows the pointer, "win" shows a Windows-style pointer.

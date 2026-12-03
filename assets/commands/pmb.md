@@ -8,7 +8,7 @@ Local-first persistent memory for AI coding agents over MCP
 
 ```pmb setup```
 
-**Show how many memories are stored and where**
+**إظهار عدد الذكريات المخزنة وأين**
 
 ```pmb stats```
 
@@ -60,7 +60,7 @@ pmb is installed from PyPI as **pmb-ai**, which provides the **pmb** command, or
 
 **recall** _"query"_
 
-> Search stored memory and print results with debug output.
+> بحث الذاكرة المخزنة ونتائج الطباعة مع إخراج التصحيح.
 
 **tui**
 

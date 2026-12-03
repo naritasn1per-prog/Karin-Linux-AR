@@ -86,7 +86,7 @@ KubeVela application delivery CLI
 > Remove KubeVela from a Kubernetes cluster.
 
 **init**
-> Create an application description interactively.
+> إنشاء وصف التطبيق بشكل تفاعلي.
 
 **dry-run**
 > Render an application and print the resulting Kubernetes resources without applying them.

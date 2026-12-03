@@ -68,7 +68,7 @@ Simple stow-like dotfile linker
 > Show what would be done without making changes (link, unlink, clean).
 
 **-v**, **--verbose**
-> Output detailed debugging information.
+> إخراج معلومات مفصلة التصحيح.
 
 **-b**, **--backup**
 > Auto-resolve conflicts by backing up existing files to _target_/.lnko-backup/ (link).

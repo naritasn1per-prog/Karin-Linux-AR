@@ -69,7 +69,7 @@ _model_
 > Memory for streamed experts.
 
 **--reserve** _GiB_
-> Memory left to other programs when the cache is automatic.
+> الذاكرة اليسار إلى برامج أخرى عندما ذاكرة التخزين المؤقت التلقائي.
 
 **--rounds** _n_
 > How many times each configuration is measured (default **3**, capped at 1000).

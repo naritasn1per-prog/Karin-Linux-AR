@@ -68,7 +68,7 @@ classic roguelike dungeon exploration game where you descend through the Mazes
 > يطبع الإصدار ثم ينهي التنفيذ
 
 **--showpaths**
-> Show expected configuration file locations
+> أظهر مواقع ملفات التكوين المتوقعة
 
 # ENVIRONMENT
 

@@ -58,7 +58,7 @@ Roguelike dungeon exploration game
 > Rebalance monsters.
 
 **-s**_num_
-> Show the specified number of high scores and exit.
+> إظهار العدد المحدد من الدرجات العالية والخروج.
 
 **-u**_who_
 > Load the savefile belonging to character _who_.

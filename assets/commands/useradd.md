@@ -52,7 +52,7 @@ Create a **system user** without home directory
 > Set account expiration date (YYYY-MM-DD)
 
 **-f, --inactive DAYS**
-> Days after password expires until account is disabled
+> بعد أيام من انتهاء صلاحية كلمة المرور حتى يتم تعطيل الحساب
 
 **-g, --gid GROUP**
 > Assign primary group

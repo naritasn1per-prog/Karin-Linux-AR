@@ -73,7 +73,7 @@ extracts detailed information about the hardware configuration of the machine
 > Suppress status messages
 
 **-notime**
-> Exclude timing information from output
+> استبعاد معلومات التوقيت من المخرجات
 
 **-enable TEST**
 > مكّن إختبار معيّن

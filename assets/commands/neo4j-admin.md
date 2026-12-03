@@ -50,7 +50,7 @@ _COMMAND_
 > Check database consistency and integrity.
 
 **dbms set-initial-password**
-> Set the initial admin password before first startup.
+> اضبط كلمة مرور المشرف الأولية قبل بدء التشغيل الأول.
 
 **server memory-recommendation**
 > Print heuristic memory recommendations for heap and pagecache.

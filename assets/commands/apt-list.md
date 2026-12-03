@@ -43,7 +43,7 @@ For scripted use APT prints a warning to stderr; redirect stderr or use **dpkg-q
 # PARAMETERS
 
 **--installed**
-> Show only packages currently installed on the system.
+> إظهار الحزم المثبتة حالياً على النظام فقط.
 
 **--upgradable**
 > Show only installed packages for which a newer version is available.
@@ -55,7 +55,7 @@ For scripted use APT prints a warning to stderr; redirect stderr or use **dpkg-q
 > Show every available version of each package, not just the candidate.
 
 **-v**, **--verbose**
-> Print additional details such as the source repository.
+> طباعة تفاصيل إضافية مثل مستودع المصدر.
 
 **-q**, **--quiet**
 > Suppress progress indicators; quieter output suitable for logs.

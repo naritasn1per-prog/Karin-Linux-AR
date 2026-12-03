@@ -8,7 +8,7 @@ Minimal and customizable weather CLI
 
 ```starlit --setup```
 
-**Open the configuration file for editing**
+**افتح ملف التكوين للتحرير**
 
 ```starlit --edit```
 
@@ -38,7 +38,7 @@ Minimal and customizable weather CLI
 > Create the configuration file at **~/.config/starlit/.env**.
 
 **-e**, **--edit**
-> Open the configuration file in the default editor.
+> افتح ملف التكوين في المحرر الافتراضي.
 
 **-i**, **--interactive**
 > ابدأ الوضع التفاعلي.

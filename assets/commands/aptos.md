@@ -61,7 +61,7 @@ Aptos blockchain CLI for accounts and smart contracts
 > Configuration management.
 
 **--profile** _name_
-> Use a specific profile from configuration.
+> استخدم ملف تعريف معين من التكوين.
 
 **--network** _network_
 > Target network: mainnet, testnet, devnet, or custom URL.

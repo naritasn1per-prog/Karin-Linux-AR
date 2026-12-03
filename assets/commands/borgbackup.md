@@ -12,7 +12,7 @@ Deduplicating backup with compression and encryption
 
 ```borg create [/path/to/repo]::[archive_name] [/path/to/source]```
 
-**Create backup with compression and statistics**
+**إنشاء نسخة احتياطية مع ضغط والإحصاءات**
 
 ```borg create --stats --compression lz4 [/path/to/repo]::[archive_name] [/path/to/source]```
 
@@ -68,7 +68,7 @@ Deduplicating backup with compression and encryption
 > Mount/unmount archive as FUSE filesystem.
 
 **info**
-> Show archive or repository information.
+> إظهار معلومات الأرشيف أو المستودع.
 
 **check**
 > Verify repository consistency.

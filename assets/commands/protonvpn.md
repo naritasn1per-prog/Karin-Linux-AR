@@ -89,7 +89,7 @@ Show **connection status**
 > Connect to the fastest server in a country (code such as _US_ or full name).
 
 **--city** _CITY_
-> Connect to the fastest server in a city.
+> الاتصال بأسرع خادم في المدينة.
 
 **--p2p**
 > Connect to the fastest P2P-optimized server.

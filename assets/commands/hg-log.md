@@ -40,7 +40,7 @@ displays repository commit history
 
 ```hg log -l 10 -b .```
 
-**Print only hash and first line of each description**
+**طباعة فقط تجزئة والسطر الأول من كل وصف**
 
 ```hg log -T "{node|short} {desc|firstline}\n"```
 

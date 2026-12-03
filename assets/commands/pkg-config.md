@@ -56,7 +56,7 @@ _PACKAGES_
 > Exit successfully if version is at least VERSION.
 
 **--exact-version** _VERSION_
-> Exit successfully if version matches exactly.
+> الخروج بنجاح إذا تطابق الإصدار بالضبط.
 
 **--max-version** _VERSION_
 > Exit successfully if version is at most VERSION.

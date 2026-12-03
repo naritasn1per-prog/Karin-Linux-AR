@@ -110,7 +110,7 @@ creates Angular artifacts using schematics
 > Export the generated declaration from its NgModule (non-standalone only).
 
 **--project** _name_
-> Target a specific project in the workspace.
+> استهدف مشروعًا محددًا في مساحة العمل.
 
 # DESCRIPTION
 

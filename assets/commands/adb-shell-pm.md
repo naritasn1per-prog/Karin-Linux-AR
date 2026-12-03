@@ -53,7 +53,7 @@ This tool is more powerful than the standard adb install/uninstall commands, off
 > Remove package (-k: keep data)
 
 **clear** _package_
-> Delete all data associated with package
+> حذف جميع البيانات المرتبطة بحزمة
 
 **enable** _package_
 > تمكين حزمة معطّلة

@@ -28,7 +28,7 @@ display or set printer options and defaults
 
 ```lpoptions -l```
 
-**Remove all options for a printer instance**
+**إزالة جميع الخيارات لمثيل الطابعة**
 
 ```lpoptions -x [printer/instance]```
 
@@ -48,7 +48,7 @@ display or set printer options and defaults
 > List printer-specific options and their current settings.
 
 **-o** _option[=value]_
-> Set a new option for the named destination.
+> تعيين خيار جديد للوجهة المسماة.
 
 **-r** _option_
 > Remove the specified option from the named destination.

@@ -50,7 +50,7 @@ Show **detailed information** about a device
 > حالة طباعة جميع أجهزة الشبكة
 
 **show [ifname]**
-> Display detailed information about a device
+> عرض معلومات مفصلة حول جهاز
 
 **set ifname [property value]**
 > Set device properties (autoconnect, managed)

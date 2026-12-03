@@ -71,7 +71,7 @@ List scheduled **tasks**
 > Install applications in the subsystem
 
 **native remove**
-> Remove applications from the subsystem
+> إزالة التطبيقات من النظام الفرعي
 
 **native sideload**
 > Sideload DEB/APK packages inside the subsystem
@@ -89,7 +89,7 @@ List scheduled **tasks**
 > تشغيل تطبيق من النظام الفرعي
 
 **native export**
-> Export an application or binary from the subsystem
+> تصدير تطبيق أو ثنائي من النظام الفرعي
 
 **native unexport**
 > Remove an exported application or binary

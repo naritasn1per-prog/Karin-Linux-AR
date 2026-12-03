@@ -28,7 +28,7 @@ generates synthetic terrain with impact craters as grayscale heightmap
 > Number of craters to generate.
 
 **-gamma** _g_
-> Gamma correction value applied to the shaded relief output.
+> قيمة تصحيح غاما المطبقة على الناتج الإغاثة مظللة.
 
 **-randomseed** _n_
 > Seed for the random number generator; use a fixed value for reproducible output.

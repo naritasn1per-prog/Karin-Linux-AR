@@ -16,7 +16,7 @@ Recursively show control group contents in a tree
 
 ```systemd-cgls -u [unit1] [unit2]```
 
-**Show all control groups including empty ones**
+**اعرض الكل تحكم المجموعات بما في ذلك فارغ منها**
 
 ```systemd-cgls --all```
 

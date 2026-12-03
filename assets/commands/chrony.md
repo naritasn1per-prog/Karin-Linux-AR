@@ -41,7 +41,7 @@ Versatile NTP time synchronization suite
 # PARAMETERS (chronyc)
 
 **tracking**
-> Display system clock synchronization status.
+> عرض حالة تزامن ساعة النظام.
 
 **sources** [**-v**]
 > Show NTP sources (verbose with -v).

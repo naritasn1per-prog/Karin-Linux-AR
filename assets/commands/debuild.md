@@ -74,7 +74,7 @@ debuild climbs the directory tree until it finds _debian/changelog_, so it can b
 > Skip lintian checks after build.
 
 **--lintian-opts** _options_
-> Pass all following options to lintian.
+> تمرير جميع الخيارات التالية إلى لينتيان.
 
 **-e** _var_, **--preserve-envvar**=_var_
 > Keep _var_ in the environment. A trailing * matches a prefix.

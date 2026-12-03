@@ -52,7 +52,7 @@ Cloud-native HTTP reverse proxy
 > Docker daemon endpoint (e.g., unix:///var/run/docker.sock).
 
 **--providers.file.filename** _file_
-> Enable file provider with configuration file.
+> مكّن مزود الملف بملف التكوين.
 
 **--entrypoints.**_name_**.address** _address_
 > Define entrypoint address (e.g., :80, :443).

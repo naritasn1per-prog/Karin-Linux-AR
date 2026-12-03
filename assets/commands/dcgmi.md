@@ -68,7 +68,7 @@ _SUBSYSTEM_
 > Show interconnect topology.
 
 **fieldgroup** **-c** _NAME_ **-f** _FIELDS_
-> Create a named field group for metric collection.
+> إنشاء مجموعة حقل مسمى لجمع متري.
 
 **modules** **-l**
 > List available DCGM modules and their status.

@@ -16,7 +16,7 @@ Simple command line media playback tool using GStreamer
 
 ```gst-play-1.0 [path/to/directory]```
 
-**Play a file with a specific video sink**
+**تشغيل ملف مع بالوعة فيديو محددة**
 
 ```gst-play-1.0 --videosink=ximagesink [path/to/file.mp4]```
 

@@ -82,7 +82,7 @@ _COMMAND_
 > قائمة الملفات في عنصر.
 
 **tasks** (ta)
-> Retrieve information about catalog tasks.
+> استرجع المعلومات حول مهام الكتالوج.
 
 **reviews** (re)
 > Submit and modify reviews for items.

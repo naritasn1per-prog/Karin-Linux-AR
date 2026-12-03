@@ -69,7 +69,7 @@ Fast source code line counter
 > Print statistics for individual files instead of aggregating by language.
 
 **-l**, **--languages**
-> Print a list of all supported languages and their file extensions.
+> طباعة قائمة بجميع اللغات المدعومة وملحقات الملفات الخاصة بها.
 
 **--hidden**
 > Count hidden files and directories (those beginning with a dot).
@@ -87,7 +87,7 @@ Fast source code line counter
 > Don't respect VCS ignore files (.gitignore, .hgignore, etc.), including those in parent directories.
 
 **-c**, **--columns** _NUM_
-> Set a strict column width for terminal output.
+> تعيين عرض عمود صارم للإخراج الطرفي.
 
 **-v**, **--verbose**
 > Increase log output level. Use up to three times (-vvv) for more detail.

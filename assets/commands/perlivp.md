@@ -12,7 +12,7 @@ verifies Perl installation
 
 ```perlivp -v```
 
-**Print a description of each test before running it**
+**طباعة وصف لكل اختبار قبل تشغيله**
 
 ```perlivp -p```
 
@@ -30,7 +30,7 @@ verifies Perl installation
 > Print a description of each test before performing it.
 
 **-v**
-> Give more detailed information about each test after it has been performed.
+> إعطاء معلومات أكثر تفصيلا عن كل اختبار بعد أن تم تنفيذه.
 
 **-h**
 > Print a brief help message.

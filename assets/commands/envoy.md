@@ -87,7 +87,7 @@ high-performance L4/L7 proxy and service mesh data plane
 > File buffer flush interval in milliseconds.
 
 **--drain-time-s** _seconds_
-> Time to drain connections during hot restart.
+> الوقت لاستنزاف الاتصالات أثناء إعادة التشغيل الساخنة.
 
 **--parent-shutdown-time-s** _seconds_
 > Time before parent shuts down during hot restart.

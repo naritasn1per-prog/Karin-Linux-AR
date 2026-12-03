@@ -39,7 +39,7 @@ Browser abstractions provide pre-defined access rules for common browser operati
 # PARAMETERS
 
 **-l**
-> Show the supported browser abstractions.
+> إظهار تجريدات المتصفح المدعومة.
 
 **-d**
 > Dry-run. Print the include file that would be written instead of writing it.

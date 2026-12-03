@@ -35,7 +35,7 @@ Display **help**
 # PARAMETERS
 
 **-u, --upgrade-all**
-> Upgrade all packages across all package managers
+> ترقية جميع الحزم عبر جميع مديري الحزم
 
 **-i, --install _package_**
 > Install package (prompts for source if available in multiple)

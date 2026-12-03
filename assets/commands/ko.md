@@ -105,7 +105,7 @@ Build and deploy Go container images without a Dockerfile
 > Path to a kubeconfig used by **apply**, **create**, **run**, **delete**.
 
 **--selector** _label=value_
-> Apply only to resources matching the label selector.
+> تنطبق فقط على الموارد المطابقة لمحدد التسمية.
 
 # CONFIGURATION
 

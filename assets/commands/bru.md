@@ -99,7 +99,7 @@ Run API requests from Bruno collections
 > Use only the **--cacert** certificate and ignore the default truststore.
 
 **--client-cert-config** _file_
-> Path to a client certificate configuration file.
+> المسار إلى ملف تكوين شهادة العميل.
 
 **--noproxy**
 > عطّل كل إعدادات الوكيل.

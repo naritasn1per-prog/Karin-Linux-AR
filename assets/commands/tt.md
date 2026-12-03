@@ -49,7 +49,7 @@ Terminal-based typing speed test
 > Time limit for the test in seconds
 
 **-g** _number_
-> Group words into segments of specified size
+> كلمات المجموعة إلى شرائح من حجم محدد
 
 **-quotes** _name_
 > Enable quote mode with specified quote list

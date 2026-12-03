@@ -92,16 +92,16 @@ Command-line interface music player
 > امسح قائمة التشغيل الحالية.
 
 **--remove** [_indices_]
-> Remove tracks from the playlist by index.
+> إزالة المسارات من قائمة التشغيل بواسطة الفهرس.
 
 **--sort**
-> Sort the playlist alphabetically by file path.
+> فرز قائمة التشغيل أبجديا حسب مسار الملف.
 
 **--stdin**
 > Read playlist entries from stdin for piping.
 
 **--files**
-> Print all files in the current playlist.
+> اطبع كل الملفات في قائمة التشغيل الحالية.
 
 **--uris**
 > Print the URI of each file in the playlist.

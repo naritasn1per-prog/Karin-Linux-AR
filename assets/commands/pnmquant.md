@@ -45,7 +45,7 @@ _ncolors_
 > Choose the mean weighted by pixel count in each box.
 
 **-spreadbrightness**
-> Spread boxes based on brightness range rather than color population.
+> صناديق انتشار على أساس نطاق السطوع بدلا من السكان اللون.
 
 **-spreadluminosity**
 > Spread boxes based on luminosity range.

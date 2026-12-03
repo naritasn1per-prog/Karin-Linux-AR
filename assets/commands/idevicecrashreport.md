@@ -48,7 +48,7 @@ move crash reports from a device to a local directory
 > Extract raw crash report into separate '.crash' files.
 
 **-k**, **--keep**
-> Copy but do not remove crash reports from device.
+> انسخ ولكن لا تزيل تقارير الأعطال من الجهاز.
 
 **-f**, **--filter** _NAME_
 > Filter crash reports by NAME (case sensitive).

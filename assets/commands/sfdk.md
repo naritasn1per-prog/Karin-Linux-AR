@@ -102,7 +102,7 @@ Sailfish OS application development toolkit
 > يحجب الرسائل الإعلامية.
 
 **--debug**
-> Enable diagnostic messages and disable reverse path mapping in command output.
+> تمكين الرسائل التشخيصية وتعطيل تعيين المسار العكسي في إخراج الأوامر.
 
 **--no-pager**
 > Do not paginate output.

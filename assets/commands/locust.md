@@ -61,7 +61,7 @@ open-source load testing tool written in Python
 > Run without web UI.
 
 **--autostart**
-> Start test immediately without waiting.
+> ابدأ الاختبار على الفور دون انتظار.
 
 **--autoquit** _SECONDS_
 > Quit after test completes (headless mode).

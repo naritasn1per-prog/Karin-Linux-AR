@@ -8,7 +8,7 @@ Static module bundler for JavaScript
 
 ```webpack```
 
-**Build with a specific configuration file**
+**بناء مع ملف تكوين معين**
 
 ```webpack --config [webpack.config.js]```
 

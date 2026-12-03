@@ -111,7 +111,7 @@ MongoDB database server daemon
 > Maximum size of the WiredTiger internal cache in GB.
 
 **--directoryperdb**
-> Store each database in its own directory.
+> تخزين كل قاعدة بيانات في دليلها الخاص.
 
 **--repair**
 > Rebuild all collections and indexes from a standalone instance's data files.

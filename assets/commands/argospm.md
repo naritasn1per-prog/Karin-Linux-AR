@@ -44,7 +44,7 @@ Argos Translate package manager for offline translation models
 > Install a translation package by name (e.g., translate-en_es). The name **translate** installs all packages.
 
 **list**
-> List all currently installed translation packages.
+> قائمة بجميع حزم الترجمة المثبتة حاليا.
 
 **remove**
 > Remove an installed translation package by name.

@@ -30,7 +30,7 @@ Only consider files larger than a minimum size
 > Do not actually link files, just print what would be done
 
 **-v**, **--verbose**  
-> Print more information about what is being done
+> طباعة المزيد من المعلومات حول ما يجري القيام به
 
 **-s**, **--minimum-size** _size_  
 > Only hardlink files larger than _size_ (suffixes K, M, G supported)

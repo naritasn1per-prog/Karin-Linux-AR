@@ -70,13 +70,13 @@ Instead of running `make install` directly, running `checkinstall` monitors whic
 > تعيين رقم الإفراج عن الحزمة
 
 **--requires** _DEPS_
-> Specify dependencies required by the package
+> تحديد التبعيات المطلوبة من قبل الحزمة
 
 **--gzman**
-> Compress any man pages found inside the package
+> ضغط أي رجل صفحات وجدت داخل الحزمة
 
 **--exclude** _PATH_
-> Exclude files or directories from the package
+> استبعاد الملفات أو الدلائل من الحزمة
 
 **--include** _FILE_
 > Force inclusion of files/dirs listed in the given file

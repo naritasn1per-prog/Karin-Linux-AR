@@ -42,7 +42,7 @@ Run SQL queries on data stored in Amazon S3
 > Execute a SQL query asynchronously
 
 **get-query-execution**
-> Get information about a query execution
+> الحصول على معلومات حول تنفيذ الاستعلام
 
 **get-query-results**
 > Retrieve results of a completed query

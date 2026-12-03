@@ -46,7 +46,7 @@ Command-line language translator
 > Brief mode; show only the translation.
 
 **-d**, **-dictionary**
-> Show dictionary definition of the word.
+> اعرض تعريف القاموس للكلمة.
 
 **-id**, **-identify**
 > Identify the language of the text.

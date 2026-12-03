@@ -65,7 +65,7 @@ penetration testing shell for WinRM
 > المسار المحلي إلى شهادة المفتاح العام.
 
 **-k** _PATH_, **--priv-key** _PATH_
-> Local path to private key certificate.
+> المسار المحلي إلى شهادة المفتاح الخاص.
 
 **-s** _PATH_, **--scripts** _PATH_
 > PowerShell scripts local path.

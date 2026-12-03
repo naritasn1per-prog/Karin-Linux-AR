@@ -20,7 +20,7 @@ read cgroup parameters
 
 ```cgget -g [cpu]:[path/to/cgroup]```
 
-**Display values only without parameter names**
+**عرض القيم فقط بدون أسماء المعلمات**
 
 ```cgget -v -r [memory.limit_in_bytes] [path/to/cgroup]```
 

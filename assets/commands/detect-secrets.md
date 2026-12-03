@@ -63,7 +63,7 @@ detect secrets accidentally committed to repositories
 > List available detection plugins.
 
 **--no-verify**
-> Disable verification of detected secrets.
+> تعطيل التحقق من الأسرار المكتشفة.
 
 **-f**, **--force-use-all-plugins**
 > تمكين جميع الإضافات الكشف.

@@ -12,7 +12,7 @@ discovers URL parameters by mining web archives
 
 ```paramspider -d [example.com] --exclude [woff,css,js,png,jpg]```
 
-**Use custom placeholder for parameter values**
+**استخدم عنصر نائب مخصص لقيم المعلمة**
 
 ```paramspider -d [example.com] -p "[FUZZ]"```
 

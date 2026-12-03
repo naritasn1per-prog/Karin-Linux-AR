@@ -53,7 +53,7 @@ A locally installed package is used first; otherwise the package is installed in
 > Force running with Bun even if the executable carries a Node shebang.
 
 **--no-install**
-> Skip installation if the package is not already installed.
+> تخطي التثبيت إذا لم يتم تثبيت الحزمة بالفعل.
 
 **--cwd** _dir_
 > ضبط دليل العمل.

@@ -67,7 +67,7 @@ Delete the **downloaded archives**
 # COMMANDS
 
 **install _packages_**
-> Install packages or update to latest version
+> تثبيت الحزم أو التحديث إلى أحدث إصدار
 
 **remove _packages_**
 > يزيل الحزم
@@ -88,7 +88,7 @@ Delete the **downloaded archives**
 > يعرض معلومات الحزمة
 
 **autoremove**
-> Remove unused packages and dependencies
+> إزالة الحزم والتبعيات غير المستخدمة
 
 **autopurge**
 > Autoremove with purge (removes config files)

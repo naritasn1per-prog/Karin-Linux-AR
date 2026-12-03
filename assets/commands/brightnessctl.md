@@ -47,7 +47,7 @@ The tool can adjust brightness using absolute values or percentages, with suppor
 > احصل على قيمة السطوع الحالية
 
 **set** (or **s**)
-> Set brightness to a value or percentage
+> اضبط السطوع على قيمة أو نسبة مئوية
 
 **max** (or **m**)
 > الحصول على أقصى قيمة سطوع

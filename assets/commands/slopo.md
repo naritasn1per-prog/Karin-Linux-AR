@@ -20,7 +20,7 @@ Embedding-based code duplication detector
 
 ```slopo analyze```
 
-**Validate configuration and show parameters**
+**التحقق من صحة التكوين وإظهار المعلمات**
 
 ```slopo show-config```
 

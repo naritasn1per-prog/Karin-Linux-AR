@@ -57,7 +57,7 @@ Generate ZFS snapshot replication streams
 > Generate a deduplicated stream. Deprecated in OpenZFS 2.1 and ignored.
 
 **-L**
-> Generate larger blocks in stream if available.
+> توليد كتل أكبر في تيار إذا كان متوفرا.
 
 **-e**
 > Generate more compact stream.

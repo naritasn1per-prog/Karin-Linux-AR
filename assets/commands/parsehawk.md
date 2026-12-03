@@ -75,7 +75,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **dev**
 
-> Start in development mode with hot reload.
+> ابدأ في وضع التطوير مع إعادة التحميل الساخن.
 
 **extract** \<file\>
 
@@ -169,7 +169,7 @@ Behavior can be tuned through environment variables, which override defaults:
 
 **PARSEHAWK_VLLM_MAX_NUM_SEQS**
 
-> Maximum number of sequences processed in parallel.
+> الحد الأقصى لعدد المتواليات التي تتم معالجتها بالتوازي.
 
 **PARSEHAWK_TELEMETRY_DISABLED**
 

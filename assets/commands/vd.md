@@ -95,7 +95,7 @@ Terminal-based data exploration spreadsheet
 > Do not load .visidatarc or plugin addons.
 
 **-n**, **--nonglobal**
-> Apply subsequent options only to the paths given on the command line.
+> تطبيق الخيارات اللاحقة فقط على المسارات المعطاة على سطر الأوامر.
 
 **-g**, **--global**
 > Apply subsequent options globally (default).

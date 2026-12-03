@@ -57,7 +57,7 @@ SQL Server command-line query tool
 > تنفيذ الاستعلام والخروج.
 
 **-q** _query_
-> Execute query and enter interactive mode.
+> تنفيذ الاستعلام وإدخال الوضع التفاعلي.
 
 **-i** _file_
 > Input file containing SQL statements.

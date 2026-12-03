@@ -51,7 +51,7 @@ Maintain documentation translations via PO files
 > Keep existing translations even if below threshold.
 
 **--rm-translations**
-> Remove translated files that fall below threshold.
+> إزالة الملفات المترجمة التي تقع تحت العتبة.
 
 **-o**, **--option** _opt_
 > Extra options for format plugins.
@@ -60,7 +60,7 @@ Maintain documentation translations via PO files
 > Character encoding for source documents.
 
 **-L**, **--localized-charset** _charset_
-> Character encoding for translated documents.
+> ترميز الأحرف للمستندات المترجمة.
 
 **--srcdir** _dir_
 > Base directory for input documents.

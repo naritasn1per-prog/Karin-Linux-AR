@@ -24,7 +24,7 @@ creates Debian live system images
 
 ```sudo lb clean --purge```
 
-**Configure a distribution and archive areas**
+**اضبط مناطق التوزيع والأرشيف**
 
 ```lb config --distribution [trixie] --archive-areas "[main contrib non-free-firmware]"```
 
@@ -32,7 +32,7 @@ creates Debian live system images
 
 ```lb config --binary-image [iso-hybrid]```
 
-**Set boot parameters for the live system**
+**ضبط التمهيد معلمات لـ حيّ نظام**
 
 ```lb config --bootappend-live "[boot=live components quiet]"```
 

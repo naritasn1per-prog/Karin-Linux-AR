@@ -54,7 +54,7 @@ List packages that **can be upgraded**
 > Download package information from configured sources
 
 **upgrade**
-> Install available upgrades without removing packages
+> تثبيت الترقيات المتاحة دون إزالة الحزم
 
 **full-upgrade**
 > Perform upgrades, removing packages if necessary
@@ -107,7 +107,7 @@ List packages that **can be upgraded**
 > قائمة رئيسية من مستودعات الحزمة.
 
 **/etc/apt/sources.list.d/**
-> Directory for additional repository list files.
+> دليل لملفات قائمة مستودع إضافية.
 
 **/etc/apt/apt.conf**
 > Main APT configuration file.

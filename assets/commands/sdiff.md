@@ -52,7 +52,7 @@ Side-by-side file comparison and merge
 > Don't show identical lines.
 
 **-l**, **--left-column**
-> Show only left column for common lines.
+> اعرض العمود الأيسر فقط للخطوط المشتركة.
 
 **-b**, **--ignore-space-change**
 > Ignore changes in whitespace amount.

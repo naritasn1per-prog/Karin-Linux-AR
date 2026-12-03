@@ -24,7 +24,7 @@ Display images in terminal using ANSI
 
 ```tiv [/path/to/images/]```
 
-**Use a custom number of thumbnail columns**
+**استخدم عدد مخصص من أعمدة الصور المصغرة**
 
 ```tiv -c [5] [/path/to/images/]```
 

@@ -53,7 +53,7 @@ Display **usage**
 > Set failure actions.
 
 **delete** _service_
-> Remove the service from the service database.
+> إزالة الخدمة من قاعدة بيانات الخدمة.
 
 # DESCRIPTION
 

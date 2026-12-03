@@ -64,7 +64,7 @@ storagectl can also act as a mount helper (`mount -t storage ...` or `mount -t s
 > Output as JSON ("short", "pretty", or "off").
 
 **--no-pager**, **--no-legend**, **--no-ask-password**
-> Control output and authentication behavior.
+> إخراج التحكم وسلوك المصادقة.
 
 # CAVEATS
 

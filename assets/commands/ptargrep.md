@@ -8,7 +8,7 @@ Apply pattern matching to the contents of files in a tar archive
 
 ```ptargrep "[pattern]" [archive.tar.gz]```
 
-**List matching file paths without extracting**
+**قائمة مطابقة مسارات الملفات دون استخراج**
 
 ```ptargrep --list-only "[pattern]" [archive.tar]```
 

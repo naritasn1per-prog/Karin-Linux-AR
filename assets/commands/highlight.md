@@ -81,7 +81,7 @@ The tool is useful for documentation, presentations, and generating printable so
 > In batch mode, write output to stdout instead of files.
 
 **-t**, **--replace-tabs** _num_
-> Replace tabs with the given number of spaces.
+> استبدل الألسنة بعدد المسافات المعطى.
 
 **-u**, **--encoding** _enc_
 > Set output encoding to match the input file's encoding.

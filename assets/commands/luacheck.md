@@ -46,16 +46,16 @@ static analyzer and linter for Lua
 > Set standard globals (lua51, lua52, lua53, lua54, luajit, ngx_lua, love, busted, min, max, none).
 
 **-g**, **--no-global**
-> Exclude warnings about global variables.
+> استبعاد التحذيرات حول المتغيرات العالمية.
 
 **-u**, **--no-unused**
-> Exclude warnings about unused variables and values.
+> استبعاد التحذيرات حول المتغيرات والقيم غير المستخدمة.
 
 **-r**, **--no-redefined**
-> Exclude warnings about redefined variables.
+> استبعاد التحذيرات حول المتغيرات المعاد تعريفها.
 
 **-a**, **--no-unused-args**
-> Exclude warnings about unused arguments and loop variables.
+> استبعاد التحذيرات حول الوسيطات غير المستخدمة ومتغيرات الحلقة.
 
 **-s**, **--no-unused-secondaries**
 > Exclude warnings about unused variables set alongside used ones.

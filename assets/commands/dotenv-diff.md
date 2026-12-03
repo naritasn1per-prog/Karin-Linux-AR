@@ -66,7 +66,7 @@ It is distributed via npm and can be run without installation using ```npx doten
 
 **--check-values**
 
-> Compare values as well as keys between the two files.
+> قارن القيم وكذلك المفاتيح بين الملفين.
 
 **--only** _LIST_
 
@@ -102,7 +102,7 @@ It is distributed via npm and can be run without installation using ```npx doten
 
 **--list-all**
 
-> List all unique environment variables found in the scan.
+> قائمة بجميع المتغيرات بيئة فريدة من نوعها وجدت في المسح الضوئي.
 
 **--strict**
 

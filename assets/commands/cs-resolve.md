@@ -47,7 +47,7 @@ _COORDINATES_
 > Exclude artifacts matching pattern (groupId:artifactId).
 
 **--conflicts**
-> Show version conflicts in dependencies.
+> إظهار تعارضات الإصدار في التبعيات.
 
 **--json**
 > Output resolution result as JSON.
@@ -56,7 +56,7 @@ _COORDINATES_
 > Show reverse dependencies (what depends on what).
 
 **--what-depends-on** _COORDS_
-> Show what depends on specific artifact.
+> إظهار ما يعتمد على قطعة أثرية محددة.
 
 **-q**, **--quiet**
 > Suppress progress output.

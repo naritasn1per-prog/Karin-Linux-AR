@@ -50,7 +50,7 @@ Restart **gracefully** without dropping connections
 > Restart Apache via SIGHUP; includes config validation
 
 **graceful**
-> Restart without terminating active connections
+> إعادة التشغيل دون إنهاء الاتصالات النشطة
 
 **graceful-stop**
 > Stop Apache without aborting current connections

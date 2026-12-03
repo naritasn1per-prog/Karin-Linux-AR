@@ -124,7 +124,7 @@ The tool can list services, monitor message traffic, inspect object hierarchies,
 > Disable pager.
 
 **--no-legend**
-> Do not print column headers and footers.
+> لا تطبع رؤوس الأعمدة والتذييلات.
 
 # INSTALL
 

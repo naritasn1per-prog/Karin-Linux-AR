@@ -56,7 +56,7 @@ Generate new UUID values
 > Name for name-based UUIDs
 
 **-x, --hex**
-> Interpret name as a hexadecimal string
+> تفسير الاسم كسلسلة سداسية عشرية
 
 **-C, --count _num_**
 > Generate multiple UUIDs

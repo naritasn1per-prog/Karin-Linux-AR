@@ -31,7 +31,7 @@ list all contributors to a repository
 # PARAMETERS
 
 **-l**, **--list**
-> Print the author list to standard output instead of writing it to a file.
+> اطبع قائمة المؤلف إلى الإخراج القياسي بدلاً من كتابتها إلى ملف.
 
 **--no-email**
 > Omit email addresses, leaving only names.

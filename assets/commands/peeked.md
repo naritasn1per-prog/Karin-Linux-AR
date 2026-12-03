@@ -44,7 +44,7 @@ CLI for letting AI coding agents capture screenshots of browser tabs
 
 **status**
 
-> Report whether the server is running and whether a browser extension is connected.
+> أبلغ عما إذا كان الخادم قيد التشغيل وما إذا كان امتداد المتصفح متصلاً.
 
 **stop**
 

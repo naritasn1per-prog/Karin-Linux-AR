@@ -65,7 +65,7 @@ Alire connects to the community-maintained crate index, enabling easy discovery 
 > Publish crate to the index
 
 **update**
-> Update dependencies to latest versions
+> تحديث التبعيات إلى أحدث الإصدارات
 
 **toolchain**
 > Manage the GNAT compilers and build tools (gprbuild)
@@ -74,7 +74,7 @@ Alire connects to the community-maintained crate index, enabling easy discovery 
 > Run the crate test suite in batch mode
 
 **settings**
-> View or modify global and local configuration
+> عرض أو تعديل التكوين العالمي والمحلي
 
 **--help**
 > Show help for command

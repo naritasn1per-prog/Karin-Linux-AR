@@ -38,7 +38,7 @@ Device labels organize storage into groups (like ssd or hdd) and individual devi
 > Re-add a device to a running filesystem
 
 **offline**
-> Take a device offline without removing it
+> خذ جهازًا دون اتصال دون إزالته
 
 **evacuate**
 > Move all data off of a given device

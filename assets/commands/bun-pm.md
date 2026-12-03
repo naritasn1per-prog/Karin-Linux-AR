@@ -16,7 +16,7 @@ Bun package manager utilities
 
 ```bun pm ls```
 
-**List all installed packages including dependencies**
+**قائمة بجميع الحزم المثبتة بما في ذلك التبعيات**
 
 ```bun pm ls --all```
 

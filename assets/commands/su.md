@@ -37,7 +37,7 @@ Switch user identity or run commands
 > Pass a single command to the shell
 
 **-s, --shell _shell_**
-> Use the specified shell instead of the default
+> استخدم الصدفة المحددة بدلاً من الافتراضي
 
 **-p, --preserve-environment**
 > Preserve the entire environment

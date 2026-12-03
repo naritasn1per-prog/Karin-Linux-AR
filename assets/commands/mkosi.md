@@ -60,7 +60,7 @@ Display **help**
 > Display human-readable configuration overview
 
 **cat-config**
-> Output all loaded configuration file contents
+> إخراج جميع محتويات ملف التكوين المحمّلة
 
 **burn _device_**
 > Write image to block device

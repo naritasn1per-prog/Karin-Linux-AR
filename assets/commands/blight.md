@@ -53,7 +53,7 @@ The utility prioritizes integrated graphics, followed by dedicated Nvidia GPU an
 # SUBCOMMANDS
 
 **set** _value_
-> Set brightness to specified percentage
+> ضبط سطوع إلى نسبة مئوية مُحدّدة
 
 **status**
 > عرض حالة السطوع الحالية
@@ -82,7 +82,7 @@ The utility prioritizes integrated graphics, followed by dedicated Nvidia GPU an
 > Target a specific backlight device (e.g., nvidia_0, amdgpu_bl0)
 
 **-s**, **--sweep**
-> Enable smooth brightness transitions instead of instant changes
+> تمكين انتقالات السطوع السلس بدلاً من التغييرات الفورية
 
 # CAVEATS
 

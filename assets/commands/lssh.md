@@ -63,13 +63,13 @@ Open the selected hosts in the **multi-pane mux UI**
 > Print the server list from the configuration.
 
 **-p**, **--parallel**
-> Run the command in parallel on the selected hosts.
+> قم بتشغيل الأمر بالتوازي على المضيفين المحددين.
 
 **-P**
 > Run a shell or command in the mux UI.
 
 **-t**, **--term**
-> Run the specified command at a terminal.
+> تشغيل الأمر المحدد في محطة طرفية.
 
 **-L** [_bind_:]_port_:_remote_:_port_
 > Local port forward. Works with a single connection only.
@@ -99,7 +99,7 @@ Open the selected hosts in the **multi-pane mux UI**
 > Enable X11 forwarding. **-Y** enables trusted X11 forwarding.
 
 **-f**
-> Run in the background after connecting.
+> تشغيل في الخلفية بعد الاتصال.
 
 **--localrc**
 > Use the local bashrc at the destination. **--not-localrc** disables it.

@@ -55,7 +55,7 @@ Manage SQLAlchemy database migrations
 > Downgrade database to a target revision (use '-1' for one step back).
 
 **current**
-> Show the current revision of the database.
+> إظهار التنقيح الحالي لقاعدة البيانات.
 
 **history**
 > List revision history.

@@ -33,7 +33,7 @@ Interactive Terraform expression evaluator
 > Path to a local state file to evaluate expressions against (default: terraform.tfstate; legacy, local backend only)
 
 **-var** _'NAME=VALUE'_
-> Set a variable value on the command line
+> اضبط قيمة متغيرة على سطر الأوامر
 
 **-var-file=**_FILE_
 > تحميل تعريفات متغيرة من ملف

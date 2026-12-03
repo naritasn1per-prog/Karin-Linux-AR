@@ -103,7 +103,7 @@ Manage embedded external repositories within a project
 > Only print error messages.
 
 **--depth** _depth_
-> Create a shallow clone with truncated history.
+> خلق استنساخ الضحلة مع التاريخ اقتطاع.
 
 **-N**, **--no-fetch**
 > Do not fetch new objects from the remote (update).

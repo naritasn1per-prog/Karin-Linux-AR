@@ -23,10 +23,10 @@ Replay at **half speed**
 # PARAMETERS
 
 _timing_file_
-> File containing timing information from script
+> ملف يحتوي على معلومات توقيت من البرنامج النصي
 
 _typescript_
-> File containing recorded terminal output
+> ملف يحتوي على مخرجات طرفية مسجلة
 
 _divisor_
 > Speed multiplier (2 = double, 0.5 = half)

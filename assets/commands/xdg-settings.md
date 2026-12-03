@@ -37,7 +37,7 @@ Manage XDG default application settings
 > تعيين قيمة العقار
 
 **check _property_ _value_**
-> Check if a property has a specific value
+> تحقق مما إذا كان للعقار قيمة محددة
 
 **default-web-browser**
 > Default web browser property

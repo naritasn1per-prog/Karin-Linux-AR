@@ -28,7 +28,7 @@ Perl module dependency manager
 
 ```carton tree```
 
-**Check if all dependencies are satisfied**
+**تحقق مما إذا كانت جميع التبعيات راضية**
 
 ```carton check```
 
@@ -54,7 +54,7 @@ Perl module dependency manager
 > Install dependencies specified in cpanfile.
 
 **update** [_modules_]
-> Update dependencies to latest versions.
+> تحديث التبعيات إلى أحدث الإصدارات.
 
 **exec** _command_
 > Execute command with local lib paths.

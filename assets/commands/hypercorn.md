@@ -77,7 +77,7 @@ _module:application_
 > Time to wait after SIGTERM/Ctrl-C for in-flight requests to finish.
 
 **--keep-alive** _SECONDS_
-> How long to keep idle connections open.
+> كم من الوقت للحفاظ على اتصالات الخمول مفتوحة.
 
 **--max-requests** _N_
 > Restart a worker after it has served this many requests.

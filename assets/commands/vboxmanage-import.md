@@ -85,7 +85,7 @@ Import VMs from OVF/OVA files or the cloud
 > المسار المستهدف للقرص المحدد.
 
 **--controller**=_index_
-> Storage controller for the selected disk.
+> وحدة تحكم التخزين للقرص المحدد.
 
 **--port**=_n_
 > منفذ وحدة التحكم للقرص المحدد.

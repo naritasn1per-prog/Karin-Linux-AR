@@ -57,19 +57,19 @@ Preferred today: bind one repository to that keyring with **signed-by**
 # PARAMETERS
 
 **list**
-> List all trusted keys with fingerprints
+> قائمة بجميع المفاتيح الموثوقة مع بصمات الأصابع
 
 **add file**
 > Add a new key to the list of trusted keys
 
 **del keyid**
-> Remove a key from the list of trusted keys
+> إزالة مفتاح من قائمة المفاتيح الموثوقة
 
 **adv**
 > Pass advanced options to gpg
 
 **update**
-> Update the local keyring with the archive keyring
+> تحديث حلقة المفاتيح المحلية مع حلقة مفاتيح الأرشيف
 
 **net-update**
 > Update the local keyring, fetching missing keys from a keyserver
@@ -78,7 +78,7 @@ Preferred today: bind one repository to that keyring with **signed-by**
 > Output the key to standard output
 
 **exportall**
-> Output all trusted keys to standard output
+> إخراج جميع مفاتيح موثوق بها إلى الإخراج القياسي
 
 **finger**
 > List fingerprints of trusted keys (deprecated)

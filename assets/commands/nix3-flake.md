@@ -49,7 +49,7 @@ Create **missing lock entries** without updating existing ones
 > Update the lock file, all inputs by default. **--flake** _url_ selects another flake than the current directory.
 
 **lock**
-> Create missing lock file entries without updating existing ones.
+> إنشاء إدخالات ملف القفل المفقودة دون تحديث تلك الموجودة.
 
 **init**, **new** _dir_
 > Create a flake in the current (or given) directory from a template (**-t**).

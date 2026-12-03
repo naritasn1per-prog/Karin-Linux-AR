@@ -80,7 +80,7 @@ high-performance TCP/HTTP load balancer and proxy
 > Retrieve listening sockets from an old process (used internally for seamless reloads).
 
 **-C** _dir_
-> Change to this directory before loading configuration files.
+> تغيير إلى هذا الدليل قبل تحميل ملفات التكوين.
 
 # DESCRIPTION
 

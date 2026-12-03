@@ -36,7 +36,7 @@ Update Sailfish OS build-time dependencies
 > Report package installations, removals and replacements compared to the clean build environment.
 
 **--refresh**, **--no-refresh**
-> Control whether the package cache is refreshed.
+> تحكم فيما إذا كان ذاكرة التخزين المؤقت للحزمة منتعشة.
 
 # DESCRIPTION
 

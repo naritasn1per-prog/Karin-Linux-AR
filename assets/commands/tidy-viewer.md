@@ -24,7 +24,7 @@ Cross-platform tabular data pretty-printer
 
 ```tidy-viewer -c [3] [path/to/file.csv]```
 
-**Print all rows with color and page through output**
+**طباعة جميع الصفوف مع اللون والصفحة من خلال الإخراج**
 
 ```tidy-viewer -af [path/to/file.csv] | less -RS```
 

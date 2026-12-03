@@ -130,7 +130,7 @@ Dynamic function call tracer using Frida
 > Script runtime to use
 
 **-O** _FILE_, **--options-file** _FILE_
-> Text file containing additional command line options
+> ملف نصي يحتوي على خيارات سطر الأوامر الإضافية
 
 **-P** _JSON_, **--parameters** _JSON_
 > Parameters as JSON, exposed as a global named 'parameters'

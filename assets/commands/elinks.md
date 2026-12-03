@@ -94,7 +94,7 @@ The **-dump** mode is particularly useful for scripts, converting web pages to p
 # CONFIGURATION
 
 **~/.elinks/elinks.conf**
-> Main configuration file for browser settings and behavior.
+> ملف التكوين الرئيسي لإعدادات المتصفح والسلوك.
 
 **~/.elinks/bookmarks**
 > Stored bookmarks and favorites.

@@ -31,7 +31,7 @@ Display **help**
 # PARAMETERS
 
 **-u**, **--useragents** _FILE_
-> File containing a list of user agents to rotate through
+> ملف يحتوي على قائمة من وكلاء المستخدم لتدوير من خلال
 
 **-s**, **--sockets** _NUM_
 > Number of concurrent sockets

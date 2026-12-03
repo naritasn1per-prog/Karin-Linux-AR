@@ -90,7 +90,7 @@ Automate Kubernetes development workflows
 # COMMANDS
 
 **verify**
-> Run verification tests against deployments.
+> تشغيل اختبارات التحقق ضد عمليات النشر.
 
 **test**
 > Run tests against built application images.

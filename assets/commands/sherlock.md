@@ -42,7 +42,7 @@ Search **specific sites** only
 > Save results to specified file
 
 **--folderoutput, -fo** _directory_
-> Save results for multiple users to directory
+> حفظ النتائج لعدة مستخدمين إلى الدليل
 
 **--csv**
 > Output results in CSV format
@@ -66,10 +66,10 @@ Search **specific sites** only
 > Request timeout in seconds (default: 60)
 
 **--print-all**
-> Show all results including sites where username not found
+> عرض جميع النتائج بما في ذلك المواقع التي لم يتم العثور على اسم المستخدم
 
 **--print-found**
-> Show only sites where username was found
+> اعرض المواقع التي تم العثور على اسم المستخدم فيها فقط
 
 **--browse, -b**
 > Open found URLs in default browser

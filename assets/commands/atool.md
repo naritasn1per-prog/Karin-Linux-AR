@@ -24,7 +24,7 @@ Manage archives in various formats with a unified interface
 
 ```atool -e -x *.zip```
 
-**Print a file from an archive to standard output**
+**طباعة ملف من أرشيف إلى إخراج قياسي**
 
 ```atool -c [archive.tar.gz] [path/inside/archive]```
 
@@ -69,7 +69,7 @@ Manage archives in various formats with a unified interface
 > Always create a subdirectory when extracting, even if the archive already contains a top-level directory.
 
 **-f**, **--force**
-> Overwrite existing files or archives without asking.
+> الكتابة فوق الملفات أو المحفوظات الموجودة دون أن يطلب.
 
 **-S**, **--simulate**
 > Show what would be done without modifying the filesystem.

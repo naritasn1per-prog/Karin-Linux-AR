@@ -68,7 +68,7 @@ Universal installer for the Haskell toolchain
 > أظهر موقع الأداة.
 
 **run**
-> Run a command with a specific toolchain version.
+> تشغيل أمر مع إصدار سلسلة أدوات محددة.
 
 **gc**
 > Garbage collect old versions.

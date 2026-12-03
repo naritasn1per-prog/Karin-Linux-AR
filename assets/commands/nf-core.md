@@ -63,7 +63,7 @@ CLI for the nf-core community collection of Nextflow pipelines
 > Sync a pipeline's TEMPLATE branch with the nf-core template.
 
 **pipelines bump-version**
-> Update the version number in a pipeline.
+> تحديث رقم الإصدار في خط أنابيب.
 
 **modules**
 > Manage Nextflow DSL2 modules.

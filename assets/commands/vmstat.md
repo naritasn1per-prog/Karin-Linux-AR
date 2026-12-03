@@ -52,7 +52,7 @@ Display with **timestamp**
 > Display slab information
 
 **-s, --stats**
-> Display event counters and memory statistics
+> عرض عدادات الأحداث وإحصاءات الذاكرة
 
 **-d, --disk**
 > إحصاءات قرص التقرير

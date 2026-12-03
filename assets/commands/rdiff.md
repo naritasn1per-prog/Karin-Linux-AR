@@ -49,7 +49,7 @@ Compute and apply rsync-style file deltas
 > Select the rolling checksum variant (rabinkarp is the default).
 
 **-f**, **--force**
-> Overwrite the output file if it already exists.
+> اكتب فوق ملف الإخراج إذا كان موجودًا بالفعل.
 
 **-z**, **--compress** _FORMAT_
 > Compress deltas with `gzip` or `bzip2` when writing.

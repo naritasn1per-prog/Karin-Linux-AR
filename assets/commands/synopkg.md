@@ -84,7 +84,7 @@ Show the installed **version** of a package
 > تحقق من تحديثات الحزمة
 
 **upgradeall**
-> Upgrade all packages to latest versions
+> ترقية جميع الحزم إلى أحدث الإصدارات
 
 **log** _package_
 > View package logs

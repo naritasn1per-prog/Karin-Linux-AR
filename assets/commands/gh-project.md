@@ -52,7 +52,7 @@ Manage GitHub project boards and work items
 > حذف مشروع.
 
 **link** / **unlink**
-> Link or unlink a repository or team to a project.
+> ربط أو إلغاء ربط مستودع أو فريق بمشروع.
 
 **mark-template**
 > ضع علامة على مشروع كقالب.

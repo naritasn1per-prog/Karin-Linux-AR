@@ -70,7 +70,7 @@ Only process files created **after date**
 > Restore file contexts to defaults
 
 **check**
-> Check file contexts without changing them
+> تحقق من سياقات الملفات دون تغييرها
 
 **onboot**
 > Schedule relabeling on next boot

@@ -46,10 +46,10 @@ Publish Markdown and HTML reports to Cloudflare Pages
 > Cloudflare account ID (for multi-account setups)
 
 **--password** _pass_
-> Add password protection to the published page
+> إضافة حماية كلمة المرور إلى الصفحة المنشورة
 
 **--no-password**
-> Remove existing password protection from a published page
+> إزالة حماية كلمة المرور الموجودة من صفحة منشورة
 
 **--branch** _name_
 > Deployment branch name (default: main)

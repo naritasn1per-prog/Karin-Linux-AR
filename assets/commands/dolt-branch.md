@@ -83,7 +83,7 @@ List, create, or delete database branches
 > Show commit hash and subject line for each branch. Use **-vv** to also show upstream branch name.
 
 **-t**, **--track**
-> Set up upstream tracking for a remote branch.
+> إعداد تتبع المنبع لفرع بعيد.
 
 **--show-current**
 > Print the name of the current active branch.

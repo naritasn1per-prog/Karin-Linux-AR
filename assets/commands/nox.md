@@ -60,7 +60,7 @@ python automation tool similar to tox
 > Nox configuration file (default: noxfile.py).
 
 **-k** _expression_
-> Filter sessions by keyword expression.
+> جلسات تصفية حسب تعبير الكلمة الرئيسية.
 
 **-t**, **--tags** _tag_
 > جلسات تصفية حسب العلامة.

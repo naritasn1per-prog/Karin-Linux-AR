@@ -64,7 +64,7 @@ Job IDs are assigned by the print system and can be viewed with **lpstat**. The 
 > CUPS server configuration including operation policies that control Cancel-Jobs and Cancel-My-Jobs permissions.
 
 **/etc/cups/printers.conf**
-> Printer definitions and queue settings.
+> تعريفات الطابعة وإعدادات قائمة الانتظار.
 
 # CAVEATS
 

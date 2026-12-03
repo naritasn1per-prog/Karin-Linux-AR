@@ -55,7 +55,7 @@ Automate Python testing across versions
 > List environments.
 
 **-a**, **--listenvs-all**
-> List all environments including generated.
+> قائمة بجميع البيئات بما في ذلك ولدت.
 
 **--devenv** _PATH_
 > Create development environment.
@@ -64,7 +64,7 @@ Automate Python testing across versions
 > مسار ملف الإعدادات.
 
 **--skip-missing-interpreters**
-> Skip environments without interpreter.
+> تخطي البيئات دون مترجم.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

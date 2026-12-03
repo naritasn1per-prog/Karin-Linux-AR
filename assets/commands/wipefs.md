@@ -55,7 +55,7 @@ Wipe device and **partitions**
 > Wipe signature at specific offset
 
 **-b, --backup**
-> Create backup files of erased signatures
+> إنشاء ملفات النسخ الاحتياطي من التوقيعات محوها
 
 **-t, --types** _list_
 > Wipe only specified signature types

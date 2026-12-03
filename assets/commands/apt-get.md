@@ -70,7 +70,7 @@ Reclaim disk space by **emptying the downloaded .deb cache**
 > يزيل الحزم
 
 **purge package**
-> Remove packages and configuration files
+> إزالة الحزم وملفات التكوين
 
 **autoremove**
 > Remove automatically installed packages no longer needed

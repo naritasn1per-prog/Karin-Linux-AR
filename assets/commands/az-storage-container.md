@@ -84,7 +84,7 @@ Containers can have different access levels: private (default), blob (anonymous 
 > Authentication mode: key (legacy account key) or login (your Azure AD credentials).
 
 **--fail-on-exist**
-> Throw an exception if the container already exists.
+> رمي استثناء إذا كانت الحاوية موجودة بالفعل.
 
 **--permissions** _value_
 > SAS permissions: (a)dd, (c)reate, (d)elete, (l)ist, (r)ead, (w)rite

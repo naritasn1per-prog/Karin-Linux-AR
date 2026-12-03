@@ -64,7 +64,7 @@ Strip **non-printable** characters in console output
 > Debug level (0=silent, 1=default)
 
 **-f** _MAX_FDS_
-> Maximum number of file descriptors to use
+> الحد الأقصى لعدد واصفات الملفات التي يجب استخدامها
 
 **-p**
 > Do not put interface into promiscuous mode

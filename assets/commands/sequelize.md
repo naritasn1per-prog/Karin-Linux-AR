@@ -73,10 +73,10 @@ Sequelize ORM migration and model CLI
 > List the status of all migrations.
 
 **db:create**
-> Create the database specified by the configuration.
+> إنشاء قاعدة البيانات المحددة من قبل التكوين.
 
 **db:drop**
-> Drop the database specified by the configuration.
+> إسقاط قاعدة البيانات المحددة من قبل التكوين.
 
 **seed:generate**
 > إنشاء ملف البذور.
@@ -112,7 +112,7 @@ Sequelize ORM migration and model CLI
 > Override the default project directories.
 
 **--options-path** _FILE_
-> Path to a file with additional options.
+> المسار إلى ملف مع خيارات إضافية.
 
 **--debug**
 > Show additional debug information when available.

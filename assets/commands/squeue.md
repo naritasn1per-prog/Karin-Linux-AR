@@ -33,7 +33,7 @@ View Slurm job queue status
 > Refresh display at specified interval
 
 **--start**
-> Show expected start time for pending jobs
+> اعرض وقت البدء المتوقع للوظائف المعلقة
 
 **-j, --jobs _job_list_**
 > Show specific job IDs

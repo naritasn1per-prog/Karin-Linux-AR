@@ -43,7 +43,7 @@ _COMMAND_
 > List allowed commands.
 
 **-s**
-> Run a shell instead of a specific command.
+> تشغيل صدفة بدلا من أمر معين.
 
 **-n**
 > Non-interactive (no password prompt).

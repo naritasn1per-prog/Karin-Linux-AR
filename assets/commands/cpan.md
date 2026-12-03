@@ -79,7 +79,7 @@ Perl module installer from CPAN
 > يستخدم ملف إعدادات بديلًا.
 
 **-g** _module_
-> Download to current directory without installing.
+> تحميل إلى المجلد الحالي دون تثبيت.
 
 **-v**
 > Print CPAN.pm version.

@@ -70,7 +70,7 @@ dsniff was designed for authorized network security auditing and penetration tes
 > Load triggers from a comma-separated list, specified as port/proto=service.
 
 **-r** _savefile_
-> Read previously captured sessions from a saved file.
+> اقرأ الجلسات التي تم التقاطها مسبقًا من ملف محفوظ.
 
 **-d**
 > Enable debugging.

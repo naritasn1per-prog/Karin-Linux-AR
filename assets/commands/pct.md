@@ -89,10 +89,10 @@ LXC container management tool for Proxmox VE
 > Migrate a container to another node
 
 **pull** _vmid_ _path_ _destination_
-> Copy a file from the container to the host
+> انسخ ملفًا من الحاوية إلى المضيف
 
 **push** _vmid_ _file_ _destination_
-> Copy a file from the host to the container
+> انسخ ملفًا من المضيف إلى الحاوية
 
 **df** _vmid_
 > Show the container's current disk usage

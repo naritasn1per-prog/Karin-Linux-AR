@@ -8,7 +8,7 @@ Lightweight real-time terminal chat with E2E encryption
 
 ```marchat-server --interactive```
 
-**Start the server with the admin panel enabled**
+**بدء تشغيل الخادم مع تمكين لوحة المشرف**
 
 ```marchat-server --admin-panel```
 

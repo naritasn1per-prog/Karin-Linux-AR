@@ -78,7 +78,7 @@ Professional digital audio workstation for recording and mixing
 > Disable hardware-specific optimizations.
 
 **-P**, **--no-connect-ports**
-> Skip automatic port connections at startup.
+> تخطي اتصالات المنفذ التلقائي عند بدء التشغيل.
 
 **-S**, **--sync**
 > Draw GUI synchronously.

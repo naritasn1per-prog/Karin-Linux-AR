@@ -65,13 +65,13 @@ AI coding agent for complex multi-file tasks
 > قراءة موجه من ملف
 
 **-a**, **--apply**
-> Automatically apply changes after generation
+> تطبيق التغييرات تلقائيا بعد جيل
 
 **-c**, **--commit**
 > Commit changes to git when used with --apply
 
 **--auto-load-context**
-> Automatically load context using project map
+> تحميل السياق تلقائيا باستخدام خريطة المشروع
 
 # DESCRIPTION
 

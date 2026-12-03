@@ -75,7 +75,7 @@ The tool is useful for web images, photo galleries, and reducing storage require
 > Set the maximum number of parallel threads (default 1).
 
 **-t**, **--totals**
-> Print totals after processing all files.
+> طباعة المجاميع بعد معالجة جميع الملفات.
 
 **--strip-all**
 > Strip all markers (metadata) from output.

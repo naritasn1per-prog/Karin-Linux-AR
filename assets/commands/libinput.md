@@ -37,7 +37,7 @@ Display **help**
 > Print all input events from devices to stdout.
 
 **debug-gui**
-> Show a graphical visualization of input events for connected devices.
+> إظهار تصور رسومي لأحداث الإدخال للأجهزة المتصلة.
 
 **debug-tablet**
 > Print tablet axis and stylus state for connected tablets.

@@ -43,7 +43,7 @@ Glamorous AI coding agent for the terminal
 # PARAMETERS
 
 **--cwd** _PATH_
-> Change to a specific directory before starting
+> تغيير إلى دليل محدد قبل البدء
 
 **--data-dir** _PATH_
 > Override the default data directory location

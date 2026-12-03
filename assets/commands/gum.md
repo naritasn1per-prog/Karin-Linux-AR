@@ -52,7 +52,7 @@ _COMMAND_
 > Prompt for long-form, multi-line text.
 
 **choose**
-> Choose one or more options from a list.
+> اختر خيارًا أو أكثر من قائمة.
 
 **confirm**
 > Ask a user to confirm an action (exit code 0 or 1).

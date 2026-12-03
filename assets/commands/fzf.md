@@ -103,7 +103,7 @@ general-purpose command-line fuzzy finder
 > Enable cyclic scrolling.
 
 **--print-query**
-> Print the query as the first output line.
+> طباعة الاستعلام كخط الإخراج الأول.
 
 **--help**
 > يعرض معلومات المساعدة.

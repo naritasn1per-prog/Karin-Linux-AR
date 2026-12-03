@@ -64,7 +64,7 @@ _TASKS_
 > Disable writing files (dry run).
 
 **-d**, **--debug**
-> Enable debugging mode for tasks that support it.
+> تمكين وضع التصحيح للمهام التي تدعمه.
 
 **--stack**
 > Print a stack trace when exiting with a warning or fatal error.

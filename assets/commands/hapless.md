@@ -63,7 +63,7 @@ The tool provides a convenient overview of all tracked processes with their curr
 > Terminate a process
 
 **clean**
-> Remove completed processes from the list
+> إزالة العمليات المكتملة من القائمة
 
 # CAVEATS
 

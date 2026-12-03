@@ -32,7 +32,7 @@ AI-powered terminal assistant from AWS
 
 ```q doctor```
 
-**Enable or disable autocomplete integrations**
+**تمكين أو تعطيل تكاملات الإكمال التلقائي**
 
 ```q integrations install```
 

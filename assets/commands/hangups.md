@@ -50,7 +50,7 @@ terminal-based Google Hangouts client (defunct: Hangouts was shut down in 2022)
 > Log file path.
 
 **-D**, **--discreet-notifications**
-> Hide message details in desktop notifications.
+> إخفاء تفاصيل الرسالة في إشعارات سطح المكتب.
 
 **--notification-type** _TYPE_
 > Type of desktop notifications to create.

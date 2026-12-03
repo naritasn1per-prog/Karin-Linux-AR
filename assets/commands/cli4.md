@@ -95,7 +95,7 @@ Cloudflare API v4 command-line client
 > Treat an uploaded file as binary.
 
 **-p**, **--profile** _NAME_
-> Use the named profile from the configuration file.
+> استخدم الملف الشخصي المسمى من ملف التكوين.
 
 **--header** _HEADER_
 > Add an HTTP header to the request.

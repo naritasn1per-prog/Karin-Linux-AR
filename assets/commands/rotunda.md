@@ -62,7 +62,7 @@ Rotunda is also importable as a Python library (**NewBrowser**, **NewContext**) 
 > Download and install the latest (or given) browser build for the active channel.
 
 **list** [**installed**|**all**], **set**, **remove**
-> Manage installed browser builds and the active channel.
+> إدارة المستعرض المثبت يبني والقناة النشطة.
 
 **new-profile** [**--name** _name_] [**--headless**]
 > Create a persistent browser profile, optionally headless.

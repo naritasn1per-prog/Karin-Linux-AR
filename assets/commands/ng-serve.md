@@ -92,7 +92,7 @@ builds an Angular application and starts a development server
 > Vite dependency prebundling (default true).
 
 **--define** _KEY=VALUE_
-> Replace global identifiers with constant values.
+> استبدل المعرفات العالمية بالقيم الثابتة.
 
 **--inspect** _host:port_
 > Activate the Node.js debugging inspector (SSR/SSG only).

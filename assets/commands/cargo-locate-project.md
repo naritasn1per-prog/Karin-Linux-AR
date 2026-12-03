@@ -20,7 +20,7 @@ Print the path to a project's Cargo.toml
 
 ```cargo locate-project --message-format json```
 
-**Locate project from a specific directory**
+**حدد موقع المشروع من دليل معين**
 
 ```cargo locate-project --manifest-path [path/to/Cargo.toml]```
 

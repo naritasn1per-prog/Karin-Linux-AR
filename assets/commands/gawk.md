@@ -46,7 +46,7 @@ GNU implementation of AWK text processor
 > Set field separator (default: whitespace).
 
 **-f** _progfile_
-> Read program from file instead of command line.
+> قراءة البرنامج من الملف بدلا من سطر الأوامر.
 
 **-v** _var=value_
 > Assign value to variable before program execution.

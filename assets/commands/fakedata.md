@@ -45,7 +45,7 @@ test data generator for development
 > Output format: csv, tab, or sql.
 
 **--generators**
-> List all available generators and exit.
+> قائمة بجميع المولدات المتاحة والخروج.
 
 # DESCRIPTION
 

@@ -93,7 +93,7 @@ multimedia conversion and processing tool
 > Force container format.
 
 **-y**
-> Overwrite output files without asking.
+> الكتابة فوق ملفات الإخراج دون أن تسأل.
 
 **-n**
 > Never overwrite output files.

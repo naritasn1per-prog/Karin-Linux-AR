@@ -62,7 +62,7 @@ Build Xcode projects from command line
 > Build with the specified SDK (iphoneos, iphonesimulator, macosx).
 
 **-destination** _destination_
-> Use the destination described by destination.
+> استخدم الوجهة الموصوفة حسب الوجهة.
 
 **-configuration** _config_
 > Build configuration: Debug or Release.

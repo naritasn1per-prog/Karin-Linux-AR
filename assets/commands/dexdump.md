@@ -34,7 +34,7 @@ Android DEX file analysis and disassembly tool
 > Disassemble code sections.
 
 **-f**
-> Display summary information from file header.
+> عرض معلومات الملخص من رأس الملف.
 
 **-h**
 > Display file header details.

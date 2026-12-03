@@ -67,7 +67,7 @@ React-based static site generator
 > Commands relating to Gatsby plugins.
 
 **telemetry** [_--enable|--disable_]
-> Enable or disable anonymous analytics collection.
+> تمكين أو تعطيل جمع التحليلات المجهولة.
 
 **feedback** [_--enable|--disable_]
 > Opt in or out of feedback requests.

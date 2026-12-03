@@ -47,7 +47,7 @@ Data can be sent directly via put-record APIs or ingested from Kinesis Data Stre
 # PARAMETERS
 
 **list-delivery-streams**
-> List all delivery streams in the account.
+> قائمة بجميع تيارات التسليم في الحساب.
 
 **describe-delivery-stream**
 > Get detailed configuration of a stream.

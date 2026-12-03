@@ -31,7 +31,7 @@ Build MIME type cache for desktop applications
 # PARAMETERS
 
 **-q**, **--quiet**
-> Do not display any information about processing and updating progress.
+> لا تعرض أي معلومات حول معالجة وتحديث التقدم.
 
 **-v**, **--verbose**
 > Display detailed information about processing and updating progress.

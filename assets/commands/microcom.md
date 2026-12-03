@@ -25,7 +25,7 @@ Establish a **telnet connection** to the specified host
 > Baud rate for serial communication (e.g., 9600, 115200)
 
 **-t, --telnet _host:port_**
-> Connect via telnet to the specified host and port
+> الاتصال عبر تيلنت إلى المضيف المحدد والمنفذ
 
 **-c, --can _interface_**
 > Connect to a CAN bus interface

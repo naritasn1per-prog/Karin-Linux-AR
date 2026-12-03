@@ -68,7 +68,7 @@ parses JSON in shell scripts
 > Show type of current value (string, number, bool, null, object, array).
 
 **-l**
-> Show length of current object or array.
+> اعرض الطول من الحالي كائن أو صفيف.
 
 **-k**
 > Return newline-separated list of keys.

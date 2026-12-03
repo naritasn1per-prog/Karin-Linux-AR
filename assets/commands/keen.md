@@ -96,7 +96,7 @@ Minimal terminal AI coding agent with pluggable LLM providers
 > Have a separately configured model critique the main agent's work.
 
 **/btw** _question_
-> Ask a side question without adding it to the conversation.
+> اطرح سؤالًا جانبيًا دون إضافته إلى المحادثة.
 
 **/clear**, **/new**
 > Start a fresh session.

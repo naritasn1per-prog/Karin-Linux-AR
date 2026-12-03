@@ -43,7 +43,7 @@ Include **mouse pointer** in screenshot
 # PARAMETERS
 
 **-c, --clipboard**
-> Send screenshot to clipboard instead of saving to file
+> إرسال لقطة شاشة إلى الحافظة بدلاً من الحفظ إلى الملف
 
 **-w, --window**
 > Capture the currently active window only
@@ -52,7 +52,7 @@ Include **mouse pointer** in screenshot
 > Capture a user-selected screen area
 
 **-p, --include-pointer**
-> Include the mouse pointer in the screenshot
+> تضمين مؤشر الماوس في لقطة الشاشة
 
 **-d, --delay=SECONDS**
 > Wait specified seconds before taking screenshot

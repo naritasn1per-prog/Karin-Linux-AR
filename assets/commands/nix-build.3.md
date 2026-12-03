@@ -4,7 +4,7 @@ Build a Nix derivation and create a result symlink
 
 # TLDR
 
-**Build the default expression in the current directory**
+**بناء التعبير الافتراضي في المجلد الحالي**
 
 ```nix-build```
 
@@ -20,7 +20,7 @@ Build a Nix derivation and create a result symlink
 
 ```nix-build --arg [name] [value]```
 
-**Pass a string argument to the expression**
+**مرر وسيطة سلسلة إلى التعبير**
 
 ```nix-build --argstr [name] "[string]"```
 

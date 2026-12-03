@@ -102,7 +102,7 @@ lightweight log shipper for Elastic Stack
 > يفعّل التسجيل المفصّل.
 
 **-d** _SELECTOR_
-> Enable debug output for specific components.
+> تمكين إخراج التصحيح لمكونات محددة.
 
 # CONFIGURATION
 

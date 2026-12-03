@@ -67,7 +67,7 @@ Java Archive tool
 > Update existing archive.
 
 **-d**, **--describe-module**
-> Print the module descriptor or automatic module name.
+> طباعة واصف وحدة أو اسم وحدة التلقائي.
 
 **--validate**
 > Validate the contents of the JAR file.

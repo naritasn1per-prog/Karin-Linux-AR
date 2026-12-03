@@ -52,7 +52,7 @@ TypeScript to JavaScript compiler
 > ECMAScript target version (ES5, ES2015, ES2020, ES2022, ESNext)
 
 **--outDir** _directory_
-> Redirect output to specified directory
+> إعادة توجيه الإخراج إلى الدليل المحدد
 
 **--outFile** _file_
 > Concatenate and emit output to single file

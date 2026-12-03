@@ -76,7 +76,7 @@ Trezor hardware wallet command-line interface
 > Unlock the bootloader for advanced operations.
 
 **firmware-update**
-> Update device firmware to the latest version.
+> تحديث البرامج الثابتة الجهاز إلى أحدث إصدار.
 
 **set safety-checks** _strict_|_prompt_
 > Set safety check level. Strict enforces full validation; prompt allows user overrides.

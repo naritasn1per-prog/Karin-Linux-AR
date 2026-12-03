@@ -99,10 +99,10 @@ Package manager for the Haxe programming language
 > Configure the haxelib repository path.
 
 **newrepo**
-> Create a local repository in the current directory.
+> إنشاء مستودع محلي في المجلد الحالي.
 
 **deleterepo**
-> Remove the local repository in the current directory.
+> إزالة مستودع محلي في المجلد الحالي.
 
 **selfupdate**
 > Update haxelib itself.

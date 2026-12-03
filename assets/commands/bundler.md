@@ -85,7 +85,7 @@ Since Ruby 2.6, Bundler is part of Ruby's standard library.
 > Create a simple gem skeleton
 
 **platform**
-> Display platform compatibility information
+> عرض معلومات توافق منصة النظام الأساسي
 
 # PARAMETERS
 

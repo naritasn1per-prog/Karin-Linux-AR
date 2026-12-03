@@ -99,7 +99,7 @@ The tool can produce simple allow rules for quick troubleshooting or generate co
 > استخدم ملف خريطة الإذن المعطى.
 
 **--interface-info** _file_
-> Use the given interface information file.
+> استخدم ملف معلومات الواجهة المعطى.
 
 **-r, --requires**
 > Generate require statements for rules.

@@ -55,7 +55,7 @@ _HOST_
 > Load settings from a saved PuTTY session.
 
 **-L** [_bindaddr_:]_port_:_host_:_hostport_
-> Forward local port to remote destination.
+> إلى الأمام ميناء محلي إلى الوجهة النائية.
 
 **-R** [_bindaddr_:]_port_:_host_:_hostport_
 > Forward remote port to local destination.

@@ -61,7 +61,7 @@ Developed by Google as part of their Container Tools suite, container-diff helps
 > يعرض المخرجات بتنسيق JSON.
 
 **-o**, **--order**
-> Sort results by size in descending order.
+> فرز النتائج حسب الحجم بترتيب تنازلي.
 
 **-q**, **--quiet**
 > Suppress output to stderr.

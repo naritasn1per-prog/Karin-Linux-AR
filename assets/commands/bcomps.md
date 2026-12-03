@@ -12,7 +12,7 @@ Decompose graphs into biconnected components
 
 ```bcomps -v [input.gv]```
 
-**Print each component as separate graph**
+**طباعة كل مكون كرسم بياني منفصل**
 
 ```bcomps -x [input.gv]```
 
@@ -70,7 +70,7 @@ When both -o and -x are used, each block is written to a separate file. If _outf
 > All input graphs are biconnected
 
 **non-zero**
-> Any graph has multiple blocks or an error occurred
+> أي رسم بياني له كتل متعددة أو حدث خطأ
 
 # CAVEATS
 

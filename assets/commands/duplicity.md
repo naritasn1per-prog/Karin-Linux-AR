@@ -72,7 +72,7 @@ A full backup is periodically created, with subsequent incremental backups stori
 > Keep only n full backups.
 
 **--full-if-older-than** _time_
-> Full backup if last one is older than time.
+> النسخ الاحتياطي الكامل إذا كان آخر واحد أقدم من الوقت.
 
 **--encrypt-key** _key_id_
 > GPG key for encryption.
@@ -96,7 +96,7 @@ A full backup is periodically created, with subsequent incremental backups stori
 > استعادة من وقت محدد.
 
 **--tempdir** _path_
-> Use specific directory for temporary files.
+> استخدم دليلًا محددًا للملفات المؤقتة.
 
 **--progress**
 > Display upload progress and estimated upload time.

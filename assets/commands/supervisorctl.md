@@ -79,7 +79,7 @@ Control Supervisor managed processes
 > Supervisor server URL (e.g. unix:///path or http://host:port).
 
 **-u** _USER_ / **-p** _PASSWORD_
-> Username and password for server authentication.
+> اسم المستخدم وكلمة المرور لمصادقة الخادم.
 
 # DESCRIPTION
 

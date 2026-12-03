@@ -58,7 +58,7 @@ Yii framework console command runner
 > Redo migrations (down then up).
 
 **gii/model**
-> Generate model class from database table.
+> توليد فئة نموذج من جدول قاعدة البيانات.
 
 **gii/crud**
 > Generate CRUD controller and views.

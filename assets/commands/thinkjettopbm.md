@@ -19,7 +19,7 @@ Convert HP ThinkJet to PBM format
 # PARAMETERS
 
 **-debug**
-> Enable diagnostic output on standard error.
+> تمكين الإخراج التشخيصي على الخطأ القياسي.
 
 # DESCRIPTION
 

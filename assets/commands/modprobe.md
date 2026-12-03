@@ -39,7 +39,7 @@ Show **configuration**
 # PARAMETERS
 
 **-v, --verbose**
-> Print detailed information about operations
+> طباعة معلومات مفصلة عن العمليات
 
 **-n, --dry-run**
 > Preview actions without executing them

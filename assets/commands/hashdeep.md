@@ -68,7 +68,7 @@ computes multiple cryptographic hashes simultaneously for files and directories
 > When auditing, display which known file matched
 
 **-e**
-> Display progress indicator and time estimate
+> عرض مؤشر التقدم وتقدير الوقت
 
 **-s**
 > Silent mode; suppress error messages

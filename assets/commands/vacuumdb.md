@@ -53,7 +53,7 @@ Garbage-collect and analyze a PostgreSQL database
 > Database to clean or analyze.
 
 **-z**, **--analyze**
-> Also calculate statistics for use by the optimizer.
+> أيضا حساب الإحصاءات للاستخدام من قبل المحسن.
 
 **-Z**, **--analyze-only**
 > Only calculate statistics, do not vacuum.

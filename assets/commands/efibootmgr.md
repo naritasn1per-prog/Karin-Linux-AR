@@ -81,7 +81,7 @@ Essential for managing dual-boot systems and UEFI boot configuration.
 > Set the boot entry specified by -b as inactive.
 
 **-t, --timeout** _seconds_
-> Set the boot manager timeout in seconds.
+> تعيين مهلة مدير التمهيد في ثوان.
 
 **-T, --delete-timeout**
 > Delete the boot manager timeout variable.
@@ -90,7 +90,7 @@ Essential for managing dual-boot systems and UEFI boot configuration.
 > Pass extra command line arguments in Unicode.
 
 **-v, --verbose**
-> Print additional information including device paths.
+> طباعة معلومات إضافية بما في ذلك مسارات الجهاز.
 
 # CAVEATS
 

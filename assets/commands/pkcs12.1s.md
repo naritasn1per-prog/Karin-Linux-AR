@@ -60,7 +60,7 @@ Create and parse PKCS#12 certificate bundles
 > Additional certificates to include when exporting.
 
 **-name** _NAME_
-> Friendly name for the certificate and key.
+> اسم ودية للشهادة والمفتاح.
 
 **-passin** _ARG_
 > Input password source.

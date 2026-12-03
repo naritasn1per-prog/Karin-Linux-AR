@@ -74,7 +74,7 @@ Launch MOC in a **specific directory**
 > تشغيل الأغنية السابقة
 
 **-q, --enqueue**
-> Add files to queue without starting interface
+> إضافة ملفات إلى قائمة الانتظار دون بدء واجهة
 
 **-a, --append**
 > Append files, directories, or playlists

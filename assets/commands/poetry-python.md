@@ -59,7 +59,7 @@ Manage Python versions for Poetry projects
 > Python implementation to use (cpython, pypy).
 
 **--reinstall** (**-r**)
-> Reinstall if installation already exists.
+> إعادة التثبيت إذا كان التثبيت موجود بالفعل.
 
 ## list options
 

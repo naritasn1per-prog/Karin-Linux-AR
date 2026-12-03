@@ -63,7 +63,7 @@ The message broker uses MQTT, HTTPS, and WebSocket protocols. Rules engine proce
 > Remove a thing from registry.
 
 **create-keys-and-certificate**
-> Generate a new certificate and key pair.
+> توليد شهادة جديدة وزوج مفاتيح.
 
 **list-certificates**
 > List certificates in the account.
@@ -114,7 +114,7 @@ The message broker uses MQTT, HTTPS, and WebSocket protocols. Rules engine proce
 > Endpoint type (iot:Data-ATS recommended).
 
 **--set-as-active**
-> Set a newly created certificate as active.
+> عيّن شهادة تم إنشاؤها حديثًا كـ نشط.
 
 **--target** _arn_
 > Target ARN to attach a policy to (certificate or Cognito identity).

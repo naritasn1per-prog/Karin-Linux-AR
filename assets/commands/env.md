@@ -42,7 +42,7 @@ The command is useful for setting variables temporarily or debugging environment
 > End lines with NUL, not newline
 
 **-C** _dir_, **--chdir=**_dir_
-> Change directory before running command
+> غيّر الدليل قبل تشغيل الأمر
 
 **-S** _string_
 > Process and split string into arguments (useful in shebang lines)

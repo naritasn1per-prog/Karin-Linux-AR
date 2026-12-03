@@ -38,7 +38,7 @@ Run as user and **group**
 > Change working directory before running
 
 **--setenv _NAME=VALUE_**
-> Set environment variable for the invoked process
+> تعيين متغير بيئة للعملية المُستَشهدة
 
 **--background _color_**
 > Change terminal background tint (set to empty to disable)

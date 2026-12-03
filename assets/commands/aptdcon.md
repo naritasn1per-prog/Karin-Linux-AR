@@ -94,7 +94,7 @@ Operations are queued on the daemon; multiple `aptdcon` invocations simply hand 
 > Try to resolve broken dependencies. Potentially dangerous, since it may remove many packages.
 
 **--clean**
-> Remove downloaded package files from the cache.
+> إزالة ملفات الحزمة التي تم تنزيلها من ذاكرة التخزين المؤقت.
 
 **--reconfigure** _PKGS_
 > Reconfigure installed packages via debconf.

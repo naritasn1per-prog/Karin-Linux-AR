@@ -12,7 +12,7 @@ Python package installer and manager
 
 ```pip install [package]==[1.0.0]```
 
-**Install packages from requirements file**
+**تثبيت الحزم من ملف المتطلبات**
 
 ```pip install -r [requirements.txt]```
 

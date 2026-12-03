@@ -48,7 +48,7 @@ lists the contents of archive files
 > Test archive integrity.
 
 **-p** _PASSWORD_
-> Specify password for encrypted archives.
+> حدّد كلمة سرّ للمحفوظات المشفرة.
 
 **-e** _ENCODING_
 > Force character encoding for filenames.

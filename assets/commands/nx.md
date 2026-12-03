@@ -24,7 +24,7 @@ build system for monorepos
 
 ```nx run-many -t [build] -p [project1] [project2]```
 
-**Generate code using a plugin generator**
+**توليد رمز باستخدام مولد البرنامج المساعد**
 
 ```nx generate @nx/react:component [name]```
 
@@ -70,7 +70,7 @@ build system for monorepos
 > Visualize workspace project dependencies.
 
 **migrate** _PACKAGE@VERSION_
-> Update packages and run automated migrations.
+> تحديث الحزم وتشغيل عمليات الترحيل الآلية.
 
 **list**
 > List installed plugins and available capabilities.

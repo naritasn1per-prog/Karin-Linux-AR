@@ -60,7 +60,7 @@ Stream a container backup to **stdout** and restore it elsewhere
 > Select the notification mechanism (default: auto).
 
 **--all**
-> Backup all known guest systems on the host.
+> النسخ الاحتياطي لجميع أنظمة الضيوف المعروفة على المضيف.
 
 **--exclude** _VMIDS_
 > Exclude specified VM IDs (assumes --all).

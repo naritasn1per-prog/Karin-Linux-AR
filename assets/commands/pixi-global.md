@@ -48,7 +48,7 @@ Manage globally installed Pixi packages
 > List global environments with their dependencies and exposed commands.
 
 **add** _package_
-> Add dependencies to a global environment.
+> إضافة تبعيات إلى بيئة عالمية.
 
 **remove** _package_
 > Remove dependencies from a global environment.

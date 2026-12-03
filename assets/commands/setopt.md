@@ -51,7 +51,7 @@ When called without arguments, setopt lists all options that are currently set. 
 > Change to a directory by typing its name without cd.
 
 **extendedglob**
-> Enable extended pattern matching operators.
+> تمكين مشغلي مطابقة الأنماط الموسعة.
 
 **noclobber**
 > Prevent overwriting existing files with > redirection.

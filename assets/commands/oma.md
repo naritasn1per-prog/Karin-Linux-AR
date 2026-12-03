@@ -119,7 +119,7 @@ Free the **download cache**
 > Fix broken dependencies
 
 **pick** _package_
-> Install a specific version of a package
+> تثبيت إصدار معين من حزمة
 
 **mark** _package_
 > Mark package status (manual, auto, hold, unhold)

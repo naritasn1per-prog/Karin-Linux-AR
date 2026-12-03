@@ -47,7 +47,7 @@ The tool is most commonly used to add PPAs (Personal Package Archives) from Laun
 > Assume affirmative responses to prompts
 
 **-n, --no-update**
-> Skip package cache updates after adding repository
+> تخطي تحديثات ذاكرة التخزين المؤقت الحزمة بعد إضافة مستودع
 
 **-s, --enable-source**
 > Allow downloading of source packages from the repository

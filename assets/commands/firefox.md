@@ -66,7 +66,7 @@ _URLS_
 > Profile configuration and location mappings.
 
 **~/.mozilla/firefox/[profile]/prefs.js**
-> User preferences for a specific profile.
+> تفضيلات المستخدم لملف تعريف معين.
 
 **~/.mozilla/firefox/[profile]/user.js**
 > Custom user overrides for preferences.

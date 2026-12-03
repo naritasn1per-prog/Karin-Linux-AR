@@ -8,7 +8,7 @@ converts a physical standby to logical replication subscriber
 
 ```pg_createsubscriber -d [dbname] -D [standby_data_dir] -P "[host=primary dbname=app]"```
 
-**Preview the actions without changing anything**
+**معاينة الإجراءات دون تغيير أي شيء**
 
 ```pg_createsubscriber --dry-run -d [dbname] -D [standby_data_dir] -P "[host=primary dbname=app]"```
 

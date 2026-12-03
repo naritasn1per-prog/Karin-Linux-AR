@@ -20,7 +20,7 @@ creates an initial ramdisk image for Linux
 
 ```sudo mkinitramfs -k -o [/boot/initrd.img]```
 
-**Use a specific configuration directory**
+**استخدم دليل تكوين محدد**
 
 ```sudo mkinitramfs -d [/etc/initramfs-tools] -o [/boot/initrd.img]```
 

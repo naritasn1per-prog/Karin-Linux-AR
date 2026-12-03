@@ -23,7 +23,7 @@ Set for **user** manager
 # PARAMETERS
 
 **--user**
-> Set in user service manager environment
+> تعيين في بيئة مدير خدمة المستخدم
 
 **--system**
 > Set in system manager environment (default)

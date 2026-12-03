@@ -72,7 +72,7 @@ Command-line task queue manager
 > Show captured output of finished tasks.
 
 **kill** [_ID_]
-> Kill a running task or all tasks in a group.
+> قتل مهمة قيد التشغيل أو كل المهام في مجموعة.
 
 **restart** _ID_
 > إعادة تشغيل مهمة منتهية أو فاشلة.

@@ -65,7 +65,7 @@ lightweight, highly configurable window manager
 > يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Show command line options summary and exit.
+> اعرض سطر الأوامر خيارات الملخص والخروج.
 
 # DESCRIPTION
 

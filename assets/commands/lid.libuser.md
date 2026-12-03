@@ -22,7 +22,7 @@ Show members of a **group**
 > List users belonging to a group instead of groups containing a user
 
 **-i, --interactive**
-> Prompt for all configuration questions when accessing the user database
+> موجه لجميع أسئلة التكوين عند الوصول إلى قاعدة بيانات المستخدم
 
 **-n, --onlynames**
 > Display only names without corresponding numeric IDs

@@ -103,7 +103,7 @@ Lightweight Bitcoin wallet with SPV verification
 > Generate a new receiving address
 
 **getaddresshistory** _ADDRESS_
-> Show transaction history for an address
+> اعرض سجل المعاملات لعنوان
 
 **history**
 > أظهر تاريخ معاملات المحفظة
@@ -134,10 +134,10 @@ For command-line operations, the daemon can run in the background handling netwo
 # CONFIGURATION
 
 **~/.electrum/config**
-> Main configuration file for wallet settings and server preferences.
+> ملف التكوين الرئيسي لإعدادات المحفظة وتفضيلات الخادم.
 
 **~/.electrum/wallets/**
-> Directory containing encrypted wallet files.
+> دليل يحتوي على ملفات محفظة مشفرة.
 
 **~/.electrum/daemon**
 > Daemon socket and process information.

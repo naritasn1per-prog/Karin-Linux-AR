@@ -67,7 +67,7 @@ Reverse differential backup with file history
 > Force operation, even if destination is not empty or increments are corrupt.
 
 **--print-statistics**
-> Print file transfer statistics after backup.
+> طباعة إحصائيات نقل الملفات بعد النسخ الاحتياطي.
 
 # TIME FORMATS
 

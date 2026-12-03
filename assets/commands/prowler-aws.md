@@ -45,10 +45,10 @@ AWS cloud security assessment
 > Services to check (iam, s3, ec2, etc.).
 
 **-e**, **--excluded-checks** _checks_
-> Exclude specific checks from execution.
+> استبعاد الشيكات المحددة من التنفيذ.
 
 **--excluded-services** _services_
-> Exclude specific services from scanning.
+> استبعاد خدمات محددة من المسح الضوئي.
 
 **--compliance** _framework_
 > Compliance framework (cis, gdpr, hipaa, etc.).

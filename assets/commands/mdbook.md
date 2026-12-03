@@ -37,10 +37,10 @@ Create an mdbook project in a **specific directory**
 > Build the book from Markdown sources
 
 **serve**
-> Start a local web server with live reload
+> بدء خادم ويب محلي مع إعادة تحميل مباشر
 
 **watch**
-> Rebuild automatically when source files change
+> إعادة البناء تلقائيا عندما تتغير الملفات المصدر
 
 **clean**
 > Remove the generated book output directory

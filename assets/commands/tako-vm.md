@@ -71,7 +71,7 @@ Each job runs in its own container with **network isolation by default** and an 
 > Show the current configuration, optionally as JSON.
 
 **validate** [_file_]
-> Validate the current or a specified configuration file.
+> التحقق من صحة ملف التكوين الحالي أو المحدد.
 
 **status**
 > Check server health.

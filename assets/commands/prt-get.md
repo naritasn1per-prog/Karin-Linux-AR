@@ -143,7 +143,7 @@ Show **info** about a package
 > تحقق مما إذا كانت الحزمة مثبتة
 
 **current**
-> Print the installed version of a package
+> طباعة النسخة المثبتة من حزمة
 
 **dup**
 > List ports found in more than one ports directory
@@ -208,7 +208,7 @@ Show **info** about a package
 > Show port paths in search, dsearch, list and depends
 
 **--regex**
-> Interpret patterns as regular expressions
+> تفسير الأنماط كتعبيرات منتظمة
 
 **--cache**
 > استخدم ملف ذاكرة التخزين المؤقت لهذا الأمر

@@ -23,7 +23,7 @@ GUI for SCAP security compliance scanning
 # PARAMETERS
 
 **--profile** _id_
-> Select a specific profile from the content
+> اختر ملف تعريف معين من المحتوى
 
 **--tailoring** _file_
 > Load a tailoring file for profile customization

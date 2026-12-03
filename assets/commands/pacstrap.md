@@ -42,7 +42,7 @@ Install in **interactive** mode
 > Use alternate pacman configuration file
 
 **-c**
-> Use package cache on host instead of target
+> استخدم ذاكرة التخزين المؤقت للحزمة على المضيف بدلاً من الهدف
 
 **-G**
 > Avoid copying host's pacman keyring to target

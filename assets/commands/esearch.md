@@ -36,7 +36,7 @@ The tool is part of the NCBI EDirect (Entrez Direct) utilities suite, designed f
 > Database to search
 
 **-query** _string_
-> Search query with optional field qualifiers
+> استعلام البحث مع تصفيات الحقل الاختيارية
 
 **-h, -help**
 > يعرض المساعدة

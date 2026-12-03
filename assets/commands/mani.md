@@ -16,7 +16,7 @@ CLI tool for managing multiple repositories
 
 ```mani exec "[command]"```
 
-**Run a command only on projects with a specific tag**
+**تشغيل أمر فقط على المشاريع مع علامة محددة**
 
 ```mani exec --tags [frontend] "[command]"```
 
@@ -63,7 +63,7 @@ CLI tool for managing multiple repositories
 > Target all projects including the root.
 
 **--parallel**
-> Run commands in parallel across projects.
+> تشغيل الأوامر بالتوازي عبر المشاريع.
 
 **--output** _format_
 > Output format: stream, table, markdown, or html.

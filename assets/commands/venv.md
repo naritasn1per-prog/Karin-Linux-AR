@@ -43,7 +43,7 @@ Create Python virtual environments
 # PARAMETERS
 
 **--system-site-packages**
-> Give the environment access to system packages.
+> منح البيئة إمكانية الوصول إلى حزم النظام.
 
 **--symlinks**
 > Try to use symlinks rather than copies.

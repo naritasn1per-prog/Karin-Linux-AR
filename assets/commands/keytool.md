@@ -62,7 +62,7 @@ manages Java keystores and certificates
 > Generate a certificate signing request (CSR).
 
 **-printcert**
-> Print the content of a certificate file.
+> طباعة محتوى ملف الشهادة.
 
 **-importkeystore**
 > Import entries from another keystore.
@@ -77,10 +77,10 @@ manages Java keystores and certificates
 > Generate a secret (symmetric) key.
 
 **-gencert**
-> Generate a certificate from a certificate request.
+> توليد شهادة من طلب شهادة.
 
 **-printcertreq**
-> Print the content of a certificate request.
+> طباعة محتوى طلب الشهادة.
 
 **-printcrl**
 > Print the content of a CRL file.

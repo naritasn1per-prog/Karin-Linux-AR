@@ -48,7 +48,7 @@ Display **help**
 > Show current configuration in JSON format.
 
 **monitor**
-> Monitor for display configuration changes.
+> مراقب لتغييرات تكوين العرض.
 
 **bug**
 > Generate output suitable for bug reports.

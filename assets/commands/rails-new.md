@@ -28,7 +28,7 @@ Create a new Ruby on Rails application
 
 ```rails _[version]_ new [app_name]```
 
-**Create an application in the current directory**
+**إنشاء تطبيق في المجلد الحالي**
 
 ```rails new .```
 

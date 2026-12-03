@@ -87,7 +87,7 @@ _COMMAND_
 > ESP-IDF versions to install (comma-separated).
 
 **-p**, **--path** _path_
-> Base path for all installed files and folders.
+> مسار قاعدة لجميع الملفات والمجلدات المثبتة.
 
 **-t**, **--target** _targets_
 > Target platforms (comma-separated).

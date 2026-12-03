@@ -37,7 +37,7 @@ The tool includes a proxy for traffic interception, scanner for automated vulner
 # PARAMETERS
 
 **--use-defaults**
-> Start with default configuration settings
+> ابدأ بإعدادات التكوين الافتراضية
 
 **--project-file** _file_
 > افتح ملف مشروع محدد

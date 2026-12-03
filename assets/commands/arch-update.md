@@ -64,7 +64,7 @@ Generate a default **configuration file**
 > اطبع ملفّ التشكيل الحالي.
 
 **--edit-config**
-> Open the configuration file in the configured editor.
+> افتح ملف التكوين في المحرر الذي تم تكوينه.
 
 **--tray**
 > Start the systray applet. Combine with **--enable** to install an XDG Autostart desktop file so it starts at login.
@@ -94,7 +94,7 @@ Optional file, read from **$XDG_CONFIG_HOME/arch-update/arch-update.conf** or **
 > Do not colorize output.
 
 **NoVersion**
-> Hide version changes when listing pending updates.
+> إخفاء تغييرات الإصدار عند سرد التحديثات المعلقة.
 
 **NoAUR**
 > Ignore AUR packages.

@@ -70,7 +70,7 @@ Execute command periodically and display output
 > Disable line wrapping
 
 **-p**, **--precise**
-> Run command at precise intervals from start time
+> تشغيل الأمر على فترات دقيقة من وقت البدء
 
 **-f**, **--follow**
 > Scroll output like tail -f instead of clearing

@@ -113,7 +113,7 @@ Build a project from an **OTLP** trace export, then fit a router
 > Explicit gateway authoring without optimizer roles: **init**, **status**, **provider**, **identity**, **alias**, **grant**, **key**, **usage**, plus caller helpers **call**, **models**, and **key check**. Use **--non-interactive --json** in scripts.
 
 **config judge** **setup**|**calibrate**
-> Set up or manually calibrate a project judge.
+> إعداد أو معايرة يدويا قاض المشروع.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ creates directories with the specified names
 
 ```mkdir -p [path/to/nested/directory]```
 
-**Create a directory with specific permissions**
+**إنشاء دليل مع أذونات محددة**
 
 ```mkdir -m [755] [directory]```
 

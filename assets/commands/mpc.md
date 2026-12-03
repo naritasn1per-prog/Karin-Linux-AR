@@ -60,7 +60,7 @@ command-line client for MPD
 > Port to connect to (default: MPD_PORT env or 6600).
 
 **-q**, **--quiet**, **--no-status**
-> Suppress current song status after commands.
+> قمع حالة الأغنية الحالية بعد الأوامر.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.
@@ -119,7 +119,7 @@ command-line client for MPD
 > البحث عن الأغاني في قاعدة البيانات.
 
 **update** [_path_]
-> Scan for updated files in the music directory.
+> امسح بحثاً عن الملفات المحدثة في دليل الموسيقى.
 
 **status**
 > Display current playback status.

@@ -20,7 +20,7 @@ hands-on software engineering challenges platform CLI
 
 ```codecrafters status```
 
-**View the current challenge instructions**
+**عرض تعليمات التحدي الحالية**
 
 ```codecrafters instructions```
 

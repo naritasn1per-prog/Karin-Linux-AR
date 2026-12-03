@@ -80,7 +80,7 @@ By default, **pdu** measures block size, sorts entries by size (largest first), 
 > Width in characters of the entire visualization. Conflicts with **--column-width**.
 
 **--column-width** _TREE_WIDTH_ _BAR_WIDTH_
-> Maximum width of the tree column and width of the bar column.
+> أقصى عرض للعمود شجرة وعرض العمود شريط.
 
 **--top-down**
 > Print the tree top-down instead of bottom-up.

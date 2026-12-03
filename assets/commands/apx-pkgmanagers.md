@@ -43,7 +43,7 @@ User-created package manager configurations are stored in **~/.local/share/apx/p
 > Display all available package manager configurations.
 
 **rm**
-> Remove a package manager configuration.
+> إزالة تكوين مدير الحزمة.
 
 **show**
 > Display details about a specific package manager.
@@ -60,7 +60,7 @@ User-created package manager configurations are stored in **~/.local/share/apx/p
 > The remove command for the package manager.
 
 **--update** _string_
-> The update command for the package manager.
+> أمر التحديث لمدير الحزمة.
 
 # INSTALL
 

@@ -61,10 +61,10 @@ Combine filters with **exact** matching
 > تصفية حسب عضوية المجموعة
 
 **--provides _pkg_**
-> Filter packages that provide something
+> حزم تصفية التي توفر شيئا
 
 **--depends _pkg_**
-> Filter packages that depend on something
+> حزم تصفية التي تعتمد على شيء
 
 **--exact**
 > Match values exactly

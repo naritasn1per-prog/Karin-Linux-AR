@@ -46,7 +46,7 @@ _INSTALLABLE_
 > Flake reference and output. Defaults to devShells.<system>.default, then packages.<system>.default of the flake in the current directory.
 
 **-c**, **--command** _CMD_ _ARGS_
-> Run the command instead of an interactive shell.
+> تشغيل الأمر بدلا من صدفة تفاعلية.
 
 **--unpack**, **--configure**, **--build**, **--check**, **--install**, **--installcheck**
 > Run that stdenv phase directly.

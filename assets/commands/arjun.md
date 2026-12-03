@@ -82,13 +82,13 @@ Discover hidden HTTP parameters in web applications
 > Delay between requests.
 
 **--include** _params_
-> Parameters to always include in requests.
+> المعلمات لتضمينها دائمًا في الطلبات.
 
 **-T**, **--timeout** _seconds_
 > HTTP request timeout in seconds (default: 15).
 
 **-c** _n_, **--chunks** _n_
-> Number of parameters to send per request.
+> عدد المعلمات لإرسال لكل طلب.
 
 **-q**, **--quiet**
 > Suppress output except results.

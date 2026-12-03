@@ -23,7 +23,7 @@ Reset **without confirmation**
 # PARAMETERS
 
 **reset**
-> Disable the firewall and restore installation defaults
+> تعطيل جدار الحماية واستعادة الافتراضيات التثبيت
 
 **--dry-run**
 > يعرض التغييرات المتوقعة دون تطبيقها

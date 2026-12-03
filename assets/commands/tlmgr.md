@@ -84,7 +84,7 @@ TeX Live package manager
 > Manage the trusted GPG keys.
 
 **check**
-> Check the consistency of the installation.
+> تحقق من اتساق التثبيت.
 
 **bug** [_STRING_]
 > Show bug-reporting information for a package or file.

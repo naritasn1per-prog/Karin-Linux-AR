@@ -50,10 +50,10 @@ Gather SSH public host keys from servers
 > Read hosts from file (use `-` for stdin).
 
 **-H**
-> Hash hostnames and addresses in output.
+> هاش أسماء المضيفين والعناوين في الإخراج.
 
 **-p** _port_
-> Connect to specified port on the remote host.
+> الاتصال بمنفذ محدد على المضيف البعيد.
 
 **-q**
 > Quiet mode; suppress comments in output.

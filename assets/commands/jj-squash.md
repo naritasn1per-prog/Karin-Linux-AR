@@ -24,7 +24,7 @@ moves changes from a revision into its parent or a specified destination in Juju
 
 ```jj squash --from [source] --into [destination]```
 
-**Squash with a custom description message**
+**الاسكواش مع رسالة وصف مخصص**
 
 ```jj squash -m "[message]"```
 

@@ -8,7 +8,7 @@ ncurses based sudoku game
 
 ```nudoku```
 
-**Start a game with a specific difficulty**
+**ابدأ لعبة بصعوبة محددة**
 
 ```nudoku -d [easy|normal|hard]```
 

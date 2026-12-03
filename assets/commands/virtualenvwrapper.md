@@ -74,7 +74,7 @@ Convenience wrappers for virtualenv
 > Duplicate an existing environment.
 
 **cdproject**
-> Change to associated project directory.
+> تغيير إلى دليل المشروع المرتبط.
 
 **setvirtualenvproject** [_virtualenv_path_ _project_path_]
 > Associate project directory with environment.

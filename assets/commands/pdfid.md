@@ -51,7 +51,7 @@ scans PDF files for keywords that indicate potentially malicious content
 > Process the file even if it lacks a valid %PDF header.
 
 **--nozero**
-> Suppress keywords with zero counts in the output.
+> قمع الكلمات الرئيسية مع صفر التهم في الإخراج.
 
 **--output** _FILE_
 > Write results to the specified file.

@@ -45,7 +45,7 @@ Access the serial console of Azure virtual machines
 > Enable the serial console service for the entire subscription.
 
 **disable**
-> Disable the serial console service for the entire subscription.
+> تعطيل خدمة وحدة التحكم التسلسلية للاشتراك بأكمله.
 
 **send nmi**
 > Send a Non-Maskable Interrupt (NMI) to a VM or VMSS instance.

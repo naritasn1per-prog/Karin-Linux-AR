@@ -54,7 +54,7 @@ Enable a **specific monitor** by ID
 > Extend primary monitor; side: top, left, right, bottom
 
 **-n _side_**
-> Cycle through display modes sequentially
+> دورة من خلال أوضاع العرض بالتتابع
 
 **-O _id_**
 > Enable specific monitor by identifier

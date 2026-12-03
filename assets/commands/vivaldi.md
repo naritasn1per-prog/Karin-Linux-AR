@@ -34,7 +34,7 @@ Customizable Chromium-based web browser
 > افتح نافذة متصفح جديدة.
 
 **--incognito**
-> Open a new window in private browsing mode.
+> افتح نافذة جديدة في وضع التصفح الخاص.
 
 **--profile-directory** _DIR_
 > استخدم دليل الملف الشخصي المحدد.

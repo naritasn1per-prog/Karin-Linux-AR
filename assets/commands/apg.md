@@ -59,10 +59,10 @@ Pronounceable passwords are easier to remember but potentially less secure. Rand
 > استبعاد أحرف محددة
 
 **-r** _file_
-> Check against dictionary file for password filtering
+> تحقق ضد ملف القاموس لتصفية كلمة المرور
 
 **-t**
-> Print pronunciation for pronounceable passwords
+> نطق الطباعة لكلمات المرور القابلة للنطق
 
 **-q**
 > Quiet mode (passwords only)

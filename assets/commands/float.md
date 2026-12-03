@@ -57,7 +57,7 @@ Declare floating-point shell variables
 > Do not restrict the parameter to local scope when used inside a function
 
 **-H**
-> Do not display the value when listing parameters
+> لا تعرض القيمة عند سرد المعلمات
 
 **-h**
 > Hide the special behavior of special parameters when made local
@@ -75,7 +75,7 @@ Declare floating-point shell variables
 > Tag the variable (for the user's own purposes)
 
 **-u**
-> Convert the result to upper case on expansion
+> تحويل النتيجة إلى الحالة العليا على التوسع
 
 **-x**
 > Export variable to environment of child processes

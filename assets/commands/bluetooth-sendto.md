@@ -4,7 +4,7 @@ Send files over Bluetooth via a graphical dialog
 
 # TLDR
 
-**Open file transfer dialog to select device and files**
+**افتح مربع حوار نقل الملفات لتحديد الجهاز والملفات**
 
 ```bluetooth-sendto```
 

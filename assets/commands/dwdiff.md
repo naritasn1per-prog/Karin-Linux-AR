@@ -55,7 +55,7 @@ word-by-word file comparison
 > Print word counts and change percentages when done.
 
 **-i**, **--ignore-case**
-> Ignore differences in case when comparing words.
+> تجاهل الاختلافات في حالة عند مقارنة الكلمات.
 
 **-I**, **--ignore-formatting**
 > Ignore formatting changes such as bold or underline markup.

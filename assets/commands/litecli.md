@@ -47,7 +47,7 @@ _DATABASE_
 > Output as CSV.
 
 **--auto-vertical-output**
-> Automatically switch to vertical output for wide rows.
+> التبديل تلقائيا إلى الإخراج الرأسي لصفوف واسعة.
 
 **-l**, **--list-dsn**
 > List configured DSNs.

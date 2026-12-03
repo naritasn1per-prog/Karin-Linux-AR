@@ -80,7 +80,7 @@ standalone X11 compositor for shadows, transparency, blur, and fades
 > Blur algorithm: `none`, `gaussian`, `box`, `kernel`, `dual_kawase`.
 
 **--blur-background**
-> Blur the background behind transparent windows.
+> طمس الخلفية خلف النوافذ الشفافة.
 
 **--vsync**
 > Enable vsync using the appropriate method for the selected backend.

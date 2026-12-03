@@ -50,7 +50,7 @@ _CHARSET_
 > Specify pattern using placeholders (@ , % ^).
 
 **-b** _SIZE_
-> Split output into files of specified size.
+> تقسيم الإخراج إلى ملفات من حجم محدد.
 
 **-c** _COUNT_
 > عدد الأسطر لكل ملف إخراج.
@@ -59,7 +59,7 @@ _CHARSET_
 > Generate permutations of specified words.
 
 **-d** _NUM_
-> Limit consecutive duplicate characters.
+> حد الأحرف المكررة المتتالية.
 
 **-e** _STRING_
 > Stop generating words at the specified string.

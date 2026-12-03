@@ -39,7 +39,7 @@ Manage temporary files and directories
 # PARAMETERS
 
 **--create**
-> Create files and directories as configured
+> إنشاء الملفات والدلائل كما تكوينها
 
 **--clean**
 > Clean up files older than configured age

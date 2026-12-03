@@ -65,7 +65,7 @@ GnuPG 2 encryption and digital signatures
 > ASCII armored output.
 
 **--gen-key**
-> Generate key pair with default settings.
+> توليد زوج المفاتيح مع الإعدادات الافتراضية.
 
 **--full-generate-key**
 > Generate key pair with full options (algorithm, size, expiry).

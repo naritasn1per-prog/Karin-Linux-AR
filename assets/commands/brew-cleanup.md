@@ -16,7 +16,7 @@ Remove outdated downloads and old package versions
 
 ```brew cleanup [formula]```
 
-**Remove cache files older than specified days**
+**إزالة ملفات ذاكرة التخزين المؤقت أقدم من أيام محددة**
 
 ```brew cleanup --prune=[30]```
 

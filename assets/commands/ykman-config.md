@@ -48,10 +48,10 @@ Configure YubiKey device settings
 > Enable all supported applications for the transport.
 
 **--disable-all**
-> Disable all applications for the transport.
+> تعطيل جميع التطبيقات للنقل.
 
 **--lock-code** _HEX_
-> Provide the current lock code when changing protected settings.
+> توفير رمز القفل الحالي عند تغيير الإعدادات المحمية.
 
 **-f**, **--force**
 > قم بتطبيق التغييرات دون تأكيد.

@@ -51,7 +51,7 @@ PVM provides a single logical parallel computer from networked workstations, mak
 # CONSOLE COMMANDS
 
 **add** _hostname(s)_
-> Add one or more hosts to the virtual machine.
+> إضافة مضيف واحد أو أكثر إلى الجهاز الظاهري.
 
 **alias**
 > Define or list command aliases.
@@ -60,7 +60,7 @@ PVM provides a single logical parallel computer from networked workstations, mak
 > List the current virtual machine configuration (hosts, archs, IDs).
 
 **delete** _hostname(s)_
-> Remove hosts from the virtual machine.
+> إزالة المضيفين من الجهاز الظاهري.
 
 **echo** _args_
 > حجج صدى إلى وحدة التحكم.

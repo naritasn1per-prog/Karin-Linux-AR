@@ -52,13 +52,13 @@ Set **pressure curve** using Bezier control points (0-100)
 > List available modifiers for key and button actions.
 
 **set** _DEVICE_ _PARAM_ _VALUE_
-> Set a parameter value on the given device.
+> اضبط قيمة معلمة على الجهاز المعطى.
 
 **get** _DEVICE_ _PARAM_
 > Get the current value of a parameter. Use "all" to show all settings.
 
 **-s**, **--shell**
-> Display output as shell commands that can reproduce the same settings.
+> عرض الإخراج كأوامر صدفة التي يمكن إعادة إنتاج نفس الإعدادات.
 
 **-x**, **--xconf**
 > Display output as xorg.conf options.
@@ -87,7 +87,7 @@ Set **pressure curve** using Bezier control points (0-100)
 > Minimum pressure to generate a button event. Range 0-2047, default 27.
 
 **Touch** [on|off]
-> Enable or disable touch input on the device.
+> تمكين أو تعطيل إدخال اللمس على الجهاز.
 
 **TabletPCButton** [on|off]
 > When on, the stylus must touch the screen to generate button events. On by default for Tablet PCs.

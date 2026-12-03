@@ -122,7 +122,7 @@ Mistral AI command-line coding assistant
 > Disable specific tools after **--enabled-tools** filtering. Repeatable.
 
 **--workdir** _PATH_
-> Change to this directory before running.
+> غيّر إلى هذا الدليل قبل التشغيل.
 
 **--add-dir** _PATH_
 > Grant file access to an additional directory. Repeatable.

@@ -46,7 +46,7 @@ The tool provides an interactive interface for setting up AWS access or programm
 # SUBCOMMANDS
 
 **list**
-> Show current configuration with the source of each value
+> اعرض التشكيل الحالي مع مصدر كل قيمة
 
 **get** _key_
 > Get a single configuration value

@@ -41,7 +41,7 @@ Cryptographic Message Syntax operations via OpenSSL
 > Verify a signed CMS message.
 
 **-encrypt**
-> Encrypt the input data for one or more recipients.
+> تشفير بيانات الإدخال لمستلم واحد أو أكثر.
 
 **-decrypt**
 > Decrypt a CMS encrypted message.
@@ -59,7 +59,7 @@ Cryptographic Message Syntax operations via OpenSSL
 > Recipient certificate for encryption or decryption.
 
 **-inkey** _FILE_
-> Private key file for signing or decryption.
+> ملف المفتاح الخاص للتوقيع أو فك التشفير.
 
 **-CAfile** _FILE_
 > File containing trusted CA certificates for verification.

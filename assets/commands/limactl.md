@@ -51,7 +51,7 @@ manages Lima Linux virtual machines
 # PARAMETERS
 
 **create** _NAME_|_FILE.yaml_|_URL_
-> Create an instance without starting it.
+> إنشاء مثيل دون البدء به.
 
 **start** [_NAME_|_FILE.yaml_|_URL_]
 > Create and start a VM.

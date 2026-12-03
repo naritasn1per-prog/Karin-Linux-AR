@@ -46,7 +46,7 @@ Manage Linode (Akamai) account information and billing
 > View account contact information, balance, and active promotions.
 
 **view-billing**
-> View billing details including payment method and last payment.
+> عرض تفاصيل الفوترة بما في ذلك طريقة الدفع والدفع الأخير.
 
 **settings**
 > View account settings including network helper and backup defaults.

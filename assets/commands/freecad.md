@@ -53,7 +53,7 @@ _file_
 > إضافة مسار بحث وحدة إضافية.
 
 **-u** _file_
-> Use the specified user configuration file.
+> استخدم ملف تكوين المستخدم المحدد.
 
 **-v**, **--version**
 > يعرض معلومات الإصدار.

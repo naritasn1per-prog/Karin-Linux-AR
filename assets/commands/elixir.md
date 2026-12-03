@@ -62,7 +62,7 @@ _SCRIPT_
 > Pass switches through to the underlying erl command.
 
 **--rpc-eval** _NODE_ _CODE_
-> Evaluate code on a remote running node.
+> تقييم التعليمات البرمجية على عقدة تشغيل عن بعد.
 
 **-v**, **--version**
 > Print the Elixir and Erlang/OTP versions.

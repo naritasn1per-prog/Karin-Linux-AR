@@ -48,7 +48,7 @@ Convert PNM images to HP PPA printer format
 > Printer model (710, 720, 820, 1000).
 
 **--gamma** _VALUE_
-> Gamma correction value for color adjustment.
+> قيمة تصحيح غاما لتعديل اللون.
 
 **-f** _FILE_
 > Read configuration from file.

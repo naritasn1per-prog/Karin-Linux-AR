@@ -58,7 +58,7 @@ vaen exists because a zip file can move files but cannot describe what the setup
 > Validate an imported structure. Accepts the same client and target flags as `import`.
 
 **cleanup**
-> Remove the locally stored canonical copy.
+> إزالة نسخة الكنسي المخزنة محليا.
 
 # CONFIGURATION
 

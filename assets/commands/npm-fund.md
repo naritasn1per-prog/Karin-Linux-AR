@@ -31,7 +31,7 @@ Retrieve funding information for project dependencies
 # PARAMETERS
 
 _package-spec_
-> Package to retrieve funding information for.
+> حزمة لاسترداد معلومات التمويل ل.
 
 **--json**
 > Output JSON data rather than the normal output.

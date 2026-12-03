@@ -68,7 +68,7 @@ console font and character map loader
 > Activate the G1 charset instead of G0.
 
 **--tty** _device_
-> Use the given console device instead of guessing.
+> استخدم جهاز وحدة التحكم المعطى بدلاً من التخمين.
 
 **-n**, **--no-act**
 > Do not change the console state or write files. Implies **--verbose**.

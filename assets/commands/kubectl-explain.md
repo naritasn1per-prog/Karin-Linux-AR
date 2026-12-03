@@ -31,7 +31,7 @@ shows resource and field documentation
 # PARAMETERS
 
 _RESOURCE_
-> Resource type and optional field path.
+> نوع المورد ومسار الحقل الاختياري.
 
 **--recursive**
 > Show all fields recursively.

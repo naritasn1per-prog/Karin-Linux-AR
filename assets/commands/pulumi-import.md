@@ -24,7 +24,7 @@ Import existing cloud resources into Pulumi
 
 ```pulumi import --preview-only [type] [name] [id]```
 
-**Import and skip the confirmation prompt**
+**استيراد وتخطي موجه التأكيد**
 
 ```pulumi import -y [type] [name] [id]```
 
@@ -75,7 +75,7 @@ Import existing cloud resources into Pulumi
 > Allow N resource operations to run in parallel (default: 16).
 
 **-y**, **--yes**
-> Automatically approve the import after preview.
+> الموافقة تلقائيا على الاستيراد بعد المعاينة.
 
 **-m**, **--message** _msg_
 > Optional message for the update operation.

@@ -41,7 +41,7 @@ Output **shell widget** source code
 > Filter cheatsheets by query string
 
 **--best-match**
-> Automatically select best matching snippet
+> تلقائيا تحديد أفضل مطابقة مقتطف
 
 **--path _path_**
 > Use specified path for cheatsheets

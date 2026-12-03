@@ -68,7 +68,7 @@ _parent.csv a.csv b.csv_
 > تقليم طاولة.
 
 **copy** _in.csv out.tsv_
-> Copy and convert between table formats.
+> نسخ وتحويل بين تنسيقات الجدول.
 
 **git** [_csv_]
 > Show instructions for git integration, or install daff as diff and merge handler with **daff git csv**.

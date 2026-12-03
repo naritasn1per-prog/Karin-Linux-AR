@@ -23,7 +23,7 @@ Convert BMP images to PNM format
 # PARAMETERS
 
 **-verbose**
-> Print additional information about the input file.
+> طباعة معلومات إضافية حول ملف الإدخال.
 
 # DESCRIPTION
 

@@ -37,7 +37,7 @@ Profiles are identified by the EDID fingerprint of connected displays, allowing 
 # PARAMETERS
 
 **-s, --save** _name_
-> Save current screen layout as a profile
+> احفظ تخطيط الشاشة الحالي كملف تعريف
 
 **-l, --load** _name_
 > Load a specific profile
@@ -61,7 +61,7 @@ Profiles are identified by the EDID fingerprint of connected displays, allowing 
 > Cycle through all detected profiles
 
 **--force**
-> Force reconfiguration even if the setup is already applied
+> إعادة تشكيل القوة حتى لو تم تطبيق الإعداد بالفعل
 
 **--dry-run**
 > Print the changes that would be made without applying them

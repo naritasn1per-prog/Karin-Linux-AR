@@ -57,7 +57,7 @@ _URL_
 > Saved FTP/SFTP site configurations and connection profiles.
 
 **~/.config/filezilla/filezilla.xml**
-> General application settings and preferences.
+> إعدادات التطبيق العامة والتفضيلات.
 
 # DESCRIPTION
 

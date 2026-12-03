@@ -80,7 +80,7 @@ Same commands as **JSON** for scripts
 # COMMANDS
 
 **init**
-> Interactive wizard that creates or updates the configuration file.
+> معالج تفاعلي يقوم بإنشاء ملف التكوين أو تحديثه.
 
 **status**
 > CPU, memory, disk, and uptime.

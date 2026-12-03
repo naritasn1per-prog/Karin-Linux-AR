@@ -74,7 +74,7 @@ Reduce working tree to a subset of tracked files
 > Enable sparse index format for improved performance.
 
 **--no-sparse-index**
-> Disable sparse index format for compatibility with external tools.
+> تعطيل تنسيق الفهرس المتفرق للتوافق مع الأدوات الخارجية.
 
 **--stdin**
 > Read patterns from stdin (one per line) instead of arguments.

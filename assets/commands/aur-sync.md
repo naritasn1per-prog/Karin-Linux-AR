@@ -112,7 +112,7 @@ By default, build files are presented for review through **aur view**, using **A
 > Do not verify the AUR dependency graph.
 
 **-o**, **--no-build**
-> Print target packages and their paths instead of building them.
+> طباعة الحزم المستهدفة ومساراتها بدلاً من بنائها.
 
 **-S**, **--sign**
 > Sign built packages with GPG.

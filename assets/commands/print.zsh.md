@@ -52,7 +52,7 @@ Zsh enhanced text output built-in
 > Separate and terminate arguments with nulls.
 
 **-o**, **-O**
-> Sort arguments in ascending or descending order.
+> فرز الوسيطات بترتيب تصاعدي أو تنازلي.
 
 **-c**, **-C** _cols_
 > طباعة الوسيطات في الأعمدة.

@@ -53,7 +53,7 @@ Dock any application into the system tray.
 > Allow icons larger than 24x24 pixels.
 
 **-st**, **--sticky**
-> Make the window visible on all workspaces.
+> اجعل النافذة مرئية على جميع مساحات العمل.
 
 **-g**, **--geometry** _GEOMETRY_
 > Set initial window position (see man X for format).

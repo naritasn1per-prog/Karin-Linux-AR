@@ -16,7 +16,7 @@ Automated repository optimization
 
 ```git maintenance run --task=[prefetch]```
 
-**Run tasks only if scheduled thresholds are met**
+**تشغيل المهام فقط إذا تم استيفاء العتبات المجدولة**
 
 ```git maintenance run --schedule```
 
@@ -45,10 +45,10 @@ Automated repository optimization
 > Enable background maintenance and schedule hourly runs via the system scheduler.
 
 **stop**
-> Disable background maintenance schedule.
+> تعطيل جدول صيانة الخلفية.
 
 **register**
-> Add the repository to the global maintenance list and apply recommended task schedules.
+> إضافة المستودع إلى قائمة الصيانة العالمية وتطبيق جداول المهام الموصى بها.
 
 **unregister**
 > Remove the repository from the global maintenance list.

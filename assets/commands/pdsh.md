@@ -38,7 +38,7 @@ Parallel distributed shell — run commands on many hosts at once
 > Target host list. Accepts comma-separated names, compressed ranges (host[1-10]), or `^file` to read from a file.
 
 **-x** _HOSTS_
-> Exclude these hosts from the target list.
+> استبعاد هذه المضيفين من قائمة الأهداف.
 
 **-R** _MODULE_
 > Remote command module: `ssh`, `rsh`, `mrsh`, `exec`, `krb4`, etc. Default depends on build.

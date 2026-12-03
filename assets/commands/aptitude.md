@@ -102,10 +102,10 @@ Purge **configuration files** left behind by removed packages
 > Remove old downloaded package files
 
 **why package**
-> Explain why a package is installed or required
+> اشرح لماذا يتم تثبيت الحزمة أو مطلوب
 
 **why-not package**
-> Explain why a package cannot be installed
+> اشرح لماذا لا يمكن تثبيت الحزمة
 
 **download package**
 > Download .deb file without installing
@@ -117,7 +117,7 @@ Purge **configuration files** left behind by removed packages
 > List available versions of a package
 
 **forbid-version package**
-> Prevent upgrade to a specific package version
+> منع الترقية إلى إصدار حزمة محددة
 
 **markauto package**
 > Mark package as automatically installed
@@ -132,7 +132,7 @@ Purge **configuration files** left behind by removed packages
 > Skip confirmation prompts
 
 **-D**, **--show-deps**
-> Show explanations for automatic installations and removals
+> اعرض تفسيرات للتركيبات التلقائية وعمليات الإزالة
 
 **-V**, **--show-versions**
 > Display package version details in listings

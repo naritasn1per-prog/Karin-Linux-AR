@@ -85,7 +85,7 @@ OSINT email and subdomain gatherer
 > Wordlist for API endpoint scanning.
 
 **--screenshot** _dir_
-> Save screenshots of discovered hosts to a directory.
+> احفظ لقطات شاشة من المستضيفين المكتشفين إلى دليل.
 
 **-q, --quiet**
 > Suppress missing API key warnings and reading the api-keys file.

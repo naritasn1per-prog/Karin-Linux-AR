@@ -12,7 +12,7 @@ Build Zapier integration for deployment
 
 ```zapier-platform build --disable-dependency-detection```
 
-**Build without reinstalling dependencies**
+**بناء دون إعادة تثبيت التبعيات**
 
 ```zapier-platform build --skip-dep-install```
 

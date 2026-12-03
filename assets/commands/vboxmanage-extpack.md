@@ -8,7 +8,7 @@ Manage VirtualBox extension packs
 
 ```vboxmanage extpack install [extension.vbox-extpack]```
 
-**Install and replace an existing version**
+**تثبيت واستبدال إصدار موجود**
 
 ```vboxmanage extpack install --replace [extension.vbox-extpack]```
 

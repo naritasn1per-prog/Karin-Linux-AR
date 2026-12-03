@@ -48,7 +48,7 @@ Query RPC service registrations
 > Display rpcbind operation statistics.
 
 **-l** _host_ _program_ _version_
-> List all entries matching the given program and version.
+> قائمة بجميع الإدخالات مطابقة البرنامج معين والإصدار.
 
 **-t** _host_ _program_ [_version_]
 > Probe the service via TCP using an RPC call to procedure 0.

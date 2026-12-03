@@ -49,7 +49,7 @@ Manage containerized subsystems for isolated package installations
 > List all available subsystems
 
 **reset**
-> Reset a subsystem to its initial state
+> إعادة تعيين النظام الفرعي إلى حالته الأولية
 
 **rm**
 > Remove a subsystem

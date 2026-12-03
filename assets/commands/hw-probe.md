@@ -73,7 +73,7 @@ Probe Linux hardware and upload reports to the Linux hardware database
 > Test RAM with **memtester**.
 
 **-id** _DESC_, **-name** _DESC_
-> Set a custom name or description for the probe.
+> تعيين اسم مخصص أو وصف للمسبار.
 
 **-i** _ID_
 > Tag the probe with an inventory identifier.

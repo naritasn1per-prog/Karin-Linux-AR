@@ -65,10 +65,10 @@ creates presentations from Markdown
 > Experimental: generate an editable PPTX (needs LibreOffice Impress).
 
 **--images** [png|jpeg]
-> Export slides as multiple image files.
+> تصدير الشرائح كملفات صور متعددة.
 
 **--image** [png|jpeg]
-> Export the first slide as a single image.
+> تصدير الشريحة الأولى كصورة واحدة.
 
 **--notes**
 > Export presenter notes as a text file.
@@ -101,7 +101,7 @@ creates presentations from Markdown
 > Add bookmarks to PDF output.
 
 **--allow-local-files**
-> Allow access to local files during conversion.
+> السماح بالوصول إلى الملفات المحلية أثناء التحويل.
 
 **--image-scale** _factor_
 > Scale factor for rendered images (default: 1, or 2 for PPTX).

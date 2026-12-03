@@ -42,7 +42,7 @@ Scala programming language interpreter and REPL
 > Set classpath for class files and libraries.
 
 **-e** _EXPR_
-> Evaluate expression and print the result.
+> تقييم التعبير وطباعة النتيجة.
 
 **-J** _FLAG_
 > Pass flag to JVM (e.g., -J-Xmx2g).
@@ -51,10 +51,10 @@ Scala programming language interpreter and REPL
 > Show deprecation warnings.
 
 **-explain**
-> Explain errors in detail with additional context.
+> شرح الأخطاء بالتفصيل مع سياق إضافي.
 
 **-feature**
-> Show feature warnings for advanced language features.
+> إظهار تحذيرات الميزات لخصائص اللغة المتقدمة.
 
 **-help**
 > يعرض المساعدة.

@@ -29,7 +29,7 @@ _targets_
 > يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-q**, **--quiet**
-> Do not write anything to standard output.
+> لا تكتب أي شيء إلى الإخراج القياسي.
 
 **-v**, **--verbose**
 > Display detailed tracing information.

@@ -74,7 +74,7 @@ Intercepts and records dynamic library calls made by a process
 > Colon-separated list of paths for prototype library configuration files.
 
 **-i**
-> Print the instruction pointer at the time of the library call.
+> طباعة مؤشر التعليمات في وقت استدعاء المكتبة.
 
 **-l**, **--library** _library_pattern_
 > Display only calls to functions in libraries matching the pattern.
@@ -98,7 +98,7 @@ Intercepts and records dynamic library calls made by a process
 > Maximum string size to print (default: 32).
 
 **-S**
-> Display system calls as well as library calls.
+> عرض المكالمات النظام وكذلك مكالمات المكتبة.
 
 **-t**
 > Prefix each line with the time of day.

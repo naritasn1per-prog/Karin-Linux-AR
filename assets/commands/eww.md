@@ -95,13 +95,13 @@ Follow the **logs**
 > Display and watch logs.
 
 **get** _variable_
-> Print the current value of a variable.
+> اطبع القيمة الحالية للمتغير.
 
 **update** _var=value_
 > تحديث قيمة متغيرة.
 
 **state**
-> Display the current state of all variables.
+> عرض الحالة الحالية لجميع المتغيرات.
 
 **inspect**
 > Open the GTK debugger.

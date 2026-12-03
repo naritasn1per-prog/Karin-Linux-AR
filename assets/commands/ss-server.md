@@ -57,7 +57,7 @@
 > Enable TCP fast open.
 
 **--reuse-port**
-> Enable port reuse for multiple instances.
+> تمكين إعادة استخدام المنفذ لمثيلات متعددة.
 
 **-u**, **--udp**
 > Enable UDP relay.

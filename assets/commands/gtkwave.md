@@ -51,7 +51,7 @@ _savefile_
 > Tcl command script file to load on startup.
 
 **-N**, **--nowm**
-> Disable the window manager for most windows.
+> قم بتعطيل مدير النوافذ لمعظم النوافذ.
 
 **-6**, **--dark**
 > Prefer the dark theme.

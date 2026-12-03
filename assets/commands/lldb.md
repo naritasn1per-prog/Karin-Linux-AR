@@ -50,7 +50,7 @@ _PROGRAM_
 > Execute command on start.
 
 **-s** _FILE_
-> Source commands from file after loading.
+> أوامر المصدر من الملف بعد التحميل.
 
 **-O** _CMD_
 > Execute command before loading the file.

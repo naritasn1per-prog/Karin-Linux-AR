@@ -101,7 +101,7 @@ official command-line interface for Hugging Face Hub
 > Specific revision (branch, tag, or commit hash).
 
 **--local-dir** _path_
-> Download to specific local directory instead of cache.
+> قم بالتنزيل إلى دليل محلي محدد بدلاً من ذاكرة التخزين المؤقت.
 
 **--include** _pattern_
 > Include files matching glob pattern.

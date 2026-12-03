@@ -46,7 +46,7 @@ _FILES_
 > Efficiently determine image attributes without fully decoding pixels.
 
 **-regard-warnings**
-> Pay attention to warnings when loading the image.
+> انتبه إلى التحذيرات عند تحميل الصورة.
 
 **-list** _type_
 > List supported values for the specified option (e.g. format, color).

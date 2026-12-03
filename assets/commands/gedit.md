@@ -66,7 +66,7 @@ Read the text from a **pipe**
 > Create a new top-level window
 
 **--new-document**
-> Create a new document in an existing instance
+> أنشئ مستندًا جديدًا في مثيل موجود
 
 **+LINE**
 > افتح الملف عند رقم سطر محدد

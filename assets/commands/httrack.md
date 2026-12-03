@@ -92,7 +92,7 @@ website copier that downloads websites to a local directory for offline browsing
 > Keep original link format (0=relative, 2=absolute)
 
 **-x**, **--replace-external**
-> Replace external links with error page
+> استبدال الروابط الخارجية بصفحة الخطأ
 
 **-n**, **--near**
 > Get non-HTML files near links
@@ -116,7 +116,7 @@ website copier that downloads websites to a local directory for offline browsing
 > Structure type for saved files naming convention
 
 **-%c** _N_
-> Maximum number of connections per second
+> الحد الأقصى لعدد الاتصالات في الثانية
 
 **-h**, **--help**
 > يعرض المساعدة

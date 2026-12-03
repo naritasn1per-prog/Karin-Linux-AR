@@ -33,7 +33,7 @@ The application supports over 20 visual effects including distortions, color fil
 # PARAMETERS
 
 **-w, --wide**
-> Start in wide mode with thumbnails displayed to the right of the video preview
+> ابدأ في وضع واسع مع عرض الصور المصغرة على يمين معاينة الفيديو
 
 **-d, --device** _DEVICE_
 > Use the specified device as the video capture device (e.g., /dev/video0)

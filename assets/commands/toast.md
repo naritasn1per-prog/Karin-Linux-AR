@@ -78,7 +78,7 @@ Defaults can be remapped or unbound in `~/.config/toast/config.json`. `Cmd` is a
 > Toggle the file-tree sidebar.
 
 **Ctrl+Shift+E**
-> Move focus between the editor and the file tree.
+> نقل التركيز بين المحرر وشجرة الملفات.
 
 **Ctrl+Shift+F**
 > Project-wide search.

@@ -90,7 +90,7 @@ build, split, and tag M4B audiobooks from MP3 or other audio sources
 > Number of parallel encoding jobs.
 
 **--no-cache**
-> Clear the cache completely before doing anything.
+> امسح ذاكرة التخزين المؤقت تمامًا قبل القيام بأي شيء.
 
 # DESCRIPTION
 

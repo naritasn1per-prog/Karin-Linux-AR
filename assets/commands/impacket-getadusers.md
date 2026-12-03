@@ -34,7 +34,7 @@ Enumerate Active Directory user accounts via LDAP
 > Return all users in the domain
 
 **-user** _USERNAME_
-> Query information for a specific user only
+> معلومات الاستعلام لمستخدم معين فقط
 
 **-dc-ip** _IP_
 > IP address of the domain controller

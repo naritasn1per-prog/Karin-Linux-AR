@@ -12,7 +12,7 @@ Open Pulumi web console in browser
 
 ```pulumi console -s [stack_name]```
 
-**Open the console from a different project directory**
+**افتح وحدة التحكم من دليل مشروع مختلف**
 
 ```pulumi console -C [path/to/project]```
 

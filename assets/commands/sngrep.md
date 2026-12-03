@@ -63,7 +63,7 @@ Interactive SIP traffic analyzer
 > Capture RTP packet payloads.
 
 **-R**
-> Rotate calls when capture limit is reached.
+> تدوير المكالمات عند الوصول إلى حد الالتقاط.
 
 **-k** _FILE_
 > RSA private key for TLS decryption.

@@ -69,7 +69,7 @@ fast static site generator written in Go
 > Run cleanup tasks after the build (remove unused cache files).
 
 **--cleanDestinationDir**
-> Remove files from destination not found in static directories.
+> إزالة الملفات من الوجهة غير موجود في الدلائل الثابتة.
 
 **-t**, **--theme** _THEME_
 > Theme to use.

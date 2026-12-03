@@ -93,7 +93,7 @@ _PHASES_
 > Use an alternative POM file.
 
 **-o**, **--offline**
-> Work offline without downloading dependencies.
+> العمل دون اتصال دون تنزيل التبعيات.
 
 **-U**, **--update-snapshots**
 > Force update of snapshot dependencies.

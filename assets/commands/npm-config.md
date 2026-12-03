@@ -48,7 +48,7 @@ manages npm configuration
 > Show all config settings. Use **-l** to show defaults. Use **--json** for JSON output.
 
 **delete** _KEY_
-> Remove a key from all configuration files.
+> إزالة مفتاح من جميع ملفات التكوين.
 
 **edit**
 > Open the config file in an editor. Use **--global** to edit the global config.
@@ -60,7 +60,7 @@ manages npm configuration
 > Operate on the global configuration file.
 
 **--location** _user|global|project_
-> Target a specific configuration level.
+> استهدف مستوى تكوين معين.
 
 # DESCRIPTION
 

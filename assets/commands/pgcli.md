@@ -60,7 +60,7 @@ enhanced PostgreSQL client with auto-completion and syntax highlighting
 > List databases.
 
 **--auto-vertical-output**
-> Automatic vertical display for wide output.
+> عرض عمودي تلقائي لإخراج واسع.
 
 **--row-limit** _N_
 > Limit displayed rows.

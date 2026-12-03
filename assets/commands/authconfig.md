@@ -57,7 +57,7 @@ The tool modifies system files to integrate centralized identity providers with 
 # PARAMETERS
 
 **--test**
-> Display the current configuration without making changes
+> عرض التكوين الحالي دون إجراء تغييرات
 
 **--update**
 > Apply configuration changes

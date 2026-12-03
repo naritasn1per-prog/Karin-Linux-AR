@@ -87,7 +87,7 @@ It is normally started as a daemon at boot, but it can equally be run from **ine
 > Disable local port forwarding (including unix stream forwards), or remote port forwarding.
 
 **-b** _banner_
-> Display the contents of this file before the user logs in.
+> عرض محتويات هذا الملف قبل تسجيل المستخدم الدخول.
 
 **-m**
 > Do not display the message of the day.

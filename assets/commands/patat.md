@@ -23,7 +23,7 @@ Terminal-based presentations using Pandoc Markdown
 # PARAMETERS
 
 **-w**, **--watch**
-> Monitor the presentation file for changes and reload automatically.
+> مراقبة ملف العرض التقديمي للتغييرات وإعادة تحميل تلقائيا.
 
 **-f**, **--force**
 > Run even if the terminal claims insufficient ANSI support.

@@ -39,7 +39,7 @@ spelling checker for source code and text files
 # PARAMETERS
 
 **-w**, **--write-changes**
-> Automatically write corrections to files.
+> اكتب التصحيحات تلقائياً على الملفات.
 
 **-i** _N_, **--interactive** _N_
 > Interactive mode: 0=no, 1=ask, 2=ask+confirm, 3=ask+show context.

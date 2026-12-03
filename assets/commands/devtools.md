@@ -77,7 +77,7 @@ Arch Linux package building scripts
 > Compare package with repository version.
 
 **diffpkg** _pkg_
-> Compare package files using different modes.
+> قارن ملفات الحزمة باستخدام أوضاع مختلفة.
 
 **find-libdeps** _pkg_
 > Find shared library dependencies.

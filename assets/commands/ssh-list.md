@@ -22,7 +22,7 @@ TUI SSH connection manager for quick access
 > Stores the SSH connection entries.
 
 **~/.ssh/ssh-list_config.toml**
-> Stores application settings and appearance options.
+> يخزن إعدادات التطبيق وخيارات المظهر.
 
 # HISTORY
 

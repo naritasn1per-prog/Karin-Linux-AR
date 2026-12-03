@@ -61,7 +61,7 @@ Connect device to Tailscale network
 > Expose physical subnet routes to the tailnet.
 
 **--advertise-tags** _TAGS_
-> Give tagged permissions to this device.
+> إعطاء أذونات الموسومة لهذا الجهاز.
 
 **--force-reauth**
 > Force re-authentication.

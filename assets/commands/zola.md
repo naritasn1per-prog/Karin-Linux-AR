@@ -53,7 +53,7 @@ Fast Rust-based static site generator
 > Build the static site
 
 **serve**
-> Start local development server with live reload
+> بدء خادم التنمية المحلية مع إعادة تحميل الحية
 
 **check**
 > Validate site without building

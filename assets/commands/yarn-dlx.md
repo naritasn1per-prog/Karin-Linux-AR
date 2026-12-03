@@ -12,7 +12,7 @@ Run packages without installing
 
 ```yarn dlx [gatsby]@[4.0.0] new [my-site]```
 
-**Run a command from a different package**
+**تشغيل أمر من حزمة مختلفة**
 
 ```yarn dlx -p [typescript] tsc --version```
 
@@ -20,7 +20,7 @@ Run packages without installing
 
 ```yarn dlx -q [cowsay] "Hello"```
 
-**Run a command with multiple package dependencies**
+**تشغيل أمر مع تبعيات حزمة متعددة**
 
 ```yarn dlx -p [typescript] -p [ts-node] ts-node --transpile-only -e "console.log('hello')"```
 

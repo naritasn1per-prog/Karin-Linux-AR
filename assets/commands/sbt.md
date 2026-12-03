@@ -107,7 +107,7 @@ Key features include **incremental compilation** (only recompiling changed files
 > Create JAR file from compiled classes
 
 **publish**
-> Publish artifacts to configured repository
+> انشر القطع الأثرية إلى مستودع مهيأ
 
 **publishLocal**
 > Publish artifacts to local Ivy repository

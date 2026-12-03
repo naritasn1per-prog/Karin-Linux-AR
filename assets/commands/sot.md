@@ -8,7 +8,7 @@ System observation tool with live graphs
 
 ```sot```
 
-**Interactive process viewer with port detection**
+**عارض عملية تفاعلية مع الكشف عن المنفذ**
 
 ```sot ps```
 

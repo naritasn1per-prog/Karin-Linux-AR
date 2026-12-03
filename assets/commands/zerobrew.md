@@ -59,7 +59,7 @@ Faster experimental Homebrew alternative written in Rust
 > Uninstall all packages.
 
 **zbx**
-> Run a package without creating system links.
+> تشغيل حزمة دون إنشاء روابط النظام.
 
 # DESCRIPTION
 

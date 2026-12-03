@@ -24,7 +24,7 @@ blocks until conditions are met
 
 ```kubectl wait --for=condition=Available deployment/[name]```
 
-**Wait with label selector across resources**
+**انتظر مع محدد التسمية عبر الموارد**
 
 ```kubectl wait --for=condition=Ready pods -l [app=myapp]```
 

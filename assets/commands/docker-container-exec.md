@@ -8,7 +8,7 @@ execute a command in a running container
 
 ```docker container exec [container] [command]```
 
-**Start an interactive shell in a container**
+**ابدأ صدفة تفاعلية في حاوية**
 
 ```docker container exec -it [container] /bin/bash```
 

@@ -19,7 +19,7 @@ Configure PPPoE on Debian systems
 # PARAMETERS
 
 _INTERFACE_
-> Force the use of this network interface.
+> فرض استخدام واجهة الشبكة هذه.
 
 **-nox**
 > Force ncurses use.

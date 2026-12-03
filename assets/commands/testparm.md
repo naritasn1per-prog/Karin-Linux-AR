@@ -54,7 +54,7 @@ Check a Samba smb.conf configuration file for correctness
 > Restrict **--parameter-name** output to a specific configuration section.
 
 **--show-all-parameters**
-> Show all parameters with their types and possible values.
+> إظهار جميع المعلمات مع أنواعها والقيم الممكنة.
 
 **-d**, **--debuglevel** _LEVEL_
 > Set debug verbosity level (0-10, default 1).

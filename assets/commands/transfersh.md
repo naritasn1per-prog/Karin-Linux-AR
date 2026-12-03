@@ -12,7 +12,7 @@ Self-hosted file sharing via command-line uploads
 
 ```curl --upload-file [file.txt] -H "Max-Downloads: [1]" https://[transfer.example.com]/[file.txt]```
 
-**Set the number of days before deletion**
+**تعيين عدد الأيام قبل الحذف**
 
 ```curl --upload-file [file.txt] -H "Max-Days: [7]" https://[transfer.example.com]/[file.txt]```
 

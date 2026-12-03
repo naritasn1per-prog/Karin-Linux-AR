@@ -63,7 +63,7 @@ Read the list of files to check **from a file**
 > Show debugging information about how the type was determined
 
 **--stdin**
-> Read the data from standard input instead of a file
+> قراءة البيانات من المدخلات القياسية بدلا من ملف
 
 **-f, --namefile=**_file_
 > Read the list of filenames to check from _file_

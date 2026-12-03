@@ -63,7 +63,7 @@ _DB_ADDRESS_
 > Suppress the startup banner and most log output.
 
 **--nodb**
-> Start the shell without connecting to a database.
+> ابدأ تشغيل القشرة دون الاتصال بقاعدة بيانات.
 
 **--shell**
 > Enter the interactive shell after running the given files or **--eval**.

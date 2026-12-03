@@ -81,7 +81,7 @@ Secure copy files over SSH
 > Batch mode; disable password prompts
 
 **-3**
-> Copy between remote hosts through local host
+> نسخ بين المضيفين البعيدين من خلال المضيف المحلي
 
 **-4**
 > Force IPv4 only

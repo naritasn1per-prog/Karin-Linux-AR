@@ -46,7 +46,7 @@ displays paper size information
 > Print the paper name with the first letter capitalized.
 
 **-s**
-> Print size as width followed by height.
+> حجم الطباعة كما العرض تليها الارتفاع.
 
 **-w**
 > Print width.

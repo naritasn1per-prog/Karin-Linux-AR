@@ -60,7 +60,7 @@ command-line tool for writing ID3 tags to MP3 files
 > Set track number.
 
 **-T**, **--total** _NUM_
-> Set total number of tracks on the album.
+> تعيين إجمالي عدد المسارات على الألبوم.
 
 **-g**, **--genre** _NUM_
 > Set genre by number.

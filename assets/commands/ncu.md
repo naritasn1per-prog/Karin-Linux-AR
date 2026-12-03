@@ -69,7 +69,7 @@ Check **globally installed** packages
 > Check only these dependency sections: dev, optional, peer, prod, packageManager.
 
 **-g**, **--global**
-> Check global packages instead of the current project.
+> تحقق من الحزم العالمية بدلاً من المشروع الحالي.
 
 **-p**, **--packageManager** _PM_
 > npm (default), yarn, pnpm, deno, bun or staticRegistry.

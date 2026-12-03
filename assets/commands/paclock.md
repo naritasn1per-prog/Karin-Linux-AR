@@ -56,7 +56,7 @@ Display **help**
 > Skip the identity key check before unlocking
 
 **--enoent-ok**
-> Do not treat a missing lock file as an error when unlocking
+> لا تعامل ملف القفل المفقود كخطأ عند إلغاء القفل
 
 **--lockfile** _path_
 > استخدم مسار ملف القفل البديل

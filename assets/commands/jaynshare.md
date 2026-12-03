@@ -173,7 +173,7 @@ The project is MIT-licensed, written by Jayn Labs, and is not made by, endorsed 
 > Native systemd install. **install** writes a configuration when none exists and ends with an invite. **auto-update** **on**|**off** updates every night; clients follow on their next launch.
 
 **service install** | **remove** | **start** | **stop** | **restart** | **status**
-> Register or control the platform service.
+> تسجيل أو التحكم في خدمة المنصة.
 
 **serve**
 > Run the server in the foreground until stopped; **SIGHUP** reloads.

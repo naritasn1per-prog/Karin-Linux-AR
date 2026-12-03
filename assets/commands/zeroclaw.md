@@ -80,7 +80,7 @@ Autonomous AI agent runtime built in Rust
 > Authenticate via OAuth or device code flow.
 
 **auth status** | **logout** _PROFILE_ID_
-> Show or remove authentication profiles.
+> اعرض أو أزل ملفات تعريف المصادقة.
 
 **memory stats** | **list** | **search** _QUERY_ | **delete** _KEY_ | **prune**
 > Manage the built-in memory system.

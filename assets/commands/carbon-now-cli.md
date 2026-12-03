@@ -16,7 +16,7 @@ Generate beautiful images of source code
 
 ```echo "const x = 1;" | carbon-now```
 
-**Use interactive mode to customize everything**
+**استخدم الوضع التفاعلي لتخصيص كل شيء**
 
 ```carbon-now [file.js] --interactive```
 
