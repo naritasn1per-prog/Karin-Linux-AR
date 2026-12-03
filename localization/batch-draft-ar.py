@@ -290,7 +290,10 @@ def main():
             initial = [assemble(row, parts, values) for row, parts in zip(chunk, plans, strict=True)]
             failed = list(dict.fromkeys(
                 text for parts, (_, error) in zip(plans, initial, strict=True) if error
-                for translate, text in parts if translate and (alternate_model or not ARABIC.search(values[text]))
+                for translate, text in parts if translate and (
+                    not ARABIC.search(values[text])
+                    or (alternate_model and error != "one or more prose fragments remain untranslated")
+                )
             ))
             recovered = {}
             if failed:
@@ -299,8 +302,11 @@ def main():
                     if args.onnx_model:
                         fallback = onnx_engine(args.onnx_model, args.node_modules_root, args.workers, stack)
                     else:
-                        fallback = engine(args.fallback_model or args.model, args.workers, args.token_budget, beam=4)
-                method = ":onnx" if args.onnx_model else ":beam4"
+                        fallback = engine(
+                            args.fallback_model or args.model, args.workers, args.token_budget,
+                            beam=2 if args.fallback_model else 4,
+                        )
+                method = ":onnx" if args.onnx_model else ":beam2" if args.fallback_model else ":beam4"
                 alternative = translations(failed, (alternate_profile or profile) + method, fallback)
                 recovered = {text: draft for text, draft in alternative.items() if ARABIC.search(draft)}
                 fallback_recovered += sum(not ARABIC.search(values[text]) for text in recovered)
