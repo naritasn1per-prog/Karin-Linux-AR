@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate draft translations locally using an already installed Argos English–Arabic model."""
+"""Generate draft translations locally using an extracted Argos English–Arabic model."""
 
 import argparse
 import importlib.util
@@ -39,6 +39,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("batch", type=Path)
     parser.add_argument("drafts", type=Path, help="separate JSON file for review")
+    parser.add_argument("--model", type=Path, required=True, help="directory containing model/ and sentencepiece.model")
     args = parser.parse_args()
     if args.batch.resolve() == args.drafts.resolve():
         parser.error("drafts must be saved separately from the source batch")
@@ -57,20 +58,25 @@ def main():
         drafts = batch
 
     try:
-        from argostranslate import translate
+        from ctranslate2 import Translator
+        from sentencepiece import SentencePieceProcessor
     except ImportError:
-        parser.error("install argostranslate and an English–Arabic model in a local virtual environment")
+        parser.error("install ctranslate2 and sentencepiece in a local virtual environment")
 
-    languages = {language.code: language for language in translate.get_installed_languages()}
-    if not {"en", "ar"} <= languages.keys():
-        parser.error("install an English–Arabic Argos model first")
-    engine = languages["en"].get_translation(languages["ar"])
+    tokenizer = SentencePieceProcessor(model_file=str(args.model / "sentencepiece.model"))
+    engine = Translator(str(args.model / "model"), device="cpu", intra_threads=2)
+
+    def translate(source):
+        tokens = tokenizer.encode(source, out_type=str)
+        result = engine.translate_batch([tokens], beam_size=2)
+        return tokenizer.decode(result[0].hypotheses[0])
+
     temporary = args.drafts.with_suffix(".tmp")
     for item in drafts["items"]:
         if item.get("draft") or item.get("arabic"):
             continue
         try:
-            item["draft"] = draft_line(item["source"], engine.translate)
+            item["draft"] = draft_line(item["source"], translate)
             item.pop("error", None)
         except ValueError as error:
             item["error"] = str(error)
