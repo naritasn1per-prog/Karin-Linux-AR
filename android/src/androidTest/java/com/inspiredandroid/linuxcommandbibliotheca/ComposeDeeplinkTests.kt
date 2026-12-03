@@ -64,7 +64,7 @@ class ComposeDeeplinkTests {
         openUrl("https://linuxcommandlibrary.com/basics")
 
         composeTestRule.onNodeWithContentDescription("TopAppBarTitle")
-            .assertTextEquals("Basics")
+            .assertTextEquals("الأساسيات")
     }
 
     @Test
@@ -80,7 +80,7 @@ class ComposeDeeplinkTests {
         openUrl("https://linuxcommandlibrary.com/tips")
 
         composeTestRule.onNodeWithContentDescription("TopAppBarTitle")
-            .assertTextEquals("Tips")
+            .assertTextEquals("نصائح")
     }
 
     @Test
@@ -88,7 +88,7 @@ class ComposeDeeplinkTests {
         openUrl("https://linuxcommandlibrary.com/")
 
         composeTestRule.onNodeWithContentDescription("TopAppBarTitle")
-            .assertTextEquals("Commands")
+            .assertTextEquals("الأوامر")
     }
 
     @Test
@@ -116,8 +116,8 @@ class ComposeDeeplinkTests {
         }
         composeTestRule.waitForIdle()
 
-        composeTestRule.onNodeWithText("Select a command").assertIsDisplayed()
-        composeTestRule.onAllNodesWithContentDescription("Search in page")
+        composeTestRule.onNodeWithText("اختر أمرًا").assertIsDisplayed()
+        composeTestRule.onAllNodesWithContentDescription("البحث في الصفحة")
             .assertCountEquals(0)
     }
 
