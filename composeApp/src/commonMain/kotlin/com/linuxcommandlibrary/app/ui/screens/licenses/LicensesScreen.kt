@@ -51,7 +51,7 @@ fun LicensesScreen(onBack: () -> Unit) {
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.surface),
     ) {
-        PaneTopBar(title = "Open source licenses", onBack = onBack)
+        PaneTopBar(title = "تراخيص المصادر المفتوحة", onBack = onBack)
         WithScrollbar(state = listState, modifier = Modifier.fillMaxSize()) {
             LazyColumn(
                 state = listState,
@@ -136,7 +136,7 @@ private fun LicenseRow(entry: LicenseEntry, subtitle: String? = null) {
             Spacer(Modifier.width(12.dp))
             Icon(
                 imageVector = AppIcons.OpenInNew,
-                contentDescription = "Opens in browser",
+                contentDescription = "يفتح في المتصفح",
                 modifier = Modifier.size(18.dp),
                 tint = secondary,
             )

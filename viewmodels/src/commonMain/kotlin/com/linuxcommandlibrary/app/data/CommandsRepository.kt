@@ -15,6 +15,15 @@ class CommandsRepository(private val assetReader: AssetReader) {
     /** Lowercased command names, positionally parallel to [cachedCommands]. */
     private var cachedLowerNames: List<String>? = null
 
+    private val arabicTaglines by lazy {
+        assetReader.readFile("arabic-command-search.tsv").orEmpty().lineSequence()
+            .mapNotNull { line ->
+                val tab = line.indexOf('\t')
+                if (tab > 0) line.substring(0, tab) to normalizeArabic(line.substring(tab + 1)) else null
+            }
+            .toMap()
+    }
+
     private val sectionsCache = linkedMapOf<String, ImmutableList<CommandSectionInfo>>()
     private val sectionsCacheMaxSize = 50
 
@@ -45,7 +54,15 @@ class CommandsRepository(private val assetReader: AssetReader) {
     fun getCommandsByQuery(query: String): ImmutableList<CommandInfo> {
         val commands = cachedCommands ?: getCommands()
         val lowerNames = cachedLowerNames ?: return persistentListOf()
-        return rankByNameMatch(commands, lowerNames, query).toImmutableList()
+        val nameMatches = rankByNameMatch(commands, lowerNames, query)
+        val normalized = normalizeArabic(query)
+        if (!normalized.any { it in 'ا'..'ي' }) return nameMatches.toImmutableList()
+
+        val matchedNames = nameMatches.mapTo(HashSet()) { it.name }
+        val descriptionMatches = commands.filter { command ->
+            command.name !in matchedNames && arabicTaglines[command.name]?.contains(normalized) == true
+        }
+        return (nameMatches + descriptionMatches).toImmutableList()
     }
 
     fun hasCommand(name: String): Boolean {
@@ -83,3 +100,12 @@ class CommandsRepository(private val assetReader: AssetReader) {
         return sections
     }
 }
+
+private val arabicDiacritics = Regex("[\u064B-\u065F\u0670ـ]")
+
+private fun normalizeArabic(text: String): String = text.trim()
+    .replace(arabicDiacritics, "")
+    .replace('أ', 'ا')
+    .replace('إ', 'ا')
+    .replace('آ', 'ا')
+    .replace('ى', 'ي')

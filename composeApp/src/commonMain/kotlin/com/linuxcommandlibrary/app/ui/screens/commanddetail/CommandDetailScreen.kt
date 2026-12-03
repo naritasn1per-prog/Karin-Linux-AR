@@ -45,6 +45,7 @@ import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
 import com.linuxcommandlibrary.app.NavEvent
 import com.linuxcommandlibrary.app.data.CommandSectionInfo
@@ -237,7 +238,18 @@ private fun CommandSectionColumn(
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(
-            text = section.title.uppercase(),
+            text = when (section.title.uppercase()) {
+                "TLDR" -> "أمثلة عملية"
+                "SYNOPSIS" -> "صيغة الاستخدام"
+                "PARAMETERS" -> "المعاملات والخيارات"
+                "DESCRIPTION" -> "الوصف"
+                "CAVEATS" -> "تنبيهات"
+                "HISTORY" -> "التاريخ"
+                "INSTALL" -> "التثبيت"
+                "SEE ALSO" -> "انظر أيضًا"
+                "RESOURCES" -> "المراجع"
+                else -> section.title
+            },
             style = MaterialTheme.typography.labelLarge,
             color = MaterialTheme.colorScheme.primary,
             modifier = Modifier.weight(1f),
@@ -342,7 +354,7 @@ private fun InstallEntryRow(entry: InstallEntry) {
         ) {
             Text(
                 text = entry.command,
-                style = MaterialTheme.typography.titleSmall.copy(fontFamily = FontFamily.Monospace),
+                style = MaterialTheme.typography.titleSmall.copy(fontFamily = FontFamily.Monospace, textDirection = TextDirection.Ltr),
                 color = MaterialTheme.colorScheme.primary,
                 modifier = Modifier
                     .weight(1f)

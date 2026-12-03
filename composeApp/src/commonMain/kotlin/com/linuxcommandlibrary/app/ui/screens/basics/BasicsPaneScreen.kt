@@ -102,7 +102,7 @@ internal fun BasicsPaneScreen(
                         .fillMaxSize()
                         .background(MaterialTheme.colorScheme.surface),
                 ) {
-                    InlineSearchField(searchState = searchState, placeholder = "Search")
+                    InlineSearchField(searchState = searchState, placeholder = "بحث")
                     SearchOverlayBox(
                         searchState = searchState,
                         onNavigate = onNavigate,
@@ -129,7 +129,7 @@ internal fun BasicsPaneScreen(
                 } else {
                     val navSelectedId = navigator.currentDestination?.contentKey
                     if (navSelectedId == null) {
-                        EmptyDetailPlaceholder("Select a category")
+                        EmptyDetailPlaceholder("اختر تصنيفًا")
                     } else {
                         BasicCategoryDetail(
                             categoryId = navSelectedId,

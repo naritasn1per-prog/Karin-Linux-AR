@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name">Linux Command Library</string>
-    <string name="commands">Commands</string>
-    <string name="basics">Basics</string>
-    <string name="tips">Tips</string>
-    <string name="info">Info</string>
-    <string name="add_bookmark">Add bookmark</string>
-    <string name="remove_bookmark">Remove bookmark</string>
-    <string name="collapse_all">Collapse all</string>
-    <string name="expand_all">Expand all</string>
-    <string name="search">Search</string>
-    <string name="back">Back</string>
-    <string name="reset">Reset</string>
-    <string name="share">Share</string>
+    <string name="app_name">Karin Linux</string>
+    <string name="commands">الأوامر</string>
+    <string name="basics">الأساسيات</string>
+    <string name="tips">نصائح</string>
+    <string name="info">حول التطبيق</string>
+    <string name="add_bookmark">إضافة إشارة مرجعية</string>
+    <string name="remove_bookmark">إزالة الإشارة المرجعية</string>
+    <string name="collapse_all">طيّ الكل</string>
+    <string name="expand_all">توسيع الكل</string>
+    <string name="search">بحث</string>
+    <string name="back">رجوع</string>
+    <string name="reset">إعادة تعيين</string>
+    <string name="share">مشاركة</string>
 
 </resources>

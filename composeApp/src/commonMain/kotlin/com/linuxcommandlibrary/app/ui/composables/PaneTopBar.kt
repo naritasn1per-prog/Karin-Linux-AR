@@ -47,7 +47,7 @@ fun PaneTopBar(
                     modifier = Modifier.pointerHoverIcon(PointerIcon.Hand),
                     onClick = onBack,
                 ) {
-                    Icon(imageVector = AppIcons.ArrowBack, contentDescription = "Back")
+                    Icon(imageVector = AppIcons.ArrowBack, contentDescription = "رجوع")
                 }
             } else {
                 Spacer(Modifier.width(12.dp))

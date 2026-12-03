@@ -106,7 +106,7 @@ internal fun CommandsPaneScreen(
                 } else {
                     val selected = navigator.currentDestination?.contentKey
                     if (selected == null) {
-                        EmptyDetailPlaceholder("Select a command")
+                        EmptyDetailPlaceholder("اختر أمرًا")
                     } else {
                         CommandDetailPane(
                             commandName = selected,
@@ -139,7 +139,7 @@ private fun CommandsListPane(
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.surface),
     ) {
-        InlineSearchField(searchState = searchState, placeholder = "Search")
+        InlineSearchField(searchState = searchState, placeholder = "بحث")
         SearchOverlayBox(
             searchState = searchState,
             onNavigate = onNavigate,

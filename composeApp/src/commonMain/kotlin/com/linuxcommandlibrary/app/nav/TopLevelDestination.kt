@@ -13,7 +13,7 @@ internal data class TopLevelDestination(
 )
 
 internal val TopLevelDestinations: ImmutableList<TopLevelDestination> = persistentListOf(
-    TopLevelDestination(RouteKey.Basics, "Basics", AppIcon.PUZZLE),
-    TopLevelDestination(RouteKey.Tips, "Tips", AppIcon.IDEA),
-    TopLevelDestination(RouteKey.Commands, "Commands", AppIcon.SEARCH),
+    TopLevelDestination(RouteKey.Basics, "الأساسيات", AppIcon.PUZZLE),
+    TopLevelDestination(RouteKey.Tips, "نصائح", AppIcon.IDEA),
+    TopLevelDestination(RouteKey.Commands, "الأوامر", AppIcon.SEARCH),
 )

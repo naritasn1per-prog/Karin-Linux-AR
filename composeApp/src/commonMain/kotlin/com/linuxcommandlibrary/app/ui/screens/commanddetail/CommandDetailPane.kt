@@ -121,8 +121,8 @@ fun CommandDetailPane(
                 onClose = { searchState.clear() },
             )
         } else {
-            val expandLabel = if (isAllExpanded) "Collapse all" else "Expand all"
-            val bookmarkLabel = if (uiState.isBookmarked) "Remove bookmark" else "Add bookmark"
+            val expandLabel = if (isAllExpanded) "طيّ الكل" else "توسيع الكل"
+            val bookmarkLabel = if (uiState.isBookmarked) "إزالة الإشارة المرجعية" else "إضافة إشارة مرجعية"
             val onToggleExpand = { viewModel.onToggleAllExpanded() }
             val onToggleBookmark = {
                 if (uiState.isBookmarked) viewModel.removeBookmark() else viewModel.addBookmark()
@@ -145,7 +145,7 @@ fun CommandDetailPane(
                         ) {
                             Icon(
                                 imageVector = AppIcons.Search,
-                                contentDescription = "Search in page",
+                                contentDescription = "البحث في الصفحة",
                             )
                         }
                         if (useOverflow) {
@@ -157,7 +157,7 @@ fun CommandDetailPane(
                                 ) {
                                     Icon(
                                         imageVector = AppIcons.MoreVert,
-                                        contentDescription = "More options",
+                                        contentDescription = "خيارات إضافية",
                                     )
                                 }
                                 DropdownMenu(
@@ -243,7 +243,7 @@ private fun CommandSearchTopBar(
             modifier = Modifier.pointerHoverIcon(PointerIcon.Hand),
             onClick = onClose,
         ) {
-            Icon(imageVector = AppIcons.ArrowBack, contentDescription = "Close search")
+            Icon(imageVector = AppIcons.ArrowBack, contentDescription = "إغلاق البحث")
         }
     }
     val queryField: @Composable (Modifier) -> Unit = { fieldModifier ->
@@ -260,7 +260,7 @@ private fun CommandSearchTopBar(
                 Box(contentAlignment = Alignment.CenterStart) {
                     if (searchState.searchText.isEmpty()) {
                         AutoSizeText(
-                            text = "Search in page",
+                            text = "البحث في الصفحة",
                             style = textStyle,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -284,7 +284,7 @@ private fun CommandSearchTopBar(
         ) {
             Icon(
                 imageVector = AppIcons.ExpandMore,
-                contentDescription = "Previous match",
+                contentDescription = "النتيجة السابقة",
                 modifier = Modifier.graphicsLayer { rotationZ = 180f },
             )
         }
@@ -295,7 +295,7 @@ private fun CommandSearchTopBar(
         ) {
             Icon(
                 imageVector = AppIcons.ExpandMore,
-                contentDescription = "Next match",
+                contentDescription = "النتيجة التالية",
             )
         }
     }

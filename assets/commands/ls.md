@@ -1,34 +1,34 @@
 # TAGLINE
 
-lists directory contents
+يعرض محتويات المجلدات
 
 # TLDR
 
-**List files**
+**عرض الملفات**
 
 ```ls```
 
-**List with details**
+**العرض بالتفاصيل**
 
 ```ls -l```
 
-**List all including hidden**
+**عرض جميع الملفات بما فيها المخفية**
 
 ```ls -la```
 
-**Human readable sizes**
+**عرض الأحجام بوحدات سهلة القراءة**
 
 ```ls -lh```
 
-**Sort by time**
+**الترتيب حسب الوقت**
 
 ```ls -lt```
 
-**Sort by size**
+**الترتيب حسب الحجم**
 
 ```ls -lS```
 
-**Recursive listing**
+**عرض محتويات المجلدات الفرعية تكراريًا**
 
 ```ls -R```
 
@@ -39,57 +39,57 @@ lists directory contents
 # PARAMETERS
 
 _FILES_
-> Files or directories to list.
+> الملفات أو المجلدات المطلوب عرضها.
 
 **-l**
-> Long listing format.
+> يعرض القائمة بصيغة مفصّلة.
 
 **-a**
-> Include hidden files.
+> يضمّن الملفات المخفية.
 
 **-h**
-> Human readable sizes.
+> يعرض الأحجام بوحدات سهلة القراءة.
 
 **-t**
-> Sort by modification time.
+> يرتّب حسب وقت التعديل.
 
 **-S**
-> Sort by size.
+> يرتّب حسب الحجم.
 
 **-R**
-> Recursive listing.
+> يعرض محتويات المجلدات الفرعية تكراريًا.
 
 **-r**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **-1**
-> One file per line.
+> يعرض ملفًا واحدًا في كل سطر.
 
 **-d**
-> List directories themselves, not contents.
+> يعرض المجلدات نفسها دون عرض محتوياتها.
 
 **--color** _WHEN_
-> Colorize output (auto, always, never).
+> يلوّن المخرجات وفق القيمة المحددة (auto, always, never).
 
 **-i**
-> Print inode number.
+> يطبع رقم عقدة الفهرسة (inode).
 
 **-F**, **--classify**
-> Append indicator (/ for dirs, * for executables).
+> يلحق علامة بالاسم (/ للمجلدات و* للملفات التنفيذية).
 
 # DESCRIPTION
 
-**ls** lists directory contents. Without arguments, it lists the current directory. With **-l**, it shows permissions, owner, size, and modification time for each entry.
+**ls** يعرض محتويات المجلدات. عند تشغيله بلا معاملات يعرض محتويات المجلد الحالي. مع **-l** يعرض الأذونات والمالك والحجم ووقت التعديل لكل عنصر.
 
-Entries are sorted alphabetically by default. Sorting can be changed with **-t** (time), **-S** (size), or **-r** (reverse). The **--color** option highlights files by type (directories, executables, symlinks).
+تُرتّب العناصر أبجديًا افتراضيًا. يغيّر **-t** الترتيب حسب الوقت، ويغيّره **-S** حسب الحجم، بينما يعكسه **-r**. يميّز الخيار **--color** الملفات بحسب نوعها، مثل المجلدات والملفات التنفيذية والروابط الرمزية.
 
 # CAVEATS
 
-Output varies by implementation. Colors need terminal support. Hidden files start with dot.
+تختلف المخرجات حسب تنفيذ الأمر. يتطلب عرض الألوان دعم الطرفية. تبدأ أسماء الملفات المخفية بنقطة.
 
 # HISTORY
 
-ls dates back to the original **Unix** system at AT&T Bell Labs in 1971, remaining a fundamental command.
+يعود أمر ls إلى نظام **Unix** الأصلي في AT&T Bell Labs عام 1971، ولا يزال من الأوامر الأساسية.
 
 # INSTALL
 

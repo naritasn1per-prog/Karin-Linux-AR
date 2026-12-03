@@ -92,7 +92,7 @@ fun CommandListItem(
             {
                 Icon(
                     painter = rememberIconPainter(AppIcon.BOOKMARK),
-                    contentDescription = "Bookmarked",
+                    contentDescription = "محفوظ في الإشارات المرجعية",
                 )
             }
         } else {
