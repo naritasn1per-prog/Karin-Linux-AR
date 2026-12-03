@@ -69,7 +69,7 @@ lightweight PDF, XPS, and EPUB viewer
 # KEY BINDINGS
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **+/-**
 > Zoom in/out.

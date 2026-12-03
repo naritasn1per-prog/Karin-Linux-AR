@@ -34,7 +34,7 @@ great Internet Mersenne Prime Search client
 > Torture test mode.
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-w** _n_
 > Number of workers.

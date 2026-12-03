@@ -94,7 +94,7 @@ gzip is widely supported and commonly used for compressing individual files, cre
 > يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 # CAVEATS
 

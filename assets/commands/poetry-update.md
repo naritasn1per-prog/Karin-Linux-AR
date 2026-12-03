@@ -52,7 +52,7 @@ Update project dependencies
 > Synchronize the environment by removing packages not in the lock file.
 
 **-v**, **-vv**, **-vvv**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 # DESCRIPTION
 

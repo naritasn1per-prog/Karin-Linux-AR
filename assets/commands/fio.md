@@ -55,7 +55,7 @@ _JOBFILES_
 > Test duration.
 
 **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--help**
 > يعرض معلومات المساعدة.

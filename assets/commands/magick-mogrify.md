@@ -46,7 +46,7 @@ modifies images in place
 > Remove metadata.
 
 **-path** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

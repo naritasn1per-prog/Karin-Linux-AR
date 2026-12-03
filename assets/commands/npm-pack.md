@@ -34,10 +34,10 @@ creates a tarball of a package exactly as it would be published
 > Show contents without packing.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--pack-destination** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--workspace** _ws_
 > Pack specific workspace.

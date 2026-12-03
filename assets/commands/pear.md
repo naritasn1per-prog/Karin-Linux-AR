@@ -40,7 +40,7 @@ PHP Extension and Application Repository manager
 > Remove packages.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **search**
 > Search for packages.

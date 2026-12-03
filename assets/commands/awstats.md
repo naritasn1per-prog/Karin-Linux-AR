@@ -46,7 +46,7 @@ Generate advanced web server statistics
 > Specify year for report output.
 
 **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

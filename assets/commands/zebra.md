@@ -34,7 +34,7 @@ Quagga routing manager daemon
 > Run as daemon in background.
 
 **-f**, **--config_file** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-P**, **--vty_port** _port_
 > VTY (telnet) port number.

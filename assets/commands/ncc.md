@@ -45,7 +45,7 @@ compiles Node
 > Compile and run.
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-m**, **--minify**
 > Minify output.
@@ -66,7 +66,7 @@ compiles Node
 > Output license file.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**, **--version**
 > يعرض الإصدار.

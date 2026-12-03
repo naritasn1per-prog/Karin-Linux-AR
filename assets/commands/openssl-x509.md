@@ -38,7 +38,7 @@ multi-purpose certificate utility
 > Input certificate.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-text**
 > Print text form.

@@ -29,7 +29,7 @@ List Zapier integration versions
 > Output format: **plain**, **json**, **raw**, **row** or **table** (default).
 
 **-d**, **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 # DESCRIPTION
 

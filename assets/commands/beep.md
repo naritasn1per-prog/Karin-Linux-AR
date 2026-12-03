@@ -64,13 +64,13 @@ Multiple tones can be sequenced using the **-n** (new) option to separate distin
 > Read from stdin and beep after each character
 
 **-h**, **--help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 **-v**, **-V**, **--version**
 > يعرض معلومات الإصدار
 
 **--verbose**, **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # CAVEATS
 

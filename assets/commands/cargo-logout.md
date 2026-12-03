@@ -29,7 +29,7 @@ Remove a saved registry API token
 > يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 # BEHAVIOR
 

@@ -41,7 +41,7 @@ displays the dependency tree of installed packages
 > Dependency tree depth.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--prod**
 > Production dependencies only.

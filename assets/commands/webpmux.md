@@ -63,7 +63,7 @@ Manipulate WebP metadata and animation
 > Display file information.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-version**
 > Display version number.

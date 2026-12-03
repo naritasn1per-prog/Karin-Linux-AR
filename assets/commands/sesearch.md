@@ -71,7 +71,7 @@ Display **verbose** information about matched rules
 > Display additional rule information
 
 **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

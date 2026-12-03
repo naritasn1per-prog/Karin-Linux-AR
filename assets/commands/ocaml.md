@@ -60,7 +60,7 @@ interactive toplevel for OCaml, a statically-typed functional programming
 > Warning settings.
 
 **-warn-error** _FLAGS_
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-version**
 > يطبع الإصدار.

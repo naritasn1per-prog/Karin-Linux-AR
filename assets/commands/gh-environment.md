@@ -71,10 +71,10 @@ manage deployment environments via gh-environments extension
 > Path to CSV file used by create commands.
 
 **-d**, **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

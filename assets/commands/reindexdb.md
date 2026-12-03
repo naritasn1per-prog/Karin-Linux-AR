@@ -60,7 +60,7 @@ Rebuild PostgreSQL database indexes
 > Database server.
 
 **-p**, **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-j**, **--jobs** _N_
 > Parallel jobs.

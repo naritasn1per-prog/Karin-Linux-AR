@@ -26,7 +26,7 @@ _SOURCE_
 > Driver source file.
 
 **-d** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-v**
 > يعرض مخرجات مفصّلة.

@@ -43,7 +43,7 @@ Generate language bindings for C/C++ code
 > C++ mode.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-I** _DIR_
 > Include path.

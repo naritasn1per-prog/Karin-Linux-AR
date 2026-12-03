@@ -34,10 +34,10 @@ creates and parses PKCS#12 files
 > Create PKCS12 file.
 
 **-in** _file_
-> Input file.
+> ملف الإدخال.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-inkey** _file_
 > Private key file.

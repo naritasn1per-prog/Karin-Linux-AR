@@ -48,7 +48,7 @@ The daemon implements the Babel routing protocol (RFC 8966) and is suitable for 
 > Log file location.
 
 **-I** _file_
-> PID file location.
+> موضع ملف PID.
 
 **-S** _file_
 > State file for preserving long-term information between invocations.

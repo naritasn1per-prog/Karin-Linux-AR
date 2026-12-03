@@ -39,7 +39,7 @@ checks, repairs, and optimizes MySQL tables
 # PARAMETERS
 
 _DATABASE_
-> Database name.
+> اسم قاعدة البيانات.
 
 _TABLES_
 > Specific tables to check.

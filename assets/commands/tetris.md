@@ -57,7 +57,7 @@ Terminal-based Tetris game
 > Connect to a remote player for network play.
 
 **-help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 **-help game**
 > List game options and exit.

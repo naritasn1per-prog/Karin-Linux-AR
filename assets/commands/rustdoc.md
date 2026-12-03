@@ -40,7 +40,7 @@ The tool is typically invoked via `cargo doc` rather than directly, but can be u
 > Crate name.
 
 **-o** _dir_, **--out-dir** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--test**
 > Run documentation tests.

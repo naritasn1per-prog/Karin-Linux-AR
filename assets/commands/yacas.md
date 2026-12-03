@@ -27,7 +27,7 @@ Free computer algebra system
 # PARAMETERS
 
 **-c** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-p**
 > Plain output.

@@ -65,7 +65,7 @@ The tool integrates with git to show file-by-file differences with syntax highli
 > Search within diffs
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

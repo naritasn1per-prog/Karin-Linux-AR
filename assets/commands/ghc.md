@@ -42,7 +42,7 @@ _FILES_
 > Haskell source files (.hs, .lhs).
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-c**
 > Compile to object file only.
@@ -63,7 +63,7 @@ _FILES_
 > Suppress all warnings.
 
 **-Werror**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-i**_DIR_
 > Add directory to import search path.

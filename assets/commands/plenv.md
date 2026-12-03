@@ -49,7 +49,7 @@ Manage multiple Perl installations
 > List available versions.
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
 > Show current version.

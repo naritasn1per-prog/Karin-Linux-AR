@@ -26,7 +26,7 @@ Load container images from archives
 > Input archive file.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

@@ -99,7 +99,7 @@ pass provides a simple, Unix-philosophy approach to password management, using e
 > Execute git command.
 
 **help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 **version**
 > يعرض معلومات الإصدار.

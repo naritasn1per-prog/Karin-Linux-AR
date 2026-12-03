@@ -57,10 +57,10 @@ Multi-cloud security assessment tool
 > AWS profile.
 
 **-M**, **--output-modes** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-o**, **--output-filename** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--severity** _LEVEL_
 > Filter by severity.

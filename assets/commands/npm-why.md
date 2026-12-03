@@ -34,7 +34,7 @@ _PACKAGE-SPEC_
 > Package name, optionally with version range (e.g., lodash@^4).
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--long**
 > Show extended information.

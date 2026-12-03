@@ -49,10 +49,10 @@ command-line client for MariaDB database server
 > Prompt for or specify password.
 
 **-h** _HOST_, **--host** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-P** _PORT_, **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-S** _SOCKET_, **--socket** _SOCKET_
 > Unix socket file.

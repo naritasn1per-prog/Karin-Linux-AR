@@ -48,7 +48,7 @@ GRV reads the repository directly using libgit2 rather than shelling out to git 
 > Run grv in read-only mode
 
 **-version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # KEY BINDINGS
 

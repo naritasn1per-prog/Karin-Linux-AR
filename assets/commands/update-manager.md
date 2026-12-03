@@ -62,7 +62,7 @@ Ubuntu graphical software update manager
 > يعرض الإصدار.
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

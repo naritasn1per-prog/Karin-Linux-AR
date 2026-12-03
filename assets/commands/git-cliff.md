@@ -31,7 +31,7 @@ Generate highly customizable changelogs from commits
 # PARAMETERS
 
 **-o** _FILE_, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--tag** _TAG_
 > Process commits until tag.
@@ -46,7 +46,7 @@ Generate highly customizable changelogs from commits
 > Bump the version for the unreleased changes based on conventional commits.
 
 **-c** _FILE_, **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-w** _DIR_, **--workdir** _DIR_
 > Run as if git-cliff was started in the given directory.

@@ -46,7 +46,7 @@ portable x86 and x86-64 assembler using Intel syntax
 > Output format (elf64, elf32, win64, win32, macho64, bin, etc.).
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-l** _file_
 > Generate listing file.

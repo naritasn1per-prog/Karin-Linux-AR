@@ -39,7 +39,7 @@ Specify **device**
 > Increase verbosity
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 # DESCRIPTION
 

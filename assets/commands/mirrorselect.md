@@ -114,7 +114,7 @@ Run with no arguments and it prints help, then exits with status 1.
 > Proxy to use when the environment proxy is not the one you want.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-d** _LEVEL_, **--debug** _LEVEL_
 > Debug verbosity from 1 to 9. Default verbosity is 1.

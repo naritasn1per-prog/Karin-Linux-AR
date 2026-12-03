@@ -94,7 +94,7 @@ CDK for Terraform CLI
 > Set log level (debug, info, warn, error).
 
 **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 # DESCRIPTION
 

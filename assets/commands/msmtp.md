@@ -57,7 +57,7 @@ lightweight SMTP client for sending email from the command line
 > Show account configuration.
 
 **-d**, **--debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-t**, **--read-recipients**
 > Read recipients from message.

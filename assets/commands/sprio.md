@@ -74,7 +74,7 @@ Show **normalized** priority factors
 > يعرض مخرجات مفصّلة
 
 **-V, --version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

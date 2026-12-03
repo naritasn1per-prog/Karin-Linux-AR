@@ -41,13 +41,13 @@ versatile sequence aligner for DNA and RNA sequences
 > Preset (map-ont, map-pb, map-hifi, sr, asm5).
 
 **-t** _threads_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **-d** _file_
 > Save index to file.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-k** _k_
 > K-mer size.

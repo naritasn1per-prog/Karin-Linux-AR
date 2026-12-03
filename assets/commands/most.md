@@ -95,7 +95,7 @@ paging program for viewing text files, designed as an alternative
 > Previous file.
 
 **q / Q**
-> Quit.
+> إنهاء التنفيذ.
 
 **h**
 > Help screen.

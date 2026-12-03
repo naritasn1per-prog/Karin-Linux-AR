@@ -61,7 +61,7 @@ Open with **x-ray** mode (group by file type first)
 > Print help
 
 **-V**, **--version**
-> Print version
+> يطبع الإصدار
 
 # DESCRIPTION
 

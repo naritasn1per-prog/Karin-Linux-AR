@@ -92,10 +92,10 @@ The tool handles installation, updates, and removal of BetterDiscord across diff
 > Decrease verbosity level.
 
 **-V**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

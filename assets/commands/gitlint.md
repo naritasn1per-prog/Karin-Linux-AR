@@ -91,7 +91,7 @@ Lint and enforce commit message conventions
 > يفعّل مخرجات تصحيح الأخطاء.
 
 **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > يعرض معلومات المساعدة.

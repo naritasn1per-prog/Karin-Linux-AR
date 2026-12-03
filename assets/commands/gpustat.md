@@ -62,7 +62,7 @@ Concise NVIDIA GPU status monitor
 > يعرض المخرجات بتنسيق JSON.
 
 **--no-color**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **--no-header**
 > Hide header.

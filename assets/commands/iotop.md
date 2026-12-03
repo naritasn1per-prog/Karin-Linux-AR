@@ -96,7 +96,7 @@ Top-like utility for monitoring disk I/O usage by processes in real-time
 > Toggle accumulated/bandwidth mode.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **i**
 > Change ionice priority of selected process.

@@ -25,7 +25,7 @@ combine 32-bit and 64-bit EFI binaries
 > 64-bit EFI input.
 
 **-o**, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-v**, **--verbose**
 > Print verbose messages.

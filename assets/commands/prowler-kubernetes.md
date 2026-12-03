@@ -33,16 +33,16 @@ Kubernetes cluster security assessment
 > Kubernetes context.
 
 **--namespace** _name_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--compliance** _framework_
 > Compliance framework.
 
 **-M**, **--output-modes** _format_
-> Output format.
+> تنسيق المخرجات.
 
 **-o**, **--output-directory** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

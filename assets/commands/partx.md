@@ -58,7 +58,7 @@ tells the Linux kernel about the presence and numbering of on-disk partitions
 > Use raw output format
 
 **-v**, **--verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 # DESCRIPTION
 

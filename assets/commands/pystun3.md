@@ -47,7 +47,7 @@ Discover NAT type using STUN protocol
 > Local address to bind the client to (default: 0.0.0.0).
 
 **-d**, **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.

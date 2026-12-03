@@ -33,10 +33,10 @@ The tool extracts files from disk images or devices regardless of filesystem sta
 # PARAMETERS
 
 **-o** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-c** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-b** _num_
 > Block size in bytes.

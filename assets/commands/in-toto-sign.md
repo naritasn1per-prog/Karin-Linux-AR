@@ -69,7 +69,7 @@ adds cryptographic signatures to in-toto metadata files
 > Quiet output
 
 **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 **--help**
 > يعرض معلومات المساعدة

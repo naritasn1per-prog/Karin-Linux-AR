@@ -47,7 +47,7 @@ The system supports multiple languages and voices, and can be extended with new 
 > Evaluate Scheme expression.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **--voice** _name_
 > Select voice.

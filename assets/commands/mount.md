@@ -64,7 +64,7 @@ Create directory if needed and **mount**
 > Mount read-write (default)
 
 **-v, --verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-n**
 > Mount without writing to /etc/mtab

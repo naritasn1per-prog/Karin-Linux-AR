@@ -57,13 +57,13 @@ The tool provides terminal and graphical interfaces for playing these games, wit
 > Watch attribute testing.
 
 **-b** _color_
-> Background color.
+> لون الخلفية.
 
 **-c** _n_
 > Context lines for scrolling.
 
 **-d**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **-e**
 > Enable sound effects.

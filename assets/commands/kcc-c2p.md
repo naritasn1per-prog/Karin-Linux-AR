@@ -52,7 +52,7 @@ The Qt GUI is **kcc**. Full ebook conversion (MOBI, EPUB, CBZ, PDF, device profi
 > Write a ***-debug.png** overlay for each split image showing detected panel rectangles.
 
 **-h**, **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

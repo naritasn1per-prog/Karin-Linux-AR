@@ -44,7 +44,7 @@ The tool draws on advice from style guides and editorial best practices, providi
 > يعرض المخرجات بتنسيق JSON.
 
 **--config** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--compact**
 > Compact output format.

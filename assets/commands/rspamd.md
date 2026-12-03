@@ -31,10 +31,10 @@ Advanced spam filtering daemon
 # PARAMETERS
 
 **-c**, **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-f**, **--no-fork**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-t**, **--test-config**
 > Test configuration.

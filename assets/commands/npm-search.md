@@ -31,7 +31,7 @@ searches the npm registry for packages matching the given terms
 # PARAMETERS
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--long**
 > Extended information.

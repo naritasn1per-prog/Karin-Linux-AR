@@ -43,10 +43,10 @@ symmetric encryption and decryption utility
 > Decrypt the input data.
 
 **-in** _FILE_
-> Input file.
+> ملف الإدخال.
 
 **-out** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-a**, **-base64**
 > Base64 encode/decode the data.

@@ -63,7 +63,7 @@ Encrypted deduplicated online backup
 > Simulation mode.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **--keyfile** _FILE_
 > Key file location.

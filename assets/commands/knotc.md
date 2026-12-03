@@ -53,7 +53,7 @@ control utility for Knot DNS server
 > Flush zone journal to file.
 
 **-c** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-s** _path_
 > Control socket path.

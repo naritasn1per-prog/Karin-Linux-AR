@@ -54,7 +54,7 @@ dependency license and security scanner
 > Project revision.
 
 **--config** _file_
-> Config file path.
+> مسار ملف الإعدادات.
 
 # CONFIGURATION
 

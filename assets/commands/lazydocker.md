@@ -36,7 +36,7 @@ terminal UI for managing Docker containers, images, volumes, and networks
 > يطبع معلومات الإصدار.
 
 **-d**, **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
 > يعرض المساعدة.
@@ -86,7 +86,7 @@ terminal UI for managing Docker containers, images, volumes, and networks
 > Open menu.
 
 **q** or **Ctrl+c**
-> Quit.
+> إنهاء التنفيذ.
 
 **?**
 > يعرض المساعدة.

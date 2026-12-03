@@ -37,10 +37,10 @@ nagios plugin for MQTT monitoring
 > MQTT broker port.
 
 **-u** _USER_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p** _PASSWORD_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **--ssl**
 > Use SSL/TLS connection.

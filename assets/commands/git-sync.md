@@ -36,7 +36,7 @@ _REMOTE_ _BRANCH_
 > Skip the confirmation prompt.
 
 **-h**, **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

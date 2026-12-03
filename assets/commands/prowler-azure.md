@@ -39,10 +39,10 @@ Azure cloud security assessment
 > Azure subscription IDs.
 
 **-M**, **--output-modes** _format_
-> Output format.
+> تنسيق المخرجات.
 
 **-o**, **--output-directory** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

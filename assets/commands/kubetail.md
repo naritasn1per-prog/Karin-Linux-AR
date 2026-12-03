@@ -55,7 +55,7 @@ _PATTERN_
 > Label selector (e.g., app=myapp).
 
 **-n**, **--namespace** _NAMESPACE_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **-e**, **--regex** _MODE_
 > Match mode: regex or substring.

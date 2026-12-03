@@ -59,7 +59,7 @@ Command-line client for Valkey data store
 > Connection URI (valkey://user:password@host:port/db).
 
 **-a** _PASSWORD_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **--user** _USERNAME_
 > Username for ACL authentication.

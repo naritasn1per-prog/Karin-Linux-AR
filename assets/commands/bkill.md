@@ -93,7 +93,7 @@ bkill is part of IBM Spectrum LSF workload management system used in HPC environ
 > Display the signal names supported by bkill on this platform.
 
 **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **-V**
 > Display LSF version information.

@@ -40,7 +40,7 @@ The tool processes .tex files, handling typesetting, cross-references, and inclu
 > Interaction mode (batchmode, nonstopmode, scrollmode, errorstopmode).
 
 **-output-directory=** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-jobname=** _name_
 > Set output name.
@@ -79,7 +79,7 @@ The tool processes .tex files, handling typesetting, cross-references, and inclu
 > Show usage information and exit.
 
 **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

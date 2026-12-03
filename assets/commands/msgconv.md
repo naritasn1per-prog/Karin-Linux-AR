@@ -36,7 +36,7 @@ _INPUTFILE_
 > Target character encoding.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--force**
 > Force conversion.

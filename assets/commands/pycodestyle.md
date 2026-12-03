@@ -64,13 +64,13 @@ Check Python code against PEP 8 style
 > Print total errors.
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--first**
 > Show first error only.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **--benchmark**
 > Time the run.

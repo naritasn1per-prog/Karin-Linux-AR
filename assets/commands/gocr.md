@@ -30,7 +30,7 @@ _IMAGE_
 > Image file to process.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-m** _MODE_
 > Recognition mode.

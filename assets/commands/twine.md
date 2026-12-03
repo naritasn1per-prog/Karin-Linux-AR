@@ -47,7 +47,7 @@ Upload Python packages to PyPI
 > Repository URL.
 
 **-u** _USER_, **--username** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** _PASS_, **--password** _PASS_
 > Password.
@@ -59,7 +59,7 @@ Upload Python packages to PyPI
 > Sign files with GPG.
 
 **-c** _FILE_, **--config-file** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--skip-existing**
 > Skip already-uploaded files.

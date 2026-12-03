@@ -120,7 +120,7 @@ fast parallel disk usage analyzer
 > Go to bottom.
 
 **Ctrl+c** or **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

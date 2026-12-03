@@ -37,7 +37,7 @@ Build MIME type cache for desktop applications
 > Display detailed information about processing and updating progress.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

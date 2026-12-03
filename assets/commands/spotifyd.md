@@ -34,7 +34,7 @@ Lightweight Spotify Connect daemon
 > Run in the foreground instead of daemonizing.
 
 **-c**, **--config-path** _path_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--verbose**
 > Enable verbose logging output.

@@ -42,7 +42,7 @@ SonarQube static code analysis scanner
 > Set property.
 
 **-X**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-h**, **--help**
 > يعرض المساعدة.

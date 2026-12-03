@@ -33,7 +33,7 @@ PipeWire daemon variant for AES67 audio-over-IP networking
 > Increase logging verbosity (may be repeated, e.g. **-vvv**).
 
 **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-c** _FILE_, **--config**=_FILE_
 > Load the given configuration file (default **pipewire-aes67.conf**).

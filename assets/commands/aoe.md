@@ -66,7 +66,7 @@ Agent of Empires - session manager for parallel AI coding agents
 > Print environment diagnostics (tmux, docker, agent binaries detected).
 
 **--help**, **-h**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > يطبع الإصدار ثم ينهي التنفيذ.

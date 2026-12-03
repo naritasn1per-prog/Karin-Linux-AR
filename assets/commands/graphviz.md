@@ -34,7 +34,7 @@ Graph visualization toolkit
 > Output format: png, svg, pdf, ps, jpg.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-K** _engine_
 > Layout engine: dot, neato, fdp, sfdp, circo, twopi.

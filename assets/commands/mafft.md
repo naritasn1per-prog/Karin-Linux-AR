@@ -43,7 +43,7 @@ high-performance multiple sequence alignment program
 > Use G-INS-i.
 
 **--thread** _n_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **--add** _file_
 > Add to alignment.

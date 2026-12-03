@@ -53,7 +53,7 @@ The compiler supports various options for optimization, debugging, and include p
 > Warning level.
 
 **-Werror**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **+debug_info**
 > Include debug information.

@@ -36,7 +36,7 @@ Remove Python 3 compiled bytecode files
 > Show what would be deleted.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 # DESCRIPTION
 

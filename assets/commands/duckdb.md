@@ -68,7 +68,7 @@ embedded analytical database engine
 > Exit after processing options instead of reading stdin.
 
 **-json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **-csv**
 > Output results in CSV format.

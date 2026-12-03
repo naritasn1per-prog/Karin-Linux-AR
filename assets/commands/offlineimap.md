@@ -55,7 +55,7 @@ synchronizes IMAP mailboxes with local Maildir storage
 > Quick sync, skip flags.
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-u** _UI_
 > User interface (quiet, basic, blinkenlights).

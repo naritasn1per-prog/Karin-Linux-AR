@@ -23,7 +23,7 @@ Fastest way to identify mysterious text and encoded strings
 # PARAMETERS
 
 **-j**, **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **-b**, **--boundary**
 > Only match strings with word boundaries.

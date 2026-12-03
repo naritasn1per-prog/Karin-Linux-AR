@@ -79,7 +79,7 @@ lock-free cloud backup with deduplication
 > يفعّل المخرجات المفصّلة.
 
 **-d**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 # DESCRIPTION
 

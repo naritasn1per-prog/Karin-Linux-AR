@@ -49,7 +49,7 @@ creates Kubernetes resources from files or command-line input
 > Preview without creating (client, server).
 
 **-o**, **--output** _format_
-> Output format.
+> تنسيق المخرجات.
 
 # DESCRIPTION
 

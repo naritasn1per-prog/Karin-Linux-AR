@@ -88,7 +88,7 @@ Record and **overwrite** existing file
 > Print help information
 
 **-v**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

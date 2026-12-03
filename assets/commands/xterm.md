@@ -52,7 +52,7 @@ Open using a **specific font** and size
 > Bitmap font name
 
 **-fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-rv**
 > Reverse video (swap foreground/background)

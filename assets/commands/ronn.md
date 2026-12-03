@@ -46,7 +46,7 @@ Convert markdown to man pages and HTML
 > HTML style.
 
 **--output-dir** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--manual** _name_
 > Manual name.

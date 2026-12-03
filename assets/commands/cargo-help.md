@@ -37,7 +37,7 @@ Display help for Cargo commands
 # PARAMETERS
 
 **--help**, **-h**
-> Show help message
+> يعرض رسالة المساعدة
 
 **--list**
 > List all installed Cargo subcommands

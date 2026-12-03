@@ -50,7 +50,7 @@ _URL_
 > Output type (text, html, csv, xml).
 
 **-F** _FILE_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **--help**
 > يعرض معلومات المساعدة.

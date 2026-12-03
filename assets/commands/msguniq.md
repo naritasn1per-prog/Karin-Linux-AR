@@ -34,7 +34,7 @@ _INPUTFILE_
 > PO file to process.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-u**
 > Keep only unique messages.

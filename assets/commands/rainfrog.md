@@ -45,7 +45,7 @@ Lightweight terminal-based database management TUI
 > Database port.
 
 **--database** _NAME_
-> Database name.
+> اسم قاعدة البيانات.
 
 # DESCRIPTION
 

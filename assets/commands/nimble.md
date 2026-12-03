@@ -46,7 +46,7 @@ _COMMAND_
 > Nimble command.
 
 **install** _PKG_
-> Install package.
+> يثبّت الحزمة.
 
 **build**
 > Build current project.

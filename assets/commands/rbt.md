@@ -72,7 +72,7 @@ Command-line client for Review Board code review
 > Publish the review request immediately
 
 **-d**, **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **-h**, **--help**
 > يعرض معلومات المساعدة

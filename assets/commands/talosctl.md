@@ -48,7 +48,7 @@ Manage Talos Linux Kubernetes nodes
 > Single node.
 
 **--talosconfig** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 # COMMANDS
 

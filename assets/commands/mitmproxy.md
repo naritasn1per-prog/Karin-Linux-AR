@@ -101,7 +101,7 @@ interactive man-in-the-middle proxy for HTTP and HTTPS traffic
 > Dump all options as YAML
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

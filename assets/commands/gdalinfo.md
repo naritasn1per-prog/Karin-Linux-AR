@@ -34,7 +34,7 @@ _DATASETNAME_
 > Input raster file.
 
 **-json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **-stats**
 > Compute and display statistics.

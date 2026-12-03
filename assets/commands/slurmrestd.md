@@ -78,7 +78,7 @@ Change **user ID** before processing
 > Verbose mode (up to 6 levels with -vvvvvv)
 
 **-V**
-> Print version information
+> يطبع معلومات الإصدار
 
 **-h**
 > يعرض المساعدة

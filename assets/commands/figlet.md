@@ -37,7 +37,7 @@ _MESSAGE_
 > Font file to use.
 
 **-w** _WIDTH_
-> Output width.
+> عرض المخرجات.
 
 **-c**
 > Center output.

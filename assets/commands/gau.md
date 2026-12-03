@@ -34,7 +34,7 @@ _DOMAINS_
 > Target domains to fetch URLs for.
 
 **-o** _FILE_, **--o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--providers** _LIST_
 > URL sources: wayback, otx, commoncrawl.

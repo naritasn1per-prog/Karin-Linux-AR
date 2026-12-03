@@ -53,7 +53,7 @@ convert DVI to PostScript
 > Magnification factor.
 
 **-c** _copies_
-> Number of copies.
+> عدد النسخ.
 
 **-e** _num_
 > Maximum drift in pixels.

@@ -53,7 +53,7 @@ google's automated web auditing tool
 > Open report in browser.
 
 **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--port** _PORT_
 > Port to use for the debugging protocol.

@@ -43,7 +43,7 @@ Validate Zapier integration configuration
 > Output format: plain, json, raw, row, or table (default: table).
 
 **-d**, **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 # DESCRIPTION
 

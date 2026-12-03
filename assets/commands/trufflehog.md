@@ -67,7 +67,7 @@ Secret and credential scanner for code
 > Only report verified credentials.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--no-update**
 > Don't check for updates.

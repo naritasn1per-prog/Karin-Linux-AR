@@ -49,7 +49,7 @@ high-performance JDK with ahead-of-time native compilation and polyglot support
 # NATIVE-IMAGE OPTIONS
 
 **-o** _name_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-jar** _file_
 > Input JAR file.

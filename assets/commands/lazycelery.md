@@ -92,7 +92,7 @@ Features include real-time worker monitoring, queue management with message coun
 > يعرض المساعدة
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

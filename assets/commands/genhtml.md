@@ -30,7 +30,7 @@ _TRACEFILE_
 > lcov coverage data file.
 
 **-o** _DIR_, **--output-directory** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--title** _TEXT_
 > Report title.

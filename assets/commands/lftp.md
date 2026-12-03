@@ -58,7 +58,7 @@ sophisticated file transfer program supporting FTP, HTTP, SFTP, FISH
 > Execute commands from file
 
 **-d**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # INTERACTIVE COMMANDS
 

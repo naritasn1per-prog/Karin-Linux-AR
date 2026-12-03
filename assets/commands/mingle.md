@@ -56,7 +56,7 @@ fast edge bundling for graphs
 > Verbose level for tracing (default 1 if no value given).
 
 **-?**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

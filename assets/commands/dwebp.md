@@ -42,7 +42,7 @@ _INPUT_
 > WebP file to decode.
 
 **-o** _FILE_
-> Output file path.
+> مسار ملف المخرجات.
 
 **-ppm**
 > Output PPM format.

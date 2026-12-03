@@ -78,7 +78,7 @@ This tool can be used standalone or with apg/apgd to avoid generating passwords 
 > Quiet mode
 
 **-v**
-> Print version information
+> يطبع معلومات الإصدار
 
 **-h**
 > Print help information

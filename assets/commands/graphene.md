@@ -82,7 +82,7 @@ Inspect the connected database **schema**
 > Install the Playwright browser used by **run --headless**. Works outside a Graphene project.
 
 **-v**, **--version**
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 # DESCRIPTION
 

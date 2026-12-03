@@ -39,7 +39,7 @@ Elixir version manager
 # SUBCOMMANDS
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
 > Show current version.

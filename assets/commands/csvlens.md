@@ -77,7 +77,7 @@ The tool automatically detects and aligns columns for easy reading, supports var
 > Go to first/last row
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

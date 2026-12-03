@@ -49,10 +49,10 @@ penetration testing platform for developing, testing, and executing exploits
 > Resource script file.
 
 **-x** _cmd_
-> Execute command.
+> ينفّذ الأمر.
 
 **-o** _file_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **-L**
 > List all available modules, payloads, encoders, or nops.

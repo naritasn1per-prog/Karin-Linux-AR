@@ -76,7 +76,7 @@ Semantic AI coding agent with multi-provider LLM support
 > يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # SLASH COMMANDS
 

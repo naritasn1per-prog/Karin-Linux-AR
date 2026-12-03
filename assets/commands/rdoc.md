@@ -31,7 +31,7 @@ Generate Ruby documentation from source code
 # PARAMETERS
 
 **-o**, **--output** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--title** _text_
 > Documentation title.

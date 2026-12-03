@@ -32,7 +32,7 @@ _output_file_
 > Decode the input ticket from base64 encoding before conversion.
 
 **-h, --help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

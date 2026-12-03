@@ -35,7 +35,7 @@ fast and secure VPN daemon
 # PARAMETERS
 
 **--config** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--generate-key**
 > Generate new key pair.
@@ -53,7 +53,7 @@ fast and secure VPN daemon
 > Verify configuration syntax.
 
 **--daemon**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **--pid-file** _file_
 > Write PID to file.

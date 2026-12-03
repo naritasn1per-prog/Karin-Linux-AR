@@ -76,7 +76,7 @@ The tool can colorize text by character, word, or line using various pride flag 
 > List all available color schemes/flags
 
 **-h, --help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # AVAILABLE FLAGS
 

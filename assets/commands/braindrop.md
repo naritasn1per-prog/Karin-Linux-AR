@@ -59,7 +59,7 @@ Requires a **Raindrop.io API token**, created under Settings, Integrations, "For
 > Environment variable that supplies the API token instead of the stored copy.
 
 **~/.config/braindrop/configuration.json**
-> Configuration file.
+> ملف الإعدادات.
 
 **~/.local/share/braindrop/.token**
 > Stored API token.

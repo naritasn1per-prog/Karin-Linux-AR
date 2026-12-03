@@ -48,11 +48,11 @@ Inside the TUI the number keys switch views (**1** dashboard, **2** file manager
 
 **-v**, **--verbose**
 
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
 
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
 

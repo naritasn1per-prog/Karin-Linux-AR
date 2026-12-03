@@ -26,10 +26,10 @@ _FILE_
 > Matrix Market file.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-T** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-u**
 > Undirected graph.

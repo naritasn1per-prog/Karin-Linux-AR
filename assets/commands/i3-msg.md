@@ -44,7 +44,7 @@ _COMMAND_
 > Socket path.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -39,7 +39,7 @@ _REF_
 > Delete symbolic ref.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **--help**
 > يعرض معلومات المساعدة.

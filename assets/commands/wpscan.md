@@ -58,7 +58,7 @@ WordPress security vulnerability scanner
 > WPScan API token.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-f** _FORMAT_
 > Output format (cli, json, etc.).

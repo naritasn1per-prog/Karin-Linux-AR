@@ -34,7 +34,7 @@ Send messages to logged-in users
 > Display help text and exit.
 
 **-V**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

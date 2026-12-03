@@ -127,7 +127,7 @@ View **logs** for the integration
 > List the integrations you have access to.
 
 **-d**, **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 **-f**, **--format** _FORMAT_
 > Output format for listing commands: plain, json, raw, row or table.

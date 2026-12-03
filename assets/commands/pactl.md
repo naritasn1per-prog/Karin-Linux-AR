@@ -59,10 +59,10 @@ controls a running PulseAudio sound server from the command line
 > يفعّل المخرجات المفصّلة
 
 **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # COMMANDS
 

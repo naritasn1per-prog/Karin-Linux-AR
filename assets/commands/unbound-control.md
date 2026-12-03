@@ -81,13 +81,13 @@ Remote control interface for Unbound DNS resolver
 # PARAMETERS
 
 **-c** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-s** _server_
 > Server address to connect to.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-h**
 > يعرض المساعدة.

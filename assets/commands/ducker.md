@@ -66,7 +66,7 @@ The tool features a familiar UI pattern for those coming from k9s, with resource
 > Delete resource
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 **?**
 > يعرض المساعدة

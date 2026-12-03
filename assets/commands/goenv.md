@@ -49,7 +49,7 @@ Go version manager
 > Uninstall a Go version.
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
 > Show current active version.

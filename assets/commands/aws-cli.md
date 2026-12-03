@@ -70,7 +70,7 @@ Unified command-line interface for Amazon Web Services.
 > Format for binary input/output (base64 or raw-in-base64-out).
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--dry-run**
 > Preview operation without executing (supported commands).

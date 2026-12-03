@@ -36,7 +36,7 @@ high-performance Minecraft server
 > Plugins directory.
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **nogui**
 > Start without GUI.

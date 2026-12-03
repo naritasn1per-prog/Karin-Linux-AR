@@ -35,10 +35,10 @@ Test Microsoft SQL Server credentials and execute queries via NetExec
 # PARAMETERS
 
 **-u** _user_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p** _pass_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **-q** _query_
 > Execute a SQL query on the target.

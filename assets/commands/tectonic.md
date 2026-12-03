@@ -51,7 +51,7 @@ Modernized self-contained LaTeX engine
 # PARAMETERS
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--synctex**
 > Generate SyncTeX data.
@@ -75,13 +75,13 @@ Modernized self-contained LaTeX engine
 > Print mode (PDF to stdout).
 
 **--format** _FMT_
-> Output format.
+> تنسيق المخرجات.
 
 **--untrusted**
 > Disable shell-escape.
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **-h**, **--help**
 > يعرض المساعدة.

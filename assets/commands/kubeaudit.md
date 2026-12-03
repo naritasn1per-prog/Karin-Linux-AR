@@ -51,7 +51,7 @@ audits Kubernetes clusters and manifests for security vulnerabilities
 > Kubernetes context.
 
 **-n**, **--namespace** _name_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **-p**, **--format** _format_
 > Output format: logrus, json, sarif.

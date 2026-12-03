@@ -74,7 +74,7 @@ Set **border size**
 > Specify X display to use
 
 **-v, --version**
-> Display version
+> يعرض الإصدار
 
 **-h, --help**
 > يعرض المساعدة

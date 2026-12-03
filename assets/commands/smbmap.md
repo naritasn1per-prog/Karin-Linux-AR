@@ -34,7 +34,7 @@ Enumerate SMB share permissions and access
 > Target host.
 
 **-u** _user_
-> Username.
+> اسم المستخدم.
 
 **-p** _pass_
 > Password.
@@ -52,7 +52,7 @@ Enumerate SMB share permissions and access
 > Upload file.
 
 **-x** _cmd_
-> Execute command.
+> ينفّذ الأمر.
 
 **-L**
 > List drives.

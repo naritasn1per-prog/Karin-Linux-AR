@@ -98,7 +98,7 @@ zstd supports dictionary compression for small files, parallel compression, and 
 > Create dictionary from samples.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-v**, **--verbose**
 > وضع المخرجات المفصّلة.

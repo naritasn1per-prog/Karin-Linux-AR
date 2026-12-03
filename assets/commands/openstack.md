@@ -53,7 +53,7 @@ unified CLI for OpenStack cloud services
 > Use cloud config.
 
 **-f** _format_
-> Output format.
+> تنسيق المخرجات.
 
 # DESCRIPTION
 

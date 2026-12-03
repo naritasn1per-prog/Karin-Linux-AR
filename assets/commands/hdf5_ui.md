@@ -31,7 +31,7 @@ The tool comes with built-in plugins including a **HexViewer** that displays hex
 > Load the next or previous HDF5 file in the same location.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # CAVEATS
 

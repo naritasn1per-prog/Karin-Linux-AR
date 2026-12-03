@@ -33,7 +33,7 @@ Modern modular TUI hex editor
 > Use a custom config file (default: `~/.config/hexabyte/config.toml`).
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

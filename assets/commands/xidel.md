@@ -48,7 +48,7 @@ HTML/XML/JSON data extraction tool
 > Follow links.
 
 **--output-format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--input-format** _FORMAT_
 > Input format.

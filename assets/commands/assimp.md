@@ -76,7 +76,7 @@ The tool can convert between formats, display model information, extract embedde
 > Display Assimp version information.
 
 **help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # CAVEATS
 

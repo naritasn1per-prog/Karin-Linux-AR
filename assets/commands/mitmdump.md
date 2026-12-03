@@ -82,7 +82,7 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 > Output detail level (0-3).
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-k**, **--insecure**
 > Don't verify upstream SSL.

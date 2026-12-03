@@ -81,7 +81,7 @@ Test a **single speaker** channel
 > Allow frequencies outside 30-8000Hz range
 
 **--help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 # DESCRIPTION
 

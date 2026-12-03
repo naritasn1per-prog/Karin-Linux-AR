@@ -49,7 +49,7 @@ The tool uses shims to intercept Ruby commands and route them to the appropriate
 # PARAMETERS
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
 > Show current version.

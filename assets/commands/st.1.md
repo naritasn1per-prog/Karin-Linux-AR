@@ -100,7 +100,7 @@ Open a **serial line**
 > Fixate the position given with -g
 
 **-v**
-> Print version
+> يطبع الإصدار
 
 # DESCRIPTION
 

@@ -111,7 +111,7 @@ CLI for Linkerd, a lightweight service mesh for Kubernetes
 > Override API server address.
 
 **--namespace**, **-n** _namespace_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--linkerd-namespace** _namespace_
 > Linkerd control plane namespace.

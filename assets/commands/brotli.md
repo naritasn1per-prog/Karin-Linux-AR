@@ -72,7 +72,7 @@ The tool supports compression levels from 0 (fast) to 11 (maximum compression).
 > Display detailed status messages
 
 **-V**, **--version**
-> Display version
+> يعرض الإصدار
 
 **-w** _NUM_, **--lgwin=**_NUM_
 > LZ77 window size (0, 10-24, default: 24)

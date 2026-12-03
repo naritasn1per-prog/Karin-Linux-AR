@@ -40,7 +40,7 @@ unified package manager for PlatformIO
 > Update packages.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **show**
 > Show package details.

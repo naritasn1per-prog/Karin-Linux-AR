@@ -64,7 +64,7 @@ Terraform wrapper for DRY configurations
 > Show dependency graph.
 
 **--terragrunt-config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--terragrunt-working-dir** _DIR_
 > Working directory.

@@ -51,7 +51,7 @@ TUI workspace for AI coding agents
 > Path to the config file.
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--enable-feature** _LIST_
 > Enable feature flags (comma-separated).

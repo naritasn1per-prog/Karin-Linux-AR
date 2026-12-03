@@ -85,7 +85,7 @@ Asynchronous stateless network port scanner
 > Process error responses (ICMP, RST).
 
 **-Q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-h**
 > يعرض المساعدة.

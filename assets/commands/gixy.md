@@ -49,10 +49,10 @@ _CONFIG_
 > Write report to a file.
 
 **-c** _FILE_, **--config** _FILE_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-d, --debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **--disable-includes**
 > Disable processing of include directives.

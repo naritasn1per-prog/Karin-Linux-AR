@@ -61,7 +61,7 @@ command-line HTTP client from the LWP suite
 > Base URI for relative URLs.
 
 **-o** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-d**
 > Print request content/body.

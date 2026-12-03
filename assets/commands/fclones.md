@@ -56,7 +56,7 @@ _PATHS_
 > Follow symbolic links.
 
 **--threads** _N_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **--help**
 > يعرض معلومات المساعدة.

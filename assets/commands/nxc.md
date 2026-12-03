@@ -37,7 +37,7 @@ _TARGET_
 > Target host or file.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** _PASSWORD_
 > Password.
@@ -49,7 +49,7 @@ _TARGET_
 > Enumerate shares.
 
 **-x** _COMMAND_
-> Execute command.
+> ينفّذ الأمر.
 
 **--help**
 > يعرض معلومات المساعدة.

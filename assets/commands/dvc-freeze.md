@@ -26,7 +26,7 @@ _targets_
 > Stage names or .dvc files to freeze.
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-q**, **--quiet**
 > Do not write anything to standard output.

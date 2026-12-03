@@ -140,7 +140,7 @@ Mistral AI command-line coding assistant
 > Check for a Vibe update now and prompt to install it.
 
 **-v**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # INTERACTIVE CONTROLS
 

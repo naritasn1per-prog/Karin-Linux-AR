@@ -54,7 +54,7 @@ There are two types of owners: named users and teams. Named users have full righ
 > يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 # CONFIGURATION
 

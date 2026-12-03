@@ -83,7 +83,7 @@ _FILES_
 > Verbose: report timing and progress.
 
 **-q**[_LEVEL_]
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **-V**
 > Print the Graphviz version and exit.

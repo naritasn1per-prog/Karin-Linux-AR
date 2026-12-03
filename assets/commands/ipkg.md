@@ -38,7 +38,7 @@ lightweight package manager for embedded Linux systems
 > Update package list.
 
 **install** _package_
-> Install package.
+> يثبّت الحزمة.
 
 **remove** _package_
 > Remove package.
@@ -50,7 +50,7 @@ lightweight package manager for embedded Linux systems
 > List available packages.
 
 **list_installed**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **info** _package_
 > Show package information.

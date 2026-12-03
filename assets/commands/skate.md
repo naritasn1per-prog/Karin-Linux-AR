@@ -61,7 +61,7 @@ Personal command-line key-value store
 > Link to gist.
 
 **-d**, **--database** _NAME_
-> Database name.
+> اسم قاعدة البيانات.
 
 **--help**
 > يعرض المساعدة.

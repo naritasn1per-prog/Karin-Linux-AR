@@ -39,7 +39,7 @@ Network intrusion detection and prevention system
 # PARAMETERS
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-i** _INTERFACE_
 > Network interface.
@@ -60,7 +60,7 @@ Network intrusion detection and prevention system
 > Test configuration.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **-d**
 > Dump packet data.

@@ -43,7 +43,7 @@ Simplified community-maintained man pages
 > Show page in specified language
 
 **-v**, **--version**
-> Display version
+> يعرض الإصدار
 
 **-h**, **--help**
 > يعرض المساعدة

@@ -79,7 +79,7 @@ python WSGI HTTP server for Unix
 > Logging level: debug, info, warning, error, critical.
 
 **-c**, **--config** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--preload**
 > Load application code before forking workers.

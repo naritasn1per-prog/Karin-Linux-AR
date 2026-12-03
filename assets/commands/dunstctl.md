@@ -86,7 +86,7 @@ runtime control interface for dunst
 > Set pause level (0-100), combines with notification override_pause_level.
 
 **debug**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **context**
 > Open context menu with actions/URLs for open notifications.

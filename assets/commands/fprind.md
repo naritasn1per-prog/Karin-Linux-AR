@@ -27,7 +27,7 @@ fingerprint reader daemon
 # PARAMETERS
 
 **-f**, **--foreground**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-d**, **--debug**
 > يفعّل مخرجات تصحيح الأخطاء.

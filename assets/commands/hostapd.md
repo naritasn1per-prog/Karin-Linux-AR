@@ -36,7 +36,7 @@ The tool transforms a wireless interface into an access point, handling client c
 > Run in background (daemon).
 
 **-d**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-dd**
 > More verbose debug.

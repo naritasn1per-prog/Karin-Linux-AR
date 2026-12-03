@@ -22,7 +22,7 @@ _MBOX_
 > Mailbox file to split.
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-b**
 > Include mbox "From " line.

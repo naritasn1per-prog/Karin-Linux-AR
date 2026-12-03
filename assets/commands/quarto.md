@@ -76,7 +76,7 @@ Scientific and technical publishing system
 > Output format (html, pdf, docx, etc.).
 
 **--output** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **--execute**
 > Execute code cells.

@@ -72,7 +72,7 @@ open-source AI coding assistant for terminals
 > Print help information
 
 **-V**, **--version**
-> Print version
+> يطبع الإصدار
 
 # CONFIGURATION
 

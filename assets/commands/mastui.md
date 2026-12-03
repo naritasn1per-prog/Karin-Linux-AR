@@ -34,7 +34,7 @@ Modern Mastodon TUI client for the terminal
 > Add a new account.
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--no-ssl-verify**
 > Disable SSL verification.

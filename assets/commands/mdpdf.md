@@ -62,7 +62,7 @@ Markdown to PDF converter
 > يعرض معلومات الإصدار
 
 **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

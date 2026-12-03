@@ -39,7 +39,7 @@ The application supports over 20 visual effects including distortions, color fil
 > Use the specified device as the video capture device (e.g., /dev/video0)
 
 **-f, --fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-h, --help**
 > Print help information and exit

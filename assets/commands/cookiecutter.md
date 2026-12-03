@@ -56,7 +56,7 @@ The tool has spawned a large ecosystem of community templates for frameworks lik
 > Git branch or tag to checkout.
 
 **-v**, **--verbose**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **--replay**
 > Use previously entered values.

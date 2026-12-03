@@ -41,7 +41,7 @@ scalable overlay networking tool for connecting hosts across networks
 # NEBULA OPTIONS
 
 **-config** _path_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-test**
 > Test configuration and exit.

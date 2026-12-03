@@ -45,7 +45,7 @@ _FILE_
 > Thick paper mode.
 
 **-c** _N_
-> Number of copies.
+> عدد النسخ.
 
 **-v**
 > يعرض مخرجات مفصّلة.

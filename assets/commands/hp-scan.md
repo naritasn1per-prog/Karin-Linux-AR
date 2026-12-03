@@ -31,7 +31,7 @@ scans documents from HP all-in-one devices
 # PARAMETERS
 
 **-o**, **--output** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-t**, **--type** _TYPE_
 > Output format (pdf, jpeg, png).

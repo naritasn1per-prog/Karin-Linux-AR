@@ -45,7 +45,7 @@ _ENTRY_POINTS_
 > Bundle dependencies.
 
 **--outfile** _FILE_
-> Output file path.
+> مسار ملف المخرجات.
 
 **--minify**
 > Minify output.

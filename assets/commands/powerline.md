@@ -29,7 +29,7 @@ Statusline plugin for shells and editors
 # PARAMETERS
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--replace**
 > Replace running daemon.

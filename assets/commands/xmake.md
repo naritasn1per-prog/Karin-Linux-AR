@@ -55,7 +55,7 @@ Cross-platform Lua-based build system
 > Configure project.
 
 **require** _PKG_
-> Install package.
+> يثبّت الحزمة.
 
 **create** _NAME_
 > Create project.

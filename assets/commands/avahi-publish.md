@@ -64,7 +64,7 @@ Register mDNS/DNS-SD services and address mappings
 > يعرض معلومات المساعدة
 
 **-V, --version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

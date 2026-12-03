@@ -32,7 +32,7 @@ For more detailed SMBIOS/DMI output, use **dmidecode** instead.
 > Read memory from device FILE instead of default /dev/mem
 
 **-V**, **--version**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 **-h**, **--help**
 > يعرض رسالة المساعدة

@@ -159,7 +159,7 @@ Start a **language server** on stdin/stdout
 > Disable syntax coloring and ghost text (completion remains).
 
 **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > Print version and notices and exit.

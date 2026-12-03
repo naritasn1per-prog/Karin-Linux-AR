@@ -52,7 +52,7 @@ Manage Pulumi stack configuration values
 > Target stack.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

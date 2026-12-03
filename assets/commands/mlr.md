@@ -44,7 +44,7 @@ _VERBS_
 > JSON format.
 
 **--ojson**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **filter**
 > Filter records.

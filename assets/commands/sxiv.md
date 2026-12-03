@@ -39,7 +39,7 @@ Open in **thumbnail** mode
 # PARAMETERS
 
 **-f**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-b**
 > Do not show info bar at bottom

@@ -25,7 +25,7 @@ _NEW_PKG_
 > New package file.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 # DESCRIPTION
 

@@ -35,7 +35,7 @@ terminal-based Google Hangouts client (defunct: Hangouts was shut down in 2022)
 # PARAMETERS
 
 **-c**, **--config** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-d**, **--debug**
 > Log detailed debugging messages.

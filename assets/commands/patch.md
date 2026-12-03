@@ -75,7 +75,7 @@ patch is essential for software development, applying updates to source code, an
 > Read patch from file.
 
 **-o** _file_, **--output=** _file_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **-F** _num_, **--fuzz=** _num_
 > Set max fuzz factor.

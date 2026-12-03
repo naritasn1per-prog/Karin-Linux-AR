@@ -67,7 +67,7 @@ python package manager following PEP standards
 > Run command in project environment.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **build**
 > Build distribution packages.
@@ -114,10 +114,10 @@ python package manager following PEP standards
 > Project directory.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

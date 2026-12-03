@@ -85,7 +85,7 @@ adds an OCR text layer to scanned PDFs, making them searchable and selectable
 > DPI for images without metadata.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-v**, **--verbose** [_LEVEL_]
 > Verbose output (0-2).

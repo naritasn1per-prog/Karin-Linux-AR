@@ -40,7 +40,7 @@ System health monitoring and reset daemon
 > يعرض مخرجات مفصّلة.
 
 **-c** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-s**, **--sync**
 > Sync before reboot.

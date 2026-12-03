@@ -36,13 +36,13 @@ _target_
 > Connect using IPv6
 
 **-debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **-ts**
 > Add timestamps to log output
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

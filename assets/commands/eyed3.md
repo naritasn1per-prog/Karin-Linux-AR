@@ -81,7 +81,7 @@ Useful for organizing music libraries and batch tagging MP3 collections.
 > Keep original file modification timestamps.
 
 **-Q, --quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # CAVEATS
 

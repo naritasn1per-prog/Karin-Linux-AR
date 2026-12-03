@@ -93,10 +93,10 @@ Packages are configured using a **bpkg.json** file that defines metadata, depend
 > List available commands (with run)
 
 **-h, --help**
-> Show help message
+> يعرض رسالة المساعدة
 
 **-V, --version**
-> Show version information
+> يعرض معلومات الإصدار
 
 **@version**
 > Specify package version (e.g., package@1.0.0)

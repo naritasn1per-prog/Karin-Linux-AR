@@ -44,7 +44,7 @@ _GROFF_ARGUMENT_
 > Show usage and exit.
 
 **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

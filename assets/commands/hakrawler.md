@@ -52,7 +52,7 @@ fast web crawler for gathering URLs and JavaScript file references
 > Disable following redirects.
 
 **-h**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

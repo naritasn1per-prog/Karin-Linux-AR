@@ -42,7 +42,7 @@ _FILES_
 > HTML files to lint.
 
 **-c**, **--config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-f**, **--format** _FORMAT_
 > Output format: default, json, unix, sarif, markdown, junit, html, compact, checkstyle.

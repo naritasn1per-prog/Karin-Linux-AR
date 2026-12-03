@@ -103,7 +103,7 @@ automated CD ripper and encoder
 > Use low disk space mode
 
 **-V**
-> Show version information
+> يعرض معلومات الإصدار
 
 **-h**
 > يعرض رسالة المساعدة

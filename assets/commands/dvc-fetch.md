@@ -55,7 +55,7 @@ download tracked files to local cache
 > Increase verbosity of output.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

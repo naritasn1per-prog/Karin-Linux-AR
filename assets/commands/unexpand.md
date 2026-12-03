@@ -47,7 +47,7 @@ Convert spaces to tabs in text files
 > Convert only leading blanks (default behavior).
 
 **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.

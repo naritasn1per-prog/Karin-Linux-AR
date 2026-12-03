@@ -110,7 +110,7 @@ _FILE_...
 > Print version information. **-V** also prints the target.
 
 **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

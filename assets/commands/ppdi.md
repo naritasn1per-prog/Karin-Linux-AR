@@ -26,10 +26,10 @@ _FILES_
 > Input PPD files.
 
 **-d** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 # DESCRIPTION
 

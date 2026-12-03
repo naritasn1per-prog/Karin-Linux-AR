@@ -66,11 +66,11 @@ Use **-i** to inspect available qualities and stream ids, then **-f** to pick on
 
 **-o** *path*
 
-> Output directory.
+> مجلد المخرجات.
 
 **-O** *name*
 
-> Output file name.
+> اسم ملف المخرجات.
 
 **-C**
 
@@ -90,7 +90,7 @@ Use **-i** to inspect available qualities and stream ids, then **-f** to pick on
 
 **-d**
 
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-j**
 

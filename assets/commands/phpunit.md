@@ -44,7 +44,7 @@ _FILES_
 > HTML coverage report.
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--testdox**
 > TestDox output.

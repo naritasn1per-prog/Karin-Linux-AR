@@ -48,7 +48,7 @@ _UNTIL_
 > Output debug information.
 
 **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

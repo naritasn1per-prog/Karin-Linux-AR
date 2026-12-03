@@ -35,10 +35,10 @@ merges vector datasets
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-f** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-single**
 > Merge into single layer.

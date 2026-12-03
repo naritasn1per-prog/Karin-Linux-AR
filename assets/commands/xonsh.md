@@ -27,10 +27,10 @@ Python-powered cross-platform shell
 # PARAMETERS
 
 **-c** _CMD_
-> Execute command.
+> ينفّذ الأمر.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **--login**
 > Login shell.

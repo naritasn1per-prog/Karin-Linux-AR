@@ -95,7 +95,7 @@ AppImage and portable application manager for local installations
 > Show all available options
 
 **-v**, **version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

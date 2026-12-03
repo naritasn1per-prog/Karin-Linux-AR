@@ -57,10 +57,10 @@ The tool is useful for documentation, presentations, and generating printable so
 > Include line numbers.
 
 **-i**, **--input** _file_
-> Input file.
+> ملف الإدخال.
 
 **-o**, **--output** _file_
-> Output file.
+> ملف المخرجات.
 
 **--list-scripts** _type_
 > List langs, themes, or plugins.

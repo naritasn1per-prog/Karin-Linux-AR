@@ -90,7 +90,7 @@ _INSTALLABLES_
 > Show the build log of a derivation.
 
 **:q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

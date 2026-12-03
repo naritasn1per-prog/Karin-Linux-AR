@@ -87,7 +87,7 @@ extensible, customizable text editor and computing environment
 > Set window geometry (X11)
 
 **-fs**, **--fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-fw**, **--fullwidth**
 > Make window as wide as the screen

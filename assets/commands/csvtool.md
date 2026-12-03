@@ -65,7 +65,7 @@ Fast CSV manipulation utility
 > Output delimiter.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 # DESCRIPTION
 

@@ -70,7 +70,7 @@ Weblate translation management client
 > Output format (text, csv, json, html).
 
 **-o** _file_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 # DESCRIPTION
 

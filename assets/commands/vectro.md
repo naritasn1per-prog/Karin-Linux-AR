@@ -76,7 +76,7 @@ RPN calculator with a TUI for your terminal
 > Clear.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

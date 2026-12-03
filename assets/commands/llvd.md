@@ -62,7 +62,7 @@ Route requests through a list of **proxies**
 > File with a list of proxies, one per line.
 
 **-v**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > يعرض معلومات المساعدة.

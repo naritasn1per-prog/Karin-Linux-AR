@@ -56,7 +56,7 @@ i3-compatible tiling Wayland compositor
 > Show the version number and exit.
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

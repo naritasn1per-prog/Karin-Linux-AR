@@ -72,7 +72,7 @@ Write OS images to SD cards and USB drives for Raspberry Pi
 > CLI only. Suppress progress output.
 
 **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

@@ -68,7 +68,7 @@ Images may contain an early CPIO archive (microcode, early firmware) followed by
 
 **-n**, **--nocolor**
 
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **-V**, **--version**
 

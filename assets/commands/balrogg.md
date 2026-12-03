@@ -94,7 +94,7 @@ Input and output must be seekable. Each file uses one thread. In batch mode, rem
 > Run _N_ files at once instead of measuring the machine. Used with **-b**.
 
 **-h**, **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 **-v**, **--version**
 > Print the version, build host, and source libopus release.

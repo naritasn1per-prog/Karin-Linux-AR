@@ -30,7 +30,7 @@ _FILES_
 > Files to scan.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-V**
 > Show version only.

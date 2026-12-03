@@ -41,7 +41,7 @@ _MOUNT_POINT_
 > Directory where the decrypted filesystem is mounted.
 
 **-c** _FILE_, **--config** _FILE_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-f**, **--foreground**
 > Run in foreground instead of daemonizing.

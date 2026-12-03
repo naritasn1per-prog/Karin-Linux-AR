@@ -31,10 +31,10 @@ AI-powered image upscaling with Vulkan
 # PARAMETERS
 
 **-i** _FILE_
-> Input file.
+> ملف الإدخال.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-s** _SCALE_
 > Scale ratio (2).

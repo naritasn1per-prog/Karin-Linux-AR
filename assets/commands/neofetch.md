@@ -81,7 +81,7 @@ command-line system information tool with ASCII art
 > يعرض رسالة المساعدة
 
 **--version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

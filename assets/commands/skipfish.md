@@ -102,7 +102,7 @@ Web application security scanner
 > Quiet mode; suppress console output
 
 **-v**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 # DESCRIPTION
 

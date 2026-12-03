@@ -43,7 +43,7 @@ The tool enables non-root users to mount and unmount filesystems, subject to pro
 > Lazy unmount (like umount -l).
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-o** _options_
 > Mount options.

@@ -41,7 +41,7 @@ _FILES_
 > Destination printer.
 
 **-#** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-r**
 > Remove file after printing.

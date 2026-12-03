@@ -85,7 +85,7 @@ Install a package without prompts, keeping build files
 > Upgrade packages that have a newer version.
 
 **-L**, **--list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **-Lu**, **--list-upgrades**
 > List upgrades for installed packages.

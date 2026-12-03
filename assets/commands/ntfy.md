@@ -59,7 +59,7 @@ simple pub-sub push notification service
 > Specify ntfy server URL (default: ntfy.sh).
 
 **--user** _USER_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **--since** _TIME_
 > Receive messages since time or message ID (with subscribe).

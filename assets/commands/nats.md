@@ -84,10 +84,10 @@ CLI for NATS messaging system
 > Credentials file for authentication.
 
 **--user** _user_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **--password** _pass_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **--nkey** _file_
 > NKey file for authentication.

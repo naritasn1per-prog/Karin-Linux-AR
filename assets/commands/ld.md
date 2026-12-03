@@ -38,7 +38,7 @@ _FILES_
 > Object files to link.
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-l** _NAME_
 > Link with library.

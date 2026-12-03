@@ -35,7 +35,7 @@ Hackable terminal file explorer
 # PARAMETERS
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--print-pwd-as-result**
 > Print current directory on exit instead of focused path.
@@ -70,7 +70,7 @@ Hackable terminal file explorer
 > Open/select.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **/**
 > Search.

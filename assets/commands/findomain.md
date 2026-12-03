@@ -47,7 +47,7 @@ The tool aggregates results from certificate transparency logs, search engines, 
 > Read domains from file.
 
 **-o**
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **-a**, **--all-apis**
 > Use all available APIs.

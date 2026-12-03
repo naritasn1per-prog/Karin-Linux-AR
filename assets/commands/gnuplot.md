@@ -34,7 +34,7 @@ _FILES_
 > Script files to run.
 
 **-e** _COMMAND_
-> Execute command.
+> ينفّذ الأمر.
 
 **-p**, **--persist**
 > Keep window after script.

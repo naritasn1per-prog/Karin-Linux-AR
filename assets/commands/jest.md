@@ -102,7 +102,7 @@ The tool features snapshot testing, parallel execution in worker processes, and 
 > Suppress console output from tests.
 
 **-c**, **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--ci**
 > CI mode: new snapshots fail instead of being written automatically.

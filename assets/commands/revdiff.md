@@ -112,7 +112,7 @@ TUI for reviewing diffs with inline annotations
 > Path to keybindings file
 
 **-V, --version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

@@ -41,7 +41,7 @@ By default, up to 10 results are returned, sorted by relevance. The `--limit` fl
 > يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--color** _when_
 > Color output: auto, always, never.

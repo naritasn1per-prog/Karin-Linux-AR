@@ -35,7 +35,7 @@ DLNA/UPnP media server
 # PARAMETERS
 
 **-f** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-d**
 > Debug/foreground mode.

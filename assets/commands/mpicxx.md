@@ -35,7 +35,7 @@ compiles MPI C++ programs
 # PARAMETERS
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-O** _level_
 > Optimization level (0, 1, 2, 3).

@@ -58,7 +58,7 @@ _pep_
 # CONFIGURATION
 
 **~/.config/peplum/configuration.json**
-> Configuration file.
+> ملف الإعدادات.
 
 **~/.local/share/peplum/**
 > Locally held PEP data and cached PEP source files.

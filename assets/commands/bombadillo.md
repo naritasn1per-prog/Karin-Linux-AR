@@ -29,7 +29,7 @@ The browser renders text content directly in the terminal, supports bookmarks, h
 # PARAMETERS
 
 **-v**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 **-t**
 > Set the terminal window title to "Bombadillo"

@@ -56,7 +56,7 @@ The tool simplifies power management and performance tuning on dual-GPU systems 
 > يعرض رسالة المساعدة
 
 **-v**, **--version**
-> Display version
+> يعرض الإصدار
 
 # CAVEATS
 

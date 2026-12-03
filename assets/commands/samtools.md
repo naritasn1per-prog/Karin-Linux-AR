@@ -91,10 +91,10 @@ Manipulate SAM/BAM/CRAM sequence alignment files
 > Input is SAM (ignored, format is auto-detected).
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-@** _NUM_, **--threads** _NUM_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **-f** _FLAGS_
 > Only include reads with FLAGS.

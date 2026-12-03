@@ -35,13 +35,13 @@ command-line client
 # PARAMETERS
 
 _DATABASE_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-h** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** [_PASSWORD_]
 > Password (prompts if empty).

@@ -120,7 +120,7 @@ Delete the **downloaded archives**
 > يفعّل المخرجات المفصّلة
 
 **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # DESCRIPTION
 

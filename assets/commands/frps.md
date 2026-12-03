@@ -30,7 +30,7 @@ _COMMAND_
 > Operation: verify.
 
 **-c** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--bind_port** _PORT_
 > Bind port for client connections.

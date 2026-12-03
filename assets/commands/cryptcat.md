@@ -54,7 +54,7 @@ Connect with **timeout**
 > Zero-I/O mode (scanning)
 
 **-v**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-n**
 > Numeric-only IP addresses, no DNS

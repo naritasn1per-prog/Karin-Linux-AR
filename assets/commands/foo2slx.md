@@ -30,7 +30,7 @@ PBM to SLX converter for Lexmark printers
 > Resolution.
 
 **-p** _PAPER_
-> Paper size (letter, a4, legal).
+> حجم الورق (letter, a4, legal).
 
 **-c**
 > Color mode.
@@ -39,7 +39,7 @@ PBM to SLX converter for Lexmark printers
 > Media type.
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-d** _DUPLEX_
 > Duplex mode.

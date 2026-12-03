@@ -58,7 +58,7 @@ reactive Python notebook that stores notebooks as pure Python files
 > Create new notebook from template.
 
 **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **--host** _HOST_
 > Server host.

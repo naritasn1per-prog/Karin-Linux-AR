@@ -59,7 +59,7 @@ FIDO2/WebAuthn security key manager
 > Blob (largeBlob) operations.
 
 **-d**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

@@ -57,7 +57,7 @@ ZFS event monitoring daemon
 > Verbose mode, log events to stderr
 
 **-V**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

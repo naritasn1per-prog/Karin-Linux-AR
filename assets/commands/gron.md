@@ -46,7 +46,7 @@ _FILE_
 > Preserve original order.
 
 **-j**, **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--help**
 > يعرض معلومات المساعدة.

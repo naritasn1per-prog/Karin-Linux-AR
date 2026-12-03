@@ -52,7 +52,7 @@ Idle management daemon for Sway
 > Wait for command to finish before continuing
 
 **-d**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **-C** _path_
 > Path to config file (default: $XDG_CONFIG_HOME/swayidle/config)

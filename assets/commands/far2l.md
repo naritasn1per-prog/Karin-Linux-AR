@@ -149,7 +149,7 @@ Print **version**
 > Menu bar.
 
 **F10**
-> Quit.
+> إنهاء التنفيذ.
 
 **Tab**
 > Switch panels.

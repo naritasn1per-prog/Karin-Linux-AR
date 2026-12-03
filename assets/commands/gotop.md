@@ -96,7 +96,7 @@ Terminal-based graphical activity monitor
 # KEYBOARD COMMANDS
 
 **q**, **Ctrl+c**
-> Quit.
+> إنهاء التنفيذ.
 
 **Tab**
 > Move to next widget.

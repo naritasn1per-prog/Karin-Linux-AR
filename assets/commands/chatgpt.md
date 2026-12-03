@@ -70,7 +70,7 @@ command-line interface for OpenAI language models
 > OpenAI API key (or set OPENAI_API_KEY environment variable).
 
 **--config** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--list-models**
 > List available models.

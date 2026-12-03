@@ -40,7 +40,7 @@ Keyboard-driven terminal UI wrapping ffmpeg
 > يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 # DESCRIPTION
 

@@ -67,7 +67,7 @@ _REPOSITORY_
 > Download asset without extracting.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--upgrade-only**
 > Only download if newer version is available.

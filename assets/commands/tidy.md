@@ -43,7 +43,7 @@ Validate and reformat HTML markup
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-m**, **--modify**
 > Modify in place.
@@ -55,7 +55,7 @@ Validate and reformat HTML markup
 > Show errors only.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-w** _N_, **--wrap** _N_
 > Wrap at column.

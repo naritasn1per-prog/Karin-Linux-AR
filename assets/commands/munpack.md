@@ -34,7 +34,7 @@ extracts files from MIME-encoded messages
 > Force overwrite existing files.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-t**
 > Text mode (convert newlines).

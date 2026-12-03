@@ -45,7 +45,7 @@ Fetch archived URLs from the Wayback Machine
 > Include archive dates in output.
 
 **-json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 # DESCRIPTION
 

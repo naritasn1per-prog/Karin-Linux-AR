@@ -37,7 +37,7 @@ _device_
 > No filtering: dump all deleted inodes on the device.
 
 **-h**, **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

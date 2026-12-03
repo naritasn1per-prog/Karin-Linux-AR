@@ -27,7 +27,7 @@ Python 3.4 interpreter with asyncio and pathlib
 # PARAMETERS
 
 **-c** _command_
-> Execute command.
+> ينفّذ الأمر.
 
 **-m** _module_
 > Run library module.

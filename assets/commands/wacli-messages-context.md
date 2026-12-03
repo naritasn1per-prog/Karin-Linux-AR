@@ -41,7 +41,7 @@ Default store path is `~/.local/state/wacli` on Linux and `~/.wacli` elsewhere.
 > Number of following messages to include.
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--store** _dir_
 > Alternate store path (default `~/.local/state/wacli` on Linux, `~/.wacli` elsewhere).

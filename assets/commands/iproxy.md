@@ -37,7 +37,7 @@ creates a TCP proxy that forwards connections from a local port to
 > Connect to network device instead of USB
 
 **-d**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 **-h**
 > يعرض معلومات المساعدة

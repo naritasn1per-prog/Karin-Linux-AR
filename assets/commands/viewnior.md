@@ -37,7 +37,7 @@ Simple and fast image viewer
 > Launch in slideshow mode.
 
 **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-?, --help**
 > Display help information and exit.

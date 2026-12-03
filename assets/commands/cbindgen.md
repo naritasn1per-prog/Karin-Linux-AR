@@ -59,7 +59,7 @@ Developed by Mozilla, it ensures generated headers match Rust's type layout and 
 > يفعّل المخرجات المفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--verify**
 > Verify existing header matches generated

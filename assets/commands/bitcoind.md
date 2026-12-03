@@ -36,7 +36,7 @@ Running a full node contributes to Bitcoin network decentralization and allows t
 > Run as background daemon
 
 **-conf=**_file_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **-datadir=**_dir_
 > Data directory

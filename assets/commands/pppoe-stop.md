@@ -26,7 +26,7 @@ Terminate active PPPoE connection
 > Network interface.
 
 **config-file**
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 # DESCRIPTION
 

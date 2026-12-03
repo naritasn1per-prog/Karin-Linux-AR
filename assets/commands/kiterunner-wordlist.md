@@ -32,7 +32,7 @@ manages wordlists for Kiterunner API endpoint discovery
 > Convert to kite format.
 
 **-o** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 # DESCRIPTION
 

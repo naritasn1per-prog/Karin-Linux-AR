@@ -148,7 +148,7 @@ List scheduled **tasks**
 > Show help information
 
 **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # CONFIGURATION
 

@@ -53,7 +53,7 @@ The tool is useful for creating contact sheets, thumbnails galleries, and image 
 > Title for montage.
 
 **-background** _color_
-> Background color.
+> لون الخلفية.
 
 **-border** _geometry_
 > Border size.

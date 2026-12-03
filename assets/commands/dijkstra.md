@@ -27,7 +27,7 @@ shortest path graph algorithm filter
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-p** _node_
 > Set source node for shortest path computation.

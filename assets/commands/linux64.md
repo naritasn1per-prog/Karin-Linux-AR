@@ -27,7 +27,7 @@ Run command with **verbose** output
 # PARAMETERS
 
 **-v, --verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **--uname-2.6**
 > Report kernel version as 2.6.x

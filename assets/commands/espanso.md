@@ -57,7 +57,7 @@ _COMMAND_
 > Search packages.
 
 **package install** _NAME_
-> Install package.
+> يثبّت الحزمة.
 
 **status**
 > Show service status.

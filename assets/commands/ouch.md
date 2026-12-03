@@ -36,7 +36,7 @@ compresses and decompresses archives
 > List contents.
 
 **-d** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-y**
 > Yes to all prompts.

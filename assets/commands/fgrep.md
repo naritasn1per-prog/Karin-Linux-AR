@@ -40,7 +40,7 @@ _FILES_
 > Case insensitive matching.
 
 **-n**, **--line-number**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-r**, **--recursive**
 > Search directories recursively.

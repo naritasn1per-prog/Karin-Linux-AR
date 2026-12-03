@@ -39,7 +39,7 @@ package DWARF debugging information
 > Read additional command-line arguments (typically .dwo file names) from _file_, one per line.
 
 **-h**, **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **-V**, **--version**
 > يطبع معلومات الإصدار.

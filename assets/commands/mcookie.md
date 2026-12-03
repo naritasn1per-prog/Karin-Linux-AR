@@ -44,7 +44,7 @@ Display **version** information
 > Print details about randomness sources
 
 **-V, --version**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
 > Display help text and exit

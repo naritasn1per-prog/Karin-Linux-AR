@@ -42,7 +42,7 @@ _OTHER_
 > Include base in conflicts.
 
 **-q**, **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **--ours**
 > Resolve conflicts in favor of the "current" version.

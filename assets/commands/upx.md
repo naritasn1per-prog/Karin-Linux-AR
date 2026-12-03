@@ -71,13 +71,13 @@ Ultimate Packer for eXecutables
 > Keep backup file.
 
 **-o** _FILE_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **-f**
 > Force compression.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**
 > وضع المخرجات المفصّلة.

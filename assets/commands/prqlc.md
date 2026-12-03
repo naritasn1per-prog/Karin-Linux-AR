@@ -33,7 +33,7 @@ Compile PRQL queries to SQL
 > Format PRQL code.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--target** _DB_
 > Target database.

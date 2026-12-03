@@ -76,7 +76,7 @@ If no input file is given, the graph is read from standard input.
 > Write output to _outfile_. With multiple components, files are numbered (_outfile_, _outfile_\_1, ...).
 
 **-?**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 # CAVEATS
 

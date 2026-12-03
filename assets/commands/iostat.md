@@ -109,7 +109,7 @@ Omit the **first boot report** and show only active devices
 > Display short (narrow) report fitting 80-column screens.
 
 **-V**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

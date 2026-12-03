@@ -61,7 +61,7 @@ Ruby programming language interpreter
 > Print version and enable verbose mode
 
 **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 **-n**
 > Wrap script in while gets() ... end loop

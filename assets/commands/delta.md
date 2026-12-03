@@ -53,7 +53,7 @@ _FILE1_ _FILE2_
 > Side-by-side display mode.
 
 **-n**, **--line-numbers**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **--syntax-theme** _THEME_
 > Syntax highlighting theme.

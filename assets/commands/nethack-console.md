@@ -59,13 +59,13 @@ classic roguelike dungeon exploration game where you descend through the Mazes
 > Display high scores and exit
 
 **-v**
-> Show version information
+> يعرض معلومات الإصدار
 
 **-p** _PROFESSION_
 > Filter scores by profession/role
 
 **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 **--showpaths**
 > Show expected configuration file locations

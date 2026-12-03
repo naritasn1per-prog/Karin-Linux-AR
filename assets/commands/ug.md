@@ -49,7 +49,7 @@ ugrep with config file, pretty output, and sorted results
 > Recursive search (-R follows symlinks).
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-Q**
 > Launch interactive TUI query mode.

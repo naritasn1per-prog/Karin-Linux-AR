@@ -43,7 +43,7 @@ Extensible archive format tool
 > Archive file.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **-C** _DIR_
 > Target directory.

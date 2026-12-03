@@ -99,7 +99,7 @@ The npm package **chkit** installs the `chkit` binary (`npx chkit` or `bunx chki
 > Include configured plugin flags.
 
 **-v**, **--version**
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 # CONFIGURATION
 

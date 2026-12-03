@@ -34,7 +34,7 @@ _INPUT_
 > Input media file.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-ovc** _CODEC_
 > Video codec.

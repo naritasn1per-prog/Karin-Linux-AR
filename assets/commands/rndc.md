@@ -40,7 +40,7 @@ Control BIND DNS server remotely
 > Key file.
 
 **-c** _config_
-> Config file.
+> ملف الإعدادات.
 
 # COMMANDS
 

@@ -58,7 +58,7 @@ The generated Cargo.toml includes the package name, version, and Rust edition. T
 > يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--color** _when_
 > Coloring: auto, always, never.

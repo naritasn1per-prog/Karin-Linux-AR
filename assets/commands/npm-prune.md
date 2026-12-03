@@ -37,7 +37,7 @@ removes packages not in dependencies
 > Show what would be removed without making changes.
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--production**
 > Deprecated alias for --omit=dev.

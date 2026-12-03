@@ -44,7 +44,7 @@ View gzip-compressed file contents
 > Display filename and compression ratio for each file.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.

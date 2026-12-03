@@ -44,10 +44,10 @@ Control file system page cache
 > Lock in memory.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-m** _SIZE_
 > Max memory.

@@ -94,7 +94,7 @@ Comprehensive security vulnerability scanner
 > Suppress progress bar and log output.
 
 **-d**, **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-v**, **--version**
 > يعرض معلومات الإصدار.

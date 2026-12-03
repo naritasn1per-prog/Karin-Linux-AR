@@ -34,7 +34,7 @@ instantiates Nix expressions, producing store derivations
 > Evaluate and print result.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--strict**
 > Evaluate strictly.
@@ -43,7 +43,7 @@ instantiates Nix expressions, producing store derivations
 > Parse only.
 
 **-E** _expr_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **--arg** _name_ _value_
 > Pass argument.

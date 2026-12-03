@@ -43,7 +43,7 @@ displays resource usage for nodes or pods
 > Sort by cpu or memory.
 
 **-n**, **--namespace** _name_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 **-A**, **--all-namespaces**
 > Show all namespaces.

@@ -60,7 +60,7 @@ Modern terminal file manager
 > يعرض معلومات الإصدار
 
 **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 **path-list**, **pl**
 > Print paths of all configuration files

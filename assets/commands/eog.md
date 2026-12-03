@@ -56,13 +56,13 @@ The application integrates with GNOME desktop services and file managers, suppor
 > Force all images to be opened in a single window.
 
 **--display=**_DISPLAY_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **--version**
 > يعرض معلومات الإصدار.
 
 **-?**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # CONFIGURATION
 

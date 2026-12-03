@@ -62,7 +62,7 @@ Useful for debugging, security monitoring, and understanding application file ac
 > Add timestamps to events. Specify twice for epoch format.
 
 **-h**, **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

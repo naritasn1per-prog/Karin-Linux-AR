@@ -73,7 +73,7 @@ Show **debug** output
 > List matching MTP devices and exit.
 
 **-V**, **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # INTERACTIVE COMMANDS
 

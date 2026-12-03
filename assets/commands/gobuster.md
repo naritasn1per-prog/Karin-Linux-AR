@@ -62,7 +62,7 @@ Directory and DNS brute-forcing tool
 > Wordlist file.
 
 **-t** _n_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **-x** _extensions_
 > File extensions to search.
@@ -74,7 +74,7 @@ Directory and DNS brute-forcing tool
 > Skip TLS certificate verification.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-s** _codes_
 > Status codes to consider valid.

@@ -57,7 +57,7 @@ Console dictionary using StarDict format
 > Dictionary data directory.
 
 **-j**, **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--color**
 > Colored output.
@@ -69,7 +69,7 @@ Console dictionary using StarDict format
 > UTF-8 output.
 
 **-v**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > يعرض المساعدة.

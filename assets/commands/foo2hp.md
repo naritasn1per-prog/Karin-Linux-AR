@@ -30,7 +30,7 @@ PBM to HP ZjStream converter
 > Resolution (300, 600, 1200).
 
 **-p** _PAPER_
-> Paper size (letter, a4, legal).
+> حجم الورق (letter, a4, legal).
 
 **-c**
 > Color mode (requires PPM input).
@@ -39,7 +39,7 @@ PBM to HP ZjStream converter
 > Media type.
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-d** _DUPLEX_
 > Duplex mode.

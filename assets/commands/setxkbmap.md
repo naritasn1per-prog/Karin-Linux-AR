@@ -71,7 +71,7 @@ Set layout for a specific **input device**
 > Set verbosity level (0-10, default 5)
 
 **-help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 **-version**
 > Print program version

@@ -49,7 +49,7 @@ displays information about previously executed commands from process
 > Exact match only.
 
 **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

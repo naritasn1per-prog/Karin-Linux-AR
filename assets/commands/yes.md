@@ -33,7 +33,7 @@ _string..._
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

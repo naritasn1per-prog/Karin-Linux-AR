@@ -77,7 +77,7 @@ _KERNEL_VERSION_
 > Override the default configuration file or directory.
 
 **-V**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

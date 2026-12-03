@@ -46,10 +46,10 @@ _TARGET_
 > Domain controller IP or hostname.
 
 **-u** _USER_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p** _PASSWORD_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **-H** _HASH_
 > NTLM hash for pass-the-hash authentication.

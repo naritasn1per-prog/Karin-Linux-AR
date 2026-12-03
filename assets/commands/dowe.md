@@ -78,7 +78,7 @@ Dowe Source Format is a compiler input, not a JavaScript application runtime: No
 
 **version**
 
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 # CAVEATS
 

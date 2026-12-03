@@ -27,7 +27,7 @@ Test NAT traversal and external addressing
 # PARAMETERS
 
 **-p** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-L** _PORT_
 > Local port.

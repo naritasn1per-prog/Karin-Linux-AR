@@ -61,7 +61,7 @@ Automate Python testing across versions
 > Create development environment.
 
 **-c** _FILE_, **--conf** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--skip-missing-interpreters**
 > Skip environments without interpreter.

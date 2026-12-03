@@ -41,7 +41,7 @@ provides a web interface for hledger
 > Server port (default 5000).
 
 **--host** _HOST_
-> Listen address.
+> عنوان الاستماع.
 
 **--serve**
 > Serve without opening a web browser.

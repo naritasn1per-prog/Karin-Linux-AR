@@ -63,7 +63,7 @@ Yazi file manager CLI companion
 > Remove installed packages.
 
 **pkg list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **pkg install**
 > Install locked versions from package.toml.

@@ -33,7 +33,7 @@ The tool is particularly useful for testing new drives or diagnosing failing sto
 # PARAMETERS
 
 **-v**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-w**
 > Destructive write test (erases data)

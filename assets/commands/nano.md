@@ -48,7 +48,7 @@ _FILE_
 > View mode (read-only).
 
 **-l**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-w**
 > Don't wrap long lines.

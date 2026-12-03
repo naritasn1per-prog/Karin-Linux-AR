@@ -52,7 +52,7 @@ Terminal user interface for Bluetooth management
 > Toggle adapter power.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

@@ -44,7 +44,7 @@ Apply configuration from Puppet server
 > Puppet server.
 
 **--no-daemonize**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **--enable**
 > Enable agent runs.
@@ -56,7 +56,7 @@ Apply configuration from Puppet server
 > يعرض مخرجات مفصّلة.
 
 **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

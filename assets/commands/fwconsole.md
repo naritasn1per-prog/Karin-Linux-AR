@@ -95,7 +95,7 @@ List **every fwconsole command**
 > Increase verbosity level
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 # DESCRIPTION
 

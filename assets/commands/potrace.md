@@ -43,7 +43,7 @@ Trace bitmaps into vector graphics
 > PostScript output.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **--invert**
 > Invert input.

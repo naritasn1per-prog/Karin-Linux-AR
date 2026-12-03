@@ -48,7 +48,7 @@ Drop-down terminal emulator
 > Start with window hidden.
 
 **-c**, **--config** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-C**
 > Open configuration wizard (deprecated, use right-click menu).

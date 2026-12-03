@@ -40,7 +40,7 @@ Pull container images from registries
 > Registry credentials.
 
 **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--arch** _arch_
 > Override the architecture of the image to be pulled.

@@ -37,7 +37,7 @@ converts HTML files to PDF or PostScript
 > Multi-chapter book mode.
 
 **-f** _file_
-> Output filename.
+> اسم ملف المخرجات.
 
 **--format** _format_
 > Output format: pdf, ps, html.

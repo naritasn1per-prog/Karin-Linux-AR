@@ -37,10 +37,10 @@ generates Go code from OpenAPI 3
 > Go package name.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **--config** _file_
-> Config file.
+> ملف الإعدادات.
 
 **-include-tags** _tags_
 > Include only these tags.

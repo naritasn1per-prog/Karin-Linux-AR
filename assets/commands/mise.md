@@ -44,7 +44,7 @@ _COMMAND_
 > Set tool version.
 
 **list**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **exec**
 > Run with specified version.

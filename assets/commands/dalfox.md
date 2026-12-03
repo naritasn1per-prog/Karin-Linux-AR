@@ -47,7 +47,7 @@ _TARGET_
 > Blind XSS callback URL.
 
 **-o**, **--output** _FILE_
-> Output file path.
+> مسار ملف المخرجات.
 
 **--format** _FORMAT_
 > Output format: plain, json, xml.

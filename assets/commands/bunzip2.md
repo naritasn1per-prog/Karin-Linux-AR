@@ -49,7 +49,7 @@ The tool is a companion to bzip2 for extracting compressed files.
 > Test file integrity
 
 **-v**, **--verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-q**, **--quiet**
 > Suppress warnings

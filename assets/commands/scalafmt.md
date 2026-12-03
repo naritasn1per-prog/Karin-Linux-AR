@@ -45,7 +45,7 @@ Opinionated Scala code formatter
 > Check only, no changes.
 
 **-c**, **--config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--diff**
 > Show changes.

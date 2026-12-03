@@ -41,7 +41,7 @@ _FILE_
 > Run script (e.g., mix).
 
 **-e** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **--remsh** _NODE_
 > Remote shell to node.

@@ -70,7 +70,7 @@ Treat specific **rules as warnings**
 > Print the csslint version and exit.
 
 **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

@@ -37,7 +37,7 @@ extended TeX engine with embedded Lua scripting
 > pdf or dvi.
 
 **--output-directory** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--shell-escape**
 > Enable shell commands.

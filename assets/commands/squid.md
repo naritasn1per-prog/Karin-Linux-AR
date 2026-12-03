@@ -46,7 +46,7 @@ Caching HTTP proxy server
 > Send command to running squid.
 
 **-f** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-N**
 > No daemon mode.

@@ -29,7 +29,7 @@ _FILES_
 > Input encoding.
 
 **-d**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-r**
 > Do not add .lf lines.

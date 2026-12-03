@@ -39,7 +39,7 @@ reads a file from an NTFS volume and outputs it to stdout
 > Force operation.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 # DESCRIPTION
 

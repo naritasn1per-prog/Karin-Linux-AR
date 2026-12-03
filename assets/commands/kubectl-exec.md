@@ -36,7 +36,7 @@ executes a command in a container running in a pod
 > Allocate TTY.
 
 **-n**, **--namespace** _name_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 # DESCRIPTION
 

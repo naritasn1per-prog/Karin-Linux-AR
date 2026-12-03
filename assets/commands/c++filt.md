@@ -62,7 +62,7 @@ Without arguments, reads symbols from stdin. Can process entire assembler source
 > يعرض المساعدة
 
 **--version**
-> Display version
+> يعرض الإصدار
 
 # EXAMPLES
 

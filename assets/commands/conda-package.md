@@ -60,7 +60,7 @@ low-level conda package utility (experimental)
 > User-level conda configuration for channels, package settings, and solver options.
 
 **/opt/conda/.condarc**
-> System-wide conda configuration.
+> إعدادات conda على مستوى النظام.
 
 # DESCRIPTION
 

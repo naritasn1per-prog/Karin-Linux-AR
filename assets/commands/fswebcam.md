@@ -59,7 +59,7 @@ command-line webcam image capture
 > Set banner subtitle.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--png** _level_
 > Save as PNG with compression level (0-9, or -1 for automatic).

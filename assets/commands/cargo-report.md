@@ -39,7 +39,7 @@ When Cargo detects future-incompatible warnings during a build, it stores a repo
 > يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 # FUTURE INCOMPATIBILITIES
 

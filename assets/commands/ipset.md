@@ -73,7 +73,7 @@ Create and manage IP address sets for firewall rules
 > Ignore errors when adding already existing entries or deleting non-existing entries
 
 **-quiet**
-> Suppress output
+> يحجب المخرجات
 
 # DESCRIPTION
 

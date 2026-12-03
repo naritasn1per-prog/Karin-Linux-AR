@@ -43,7 +43,7 @@ Manage initial RAM filesystem images
 > Kernel version. Optional for **-u** and **-d** (default: latest), required for **-c**. Use "all" for all installed kernels (with **-c**) or all kernels that already have an initramfs (with **-d** or **-u**).
 
 **-v**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-b** _directory_
 > Set alternate boot directory
@@ -52,7 +52,7 @@ Manage initial RAM filesystem images
 > With **-u**, only update an initramfs that is not newer than this Unix timestamp
 
 **-h, --help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > Print version of the underlying initrd generation tool.

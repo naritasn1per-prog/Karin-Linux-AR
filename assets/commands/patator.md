@@ -35,7 +35,7 @@ multi-purpose brute-forcer with modular design
 # PARAMETERS
 
 **-t** _N_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **-x** _ACTION:CONDITION_
 > Actions on conditions.

@@ -54,7 +54,7 @@ Format Rust source code with rustfmt
 > يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **-- --emit** _mode_
 > Output mode: files, stdout, diff

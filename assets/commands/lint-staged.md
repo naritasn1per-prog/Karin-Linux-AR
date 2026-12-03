@@ -38,7 +38,7 @@ Run linters on git staged files
 > Path to config file or npm package name.
 
 **--debug**, **-d**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **--dry-run**
 > Show what would run without executing.

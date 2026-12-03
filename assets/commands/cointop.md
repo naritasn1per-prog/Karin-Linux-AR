@@ -60,7 +60,7 @@ Terminal-based cryptocurrency tracker
 > Display only the top N cryptocurrencies.
 
 **--no-color**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **--refresh-rate** _seconds_
 > Data refresh rate in seconds.

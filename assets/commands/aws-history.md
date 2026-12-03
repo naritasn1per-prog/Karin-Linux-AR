@@ -37,7 +37,7 @@ History recording must be enabled by setting **cli_history = enabled** in the **
 # PARAMETERS
 
 **--debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 **--output**
 > Output format (json, text, table)

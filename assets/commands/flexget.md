@@ -68,7 +68,7 @@ multipurpose media automation tool
 > Run specific task.
 
 **-c**, **--config** _file_
-> Config file.
+> ملف الإعدادات.
 
 **--test**
 > Test mode (no actions).

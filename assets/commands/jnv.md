@@ -43,7 +43,7 @@ _INPUT_
 > Write the current JSON result to stdout when exiting.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
 > يطبع الإصدار.

@@ -40,7 +40,7 @@ Download music with automatic metadata tagging
 > Skip querying metadata and downloading default one
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--proxy** _URL_
 > Use proxy for downloads

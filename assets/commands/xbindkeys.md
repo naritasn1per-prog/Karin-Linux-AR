@@ -42,7 +42,7 @@ Bind keys to commands in X11
 > Print default configuration to stdout.
 
 **-f**, **--file** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-k**, **--key**
 > Identify a key (press key in window).

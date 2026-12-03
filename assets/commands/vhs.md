@@ -37,7 +37,7 @@ Record terminal sessions as GIFs
 > Check tape syntax.
 
 **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--theme** _NAME_
 > Terminal theme.

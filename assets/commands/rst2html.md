@@ -42,7 +42,7 @@ Convert reStructuredText to HTML
 > Strict mode.
 
 **--quiet**, **-q**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 # DESCRIPTION
 

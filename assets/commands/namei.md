@@ -59,7 +59,7 @@ Show **all information** (long, modes, owners)
 > يعرض المساعدة
 
 **-V, --version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

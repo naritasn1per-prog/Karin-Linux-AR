@@ -72,7 +72,7 @@ The tool provides over 50 predefined box styles with customization options.
 > Shortcut to create a basic box with the given character(s) as border.
 
 **-h**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 **-v**
 > يطبع معلومات الإصدار.

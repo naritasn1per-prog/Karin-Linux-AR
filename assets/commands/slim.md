@@ -73,7 +73,7 @@ Lightweight Ruby HTML template compiler
 > يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

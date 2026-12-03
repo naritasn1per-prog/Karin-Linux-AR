@@ -54,7 +54,7 @@ Show the **active toolchain** versions
 > Run as if started in _dir_ instead of the current working directory.
 
 **-V**, **--version**
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 **create**
 > Scaffold a new app, library, or monorepo from a template.

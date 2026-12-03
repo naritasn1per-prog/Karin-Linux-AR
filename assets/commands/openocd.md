@@ -43,7 +43,7 @@ provides debugging, in-system programming, and boundary-scan testing for embedde
 # PARAMETERS
 
 **-f** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-c** _CMD_
 > Run command.

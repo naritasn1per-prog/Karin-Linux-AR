@@ -96,7 +96,7 @@ micronaut CLI for scaffolding applications and generating code
 > Create in current directory.
 
 **-i**, **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 # FEATURES
 

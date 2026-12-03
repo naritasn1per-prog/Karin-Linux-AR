@@ -30,7 +30,7 @@ _INPUT-FILES_
 > BDF or PCF font files.
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-v**
 > يعرض مخرجات مفصّلة.

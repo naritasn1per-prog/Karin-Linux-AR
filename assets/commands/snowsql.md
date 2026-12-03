@@ -46,7 +46,7 @@ Snowflake cloud data warehouse CLI client
 > Snowflake account.
 
 **-u**, **--username** _USER_
-> Username.
+> اسم المستخدم.
 
 **-d**, **--dbname** _DB_
 > Database.
@@ -82,7 +82,7 @@ Snowflake cloud data warehouse CLI client
 > Force upgrade to latest SnowSQL version.
 
 **--config** _FILE_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 # DESCRIPTION
 

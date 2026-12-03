@@ -27,7 +27,7 @@ Classic X11 Tab Window Manager
 # PARAMETERS
 
 **-display** _DPY_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **-v**
 > وضع المخرجات المفصّلة.
@@ -36,7 +36,7 @@ Classic X11 Tab Window Manager
 > Single screen.
 
 **-f** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

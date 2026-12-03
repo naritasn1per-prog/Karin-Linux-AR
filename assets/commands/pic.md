@@ -49,7 +49,7 @@ troff preprocessor for drawing diagrams
 > Draw invisible lines and boxes as zero-size objects (GNU extension).
 
 **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **--version**
 > يطبع معلومات الإصدار.

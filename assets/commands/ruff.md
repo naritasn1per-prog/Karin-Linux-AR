@@ -64,7 +64,7 @@ Extremely fast Python linter and formatter
 > Additional rules.
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--show-fixes**
 > Show available fixes.

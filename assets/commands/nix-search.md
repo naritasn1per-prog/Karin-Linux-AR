@@ -37,7 +37,7 @@ _query_
 > Search query as a regex. Multiple queries are ANDed together.
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **-e**, **--exclude** _regex_
 > Exclude packages whose attribute path, name, or description match the regex.

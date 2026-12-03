@@ -56,7 +56,7 @@ Interactive Ruby console with Rails loaded
 > Hide the startup banner (Rails 8.2+).
 
 **-h**, **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

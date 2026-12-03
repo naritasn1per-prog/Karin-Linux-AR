@@ -42,7 +42,7 @@ Peer-to-peer continuous file synchronization
 > Configuration directory.
 
 **--config** _DIR_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--data** _DIR_
 > Data directory path.

@@ -46,7 +46,7 @@ Disable swap by **UUID**
 > Display help text and exit
 
 **-V, --version**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 # CAVEATS
 

@@ -23,7 +23,7 @@ GCC wrapper that compiles programs against musl libc instead of glibc
 # PARAMETERS
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-static**
 > Create statically linked binary.

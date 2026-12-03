@@ -49,7 +49,7 @@ Adaptable modal text editor
 > Clean up unresponsive socket files
 
 **-h**, **--help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 **-v**, **--version**
 > Show version details

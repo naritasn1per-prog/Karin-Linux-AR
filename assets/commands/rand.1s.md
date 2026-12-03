@@ -43,7 +43,7 @@ Generate cryptographically secure random bytes
 > Use specified file(s) as additional random seed source
 
 **-help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 _num_
 > Number of random bytes to generate (supports K/M/G/T suffixes)

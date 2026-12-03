@@ -32,7 +32,7 @@ Combine multiple images into a montage
 > Border around montage.
 
 **-back** _color_
-> Background color.
+> لون الخلفية.
 
 # DESCRIPTION
 

@@ -15,7 +15,7 @@ terminal-based graphical activity monitor written in Node
 # KEYBOARD COMMANDS
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **p**
 > Sort by PID.

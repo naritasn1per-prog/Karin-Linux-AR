@@ -37,7 +37,7 @@ _COMMAND_
 > Allow input from browser.
 
 **-p** _PORT_, **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-c** _CRED_, **--credential** _CRED_
 > Basic authentication credentials in the form user:pass.
@@ -61,7 +61,7 @@ _COMMAND_
 > Quit after the first client disconnects.
 
 **--config** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--help**
 > يعرض معلومات المساعدة.

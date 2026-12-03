@@ -37,7 +37,7 @@ Uptime record tracking daemon
 # UPTIMED PARAMETERS
 
 **-f** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-p** _file_
 > Use specified PID file.

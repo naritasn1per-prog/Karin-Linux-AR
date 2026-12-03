@@ -43,7 +43,7 @@ _COMMAND_
 > Set global default.
 
 **list**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **releases**
 > Show available versions.

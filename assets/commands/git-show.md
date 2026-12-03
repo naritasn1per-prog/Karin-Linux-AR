@@ -43,7 +43,7 @@ _OBJECT_
 > Show names and status.
 
 **--format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-p**, **--patch**
 > Show diff (default for commits).

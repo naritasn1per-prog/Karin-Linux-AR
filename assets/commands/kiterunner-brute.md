@@ -35,7 +35,7 @@ performs traditional wordlist-based bruteforce against API endpoints
 > Number of concurrent threads.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 # DESCRIPTION
 

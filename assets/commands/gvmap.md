@@ -34,7 +34,7 @@ _FILES_
 > Input DOT files.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-e**
 > Include edges in the final output.
@@ -73,7 +73,7 @@ _FILES_
 > Set polygon line color. Default is black.
 
 **-h**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

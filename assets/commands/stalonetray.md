@@ -81,7 +81,7 @@ Stand-alone X11 system tray
 > Logging verbosity: **err**, **info**, or **trace**.
 
 **-c**, **--config** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 # DESCRIPTION
 

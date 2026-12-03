@@ -49,7 +49,7 @@ _DATABASE_
 > MySQL server hostname.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** [_PASSWORD_]
 > Password (prompt if no value).

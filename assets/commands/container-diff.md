@@ -58,7 +58,7 @@ Developed by Google as part of their Container Tools suite, container-diff helps
 > Analyzer type: apt, rpm, pip, node, file, size, history.
 
 **-j**, **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **-o**, **--order**
 > Sort results by size in descending order.

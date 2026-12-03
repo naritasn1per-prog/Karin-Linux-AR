@@ -47,7 +47,7 @@ native graph database platform for connected data
 > Check server status.
 
 **console**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **version**
 > Print Neo4j version information and exit.

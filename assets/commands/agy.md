@@ -99,7 +99,7 @@ Google Antigravity CLI: AI coding agent in the terminal
 > يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -50,7 +50,7 @@ checks authorization permissions
 > List all permissions.
 
 **-n** _NAMESPACE_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--help**
 > يعرض معلومات المساعدة.

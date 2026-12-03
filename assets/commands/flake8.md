@@ -46,10 +46,10 @@ _FILES_
 > Exclude matching files/directories.
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--help**
 > يعرض معلومات المساعدة.

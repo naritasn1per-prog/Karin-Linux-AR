@@ -50,7 +50,7 @@ _directory_
 > Print the version (`omnipty X.Y.Z`) and exit.
 
 **-h**, **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

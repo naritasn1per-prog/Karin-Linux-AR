@@ -61,7 +61,7 @@ The CLI lives in the `cli/` tree of the engrams repository. `bun run build` comp
 > Pretty-print JSON on stdout instead of the human table or one-line view.
 
 **-V**, **--version**
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 **auth**
 > Log in, log out, or show identity for the active host. Subcommands: **login**, **logout**, **status**. **login** refuses to run while **ENGRAMS_API_KEY** is set, because that variable would shadow a stored key.

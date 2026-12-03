@@ -78,7 +78,7 @@ CLI for the Avo analytics tracking plan platform
 > For **merge**: proceed when the incoming branch is open. For **pull**: proceed ignoring unsupported features.
 
 **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 **--help**
 > يعرض المساعدة.

@@ -81,7 +81,7 @@ The tool provides scheduling, service discovery, and rolling updates. It integra
 > Region to query.
 
 **-namespace** _ns_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **-token** _token_
 > ACL token to use.

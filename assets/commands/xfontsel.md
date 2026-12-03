@@ -52,7 +52,7 @@ Interactive X11 font selector
 > Exclude scaled fonts from selection.
 
 **-display** _name_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 # DESCRIPTION
 

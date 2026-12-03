@@ -53,7 +53,7 @@ Cross-platform IDE for .NET, Mono, C#, and F#
 > Disable redirection of stdout/stderr to a log file.
 
 **-h**, **-?**, **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

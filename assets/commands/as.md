@@ -54,7 +54,7 @@ While primarily intended to assemble output from compilers like **gcc**, it can 
 > Do not suppress warnings (default).
 
 **--fatal-warnings**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-a**[_letters_]
 > Turn on listings; suboptions include _h_ (high-level), _l_ (assembly), _s_ (symbols), _n_ (omit forms processing).

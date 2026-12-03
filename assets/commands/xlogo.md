@@ -47,13 +47,13 @@ Display X Window System logo
 > Foreground color (logo color).
 
 **-bg** _color_
-> Background color.
+> لون الخلفية.
 
 **-geometry** _geom_
 > Window size and position.
 
 **-display** _name_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 # DESCRIPTION
 

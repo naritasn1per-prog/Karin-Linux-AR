@@ -35,7 +35,7 @@ imports data into MongoDB
 # PARAMETERS
 
 **--db** _NAME_
-> Database name.
+> اسم قاعدة البيانات.
 
 **--collection** _NAME_
 > Collection name.

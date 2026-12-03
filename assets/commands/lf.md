@@ -37,7 +37,7 @@ _PATH_
 > Execute command on start.
 
 **-config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-print-selection**
 > Print selection on exit.

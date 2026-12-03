@@ -39,7 +39,7 @@ Display **help**
 # PARAMETERS
 
 **-f, --fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-c, --config _file_**
 > Use specific configuration file

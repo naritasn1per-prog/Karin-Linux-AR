@@ -62,7 +62,7 @@ a safe and ergonomic alternative to rm
 > Set directory where deleted files go to rest.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
 > يطبع معلومات الإصدار.

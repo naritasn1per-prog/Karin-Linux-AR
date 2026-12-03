@@ -31,10 +31,10 @@ manages user package profiles in Nix
 # PARAMETERS
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **install** _package_
-> Install package.
+> يثبّت الحزمة.
 
 **remove** _package_
 > Remove package.

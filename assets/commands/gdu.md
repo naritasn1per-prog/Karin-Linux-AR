@@ -67,7 +67,7 @@ Fast disk usage analyzer with interactive TUI
 > Read from exported JSON file instead of scanning.
 
 **-c**, **--no-color**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **-d**, **--show-disks**
 > Show all mounted disks.

@@ -85,7 +85,7 @@ compresses files using multiple processors
 > Compress to single-entry zip.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**, **--verbose**
 > وضع المخرجات المفصّلة.

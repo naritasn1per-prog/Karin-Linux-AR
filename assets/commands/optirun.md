@@ -34,7 +34,7 @@ bumblebee project's tool for running applications on NVIDIA Optimus laptops
 > Rendering bridge (virtualgl, primus).
 
 **-c** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--no-xorg**
 > Don't start secondary X.
@@ -46,7 +46,7 @@ bumblebee project's tool for running applications on NVIDIA Optimus laptops
 > يعرض مخرجات مفصّلة.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 # DESCRIPTION
 

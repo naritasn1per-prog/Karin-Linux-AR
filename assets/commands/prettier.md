@@ -47,7 +47,7 @@ _FILES_
 > Force parser.
 
 **--config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **--single-quote**
 > Use single quotes.

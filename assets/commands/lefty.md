@@ -65,7 +65,7 @@ Show the **version**
 > يطبع الإصدار ثم ينهي التنفيذ.
 
 **-?**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

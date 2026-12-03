@@ -67,7 +67,7 @@ _RESOURCE_
 > Identify the resource(s) via a manifest file or directory.
 
 **-n**, **--namespace** _NS_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **-o**, **--output** _FORMAT_
 > Output format (json, yaml, name, go-template, jsonpath, ...).

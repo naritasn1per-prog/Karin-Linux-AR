@@ -105,7 +105,7 @@ command-line tool for inspecting and converting Apache Parquet files
 > Columns to read.
 
 **-o**, **--output** _file_
-> Output file.
+> ملف المخرجات.
 
 **-s**, **--schema** _file_
 > Avro schema file to use.

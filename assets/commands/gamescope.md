@@ -91,7 +91,7 @@ Launch **Steam Big Picture** inside gamescope
 > Preferred display output
 
 **-f**, **--fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-b**, **--borderless**
 > Start in borderless windowed mode

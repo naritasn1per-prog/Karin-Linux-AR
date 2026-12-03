@@ -30,7 +30,7 @@ Display pueue task queue state
 > Show specific group.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--full**
 > Display full task information with expanded output.

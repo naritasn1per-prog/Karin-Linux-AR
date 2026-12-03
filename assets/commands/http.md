@@ -64,7 +64,7 @@ _DATA_
 > يعرض مخرجات مفصّلة.
 
 **-o**, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-a**, **--auth** _USER:PASS_
 > Basic or digest authentication credentials.

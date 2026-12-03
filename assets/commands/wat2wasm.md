@@ -31,10 +31,10 @@ Assemble WebAssembly text to binary
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **--validate**
 > Validate only.

@@ -45,7 +45,7 @@ open-source voxel game engine and sandbox game similar to Minecraft
 > World directory.
 
 **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--terminal**
 > Run in terminal mode.

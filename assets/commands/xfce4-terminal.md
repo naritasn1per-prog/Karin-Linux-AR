@@ -53,7 +53,7 @@ Open **multiple** tabs
 > Window geometry
 
 **--fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 # DESCRIPTION
 

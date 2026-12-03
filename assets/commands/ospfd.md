@@ -27,10 +27,10 @@ OSPF routing daemon from FRRouting
 # PARAMETERS
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-f** _file_
-> Config file.
+> ملف الإعدادات.
 
 **-A** _address_
 > VTY bind address.

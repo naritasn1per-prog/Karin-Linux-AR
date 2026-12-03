@@ -47,10 +47,10 @@ validates Prometheus alerting and recording rules
 > List available checks.
 
 **-c**, **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--output** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--no-color**
 > Disable colors.

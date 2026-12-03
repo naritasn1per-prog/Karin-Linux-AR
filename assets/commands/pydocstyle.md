@@ -85,7 +85,7 @@ Check Python docstring conventions
 > Use the specified configuration file instead of auto-discovery.
 
 **-d**, **--debug**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **-v**, **--verbose**
 > Print status information during run.

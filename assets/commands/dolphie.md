@@ -108,7 +108,7 @@ MySQL/MariaDB/ProxySQL real-time monitoring TUI
 > Filter the processlist to active transactions only.
 
 **-V**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.

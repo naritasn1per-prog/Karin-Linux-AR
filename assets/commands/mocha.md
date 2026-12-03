@@ -44,7 +44,7 @@ _FILES_
 > Filter tests.
 
 **--reporter** _NAME_
-> Output format.
+> تنسيق المخرجات.
 
 **--recursive**
 > Include subdirectories.

@@ -25,7 +25,7 @@ Upload patches to IMAP drafts folder
 > يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **--help**
 > يعرض معلومات المساعدة.

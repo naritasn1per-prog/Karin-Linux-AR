@@ -98,7 +98,7 @@ framebuffer and terminal image viewer
 > Toggle output console visualization.
 
 **q**, **ESC**
-> Quit.
+> إنهاء التنفيذ.
 
 # CONFIGURATION
 

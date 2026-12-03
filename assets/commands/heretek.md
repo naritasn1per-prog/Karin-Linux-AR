@@ -49,7 +49,7 @@ GDB TUI dashboard for remote and embedded debugging
 > Print help
 
 **-V**, **--version**
-> Print version
+> يطبع الإصدار
 
 # DESCRIPTION
 

@@ -60,13 +60,13 @@ The tool can also convert other formats (BMP, GIF, TIFF) to optimized PNG.
 > Output to different file.
 
 **-dir** _directory_
-> Output directory.
+> مجلد المخرجات.
 
 **-backup**
 > Keep backup of original.
 
 **-quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-verbose**
 > يعرض مخرجات مفصّلة.

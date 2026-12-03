@@ -29,7 +29,7 @@ Sudoless performance monitoring for Apple Silicon processors
 > Output metrics in JSON format for piping to other tools.
 
 **debug**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 # DESCRIPTION
 

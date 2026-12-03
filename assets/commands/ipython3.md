@@ -44,7 +44,7 @@ enhanced interactive Python shell
 > Run in interactive mode after script.
 
 **-c** _command_
-> Execute command.
+> ينفّذ الأمر.
 
 **--pdb**
 > Enable automatic debugger on exceptions.

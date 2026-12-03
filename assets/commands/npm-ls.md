@@ -48,7 +48,7 @@ _PACKAGE_
 > Global packages.
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--depth** _N_
 > Tree depth.

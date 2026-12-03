@@ -50,7 +50,7 @@ parallel bzip2 compressor and decompressor
 > Test integrity.
 
 **-n** _threads_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **-1** to **-9**
 > Compression level.

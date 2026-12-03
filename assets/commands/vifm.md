@@ -113,7 +113,7 @@ Vim-like dual-pane file manager
 > Search.
 
 **:q**
-> Quit.
+> إنهاء التنفيذ.
 
 **Tab**
 > Switch pane.

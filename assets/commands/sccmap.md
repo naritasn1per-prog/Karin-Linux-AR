@@ -31,7 +31,7 @@ Find strongly connected components in Graphviz graphs
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-v**
 > Verbose statistics.

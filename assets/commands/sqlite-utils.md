@@ -102,7 +102,7 @@ SQLite database manipulation CLI and library
 > Primary key column.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--table**
 > Output as table.

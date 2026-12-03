@@ -61,7 +61,7 @@ All other **ssh** options are supported.
 > Poll time in seconds (when monitoring disabled)
 
 **AUTOSSH_DEBUG**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 # CAVEATS
 

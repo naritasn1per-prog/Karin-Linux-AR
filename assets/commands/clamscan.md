@@ -104,7 +104,7 @@ clamscan supports recursive directory scanning, pattern-based file inclusion and
 > يعرض مخرجات مفصّلة
 
 **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DATABASE UPDATE
 

@@ -67,7 +67,7 @@ Generate beautiful source code images
 > Font name.
 
 **--line-number**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **--line-offset** _NUM_
 > Start line number.
@@ -76,7 +76,7 @@ Generate beautiful source code images
 > Highlight specific lines.
 
 **--background** _COLOR_
-> Background color.
+> لون الخلفية.
 
 **--shadow-blur-radius** _PX_
 > Shadow blur radius.

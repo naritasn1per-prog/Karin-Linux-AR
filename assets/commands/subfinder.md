@@ -47,10 +47,10 @@ The tool is designed for authorized security assessments and bug bounty hunting.
 > List of domains.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-oJ**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **-all**
 > Use all sources.

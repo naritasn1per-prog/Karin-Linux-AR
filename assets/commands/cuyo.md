@@ -35,7 +35,7 @@ Tetris-like puzzle game with many surprises
 # PARAMETERS
 
 **-d**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-f**
 > Run in fullscreen mode.

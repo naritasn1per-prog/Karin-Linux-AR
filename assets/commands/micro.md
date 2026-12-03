@@ -59,7 +59,7 @@ _FILES_
 > Open all files matching the glob pattern.
 
 **-version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -30,7 +30,7 @@ WPA/WPA2 wireless network authentication
 > Interface name.
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **-B**
 > Background mode.
@@ -39,7 +39,7 @@ WPA/WPA2 wireless network authentication
 > Driver backend.
 
 **-d**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-P** _FILE_
 > PID file.

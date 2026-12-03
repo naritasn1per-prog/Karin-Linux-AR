@@ -34,7 +34,7 @@ Run with **verbose** output
 > Append to log file instead of replacing
 
 **-v**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-**
 > Read from stdin instead of running command

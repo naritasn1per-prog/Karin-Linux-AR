@@ -38,10 +38,10 @@ _DBNAME_
 > Database name to drop.
 
 **-h**, **--host** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-p**, **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-U**, **--username** _USER_
 > Connect as user.

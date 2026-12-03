@@ -43,10 +43,10 @@ Benchmark Redis server performance
 # PARAMETERS
 
 **-h** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-p** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-c** _N_
 > Concurrent clients.

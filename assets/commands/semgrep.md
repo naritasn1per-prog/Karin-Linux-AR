@@ -56,7 +56,7 @@ Output formats include text, JSON, SARIF, GitLab SAST, JUnit XML, Emacs, and Vim
 > Target language for inline pattern matching.
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--sarif**
 > Output results in SARIF format (for GitHub Advanced Security, etc.).

@@ -30,7 +30,7 @@ _FILE_
 > Groff intermediate output.
 
 **-c** _N_
-> Number of copies.
+> عدد النسخ.
 
 **-F** _DIR_
 > Font directory.
@@ -39,7 +39,7 @@ _FILE_
 > Landscape orientation.
 
 **-p** _SIZE_
-> Paper size (letter, a4, legal).
+> حجم الورق (letter, a4, legal).
 
 **-P** _PROLOGUE_
 > Use prologue file.

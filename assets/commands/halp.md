@@ -50,7 +50,7 @@ CLI tool to get help with CLI tools
 > Print help
 
 **-V**, **--version**
-> Print version
+> يطبع الإصدار
 
 # DESCRIPTION
 

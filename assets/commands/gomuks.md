@@ -29,10 +29,10 @@ Terminal Matrix client
 > Homeserver URL
 
 **-c, --config** _FILE_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **-d, --debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 **--version**
 > يعرض الإصدار ثم ينهي التنفيذ
@@ -67,7 +67,7 @@ The client is designed for users who prefer terminal-based workflows and need Ma
 > Command mode
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 **?**
 > يعرض المساعدة

@@ -35,13 +35,13 @@ server-side music player
 # PARAMETERS
 
 _CONFIG_FILE_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--kill**
 > Kill running MPD instance.
 
 **--no-daemon**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **--verbose**
 > يفعّل المخرجات المفصّلة.

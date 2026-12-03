@@ -30,7 +30,7 @@ View the change history of a Zapier integration
 > Output format: **plain**, **json**, **raw**, **row**, or **table** (default: table). Use **json** or **raw** to pipe into other tools.
 
 **-d**, **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 # DESCRIPTION
 

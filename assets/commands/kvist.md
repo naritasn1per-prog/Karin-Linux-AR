@@ -189,7 +189,7 @@ Passing a `.kvist` file with no subcommand is the legacy compile path (`-o`, `--
 > Write the same timings as JSON. Not supported with reload mode.
 
 **-h**, **--help**, **help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -45,13 +45,13 @@ enhanced PostgreSQL client with auto-completion and syntax highlighting
 > Database port.
 
 **-u** _USER_, **--user** _USER_
-> Username.
+> اسم المستخدم.
 
 **-W**, **--password**
 > Prompt for password.
 
 **-d** _DB_, **--dbname** _DB_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-c** _CMD_
 > Execute command and exit.
@@ -69,7 +69,7 @@ enhanced PostgreSQL client with auto-completion and syntax highlighting
 > Log to file.
 
 **--pgclirc** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **--version**
 > يعرض الإصدار.

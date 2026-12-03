@@ -67,7 +67,7 @@ parallel implementation of bzip2 compression
 > Test integrity.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**
 > وضع المخرجات المفصّلة.

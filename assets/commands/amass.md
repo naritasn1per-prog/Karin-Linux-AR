@@ -72,7 +72,7 @@ Since version 5.0 the engine and collection are separated: **enum** drives the c
 > With **subs**, print only the discovered names.
 
 **-o** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 **-dir** _path_
 > Directory containing the output and graph database.

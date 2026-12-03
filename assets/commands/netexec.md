@@ -85,7 +85,7 @@ network security tool for Windows/Active Directory environments
 > Domain name.
 
 **-x** _CMD_
-> Execute command.
+> ينفّذ الأمر.
 
 **-X** _PS_CMD_
 > Execute PowerShell.

@@ -51,7 +51,7 @@ runs linting on Angular project source code
 > Succeed even with lint errors.
 
 **--silent**
-> Suppress output.
+> يحجب المخرجات.
 
 **--quiet**
 > Report errors only, ignoring warnings.

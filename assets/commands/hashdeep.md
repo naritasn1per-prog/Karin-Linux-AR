@@ -92,7 +92,7 @@ computes multiple cryptographic hashes simultaneously for files and directories
 > Output in DFXML format
 
 **-h**
-> Show help message
+> يعرض رسالة المساعدة
 
 **-V**
 > يعرض الإصدار

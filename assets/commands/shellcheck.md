@@ -63,7 +63,7 @@ Static analysis tool for shell scripts
 > Minimum severity (error, warning, info, style)
 
 **-V**, **--version**
-> Display version
+> يعرض الإصدار
 
 **-C**, **--color** _when_
 > Colorize output (auto, always, never).

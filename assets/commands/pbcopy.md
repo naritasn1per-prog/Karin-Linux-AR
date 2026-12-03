@@ -55,7 +55,7 @@ These tools integrate the command line with the graphical clipboard, enabling sc
 > With **pbpaste** only, the data type to look for first: txt, rtf, or ps.
 
 **-help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # USAGE EXAMPLES
 

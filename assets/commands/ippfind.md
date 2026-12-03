@@ -59,7 +59,7 @@ discovers IPP printers and services on the local network using DNS-SD
 > Suppress output except for matched URIs
 
 **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

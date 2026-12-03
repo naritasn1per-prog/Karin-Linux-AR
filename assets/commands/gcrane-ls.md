@@ -29,7 +29,7 @@ lists container registry tags
 > Output manifest information as JSON.
 
 **-h**, **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

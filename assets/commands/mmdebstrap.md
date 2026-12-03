@@ -74,7 +74,7 @@ Create **minimal chroot** with essential packages only
 > Test without downloading or installing
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 **-v, --verbose**
 > Show detailed output

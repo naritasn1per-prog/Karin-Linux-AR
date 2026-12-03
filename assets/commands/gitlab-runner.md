@@ -86,7 +86,7 @@ CI/CD job execution agent for GitLab
 > Remove system service.
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--log-level** _level_
 > Log level: debug, info, warn, error, fatal, panic.

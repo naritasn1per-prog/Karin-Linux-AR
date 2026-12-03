@@ -57,7 +57,7 @@ Display WebAssembly binary file information
 > Show relocations with disassembly.
 
 **--debug**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **--section-offsets**
 > Show section offsets in disassembly.

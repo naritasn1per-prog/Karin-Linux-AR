@@ -43,7 +43,7 @@ Cross-platform multimedia player and streamer
 # PARAMETERS
 
 **--fullscreen**, **-f**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **--loop**, **-L**
 > Loop playlist

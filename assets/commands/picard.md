@@ -31,7 +31,7 @@ musicBrainz's music tagger application
 # PARAMETERS
 
 **-d**, **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-c** _FILE_, **--config-file** _FILE_
 > Use specific config file.

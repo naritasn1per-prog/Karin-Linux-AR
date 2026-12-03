@@ -36,7 +36,7 @@ initializes the MariaDB data directory and system tables
 > MariaDB base directory.
 
 **--defaults-file** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--auth-root-authentication-method** _method_
 > Root authentication method.

@@ -45,7 +45,7 @@ Terminal dashboard for Docker container monitoring
 > Show only network metrics
 
 **-c, --config** _FILE_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **-v, --version**
 > يعرض الإصدار ثم ينهي التنفيذ
@@ -68,7 +68,7 @@ The tool displays container metrics in a sortable table format with color-coded 
 > Change sort column
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 **p**
 > Pause/unpause selected container

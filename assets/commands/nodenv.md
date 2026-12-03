@@ -49,7 +49,7 @@ Manage your app's Node.js environment
 > Uninstall Node version.
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
 > Show current version.

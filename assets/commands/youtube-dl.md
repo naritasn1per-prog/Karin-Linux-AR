@@ -100,7 +100,7 @@ Download videos from YouTube and other sites
 > Login with account password.
 
 **-v**, **--verbose**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
 > يعرض رسالة المساعدة.

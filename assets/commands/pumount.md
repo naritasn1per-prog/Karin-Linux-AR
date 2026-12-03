@@ -36,7 +36,7 @@ Unmount removable devices without root
 > Enable verbose debug messages.
 
 **--version**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

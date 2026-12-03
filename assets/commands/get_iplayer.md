@@ -48,7 +48,7 @@ BBC iPlayer TV and radio downloader
 > Media type (tv, radio, podcast).
 
 **--output** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--tvmode** _mode_
 > TV quality preference (fhd, hd, sd, web, mobile), comma-delimited in descending preference.

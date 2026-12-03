@@ -52,7 +52,7 @@ subscribes to MQTT topics and prints received messages
 > Broker port (default 1883).
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-P** _PASSWORD_
 > Password.

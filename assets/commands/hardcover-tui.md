@@ -71,7 +71,7 @@ Terminal interface for Hardcover book tracking
 > Log out
 
 **q**, **Ctrl+C**
-> Quit
+> إنهاء التنفيذ
 
 # DESCRIPTION
 

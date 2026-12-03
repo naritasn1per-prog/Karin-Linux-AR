@@ -43,7 +43,7 @@ high-level, high-performance programming language for technical computing
 # PARAMETERS
 
 **-e** _expr_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-E** _expr_
 > Evaluate and display result.

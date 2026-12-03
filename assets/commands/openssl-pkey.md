@@ -35,16 +35,16 @@ general-purpose key processing tool
 # PARAMETERS
 
 **-in** _file_
-> Input file.
+> ملف الإدخال.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-inform** _format_
 > Input format (PEM, DER).
 
 **-outform** _format_
-> Output format.
+> تنسيق المخرجات.
 
 **-pubout**
 > Output public key.

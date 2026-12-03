@@ -59,7 +59,7 @@ high-speed network authentication cracking tool
 > XML output.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

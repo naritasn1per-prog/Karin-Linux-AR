@@ -65,7 +65,7 @@ The tool is essential for developers who need to test code against multiple Pyth
 > Remove a Python version.
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
 > Show current active version.

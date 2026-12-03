@@ -38,7 +38,7 @@ _FILES_
 > Score files to open.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-j** _FILE_
 > Batch job file (JSON).

@@ -36,7 +36,7 @@ _directory_
 > Scaffold the agent and no browser app. This is the default when **--spa** is omitted.
 
 **-h**, **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

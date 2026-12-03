@@ -31,7 +31,7 @@ provides a shebang-capable scripting interface for R
 # PARAMETERS
 
 **-e** _expr_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-p**
 > Print result.
@@ -40,7 +40,7 @@ provides a shebang-capable scripting interface for R
 > Load package.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-n**
 > No implicit printing.

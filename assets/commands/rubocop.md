@@ -55,7 +55,7 @@ Ruby static code analyzer and formatter
 > Exclude specific cops.
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--auto-gen-config**
 > Generate todo config.
@@ -64,7 +64,7 @@ Ruby static code analyzer and formatter
 > Create .rubocop.yml.
 
 **-f** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--display-cop-names**
 > Show cop names.

@@ -74,10 +74,10 @@ Official CLI for the JFrog Platform
 > Access token for authentication.
 
 **--user** _USER_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **--password** _PASSWORD_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **--server-id** _ID_
 > Use a specific configured server.

@@ -33,7 +33,7 @@ Encrypt or decrypt ZIP archives
 > Output to new file.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-b** _PATH_
 > Temp file path.

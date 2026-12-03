@@ -37,7 +37,7 @@ _ARGS_
 > Arguments to pass to script.
 
 **--silent**
-> Suppress output.
+> يحجب المخرجات.
 
 **--if-present**
 > Don't fail if missing.

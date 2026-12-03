@@ -34,7 +34,7 @@ _INPUT_
 > LLVM bitcode file.
 
 **-o** _OUTPUT_
-> Output file.
+> ملف المخرجات.
 
 **-O**_LEVEL_
 > Optimization level (0-3).

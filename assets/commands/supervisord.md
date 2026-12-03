@@ -31,10 +31,10 @@ Process control and auto-restart daemon
 # PARAMETERS
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-n**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-e** _LEVEL_
 > Log level.

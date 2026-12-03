@@ -46,7 +46,7 @@ Stream database changes via change data capture
 > View logs.
 
 **--config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

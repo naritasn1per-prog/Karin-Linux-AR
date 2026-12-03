@@ -50,7 +50,7 @@ Validating recursive caching DNS resolver
 > يعرض معلومات الإصدار.
 
 **-h**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

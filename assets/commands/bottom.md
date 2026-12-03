@@ -72,7 +72,7 @@ Cross-platform graphical system and process monitor
 > Show battery widget.
 
 **-h**, **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
 > يعرض الإصدار.

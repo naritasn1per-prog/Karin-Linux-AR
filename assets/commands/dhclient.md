@@ -47,7 +47,7 @@ _INTERFACE_
 > يعرض مخرجات مفصّلة.
 
 **-cf** _FILE_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-lf** _FILE_
 > Use specified lease file.

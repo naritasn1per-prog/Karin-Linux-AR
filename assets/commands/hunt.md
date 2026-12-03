@@ -27,13 +27,13 @@ multiplayer terminal game where players hunt each other in a maze
 # PARAMETERS
 
 **-h** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-n** _NAME_
 > Player name.
 
 **-p** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-t** _TEAM_
 > Team number.

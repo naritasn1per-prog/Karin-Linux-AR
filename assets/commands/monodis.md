@@ -42,7 +42,7 @@ disassembles
 > Disassemble specific method.
 
 **--output** _file_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **--mscorlib**
 > Reference mscorlib for disassembly.

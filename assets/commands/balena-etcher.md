@@ -52,7 +52,7 @@ Etcher automatically detects removable drives and prevents accidental selection 
 > يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 # CAVEATS
 

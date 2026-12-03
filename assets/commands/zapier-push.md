@@ -32,7 +32,7 @@ Deploy integration to Zapier
 > Skip installing a fresh copy of dependencies.
 
 **-d**, **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 # DESCRIPTION
 

@@ -49,7 +49,7 @@ manages multiple PHP versions per-project
 > List available versions.
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
 > Show current version.

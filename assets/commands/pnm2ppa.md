@@ -33,7 +33,7 @@ Convert PNM images to HP PPA printer format
 > Output PPA file (use - for stdout).
 
 **--paper** _SIZE_
-> Paper size (letter, a4, legal).
+> حجم الورق (letter, a4, legal).
 
 **--dpi** _DPI_
 > Resolution (300 or 600).

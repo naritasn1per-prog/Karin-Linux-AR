@@ -42,7 +42,7 @@ _FILE_
 > D source file(s) to compile.
 
 **-of**=_FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-O**
 > Enable optimizations.

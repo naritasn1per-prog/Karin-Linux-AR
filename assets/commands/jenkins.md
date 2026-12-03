@@ -43,7 +43,7 @@ continuous integration and delivery server
 > URL prefix.
 
 **--daemon**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -67,7 +67,7 @@ Mark a medium as **ignored** without updating it
 > Force update of GPG keys.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**, **--verbose**
 > وضع المخرجات المفصّلة.

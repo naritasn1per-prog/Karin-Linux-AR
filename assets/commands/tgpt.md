@@ -35,7 +35,7 @@ Terminal AI chatbot client
 # PARAMETERS
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-c**
 > Code generation.

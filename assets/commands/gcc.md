@@ -58,7 +58,7 @@ GCC is the standard compiler on most Unix-like systems and supports extensive op
 > Compile to object file, don't link.
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-g**
 > Include debugging information.
@@ -70,7 +70,7 @@ GCC is the standard compiler on most Unix-like systems and supports extensive op
 > Enable additional warnings.
 
 **-Werror**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-O** _level_
 > Optimization level (0, 1, 2, 3, s, fast).

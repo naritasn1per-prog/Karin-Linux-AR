@@ -86,7 +86,7 @@ Interactively repair, answering **yes to all** questions
 > Print timing statistics
 
 **-v**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-y**
 > Answer "yes" to all questions

@@ -67,7 +67,7 @@ The tool can adjust brightness using absolute values or percentages, with suppor
 > Restore saved state
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 # CAVEATS
 

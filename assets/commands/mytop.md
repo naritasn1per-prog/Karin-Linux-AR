@@ -81,7 +81,7 @@ displays MySQL server activity in real-time, similar to top for processes
 # KEY COMMANDS
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **k**
 > Kill a query/thread.

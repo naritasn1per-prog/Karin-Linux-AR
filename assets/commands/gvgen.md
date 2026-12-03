@@ -104,7 +104,7 @@ generates various types of graphs in DOT format
 > يعرض مخرجات مفصّلة.
 
 **-?**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 # DESCRIPTION
 

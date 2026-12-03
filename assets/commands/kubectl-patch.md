@@ -36,7 +36,7 @@ updates fields of a resource using strategic merge patch, JSON merge
 > Patch type (strategic, merge, json).
 
 **-n**, **--namespace** _name_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 # DESCRIPTION
 

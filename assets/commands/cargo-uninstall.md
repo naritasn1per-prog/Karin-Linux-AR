@@ -48,7 +48,7 @@ The installation root is determined by the `--root` flag, the `CARGO_INSTALL_ROO
 > Verbose output (use twice for very verbose)
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--color** _when_
 > Control colored output: auto, always, or never

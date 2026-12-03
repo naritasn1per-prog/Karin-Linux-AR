@@ -26,7 +26,7 @@ graphviz layout program for squarified treemaps
 > Output format (png, svg, pdf, etc.).
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-G** _attr=val_
 > Set graph attribute.

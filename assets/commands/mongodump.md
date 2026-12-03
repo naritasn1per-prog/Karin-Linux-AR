@@ -46,10 +46,10 @@ creates binary exports of MongoDB databases
 > MongoDB connection URI.
 
 **--host** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **--db**, **-d** _DATABASE_
 > Database to dump.
@@ -58,7 +58,7 @@ creates binary exports of MongoDB databases
 > Collection to dump.
 
 **--out**, **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--archive**[=_FILE_]
 > Output as archive file.

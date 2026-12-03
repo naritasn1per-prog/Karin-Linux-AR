@@ -59,7 +59,7 @@ Automatically create fixup commits for staged changes
 > Create squash commits instead of fixup commits.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
 > يطبع معلومات الإصدار.

@@ -51,7 +51,7 @@ The tool modifies shell environment to switch between Ruby versions and provides
 > Switch to version.
 
 **list**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **list known**
 > List available versions.

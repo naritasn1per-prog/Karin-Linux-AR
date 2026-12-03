@@ -73,7 +73,7 @@ unzip is part of the InfoZip project and is the standard ZIP extraction tool on 
 > Never overwrite existing files.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-qq**
 > Very quiet mode.

@@ -50,10 +50,10 @@ synchronizes IMAP mailboxes with local Maildir folders
 > يعرض مخرجات مفصّلة.
 
 **-D**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-c** _file_
-> Config file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

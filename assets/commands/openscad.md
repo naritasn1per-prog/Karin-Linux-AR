@@ -42,7 +42,7 @@ _FILE_
 > OpenSCAD source file.
 
 **-o** _OUTPUT_
-> Output file.
+> ملف المخرجات.
 
 **-D** _ASSIGNMENT_
 > Set variable value.

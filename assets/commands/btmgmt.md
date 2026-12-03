@@ -58,7 +58,7 @@ The tool is part of the BlueZ Bluetooth stack and uses the management interface 
 > Timeout for non-interactive mode
 
 **-v, --version**
-> Display version
+> يعرض الإصدار
 
 **--init-script** _file_
 > Run commands from init script

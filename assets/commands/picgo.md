@@ -60,10 +60,10 @@ Upload images to various image hosting services
 > Show current configuration.
 
 **-v**, **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 **-d**, **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-s**, **--silent**
 > Enable silent mode.

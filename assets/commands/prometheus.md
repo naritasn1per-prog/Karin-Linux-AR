@@ -27,7 +27,7 @@ Metrics collection and monitoring toolkit
 # PARAMETERS
 
 **--config.file** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--storage.tsdb.path** _path_
 > Data storage directory.
@@ -36,7 +36,7 @@ Metrics collection and monitoring toolkit
 > Data retention period.
 
 **--web.listen-address** _addr_
-> Listen address.
+> عنوان الاستماع.
 
 **--web.enable-admin-api**
 > Enable admin endpoints.

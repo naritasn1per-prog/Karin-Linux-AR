@@ -113,7 +113,7 @@ Garbage-collect and analyze a PostgreSQL database
 > Database server host.
 
 **-p** _PORT_, **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-U** _USER_, **--username** _USER_
 > Username to connect as.

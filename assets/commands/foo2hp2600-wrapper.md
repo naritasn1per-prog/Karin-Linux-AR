@@ -57,7 +57,7 @@ _PS-FILE_
 > Paper code: 1=letter, 5=legal, 7=executive, 9=A4, 11=A5, 13=B5, 20=env#10, 27=envDL, 28=envC5, 34=envB5, 37=envMonarch (default: 1).
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-r** _XRES_x_YRES_
 > Resolution: 600x600 (default), 1200x600 or 2400x600.

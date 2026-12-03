@@ -68,7 +68,7 @@ Show for **specific cluster**
 > يعرض مخرجات مفصّلة
 
 **-V, --version**
-> Print version
+> يطبع الإصدار
 
 # REPORT TYPES
 

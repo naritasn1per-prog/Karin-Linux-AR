@@ -38,7 +38,7 @@ OCaml Package Manager
 > Initialize opam.
 
 **install** _PACKAGE_
-> Install package.
+> يثبّت الحزمة.
 
 **search** _QUERY_
 > Search packages.

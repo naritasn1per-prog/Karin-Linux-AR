@@ -35,7 +35,7 @@ icarus Verilog compiler
 # PARAMETERS
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-s** _MODULE_
 > Specify top-level module.

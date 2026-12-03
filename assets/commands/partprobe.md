@@ -37,7 +37,7 @@ Show **summary** of changes
 > Show a summary of devices and their partitions
 
 **-h, --help**
-> Show help message
+> يعرض رسالة المساعدة
 
 **-v, --version**
 > يعرض الإصدار

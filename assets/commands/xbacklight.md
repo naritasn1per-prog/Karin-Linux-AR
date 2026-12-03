@@ -49,7 +49,7 @@ Set with **fade** effect
 > Number of steps for fade.
 
 **-display** _DISPLAY_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **-help**
 > يعرض معلومات المساعدة.

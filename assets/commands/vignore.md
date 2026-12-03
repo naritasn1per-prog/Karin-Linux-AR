@@ -39,7 +39,7 @@ Visualize files matched by ignore rules
 > Dry run.
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -41,7 +41,7 @@ Switch to **thumbnail mode** or open selected image
 > Start in thumbnail mode
 
 **-f, --fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-s _mode_**
 > Scale mode: fit, fill, width, height

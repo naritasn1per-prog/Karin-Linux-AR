@@ -26,7 +26,7 @@ Load container images from tar archives
 > Read from archive file.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

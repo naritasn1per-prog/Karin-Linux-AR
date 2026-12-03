@@ -34,7 +34,7 @@ _COMMAND_
 > Operation: verify, reload, status.
 
 **-c** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **verify**
 > Verify configuration file.

@@ -45,7 +45,7 @@ _REF.POT_
 > Reference template file.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-U**, **--update**
 > Update def.po in place.

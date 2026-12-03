@@ -37,7 +37,7 @@ Terminal UI for home management and maintenance tracking
 > Print the resolved database path to stdout and exit. Useful for scripting and backup.
 
 **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

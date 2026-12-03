@@ -32,12 +32,12 @@ The visualizer supports multiple audio backends including ALSA, PulseAudio, Pipe
 > Path to configuration file
 
 **-v**
-> Print version
+> يطبع الإصدار
 
 # CONTROLS
 
 **q** / **Ctrl+C**
-> Quit
+> إنهاء التنفيذ
 
 **r**
 > Reload configuration

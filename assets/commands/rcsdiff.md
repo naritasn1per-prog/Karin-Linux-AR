@@ -47,7 +47,7 @@ Compare RCS file revisions
 > Side by side.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-n**
 > RCS format output.

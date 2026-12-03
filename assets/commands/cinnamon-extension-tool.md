@@ -28,7 +28,7 @@ The tool's man page describes it as running a graphical extension manager, but t
 > Create a new Cinnamon extension from the built-in sample.
 
 **-h**, **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # CAVEATS
 

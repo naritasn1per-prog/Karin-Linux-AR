@@ -43,7 +43,7 @@ Python 3 documentation browser
 > Write HTML file.
 
 **-n** _host_
-> Server hostname.
+> اسم مضيف الخادم.
 
 # DESCRIPTION
 

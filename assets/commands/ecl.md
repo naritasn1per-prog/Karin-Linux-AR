@@ -38,7 +38,7 @@ Embeddable Common Lisp interpreter
 > Load Lisp file.
 
 **-eval** _expr_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-compile** _file_
 > Translate file to C and compile to a shared library (.fas).

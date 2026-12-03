@@ -46,7 +46,7 @@ oh My Fish, a Fish shell framework
 > Install package/theme.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **update**
 > Update framework.

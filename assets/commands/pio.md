@@ -64,7 +64,7 @@ development platform for embedded systems
 > Search boards.
 
 **pkg install**
-> Install package.
+> يثبّت الحزمة.
 
 **pkg update**
 > Update packages.

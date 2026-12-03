@@ -55,7 +55,7 @@ Static security scanner for IaC
 # PARAMETERS
 
 **-c**, **--config-path** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-d**, **--iac-dir** _path_
 > Directory to scan.

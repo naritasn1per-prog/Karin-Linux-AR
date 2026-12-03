@@ -43,7 +43,7 @@ Create bootable **partition** (no format)
 > يعرض رسالة المساعدة
 
 **-V**, **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

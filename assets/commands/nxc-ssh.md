@@ -36,7 +36,7 @@ tests SSH credentials and executes commands
 > SSH private key.
 
 **-x** _cmd_
-> Execute command.
+> ينفّذ الأمر.
 
 **--port** _port_
 > SSH port (default: 22).

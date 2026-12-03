@@ -36,7 +36,7 @@ adds or updates labels on Kubernetes resources
 > Label selector for filtering.
 
 **-n**, **--namespace** _name_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 # DESCRIPTION
 

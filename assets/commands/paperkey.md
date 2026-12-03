@@ -32,7 +32,7 @@ extracts printable GPG key data
 > Paper backup file.
 
 **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--output-type** _TYPE_
 > Output format (raw, base16).

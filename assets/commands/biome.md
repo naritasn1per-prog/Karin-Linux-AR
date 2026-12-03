@@ -82,7 +82,7 @@ Fast code formatter and linter for JavaScript, TypeScript, and CSS
 > Output format: summary, json, github, gitlab.
 
 **--config-path** _path_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--vcs-enabled** _bool_
 > Use VCS ignore files (.gitignore).

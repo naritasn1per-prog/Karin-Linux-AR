@@ -25,7 +25,7 @@ Initialize a git repository and add a GitHub remote
 > Create bare repository.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **--template** _dir_
 > Use template directory.

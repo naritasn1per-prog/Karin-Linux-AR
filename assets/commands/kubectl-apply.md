@@ -50,7 +50,7 @@ creates or updates Kubernetes resources
 > Force apply on conflicts.
 
 **-n** _NAMESPACE_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--help**
 > يعرض معلومات المساعدة.

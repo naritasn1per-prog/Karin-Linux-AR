@@ -46,7 +46,7 @@ _OUTPUT_
 > Fixed contour levels.
 
 **-f** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-b** _BAND_
 > Source band number (default: 1).

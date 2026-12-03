@@ -27,13 +27,13 @@ exports data from MongoDB collections to JSON or CSV files
 # PARAMETERS
 
 **--db** _name_
-> Database name.
+> اسم قاعدة البيانات.
 
 **--collection** _name_
 > Collection to export.
 
 **--out** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 **--type** _type_
 > Output type (json, csv).

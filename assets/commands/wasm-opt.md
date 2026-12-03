@@ -55,7 +55,7 @@ Optimize WebAssembly binary modules
 > Optimize aggressively for code size.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--print**
 > Print module in text format.

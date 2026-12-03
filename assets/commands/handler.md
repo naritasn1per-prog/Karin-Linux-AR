@@ -100,7 +100,7 @@ Servers can be stored in a global or repository-scoped configuration with authen
 > يفعّل المخرجات المفصّلة
 
 **-d**, **--debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 # CAVEATS
 

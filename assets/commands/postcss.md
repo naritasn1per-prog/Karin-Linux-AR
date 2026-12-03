@@ -39,13 +39,13 @@ Transform CSS with JavaScript plugins
 # PARAMETERS
 
 **-o**, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-d**, **--dir** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-c**, **--config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-u**, **--use** _PLUGINS_
 > Plugins to use.

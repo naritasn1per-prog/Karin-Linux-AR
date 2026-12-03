@@ -45,7 +45,7 @@ Part of the NCBI EDirect utilities for programmatic access to biological databas
 > Show available cross-database links.
 
 **-help**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 **-email** _address_
 > E-mail address to send with requests.

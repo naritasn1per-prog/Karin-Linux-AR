@@ -54,7 +54,7 @@ _URI_
 > Connection string, e.g. **user@host:port/schema** or **mysql://user@host**.
 
 **-u**, **--user** _USER_
-> Username.
+> اسم المستخدم.
 
 **-h**, **--host** _HOST_
 > Hostname.

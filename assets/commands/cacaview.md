@@ -39,7 +39,7 @@ The viewer supports navigation and zooming within the displayed image.
 > Cycle antialiasing mode.
 
 **q** or **Esc**
-> Quit.
+> إنهاء التنفيذ.
 
 # INSTALL
 

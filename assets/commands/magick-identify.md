@@ -33,7 +33,7 @@ displays information about image files
 > Output format string.
 
 **-quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **-ping**
 > Only read basic attributes.

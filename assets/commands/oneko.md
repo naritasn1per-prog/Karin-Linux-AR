@@ -50,7 +50,7 @@ displays a cute cat that chases the mouse cursor around the screen
 > Foreground color.
 
 **-bg** _color_
-> Background color.
+> لون الخلفية.
 
 **-speed** _n_
 > Animation speed.

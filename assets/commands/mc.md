@@ -109,7 +109,7 @@ _PATH1_ _PATH2_
 > Access top menu bar.
 
 **F10**
-> Quit.
+> إنهاء التنفيذ.
 
 **Tab**
 > Switch between panels.

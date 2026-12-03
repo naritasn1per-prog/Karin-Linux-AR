@@ -71,7 +71,7 @@ The tool supports multiple key sources including AWS KMS, GCP KMS, Azure Key Vau
 > Input format.
 
 **--output-type** _type_
-> Output format.
+> تنسيق المخرجات.
 
 # CONFIGURATION
 

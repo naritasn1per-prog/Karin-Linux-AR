@@ -69,7 +69,7 @@ Sample with **temperature**
 > Print prompt and generated token ids on standard error.
 
 **-h**, **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

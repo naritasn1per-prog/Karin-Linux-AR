@@ -43,7 +43,7 @@ PBM to ZjStream converter for HP and Minolta printers
 > Media type code.
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-d** _DUPLEX_
 > Duplex mode: 1=off, 2=long edge, 3=short edge.

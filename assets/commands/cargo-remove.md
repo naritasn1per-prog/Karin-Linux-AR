@@ -62,7 +62,7 @@ The command modifies Cargo.toml directly but does not update Cargo.lock until th
 > يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 # CAVEATS
 

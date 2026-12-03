@@ -84,7 +84,7 @@ Prefer memory allocation on a **specific node**
 > Error if pages already faulted with conflicting policy
 
 **-V, --version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 # CAVEATS
 

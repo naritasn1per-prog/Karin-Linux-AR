@@ -63,7 +63,7 @@ creates and uses PAR2 files for data recovery
 > Uniform recovery file sizes.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**
 > يعرض مخرجات مفصّلة.

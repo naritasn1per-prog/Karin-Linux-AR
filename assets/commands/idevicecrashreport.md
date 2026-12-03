@@ -60,7 +60,7 @@ move crash reports from a device to a local directory
 > Enable communication debugging.
 
 **-h**, **--help**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 **-v**, **--version**
 > يطبع معلومات الإصدار.

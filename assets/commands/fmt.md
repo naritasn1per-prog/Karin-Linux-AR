@@ -67,7 +67,7 @@ simple text formatter that rewraps paragraphs
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

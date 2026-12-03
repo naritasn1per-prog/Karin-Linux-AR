@@ -32,7 +32,7 @@ Open at **line** number
 > Save file
 
 **Ctrl+x Ctrl+c**
-> Quit
+> إنهاء التنفيذ
 
 **Ctrl+k**
 > Kill (cut) to end of line

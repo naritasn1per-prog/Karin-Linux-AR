@@ -34,13 +34,13 @@ starts a built-in HTTP server for the repository
 > Listen port (default 8000).
 
 **-a**, **--address** _ADDR_
-> Listen address.
+> عنوان الاستماع.
 
 **-d**, **--daemon**
 > Run in background.
 
 **--pid-file** _FILE_
-> PID file location.
+> موضع ملف PID.
 
 **-n**, **--name** _NAME_
 > Repository name.

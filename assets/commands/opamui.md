@@ -36,7 +36,7 @@ It does **not** install or remove packages; it is a read-only browser built on t
 > Clear the search, or return to the list.
 
 **q**, **Q**, **Ctrl+C**
-> Quit.
+> إنهاء التنفيذ.
 
 # CAVEATS
 

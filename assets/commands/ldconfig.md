@@ -37,7 +37,7 @@ configures the dynamic linker run-time bindings
 > Print libraries stored in the cache
 
 **-v**, **--verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-N**
 > Don't rebuild the cache

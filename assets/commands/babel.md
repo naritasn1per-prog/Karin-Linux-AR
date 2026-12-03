@@ -55,7 +55,7 @@ The tool is essential for modern JavaScript development, enabling use of latest 
 > Transformation plugins
 
 **--config-file** _path_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **--no-babelrc**
 > Ignore .babelrc files

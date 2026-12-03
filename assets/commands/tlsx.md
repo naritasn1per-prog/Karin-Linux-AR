@@ -50,7 +50,7 @@ Fast TLS certificate and cipher probing
 > Show cipher suites.
 
 **-json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

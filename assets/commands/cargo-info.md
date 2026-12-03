@@ -45,7 +45,7 @@ For local workspace packages, displays information from the local manifest. Crea
 > يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 # OUTPUT
 

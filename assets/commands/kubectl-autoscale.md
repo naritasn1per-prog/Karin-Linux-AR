@@ -35,7 +35,7 @@ creates a Horizontal Pod Autoscaler for a deployment, replica set
 > Name for the HPA resource.
 
 **-n**, **--namespace** _name_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 # DESCRIPTION
 

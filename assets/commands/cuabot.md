@@ -119,7 +119,7 @@ The sandbox exposes a computer-use API so agents can take screenshots, click, ty
 > Use a named isolated session (separate container and port).
 
 **-h**, **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # CAVEATS
 

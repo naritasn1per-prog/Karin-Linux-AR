@@ -54,7 +54,7 @@ modern Linux firewall framework replacing iptables
 > Read commands from file.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-n**
 > Numeric output.

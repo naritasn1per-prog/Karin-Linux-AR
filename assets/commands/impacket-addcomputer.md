@@ -86,7 +86,7 @@ Add or remove computer accounts in Active Directory via Impacket
 > Add timestamps to output
 
 **-debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # DESCRIPTION
 

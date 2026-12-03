@@ -49,7 +49,7 @@ Scala build tool for JVM projects
 > Enable verbose logging
 
 **--debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 **-no-colors**
 > Disable ANSI color codes in output

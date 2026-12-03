@@ -47,7 +47,7 @@ cpio is the preferred format for Linux initial ramdisk images because of its sim
 > List archive contents
 
 **-v**, **--verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-d**, **--make-directories**
 > Create directories as needed

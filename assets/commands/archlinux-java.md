@@ -50,7 +50,7 @@ Switch between installed Java environments on Arch Linux
 > Fix an invalid or broken default Java environment configuration. If no default is set, looks for valid environments and sets one automatically, preferring OpenJDK 8.
 
 **help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # CAVEATS
 

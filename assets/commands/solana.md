@@ -73,7 +73,7 @@ Solana blockchain command-line interface
 > Output format: json, json-compact.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
 > يطبع معلومات الإصدار.

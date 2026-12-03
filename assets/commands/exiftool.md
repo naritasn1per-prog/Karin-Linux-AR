@@ -71,7 +71,7 @@ read, write, and edit meta information in files
 > Rename file based on tag.
 
 **-json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **-csv**
 > Output as CSV.

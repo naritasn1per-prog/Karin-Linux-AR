@@ -64,10 +64,10 @@ Chinese national cryptographic algorithms toolkit
 # PARAMETERS
 
 **-in** _file_
-> Input file.
+> ملف الإدخال.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-pass** _password_
 > Key password.

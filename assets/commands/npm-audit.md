@@ -45,7 +45,7 @@ scans for security vulnerabilities
 > Force updates to latest version, even with breaking changes.
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--omit** _TYPE_
 > Omit dependency type from audit (dev, optional, or peer). Replaces deprecated --production flag.

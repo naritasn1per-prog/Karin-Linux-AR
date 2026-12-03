@@ -44,7 +44,7 @@ publishes messages to an MQTT broker
 > Message payload.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-P** _PASSWORD_
 > Password.

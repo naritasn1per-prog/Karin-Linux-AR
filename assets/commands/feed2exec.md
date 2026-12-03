@@ -46,13 +46,13 @@ RSS/Atom feed automation tool
 > Parse feed without processing.
 
 **--config** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--verbose**, **-v**
 > يعرض مخرجات مفصّلة.
 
 **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 # CONFIGURATION
 

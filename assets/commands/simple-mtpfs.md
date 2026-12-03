@@ -37,7 +37,7 @@ FUSE filesystem driver for MTP devices
 > Select which attached device to mount by its order number.
 
 **-h**, **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > يطبع الإصدار ثم ينهي التنفيذ.

@@ -121,7 +121,7 @@ Show the **deployments** on an OSTree-based system
 > يفعّل المخرجات المفصّلة
 
 **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

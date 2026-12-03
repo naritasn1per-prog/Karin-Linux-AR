@@ -81,7 +81,7 @@ _FILE_
 > Do not read any configuration files. Must be the first option.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > Display version and copyright information.

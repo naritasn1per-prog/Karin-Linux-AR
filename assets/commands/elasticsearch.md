@@ -35,7 +35,7 @@ distributed search and analytics engine
 # PARAMETERS
 
 **-d**, **--daemonize**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-p** _pidfile_
 > Write PID to file.

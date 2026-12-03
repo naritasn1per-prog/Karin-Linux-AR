@@ -50,10 +50,10 @@ Specify **root directory**
 > Do not pipe output into a pager
 
 **-h, --help**
-> Show help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

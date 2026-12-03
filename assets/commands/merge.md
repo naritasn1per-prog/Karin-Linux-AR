@@ -43,7 +43,7 @@ _FILE3_
 > Print to stdout.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-A**
 > Output conflicts using diff3 -A style (most verbose).

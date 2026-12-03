@@ -40,7 +40,7 @@ Terminal user interface for Reddit
 > Color theme.
 
 **--config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--help**
 > يعرض المساعدة.

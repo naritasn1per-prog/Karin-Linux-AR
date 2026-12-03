@@ -54,7 +54,7 @@ Static analysis tool for PHP type safety
 > Error level (1-9, where 1 is strictest).
 
 **--config**, **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--init**
 > Initialize psalm.xml.

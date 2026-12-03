@@ -82,7 +82,7 @@ Deploy serverless functions to cloud providers
 > AWS region.
 
 **--config**, **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

@@ -58,7 +58,7 @@ Jets move every update tick while prop planes move every other tick. Planes ente
 > Print the path to the game's private files directory
 
 **-u**, **-?**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 # CONTROLS
 

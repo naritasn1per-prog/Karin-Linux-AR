@@ -34,7 +34,7 @@ graphviz layout program for undirected graphs
 > Output format (png, svg, pdf, etc.).
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-G** _attr=val_
 > Graph attribute.

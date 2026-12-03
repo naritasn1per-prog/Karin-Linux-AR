@@ -48,7 +48,7 @@ Authentication uses an Azure DevOps **Personal Access Token (PAT)**, stored in t
 
 **--help**
 
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # CONFIGURATION
 

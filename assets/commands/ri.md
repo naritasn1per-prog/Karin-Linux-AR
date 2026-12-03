@@ -34,10 +34,10 @@ View Ruby API documentation
 > List classes.
 
 **-f**, **--format** _name_
-> Output format.
+> تنسيق المخرجات.
 
 **-i**, **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-T**, **--no-pager**
 > Don't use pager.

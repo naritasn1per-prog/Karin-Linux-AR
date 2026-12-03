@@ -49,7 +49,7 @@ Command-line tool for useful command examples
 > Use custom user-provided examples directory.
 
 **-v**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.

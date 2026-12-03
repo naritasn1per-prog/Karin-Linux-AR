@@ -108,7 +108,7 @@ The tool provides low-level container runtime functionality, used by Docker, con
 > Root directory for container state storage (should be on tmpfs).
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--log** _path_
 > Set log file path (default: stderr).

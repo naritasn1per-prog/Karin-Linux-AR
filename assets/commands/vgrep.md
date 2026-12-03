@@ -31,7 +31,7 @@ Interactive grep with editor integration
 # PARAMETERS
 
 **-s**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **--show** _INDEX_
 > Show result by index.

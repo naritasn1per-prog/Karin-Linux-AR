@@ -41,7 +41,7 @@ The tool works with any build system by recording actual compiler invocations. F
 > Print help information
 
 **-V**, **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # WORKFLOW
 

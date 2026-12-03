@@ -66,7 +66,7 @@ Streaming torrent client for the terminal
 > Create torrent.
 
 **-o**, **--out** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--vlc**
 > Open in VLC.

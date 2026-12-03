@@ -29,7 +29,7 @@ _UDID_
 > Target by device name.
 
 **-d**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **--help**
 > يعرض معلومات المساعدة.

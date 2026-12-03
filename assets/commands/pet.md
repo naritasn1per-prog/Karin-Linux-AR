@@ -73,7 +73,7 @@ Simple command-line snippet manager
 > Specify config file (default $HOME/.config/pet/config.toml).
 
 **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 # DESCRIPTION
 

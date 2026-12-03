@@ -60,7 +60,7 @@ Originally designed for printing formatted text on line printers and simple term
 > Display help information and exit
 
 **-V, --version**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 # CAVEATS
 

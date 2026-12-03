@@ -35,7 +35,7 @@ WebAssembly package manager
 # PARAMETERS
 
 **install**
-> Install package.
+> يثبّت الحزمة.
 
 **run**
 > Run package.

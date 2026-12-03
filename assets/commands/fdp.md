@@ -33,7 +33,7 @@ _FILES_
 > Output format: png, svg, pdf, ps, etc.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-G** _ATTR=VALUE_
 > Set graph attribute.

@@ -30,7 +30,7 @@ View stack deployment history
 > Target stack.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--page-size** _n_
 > Number of entries to show.

@@ -36,7 +36,7 @@ Display **version**
 > Edit the shadow password file (/etc/shadow) or shadow group file (/etc/gshadow) when combined with -g.
 
 **-q, --quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-h, --help**
 > يعرض المساعدة ثم ينهي التنفيذ.

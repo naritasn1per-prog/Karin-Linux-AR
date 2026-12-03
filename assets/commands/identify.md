@@ -40,7 +40,7 @@ _FILES_
 > Custom output format.
 
 **-quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **-ping**
 > Efficiently determine image attributes without fully decoding pixels.

@@ -60,7 +60,7 @@ _FILE_
 > Prepend _DIR_/devname to the search path for font and device description files.
 
 **-v**, **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > يعرض معلومات المساعدة.

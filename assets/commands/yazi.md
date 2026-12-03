@@ -93,7 +93,7 @@ Fast async terminal file manager
 > Switch to next tab.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **~**
 > Go to home directory.

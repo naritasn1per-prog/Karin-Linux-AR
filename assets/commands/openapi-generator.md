@@ -50,10 +50,10 @@ generates API clients, server stubs, and documentation from OpenAPI
 > Generator name.
 
 **-o** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-c** _file_
-> Config file.
+> ملف الإعدادات.
 
 **-p** _params_
 > Additional properties.

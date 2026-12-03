@@ -31,7 +31,7 @@ distributes hardware interrupts across CPUs
 # PARAMETERS
 
 **--foreground**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **--oneshot**
 > Balance once and exit.
@@ -46,7 +46,7 @@ distributes hardware interrupts across CPUs
 > Custom placement policy.
 
 **--pid** _FILE_
-> PID file location.
+> موضع ملف PID.
 
 **--help**
 > يعرض معلومات المساعدة.

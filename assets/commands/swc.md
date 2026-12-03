@@ -31,10 +31,10 @@ Fast Rust-based JavaScript and TypeScript compiler
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-d** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-w**
 > Watch mode.
@@ -43,7 +43,7 @@ Fast Rust-based JavaScript and TypeScript compiler
 > Generate source maps.
 
 **--config-file** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--sync**
 > Synchronous mode.

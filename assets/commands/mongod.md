@@ -51,7 +51,7 @@ MongoDB database server daemon
 # PARAMETERS
 
 **-f**, **--config** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--dbpath** _PATH_
 > Database directory path (default: /data/db, or \data\db on Windows).

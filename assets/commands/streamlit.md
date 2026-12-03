@@ -54,7 +54,7 @@ Build data web apps from Python scripts
 > يعرض الإصدار.
 
 **--server.port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **--server.address** _ADDR_
 > Server address.

@@ -59,7 +59,7 @@ Pretty fancy and modern terminal file manager
 > Add any missing fields to the config file.
 
 **--debug-info**, **-di**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **--version**, **-v**
 > يطبع الإصدار.

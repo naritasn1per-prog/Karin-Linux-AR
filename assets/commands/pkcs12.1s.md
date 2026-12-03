@@ -30,10 +30,10 @@ Create and parse PKCS#12 certificate bundles
 > Create PKCS#12 file.
 
 **-in** _FILE_
-> Input file.
+> ملف الإدخال.
 
 **-out** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-inkey** _FILE_
 > Private key.

@@ -62,7 +62,7 @@ Send email via mail transfer agent
 > Use SMTP protocol on stdin/stdout
 
 **-v**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-O** _option_=_value_
 > Set mail server option

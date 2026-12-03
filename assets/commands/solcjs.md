@@ -54,7 +54,7 @@ JavaScript-based Solidity compiler
 > Roughly how often each opcode will run over the contract's lifetime; lower favors deployment cost, higher favors frequent use.
 
 **-o**, **--output-dir** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--base-path** _DIR_
 > Root of the project source tree for imports.
@@ -69,7 +69,7 @@ JavaScript-based Solidity compiler
 > More detailed console output.
 
 **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -70,7 +70,7 @@ GPU-accelerated terminal emulator
 > Override config.
 
 **--config-file** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 # DESCRIPTION
 

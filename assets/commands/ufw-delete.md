@@ -55,7 +55,7 @@ Delete a **full-syntax** rule
 > Skip the confirmation prompt when deleting by number
 
 **--dry-run**
-> Show what would change without applying it
+> يعرض التغييرات المتوقعة دون تطبيقها
 
 # DESCRIPTION
 

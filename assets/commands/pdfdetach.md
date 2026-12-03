@@ -70,7 +70,7 @@ List with specific **encoding**
 > يعرض معلومات الإصدار
 
 **-h, --help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 # CAVEATS
 

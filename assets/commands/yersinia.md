@@ -54,7 +54,7 @@ Layer 2 network protocol attack framework
 > Start as network daemon (telnet server on port 12000)
 
 **-d**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-e**
 > Execute attack without interactive mode.

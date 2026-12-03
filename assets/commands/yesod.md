@@ -48,7 +48,7 @@ Haskell type-safe web framework CLI
 > يفعّل المخرجات المفصّلة.
 
 **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

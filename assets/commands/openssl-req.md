@@ -58,7 +58,7 @@ creates and processes certificate signing requests
 > Output key file.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-days** _n_
 > Validity period (only with -x509).

@@ -27,13 +27,13 @@ Extract translatable strings from Python code
 # PARAMETERS
 
 **-o**, **--output** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-d**, **--default-domain** _name_
 > Write to name.pot instead of messages.pot.
 
 **-p**, **--output-dir** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-D**, **--docstrings**
 > Extract docstrings.

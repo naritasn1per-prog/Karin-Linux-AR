@@ -95,7 +95,7 @@ Buck supports many languages including C++, Java, Python, Go, Rust, and others t
 > Show full output paths including hash.
 
 **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -59,7 +59,7 @@ _DEVICE_
 > Print item contents in hex.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 # DESCRIPTION
 

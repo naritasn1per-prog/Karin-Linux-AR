@@ -86,7 +86,7 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 > Generate default configuration file.
 
 **--config** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--ContentsManager.allow_hidden** _bool_
 > Allow access to hidden files.

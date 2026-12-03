@@ -54,7 +54,7 @@ Enable **debug** logging
 > Delete container and release resources
 
 **--debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 # DESCRIPTION
 

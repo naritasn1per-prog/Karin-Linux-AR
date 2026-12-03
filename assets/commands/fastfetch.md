@@ -51,7 +51,7 @@ fastfetch detects and displays OS, kernel, DE/WM, terminal, shell, CPU, GPU, mem
 # PARAMETERS
 
 **--config** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **--structure** _modules_
 > Specify modules to display.

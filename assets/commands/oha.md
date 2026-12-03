@@ -82,7 +82,7 @@ HTTP load generator written in Rust, inspired by hey and rakyll/hey
 > Disable real-time terminal UI.
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--insecure**
 > Skip TLS certificate verification.

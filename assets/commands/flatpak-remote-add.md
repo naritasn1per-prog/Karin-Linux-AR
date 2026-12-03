@@ -66,7 +66,7 @@ Add a remote **without GPG checks**
 > Limit refs to the named subset.
 
 **-v**, **--verbose**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 # DESCRIPTION
 

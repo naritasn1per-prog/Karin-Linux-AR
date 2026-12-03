@@ -125,7 +125,7 @@ Find which package **provides** a file
 > Assume no to all prompts.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-C**, **--cacheonly**
 > Run entirely from the system cache.

@@ -80,7 +80,7 @@ cloudflared also provides Cloudflare Access integration for authenticating users
 > Public hostname
 
 **--config** _file_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **--credentials-file** _file_
 > Tunnel credentials

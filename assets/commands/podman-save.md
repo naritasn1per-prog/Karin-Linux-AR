@@ -27,7 +27,7 @@ Save container images to tar archives
 # PARAMETERS
 
 **-o**, **--output** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 **--compress**
 > Compress layers.
@@ -36,7 +36,7 @@ Save container images to tar archives
 > Output format (oci-archive, docker-archive).
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

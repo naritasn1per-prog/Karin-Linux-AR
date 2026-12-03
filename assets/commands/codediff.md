@@ -96,7 +96,7 @@ _before_ _after_
 > Print a roff man page (section 1) on stdout.
 
 **-h**, **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > يطبع الإصدار ثم ينهي التنفيذ.

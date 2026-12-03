@@ -70,7 +70,7 @@ _query_
 > Maximum results.
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--store** _dir_
 > Override the store directory (cannot be combined with `--account`).

@@ -39,7 +39,7 @@ generates API documentation from Java source code
 # PARAMETERS
 
 **-d** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--source-path**, **-sourcepath** _PATH_
 > Source file path.

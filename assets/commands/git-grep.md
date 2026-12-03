@@ -37,7 +37,7 @@ _REVISION_
 > Commit/branch to search.
 
 **-n**, **--line-number**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-i**, **--ignore-case**
 > Case insensitive.

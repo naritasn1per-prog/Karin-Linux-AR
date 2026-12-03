@@ -116,7 +116,7 @@ Cost and token observability dashboard for AI coding assistants
 > Back out of compare/optimize.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

@@ -82,7 +82,7 @@ extremely fast lossless compression algorithm
 > وضع المخرجات المفصّلة.
 
 **-q**, **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **--rm**
 > Remove source file after operation.

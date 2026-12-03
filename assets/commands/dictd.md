@@ -43,13 +43,13 @@ dictd databases are typically in the dictd format created by dictfmt, which conv
 # PARAMETERS
 
 **-c** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--port** _port_
 > TCP port (default 2628).
 
 **--listen** _address_
-> Listen address.
+> عنوان الاستماع.
 
 **--limit** _n_
 > Maximum concurrent connections.
@@ -79,7 +79,7 @@ dictd databases are typically in the dictd format created by dictfmt, which conv
 > Log to standard error (implies --nodetach).
 
 **--pid** _file_
-> PID file location.
+> موضع ملف PID.
 
 **-L**, **--license**
 > Show license.

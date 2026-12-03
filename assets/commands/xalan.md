@@ -41,7 +41,7 @@ Apache XSLT processor for XML transformation
 > XSLT stylesheet URL.
 
 **-OUT** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-PARAM** _name_ _value_
 > Set stylesheet parameter.

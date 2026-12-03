@@ -68,7 +68,7 @@ _OUTPUT_
 > Relax preservation of file modes, times, and ownership.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
 > Suppress all messages including errors.

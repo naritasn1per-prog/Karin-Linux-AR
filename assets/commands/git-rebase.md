@@ -39,7 +39,7 @@ Reapply commits on new base
 # PARAMETERS
 
 **-i**, **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **--onto** _newbase_
 > Rebase onto different base.

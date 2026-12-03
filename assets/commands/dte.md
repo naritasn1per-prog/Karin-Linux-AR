@@ -53,7 +53,7 @@ The editor is written in C with minimal dependencies, making it suitable for res
 > Save file
 
 **Ctrl+Q**
-> Quit
+> إنهاء التنفيذ
 
 **Ctrl+F**
 > Search

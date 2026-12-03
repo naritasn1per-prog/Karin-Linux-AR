@@ -51,7 +51,7 @@ Output to **directory**
 > Show a short help message
 
 **-v**
-> Show version information
+> يعرض معلومات الإصدار
 
 **-L**
 > Show software license

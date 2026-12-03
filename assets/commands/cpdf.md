@@ -47,7 +47,7 @@ cpdf is particularly useful for server-side PDF processing, shell scripts, and w
 # PARAMETERS
 
 **-o** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 **-encrypt** _level_ _owner_ _user_
 > Encrypt with specified bit level and passwords.

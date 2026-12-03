@@ -34,7 +34,7 @@ Display **version**
 > Replace an existing attachment with the same name if it exists
 
 **-h, --help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 **-v**
 > يعرض معلومات الإصدار

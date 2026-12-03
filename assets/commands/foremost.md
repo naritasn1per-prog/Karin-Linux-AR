@@ -44,13 +44,13 @@ The tool is useful for data recovery and forensic analysis, recovering files eve
 > Input file or device.
 
 **-o** _directory_
-> Output directory.
+> مجلد المخرجات.
 
 **-t** _types_
 > File types to extract.
 
 **-c** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-v**
 > يعرض مخرجات مفصّلة.

@@ -38,7 +38,7 @@ Search xz compressed files with grep
 > Case insensitive search.
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-c**
 > Count matching lines.

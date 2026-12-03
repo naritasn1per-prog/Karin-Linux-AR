@@ -112,7 +112,7 @@ The tool handles format-specific optimizations and allows customization of outpu
 > List built-in news recipe names.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-h**, **--help**
 > Show help; with input and output files given, lists all options for that conversion.

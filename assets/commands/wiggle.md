@@ -70,13 +70,13 @@ Apply rejected patches with conflict resolution
 > Suppress informational messages.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

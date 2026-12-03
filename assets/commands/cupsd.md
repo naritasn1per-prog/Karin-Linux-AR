@@ -27,7 +27,7 @@ CUPS print server daemon
 # PARAMETERS
 
 **-f**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-F**
 > Run in foreground with no forking.

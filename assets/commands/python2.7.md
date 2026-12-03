@@ -27,7 +27,7 @@ Legacy Python 2.7 interpreter
 # PARAMETERS
 
 **-c** _command_
-> Execute command.
+> ينفّذ الأمر.
 
 **-m** _module_
 > Run library module.

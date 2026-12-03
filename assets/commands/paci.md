@@ -43,7 +43,7 @@ wrapper around pacman, the Arch Linux package manager
 # PARAMETERS
 
 **-S** _PACKAGE_
-> Install package.
+> يثبّت الحزمة.
 
 **-R** _PACKAGE_
 > Remove package.

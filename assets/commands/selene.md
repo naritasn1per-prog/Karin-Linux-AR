@@ -68,7 +68,7 @@ Fast Lua linter written in Rust
 > Display only essential information. Equivalent to **--display-style=quiet**.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
 > يطبع معلومات الإصدار.

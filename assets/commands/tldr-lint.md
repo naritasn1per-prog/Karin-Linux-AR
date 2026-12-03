@@ -34,7 +34,7 @@ Validate TLDR page formatting
 > يعرض مخرجات مفصّلة.
 
 **-f** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-I** _RULES_
 > Ignore rules.

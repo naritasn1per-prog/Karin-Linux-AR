@@ -63,7 +63,7 @@ Supported formats are Go pprof, Brendan Gregg's folded stacks, Python **austin**
 > Zoom out
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

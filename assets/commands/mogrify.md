@@ -41,7 +41,7 @@ _FILES_
 > Resize geometry.
 
 **-format** _FMT_
-> Output format.
+> تنسيق المخرجات.
 
 **-rotate** _DEG_
 > Rotation degrees.

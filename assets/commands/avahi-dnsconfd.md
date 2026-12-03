@@ -49,7 +49,7 @@ Unicast DNS server configuration daemon using mDNS
 > يعرض رسالة المساعدة
 
 **-v**, **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

@@ -39,7 +39,7 @@ Customizable status bar for X11 window managers
 # PARAMETERS
 
 **-c**, **--config** _FILE_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-m**, **--list-monitors**
 > List available monitors/outputs.
@@ -48,7 +48,7 @@ Customizable status bar for X11 window managers
 > Reload when config changes.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-l**, **--log** _LEVEL_
 > Log level: error, warning, info, trace.

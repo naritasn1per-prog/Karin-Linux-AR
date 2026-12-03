@@ -43,7 +43,7 @@ Ruby behavior-driven development testing framework
 # PARAMETERS
 
 **--format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--tag** _TAG_
 > Run tagged examples.

@@ -85,7 +85,7 @@ aha supports several output customizations such as forcing a black or pink backg
 > Use HTML doctype instead of XML (may help older browsers).
 
 **-v**, **--version**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > يعرض المساعدة.

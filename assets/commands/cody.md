@@ -65,7 +65,7 @@ Sourcegraph Cody AI coding assistant CLI
 > Sourcegraph access token. Also set by **SRC_ACCESS_TOKEN**.
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **auth login** [**--web**]
 > Authenticate with Sourcegraph. Use **--web** for browser-based login or **--access-token** to provide a token.

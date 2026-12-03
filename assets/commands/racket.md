@@ -39,7 +39,7 @@ General-purpose multi-paradigm programming language
 # PARAMETERS
 
 **-e** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-l** _LANG_
 > Use language.
@@ -51,7 +51,7 @@ General-purpose multi-paradigm programming language
 > Require file.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-it** _FILE_
 > Load and interact.

@@ -35,7 +35,7 @@ open source MQTT message broker
 # PARAMETERS
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-p** _PORT_
 > Listening port.
@@ -44,7 +44,7 @@ open source MQTT message broker
 > وضع المخرجات المفصّلة.
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **--log-dest** _TYPE_
 > Log destination.

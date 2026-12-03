@@ -44,7 +44,7 @@ _COMMAND_
 > Compile Elm source file.
 
 **--output** _FILE_
-> Output file path.
+> مسار ملف المخرجات.
 
 **--optimize**
 > Enable optimizations.

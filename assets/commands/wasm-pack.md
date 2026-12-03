@@ -84,7 +84,7 @@ Build Rust projects for WebAssembly
 > يفعّل المخرجات المفصّلة.
 
 **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-h**, **--help**
 > يعرض المساعدة.

@@ -45,7 +45,7 @@ Report CPU frequency, power, and idle statistics
 > Write output to file
 
 **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # DESCRIPTION
 

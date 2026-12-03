@@ -30,7 +30,7 @@ get or set an exFAT filesystem label or serial number
 > Switch to volume serial mode to get or set the volume serial number.
 
 **-V**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

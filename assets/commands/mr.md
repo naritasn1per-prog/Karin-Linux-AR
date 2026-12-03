@@ -78,7 +78,7 @@ myrepos — run version-control commands across many repositories at once
 > Force action even on repos that are marked `skip`.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **-q**
 > Quiet: suppress standard output from mr and its children.

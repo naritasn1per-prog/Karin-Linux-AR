@@ -51,7 +51,7 @@ converts command output to JSON format
 > Raw parser output.
 
 **-q**, **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **-m**, **--monochrome**
 > يعطّل تلوين المخرجات.

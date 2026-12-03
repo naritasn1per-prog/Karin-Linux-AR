@@ -35,16 +35,16 @@ load generation and benchmarking tool for Redis and Memcached
 # PARAMETERS
 
 **-s** _host_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-p** _port_
-> Server port.
+> منفذ الخادم.
 
 **-c** _clients_
 > Clients per thread.
 
 **-t** _threads_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **-d** _size_
 > Data size in bytes.

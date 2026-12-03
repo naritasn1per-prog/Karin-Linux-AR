@@ -66,7 +66,7 @@ _FILES_
 > Search directories recursively.
 
 **-n**, **--line-number**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-c**, **--count**
 > Print match count only.

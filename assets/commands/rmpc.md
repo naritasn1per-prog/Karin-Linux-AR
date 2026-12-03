@@ -45,7 +45,7 @@ Show the **current song**
 > MPD password.
 
 **-c**, **--config** _file_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-t**, **--theme** _file_
 > Theme file path.

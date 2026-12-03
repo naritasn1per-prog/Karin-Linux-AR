@@ -151,7 +151,7 @@ Unix pager designed for tables and PostgreSQL output
 > يعرض معلومات الإصدار.
 
 **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

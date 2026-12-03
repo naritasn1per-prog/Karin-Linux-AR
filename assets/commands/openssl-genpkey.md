@@ -34,7 +34,7 @@ generates private keys for various algorithms
 > Key algorithm.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-outform** _format_
 > Output format (PEM, DER).

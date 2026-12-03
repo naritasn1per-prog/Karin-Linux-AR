@@ -35,7 +35,7 @@ Highly configurable tiling window manager for X11
 # PARAMETERS
 
 **-v**, **--version**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 **-h**, **--help**
 > Display help message and exit

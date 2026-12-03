@@ -47,7 +47,7 @@ Reconfigure Void Linux packages
 > يعرض مخرجات مفصّلة.
 
 **-d**, **--debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-h**, **--help**
 > يعرض المساعدة.

@@ -36,7 +36,7 @@ Enable on **boot**
 > Run in foreground (no daemon)
 
 **-D, --debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # DESCRIPTION
 

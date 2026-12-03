@@ -30,13 +30,13 @@ network monitoring application that monitors hosts and services and alerts
 > Verify configuration.
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-s**
 > Show scheduling info.
 
 **-p** _file_
-> PID file location.
+> موضع ملف PID.
 
 **--help**
 > يعرض المساعدة.

@@ -35,7 +35,7 @@ personal and small-business financial accounting
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
 > Show GnuCash version.

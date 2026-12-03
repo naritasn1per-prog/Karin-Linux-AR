@@ -66,7 +66,7 @@ Terminal system monitor with historical data
 # KEYBOARD COMMANDS
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **Tab**
 > Switch focus between sections.

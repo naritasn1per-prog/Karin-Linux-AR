@@ -69,7 +69,7 @@ resizes NTFS filesystems without data loss
 > Display version number and exit.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

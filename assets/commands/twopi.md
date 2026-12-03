@@ -59,7 +59,7 @@ Graphviz radial graph layout engine
 > Set input scale to _scale_. If omitted, a default value of 72 is used.
 
 **-?**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 # DESCRIPTION
 

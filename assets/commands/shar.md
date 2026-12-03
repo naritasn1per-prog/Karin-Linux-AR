@@ -77,7 +77,7 @@ Include **archive name** and cut mark
 > Suppress progress messages
 
 **-h, --help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 # DESCRIPTION
 

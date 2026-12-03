@@ -27,7 +27,7 @@ Record desktop screen to video file
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **--windowid** _id_
 > Record specific window.

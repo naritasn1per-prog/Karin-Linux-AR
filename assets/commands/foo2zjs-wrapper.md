@@ -47,7 +47,7 @@ _FILES_
 > Print in color (otherwise monochrome).
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-m** _CODE_
 > Media type code.

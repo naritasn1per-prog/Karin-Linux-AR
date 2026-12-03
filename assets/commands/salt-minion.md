@@ -58,7 +58,7 @@ Salt managed node agent daemon
 > Print help message and exit
 
 **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

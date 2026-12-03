@@ -25,7 +25,7 @@ Run merge program for unmerged files
 > Don't stop on error.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 # DESCRIPTION
 

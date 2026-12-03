@@ -38,7 +38,7 @@ HPC container runtime without root privileges
 > Run container.
 
 **exec**
-> Execute command.
+> ينفّذ الأمر.
 
 **shell**
 > Interactive shell.

@@ -42,7 +42,7 @@ Subdomain enumeration using search engines
 > Target domain.
 
 **-o**, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-e**, **--engines** _LIST_
 > Search engines.

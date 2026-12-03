@@ -53,7 +53,7 @@ collection of utilities for working with Apache ORC files
 > Merge files.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 # DESCRIPTION
 

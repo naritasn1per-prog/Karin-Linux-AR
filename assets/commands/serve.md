@@ -38,7 +38,7 @@ Static file server for local development
 > Port number.
 
 **-l** _ADDRESS_
-> Listen address.
+> عنوان الاستماع.
 
 **-s**
 > Single page app mode.
@@ -50,7 +50,7 @@ Static file server for local development
 > Disable clipboard copy.
 
 **-d**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **--ssl-cert** _FILE_
 > SSL certificate.

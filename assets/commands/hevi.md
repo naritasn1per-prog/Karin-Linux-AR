@@ -48,7 +48,7 @@ Custom color palettes can be specified using standard ANSI colors or truecolor. 
 > يعرض المساعدة
 
 **-v**, **--version**
-> Print version
+> يطبع الإصدار
 
 **--color**, **--no-color**
 > Enable or disable colored output

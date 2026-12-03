@@ -51,7 +51,7 @@ The tool is backward incompatible with bzip2 but provides significantly better c
 > Number of threads
 
 **-v**, **--verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 # FEATURES
 

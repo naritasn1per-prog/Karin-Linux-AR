@@ -40,7 +40,7 @@ Bulk rename specific **files**
 > Run as a daemon in the background for faster startup of subsequent windows.
 
 **--display** _DISPLAY_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **-V, --version**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.

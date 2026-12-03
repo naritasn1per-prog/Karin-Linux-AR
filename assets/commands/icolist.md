@@ -30,7 +30,7 @@ _input_
 > Windows executable to inspect: **.exe**, **.dll**, or **.mun**
 
 **-v**, **--verbose**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 **-V**, **--version**
 > Print the program version and exit

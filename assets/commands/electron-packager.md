@@ -47,7 +47,7 @@ Package Electron apps for distribution
 > Application icon.
 
 **--out** _directory_
-> Output directory.
+> مجلد المخرجات.
 
 **--overwrite**
 > Overwrite existing output.

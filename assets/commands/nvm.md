@@ -41,7 +41,7 @@ node Version Manager
 > Switch to version.
 
 **ls**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **ls-remote**
 > List available versions.

@@ -35,22 +35,22 @@ PostgreSQL interactive terminal client
 # PARAMETERS
 
 _DBNAME_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-h** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-p** _PORT_
 > Port number.
 
 **-U** _USER_
-> Username.
+> اسم المستخدم.
 
 **-d** _DBNAME_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-c** _COMMAND_
-> Execute command.
+> ينفّذ الأمر.
 
 **-f** _FILE_
 > Execute file.

@@ -55,7 +55,7 @@ Text-to-speech server daemon
 > Use a custom configuration file.
 
 **-P**, **--pid-file** _path_
-> PID file location.
+> موضع ملف PID.
 
 **-m**, **--module-dir** _path_
 > Directory for output modules.

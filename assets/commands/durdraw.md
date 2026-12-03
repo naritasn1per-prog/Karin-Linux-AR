@@ -97,7 +97,7 @@ _FILENAME_
 > Number of undo history states (default: 100).
 
 **-V**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.
@@ -132,7 +132,7 @@ Files are saved in durdraw's native JSON-based `.dur` format, which preserves an
 > Save file
 
 **Ctrl+Q**
-> Quit
+> إنهاء التنفيذ
 
 **PgUp/PgDn**
 > Navigate animation frames

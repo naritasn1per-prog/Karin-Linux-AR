@@ -51,7 +51,7 @@ NVIDIA's CUDA compiler driver
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-c**
 > Compile only, don't link.

@@ -51,7 +51,7 @@ system fact gathering tool for Puppet
 > Show timing for each fact.
 
 **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **--no-custom-facts**
 > Disable custom facts.

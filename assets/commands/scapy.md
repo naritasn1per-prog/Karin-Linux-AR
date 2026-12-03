@@ -39,7 +39,7 @@ Interactive packet manipulation and network tool
 # PARAMETERS
 
 **-h**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 **-H**
 > Header-less mode; also reduces verbosity

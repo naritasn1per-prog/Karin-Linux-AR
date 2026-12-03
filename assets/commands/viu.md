@@ -39,10 +39,10 @@ Display images in the terminal
 # PARAMETERS
 
 **-w**, **--width** _N_
-> Output width.
+> عرض المخرجات.
 
 **-h**, **--height** _N_
-> Output height.
+> ارتفاع المخرجات.
 
 **-b**, **--blocks**
 > Use full blocks.

@@ -66,7 +66,7 @@ Crash information includes identifiers, timestamps, package names, crash reasons
 > Enable or disable automatic reporting of detected problems.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-V**, **--version**
 > يعرض معلومات الإصدار.

@@ -35,7 +35,7 @@ Deprecated TypeScript linter
 # PARAMETERS
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **-p** _FILE_
 > Project tsconfig.
@@ -44,7 +44,7 @@ Deprecated TypeScript linter
 > Auto-fix issues.
 
 **--format** _FMT_
-> Output format.
+> تنسيق المخرجات.
 
 **-e** _PATTERN_
 > Exclude pattern.

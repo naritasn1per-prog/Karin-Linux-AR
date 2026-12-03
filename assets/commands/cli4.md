@@ -62,7 +62,7 @@ Cloudflare API v4 command-line client
 > HTTP DELETE request.
 
 **-j**, **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **-y**, **--yaml**
 > Output as YAML.
@@ -77,7 +77,7 @@ Cloudflare API v4 command-line client
 > Return the raw API response, including paging information.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-v**, **--verbose**
 > Show debugging output.

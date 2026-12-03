@@ -73,7 +73,7 @@ Extract information from binary files
 > Classes (ObjC/Java).
 
 **-j**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

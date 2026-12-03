@@ -37,7 +37,7 @@ encrypts Kubernetes secrets for safe storage
 > Controller namespace.
 
 **--namespace** _NS_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--fetch-cert**
 > Fetch public certificate.

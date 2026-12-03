@@ -68,7 +68,7 @@ Quick Google answers from the terminal
 > Allow a **LANG_** word in the query to override the language (e.g., LANG_en_US, LANG_fr_FR).
 
 **-d**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **-s**
 > Save HTML results to ~/.cache/tuxi.

@@ -66,7 +66,7 @@ When used with Cargo (`cargo fmt`), it formats all files in the project automati
 > Set configuration option.
 
 **--config-path** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--print-config** _type_
 > Print configuration (default, current, minimal).

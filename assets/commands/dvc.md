@@ -91,7 +91,7 @@ _COMMAND_
 > Increase output verbosity.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--version**
 > Show DVC version.

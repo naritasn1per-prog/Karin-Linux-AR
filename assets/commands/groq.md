@@ -50,7 +50,7 @@ LPU-powered terminal coding assistant
 > يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 # DESCRIPTION
 

@@ -66,7 +66,7 @@ Lightweight X11 PDF viewer
 > Matte color around page area.
 
 **-cfg** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **-v**
 > يعرض الإصدار.
@@ -98,7 +98,7 @@ Lightweight X11 PDF viewer
 > Search backward.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

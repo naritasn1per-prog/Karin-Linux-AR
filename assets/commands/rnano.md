@@ -27,7 +27,7 @@ View files in read-only nano editor
 # PARAMETERS
 
 **-l**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-S**
 > Smooth scrolling.

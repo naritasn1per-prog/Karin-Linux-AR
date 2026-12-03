@@ -52,7 +52,7 @@ The browser is highly configurable through a Python config file and commands, ap
 > Base directory.
 
 **--debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 # KEY BINDINGS
 

@@ -46,7 +46,7 @@ _DATA_PATH_
 > Print the program version and exit.
 
 **-h**, **-?**, **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

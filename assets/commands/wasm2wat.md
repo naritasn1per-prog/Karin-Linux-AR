@@ -27,7 +27,7 @@ Disassemble WebAssembly binary to text
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--fold-exprs**
 > Fold expressions.

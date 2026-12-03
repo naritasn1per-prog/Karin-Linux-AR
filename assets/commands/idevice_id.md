@@ -33,7 +33,7 @@ lists connected iOS device identifiers
 > Include network devices.
 
 **-d**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-u** _UDID_
 > Target device.

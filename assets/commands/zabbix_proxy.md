@@ -38,7 +38,7 @@ Distributed Zabbix monitoring data proxy
 > Use alternate configuration file.
 
 **-f**, **--foreground**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-R**, **--runtime-control** _option_
 > Runtime control command.

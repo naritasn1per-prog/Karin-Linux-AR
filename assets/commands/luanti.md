@@ -67,7 +67,7 @@ voxel game engine and sandbox game
 > Password for server.
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--info**
 > Print more information.

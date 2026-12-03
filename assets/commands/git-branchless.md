@@ -99,7 +99,7 @@ High-velocity Git workflow tools with smartlog and undo
 > يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 # DESCRIPTION
 

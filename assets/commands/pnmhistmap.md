@@ -19,10 +19,10 @@ Generate pixel value histogram images
 # PARAMETERS
 
 **-width** _n_
-> Output width.
+> عرض المخرجات.
 
 **-height** _n_
-> Output height.
+> ارتفاع المخرجات.
 
 **-white**
 > Use white background.

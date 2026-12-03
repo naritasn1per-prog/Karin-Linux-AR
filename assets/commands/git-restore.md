@@ -61,7 +61,7 @@ Restore working tree files or unstage changes
 > Short for --worktree.
 
 **-p**, **--patch**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **--ours** / **--theirs**
 > During a conflicted merge, restore the current branch's or the merged-in branch's version.

@@ -40,7 +40,7 @@ All options are passed directly to **grep**(1). Common options include:
 > Case-insensitive matching.
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-c**
 > Print count of matching lines only.

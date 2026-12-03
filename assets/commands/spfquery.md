@@ -36,7 +36,7 @@ Validate SPF email authentication records
 > HELO hostname.
 
 **-debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-version**
 > يعرض الإصدار.

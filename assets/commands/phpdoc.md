@@ -45,10 +45,10 @@ generates API documentation from PHP source code
 > File to parse, glob patterns supported. May be repeated.
 
 **-t**, **--target** _path_
-> Output directory.
+> مجلد المخرجات.
 
 **-c**, **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--template** _name_
 > Template to use.

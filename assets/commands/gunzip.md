@@ -77,7 +77,7 @@ gunzip preserves the original file's name, timestamp, and permissions stored in 
 > Restore original name/timestamp (default).
 
 **-q**, **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **-r**, **--recursive**
 > Recurse into directories.

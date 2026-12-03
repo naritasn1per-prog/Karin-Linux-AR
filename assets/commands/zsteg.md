@@ -47,7 +47,7 @@ Detect steganography in PNG and BMP images
 > Output limit.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--bits** _BITS_
 > Bits to check.

@@ -56,7 +56,7 @@ Python SSH automation and deployment tool
 > Run shell command directly.
 
 **-c**, **--config** _file_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-r**, **--roles** _roles_
 > Roles to operate on.

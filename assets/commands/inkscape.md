@@ -47,7 +47,7 @@ professional vector graphics editor
 # PARAMETERS
 
 **-o** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-w** _WIDTH_
 > Export width in pixels.

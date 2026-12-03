@@ -32,7 +32,7 @@ _UCM-FILES_
 > Compile and install.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--perl** _PATH_
 > Perl interpreter path.

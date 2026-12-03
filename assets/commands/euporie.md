@@ -87,7 +87,7 @@ Jupyter notebooks, consoles, and previews in the terminal
 > Pipe rendered output to `$PAGER`.
 
 **-v**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > يعرض المساعدة.
@@ -123,7 +123,7 @@ Per-app configuration can be set via environment variables prefixed with the app
 > Save notebook.
 
 **Ctrl-Q**
-> Quit.
+> إنهاء التنفيذ.
 
 # CAVEATS
 

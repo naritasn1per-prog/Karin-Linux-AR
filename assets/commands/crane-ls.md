@@ -39,7 +39,7 @@ List tags in a container image repository
 > Allow fetching image references without TLS (plain HTTP).
 
 **-v**, **--verbose**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

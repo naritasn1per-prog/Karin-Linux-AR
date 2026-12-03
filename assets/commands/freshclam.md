@@ -43,7 +43,7 @@ ClamAV virus database updater
 > Check for updates without downloading.
 
 **--config-file** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-l** _FILE_, **--log** _FILE_
 > Log file path.

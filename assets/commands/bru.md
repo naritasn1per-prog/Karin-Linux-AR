@@ -81,7 +81,7 @@ Run API requests from Bruno collections
 > Format of the results file: json (default), junit or html.
 
 **--reporter-json** _file_
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--reporter-junit** _file_
 > Output results in JUnit XML format.

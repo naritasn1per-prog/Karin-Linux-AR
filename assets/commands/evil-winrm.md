@@ -50,7 +50,7 @@ penetration testing shell for WinRM
 > Target IP address.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** _PASSWORD_
 > Password.

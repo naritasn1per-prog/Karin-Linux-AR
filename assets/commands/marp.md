@@ -110,7 +110,7 @@ creates presentations from Markdown
 > Base directory for input with output directory preservation.
 
 **-c**, **--config-file** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--engine** _module_
 > Specify Marpit-based conversion engine.

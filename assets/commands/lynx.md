@@ -59,7 +59,7 @@ _URL_
 > Accept all cookies.
 
 **-cfg** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-nolist**
 > Dump without list of references at end of document.

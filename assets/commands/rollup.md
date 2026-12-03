@@ -41,10 +41,10 @@ The tool produces efficient bundles for libraries and applications, supporting m
 # PARAMETERS
 
 **-c** _file_, **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-o** _file_, **--file** _file_
-> Output file.
+> ملف المخرجات.
 
 **-f** _fmt_, **--format** _fmt_
 > Output format (es, cjs, umd, iife, amd, system).

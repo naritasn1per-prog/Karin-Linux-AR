@@ -26,7 +26,7 @@ _text_
 > Text with XML entities. If not provided, reads from standard input.
 
 **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

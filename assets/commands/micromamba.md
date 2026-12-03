@@ -61,7 +61,7 @@ tiny, statically linked reimplementation of the conda package manager
 > Update packages.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **env list**
 > List environments.

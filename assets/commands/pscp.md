@@ -46,7 +46,7 @@ PuTTY secure file copy client
 > Password (insecure).
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**
 > وضع المخرجات المفصّلة.

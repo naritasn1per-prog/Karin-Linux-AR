@@ -42,7 +42,7 @@ filters gettext PO files by message attributes
 > Set fuzzy flags.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 # DESCRIPTION
 

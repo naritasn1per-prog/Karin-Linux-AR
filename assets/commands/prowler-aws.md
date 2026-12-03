@@ -60,7 +60,7 @@ AWS cloud security assessment
 > Output format (csv, json-asff, json-ocsf, html).
 
 **-o**, **--output-directory** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-l**, **--list-checks**
 > List all available checks.

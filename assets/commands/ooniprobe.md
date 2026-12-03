@@ -47,7 +47,7 @@ detects internet censorship and network interference
 > يعرض الإصدار.
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--batch**
 > Non-interactive mode.

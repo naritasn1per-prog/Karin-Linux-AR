@@ -33,7 +33,7 @@ Convert private keys to PKCS#8 format
 > Input key file.
 
 **-out** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-nocrypt**
 > No encryption.
@@ -45,7 +45,7 @@ Convert private keys to PKCS#8 format
 > Input format.
 
 **-outform** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-traditional**
 > Write a traditional format private key when **-topk8** is not used.

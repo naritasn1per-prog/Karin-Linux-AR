@@ -34,7 +34,7 @@ detects malicious VBA macros in Microsoft Office documents
 > Scan directories recursively.
 
 **-j**, **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **-m** _pattern_
 > Match specific pattern.

@@ -96,10 +96,10 @@ Berkshelf ensures consistent cookbook versions across development, testing, and 
 > Include only specified groups
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 **-d, --debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # CAVEATS
 

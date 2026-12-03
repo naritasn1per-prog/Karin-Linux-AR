@@ -35,7 +35,7 @@ Extract translatable strings from source code
 # PARAMETERS
 
 **-o**, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-L**, **--language** _LANG_
 > Source language.

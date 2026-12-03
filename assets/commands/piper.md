@@ -44,7 +44,7 @@ Fast local neural text-to-speech engine
 > Output WAV file.
 
 **--output_dir** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--speaker** _ID_
 > Speaker ID for multi-speaker.

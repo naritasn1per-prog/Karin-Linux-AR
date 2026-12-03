@@ -41,7 +41,7 @@ daemon component for Deluge BitTorrent client
 > Interface to listen on.
 
 **-d**, **--do-not-daemonize**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-c**, **--config** _DIR_
 > Configuration directory.
@@ -53,7 +53,7 @@ daemon component for Deluge BitTorrent client
 > Log level: none, error, warning, info, debug.
 
 **-P**, **--pidfile** _FILE_
-> PID file location.
+> موضع ملف PID.
 
 **--help**
 > يعرض معلومات المساعدة.

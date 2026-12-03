@@ -64,7 +64,7 @@ Display **version**
 > Check for updates
 
 **version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

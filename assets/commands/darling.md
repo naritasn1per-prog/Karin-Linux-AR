@@ -66,7 +66,7 @@ _program_ [_arguments_]
 > Print the Darling branch and commit.
 
 **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # ENVIRONMENT
 

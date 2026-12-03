@@ -50,7 +50,7 @@ Feature-rich todo.txt task manager
 > Delay task.
 
 **prompt**
-> Interactive mode.
+> الوضع التفاعلي.
 
 # DESCRIPTION
 

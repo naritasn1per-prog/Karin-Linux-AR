@@ -35,7 +35,7 @@ high-performance TCP/HTTP load balancer and proxy
 # PARAMETERS
 
 **-f** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-c**
 > Check configuration and exit.

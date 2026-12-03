@@ -54,7 +54,7 @@ converts Docker Compose files to Kubernetes resources
 > Output Helm chart.
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--replicas** _N_
 > Set replica count (default 1).

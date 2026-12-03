@@ -69,7 +69,7 @@ Print a **restore guide** for the configured backups
 > Output version information and exit.
 
 **-h**, **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **--version-check**, **--self-update**
 > PHAR only. Self-update was removed; these now just recommend updating via phive.

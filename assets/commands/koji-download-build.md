@@ -87,7 +87,7 @@ Display **help**
 > Do not display the progress meter
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 **-h, --help**
 > يعرض معلومات المساعدة

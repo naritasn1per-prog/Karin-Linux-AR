@@ -42,7 +42,7 @@ Tiny C Compiler
 > Compile and run immediately.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-c**
 > Compile to object file only.

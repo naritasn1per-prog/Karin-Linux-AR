@@ -56,7 +56,7 @@ Control v4l2 loopback devices
 > Display help information and exit.
 
 **-v**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # ADD OPTIONS
 

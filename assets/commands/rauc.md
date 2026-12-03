@@ -58,7 +58,7 @@ Robust Auto-Update Controller for embedded Linux
 > يفعّل مخرجات تصحيح الأخطاء.
 
 **-h**, **--help**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 **--version**
 > Print RAUC version and exit.

@@ -43,13 +43,13 @@ Node.js-based SVG optimization tool
 # PARAMETERS
 
 **-o**, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-f**, **--folder** _DIR_
 > Input folder.
 
 **--config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--disable** _PLUGIN_
 > Disable plugin.

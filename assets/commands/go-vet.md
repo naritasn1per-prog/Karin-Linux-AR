@@ -34,7 +34,7 @@ _PACKAGES_
 > Packages to check.
 
 **-json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **-c** _N_
 > Display offending line with N lines of context.

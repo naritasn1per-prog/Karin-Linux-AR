@@ -57,7 +57,7 @@ All parameters and commands available in **less** are also available in zless, i
 > Go to last line.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **h**
 > يعرض المساعدة.

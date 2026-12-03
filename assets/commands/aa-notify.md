@@ -59,7 +59,7 @@ Display and monitor AppArmor denial notifications
 > Show full messages along with summaries
 
 **-h**, **--help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 # DESCRIPTION
 

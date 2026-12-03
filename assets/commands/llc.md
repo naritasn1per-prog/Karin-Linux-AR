@@ -38,7 +38,7 @@ _FILE_
 > LLVM bitcode or IR file.
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-filetype** _TYPE_
 > Output type (asm, obj, null).

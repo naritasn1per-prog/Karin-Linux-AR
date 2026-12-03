@@ -88,7 +88,7 @@ CLI for managing resources on IBM Cloud
 > يعرض المساعدة.
 
 **--version**
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 # DESCRIPTION
 

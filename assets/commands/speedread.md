@@ -43,7 +43,7 @@ Show **multiple words** at a time
 > Pause and show context lines
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # DESCRIPTION
 

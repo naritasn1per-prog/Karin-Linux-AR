@@ -36,7 +36,7 @@ terminal-based hex editor for viewing and editing binary files at the byte level
 > يعرض معلومات المساعدة.
 
 **--nocolor**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 # KEYBOARD COMMANDS
 

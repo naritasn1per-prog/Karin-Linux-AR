@@ -66,7 +66,7 @@ Jobs are pushed to the queue by producers and reserved by workers (consumers) fo
 > Maximum binlog file size in bytes. Default: 10485760 (10MB)
 
 **-v**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 **-V**
 > Increase verbosity. Use once for basic, twice (-VV) for detailed logging

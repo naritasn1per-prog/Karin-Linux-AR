@@ -43,7 +43,7 @@ Network intrusion detection and prevention engine
 # PARAMETERS
 
 **-c** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-T**
 > Test configuration and exit.

@@ -26,10 +26,10 @@ _COLORS_
 > Color stops.
 
 **-width** _N_
-> Output width.
+> عرض المخرجات.
 
 **-height** _N_
-> Output height.
+> ارتفاع المخرجات.
 
 **-norepeat**
 > Don't repeat spectrum.

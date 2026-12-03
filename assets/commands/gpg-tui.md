@@ -48,7 +48,7 @@ Terminal user interface for GnuPG key management
 > Show the splash screen at startup.
 
 **-h**, **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
 > يعرض الإصدار.

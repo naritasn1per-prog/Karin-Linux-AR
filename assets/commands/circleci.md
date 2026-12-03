@@ -89,7 +89,7 @@ Local execution requires Docker and runs individual jobs in containers that mirr
 > CircleCI host URL
 
 **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **--skip-update-check**
 > Skip update check

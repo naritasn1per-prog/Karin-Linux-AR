@@ -46,7 +46,7 @@ ImageMagick MSL script interpreter
 > Suppress all warning messages.
 
 **-regard-warnings**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-seed** _VALUE_
 > Seed a pseudo-random number generator.

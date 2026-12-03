@@ -85,7 +85,7 @@ Find and fix security vulnerabilities
 > Only report: low, medium, high, critical.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--sarif**
 > Output as SARIF.
@@ -103,7 +103,7 @@ Find and fix security vulnerabilities
 > Prune repeated dependencies.
 
 **-d**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **--org** _ORG_
 > Specify organization.

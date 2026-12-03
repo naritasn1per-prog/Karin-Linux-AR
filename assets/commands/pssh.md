@@ -57,7 +57,7 @@ Run commands on multiple hosts in parallel
 > Display output inline.
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-e** _DIR_
 > Error output directory.

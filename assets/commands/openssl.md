@@ -97,10 +97,10 @@ OpenSSL is essential for system administrators managing certificates, developers
 # PARAMETERS
 
 **-in** _file_
-> Input file.
+> ملف الإدخال.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-noout**
 > No output (for viewing).

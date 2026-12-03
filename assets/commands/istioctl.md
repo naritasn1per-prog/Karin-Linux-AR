@@ -96,7 +96,7 @@ CLI for Istio, a service mesh that provides traffic management
 > Path to kubeconfig file.
 
 **--namespace**, **-n** _namespace_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--istioNamespace** _namespace_
 > Istio system namespace. Default: istio-system.

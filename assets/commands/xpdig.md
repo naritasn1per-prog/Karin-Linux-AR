@@ -96,7 +96,7 @@ TUI to explore Crossplane traces like k9s
 > يعرض المساعدة.
 
 **q**, **ctrl+c**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

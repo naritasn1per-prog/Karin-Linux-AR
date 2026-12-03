@@ -46,7 +46,7 @@ command-line interface for HandBrake, a powerful open-source video transcoder
 > Input file, directory, or device.
 
 **-o**, **--output** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 **-Z**, **--preset** _name_
 > Use named preset (see --preset-list).
@@ -85,10 +85,10 @@ command-line interface for HandBrake, a powerful open-source video transcoder
 > Crop values.
 
 **-w**, **--width** _pixels_
-> Output width.
+> عرض المخرجات.
 
 **-l**, **--height** _pixels_
-> Output height.
+> ارتفاع المخرجات.
 
 **--multi-pass**
 > Enable multi-pass encoding (replaces the older --two-pass flag).

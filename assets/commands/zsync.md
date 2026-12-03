@@ -56,7 +56,7 @@ Partial differential file downloader over HTTP
 > Provide authentication credentials for the given hostname. Can be used multiple times for different servers.
 
 **-V**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

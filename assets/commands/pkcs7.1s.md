@@ -27,10 +27,10 @@ Process PKCS#7 certificate chain structures
 # PARAMETERS
 
 **-in** _FILE_
-> Input file.
+> ملف الإدخال.
 
 **-out** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-print_certs**
 > Print certificates.

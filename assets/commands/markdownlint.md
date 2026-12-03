@@ -38,7 +38,7 @@ style checker and linter for Markdown files
 > Fix issues automatically.
 
 **-c**, **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-d**, **--disable** _rules_
 > Disable rules.
@@ -50,10 +50,10 @@ style checker and linter for Markdown files
 > Ignore files.
 
 **-o**, **--output** _file_
-> Output file.
+> ملف المخرجات.
 
 **-j**, **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

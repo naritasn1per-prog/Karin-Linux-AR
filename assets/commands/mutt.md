@@ -50,7 +50,7 @@ _ADDRESS_
 > Open mailbox.
 
 **-F** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -31,7 +31,7 @@ imports OpenStreetMap data into a PostgreSQL/PostGIS database
 # PARAMETERS
 
 **-d** _database_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-s**, **--slim**
 > Store temp data in database.

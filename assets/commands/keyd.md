@@ -64,7 +64,7 @@ Create a **temporary binding**
 > Print the current version and exit.
 
 **-h**, **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

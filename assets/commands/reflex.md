@@ -54,7 +54,7 @@ Run commands when files change
 > Glob pattern.
 
 **-c** _CONFIG_
-> Config file.
+> ملف الإعدادات.
 
 **--all**
 > Match all files.

@@ -72,7 +72,7 @@ Add readline editing to any command
 > History size.
 
 **--no-warnings**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 # DESCRIPTION
 

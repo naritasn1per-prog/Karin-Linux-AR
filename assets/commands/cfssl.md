@@ -71,7 +71,7 @@ The companion tool cfssljson extracts certificates and keys from cfssl's JSON ou
 > Print default configurations
 
 **version**
-> Print version
+> يطبع الإصدار
 
 # PARAMETERS
 

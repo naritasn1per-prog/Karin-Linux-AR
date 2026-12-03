@@ -59,7 +59,7 @@ rustc uses LLVM for code generation, providing excellent optimization and suppor
 # PARAMETERS
 
 **-o** _file_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-O**
 > Optimize (equivalent to -C opt-level=3).

@@ -49,7 +49,7 @@ manages multiple Perl installations in user space
 > List available versions.
 
 **list**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **switch** _VERSION_
 > Set default version.

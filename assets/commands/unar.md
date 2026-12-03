@@ -39,7 +39,7 @@ Universal multi-format archive extractor
 # PARAMETERS
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-p** _PASSWORD_
 > Archive password.
@@ -60,7 +60,7 @@ Universal multi-format archive extractor
 > How to handle existing files.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-t**, **--test**
 > Test archive.

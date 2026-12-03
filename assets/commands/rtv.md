@@ -36,7 +36,7 @@ Browse Reddit in the terminal
 > Log file.
 
 **--config** _file_
-> Config file.
+> ملف الإعدادات.
 
 **--ascii**
 > ASCII-only mode.

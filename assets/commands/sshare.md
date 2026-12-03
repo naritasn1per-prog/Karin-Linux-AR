@@ -77,7 +77,7 @@ Show **all users**
 > يعرض مخرجات مفصّلة
 
 **-V, --version**
-> Print version
+> يطبع الإصدار
 
 # OUTPUT FIELDS
 

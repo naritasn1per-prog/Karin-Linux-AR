@@ -61,7 +61,7 @@ Navigation is entirely from the keyboard. Many tables are sortable: press **s** 
 > Filter games
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # GAME DETAIL KEYS
 

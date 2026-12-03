@@ -33,10 +33,10 @@ The tool works between the browser and the internet, inspecting and modifying HT
 # PARAMETERS
 
 **--no-daemon**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **--pidfile** _file_
-> PID file location.
+> موضع ملف PID.
 
 **--user** _user_
 > Run as user.

@@ -38,13 +38,13 @@ _INPUT_
 > Input file(s).
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-f** _FORMAT_
 > Input format.
 
 **-t** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--toc**
 > Include table of contents.

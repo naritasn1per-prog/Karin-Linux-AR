@@ -31,13 +31,13 @@ Python 3 package installer
 # PARAMETERS
 
 **install** _package_
-> Install package.
+> يثبّت الحزمة.
 
 **uninstall** _package_
 > Remove package.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **freeze**
 > Output installed packages in requirements format.

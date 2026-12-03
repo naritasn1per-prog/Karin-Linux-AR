@@ -27,7 +27,7 @@ RPC port mapper service daemon
 # PARAMETERS
 
 **-d**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-f**
 > Foreground.

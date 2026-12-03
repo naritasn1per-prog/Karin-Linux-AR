@@ -34,7 +34,7 @@ notifies users of new mail
 > Also indicate whether the user has mail on logout.
 
 **debug**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **dir=**_maildir_
 > Look for mail in _maildir_/<login> instead of the default /var/mail/<login>. A leading **~** refers to a path inside the user's home directory.

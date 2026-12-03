@@ -58,7 +58,7 @@ The tool is designed for subdomain enumeration and DNS reconnaissance during aut
 > Allow binding to privileged ports.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 # CAVEATS
 

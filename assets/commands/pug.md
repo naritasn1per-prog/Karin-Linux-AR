@@ -31,7 +31,7 @@ Compile Pug templates to HTML
 # PARAMETERS
 
 **-o**, **--out** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-P**, **--pretty**
 > Pretty print output.

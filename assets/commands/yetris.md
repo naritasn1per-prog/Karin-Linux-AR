@@ -33,7 +33,7 @@ Terminal Tetris clone
 > Pause/unpause
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # DESCRIPTION
 

@@ -70,7 +70,7 @@ The daemon supports connections via serial port, USB, or Bluetooth and works wit
 > Run in foreground (no daemonize)
 
 **-f** _file_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **-v** _level_
 > Verbosity level (0-9)
@@ -79,7 +79,7 @@ The daemon supports connections via serial port, USB, or Bluetooth and works wit
 > Log level
 
 **-V**
-> Print version information
+> يطبع معلومات الإصدار
 
 **-h**
 > Display help summary

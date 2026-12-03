@@ -63,7 +63,7 @@ Parse and convert RDF data between formats
 > Set parser/serializer feature
 
 **-v**, **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 **-h**, **--help**
 > يعرض معلومات المساعدة

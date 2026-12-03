@@ -45,7 +45,7 @@ The daemon reads its configuration from /etc/bgpd.conf, which defines neighbors,
 > Define a macro to be used in config.
 
 **-f** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-n**
 > Check configuration syntax only.

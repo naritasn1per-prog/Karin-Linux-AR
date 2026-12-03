@@ -68,7 +68,7 @@ The host directory is mounted at the same absolute path inside the sandbox. That
 > Dispatch to the Docker Cloud Sandboxes API instead of local `sandboxd`. Not every subcommand supports it. `sbx --cloud --help` lists the ones that do.
 
 **-D**, **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **login**
 > Sign in to Docker in a browser. Required before creating sandboxes.

@@ -52,7 +52,7 @@ _VERSION_
 > Install LTS version.
 
 **ls**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **rm** _VERSION_
 > Remove version.

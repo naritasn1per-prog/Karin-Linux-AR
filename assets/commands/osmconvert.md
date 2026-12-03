@@ -35,7 +35,7 @@ converts and filters OpenStreetMap data files
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-b** _bbox_
 > Bounding box filter.

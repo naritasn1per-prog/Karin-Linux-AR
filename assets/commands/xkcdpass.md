@@ -66,7 +66,7 @@ Generate memorable XKCD-style passphrases
 > Acrostic pattern.
 
 **-i**, **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **--help**
 > يعرض المساعدة.

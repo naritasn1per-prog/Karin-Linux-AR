@@ -96,7 +96,7 @@ high-performance password recovery tool that uses CPU, GPU, and other hardware
 > Stop mask length for increment
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 **-V**, **--version**
 > يعرض الإصدار

@@ -64,7 +64,7 @@ Change **all** visible physical volumes
 > Force operation
 
 **-v, --verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 # CAVEATS
 

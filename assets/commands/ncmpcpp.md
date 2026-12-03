@@ -39,7 +39,7 @@ The tool offers vim-like keybindings, a spectrum visualizer, and extensive custo
 > MPD server port.
 
 **-c** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-b** _file_, **--bindings** _file_
 > Use a specified key bindings file.

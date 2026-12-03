@@ -37,7 +37,7 @@ fast, typo-tolerant search engine
 > Database directory.
 
 **--http-addr** _addr_
-> Listen address.
+> عنوان الاستماع.
 
 **--env** _mode_
 > Environment (development/production).

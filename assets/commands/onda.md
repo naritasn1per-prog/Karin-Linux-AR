@@ -65,7 +65,7 @@ Privacy-minded internet radio terminal UI
 > Open settings.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

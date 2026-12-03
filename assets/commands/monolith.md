@@ -39,7 +39,7 @@ saves complete webpages as single HTML files
 # PARAMETERS
 
 **-o** _FILE_, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-j**, **--no-js**
 > Exclude JavaScript.
@@ -84,7 +84,7 @@ saves complete webpages as single HTML files
 > Accept invalid certificates.
 
 **-s**, **--silent**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

@@ -39,7 +39,7 @@ Remove a remote that **installed apps still use**
 > Remove the remote even when installed applications or runtimes still come from it.
 
 **-v**, **--verbose**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.

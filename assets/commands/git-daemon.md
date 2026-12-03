@@ -46,7 +46,7 @@ Simple Git protocol server for repository access
 > Listen port (default 9418).
 
 **--listen** _host_
-> Listen address.
+> عنوان الاستماع.
 
 **--verbose**
 > Log details.

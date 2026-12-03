@@ -31,7 +31,7 @@ Customizable status bar for Wayland
 # PARAMETERS
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **-s** _FILE_
 > Style file (CSS).

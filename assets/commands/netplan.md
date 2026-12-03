@@ -68,7 +68,7 @@ Display **current status**
 # PARAMETERS
 
 **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **--root-dir** _path_
 > Use alternate root directory.

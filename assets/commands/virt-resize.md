@@ -52,7 +52,7 @@ Resize VM disk partitions
 > يعرض مخرجات مفصّلة.
 
 **-d**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **--machine-readable**
 > Output for scripts.

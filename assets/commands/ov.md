@@ -45,7 +45,7 @@ It can be used as a system-wide **PAGER** replacement.
 # PARAMETERS
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-d** _delimiter_
 > Column mode with specified delimiter.

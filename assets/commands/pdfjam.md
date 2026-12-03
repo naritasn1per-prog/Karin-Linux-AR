@@ -39,7 +39,7 @@ manipulates PDF pages using LaTeX and pdfpages
 # PARAMETERS
 
 **-o**, **--outfile** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **--nup** _COLxROW_
 > Pages per sheet.

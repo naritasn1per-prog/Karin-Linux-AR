@@ -44,7 +44,7 @@ Dynamic DNS client for Amazon Route53
 > AWS region (default: us-east-1)
 
 **-c, --config** _FILE_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **-v, --verbose**
 > يفعّل المخرجات المفصّلة

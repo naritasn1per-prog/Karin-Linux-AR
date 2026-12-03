@@ -29,7 +29,7 @@ Cross-platform TUI database management tool
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 
@@ -89,7 +89,7 @@ path = "/path/to/baz.db"
 > يعرض المساعدة
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

@@ -66,7 +66,7 @@ Lightweight Subversion repository server
 > Override authenticated username in tunnel mode.
 
 **--config-file** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **--pid-file** _file_
 > Write process ID to file.
@@ -84,7 +84,7 @@ Lightweight Subversion repository server
 > Maximum number of threads in pool.
 
 **-h**, **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **--version**
 > يعرض معلومات الإصدار.

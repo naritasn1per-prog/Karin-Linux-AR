@@ -47,7 +47,7 @@ _KEYS_
 > Clear cached keys.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-l**, **--list**
 > List cached keys.

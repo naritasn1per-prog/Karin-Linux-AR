@@ -33,7 +33,7 @@ Log file syntax highlighter and viewer
 > Disable pager.
 
 **--config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--help**
 > يعرض المساعدة.

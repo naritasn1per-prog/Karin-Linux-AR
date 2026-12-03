@@ -42,7 +42,7 @@ _PACKAGES_
 > Packages to build.
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-v**
 > يعرض مخرجات مفصّلة.

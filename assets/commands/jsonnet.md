@@ -35,13 +35,13 @@ data templating language that generates JSON
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-m** _dir_
 > Multi-file output directory.
 
 **-e** _code_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **--ext-str** _name=value_
 > External string variable.

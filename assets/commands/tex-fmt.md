@@ -37,7 +37,7 @@ Fast LaTeX source code formatter
 > Check only.
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--stdin**
 > Read stdin.

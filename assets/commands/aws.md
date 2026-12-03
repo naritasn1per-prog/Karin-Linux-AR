@@ -61,7 +61,7 @@ The CLI enables automation, scripting, and management of AWS resources from the 
 > JMESPath query to filter output
 
 **--debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 **--no-cli-pager**
 > Disable output paging

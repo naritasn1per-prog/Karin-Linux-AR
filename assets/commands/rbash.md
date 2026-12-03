@@ -26,7 +26,7 @@ Restricted mode of the Bash shell
 > Execute command string.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-l**
 > Login shell.

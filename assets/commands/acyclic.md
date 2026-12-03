@@ -38,7 +38,7 @@ This tool is useful for preprocessing graphs before layout algorithms that requi
 > Write output to the specified file instead of stdout.
 
 **-?**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 # RETURN CODES
 

@@ -27,7 +27,7 @@ simple animated GIF screen recorder for Linux
 # PARAMETERS
 
 **-o**, **--output** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 **--format** _format_
 > Output format (gif, mp4, webm, apng).

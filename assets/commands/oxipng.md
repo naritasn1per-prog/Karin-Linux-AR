@@ -52,10 +52,10 @@ multithreaded PNG optimization tool written in Rust
 > Additional alpha optimizations.
 
 **-t**, **--threads** _NUM_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **--out** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--dir** _DIR_
 > Recursively process directory.
@@ -88,7 +88,7 @@ multithreaded PNG optimization tool written in Rust
 > Verify output integrity.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

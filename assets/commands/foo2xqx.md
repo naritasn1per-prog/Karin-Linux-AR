@@ -26,13 +26,13 @@ PBM to XQX converter for HP LaserJet printers
 > Resolution (300, 600, 1200).
 
 **-p** _PAPER_
-> Paper size (letter, a4, legal).
+> حجم الورق (letter, a4, legal).
 
 **-m** _MEDIA_
 > Media type.
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-d** _DUPLEX_
 > Duplex mode.

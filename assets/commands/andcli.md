@@ -40,7 +40,7 @@
 > Read decryption password from stdin
 
 **-v**, **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 **-h**, **--help**
 > Print help information

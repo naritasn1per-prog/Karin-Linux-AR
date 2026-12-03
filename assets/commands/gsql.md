@@ -34,7 +34,7 @@ TigerGraph graph database query shell
 > Graph name to use.
 
 **-u** _user_
-> Username.
+> اسم المستخدم.
 
 **-p** _password_
 > Password.

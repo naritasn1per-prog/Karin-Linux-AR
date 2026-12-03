@@ -52,7 +52,7 @@ ctop is particularly useful for DevOps workflows, debugging performance issues, 
 # KEYBINDINGS
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 **s**
 > Select sort field

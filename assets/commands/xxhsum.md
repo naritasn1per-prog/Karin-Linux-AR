@@ -69,7 +69,7 @@ Run **benchmark**
 > يعرض المساعدة
 
 **-V, --version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

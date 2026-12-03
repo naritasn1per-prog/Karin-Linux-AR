@@ -43,7 +43,7 @@ Detect code smells in Ruby source files
 > Check only specified smells.
 
 **-c**, **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

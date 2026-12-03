@@ -32,7 +32,7 @@ Interactive Microsoft SQL Server command-line query tool
 
 **-d** *database*
 
-> Database name.
+> اسم قاعدة البيانات.
 
 **-Q** *query*
 

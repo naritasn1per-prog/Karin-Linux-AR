@@ -27,7 +27,7 @@ assembler that reads LLVM assembly language and outputs LLVM bitcode
 # PARAMETERS
 
 **-o** _filename_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-f**
 > Enable binary on terminal.

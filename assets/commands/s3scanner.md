@@ -42,7 +42,7 @@ Scan for misconfigured S3 buckets across cloud providers
 > Number of concurrent scan workers. Default: 4.
 
 **-json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 # DESCRIPTION
 

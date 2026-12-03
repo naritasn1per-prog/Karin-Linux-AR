@@ -27,7 +27,7 @@ analyze Microsoft Office documents to detect potential security issues
 # PARAMETERS
 
 **-j**, **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **-v**, **--verbose**
 > Verbose output with additional details.

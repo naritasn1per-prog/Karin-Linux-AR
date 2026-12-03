@@ -58,7 +58,7 @@ Secure interactive file transfer over SSH
 > Recursively copy directories (with get/put)
 
 **-v**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-o** _option_
 > Pass option to SSH (e.g., -o "ProxyJump=jump-host")

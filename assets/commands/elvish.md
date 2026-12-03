@@ -33,7 +33,7 @@ _SCRIPT_
 > Execute command string.
 
 **--rc** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--norc**
 > Don't load rc file.

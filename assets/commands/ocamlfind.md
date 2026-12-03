@@ -52,10 +52,10 @@ package manager for OCaml libraries
 > Query package information.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **install** _PKG_ _FILES_
-> Install package.
+> يثبّت الحزمة.
 
 **remove** _PKG_
 > Remove package.

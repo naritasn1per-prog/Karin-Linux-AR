@@ -39,7 +39,7 @@ mySQL server daemon
 # PARAMETERS
 
 **--defaults-file** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--datadir** _DIR_
 > Data directory path.

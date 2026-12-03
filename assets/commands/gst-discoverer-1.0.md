@@ -47,7 +47,7 @@ GStreamer media file metadata analyzer
 > Output TOC (chapters and editions).
 
 **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

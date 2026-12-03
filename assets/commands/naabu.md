@@ -58,10 +58,10 @@ fast port scanner written in Go
 > Ports to exclude.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **-rate** _N_
 > Packets per second.

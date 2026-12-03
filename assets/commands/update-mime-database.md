@@ -30,7 +30,7 @@ Build shared MIME-Info database cache
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **-v**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-V**
 > Verbose output during processing.

@@ -50,7 +50,7 @@ Commit changes with an auto-generated commit message
 > Force-push; only takes effect combined with `-p`.
 
 **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

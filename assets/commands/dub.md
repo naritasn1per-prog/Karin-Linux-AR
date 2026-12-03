@@ -76,7 +76,7 @@ D language package manager and build tool
 > Search the package registry.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 # COMMON OPTIONS
 

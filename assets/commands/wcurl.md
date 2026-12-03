@@ -30,7 +30,7 @@ Simplified curl wrapper for downloading
 > Continue/resume.
 
 **-o** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **--help**
 > يعرض المساعدة.

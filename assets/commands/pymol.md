@@ -34,13 +34,13 @@ Visualize molecular 3D structures
 > Command line only (no GUI).
 
 **-d** _command_
-> Execute command.
+> ينفّذ الأمر.
 
 **-p**
 > Read commands from stdin.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-r** _script_
 > Run Python script.

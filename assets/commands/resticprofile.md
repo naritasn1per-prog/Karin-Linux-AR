@@ -54,13 +54,13 @@ Manage restic backup profiles and schedules
 > Profile to use.
 
 **-c**, **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **--dry-run**
 > Simulate only.

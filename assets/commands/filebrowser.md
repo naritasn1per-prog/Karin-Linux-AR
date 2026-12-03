@@ -38,7 +38,7 @@ web-based file management interface
 > Root directory to serve.
 
 **-a**, **--address** _addr_
-> Listen address.
+> عنوان الاستماع.
 
 **-p**, **--port** _port_
 > Listen port.
@@ -47,7 +47,7 @@ web-based file management interface
 > Database file path.
 
 **-c**, **--config** _file_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-b**, **--baseURL** _path_
 > Base URL for the application.

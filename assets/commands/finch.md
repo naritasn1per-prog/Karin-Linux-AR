@@ -48,10 +48,10 @@ Text-based alternative to the Pidgin GUI client.
 > Use alternate configuration directory
 
 **-d, --debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **-v, --version**
-> Display version
+> يعرض الإصدار
 
 # CONFIGURATION
 

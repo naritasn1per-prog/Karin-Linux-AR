@@ -26,7 +26,7 @@ _FLAKE-URL_
 > Flake reference URL.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--help**
 > يعرض معلومات المساعدة.

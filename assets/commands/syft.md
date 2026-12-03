@@ -77,7 +77,7 @@ Generate software bill of materials from images
 > Exclude paths from scanning (can be repeated).
 
 **-c**, **--config** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

@@ -37,10 +37,10 @@ _KEYFILE_
 > Key type: rsa, dsa, ecdsa, ed25519.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-O** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-L**
 > Output public key.

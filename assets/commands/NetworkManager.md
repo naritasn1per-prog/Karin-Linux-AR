@@ -35,7 +35,7 @@ daemon that manages network connections
 # PARAMETERS
 
 **--debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **--log-level** _level_
 > Logging level.
@@ -44,7 +44,7 @@ daemon that manages network connections
 > Logging domains.
 
 **--pid-file** _file_
-> PID file location.
+> موضع ملف PID.
 
 # DESCRIPTION
 

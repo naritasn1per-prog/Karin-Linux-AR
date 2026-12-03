@@ -121,7 +121,7 @@ Command-line client for digital cameras via libgphoto2
 > Reduce output verbosity.
 
 **-h**, **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

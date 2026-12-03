@@ -43,7 +43,7 @@ Display **help**
 > Do not verify SSL certificates
 
 **-d**, **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **-m**, **--method** _METHOD_
 > HTTP method: GET, POST, RANDOM

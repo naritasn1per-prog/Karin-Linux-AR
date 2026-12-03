@@ -40,7 +40,7 @@ TeX engine that produces PDF output directly
 > No PDF output.
 
 **-output-directory** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-halt-on-error**
 > Stop on first error.

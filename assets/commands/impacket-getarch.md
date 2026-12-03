@@ -36,7 +36,7 @@ Determine the OS architecture of a remote Windows system
 > Socket timeout when connecting to the target (default: 2)
 
 **-debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **-ts**
 > Add timestamp to every logging output

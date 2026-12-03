@@ -49,7 +49,7 @@ man page for nix eval, the Nix expression evaluator
 > Interpret installables as attribute paths relative to the expression in file. Implies --impure.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--raw**
 > Raw output (no quotes). The result must be a string.

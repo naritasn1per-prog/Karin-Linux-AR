@@ -55,7 +55,7 @@ This is primarily used for offline builds, air-gapped environments, and reproduc
 > يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 # CONFIGURATION
 

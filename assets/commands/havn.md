@@ -47,7 +47,7 @@ Fast configurable port scanner with reasonable defaults
 > Print help
 
 **-V**, **--version**
-> Print version
+> يطبع الإصدار
 
 # DESCRIPTION
 

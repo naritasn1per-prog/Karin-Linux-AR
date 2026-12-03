@@ -59,7 +59,7 @@ Conceal with **compression and password**
 > يعرض معلومات الإصدار
 
 **-h, --help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 # DESCRIPTION
 

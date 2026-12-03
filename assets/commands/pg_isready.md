@@ -27,19 +27,19 @@ checks PostgreSQL server connection readiness
 # PARAMETERS
 
 **-h**, **--host** _host_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-p**, **--port** _port_
-> Server port.
+> منفذ الخادم.
 
 **-t**, **--timeout** _seconds_
 > Connection timeout.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-d**, **--dbname** _name_
-> Database name.
+> اسم قاعدة البيانات.
 
 # DESCRIPTION
 

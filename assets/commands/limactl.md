@@ -123,7 +123,7 @@ manages Lima Linux virtual machines
 > Disable interactive prompts for automation.
 
 **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 # DESCRIPTION
 

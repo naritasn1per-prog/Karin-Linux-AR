@@ -31,7 +31,7 @@ OCaml bytecode compiler
 # PARAMETERS
 
 **-o** _file_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-c**
 > Compile only (no link).

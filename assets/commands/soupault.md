@@ -35,7 +35,7 @@ HTML-native static site generator
 # PARAMETERS
 
 **--config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **--force**
 > Force rebuild all.
@@ -50,7 +50,7 @@ HTML-native static site generator
 > Site directory.
 
 **--build-dir** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

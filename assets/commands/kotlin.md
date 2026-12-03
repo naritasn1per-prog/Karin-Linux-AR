@@ -38,7 +38,7 @@ _SCRIPT_
 > Kotlin script file (.kts).
 
 **-e** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-cp** _PATH_
 > Classpath.

@@ -105,7 +105,7 @@ high-performance L4/L7 proxy and service mesh data plane
 > يعرض معلومات الإصدار.
 
 **--help**, **-h**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # CONFIGURATION
 

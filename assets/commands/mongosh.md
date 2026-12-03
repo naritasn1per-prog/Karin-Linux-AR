@@ -46,10 +46,10 @@ _CONNECTION_STRING_
 > MongoDB connection URI.
 
 **-u** _USER_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p** _PASSWORD_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **--eval** _EXPR_
 > Evaluate JavaScript expression.

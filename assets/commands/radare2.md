@@ -131,7 +131,7 @@ Reverse engineering and binary analysis framework
 > Avoid computing file hashes.
 
 **-v**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-w**
 > Open in write mode.
@@ -184,7 +184,7 @@ Reverse engineering and binary analysis framework
 > Show help. Append ? to any command prefix for subcommand help.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

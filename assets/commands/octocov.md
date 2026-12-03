@@ -60,7 +60,7 @@ Toolkit for collecting code coverage and metrics
 > Migrate the BigQuery table of the code metrics datastore.
 
 **--config** _path_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-r**, **--report** _path_
 > Coverage report file path.

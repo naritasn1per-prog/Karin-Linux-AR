@@ -84,7 +84,7 @@ Manage archives in various formats with a unified interface
 > Decrease verbosity.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-o** _KEY=VAL_, **--option=**_KEY=VAL_
 > Override a configuration setting on the command line.

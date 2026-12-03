@@ -46,13 +46,13 @@ _COMMAND_
 > Administration command.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** [_PASSWORD_]
 > Password.
 
 **-h** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **status**
 > Show server status.

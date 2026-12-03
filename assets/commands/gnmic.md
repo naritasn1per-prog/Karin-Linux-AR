@@ -54,10 +54,10 @@ gNMI network management CLI client
 > Comma-separated address(es) of the target(s), host:port.
 
 **-u**, **--username** _USER_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p**, **--password** _PASS_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **--path** _PATH_
 > YANG/gNMI path.

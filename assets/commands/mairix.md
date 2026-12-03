@@ -35,7 +35,7 @@ fast mail indexing and searching tool for Maildir and MH mailboxes
 # PARAMETERS
 
 **-f** _config_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-p**
 > Purge results folder.

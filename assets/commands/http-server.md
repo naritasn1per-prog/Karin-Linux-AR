@@ -41,7 +41,7 @@ _PATH_
 > Port number (default 8080).
 
 **-a** _ADDRESS_
-> Listen address.
+> عنوان الاستماع.
 
 **-c** _SECONDS_
 > Cache time.

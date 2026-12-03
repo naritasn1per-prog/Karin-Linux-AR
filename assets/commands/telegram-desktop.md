@@ -37,7 +37,7 @@ Telegram messaging desktop client
 > Data directory.
 
 **-debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-scale** _N_
 > UI scale factor.

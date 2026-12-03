@@ -39,7 +39,7 @@ Connect to a specific **port**
 > Password for nick registration/authentication
 
 **-v**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 # COMMANDS
 

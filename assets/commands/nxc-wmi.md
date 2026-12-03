@@ -30,13 +30,13 @@ _TARGET_
 > Windows host address.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** _PASSWORD_
 > Password.
 
 **-x** _COMMAND_
-> Execute command.
+> ينفّذ الأمر.
 
 **--wmi** _QUERY_
 > WMI query string.

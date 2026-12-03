@@ -99,7 +99,7 @@ Matches are peer-to-peer over the iroh networking library, with no central game 
 > Mute or unmute sound.
 
 **q** / **Esc**
-> Quit.
+> إنهاء التنفيذ.
 
 # CAVEATS
 

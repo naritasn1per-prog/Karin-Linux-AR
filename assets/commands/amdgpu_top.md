@@ -115,7 +115,7 @@ Monitor AMD GPU utilization in real time
 > يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 # DESCRIPTION
 

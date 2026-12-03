@@ -46,10 +46,10 @@ Generate API client code from OpenAPI specs
 > Target language.
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

@@ -56,7 +56,7 @@ open files by mimetype
 > يعرض معلومات المساعدة.
 
 **-u**, **--usage**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **-v**, **--version**
 > Print program version.

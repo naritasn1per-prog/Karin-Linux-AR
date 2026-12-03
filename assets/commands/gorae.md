@@ -87,7 +87,7 @@ Documents stay as ordinary files in a watched folder, so there is no import step
 > يعرض المساعدة
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

@@ -49,7 +49,7 @@ SMB/CIFS file sharing and Active Directory server
 > Don't create a new process group
 
 **-V**, **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

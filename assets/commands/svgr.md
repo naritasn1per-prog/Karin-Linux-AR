@@ -83,7 +83,7 @@ Transform SVG files into React components
 > Path of the SVGR config.
 
 **--silent**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

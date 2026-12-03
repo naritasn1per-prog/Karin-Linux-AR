@@ -33,7 +33,7 @@ provides ad-hoc development environments
 > Run command and exit.
 
 **-E** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **--help**
 > يعرض معلومات المساعدة.

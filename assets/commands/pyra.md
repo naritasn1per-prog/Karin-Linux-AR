@@ -99,7 +99,7 @@ Modern Python package and project manager built in Rust
 > Machine-readable output.
 
 **-v**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-V**, **--version**
 > يطبع الإصدار.

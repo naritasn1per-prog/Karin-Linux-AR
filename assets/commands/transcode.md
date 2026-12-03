@@ -38,7 +38,7 @@ Linux video stream processing tool
 > Input file (required). The only mandatory option.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-x** _MODULE_
 > Import module (e.g., vob, dvd, raw). Determines how input is decoded.

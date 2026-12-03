@@ -49,7 +49,7 @@ Fast pip-compatible package management interface
 > Remove packages from the environment.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **freeze**
 > Output installed packages in requirements format.

@@ -41,7 +41,7 @@ GNU roff typesetting processor
 > Print backtrace with each warning or error message.
 
 **-c**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **-C**
 > Enable compatibility mode with traditional troff.

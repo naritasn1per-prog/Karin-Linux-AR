@@ -46,7 +46,7 @@ compositing window manager with 3D effects
 > Disable framebuffer objects.
 
 **--display** _display_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **--debug**
 > يفعّل مخرجات تصحيح الأخطاء.

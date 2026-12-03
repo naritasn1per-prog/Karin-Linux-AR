@@ -46,7 +46,7 @@ Remove untracked files from working tree
 > Remove only ignored files.
 
 **-i**, **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-e** _PATTERN_
 > Exclude pattern.

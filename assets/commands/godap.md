@@ -73,7 +73,7 @@ The tool supports various LDAP authentication methods, TLS/SSL connections, and 
 > Go back
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

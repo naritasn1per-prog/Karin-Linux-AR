@@ -47,7 +47,7 @@ Python testing framework with fixtures and plugins
 # PARAMETERS
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
 > Decrease verbosity.

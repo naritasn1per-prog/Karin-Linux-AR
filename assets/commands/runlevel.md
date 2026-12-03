@@ -19,7 +19,7 @@ Display current and previous SysV runlevel
 # PARAMETERS
 
 **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # ENVIRONMENT
 

@@ -67,7 +67,7 @@ Create a new Rust package in an existing directory
 > يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # GENERATED FILES
 

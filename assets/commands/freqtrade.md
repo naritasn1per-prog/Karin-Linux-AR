@@ -94,7 +94,7 @@ cryptocurrency trading bot framework
 > Show version number
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # CONFIGURATION
 

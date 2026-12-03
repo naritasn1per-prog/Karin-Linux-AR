@@ -44,7 +44,7 @@ provides interactive computing environments
 > Convert notebooks.
 
 **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **--no-browser**
 > Don't open browser.

@@ -86,7 +86,7 @@ Serialize code repositories for LLM consumption
 > Use specific configuration file
 
 **--debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 # DESCRIPTION
 

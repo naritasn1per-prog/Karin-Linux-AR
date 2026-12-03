@@ -44,7 +44,7 @@ Visual arts programming language and IDE
 > Target platform.
 
 **--output** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

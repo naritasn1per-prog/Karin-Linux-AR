@@ -69,7 +69,7 @@ View TeX/LaTeX package documentation from TeX Live
 > Suppress informational messages.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-V**, **--version**
 > Show texdoc version.

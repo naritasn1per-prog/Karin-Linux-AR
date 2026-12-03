@@ -32,10 +32,10 @@ GitHub organization security assessment
 > Specific checks to run.
 
 **-M**, **--output-modes** _format_
-> Output format.
+> تنسيق المخرجات.
 
 **-o**, **--output-directory** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

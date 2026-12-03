@@ -44,7 +44,7 @@ The tool is useful for encrypting cloud-synced folders or sensitive directories.
 > Single-threaded mode.
 
 **-f**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-v**
 > وضع المخرجات المفصّلة.

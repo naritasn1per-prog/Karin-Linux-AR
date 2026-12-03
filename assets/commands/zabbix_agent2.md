@@ -42,7 +42,7 @@ Next-generation Zabbix monitoring agent
 > Use alternate configuration file instead of the default one.
 
 **-f**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-p**, **--print**
 > Print known items and exit.

@@ -27,13 +27,13 @@ open-source text editor inspired by Sublime Text
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
 > يعرض الإصدار.
 
 **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 # DESCRIPTION
 

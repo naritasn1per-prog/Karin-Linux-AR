@@ -42,7 +42,7 @@ CLI tool for real-time log aggregation and analysis
 > Print current configuration paths.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
 > يطبع معلومات الإصدار.

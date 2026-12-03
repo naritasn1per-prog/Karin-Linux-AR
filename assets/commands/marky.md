@@ -38,7 +38,7 @@ Convert documents of many formats into Markdown
 > Write the generated Markdown to _FILE_. Without this flag the result is printed to standard output.
 
 **-h**, **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 **-v**, **--version**
 > يطبع الإصدار ثم ينهي التنفيذ.

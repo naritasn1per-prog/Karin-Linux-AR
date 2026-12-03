@@ -79,7 +79,7 @@ Headless BitTorrent client daemon
 > Prefer encrypted connections.
 
 **-f**, **--foreground**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **--dump-settings**
 > Dump current settings to stderr.

@@ -43,7 +43,7 @@ Pluggable natural language linter
 # PARAMETERS
 
 **-c**, **--config** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--ignore-path** _file_
 > File with patterns to ignore (default: .textlintignore).

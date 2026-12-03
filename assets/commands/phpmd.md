@@ -36,7 +36,7 @@ _RULESETS_
 > Rules to apply.
 
 **--reportfile** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--exclude** _PATTERN_
 > Exclude pattern.

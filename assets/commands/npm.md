@@ -95,7 +95,7 @@ _COMMAND_
 > Run security vulnerability audit.
 
 **ls**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **outdated**
 > Check for outdated packages.

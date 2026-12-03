@@ -82,7 +82,7 @@ Configure SteamOS chainloader and kernel boot debugging
 > Restore the standard silent kernel boot.
 
 **-h**, **--help**, **help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 **status**
 > Print the menu, console-logging, and log-file state of each chainloader, the kernel logging state of every image, and the current, next, and default boot paths.

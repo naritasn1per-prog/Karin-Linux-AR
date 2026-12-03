@@ -64,7 +64,7 @@ Prepare files and directories for LLM consumption
 > Silent mode: copy to clipboard without printing anything (default).
 
 **-h**, **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 **-v**, **--version**
 > يطبع الإصدار ثم ينهي التنفيذ.

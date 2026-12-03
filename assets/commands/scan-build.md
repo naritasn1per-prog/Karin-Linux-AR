@@ -39,7 +39,7 @@ Clang static analyzer build integration tool
 # PARAMETERS
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--view**
 > Open results in browser.

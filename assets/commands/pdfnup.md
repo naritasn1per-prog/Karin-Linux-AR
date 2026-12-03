@@ -30,7 +30,7 @@ arranges multiple PDF pages onto single sheets
 > Pages per sheet layout.
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **--landscape**
 > Landscape orientation.

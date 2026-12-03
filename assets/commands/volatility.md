@@ -67,7 +67,7 @@ Memory forensics analysis framework
 > Enable debug output (Volatility 2)
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 **-p** _PID_
 > Filter by process ID (Volatility 2 plugin option)

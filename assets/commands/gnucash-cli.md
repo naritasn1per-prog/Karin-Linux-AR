@@ -35,7 +35,7 @@ command-line interface for GnuCash reports and quotes
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
 > Show GnuCash version.

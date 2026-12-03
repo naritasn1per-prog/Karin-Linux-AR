@@ -90,7 +90,7 @@ Clone files are compressed tar archives containing package lists and APT source 
 > Rewrite all URIs in sources.list to the given URL during **restore**.
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **--debug**
 > يفعّل مخرجات تصحيح الأخطاء.

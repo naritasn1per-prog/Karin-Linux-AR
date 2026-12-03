@@ -99,7 +99,7 @@ Manage YugabyteDB distributed SQL clusters
 > Database username.
 
 **-d**, **--dbname** _database_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-c** _command_
 > Execute single command.

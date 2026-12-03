@@ -77,10 +77,10 @@ CLI for Ktor, a Kotlin framework for building asynchronous servers
 > Kotlin version.
 
 **--output** _path_
-> Output directory.
+> مجلد المخرجات.
 
 **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 # PLUGINS
 

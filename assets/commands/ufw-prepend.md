@@ -49,7 +49,7 @@ Prepend a **routed** rule
 > Attach a comment to the new rule. **prepend** cannot change the comment on a rule that already exists
 
 **--dry-run**
-> Show what would change without applying it
+> يعرض التغييرات المتوقعة دون تطبيقها
 
 # DESCRIPTION
 

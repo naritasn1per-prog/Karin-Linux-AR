@@ -74,7 +74,7 @@ The tool focuses on simplicity and reliability, useful for debugging and configu
 > Don't reset the port on exit.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-s**, **--send-cmd** _cmd_
 > External program for file sending (default: sz -vv).

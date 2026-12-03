@@ -37,7 +37,7 @@ Concurrent Ruby web server
 > Bind URI.
 
 **-C**, **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-w**, **--workers** _n_
 > Number of workers.

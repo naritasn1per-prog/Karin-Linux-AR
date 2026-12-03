@@ -36,7 +36,7 @@ The tool uses terminal colors effectively to highlight what changed within lines
 > Use patch-compatible output mode.
 
 **--no-colors**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **--colors**
 > Enable color output.

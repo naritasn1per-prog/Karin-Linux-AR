@@ -26,7 +26,7 @@ Reset **without confirmation**
 > Disable the firewall and restore installation defaults
 
 **--dry-run**
-> Show what would change without applying it
+> يعرض التغييرات المتوقعة دون تطبيقها
 
 **--force**
 > Do not ask for confirmation

@@ -60,7 +60,7 @@ Pipe live streams to media players
 > Print stream URL only.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--retry-streams** _SEC_
 > Retry if stream offline.

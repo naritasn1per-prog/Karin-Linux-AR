@@ -38,7 +38,7 @@ _FILES_
 > D source files.
 
 **-of** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-O** _LEVEL_
 > Optimization level.

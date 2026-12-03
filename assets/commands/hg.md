@@ -76,7 +76,7 @@ _COMMAND_
 > Increase amount of output.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--version**
 > Output version information.

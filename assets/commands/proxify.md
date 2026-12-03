@@ -42,7 +42,7 @@ HTTP/HTTPS proxy for traffic capture
 > Listen port.
 
 **-o**, **--output** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-upstream** _PROXY_
 > Upstream proxy.

@@ -41,7 +41,7 @@ _FILE_
 > Output width in characters.
 
 **--height** _N_
-> Output height.
+> ارتفاع المخرجات.
 
 **--colors**
 > Use ANSI colors.
@@ -53,7 +53,7 @@ _FILE_
 > Character ramp to use.
 
 **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--help**
 > يعرض معلومات المساعدة.

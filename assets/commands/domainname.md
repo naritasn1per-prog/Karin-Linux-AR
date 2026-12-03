@@ -45,7 +45,7 @@ Without arguments, it shows the current NIS domain. With an argument, it sets th
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

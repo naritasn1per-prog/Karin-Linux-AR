@@ -43,7 +43,7 @@ Roguelike dungeon exploration game
 # PARAMETERS
 
 **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **-n**
 > Start a new character (do not load an existing savefile).

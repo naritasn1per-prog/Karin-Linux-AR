@@ -57,7 +57,7 @@ LibreOffice suite launcher and converter
 > Safe mode start.
 
 **--outdir** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

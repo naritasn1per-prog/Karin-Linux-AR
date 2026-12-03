@@ -34,7 +34,7 @@ Microsoft terminal-based text editor
 > Print help information
 
 **-v**, **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

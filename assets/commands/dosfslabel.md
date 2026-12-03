@@ -44,7 +44,7 @@ display or set FAT filesystem labels
 > Use DOS codepage PAGE to encode/decode label (default: 850).
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > Show version number and exit.

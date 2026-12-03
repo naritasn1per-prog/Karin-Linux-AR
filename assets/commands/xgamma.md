@@ -43,7 +43,7 @@ Adjust X11 display gamma correction
 > Set blue channel gamma.
 
 **-display** _name_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **-screen** _num_
 > Screen number to adjust.

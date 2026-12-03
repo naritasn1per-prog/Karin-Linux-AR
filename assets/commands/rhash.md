@@ -91,7 +91,7 @@ Calculate and verify file checksums
 > Calculate hash of a text message instead of a file.
 
 **-o**, **--output** _FILE_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **--bsd**
 > Use BSD output format.

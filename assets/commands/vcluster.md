@@ -50,7 +50,7 @@ Create virtual Kubernetes clusters
 > Disconnect kubectl.
 
 **--namespace** _NS_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 # DESCRIPTION
 

@@ -60,7 +60,7 @@ reformats C source code according to specified style guidelines
 > Maximum line length.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-npro**
 > Do not read .indent.pro profile files.

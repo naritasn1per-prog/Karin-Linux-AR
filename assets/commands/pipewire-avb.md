@@ -33,7 +33,7 @@ PipeWire daemon variant for AVB audio-video bridging
 > Increase logging verbosity (may be repeated).
 
 **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-c** _FILE_, **--config**=_FILE_
 > Load the given configuration file (default **pipewire-avb.conf**).

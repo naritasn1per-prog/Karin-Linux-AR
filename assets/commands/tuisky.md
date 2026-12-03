@@ -27,7 +27,7 @@ TUI client for the Bluesky social network
 # PARAMETERS
 
 **-c**, **--config** _CONFIG_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-n**, **--num-columns** _NUM_
 > Maximum number of columns to display (auto-determined by terminal width if not set).

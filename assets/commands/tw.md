@@ -84,7 +84,7 @@ Twigg CLI for trunk-based version control and stacked commits
 > With the default stack view, show all commit versions / history edges (e.g. rebase lineage).
 
 **version**, **-v**
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 # DESCRIPTION
 

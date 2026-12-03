@@ -87,7 +87,7 @@ customizes Kubernetes YAML configurations without templates
 > Print stack trace on error.
 
 **-h**, **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 # EDIT SUBCOMMANDS
 

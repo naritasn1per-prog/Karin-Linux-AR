@@ -44,7 +44,7 @@ Wayland wallpaper setter for Sway
 > Scaling mode.
 
 **-c**, **--color** _COLOR_
-> Background color.
+> لون الخلفية.
 
 # MODES
 

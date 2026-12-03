@@ -72,7 +72,7 @@ Compile Sass and SCSS stylesheets to CSS
 > Color output control.
 
 **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **--trace**
 > Show full stack trace on error.

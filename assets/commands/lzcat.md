@@ -30,7 +30,7 @@ decompresses lzip files to standard output
 > يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **-t**, **--test**
 > Test integrity.

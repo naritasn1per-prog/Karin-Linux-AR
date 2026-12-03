@@ -42,7 +42,7 @@ Modular x86 and AMD64 assembler
 > Output format (default: bin): bin, elf32, elf64, win32, win64, macho32, macho64, coff.
 
 **-o** _outfile_, **--objfile=**_outfile_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-a** _arch_, **--arch=**_arch_
 > Target architecture (default: x86).
@@ -84,7 +84,7 @@ Modular x86 and AMD64 assembler
 > Suppress all warning messages.
 
 **-Werror**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-Worphan-labels**
 > Warn on labels lacking trailing colons (NASM mode).

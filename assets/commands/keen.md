@@ -102,7 +102,7 @@ Minimal terminal AI coding agent with pluggable LLM providers
 > Start a fresh session.
 
 **/exit**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

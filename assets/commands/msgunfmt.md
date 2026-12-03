@@ -23,7 +23,7 @@ converts compiled gettext MO files back to human-readable PO format
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **--java**
 > Java ResourceBundle mode.

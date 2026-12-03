@@ -41,7 +41,7 @@ List **snapshots**
 > Don't commit changes to disk
 
 **--fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **--display _backend_**
 > Display: sdl, gtk, spice, spice-app, none

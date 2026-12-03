@@ -27,7 +27,7 @@ Central Zabbix monitoring server daemon
 # PARAMETERS
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **-f**
 > Foreground.
@@ -42,7 +42,7 @@ Central Zabbix monitoring server daemon
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

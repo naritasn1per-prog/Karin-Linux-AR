@@ -49,7 +49,7 @@ Hash type identifier for the command line
 > Print help
 
 **-V**, **--version**
-> Print version
+> يطبع الإصدار
 
 # DESCRIPTION
 

@@ -52,7 +52,7 @@ Uninstall opencode
 > يعرض المساعدة.
 
 **-v**, **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 # DESCRIPTION
 

@@ -37,13 +37,13 @@ Send raw SCSI commands to devices
 > Send LEN bytes.
 
 **-i** _FILE_
-> Input file.
+> ملف الإدخال.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **-b**
 > Binary output.

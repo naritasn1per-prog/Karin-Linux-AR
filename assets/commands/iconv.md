@@ -56,13 +56,13 @@ iconv is essential for handling files from different systems, migrating legacy d
 > List available encodings.
 
 **-o** _file_, **--output=** _file_
-> Output file.
+> ملف المخرجات.
 
 **-c**
 > Silently discard unconvertible characters.
 
 **-s**, **--silent**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **--verbose**
 > Print progress information.

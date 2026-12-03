@@ -94,7 +94,7 @@ Fast terminal Excel viewer with interactive TUI
 > يعرض المساعدة.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

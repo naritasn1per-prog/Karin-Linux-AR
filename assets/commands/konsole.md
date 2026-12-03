@@ -64,7 +64,7 @@ Use a specific **profile**
 > Hide the menu bar
 
 **--fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 # DESCRIPTION
 

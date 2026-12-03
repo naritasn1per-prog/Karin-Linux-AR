@@ -50,7 +50,7 @@ _command_
 > Show license information
 
 **-v**, **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
 > يعرض المساعدة

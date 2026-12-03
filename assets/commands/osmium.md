@@ -87,7 +87,7 @@ command-line tool for working with OpenStreetMap data
 > Filter by timestamp.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-b** _BBOX_
 > Bounding box (left,bottom,right,top).
@@ -99,7 +99,7 @@ command-line tool for working with OpenStreetMap data
 > Overwrite existing output.
 
 **-f** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

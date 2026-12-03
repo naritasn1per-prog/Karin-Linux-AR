@@ -74,7 +74,7 @@ GPU-accelerated terminal emulator with modern features
 > Set window class (Wayland/X11).
 
 **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > يعرض معلومات الإصدار.

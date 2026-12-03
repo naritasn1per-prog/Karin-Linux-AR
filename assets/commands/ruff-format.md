@@ -33,7 +33,7 @@ Format Python code with Ruff
 > Show formatting diff.
 
 **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--line-length** _n_
 > Maximum line length.

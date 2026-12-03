@@ -54,7 +54,7 @@ Specify **refresh rate** in seconds
 # INTERACTIVE COMMANDS
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 **s**
 > Sort by sent bytes

@@ -35,7 +35,7 @@ Open-source Remote Desktop Protocol (RDP) client
 # PARAMETERS
 
 **-u** _username_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p** _password_
 > Password (use `-` to prompt interactively).

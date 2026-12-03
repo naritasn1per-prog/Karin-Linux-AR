@@ -39,7 +39,7 @@ Display keyboard keycodes and scancodes
 > يعرض رسالة المساعدة.
 
 **-V**, **--version**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

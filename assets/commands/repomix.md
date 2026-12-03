@@ -35,7 +35,7 @@ Pack repository into AI-friendly format
 # PARAMETERS
 
 **-o**, **--output** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **--include** _PATTERN_
 > Include patterns.
@@ -50,7 +50,7 @@ Pack repository into AI-friendly format
 > Summary file count.
 
 **-c**, **--config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 # DESCRIPTION
 

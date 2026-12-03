@@ -33,10 +33,10 @@ Generate fractal terrain and cloud images
 > Generate night view.
 
 **-width** _N_
-> Output width.
+> عرض المخرجات.
 
 **-height** _N_
-> Output height.
+> ارتفاع المخرجات.
 
 **-seed** _N_
 > Random seed.

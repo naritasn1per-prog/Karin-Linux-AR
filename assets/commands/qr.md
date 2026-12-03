@@ -26,10 +26,10 @@ _TEXT_
 > Text to encode.
 
 **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 # DESCRIPTION
 

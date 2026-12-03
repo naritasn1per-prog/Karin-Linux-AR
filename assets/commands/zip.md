@@ -100,7 +100,7 @@ zip can create new archives, add files to existing ones, update changed files, o
 > Junk directory paths.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**
 > يعرض مخرجات مفصّلة.

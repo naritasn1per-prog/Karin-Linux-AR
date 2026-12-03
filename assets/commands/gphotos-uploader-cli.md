@@ -62,7 +62,7 @@ Workflow: **init** creates config under **~/.gphotos-uploader-cli** (override wi
 
 **version**
 
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 **reset**
 

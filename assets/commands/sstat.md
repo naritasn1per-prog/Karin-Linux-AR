@@ -57,7 +57,7 @@ Show **PIDs** for each step
 > يعرض مخرجات مفصّلة
 
 **-V, --version**
-> Print version
+> يطبع الإصدار
 
 # COMMON FIELDS
 

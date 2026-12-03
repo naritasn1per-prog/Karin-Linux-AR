@@ -65,7 +65,7 @@ Rainbow coloring for text console display
 > يعرض رسالة المساعدة
 
 **-v**, **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

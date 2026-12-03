@@ -44,7 +44,7 @@ creates composite images from multiple images arranged in a grid
 > Add label to thumbnails.
 
 **-background** _color_
-> Background color.
+> لون الخلفية.
 
 **-border** _geometry_
 > Border around thumbnails.

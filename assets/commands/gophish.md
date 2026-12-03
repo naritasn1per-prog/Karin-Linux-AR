@@ -23,7 +23,7 @@ Open-source phishing simulation framework
 # PARAMETERS
 
 **-config** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 # DESCRIPTION
 

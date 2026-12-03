@@ -54,7 +54,7 @@ runs TPC-B-like benchmarks on PostgreSQL databases
 > Duration in seconds.
 
 **-j** _THREADS_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **-f** _FILE_
 > Custom SQL script.

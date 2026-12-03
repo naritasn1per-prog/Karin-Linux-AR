@@ -74,7 +74,7 @@ _strings_
 > Print debugging information, including the detected character set.
 
 **-h**, **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > يطبع الإصدار ثم ينهي التنفيذ.

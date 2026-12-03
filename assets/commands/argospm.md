@@ -50,7 +50,7 @@ Argos Translate package manager for offline translation models
 > Remove an installed translation package by name.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

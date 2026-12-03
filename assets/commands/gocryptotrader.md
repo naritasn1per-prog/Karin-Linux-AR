@@ -49,7 +49,7 @@ cryptocurrency trading engine with CLI client
 # PARAMETERS
 
 **-config** _FILE_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-datadir** _DIR_
 > Default data directory for GoCryptoTrader files.

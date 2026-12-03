@@ -112,7 +112,7 @@ _FILES_
 > Display the compiler version.
 
 **-help**, **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

@@ -46,7 +46,7 @@ _MOUNTPOINT_
 > Show volume info.
 
 **-fg**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-allow_other**
 > Allow other users.

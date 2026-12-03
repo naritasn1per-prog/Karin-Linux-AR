@@ -45,7 +45,7 @@ Opinionated Lua code formatter
 > Show diff without formatting.
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--search-parent-directories**
 > Search for config in parents.

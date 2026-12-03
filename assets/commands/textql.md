@@ -43,7 +43,7 @@ Execute SQL queries on CSV files
 > Save to SQLite.
 
 **-output-file** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-output-dlm** _CHAR_
 > Output delimiter.

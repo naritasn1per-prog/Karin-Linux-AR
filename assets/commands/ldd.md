@@ -50,7 +50,7 @@ Report missing objects and perform **function relocations**
 > يعرض معلومات الإصدار
 
 **--help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 # CAVEATS
 

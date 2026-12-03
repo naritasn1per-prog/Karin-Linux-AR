@@ -83,7 +83,7 @@ Run PPPoE access concentrator server
 > Randomise PPPoE session IDs.
 
 **-h**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

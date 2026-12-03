@@ -41,7 +41,7 @@ configures NVIDIA graphics driver settings
 > Assign attribute.
 
 **-c** _display_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **--load-config-only**
 > Load config, exit.

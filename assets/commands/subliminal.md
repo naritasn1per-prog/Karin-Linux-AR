@@ -50,7 +50,7 @@ Automatic subtitle downloader for videos
 > File age filter.
 
 **-d**, **--directory** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-e**, **--encoding** _ENC_
 > Subtitle encoding.

@@ -46,7 +46,7 @@ Encrypt or sign files into a GPG archive (deprecated)
 > List archive contents.
 
 **-o**, **--output** _file_
-> Output file.
+> ملف المخرجات.
 
 **--gpg-args** _args_
 > Pass options to gpg.

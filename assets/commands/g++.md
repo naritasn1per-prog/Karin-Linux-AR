@@ -34,7 +34,7 @@ _FILES_
 > Source files to compile.
 
 **-o** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-c**
 > Compile only, no linking.

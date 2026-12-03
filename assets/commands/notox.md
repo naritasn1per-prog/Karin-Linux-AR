@@ -41,7 +41,7 @@ Output **only errors** as JSON
 > Print nothing.
 
 **-j**, **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **-p**, **--json-pretty**
 > Output results as pretty-printed JSON.

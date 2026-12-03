@@ -35,7 +35,7 @@ capture framebuffer screenshots to PNG
 # PARAMETERS
 
 **-?**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **-a**
 > Ignore the alpha channel. Useful for pixel formats like BGR32 where drivers incorrectly report alpha.

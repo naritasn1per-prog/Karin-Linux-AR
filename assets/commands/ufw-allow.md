@@ -66,7 +66,7 @@ _port_[**/**_protocol_]
 > Attach a human-readable comment to the rule
 
 **--dry-run**
-> Show what would change without applying it
+> يعرض التغييرات المتوقعة دون تطبيقها
 
 # DESCRIPTION
 

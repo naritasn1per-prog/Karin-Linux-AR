@@ -83,7 +83,7 @@ JavaScript bundler used by React Native
 > Generate a source map (**metro build**).
 
 **-c**, **--config** _file_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-j**, **--max-workers** _N_
 > Number of transformer workers.

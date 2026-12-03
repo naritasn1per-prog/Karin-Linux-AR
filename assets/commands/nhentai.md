@@ -34,7 +34,7 @@ downloads galleries from nhentai
 > Gallery ID to download.
 
 **--output** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--cbz**
 > Save as CBZ archive.

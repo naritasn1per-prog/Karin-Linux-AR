@@ -45,7 +45,7 @@ deploys a Helm chart to a Kubernetes cluster, creating a new release
 > Override values inline.
 
 **-n**, **--namespace** _namespace_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--wait**
 > Wait for pods to be ready.

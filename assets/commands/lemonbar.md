@@ -44,7 +44,7 @@ lightweight bar based on XCB
 > Font specification.
 
 **-B** _color_
-> Background color.
+> لون الخلفية.
 
 **-F** _color_
 > Foreground color.

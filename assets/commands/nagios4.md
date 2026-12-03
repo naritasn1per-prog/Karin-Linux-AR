@@ -30,7 +30,7 @@ current stable IT infrastructure monitoring system
 > Verify configuration.
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-s**
 > Show scheduling information.

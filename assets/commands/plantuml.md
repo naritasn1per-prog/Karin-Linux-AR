@@ -44,7 +44,7 @@ The tool uses a simple text-based syntax that can be version-controlled and inte
 > Output format (png, svg, eps, pdf, txt).
 
 **-o** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-charset** _encoding_
 > Input file encoding.

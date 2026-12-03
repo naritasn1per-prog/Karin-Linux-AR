@@ -80,7 +80,7 @@ Deprecated Arch Linux AUR helper
 > Display detailed information about a package.
 
 **-Q**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **-Qm**
 > List foreign (AUR-installed) packages.

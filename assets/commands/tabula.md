@@ -38,7 +38,7 @@ Extract tables from PDF documents
 > Page numbers.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-f** _FORMAT_
 > Output format (CSV, JSON, TSV).

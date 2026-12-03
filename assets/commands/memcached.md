@@ -44,19 +44,19 @@ high-performance, distributed memory caching system
 > Max simultaneous connections.
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-u** _user_
 > Run as user.
 
 **-l** _ip_
-> Listen address.
+> عنوان الاستماع.
 
 **-v**, **-vv**
 > يعرض مخرجات مفصّلة.
 
 **-t** _threads_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 # DESCRIPTION
 

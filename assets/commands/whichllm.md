@@ -79,7 +79,7 @@ Rank local LLMs that actually run well on your hardware
 > يطبع الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

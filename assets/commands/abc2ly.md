@@ -39,7 +39,7 @@ ABC music notation to LilyPond converter
 > Suppress progress messages during conversion.
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > Show version number and exit.

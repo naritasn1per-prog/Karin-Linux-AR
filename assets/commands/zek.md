@@ -90,7 +90,7 @@ Generate Go structs from XML documents
 > Use a fixed banner string, for example for CI.
 
 **-d**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-version**
 > يعرض الإصدار.

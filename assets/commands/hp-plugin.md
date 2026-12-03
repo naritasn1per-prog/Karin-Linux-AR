@@ -27,7 +27,7 @@ installs the HP proprietary plugin
 # PARAMETERS
 
 **-i**, **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-a**, **--auto**
 > Automatic mode.

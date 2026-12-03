@@ -43,7 +43,7 @@ Decompress XZ compressed files
 > وضع المخرجات المفصّلة.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 # DESCRIPTION
 

@@ -30,7 +30,7 @@ _FLAKE-URL_
 > Flake reference.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--all-systems**
 > Show all system outputs.

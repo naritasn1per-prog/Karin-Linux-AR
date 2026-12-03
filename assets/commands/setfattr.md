@@ -53,7 +53,7 @@ Modify attributes on a **symbolic link** itself (not target)
 > Do not decode the attribute value
 
 **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 **--help**
 > Print help message

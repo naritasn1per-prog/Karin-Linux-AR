@@ -46,7 +46,7 @@ Lossy PNG compression via color quantization
 > Quality range (0-100). Skip if quality below MIN.
 
 **-o**, **--output** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **--ext** _SUFFIX_
 > Set output filename suffix (default: -or8.png or -fs8.png depending on dithering).

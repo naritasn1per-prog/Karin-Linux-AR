@@ -37,7 +37,7 @@ FreeRADIUS authentication and accounting server
 > Check configuration only.
 
 **-f**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-d** _dir_
 > Configuration directory.

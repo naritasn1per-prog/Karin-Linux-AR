@@ -85,7 +85,7 @@ cron job monitoring service CLI
 > Cronitor API key. Prefer the **CRONITOR_API_KEY** variable, since flags appear in shell history.
 
 **-c**, **--config** _file_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **--env** _name_
 > Cronitor environment.

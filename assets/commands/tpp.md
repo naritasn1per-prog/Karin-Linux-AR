@@ -61,7 +61,7 @@ The tool supports animated text effects and real-time command execution, making 
 > Open command line
 
 **q/Q**
-> Quit
+> إنهاء التنفيذ
 
 **?/h**
 > يعرض المساعدة

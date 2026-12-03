@@ -60,7 +60,7 @@ Plain-text markdown note-taking with cloud sync
 > Generate shell completion code. Supports **fish** and **bash**.
 
 **--version**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > Show available command-line options.

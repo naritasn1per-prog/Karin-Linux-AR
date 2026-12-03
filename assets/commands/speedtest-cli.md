@@ -52,7 +52,7 @@ Command-line internet speed test client
 > Specific server.
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--csv**
 > CSV output.

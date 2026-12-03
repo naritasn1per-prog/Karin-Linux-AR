@@ -27,13 +27,13 @@ highly configurable X11 window manager
 # PARAMETERS
 
 **-f** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-c** _command_
 > Execute command on startup.
 
 **-d** _display_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **--replace**
 > Replace running window manager.

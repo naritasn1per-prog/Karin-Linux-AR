@@ -55,7 +55,7 @@ Salt central management daemon
 > Print help message and exit
 
 **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

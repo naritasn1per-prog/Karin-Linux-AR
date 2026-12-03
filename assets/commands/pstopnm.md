@@ -30,10 +30,10 @@ Convert PostScript and PDF to PNM format
 > Output resolution.
 
 **-xsize** _n_
-> Output width.
+> عرض المخرجات.
 
 **-ysize** _n_
-> Output height.
+> ارتفاع المخرجات.
 
 **-ppm**
 > Force PPM output.

@@ -22,7 +22,7 @@ displays backup information
 > Cloud SQL instance name.
 
 **--format** _format_
-> Output format.
+> تنسيق المخرجات.
 
 # DESCRIPTION
 

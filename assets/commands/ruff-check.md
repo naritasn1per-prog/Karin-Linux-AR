@@ -43,7 +43,7 @@ Run Ruff linter on Python code
 > Watch for file changes.
 
 **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--output-format** _format_
 > Output format (text, json, github).

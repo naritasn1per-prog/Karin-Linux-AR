@@ -67,7 +67,7 @@ JavaScript toolchain version manager
 > Configure shell.
 
 **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--verbose**
 > يعرض مخرجات مفصّلة.

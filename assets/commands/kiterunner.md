@@ -49,7 +49,7 @@ discovers API endpoints through context-aware scanning
 > Add HTTP header.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-x**, **--max-connection-per-host** _N_
 > Maximum concurrent connections per host (recommend 5-10).

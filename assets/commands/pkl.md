@@ -40,7 +40,7 @@ Programmable configuration language from Apple
 > Start interactive mode.
 
 **-f** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--help**
 > يعرض المساعدة.

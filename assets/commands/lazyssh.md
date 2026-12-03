@@ -54,7 +54,7 @@ Terminal-based interactive SSH manager
 > Reverse sort order.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

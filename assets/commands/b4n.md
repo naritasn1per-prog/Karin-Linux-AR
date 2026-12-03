@@ -57,7 +57,7 @@ Terminal user interface (TUI) for Kubernetes API inspired by k9s
 > يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 # DESCRIPTION
 

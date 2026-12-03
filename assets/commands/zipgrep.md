@@ -42,7 +42,7 @@ Search inside ZIP archives
 > Case insensitive.
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-c**
 > Count matches.

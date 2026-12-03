@@ -31,7 +31,7 @@ compiles message catalog files from human-readable PO format to binary MO
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-c**, **--check**
 > Check for errors.

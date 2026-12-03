@@ -34,7 +34,7 @@ _SERVER_
 > VPN server address.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-c** _CERT_
 > Client certificate.

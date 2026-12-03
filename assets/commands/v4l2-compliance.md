@@ -60,7 +60,7 @@ Test Video4Linux2 driver API compliance
 > Trace ioctl calls.
 
 **-n**, **--no-warnings**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **--help**
 > يعرض المساعدة.

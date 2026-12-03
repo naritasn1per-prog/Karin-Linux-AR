@@ -98,7 +98,7 @@ Manipulate IP address aggregate files created by ipaggcreate
 > يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 # DESCRIPTION
 

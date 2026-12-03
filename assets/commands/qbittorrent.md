@@ -38,7 +38,7 @@ Open-source BitTorrent client with web interface
 > Run as daemon in the background (nox only).
 
 **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 **--help**
 > يعرض المساعدة.

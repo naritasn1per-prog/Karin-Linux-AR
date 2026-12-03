@@ -52,7 +52,7 @@ _noun_
 > Skip adding helpful intro comments.
 
 **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 # DESCRIPTION
 

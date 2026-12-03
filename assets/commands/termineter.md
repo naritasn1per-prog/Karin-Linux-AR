@@ -23,7 +23,7 @@ smart meter security testing framework
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
 > Show version number and exit.

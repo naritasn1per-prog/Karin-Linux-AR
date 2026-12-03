@@ -55,7 +55,7 @@ terminal-based SQL IDE supporting multiple database backends
 > Database username.
 
 **-d**, **--database** _name_
-> Database name.
+> اسم قاعدة البيانات.
 
 **--password** _password_
 > Database password.
@@ -108,7 +108,7 @@ terminal-based SQL IDE supporting multiple database backends
 > Export results.
 
 **Ctrl+q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

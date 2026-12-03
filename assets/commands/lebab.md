@@ -27,7 +27,7 @@ converts JavaScript code from ES5 to ES6/ES2015+
 # PARAMETERS
 
 **-o**, **--out-file** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 **-t**, **--transform** _transforms_
 > Comma-separated list of transforms.

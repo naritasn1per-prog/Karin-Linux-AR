@@ -68,7 +68,7 @@ The command is useful when installing a new printcap configuration or cleaning u
 > Truncate log files to size in K (kilobytes) or M (megabytes, default)
 
 **-V**
-> Print version information
+> يطبع معلومات الإصدار
 
 # CONFIGURATION
 

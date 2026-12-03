@@ -70,7 +70,7 @@ Interactive SQLite database shell
 > Open database in read-only mode
 
 **-version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # DOT COMMANDS
 

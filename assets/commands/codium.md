@@ -101,7 +101,7 @@ privacy-focused VS Code without Microsoft telemetry
 > يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 # EXTENSION COMMANDS
 

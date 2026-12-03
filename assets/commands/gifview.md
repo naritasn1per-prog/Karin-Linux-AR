@@ -79,7 +79,7 @@ _FILES_
 > Set application name for resource lookup.
 
 **--version**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > يعرض معلومات المساعدة.

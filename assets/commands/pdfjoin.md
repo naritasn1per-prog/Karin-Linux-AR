@@ -31,7 +31,7 @@ joins PDF files
 # PARAMETERS
 
 **-o** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **--rotateoversize** _BOOL_
 > Rotate oversized pages.

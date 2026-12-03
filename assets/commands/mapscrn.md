@@ -46,7 +46,7 @@ _MAPFILE_
 > يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

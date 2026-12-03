@@ -85,7 +85,7 @@ plugin manager for kubectl, the Kubernetes command-line tool
 > Log level verbosity (0-4).
 
 **-h**, **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

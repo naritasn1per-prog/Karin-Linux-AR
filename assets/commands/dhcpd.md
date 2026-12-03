@@ -35,7 +35,7 @@ ISC DHCP server daemon for IP address assignment
 # PARAMETERS
 
 **-f**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-d**
 > Log to stderr (implies -f).
@@ -83,7 +83,7 @@ ISC DHCP server daemon for IP address assignment
 > Don't write PID file.
 
 **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # CONFIGURATION
 

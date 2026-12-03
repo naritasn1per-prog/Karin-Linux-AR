@@ -31,7 +31,7 @@ authenticate with Docker registries
 # PARAMETERS
 
 **-u**, **--username** _string_
-> Username.
+> اسم المستخدم.
 
 **-p**, **--password** _string_
 > Password or Personal Access Token (insecure, prefer --password-stdin).

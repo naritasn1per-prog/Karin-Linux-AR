@@ -113,7 +113,7 @@ _PROMPT_
 > يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 # IN-CHAT COMMANDS
 

@@ -39,7 +39,7 @@ YAML syntax and style linter
 # PARAMETERS
 
 **-c**, **--config-file** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-d**, **--config-data** _data_
 > Configuration as YAML string or preset name (default, relaxed).
@@ -57,10 +57,10 @@ YAML syntax and style linter
 > List files that would be processed without linting.
 
 **-v**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

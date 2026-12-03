@@ -30,7 +30,7 @@ Tcl/Tk graphical interpreter
 > Use new private colormap.
 
 **-display** _display_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **-geometry** _geometry_
 > Initial window geometry.

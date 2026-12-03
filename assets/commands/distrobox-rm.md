@@ -57,7 +57,7 @@ Remove with **verbose** output
 > Assume yes to all prompts.
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # CAVEATS
 

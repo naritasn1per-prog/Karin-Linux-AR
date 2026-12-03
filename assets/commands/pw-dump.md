@@ -40,7 +40,7 @@ _id_
 > Connect to remote PipeWire instance
 
 **-N**, **--no-colors**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **-C**, **--color** _mode_
 > Color mode: never, always, or auto.

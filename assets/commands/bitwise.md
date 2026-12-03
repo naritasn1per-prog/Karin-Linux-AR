@@ -40,10 +40,10 @@ Convert **hexadecimal**
 > Disable colored output
 
 **-v, --version**
-> Print version information
+> يطبع معلومات الإصدار
 
 **-h, --help**
-> Show help message
+> يعرض رسالة المساعدة
 
 Values can be specified in different bases:
 > Decimal: plain numbers (123)

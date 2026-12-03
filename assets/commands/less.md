@@ -100,7 +100,7 @@ terminal pager program used to view the contents of text files one
 > Repeat search forward/backward
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 **h**
 > يعرض المساعدة

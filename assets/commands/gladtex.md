@@ -30,7 +30,7 @@ _FILE_
 > Input .htex file.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-d** _DIR_
 > Image directory.
@@ -39,7 +39,7 @@ _FILE_
 > Image resolution.
 
 **-b** _COLOR_
-> Background color.
+> لون الخلفية.
 
 **--help**
 > يعرض معلومات المساعدة.

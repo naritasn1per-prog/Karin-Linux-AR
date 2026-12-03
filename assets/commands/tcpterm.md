@@ -32,7 +32,7 @@ TUI packet visualizer, tcpdump for humans
 > Snapshot length per packet (default 65535).
 
 **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > يعرض معلومات الإصدار.

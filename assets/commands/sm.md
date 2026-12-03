@@ -69,7 +69,7 @@ Display from **pipe** input
 > يعرض المساعدة
 
 **-V, --version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

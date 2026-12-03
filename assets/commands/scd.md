@@ -53,7 +53,7 @@ Smart directory changer with learning
 > Display directory rank in the selection menu.
 
 **-h, --help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

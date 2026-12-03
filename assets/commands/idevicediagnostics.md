@@ -68,7 +68,7 @@ Interact with the diagnostics interface of an iOS device
 > Enable communication debugging.
 
 **-h**, **--help**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 **-v**, **--version**
 > يطبع معلومات الإصدار.

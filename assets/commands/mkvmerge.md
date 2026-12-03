@@ -43,7 +43,7 @@ creates Matroska files
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 _INPUTS_
 > Input files.

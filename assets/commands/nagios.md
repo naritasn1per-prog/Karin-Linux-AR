@@ -34,7 +34,7 @@ infrastructure monitoring system that tracks hosts, services, and network
 > Verify configuration file.
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-s**
 > Show scheduling information.

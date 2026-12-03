@@ -36,7 +36,7 @@ WiFi security auditing tool using social engineering
 > Restore previous session.
 
 **-d**, **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

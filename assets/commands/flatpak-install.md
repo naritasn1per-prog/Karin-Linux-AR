@@ -71,7 +71,7 @@ install applications from Flatpak repositories
 > Deploy from local cache without downloading.
 
 **-v**, **--verbose**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.

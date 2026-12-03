@@ -123,7 +123,7 @@ Show machine **status**
 > Show all properties
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--uid USER**
 > User to run shell command as

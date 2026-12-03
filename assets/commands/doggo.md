@@ -111,7 +111,7 @@ Arguments may be given free-form: doggo recognises a hostname, a record type, a 
 > Show how long the server took to respond.
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--gp-from**=_LOCATION_, **--gp-limit**=_INT_
 > Run the query from Globalping probes in a given location, limiting the number of probes.

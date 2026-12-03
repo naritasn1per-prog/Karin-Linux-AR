@@ -40,7 +40,7 @@ Lossless SVG file optimizer
 > Indentation spaces.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **--multipass**
 > Multiple optimization passes.

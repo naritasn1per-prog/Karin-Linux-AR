@@ -31,7 +31,7 @@ Open images from **stdin**
 # PARAMETERS
 
 **-f**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-r**
 > Load directories recursively

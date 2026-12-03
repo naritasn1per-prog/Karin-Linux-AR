@@ -26,7 +26,7 @@ displays the current host's unique identifier as a 32-bit hexadecimal value
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

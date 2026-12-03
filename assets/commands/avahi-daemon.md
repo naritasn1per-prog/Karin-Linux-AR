@@ -71,7 +71,7 @@ Multicast DNS/DNS-SD service discovery daemon
 > يعرض معلومات المساعدة
 
 **-v, --version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

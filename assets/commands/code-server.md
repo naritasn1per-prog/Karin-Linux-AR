@@ -58,7 +58,7 @@ Authentication can be password-based or disabled for trusted networks. TLS certi
 > TLS key file
 
 **--config** _file_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **--user-data-dir** _dir_
 > User data directory

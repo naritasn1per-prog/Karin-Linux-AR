@@ -40,7 +40,7 @@ document preparation system for high-quality typesetting
 > Interaction mode: nonstopmode, batchmode.
 
 **-output-directory** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-shell-escape**
 > Enable shell commands.

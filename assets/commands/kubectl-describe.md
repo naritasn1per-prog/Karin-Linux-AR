@@ -40,7 +40,7 @@ _NAME_
 > Label selector.
 
 **-n** _NAMESPACE_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--all-namespaces**
 > Search all namespaces.

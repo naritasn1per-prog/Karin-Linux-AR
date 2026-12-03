@@ -36,7 +36,7 @@ runs a dedicated Minetest game server
 > Game ID to use.
 
 **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--logfile** _file_
 > Log output file.

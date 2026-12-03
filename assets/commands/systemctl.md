@@ -68,7 +68,7 @@ Show **contents** of a unit file
 > Override safety checks or symlink conflicts
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 **-n, --lines=NUM**
 > Number of journal lines to show with status

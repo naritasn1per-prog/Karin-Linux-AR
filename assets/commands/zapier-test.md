@@ -44,7 +44,7 @@ Force **yarn** (for example from a sub-directory)
 > Use pnpm instead of npm. Happens automatically if a pnpm-lock.yaml file exists.
 
 **-d, --debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 **--** _ARGS_
 > Forward all following arguments to the test script.

@@ -30,7 +30,7 @@ Maintain documentation translations via PO files
 > Force processing even if files are up-to-date.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
 > Decrease verbosity.
@@ -72,7 +72,7 @@ Maintain documentation translations via PO files
 > Additional options passed to msgmerge.
 
 **-V**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

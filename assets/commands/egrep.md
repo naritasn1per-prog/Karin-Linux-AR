@@ -48,7 +48,7 @@ _FILE_
 > Case-insensitive search.
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-r**, **-R**
 > Recursive search.

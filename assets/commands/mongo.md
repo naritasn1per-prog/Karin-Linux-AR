@@ -48,7 +48,7 @@ _DB_ADDRESS_
 > Server port (default 27017).
 
 **-u**, **--username** _USER_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p**, **--password** [_PASSWORD_]
 > Password for authentication. Prompts if the value is omitted.

@@ -116,7 +116,7 @@ By default, **pdu** measures block size, sorts entries by size (largest first), 
 > Leave `.shared.details` or `.shared.summary` out of the JSON output. Require **--json-output** and **--deduplicate-hardlinks**.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
 > يطبع معلومات الإصدار.

@@ -37,7 +37,7 @@ Device Tree Compiler
 > Output format (dts, dtb, asm).
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-i** _path_
 > Include search path.

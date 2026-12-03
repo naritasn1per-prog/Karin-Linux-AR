@@ -48,7 +48,7 @@ TOTP/MFA authenticator for command line
 > Import accounts from file
 
 **-c, --config** _FILE_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **--clip**
 > Copy code to clipboard

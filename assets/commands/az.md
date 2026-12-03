@@ -59,7 +59,7 @@ The CLI enables automation, scripting, and management of Azure resources without
 > Increase logging verbosity
 
 **--debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 **--only-show-errors**
 > Only show errors

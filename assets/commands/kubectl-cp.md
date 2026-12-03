@@ -38,7 +38,7 @@ copies files and directories between local filesystem and containers in pods
 > Container name in multi-container pod.
 
 **-n**, **--namespace** _name_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 **--no-preserve**
 > Do not preserve file ownership and permissions.

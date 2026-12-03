@@ -43,7 +43,7 @@ Web Application Firewall detection and bypass
 > Custom payload.
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--tamper** _SCRIPT_
 > Tamper script.

@@ -44,7 +44,7 @@ merge two incremental patches into one
 > No context for files matching pattern
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **-i**, **--ignore-case**
 > Case-insensitive comparison

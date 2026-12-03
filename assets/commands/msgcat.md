@@ -27,7 +27,7 @@ concatenates and merges gettext PO files
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **--use-first**
 > Use first translation for duplicates.

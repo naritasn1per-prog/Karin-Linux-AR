@@ -34,7 +34,7 @@ _FILES_
 > Fortran source files (.f, .f90, .f95).
 
 **-o** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-c**
 > Compile only, no linking.

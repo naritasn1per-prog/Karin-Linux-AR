@@ -67,7 +67,7 @@ Test TLS/SSL server configurations
 > HTML output.
 
 **--jsonfile** _FILE_
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--csvfile** _FILE_
 > CSV output.

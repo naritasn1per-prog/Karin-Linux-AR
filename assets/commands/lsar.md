@@ -57,10 +57,10 @@ lists the contents of archive files
 > Print only filenames, one per line.
 
 **-j**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-nr**
 > Don't recurse into nested archives.

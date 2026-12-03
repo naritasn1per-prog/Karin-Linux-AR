@@ -35,7 +35,7 @@ Analytics and monitoring visualization platform
 # PARAMETERS
 
 **--config** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--homepath** _path_
 > Grafana home directory.

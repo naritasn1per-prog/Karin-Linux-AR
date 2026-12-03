@@ -23,13 +23,13 @@ deprecated HTTP/RTSP streaming server
 # PARAMETERS
 
 **-f** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-n**
 > No launch (parse config only).
 
 **-d**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-loglevel** _LEVEL_
 > Log verbosity: quiet, error, warning, info, verbose.

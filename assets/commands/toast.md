@@ -46,7 +46,7 @@ _path_
 > يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 
@@ -108,7 +108,7 @@ Defaults can be remapped or unbound in `~/.config/toast/config.json`. `Cmd` is a
 > Previous / next tab.
 
 **Ctrl+Q**
-> Quit.
+> إنهاء التنفيذ.
 
 # CONFIGURATION
 

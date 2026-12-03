@@ -41,7 +41,7 @@ _FILES_
 > Destination printer.
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-o** _OPTION_
 > Printer option.

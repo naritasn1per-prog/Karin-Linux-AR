@@ -33,7 +33,7 @@ command-line tool for working with iCalendar files
 > Show today's events.
 
 **-o** _file_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 # DESCRIPTION
 

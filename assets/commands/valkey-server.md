@@ -66,10 +66,10 @@ In-memory key-value data store server
 > Maximum client connections.
 
 **--daemonize** _yes|no_
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **--pidfile** _file_
-> PID file location.
+> موضع ملف PID.
 
 **--logfile** _file_
 > Log file location.

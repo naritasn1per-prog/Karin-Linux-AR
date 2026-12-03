@@ -142,7 +142,7 @@ AI-powered agentic coding CLI from Augment Code
 > Provide the authentication session as JSON or as a path to a JSON file. Alternative to the AUGMENT_SESSION_AUTH environment variable.
 
 **--help**, **-h**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Display the installed version.

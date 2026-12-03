@@ -53,7 +53,7 @@ The tool is designed for large-scale network reconnaissance during authorized se
 > List output.
 
 **-oJ** _file_
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **-oG** _file_
 > Grepable output.
@@ -68,7 +68,7 @@ The tool is designed for large-scale network reconnaissance during authorized se
 > Network interface.
 
 **-c** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--wait** _seconds_
 > Wait after sending.

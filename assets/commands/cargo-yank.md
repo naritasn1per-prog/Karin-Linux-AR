@@ -55,7 +55,7 @@ Requires authentication via cargo login.
 > يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--color** _WHEN_
 > Coloring: auto, always, never

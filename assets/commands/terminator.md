@@ -59,7 +59,7 @@ Move between the **split panes**
 # PARAMETERS
 
 **-f, --fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-m, --maximise**
 > Start maximized

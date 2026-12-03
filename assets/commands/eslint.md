@@ -45,10 +45,10 @@ _FILES_
 > Automatically fix problems.
 
 **-c**, **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-f**, **--format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--cache**
 > Only check files that changed since the last run.

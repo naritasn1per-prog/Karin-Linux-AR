@@ -30,7 +30,7 @@ opens a resource's configuration in your default editor
 > Edit format (yaml, json).
 
 **-n**, **--namespace** _name_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 **--record**
 > Record command in resource annotation.

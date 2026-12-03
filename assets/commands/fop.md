@@ -62,13 +62,13 @@ The tool supports transformation pipelines from XML through XSLT to XSL-FO to fi
 > Display in AWT viewer.
 
 **-c** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-v**
 > يعرض مخرجات مفصّلة.
 
 **-d**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 # CONFIGURATION
 

@@ -69,7 +69,7 @@ Allow a **subnet** to reach a host on one port and protocol
 > Attach a comment to the rule
 
 **--dry-run**
-> Show what would change without applying it
+> يعرض التغييرات المتوقعة دون تطبيقها
 
 # DESCRIPTION
 

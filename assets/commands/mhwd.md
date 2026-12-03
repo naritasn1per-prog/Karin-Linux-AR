@@ -80,7 +80,7 @@ Show **hardware** information
 > Force reinstall of a driver
 
 **-h, --help**
-> Show help message
+> يعرض رسالة المساعدة
 
 **-v, --version**
 > يعرض الإصدار

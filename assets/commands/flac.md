@@ -63,7 +63,7 @@ The tool handles encoding, decoding, testing, and metadata operations. FLAC file
 > Same as -8.
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-c**, **--stdout**
 > Write output to stdout.

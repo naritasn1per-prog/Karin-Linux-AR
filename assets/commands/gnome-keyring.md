@@ -40,10 +40,10 @@ secure password and key storage daemon
 > Components: secrets, pkcs11, ssh.
 
 **--daemonize**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-f**, **--foreground**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **--unlock**
 > Read a password from stdin and unlock the login keyring, or create it if it does not exist.

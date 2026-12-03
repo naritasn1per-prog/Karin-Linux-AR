@@ -30,7 +30,7 @@ _FILES_
 > PostScript or PDF files to print.
 
 **-p** _PAPER_
-> Paper size (letter, a4, legal).
+> حجم الورق (letter, a4, legal).
 
 **-r** _DPI_
 > Resolution.
@@ -39,7 +39,7 @@ _FILES_
 > Color printing.
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-m** _MEDIA_
 > Media type.

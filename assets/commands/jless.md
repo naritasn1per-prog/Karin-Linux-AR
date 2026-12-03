@@ -54,7 +54,7 @@ command-line JSON viewer with vim-like navigation
 > Minimum lines above/below cursor.
 
 **-n**, **--line-numbers**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-N**, **--no-line-numbers**
 > Hide line numbers.
@@ -104,7 +104,7 @@ command-line JSON viewer with vim-like navigation
 > Repeat last command.
 
 **:q** or **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

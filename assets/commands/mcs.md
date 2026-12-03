@@ -38,7 +38,7 @@ _FILES_
 > C# source files to compile.
 
 **-out:**_FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-target:**_TYPE_
 > Output type: **exe** (console app, default), **library** (DLL), **module**, or **winexe** (GUI app).
@@ -65,7 +65,7 @@ _FILES_
 > Set warning level (0-4, default 4).
 
 **-warnaserror**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-nowarn:**_NUMBERS_
 > Suppress specified warning numbers.

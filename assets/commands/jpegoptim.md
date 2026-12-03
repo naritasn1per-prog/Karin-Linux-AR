@@ -99,7 +99,7 @@ The tool is useful for web images, photo galleries, and reducing storage require
 > Read input from standard input / write output to standard output.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 # CAVEATS
 

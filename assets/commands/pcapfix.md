@@ -30,7 +30,7 @@ _FILE_
 > Corrupted pcap file.
 
 **-o** _OUTPUT_
-> Output file.
+> ملف المخرجات.
 
 **-v**
 > وضع المخرجات المفصّلة.

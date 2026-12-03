@@ -38,7 +38,7 @@ Continuous integration for Smalltalk projects
 > Overwrite the image selection (e.g., Squeak64-trunk, Pharo64-stable, GemStone64-3.7.x, Moose64-trunk).
 
 **-d**, **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **--headful**
 > Open the VM in headful mode and do not close the image.

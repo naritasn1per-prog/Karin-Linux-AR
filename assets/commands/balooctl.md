@@ -100,7 +100,7 @@ The tool is useful for troubleshooting search issues, reclaiming disk space used
 > يعرض المساعدة
 
 **-v**, **--version**
-> Display version
+> يعرض الإصدار
 
 # CONFIGURATION
 

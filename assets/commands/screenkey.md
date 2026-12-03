@@ -83,7 +83,7 @@ A settings GUI is available via **--show-settings** for interactive configuratio
 > Do not show system tray icon
 
 **-d, --debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # CAVEATS
 

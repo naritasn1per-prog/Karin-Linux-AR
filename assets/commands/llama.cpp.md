@@ -41,13 +41,13 @@ port of Meta's LLaMA model to C/C++ for efficient CPU and GPU inference
 > Input prompt.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-c** _size_
 > Context size.
 
 **-t** _threads_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **-n** _tokens_
 > Number of tokens to generate.

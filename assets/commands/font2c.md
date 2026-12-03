@@ -42,7 +42,7 @@ _OUTPUT-FILE_
 > Generate header file.
 
 **--format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--help**
 > يعرض معلومات المساعدة.

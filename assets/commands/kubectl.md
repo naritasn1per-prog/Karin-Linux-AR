@@ -69,7 +69,7 @@ kubernetes command-line tool
 > Edit a resource in your default editor.
 
 **-n**, **--namespace** _NAMESPACE_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **-o**, **--output** _FORMAT_
 > Output format: json, yaml, wide, name.

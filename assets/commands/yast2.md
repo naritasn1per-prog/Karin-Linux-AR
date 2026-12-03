@@ -51,7 +51,7 @@ SUSE system configuration tool
 > List available modules.
 
 **--install** _pkg_
-> Install package.
+> يثبّت الحزمة.
 
 **--remove** _pkg_
 > Remove package.

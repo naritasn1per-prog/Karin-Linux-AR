@@ -147,7 +147,7 @@ Boolean options take **on** or **off**; the default is **on**. Write optional ar
 > Override the **TERM** environment variable.
 
 **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > يطبع الإصدار ثم ينهي التنفيذ.

@@ -67,7 +67,7 @@ _PID_
 > Binary hprof format.
 
 **file=**_FILE_
-> Output file path.
+> مسار ملف المخرجات.
 
 **gz=**_LEVEL_
 > Write gzip-compressed output at level 1 (fastest, recommended) to 9 (strongest).

@@ -34,7 +34,7 @@ _MODULES_
 > Python modules to check.
 
 **--rcfile** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--disable** _IDS_
 > Disable checks.
@@ -43,7 +43,7 @@ _MODULES_
 > Enable checks.
 
 **--output-format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--generate-rcfile**
 > Generate config.

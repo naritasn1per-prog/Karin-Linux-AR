@@ -105,7 +105,7 @@ Keep only **debug** information
 > يعرض المساعدة
 
 **--version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

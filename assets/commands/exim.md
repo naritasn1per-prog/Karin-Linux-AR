@@ -70,7 +70,7 @@ flexible Mail Transfer Agent
 > View message body.
 
 **-d**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-C** _file_
 > Use alternate configuration.

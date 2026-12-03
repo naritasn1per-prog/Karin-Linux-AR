@@ -38,7 +38,7 @@ interactive Ruby shell
 > Require library before starting.
 
 **-e** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **--noprompt**
 > Suppress prompt.

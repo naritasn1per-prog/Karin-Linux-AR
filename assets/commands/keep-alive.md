@@ -112,7 +112,7 @@ Cross-platform utility to prevent system from sleeping
 > يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

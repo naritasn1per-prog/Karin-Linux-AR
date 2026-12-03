@@ -33,7 +33,7 @@ Default status bar for Sway compositor
 > Path to sway configuration file.
 
 **-d**, **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
 > يعرض رسالة المساعدة.

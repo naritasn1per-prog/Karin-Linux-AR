@@ -33,7 +33,7 @@ list available logs in Cloud Logging
 > Project ID.
 
 **--format** _format_
-> Output format.
+> تنسيق المخرجات.
 
 # DESCRIPTION
 

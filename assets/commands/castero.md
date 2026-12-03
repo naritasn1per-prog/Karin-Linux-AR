@@ -27,7 +27,7 @@ TUI podcast client for the terminal
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.

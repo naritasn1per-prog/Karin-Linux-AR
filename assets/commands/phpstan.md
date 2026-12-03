@@ -45,7 +45,7 @@ performs static analysis on PHP code, finding bugs without running the code
 > Rule level (0-9 or max).
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--configuration** _FILE_
 > Configuration file (long form).
@@ -54,7 +54,7 @@ performs static analysis on PHP code, finding bugs without running the code
 > Memory limit.
 
 **--debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **--generate-baseline**
 > Generate error baseline.

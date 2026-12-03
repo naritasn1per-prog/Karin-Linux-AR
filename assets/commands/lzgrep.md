@@ -34,7 +34,7 @@ searches for patterns in lzip-compressed files
 > Case-insensitive search.
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-l**
 > Show only filenames.
