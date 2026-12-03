@@ -24,7 +24,7 @@ Build and hot-reload native desktop apps written with the Gova Go GUI framework
 
 ```gova build -ldflags "-s -w"```
 
-**Build with a custom output name**
+**بناء مع اسم الإخراج مخصص**
 
 ```gova build -o [myapp]```
 

@@ -20,11 +20,11 @@ Decompose graphs into biconnected components
 
 ```bcomps -t [input.gv]```
 
-**Write components to separate files**
+**كتابة مكونات لفصل الملفات**
 
 ```bcomps -o [output.gv] [input.gv]```
 
-**Silent mode with statistics only**
+**وضع صامت مع الإحصاءات فقط**
 
 ```bcomps -sv [input.gv]```
 

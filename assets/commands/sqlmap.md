@@ -8,7 +8,7 @@ Automated SQL injection detection tool
 
 ```sqlmap -u "[https://example.com/page?id=1]"```
 
-**Test with increased detection level**
+**اختبار مع زيادة مستوى الكشف**
 
 ```sqlmap -u "[url?id=1]" --level [5] --risk [3]```
 

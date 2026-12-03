@@ -12,7 +12,7 @@ notifies users of new mail
 
 ```session optional pam_mail.so dir=~/Maildir```
 
-**Only report when there is new mail**
+**الإبلاغ فقط عندما يكون هناك بريد جديد**
 
 ```session optional pam_mail.so quiet```
 

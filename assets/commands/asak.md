@@ -24,7 +24,7 @@ Cross-platform audio recording/playback CLI tool with TUI
 
 ```asak monitor```
 
-**Monitor with a custom buffer size**
+**مراقب مع حجم المخزن المؤقت مخصص**
 
 ```asak monitor -b [2048]```
 

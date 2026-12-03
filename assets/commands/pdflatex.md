@@ -70,7 +70,7 @@ The tool processes .tex files, handling typesetting, cross-references, and inclu
 > Enable filename recording (writes .fls file).
 
 **-fmt=** _name_
-> Use the specified format file.
+> استخدم ملف التنسيق المحدد.
 
 **-output-format=** _fmt_
 > Output format: pdf (default) or dvi.

@@ -12,7 +12,7 @@
 
 ```gendesk -n --pkgname=[appname]```
 
-**Generate with a custom display name**
+**توليد مع اسم عرض مخصص**
 
 ```gendesk --name="[App Name]" --pkgname=[appname]```
 

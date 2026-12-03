@@ -76,7 +76,7 @@ _COMMAND_
 > Search items on archive.org.
 
 **metadata** (md)
-> Retrieve or modify item metadata.
+> استرجاع أو تعديل بيانات التعريف البند.
 
 **list** (ls)
 > قائمة الملفات في عنصر.

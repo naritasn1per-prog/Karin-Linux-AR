@@ -47,7 +47,7 @@ Build a kustomization target from a directory or URL
 > Reorder resources before output: "legacy" or "none" (default: "legacy").
 
 **-o**, **--output** _STRING_
-> Write output to this file path.
+> اكتب الإخراج إلى مسار الملف هذا.
 
 **--enable-alpha-plugins**
 > Enable kustomize plugins.

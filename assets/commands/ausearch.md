@@ -82,7 +82,7 @@ Output **raw** format
 > Search for events matching the executable path
 
 **--input-logs**
-> Read from specific audit log files
+> قراءة من ملفات سجل التدقيق محددة
 
 # CONFIGURATION
 

@@ -85,7 +85,7 @@ Command-line internet speed test client
 > Set HTTP timeout (default: 10).
 
 **--exclude** _ID_
-> Exclude a server from selection.
+> استبعاد خادم من التحديد.
 
 # DESCRIPTION
 

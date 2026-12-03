@@ -35,7 +35,7 @@ Replace only the first occurrence per filename
 > موجه قبل كل إعادة تسمية
 
 **-f**, **--force**  
-> Overwrite existing files if necessary
+> الكتابة فوق الملفات الموجودة إذا لزم الأمر
 
 # DESCRIPTION
 

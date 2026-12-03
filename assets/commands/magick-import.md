@@ -34,7 +34,7 @@ captures screenshots from X11 displays
 > Capture specific window by ID or name (use "root" for entire screen).
 
 **-pause** _seconds_
-> Delay in seconds before capture.
+> تأخير في ثوان قبل القبض.
 
 **-crop** _geometry_
 > Crop the captured image to specified size and offset.

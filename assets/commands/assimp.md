@@ -58,7 +58,7 @@ The tool can convert between formats, display model information, extract embedde
 > List all known import file extensions.
 
 **listexport**
-> List all supported export formats.
+> قائمة جميع صيغ التصدير المدعومة.
 
 **knowext** _extension_
 > Check whether a file extension is recognized by Assimp.

@@ -16,7 +16,7 @@ Build books and documentation from Markdown
 
 ```gitbook build```
 
-**Build to specific output directory**
+**بناء إلى دليل إخراج محدد**
 
 ```gitbook build [.] [output_dir]```
 
@@ -94,7 +94,7 @@ Build books and documentation from Markdown
 > Update to the latest GitBook version.
 
 **uninstall** _version_
-> Remove a specific installed version.
+> إزالة إصدار مثبت معين.
 
 **-v**, **--gitbook** _version_
 > Force a specific GitBook version for the command.

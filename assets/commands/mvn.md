@@ -69,13 +69,13 @@ _PHASES_
 > Package compiled code (JAR, WAR, etc.).
 
 **verify**
-> Run integration tests and checks.
+> تشغيل اختبارات التكامل والشيكات.
 
 **install**
 > Install package to local repository (~/.m2/repository).
 
 **deploy**
-> Deploy package to remote repository.
+> نشر حزمة إلى مستودع بعيد.
 
 **-D** _PROPERTY=VALUE_
 > Set a system property (e.g., -DskipTests, -Dmaven.test.skip=true).
@@ -117,7 +117,7 @@ _PHASES_
 > Do not recurse into sub-projects (build reactor root only).
 
 **-s** _FILE_, **--settings** _FILE_
-> Use alternate user settings file.
+> استخدم ملف إعدادات المستخدم البديل.
 
 **-gs** _FILE_, **--global-settings** _FILE_
 > Use alternate global settings file.

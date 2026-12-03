@@ -28,7 +28,7 @@ static analyzer and linter for Lua
 
 ```luacheck --formatter [TAP|JUnit|plain|visual_studio] [file.lua]```
 
-**Check multiple files in parallel**
+**تحقق من ملفات متعددة بالتوازي**
 
 ```luacheck -j [4] [file1.lua] [file2.lua]```
 
@@ -70,7 +70,7 @@ static analyzer and linter for Lua
 > Filter out warnings matching patterns.
 
 **-o**, **--only** _patt_ ...
-> Show only warnings matching patterns.
+> إظهار التحذيرات فقط مطابقة الأنماط.
 
 **-e**, **--enable** _patt_ ...
 > Re-enable warnings matching patterns.
@@ -94,7 +94,7 @@ static analyzer and linter for Lua
 > أظهر رموز التحذير في المخرجات.
 
 **--ranges**
-> Show column ranges for warnings.
+> اعرض نطاقات الأعمدة للتحذيرات.
 
 **-q**, **--quiet**
 > Suppress output for files without warnings. Use **-qq** or **-qqq** for less output.
@@ -109,7 +109,7 @@ static analyzer and linter for Lua
 > Path to custom configuration file (default: .luacheckrc).
 
 **--no-config**
-> Disable configuration file loading.
+> عطّل تحميل ملفّ التكوين.
 
 **--no-color**
 > Disable colorized output.

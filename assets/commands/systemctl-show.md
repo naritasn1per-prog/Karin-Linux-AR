@@ -35,7 +35,7 @@ Include **empty** properties
 # PARAMETERS
 
 **--user**
-> Show user service manager properties
+> أظهر خصائص مدير خدمة المستخدم
 
 **-a, --all**
 > تضمين خصائص فارغة

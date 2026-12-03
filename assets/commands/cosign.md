@@ -82,7 +82,7 @@ cosign also handles SBOMs (Software Bill of Materials), attestations, and other 
 > Certificate chain
 
 **--certificate-identity** _identity_
-> Expected identity in certificate
+> الهوية المتوقعة في الشهادة
 
 **--certificate-oidc-issuer** _issuer_
 > Expected OIDC issuer

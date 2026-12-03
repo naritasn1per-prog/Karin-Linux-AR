@@ -81,7 +81,7 @@ AI-powered code review tool for the terminal
 > Log out from CodeRabbit.
 
 **auth status**
-> Show current authentication status.
+> اعرض حالة المصادقة الحالية.
 
 **auth org**
 > Switch between organizations.

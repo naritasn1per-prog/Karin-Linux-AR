@@ -62,10 +62,10 @@ Data can be sent directly via put-record APIs or ingested from Kinesis Data Stre
 > Send a single data record.
 
 **put-record-batch**
-> Send multiple records in one request.
+> إرسال سجلات متعددة في طلب واحد.
 
 **update-destination**
-> Modify destination configuration.
+> تعديل الوجهة التكوين.
 
 **start-delivery-stream-encryption**
 > Enable server-side encryption.

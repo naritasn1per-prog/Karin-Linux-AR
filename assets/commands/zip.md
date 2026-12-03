@@ -16,7 +16,7 @@ Create and modify ZIP archives
 
 ```zip [archive.zip] [newfile.txt]```
 
-**Create archive with compression level**
+**إنشاء أرشيف بمستوى ضغط**
 
 ```zip -9 [archive.zip] [files]```
 

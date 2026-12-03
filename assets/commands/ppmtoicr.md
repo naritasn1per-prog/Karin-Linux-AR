@@ -8,11 +8,11 @@ Convert PPM to NCSA ICR format
 
 ```ppmtoicr [input.ppm] > [output.icr]```
 
-**Convert with a custom window name**
+**تحويل مع اسم نافذة مخصصة**
 
 ```ppmtoicr -windowname [myimage] [input.ppm] > [output.icr]```
 
-**Convert with pixel expansion factor**
+**تحويل مع عامل توسع بكسل**
 
 ```ppmtoicr -expand [2] [input.ppm] > [output.icr]```
 

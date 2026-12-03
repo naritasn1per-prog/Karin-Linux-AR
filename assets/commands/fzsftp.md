@@ -16,7 +16,7 @@ SFTP connection handler of FileZilla
 
 ```fzsftp -P [2222] [user@host]```
 
-**Use a specific private key file**
+**استخدم ملف مفتاح خاص محدد**
 
 ```fzsftp -i [key.ppk] [user@host]```
 

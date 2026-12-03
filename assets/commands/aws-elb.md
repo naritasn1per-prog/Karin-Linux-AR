@@ -59,7 +59,7 @@ Classic Load Balancers support sticky sessions, SSL termination, and integration
 > Check health status of registered instances.
 
 **register-instances-with-load-balancer**
-> Add instances to a load balancer.
+> إضافة مثيلات إلى موازن تحميل.
 
 **deregister-instances-from-load-balancer**
 > Remove instances from a load balancer.
@@ -89,7 +89,7 @@ Classic Load Balancers support sticky sessions, SSL termination, and integration
 > Create a new policy for a load balancer.
 
 **delete-load-balancer-policy**
-> Remove a policy from a load balancer.
+> إزالة سياسة من موازن التحميل.
 
 **create-app-cookie-stickiness-policy**
 > Enable application-controlled session stickiness.
@@ -101,7 +101,7 @@ Classic Load Balancers support sticky sessions, SSL termination, and integration
 > Add subnets to a load balancer (VPC only).
 
 **detach-load-balancer-from-subnets**
-> Remove subnets from a load balancer.
+> إزالة الشبكات الفرعية من موازن التحميل.
 
 **enable-availability-zones-for-load-balancer**
 > Add Availability Zones to a load balancer (EC2-Classic).
@@ -116,7 +116,7 @@ Classic Load Balancers support sticky sessions, SSL termination, and integration
 > Add or overwrite tags on a load balancer.
 
 **remove-tags**
-> Remove tags from a load balancer.
+> إزالة العلامات من موازن التحميل.
 
 **describe-tags**
 > List tags on one or more load balancers.

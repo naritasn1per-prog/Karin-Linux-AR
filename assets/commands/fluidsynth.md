@@ -72,7 +72,7 @@ A real-time software MIDI synthesizer using SoundFont 2
 > Enable or disable reverb effect.
 
 **-C**, **--chorus** _0|1_
-> Enable or disable chorus effect.
+> تمكين أو تعطيل تأثير الجوقة.
 
 **-o** _setting=value_
 > Set arbitrary synth setting (e.g., `synth.polyphony`).

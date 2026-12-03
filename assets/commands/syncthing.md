@@ -12,7 +12,7 @@ Peer-to-peer continuous file synchronization
 
 ```syncthing --no-browser```
 
-**Start with specific home directory**
+**ابدأ مع دليل منزل محدد**
 
 ```syncthing --home=[/path/to/config]```
 

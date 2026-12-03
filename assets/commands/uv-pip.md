@@ -46,7 +46,7 @@ Fast pip-compatible package management interface
 > Install packages into the environment.
 
 **uninstall** _packages_
-> Remove packages from the environment.
+> إزالة الحزم من البيئة.
 
 **list**
 > يسرد الحزم المثبّتة.
@@ -75,7 +75,7 @@ Fast pip-compatible package management interface
 > Install from the given requirements file (repeatable).
 
 **-e**, **--editable** _PATH_
-> Install a project in editable mode.
+> تثبيت مشروع في وضع قابل للتحرير.
 
 **-U**, **--upgrade**
 > Allow upgrading already-installed packages.

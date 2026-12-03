@@ -58,7 +58,7 @@ Inspect Android App Bundle contents
 > Specific resource ID to dump.
 
 **--values**
-> Include resource values in output.
+> تضمين قيم الموارد في الناتج.
 
 **--module** _name_
 > Specify a module in the bundle to dump from.

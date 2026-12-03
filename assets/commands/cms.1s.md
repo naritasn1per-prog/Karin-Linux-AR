@@ -24,7 +24,7 @@ Cryptographic Message Syntax operations via OpenSSL
 
 ```openssl cms -sign -in [file.txt] -out [signature.p7s] -signer [cert.pem] -inkey [key.pem] -nodetach```
 
-**Extract content from signed message**
+**استخراج المحتوى من رسالة موقعة**
 
 ```openssl cms -verify -in [signed.p7m] -out [content.txt] -noverify```
 

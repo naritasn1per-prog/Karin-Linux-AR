@@ -28,7 +28,7 @@ Automatic security update installer
 
 ```sudo dpkg-reconfigure -plow unattended-upgrades```
 
-**Check if automatic updates are enabled**
+**تحقق مما إذا كانت التحديثات التلقائية مفعّلة**
 
 ```cat /etc/apt/apt.conf.d/20auto-upgrades```
 

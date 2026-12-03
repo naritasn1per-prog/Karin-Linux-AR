@@ -59,7 +59,7 @@ Test Microsoft SQL Server credentials and execute queries via NetExec
 > Module options (e.g., ACTION=privesc).
 
 **--put-file** _src_ _dst_
-> Upload a file to the target system.
+> قم بتحميل ملف إلى النظام المستهدف.
 
 **--get-file** _src_ _dst_
 > Download a file from the target system.

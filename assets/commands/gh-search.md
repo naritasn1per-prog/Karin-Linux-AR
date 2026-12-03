@@ -82,7 +82,7 @@ Search GitHub for repositories, code, issues, and more
 > Output JSON with the specified fields.
 
 **-w**, **--web**
-> Open search results in a browser.
+> افتح نتائج البحث في متصفح.
 
 # DESCRIPTION
 

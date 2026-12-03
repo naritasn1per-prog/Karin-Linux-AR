@@ -81,7 +81,7 @@ _INSTALLABLES_
 > Open a package or function in the editor.
 
 **:t** _expr_
-> Describe the type of the result.
+> وصف نوع النتيجة.
 
 **:doc** _expr_
 > Show documentation of a builtin function.

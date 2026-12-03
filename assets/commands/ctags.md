@@ -12,7 +12,7 @@ Source code tag index generator
 
 ```ctags -R```
 
-**Generate tags for specific files**
+**توليد علامات لملفات محددة**
 
 ```ctags [file1.c] [file2.c]```
 

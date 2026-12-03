@@ -55,7 +55,7 @@ Use a **custom delimiter** (useful when pattern contains slashes)
 > Suppress automatic printing; only print when p command used
 
 **-r**, **-E**, **--regexp-extended**
-> Use extended regular expressions
+> استخدم تعبيرات عادية ممتدة
 
 **-s**, **--separate**
 > Treat files as separate rather than single stream

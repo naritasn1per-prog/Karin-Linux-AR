@@ -37,7 +37,7 @@ Instead of typing full paths, you can jump to frequently used directories with s
 # PARAMETERS
 
 **directory**
-> Partial directory name to match.
+> اسم الدليل الجزئي لمطابقة.
 
 **-a** _path_, **--add** _path_
 > Manually add a path to the database.

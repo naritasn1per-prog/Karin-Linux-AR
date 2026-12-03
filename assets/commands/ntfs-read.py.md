@@ -12,7 +12,7 @@ Impacket tool for reading NTFS volumes without mounting
 
 ```ntfs-read.py [/dev/sda1] -l [/path/to/dir]```
 
-**Extract a file to a local output file**
+**استخراج ملف إلى ملف الإخراج المحلي**
 
 ```ntfs-read.py [/dev/sda1] [/path/to/file] -o [output]```
 

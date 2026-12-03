@@ -53,7 +53,7 @@ iPXE command-line or script commands
 > واجهة الشبكة المفتوحة.
 
 **ifstat**
-> Show interface status and statistics.
+> إظهار حالة الواجهة والإحصائيات.
 
 **route**
 > Display the IP routing table.

@@ -12,7 +12,7 @@ TUI tool for generating and monitoring network packets
 
 ```sudo packemon generator```
 
-**Monitor on a specific interface**
+**مراقب على واجهة محددة**
 
 ```sudo packemon monitor --interface [eth0]```
 

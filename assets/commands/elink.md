@@ -25,7 +25,7 @@ Part of the NCBI EDirect utilities for programmatic access to biological databas
 # PARAMETERS
 
 **-target** _database_
-> Target database for linked records
+> قاعدة بيانات الهدف للسجلات المرتبطة
 
 **-name** _linkname_
 > Specific link name to follow

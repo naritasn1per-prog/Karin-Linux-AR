@@ -16,7 +16,7 @@ rebuilds native addon modules for the current Node
 
 ```npm rebuild --target=[18.0.0]```
 
-**Rebuild globally installed packages**
+**إعادة بناء الحزم المثبتة عالميا**
 
 ```npm rebuild -g```
 

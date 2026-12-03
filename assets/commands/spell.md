@@ -51,10 +51,10 @@ Classic Unix spell-checking utility
 > Call PROGRAM as Ispell (default: ispell)
 
 **-n**, **--number**
-> Print line numbers before each line
+> اطبع أرقام الأسطر قبل كل سطر
 
 **-o**, **--print-file-name**
-> Print file names before each line
+> طباعة أسماء الملفات قبل كل سطر
 
 **-l**, **--all-chains**
 > Follow chains of included files (kept for compatibility)

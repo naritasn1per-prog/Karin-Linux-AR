@@ -62,10 +62,10 @@ Allow **routed** traffic between interfaces
 > Enable the firewall and load rules on boot
 
 **disable**
-> Disable the firewall and unload rules
+> تعطيل جدار الحماية وتفريغ القواعد
 
 **reload**
-> Reload the firewall configuration
+> أعد تحميل تكوين جدار الحماية
 
 **reset**
 > Reset to installation defaults
@@ -80,7 +80,7 @@ Allow **routed** traffic between interfaces
 > Show rules with line numbers for deletion
 
 **--dry-run**
-> Show changes without applying them
+> إظهار التغييرات دون تطبيقها
 
 **--force**
 > Execute without confirmation prompts
@@ -91,7 +91,7 @@ Allow **routed** traffic between interfaces
 > Permit matching traffic
 
 **deny**
-> Block matching traffic silently
+> كتلة مطابقة حركة المرور بصمت
 
 **reject**
 > Block matching traffic and notify sender

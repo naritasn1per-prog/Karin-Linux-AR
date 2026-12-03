@@ -66,7 +66,7 @@ The tool provides both simple and full mixer interfaces. The simple interface (c
 > Configure mixer control contents (supports percentage, dB values, mute/unmute/toggle)
 
 **get/sget NAME**
-> Display simple mixer control contents
+> عرض محتويات التحكم خلاط بسيطة
 
 **controls**
 > قائمة بجميع عناصر التحكم في البطاقة

@@ -57,7 +57,7 @@ Take a **hot backup** without closing the database
 > Checkpoint and truncate a contiguous free tail. Does not relocate live pages; zero bytes reclaimed is normal.
 
 **backup** _file_
-> Hot backup of an open database.
+> النسخ الاحتياطي الساخن لقاعدة بيانات مفتوحة.
 
 # DESCRIPTION
 

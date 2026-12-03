@@ -20,7 +20,7 @@ Visual Studio Code editor launcher
 
 ```code -n```
 
-**Open a file in an existing window**
+**افتح ملفاً في نافذة موجودة**
 
 ```code -r [path/to/file]```
 
@@ -46,7 +46,7 @@ Visual Studio Code editor launcher
 > Open a new VS Code window.
 
 **-r**, **--reuse-window**
-> Open files in the last active window.
+> افتح الملفات في النافذة النشطة الأخيرة.
 
 **-g**, **--goto**
 > Open file at specific line and column (file:line:column).

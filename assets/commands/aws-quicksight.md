@@ -47,7 +47,7 @@ QuickSight supports connections to various data sources including S3, Athena, Re
 > Get dashboard details
 
 **create-data-source**
-> Create a connection to a data source
+> إنشاء اتصال بمصدر بيانات
 
 **create-data-set**
 > Define a dataset from a source
@@ -56,7 +56,7 @@ QuickSight supports connections to various data sources including S3, Athena, Re
 > Create an analysis for exploration
 
 **create-dashboard**
-> Publish an analysis as a dashboard
+> نشر تحليل كلوحة معلومات
 
 **register-user**
 > Add a QuickSight user

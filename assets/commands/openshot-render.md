@@ -39,7 +39,7 @@ _OUTPUT_
 > First frame to include in the export.
 
 **-e** _END_
-> Last frame to include in the export.
+> آخر إطار لتضمينه في التصدير.
 
 **-v** _CODEC_
 > Video codec passed through to FFmpeg (e.g. libx264, libvpx).
@@ -48,7 +48,7 @@ _OUTPUT_
 > Audio codec.
 
 **-b** _BITRATE_
-> Video bitrate in bits per second.
+> معدل البت الفيديو في بت في الثانية الواحدة.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

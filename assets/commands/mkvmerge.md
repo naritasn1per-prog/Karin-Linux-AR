@@ -55,7 +55,7 @@ _INPUTS_
 > Select audio tracks to include.
 
 **--video-tracks** _IDS_
-> Select video tracks to include.
+> حدد مسارات الفيديو لتضمينها.
 
 **--subtitle-tracks** _IDS_
 > Select subtitle tracks to include.

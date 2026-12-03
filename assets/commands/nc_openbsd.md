@@ -12,7 +12,7 @@ OpenBSD rewrite of netcat for TCP/UDP connections and port scanning
 
 ```nc.openbsd [host] [port]```
 
-**Scan ports without sending data**
+**مسح المنافذ دون إرسال البيانات**
 
 ```nc.openbsd -zv [host] [20-30]```
 
@@ -65,7 +65,7 @@ _PORT_
 > Send CRLF as line-ending (LF is translated to CR+LF).
 
 **-D**
-> Enable debugging on the socket.
+> تمكين التصحيح على المقبس.
 
 **-d**
 > Do not attempt to read from stdin.

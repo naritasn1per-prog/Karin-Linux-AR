@@ -94,7 +94,7 @@ pikman handles privilege escalation internally and must **not** be run with sudo
 > List installed packages (supports **--upgradable** and **--installed** filters)
 
 **update**
-> Update the list of available packages
+> تحديث قائمة الحزم المتاحة
 
 **upgrade**
 > Upgrade the system by installing/upgrading available packages
@@ -103,7 +103,7 @@ pikman handles privilege escalation internally and must **not** be run with sudo
 > إزالة جميع الحزم غير المستخدمة
 
 **clean**, **cl**
-> Clean the package manager cache
+> تنظيف مخبأ مدير الحزمة
 
 **init**
 > Initialize a managed container for cross-distro support

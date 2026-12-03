@@ -55,7 +55,7 @@ Simple command line media playback tool using GStreamer
 > Play files in random order.
 
 **--no-interactive**
-> Disable interactive keyboard control.
+> تعطيل التحكم التفاعلي في لوحة المفاتيح.
 
 **--gapless**
 > Enable gapless (seamless) playback between tracks.
@@ -79,7 +79,7 @@ Simple command line media playback tool using GStreamer
 > يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Show available options and exit.
+> اعرض الخيارات المتاحة والخروج.
 
 # DESCRIPTION
 

@@ -49,7 +49,7 @@ hybrid mobile app development framework
 > Add a platform (android, ios, browser, electron).
 
 **platform remove** _PLATFORM_
-> Remove a platform from the project.
+> إزالة منصة من المشروع.
 
 **build** [_PLATFORM_]
 > Build the app for specified or all platforms.

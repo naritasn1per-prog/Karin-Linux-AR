@@ -42,7 +42,7 @@ List **persistent** namespaces only
 > Filter by namespace type (mnt, net, ipc, user, pid, uts, cgroup, time)
 
 **-p, --task PID**
-> Show namespaces for specific process
+> اعرض مساحات الأسماء لعملية محددة
 
 **-o, --output LIST**
 > Specify columns to display

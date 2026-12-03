@@ -4,7 +4,7 @@ Create tiled patterns from PNM images
 
 # TLDR
 
-**Create tiled pattern from image**
+**إنشاء نمط مبلطة من الصورة**
 
 ```pnmtile [640] [480] [input.pnm] > [output.pnm]```
 

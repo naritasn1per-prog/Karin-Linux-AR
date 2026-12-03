@@ -27,10 +27,10 @@ VESA CVT display modeline calculator
 # PARAMETERS
 
 _WIDTH_
-> Horizontal resolution in pixels.
+> الدقة الأفقية في بكسل.
 
 _HEIGHT_
-> Vertical resolution in pixels.
+> دقة عمودية في بكسل.
 
 _REFRESH_
 > Refresh rate in Hz (default: 60).

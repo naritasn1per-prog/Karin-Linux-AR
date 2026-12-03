@@ -52,7 +52,7 @@ Lightweight Spotify Connect daemon
 > Audio backend: pulseaudio, alsa, rodio, portaudio.
 
 **--device** _device_
-> Audio device name for playback.
+> اسم جهاز الصوت للتشغيل.
 
 **--mixer** _mixer_
 > Mixer to use for volume control.

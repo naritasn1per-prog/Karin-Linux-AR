@@ -62,7 +62,7 @@ creates composite images from multiple images arranged in a grid
 > الخط للتسميات والعنوان.
 
 **-pointsize** _value_
-> Font size for labels and title.
+> حجم الخط للتسميات والعنوان.
 
 **-mode** _type_
 > Framing style: Frame, Unframe, or Concatenate.

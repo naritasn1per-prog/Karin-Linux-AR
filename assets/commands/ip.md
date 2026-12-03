@@ -66,7 +66,7 @@ Inspect the **neighbour (ARP) cache**
 > Display and manage IP addresses
 
 **link, l**
-> Display and manage network interfaces
+> عرض وإدارة واجهات الشبكة
 
 **route, r**
 > Display and manage routing table

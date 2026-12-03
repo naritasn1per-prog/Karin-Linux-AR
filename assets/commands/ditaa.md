@@ -28,7 +28,7 @@ convert ASCII art diagrams to graphics
 
 ```ditaa --svg [input.txt] [output.svg]```
 
-**Convert with transparent background**
+**تحويل مع خلفية شفافة**
 
 ```ditaa -T [input.txt] [output.png]```
 

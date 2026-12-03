@@ -16,7 +16,7 @@ streams torrents directly
 
 ```peerflix "[magnet_link]" --mpv```
 
-**Select a specific file by index**
+**اختر ملفاً محدداً حسب الفهرس**
 
 ```peerflix "[magnet_link]" -i [1]```
 

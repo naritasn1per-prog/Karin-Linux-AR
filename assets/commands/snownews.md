@@ -39,7 +39,7 @@ Lightweight terminal RSS feed reader
 > Force a specific character set if auto-detection fails.
 
 **--cursor**
-> Always display the cursor on screen.
+> دائما عرض المؤشر على الشاشة.
 
 **--help**
 > يعرض معلومات المساعدة.

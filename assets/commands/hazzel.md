@@ -74,7 +74,7 @@ Hazzel is an interactive session. After start, work is driven by prompts and sla
 > Session and last-turn token counts.
 
 **/summary**
-> Summarize the last implementation.
+> تلخيص آخر تنفيذ.
 
 **/clear**
 > Reset conversation and usage, then redraw the welcome screen.

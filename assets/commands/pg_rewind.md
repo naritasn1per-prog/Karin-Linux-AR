@@ -50,7 +50,7 @@ synchronize a PostgreSQL data directory with another copy
 > Return without waiting for changes to be flushed to disk.
 
 **-P**, **--progress**
-> Show progress while copying files.
+> إظهار التقدم أثناء نسخ الملفات.
 
 **-R**, **--write-recovery-conf**
 > Create `standby.signal` and append connection settings to `postgresql.auto.conf`.

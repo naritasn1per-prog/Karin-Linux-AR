@@ -115,7 +115,7 @@ manage DigitalOcean Droplet virtual machines
 > Apply a list of tags to the Droplet.
 
 **--user-data** _DATA_
-> Shell script to run on first boot.
+> برنامج نصي شل لتشغيل على التمهيد الأول.
 
 **--user-data-file** _PATH_
 > File containing a shell script or cloud-init YAML to run on first boot.
@@ -124,7 +124,7 @@ manage DigitalOcean Droplet virtual machines
 > Wait for Droplet creation to complete before returning.
 
 **--format** _COLUMNS_
-> Columns to display in the output.
+> الأعمدة لعرضها في الإخراج.
 
 **--no-header**
 > Omit the header row from the output.

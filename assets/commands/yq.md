@@ -73,7 +73,7 @@ Lightweight YAML and JSON processor
 > Don't read input; useful for creating new documents.
 
 **-s**, **--split-exp** _expression_
-> Split output into multiple files.
+> تقسيم الإخراج إلى ملفات متعددة.
 
 **-v**, **--verbose**
 > يفعّل المخرجات المفصّلة.

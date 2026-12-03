@@ -38,7 +38,7 @@ When run with command-line options, ark can operate in batch mode without displa
 > Add files to an archive, creating it if necessary
 
 **-c, --add**
-> Add files to an existing archive
+> إضافة ملفات إلى أرشيف موجود
 
 **-e, --extract**
 > Open the extraction dialog

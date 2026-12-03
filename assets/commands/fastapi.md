@@ -8,7 +8,7 @@ modern Python web framework CLI
 
 ```fastapi dev [main.py]```
 
-**Run with specific host and port**
+**تشغيل مع مضيف معين ومنفذ**
 
 ```fastapi dev [main.py] --host [0.0.0.0] --port [8080]```
 

@@ -39,7 +39,7 @@ Extract and browse URLs from text or email
 # PARAMETERS
 
 **-c**, **--compact**
-> Display simple list without context.
+> عرض قائمة بسيطة بدون سياق.
 
 **-d**, **--dedupe**
 > Remove duplicate URLs.

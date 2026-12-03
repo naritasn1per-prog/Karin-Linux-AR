@@ -67,7 +67,7 @@ Extensible terminal-based chat client
 > استخدم دليل مؤقت.
 
 **-u**, **--upgrade**
-> Upgrade from previous session.
+> الترقية من الجلسة السابقة.
 
 **-v**, **--version**
 > يعرض الإصدار.

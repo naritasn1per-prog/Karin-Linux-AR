@@ -20,7 +20,7 @@ generates man pages from program --help and --version output
 
 ```help2man --include [extra.h2m] [program] > [program.1]```
 
-**Write output directly to a file**
+**اكتب الإخراج مباشرة إلى ملف**
 
 ```help2man -o [program.1] [program]```
 

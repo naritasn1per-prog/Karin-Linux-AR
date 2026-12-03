@@ -57,7 +57,7 @@ By default, it displays battery information. Additional flags enable viewing the
 # PARAMETERS
 
 **-b, --battery**
-> Display battery status information
+> عرض معلومات حالة البطارية
 
 **-a, --ac-adapter**
 > Display AC adapter status

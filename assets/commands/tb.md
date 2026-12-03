@@ -109,7 +109,7 @@ Create a **high-priority** task
 > Delete all checked (completed) tasks
 
 **-y**, **--copy** _ids_
-> Copy item descriptions to clipboard
+> انسخ أوصاف العنصر إلى الحافظة
 
 **-i**, **--timeline**
 > Display items grouped by creation date

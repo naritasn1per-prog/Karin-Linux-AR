@@ -20,7 +20,7 @@ Launch Zed code editor from terminal
 
 ```zeditor --new [file]```
 
-**Add a folder to the open workspace**
+**إضافة مجلد إلى مساحة العمل المفتوحة**
 
 ```zeditor --add [folder]```
 

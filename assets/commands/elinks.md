@@ -24,7 +24,7 @@ Feature-rich text-mode web browser
 
 ```elinks [path/to/bookmarks.html]```
 
-**Start with a specific configuration**
+**ابدأ بتكوين محدد**
 
 ```elinks -config-dir [/path/to/config]```
 

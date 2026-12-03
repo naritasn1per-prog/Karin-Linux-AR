@@ -84,7 +84,7 @@ Common operations include searching for packages by name or description, inspect
 > Show policy settings, installation status, and repository priorities
 
 **depends** _package_
-> Show dependencies for a package
+> أظهر التبعيات لحزمة
 
 **rdepends** _package_
 > Show reverse dependencies (packages that depend on this one)

@@ -82,7 +82,7 @@ Lightsail offers instances, containers, managed databases, object storage, load 
 > إنشاء موازن تحميل
 
 **open-instance-public-ports**
-> Open firewall ports on an instance
+> فتح منافذ جدار الحماية على مثيل
 
 **delete-instance**
 > Delete an instance

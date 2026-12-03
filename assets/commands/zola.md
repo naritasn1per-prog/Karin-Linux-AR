@@ -24,7 +24,7 @@ Fast Rust-based static site generator
 
 ```zola build -o [public]```
 
-**Check for errors without building**
+**تحقق من الأخطاء دون بناء**
 
 ```zola check```
 

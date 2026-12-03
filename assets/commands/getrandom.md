@@ -21,7 +21,7 @@ kernel random number generator interface
 # PARAMETERS
 
 _buf_
-> Buffer to receive random bytes.
+> المخزن المؤقت لتلقي بايت عشوائي.
 
 _buflen_
 > عدد البايتات للقراءة.

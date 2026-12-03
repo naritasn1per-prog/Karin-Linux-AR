@@ -31,7 +31,7 @@ Switch user identity or run commands
 # PARAMETERS
 
 **-, -l, --login**
-> Provide a login shell environment
+> توفير بيئة صدفة تسجيل الدخول
 
 **-c, --command _command_**
 > Pass a single command to the shell

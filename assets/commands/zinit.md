@@ -96,7 +96,7 @@ Fast Zsh plugin manager with Turbo mode
 > Load as completion script.
 
 **pick"file"**
-> Select specific file to source.
+> اختر ملفاً محدداً إلى المصدر.
 
 **from"gitlab"**
 > Clone from GitLab instead of GitHub.

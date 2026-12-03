@@ -12,7 +12,7 @@ Simplified CLI for HashiCorp Vault
 
 ```safe get [secret/path]```
 
-**List all secret paths as a tree**
+**قائمة بجميع المسارات السرية كشجرة**
 
 ```safe tree```
 
@@ -49,7 +49,7 @@ Simplified CLI for HashiCorp Vault
 > Read and display a secret.
 
 **rm** (alias: **delete**)
-> Delete one or more secret paths.
+> حذف واحد أو أكثر من المسارات السرية.
 
 **tree**
 > Print a tree listing of all reachable keys.
@@ -64,10 +64,10 @@ Simplified CLI for HashiCorp Vault
 > Authenticate against the currently targeted Vault.
 
 **export**
-> Export secrets to a backup file.
+> تصدير الأسرار إلى ملف النسخ الاحتياطي.
 
 **import**
-> Import secrets from a backup file.
+> استورد الأسرار من ملف النسخ الاحتياطي.
 
 **cp** (alias: **copy**)
 > Copy a secret from one path to another.

@@ -12,7 +12,7 @@ Extract tables from PDF files
 
 ```camelot read -p [1] [document.pdf] -o [output.csv]```
 
-**Extract tables from multiple pages**
+**استخراج الجداول من صفحات متعددة**
 
 ```camelot read -p [1,2,3] [document.pdf]```
 

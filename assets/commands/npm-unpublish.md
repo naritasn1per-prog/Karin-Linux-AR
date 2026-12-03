@@ -23,7 +23,7 @@ removes a package from registry
 # PARAMETERS
 
 _PACKAGE_
-> Package name and optional version.
+> اسم الحزمة والإصدار الاختياري.
 
 **--force**
 > Required to unpublish an entire package (all versions) instead of a single version.

@@ -24,7 +24,7 @@ Next-generation frontend build tool
 
 ```vite --config [vite.config.js]```
 
-**Build with a specific base path**
+**بناء مع مسار قاعدة محددة**
 
 ```vite build --base [/my/public/path/]```
 

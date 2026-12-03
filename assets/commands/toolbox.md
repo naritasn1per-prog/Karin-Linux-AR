@@ -30,7 +30,7 @@ Containerized environments for immutable Linux
 > Create a new Toolbx container
 
 **enter**
-> Enter a container for interactive use
+> أدخل حاوية للاستخدام التفاعلي
 
 **list**
 > List existing containers and images

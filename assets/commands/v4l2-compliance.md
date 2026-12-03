@@ -45,7 +45,7 @@ Test Video4Linux2 driver API compliance
 > Run basic streaming tests.
 
 **-f**, **--stream-all-formats**
-> Test all supported video formats.
+> اختبار جميع صيغ الفيديو المدعومة.
 
 **-c**, **--stream-all-colors**
 > اختبار جميع تنسيقات الألوان.

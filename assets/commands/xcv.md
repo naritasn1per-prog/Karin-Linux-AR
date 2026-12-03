@@ -37,7 +37,7 @@ File cut, copy, and paste for terminal
 > Copy files (uses cp).
 
 **v**
-> Paste files to current directory.
+> الصق الملفات إلى المجلد الحالي.
 
 **l**
 > List files in clipboard.

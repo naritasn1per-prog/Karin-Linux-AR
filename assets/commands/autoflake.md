@@ -40,7 +40,7 @@ The tool uses static analysis to identify unused elements and can modify files i
 > Modify files directly instead of printing a diff
 
 **-s**, **--stdout**
-> Write the result to standard output
+> اكتب النتيجة إلى الإخراج القياسي
 
 **--remove-unused-variables**
 > إزالة المتغيرات غير المستخدمة

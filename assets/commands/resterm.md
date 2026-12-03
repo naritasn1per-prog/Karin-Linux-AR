@@ -59,7 +59,7 @@ Terminal API client for HTTP, GraphQL, gRPC, WebSocket, and SSE
 # PARAMETERS
 
 **--file** _PATH_
-> Target a specific request file.
+> استهدف ملف طلب محدد.
 
 **--workspace** _DIR_
 > Specify the workspace directory.
@@ -95,7 +95,7 @@ Terminal API client for HTTP, GraphQL, gRPC, WebSocket, and SSE
 > Preview actions before executing.
 
 **--force**
-> Replace existing files during import.
+> استبدال الملفات الموجودة أثناء الاستيراد.
 
 **--from-curl** _CMD_
 > Import a curl command as a request.

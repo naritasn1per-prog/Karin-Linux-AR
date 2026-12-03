@@ -55,7 +55,7 @@ Beets can fix tags, rename files based on metadata, fetch album art, and integra
 > Move or rename files in the library
 
 **write**
-> Write metadata changes to files
+> اكتب تغييرات البيانات الوصفية إلى الملفات
 
 # PARAMETERS
 

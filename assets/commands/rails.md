@@ -58,7 +58,7 @@ Ruby on Rails web application framework CLI
 > Run code generators for models, controllers, migrations, etc.
 
 **destroy**, **d**
-> Remove files created by a generator
+> إزالة الملفات التي تم إنشاؤها بواسطة مولد
 
 **db:migrate**
 > تشغيل انتظار قاعدة بيانات الترحيلات

@@ -12,7 +12,7 @@ Command-line client for Review Board code review
 
 ```rbt post [revision]```
 
-**Update an existing review request**
+**تحديث طلب مراجعة موجود**
 
 ```rbt post -u```
 

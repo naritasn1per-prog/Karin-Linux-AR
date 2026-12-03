@@ -82,7 +82,7 @@ The tool is particularly effective for backing up large files with small changes
 > Test memory throughput.
 
 **web**
-> Start a web server to browse backups.
+> ابدأ خادم ويب لتصفح النسخ الاحتياطية.
 
 # ENVIRONMENT
 

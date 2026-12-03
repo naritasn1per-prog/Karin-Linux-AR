@@ -46,10 +46,10 @@ Manage pip configuration files and settings
 > Edit config file in editor.
 
 **debug**
-> Show configuration files and values.
+> اعرض ملفات التهيئة والقيم.
 
 **--global**
-> Use global configuration file.
+> استخدم ملف التكوين العالمي.
 
 **--user**
 > استخدم ملف تكوين المستخدم.

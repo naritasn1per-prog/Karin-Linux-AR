@@ -32,7 +32,7 @@ uploads Jujutsu changes to Gerrit for code review
 
 ```jj gerrit upload -n```
 
-**Mark the change as work in progress**
+**ضع علامة على التغيير كعمل قيد التقدم**
 
 ```jj gerrit upload --wip```
 
@@ -81,10 +81,10 @@ uploads Jujutsu changes to Gerrit for code review
 > Push as a change edit on an existing Gerrit change. Edits must be published from the web UI; a new edit replaces the previous one.
 
 **--wip**
-> Mark the change as work in progress.
+> ضع علامة على التغيير كعمل قيد التقدم.
 
 **--ready**
-> Mark the change as ready for review.
+> ضع علامة على التغيير على أنه جاهز للمراجعة.
 
 **--private** / **--remove-private**
 > Mark or unmark the change as private.

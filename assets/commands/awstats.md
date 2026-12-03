@@ -64,7 +64,7 @@ Configuration files are searched in order: **awstats._virtualhostname_.conf**, *
 # CONFIGURATION
 
 **/etc/awstats/awstats.conf**
-> Default global configuration file.
+> افتراضي عالمي تشكيل ملفّ.
 
 **/etc/awstats/awstats.MODEL.conf**
 > Per-virtual-host configuration file, where MODEL is the virtual host name specified with -config.

@@ -8,7 +8,7 @@ Translated nucleotide to nucleotide search
 
 ```tblastx -query [sequence.fasta] -db [database] -out [results.txt]```
 
-**Search with specific output format**
+**البحث مع تنسيق المخرجات محددة**
 
 ```tblastx -query [sequence.fasta] -db [database] -outfmt [6]```
 
@@ -63,7 +63,7 @@ Translated nucleotide to nucleotide search
 > Number of CPU threads to use.
 
 **-query_gencode** _code_
-> Genetic code for query translation.
+> الشفرة الوراثية لترجمة الاستعلام.
 
 **-db_gencode** _code_
 > Genetic code for database translation.

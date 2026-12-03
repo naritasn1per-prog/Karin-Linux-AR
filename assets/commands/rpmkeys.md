@@ -23,7 +23,7 @@ Manage RPM package signing keys
 # PARAMETERS
 
 **--import**
-> Import a public key from a file
+> استيراد مفتاح عام من ملف
 
 **--delete**
 > Delete an imported key by its Key ID

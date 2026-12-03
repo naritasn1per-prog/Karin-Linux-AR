@@ -4,7 +4,7 @@ TUI packet visualizer, tcpdump for humans
 
 # TLDR
 
-**Capture packets on a network interface**
+**التقاط الحزم على واجهة الشبكة**
 
 ```tcpterm -i [eth0]```
 

@@ -91,7 +91,7 @@ List **generations** (previous configurations)
 > List generations of the profile
 
 **--roll-back**
-> Switch to the previous generation
+> التبديل إلى الجيل السابق
 
 **-S**, **--switch-generation** _PATTERN_
 > Switch to a generation number or relative offset such as **+1** or **-1**

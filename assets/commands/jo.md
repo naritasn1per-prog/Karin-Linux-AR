@@ -41,7 +41,7 @@ _KEY:=VALUE_
 > Non-string value (number, boolean, null).
 
 **-a**
-> Create array instead of object.
+> أنشئ صفيف بدلاً من كائن.
 
 **-p**
 > Pretty print output.

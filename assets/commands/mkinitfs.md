@@ -57,7 +57,7 @@ Specify **output file** path
 > Use custom init script
 
 **-k**
-> Keep temporary files after completion
+> الاحتفاظ بالملفات المؤقتة بعد الانتهاء
 
 **-K**
 > Include host APK keys in initramfs

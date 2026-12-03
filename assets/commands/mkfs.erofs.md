@@ -74,7 +74,7 @@ Record **SELinux labels** from a file_contexts file
 > Use a fixed timestamp for all files (reproducible builds)
 
 **--exclude-path _pattern_**
-> Exclude files matching the pattern
+> استبعاد الملفات المطابقة للنمط
 
 **-E _options_**
 > Extended options for fine-tuning

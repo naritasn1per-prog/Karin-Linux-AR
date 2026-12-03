@@ -41,7 +41,7 @@ Lightweight HTTP and HTTPS proxy daemon
 > Do not daemonize. Stay in the foreground, useful for debugging.
 
 **-h**
-> Display a short help screen and exit.
+> عرض شاشة مساعدة قصيرة والخروج.
 
 **-l**
 > Display the licensing agreement and exit.

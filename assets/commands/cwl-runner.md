@@ -72,7 +72,7 @@ Common Workflow Language executor
 > يطبع الإصدار ثم ينهي التنفيذ.
 
 **--make-template**
-> Generate template input object.
+> توليد قالب إدخال كائن.
 
 **--on-error** _action_
 > Workflow behavior when a step fails: stop (default) or continue.

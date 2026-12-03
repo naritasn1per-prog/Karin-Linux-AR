@@ -20,7 +20,7 @@ console font and character map loader
 
 ```consolechars -d -H [16]```
 
-**Save the current font to a file**
+**احفظ الخط الحالي إلى ملف**
 
 ```consolechars -F [path/to/old_font.psf]```
 

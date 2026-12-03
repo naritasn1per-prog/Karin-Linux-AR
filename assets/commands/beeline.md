@@ -44,7 +44,7 @@ JDBC command-line client for Apache Hive
 > كلمة مرور المصادقة.
 
 **-w** _FILE_
-> Path to file containing password.
+> المسار إلى ملف يحتوي على كلمة مرور.
 
 **-d** _DRIVER_
 > JDBC driver class to use.

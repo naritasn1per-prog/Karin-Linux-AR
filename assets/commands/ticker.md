@@ -47,7 +47,7 @@ Terminal stock and crypto price tracker
 > Show fundamental data like P/E ratio and market cap.
 
 **--show-tags**
-> Display tags associated with symbols.
+> عرض العلامات المرتبطة بالرموز.
 
 **--show-separator**
 > Show a separator between symbols in output.

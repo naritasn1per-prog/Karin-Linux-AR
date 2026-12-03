@@ -39,7 +39,7 @@ This capability is useful in penetration testing for setting up resource-based c
 > Name of the computer account to create
 
 **-computer-pass** _password_
-> Password for the computer account
+> كلمة المرور لحساب الكمبيوتر
 
 **-method** _SAMR|LDAPS_
 > Protocol to use for adding the computer (default: SAMR)

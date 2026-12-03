@@ -16,7 +16,7 @@ shell expansion operator for variables and commands
 
 ```echo $((1 + 2))```
 
-**Parameter expansion with default**
+**توسع المعلمة مع الافتراضي**
 
 ```echo ${VAR:-[default]}```
 

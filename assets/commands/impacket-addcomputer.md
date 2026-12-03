@@ -38,7 +38,7 @@ Add or remove computer accounts in Active Directory via Impacket
 > Name of the computer account to add (should end with $)
 
 **-computer-pass** _PASSWORD_
-> Password for the new computer account
+> كلمة المرور لحساب الكمبيوتر الجديد
 
 **-delete**
 > Delete the specified computer account instead of adding

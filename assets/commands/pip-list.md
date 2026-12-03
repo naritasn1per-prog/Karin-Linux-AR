@@ -69,7 +69,7 @@ List installed Python packages with versions
 > Exclude editable packages from output.
 
 **--include-editable**
-> Include editable packages in output.
+> تضمين حزم قابلة للتحرير في الإخراج.
 
 # DESCRIPTION
 

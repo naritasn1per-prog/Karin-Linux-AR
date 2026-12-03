@@ -39,7 +39,7 @@ Run and test HTTP requests with plain text
 # PARAMETERS
 
 **-u, --user** _user:password_
-> Add basic authentication credentials
+> إضافة بيانات اعتماد المصادقة الأساسية
 
 **-H, --header** _header_
 > Add a custom HTTP header

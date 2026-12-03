@@ -4,7 +4,7 @@ Validate Unbound DNS configuration files
 
 # TLDR
 
-**Check default configuration file**
+**تحقق من ملف التكوين الافتراضي**
 
 ```unbound-checkconf```
 

@@ -62,7 +62,7 @@ Python testing framework with fixtures and plugins
 > Run tests matching keyword expression.
 
 **-m** _MARKER_
-> Run tests with specific marker.
+> تشغيل الاختبارات مع علامة محددة.
 
 **--collect-only**
 > List tests without running.

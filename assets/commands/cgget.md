@@ -56,7 +56,7 @@ If no controller or variable is specified, values for all available parameters a
 > Display specific parameter (can be used multiple times)
 
 **-n**
-> Do not print group name headers
+> لا تطبع ترويسات أسماء المجموعات
 
 **-v, --values-only**
 > Print only values without parameter names

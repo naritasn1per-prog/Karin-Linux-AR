@@ -59,7 +59,7 @@ build and execute .NET projects
 > Target architecture (e.g., x86, x64, arm64).
 
 **--** _ARGS_
-> Arguments to pass to application.
+> الحجج لتمرير إلى التطبيق.
 
 **--help**
 > يعرض معلومات المساعدة.

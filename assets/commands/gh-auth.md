@@ -49,7 +49,7 @@ manage GitHub CLI authentication and credentials
 > GitHub hostname (for Enterprise).
 
 **--web**
-> Open browser for authentication.
+> افتح المتصفح للمصادقة.
 
 **--with-token**
 > Read token from stdin.

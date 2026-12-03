@@ -8,11 +8,11 @@ manages MaxCompute authentication for the odpscmd console
 
 ```odpscmd auth config```
 
-**Set access credentials directly**
+**تعيين بيانات اعتماد الوصول مباشرة**
 
 ```odpscmd auth set --access-id [id] --access-key [key]```
 
-**Show the current authenticated user**
+**اعرض المستخدم الحالي المصادق عليه**
 
 ```odpscmd auth whoami```
 

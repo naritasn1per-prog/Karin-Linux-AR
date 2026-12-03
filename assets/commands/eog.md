@@ -47,7 +47,7 @@ The application integrates with GNOME desktop services and file managers, suppor
 > افتح في وضع عرض الشرائح.
 
 **-g**, **--disable-gallery**
-> Disable the image gallery panel.
+> عطّل لوحة معرض الصور.
 
 **-n**, **--new-instance**
 > Open in a new instance rather than reusing an existing one.

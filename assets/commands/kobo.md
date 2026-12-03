@@ -87,7 +87,7 @@ Open the **desktop window**
 > Wait until a reader is reachable. **wait-for-device** is an alias.
 
 **doctor**
-> Report host and reader compatibility.
+> تقرير المضيف والقارئ التوافق.
 
 **version**
 > Print the host version. **--full** adds the compatibility report.

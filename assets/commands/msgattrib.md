@@ -30,7 +30,7 @@ filters gettext PO files by message attributes
 > احتفظ بالرسائل المترجمة فقط.
 
 **--untranslated**
-> Keep only untranslated messages.
+> احتفظ بالرسائل غير المترجمة فقط.
 
 **--fuzzy**
 > Keep only fuzzy messages.

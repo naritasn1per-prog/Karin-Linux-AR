@@ -67,7 +67,7 @@ manages IBM Cloud Identity and Access Management
 > إنشاء مجموعة وصول.
 
 **access-group-user-add**, **access-group-user-remove**, **access-group-service-id-add**
-> Manage access group membership.
+> إدارة عضوية مجموعة الوصول.
 
 **access-group-policy-create** _GROUP_NAME_
 > Attach an access policy to an access group.

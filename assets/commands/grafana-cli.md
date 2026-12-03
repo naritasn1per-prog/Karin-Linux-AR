@@ -80,7 +80,7 @@ Grafana plugin and administration manager
 > Install a plugin from a custom URL (zip) instead of the plugin repository.
 
 **--repo** _URL_
-> Use a different plugin repository.
+> استخدم مستودع ملحقات مختلف.
 
 **--insecure**
 > Skip TLS verification when downloading plugins.

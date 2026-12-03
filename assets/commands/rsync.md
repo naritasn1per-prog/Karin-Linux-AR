@@ -28,7 +28,7 @@ Fast incremental file transfer and synchronization
 
 ```rsync -av --progress [source/] [destination/]```
 
-**Exclude files matching a pattern**
+**استبعاد الملفات المطابقة لنمط**
 
 ```rsync -av --exclude="*.log" [source/] [destination/]```
 

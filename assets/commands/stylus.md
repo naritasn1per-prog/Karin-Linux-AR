@@ -57,7 +57,7 @@ Expressive CSS preprocessor compiler
 > Inline the source map as base64 in the output.
 
 **-l**, **--line-numbers**
-> Add line number comments to output.
+> إضافة تعليقات رقم السطر إلى الإخراج.
 
 **-i**, **--interactive**
 > Start interactive REPL.

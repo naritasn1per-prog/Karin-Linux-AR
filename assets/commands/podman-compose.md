@@ -60,7 +60,7 @@ Run multi-container applications with Podman
 > List containers belonging to the project.
 
 **exec** [_service_] _command_
-> Run a command in a running service.
+> تشغيل أمر في خدمة قيد التشغيل.
 
 **run** [_service_] _command_
 > Start a one-off container with the service's configuration.

@@ -59,13 +59,13 @@ The tool manages multiple Neovim installations, automatically downloading and se
 > Switch to a version (auto-installs if needed)
 
 **run**
-> Run a specific version with arguments
+> تشغيل إصدار معين مع الحجج
 
 **uninstall**
 > إزالة إصدار مثبت
 
 **list**
-> Show installed and active versions
+> إظهار الإصدارات المثبتة والنشطة
 
 **list-remote**
 > Show available versions for download

@@ -115,7 +115,7 @@ Run Windows apps on Linux as native windows
 > Disable telemetry and unneeded services in the guest.
 
 **config show**
-> Print the current configuration.
+> اطبع التشكيل الحالي.
 
 **config set** _key_ _value_
 > Update a configuration key (e.g. **rdp.scale 140**).

@@ -43,7 +43,7 @@ Zero-configuration CPAN installer
 # PARAMETERS
 
 **-l**, **--local-lib** _path_
-> Install modules to local directory.
+> تثبيت وحدات إلى الدليل المحلي.
 
 **-L**, **--local-lib-contained** _path_
 > Install to directory with contained dependencies.

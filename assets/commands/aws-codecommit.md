@@ -66,7 +66,7 @@ CodeCommit supports standard Git functionality including branches, commits, and 
 > Merge a pull request using fast-forward
 
 **put-file**
-> Add or update a file in a repository
+> إضافة أو تحديث ملف في مستودع
 
 **get-file**
 > Retrieve file contents as base64

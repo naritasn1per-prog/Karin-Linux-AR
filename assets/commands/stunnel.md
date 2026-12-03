@@ -35,7 +35,7 @@ Universal TLS/SSL tunneling proxy
 # PARAMETERS
 
 **configfile**
-> Path to the configuration file to use
+> المسار إلى ملف التكوين إلى استخدام
 
 **-fd** _n_
 > Read configuration from file descriptor _n_ (Unix only)

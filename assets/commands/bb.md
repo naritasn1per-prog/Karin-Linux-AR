@@ -39,7 +39,7 @@ The tool enables using Clojure for tasks typically handled by bash or Python scr
 > Run file
 
 **-m**, **--main** _ns_
-> Call main function in namespace
+> استدعاء الوظيفة الرئيسية في مساحة الاسم
 
 **--repl**
 > Start REPL

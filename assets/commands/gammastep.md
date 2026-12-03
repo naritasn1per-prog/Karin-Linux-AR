@@ -50,7 +50,7 @@ screen color temperature adjuster
 > إعادة تعيين والخروج.
 
 **-g** _R:G:B_
-> Additional gamma correction to apply.
+> تصحيح جاما إضافية لتطبيق.
 
 **-m** _method_
 > Adjustment method: randr, wayland, drm (use -m list to see options).

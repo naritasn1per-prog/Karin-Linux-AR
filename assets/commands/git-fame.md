@@ -59,7 +59,7 @@ _GITDIR_
 > Estimate cost via months, cocomo, hours, or commits.
 
 **-e**, **--show-email**
-> Show author emails instead of names.
+> إظهار رسائل البريد الإلكتروني للمؤلف بدلاً من الأسماء.
 
 **-w**, **--ignore-whitespace**
 > Ignore whitespace-only changes when attributing blame.

@@ -48,7 +48,7 @@ Display **current status**
 > Try configuration changes with automatic rollback
 
 **get**
-> Get current configuration values
+> احصل على قيم التكوين الحالية
 
 **set**
 > Set configuration values

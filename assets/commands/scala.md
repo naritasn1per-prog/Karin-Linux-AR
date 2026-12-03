@@ -63,7 +63,7 @@ Scala programming language interpreter and REPL
 > يعرض الإصدار.
 
 **-X**
-> Show advanced compiler options.
+> اعرض خيارات المُجمّع المتقدمة.
 
 **-Y**
 > Show private compiler options.

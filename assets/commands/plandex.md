@@ -8,7 +8,7 @@ AI coding agent for complex multi-file tasks
 
 ```plandex```
 
-**Describe a task or ask a question**
+**وصف مهمة أو طرح سؤال**
 
 ```plandex tell "[add a cancel button to the left of the submit button]"```
 
@@ -51,7 +51,7 @@ AI coding agent for complex multi-file tasks
 > Load files, directories, URLs, notes, or piped data into context
 
 **apply**, **ap**
-> Apply plan changes to project files
+> تطبيق تغييرات الخطة على ملفات المشروع
 
 **rewind**
 > Go back to a previous step in the plan history

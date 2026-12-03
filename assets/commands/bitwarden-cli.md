@@ -74,7 +74,7 @@ Manage passwords and secrets from the terminal
 > Delete an item. Use **--permanent** to bypass the trash.
 
 **restore** _object_ _id_
-> Restore an item from the trash.
+> استعادة عنصر من سلة المهملات.
 
 **import** _format_ _path_
 > Import data from a third-party format or JSON export.

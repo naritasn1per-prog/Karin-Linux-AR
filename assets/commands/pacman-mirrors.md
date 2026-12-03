@@ -70,7 +70,7 @@ List available **countries**
 > API: replace protocols in the configuration (all, http, https, ftp, ftps)
 
 **-c, --country** _country_
-> Limit mirrors to specific countries
+> الحد من المرايا إلى بلدان محددة
 
 **-l, --list, --country-list**
 > List available countries

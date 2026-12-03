@@ -71,7 +71,7 @@ manages IBM Cloud Container Registry
 > Show details about an image.
 
 **image-tag** _SOURCE_ _TARGET_
-> Add a tag to an existing image.
+> أضف علامة إلى صورة موجودة.
 
 **image-untag** _IMAGE_
 > إزالة علامة من صورة.

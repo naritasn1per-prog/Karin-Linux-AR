@@ -16,7 +16,7 @@ Simple and fast image viewer
 
 ```viewnior --slideshow [path/to/image.jpg]```
 
-**Browse all images in a directory**
+**تصفح كل الصور في دليل**
 
 ```viewnior [path/to/folder/]```
 

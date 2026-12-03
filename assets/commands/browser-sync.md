@@ -8,7 +8,7 @@ Live-reloading development server with browser synchronization
 
 ```browser-sync start --server```
 
-**Start server from specific directory**
+**بدء الخادم من دليل معين**
 
 ```browser-sync start --server [app]```
 
@@ -84,7 +84,7 @@ The tool works by injecting an asynchronous script tag after the body tag during
 > المسار إلى ملف التكوين
 
 **--reload-delay** _ms_
-> Milliseconds to wait before reloading
+> ميلي ثانية للانتظار قبل إعادة التحميل
 
 # CONFIGURATION
 

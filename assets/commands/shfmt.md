@@ -24,7 +24,7 @@ Format and lint shell scripts
 
 ```shfmt -i [0] [script.sh]```
 
-**Format all scripts in directory**
+**تنسيق جميع البرامج النصية في الدليل**
 
 ```shfmt -w [directory/]```
 

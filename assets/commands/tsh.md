@@ -50,7 +50,7 @@ Teleport unified infrastructure access client
 > Authenticate to Teleport cluster.
 
 **logout**
-> End session and remove credentials.
+> إنهاء الجلسة وإزالة أوراق الاعتماد.
 
 **status**
 > اعرض حالة الولوج الحالية.

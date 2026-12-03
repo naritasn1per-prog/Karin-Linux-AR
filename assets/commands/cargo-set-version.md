@@ -58,7 +58,7 @@ Install with **cargo install cargo-edit**.
 
 **--workspace**
 
-> Modify all packages in the workspace.
+> تعديل جميع الحزم في مساحة العمل.
 
 **--exclude** *EXCLUDE*
 
@@ -66,7 +66,7 @@ Install with **cargo install cargo-edit**.
 
 **-n**, **--dry-run**
 
-> Print changes without writing files.
+> طباعة التغييرات دون كتابة الملفات.
 
 **--manifest-path** *PATH*
 

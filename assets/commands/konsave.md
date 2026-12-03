@@ -12,7 +12,7 @@ saves and restores KDE Plasma desktop customizations
 
 ```konsave -a [profile_name]```
 
-**Save and overwrite existing profile**
+**حفظ و الكتابة فوق الملف الشخصي الموجود**
 
 ```konsave -s [profile_name] -f```
 

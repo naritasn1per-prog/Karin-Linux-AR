@@ -64,7 +64,7 @@ subscribes to MQTT topics and prints received messages
 > Verbose (print topic with message).
 
 **-C** _COUNT_
-> Exit after receiving count messages.
+> الخروج بعد تلقي رسائل العد.
 
 **-q** _QOS_
 > Quality of service (0, 1, 2).

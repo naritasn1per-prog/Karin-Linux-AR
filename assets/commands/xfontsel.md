@@ -37,7 +37,7 @@ Interactive X11 font selector
 > Print selected font name to stdout on quit.
 
 **-sample** _text_
-> Custom sample text for preview.
+> نص عينة مخصص للمعاينة.
 
 **-sample16** _text_
 > Sample text for 16-bit fonts.

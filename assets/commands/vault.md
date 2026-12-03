@@ -64,7 +64,7 @@ HashiCorp secrets management tool
 > Disable a secrets engine.
 
 **auth enable**
-> Enable an authentication method.
+> تمكين طريقة المصادقة.
 
 **operator init**
 > Initialize a new Vault cluster.

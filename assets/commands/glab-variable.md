@@ -46,7 +46,7 @@ Store the value as a **file** variable
 > List variables. **-g** selects a group instead of the current project.
 
 **get** _key_
-> Print the value of one variable.
+> طباعة قيمة متغير واحد.
 
 **set** _key_ _value_
 > Create or update a variable. **-m** masks it in job logs. **-p** makes it available only on protected branches and tags. **-s** limits it to an environment scope. **-t** sets the type: **file**, or an environment variable (the default).

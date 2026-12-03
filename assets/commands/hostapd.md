@@ -42,7 +42,7 @@ The tool transforms a wireless interface into an access point, handling client c
 > More verbose debug.
 
 **-t**
-> Include timestamps in debug output.
+> تضمين الطوابع الزمنية في إخراج التصحيح.
 
 **-v**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.

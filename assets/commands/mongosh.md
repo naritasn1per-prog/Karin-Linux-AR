@@ -55,7 +55,7 @@ _CONNECTION_STRING_
 > Evaluate JavaScript expression.
 
 **--nodb**
-> Start without database connection.
+> ابدأ بدون اتصال قاعدة البيانات.
 
 **--quiet**
 > Silence non-essential output.

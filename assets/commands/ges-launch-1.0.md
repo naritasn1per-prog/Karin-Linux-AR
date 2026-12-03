@@ -71,7 +71,7 @@ Create and render GStreamer multimedia timelines
 > Set the audio output sink for playback.
 
 **-m**, **--mute**
-> Mute audio and video during playback.
+> كتم الصوت والفيديو أثناء التشغيل.
 
 **--disable-mixing**
 > Disable layer mixing and compositing.

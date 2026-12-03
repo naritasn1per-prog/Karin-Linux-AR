@@ -16,7 +16,7 @@ Command-line task and todo manager
 
 ```task [1] done```
 
-**Add task with project and priority**
+**إضافة مهمة مع المشروع والأولوية**
 
 ```task add [description] project:[Home] priority:[H]```
 

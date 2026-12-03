@@ -94,7 +94,7 @@ command-line interface for KeePassXC password manager
 > Open database in interactive shell mode.
 
 **attachment-export** _database_ _entry_ _name_ _export-file_
-> Export an attachment to a file.
+> تصدير مرفق إلى ملف.
 
 **attachment-import** _database_ _entry_ _name_ _import-file_
 > Import a file as an attachment into an entry.

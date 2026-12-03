@@ -29,7 +29,7 @@ _FILE_
 > Macro directory.
 
 **-C**
-> Compatible mode with older versions.
+> الوضع المتوافق مع الإصدارات القديمة.
 
 **-F** _FILE_
 > Font file.

@@ -36,7 +36,7 @@ Display **help**
 > ملف خريطة الحرف
 
 **-c, --force**
-> Create output even with warnings
+> إنشاء الإخراج حتى مع التحذيرات
 
 **--delete-from-archive**
 > Delete locale from archive

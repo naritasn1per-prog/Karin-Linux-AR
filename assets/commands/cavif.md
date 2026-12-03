@@ -20,7 +20,7 @@ convert images to AVIF format
 
 ```cavif -o [path/to/output.avif] [path/to/image.png]```
 
-**Convert multiple images to a directory**
+**تحويل صور متعددة إلى دليل**
 
 ```cavif -o [path/to/output_dir/] [image1.png] [image2.jpg]```
 

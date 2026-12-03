@@ -50,7 +50,7 @@ JDK version manager via Coursier
 > List locally installed JDK versions.
 
 **--update**
-> Update to the latest patch version.
+> تحديث إلى أحدث إصدار التصحيح.
 
 **--home**
 > Print the JAVA_HOME path for specified JVM.

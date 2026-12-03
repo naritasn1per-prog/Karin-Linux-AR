@@ -24,7 +24,7 @@ Download RTMP streaming media
 
 ```rtmpdump -r "[rtmp://server/path]" -o [output.flv] --resume```
 
-**Download with progress indicators**
+**تحميل مع مؤشرات التقدم**
 
 ```rtmpdump -r "[rtmp://server/path]" -o [output.flv] --hashes```
 

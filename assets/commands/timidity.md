@@ -72,7 +72,7 @@ Software MIDI synthesizer and converter
 > Unload instruments from memory between files to reduce memory usage.
 
 **-c** _file_
-> Read additional configuration file.
+> اقرأ ملف التكوين الإضافي.
 
 **-L** _path_
 > Add path to search for patch files.

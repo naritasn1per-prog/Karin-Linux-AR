@@ -97,7 +97,7 @@ The tool works with ELF, PE/COFF, Mach-O, and other object file formats supporte
 > Display full contents of all sections.
 
 **-f**, **--file-headers**
-> Display file header information.
+> عرض معلومات رأس الملف.
 
 **-l**, **--line-numbers**
 > Include source file and line numbers in disassembly (requires debug info).

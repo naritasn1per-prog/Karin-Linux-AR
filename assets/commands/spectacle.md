@@ -76,7 +76,7 @@ KDE Plasma screenshot capture tool
 > Include pointer in screenshot (background mode)
 
 **-w**, **--nowindow**
-> Launch without taking a screenshot
+> إطلاق دون أخذ لقطة شاشة
 
 **-n**, **--nonotify**
 > Suppress notification

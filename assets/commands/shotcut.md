@@ -37,7 +37,7 @@ Free cross-platform video editor
 > Fill the screen with the Shotcut window.
 
 **--noupgrade**
-> Hide upgrade prompt and menu item.
+> إخفاء ترقية موجه و عنصر القائمة.
 
 **--glaxnimate**
 > Run Glaxnimate instead of Shotcut.

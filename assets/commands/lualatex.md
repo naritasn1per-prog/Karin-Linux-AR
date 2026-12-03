@@ -39,7 +39,7 @@ teX engine that combines LaTeX with the Lua programming language
 # PARAMETERS
 
 **-output-directory**=_DIR_
-> Write output files to directory.
+> اكتب ملفات الإخراج إلى الدليل.
 
 **-jobname**=_NAME_
 > Set output file base name.

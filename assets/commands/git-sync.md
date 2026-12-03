@@ -16,7 +16,7 @@ Hard-reset a branch to match its remote, cleaning untracked files
 
 ```git sync --soft```
 
-**Sync without a confirmation prompt**
+**مزامنة بدون تأكيد موجه**
 
 ```git sync --force```
 

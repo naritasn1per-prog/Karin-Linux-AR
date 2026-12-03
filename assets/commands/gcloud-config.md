@@ -66,7 +66,7 @@ gcloud CLI configuration management
 > Create a new named configuration and activate it, unless **--no-activate** is given.
 
 **configurations activate** _NAME_
-> Switch to a named configuration.
+> التبديل إلى تكوين مسمى.
 
 **configurations delete** _NAME_
 > Delete a named configuration. Cannot delete the active configuration.

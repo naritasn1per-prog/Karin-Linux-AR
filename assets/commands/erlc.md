@@ -41,7 +41,7 @@ The compiler supports various options for optimization, debugging, and include p
 # PARAMETERS
 
 **-o** _directory_
-> Output directory for compiled files.
+> دليل الإخراج للملفات المجمعة.
 
 **-I** _directory_
 > Add include directory.

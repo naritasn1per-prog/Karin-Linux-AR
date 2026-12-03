@@ -4,7 +4,7 @@ Make it snow in your terminal
 
 # TLDR
 
-**Create a falling snow animation**
+**إنشاء الرسوم المتحركة الثلوج السقوط**
 
 ```snowmachine snow```
 
@@ -20,7 +20,7 @@ Make it snow in your terminal
 
 ```snowmachine snow --speed=[20]```
 
-**Use specific particle characters**
+**استخدم أحرف جسيمات محددة**
 
 ```snowmachine snow --particle="[*]"```
 

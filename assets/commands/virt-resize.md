@@ -34,7 +34,7 @@ Resize VM disk partitions
 > Expand partition to fill available space.
 
 **--shrink** _partition_
-> Shrink partition to make space.
+> تقليص التقسيم لجعل الفضاء.
 
 **--resize** _part=size_
 > Resize partition to exact size.

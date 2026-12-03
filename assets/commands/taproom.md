@@ -12,7 +12,7 @@ Interactive TUI for managing Homebrew packages
 
 ```taproom --filters installed```
 
-**Sort by name and hide the help bar**
+**فرز حسب الاسم وإخفاء شريط المساعدة**
 
 ```taproom --sort-column name --hide-help```
 

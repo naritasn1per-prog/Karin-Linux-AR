@@ -12,7 +12,7 @@ Instantaneous system information snapshots
 
 ```zeitfetch --no-logo```
 
-**Display in minimal vertical layout**
+**عرض في الحد الأدنى من التخطيط الرأسي**
 
 ```zeitfetch --minimal```
 

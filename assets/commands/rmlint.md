@@ -73,7 +73,7 @@ Find duplicate files and filesystem lint
 > Byte-by-byte comparison.
 
 **-S** _CRITERIA_, **--sortcriteria** _CRITERIA_
-> Sorting for original selection.
+> فرز للاختيار الأصلي.
 
 **-n**, **--newer-than-stamp** _FILE_
 > Only files newer than file.

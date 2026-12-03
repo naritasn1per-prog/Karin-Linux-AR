@@ -32,7 +32,7 @@ copy files between containers and the host
 > Archive mode (copy all uid/gid information).
 
 **-L**, **--follow-link**
-> Follow symbolic links in source path.
+> اتبع الروابط الرمزية في مسار المصدر.
 
 **-q**, **--quiet**
 > Suppress progress output.

@@ -46,7 +46,7 @@ Generate beautiful source code images
 > إخراج صورة ملفّ.
 
 **-l** _LANG_, **--language** _LANG_
-> Source language for highlighting.
+> لغة المصدر للتسليط الضوء.
 
 **--theme** _NAME_
 > Color theme.

@@ -8,7 +8,7 @@ Install and run Python CLI tools
 
 ```uv tool run [tool]```
 
-**Run a tool from a specific package**
+**تشغيل أداة من حزمة محددة**
 
 ```uv tool run --from [package] [command]```
 

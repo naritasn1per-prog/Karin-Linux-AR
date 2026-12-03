@@ -64,7 +64,7 @@ backs up and restores video game save data
 > Show what would happen without doing it.
 
 **--force**
-> Overwrite without confirmation.
+> الكتابة فوق دون تأكيد.
 
 **--compression** _TYPE_
 > Compression type (none, deflate, bzip2, zstd).

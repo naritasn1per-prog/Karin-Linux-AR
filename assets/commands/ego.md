@@ -44,7 +44,7 @@ Available modules include: **sync**, **profile**, **query**, **doc**, **boot**, 
 > Synchronize Portage tree
 
 **boot update**
-> Update bootloader configuration
+> تحديث تكوين محمل الإقلاع
 
 **doc** _page_
 > Read wiki documentation

@@ -48,7 +48,7 @@ Create **virtual interface** in monitor mode
 > Set wireless frequency in MHz
 
 **station dump**
-> Show connected station information
+> اعرض معلومات المحطة المتصلة
 
 **interface add** _NAME_ **type** _MODE_
 > إنشاء واجهة افتراضية

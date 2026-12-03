@@ -38,7 +38,7 @@ _MIN-LEN_
 > Minimum length of generated strings.
 
 _MAX-LEN_
-> Maximum length of generated strings.
+> أقصى طول للسلاسل المتولدة.
 
 _CHARSET_
 > Characters to use for generation (default: lowercase alphabet).
@@ -53,7 +53,7 @@ _CHARSET_
 > Split output into files of specified size.
 
 **-c** _COUNT_
-> Number of lines per output file.
+> عدد الأسطر لكل ملف إخراج.
 
 **-p** _WORDS_
 > Generate permutations of specified words.

@@ -64,7 +64,7 @@ web path brute-force scanner for content discovery
 > Maximum recursion depth.
 
 **-x**, **--exclude-status** _codes_
-> Exclude status codes from results.
+> استبعاد رموز الحالة من النتائج.
 
 **-i**, **--include-status** _codes_
 > Include only these status codes.

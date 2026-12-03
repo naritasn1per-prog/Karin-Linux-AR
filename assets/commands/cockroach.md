@@ -161,7 +161,7 @@ The tool supports both secure production deployments with TLS certificates and i
 > Memory for SQL queries (default: 25%)
 
 **--background**
-> Start the node in the background
+> ابدأ العقدة في الخلفية
 
 # ENVIRONMENT
 

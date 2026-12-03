@@ -36,7 +36,7 @@ Manage SELinux file context labeling rules
 
 ```sudo semanage fcontext -d '/mnt/share(/.*)?'```
 
-**Delete all local customizations**
+**حذف جميع التخصيصات المحلية**
 
 ```sudo semanage fcontext -D```
 

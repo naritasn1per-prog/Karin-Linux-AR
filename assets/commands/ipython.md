@@ -16,7 +16,7 @@ Enhanced interactive Python shell
 
 ```ipython --profile=[name]```
 
-**Run code and enter interactive shell**
+**تشغيل رمز وأدخل صدفة تفاعلية**
 
 ```ipython -i -c "[import numpy as np; arr = np.array([1,2,3])]"```
 
@@ -28,7 +28,7 @@ Enhanced interactive Python shell
 
 ```ipython profile create [name]```
 
-**Start the debugger on exceptions**
+**ابدأ مصحح الأخطاء على الاستثناءات**
 
 ```ipython --pdb```
 

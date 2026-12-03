@@ -8,7 +8,7 @@ Start the Rails development web server
 
 ```rails server```
 
-**Start the server on a specific port**
+**ابدأ الخادم على منفذ معين**
 
 ```rails server -p [port]```
 

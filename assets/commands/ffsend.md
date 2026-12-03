@@ -34,7 +34,7 @@ _COMMAND_
 > Operation: upload, download, delete, info, history.
 
 **upload** _FILE_
-> Upload file and get share link.
+> تحميل الملف والحصول على رابط المشاركة.
 
 **download** _URL_
 > Download from share link.

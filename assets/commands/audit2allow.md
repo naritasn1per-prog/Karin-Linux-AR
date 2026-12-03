@@ -93,10 +93,10 @@ The tool can produce simple allow rules for quick troubleshooting or generate co
 > Generate CIL (Common Intermediate Language) output.
 
 **-p, --policy** _file_
-> Policy file to use for analysis.
+> ملف السياسة لاستخدامها للتحليل.
 
 **--perm-map** _file_
-> Use the given permission map file.
+> استخدم ملف خريطة الإذن المعطى.
 
 **--interface-info** _file_
 > Use the given interface information file.

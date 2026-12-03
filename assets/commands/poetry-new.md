@@ -8,7 +8,7 @@ Create new Python project structure
 
 ```poetry new [project-name]```
 
-**Create with specific source directory**
+**إنشاء مع دليل مصدر محدد**
 
 ```poetry new --src [project-name]```
 

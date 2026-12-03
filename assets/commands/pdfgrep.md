@@ -154,7 +154,7 @@ The **--unac** option is useful when PDFs use typographic ligatures or accented 
 # EXIT STATUS
 
 **0**
-> One or more matches were found.
+> تم العثور على واحد أو أكثر من المباريات.
 
 **1**
 > No matches were found.

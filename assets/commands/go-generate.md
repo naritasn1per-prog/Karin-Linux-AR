@@ -44,7 +44,7 @@ run code generation directives in Go source files
 > Print commands without executing.
 
 **-v**
-> Print package names as processed.
+> طباعة أسماء الحزم كما تمت معالجتها.
 
 **-x**
 > Print commands as executed.

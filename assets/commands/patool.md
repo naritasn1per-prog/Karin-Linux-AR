@@ -53,7 +53,7 @@ portable archive file manager that provides a unified interface for numerous
 > Test archive integrity
 
 **repack**
-> Convert archive to different format
+> تحويل الأرشيف إلى تنسيق مختلف
 
 # PARAMETERS
 

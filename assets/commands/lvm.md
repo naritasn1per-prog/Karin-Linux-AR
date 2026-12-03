@@ -58,7 +58,7 @@ Display **logical volumes**
 > Create a logical volume
 
 **lvdisplay**
-> Display logical volume information
+> عرض معلومات وحدة التخزين المنطقية
 
 **lvextend**
 > Extend a logical volume

@@ -38,7 +38,7 @@ Report missing objects and perform **function relocations**
 > Print all information including symbol versioning
 
 **-u, --unused**
-> Print unused direct dependencies
+> طباعة التبعيات المباشرة غير المستخدمة
 
 **-d, --data-relocs**
 > Perform data relocations and report missing objects (ELF only)

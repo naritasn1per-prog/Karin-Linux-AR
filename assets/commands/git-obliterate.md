@@ -4,7 +4,7 @@ Remove file from entire history
 
 # TLDR
 
-**Remove file from entire history**
+**إزالة ملف من التاريخ بأكمله**
 
 ```git obliterate [filename]```
 

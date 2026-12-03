@@ -8,7 +8,7 @@ Manage cost budgets and spending alerts.
 
 ```aws budgets create-budget --account-id [123456789012] --budget file://[budget.json]```
 
-**Create a budget with notifications**
+**إنشاء ميزانية مع الإخطارات**
 
 ```aws budgets create-budget --account-id [123456789012] --budget file://[budget.json] --notifications-with-subscribers file://[notifications.json]```
 
@@ -42,7 +42,7 @@ Manage cost budgets and spending alerts.
 > Create a new budget with optional notifications
 
 **describe-budgets**
-> List all budgets for an account
+> قائمة بجميع الميزانيات لحساب
 
 **describe-budget**
 > Get details of a specific budget

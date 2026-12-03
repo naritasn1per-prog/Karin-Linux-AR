@@ -110,7 +110,7 @@ Intercepts and records dynamic library calls made by a process
 > Microseconds since the epoch.
 
 **-T**
-> Show the time spent inside each call.
+> إظهار الوقت الذي يقضيه داخل كل مكالمة.
 
 **-u** _username_
 > Run command with the userid and groupid of the specified user.

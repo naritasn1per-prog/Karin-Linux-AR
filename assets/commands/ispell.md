@@ -86,7 +86,7 @@ interactive spell checker
 > Personal dictionary file.
 
 **-L** _LINES_
-> Number of context lines to display.
+> عدد خطوط السياق المراد عرضها.
 
 # DESCRIPTION
 

@@ -72,7 +72,7 @@ Neo4j Cypher query language shell
 > Report all errors after processing a file.
 
 **--change-password**
-> Change the user password and exit.
+> تغيير كلمة مرور المستخدم والخروج.
 
 **-v**, **--version**
 > يعرض معلومات الإصدار.

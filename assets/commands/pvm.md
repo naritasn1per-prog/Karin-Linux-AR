@@ -99,7 +99,7 @@ PVM provides a single logical parallel computer from networked workstations, mak
 > Kill all PVM tasks.
 
 **setenv**
-> Display or set environment variables.
+> عرض أو تعيين متغيرات البيئة.
 
 **sig** _signum_ _task_
 > إرسال إشارة إلى مهمة.

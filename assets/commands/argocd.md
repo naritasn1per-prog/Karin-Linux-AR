@@ -40,7 +40,7 @@ The tool enables GitOps workflows where Git repositories are the source of truth
 > Authenticate with Argo CD server
 
 **app** _command_
-> Application management commands
+> أوامر إدارة التطبيقات
 
 **cluster** _command_
 > Cluster management commands

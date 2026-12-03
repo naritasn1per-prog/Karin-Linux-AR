@@ -4,7 +4,7 @@ Visualize files matched by ignore rules
 
 # TLDR
 
-**Visualize ignored files in a project**
+**تصور الملفات المتجاهلة في مشروع**
 
 ```vignore -d [/path/to/project]```
 

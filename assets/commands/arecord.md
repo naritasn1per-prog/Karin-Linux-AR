@@ -90,10 +90,10 @@ Allow **interactive** interface
 > Disable automatic rate resample.
 
 **--disable-channels**
-> Disable automatic channel conversions.
+> عطّل تحويلات القناة التلقائية.
 
 **--disable-format**
-> Disable automatic format conversions.
+> عطّل تحويلات التنسيق التلقائي.
 
 # CAVEATS
 

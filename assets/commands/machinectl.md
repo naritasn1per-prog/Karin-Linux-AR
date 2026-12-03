@@ -129,7 +129,7 @@ Show machine **status**
 > User to run shell command as
 
 **-E, --setenv VAR=VALUE**
-> Set environment variable in shell
+> تعيين متغير البيئة في صدفة
 
 **-H**, **--host** _USER@HOST_
 > Execute on remote host via SSH.

@@ -51,7 +51,7 @@ _FILE_
 > Write to standard output, like a Unix filter.
 
 **-q**, **--quiet**
-> Suppress all warnings and messages.
+> قمع جميع التحذيرات والرسائل.
 
 **-v**, **--verbose**
 > Print extra verbose messages.

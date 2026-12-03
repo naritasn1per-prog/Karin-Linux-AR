@@ -104,7 +104,7 @@ List packages that **can be upgraded**
 # CONFIGURATION
 
 **/etc/apt/sources.list**
-> Main list of package repositories.
+> قائمة رئيسية من مستودعات الحزمة.
 
 **/etc/apt/sources.list.d/**
 > Directory for additional repository list files.

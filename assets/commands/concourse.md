@@ -66,7 +66,7 @@ container-based continuous integration server
 # PARAMETERS
 
 **--add-local-user** _USER_:_PASSWORD_
-> Add a local user for authentication.
+> إضافة مستخدم محلي للمصادقة.
 
 **--main-team-local-user** _USER_
 > Grant main team access to a local user.

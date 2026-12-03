@@ -94,7 +94,7 @@ Get **mouse location**
 # PARAMETERS
 
 **--delay milliseconds**
-> Delay between keystrokes when typing
+> التأخير بين ضربات المفاتيح عند الكتابة
 
 **--clearmodifiers**
 > Clear modifier keys before command

@@ -12,7 +12,7 @@ generates API documentation from PHP source code
 
 ```phpdoc -c [phpdoc.xml]```
 
-**Generate with specific template**
+**توليد مع قالب محدد**
 
 ```phpdoc -d [src/] -t [docs/] --template="clean"```
 
@@ -69,7 +69,7 @@ generates API documentation from PHP source code
 > File extension to parse (default: php). May be repeated.
 
 **--cache-folder** _path_
-> Path where cache files are stored.
+> المسار حيث يتم تخزين ملفات ذاكرة التخزين المؤقت.
 
 **--force**
 > Force a full build instead of incrementing existing documentation.

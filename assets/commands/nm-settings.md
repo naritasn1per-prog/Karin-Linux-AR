@@ -56,7 +56,7 @@ Open the **interactive editor** (type **describe ipv4.method** there for propert
 > Restrict the profile to one interface.
 
 **connection.autoconnect** (alias autoconnect)
-> Activate automatically when possible.
+> تفعيل تلقائيا عندما يكون ذلك ممكنا.
 
 **connection.autoconnect-priority**
 > Higher values are preferred when several profiles can autoconnect.

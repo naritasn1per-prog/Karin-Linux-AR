@@ -79,7 +79,7 @@ Manage Azure Quantum workspaces and jobs
 > Get a job's status and details.
 
 **job output**
-> Get the results of a completed job.
+> الحصول على نتائج وظيفة مكتملة.
 
 **job wait**
 > Wait until a job finishes running.

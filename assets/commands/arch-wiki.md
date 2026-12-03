@@ -8,7 +8,7 @@ Search the Arch Linux Wiki from the terminal
 
 ```arch-wiki [search_term]```
 
-**Search and open result in browser**
+**البحث وفتح النتيجة في المتصفح**
 
 ```arch-wiki -o [search_term]```
 

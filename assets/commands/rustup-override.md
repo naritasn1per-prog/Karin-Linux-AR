@@ -23,7 +23,7 @@ Set directory-specific Rust toolchain overrides
 # PARAMETERS
 
 **set** _toolchain_
-> Set override for current directory.
+> ضبط تجاوز لـ الحالي دليل.
 
 **unset**
 > Remove current directory override.

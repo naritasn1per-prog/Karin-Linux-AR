@@ -12,7 +12,7 @@ extract the first member of a ZIP or gzip archive from a pipe
 
 ```cat [file.gz] | funzip > [output]```
 
-**Download and extract in one step**
+**تحميل واستخراج في خطوة واحدة**
 
 ```curl -s [url/file.zip] | funzip > [output]```
 

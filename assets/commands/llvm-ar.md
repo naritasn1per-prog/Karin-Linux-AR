@@ -31,10 +31,10 @@ archiver for creating and manipulating static library archives
 # PARAMETERS
 
 **r**
-> Replace or add files to archive.
+> استبدال أو إضافة ملفات إلى الأرشيف.
 
 **c**
-> Create archive without warning.
+> إنشاء أرشيف دون سابق إنذار.
 
 **s**
 > إنشاء فهرس الأرشيف.

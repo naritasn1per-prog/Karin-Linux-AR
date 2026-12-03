@@ -12,7 +12,7 @@ execute a command in a running container
 
 ```docker container exec -it [container] /bin/bash```
 
-**Run a command as a specific user**
+**تشغيل أمر كمستخدم معين**
 
 ```docker container exec -u [user] [container] [command]```
 

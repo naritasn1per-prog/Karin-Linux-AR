@@ -32,7 +32,7 @@ Automatically fix compiler warnings in Rust code
 
 ```cargo fix --allow-staged```
 
-**Fix a specific package in a workspace**
+**إصلاح حزمة محددة في مساحة عمل**
 
 ```cargo fix -p [package_name]```
 
@@ -68,7 +68,7 @@ Automatically fix compiler warnings in Rust code
 > Fix all targets (lib, bins, tests, benches, examples).
 
 **--all-features**
-> Activate all available features.
+> تفعيل جميع الميزات المتاحة.
 
 **--no-default-features**
 > لا تقم بتنشيط الميزة الافتراضية.

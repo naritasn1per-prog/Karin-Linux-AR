@@ -51,10 +51,10 @@ Concurrent Versions System for version control
 > إضافة ملفات إلى التحكم في الإصدار.
 
 **remove** (rm)
-> Remove files from version control.
+> إزالة الملفات من التحكم في الإصدار.
 
 **diff**
-> Show differences between versions.
+> إظهار الاختلافات بين الإصدارات.
 
 **log**
 > Show revision history.

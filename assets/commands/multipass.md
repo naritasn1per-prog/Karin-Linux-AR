@@ -43,7 +43,7 @@ lightweight VM manager for Ubuntu instances
 # PARAMETERS
 
 **launch** [_image_]
-> Create and start a new instance.
+> إنشاء وبدء مثيل جديد.
 
 **list**, **ls**
 > List all instances.

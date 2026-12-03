@@ -66,7 +66,7 @@ TeX Live package manager
 > Show package details, or list all packages (**list** and **show** are synonyms).
 
 **backup**, **restore**
-> Save and restore package backups.
+> حفظ واستعادة النسخ الاحتياطية حزمة.
 
 **option**, **conf**, **paper**
 > Change TeX Live settings, configuration files and default paper size.
@@ -75,7 +75,7 @@ TeX Live package manager
 > Add or remove symlinks in system directories.
 
 **repository**, **pinning**, **candidates**
-> Manage multiple package repositories.
+> إدارة مستودعات حزمة متعددة.
 
 **platform**
 > Manage binaries for additional platforms (**arch** is a synonym).

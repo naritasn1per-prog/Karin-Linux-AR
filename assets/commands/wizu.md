@@ -8,7 +8,7 @@ Fast interactive directory tree viewer
 
 ```wisu```
 
-**Interactive mode with file icons**
+**الوضع التفاعلي مع أيقونات الملف**
 
 ```wisu -i --icons```
 

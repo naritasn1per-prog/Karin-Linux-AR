@@ -56,7 +56,7 @@ Non-interactive network file downloader
 > Resume partial download
 
 **-b**, **--background**
-> Go to background after starting
+> انتقل إلى الخلفية بعد البدء
 
 **-q**, **--quiet**
 > Quiet mode (no output)

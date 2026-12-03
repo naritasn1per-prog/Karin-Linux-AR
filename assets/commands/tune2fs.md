@@ -69,7 +69,7 @@ Set **reserved blocks** percentage
 > Set filesystem label
 
 **-m RESERVED-BLOCKS-PERCENTAGE**
-> Set percentage of reserved blocks
+> تعيين نسبة مئوية من الكتل المحجوزة
 
 **-o OPTIONS**
 > Set/clear default mount options
@@ -84,7 +84,7 @@ Set **reserved blocks** percentage
 > Set time of last filesystem check
 
 **-u USER**
-> Set user who can use reserved blocks
+> تعيين المستخدم الذي يمكن استخدام كتل محفوظة
 
 **-U UUID**
 > Set filesystem UUID

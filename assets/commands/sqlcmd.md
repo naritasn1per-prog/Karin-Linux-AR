@@ -28,7 +28,7 @@ SQL Server command-line query tool
 
 ```sqlcmd -S [server] -E```
 
-**Connect with encryption optional**
+**الاتصال مع التشفير اختياري**
 
 ```sqlcmd -S [server] -U [user] -P "[password]" -No```
 

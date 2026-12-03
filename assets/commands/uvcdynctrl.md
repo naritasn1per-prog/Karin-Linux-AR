@@ -16,7 +16,7 @@ Control UVC webcam dynamic settings
 
 ```uvcdynctrl -d [device_name] -c```
 
-**Get the current value of a control**
+**الحصول على القيمة الحالية للتحكم**
 
 ```uvcdynctrl -g "[control_name]"```
 
@@ -52,7 +52,7 @@ Control UVC webcam dynamic settings
 > List available controls for the selected device.
 
 **-g**, **--get** _CONTROL_
-> Get current value of a control.
+> الحصول على القيمة الحالية للتحكم.
 
 **-G**, **--get_raw** _unit_id:selector_
 > Get raw control value by unit ID and selector.
@@ -73,7 +73,7 @@ Control UVC webcam dynamic settings
 > Load dynamic controls for a vendor ID from the default system location.
 
 **-W**, **--save** _FILE_
-> Save device control state to a file.
+> حفظ حالة التحكم في الجهاز إلى ملف.
 
 **-L**, **--load** _FILE_
 > Load device control state from a file.

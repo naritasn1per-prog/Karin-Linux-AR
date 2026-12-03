@@ -46,7 +46,7 @@ Go toolchain telemetry management
 > Print the current telemetry environment (mode and data directory).
 
 **clean**
-> Remove all local telemetry data.
+> إزالة جميع البيانات المحلية القياس عن بعد.
 
 **--help**
 > يعرض معلومات المساعدة.

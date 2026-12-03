@@ -81,7 +81,7 @@ Query and set terminal capabilities
 > ضبط لون الخلفية
 
 **clear**
-> Clear screen and move cursor home
+> امسح الشاشة وحرك المؤشر إلى المنزل
 
 **cup** _row_ _col_
 > حرّك المؤشر إلى الموضع

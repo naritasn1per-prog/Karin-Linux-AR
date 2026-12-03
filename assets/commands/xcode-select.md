@@ -16,7 +16,7 @@ Manage macOS developer tool directories
 
 ```sudo xcode-select -s [/Applications/Xcode.app]```
 
-**Switch to command line tools only**
+**التبديل إلى أدوات سطر الأوامر فقط**
 
 ```sudo xcode-select -s [/Library/Developer/CommandLineTools]```
 

@@ -8,7 +8,7 @@ Descriptive statistics calculator for CSV columns
 
 ```csvstat [data.csv]```
 
-**Statistics for specific columns**
+**إحصاءات لأعمدة محددة**
 
 ```csvstat -c [column1,column2] [data.csv]```
 

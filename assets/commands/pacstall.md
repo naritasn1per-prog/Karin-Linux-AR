@@ -58,7 +58,7 @@ Install a package without prompts, keeping build files
 > Install a package from a repository or a pacscript.
 
 **-R**, **--remove** _package_
-> Remove a package from the system.
+> إزالة حزمة من النظام.
 
 **-S**, **--search** _query_
 > Search for packages from all available repositories.
@@ -121,7 +121,7 @@ Install a package without prompts, keeping build files
 > Build the deb but do not install it.
 
 **-Q**, **--quiet**
-> Download package entries quietly.
+> تحميل إدخالات الحزمة بهدوء.
 
 **-Nc**, **--nocheck**
 > Skip the check() function if present in the pacscript.

@@ -8,7 +8,7 @@ Wireless card server for remote access over TCP/IP
 
 ```sudo airserv-ng -d [wlan0mon] -c [6] -p [666]```
 
-**Start the server on the default port**
+**ابدأ الخادم على المنفذ الافتراضي**
 
 ```sudo airserv-ng -d [wlan0mon]```
 

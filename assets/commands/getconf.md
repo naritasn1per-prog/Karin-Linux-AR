@@ -47,7 +47,7 @@ List every configuration value and filter with **grep**
 > Maximum number of files a process can have open
 
 **PAGE_SIZE**
-> System memory page size in bytes
+> حجم صفحة ذاكرة النظام في بايت
 
 **PATH_MAX**
 > Maximum length of a file path
@@ -59,10 +59,10 @@ List every configuration value and filter with **grep**
 > Maximum length of arguments to the exec functions
 
 **_NPROCESSORS_CONF**
-> Number of processors configured
+> عدد المعالجات التي تم تكوينها
 
 **_NPROCESSORS_ONLN**
-> Number of processors currently online
+> عدد المعالجات الموجودة حاليا على الانترنت
 
 # DESCRIPTION
 

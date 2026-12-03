@@ -65,7 +65,7 @@ Embeddable Common Lisp interpreter
 > Don't load init file (~/.eclrc).
 
 **-dir** _directory_
-> Use directory as system directory.
+> استخدم الدليل كدليل نظام.
 
 **-q**
 > Reduce compiler output verbosity.

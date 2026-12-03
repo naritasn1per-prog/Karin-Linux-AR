@@ -51,7 +51,7 @@ Basher supports packages from GitHub, GitLab, Bitbucket, or any git URL. A packa
 # PARAMETERS
 
 **install** _package_
-> Install a package from repository.
+> تثبيت حزمة من مستودع.
 
 **uninstall** _package_
 > إزالة حزمة مثبتة.
@@ -66,7 +66,7 @@ Basher supports packages from GitHub, GitLab, Bitbucket, or any git URL. A packa
 > تحديث كل الحزم المثبتة.
 
 **link** _directory_ _name_
-> Link local directory as package.
+> ربط الدليل المحلي كحزمة.
 
 **unlink** _name_
 > Remove linked package.

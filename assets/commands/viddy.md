@@ -26,7 +26,7 @@ Modern watch command with time machine feature
 > Command execution interval (default: 2)
 
 **-d**, **--differences**
-> Highlight differences between updates
+> تسليط الضوء على الاختلافات بين التحديثات
 
 **-t**, **--no-title**
 > Disable header display

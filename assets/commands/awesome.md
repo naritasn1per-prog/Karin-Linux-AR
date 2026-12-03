@@ -24,7 +24,7 @@ Highly configurable tiling window manager for X11
 
 ```awesome -v```
 
-**Replace a running window manager**
+**استبدل مدير نافذة قيد التشغيل**
 
 ```awesome --replace```
 
@@ -53,7 +53,7 @@ Highly configurable tiling window manager for X11
 > Disable ARGB visuals (transparency)
 
 **-r**, **--replace**
-> Replace an existing window manager
+> استبدل مدير نوافذ موجود
 
 # DESCRIPTION
 

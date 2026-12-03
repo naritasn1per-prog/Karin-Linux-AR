@@ -39,7 +39,7 @@ Display **inverted wireframe** with line width and threads
 > Movement per frame
 
 **-faces**
-> Draw solid faces instead of wireframe
+> رسم وجوه صلبة بدلا من الإطار السلكي
 
 **-noedges**
 > Don't draw edges

@@ -12,7 +12,7 @@ Demangle C++ and Java symbol names
 
 ```echo "[_Z3fooi]" | c++filt```
 
-**Demangle without function parameters**
+**ديمانغل دون معلمات وظيفة**
 
 ```c++filt -p [symbol]```
 

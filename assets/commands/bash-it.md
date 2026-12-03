@@ -51,7 +51,7 @@ The tool helps organize and enable/disable bash customizations modularly.
 > Disable alias, plugin, or completion
 
 **show** _type_
-> Show available or enabled items
+> اعرض العناصر المتاحة أو الممكّنة
 
 **search** _term_
 > البحث عن المكونات

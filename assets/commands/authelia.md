@@ -63,10 +63,10 @@ Authentication and authorization server with multi-factor support
 > Generate password hash using specified algorithm.
 
 **crypto pair** rsa|ecdsa|ed25519
-> Generate cryptographic key pairs.
+> توليد أزواج مفتاح التشفير.
 
 **crypto rand**
-> Generate random bytes or strings.
+> توليد بايت عشوائي أو سلاسل.
 
 **crypto certificate** rsa|ecdsa|ed25519
 > Generate self-signed certificates.

@@ -24,7 +24,7 @@ updates the working directory to a specific revision
 
 ```hg update -C```
 
-**Check for uncommitted changes first**
+**تحقق من التغييرات غير الملتزم بها أولاً**
 
 ```hg update -c [revision]```
 

@@ -52,7 +52,7 @@ runs a dedicated Luanti game server
 > Display an interactive terminal over ncurses during execution.
 
 **--info**
-> Print more information to console.
+> طباعة المزيد من المعلومات إلى وحدة التحكم.
 
 **--verbose**
 > Print even more information to console.
@@ -73,10 +73,10 @@ runs a dedicated Luanti game server
 > Migrate from current auth backend to another (sqlite3, leveldb, files).
 
 **--go**
-> Run server without a client directly.
+> تشغيل الخادم دون عميل مباشرة.
 
 **--help**
-> Print allowed options and exit.
+> طباعة الخيارات المسموح بها والخروج.
 
 **--version**
 > يطبع معلومات الإصدار ثم ينهي التنفيذ.

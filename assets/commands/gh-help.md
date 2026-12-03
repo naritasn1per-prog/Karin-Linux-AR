@@ -40,7 +40,7 @@ _SUBCOMMAND_
 > إظهار متغيرات البيئة.
 
 **formatting**
-> Show output formatting options.
+> اعرض مخرجات تنسيق خيارات.
 
 **mintty**
 > Show MinTTY configuration help.

@@ -20,7 +20,7 @@ Open-source personal AI assistant that runs on your own server
 
 ```leon start```
 
-**Check that the setup is correct**
+**تحقق من أن الإعداد صحيح**
 
 ```leon check```
 

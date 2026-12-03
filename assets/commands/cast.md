@@ -58,7 +58,7 @@ The tool also provides utilities for working with Ethereum data formats, includi
 > Call a contract function (read-only).
 
 **send** _contract_ _sig_ [_args_]
-> Send a transaction to a contract.
+> إرسال معاملة إلى عقد.
 
 **balance** _address_
 > Get ETH balance of address.

@@ -44,7 +44,7 @@ MCS categories allow compartmentalization of data, where users or processes can 
 > List all available categories
 
 **-d, --delete**
-> Remove all categories from file
+> إزالة جميع الفئات من الملف
 
 **+**_category_
 > إضافة فئة

@@ -27,7 +27,7 @@ moves the working copy to a child change
 # PARAMETERS
 
 _COUNT_
-> Number of changes to move forward.
+> عدد التغييرات للمضي قدما.
 
 **--edit**
 > Edit target change instead of creating new.

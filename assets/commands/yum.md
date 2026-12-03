@@ -116,7 +116,7 @@ Find which package **provides** a file
 > List configured repositories.
 
 **history** [_list_|_info_|_undo_|_redo_]
-> View or manage transaction history.
+> عرض أو إدارة سجل المعاملات.
 
 **-y**, **--assumeyes**
 > Assume yes to all prompts.

@@ -60,7 +60,7 @@ Manage encrypted Elasticsearch secure settings
 > Add one or more settings (prompts for values).
 
 **add-file** (_setting_ _path_)...
-> Add one or more settings from files.
+> إضافة واحد أو أكثر من الإعدادات من الملفات.
 
 **remove** _settings_...
 > إزالة واحد أو أكثر من الإعدادات.

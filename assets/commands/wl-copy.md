@@ -42,7 +42,7 @@ Set a specific **MIME type**
 > Only serve one paste request then exit
 
 **-c**, **--clear**
-> Clear the clipboard instead of copying
+> امسح الحافظة بدلاً من النسخ
 
 **-p**, **--primary**
 > Use the primary selection instead of clipboard

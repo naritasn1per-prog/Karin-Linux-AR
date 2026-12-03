@@ -77,7 +77,7 @@ Downloaded images are cached locally to speed up subsequent operations. The resu
 > Create a writable directory instead of a SIF file.
 
 **--disable-cache**
-> Do not use or update the image cache.
+> لا تستخدم أو تحديث ذاكرة التخزين المؤقت للصورة.
 
 **--no-https**
 > Use HTTP instead of HTTPS for downloads.

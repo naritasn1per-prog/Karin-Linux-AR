@@ -50,7 +50,7 @@ Connect to a specific **port**
 > Leave (part) a channel
 
 **:m #channel|user message**
-> Send message to channel or user
+> إرسال رسالة إلى القناة أو المستخدم
 
 **:s #channel|user**
 > Set default active channel/user for messages.

@@ -30,7 +30,7 @@ concatenates and merges gettext PO files
 > ملف المخرجات.
 
 **--use-first**
-> Use first translation for duplicates.
+> استخدم الترجمة الأولى للنسخ المكررة.
 
 **--sort-output**
 > Sort messages alphabetically.

@@ -8,11 +8,11 @@ Terminal typing test with language modes
 
 ```ttyper```
 
-**Limit to specific number of words**
+**الحد لعدد محدد من الكلمات**
 
 ```ttyper -w [25]```
 
-**Practice with programming language**
+**الممارسة مع لغة البرمجة**
 
 ```ttyper -l [rust]```
 
@@ -20,7 +20,7 @@ Terminal typing test with language modes
 
 ```ttyper -c [/path/to/wordlist.txt]```
 
-**Practice with specific language file**
+**الممارسة مع ملف لغة محددة**
 
 ```ttyper -l [python] -w [50]```
 

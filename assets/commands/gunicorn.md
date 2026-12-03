@@ -16,7 +16,7 @@ python WSGI HTTP server for Unix
 
 ```gunicorn --workers [4] [myapp:app]```
 
-**Run with automatic worker restart**
+**تشغيل مع إعادة تشغيل العامل التلقائي**
 
 ```gunicorn --reload [myapp:app]```
 

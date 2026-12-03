@@ -50,7 +50,7 @@ Generate a Software Bill of Materials for the project
 > تشغيل في سياق مساحة عمل محددة.
 
 **--workspaces**
-> Run for all configured workspaces.
+> تشغيل لجميع مساحات العمل التي تم تكوينها.
 
 # DESCRIPTION
 

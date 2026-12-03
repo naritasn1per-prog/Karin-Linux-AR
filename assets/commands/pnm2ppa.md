@@ -12,7 +12,7 @@ Convert PNM images to HP PPA printer format
 
 ```pnm2ppa -i [image.pnm] -o - | lpr```
 
-**Convert with a specific paper size**
+**تحويل مع حجم ورقة محددة**
 
 ```pnm2ppa --paper [a4] -i [input.pnm] -o [output.ppa]```
 

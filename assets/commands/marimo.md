@@ -55,7 +55,7 @@ reactive Python notebook that stores notebooks as pure Python files
 > Export notebook (html, md, script).
 
 **new**
-> Create new notebook from template.
+> أنشئ دفتر ملاحظات جديد من القالب.
 
 **--port** _PORT_
 > منفذ الخادم.

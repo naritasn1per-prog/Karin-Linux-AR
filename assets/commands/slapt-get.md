@@ -74,7 +74,7 @@ APT-like package manager for Slackware
 > List all currently installed packages
 
 **--filelist _package_**
-> Show files installed by a package
+> إظهار الملفات المثبتة بواسطة حزمة
 
 **--remove-obsolete**
 > Remove packages no longer available from configured sources (used with --remove or --dist-upgrade)

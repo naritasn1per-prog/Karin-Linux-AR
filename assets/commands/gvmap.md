@@ -37,7 +37,7 @@ _FILES_
 > ملف المخرجات.
 
 **-e**
-> Include edges in the final output.
+> تضمين الحواف في الإخراج النهائي.
 
 **-c** _K_
 > Use color scheme K (1: pastel, 2: blue-yellow, 3: white-red, etc.).

@@ -73,7 +73,7 @@ _PROMPT_
 > الحد من طول الاستجابة.
 
 **--no-limit**
-> Do not restrict the response length.
+> لا تقيد طول الاستجابة.
 
 **--word-wrap** _WIDTH_
 > Wrap output at the given column (default: 80).

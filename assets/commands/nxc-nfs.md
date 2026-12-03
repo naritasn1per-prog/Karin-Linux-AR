@@ -60,7 +60,7 @@ _target_
 > List files in the share (default **/**).
 
 **--cat** _file_
-> Display the contents of a file.
+> عرض محتويات ملف.
 
 **--get-file** _remote_ _local_
 > تنزيل ملف بعيد.

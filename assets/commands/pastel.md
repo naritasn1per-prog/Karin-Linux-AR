@@ -55,7 +55,7 @@ command-line tool for working with colors
 > منتقي الألوان التفاعلي.
 
 **gradient** _COLOR1_ _COLOR2_
-> Generate gradient between colors.
+> توليد التدرج بين الألوان.
 
 **mix** _COLOR1_ _COLOR2_
 > مزيج اثنين من الألوان.

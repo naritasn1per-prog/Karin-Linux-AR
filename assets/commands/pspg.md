@@ -28,7 +28,7 @@ Unix pager designed for tables and PostgreSQL output
 
 ```pspg --csv -c [2] < [file.csv]```
 
-**Exit if content fits on one screen**
+**الخروج إذا كان المحتوى يناسب على شاشة واحدة**
 
 ```pspg -F < [file.txt]```
 
@@ -46,7 +46,7 @@ Unix pager designed for tables and PostgreSQL output
 > Open specified file.
 
 **-F**, **--quit-if-one-screen**
-> Exit if content fits on one screen.
+> الخروج إذا كان المحتوى يناسب على شاشة واحدة.
 
 **--csv**
 > Read input as CSV format.
@@ -112,7 +112,7 @@ Unix pager designed for tables and PostgreSQL output
 > Display vertical column cursor.
 
 **--bold-labels**
-> Make row and column labels bold.
+> اجعل تسميات الصفوف والأعمدة جريئة.
 
 **--force-uniborder**
 > Replace ASCII borders with Unicode borders.

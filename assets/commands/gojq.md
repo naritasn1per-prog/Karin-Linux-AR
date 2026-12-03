@@ -94,7 +94,7 @@ Pure Go implementation of jq JSON processor
 > قراءة الفلتر من الملف.
 
 **-L** _path_
-> Add directory to module search path.
+> إضافة دليل إلى مسار البحث وحدة.
 
 # DESCRIPTION
 

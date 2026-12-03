@@ -58,7 +58,7 @@ toolkit for image manipulation
 > Crop whitespace from edges.
 
 **ppmbrighten**
-> Adjust brightness and saturation.
+> ضبط السطوع والتشبع.
 
 **pnmcat**
 > Concatenate images side by side or vertically.

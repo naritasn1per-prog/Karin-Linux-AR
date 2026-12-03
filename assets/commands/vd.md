@@ -89,7 +89,7 @@ Terminal-based data exploration spreadsheet
 > Auto-accept all confirmation prompts, including file overwrite.
 
 **-ro**
-> Do not overwrite existing files.
+> لا تقم بالكتابة فوق الملفات الموجودة.
 
 **-N**, **--nothing**
 > Do not load .visidatarc or plugin addons.

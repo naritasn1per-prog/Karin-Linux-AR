@@ -88,7 +88,7 @@ Open KDE's **file properties** dialog
 # PARAMETERS
 
 **--commands**
-> Print the list of available commands.
+> طباعة قائمة الأوامر المتاحة.
 
 **--overwrite**
 > Overwrite destination files when copying or moving.

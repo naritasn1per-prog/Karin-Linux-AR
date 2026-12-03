@@ -47,7 +47,7 @@ Events for specific **IP**
 > Update connections matching criteria
 
 **-s, --orig-src** _address_
-> Filter by original source address
+> تصفية حسب عنوان المصدر الأصلي
 
 **-d, --orig-dst** _address_
 > Filter by original destination address

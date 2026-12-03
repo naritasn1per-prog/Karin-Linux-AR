@@ -54,7 +54,7 @@ Encrypt and store secrets in a Git repository
 > Decrypt all secret files. Use **-p** _PASSWORD_ for non-interactive passphrase input.
 
 **remove** _FILE_
-> Remove a file from the secret list.
+> إزالة ملف من القائمة السرية.
 
 **list**
 > قائمة بجميع الملفات السرية.

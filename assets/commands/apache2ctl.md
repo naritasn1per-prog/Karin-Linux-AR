@@ -56,7 +56,7 @@ Restart **gracefully** without dropping connections
 > Stop Apache without aborting current connections
 
 **status**
-> Show brief operational status report
+> اعرض تقرير حالة تشغيلي موجز
 
 **fullstatus**
 > Display comprehensive status via mod_status (requires lynx)

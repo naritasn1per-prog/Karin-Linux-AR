@@ -24,7 +24,7 @@ open-source note-taking application supporting Markdown
 
 ```joplin ls [notebook]```
 
-**Edit a note in your text editor**
+**تحرير ملاحظة في محرر النص الخاص بك**
 
 ```joplin edit "[note title]"```
 

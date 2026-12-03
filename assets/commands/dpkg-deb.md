@@ -62,7 +62,7 @@ Common use cases include examining unfamiliar packages for security auditing, ex
 > استخراج وقائمة الملفات
 
 **-e, --control** _archive_ [_dir_]
-> Extract control information files
+> استخراج ملفات معلومات التحكم
 
 **-R, --raw-extract** _archive_ _dir_
 > Extract everything (data and control info)

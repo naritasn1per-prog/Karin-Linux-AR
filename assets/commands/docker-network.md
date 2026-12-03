@@ -54,7 +54,7 @@ manage container networking and connectivity
 > Connect container to network.
 
 **disconnect**
-> Disconnect container from network.
+> افصل الحاوية عن الشبكة.
 
 **prune**
 > إزالة الشبكات غير المستخدمة.

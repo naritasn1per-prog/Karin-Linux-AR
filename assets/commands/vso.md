@@ -86,7 +86,7 @@ List scheduled **tasks**
 > أدخل صدفة النظام الفرعي
 
 **native run** [**--no-reset**]
-> Run an application from the subsystem
+> تشغيل تطبيق من النظام الفرعي
 
 **native export**
 > Export an application or binary from the subsystem

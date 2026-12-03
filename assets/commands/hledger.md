@@ -20,7 +20,7 @@ plain text accounting tool
 
 ```hledger balancesheet```
 
-**Add a transaction interactively**
+**إضافة معاملة بشكل تفاعلي**
 
 ```hledger add```
 

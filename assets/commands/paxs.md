@@ -44,7 +44,7 @@ Display **help**
 > Remove package (prompts for source if in multiple)
 
 **-c, --check-update**
-> Check for updates across all managers
+> تحقق من وجود تحديثات عبر جميع المديرين
 
 **-h, --help**
 > يعرض معلومات المساعدة

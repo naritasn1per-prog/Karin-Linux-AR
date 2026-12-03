@@ -116,7 +116,7 @@ _COMMAND_
 > Comma-separated list of columns to display in table output.
 
 **--context** _NAME_
-> Use named authentication context.
+> استخدم سياق المصادقة المسمى.
 
 **--trace**
 > Show a log of network activity while performing a command.

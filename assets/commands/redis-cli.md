@@ -12,7 +12,7 @@ Command-line interface for Redis servers
 
 ```redis-cli -h [hostname] -p [port]```
 
-**Connect with password authentication**
+**الاتصال مع مصادقة كلمة المرور**
 
 ```redis-cli -a [password]```
 

@@ -57,10 +57,10 @@ Packages are installed in isolated subsystems based on Podman containers. Applic
 > Enter a subsystem's shell
 
 **install**
-> Install packages in a subsystem
+> تثبيت الحزم في نظام فرعي
 
 **remove**
-> Remove packages from a subsystem
+> إزالة الحزم من نظام فرعي
 
 **run**
 > تشغيل أمر في نظام فرعي

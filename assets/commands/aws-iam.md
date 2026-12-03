@@ -51,16 +51,16 @@ IAM is global (not region-specific) and provides fine-grained access control thr
 > إزالة مستخدم
 
 **create-access-key**
-> Generate access key credentials
+> توليد بيانات اعتماد مفتاح الوصول
 
 **create-role**
 > Create a role for service or cross-account access
 
 **attach-user-policy**
-> Attach a managed policy to a user
+> إرفاق سياسة مدارة إلى مستخدم
 
 **attach-role-policy**
-> Attach a managed policy to a role
+> إرفاق سياسة مدارة بدور
 
 **create-policy**
 > Create a custom managed policy

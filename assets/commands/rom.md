@@ -74,7 +74,7 @@ Play game ROMs in the terminal via libretro
 > Save the final self-test frame as BMP.
 
 **--force**
-> Skip terminal graphics detection.
+> تخطي كشف الرسومات الطرفية.
 
 # DESCRIPTION
 

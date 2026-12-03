@@ -46,7 +46,7 @@ Filter platforms from a container image manifest index
 > Enable debug logs.
 
 **-h**, **--help**
-> Show help for the filter command.
+> أظهر المساعدة لأمر الفلتر.
 
 # DESCRIPTION
 

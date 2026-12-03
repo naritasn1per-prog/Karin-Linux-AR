@@ -76,7 +76,7 @@ _PROGRAM_
 > Enable warnings (prefer `use warnings;` in scripts).
 
 **-W**
-> Enable all warnings unconditionally.
+> تمكين جميع التحذيرات دون قيد أو شرط.
 
 **-c**
 > Syntax check only; do not execute the program.
@@ -91,7 +91,7 @@ _PROGRAM_
 > Use PATH to find the script. Emulates #! on platforms that don't support it.
 
 **-d**
-> Run the program under the debugger.
+> تشغيل البرنامج تحت مصحح الأخطاء.
 
 **-v**
 > Print version and configuration summary.

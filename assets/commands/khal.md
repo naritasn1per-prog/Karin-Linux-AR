@@ -70,7 +70,7 @@ terminal calendar application
 > Display date/time format samples.
 
 **configure**
-> Run the initial configuration wizard.
+> تشغيل معالج التكوين الأولي.
 
 **-a** _CALENDAR_ / **-d** _CALENDAR_
 > Include (**-a**) or exclude (**-d**) a calendar.

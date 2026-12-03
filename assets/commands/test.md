@@ -66,7 +66,7 @@ Evaluate conditional expressions
 > True if file exists and has size greater than zero.
 
 **-L** _FILE_
-> True if file is a symbolic link.
+> صحيح إذا كان الملف رابط رمزي.
 
 **-b** _FILE_
 > True if file is a block special file.

@@ -4,7 +4,7 @@ Python SSH automation and deployment tool
 
 # TLDR
 
-**Run a shell command on a remote host**
+**تشغيل أمر صدفة على مضيف بعيد**
 
 ```fab -H [host] -- [command]```
 

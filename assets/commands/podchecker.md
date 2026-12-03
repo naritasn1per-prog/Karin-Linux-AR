@@ -35,7 +35,7 @@ _FILES_
 > Print usage message and exit.
 
 **-man**
-> Print the manual page and exit.
+> طباعة الصفحة اليدوية والخروج.
 
 # DESCRIPTION
 

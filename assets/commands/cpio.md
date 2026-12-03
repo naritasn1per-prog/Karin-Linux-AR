@@ -53,7 +53,7 @@ cpio is the preferred format for Linux initial ramdisk images because of its sim
 > إنشاء الدلائل حسب الحاجة
 
 **-u**, **--unconditional**
-> Overwrite files unconditionally
+> الكتابة فوق الملفات دون قيد أو شرط
 
 **-m**, **--preserve-modification-time**
 > Preserve modification times

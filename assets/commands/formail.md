@@ -56,7 +56,7 @@ mail header extraction and manipulation tool
 > توليد ترويسات الرد.
 
 **-s** _command_
-> Split and process with command.
+> تقسيم وعملية مع الأمر.
 
 **-b**
 > Don't escape body "From " lines.

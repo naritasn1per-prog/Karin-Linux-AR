@@ -84,7 +84,7 @@ React-based static site generator
 > Set port for develop/serve (default: 8000 for develop, 9000 for serve).
 
 **-o**, **--open**
-> Open the site in the default browser.
+> افتح الموقع في المتصفح الافتراضي.
 
 **-S**, **--https**
 > Use HTTPS for the development server.

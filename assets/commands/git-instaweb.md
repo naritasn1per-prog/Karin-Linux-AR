@@ -41,7 +41,7 @@ Browse repository via web interface
 > Port number to bind. Default: 1234.
 
 **-b**, **--browser** _browser_
-> Web browser to use for viewing.
+> متصفح ويب لاستخدامه للعرض.
 
 **-m**, **--module-path** _path_
 > Module path (only needed for Apache). Default: /usr/lib/apache2/modules.

@@ -76,7 +76,7 @@ Apache Subversion version control client
 > Copy a file or directory in a working copy or repository.
 
 **move** (**mv**)
-> Move or rename a file or directory.
+> نقل أو إعادة تسمية ملف أو دليل.
 
 **info**
 > Display information about a local or remote item.

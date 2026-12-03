@@ -64,13 +64,13 @@ Download videos from YouTube and other sites
 > Read URLs from a file (one per line).
 
 **-c**, **--continue**
-> Resume partially downloaded files.
+> استئناف الملفات التي تم تنزيلها جزئيا.
 
 **-i**, **--ignore-errors**
 > Continue on errors (useful for playlists).
 
 **--playlist-start** _num_
-> Start playlist at video number.
+> ابدأ تشغيل قائمة التشغيل عند رقم الفيديو.
 
 **--playlist-end** _num_
 > End playlist at video number.

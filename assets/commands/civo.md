@@ -91,7 +91,7 @@ cloud platform CLI for Kubernetes and infrastructure
 > Switch kubectl context to new cluster
 
 **-c**, **--create-firewall**
-> Create firewall with all ports open
+> إنشاء جدار حماية مع جميع المنافذ مفتوحة
 
 # GLOBAL OPTIONS
 

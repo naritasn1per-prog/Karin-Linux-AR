@@ -16,7 +16,7 @@ extends git with GitHub integration
 
 ```hub fork```
 
-**Create issue with title and message**
+**إنشاء مشكلة مع العنوان والرسالة**
 
 ```hub issue create -m "[title]"```
 

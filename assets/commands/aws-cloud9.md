@@ -62,7 +62,7 @@ Cloud9 environments run on EC2 instances and support collaborative development w
 > Change a member's permissions
 
 **delete-environment-membership**
-> Remove a user from an environment
+> إزالة مستخدم من بيئة
 
 # CAVEATS
 

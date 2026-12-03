@@ -53,7 +53,7 @@ industry-standard container runtime daemon
 > Output the default configuration to stdout.
 
 **config dump**
-> Output the current configuration.
+> إخراج التكوين الحالي.
 
 **--version**
 > يعرض معلومات الإصدار.

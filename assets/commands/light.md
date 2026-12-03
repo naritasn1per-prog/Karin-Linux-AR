@@ -46,7 +46,7 @@ Get current **backlight** value
 > حفظ السطوع الحالي
 
 **-I**
-> Restore previously saved brightness
+> استعادة السطوع المحفوظة سابقا
 
 **-N PERCENT**
 > Set minimum brightness cap

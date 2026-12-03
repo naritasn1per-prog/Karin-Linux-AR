@@ -39,7 +39,7 @@ Display **help**
 > Hide I/O devices from the output
 
 **--no-bridges**
-> Hide bridge devices from the output
+> إخفاء أجهزة الجسر من الإخراج
 
 **-h, --help**
 > يعرض معلومات المساعدة

@@ -47,7 +47,7 @@ Show **detailed information** about a device
 # COMMANDS
 
 **status**
-> Print status of all network devices
+> حالة طباعة جميع أجهزة الشبكة
 
 **show [ifname]**
 > Display detailed information about a device

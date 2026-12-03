@@ -56,7 +56,7 @@ _REGEX_
 > Output delimiter (default newline).
 
 **-s**, **--simplify**
-> Simplify the regular expression.
+> تبسيط التعبير العادي.
 
 **-v**, **--verbose**
 > وضع المخرجات المفصّلة.

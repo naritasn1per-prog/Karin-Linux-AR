@@ -31,7 +31,7 @@ Use **SYSV** traditional mode
 # PARAMETERS
 
 **-A, --auto-reference**
-> Generate automatic index references
+> توليد مراجع الفهرس التلقائي
 
 **-r, --references**
 > Use first field as index reference

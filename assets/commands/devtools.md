@@ -89,7 +89,7 @@ Arch Linux package building scripts
 > Find broken library links on your system.
 
 **sogrep** _repo_ _lib_
-> Search for packages using a library.
+> ابحث عن الحزم باستخدام مكتبة.
 
 # DESCRIPTION
 

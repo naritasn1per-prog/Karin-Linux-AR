@@ -45,7 +45,7 @@ Web reconnaissance and OSINT framework
 > Execute resource file (automation script)
 
 **--no-analytics**
-> Disable anonymous usage tracking
+> عطّل تتبع الاستخدام المجهول
 
 **--no-version**
 > Disable version check at startup

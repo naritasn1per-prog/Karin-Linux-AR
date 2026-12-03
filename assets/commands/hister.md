@@ -32,7 +32,7 @@ private search engine for visited pages and local files
 
 ```hister export [backup.json]```
 
-**Check configuration and server health**
+**تحقق من التكوين وصحة الخادم**
 
 ```hister doctor```
 

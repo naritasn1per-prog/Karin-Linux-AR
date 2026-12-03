@@ -24,7 +24,7 @@ GPU-accelerated terminal emulator
 
 ```kitty -o [font_size=14]```
 
-**Open a new window via remote control**
+**فتح نافذة جديدة عن طريق جهاز التحكم عن بعد**
 
 ```kitty @ new-window```
 

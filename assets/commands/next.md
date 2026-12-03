@@ -54,7 +54,7 @@ Next.js command-line interface
 > Print system, binary, and package versions (for bug reports).
 
 **telemetry** **--enable** | **--disable**
-> Enable or disable anonymous telemetry.
+> تمكين أو تعطيل القياس عن بعد مجهول.
 
 **-p**, **--port** _port_
 > Port to listen on (default: 3000). Applies to **dev** and **start**.

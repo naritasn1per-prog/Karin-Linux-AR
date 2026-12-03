@@ -55,7 +55,7 @@ X11 event monitoring tool
 > Backing store type (NotUseful, WhenMapped, Always). Default NotUseful.
 
 **-rv**
-> Display window in reverse video.
+> عرض نافذة في الفيديو العكسي.
 
 # EVENT TYPES
 

@@ -12,7 +12,7 @@ compares two images and outputs their differences
 
 ```magick compare -metric AE [image1.png] [image2.png] null:```
 
-**Use specific comparison method**
+**استخدم طريقة مقارنة محددة**
 
 ```magick compare -metric RMSE [image1.png] [image2.png] null:```
 
@@ -44,7 +44,7 @@ compares two images and outputs their differences
 > Color used for matching pixels.
 
 **-fuzz** _percent_
-> Color tolerance for comparison.
+> التسامح اللون للمقارنة.
 
 **-subimage-search**
 > Search for the smaller image inside the larger.

@@ -49,7 +49,7 @@ list Go packages and module information
 > Output in JSON format. Optionally accepts comma-separated field names to limit output.
 
 **-m**
-> List modules instead of packages.
+> قائمة وحدات بدلا من الحزم.
 
 **-deps**
 > Include all dependencies in depth-first post-order traversal.

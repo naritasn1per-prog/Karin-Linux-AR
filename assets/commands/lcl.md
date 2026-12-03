@@ -84,7 +84,7 @@ In interactive mode, the interface supports arrow key navigation, vim-style keyb
 > Scroll lists and open links in command details
 
 **Type characters**
-> Filter commands in search screen
+> أوامر تصفية في شاشة البحث
 
 # CAVEATS
 

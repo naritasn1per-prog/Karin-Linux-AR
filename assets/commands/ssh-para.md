@@ -4,7 +4,7 @@ Parallel SSH jobs manager with interactive CLI
 
 # TLDR
 
-**Run a command on multiple hosts**
+**تشغيل أمر على مضيفين متعددين**
 
 ```ssh-para -H [host1] [host2] [host3] -- echo connection ok```
 
@@ -35,7 +35,7 @@ Parallel SSH jobs manager with interactive CLI
 > Local script to execute on remote hosts.
 
 **-a** _ARGS_
-> Arguments to pass to the script.
+> الحجج لتمرير إلى السيناريو.
 
 # DESCRIPTION
 

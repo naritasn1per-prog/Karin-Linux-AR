@@ -20,7 +20,7 @@ Midnight Commander, a visual file manager
 
 ```mc -v [file]```
 
-**Edit a file using the internal editor**
+**تحرير ملف باستخدام المحرر الداخلي**
 
 ```mc -e [file]```
 

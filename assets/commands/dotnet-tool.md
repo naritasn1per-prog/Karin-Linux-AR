@@ -44,7 +44,7 @@ _COMMAND_
 > List installed tools.
 
 **update** _PACKAGE_
-> Update tool to latest version.
+> تحديث الأداة إلى أحدث إصدار.
 
 **uninstall** _PACKAGE_
 > Remove tool.

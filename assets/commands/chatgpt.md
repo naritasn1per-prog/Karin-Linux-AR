@@ -49,7 +49,7 @@ command-line interface for OpenAI language models
 > Set a system prompt to define assistant behavior.
 
 **--continue**, **-c**
-> Continue the previous conversation.
+> استمر في المحادثة السابقة.
 
 **--temperature**, **-t** _value_
 > Control randomness (0.0-2.0, default: 1.0).

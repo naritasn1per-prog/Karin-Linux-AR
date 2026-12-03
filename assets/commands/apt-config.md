@@ -38,7 +38,7 @@ This is useful for debugging APT behavior, understanding which settings are acti
 > ضبط خيار الإعدادات
 
 **-c** _file_
-> Read additional configuration file
+> اقرأ ملف التكوين الإضافي
 
 # CONFIGURATION
 

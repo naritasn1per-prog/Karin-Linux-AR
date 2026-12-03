@@ -82,7 +82,7 @@ Build and run lightweight, portable virtual machines
 > Restrict egress to specific domains
 
 **-o** _path_
-> Output path for packed binaries
+> مسار الإخراج للثنائيات معبأة
 
 **-s** _smolfile_
 > Use a Smolfile configuration

@@ -4,7 +4,7 @@ Control running xscreensaver daemon
 
 # TLDR
 
-**Activate screensaver immediately**
+**تفعيل شاشة التوقف على الفور**
 
 ```xscreensaver-command -activate```
 

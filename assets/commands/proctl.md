@@ -57,7 +57,7 @@ Create new license **template**
 > Interactive language selection via fzf
 
 **-P, -preview-license**
-> View a specific license template
+> عرض قالب ترخيص معين
 
 **-r, -remove-license**
 > Remove licenses from current project
@@ -78,7 +78,7 @@ Create new license **template**
 > Remove one or more license templates from the system
 
 **-C, -new-config**
-> Generate default configuration file
+> توليد افتراضي تشكيل ملفّ
 
 **-k, -check-conflict**
 > Detect conflicting license files

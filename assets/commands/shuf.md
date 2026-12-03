@@ -12,7 +12,7 @@ Randomly shuffle input lines
 
 ```shuf -n [5] [file]```
 
-**Generate random numbers in range**
+**توليد أرقام عشوائية في النطاق**
 
 ```shuf -i [1-100]```
 
@@ -49,7 +49,7 @@ Randomly shuffle input lines
 > Generate numbers from LO to HI.
 
 **-e**, **--echo**
-> Treat arguments as input lines.
+> تعامل مع الحجج كخطوط إدخال.
 
 **-r**, **--repeat**
 > Output can repeat (with replacement).

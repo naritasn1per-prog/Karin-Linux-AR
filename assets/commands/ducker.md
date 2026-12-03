@@ -8,7 +8,7 @@ Docker TUI inspired by k9s
 
 ```ducker```
 
-**Export default configuration file**
+**صدِّر ملفّ التكوين الافتراضي**
 
 ```ducker --export-default-config```
 

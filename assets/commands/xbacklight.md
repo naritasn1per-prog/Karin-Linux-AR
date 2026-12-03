@@ -37,7 +37,7 @@ Set with **fade** effect
 > ضبط سطوع إلى نسبة مئوية.
 
 **-inc** _PERCENT_
-> Increase brightness by percentage.
+> زيادة السطوع بنسبة مئوية.
 
 **-dec** _PERCENT_
 > Decrease brightness by percentage.

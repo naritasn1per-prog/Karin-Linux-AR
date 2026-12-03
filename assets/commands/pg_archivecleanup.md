@@ -23,7 +23,7 @@ removes old WAL archive files no longer needed by standby servers
 # PARAMETERS
 
 **-b**, **--clean-backup-history**
-> Remove backup history files as well.
+> قم بإزالة ملفات تاريخ النسخ الاحتياطي أيضًا.
 
 **-d**, **--debug**
 > Print debug logging output on stderr.

@@ -8,7 +8,7 @@ Server-side Swift web framework toolbox
 
 ```vapor new [ProjectName]```
 
-**Create project with a custom template**
+**إنشاء مشروع مع قالب مخصص**
 
 ```vapor new [ProjectName] --template [https://github.com/user/template.git]```
 

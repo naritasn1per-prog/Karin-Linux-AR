@@ -8,7 +8,7 @@ TUI and CLI for browsing the On-Line Encyclopedia of Integer Sequences
 
 ```oeis-tui```
 
-**Search for a sequence by keyword**
+**البحث عن تسلسل حسب الكلمة الرئيسية**
 
 ```oeis-tui search "[keyword]"```
 

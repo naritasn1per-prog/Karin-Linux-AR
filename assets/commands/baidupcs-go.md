@@ -52,7 +52,7 @@ Open the **interactive** shell
 > أظهر الحساب النشط.
 
 **su** _uid_
-> Switch to another saved account.
+> التبديل إلى حساب آخر محفوظ.
 
 **cd** _path_
 > Change the remote working directory.

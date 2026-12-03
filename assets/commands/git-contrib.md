@@ -19,7 +19,7 @@ Show author contribution summary
 # PARAMETERS
 
 _AUTHOR_
-> Author name or email to search for.
+> اسم المؤلف أو البريد الإلكتروني للبحث عنه.
 
 **--help**
 > يعرض معلومات المساعدة.

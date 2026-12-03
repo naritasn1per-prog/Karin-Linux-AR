@@ -76,10 +76,10 @@ Print **unformatted output** for scripts
 > Enable shell-style glob pattern matching
 
 **-r, --regex**
-> Enable regular expression matching
+> مكّن عادي تعبير مطابقة
 
 **-d, --directories**
-> Include directories in search results
+> تضمين الدلائل في نتائج البحث
 
 **-q, --quiet**
 > Suppress error messages

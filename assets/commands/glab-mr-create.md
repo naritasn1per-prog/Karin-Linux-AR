@@ -49,7 +49,7 @@ Create a new GitLab merge request
 > MR description. Use `-` to open an editor.
 
 **--draft**, **--wip**
-> Mark the merge request as a draft.
+> ضع علامة على طلب الدمج كمسودة.
 
 **-a**, **--assignee** _users_
 > Assign the MR to users by username; comma-separate or repeat the flag.

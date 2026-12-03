@@ -79,7 +79,7 @@ Display **pkgctl version** information
 > Work with GitLab packaging issues
 
 **license**
-> Check and manage package licenses
+> فحص وإدارة تراخيص الحزمة
 
 **release**
 > Commit, tag and upload build artifacts

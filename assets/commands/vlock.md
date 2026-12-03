@@ -31,7 +31,7 @@ Display **version**
 # PARAMETERS
 
 **-c, --current**
-> Lock only the current virtual console
+> قفل فقط وحدة التحكم الافتراضية الحالية
 
 **-a, --all**
 > Lock all virtual consoles

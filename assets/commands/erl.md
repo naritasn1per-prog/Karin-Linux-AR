@@ -57,7 +57,7 @@ Erlang runtime system and interactive shell
 > Prepend to code path.
 
 **-eval** _EXPR_
-> Evaluate expression at startup.
+> تقييم التعبير عند بدء التشغيل.
 
 **-run** _MOD_ [_FUNC_ [_ARGS_]]
 > Similar to -s but passes arguments as a list of strings.

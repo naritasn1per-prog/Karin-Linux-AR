@@ -12,7 +12,7 @@ View stack deployment history
 
 ```pulumi stack history --json```
 
-**Show specific number of entries**
+**أظهر عدد محدد من الإدخالات**
 
 ```pulumi stack history --page-size [n]```
 

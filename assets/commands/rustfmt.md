@@ -54,7 +54,7 @@ When used with Cargo (`cargo fmt`), it formats all files in the project automati
 > Check if formatting is correct, don't modify.
 
 **--backup**
-> Create backup of original files.
+> إنشاء نسخة احتياطية من الملفات الأصلية.
 
 **--edition** _year_
 > Rust edition (2015, 2018, 2021, 2024).

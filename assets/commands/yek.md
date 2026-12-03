@@ -80,7 +80,7 @@ Serialize code repositories for LLM consumption
 > Show only directory structure without file contents
 
 **--no-config**
-> Skip loading configuration files
+> تخطي تحميل ملفات التكوين
 
 **--config-file** _path_
 > استخدم ملف تكوين محدد

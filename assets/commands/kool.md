@@ -49,7 +49,7 @@ simplifies Docker-based development environments
 > Stop environment containers.
 
 **run** _SERVICE_ _CMD_
-> Run command in a service container.
+> تشغيل الأمر في حاوية خدمة.
 
 **exec** _SERVICE_ _CMD_
 > Execute command in a running container.

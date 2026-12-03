@@ -16,7 +16,7 @@ Rebuild packages with native addons
 
 ```npm rb -g```
 
-**Rebuild multiple specific packages**
+**إعادة بناء حزم محددة متعددة**
 
 ```npm rb [package1] [package2]```
 

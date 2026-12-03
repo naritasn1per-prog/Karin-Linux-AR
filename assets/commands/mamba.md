@@ -61,7 +61,7 @@ _COMMAND_
 > Search for packages in configured channels.
 
 **list**
-> List packages in active environment.
+> قائمة الحزم في بيئة نشطة.
 
 **clean**
 > Remove cached package files and unused caches.

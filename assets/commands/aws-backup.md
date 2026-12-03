@@ -99,7 +99,7 @@ The service integrates with **AWS Organizations** for centralized backup policie
 > Restore a resource from a recovery point
 
 **list-restore-jobs**
-> View restore job history and status
+> عرض استعادة تاريخ الوظيفة والحالة
 
 **list-recovery-points-by-backup-vault**
 > List all recovery points in a vault
@@ -120,7 +120,7 @@ The service integrates with **AWS Organizations** for centralized backup policie
 > Apply legal hold to prevent deletion of recovery points
 
 **put-backup-vault-access-policy**
-> Configure vault access permissions
+> اضبط أذونات الوصول إلى القبو
 
 **tag-resource**
 > Add tags to backup resources for organization

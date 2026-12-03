@@ -51,7 +51,7 @@ Standalone WebAssembly runtime
 # PARAMETERS
 
 **--dir** _path_
-> Grant access to host directory.
+> منح الوصول إلى دليل المضيف.
 
 **--env** _key=value_
 > تعيين متغير البيئة.

@@ -43,7 +43,7 @@ manages organization teams
 > إضافة مستخدم إلى الفريق المعطى.
 
 **rm** _@org:team_ _user_
-> Remove a user from the given team.
+> إزالة مستخدم من الفريق المعطى.
 
 **--otp** _code_
 > Provide a two-factor authentication one-time password.

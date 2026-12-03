@@ -53,7 +53,7 @@ The tool provides defense-in-depth security for AWS credentials and enables easy
 > List profiles and session status
 
 **remove** _profile_
-> Remove credentials from keychain
+> إزالة بيانات الاعتماد من سلسلة المفاتيح
 
 **rotate** _profile_
 > تدوير مفاتيح الوصول

@@ -55,7 +55,7 @@ Unofficial Bitwarden CLI password manager
 # PARAMETERS
 
 **config**
-> Get or set configuration options.
+> الحصول على أو تعيين خيارات التكوين.
 
 **register**
 > Register this device with the Bitwarden server.

@@ -89,7 +89,7 @@ Build Xcode projects from command line
 > Build the target (default action).
 
 **archive**
-> Create an archive for distribution.
+> إنشاء أرشيف للتوزيع.
 
 **test**
 > يشغّل اختبارات الوحدات.

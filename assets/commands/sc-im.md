@@ -53,7 +53,7 @@ Vim-like terminal spreadsheet calculator
 > Suppress info, error, and debug messages.
 
 **--autocalc**
-> Enable automatic recalculation.
+> تمكين إعادة الحساب التلقائي.
 
 **--numeric**
 > Digit starts numeric value instead of command multiplier.

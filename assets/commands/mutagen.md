@@ -43,7 +43,7 @@ provides fast file synchronization and network forwarding for development
 # PARAMETERS
 
 **sync create** _LOCAL_ _REMOTE_
-> Create synchronization session.
+> إنشاء جلسة التزامن.
 
 **sync list**
 > List sync sessions.

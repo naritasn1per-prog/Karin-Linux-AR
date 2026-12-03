@@ -97,7 +97,7 @@ _PATTERN_
 > Display timestamps on log lines.
 
 **-i**, **--show-color-index** _BOOL_
-> Display color index with pod prefix.
+> عرض فهرس الألوان مع بادئة جراب.
 
 **-v**, **--version**
 > يعرض الإصدار.

@@ -46,7 +46,7 @@ The API also exposes an MCP (Model Context Protocol) HTTP endpoint so AI assista
 > Scaffold local Docker Compose config and set the root admin (**--email**, **--password**). Requires Docker 20.10+ with Compose.
 
 **local start**
-> Start all local platform services.
+> ابدأ جميع خدمات المنصة المحلية.
 
 **auth login**
 > Authenticate and obtain API credentials (also used for MCP integration).

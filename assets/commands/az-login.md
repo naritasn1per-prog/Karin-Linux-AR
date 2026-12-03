@@ -79,7 +79,7 @@ By default it logs in with a user account: it uses Web Account Manager (WAM) on 
 # AUTHENTICATION METHODS
 
 **Interactive** (default)
-> Opens browser for authentication
+> يفتح المتصفح للمصادقة
 
 **Service Principal**
 > Automated authentication for applications
@@ -88,7 +88,7 @@ By default it logs in with a user account: it uses Web Account Manager (WAM) on 
 > For Azure resources (VMs, App Service, etc.)
 
 **Device Code**
-> For systems without browser access
+> للأنظمة التي لا تحتوي على وصول المتصفح
 
 # WORKFLOW
 

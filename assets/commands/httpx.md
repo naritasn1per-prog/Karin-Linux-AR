@@ -44,7 +44,7 @@ fast HTTP toolkit for probing web servers
 > عرض عنوان الصفحة.
 
 **-sc**, **-status-code**
-> Display the response status code.
+> عرض رمز حالة الاستجابة.
 
 **-td**, **-tech-detect**
 > Display detected technologies (based on the Wappalyzer dataset).

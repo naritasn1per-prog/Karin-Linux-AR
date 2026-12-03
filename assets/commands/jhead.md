@@ -80,7 +80,7 @@ Set **EXIF date to file** date
 > Transfer EXIF header from another file
 
 **-ce**
-> Edit comment field in text editor
+> تحرير حقل التعليق في محرر النصوص
 
 **-cl STRING**
 > Set comment from command line

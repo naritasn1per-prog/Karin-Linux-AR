@@ -58,7 +58,7 @@ _COMMAND_
 > Network listening port (default: 30303).
 
 **--maxpeers** _N_
-> Maximum number of network peers.
+> الحد الأقصى لعدد أقران الشبكة.
 
 **--networkid** _ID_
 > Network identifier (1=mainnet, 5=goerli).

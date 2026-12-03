@@ -8,7 +8,7 @@ Install Python CLI apps in isolated environments
 
 ```pipx install [httpie]```
 
-**Run application without installing**
+**تشغيل التطبيق دون تثبيت**
 
 ```pipx run [black] [file.py]```
 
@@ -55,7 +55,7 @@ Install Python CLI apps in isolated environments
 > Upgrade package.
 
 **upgrade-all**
-> Upgrade all installed packages.
+> ترقية جميع الحزم المثبتة.
 
 **list**
 > List installed applications.

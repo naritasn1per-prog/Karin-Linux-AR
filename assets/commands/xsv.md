@@ -58,7 +58,7 @@ Fast CSV command-line toolkit
 > Format CSV output (delimiter, quoting).
 
 **frequency**
-> Show frequency tables for columns.
+> اعرض جداول التردد للأعمدة.
 
 **headers**
 > Display column headers.

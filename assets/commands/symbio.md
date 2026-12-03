@@ -55,7 +55,7 @@ Install from a clone with **pip install -e .** or **pipx install .** so **symbio
 # PARAMETERS
 
 **(no subcommand)** / **chat**
-> Start the interactive chat session.
+> ابدأ جلسة الدردشة التفاعلية.
 
 **config** [**show** | **get** _key_ | **set** _key_ _value_]
 > View or change **config.json** (bot tokens redacted in show output).

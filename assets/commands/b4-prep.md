@@ -53,7 +53,7 @@ It can build the recipient list automatically from MAINTAINERS files and commit 
 > Populate a new branch from a previously posted series.
 
 **--edit-cover**
-> Open the cover letter in your editor.
+> افتح رسالة الغلاف في محررك.
 
 **--show-revision**
 > Show the current tracked revision of the series.

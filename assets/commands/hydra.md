@@ -46,7 +46,7 @@ _SERVICE_
 > Single password.
 
 **-P** _FILE_
-> Load several passwords from a file.
+> تحميل عدة كلمات مرور من ملف.
 
 **-C** _FILE_
 > Colon-separated `login:pass` list, instead of **-L**/**-P**.

@@ -56,7 +56,7 @@ TigerVNC remote desktop viewer
 > تعظيم نافذة المشاهد.
 
 **-ViewOnly**
-> Disable keyboard and mouse input.
+> عطّل إدخال لوحة المفاتيح والماوس.
 
 **-Shared**
 > Share desktop with existing connections.
@@ -71,7 +71,7 @@ TigerVNC remote desktop viewer
 > موقع ملف كلمة المرور.
 
 **-geometry** _WxH+X+Y_
-> Initial window position and size.
+> موقف النافذة الأولية والحجم.
 
 **-PreferredEncoding** _encoding_
 > Encoding: Tight, ZRLE, hextile, raw.

@@ -8,7 +8,7 @@ Display commit activity and development effort per file
 
 ```git effort```
 
-**Show effort for a specific directory**
+**اعرض جهد لدليل محدد**
 
 ```git effort [src/]```
 

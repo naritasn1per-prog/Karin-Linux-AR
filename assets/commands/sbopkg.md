@@ -28,7 +28,7 @@ SlackBuilds.org package management tool
 
 ```sbopkg -s [package]```
 
-**Build a package without installing**
+**بناء حزمة دون تثبيت**
 
 ```sbopkg -b [package]```
 
@@ -52,7 +52,7 @@ SlackBuilds.org package management tool
 > Install the specified package (quote multiple packages)
 
 **-b** _package_
-> Build a package without installing it
+> بناء حزمة دون تثبيته
 
 **-s** _package_
 > Specific search for a package and display its information (README, SlackBuild, .info)

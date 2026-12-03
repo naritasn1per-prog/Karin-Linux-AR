@@ -65,7 +65,7 @@ Move between the **split panes**
 > Start maximized
 
 **-b, --borderless**
-> Start without window decorations
+> ابدأ بدون ديكورات النوافذ
 
 **-T, --title _title_**
 > Set window title

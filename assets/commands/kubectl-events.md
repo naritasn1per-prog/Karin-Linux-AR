@@ -64,7 +64,7 @@ lists cluster events
 > Output format (wide, json, yaml, jsonpath, ...).
 
 **--no-headers**
-> Suppress the column header line.
+> قمع سطر رأس العمود.
 
 **--help**
 > يعرض معلومات المساعدة.

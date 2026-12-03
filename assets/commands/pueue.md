@@ -75,13 +75,13 @@ Command-line task queue manager
 > Kill a running task or all tasks in a group.
 
 **restart** _ID_
-> Restart a finished or failed task.
+> إعادة تشغيل مهمة منتهية أو فاشلة.
 
 **clean**
 > Remove all finished tasks from the list.
 
 **reset**
-> Kill all tasks and remove everything.
+> اقتل كل المهام وأزل كل شيء.
 
 **group** [_add_|_remove_] _name_
 > Manage task groups. Groups allow independent parallel queues.

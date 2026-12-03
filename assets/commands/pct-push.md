@@ -26,7 +26,7 @@ Push with **executable permissions**
 > The numeric ID of the container (100–999999999)
 
 **file**
-> Path to a local file on the host
+> المسار إلى ملف محلي على المضيف
 
 **destination**
 > Destination path inside the container to write to

@@ -27,7 +27,7 @@ CSV file viewer with search and navigation
 # PARAMETERS
 
 **-f, --filter** _PATTERN_
-> Filter rows matching the pattern
+> صفوف تصفية مطابقة النمط
 
 **-d, --delimiter** _CHAR_
 > Specify delimiter character (default: comma)

@@ -94,7 +94,7 @@ Mark a medium as **ignored** without updating it
 > Use specified HTTP proxy. The port defaults to 1080.
 
 **--proxy-user** _user:pass_
-> Proxy authentication credentials.
+> بيانات اعتماد مصادقة الوكيل.
 
 # DESCRIPTION
 

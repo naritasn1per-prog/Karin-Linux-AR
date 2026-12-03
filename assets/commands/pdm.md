@@ -52,7 +52,7 @@ python package manager following PEP standards
 > Remove dependencies.
 
 **install**
-> Install dependencies from lock file.
+> تثبيت التبعيات من ملف القفل.
 
 **update** [_packages_]
 > يحدّث التبعيات.

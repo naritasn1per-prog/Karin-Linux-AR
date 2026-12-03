@@ -52,7 +52,7 @@ Reports can be configured with different time granularities (hourly, daily, mont
 > إضافة علامات إلى مورد تقرير
 
 **untag-resource**
-> Remove tags from a report resource
+> إزالة العلامات من مورد التقرير
 
 **list-tags-for-resource**
 > List tags for a report resource

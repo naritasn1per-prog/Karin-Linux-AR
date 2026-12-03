@@ -57,7 +57,7 @@ Highly configurable modal text editor
 > افتح الملفات في الألسنة
 
 **-o**
-> Open files in horizontal splits
+> فتح الملفات في انقسامات أفقية
 
 **-O**
 > Open files in vertical splits

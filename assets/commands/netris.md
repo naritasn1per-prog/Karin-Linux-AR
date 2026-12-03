@@ -55,7 +55,7 @@ network-capable Tetris game
 > Do not show the next piece preview.
 
 **-i** _SECS_
-> Request a game invitation timeout.
+> طلب مهلة دعوة لعبة.
 
 **-r** _PATH_
 > Run a robot opponent executable.

@@ -20,7 +20,7 @@ modular CSS minifier built on PostCSS
 
 ```cssnano [input.css] [output.css] -s```
 
-**Disable a specific optimization**
+**عطّل تحسينًا محددًا**
 
 ```cssnano [input.css] [output.css] --no-[featureName]```
 

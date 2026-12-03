@@ -8,7 +8,7 @@ Capture video from V4L devices
 
 ```streamer -o [image.jpeg]```
 
-**Capture from specific video device**
+**التقاط من جهاز فيديو معين**
 
 ```streamer -c /dev/video[0] -o [image.jpeg]```
 

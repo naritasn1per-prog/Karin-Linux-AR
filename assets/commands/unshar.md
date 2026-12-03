@@ -16,7 +16,7 @@ Extract files from shell archives
 
 ```unshar -c [archive.shar]```
 
-**Extract from compressed archive**
+**مقتطف من أرشيف مضغوط**
 
 ```gzip -dc [archive.shar.gz] | unshar```
 

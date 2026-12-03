@@ -49,7 +49,7 @@ Use a custom **config** file
 > Print a list of valid keys which can be used as config values.
 
 **--list-options**
-> Print all configurable options.
+> اطبع كل الخيارات القابلة للتكوين.
 
 **-v**, **--version**
 > يعرض معلومات الإصدار.

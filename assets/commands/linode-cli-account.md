@@ -52,7 +52,7 @@ Manage Linode (Akamai) account information and billing
 > View account settings including network helper and backup defaults.
 
 **update**
-> Update account contact information.
+> تحديث معلومات الاتصال بالحساب.
 
 **events-list**
 > List account events (Linode creation, reboots, etc.).

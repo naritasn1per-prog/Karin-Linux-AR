@@ -46,7 +46,7 @@ YouTube video knowledge engine with transcripts and vision
 > Add a YouTube video to the library; use --text-only to skip frame extraction
 
 **remove** _query_
-> Remove a video from the library
+> إزالة فيديو من المكتبة
 
 **list**
 > List all videos in the library

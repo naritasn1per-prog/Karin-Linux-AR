@@ -38,7 +38,7 @@ Lock X display with screensaver
 > Display mode (blank, life, maze, etc.).
 
 **-message** _text_
-> Message to display on lock screen.
+> رسالة لعرضها على شاشة القفل.
 
 **-nolock**
 > Demo mode; no password required.
@@ -47,7 +47,7 @@ Lock X display with screensaver
 > مهلة كلمة المرور في ثوان.
 
 **-echokeys**
-> Echo characters when typing password.
+> أحرف الصدى عند كتابة كلمة المرور.
 
 **-usefirst**
 > Use first character of password prompt.

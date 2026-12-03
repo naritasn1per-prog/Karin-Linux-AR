@@ -36,7 +36,7 @@ Convert PAM images to PNG format
 > Set fully transparent color.
 
 **-background** _color_
-> Background color for alpha blending.
+> لون الخلفية لمزج ألفا.
 
 **-gamma** _value_
 > Gamma value for the image.

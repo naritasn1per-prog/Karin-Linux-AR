@@ -58,7 +58,7 @@ standalone compositor for X11 window systems
 > Shadow blur radius in pixels.
 
 **-l** _OFFSET_
-> Left offset for shadows in pixels.
+> إزاحة اليسار للظلال في بكسل.
 
 **-t** _OFFSET_
 > Top offset for shadows in pixels.

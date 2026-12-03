@@ -66,7 +66,7 @@ ASCII Boulder Dash clone
 > Toggle sound
 
 **w**
-> Highlight your current position
+> تسليط الضوء على موقفك الحالي
 
 # CAVEATS
 

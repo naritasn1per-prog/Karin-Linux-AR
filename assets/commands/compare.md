@@ -44,7 +44,7 @@ The tool is useful for visual regression testing, detecting changes in rendered 
 > Output difference metric (AE, RMSE, MAE, PSNR, etc.).
 
 **-fuzz** _percent_
-> Allow color tolerance for comparison.
+> السماح التسامح اللون للمقارنة.
 
 **-highlight-color** _color_
 > Color to use for highlighting differences.

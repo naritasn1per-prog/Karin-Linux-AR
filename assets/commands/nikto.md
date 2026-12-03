@@ -20,7 +20,7 @@ web server vulnerability scanner
 
 ```nikto -h [example.com] -o [report.html] -Format htm```
 
-**Scan multiple hosts from a file**
+**مسح مضيفين متعددين من ملف**
 
 ```nikto -h [hosts.txt]```
 
@@ -32,7 +32,7 @@ web server vulnerability scanner
 
 ```nikto -h [example.com] -useproxy [http://proxy:8080]```
 
-**Update the plugins and databases**
+**تحديث الإضافات وقواعد البيانات**
 
 ```nikto -update```
 
@@ -52,7 +52,7 @@ web server vulnerability scanner
 > Force SSL mode on the connection.
 
 **-o** _FILE_
-> Output file for the scan report.
+> ملف الإخراج لتقرير المسح الضوئي.
 
 **-Format** _TYPE_
 > Output format: htm, txt, csv, xml, json, nbe, or sql.

@@ -4,7 +4,7 @@ deletes a GitHub repository
 
 # TLDR
 
-**Delete a repository under your user**
+**حذف مستودع تحت المستخدم الخاص بك**
 
 ```hub delete [name]```
 

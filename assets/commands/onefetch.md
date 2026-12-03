@@ -73,13 +73,13 @@ command-line Git information tool that displays repository summary with ASCII
 > Number of authors to display.
 
 **--number-of-languages** _NUM_
-> Number of languages to display.
+> عدد اللغات المراد عرضها.
 
 **-e**, **--exclude** _PATTERNS_
-> Ignore files matching patterns.
+> تجاهل الملفات مطابقة أنماط.
 
 **--no-bots**
-> Exclude bot commits from statistics.
+> استبعاد بوت يرتكب من الإحصاءات.
 
 **-T**, **--true-color** _WHEN_
 > True color: auto, always, never.

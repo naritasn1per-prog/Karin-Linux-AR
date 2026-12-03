@@ -67,10 +67,10 @@ CloudWatch Logs Insights enables SQL-like queries across log data. Metric filter
 > List log streams in a group.
 
 **get-log-events**
-> Retrieve log events from a stream.
+> استرجاع أحداث السجل من تيار.
 
 **filter-log-events**
-> Search logs with a filter pattern.
+> سجلات البحث مع نمط مرشح.
 
 **tail**
 > Stream logs in real-time (like tail -f).

@@ -41,7 +41,7 @@ Change **file extensions**
 > Do not make any changes; add **--verbose** to see what would change
 
 **-o**, **--no-overwrite**
-> Do not overwrite existing files
+> لا تقم بالكتابة فوق الملفات الموجودة
 
 **-a**, **--all**
 > Replace all occurrences, not just the first

@@ -4,7 +4,7 @@ Display environment variable values
 
 # TLDR
 
-**Print all environment variables**
+**طباعة جميع متغيرات البيئة**
 
 ```printenv```
 

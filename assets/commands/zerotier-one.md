@@ -8,7 +8,7 @@ ZeroTier virtual networking service daemon
 
 ```sudo zerotier-one```
 
-**Start with custom home directory**
+**ابدأ مع الدليل المنزلي المخصص**
 
 ```sudo zerotier-one [/var/lib/zerotier-one]```
 

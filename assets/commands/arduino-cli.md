@@ -84,7 +84,7 @@ Official command-line tool for Arduino development
 > Open serial monitor to communicate with the board
 
 **config init**
-> Create a default configuration file
+> أنشئ ملف تكوين افتراضي
 
 **core upgrade**
 > Upgrade all installed board platforms to the latest version

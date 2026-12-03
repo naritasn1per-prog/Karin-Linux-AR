@@ -28,7 +28,7 @@ Google Chrome stable release browser
 
 ```google-chrome-stable --kiosk [https://example.com]```
 
-**Use a custom user data directory**
+**استخدم دليل بيانات مستخدم مخصص**
 
 ```google-chrome-stable --user-data-dir=[/path/to/profile]```
 
@@ -51,7 +51,7 @@ Google Chrome stable release browser
 > Enable remote debugging on the specified port.
 
 **--disable-extensions**
-> Disable all browser extensions.
+> عطّل كل ملحقات المتصفح.
 
 **--no-sandbox**
 > Disable the sandbox (for testing environments).

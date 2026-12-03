@@ -57,7 +57,7 @@ _request_
 > Enable column-oriented strings mode
 
 **-g**, **--graphics**
-> Show graphical conversion summary
+> أظهر ملخص التحويل الرسومي
 
 **-v**, **--verbose**
 > Verbose output showing conversion details

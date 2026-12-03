@@ -16,7 +16,7 @@ forwards local ports to a pod, service, or deployment
 
 ```kubectl port-forward deployment/[name] [8080]:[80]```
 
-**Forward using a random local port**
+**إلى الأمام باستخدام منفذ محلي عشوائي**
 
 ```kubectl port-forward [pod-name] :[80]```
 
@@ -28,7 +28,7 @@ forwards local ports to a pod, service, or deployment
 
 ```kubectl port-forward [pod-name] [5000]:[5000] [8080]:[80]```
 
-**Forward in a specific namespace**
+**إلى الأمام في مساحة اسم محددة**
 
 ```kubectl port-forward -n [namespace] svc/[service-name] [8080]:[80]```
 

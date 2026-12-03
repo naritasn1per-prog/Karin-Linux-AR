@@ -71,7 +71,7 @@ Set **refresh interval**
 > Plain text display mode
 
 **-x**
-> Exit when file reaches expected size
+> الخروج عندما يصل الملف إلى الحجم المتوقع
 
 **-z**
 > Report zero for non-existent files

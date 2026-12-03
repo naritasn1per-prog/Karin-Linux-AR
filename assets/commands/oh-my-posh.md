@@ -37,7 +37,7 @@ prompt theme engine
 > List available themes.
 
 **get shell**
-> Display current shell information.
+> عرض معلومات الصدف الحالية.
 
 **config export**
 > Export current theme configuration.

@@ -47,7 +47,7 @@ Show origin, size, and other **details**
 > Use the per-user installation instead of the system one.
 
 **-d**, **--show-details**
-> Add columns such as origin and size.
+> إضافة أعمدة مثل الأصل والحجم.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.

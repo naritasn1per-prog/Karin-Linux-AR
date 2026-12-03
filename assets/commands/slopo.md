@@ -31,7 +31,7 @@ Embedding-based code duplication detector
 # PARAMETERS
 
 **init**
-> Create a configuration file template.
+> أنشئ قالب ملف تكوين.
 
 **index**
 > Parse and index code units from **source_dir**.

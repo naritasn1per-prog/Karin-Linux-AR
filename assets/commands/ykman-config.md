@@ -54,7 +54,7 @@ Configure YubiKey device settings
 > Provide the current lock code when changing protected settings.
 
 **-f**, **--force**
-> Apply changes without confirmation.
+> قم بتطبيق التغييرات دون تأكيد.
 
 # DESCRIPTION
 

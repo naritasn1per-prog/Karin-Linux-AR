@@ -64,7 +64,7 @@ build system for monorepos
 > Execute targets across multiple projects.
 
 **generate** _GENERATOR_
-> Run a code generator from a plugin.
+> تشغيل مولد رمز من ملحق.
 
 **graph**
 > Visualize workspace project dependencies.

@@ -12,7 +12,7 @@ decompose graphs into connected components
 
 ```ccomps -x -o [out.dot] [input.dot]```
 
-**Print only the largest component**
+**طباعة أكبر مكون فقط**
 
 ```ccomps -z -x [input.dot]```
 

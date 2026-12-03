@@ -58,10 +58,10 @@ By default, it checks only packages in the "libs", "oldlibs" and "introspection"
 > Turn off nice-mode, so a package that is only recommended or suggested by another package no longer counts as in use
 
 **-s**, **--show-section**
-> Show the section of each package
+> اعرض قسم كل حزمة
 
 **-z**, **--show-size**
-> Show installed size of each package
+> أظهر الحجم المثبت لكل حزمة
 
 **-d**, **--show-deps**
 > Show all installed packages and the packages that depend on them

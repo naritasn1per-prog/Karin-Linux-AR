@@ -61,7 +61,7 @@ Zsh enhanced text output built-in
 > Place the results in the history list.
 
 **-v** _name_
-> Store the output in a parameter.
+> تخزين الإخراج في معلمة.
 
 **-D**
 > Replace directory prefixes with ~ expressions.

@@ -16,7 +16,7 @@ HTTP, HTTP2, and WebSocket protocol server for ASGI applications
 
 ```daphne -u [/tmp/daphne.sock] [myproject.asgi]:application```
 
-**Run with multiple worker threads**
+**تشغيل مع المواضيع عامل متعددة**
 
 ```daphne --threads [4] [myproject.asgi]:application```
 

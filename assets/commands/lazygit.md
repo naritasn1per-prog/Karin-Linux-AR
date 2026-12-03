@@ -44,7 +44,7 @@ Beyond everyday staging and committing, lazygit makes Git's more advanced operat
 > Repository path to open.
 
 **-f** _path_, **--filter** _path_
-> Filter files by path in status panel.
+> تصفية الملفات حسب المسار في لوحة الحالة.
 
 **-g** _path_, **--git-dir** _path_
 > Custom git directory.

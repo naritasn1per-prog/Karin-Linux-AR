@@ -16,7 +16,7 @@ Line-oriented text editor, the predecessor of vi
 
 ```ex -R [file.txt]```
 
-**Edit multiple files sequentially**
+**تحرير ملفات متعددة بالتتابع**
 
 ```ex [file1.txt] [file2.txt]```
 

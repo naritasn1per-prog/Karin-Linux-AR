@@ -55,7 +55,7 @@ advanced clipboard manager
 > انسخ النص إلى الحافظة.
 
 **paste**
-> Paste current clipboard content.
+> لصق محتوى الحافظة الحالي.
 
 **clipboard**
 > Print current clipboard content.

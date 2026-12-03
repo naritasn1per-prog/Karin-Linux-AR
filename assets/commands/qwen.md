@@ -66,7 +66,7 @@ Open-source AI coding agent for the terminal
 > Set the approval mode for tool calls.
 
 **--yolo**
-> Automatically approve all tool calls.
+> الموافقة تلقائيا على جميع المكالمات أداة.
 
 **-s**, **--sandbox**
 > تمكين وضع صندوق الرمل.

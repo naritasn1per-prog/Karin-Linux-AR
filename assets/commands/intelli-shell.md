@@ -45,7 +45,7 @@ IntelliSense-style command template manager for your shell
 > Search stored commands (optionally interactively).
 
 **replace**
-> Replace variables of a given command.
+> استبدال متغيرات أمر معين.
 
 **import**
 > Import commands from a file, URL, or Gist.

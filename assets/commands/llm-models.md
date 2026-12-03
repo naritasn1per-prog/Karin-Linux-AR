@@ -61,7 +61,7 @@ Set a default **option** for a model
 > Include per-model option names (temperature, and so on).
 
 **--tools**
-> Only models that can call tools.
+> فقط النماذج التي يمكن أن استدعاء الأدوات.
 
 **--schemas**
 > Only models that support structured output schemas.

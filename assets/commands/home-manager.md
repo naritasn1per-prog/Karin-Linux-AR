@@ -51,7 +51,7 @@ nix-based tool for managing user environment configuration declaratively
 # PARAMETERS
 
 **switch**
-> Build and activate new configuration.
+> بناء وتفعيل التكوين الجديد.
 
 **build**
 > Build configuration without activating.
@@ -84,7 +84,7 @@ nix-based tool for managing user environment configuration declaratively
 > Remove Home Manager from the user environment.
 
 **option** _name_
-> Show value of configuration option.
+> إظهار قيمة خيار التهيئة.
 
 **--flake** _flake-uri_
 > Use flake-based configuration.

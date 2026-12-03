@@ -72,7 +72,7 @@ Named workspaces live under `~/.enzyme/workspaces/` plus the workspace name (ove
 > Raise log verbosity. Repeatable. Default is warnings only; once is info, twice is debug, three times is trace. Global. **enzyme compile -v** prints the generated program
 
 **--version**
-> Print the package version and exit
+> طباعة إصدار الحزمة والخروج
 
 **--help**
 > Print clap help for the CLI or a subcommand

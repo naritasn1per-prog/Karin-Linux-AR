@@ -88,7 +88,7 @@ Create a **system user** without home directory
 > لا تنشئ مجموعة مطابقة
 
 **-D**
-> Display or modify default values
+> عرض القيم الافتراضية أو تعديلها
 
 # CONFIGURATION
 

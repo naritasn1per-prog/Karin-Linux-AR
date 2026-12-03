@@ -28,11 +28,11 @@ command runner similar to make but focused on running project-specific
 
 ```just --dry-run [recipe]```
 
-**Evaluate and print all variables**
+**تقييم وطباعة جميع المتغيرات**
 
 ```just --evaluate```
 
-**Run recipe in specific directory**
+**تشغيل وصفة في دليل محدد**
 
 ```just --working-directory [path] [recipe]```
 
@@ -49,7 +49,7 @@ command runner similar to make but focused on running project-specific
 > Print what would be executed without running.
 
 **--evaluate**
-> Evaluate and print all variables.
+> تقييم وطباعة جميع المتغيرات.
 
 **-f**, **--justfile** _path_
 > Use specified justfile.

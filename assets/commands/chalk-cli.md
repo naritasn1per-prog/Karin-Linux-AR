@@ -58,7 +58,7 @@ Input can come from command arguments or stdin, making it useful in shell pipeli
 > Don't emit newline after output
 
 **--demo**
-> Show demo of all available styles
+> اعرض العرض التوضيحي لجميع الأنماط المتاحة
 
 **-c**, **--color**
 > Force color support

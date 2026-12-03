@@ -48,7 +48,7 @@ removes metadata from files to protect privacy
 > Remove some metadata, trading thoroughness for the guarantee that file data is not modified.
 
 **-l**, **--list**
-> List all supported file formats.
+> قائمة بجميع تنسيقات الملفات المدعومة.
 
 **--check-dependencies**
 > Check if mat2 has all the dependencies it needs.

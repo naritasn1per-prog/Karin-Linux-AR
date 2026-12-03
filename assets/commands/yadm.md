@@ -71,7 +71,7 @@ Git-based dotfiles manager
 > Record changes to the repository
 
 **push**
-> Upload changes to remote repository
+> تحميل التغييرات إلى مستودع بعيد
 
 **pull**
 > Download changes from remote repository

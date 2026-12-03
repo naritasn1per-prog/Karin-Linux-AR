@@ -27,7 +27,7 @@ Enable on **boot**
 # PARAMETERS
 
 **-c, --makeconf**
-> Run initial configuration wizard
+> تشغيل معالج التكوين الأولي
 
 **-d, --datadir** _DIR_
 > Use specified data directory

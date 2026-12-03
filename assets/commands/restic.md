@@ -58,7 +58,7 @@ Restore operations can target the entire snapshot or specific files. The mount c
 > Repository location.
 
 **-p** _file_, **--password-file** _file_
-> File containing repository password.
+> ملف يحتوي على كلمة مرور المستودع.
 
 **--verbose**
 > يعرض مخرجات مفصّلة.

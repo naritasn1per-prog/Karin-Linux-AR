@@ -77,7 +77,7 @@ _PACKAGES_
 > Output for static linking (include private dependencies).
 
 **--print-errors**
-> Show errors when package not found.
+> اعرض الأخطاء عند عدم العثور على الحزمة.
 
 **--silence-errors**
 > Suppress error output.

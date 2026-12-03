@@ -45,7 +45,7 @@ List namespace with **verbose information**
 > Remove or reset namespace to initial state
 
 **check-namespace**
-> Check namespace for consistency
+> تحقق من مساحة الاسم من أجل الاتساق
 
 **list**
 > List namespaces, regions, buses, and dimms

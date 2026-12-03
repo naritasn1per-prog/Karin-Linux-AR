@@ -12,11 +12,11 @@ open-source cryptocurrency trading bot
 
 ```octobot --standalone```
 
-**Start in simulated trading mode**
+**ابدأ في وضع التداول المحاكي**
 
 ```octobot --simulate```
 
-**Start without the web interface**
+**ابدأ بدون واجهة الويب**
 
 ```octobot --no_web```
 
@@ -44,7 +44,7 @@ open-source cryptocurrency trading bot
 > Start with trader simulator mode only (no live trading).
 
 **-nw**, **--no_web**
-> Start without the web interface.
+> ابدأ بدون واجهة الويب.
 
 **-nt**, **--no-telegram**
 > Start without the Telegram interface.

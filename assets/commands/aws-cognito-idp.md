@@ -56,7 +56,7 @@ Cognito User Pools provides features including multi-factor authentication, pass
 > إنشاء تجمع مستخدم جديد
 
 **admin-create-user**
-> Create a user as an administrator
+> إنشاء مستخدم كمسؤول
 
 **sign-up**
 > Register a user from the client side (self sign-up)

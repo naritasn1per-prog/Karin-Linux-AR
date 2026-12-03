@@ -89,7 +89,7 @@ command-line interface for the Dart programming language
 > Show additional diagnostic output.
 
 **--enable-experiment**=_NAME_
-> Enable experimental language features.
+> تمكين ميزات اللغة التجريبية.
 
 # DESCRIPTION
 

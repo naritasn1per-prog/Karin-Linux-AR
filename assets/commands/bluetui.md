@@ -23,7 +23,7 @@ Terminal user interface for Bluetooth management
 # PARAMETERS
 
 **-c** _path_
-> Use custom configuration file.
+> استخدم ملف التكوين المخصص.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

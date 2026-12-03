@@ -90,7 +90,7 @@ manages compute instances in OpenStack clouds
 > Associate a floating IP with the server.
 
 **image create** _name_
-> Create a new image from the server.
+> إنشاء صورة جديدة من الخادم.
 
 **ssh** _name_
 > SSH into the server. Arguments after **--** are passed to ssh.

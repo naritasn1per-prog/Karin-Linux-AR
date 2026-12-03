@@ -40,7 +40,7 @@ scans documents from HP all-in-one devices
 > Scan resolution.
 
 **--adf**
-> Use automatic document feeder.
+> استخدم وحدة تغذية المستندات التلقائية.
 
 **-p** _PRINTER_
 > Printer/scanner name.

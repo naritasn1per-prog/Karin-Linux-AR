@@ -34,7 +34,7 @@ _PATCH_
 > Encode as UTF-8.
 
 **--scissors**
-> Remove text before scissors line.
+> إزالة النص قبل سطر المقص.
 
 **--help**
 > يعرض معلومات المساعدة.

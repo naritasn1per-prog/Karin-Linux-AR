@@ -44,7 +44,7 @@ Test single **URL** directly
 > Total number of requests to perform
 
 **-seconds N**
-> Duration of the test in seconds
+> مدة الاختبار بالثواني
 
 **-timeout N**
 > Timeout for each request in seconds

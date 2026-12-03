@@ -12,7 +12,7 @@ Uninstall Flux components and custom resource definitions from a cluster
 
 ```flux uninstall --silent```
 
-**Uninstall from a specific namespace**
+**إلغاء التثبيت من مساحة اسم محددة**
 
 ```flux uninstall --namespace infra```
 

@@ -16,7 +16,7 @@ Generate Go structs from XML documents
 
 ```zek -n [StructName] [file.xml]```
 
-**Add comments with example values**
+**إضافة تعليقات مع القيم المثال**
 
 ```zek -e [file.xml]```
 

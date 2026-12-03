@@ -51,7 +51,7 @@ YAML syntax and style linter
 > Return non-zero exit code on warnings (not just errors).
 
 **--no-warnings**
-> Suppress warning messages in output.
+> قمع رسائل التحذير في الإخراج.
 
 **--list-files**
 > List files that would be processed without linting.

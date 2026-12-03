@@ -74,7 +74,7 @@ _COMMAND_
 > Reformat and normalize metadata files.
 
 **deploy**
-> Deploy the repository to a server.
+> نشر المستودع إلى خادم.
 
 **verify**
 > Verify the integrity of downloaded packages.

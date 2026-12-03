@@ -68,7 +68,7 @@ List tasks by **filter**
 > Complete the last task fetched with next
 
 **list view**
-> View tasks by project or filter
+> عرض المهام حسب المشروع أو الفلتر
 
 **list process**
 > Work through tasks one at a time interactively

@@ -52,7 +52,7 @@ Download **PKGBUILD** from AUR
 > Query the local package database
 
 **-U, --upgrade**
-> Upgrade from local package files
+> الترقية من ملفات الحزمة المحلية
 
 **-G, --getpkgbuild**
 > Download PKGBUILDs from AUR or ABS

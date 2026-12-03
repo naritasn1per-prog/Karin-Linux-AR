@@ -68,7 +68,7 @@ creates BitTorrent metainfo files
 > Web seed URL.
 
 **-s** _TEXT_
-> Source tag for private trackers.
+> علامة المصدر للمتعقبات الخاصة.
 
 **-v**
 > يعرض مخرجات مفصّلة.

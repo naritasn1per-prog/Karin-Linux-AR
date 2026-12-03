@@ -40,7 +40,7 @@ _COMMAND_
 > Authenticate with a Concourse server (use **-c** _url_ for concourse URL, **-n** _team_ for team).
 
 **logout**
-> Clear saved token for a target.
+> امسح الرمز المميز المحفوظ لهدف.
 
 **targets**
 > List all configured targets and their token expiration.

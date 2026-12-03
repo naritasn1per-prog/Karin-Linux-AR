@@ -64,7 +64,7 @@ Lightweight Ruby HTML template compiler
 > Set Slim engine options
 
 **-l**, **--locals** _Hash|YAML|JSON_
-> Pass local variables to the template
+> مرر المتغيرات المحلية إلى القالب
 
 **--trace**
 > Show full traceback on errors

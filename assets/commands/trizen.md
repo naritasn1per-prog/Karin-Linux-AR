@@ -47,7 +47,7 @@ Show package **info**
 > Sync databases and upgrade all AUR packages
 
 **-Rs**
-> Remove package with dependencies
+> إزالة الحزمة مع التبعيات
 
 **-Qe**
 > List explicitly installed packages

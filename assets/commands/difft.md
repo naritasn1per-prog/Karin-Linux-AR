@@ -76,7 +76,7 @@ syntax-aware structural diff tool
 > Maximum number of parse errors before falling back to text diff.
 
 **--byte-limit** _n_
-> Skip files larger than this size.
+> تخطي الملفات أكبر من هذا الحجم.
 
 **--graph-limit** _n_
 > Maximum graph size for structural diff algorithm.

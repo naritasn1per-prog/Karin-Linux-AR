@@ -104,7 +104,7 @@ Show **info** about a package
 > Print outdated packages on one line, for use as input to update
 
 **dependent**
-> List packages depending on a package
+> قائمة الحزم اعتمادا على حزمة
 
 **depends**
 > List recursive dependencies of packages
@@ -125,7 +125,7 @@ Show **info** about a package
 > List the files in a port directory
 
 **path**
-> Print the path to a port directory
+> اطبع المسار إلى دليل المنفذ
 
 **readme**
 > Print the README file of a port
@@ -211,7 +211,7 @@ Show **info** about a package
 > Interpret patterns as regular expressions
 
 **--cache**
-> Use the cache file for this command
+> استخدم ملف ذاكرة التخزين المؤقت لهذا الأمر
 
 **--nodeps**
 > Do not sort by dependencies in sysup

@@ -42,7 +42,7 @@ Fetch archived URLs from the Wayback Machine
 > Don't include subdomains in results.
 
 **-dates**
-> Include archive dates in output.
+> تضمين تواريخ الأرشيف في الإخراج.
 
 **-json**
 > يعرض النتائج بتنسيق JSON.

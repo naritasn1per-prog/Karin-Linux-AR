@@ -33,7 +33,7 @@ Display **version**
 > Show details for specified package
 
 **--search** _QUERY_
-> Open with search results for query
+> افتح مع نتائج البحث للاستعلام
 
 **--install** _PACKAGE_
 > Prompt to install specified package

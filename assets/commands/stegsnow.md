@@ -41,7 +41,7 @@ Conceal with **compression and password**
 > Quiet mode; suppress statistics
 
 **-S**
-> Show approximate storage capacity
+> اعرض سعة التخزين التقريبية
 
 **-p** _password_
 > Encrypt/decrypt with password using ICE cipher in cipher-feedback mode

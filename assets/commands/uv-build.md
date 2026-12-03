@@ -28,7 +28,7 @@ Build Python packages from source
 
 ```uv build --package [mypackage]```
 
-**Build from a specific source directory**
+**بناء من دليل مصدر محدد**
 
 ```uv build [src/]```
 
@@ -66,7 +66,7 @@ Build Python packages from source
 > Pass settings to the PEP 517 build backend.
 
 **--all-packages**
-> Build all packages in the workspace.
+> بناء جميع الحزم في مساحة العمل.
 
 # DESCRIPTION
 

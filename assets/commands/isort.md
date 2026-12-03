@@ -4,7 +4,7 @@ sorts Python imports alphabetically and separates them into sections
 
 # TLDR
 
-**Sort imports in a file in place**
+**فرز الواردات في ملف في مكان**
 
 ```isort [file.py]```
 
@@ -24,7 +24,7 @@ sorts Python imports alphabetically and separates them into sections
 
 ```isort --profile black [file.py]```
 
-**Set line length and run in parallel**
+**اضبط طول الخط واركض بالتوازي**
 
 ```isort -l [100] -j [4] [path]```
 

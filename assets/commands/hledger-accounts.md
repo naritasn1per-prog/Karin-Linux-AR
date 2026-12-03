@@ -53,10 +53,10 @@ lists account names from the journal
 > Limit account depth shown.
 
 **--tree**
-> Show accounts as tree structure.
+> إظهار الحسابات كهيكل شجرة.
 
 **--used**
-> Show only accounts with transactions.
+> إظهار الحسابات التي تحتوي على معاملات فقط.
 
 **--declared**
 > Show only accounts declared with account directives.

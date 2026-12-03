@@ -67,7 +67,7 @@ Official GitLab CLI tool
 > Make authenticated API requests to GitLab.
 
 **snippet** _subcommand_
-> Create and manage code snippets.
+> إنشاء وإدارة مقتطفات التعليمات البرمجية.
 
 **variable** _subcommand_
 > Manage CI/CD variables.

@@ -62,7 +62,7 @@ Install specific **version**
 > Display detailed package information
 
 **-c, --clean**
-> Remove old packages from the cache
+> إزالة الحزم القديمة من ذاكرة التخزين المؤقت
 
 **--noconfirm**
 > Skip confirmation prompts

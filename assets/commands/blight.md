@@ -56,13 +56,13 @@ The utility prioritizes integrated graphics, followed by dedicated Nvidia GPU an
 > Set brightness to specified percentage
 
 **status**
-> Display current brightness status
+> عرض حالة السطوع الحالية
 
 **list**
 > Show all available backlight devices
 
 **inc** _value_
-> Increase brightness by percentage
+> زيادة السطوع بنسبة مئوية
 
 **dec** _value_
 > Decrease brightness by percentage

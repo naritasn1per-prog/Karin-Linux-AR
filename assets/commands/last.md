@@ -65,7 +65,7 @@ View **failed logins** (requires root)
 > Show only the specified number of lines
 
 **-R, --nohostname**
-> Do not display the hostname field
+> لا تعرض الحقل اسم المضيف
 
 **-s, --since TIME**
 > Display logins since the specified time

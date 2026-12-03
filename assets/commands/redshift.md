@@ -54,10 +54,10 @@ Adjust screen color temperature for eye comfort
 > One-shot mode; set temperature and exit
 
 **-x**
-> Reset color temperature to default
+> إعادة ضبط درجة حرارة اللون إلى افتراضي
 
 **-p**
-> Print current settings and parameters
+> اطبع الإعدادات والمعلمات الحالية
 
 **-m** _method_
 > Adjustment method (randr, vidmode, drm, wayland)
@@ -66,7 +66,7 @@ Adjust screen color temperature for eye comfort
 > Set gamma correction
 
 **-r**
-> Disable temperature transitions
+> عطّل انتقالات درجة الحرارة
 
 **-v**
 > يعرض مخرجات مفصّلة

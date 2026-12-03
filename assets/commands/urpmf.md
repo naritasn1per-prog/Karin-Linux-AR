@@ -46,10 +46,10 @@ Show **media** names along with matching files
 > Search and print the files contained in packages (default).
 
 **--name**
-> Search and print package names.
+> البحث وطباعة أسماء الحزم.
 
 **--summary**
-> Search and print package summaries.
+> البحث وطباعة ملخصات حزمة.
 
 **--description**
 > Search and print package descriptions.
@@ -58,7 +58,7 @@ Show **media** names along with matching files
 > Search and print the corresponding dependency tags.
 
 **--group**, **--license**, **--url**, **--sourcerpm**, **--size**, **--arch**
-> Search and print other rpm tags.
+> البحث وطباعة علامات دورة في الدقيقة الأخرى.
 
 **-l**, **--literal**
 > Match literally instead of as a Perl regular expression.
@@ -94,7 +94,7 @@ Show **media** names along with matching files
 > printf-like output format, with tags given as %[-][width]tagname.
 
 **--uniq**
-> Do not print identical lines twice.
+> لا تقم بطباعة خطوط متطابقة مرتين.
 
 **--media** _MEDIA_, **--excludemedia** _MEDIA_
 > Only search, or skip, the given comma-separated media.

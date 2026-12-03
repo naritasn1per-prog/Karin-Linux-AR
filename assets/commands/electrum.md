@@ -106,7 +106,7 @@ Lightweight Bitcoin wallet with SPV verification
 > Show transaction history for an address
 
 **history**
-> Show wallet transaction history
+> أظهر تاريخ معاملات المحفظة
 
 **payto** _ADDRESS_ _AMOUNT_
 > إنشاء وإرسال معاملة

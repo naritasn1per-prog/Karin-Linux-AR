@@ -23,7 +23,7 @@ copy container images between registries
 # PARAMETERS
 
 **-a**, **--all-tags**
-> Copy all tags from source repository.
+> انسخ كل العلامات من مستودع المصدر.
 
 **--platform** _platform_
 > Copy only specific platform (e.g., linux/amd64).

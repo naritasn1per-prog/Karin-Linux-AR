@@ -58,7 +58,7 @@ List containers matching a **regex filter**
 > Column-formatted detailed output
 
 **-F, --fancy-format COLS**
-> Custom columns for fancy output
+> أعمدة مخصصة لإخراج يتوهم
 
 **-1**
 > حاوية واحدة لكل خط

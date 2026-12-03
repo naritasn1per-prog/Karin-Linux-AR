@@ -74,7 +74,7 @@ The tool is essential for developers who need to test code against multiple Pyth
 > عيّن النسخة الافتراضية.
 
 **local** _version_
-> Set version for current directory.
+> ضبط النسخة لـ الحالي دليل.
 
 **shell** _version_
 > Set version for current shell.

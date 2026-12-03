@@ -8,7 +8,7 @@ development and testing tool that implements an IPP Everywhere compliant
 
 ```ippeveprinter [TestPrinter]```
 
-**Start printer on a specific port**
+**ابدأ الطابعة على منفذ معين**
 
 ```ippeveprinter -p [8631] [TestPrinter]```
 

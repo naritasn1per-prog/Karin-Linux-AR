@@ -28,7 +28,7 @@ Mail indexer and searcher for Maildir
 
 ```mu find date:2024-01-01..2024-12-31```
 
-**Extract attachments from a message**
+**استخراج المرفقات من رسالة**
 
 ```mu extract [path/to/message]```
 
@@ -52,7 +52,7 @@ _COMMAND_
 > (Re)index mail messages in a Maildir.
 
 **find** _QUERY_
-> Search for messages in the database.
+> البحث عن الرسائل في قاعدة البيانات.
 
 **view** _FILE_
 > عرض محتوى الرسالة.
@@ -64,7 +64,7 @@ _COMMAND_
 > Search contacts from indexed messages.
 
 **add** _FILE_
-> Add specific messages to the database.
+> إضافة رسائل محددة إلى قاعدة البيانات.
 
 **remove** _FILE_
 > Remove specific messages from the database.

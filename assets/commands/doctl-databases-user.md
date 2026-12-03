@@ -39,7 +39,7 @@ manage database cluster users
 # SUBCOMMANDS
 
 **list**
-> Retrieve a list of database users.
+> استرجاع قائمة مستخدمي قاعدة البيانات.
 
 **create**
 > Create a database user. New users are given a role of normal and an automatically-generated password.

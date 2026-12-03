@@ -70,7 +70,7 @@ Command-line Google Drive client
 > Run experimental consistency checks on Drive files, including metadata and duplicates
 
 **init**
-> Create an initial configuration file
+> أنشئ ملف تكوين أولي
 
 **genkey**
 > Generate encryption keys (used with -encrypt)

@@ -31,7 +31,7 @@ Manage XDG default application settings
 # PARAMETERS
 
 **get _property_**
-> Get the current value of a property
+> احصل على القيمة الحالية للعقار
 
 **set _property_ _value_**
 > تعيين قيمة العقار

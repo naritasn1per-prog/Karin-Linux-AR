@@ -61,7 +61,7 @@ TunD is narrower than WireGuard, Tailscale, or ZeroTier: fixed virtual IPv4 subn
 > Shared network key on the command line (visible in process lists; prefer file or stdin).
 
 **--key-file** _path_
-> Read the shared key from a file.
+> اقرأ المفتاح المشترك من ملف.
 
 **--key-stdin**
 > Read the key from the first stdin line or an interactive prompt.

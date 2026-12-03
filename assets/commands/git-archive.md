@@ -70,7 +70,7 @@ create an archive of files from a named tree
 > Path to **git-upload-archive** on the remote. Used with **--remote**.
 
 **-v**, **--verbose**
-> Report progress to standard error.
+> الإبلاغ عن التقدم إلى الخطأ القياسي.
 
 **-0** .. **-9**
 > Compression level. **-0** stores without compressing; **-9** compresses hardest. For **zip** and the compressed tar formats.

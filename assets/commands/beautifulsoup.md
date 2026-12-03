@@ -50,7 +50,7 @@ Parse and extract data from HTML and XML documents
 > Find the first element matching a CSS selector.
 
 **element.get_text()**
-> Extract text content from element.
+> استخراج محتوى النص من العنصر.
 
 **element['attribute']**
 > Access element attribute value.

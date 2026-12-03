@@ -81,7 +81,7 @@ _PROMPT_
 # SUBCOMMANDS
 
 **chat**
-> Open an interactive chat session.
+> افتح جلسة دردشة تفاعلية.
 
 **models** [**list** | **default** _name_]
 > List available models or set the default model.

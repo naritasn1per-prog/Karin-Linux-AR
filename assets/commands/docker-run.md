@@ -24,7 +24,7 @@ create and start containers from images
 
 ```docker run -e [VAR=value] [image]```
 
-**Run with automatic removal on exit**
+**تشغيل مع إزالة التلقائي على الخروج**
 
 ```docker run --rm [image]```
 

@@ -36,7 +36,7 @@ Vite-native JavaScript testing framework
 
 ```vitest -t "[pattern]"```
 
-**Run tests in a specific directory**
+**تشغيل الاختبارات في دليل معين**
 
 ```vitest [path/to/tests]```
 
@@ -94,7 +94,7 @@ Vite-native JavaScript testing framework
 > Disable watch mode.
 
 **--changed** [_since_]
-> Run tests affected by changed files.
+> تشغيل الاختبارات المتأثرة بالملفات التي تم تغييرها.
 
 **--reporter** _name_
 > Specify reporter: default, agent, minimal, blob, verbose, dot, json, tap, tap-flat, junit, tree, hanging-process, github-actions.

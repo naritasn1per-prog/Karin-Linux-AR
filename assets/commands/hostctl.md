@@ -67,7 +67,7 @@ Profiles allow grouping host entries for different environments (development, st
 > استبدل محتوى ملف تعريف
 
 **backup**
-> Create a backup of the hosts file
+> إنشاء نسخة احتياطية من ملف المضيفين
 
 **sync**
 > Sync with Docker or Docker Compose

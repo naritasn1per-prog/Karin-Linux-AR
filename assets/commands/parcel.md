@@ -79,7 +79,7 @@ zero-configuration web application bundler
 > Path to the private key to use with HTTPS.
 
 **--no-hmr**
-> Disable hot module replacement.
+> تعطيل استبدال وحدة الساخنة.
 
 **--hmr-port** _port_
 > Hot module replacement port.

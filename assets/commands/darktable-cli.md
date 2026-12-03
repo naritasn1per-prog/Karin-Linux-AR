@@ -16,7 +16,7 @@ command-line interface for batch RAW photo processing
 
 ```darktable-cli [input.raw] [output.tiff] --bpp 16```
 
-**Export with specific dimensions**
+**تصدير مع أبعاد محددة**
 
 ```darktable-cli [input.raw] [output.jpg] --width [1920] --height [1080]```
 

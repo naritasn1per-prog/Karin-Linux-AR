@@ -71,7 +71,7 @@ List, create, rename, and delete branches
 > Set upstream tracking branch.
 
 **--unset-upstream**
-> Remove upstream tracking information.
+> إزالة معلومات تتبع المنبع.
 
 **-v**, **--verbose**
 > Show SHA1 and commit subject for each branch.

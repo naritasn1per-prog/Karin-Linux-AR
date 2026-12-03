@@ -12,7 +12,7 @@ Collection of classic logic games
 
 ```puzzles-[fifteen]```
 
-**Start with specific game parameters**
+**ابدأ بمعلمات لعبة محددة**
 
 ```sgt-[net] [7x7w]```
 

@@ -82,13 +82,13 @@ Import VMs from OVF/OVA files or the cloud
 > SCSI controller type of the selected unit.
 
 **--disk**=_path_
-> Target path of the selected disk.
+> المسار المستهدف للقرص المحدد.
 
 **--controller**=_index_
 > Storage controller for the selected disk.
 
 **--port**=_n_
-> Controller port for the selected disk.
+> منفذ وحدة التحكم للقرص المحدد.
 
 **--cloud**
 > استيراد من خدمة سحابة.

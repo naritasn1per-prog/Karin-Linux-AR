@@ -28,7 +28,7 @@ drug trading strategy game set in New York City
 > Run as server for multiplayer.
 
 **-c**
-> Connect to a multiplayer server.
+> الاتصال بخادم متعدد اللاعبين.
 
 **-h**
 > يعرض المساعدة.

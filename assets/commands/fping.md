@@ -73,7 +73,7 @@ parallel ping utility for multiple hosts
 > Number of retries for unreachable hosts.
 
 **-s**
-> Print cumulative statistics at end.
+> اطبع الإحصاءات التراكمية في النهاية.
 
 **-q**
 > Quiet: only show summary.

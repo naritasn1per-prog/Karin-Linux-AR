@@ -46,7 +46,7 @@ manage Docker Swarm cluster nodes
 > List nodes in the swarm.
 
 **inspect**
-> Display detailed node information.
+> عرض معلومات العقدة التفصيلية.
 
 **update**
 > تحديث عقدة.

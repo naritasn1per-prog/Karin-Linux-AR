@@ -79,7 +79,7 @@ Terminal file explorer for fast directory navigation
 > Path to JSON history file.
 
 **--map** _KEY:ACTION_
-> Custom keyboard shortcut mapping.
+> رسم خرائط اختصار لوحة المفاتيح المخصصة.
 
 # DESCRIPTION
 

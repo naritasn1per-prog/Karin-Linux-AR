@@ -37,13 +37,13 @@ _COMMAND_
 > Install dependencies from pubspec.yaml.
 
 **upgrade**
-> Update to latest compatible versions.
+> التحديث إلى أحدث الإصدارات المتوافقة.
 
 **add** _PACKAGE_
 > إضافة حزمة إلى التبعيات.
 
 **remove** _PACKAGE_
-> Remove package from dependencies.
+> إزالة الحزمة من التبعيات.
 
 **run** _SCRIPT_
 > Run package script.

@@ -97,7 +97,7 @@ Log in with a **service account** client secret
 > Read the JSON body from a file, or stdin with **-**.
 
 **-q**, **--query** _NAME=VALUE_
-> Add a query parameter to the request.
+> أضف معلمة استعلام إلى الطلب.
 
 **-F**, **--fields** _FILTER_
 > Output only the given JSON fields.

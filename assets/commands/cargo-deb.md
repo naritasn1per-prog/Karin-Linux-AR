@@ -45,7 +45,7 @@ Output placed in target/debian/<name>_<version>-<revision>_<arch>.deb
 # PARAMETERS
 
 **--install**
-> Build and install package immediately
+> بناء وتثبيت حزمة فورا
 
 **-o**, **--output** _path_
 > مسار ملف الإخراج المخصص

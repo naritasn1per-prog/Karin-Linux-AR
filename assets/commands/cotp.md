@@ -39,7 +39,7 @@ Encrypted command-line TOTP/HOTP authenticator
 # PARAMETERS
 
 **--database-path** _PATH_
-> Use a custom database file path.
+> استخدم مسار ملف قاعدة بيانات مخصص.
 
 **--password-stdin**
 > Read the database password from stdin.

@@ -8,7 +8,7 @@ discovers URL parameters by mining web archives
 
 ```paramspider -d [example.com]```
 
-**Exclude specific file extensions**
+**استبعاد ملحقات ملفات محددة**
 
 ```paramspider -d [example.com] --exclude [woff,css,js,png,jpg]```
 
@@ -20,7 +20,7 @@ discovers URL parameters by mining web archives
 
 ```paramspider -d [example.com] -o [results/]```
 
-**Spider a list of domains from a file**
+**العنكبوت قائمة من المجالات من ملف**
 
 ```paramspider -l [domains.txt]```
 

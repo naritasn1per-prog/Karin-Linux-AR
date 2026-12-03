@@ -16,7 +16,7 @@ GNU implementation of AWK text processor
 
 ```gawk '{sum += $1} END {print sum}' [file]```
 
-**Filter lines matching a pattern**
+**خطوط تصفية مطابقة نمط**
 
 ```gawk '/pattern/ {print}' [file]```
 
@@ -28,7 +28,7 @@ GNU implementation of AWK text processor
 
 ```gawk -f [program.awk] [file]```
 
-**Use variables from command line**
+**استخدم المتغيرات من سطر الأوامر**
 
 ```gawk -v name="[value]" '{print name, $0}' [file]```
 

@@ -16,7 +16,7 @@ disk usage analyzer
 
 ```du -h --max-depth=1 [directory]```
 
-**Show largest subdirectories first**
+**اعرض أكبر الدلائل الفرعية أولاً**
 
 ```du -h --max-depth=1 [directory] | sort -hr```
 

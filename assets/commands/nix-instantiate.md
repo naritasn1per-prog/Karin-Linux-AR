@@ -20,7 +20,7 @@ instantiates Nix expressions, producing store derivations
 
 ```nix-instantiate --parse [expression.nix]```
 
-**Use expression from command line**
+**استخدم التعبير من سطر الأوامر**
 
 ```nix-instantiate --eval -E '1 + 2'```
 

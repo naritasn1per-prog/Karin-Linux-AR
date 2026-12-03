@@ -45,7 +45,7 @@ Terminal user interface (TUI) for Kubernetes API inspired by k9s
 > Kubernetes context to use from the kubeconfig file.
 
 **-n**, **--namespace** _name_
-> Namespace to focus on at startup.
+> مساحة اسم للتركيز عليها عند بدء التشغيل.
 
 **-A**, **--all-namespaces**
 > Start with a cluster-wide view showing resources across all namespaces.

@@ -73,7 +73,7 @@ Reconstruct the **installed package list** from the log
 > اعرض الإدخالات بعد التاريخ المحدد
 
 **--before _date_**
-> Show entries before specified date
+> اعرض الإدخالات قبل التاريخ المحدد
 
 **--logfile _file_**
 > استخدم ملف سجل بديل

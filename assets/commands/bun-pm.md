@@ -20,7 +20,7 @@ Bun package manager utilities
 
 ```bun pm ls --all```
 
-**Print the package manager version**
+**طباعة إصدار مدير الحزم**
 
 ```bun pm version```
 
@@ -45,7 +45,7 @@ Bun package manager utilities
 > List installed packages. Use **--all** to include transitive dependencies.
 
 **version**
-> Print the package manager version.
+> طباعة إصدار مدير الحزمة.
 
 **migrate**
 > Migrate from npm or yarn to Bun by converting lockfiles.

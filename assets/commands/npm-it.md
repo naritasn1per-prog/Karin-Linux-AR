@@ -4,7 +4,7 @@ runs npm install followed by npm test
 
 # TLDR
 
-**Install dependencies and run tests**
+**تثبيت التبعيات وتشغيل الاختبارات**
 
 ```npm it```
 

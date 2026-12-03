@@ -4,7 +4,7 @@ Create BitTorrent torrent files
 
 # TLDR
 
-**Create a torrent with a tracker**
+**إنشاء تورنت مع تعقب**
 
 ```transmission-create -o [output.torrent] -t [http://tracker.example.com/announce] [file_or_directory]```
 

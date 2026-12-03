@@ -42,7 +42,7 @@ official command-line interface for Hugging Face Hub
 > Log in to Hugging Face Hub with access token.
 
 **auth logout**
-> Log out and remove stored tokens.
+> تسجيل الخروج وإزالة الرموز المخزنة.
 
 **auth whoami**
 > Display current user and organizations.

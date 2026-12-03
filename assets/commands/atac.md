@@ -20,7 +20,7 @@ Postman-like API client for the terminal
 
 ```atac request [collection/request_name] send```
 
-**Send a request using an environment**
+**إرسال طلب باستخدام بيئة**
 
 ```atac request [collection/request_name] send --env [my_env]```
 

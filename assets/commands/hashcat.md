@@ -51,7 +51,7 @@ high-performance password recovery tool that uses CPU, GPU, and other hardware
 > Attack mode (0=dictionary, 1=combinator, 3=brute-force, 6=hybrid, 7=hybrid)
 
 **-o**, **--outfile** _FILE_
-> Output file for recovered passwords
+> ملف الإخراج لكلمات المرور المستردة
 
 **-r**, **--rules-file** _FILE_
 > Rule file for word mangling
@@ -78,7 +78,7 @@ high-performance password recovery tool that uses CPU, GPU, and other hardware
 > Name session for restore capability
 
 **--status**
-> Enable automatic status updates
+> تمكين تحديثات الحالة التلقائية
 
 **--runtime** _SECS_
 > Abort after specified seconds

@@ -66,10 +66,10 @@ realpath is part of GNU coreutils and provides similar functionality to the read
 > Don't resolve symlinks.
 
 **--relative-to=** _dir_
-> Print path relative to directory.
+> اطبع المسار نسبة إلى دليل.
 
 **--relative-base=** _dir_
-> Print relative path if below base.
+> طباعة مسار نسبي إذا كان أسفل القاعدة.
 
 **-q**, **--quiet**
 > قمع رسائل الخطأ.

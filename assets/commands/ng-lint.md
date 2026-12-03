@@ -60,7 +60,7 @@ runs linting on Angular project source code
 > Only check files changed since the last run.
 
 **--cache-location** _path_
-> Path to the cache file or directory.
+> المسار إلى ملف ذاكرة التخزين المؤقت أو الدليل.
 
 **--max-warnings** _N_
 > Fail (exit code 1) if more than _N_ warnings are reported.

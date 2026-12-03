@@ -47,7 +47,7 @@ Manage Azure Queue Storage and messages
 > Delete a queue and any messages it contains.
 
 **list**
-> List queues in a storage account.
+> قائمة قوائم الانتظار في حساب تخزين.
 
 **exists**
 > Return a boolean indicating whether the queue exists.

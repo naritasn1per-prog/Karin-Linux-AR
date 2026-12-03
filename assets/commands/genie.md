@@ -26,7 +26,7 @@ Run a **specified command** inside the bottle
 > Initialize the bottle namespace for systemd
 
 **-s**, **--shell**
-> Start a login shell inside the bottle
+> ابدأ صدفة تسجيل الدخول داخل الزجاجة
 
 **-c**, **--command** _COMMAND_
 > Run a command inside the bottle and exit

@@ -32,7 +32,7 @@ Display **help**
 > Set architecture
 
 **-s, --namespaces PID|MNT|...**
-> Attach to specific namespaces only
+> إرفاق إلى مساحات أسماء محددة فقط
 
 **-- COMMAND**
 > Command to run inside container

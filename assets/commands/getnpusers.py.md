@@ -48,7 +48,7 @@ AS-REP roasting tool for domain user enumeration
 > IP address of the domain controller.
 
 **-no-pass**
-> Use empty password or no password.
+> استخدم كلمة مرور فارغة أو لا كلمة مرور.
 
 **-hashes** _LMHASH_:_NTHASH_
 > Use NTLM hash for pass-the-hash authentication.

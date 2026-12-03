@@ -78,7 +78,7 @@ multimedia conversion and processing tool
 > Stop writing at the given absolute time.
 
 **-t** _DURATION_
-> Limit output to the given duration.
+> حدّد الناتج إلى المدة المعطاة.
 
 **-vn**
 > عطّل مخرجات الفيديو.

@@ -76,7 +76,7 @@ Manage SQLAlchemy database migrations
 > Check whether autogenerate would produce new migration operations (non-zero exit if the schema is out of date).
 
 **merge** _revisions_ [_-m message_]
-> Merge multiple branch heads into one.
+> دمج رؤوس فروع متعددة في واحد.
 
 **-c**, **--config** _file_
 > Path to alembic.ini configuration file.

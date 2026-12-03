@@ -63,7 +63,7 @@ When called without arguments, setopt lists all options that are currently set. 
 > Share command history between all running zsh sessions.
 
 **correct**
-> Try to correct spelling of commands.
+> حاول تصحيح تهجئة الأوامر.
 
 **autopushd**
 > Make cd push the old directory onto the directory stack.

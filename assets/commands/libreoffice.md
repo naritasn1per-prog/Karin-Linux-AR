@@ -46,10 +46,10 @@ free, open-source office productivity suite including word processor
 > Run without GUI (for conversion/scripting).
 
 **--convert-to** _format[:filter]_
-> Convert to specified format and exit.
+> تحويل إلى تنسيق وخروج محدد.
 
 **--outdir** _path_
-> Output directory for converted files.
+> دليل الإخراج للملفات المحولة.
 
 **--writer**
 > Open LibreOffice Writer.
@@ -70,7 +70,7 @@ free, open-source office productivity suite including word processor
 > Open LibreOffice Base.
 
 **--print-to-file** _file_
-> Print to file instead of printer.
+> الطباعة إلى ملف بدلا من الطابعة.
 
 **--infilter** _filter_
 > Force input filter.
@@ -112,7 +112,7 @@ free, open-source office productivity suite including word processor
 > Print the given files to the default printer and exit.
 
 **--pt** _printer_ _file..._
-> Print to the named printer and exit.
+> اطبع إلى الطابعة المسماة واخرج.
 
 **--version**
 > يطبع معلومات الإصدار ثم ينهي التنفيذ.

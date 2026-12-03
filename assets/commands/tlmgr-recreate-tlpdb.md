@@ -4,7 +4,7 @@ Reconstruct TeX Live package database
 
 # TLDR
 
-**Print a recreated package database**
+**اطبع قاعدة بيانات حزمة معاد إنشاؤها**
 
 ```tlmgr recreate-tlpdb```
 

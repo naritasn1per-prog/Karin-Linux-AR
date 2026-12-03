@@ -16,7 +16,7 @@ Generate fake X11 input events
 
 ```xte 'mouseclick 1'```
 
-**Move mouse to absolute position**
+**انقل الماوس إلى الموضع المطلق**
 
 ```xte 'mousemove [100] [200]'```
 

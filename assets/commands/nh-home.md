@@ -23,7 +23,7 @@ manages home-manager configurations
 # PARAMETERS
 
 **switch**
-> Build and activate home configuration.
+> بناء وتفعيل تكوين المنزل.
 
 **build**
 > Build configuration only.

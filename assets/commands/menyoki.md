@@ -53,7 +53,7 @@ Screenshot, screencast, and image operations on the command line
 > Record an animation. Accepts format subcommand (gif, apng).
 
 **split**
-> Split an animation into frames.
+> تقسيم الرسوم المتحركة إلى إطارات.
 
 **make**
 > Make an animation from frames.

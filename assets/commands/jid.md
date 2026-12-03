@@ -31,7 +31,7 @@ interactive JSON query tool
 # PARAMETERS
 
 **-q** _query_
-> Initial query string to start with.
+> سلسلة الاستعلام المبدئية للبدء بها.
 
 **-M**
 > Monochrome output (no colors).

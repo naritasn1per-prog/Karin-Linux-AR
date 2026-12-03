@@ -108,7 +108,7 @@ The project is experimental. The license is Apache 2.0.
 > **minimal**, **low**, **medium**, **high**, or **max**.
 
 **--print**, **-P**
-> Print one final response and exit.
+> طباعة استجابة واحدة النهائية والخروج.
 
 **--stream**
 > Stream that print-mode response.

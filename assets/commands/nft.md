@@ -16,7 +16,7 @@ command-line interface for nftables packet filtering
 
 ```sudo nft add chain inet [filter] [input] \{ type filter hook input priority 0 \; policy accept \; \}```
 
-**Add a rule to accept specific ports**
+**إضافة قاعدة لقبول منافذ محددة**
 
 ```sudo nft add rule inet [filter] [input] tcp dport \{ ssh, http, https \} accept```
 

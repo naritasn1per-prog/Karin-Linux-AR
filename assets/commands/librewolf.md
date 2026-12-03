@@ -64,7 +64,7 @@ privacy-focused Firefox fork with enhanced security defaults
 > Run without GUI.
 
 **--search** _term_
-> Search using default search engine.
+> البحث باستخدام محرك البحث الافتراضي.
 
 **--screenshot** _file_
 > Take screenshot of a URL (use with --headless).

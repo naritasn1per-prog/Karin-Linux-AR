@@ -4,7 +4,7 @@ TUI workspace for AI coding agents
 
 # TLDR
 
-**Launch from any project directory**
+**إطلاق من أي دليل مشروع**
 
 ```sidecar```
 

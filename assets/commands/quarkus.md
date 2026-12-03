@@ -49,7 +49,7 @@ CLI for Kubernetes-native Java framework
 > Create CLI application.
 
 **dev**
-> Development mode with live reload.
+> وضع التنمية مع إعادة تحميل الحية.
 
 **build**
 > Build application.

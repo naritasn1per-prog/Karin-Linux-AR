@@ -70,7 +70,7 @@ Generate documentation for a Rust package
 > Document all binaries
 
 **--target** _triple_
-> Document for target architecture
+> وثيقة لعمارة الهدف
 
 **-j**, **--jobs** _n_
 > Parallel jobs (default: CPU count)

@@ -65,7 +65,7 @@ Managed providers include Codex and Claude. Requires **Python 3.12+**; Linux and
 > Manage the conversational Operator agent.
 
 **config** **show**|**path** …
-> Show configuration or its path.
+> اعرض التهيئة أو مسارها.
 
 **workflow** **import**|**export** …
 > Import or export Workflow definitions.

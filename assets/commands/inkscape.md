@@ -36,7 +36,7 @@ professional vector graphics editor
 
 ```inkscape --export-type=[png] [input.svg]```
 
-**Run batch actions from command line**
+**تشغيل إجراءات دفعة من سطر الأوامر**
 
 ```inkscape --actions="open:[input.svg];export-filename:[output.png];export-do" --batch-process```
 

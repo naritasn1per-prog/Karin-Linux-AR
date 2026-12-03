@@ -79,7 +79,7 @@ The alignment output is SAM format, which can be processed by samtools and other
 > Preset for sensitive alignment (default).
 
 **--very-sensitive**
-> Preset for very sensitive alignment.
+> مسبقا لمحاذاة حساسة جدا.
 
 **--un** _file_
 > Write unaligned reads to file.

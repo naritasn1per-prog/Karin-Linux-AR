@@ -64,10 +64,10 @@ command-line interface for LastPass password manager
 > Delete entry.
 
 **generate** _NAME_ _LENGTH_
-> Generate and store random password.
+> توليد وتخزين كلمة مرور عشوائية.
 
 **sync**
-> Synchronize local cache with server.
+> مزامنة ذاكرة التخزين المؤقت المحلية مع الخادم.
 
 **export**
 > Export vault as CSV.

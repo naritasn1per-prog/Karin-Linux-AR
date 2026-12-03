@@ -12,7 +12,7 @@ manages connected development boards
 
 ```pio device monitor```
 
-**Monitor with specific baud rate**
+**مراقب مع معدل الباود محددة**
 
 ```pio device monitor -b [115200]```
 

@@ -65,7 +65,7 @@ _TARGET_
 > عدد العمال المتزامنين.
 
 **--silence**
-> Suppress all output except results.
+> قمع جميع الإخراج باستثناء النتائج.
 
 **--mining-dict**
 > Enable dictionary-based parameter mining.

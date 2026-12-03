@@ -53,7 +53,7 @@ Display **version** information
 > Generate ed25519 master identity key for relays
 
 **--list-fingerprint**
-> Generate keys and output fingerprint
+> توليد مفاتيح وإخراج بصمة
 
 **--quiet**
 > Only log errors during startup

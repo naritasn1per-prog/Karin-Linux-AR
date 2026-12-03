@@ -59,7 +59,7 @@ Generate and validate Apple App Clip Codes
 > Foreground color as a hex value
 
 **--background** _RRGGBB_
-> Background color as a hex value
+> لون الخلفية كقيمة عرافة
 
 **--output** _path_
 > Output path for the generated SVG file

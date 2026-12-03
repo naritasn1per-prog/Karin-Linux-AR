@@ -51,7 +51,7 @@ Convert AsciiDoc markup to HTML and DocBook
 > Set a document attribute
 
 **-f** _file_, **--conf-file=**_file_
-> Use additional configuration file
+> استخدم ملف تكوين إضافي
 
 **-e**, **--no-conf**
 > Exclude implicitly loaded configuration files

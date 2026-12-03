@@ -8,7 +8,7 @@ Compute Express Link device management utility
 
 ```cxl list```
 
-**Show detailed device information**
+**اعرض معلومات الجهاز التفصيلية**
 
 ```cxl list -vvv```
 

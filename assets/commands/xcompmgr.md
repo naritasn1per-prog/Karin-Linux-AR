@@ -68,7 +68,7 @@ X11 compositing window manager
 > Enable synchronous X operation for debugging.
 
 **-S**
-> Enable shadows on windows with shapes.
+> تمكين الظلال على النوافذ مع الأشكال.
 
 **-D** _time_
 > Fade time step in milliseconds (default: 10).

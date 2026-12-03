@@ -8,7 +8,7 @@ Display information about PHP's compile-time configuration
 
 ```php-config --prefix```
 
-**Show the extension directory path**
+**اعرض مسار دليل الامتداد**
 
 ```php-config --extension-dir```
 

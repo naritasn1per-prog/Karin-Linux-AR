@@ -89,7 +89,7 @@ Fast cross-platform conda package manager
 > Search for packages in configured channels.
 
 **clean**
-> Remove the environment and cache.
+> إزالة البيئة وذاكرة التخزين المؤقت.
 
 **--dev**, **-d**
 > Operate on dev dependencies.

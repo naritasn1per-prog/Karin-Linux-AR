@@ -8,7 +8,7 @@ Braille display daemon for console access
 
 ```brltty```
 
-**Start with specific braille driver**
+**ابدأ مع سائق برايل محدد**
 
 ```brltty -b [driver]```
 

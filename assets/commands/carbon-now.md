@@ -54,7 +54,7 @@ The tool uses a headless browser (Playwright) to render images through the Carbo
 # PARAMETERS
 
 **-i**, **--interactive**
-> Customize settings before generating
+> تخصيص الإعدادات قبل توليد
 
 **-s**, **--start** _line_
 > Starting line of input

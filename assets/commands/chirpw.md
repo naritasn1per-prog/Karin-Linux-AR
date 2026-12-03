@@ -12,7 +12,7 @@ amateur radio programming tool
 
 ```chirpw [file.img]```
 
-**Launch with a specific radio driver**
+**إطلاق مع سائق راديو معين**
 
 ```chirpw --onlydriver [driver_name]```
 

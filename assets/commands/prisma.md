@@ -49,7 +49,7 @@ Node.js ORM with type-safe database access
 > Introspect database.
 
 **db seed**
-> Run the configured seed script.
+> تشغيل نصي البذور المُهيّأ.
 
 **db execute**
 > Run a SQL script against the database.
@@ -61,7 +61,7 @@ Node.js ORM with type-safe database access
 > Resolve migration history issues.
 
 **migrate diff**
-> Compare database schema sources.
+> قارن مصادر مخطط قاعدة البيانات.
 
 **validate**
 > Validate the schema file.

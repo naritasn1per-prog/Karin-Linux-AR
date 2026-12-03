@@ -8,7 +8,7 @@ Stand-alone X11 system tray
 
 ```stalonetray```
 
-**Start with custom background color**
+**ابدأ بلون الخلفية المخصص**
 
 ```stalonetray --background "[#2e3440]"```
 
@@ -72,7 +72,7 @@ Stand-alone X11 system tray
 > Make tray window appear on all desktops.
 
 **--skip-taskbar**
-> Remove tray window from taskbar.
+> أزل نافذة الدرج من شريط المهام.
 
 **--kludges** _list_
 > Enable workarounds: fix_window_pos, force_icons_size, use_icons_hints.

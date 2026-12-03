@@ -16,7 +16,7 @@ Send files over Bluetooth via a graphical dialog
 
 ```bluetooth-sendto --device=[XX:XX:XX:XX:XX:XX] --name="[Device Name]" [path/to/file]```
 
-**Send multiple files to a device**
+**إرسال ملفات متعددة إلى جهاز**
 
 ```bluetooth-sendto --device=[XX:XX:XX:XX:XX:XX] [file1] [file2] [file3]```
 

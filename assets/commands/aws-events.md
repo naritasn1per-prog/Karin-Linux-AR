@@ -54,7 +54,7 @@ Event buses act as routers: the default bus receives AWS service events, while c
 > List rules on an event bus.
 
 **describe-rule**
-> Get details about a specific rule.
+> الحصول على تفاصيل حول قاعدة محددة.
 
 **put-rule**
 > إنشاء أو تحديث قاعدة.
@@ -66,7 +66,7 @@ Event buses act as routers: the default bus receives AWS service events, while c
 > تفعيل قاعدة معطّلة.
 
 **disable-rule**
-> Deactivate a rule without deleting it.
+> إلغاء تنشيط قاعدة دون حذفها.
 
 **list-targets-by-rule**
 > List targets attached to a rule.
@@ -81,7 +81,7 @@ Event buses act as routers: the default bus receives AWS service events, while c
 > List event buses in the account.
 
 **put-events**
-> Send custom events to an event bus.
+> إرسال أحداث مخصصة إلى حافلة الحدث.
 
 **--name** _rule-name_
 > Name of the rule.

@@ -97,7 +97,7 @@ Start the **graphical installer**
 > Print the detected platform identifier and exit.
 
 **-logfile** _FILE_
-> Write all messages to a log file.
+> اكتب كل الرسائل إلى ملف سجل.
 
 **-q**
 > Omit informational messages.

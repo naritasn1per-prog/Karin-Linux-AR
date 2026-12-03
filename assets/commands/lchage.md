@@ -47,7 +47,7 @@ Set **warning days** before expiry
 > Maximum days before password change required
 
 **-W, --warndays DAYS**
-> Days to warn before password expires
+> أيام للتحذير قبل انتهاء صلاحية كلمة المرور
 
 **-I, --inactive DAYS**
 > Days after expiry before account is disabled

@@ -61,7 +61,7 @@ command-line interface for Mullvad VPN, a privacy-focused VPN service
 > Configure relay/server selection.
 
 **tunnel** _subcommand_
-> Configure tunnel protocol options.
+> اضبط خيارات بروتوكول النفق.
 
 **dns** _subcommand_
 > Configure DNS settings.

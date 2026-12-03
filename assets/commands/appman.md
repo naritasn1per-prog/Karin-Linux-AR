@@ -71,7 +71,7 @@ AppImage and portable application manager for local installations
 > Install applications from external GitHub repositories
 
 **-c**, **clean**
-> Remove temporary and cached files
+> إزالة الملفات المؤقتة والمخزنة مؤقتا
 
 **-s**, **sync**
 > Update AppMan modules and core script

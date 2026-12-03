@@ -54,7 +54,7 @@ Set **deployment environment**
 > Set deployment environment (development, production, etc.)
 
 **set-location LOC**
-> Set physical location of the machine
+> تعيين الموقع المادي للآلة
 
 **set-icon-name NAME**
 > Set icon name for graphical UIs

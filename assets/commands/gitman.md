@@ -68,7 +68,7 @@ Delete **all** installed dependencies
 > Display the path to the dependency storage location, or to a specific dependency.
 
 **edit**
-> Open the existing configuration file.
+> افتح ملف التكوين الموجود.
 
 # PARAMETERS
 

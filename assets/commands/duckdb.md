@@ -110,7 +110,7 @@ embedded analytical database engine
 > Include column headers in output.
 
 **-noheader**
-> Exclude column headers from output.
+> استبعاد ترويسات الأعمدة من الإخراج.
 
 **-echo**
 > Print commands before execution.

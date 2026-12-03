@@ -67,7 +67,7 @@ lock-free cloud backup with deduplication
 > Print contents of a file from a snapshot.
 
 **-encrypt**
-> Enable encryption for the repository.
+> تمكين التشفير للمستودع.
 
 **-threads** _n_
 > Number of concurrent threads.

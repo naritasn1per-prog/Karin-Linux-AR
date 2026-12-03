@@ -20,7 +20,7 @@ Cross-platform tabular data pretty-printer
 
 ```tidy-viewer -s $'\t' [path/to/file.tsv]```
 
-**Display with a specific color palette**
+**عرض مع لوحة ألوان محددة**
 
 ```tidy-viewer -c [3] [path/to/file.csv]```
 
@@ -62,7 +62,7 @@ Cross-platform tabular data pretty-printer
 > أظهر التهيئة النشطة.
 
 **-h**, **--help**
-> Show help and example configuration.
+> اعرض المساعدة و مثال التكوين.
 
 # DESCRIPTION
 

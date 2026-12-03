@@ -86,7 +86,7 @@ VNC-accessible virtual X server
 > Run from inetd.
 
 **-help**
-> List all options and parameters.
+> قائمة بجميع الخيارات والمعلمات.
 
 # DESCRIPTION
 

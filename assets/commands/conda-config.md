@@ -41,13 +41,13 @@ manage conda configuration settings
 > Add a value to a list setting.
 
 **--remove** _key_ _value_
-> Remove a value from a list setting.
+> إزالة قيمة من إعداد قائمة.
 
 **--set** _key_ _value_
 > Set a boolean or string setting.
 
 **--show-sources**
-> Show all configuration file sources.
+> اعرض كل مصادر ملف التكوين.
 
 **--env**
 > Apply to environment-specific config.

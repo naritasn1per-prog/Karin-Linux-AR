@@ -52,7 +52,7 @@ Manage multi-language git hook scripts
 > Run hooks manually.
 
 **autoupdate**
-> Update hooks to latest versions.
+> تحديث الخطافات إلى أحدث الإصدارات.
 
 **sample-config**
 > Generate sample configuration.

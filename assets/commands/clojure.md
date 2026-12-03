@@ -16,7 +16,7 @@ official Clojure language launcher
 
 ```clojure -X [namespace/function]```
 
-**Run with additional dependencies**
+**تشغيل مع تبعيات إضافية**
 
 ```clojure -Sdeps '{:deps {org.clojure/data.json {:mvn/version "2.4.0"}}}'```
 

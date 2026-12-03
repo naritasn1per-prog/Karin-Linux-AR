@@ -60,7 +60,7 @@ _target_
 > List all files, including hidden ones, in a directory (default **.**).
 
 **--cat** _file_
-> Display the contents of a remote file.
+> عرض محتويات ملف بعيد.
 
 **--get** _file_
 > تنزيل ملف.

@@ -62,7 +62,7 @@ Run a command for one protocol when **both** are installed
 > Show a client's QR code for use with the mobile app.
 
 **off, -off** (WireGuard)
-> Disable a client without removing it.
+> تعطيل العميل دون إزالته.
 
 **on, -on** (WireGuard)
 > Re-enable a disabled client.

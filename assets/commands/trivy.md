@@ -88,7 +88,7 @@ Comprehensive security vulnerability scanner
 > Comma-separated list of scanners: **vuln**, **misconfig**, **secret**, **license**.
 
 **--cache-dir** _dir_
-> Specify cache directory for database.
+> حدّد مخبأ دليل لـ قاعدة بيانات.
 
 **-q**, **--quiet**
 > Suppress progress bar and log output.

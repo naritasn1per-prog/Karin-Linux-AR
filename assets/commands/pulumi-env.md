@@ -8,7 +8,7 @@ Manage Pulumi ESC environments and secrets
 
 ```pulumi env ls```
 
-**Open and evaluate an environment**
+**فتح وتقييم بيئة**
 
 ```pulumi env open [org/env]```
 

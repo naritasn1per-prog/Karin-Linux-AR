@@ -104,7 +104,7 @@ AI-powered shell assistant using large language models
 > Add the Ctrl+L shell integration to **.bashrc** or **.zshrc**.
 
 **--install-functions**
-> Install the default function calls.
+> تثبيت المكالمات الدالة الافتراضية.
 
 # DESCRIPTION
 

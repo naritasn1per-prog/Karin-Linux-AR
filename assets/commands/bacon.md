@@ -20,7 +20,7 @@ Background Rust code checker
 
 ```bacon --list-jobs```
 
-**Run in a specific project directory**
+**تشغيل في دليل مشروع محدد**
 
 ```bacon --path [path/to/project]```
 

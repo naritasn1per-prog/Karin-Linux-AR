@@ -65,7 +65,7 @@ _INTERFACE_
 > Enable or disable ARP protocol on the interface.
 
 **multicast** / **-multicast**
-> Enable or disable multicast flag.
+> تمكين أو تعطيل علم الإرسال المتعدد.
 
 **add** _ADDR_/_PREFIX_
 > Add an IPv6 address to the interface.

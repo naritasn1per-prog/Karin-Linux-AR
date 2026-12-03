@@ -8,7 +8,7 @@ Install Pulumi project dependencies and plugins
 
 ```pulumi install```
 
-**Install without language dependencies**
+**تثبيت بدون تبعيات اللغة**
 
 ```pulumi install --no-dependencies```
 

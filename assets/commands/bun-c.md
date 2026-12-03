@@ -4,7 +4,7 @@ Scaffold new projects from templates (alias of bun create)
 
 # TLDR
 
-**Create a project from a template**
+**إنشاء مشروع من قالب**
 
 ```bun c [template] [destination]```
 

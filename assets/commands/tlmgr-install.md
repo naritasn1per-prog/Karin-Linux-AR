@@ -20,7 +20,7 @@ Install TeX Live packages
 
 ```tlmgr install --dry-run [package]```
 
-**Install from a local package file**
+**تثبيت من ملف حزمة محلية**
 
 ```tlmgr install --file [package.tar.xz]```
 

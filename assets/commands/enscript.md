@@ -39,7 +39,7 @@ convert text files to PostScript for printing
 # PARAMETERS
 
 **-o** _file_
-> Output to file instead of printer.
+> إخراج إلى ملف بدلا من الطابعة.
 
 **-E** [_lang_]
 > Syntax highlighting.

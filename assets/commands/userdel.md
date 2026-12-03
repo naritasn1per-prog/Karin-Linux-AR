@@ -40,7 +40,7 @@ Remove user from **chroot** environment
 > Apply changes in a chroot environment
 
 **-P, --prefix PREFIX_DIR**
-> Apply changes in a prefix directory
+> تطبيق التغييرات في دليل البادئة
 
 **-Z, --selinux-user**
 > Remove any SELinux user mapping for the user

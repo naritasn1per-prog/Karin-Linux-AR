@@ -33,7 +33,7 @@ _OUTFILE_
 > Where to write the result (default stdout).
 
 **--sort-keys**
-> Sort object keys alphabetically.
+> فرز مفاتيح الكائن أبجديا.
 
 **--json-lines**
 > Parse every input line as a separate JSON object.

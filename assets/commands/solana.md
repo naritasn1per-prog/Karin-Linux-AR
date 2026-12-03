@@ -52,13 +52,13 @@ Solana blockchain command-line interface
 > Configuration file to use.
 
 **--no-address-labels**
-> Do not use address labels in output.
+> لا تستخدم ملصقات العناوين في الإخراج.
 
 **--skip-preflight**
 > Skip the preflight transaction simulation.
 
 **--skip-seed-phrase-validation**
-> Skip validation of seed phrases.
+> تخطي التحقق من صحة العبارات البذور.
 
 **--commitment** _LEVEL_
 > Return information at the selected commitment level (processed, confirmed, finalized).

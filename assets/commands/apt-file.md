@@ -40,7 +40,7 @@ Search for packages that match a **regex**
 > Update the package contents cache (usually via apt update)
 
 **-x, --regexp**
-> Treat pattern as a regular expression
+> تعامل مع النمط كتعبير عادي
 
 **-l, --package-only**
 > Only show package names, not file paths

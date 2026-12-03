@@ -26,7 +26,7 @@ Display **help**
 > Output format: plain, xml, json, keyvalue
 
 **-a**
-> Show all interfaces including hidden
+> اعرض جميع الواجهات بما في ذلك المخفية
 
 **-C PATTERN**
 > Configure specific settings

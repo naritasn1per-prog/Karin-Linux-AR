@@ -62,7 +62,7 @@ _DATABASE_
 > Open an interactive SQL prompt supporting a subset of SQL92.
 
 **mdb-count**
-> Print the number of rows in a table.
+> طباعة عدد الصفوف في جدول.
 
 # DESCRIPTION
 

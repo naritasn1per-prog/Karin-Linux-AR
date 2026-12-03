@@ -79,7 +79,7 @@ This centralized approach to core dump management makes it much easier to track 
 > Print all values of specified field
 
 **-D, --directory DIR**
-> Use journal files from directory
+> استخدم ملفات المجلات من الدليل
 
 **--debugger DEBUGGER**
 > Use specific debugger (default: gdb)

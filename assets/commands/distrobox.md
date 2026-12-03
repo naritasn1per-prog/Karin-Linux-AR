@@ -16,7 +16,7 @@ Run Linux distributions in containers with host integration
 
 ```distrobox enter [mycontainer]```
 
-**Run a command inside a container**
+**تشغيل أمر داخل حاوية**
 
 ```distrobox enter [mycontainer] -- [command]```
 
@@ -58,7 +58,7 @@ Run Linux distributions in containers with host integration
 > Stop a running container.
 
 **upgrade**
-> Upgrade one or more containers.
+> ترقية حاوية واحدة أو أكثر.
 
 **--help**, **-h**
 > يعرض معلومات المساعدة.

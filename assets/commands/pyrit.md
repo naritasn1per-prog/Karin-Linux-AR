@@ -46,7 +46,7 @@ Generate **PMKs** for passwords
 > Test cracking speed
 
 **list_cores**
-> Show available processing units
+> اعرض وحدات المعالجة المتاحة
 
 **create_essid**
 > Create ESSID in database

@@ -16,7 +16,7 @@ Extract main text content from web pages
 
 ```trafilatura -u [https://example.com] --json --with-metadata```
 
-**Extract without comments or tables**
+**استخراج دون تعليقات أو الجداول**
 
 ```trafilatura -u [https://example.com] --no-comments --no-tables```
 
@@ -56,7 +56,7 @@ Extract main text content from web pages
 > CSV output shorthand.
 
 **--no-comments**
-> Exclude comments from extraction.
+> استبعاد التعليقات من الاستخراج.
 
 **--no-tables**
 > Exclude table elements from extraction.

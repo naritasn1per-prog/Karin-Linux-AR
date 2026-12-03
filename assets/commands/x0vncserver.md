@@ -22,7 +22,7 @@ Start on specific **port**
 > X display to share
 
 **-passwordfile** _FILE_
-> Password file for authentication
+> ملف كلمة المرور للمصادقة
 
 **-rfbport** _PORT_
 > VNC port to listen on

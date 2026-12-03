@@ -39,7 +39,7 @@ interactive toplevel for OCaml, a statically-typed functional programming
 # PARAMETERS
 
 **-I** _DIR_
-> Add directory to library search path.
+> إضافة دليل إلى مسار البحث في المكتبة.
 
 **-init** _FILE_
 > Load initialization file.

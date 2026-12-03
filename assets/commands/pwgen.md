@@ -24,7 +24,7 @@ Generate memorable or random passwords
 
 ```pwgen -y [16]```
 
-**Generate without ambiguous characters**
+**توليد دون أحرف غامضة**
 
 ```pwgen -B [16]```
 
@@ -51,7 +51,7 @@ pwgen is commonly used for creating initial passwords, generating secrets for sc
 # PARAMETERS
 
 **-s**, **--secure**
-> Generate completely random passwords.
+> توليد كلمات مرور عشوائية تماما.
 
 **-y**, **--symbols**
 > Include at least one special character.

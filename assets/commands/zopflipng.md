@@ -28,7 +28,7 @@ Optimize PNG files with Zopfli compression
 
 ```zopflipng -q [input.png] [output.png]```
 
-**Set specific number of iterations**
+**تعيين عدد محدد من التكرارات**
 
 ```zopflipng --iterations=[50] [input.png] [output.png]```
 

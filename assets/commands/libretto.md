@@ -62,7 +62,7 @@ AI toolkit for building and maintaining browser automations
 > Attach to an existing browser through its Chrome DevTools Protocol endpoint.
 
 **pages**
-> List the open pages in the session.
+> قم بسرد الصفحات المفتوحة في الجلسة.
 
 **snapshot** [_ref_]
 > Capture a screenshot and a compact accessibility snapshot; pass an element ref to show only that subtree.

@@ -108,7 +108,7 @@ A first argument that is an existing path is treated as `extract`. Piped stdin w
 > Native JSON Lines API (also the default when stdin is piped).
 
 **--version**
-> Program name and package version.
+> اسم البرنامج ونسخة الحزمة.
 
 # CONFIGURATION
 

@@ -32,7 +32,7 @@ AI-powered agentic coding assistant from Google
 
 ```gemini --sandbox```
 
-**Include a file in the conversation**
+**تضمين ملف في المحادثة**
 
 ```gemini -i "@[path/to/file.py] [explain this code]"```
 
@@ -74,7 +74,7 @@ _PROMPT_
 > List available sessions for the current project and exit.
 
 **--delete-session** _INDEX_
-> Delete a session by index number.
+> حذف جلسة حسب رقم الفهرس.
 
 **-s**, **--sandbox**
 > Run in a sandboxed environment for safer execution.

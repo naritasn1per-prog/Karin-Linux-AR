@@ -8,7 +8,7 @@ Check a Samba smb.conf configuration file for correctness
 
 ```testparm```
 
-**Check a specific configuration file**
+**تحقق من ملف تكوين معين**
 
 ```testparm [path/to/smb.conf]```
 

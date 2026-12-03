@@ -56,7 +56,7 @@ Search xz compressed files with grep
 > Use fixed strings instead of regular expressions (like fgrep).
 
 **-h**
-> Suppress filename prefix on output.
+> قمع اسم الملف البادئة على الإخراج.
 
 **-H**
 > دائما طباعة اسم الملف البادئة.

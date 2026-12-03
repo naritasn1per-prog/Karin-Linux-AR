@@ -50,7 +50,7 @@ _file_
 > Write a log file to FreeCAD_Std.log in the user home directory.
 
 **-M** _path_
-> Add an additional module search path.
+> إضافة مسار بحث وحدة إضافية.
 
 **-u** _file_
 > Use the specified user configuration file.

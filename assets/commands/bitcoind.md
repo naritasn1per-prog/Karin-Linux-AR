@@ -57,7 +57,7 @@ Running a full node contributes to Bitcoin network decentralization and allows t
 > Enable pruning (keep only N MB)
 
 **-txindex**
-> Maintain full transaction index
+> الحفاظ على مؤشر المعاملات الكامل
 
 **-rpcuser=**_user_
 > RPC username

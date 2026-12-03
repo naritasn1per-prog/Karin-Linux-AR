@@ -8,7 +8,7 @@ collection of programs automating Debian package building
 
 ```dh_clean```
 
-**Install files to package directory**
+**تثبيت الملفات إلى دليل الحزمة**
 
 ```dh_install```
 

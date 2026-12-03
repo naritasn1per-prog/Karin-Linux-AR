@@ -57,10 +57,10 @@ Aliases: **brew remove**, **brew rm**
 > Remove unused dependencies after uninstall
 
 **brew deps** _formula_
-> Check dependencies before uninstalling
+> تحقق من التبعيات قبل إلغاء التثبيت
 
 **brew uses** _formula_
-> Check what depends on a formula
+> تحقق ما يعتمد على صيغة
 
 # CLEANUP
 

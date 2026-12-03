@@ -16,7 +16,7 @@ Terminal file manager with vim keybindings
 
 ```ranger --show-hidden```
 
-**Generate default configuration files**
+**توليد ملفات التكوين الافتراضية**
 
 ```ranger --copy-config=all```
 

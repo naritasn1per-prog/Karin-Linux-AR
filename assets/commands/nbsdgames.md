@@ -8,7 +8,7 @@ Interactive menu for the New BSD Games collection
 
 ```nbsdgames```
 
-**Launch a specific game directly**
+**إطلاق لعبة معينة مباشرة**
 
 ```nbmines```
 

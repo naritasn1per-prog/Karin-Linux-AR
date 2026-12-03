@@ -56,7 +56,7 @@ The tool is optimized for speed, using multiple threads and memory-mapped I/O. I
 > Print only file names with matches
 
 **-L**, **--files-without-matches**
-> Print file names without matches
+> طباعة أسماء الملفات دون مباريات
 
 **-c**, **--count**
 > Print count of matches per file

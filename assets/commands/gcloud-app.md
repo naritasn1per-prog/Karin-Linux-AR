@@ -78,7 +78,7 @@ Google App Engine management commands
 > Update application settings such as **--split-health-checks** or **--service-account**.
 
 **logs tail** | **logs read**
-> Stream or read application logs.
+> دفق أو قراءة سجلات التطبيق.
 
 **services** list | describe | browse | set-traffic | delete
 > Manage services and traffic splitting.

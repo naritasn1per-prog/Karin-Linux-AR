@@ -52,7 +52,7 @@ The tool handles all kernel-related components including the kernel image, Syste
 > Kernel sort order: version (default) or mtime
 
 **-A, --ask**
-> Ask before removing each kernel
+> اسأل قبل إزالة كل نواة
 
 **-a, --all**
 > Remove all kernels unless referenced by bootloader

@@ -81,7 +81,7 @@ CLI for NATS messaging system
 > NATS server URL. Default: nats://localhost:4222.
 
 **--creds** _file_
-> Credentials file for authentication.
+> ملف أوراق الاعتماد للمصادقة.
 
 **--user** _user_
 > اسم المستخدم للمصادقة.

@@ -63,7 +63,7 @@ scans PDF files for keywords that indicate potentially malicious content
 > Load one or more plugin modules (comma-separated) for extended analysis.
 
 **--pluginoptions** _OPTIONS_
-> Pass options to the loaded plugins.
+> تمرير خيارات إلى الإضافات المحملة.
 
 **--select** _EXPR_
 > Filter results using a Python expression.

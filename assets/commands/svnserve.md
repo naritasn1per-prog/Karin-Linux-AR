@@ -78,10 +78,10 @@ Lightweight Subversion repository server
 > Use threads instead of forking.
 
 **--min-threads** _n_
-> Minimum number of threads in pool.
+> الحد الأدنى لعدد الخيوط في بركة.
 
 **--max-threads** _n_
-> Maximum number of threads in pool.
+> الحد الأقصى لعدد الخيوط في بركة.
 
 **-h**, **--help**
 > يعرض معلومات الاستخدام.

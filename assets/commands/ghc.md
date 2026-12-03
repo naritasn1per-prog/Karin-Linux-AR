@@ -66,7 +66,7 @@ _FILES_
 > يعامل التحذيرات كأخطاء.
 
 **-i**_DIR_
-> Add directory to import search path.
+> إضافة دليل لاستيراد مسار البحث.
 
 **-package** _PKG_
 > Expose the specified package.
@@ -81,7 +81,7 @@ _FILES_
 > Compile N modules in parallel.
 
 **-threaded**
-> Use the threaded runtime system.
+> استخدم نظام وقت التشغيل الخيوط.
 
 **-prof**
 > Enable profiling.

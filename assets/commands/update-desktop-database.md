@@ -8,7 +8,7 @@ Build MIME type cache for desktop applications
 
 ```sudo update-desktop-database```
 
-**Update cache for a specific directory**
+**تحديث ذاكرة التخزين المؤقت لدليل معين**
 
 ```update-desktop-database [path/to/applications]```
 

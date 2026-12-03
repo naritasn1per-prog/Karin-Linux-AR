@@ -4,7 +4,7 @@ lightweight system monitor
 
 # TLDR
 
-**Start with default configuration**
+**ابدأ مع التكوين الافتراضي**
 
 ```conky```
 

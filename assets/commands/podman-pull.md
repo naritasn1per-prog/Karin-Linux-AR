@@ -61,7 +61,7 @@ Pull container images from registries
 > Key for decryption of encrypted images.
 
 **--authfile** _path_
-> Path to the authentication file.
+> المسار إلى ملف المصادقة.
 
 # DESCRIPTION
 

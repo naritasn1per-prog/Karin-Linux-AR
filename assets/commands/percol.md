@@ -54,7 +54,7 @@ adds interactive filtering to any text stream
 > Show all candidates immediately (no incremental search).
 
 **--reverse**
-> Reverse the order of input lines.
+> عكس ترتيب خطوط الإدخال.
 
 **--auto-match**
 > Automatically select when there is a single match.

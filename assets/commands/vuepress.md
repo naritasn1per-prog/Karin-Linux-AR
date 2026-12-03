@@ -20,7 +20,7 @@ Vue-powered static documentation generator
 
 ```vuepress build [docs] --debug```
 
-**Build to a custom output directory**
+**بناء إلى دليل إخراج مخصص**
 
 ```vuepress build [docs] --dest [dist]```
 

@@ -62,7 +62,7 @@ The workflow typically involves initializing a project with `cdk init`, writing 
 > Delete stacks from AWS
 
 **diff**
-> Show differences between stacks
+> أظهر الاختلافات بين المكدسات
 
 **bootstrap**
 > Deploy CDK bootstrap stack

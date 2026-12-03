@@ -82,7 +82,7 @@ Attach a **device** to a profile
 > Add a profile to an instance's existing profiles
 
 **remove _instance_ _profile_**
-> Remove a profile from an instance
+> إزالة ملف تعريف من مثيل
 
 **set _profile_ _key_ _value_**
 > Set a profile configuration key

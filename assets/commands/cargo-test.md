@@ -99,7 +99,7 @@ Arguments after `--` are passed directly to the test harness rather than to Carg
 > Show stdout from passing tests
 
 **-- --test-threads** _n_
-> Number of parallel test threads
+> عدد خيوط الاختبار المتوازية
 
 **-- --nocapture**
 > Don't capture test output

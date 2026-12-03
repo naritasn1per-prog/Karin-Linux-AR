@@ -103,7 +103,7 @@ List **devices**
 > احجب جهازاً من الاتصال
 
 **unblock** _address_
-> Unblock a previously blocked device
+> إلغاء حظر جهاز سبق حظره
 
 **discoverable** _on|off_
 > Set controller discoverability

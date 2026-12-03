@@ -64,7 +64,7 @@ Bubblewrap is used as the foundation for Flatpak's sandboxing and can be used di
 > إنشاء رابط رمزي.
 
 **--unshare-all**
-> Unshare all possible namespaces.
+> إلغاء مشاركة جميع مساحات الأسماء الممكنة.
 
 **--unshare-user**
 > Create new user namespace.

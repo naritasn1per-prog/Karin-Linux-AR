@@ -53,7 +53,7 @@ It is part of the legacy **bridge-utils** package. No new features are added to 
 > إضافة واجهة إلى جسر
 
 **delif** _bridge_ _interface_
-> Remove an interface from a bridge
+> إزالة واجهة من جسر
 
 **stp** _bridge_ _on|off_
 > Enable/disable Spanning Tree Protocol

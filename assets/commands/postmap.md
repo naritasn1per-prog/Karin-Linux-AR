@@ -4,11 +4,11 @@ Create and query Postfix lookup tables
 
 # TLDR
 
-**Create hash database from text file**
+**إنشاء قاعدة بيانات التجزئة من ملف نصي**
 
 ```postmap [/etc/postfix/virtual]```
 
-**Create database with specific type**
+**إنشاء قاعدة بيانات بنوع محدد**
 
 ```postmap hash:[/etc/postfix/transport]```
 

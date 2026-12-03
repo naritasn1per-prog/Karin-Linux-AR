@@ -41,7 +41,7 @@ _COMMAND_
 > Dump a database to a single-file archive for offline backup.
 
 **database load**
-> Load a database from a dump file.
+> تحميل قاعدة بيانات من ملف تفريغ.
 
 **database import full**
 > Bulk import data from CSV files into a new database.

@@ -69,7 +69,7 @@ Show the **active toolchain** versions
 > إضافة حزم إلى التبعيات.
 
 **remove**, **rm**, **un**, **uninstall**
-> Remove packages from dependencies.
+> إزالة الحزم من التبعيات.
 
 **update**, **up**
 > Update packages to their latest versions.
@@ -90,7 +90,7 @@ Show the **active toolchain** versions
 > Run tests with Vitest.
 
 **build**
-> Build the application for production.
+> بناء التطبيق للإنتاج.
 
 **preview**
 > Serve the production build locally.

@@ -16,7 +16,7 @@ Add vendor prefixes to CSS automatically
 
 ```autoprefixer [input.css] -o [output.css] --browsers "last 2 versions, > 1%"```
 
-**Process multiple files in place**
+**معالجة ملفات متعددة في مكانها**
 
 ```autoprefixer [file1.css] [file2.css]```
 

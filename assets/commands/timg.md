@@ -57,7 +57,7 @@ Display images and videos in terminal
 > Use 8-bit color mode (216 colors) for older terminals.
 
 **--center**
-> Center image in available space.
+> صورة المركز في المساحة المتاحة.
 
 **--clear**
 > Clear screen before displaying.

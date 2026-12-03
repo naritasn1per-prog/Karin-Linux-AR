@@ -27,7 +27,7 @@ Publish packages to PyPI or repositories
 # PARAMETERS
 
 **--build**
-> Build the package before publishing.
+> قم ببناء الحزمة قبل النشر.
 
 **-r**, **--repository** _NAME_
 > Target repository (default: pypi). Must match a name configured via **poetry config**.

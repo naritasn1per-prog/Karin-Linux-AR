@@ -69,7 +69,7 @@ Start a **language server** on stdin/stdout
 > Read commands from standard input. Takes precedence over **-c** and a script operand.
 
 **-i**, **--interactive**
-> Request an interactive session.
+> طلب جلسة تفاعلية.
 
 **-l**, **--login**
 > Request a login shell (also implied when argv0 starts with a dash).
@@ -165,7 +165,7 @@ Start a **language server** on stdin/stdout
 > Print version and notices and exit.
 
 **-V**, **--short-version**
-> Print the short version and exit.
+> طباعة النسخة القصيرة والخروج.
 
 # DESCRIPTION
 

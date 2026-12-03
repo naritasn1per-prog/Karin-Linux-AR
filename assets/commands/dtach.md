@@ -44,7 +44,7 @@ The minimalist approach makes dtach lighter than alternatives when only session 
 > Create new session and attach.
 
 **-n** _socket_
-> Create new session without attaching.
+> أنشئ جلسة جديدة بدون إرفاق.
 
 **-a** _socket_
 > Attach to existing session.

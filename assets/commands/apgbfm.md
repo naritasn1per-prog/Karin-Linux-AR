@@ -54,7 +54,7 @@ This tool can be used standalone or with apg/apgd to avoid generating passwords 
 > Create new empty filter for the specified number of words
 
 **-d** _dictfile_
-> Create new filter from dictionary file
+> إنشاء جديد تصفية من قاموس ملفّ
 
 **-a** _word_
 > Add a single word to the filter

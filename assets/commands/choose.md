@@ -58,7 +58,7 @@ Unlike **cut**, which requires exact delimiter specification and uses 1-based in
 > Exclude end index from range
 
 **-c**, **--character-wise**
-> Select characters instead of fields
+> اختر الأحرف بدلاً من الحقول
 
 **-n**, **--non-greedy**
 > Use non-greedy field splitting

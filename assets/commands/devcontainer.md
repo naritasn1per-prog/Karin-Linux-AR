@@ -52,7 +52,7 @@ _COMMAND_
 > Build the dev container image.
 
 **up**
-> Create and start the container.
+> إنشاء وبدء الحاوية.
 
 **exec** _COMMAND_
 > تشغيل الأمر في الحاوية.

@@ -4,7 +4,7 @@ GNU Chess engine
 
 # TLDR
 
-**Start an interactive chess game**
+**ابدأ لعبة شطرنج تفاعلية**
 
 ```gnuchess```
 

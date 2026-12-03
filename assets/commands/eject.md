@@ -80,7 +80,7 @@ The default order for device types is cd-rom, scsi, floppy, then tape.
 > Eject using tape method
 
 **-i, --manualeject** _on|off_
-> Control whether physical button works
+> التحكم في ما إذا كان يعمل زر المادية
 
 **-t, --trayclose**
 > Close the tray

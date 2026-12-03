@@ -43,7 +43,7 @@ Manage default command symlinks for alternatives
 > Display information about alternatives for name
 
 **--get-selections**
-> List all configured alternatives
+> قائمة كل البدائل التي تم تكوينها
 
 **--set _name_ _path_**
 > Set the alternative non-interactively

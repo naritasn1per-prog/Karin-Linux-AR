@@ -28,7 +28,7 @@ Control Transmission daemon remotely
 
 ```transmission-remote -t [id] -r```
 
-**Remove a torrent and delete files**
+**إزالة سيل وحذف الملفات**
 
 ```transmission-remote -t [id] -rad```
 
@@ -82,7 +82,7 @@ Control Transmission daemon remotely
 > Show detailed information about the selected torrent.
 
 **-if**, **--info-files**
-> List files in the selected torrent.
+> قائمة الملفات في سيل المحدد.
 
 **-ip**, **--info-peers**
 > List connected peers for the selected torrent.

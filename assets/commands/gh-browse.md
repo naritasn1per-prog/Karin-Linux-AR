@@ -70,7 +70,7 @@ open repository pages in web browser
 > Open repository wiki.
 
 **--blame**
-> Open the blame view for a file.
+> افتح طريقة عرض اللوم لملف.
 
 # DESCRIPTION
 

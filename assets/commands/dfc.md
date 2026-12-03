@@ -16,7 +16,7 @@ disk usage display with color-coded graphs
 
 ```dfc -u [G]```
 
-**Show only specific filesystem types**
+**اعرض أنواع نظام ملفات محددة فقط**
 
 ```dfc -t [ext4,btrfs]```
 

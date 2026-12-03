@@ -55,7 +55,7 @@ Reference Wayland compositor
 > Path to configuration file. Default is $XDG_CONFIG_HOME/weston.ini or ~/.config/weston/weston.ini.
 
 **--no-config**
-> Do not read configuration file.
+> لا تقرأ ملف التكوين.
 
 **--modules**=_module_
 > Load additional modules (comma-separated).

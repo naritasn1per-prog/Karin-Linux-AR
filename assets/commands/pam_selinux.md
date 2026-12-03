@@ -76,7 +76,7 @@ In a typical PAM configuration, this module is called twice -- once with **close
 > Unable to get or set a valid context.
 
 **PAM_USER_UNKNOWN**
-> The user is not known to the system.
+> المستخدم غير معروف للنظام.
 
 **PAM_BUF_ERR**
 > Memory allocation failure.

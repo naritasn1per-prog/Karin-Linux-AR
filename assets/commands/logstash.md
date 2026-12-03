@@ -20,7 +20,7 @@ Server-side data processing pipeline for ingesting, transforming, and shipping d
 
 ```logstash -f [/etc/logstash/conf.d/]```
 
-**Start with specific pipeline settings**
+**ابدأ بإعدادات خطوط أنابيب محددة**
 
 ```logstash -f [config.conf] --pipeline.workers [4]```
 

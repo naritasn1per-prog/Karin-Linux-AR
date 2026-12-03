@@ -8,7 +8,7 @@ Execute Git commands across multiple repositories
 
 ```git bulk -a [git-command]```
 
-**Add a workspace from a directory**
+**إضافة مساحة عمل من دليل**
 
 ```git bulk --addworkspace [name] [path]```
 
@@ -20,7 +20,7 @@ Execute Git commands across multiple repositories
 
 ```git bulk --listall```
 
-**Run command on a specific workspace**
+**تشغيل الأمر على مساحة عمل محددة**
 
 ```git bulk -w [name] [git-command]```
 

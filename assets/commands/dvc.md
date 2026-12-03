@@ -32,7 +32,7 @@ version control system for machine learning projects
 
 ```dvc remote add -d [myremote] [s3://bucket/path]```
 
-**Show differences in tracked data**
+**إظهار الاختلافات في البيانات المتعقبة**
 
 ```dvc diff```
 

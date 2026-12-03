@@ -4,7 +4,7 @@ Lightweight real-time terminal chat with E2E encryption
 
 # TLDR
 
-**Start the chat server interactively**
+**ابدأ خادم الدردشة بشكل تفاعلي**
 
 ```marchat-server --interactive```
 
@@ -24,7 +24,7 @@ Lightweight real-time terminal chat with E2E encryption
 
 ```marchat-client --server [ws://host:8080/ws] --username [name] --e2e --keystore-passphrase [passphrase]```
 
-**Reconnect using a saved profile**
+**أعد الاتصال باستخدام ملف تعريف محفوظ**
 
 ```marchat-client --quick-start```
 

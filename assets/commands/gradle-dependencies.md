@@ -27,7 +27,7 @@ Gradle dependency tree viewer
 # PARAMETERS
 
 **--configuration** _NAME_
-> Specific configuration to show.
+> التكوين المحدد لإظهار.
 
 **--help**
 > يعرض معلومات المساعدة.

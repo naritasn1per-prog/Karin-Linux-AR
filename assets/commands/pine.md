@@ -75,7 +75,7 @@ character-based email and news client
 > Use file as the system-wide configuration file.
 
 **-attach** _file_
-> Send mail with file as an attachment.
+> إرسال البريد مع ملف كمرفق.
 
 **-attachlist** _files_
 > Send mail with a list of files as attachments.
@@ -84,7 +84,7 @@ character-based email and news client
 > Open the given URL.
 
 **-k**
-> Use function keys for commands.
+> استخدم مفاتيح الدالة للأوامر.
 
 **-z**
 > Allow suspending Pine with Ctrl-Z.

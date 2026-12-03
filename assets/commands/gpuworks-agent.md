@@ -80,7 +80,7 @@ List runveil containers on this node
 
 **uninstall**
 
-> Stop and remove the agent service
+> إيقاف وإزالة خدمة الوكيل
 
 **version**
 

@@ -58,7 +58,7 @@ The sync command provides one-way synchronization, copying only new or modified 
 > Copy files or blobs between locations.
 
 **sync**
-> Synchronize source to destination.
+> مزامنة المصدر إلى الوجهة.
 
 **list**
 > List blobs or files.

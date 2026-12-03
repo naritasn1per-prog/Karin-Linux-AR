@@ -60,7 +60,7 @@ The package can be installed via pip, OS package managers, or standalone install
 > Name or ID of the subscription to target for this command.
 
 **-h**, **--help**
-> Show help for the command or group.
+> اعرض مساعدة لـ أمر أو مجموعة.
 
 **--verbose**
 > يزيد مستوى تفصيل السجل.

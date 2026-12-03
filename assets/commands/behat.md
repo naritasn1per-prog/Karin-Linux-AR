@@ -12,7 +12,7 @@ BDD testing framework for PHP
 
 ```behat```
 
-**Run tests for a specific feature file**
+**تشغيل اختبارات لملف ميزة محددة**
 
 ```behat [features/login.feature]```
 

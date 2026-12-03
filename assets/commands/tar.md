@@ -28,7 +28,7 @@ Archive and compress files
 
 ```tar -xzvf [archive.tar.gz]```
 
-**Extract to a specific directory**
+**مقتطف إلى دليل معين**
 
 ```tar -xvf [archive.tar] -C [directory/]```
 
@@ -86,7 +86,7 @@ Archive and compress files
 > Append files to archive
 
 **-u**, **--update**
-> Update archive with newer files
+> تحديث الأرشيف مع ملفات أحدث
 
 **-k**, **--keep-old-files**
 > Don't replace existing files when extracting
@@ -107,7 +107,7 @@ Archive and compress files
 > Follow symbolic links; archive the files they point to
 
 **-O**, **--to-stdout**
-> Extract files to standard output
+> استخراج الملفات إلى الإخراج القياسي
 
 # DESCRIPTION
 

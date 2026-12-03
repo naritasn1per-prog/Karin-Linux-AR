@@ -32,7 +32,7 @@ Display audio file format information
 
 ```soxi -t [audio.wav]```
 
-**Show total duration of multiple files**
+**اعرض إجمالي مدة ملفات متعددة**
 
 ```soxi -T [file1.wav] [file2.wav]```
 

@@ -12,7 +12,7 @@ Fish shell function that opens files with the default application
 
 ```open [https://example.com]```
 
-**Open a directory in the file manager**
+**افتح دليل في مدير الملفات**
 
 ```open [directory]```
 

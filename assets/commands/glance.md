@@ -12,7 +12,7 @@ legacy command-line client for the OpenStack Image service (Glance)
 
 ```glance image-show [image-id]```
 
-**Create an image from a local file**
+**إنشاء صورة من ملف محلي**
 
 ```glance image-create --name [image-name] --disk-format [qcow2] --container-format [bare] --file [image.qcow2]```
 

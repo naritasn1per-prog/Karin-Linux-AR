@@ -55,7 +55,7 @@ Identity and Access Management for Google Cloud
 > Manage workload identity pools for external identity federation.
 
 **workforce-pools** _CMD_
-> Create and manage workforce pools.
+> إنشاء وإدارة تجمعات القوى العاملة.
 
 **access-policies**, **policy-bindings**, **principal-access-boundary-policies** _CMD_
 > Manage access policies, policy bindings and principal access boundary policies.

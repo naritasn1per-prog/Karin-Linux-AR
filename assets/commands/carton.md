@@ -12,7 +12,7 @@ Perl module dependency manager
 
 ```carton update```
 
-**Run a command with local dependencies**
+**تشغيل أمر مع التبعيات المحلية**
 
 ```carton exec [perl script.pl]```
 

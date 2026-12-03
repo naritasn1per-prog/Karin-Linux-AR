@@ -4,7 +4,7 @@ provides a unified interface to various spell checkers
 
 # TLDR
 
-**Check file with default checker**
+**تحقق من الملف مع المدقق الافتراضي**
 
 ```ispell-wrapper [file.txt]```
 

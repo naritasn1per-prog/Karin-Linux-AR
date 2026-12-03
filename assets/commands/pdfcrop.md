@@ -59,7 +59,7 @@ Use **lower resolution** for faster margin detection
 > طباعة معلومات معالجة إضافية
 
 **--debug**
-> Enable debug mode with more output
+> تمكين وضع التصحيح مع المزيد من الإخراج
 
 **--gscmd** _command_
 > Specify Ghostscript command to use

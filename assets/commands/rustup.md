@@ -74,7 +74,7 @@ rustup also handles updating Rust, ensuring all installed toolchains stay curren
 > Show installed toolchains.
 
 **run** _toolchain_ _command_
-> Run command with specific toolchain.
+> تشغيل الأمر مع سلسلة أدوات محددة.
 
 **override set** _toolchain_
 > Set directory-specific override.

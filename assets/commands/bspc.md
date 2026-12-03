@@ -50,7 +50,7 @@ The tool uses a domain-command structure where domains include node (windows), d
 > Configure monitors and their desktops
 
 **config**
-> Get or set configuration options
+> الحصول على أو تعيين خيارات التكوين
 
 **rule**
 > إدارة قواعد النافذة

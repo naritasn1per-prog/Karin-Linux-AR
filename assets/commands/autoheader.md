@@ -44,7 +44,7 @@ This is part of the autotools workflow, typically run before autoconf.
 > Report processing steps.
 
 **-d**, **--debug**
-> Do not remove the temporary files.
+> لا تقم بإزالة الملفات المؤقتة.
 
 # WORKFLOW
 

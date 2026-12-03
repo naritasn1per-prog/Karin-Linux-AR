@@ -31,7 +31,7 @@ Enable **verbose** mode
 # PARAMETERS
 
 **y**
-> Allow messages from other users
+> السماح بالرسائل من المستخدمين الآخرين
 
 **n**
 > Disallow messages from other users

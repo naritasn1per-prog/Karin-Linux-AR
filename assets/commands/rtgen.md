@@ -39,7 +39,7 @@ Generate rainbow tables for password cracking
 > الحد الأقصى لطول كلمة المرور.
 
 **table_index**
-> Table index for multiple tables.
+> فهرس الجدول لجداول متعددة.
 
 **chain_len**
 > Reduction chain length.

@@ -70,7 +70,7 @@ The tool is essential for modern PHP development and used by virtually all PHP f
 # CONFIGURATION
 
 **composer.json**
-> Project dependencies and metadata.
+> تبعيات المشروع والبيانات الوصفية.
 
 **composer.lock**
 > Locked dependency versions for reproducible installs.

@@ -47,7 +47,7 @@ Set **brightness**
 # PARAMETERS
 
 **-q, --query**
-> Display current screen configuration
+> عرض تكوين الشاشة الحالية
 
 **--output OUTPUT**
 > Select output to configure
@@ -68,7 +68,7 @@ Set **brightness**
 > Position right of specified output
 
 **--above OUTPUT**
-> Position above specified output
+> الموضع فوق الناتج المحدد
 
 **--below OUTPUT**
 > Position below specified output
@@ -92,7 +92,7 @@ Set **brightness**
 > Disable output
 
 **--auto**
-> Enable output with preferred mode
+> تمكين الإخراج مع الوضع المفضل
 
 **--primary**
 > Set as primary output

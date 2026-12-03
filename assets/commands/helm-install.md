@@ -12,7 +12,7 @@ deploys a Helm chart to a Kubernetes cluster, creating a new release
 
 ```helm install [my-nginx] bitnami/nginx```
 
-**Install with custom values file**
+**تثبيت مع ملف القيم المخصصة**
 
 ```helm install [release] [chart] -f [values.yaml]```
 

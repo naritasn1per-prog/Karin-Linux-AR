@@ -19,7 +19,7 @@ Terminal journaling tool with Markdown storage
 # PARAMETERS
 
 **--dir** _PATH_
-> Path to the journal data directory.
+> المسار إلى دليل بيانات دفتر اليومية.
 
 # DESCRIPTION
 

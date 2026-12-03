@@ -32,7 +32,7 @@ Generate beautiful images of source code
 
 ```carbon-now [file.js] --open-in-browser```
 
-**Create image and copy to clipboard**
+**إنشاء صورة ونسخ إلى الحافظة**
 
 ```carbon-now [file.js] --to-clipboard```
 

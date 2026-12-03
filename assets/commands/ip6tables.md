@@ -66,7 +66,7 @@ IPv6 packet filter administration tool
 > Set default policy for a chain (ACCEPT/DROP).
 
 **-Z, --zero**
-> Zero the packet and byte counters.
+> صفر حزمة وعدادات البايت.
 
 **-p, --protocol**
 > Protocol to match (tcp, udp, icmpv6).

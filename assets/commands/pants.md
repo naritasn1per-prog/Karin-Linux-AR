@@ -60,7 +60,7 @@ scalable build system for monorepos
 > Format source files in-place using configured formatters.
 
 **lint**
-> Run lint checks on matching targets.
+> تشغيل الوبر الشيكات على مطابقة الأهداف.
 
 **check**
 > Run type/compilation checks (e.g. mypy, javac).

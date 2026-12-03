@@ -24,7 +24,7 @@ Fast multi-language build system
 
 ```buck targets //[path/to/package]:```
 
-**Build with specific configuration**
+**بناء مع تكوين محدد**
 
 ```buck build //[target] --config [section.option=value]```
 

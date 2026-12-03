@@ -20,7 +20,7 @@ Run a command from a local or remote npm package
 
 ```npm exec -p [package]@[version] -- [command]```
 
-**Run with multiple packages available**
+**تشغيل مع حزم متعددة المتاحة**
 
 ```npm exec -p [pkg1] -p [pkg2] -- [command]```
 

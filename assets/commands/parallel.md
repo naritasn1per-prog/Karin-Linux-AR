@@ -76,7 +76,7 @@ runs jobs in parallel, utilizing multiple CPU cores
 > أظهر شريط التقدم.
 
 **--eta**
-> Show estimated time of arrival.
+> إظهار الوقت المقدر للوصول.
 
 **--dry-run**
 > Show commands without executing.
@@ -88,7 +88,7 @@ runs jobs in parallel, utilizing multiple CPU cores
 > When to halt: never, soon, now.
 
 **--results** _DIR_
-> Save output to files in directory.
+> احفظ الإخراج إلى الملفات في الدليل.
 
 **--delay** _TIME_
 > Delay between job starts.

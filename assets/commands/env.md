@@ -36,7 +36,7 @@ The command is useful for setting variables temporarily or debugging environment
 > ابدأ ببيئة فارغة
 
 **-u** _var_, **--unset=**_var_
-> Remove variable from environment
+> إزالة المتغير من البيئة
 
 **-0**, **--null**
 > End lines with NUL, not newline

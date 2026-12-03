@@ -32,7 +32,7 @@ Execute a command within an Apptainer container.
 
 ```apptainer exec --env [VAR=value] [container.sif] [command]```
 
-**Run in a writable sandbox directory**
+**تشغيل في دليل رمل قابل للكتابة**
 
 ```apptainer exec --writable [sandbox/] [command]```
 

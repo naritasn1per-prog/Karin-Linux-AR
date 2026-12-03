@@ -40,13 +40,13 @@ _SPECIFICATION_
 > لغة برمجة الهدف.
 
 **--template** _DIR_
-> Directory containing custom templates.
+> دليل يحتوي على قوالب مخصصة.
 
 **--validate**
 > Validate specification only.
 
 **--list-generators**
-> Show available code generators.
+> إظهار مولدات الكود المتاحة.
 
 **--help**
 > يعرض معلومات المساعدة.

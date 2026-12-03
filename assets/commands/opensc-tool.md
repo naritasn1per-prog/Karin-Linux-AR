@@ -59,10 +59,10 @@ diagnostic tool for smart cards
 > Print the name of the inserted card driver.
 
 **--serial**
-> Print the card serial number in hex.
+> طباعة الرقم التسلسلي للبطاقة في عرافة.
 
 **-D**, **--list-drivers**
-> List all installed card drivers.
+> قائمة جميع برامج تشغيل البطاقات المثبتة.
 
 **-c** _driver_, **--card-driver** _driver_
 > Use the specified card driver (use '?' to list).

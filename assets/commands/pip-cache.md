@@ -31,7 +31,7 @@ Inspect and manage pip's wheel cache
 # PARAMETERS
 
 **dir**
-> Print the cache directory path.
+> اطبع مسار دليل ذاكرة التخزين المؤقت.
 
 **info**
 > أظهر حجم ذاكرة التخزين المؤقت والموقع.

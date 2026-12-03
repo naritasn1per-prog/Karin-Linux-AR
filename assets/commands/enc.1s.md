@@ -100,7 +100,7 @@ symmetric encryption and decryption utility
 > List all supported ciphers.
 
 **-nopad**
-> Disable standard block padding.
+> تعطيل الحشو كتلة القياسية.
 
 **-z**
 > Compress with zlib, if OpenSSL was built with it.

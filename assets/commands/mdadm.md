@@ -61,7 +61,7 @@ Show **details**
 > علّم المكون على أنه فشل
 
 **--remove** _device_ _component_
-> Remove a component from an array
+> إزالة مكون من صفيف
 
 **--add** _device_ _component_
 > إضافة مكون إلى صفيف
@@ -70,7 +70,7 @@ Show **details**
 > RAID level (0, 1, 5, 6, 10, linear)
 
 **--raid-devices** _n_
-> Number of active devices in array
+> عدد الأجهزة النشطة في الصفيف
 
 **--zero-superblock** _device_
 > Erase RAID superblock from a device

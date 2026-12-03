@@ -39,7 +39,7 @@ Rust ORM command-line interface
 # PARAMETERS
 
 **setup**
-> Create database and run migrations.
+> إنشاء قاعدة بيانات وتشغيل عمليات الترحيل.
 
 **migration generate** _name_
 > إنشاء ملفات هجرة جديدة.

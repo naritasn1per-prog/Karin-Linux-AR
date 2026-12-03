@@ -65,7 +65,7 @@ website copier that downloads websites to a local directory for offline browsing
 > Set link depth limit (default: unlimited for mirror mode)
 
 **-m** _N_, **--max-files** _N_
-> Maximum number of files to download
+> الحد الأقصى لعدد الملفات المراد تنزيلها
 
 **-M** _N_, **--max-size** _N_
 > الحد الأقصى لإجمالي الحجم بالبايت
@@ -77,7 +77,7 @@ website copier that downloads websites to a local directory for offline browsing
 > Maximum transfer rate (bytes/second)
 
 **-c** _N_, **--sockets** _N_
-> Number of simultaneous connections
+> عدد الاتصالات المتزامنة
 
 **-T** _N_, **--timeout** _N_
 > Connection timeout in seconds

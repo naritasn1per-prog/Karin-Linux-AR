@@ -50,7 +50,7 @@ manages disk images for systemd containers and system extensions
 > Export container as tarball
 
 **export-raw** _NAME_ _FILE_
-> Export container as raw disk image
+> حاوية التصدير كصورة قرص خام
 
 **list-transfers**
 > Show currently running transfers

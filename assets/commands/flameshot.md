@@ -70,7 +70,7 @@ Open the **launcher dialog** for advanced options
 > Output PNG data to stdout
 
 **-u, --upload**
-> Upload screenshot to external service
+> تحميل لقطة شاشة إلى خدمة خارجية
 
 **--region** _WxH+X+Y_
 > Capture specific region dimensions

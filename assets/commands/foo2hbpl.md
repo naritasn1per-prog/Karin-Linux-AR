@@ -45,7 +45,7 @@ pbmraw to HBPL2 converter for Dell and Xerox printers
 > Number of copies to print (default: 1).
 
 **-d** _DUPLEX_
-> Duplex code to send to printer.
+> رمز دوبلكس لإرساله إلى الطابعة.
 
 **-u** _XOFFxYOFF_
 > Set offset of printable region from upper left corner in pixels.

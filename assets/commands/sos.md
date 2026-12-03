@@ -109,7 +109,7 @@ Keep **full** logs and journals
 > Use a named profile. **--list-profiles** prints them.
 
 **--label** _LABEL_
-> Store a short label in the archive.
+> تخزين تسمية قصيرة في الأرشيف.
 
 **--case-id** _NUMBER_
 > Attach a support case id.

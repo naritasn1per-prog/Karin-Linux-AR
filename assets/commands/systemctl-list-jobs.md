@@ -44,7 +44,7 @@ List jobs of the **user** service manager
 > Query the user service manager.
 
 **--no-legend**
-> Do not print the header and footer.
+> لا تطبع الترويسة والتذييل.
 
 **--no-pager**
 > Do not pipe output into a pager.

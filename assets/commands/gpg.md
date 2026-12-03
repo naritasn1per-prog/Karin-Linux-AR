@@ -43,7 +43,7 @@ GNU Privacy Guard encryption and signing tool
 # PARAMETERS
 
 **-e**, **--encrypt**
-> Encrypt data to one or more recipients
+> تشفير البيانات إلى واحد أو أكثر من المستلمين
 
 **-d**, **--decrypt**
 > Decrypt data (default if input looks encrypted)

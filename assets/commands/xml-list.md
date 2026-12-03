@@ -36,7 +36,7 @@ _FILE_
 > Show attributes and values.
 
 **-u**
-> Show only unique element paths.
+> اعرض فقط فريد عنصر مسارات.
 
 # DESCRIPTION
 

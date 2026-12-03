@@ -16,7 +16,7 @@ Automatically find the fastest Debian mirror and create sources.list
 
 ```sudo netselect-apt -n```
 
-**Limit mirrors to a specific country**
+**الحد من المرايا إلى بلد معين**
 
 ```sudo netselect-apt -c [India]```
 

@@ -82,7 +82,7 @@ DOS emulator for classic games and applications
 > يطبع معلومات الإصدار.
 
 **-lang** _file_
-> Use the specified language file.
+> استخدم ملف اللغة المحدد.
 
 **-printconf**
 > Print the location of the default configuration file.

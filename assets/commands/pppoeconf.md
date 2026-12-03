@@ -33,7 +33,7 @@ _INTERFACE_
 > Credentials added by pppoeconf.
 
 **/etc/network/interfaces**
-> Network interface configuration.
+> تكوين واجهة الشبكة.
 
 # DESCRIPTION
 

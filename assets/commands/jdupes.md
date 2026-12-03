@@ -32,7 +32,7 @@ fast duplicate file finder and remover
 
 ```jdupes -r -m [path/to/directory]```
 
-**Compare across multiple directories**
+**قارن عبر أدلة متعددة**
 
 ```jdupes -r [dir1] [dir2] [dir3]```
 
@@ -97,7 +97,7 @@ fast duplicate file finder and remover
 > Skip byte-by-byte verification (use hashes only).
 
 **-X**, **--xsize** _[+-=]SIZE_
-> Exclude files by size criteria.
+> استبعاد الملفات حسب معايير الحجم.
 
 **-o**, **--order** _by_
 > Order files by: name, time, none.

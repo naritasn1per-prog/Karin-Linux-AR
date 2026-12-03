@@ -40,7 +40,7 @@ Installing a group installs all its mandatory and default packages.
 > List available groups
 
 **info** _group_
-> Show group details including packages
+> اعرض تفاصيل المجموعة بما في ذلك الحزم
 
 **install** _group_
 > تثبيت حزم المجموعة

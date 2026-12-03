@@ -39,7 +39,7 @@ ImageMagick 6 version of mogrify
 # PARAMETERS
 
 _FILES_
-> Image files to modify in place.
+> ملفات الصور لتعديلها في مكانها.
 
 **-resize** _GEOMETRY_
 > Resize image to fit within the given dimensions (e.g., 800x600, 50%).

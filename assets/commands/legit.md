@@ -50,7 +50,7 @@ After installation, legit commands are available as Git subcommands (e.g., `git 
 > دفع فرع إلى خادم بعيد
 
 **unpublish BRANCH**
-> Remove branch from remote server
+> إزالة الفرع من الخادم البعيد
 
 **branches [PATTERN]**
 > List branches with publication status

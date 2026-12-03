@@ -8,7 +8,7 @@ Stable Diffusion image generation CLI
 
 ```sd-cli -m [model.safetensors] -p "[a photo of a cat]" -o [output.png]```
 
-**Generate with specific dimensions**
+**توليد مع أبعاد محددة**
 
 ```sd-cli -m [model.safetensors] -p "[prompt]" --width [512] --height [512] -o [output.png]```
 
@@ -16,7 +16,7 @@ Stable Diffusion image generation CLI
 
 ```sd-cli -m [model.safetensors] -p "[prompt]" --steps [20] --cfg-scale [7.0] --seed [42] -o [output.png]```
 
-**Use a specific sampling method**
+**استخدام طريقة أخذ العينات محددة**
 
 ```sd-cli -m [model.safetensors] -p "[prompt]" --sampling-method [euler_a] -o [output.png]```
 
@@ -38,7 +38,7 @@ Stable Diffusion image generation CLI
 > Path to model weights (.safetensors or .gguf).
 
 **-p**, **--prompt** _TEXT_
-> Text prompt for image generation.
+> نص موجه لتوليد الصور.
 
 **-n**, **--negative-prompt** _TEXT_
 > Negative prompt to guide away from.

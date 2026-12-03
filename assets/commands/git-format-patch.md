@@ -32,7 +32,7 @@ Prepare patches for email submission
 
 ```git format-patch --numbered --thread --base=auto [commit]```
 
-**Add email recipients to patches**
+**إضافة مستلمي البريد الإلكتروني إلى التصحيحات**
 
 ```git format-patch --to=[maintainer@example.com] --cc=[list@example.com] -[3]```
 

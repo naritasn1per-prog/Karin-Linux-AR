@@ -45,7 +45,7 @@ Start the React Native Metro bundler server
 > Server hostname (default localhost).
 
 **--reset-cache**, **--resetCache**
-> Remove cached files before starting.
+> إزالة الملفات المخزنة مؤقتا قبل البدء.
 
 **--projectRoot** _path_
 > Path to the project root.
@@ -81,7 +81,7 @@ Start the React Native Metro bundler server
 > Metro config file.
 
 **--no-interactive**
-> Disable interactive key commands.
+> عطّل الأوامر المفتاحية التفاعلية.
 
 **--client-logs**
 > Deprecated. Enable plain text JavaScript log streaming for all connected apps.

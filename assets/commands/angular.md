@@ -108,7 +108,7 @@ CLI for building Angular web applications
 > Display help for any command
 
 **--dry-run**
-> Preview changes without writing files
+> معاينة التغييرات دون كتابة الملفات
 
 **--verbose**
 > Enable verbose logging output

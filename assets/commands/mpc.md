@@ -116,7 +116,7 @@ command-line client for MPD
 > اطبع قائمة التشغيل الحالية.
 
 **search** _type_ _query_
-> Search for songs in the database.
+> البحث عن الأغاني في قاعدة البيانات.
 
 **update** [_path_]
 > Scan for updated files in the music directory.

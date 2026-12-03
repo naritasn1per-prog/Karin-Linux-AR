@@ -31,7 +31,7 @@ Adjust X11 display gamma correction
 # PARAMETERS
 
 **-gamma** _value_
-> Set gamma for all color channels.
+> تعيين غاما لجميع القنوات الملونة.
 
 **-rgamma** _value_
 > Set red channel gamma.

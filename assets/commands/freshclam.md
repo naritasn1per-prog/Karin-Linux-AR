@@ -40,7 +40,7 @@ ClamAV virus database updater
 > يعرض مخرجات مفصّلة.
 
 **--check**
-> Check for updates without downloading.
+> تحقق من وجود تحديثات دون تنزيل.
 
 **--config-file** _FILE_
 > مسار ملف الإعدادات.
@@ -61,7 +61,7 @@ ClamAV virus database updater
 > Write all log output to stdout.
 
 **--show-progress**
-> Show a progress bar during downloads.
+> أظهر شريط تقدم أثناء التنزيلات.
 
 **--quiet**
 > Only print error messages.

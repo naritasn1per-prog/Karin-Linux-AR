@@ -83,7 +83,7 @@ The CLI provides tools for device provisioning, OS image configuration and flash
 > Download and configure balenaOS images
 
 **local flash** _image_
-> Flash an image to a local drive
+> فلاش صورة إلى محرك الأقراص المحلي
 
 **env list** / **env set** / **env rm**
 > Manage environment and configuration variables

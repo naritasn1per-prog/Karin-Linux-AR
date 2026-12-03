@@ -83,7 +83,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **files upload** \<file\>
 
-> Upload a document to the service.
+> تحميل وثيقة إلى الخدمة.
 
 **files list**
 

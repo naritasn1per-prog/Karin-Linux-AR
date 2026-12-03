@@ -70,7 +70,7 @@ Zsh plugin manager with parallel loading
 # SUBCOMMANDS
 
 **install**
-> Install plugins not yet installed
+> تثبيت الإضافات لم يتم تثبيتها بعد
 
 **update**
 > Update all plugins

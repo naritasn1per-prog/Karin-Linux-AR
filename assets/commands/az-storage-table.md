@@ -41,7 +41,7 @@ Manage Azure Table Storage tables
 > احذف طاولة.
 
 **list**
-> List tables in a storage account.
+> قم بإدراج الجداول في حساب تخزين.
 
 **exists**
 > Check if a table exists.

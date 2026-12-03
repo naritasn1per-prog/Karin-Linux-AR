@@ -46,7 +46,7 @@ Python dependency management with virtual environments
 > Install packages and add to Pipfile.
 
 **uninstall** _packages_
-> Remove packages from environment.
+> إزالة الحزم من البيئة.
 
 **lock**
 > Generate Pipfile.lock.

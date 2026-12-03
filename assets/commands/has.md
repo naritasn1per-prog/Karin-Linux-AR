@@ -4,7 +4,7 @@ Check presence of command line tools and their versions
 
 # TLDR
 
-**Check if specific tools are available**
+**تحقق مما إذا كانت هناك أدوات محددة متوفرة**
 
 ```has [git] [node] [python3]```
 

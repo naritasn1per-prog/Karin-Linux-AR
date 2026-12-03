@@ -130,7 +130,7 @@ AI-powered agentic coding assistant CLI
 > Reset conversation context.
 
 **/model**
-> Switch between available models.
+> التبديل بين النماذج المتاحة.
 
 **/compact**
 > ضغط يدويا تاريخ المحادثة.

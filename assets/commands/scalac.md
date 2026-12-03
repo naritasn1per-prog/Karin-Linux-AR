@@ -20,7 +20,7 @@ Scala source code compiler
 
 ```scalac -verbose [Source.scala]```
 
-**Compile with additional warnings**
+**تجميع مع تحذيرات إضافية**
 
 ```scalac -Xlint [Source.scala]```
 

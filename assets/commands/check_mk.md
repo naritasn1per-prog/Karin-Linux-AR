@@ -20,7 +20,7 @@ IT infrastructure monitoring tool
 
 ```cmk -vII [hostname]```
 
-**Update configuration and reload**
+**تحديث التكوين وإعادة تحميل**
 
 ```cmk -O```
 
@@ -47,7 +47,7 @@ IT infrastructure monitoring tool
 # PARAMETERS
 
 **-I**, **--discover**
-> Discover new services on hosts.
+> اكتشاف خدمات جديدة على المضيفين.
 
 **-II**
 > Tabula rasa: remove all automatically discovered services and discover them again.

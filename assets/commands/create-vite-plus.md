@@ -78,7 +78,7 @@ _template_
 > Do not prompt. A template is required
 
 **--verbose**
-> Print detailed scaffolding output
+> طباعة إخراج السقالات مفصلة
 
 **--list**
 > Print the built-in templates and the popular shorthand templates, then exit

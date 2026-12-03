@@ -93,7 +93,7 @@ Protein query to nucleotide database search
 > Print abbreviated help.
 
 **-help**
-> Print detailed help with all options.
+> طباعة مساعدة مفصلة مع جميع الخيارات.
 
 **-version**
 > يطبع معلومات الإصدار.

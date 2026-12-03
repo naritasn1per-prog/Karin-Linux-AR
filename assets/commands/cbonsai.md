@@ -84,7 +84,7 @@ The tool supports live animation of tree growth, infinite mode for continuous tr
 > Load progress from file
 
 **-p**, **--print**
-> Print tree to terminal when finished
+> طباعة شجرة إلى المحطة الطرفية عند الانتهاء
 
 **-v**, **--verbose**
 > Increase output verbosity

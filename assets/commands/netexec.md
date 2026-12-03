@@ -115,13 +115,13 @@ network security tool for Windows/Active Directory environments
 > Max timeout in seconds for connections.
 
 **--jitter** _INTERVAL_
-> Random delay between connections.
+> تأخير عشوائي بين الاتصالات.
 
 **--verbose**
 > يفعّل المخرجات المفصّلة.
 
 **--debug**
-> Enable debug level information.
+> تمكين معلومات مستوى التصحيح.
 
 # DESCRIPTION
 

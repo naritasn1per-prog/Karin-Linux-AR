@@ -73,7 +73,7 @@
 > Display information about the signed-in account
 
 **completion**
-> Generate shell completion scripts
+> توليد نصيّات إكمال الصّدفة
 
 **--format** _json_
 > Output results in JSON format for parsing with tools like jq

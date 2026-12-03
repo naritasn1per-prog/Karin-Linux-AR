@@ -12,7 +12,7 @@ Update PlatformIO packages and libraries (deprecated)
 
 ```pio update --core-packages```
 
-**Check for updates without installing**
+**تحقق من وجود تحديثات دون تثبيت**
 
 ```pio update --dry-run```
 

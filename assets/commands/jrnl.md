@@ -8,7 +8,7 @@ simple command-line journal application for recording daily thoughts
 
 ```jrnl [Today was a good day.]```
 
-**Write entry with specific date**
+**كتابة إدخال مع تاريخ محدد**
 
 ```jrnl [yesterday]: [Had a great meeting.]```
 

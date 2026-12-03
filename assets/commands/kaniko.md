@@ -53,7 +53,7 @@ builds container images from Dockerfiles inside containers or Kubernetes
 > Enable layer caching.
 
 **--cache-repo** _repository_
-> Repository for storing cached layers.
+> مستودع لتخزين الطبقات المخزنة مؤقتا.
 
 **--cache-ttl** _duration_
 > Cache expiration time.

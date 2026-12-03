@@ -8,7 +8,7 @@ a safe and ergonomic alternative to rm
 
 ```rip [file.txt]```
 
-**Delete multiple files and directories**
+**حذف ملفات وأدلة متعددة**
 
 ```rip [file1.txt] [file2.txt] [directory/]```
 

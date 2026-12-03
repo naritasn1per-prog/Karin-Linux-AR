@@ -48,7 +48,7 @@ Destroy Terraform-managed infrastructure
 > Set an input variable value. Can be specified multiple times.
 
 **-var-file=**_PATH_
-> Load variable values from a file
+> حمّل قيم متغيرة من ملف
 
 **-lock=**_BOOL_
 > Control whether Terraform locks the state file. Default: **true**.

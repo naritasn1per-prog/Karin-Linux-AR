@@ -51,7 +51,7 @@ Command-line interface for the chrony NTP daemon
 # COMMANDS
 
 **tracking**
-> Display system clock status and offset
+> عرض حالة ساعة النظام وإزاحة
 
 **sources**
 > List NTP sources
@@ -92,7 +92,7 @@ Command-line interface for the chrony NTP daemon
 > CSV output format
 
 **-m**
-> Allow multiple commands on one line
+> اسمح بعدة أوامر على سطر واحد
 
 **-4**
 > Resolve hostnames to IPv4 addresses only

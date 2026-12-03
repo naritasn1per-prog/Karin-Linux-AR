@@ -91,7 +91,7 @@ Find and fix security vulnerabilities
 > Output as SARIF.
 
 **--all-projects**
-> Test all projects in directory.
+> اختبار جميع المشاريع في الدليل.
 
 **--dev**
 > Include dev dependencies in the scan.

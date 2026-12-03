@@ -41,7 +41,7 @@ The tool provides an interactive interface for setting up AWS access or programm
 # PARAMETERS
 
 **--profile** _name_
-> Configure specific named profile
+> اضبط ملف تعريف مسمى محدد
 
 # SUBCOMMANDS
 

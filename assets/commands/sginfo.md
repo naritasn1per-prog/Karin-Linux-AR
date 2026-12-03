@@ -28,7 +28,7 @@ Access SCSI device mode page information
 
 ```sudo sginfo -S -t [0x08] [/dev/sda]```
 
-**Output values in editable list format**
+**قيم الإخراج في تنسيق قائمة قابل للتحرير**
 
 ```sudo sginfo -X -t [0x08] [/dev/sda]```
 

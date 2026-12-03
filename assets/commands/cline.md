@@ -55,7 +55,7 @@ Model-agnostic AI coding agent for the terminal
 > Specify the model to use.
 
 **-i**, **--images** _PATHS_
-> Attach image files to the prompt.
+> إرفاق ملفات الصور إلى موجه.
 
 **--json**
 > Stream structured JSON output for programmatic consumption.
@@ -99,7 +99,7 @@ Model-agnostic AI coding agent for the terminal
 > Install the latest CLI version.
 
 **version**
-> Display the installed version number.
+> عرض رقم الإصدار المثبت.
 
 # DESCRIPTION
 

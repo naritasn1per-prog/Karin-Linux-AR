@@ -91,7 +91,7 @@ Manage content delivery network distributions and caching.
 > JSON with paths and caller reference
 
 **--distribution-config** _json_
-> Distribution configuration file
+> ملف تكوين التوزيع
 
 **--id** _id_
 > Resource identifier (invalidation, distribution)

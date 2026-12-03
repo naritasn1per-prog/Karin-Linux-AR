@@ -20,7 +20,7 @@ Set Readline key bindings and variables in Bash
 
 ```bind -x '"\C-l": clear'```
 
-**Remove binding for a key sequence**
+**إزالة ملزمة لتسلسل مفتاح**
 
 ```bind -r '\e[24~'```
 

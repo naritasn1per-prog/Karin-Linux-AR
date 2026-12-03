@@ -82,7 +82,7 @@ auto-reloading GHCi daemon for rapid Haskell development
 > Project name shown in the title. Defaults to the current directory.
 
 **--clear**
-> Clear the screen when reloading.
+> امسح الشاشة عند إعادة التحميل.
 
 **-S**, **--no-status**
 > Suppress status messages.

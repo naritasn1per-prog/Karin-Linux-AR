@@ -50,7 +50,7 @@ install applications from Flatpak repositories
 > Install in a specific system-wide installation.
 
 **--reinstall**
-> Uninstall first if already installed.
+> أزل التثبيت أولاً إذا كان مثبتاً بالفعل.
 
 **--or-update**
 > Update silently if already installed.

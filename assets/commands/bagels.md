@@ -65,7 +65,7 @@ terminal-based expense tracker with budgeting and insights
 > Cycle between Home and Manager tabs
 
 **t**
-> Create a new transfer between accounts
+> إنشاء تحويل جديد بين الحسابات
 
 **b**
 > Open budgets view

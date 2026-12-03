@@ -69,7 +69,7 @@ Package manager for the Haxe programming language
 > Search the haxelib repository for libraries matching _query_.
 
 **info** _name_
-> Show information about a library.
+> اعرض معلومات عن مكتبة.
 
 **run** _name_ [_args..._]
 > Execute a library's run script.

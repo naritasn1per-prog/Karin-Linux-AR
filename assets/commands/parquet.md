@@ -55,7 +55,7 @@ command-line tool for inspecting and converting Apache Parquet files
 > طباعة ملخصات الصفحات.
 
 **dictionary**
-> Print dictionaries for a column.
+> طباعة القواميس لعمود.
 
 **head**, **cat**
 > Print the first N records from a file.
@@ -114,7 +114,7 @@ command-line tool for inspecting and converting Apache Parquet files
 > Compression codec for the output file.
 
 **--overwrite**
-> Replace an existing output file.
+> استبدل ملف الإخراج الموجود.
 
 **--delimiter** _char_
 > CSV delimiter character.

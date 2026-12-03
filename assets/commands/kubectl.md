@@ -81,7 +81,7 @@ kubernetes command-line tool
 > السياق المطلوب استخدامه من ملف kubeconfig.
 
 **-A**, **--all-namespaces**
-> List resources across all namespaces.
+> قائمة الموارد عبر جميع مساحات الأسماء.
 
 # DESCRIPTION
 

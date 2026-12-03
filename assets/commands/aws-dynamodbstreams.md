@@ -69,7 +69,7 @@ Stream records can include the old item image, new item image, or both, dependin
 > Start at this sequence number (requires AT/AFTER_SEQUENCE_NUMBER type).
 
 **--limit** _number_
-> Maximum number of records to return.
+> الحد الأقصى لعدد السجلات للعودة.
 
 # CAVEATS
 

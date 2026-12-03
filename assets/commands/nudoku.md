@@ -12,7 +12,7 @@ ncurses based sudoku game
 
 ```nudoku -d [easy|normal|hard]```
 
-**Start a game in black and white mode**
+**ابدأ اللعبة في وضع الأسود والأبيض**
 
 ```nudoku -c```
 

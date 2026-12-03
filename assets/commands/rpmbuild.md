@@ -109,7 +109,7 @@ Build for **specific architecture**
 > Like --rebuild but stops after the install stage without creating binary packages
 
 **--rmsource**
-> Remove source files after build
+> إزالة الملفات المصدر بعد بناء
 
 **--rmspec**
 > Remove spec file after build

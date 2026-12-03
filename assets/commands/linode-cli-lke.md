@@ -82,7 +82,7 @@ _SUBCOMMAND_
 > Linode instance type for node pool nodes.
 
 **--count** _N_
-> Number of nodes in a node pool.
+> عدد العقد في بركة العقدة.
 
 **--text**
 > الإخراج في شكل نص عادي.

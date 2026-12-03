@@ -126,7 +126,7 @@ Run a recipe from the **global justfile**
 > Use verbose output; repeat for more.
 
 **--timestamp**
-> Print timestamps with recipe lines.
+> طباعة الطوابع الزمنية مع خطوط الوصفة.
 
 # DESCRIPTION
 

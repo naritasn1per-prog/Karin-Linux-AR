@@ -45,7 +45,7 @@ Managed pool-based Linux storage
 > List started pools, or stopped pools with **--stopped**
 
 **pool add-data** _pool_ _devices_...
-> Add one or more devices to a pool
+> إضافة جهاز واحد أو أكثر إلى بركة
 
 **pool extend-data** _pool_
 > Use space added to existing data devices, for example after RAID expansion

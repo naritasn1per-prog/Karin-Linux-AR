@@ -78,7 +78,7 @@ Interactive SIP traffic analyzer
 > Load specific configuration file.
 
 **-D**
-> Print active configuration and exit.
+> اطبع التكوين النشط و الخروج.
 
 # DESCRIPTION
 

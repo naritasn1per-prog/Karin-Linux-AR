@@ -86,7 +86,7 @@ Display and manage IP routing table
 > الهدف هو عنوان الشبكة
 
 **-host**
-> Target is a single host address
+> الهدف هو عنوان مضيف واحد
 
 **gw** _gateway_
 > Route packets via the specified gateway; the gateway must already be reachable

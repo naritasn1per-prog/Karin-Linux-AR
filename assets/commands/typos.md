@@ -76,7 +76,7 @@ Low false-positive source code spell checker
 > Do not respect _.ignore_ files.
 
 **--no-ignore-global**
-> Do not respect global ignore files.
+> لا تحترم ملفات تجاهل العالمية.
 
 **--no-ignore-parent**
 > Do not respect ignore files from parent directories.

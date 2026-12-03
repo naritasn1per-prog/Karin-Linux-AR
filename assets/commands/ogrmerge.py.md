@@ -24,7 +24,7 @@ merges vector datasets
 
 ```ogrmerge.py -a_srs [EPSG:4326] -o [output.shp] [*.shp]```
 
-**Merge with source layer name as field**
+**دمج مع اسم طبقة المصدر كحقل**
 
 ```ogrmerge.py -single -src_layer_field_name [source] -o [output.gpkg] [*.shp]```
 

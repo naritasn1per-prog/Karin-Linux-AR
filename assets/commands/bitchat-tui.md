@@ -103,10 +103,10 @@ Written in Rust, bitchat-tui runs on Linux, macOS, and Windows.
 > List visible network users.
 
 **/block** **@**_user_
-> Block messages from a specific user.
+> حظر الرسائل من مستخدم معين.
 
 **/unblock** **@**_user_
-> Unblock a previously blocked user.
+> إلغاء حظر مستخدم سبق حظره.
 
 # CONFIGURATION
 

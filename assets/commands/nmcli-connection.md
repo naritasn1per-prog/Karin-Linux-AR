@@ -70,7 +70,7 @@ Import a **VPN** connection from file
 > Watch activity changes for all or a specific profile in real time
 
 **reload**
-> Reload all connection files from disk
+> أعد تحميل جميع ملفات الاتصال من القرص
 
 **load filename**
 > Load a single connection file on disk into NetworkManager

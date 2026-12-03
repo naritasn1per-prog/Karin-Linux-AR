@@ -32,7 +32,7 @@ manages Java keystores and certificates
 
 ```keytool -certreq -alias [mykey] -keystore [keystore.jks] -file [request.csr]```
 
-**Print certificate details from a file**
+**طباعة تفاصيل الشهادة من ملف**
 
 ```keytool -printcert -file [cert.cer]```
 

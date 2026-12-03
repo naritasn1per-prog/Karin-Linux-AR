@@ -82,7 +82,7 @@ Manage your app's Node.js environment
 > يسرد الإصدارات المتاحة.
 
 **install --list-all**
-> List all versions including old.
+> قائمة بجميع الإصدارات بما في ذلك القديمة.
 
 # DESCRIPTION
 

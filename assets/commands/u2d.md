@@ -20,7 +20,7 @@ Convert Unix line endings to DOS format
 
 ```u2d -f [path/to/file]```
 
-**Convert and write to a new file**
+**تحويل وكتابة إلى ملف جديد**
 
 ```u2d -n [input_file] [output_file]```
 

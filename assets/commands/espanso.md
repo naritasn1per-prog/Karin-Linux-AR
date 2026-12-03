@@ -69,7 +69,7 @@ _COMMAND_
 > Add the espanso binary to the system PATH.
 
 **match list**
-> List all currently active matches.
+> قائمة بجميع المباريات النشطة حاليا.
 
 **path**
 > Print the resolved config, packages and runtime directories.

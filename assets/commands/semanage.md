@@ -51,7 +51,7 @@ SELinux persistent policy management tool
 > Manage network interface type definitions.
 
 **node**
-> Manage network node type definitions.
+> إدارة تعريفات نوع عقدة الشبكة.
 
 **login**
 > Manage mappings between Linux users and SELinux confined users.

@@ -24,7 +24,7 @@ automated login to Cisco network devices
 
 ```clogin [host1] [host2] [host3]```
 
-**Login with specific password file**
+**تسجيل الدخول باستخدام ملف كلمة مرور محدد**
 
 ```clogin -f [/path/to/.cloginrc] [hostname]```
 

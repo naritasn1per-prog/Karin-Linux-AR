@@ -20,7 +20,7 @@ GCP cloud security assessment
 
 ```prowler gcp --services [iam] [compute]```
 
-**Run with a compliance framework**
+**تشغيل مع إطار الامتثال**
 
 ```prowler gcp --compliance [cis_2.0_gcp]```
 

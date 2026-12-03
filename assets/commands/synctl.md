@@ -24,7 +24,7 @@ Matrix Synapse homeserver control interface
 
 ```synctl start -w [/path/to/worker.yaml]```
 
-**Restart all workers and main process**
+**إعادة تشغيل جميع العمال والعملية الرئيسية**
 
 ```synctl restart -a [/path/to/workers/]```
 

@@ -74,10 +74,10 @@ Manage GitLab merge requests from the command line
 > Delete a merge request.
 
 **diff**
-> Show changes in a merge request.
+> أظهر التغييرات في طلب الدمج.
 
 **note**
-> Add a comment to a merge request.
+> إضافة تعليق إلى طلب دمج.
 
 **issues**
 > View issues linked to a merge request.

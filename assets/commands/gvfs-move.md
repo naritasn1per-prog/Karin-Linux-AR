@@ -36,7 +36,7 @@ _DESTINATION_
 > Show progress.
 
 **-i**, **--interactive**
-> Prompt before overwriting files.
+> موجه قبل الكتابة فوق الملفات.
 
 **-b**, **--backup**
 > Backup existing destination files.

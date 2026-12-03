@@ -4,7 +4,7 @@ Merge two Uniforum style PO files
 
 # TLDR
 
-**Merge translations with template**
+**دمج الترجمات مع القالب**
 
 ```msgmerge [old.po] [new.pot] -o [merged.po]```
 

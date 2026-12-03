@@ -24,7 +24,7 @@ View and manipulate the ARP cache
 
 ```sudo arp -d [192.168.1.1]```
 
-**Show entries for a specific interface**
+**اعرض إدخالات لواجهة محددة**
 
 ```arp -i [eth0] -a```
 

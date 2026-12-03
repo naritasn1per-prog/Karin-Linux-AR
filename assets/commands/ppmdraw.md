@@ -22,7 +22,7 @@ Draw shapes and text on PPM images
 > Drawing commands inline.
 
 **-scriptfile** _file_
-> File containing drawing commands.
+> ملف يحتوي على أوامر الرسم.
 
 # DESCRIPTION
 

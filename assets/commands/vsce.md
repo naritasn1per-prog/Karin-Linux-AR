@@ -49,7 +49,7 @@ VS Code extension manager CLI
 > Publish the extension to the Marketplace. _VERSION_ may be `major`, `minor`, `patch`, or an explicit version.
 
 **login** _PUBLISHER_
-> Store credentials for a publisher.
+> بيانات اعتماد المتجر لناشر.
 
 **logout** _PUBLISHER_
 > Remove a publisher's stored credentials.

@@ -56,7 +56,7 @@ The command is useful when installing a new printcap configuration or cleaning u
 > Remove junk or job files older than age (requires -A)
 
 **-s**
-> Do not create filter status files
+> لا تنشئ ملفات حالة الفلتر
 
 **-A** _age_
 > Report files older than age. Suffix: D (days), H (hours), M (minutes), S (seconds). Default: days

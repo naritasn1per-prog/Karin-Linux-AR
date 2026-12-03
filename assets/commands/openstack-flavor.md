@@ -16,7 +16,7 @@ manages instance flavors in OpenStack
 
 ```openstack flavor show [m1.small]```
 
-**Create flavor with specific resources**
+**خلق نكهة مع موارد محددة**
 
 ```openstack flavor create --vcpus [2] --ram [4096] --disk [40] [custom.medium]```
 

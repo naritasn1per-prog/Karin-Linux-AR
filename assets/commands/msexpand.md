@@ -8,7 +8,7 @@ expand Microsoft COMPRESS.EXE compressed files
 
 ```msexpand [file.ex_]```
 
-**Expand a file and save the result**
+**توسيع ملف وحفظ النتيجة**
 
 ```msexpand [file.ex_] > [file.exe]```
 

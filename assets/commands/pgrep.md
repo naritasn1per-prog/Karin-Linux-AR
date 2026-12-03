@@ -49,7 +49,7 @@ searches for processes by name or attributes, returning their PIDs
 > List PID and full command line.
 
 **-f**, **--full**
-> Match against full command line.
+> مباراة ضد خط الأوامر الكامل.
 
 **-x**, **--exact**
 > Match exactly (not substring).

@@ -47,7 +47,7 @@ The module denies all requests unconditionally and provides all four module type
 > Returned by the setcred function.
 
 **PAM_AUTHTOK_ERR**
-> Returned by the password service.
+> تم إرجاعها بواسطة خدمة كلمة المرور.
 
 **PAM_SESSION_ERR**
 > Returned by the session service.

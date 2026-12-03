@@ -98,7 +98,7 @@ Add a **NAT port forward** on adapter 1
 > Capture screen to a PNG file.
 
 **setvideomodehint** _xres_ _yres_ _bpp_
-> Ask the guest to use a video mode.
+> اطلب من الضيف استخدام وضع الفيديو.
 
 **clipboard mode** _disabled|hosttoguest|guesttohost|bidirectional_
 > ضبط نمط الحافظة المشتركة.
@@ -131,7 +131,7 @@ Add a **NAT port forward** on adapter 1
 > Enable or disable the VirtualBox Remote Desktop server.
 
 **recording** _on|off_
-> Enable or disable screen recording.
+> تمكين أو تعطيل تسجيل الشاشة.
 
 **webcam** _attach|detach|list_
 > Manage webcams passed through to the VM.

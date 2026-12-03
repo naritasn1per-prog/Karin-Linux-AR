@@ -49,7 +49,7 @@ Run validation tests defined in a container
 > وضع الاحتواء الكامل.
 
 **--cleanenv**, **-e**
-> Clean environment before testing.
+> بيئة نظيفة قبل الاختبار.
 
 **--fakeroot**
 > Run test with fake root privileges.

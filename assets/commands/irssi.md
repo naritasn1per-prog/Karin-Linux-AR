@@ -12,7 +12,7 @@ terminal-based IRC client known for its scriptability, themability
 
 ```irssi -c [irc.libera.chat]```
 
-**Connect with a specific nickname**
+**تواصل مع كنية محددة**
 
 ```irssi -c [irc.libera.chat] -n [nickname]```
 
@@ -70,7 +70,7 @@ terminal-based IRC client known for its scriptability, themability
 > Connect to a server.
 
 **/disconnect**
-> Disconnect from current server.
+> افصل من الخادم الحالي.
 
 **/join** _#channel_
 > انضم إلى قناة.

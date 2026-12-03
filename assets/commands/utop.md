@@ -46,7 +46,7 @@ Enhanced interactive OCaml toplevel REPL
 > Run in Emacs mode.
 
 **-stdin**
-> Read input from standard input.
+> قراءة المدخلات من المدخلات القياسية.
 
 **-help**
 > يعرض المساعدة.

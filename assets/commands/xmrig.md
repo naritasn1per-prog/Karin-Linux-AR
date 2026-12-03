@@ -90,7 +90,7 @@ Cryptocurrency mining software
 > وضع اختبار الإجهاد المستمر
 
 **--dry-run**
-> Test configuration without mining
+> تكوين اختبار دون التعدين
 
 **-V**, **--version**
 > يعرض الإصدار

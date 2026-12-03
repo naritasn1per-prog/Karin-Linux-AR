@@ -27,13 +27,13 @@ manages NixOS system configurations
 # PARAMETERS
 
 **switch**
-> Build and activate configuration.
+> بناء وتفعيل التكوين.
 
 **build**
 > Build configuration only.
 
 **test**
-> Build and activate temporarily.
+> بناء وتفعيل مؤقتا.
 
 **boot**
 > Build and set as boot default.

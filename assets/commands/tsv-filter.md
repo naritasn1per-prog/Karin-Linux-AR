@@ -65,7 +65,7 @@ Filter TSV files by column values
 > Empty and blank field tests.
 
 **--is-numeric** _FIELD_
-> Field can be interpreted as a number.
+> يمكن تفسير الحقل على أنه رقم.
 
 **--or**
 > Evaluate tests as OR rather than AND.

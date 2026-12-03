@@ -69,7 +69,7 @@ It watches all files that Cargo considers part of the project, including src/, t
 > Debounce delay in seconds.
 
 **--poll**
-> Use polling instead of events.
+> استخدم الاقتراع بدلاً من الأحداث.
 
 **--postpone**
 > Postpone first run until change.

@@ -16,7 +16,7 @@ Repeatedly output a string
 
 ```yes n | [command]```
 
-**Output for a limited number of lines**
+**الناتج لعدد محدود من الخطوط**
 
 ```yes | head -n [10]```
 

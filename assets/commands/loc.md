@@ -24,7 +24,7 @@ counts lines of code quickly
 
 ```loc --include [\.rs$]```
 
-**Sort output by a specific column**
+**فرز الإخراج بواسطة عمود معين**
 
 ```loc --sort [code]```
 

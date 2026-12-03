@@ -4,7 +4,7 @@ Run packages without installing
 
 # TLDR
 
-**Run a package without installing**
+**تشغيل حزمة دون تثبيت**
 
 ```yarn dlx [create-react-app] [my-app]```
 

@@ -51,7 +51,7 @@ ANSI Common Lisp implementation
 > Output file for compilation.
 
 **-q**, **--quiet**
-> Suppress banner and startup messages.
+> قمع لافتة ورسائل بدء التشغيل.
 
 **-m** _size_
 > Set memory size limit.

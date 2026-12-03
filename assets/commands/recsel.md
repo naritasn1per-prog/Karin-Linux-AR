@@ -8,7 +8,7 @@ Query and filter GNU recutils database records
 
 ```recsel [file.rec]```
 
-**Select records matching a condition**
+**اختر السجلات المطابقة لشرط**
 
 ```recsel -e "[field] = '[value]'" [file.rec]```
 

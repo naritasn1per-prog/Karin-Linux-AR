@@ -61,7 +61,7 @@ Convert source code to syntax-highlighted output
 > List all supported source languages.
 
 **--outlang-list**
-> List all supported output formats.
+> قائمة جميع تنسيقات الإخراج المدعومة.
 
 **--lang-def** _file_
 > Use custom language definition file.

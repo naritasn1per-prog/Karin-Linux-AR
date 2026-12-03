@@ -49,10 +49,10 @@ simple, user-friendly text editor originally developed as the composer
 > مكّن إكمال اسم الملف
 
 **-f**
-> Use function keys for commands
+> استخدم مفاتيح الدالة للأوامر
 
 **-g**
-> Show cursor position in file browser
+> أظهر موضع المؤشر في متصفح الملفات
 
 **-h**
 > يعرض المساعدة ثم ينهي التنفيذ

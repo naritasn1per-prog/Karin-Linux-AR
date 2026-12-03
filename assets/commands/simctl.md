@@ -111,7 +111,7 @@ Manage Apple iOS simulators
 > Launch an application on a simulator. **--console** blocks and prints its output.
 
 **listapps** _device_
-> Show the installed applications.
+> إظهار التطبيقات المثبتة.
 
 **appinfo** _device_ _bundle_id_
 > Show information about an installed application.

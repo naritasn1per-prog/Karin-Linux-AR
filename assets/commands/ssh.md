@@ -64,7 +64,7 @@
 > Do not execute remote command (for tunnels)
 
 **-f**
-> Go to background after authentication
+> انتقل إلى الخلفية بعد المصادقة
 
 **-X**
 > Enable X11 forwarding

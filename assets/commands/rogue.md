@@ -46,7 +46,7 @@ Classic dungeon crawling adventure game
 > Rest one turn
 
 **s**
-> Search for traps and secret doors
+> البحث عن الفخاخ والأبواب السرية
 
 **>**
 > Go down stairs

@@ -67,7 +67,7 @@ NVMe storage command line interface utility
 > Download firmware image to the device.
 
 **fw-activate** _DEVICE_
-> Activate a downloaded firmware image.
+> تفعيل صورة البرامج الثابتة التي تم تنزيلها.
 
 **sanitize** _DEVICE_
 > Perform a sanitize operation (secure erase).

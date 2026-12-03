@@ -46,7 +46,7 @@ Permissions can be specified in two ways: numeric (octal) mode using digits 0-7,
 > Report only changes
 
 **--reference=**_file_
-> Use permissions from reference file
+> استخدام الأذونات من ملف مرجعي
 
 # NUMERIC MODE
 

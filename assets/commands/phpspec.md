@@ -28,7 +28,7 @@ SpecBDD framework for designing and testing PHP code
 
 ```phpspec run --no-interaction```
 
-**Run with a custom configuration file**
+**تشغيل مع ملف التكوين المخصص**
 
 ```phpspec run --config [phpspec.ci.yml]```
 

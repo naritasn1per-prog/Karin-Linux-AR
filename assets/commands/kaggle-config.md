@@ -43,7 +43,7 @@ manages Kaggle CLI configuration settings
 > Name of the configuration parameter.
 
 **-v** _VALUE_, **--value** _VALUE_
-> Value of the configuration parameter.
+> قيمة معلمة التكوين.
 
 # DESCRIPTION
 

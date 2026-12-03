@@ -46,7 +46,7 @@ The tool is useful for creating encrypted passwords for system configuration fil
 > SHA rounds count.
 
 **-l** _length_
-> Generate random password of length.
+> توليد كلمة مرور عشوائية من الطول.
 
 **-s**, **--stdin**
 > Read password from stdin.

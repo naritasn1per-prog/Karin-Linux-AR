@@ -72,7 +72,7 @@ Professional digital audio workstation for recording and mixing
 > Suppress splash screen display.
 
 **-N**, **--new** _SESSION-NAME_
-> Create a new session via command line.
+> إنشاء جلسة جديدة عبر سطر الأوامر.
 
 **-O**, **--no-hw-optimizations**
 > Disable hardware-specific optimizations.

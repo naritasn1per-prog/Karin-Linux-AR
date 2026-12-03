@@ -63,7 +63,7 @@ The filter argument performs a substring match on package names, useful for find
 > Show only third-party packages.
 
 **-i**
-> Show installer for each package.
+> أظهر المثبت لكل حزمة.
 
 **-U**
 > Show the package UID.

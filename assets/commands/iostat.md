@@ -85,7 +85,7 @@ Omit the **first boot report** and show only active devices
 > Omit first report (boot statistics)
 
 **-z**
-> Exclude inactive devices from report
+> استبعاد الأجهزة غير النشطة من التقرير
 
 **-g GROUP**
 > Display statistics grouped together

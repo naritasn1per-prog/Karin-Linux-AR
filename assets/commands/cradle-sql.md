@@ -41,7 +41,7 @@ _QUERY_
 > Execute SQL commands from a file.
 
 **--connection** _NAME_
-> Use a specific database connection.
+> استخدم اتصال قاعدة بيانات معين.
 
 **--export** _TABLE_
 > Export table data as SQL statements.

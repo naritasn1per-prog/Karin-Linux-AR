@@ -4,7 +4,7 @@ Compare or print out terminfo descriptions
 
 # TLDR
 
-**Show current terminal capabilities**
+**أظهر قدرات الطرفية الحالية**
 
 ```infocmp```
 

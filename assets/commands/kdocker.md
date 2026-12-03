@@ -56,7 +56,7 @@ allows any application to be docked to the system tray
 > Remove the tray icon when the application window is closed.
 
 **-q**
-> Disable notification balloon messages.
+> عطّل رسائل بالون الإشعارات.
 
 **-w** _WINDOW_ID_
 > Dock the window with the specified X11 window ID.

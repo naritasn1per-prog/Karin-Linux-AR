@@ -76,7 +76,7 @@ creates and processes certificate signing requests
 > Add a certificate extension (e.g., subjectAltName=DNS:example.com).
 
 **-config** _file_
-> Use alternative configuration file.
+> استخدم ملف التكوين البديل.
 
 **-text**
 > Print the CSR or certificate in human-readable form.

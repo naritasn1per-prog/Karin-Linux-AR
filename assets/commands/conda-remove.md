@@ -8,7 +8,7 @@ package uninstaller
 
 ```conda remove [package_name]```
 
-**Remove from specific environment**
+**إزالة من بيئة محددة**
 
 ```conda remove -n [env_name] [package_name]```
 

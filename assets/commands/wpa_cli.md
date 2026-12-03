@@ -95,7 +95,7 @@ Show connection **status**
 > Select and enable a network, disabling others
 
 **save_config**
-> Save current configuration to file
+> احفظ التشكيل الحالي إلى ملف
 
 **reconfigure**
 > أعد تحميل ملف التكوين

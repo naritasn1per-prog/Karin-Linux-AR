@@ -32,7 +32,7 @@ authentication key generation, management and conversion for OpenSSH
 
 ```sudo ssh-keygen -A```
 
-**Convert key to different format**
+**تحويل المفتاح إلى تنسيق مختلف**
 
 ```ssh-keygen -e -f [~/.ssh/id_rsa.pub] -m [RFC4716]```
 
@@ -63,7 +63,7 @@ authentication key generation, management and conversion for OpenSSH
 > Old passphrase when changing
 
 **-p**
-> Change passphrase of existing key
+> تغيير عبارة مرور المفتاح الموجود
 
 **-l**
 > اعرض بصمة من مفتاح ملفّ

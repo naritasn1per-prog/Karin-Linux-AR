@@ -119,7 +119,7 @@ The project is MIT-licensed, written by Jayn Labs, and is not made by, endorsed 
 > Apply a client kit to this installation.
 
 **uninstall**
-> Remove this client installation.
+> إزالة تثبيت العميل هذا.
 
 **trust-ca add** | **trust-ca remove**
 > Add or remove the pool's MITM CA from the OS trust store (always confirmed).

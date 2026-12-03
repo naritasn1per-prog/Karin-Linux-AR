@@ -77,7 +77,7 @@ _OLD_FILE_ _NEW_FILE_
 > Port for the web viewer (default: **7890**; the next free port is used if taken).
 
 **--no-open**
-> Do not open a browser tab in web mode.
+> لا تفتح علامة تبويب المتصفح في وضع الويب.
 
 **--no-color**
 > يعطّل تلوين المخرجات.

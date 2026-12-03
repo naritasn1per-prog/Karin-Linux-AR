@@ -72,7 +72,7 @@ _NAME_
 > Label selector (supports =, ==, !=, in, notin).
 
 **-n**, **--namespace** _NAMESPACE_
-> Namespace scope for this request.
+> نطاق مساحة الاسم لهذا الطلب.
 
 **-f**, **--filename** _FILE_
 > Filename, directory, or URL to files identifying the resource.

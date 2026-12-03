@@ -42,7 +42,7 @@ _URL_
 > Deezer URL for track, album, playlist, or artist. Multiple URLs can be given.
 
 **-p**, **--path** _DIR_
-> Output directory for downloads.
+> دليل الإخراج للتنزيلات.
 
 **-b**, **--bitrate** _QUALITY_
 > Audio quality: 128, 320, flac.

@@ -105,7 +105,7 @@ CLI for Istio, a service mesh that provides traffic management
 > Skip confirmation prompts.
 
 **--dry-run**
-> Preview without applying changes.
+> معاينة دون تطبيق التغييرات.
 
 # PROFILES
 

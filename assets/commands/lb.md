@@ -97,7 +97,7 @@ creates Debian live system images
 > Show debug information.
 
 **--color**, **--no-color**
-> Enable or disable color in messages.
+> تمكين أو تعطيل اللون في الرسائل.
 
 **--quiet**
 > قمع رسائل الإخراج.

@@ -12,7 +12,7 @@ Man-in-the-middle proxy with a web interface
 
 ```mitmweb --listen-port [8080] --web-port [8081]```
 
-**Save intercepted flows to a file**
+**حفظ التدفقات المعترضة إلى ملف**
 
 ```mitmweb -w [flows.mitm]```
 

@@ -39,7 +39,7 @@ Add a **templated extra field** to each reported row
 # PARAMETERS
 
 **--key** _column_
-> Column to use as unique identifier.
+> العمود لاستخدامه كمعرف فريد.
 
 **--format** _csv|tsv|json_
 > Explicitly specify the input format instead of auto-detecting it.

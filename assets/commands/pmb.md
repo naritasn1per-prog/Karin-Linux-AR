@@ -12,7 +12,7 @@ Local-first persistent memory for AI coding agents over MCP
 
 ```pmb stats```
 
-**Search stored memory for a query**
+**ابحث في الذاكرة المخزنة لاستعلام**
 
 ```pmb recall "[query]"```
 

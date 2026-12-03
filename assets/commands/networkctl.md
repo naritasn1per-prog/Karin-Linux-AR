@@ -70,13 +70,13 @@ Show overall **network status**
 > Trigger DHCP reconfiguration on connected clients
 
 **reconfigure LINK**
-> Reapply network interface settings
+> إعادة تطبيق إعدادات واجهة الشبكة
 
 **reload**
 > Reload .netdev and .network configuration files
 
 **edit FILE**
-> Modify network configuration files
+> تعديل ملفات تكوين الشبكة
 
 **cat FILE**
 > Display network configuration file contents

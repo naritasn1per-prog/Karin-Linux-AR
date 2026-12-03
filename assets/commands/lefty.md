@@ -41,7 +41,7 @@ Show the **version**
 # PARAMETERS
 
 **-x**
-> Exit after processing the file.
+> الخروج بعد معالجة الملف.
 
 **-e** _expression_
 > Parse and run one expression.

@@ -40,7 +40,7 @@ remove unused packages and cached files
 > أزل الحزم غير المستخدمة.
 
 **-i**, **--index-cache**
-> Remove cached channel index files.
+> إزالة ملفات فهرس القناة المخزنة مؤقتا.
 
 **--dry-run**
 > Show what would be removed without removing.

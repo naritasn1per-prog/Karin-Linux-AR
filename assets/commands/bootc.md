@@ -55,7 +55,7 @@ The tool works with image-based Linux distributions like Fedora CoreOS and RHEL 
 > Fetch and stage a new version of the OS
 
 **switch**
-> Change to a different container image
+> تغيير إلى صورة حاوية مختلفة
 
 **rollback**
 > Revert to the previous OS deployment

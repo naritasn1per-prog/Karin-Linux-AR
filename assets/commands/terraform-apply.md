@@ -41,7 +41,7 @@ Apply Terraform infrastructure changes
 > Set an input variable value. Can be specified multiple times.
 
 **-var-file** _file_
-> Load variable values from a file.
+> حمّل قيم متغيرة من ملف.
 
 **-replace** _resource_
 > Force replacement of a specific resource instance.

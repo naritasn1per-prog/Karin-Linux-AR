@@ -50,7 +50,7 @@ Convert text to audible speech
 > Use the specified voice instead of the system default. Use '?' to list all available voices.
 
 **-r** _rate_
-> Speech rate in words per minute.
+> معدل الكلام في الكلمات في الدقيقة الواحدة.
 
 **-f** _file_
 > Read text from the specified file. Use '-' for standard input.
@@ -83,7 +83,7 @@ Convert text to audible speech
 > Audio converter quality level between 0 (lowest) and 127 (highest).
 
 **--channels** _N_
-> Number of output audio channels.
+> عدد القنوات الصوتية الإخراج.
 
 # DESCRIPTION
 

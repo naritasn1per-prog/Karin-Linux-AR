@@ -60,7 +60,7 @@ displays statistics about NFS activity
 > Zero statistics.
 
 **-l**, **--list**
-> Print statistics in list format.
+> طباعة الإحصاءات في شكل قائمة.
 
 **-o**, **--since**
 > Show statistics since last reset with nfsstat -z.

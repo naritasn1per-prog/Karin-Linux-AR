@@ -94,7 +94,7 @@ View **logs** for the integration
 > Invoke a trigger, action, or search locally. Use **--remote** to run on Zapier servers.
 
 **describe**
-> Describe the current integration.
+> وصف التكامل الحالي.
 
 **promote** _VERSION_
 > Mark a version as the official public version.

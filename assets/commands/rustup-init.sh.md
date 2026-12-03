@@ -24,7 +24,7 @@ Bootstrap installer script for rustup
 
 ```curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- --target wasm32-unknown-unknown```
 
-**Install with additional components**
+**تثبيت مع مكونات إضافية**
 
 ```curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- --component rustfmt clippy```
 

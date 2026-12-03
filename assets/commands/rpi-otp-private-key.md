@@ -20,7 +20,7 @@ Read or write a private key in Raspberry Pi OTP memory
 
 ```sudo rpi-otp-private-key -w $(cat [d.hex])```
 
-**Write without the confirmation prompt**
+**اكتب بدون موجه التأكيد**
 
 ```sudo rpi-otp-private-key -y -w [64_hex_digits]```
 

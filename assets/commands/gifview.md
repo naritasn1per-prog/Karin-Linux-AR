@@ -49,7 +49,7 @@ _FILES_
 > Delay for frames with unspecified delay, in centiseconds.
 
 **+e**, **--no-interactive**
-> Ignore mouse and keyboard input.
+> تجاهل إدخال الماوس ولوحة المفاتيح.
 
 **-w** _WINDOW_, **--window** _WINDOW_
 > Display in an existing X window (ID or 'root').

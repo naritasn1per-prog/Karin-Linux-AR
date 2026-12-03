@@ -73,7 +73,7 @@ multimedia stream analyzer
 > إظهار معلومات البرنامج.
 
 **-show_error**
-> Show information about any errors.
+> إظهار معلومات حول أي أخطاء.
 
 **-show_data**
 > Show payload data as hexadecimal and ASCII dump.

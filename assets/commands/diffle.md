@@ -172,7 +172,7 @@ Language servers start for languages in the diff when a matching program is on *
 > Language-server command for one language for this run (repeatable). Default: the diff's languages, resolved on PATH
 
 **--no-lsp**
-> Do not start any language server
+> لا تبدأ أي خادم لغة
 
 **--timing**
 > Print startup phase timings to stderr

@@ -8,11 +8,11 @@ Send ARP requests to discover and test network hosts
 
 ```sudo arping [192.168.1.1]```
 
-**Ping using a specific interface**
+**بينغ باستخدام واجهة محددة**
 
 ```sudo arping -I [eth0] [192.168.1.1]```
 
-**Send a specific number of requests**
+**إرسال عدد محدد من الطلبات**
 
 ```sudo arping -c [5] [192.168.1.1]```
 

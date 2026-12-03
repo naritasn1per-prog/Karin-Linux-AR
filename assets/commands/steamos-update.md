@@ -31,7 +31,7 @@ Update SteamOS system image
 # COMMANDS
 
 (no argument)
-> Download and install available updates
+> تنزيل التحديثات المتوفرة وتثبيتها
 
 **check**
 > Check if updates are available without installing

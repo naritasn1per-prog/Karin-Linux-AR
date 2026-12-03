@@ -12,7 +12,7 @@ CRL to PKCS#7 format converter
 
 ```openssl crl2pkcs7 -nocrl -certfile [chain.pem] -out [certs.p7b]```
 
-**Add certificates from multiple files**
+**إضافة شهادات من ملفات متعددة**
 
 ```openssl crl2pkcs7 -nocrl -certfile [root.pem] -certfile [intermediate.pem] -out [chain.p7b]```
 

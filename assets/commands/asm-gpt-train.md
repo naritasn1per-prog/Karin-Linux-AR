@@ -95,7 +95,7 @@ Print **plain** logs instead of the live chart
 > Nucleus sampling cutoff. The default is 0.95.
 
 **--save** _file_
-> Write a checkpoint after training.
+> اكتب نقطة تفتيش بعد التدريب.
 
 **--load** _file_
 > Read a checkpoint, to resume or to sample.

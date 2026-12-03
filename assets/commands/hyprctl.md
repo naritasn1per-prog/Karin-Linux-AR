@@ -84,7 +84,7 @@ Dump the **system information** used in bug reports
 > Execute a dispatcher (window actions, workspace changes)
 
 **keyword** _KEY_ _VALUE_
-> Set configuration option at runtime
+> ضبط خيار التهيئة في وقت التشغيل
 
 **setcursor** _THEME_ _SIZE_
 > Set cursor theme and size

@@ -4,7 +4,7 @@ build Debian packages from source
 
 # TLDR
 
-**Build package in current directory**
+**بناء حزمة في المجلد الحالي**
 
 ```debuild```
 

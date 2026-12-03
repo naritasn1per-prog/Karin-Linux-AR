@@ -12,7 +12,7 @@ personal and small-business financial accounting
 
 ```gnucash [file.gnucash]```
 
-**Launch without loading last file**
+**إطلاق دون تحميل الملف الأخير**
 
 ```gnucash --nofile```
 

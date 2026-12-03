@@ -64,7 +64,7 @@ Show differences between commits and files
 > Lines of context.
 
 **--no-index**
-> Compare files outside repository.
+> قارن الملفات خارج المستودع.
 
 **--diff-filter** _filter_
 > Filter by change type (A, D, M, R).

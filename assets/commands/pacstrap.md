@@ -57,7 +57,7 @@ Install in **interactive** mode
 > Avoid copying host's mirrorlist to target
 
 **-N**
-> Run in unshare mode as regular user
+> تشغيل في وضع إلغاء المشاركة كمستخدم منتظم
 
 **-P**
 > Copy host's pacman config to target

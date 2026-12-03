@@ -56,7 +56,7 @@ Manage Azure managed disks
 > List managed disks.
 
 **show**
-> Get information about a managed disk.
+> الحصول على معلومات حول قرص مُدار.
 
 **update**
 > تحديث القرص المدارة.

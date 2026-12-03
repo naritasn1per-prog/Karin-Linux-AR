@@ -58,7 +58,7 @@ Display Slurm controller diagnostic information
 > يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 **--usage**
-> Print list of options and exit.
+> طباعة قائمة من الخيارات والخروج.
 
 # DESCRIPTION
 

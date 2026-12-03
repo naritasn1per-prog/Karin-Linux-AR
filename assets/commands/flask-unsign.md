@@ -20,7 +20,7 @@ Flask session cookie manipulation and cracking
 
 ```flask-unsign --decode --server https://[example.com]/```
 
-**Show cookie without verification**
+**اعرض ملف تعريف الارتباط بدون تحقق**
 
 ```flask-unsign --decode --cookie "[cookie]" --no-verify```
 

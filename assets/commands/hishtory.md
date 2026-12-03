@@ -76,7 +76,7 @@ History is **end-to-end encrypted** with AES-GCM and can be synced across all yo
 > Temporarily stop recording shell history.
 
 **enable**
-> Resume recording shell history.
+> استئناف تسجيل التاريخ صدفة.
 
 # CAVEATS
 

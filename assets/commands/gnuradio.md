@@ -44,7 +44,7 @@ _file.grc_
 > Output path for the generated Python file.
 
 **-v**, **--version**
-> Show program version number and exit.
+> إظهار رقم إصدار البرنامج والخروج.
 
 **-h**, **--help**
 > يعرض رسالة المساعدة ثم ينهي التنفيذ.

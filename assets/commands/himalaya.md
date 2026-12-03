@@ -79,7 +79,7 @@ It supports multiple backends including **IMAP**, **SMTP**, **Maildir**, and **N
 > أنشئ مجلد بريد جديد.
 
 **attachment download** _id_
-> Download attachments from a message.
+> تنزيل المرفقات من رسالة.
 
 # CONFIGURATION
 

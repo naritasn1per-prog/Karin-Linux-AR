@@ -48,7 +48,7 @@ Chat with AI models from the terminal
 > Execute mode: translate natural language to shell commands.
 
 **--file** _FILE_
-> Include file in the conversation.
+> تضمين ملف في المحادثة.
 
 **-S**, **--no-stream**
 > Disable streaming output.

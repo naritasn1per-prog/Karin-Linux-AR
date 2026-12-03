@@ -49,7 +49,7 @@ Create a new Pulumi project from template
 > يستبدل الملفات الموجودة.
 
 **-g**, **--generate-only**
-> Generate without creating stack.
+> توليد دون إنشاء كومة.
 
 # DESCRIPTION
 

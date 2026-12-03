@@ -75,7 +75,7 @@ Build and deploy Go container images without a Dockerfile
 > Tag images with only the final path component (e.g. _app_).
 
 **-P**, **--preserve-import-paths**
-> Tag images with the full import path.
+> صور الوسم مع مسار الاستيراد الكامل.
 
 **--bare**
 > Use _$KO_DOCKER_REPO_ as the image name verbatim, with no suffix.

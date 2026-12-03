@@ -89,7 +89,7 @@ Cursor's AI-powered coding agent for the terminal
 > Open previous chats and pick one to resume.
 
 **resume**
-> Resume the latest chat session.
+> استئناف أحدث جلسة دردشة.
 
 **create-chat**
 > Create a new empty chat and print its ID.
@@ -148,7 +148,7 @@ Cursor's AI-powered coding agent for the terminal
 > Branch or ref to base the new worktree on (default: current HEAD).
 
 **--list-models**
-> List all available models and exit.
+> قائمة بجميع النماذج المتاحة والخروج.
 
 **--plugin-dir** _PATH_
 > Load a local plugin directory (repeatable).

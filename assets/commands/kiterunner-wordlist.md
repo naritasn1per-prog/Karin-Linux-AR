@@ -12,7 +12,7 @@ manages wordlists for Kiterunner API endpoint discovery
 
 ```kr wordlist download [wordlist-name]```
 
-**Convert wordlist to kite format**
+**تحويل قائمة الكلمات إلى تنسيق طائرة ورقية**
 
 ```kr wordlist convert [input.txt] -o [output.kite]```
 

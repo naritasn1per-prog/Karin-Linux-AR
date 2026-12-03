@@ -47,7 +47,7 @@ manage Doppler projects and environments
 > Change a project's **--name** or **--description**.
 
 **delete** [_project_id_]
-> Delete a project and everything in it.
+> حذف مشروع وكل شيء فيه.
 
 # PARAMETERS
 

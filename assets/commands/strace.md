@@ -79,7 +79,7 @@ Trace **network** operations with child processes
 > Print file paths associated with file descriptors
 
 **-z, --successful-only**
-> Show only successful system calls
+> إظهار مكالمات النظام الناجحة فقط
 
 **-Z, --failed-only**
 > أظهر مكالمات النظام الفاشلة فقط

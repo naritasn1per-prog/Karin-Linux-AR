@@ -47,7 +47,7 @@ imports data into MongoDB
 > File type (json, csv, tsv).
 
 **--headerline**
-> Use first line as field names.
+> استخدم السطر الأول كأسماء حقول.
 
 **--drop**
 > إسقاط جمع قبل الاستيراد.

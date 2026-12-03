@@ -70,7 +70,7 @@ Paced resonance breathing pacer for the terminal
 > Do not append this session to the CSV log.
 
 **--log**
-> Print the log file path and exit.
+> اطبع مسار ملف السجل واخرج.
 
 **--safety**
 > Display safety information about paced breathing and exit.

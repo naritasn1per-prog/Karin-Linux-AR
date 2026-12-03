@@ -8,7 +8,7 @@ AI-powered agentic coding assistant from Alibaba
 
 ```qwen```
 
-**Run in headless mode with a prompt**
+**تشغيل في وضع مقطوعة الرأس مع موجه**
 
 ```qwen -p "[explain this codebase]"```
 
@@ -43,7 +43,7 @@ AI-powered agentic coding assistant from Alibaba
 > Display available commands
 
 **/auth**
-> Configure authentication method
+> اضبط طريقة التوثيق
 
 **/clear**
 > Clear conversation history
@@ -52,7 +52,7 @@ AI-powered agentic coding assistant from Alibaba
 > Compress history to save tokens
 
 **/stats**
-> Show current session information
+> اعرض معلومات الجلسة الحالية
 
 **/bug**
 > Submit a bug report

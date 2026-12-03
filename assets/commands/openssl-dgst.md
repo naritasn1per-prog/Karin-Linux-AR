@@ -28,7 +28,7 @@ perform message digest operations
 
 ```openssl dgst -sha256 -sign [private.pem] -out [signature.bin] [file]```
 
-**Verify a signature with a public key**
+**تحقق من توقيع بمفتاح عام**
 
 ```openssl dgst -sha256 -verify [public.pem] -signature [signature.bin] [file]```
 

@@ -95,7 +95,7 @@ Validate WebAssembly binary files
 > Ignore debug names in the binary file.
 
 **--ignore-custom-section-errors**
-> Ignore errors in custom sections.
+> تجاهل الأخطاء في الأقسام المخصصة.
 
 **--help**
 > يعرض رسالة المساعدة.

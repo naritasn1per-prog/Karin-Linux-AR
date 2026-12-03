@@ -62,7 +62,7 @@ penetration testing shell for WinRM
 > Enable SSL encrypted connection.
 
 **-c** _PATH_, **--pub-key** _PATH_
-> Local path to public key certificate.
+> المسار المحلي إلى شهادة المفتاح العام.
 
 **-k** _PATH_, **--priv-key** _PATH_
 > Local path to private key certificate.

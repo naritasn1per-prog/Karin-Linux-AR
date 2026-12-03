@@ -12,7 +12,7 @@ Unified code quality linting and formatting
 
 ```trunk check```
 
-**Check all files in the repository**
+**تحقق من جميع الملفات في المستودع**
 
 ```trunk check --all```
 
@@ -24,7 +24,7 @@ Unified code quality linting and formatting
 
 ```trunk fmt```
 
-**Format all files in the repository**
+**تنسيق جميع الملفات في المستودع**
 
 ```trunk fmt --all```
 
@@ -52,7 +52,7 @@ Unified code quality linting and formatting
 
 ```trunk check list```
 
-**Upgrade trunk and all managed tools**
+**ترقية الجذع وجميع الأدوات المدارة**
 
 ```trunk upgrade```
 

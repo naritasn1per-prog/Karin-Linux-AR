@@ -41,7 +41,7 @@ enhanced interactive Python shell
 > Don't show startup banner.
 
 **-i**
-> Run in interactive mode after script.
+> تشغيل في الوضع التفاعلي بعد السيناريو.
 
 **-c** _command_
 > ينفّذ الأمر.

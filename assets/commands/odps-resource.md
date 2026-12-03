@@ -28,7 +28,7 @@ manage MaxCompute (ODPS) resources
 
 ```desc resource [resource_name];```
 
-**Download a resource to a local path**
+**تنزيل مورد إلى مسار محلي**
 
 ```get resource [resource_name] [path/to/output];```
 

@@ -43,7 +43,7 @@ Use **all free** space
 > Create a snapshot volume
 
 **-T, --thin**
-> Create a thin pool or thin volume
+> إنشاء تجمع رقيقة أو حجم رقيقة
 
 **--thinpool** _pool_
 > Specify thin pool for thin volume

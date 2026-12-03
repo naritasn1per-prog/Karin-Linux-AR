@@ -20,7 +20,7 @@ open-source web browser
 
 ```chromium --app=[https://example.com]```
 
-**Use a specific user data directory**
+**استخدم دليل بيانات مستخدم محدد**
 
 ```chromium --user-data-dir=[path/to/directory]```
 

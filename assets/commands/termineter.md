@@ -8,7 +8,7 @@ smart meter security testing framework
 
 ```termineter```
 
-**Start with a specific resource file**
+**ابدأ بملف مورد محدد**
 
 ```termineter -r [script.rc]```
 

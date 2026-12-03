@@ -44,7 +44,7 @@ Map gamepad inputs to keyboard and mouse
 > Launch in the system tray only.
 
 **--hidden**
-> Launch without the main window.
+> الإطلاق بدون النافذة الرئيسية.
 
 **--no-tray**
 > Launch with the tray menu disabled.

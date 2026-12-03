@@ -24,7 +24,7 @@ Copy files and directories
 
 ```cp -a [path/to/source_dir] [path/to/dest_dir]```
 
-**Copy multiple files to a directory**
+**نسخ ملفات متعددة إلى دليل**
 
 ```cp [file1] [file2] [file3] [path/to/dest_dir/]```
 
@@ -76,7 +76,7 @@ The command is a fundamental tool for file management on Unix systems.
 > Copy all sources into DIR
 
 **-T**, **--no-target-directory**
-> Treat destination as a normal file
+> معاملة الوجهة كملف عادي
 
 **--backup**[=_CONTROL_]
 > نسخ احتياطي للملفات الموجودة

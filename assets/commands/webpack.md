@@ -55,7 +55,7 @@ Static module bundler for JavaScript
 > Initialize a new webpack project.
 
 **info**, **i**
-> Output information about your system.
+> معلومات الإخراج حول النظام الخاص بك.
 
 **configtest**, **t**
 > Validate a webpack configuration file.

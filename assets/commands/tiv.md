@@ -20,7 +20,7 @@ Display images in terminal using ANSI
 
 ```tiv [image1.png] [image2.jpg] [image3.gif]```
 
-**Show a directory as a thumbnail grid**
+**اعرض دليل كشبكة صور مصغرة**
 
 ```tiv [/path/to/images/]```
 

@@ -18,7 +18,7 @@ Mount as **guest user**
 
 ```sudo mount.smb3 -o credentials=[/etc/samba/creds] //[server]/[share] [/mnt/point]```
 
-**Mount with specific permissions**
+**جبل مع أذونات محددة**
 
 ```sudo mount.smb3 -o username=[user],uid=[1000],gid=[1000],file_mode=[0644],dir_mode=[0755] //[server]/[share] [/mnt/point]```
 

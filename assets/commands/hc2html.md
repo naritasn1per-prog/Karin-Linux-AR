@@ -79,7 +79,7 @@ Convert HyperCard 2.x stacks into self-contained HTML pages
 > Also write every picture, icon, pattern, and sound as files under _DIR_.
 
 **-q**, **--quiet**
-> Do not print the conversion summary.
+> لا تقم بطباعة ملخص التحويل.
 
 **--version**
 > Print **hc2html** _version_ and exit.

@@ -43,7 +43,7 @@ Command-line client for digital cameras via libgphoto2
 # PARAMETERS
 
 **--auto-detect**
-> Detect cameras attached to the system.
+> كشف الكاميرات المرفقة بالنظام.
 
 **--list-cameras**
 > Print list of all supported camera models.

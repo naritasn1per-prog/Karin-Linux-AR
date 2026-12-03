@@ -49,7 +49,7 @@ _FILE_
 > Report rows that are shorter or longer than the header row.
 
 **--empty-columns**
-> Report empty columns as errors.
+> الإبلاغ عن الأعمدة الفارغة كأخطاء.
 
 **-a**, **--enable-all-checks**
 > Enable all error reporting checks.

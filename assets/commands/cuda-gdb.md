@@ -44,7 +44,7 @@ NVIDIA CUDA kernel debugger
 > Execute GDB commands from file.
 
 **-tui**
-> Enable text user interface mode.
+> تمكين وضع واجهة مستخدم النص.
 
 **-q**, **--quiet**
 > Suppress startup messages.

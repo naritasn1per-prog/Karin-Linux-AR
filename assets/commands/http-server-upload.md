@@ -20,7 +20,7 @@ Simple zero-configuration HTTP server for uploading files
 
 ```http-server-upload --enable-folder-creation```
 
-**Configure via environment variables**
+**اضبط عبر متغيرات البيئة**
 
 ```PORT=9000 UPLOAD_DIR=~/uploads/ TOKEN=secret http-server-upload```
 

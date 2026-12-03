@@ -24,7 +24,7 @@ terminal interface for hledger
 
 ```hledger-ui --watch```
 
-**Start on the balance sheet screen**
+**ابدأ على شاشة الميزانية العمومية**
 
 ```hledger-ui --bs```
 

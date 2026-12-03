@@ -37,7 +37,7 @@ manage GitHub CLI settings and preferences
 > Set a configuration value.
 
 **list**
-> List all configuration settings.
+> قائمة كل إعدادات التهيئة.
 
 **--host** _HOSTNAME_
 > Apply to specific GitHub host.

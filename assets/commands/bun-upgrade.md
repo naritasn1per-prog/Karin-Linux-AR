@@ -23,7 +23,7 @@ Upgrade the runtime itself
 # PARAMETERS
 
 **--version** _version_
-> Upgrade to a specific version.
+> الترقية إلى إصدار معين.
 
 **--canary**
 > Upgrade to the latest canary (development) build.

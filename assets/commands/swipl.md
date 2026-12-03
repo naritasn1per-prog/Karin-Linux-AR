@@ -67,7 +67,7 @@ SWI-Prolog logic programming interpreter
 > Suppress informational messages and startup banner.
 
 **--version**
-> Print version and architecture.
+> طباعة النسخة والهندسة المعمارية.
 
 **--help**
 > طباعة ملخص مساعدة مختصر.

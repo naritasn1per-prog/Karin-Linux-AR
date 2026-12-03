@@ -4,7 +4,7 @@ Self-hosted AI assistant that runs each agent in its own container
 
 # TLDR
 
-**Install and run the setup wizard**
+**تثبيت وتشغيل معالج الإعداد**
 
 ```git clone https://github.com/nanocoai/nanoclaw.git && cd nanoclaw && bash nanoclaw.sh```
 

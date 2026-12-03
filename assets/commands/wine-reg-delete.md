@@ -37,7 +37,7 @@ By default the command prompts for confirmation before deleting. Use **/f** to s
 # PARAMETERS
 
 **/v**  _value_
-> Delete the named value under the key.
+> احذف القيمة المسماة تحت المفتاح.
 
 **/ve**
 > Delete the key's default (unnamed) value.

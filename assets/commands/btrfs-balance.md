@@ -56,13 +56,13 @@ Common use cases include rebalancing after adding or removing devices, convertin
 > Resume a paused balance
 
 **-d** _filters_
-> Apply filters to data block groups
+> تطبيق المرشحات على مجموعات كتلة البيانات
 
 **-m** _filters_
 > Apply filters to metadata block groups
 
 **-s** _filters_
-> Apply filters to system block groups
+> تطبيق الفلاتر على مجموعات كتل النظام
 
 **--bg, --background**
 > تشغيل في الخلفية

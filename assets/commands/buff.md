@@ -95,7 +95,7 @@ Lint, format, and manage Protocol Buffer files
 > Reference to compare against for breaking changes.
 
 **-w**, **--write**
-> Write formatted output back to files.
+> اكتب الإخراج المنسق مرة أخرى إلى الملفات.
 
 **-d**, **--diff**
 > Display a diff instead of the formatted content (format).

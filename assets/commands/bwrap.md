@@ -57,7 +57,7 @@ The tool is commonly used by Flatpak and other sandboxing systems to isolate app
 > Create new user namespace
 
 **--unshare-all**
-> Unshare all available namespaces
+> إلغاء مشاركة جميع مساحات الأسماء المتاحة
 
 **--unshare-ipc**
 > Create new IPC namespace

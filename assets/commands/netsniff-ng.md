@@ -65,7 +65,7 @@ high-performance packet sniffer
 > Run the process with high scheduling priority.
 
 **-V**, **--version**, **-h**, **--help**
-> Show version or help information.
+> إظهار الإصدار أو معلومات المساعدة.
 
 # DESCRIPTION
 

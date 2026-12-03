@@ -83,7 +83,7 @@ Both types use target groups to route requests to registered targets like EC2 in
 > List listeners on a load balancer.
 
 **create-listener**
-> Add a listener to a load balancer.
+> إضافة مستمع إلى موازن تحميل.
 
 **describe-rules**
 > List routing rules for a listener.

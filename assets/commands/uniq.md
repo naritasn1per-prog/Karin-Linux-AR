@@ -4,7 +4,7 @@ Filter or count adjacent duplicate lines
 
 # TLDR
 
-**Remove adjacent duplicate lines**
+**إزالة الخطوط المكررة المجاورة**
 
 ```sort [file] | uniq```
 

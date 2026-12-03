@@ -8,7 +8,7 @@ create a macOS power-management assertion to keep the system awake
 
 ```caffeinate```
 
-**Prevent the display from sleeping**
+**منع العرض من النوم**
 
 ```caffeinate -d```
 

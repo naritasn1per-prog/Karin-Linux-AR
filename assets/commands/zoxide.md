@@ -16,11 +16,11 @@ Smarter cd command that learns directory habits
 
 ```zi [pattern]```
 
-**Add a directory to the database**
+**إضافة دليل إلى قاعدة البيانات**
 
 ```zoxide add [/path/to/dir]```
 
-**Remove a directory from the database**
+**إزالة دليل من قاعدة البيانات**
 
 ```zoxide remove [/path/to/dir]```
 

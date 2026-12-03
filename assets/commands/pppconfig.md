@@ -31,7 +31,7 @@ Configure PPP dial-up connections interactively
 # PARAMETERS
 
 **create** _provider_
-> Create a new provider configuration.
+> أنشئ تكوين مزود جديد.
 
 **change** _provider_
 > Change an existing provider configuration.

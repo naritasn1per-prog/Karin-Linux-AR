@@ -4,7 +4,7 @@ shows why a package is installed
 
 # TLDR
 
-**Explain why a package is installed**
+**اشرح لماذا تم تثبيت الحزمة**
 
 ```npm why [package-name]```
 

@@ -77,7 +77,7 @@ By default it prints a table with one row per user. Output columns and format ca
 > Only show users whose login name or UID is in the comma-separated list.
 
 **-n**, **--newline**
-> Print each field on its own line.
+> طباعة كل حقل على خطها الخاص.
 
 **--noheadings**
 > Suppress column headers.

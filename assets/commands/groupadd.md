@@ -51,7 +51,7 @@ Create group with **initial members**
 > Apply changes in chroot environment
 
 **-P, --prefix PREFIX_DIR**
-> Apply changes in prefix directory
+> تطبيق التغييرات في دليل البادئة
 
 **-h, --help**
 > يعرض رسالة المساعدة ثم ينهي التنفيذ

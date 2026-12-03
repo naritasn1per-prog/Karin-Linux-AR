@@ -59,7 +59,7 @@ standalone X11 compositor for shadows, transparency, blur, and fades
 > Use the rewritten backend implementations. Required on older releases for features like `dual_kawase` blur. Not needed on picom ≥ 10, where the new backends are the default.
 
 **--shadow** / **--no-shadow**
-> Enable or disable drop shadows.
+> تمكين أو تعطيل إسقاط الظلال.
 
 **--fading** / **--no-fading-openclose**
 > Enable fades on window open/close or disable them specifically on open/close.

@@ -87,7 +87,7 @@ Docker-based local development environment manager
 > List all DDEV projects.
 
 **restart**
-> Restart the project containers.
+> إعادة تشغيل حاويات المشروع.
 
 **delete**
 > Remove project information (does not delete code).

@@ -52,13 +52,13 @@ BitKeeper provides a simple command-line interface for managing source code hist
 > إنشاء نسخة من مستودع
 
 **new**
-> Add new files to version control
+> إضافة ملفات جديدة إلى التحكم في الإصدار
 
 **commit**
 > Record changes to the repository
 
 **push**
-> Send changes to a remote repository
+> إرسال التغييرات إلى مستودع بعيد
 
 **pull**
 > Fetch and merge changes from a remote

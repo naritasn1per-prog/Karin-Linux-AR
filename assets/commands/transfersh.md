@@ -28,7 +28,7 @@ Self-hosted file sharing via command-line uploads
 
 ```gpg -c -o - [file] | curl --upload-file - https://[transfer.example.com]/[file.gpg]```
 
-**Run a server with local storage**
+**تشغيل خادم مع التخزين المحلي**
 
 ```transfer.sh --provider local --basedir [/tmp/transfer]```
 

@@ -12,7 +12,7 @@ Display virsh command help
 
 ```virsh help [start]```
 
-**List all domain management commands**
+**قائمة بجميع أوامر إدارة النطاق**
 
 ```virsh help domain```
 

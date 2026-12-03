@@ -38,7 +38,7 @@ _WORD_
 > كلمة أو عبارة للنظر إلى أعلى.
 
 **-d** _DATABASE_
-> Search specific dictionary database.
+> ابحث في قاعدة بيانات قاموس محددة.
 
 **-D**
 > List available databases.

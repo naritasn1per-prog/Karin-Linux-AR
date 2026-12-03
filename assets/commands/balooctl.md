@@ -82,7 +82,7 @@ The tool is useful for troubleshooting search issues, reclaiming disk space used
 > Manually index specific files
 
 **clear** _file..._
-> Remove specific files from the index
+> إزالة ملفات محددة من الفهرس
 
 **config**
 > Modify Baloo configuration

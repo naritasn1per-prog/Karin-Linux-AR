@@ -32,7 +32,7 @@ Execute the default runscript of a container.
 
 ```apptainer run --fakeroot [container.sif]```
 
-**Run with custom environment variables**
+**تشغيل مع متغيرات البيئة المخصصة**
 
 ```apptainer run --env [KEY=value] [container.sif]```
 

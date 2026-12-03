@@ -91,7 +91,7 @@ HTTP credential proxy and vault for AI agents
 > Bind the current directory to a vault (writes **agent-vault.json**).
 
 **vault credential** **list**|**get**|**set**|**delete**
-> Manage credentials stored in a vault.
+> إدارة بيانات الاعتماد المخزنة في قبو.
 
 **migrate-db --to** _URL_
 > Migrate existing data to a PostgreSQL database.

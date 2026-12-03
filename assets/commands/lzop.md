@@ -28,7 +28,7 @@ compresses files using the LZO library
 
 ```lzop -c [file]```
 
-**Compress and delete original file**
+**ضغط وحذف الملف الأصلي**
 
 ```lzop -U [file]```
 

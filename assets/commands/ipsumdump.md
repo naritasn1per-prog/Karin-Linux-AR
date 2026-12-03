@@ -38,7 +38,7 @@ summarizes network traffic by extracting and displaying selected
 > Read from pcap file
 
 **-i** _interface_
-> Capture live traffic from interface
+> التقاط حركة المرور الحية من واجهة
 
 **--filter** _expression_
 > BPF filter expression

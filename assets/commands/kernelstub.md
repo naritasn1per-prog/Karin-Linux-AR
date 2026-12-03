@@ -4,7 +4,7 @@ Automatic kernel EFI stub manager
 
 # TLDR
 
-**Print the current configuration**
+**اطبع التشكيل الحالي**
 
 ```sudo kernelstub -p```
 

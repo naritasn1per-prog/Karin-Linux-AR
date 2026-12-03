@@ -8,7 +8,7 @@ run a program with a changed process state
 
 ```chpst -u [user] [command]```
 
-**Run with specific user and group**
+**تشغيل مع مستخدم معين ومجموعة**
 
 ```chpst -u [user:group] [command]```
 

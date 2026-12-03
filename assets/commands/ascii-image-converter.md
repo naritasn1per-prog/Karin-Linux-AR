@@ -16,7 +16,7 @@ Transform images into ASCII art for terminal display
 
 ```ascii-image-converter -W [80] [image.png]```
 
-**Convert using braille characters**
+**تحويل باستخدام أحرف برايل**
 
 ```ascii-image-converter -b [image.png]```
 

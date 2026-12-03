@@ -51,7 +51,7 @@ Documents stay as ordinary files in a watched folder, so there is no import step
 > Navigate items
 
 **l**, **Enter**
-> Enter a directory or open a document
+> أدخل دليل أو افتح مستند
 
 **h**
 > Go up a directory

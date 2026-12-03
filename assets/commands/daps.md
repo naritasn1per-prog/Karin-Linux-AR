@@ -59,7 +59,7 @@ DocBook Authoring and Publishing Suite
 > Validate XML sources.
 
 **status**
-> Show document status and statistics.
+> إظهار حالة الوثيقة والإحصاءات.
 
 **--single**
 > Generate single-page HTML.

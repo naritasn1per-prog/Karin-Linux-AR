@@ -24,7 +24,7 @@ Bulk data transfer for MaxCompute tables
 
 ```odpscmd tunnel upload [file.csv] [table] -fd [,] -rd [\n] -t [4]```
 
-**Download a limited number of records**
+**تنزيل عدد محدود من السجلات**
 
 ```odpscmd tunnel download [project.table] [output.csv] -limit [1000]```
 
@@ -38,7 +38,7 @@ Bulk data transfer for MaxCompute tables
 > Upload local file data to a MaxCompute table.
 
 **download** _TABLE_ _FILE_
-> Download table data to a local file.
+> تنزيل بيانات الجدول إلى ملف محلي.
 
 **resume** _ID_
 > Resume an interrupted upload session.
@@ -62,7 +62,7 @@ Bulk data transfer for MaxCompute tables
 > Treat the file as CSV format.
 
 **-h** _BOOL_
-> Include a header row in output.
+> تضمين صف ترويسة في الإخراج.
 
 **-limit** _NUM_
 > Limit the number of records to download.

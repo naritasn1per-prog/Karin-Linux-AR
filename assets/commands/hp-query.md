@@ -52,7 +52,7 @@ Looks up static HP printer model information from HPLIP's models database
 > Suppress the trailing linefeed on output.
 
 **-n**, **--non-interactive**
-> Run without interactive prompts.
+> تشغيل دون مطالبات تفاعلية.
 
 **-l** _level_, **--logging**=_level_
 > Set logging verbosity: none, info (default), error, warn, or debug.

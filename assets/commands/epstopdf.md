@@ -93,7 +93,7 @@ The tool handles bounding box calculations, font embedding, and produces PDF out
 > Toggle Ghostscript safety restrictions.
 
 **--quiet**, **--noquiet**
-> Suppress or show output messages.
+> قمع أو إظهار رسائل الإخراج.
 
 **--debug**
 > يفعّل مخرجات تصحيح الأخطاء.

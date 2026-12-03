@@ -28,7 +28,7 @@ Next-generation Zabbix monitoring agent
 
 ```zabbix_agent2 -R [log_level_increase]```
 
-**Reload user parameters at runtime**
+**أعد تحميل معلمات المستخدم في وقت التشغيل**
 
 ```zabbix_agent2 -R userparameter_reload```
 

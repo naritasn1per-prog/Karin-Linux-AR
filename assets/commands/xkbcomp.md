@@ -44,7 +44,7 @@ Compile XKB keyboard descriptions
 > Output C header file.
 
 **-I** _dir_
-> Add directory to include search path.
+> إضافة دليل لتضمين مسار البحث.
 
 **-o** _file_
 > حدّد مخرجات ملفّ الاسم.

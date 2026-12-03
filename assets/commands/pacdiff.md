@@ -57,7 +57,7 @@ Use **meld** as viewer and **git merge-file** for 3-way merges
 > Scan _dir_ for 3-way merge base candidates (default: from pacman.conf)
 
 **-o**, **--output**
-> Print files instead of merging them
+> طباعة الملفات بدلا من دمجها
 
 **-3**, **--threeway**
 > View diffs in 3-way fashion (base package version, new, current)

@@ -24,11 +24,11 @@ Manage GitHub Actions workflows from the command line
 
 ```gh workflow disable [workflow-name]```
 
-**Run a workflow with input parameters**
+**تشغيل سير العمل مع معلمات الإدخال**
 
 ```gh workflow run [workflow-name] -f [key]=[value]```
 
-**Run a workflow on a specific branch**
+**تشغيل سير عمل على فرع معين**
 
 ```gh workflow run [workflow-name] --ref [branch-name]```
 
@@ -67,7 +67,7 @@ Manage GitHub Actions workflows from the command line
 > Input parameters from file or stdin (use @file or - for stdin).
 
 **-w**, **--web**
-> Open workflow in the web browser.
+> افتح سير العمل في متصفح الويب.
 
 **-a**, **--all**
 > Include disabled workflows when listing.

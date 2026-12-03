@@ -46,7 +46,7 @@ displays hardware topology including CPUs, caches, memory, and I/O devices
 > Output format (png, pdf, svg, xml, txt, console).
 
 **--only** _TYPE_
-> Show only specific object types.
+> اعرض فقط أنواع كائنات محددة.
 
 **--whole-io**
 > Show all I/O devices.

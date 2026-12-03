@@ -36,7 +36,7 @@ FreeBSD binary package manager
 
 ```pkg audit -F```
 
-**Lock a package to prevent upgrades**
+**قفل حزمة لمنع ترقيات**
 
 ```pkg lock [package]```
 
@@ -53,7 +53,7 @@ FreeBSD binary package manager
 > Search for packages in remote repositories.
 
 **update**
-> Update the remote repository catalog.
+> تحديث كتالوج المستودع البعيد.
 
 **upgrade**
 > Upgrade installed packages to latest available versions.

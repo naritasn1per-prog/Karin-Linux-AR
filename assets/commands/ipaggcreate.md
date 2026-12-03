@@ -32,7 +32,7 @@ creates IP address aggregates from network traffic dumps or pcap files
 
 ```ipaggcreate -t [60s] -r [capture.pcap]```
 
-**Split output into one file per minute**
+**تقسيم الإخراج إلى ملف واحد في الدقيقة الواحدة**
 
 ```ipaggcreate --split-time [60s] -o [file%03d.agg] -r [capture.pcap]```
 

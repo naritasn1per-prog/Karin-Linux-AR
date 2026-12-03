@@ -51,7 +51,7 @@ Scala artifact fetcher and application launcher
 > Download artifacts for dependencies.
 
 **update**
-> Update all installed applications.
+> تحديث جميع التطبيقات المثبتة.
 
 **list**
 > List installed applications.
@@ -60,7 +60,7 @@ Scala artifact fetcher and application launcher
 > Initial setup, installing common Scala tools.
 
 **uninstall** _APP_
-> Remove an installed application.
+> إزالة تطبيق مثبت.
 
 **java**
 > Manage Java installations.

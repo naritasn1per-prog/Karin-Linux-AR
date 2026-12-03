@@ -43,7 +43,7 @@ Terminal countdown timer and stopwatch
 # PARAMETERS
 
 **-t** _TEXT_, **--text** _TEXT_
-> Text to display at end of countdown.
+> النص المراد عرضه في نهاية العد التنازلي.
 
 **-b**
 > طرفة في الصفر.

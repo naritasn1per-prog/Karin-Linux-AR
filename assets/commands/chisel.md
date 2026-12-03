@@ -8,7 +8,7 @@ TCP/UDP tunnel over HTTP secured via SSH
 
 ```chisel server --port [8080]```
 
-**Start server with authentication**
+**بدء الخادم مع المصادقة**
 
 ```chisel server --authfile [users.json]```
 

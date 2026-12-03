@@ -43,7 +43,7 @@ Tag-based file organization system
 # PARAMETERS
 
 **tag**
-> Add tags to files or directories.
+> إضافة علامات إلى الملفات أو الدلائل.
 
 **tags** [_file_]
 > List all tags, or list tags for a specific file.

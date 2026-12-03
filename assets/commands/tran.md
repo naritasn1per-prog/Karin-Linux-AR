@@ -16,7 +16,7 @@ Securely transfer files between computers with TUI
 
 ```tran send [file_or_directory]```
 
-**Receive files from a remote computer**
+**استقبال الملفات من جهاز كمبيوتر عن بعد**
 
 ```tran receive [password]```
 

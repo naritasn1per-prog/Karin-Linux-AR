@@ -16,7 +16,7 @@ test data generator for development
 
 ```fakedata name email```
 
-**Generate a specific number of rows**
+**توليد عدد محدد من الصفوف**
 
 ```fakedata -l [10] name email```
 

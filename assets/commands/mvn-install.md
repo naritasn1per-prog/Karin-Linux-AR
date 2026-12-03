@@ -16,7 +16,7 @@ Build project and install artifact to local Maven repository
 
 ```mvn clean install```
 
-**Install with a specific profile**
+**تثبيت مع ملف تعريف معين**
 
 ```mvn install -P [profile]```
 

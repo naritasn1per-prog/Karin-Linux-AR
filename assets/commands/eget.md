@@ -55,7 +55,7 @@ _REPOSITORY_
 > Specific version tag.
 
 **--file** _NAME_
-> Extract specific file from archive.
+> استخراج ملف معين من الأرشيف.
 
 **--sha256** _HASH_
 > Verify downloaded file against SHA-256 checksum.

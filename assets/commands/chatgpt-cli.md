@@ -54,7 +54,7 @@ command-line interface for ChatGPT
 > Stream response tokens as generated.
 
 **-c**, **--continue**
-> Continue previous conversation.
+> أكمل المحادثة السابقة.
 
 **--api-key** _key_
 > OpenAI API key (or set OPENAI_API_KEY).

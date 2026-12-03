@@ -34,7 +34,7 @@ _BRANCH_
 > Branch to switch to.
 
 **-b** _BRANCH_
-> Create and switch to new branch.
+> إنشاء والتبديل إلى فرع جديد.
 
 **-t**, **--track**
 > Set up tracking for remote branch.

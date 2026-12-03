@@ -16,7 +16,7 @@ universal RAW camera image decoder
 
 ```dcraw -e [image.raw]```
 
-**Convert with automatic white balance**
+**تحويل مع توازن اللون الأبيض التلقائي**
 
 ```dcraw -a [image.raw]```
 

@@ -49,7 +49,7 @@ Open images from **stdin**
 > ضبط لون الخلفية
 
 **-d**
-> Show overlay with image information
+> أظهر التراكب مع معلومات الصورة
 
 # DESCRIPTION
 

@@ -64,7 +64,7 @@ Setting the last password change date to 0 with -d forces an immediate password 
 > Maximum days before password change required
 
 **-W, --warndays WARN_DAYS**
-> Days before expiration to warn user
+> أيام قبل انتهاء الصلاحية لتحذير المستخدم
 
 # CONFIGURATION
 

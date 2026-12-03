@@ -35,7 +35,7 @@ Pretty-print XML documents
 # PARAMETERS
 
 **-n**, **--noindent**
-> Remove indentation from output.
+> إزالة المسافة البادئة من الإخراج.
 
 **-t**, **--indent-tab**
 > Indent with tabs.

@@ -56,7 +56,7 @@ _path_
 > Enable Node.js inspector.
 
 **--inspect-brk** _port_
-> Enable inspector and break on start.
+> تمكين المفتش وكسر على البداية.
 
 # DESCRIPTION
 

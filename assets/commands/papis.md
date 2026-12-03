@@ -63,7 +63,7 @@ command-line bibliography manager
 > أعد تسمية مجلد المستند.
 
 **doctor**
-> Check and fix document metadata.
+> تحقق من البيانات الوصفية للمستندات وإصلاحها.
 
 **cite**
 > Retrieve citation information.

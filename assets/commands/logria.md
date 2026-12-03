@@ -16,7 +16,7 @@ CLI tool for real-time log aggregation and analysis
 
 ```logria -e "[command]" -t```
 
-**Print current configuration paths**
+**اطبع مسارات التكوين الحالية**
 
 ```logria -p```
 

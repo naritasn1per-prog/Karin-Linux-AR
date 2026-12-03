@@ -67,7 +67,7 @@ launches MATLAB, a computing environment for numerical computation
 > ضبط بدء التشغيل دليل.
 
 **-useStartupFolderPref**
-> Use preference for startup folder.
+> استخدم التفضيل لمجلد بدء التشغيل.
 
 **-singleCompThread**
 > Limit to single thread.

@@ -82,7 +82,7 @@ List only **customized** users
 > List only local customizations
 
 **-n, --noheading**
-> Suppress column headings in output
+> قمع عناوين الأعمدة في الإخراج
 
 # CAVEATS
 

@@ -24,7 +24,7 @@ Analyze genomic variant call format files
 
 ```vcftools --vcf [input.vcf] --depth --out [output]```
 
-**Filter by minor allele frequency**
+**تصفية حسب تردد أليل طفيفة**
 
 ```vcftools --vcf [input.vcf] --maf [0.05] --recode --out [output]```
 

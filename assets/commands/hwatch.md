@@ -16,7 +16,7 @@ Modern alternative to the watch command with diff history
 
 ```hwatch -c [command]```
 
-**Watch and highlight differences**
+**مشاهدة وتسليط الضوء على الاختلافات**
 
 ```hwatch -d [command]```
 

@@ -16,7 +16,7 @@ Sourcegraph Cody AI coding assistant CLI
 
 ```cody chat --context-file [src/app.ts] -m "[Are there code smells here?]"```
 
-**Use a remote repository as context**
+**استخدم مستودع بعيد كسياق**
 
 ```cody chat --context-repo [github.com/owner/repo] -m "[question]"```
 

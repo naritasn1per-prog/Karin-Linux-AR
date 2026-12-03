@@ -65,7 +65,7 @@ List **orphan** packages
 > Query the files database
 
 **-T, --deptest**
-> Check if dependencies are satisfied
+> تحقق مما إذا كانت التبعيات راضية
 
 # COMMON OPTIONS
 

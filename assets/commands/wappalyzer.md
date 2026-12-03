@@ -28,7 +28,7 @@ Identify technologies used on websites
 
 ```webanalyze -host https://example.com```
 
-**Update technology fingerprints**
+**تحديث بصمات التكنولوجيا**
 
 ```webanalyze -update```
 

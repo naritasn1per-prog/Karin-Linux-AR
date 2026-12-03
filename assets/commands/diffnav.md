@@ -50,7 +50,7 @@ The tool integrates with git to show file-by-file differences with syntax highli
 # KEYBINDINGS
 
 **↑/↓**
-> Navigate through files in the tree
+> التنقل من خلال الملفات في الشجرة
 
 **Enter**
 > View diff for selected file

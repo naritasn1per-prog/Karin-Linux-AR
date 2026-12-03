@@ -45,7 +45,7 @@ Switch to **bleeding edge**
 > Beta testing channel with newer features
 
 **main**
-> Bleeding edge development channel
+> قناة تطوير حافة النزيف
 
 # DESCRIPTION
 

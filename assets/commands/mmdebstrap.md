@@ -62,7 +62,7 @@ Create **minimal chroot** with essential packages only
 > Pass options to dpkg
 
 **--setup-hook _cmd_**
-> Command to run after initial setup
+> الأمر لتشغيل بعد الإعداد الأولي
 
 **--customize-hook _cmd_**
 > Command to run after packages installed

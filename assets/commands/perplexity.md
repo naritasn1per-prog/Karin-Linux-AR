@@ -43,7 +43,7 @@ command-line interface for Perplexity AI, enabling terminal-based
 > Display source citations with the answer.
 
 **-u**, **--usage**
-> Show token consumption metrics.
+> أظهر مقاييس استهلاك الرمز المميز.
 
 **-v**, **--verbose**
 > Enable debug mode with detailed output.
@@ -72,7 +72,7 @@ command-line interface for Perplexity AI, enabling terminal-based
 > Display chat history.
 
 **note** --title _title_ --content _content_
-> Create a new note with optional tags.
+> إنشاء ملاحظة جديدة مع علامات اختيارية.
 
 **list-notes**
 > Display all saved notes.

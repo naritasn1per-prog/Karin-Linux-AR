@@ -8,7 +8,7 @@ Virtual framebuffer X server
 
 ```Xvfb :99```
 
-**Start with specific screen size**
+**ابدأ بحجم شاشة محدد**
 
 ```Xvfb :99 -screen 0 [1920x1080x24]```
 

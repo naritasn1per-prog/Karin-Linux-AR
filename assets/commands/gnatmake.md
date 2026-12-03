@@ -59,7 +59,7 @@ Ada program build utility
 > وضع المخرجات المفصّلة.
 
 **-I**_dir_
-> Add directory to source search path.
+> إضافة دليل إلى مسار البحث المصدر.
 
 **--RTS=**_runtime_
 > Specify Ada runtime library.

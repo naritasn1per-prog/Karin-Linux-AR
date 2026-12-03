@@ -118,7 +118,7 @@ Start in **Plan mode** for read-only exploration
 > Toggle Plan mode
 
 **Ctrl+G**
-> Edit the input in an external editor
+> تحرير المدخلات في محرر خارجي
 
 **Esc**
 > Interrupt the current turn

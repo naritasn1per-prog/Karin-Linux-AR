@@ -70,7 +70,7 @@ Display X11 window properties
 > Set a property on the window.
 
 **-remove** _property_
-> Remove a property from the window.
+> إزالة خاصية من النافذة.
 
 **-f** _atom_ _format_ [_dformat_]
 > Specify format for interpreting a property.

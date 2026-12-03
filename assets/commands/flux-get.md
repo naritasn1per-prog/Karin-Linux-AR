@@ -72,7 +72,7 @@ Short aliases are accepted. `kustomizations` also accepts `ks` and `kustomizatio
 > After listing, watch for changes.
 
 **-l**, **--label-selector** _selector_
-> Filter objects by label selector.
+> تصفية الكائنات بواسطة محدد التسمية.
 
 **--status-selector** _condition=state_
 > Filter by a status condition, for example `ready=false` or `ready!=true`.

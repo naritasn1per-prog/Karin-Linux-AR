@@ -68,7 +68,7 @@ end-to-end encrypted cloud storage CLI
 > Run any Rclone command with the drive available as the **filen** remote.
 
 **mkdir** _PATH_
-> Create a directory in the cloud.
+> إنشاء دليل في السحابة.
 
 **rm** _PATH_
 > Move a file or directory to the trash. Use **-p** to delete permanently.
@@ -92,7 +92,7 @@ end-to-end encrypted cloud storage CLI
 > Print the email of the logged-in account.
 
 **logout**
-> Delete saved credentials and exit.
+> احذف بيانات الاعتماد المحفوظة واخرج.
 
 **export-auth-config** [_PATH_]
 > Export an auth config for use with **--auth-config-path**.

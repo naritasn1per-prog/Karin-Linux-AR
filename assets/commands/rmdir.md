@@ -8,7 +8,7 @@ Remove empty directories
 
 ```rmdir [path/to/directory]```
 
-**Remove multiple empty directories**
+**إزالة أدلة فارغة متعددة**
 
 ```rmdir [dir1] [dir2] [dir3]```
 
@@ -24,7 +24,7 @@ Remove empty directories
 
 ```rmdir --ignore-fail-on-non-empty [path/to/directory]```
 
-**Remove nested empty directories**
+**إزالة الدلائل الفارغة المتداخلة**
 
 ```rmdir -p [parent/child/grandchild]```
 

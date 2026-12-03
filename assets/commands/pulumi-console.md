@@ -8,7 +8,7 @@ Open Pulumi web console in browser
 
 ```pulumi console```
 
-**Open a specific stack in the console**
+**افتح كومة محددة في وحدة التحكم**
 
 ```pulumi console -s [stack_name]```
 

@@ -12,7 +12,7 @@ Add text labels to PPM images
 
 ```ppmlabel -x [10] -y [20] -text "[Label]" [input.ppm] > [output.ppm]```
 
-**Add label with custom color and size**
+**إضافة تسمية مع لون مخصص وحجم**
 
 ```ppmlabel -color [white] -size [24] -text "[Label]" [input.ppm] > [output.ppm]```
 

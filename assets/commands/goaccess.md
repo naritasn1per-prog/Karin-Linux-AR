@@ -48,7 +48,7 @@ Analyze a log and write to **HTML** file in real-time
 > Exclude specific IP from statistics
 
 **--ignore-panel** _PANEL_
-> Ignore specific panel in output
+> تجاهل لوحة محددة في الإخراج
 
 **--geoip-database** _FILE_
 > GeoIP database for geolocation

@@ -59,7 +59,7 @@ List **failed units** when the state is degraded
 > Late bootup, before the job queue becomes idle for the first time or a rescue target is reached.
 
 **running**
-> The system is fully operational.
+> ويعمل النظام بكامل طاقته.
 
 **degraded**
 > The system is operational but one or more units failed.

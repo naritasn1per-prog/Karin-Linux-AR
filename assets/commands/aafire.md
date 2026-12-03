@@ -36,7 +36,7 @@ ASCII art fire animation
 > Set display height in characters
 
 **-bold**
-> Enable bold font for brighter output
+> مكّن الخط الغامق لإخراج أكثر إشراقا
 
 **-dim**
 > Use dim characters for darker appearance

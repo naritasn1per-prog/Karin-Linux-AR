@@ -60,7 +60,7 @@ Betty displays the command it inferred before running it. If multiple interpreta
 > Download files, web queries, weather
 
 **Permissions**
-> Change file ownership and permissions
+> تغيير ملكية الملف والأذونات
 
 **Media control**
 > Control iTunes and Spotify (play, pause, next track)

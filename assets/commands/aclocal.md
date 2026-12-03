@@ -58,7 +58,7 @@ The generated aclocal.m4 file contains all the M4 macros needed by autoconf to p
 > Do not actually create or modify any files
 
 **--verbose**
-> Print names of files being processed
+> طباعة أسماء الملفات التي يجري تجهيزها
 
 **--version**
 > يطبع معلومات الإصدار

@@ -31,7 +31,7 @@ autojump shell function for quick directory navigation
 # PARAMETERS
 
 _PATTERN_
-> Directory name pattern to match.
+> نمط اسم الدليل لمطابقة.
 
 **-s**
 > Show matching directories.

@@ -33,7 +33,7 @@ Display **help**
 > استدعاء طريقة على كائن
 
 **subscribe** _EVENT_
-> Subscribe to event notifications
+> الاشتراك في إشعارات الحدث
 
 **send** _EVENT_
 > Send an event

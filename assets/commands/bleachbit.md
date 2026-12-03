@@ -63,7 +63,7 @@ The tool can also securely shred individual files to prevent recovery. It provid
 > Use cleaner options configured in the graphical interface
 
 **-o, --overwrite**
-> Overwrite files to hide contents
+> الكتابة فوق الملفات لإخفاء المحتويات
 
 **--wipe-free-space** _path_
 > Wipe free disk space in the given path's partition

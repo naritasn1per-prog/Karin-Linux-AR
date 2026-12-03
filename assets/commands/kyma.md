@@ -8,7 +8,7 @@ CLI tool for managing Kyma Kubernetes modules and applications
 
 ```kyma module list```
 
-**View available modules in the catalog**
+**عرض الوحدات المتاحة في الكتالوج**
 
 ```kyma module catalog```
 

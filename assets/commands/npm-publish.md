@@ -60,7 +60,7 @@ _package-spec_
 > Attach a pre-generated provenance bundle instead of creating one.
 
 **-w**, **--workspace** _NAME_
-> Publish a specific workspace package.
+> نشر حزمة مساحة عمل محددة.
 
 **--workspaces**
 > Publish every configured workspace.

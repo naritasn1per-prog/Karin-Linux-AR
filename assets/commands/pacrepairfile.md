@@ -46,7 +46,7 @@ Display **help**
 > Search pkgname for file properties. May be repeated. Without it, all installed packages are searched.
 
 **--quiet**
-> Do not display progress information
+> لا تعرض معلومات التقدم
 
 **--config=**_path_
 > Set an alternate configuration file path.

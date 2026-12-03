@@ -111,7 +111,7 @@ bjobs is part of IBM Spectrum LSF, a workload management platform for scheduling
 > Show jobs on specific execution host.
 
 **-J** _name_
-> Show jobs with matching job name.
+> إظهار الوظائف مع مطابقة اسم الوظيفة.
 
 **-g** _group_
 > Show jobs in specific job group.

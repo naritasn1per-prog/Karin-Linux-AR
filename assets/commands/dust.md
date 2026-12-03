@@ -63,7 +63,7 @@ The tool is written in Rust for performance and handles large directory trees ef
 > Show apparent size instead of disk usage.
 
 **-f**
-> Show file count instead of size.
+> اعرض ملفّ عدّ بدلا من حجم.
 
 **-H**, **--si**
 > Print sizes in SI units (powers of 1000 instead of 1024).

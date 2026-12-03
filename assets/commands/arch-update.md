@@ -61,7 +61,7 @@ Generate a default **configuration file**
 > Write a default **arch-update.conf**. Add **--force** to overwrite an existing file.
 
 **--show-config**
-> Print the current configuration file.
+> اطبع ملفّ التشكيل الحالي.
 
 **--edit-config**
 > Open the configuration file in the configured editor.
@@ -103,7 +103,7 @@ Optional file, read from **$XDG_CONFIG_HOME/arch-update/arch-update.conf** or **
 > Ignore Flatpak packages.
 
 **NoNotification**
-> Do not send desktop notifications.
+> لا ترسل إشعارات سطح المكتب.
 
 **NewsNum=**_n_
 > How many Arch news items to show (default 5).

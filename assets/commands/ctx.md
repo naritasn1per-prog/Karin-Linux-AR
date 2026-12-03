@@ -12,7 +12,7 @@ Local search across coding agent session history
 
 ```ctx search "failed migration"```
 
-**Search sessions that touched a file**
+**جلسات البحث التي لمست ملف**
 
 ```ctx search --file [path/to/file.rs]```
 

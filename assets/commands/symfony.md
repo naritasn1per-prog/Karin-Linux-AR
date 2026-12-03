@@ -76,7 +76,7 @@ Run **Composer** with the project's PHP version
 > Stop server.
 
 **server:status**
-> Show status of the local server.
+> إظهار حالة الخادم المحلي.
 
 **server:ca:install**
 > Create and trust a local certificate authority for HTTPS.

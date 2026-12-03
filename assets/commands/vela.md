@@ -62,7 +62,7 @@ KubeVela application delivery CLI
 > Create or update an application from file or URL.
 
 **status**
-> Show application status and health.
+> إظهار حالة التطبيق والصحة.
 
 **ls**
 > قائمة بجميع التطبيقات.

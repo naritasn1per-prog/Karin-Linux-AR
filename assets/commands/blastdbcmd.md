@@ -67,7 +67,7 @@ The tool is part of the NCBI BLAST+ suite and works with databases created by **
 > Display database information (type, number of sequences, total length, date).
 
 **-list** _path_
-> List databases in specified path.
+> قائمة قواعد البيانات في مسار محدد.
 
 **-recursive**
 > Search directories recursively (with -list).

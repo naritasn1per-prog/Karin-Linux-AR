@@ -12,7 +12,7 @@ Network security monitoring and analysis framework
 
 ```zeek -r [capture.pcap] [script.zeek]```
 
-**Capture live traffic on interface**
+**التقاط حركة المرور الحية على واجهة**
 
 ```sudo zeek -i [eth0]```
 

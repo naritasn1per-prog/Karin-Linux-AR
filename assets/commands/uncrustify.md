@@ -8,7 +8,7 @@ Configurable multi-language source code formatter
 
 ```uncrustify -c [config.cfg] -f [source.c]```
 
-**Format and write to output file**
+**تنسيق والكتابة إلى ملف الإخراج**
 
 ```uncrustify -c [config.cfg] -f [source.c] -o [output.c]```
 

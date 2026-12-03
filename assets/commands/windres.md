@@ -70,7 +70,7 @@ GNU Windows resource compiler
 > Preprocessor program to use (default: gcc).
 
 **--preprocessor-arg** _arg_
-> Additional argument for preprocessor.
+> حجة إضافية للمعالج المسبق.
 
 **-c** _val_, **--codepage** _val_
 > Default codepage for rc files, in decimal or 0x-prefixed hexadecimal.

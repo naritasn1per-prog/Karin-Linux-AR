@@ -64,7 +64,7 @@ Secret and credential scanner for code
 > Scan Docker image.
 
 **--only-verified**
-> Only report verified credentials.
+> أبلغ فقط عن بيانات الاعتماد التي تم التحقق منها.
 
 **--json**
 > يعرض المخرجات بتنسيق JSON.

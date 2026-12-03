@@ -16,7 +16,7 @@ Gradle project scaffolding generator
 
 ```gradle init --type java-application --dsl kotlin```
 
-**Create library with test framework**
+**إنشاء مكتبة مع إطار الاختبار**
 
 ```gradle init --type java-library --test-framework junit-jupiter```
 

@@ -87,7 +87,7 @@ Review the changes that are **staged but not yet written**
 > Remove a value from a list option
 
 **commit** [_CONFIG_]
-> Write changes to configuration file
+> اكتب التغييرات إلى ملف التكوين
 
 **revert** _CONFIG_
 > Discard uncommitted changes

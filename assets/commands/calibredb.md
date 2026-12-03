@@ -67,7 +67,7 @@ Command-line interface to the Calibre ebook database
 > Query library using calibre's search syntax.
 
 **show_metadata**
-> Display stored metadata for a book.
+> عرض البيانات الوصفية المخزنة لكتاب.
 
 **set_metadata**
 > Update book metadata from OPF file or individual fields.
@@ -79,7 +79,7 @@ Command-line interface to the Calibre ebook database
 > Attach an ebook file format to an existing book.
 
 **remove_format**
-> Remove a specific format from a book.
+> إزالة تنسيق معين من كتاب.
 
 **catalog**
 > Generate a formatted catalog of the library.

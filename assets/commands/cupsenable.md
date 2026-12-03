@@ -12,7 +12,7 @@ resume printer job processing
 
 ```cupsenable --release [printer_name]```
 
-**Enable a printer on a remote server**
+**مكّن طابعة على خادم بعيد**
 
 ```cupsenable -h [server:port] [printer_name]```
 

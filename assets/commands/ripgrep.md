@@ -90,7 +90,7 @@ Fast recursive text search tool
 > Match entire lines only.
 
 **--hidden**
-> Search hidden files and directories.
+> البحث في الملفات والدلائل المخفية.
 
 **-g**, **--glob** _GLOB_
 > Include or exclude files matching glob (prefix with ! to exclude).

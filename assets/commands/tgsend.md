@@ -46,7 +46,7 @@ _text_
 > Message text or media caption. Use **-** to read from stdin.
 
 **-c, --config** _SECTION_
-> Bot configuration section to load.
+> قسم تكوين بوت لتحميل.
 
 **-l, --load** _FILE_
 > استخدم ملف تكوين مختلف.
@@ -91,7 +91,7 @@ _text_
 > Thumbnail image for audio or video messages.
 
 **-v, --verbose**
-> Always print the return message.
+> دائما طباعة رسالة العودة.
 
 **--version**
 > يعرض الإصدار.

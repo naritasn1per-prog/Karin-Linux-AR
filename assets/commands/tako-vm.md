@@ -12,7 +12,7 @@ Run untrusted code in isolated Docker containers
 
 ```tako-vm server```
 
-**Start the server on a custom port**
+**ابدأ الخادم على منفذ مخصص**
 
 ```tako-vm server --port [8000]```
 

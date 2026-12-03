@@ -53,7 +53,7 @@ Search Google from the command line (surfraw elvi)
 > Search Google Groups.
 
 **-results=**_NUM_
-> Number of search results to return.
+> عدد نتائج البحث للعودة.
 
 **-country=**_CODE_
 > Regional Google site to query, given as an ISO 3166 alpha-2 country code (default **us**, i.e. google.com).

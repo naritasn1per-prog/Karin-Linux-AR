@@ -28,7 +28,7 @@ Install a **package file**
 
 ```pactrans --print-only --install [package]```
 
-**Install from a specific repository**
+**تثبيت من مستودع معين**
 
 ```sudo pactrans [repo]/[package]```
 
@@ -123,7 +123,7 @@ Install a **package file**
 > Use an alternate pacman configuration file.
 
 **--dbpath=**_path_
-> Use an alternate database path.
+> استخدم مسار قاعدة بيانات بديل.
 
 **--cachedir=**_path_
 > Use an alternate cache directory.

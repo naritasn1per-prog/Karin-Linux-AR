@@ -16,7 +16,7 @@ Display the dependency graph as a tree
 
 ```cargo tree --duplicates```
 
-**Show features enabled by dependencies**
+**اعرض الميزات التي تم تمكينها بواسطة التبعيات**
 
 ```cargo tree --edges features```
 

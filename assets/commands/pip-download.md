@@ -20,7 +20,7 @@ Download packages without installing them
 
 ```pip download --platform [linux_x86_64] --only-binary=:all: [package]```
 
-**Download from requirements file**
+**تحميل من ملف المتطلبات**
 
 ```pip download -r requirements.txt```
 
@@ -34,7 +34,7 @@ Download packages without installing them
 > Download directory.
 
 **-r**, **--requirement** _file_
-> Download from requirements file.
+> تحميل من ملف المتطلبات.
 
 **--no-deps**
 > Don't download dependencies.

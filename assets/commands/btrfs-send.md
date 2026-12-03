@@ -16,7 +16,7 @@ Generate a stream of btrfs subvolume changes for backup and replication
 
 ```btrfs send -p [/path/to/parent] [/path/to/snapshot]```
 
-**Send with multiple clone sources**
+**إرسال مع مصادر استنساخ متعددة**
 
 ```btrfs send -c [/path/to/clone1] -c [/path/to/clone2] [/path/to/snapshot]```
 

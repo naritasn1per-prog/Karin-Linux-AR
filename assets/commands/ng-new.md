@@ -12,7 +12,7 @@ creates a new Angular workspace and generates an initial application
 
 ```ng new [my-app] --defaults```
 
-**Create with specific style format**
+**إنشاء مع تنسيق نمط معين**
 
 ```ng new [my-app] --style [css|scss|sass|less|tailwind]```
 
@@ -60,7 +60,7 @@ _NAME_
 > Configure the initial git commit (default: true).
 
 **--skip-install**
-> Do not install dependency packages.
+> لا تقم بتثبيت حزم التبعية.
 
 **-S**, **--skip-tests**
 > Do not generate spec files for the initial project.

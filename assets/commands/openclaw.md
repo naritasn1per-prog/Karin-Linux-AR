@@ -75,7 +75,7 @@ open-source autonomous AI agent that runs locally or on private servers
 > Run diagnostics to identify configuration or connectivity issues.
 
 **cron**
-> Manage scheduled recurring tasks.
+> إدارة المهام المتكررة المجدولة.
 
 **sessions**
 > List active and past agent sessions.

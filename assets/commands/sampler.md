@@ -8,7 +8,7 @@ Terminal dashboard from shell commands with YAML configuration
 
 ```sampler -c [config.yml]```
 
-**Launch with environment variables**
+**الإطلاق مع متغيرات البيئة**
 
 ```sampler -c [config.yml] -e "[VAR=value]"```
 

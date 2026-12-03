@@ -92,7 +92,7 @@ Add dependencies to a Rust project
 > Package to modify
 
 **--dry-run**
-> Show changes without modifying files
+> اعرض التغييرات دون تعديل الملفات
 
 # OUTPUT
 

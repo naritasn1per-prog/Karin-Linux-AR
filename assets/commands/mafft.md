@@ -20,7 +20,7 @@ high-performance multiple sequence alignment program
 
 ```mafft --thread [8] --auto [input.fasta] > [aligned.fasta]```
 
-**Add sequences to existing alignment**
+**إضافة تسلسلات إلى المحاذاة الموجودة**
 
 ```mafft --add [new.fasta] [existing.fasta] > [combined.fasta]```
 

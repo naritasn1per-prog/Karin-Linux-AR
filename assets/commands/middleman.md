@@ -66,7 +66,7 @@ Open an **interactive console** with the app loaded
 > Output the project configuration in JSON format.
 
 **extension** _NAME_
-> Create a new extension skeleton.
+> إنشاء هيكل عظمي تمديد جديد.
 
 **article** _TITLE_
 > Create a new blog article (middleman-blog). Options include **-t** tags, **-d** date and **-b** blog.

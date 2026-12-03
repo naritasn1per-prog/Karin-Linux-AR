@@ -24,7 +24,7 @@ File watching service for large codebases
 
 ```watchman find [/path/to/dir] -p ["*.js"]```
 
-**Trigger command on file changes**
+**أمر الزناد على تغييرات الملف**
 
 ```watchman -- trigger [/path/to/dir] [triggername] ["*.js"] -- [command]```
 

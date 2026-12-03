@@ -95,7 +95,7 @@ List the **collections saved**
 > Save current environment state to collection
 
 **restore [_collection_]**
-> Restore saved environment collection
+> استعادة مجموعة البيئة المحفوظة
 
 **savelist**
 > List saved collections

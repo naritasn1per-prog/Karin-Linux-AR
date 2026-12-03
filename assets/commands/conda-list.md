@@ -31,7 +31,7 @@ installed packages viewer
 # PARAMETERS
 
 **-n**, **--name** _name_
-> List packages in named environment.
+> قائمة الحزم في بيئة مسمى.
 
 **--export**
 > Output in format for conda create --file.

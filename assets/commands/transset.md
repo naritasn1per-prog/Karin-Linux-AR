@@ -4,7 +4,7 @@ Set X11 window transparency
 
 # TLDR
 
-**Set window transparency by clicking**
+**ضبط شفافية النافذة بالنقر فوق**
 
 ```transset [0.8]```
 
@@ -44,7 +44,7 @@ Set X11 window transparency
 > Toggle between current opacity and fully opaque.
 
 **--inc** _value_
-> Increase opacity by specified amount.
+> زيادة التعتيم بمقدار محدد.
 
 **--dec** _value_
 > Decrease opacity by specified amount.

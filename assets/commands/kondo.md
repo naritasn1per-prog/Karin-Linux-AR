@@ -33,7 +33,7 @@ Clean dependencies and build artifacts from projects
 > Clean all found projects without prompting.
 
 **-f**, **--follow-symlinks**
-> Follow symbolic links when scanning.
+> اتبع الروابط الرمزية عند المسح.
 
 **-I**, **--ignored-dirs** _DIRS_
 > Directories to ignore during scanning.

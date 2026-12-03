@@ -57,7 +57,7 @@ Command-line interface for Plesk hosting panel
 > Edit a configuration file such as panel.ini.
 
 **daily** [_TASK_]
-> Run the daily maintenance script.
+> تشغيل برنامج نصي الصيانة اليومية.
 
 **installer**
 > Run the Plesk installer.

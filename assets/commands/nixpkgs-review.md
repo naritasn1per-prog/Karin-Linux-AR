@@ -24,7 +24,7 @@ tests Nix package changes by building affected packages
 
 ```nixpkgs-review pr [12345] --allow-unfree```
 
-**Review with specified number of cores**
+**استعراض مع عدد محدد من النوى**
 
 ```nixpkgs-review pr [12345] --build-args "-j [4]"```
 

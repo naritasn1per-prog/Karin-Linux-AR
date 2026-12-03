@@ -36,7 +36,7 @@ Interactive Terraform expression evaluator
 > Set a variable value on the command line
 
 **-var-file=**_FILE_
-> Load variable definitions from a file
+> تحميل تعريفات متغيرة من ملف
 
 # DESCRIPTION
 

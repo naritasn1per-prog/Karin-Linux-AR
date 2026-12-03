@@ -64,7 +64,7 @@ cryptocurrency trading bot framework
 > Additional strategy lookup path
 
 **-d**, **--datadir**, **--data-dir** _PATH_
-> Path to historical data directory
+> المسار إلى دليل البيانات التاريخية
 
 **--userdir**, **--user-data-dir** _PATH_
 > المسار إلى دليل بيانات المستخدم
@@ -131,13 +131,13 @@ cryptocurrency trading bot framework
 > Create new configuration interactively
 
 **new-strategy**
-> Create a new strategy from a template
+> إنشاء استراتيجية جديدة من قالب
 
 **show-config**
 > Print the resolved configuration
 
 **create-userdir**
-> Create user data directory structure
+> إنشاء هيكل دليل بيانات المستخدم
 
 **list-exchanges**
 > Print available exchanges

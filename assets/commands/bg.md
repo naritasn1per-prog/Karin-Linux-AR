@@ -8,7 +8,7 @@ Resume suspended jobs in the background
 
 ```bg```
 
-**Resume a specific job by number**
+**استئناف وظيفة محددة حسب الرقم**
 
 ```bg %[1]```
 

@@ -8,7 +8,7 @@ Companion server for easside-ng WEP attacks
 
 ```buddy-ng```
 
-**Start without dropping privileges**
+**ابدأ دون إسقاط الامتيازات**
 
 ```buddy-ng -p```
 

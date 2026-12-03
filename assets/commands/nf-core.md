@@ -20,7 +20,7 @@ CLI for the nf-core community collection of Nextflow pipelines
 
 ```nf-core pipelines create```
 
-**Lint a pipeline for best practices**
+**خط أنابيب لينت لأفضل الممارسات**
 
 ```nf-core pipelines lint```
 

@@ -16,7 +16,7 @@ generates random passwords suitable for user accounts
 
 ```makepasswd --chars [16]```
 
-**Generate with specific character set**
+**توليد مع مجموعة أحرف محددة**
 
 ```makepasswd --string '[A-Za-z0-9!@#]'```
 

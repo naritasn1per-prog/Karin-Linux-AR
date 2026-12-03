@@ -36,7 +36,7 @@ creates inverted indexes for bibliographic databases
 > الحد الأدنى لطول الكلمة إلى فهرس.
 
 **-i** _STRING_
-> Characters to ignore in index keys.
+> شخصيات لتجاهلها في مفاتيح الفهرس.
 
 **-l** _N_
 > Maximum keys per record.

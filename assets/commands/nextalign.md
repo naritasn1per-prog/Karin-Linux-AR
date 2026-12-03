@@ -12,7 +12,7 @@ viral genome sequence alignment tool
 
 ```nextalign run --input-ref [ref.fasta] --input-gene-map [genemap.gff] --output-all [output_dir/] [seqs.fasta]```
 
-**Output all results to a directory**
+**إخراج جميع النتائج إلى دليل**
 
 ```nextalign run --input-ref [ref.fasta] --output-all [output_dir/] [seqs.fasta]```
 

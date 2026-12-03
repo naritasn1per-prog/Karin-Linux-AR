@@ -56,7 +56,7 @@ Uninstall and reinstall a Homebrew package
 > Install without checking for previously installed versions.
 
 **--verbose** **-v**
-> Print detailed installation output.
+> طباعة إخراج التثبيت مفصلة.
 
 # DESCRIPTION
 

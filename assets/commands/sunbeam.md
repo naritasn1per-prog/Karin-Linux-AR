@@ -12,7 +12,7 @@ General purpose command-line launcher
 
 ```sunbeam [alias]```
 
-**Run a specific extension command**
+**تشغيل أمر امتداد محدد**
 
 ```sunbeam [alias] [command]```
 

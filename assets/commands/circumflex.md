@@ -53,7 +53,7 @@ Hacker News client for the terminal
 > Set comment width in characters (default: 70).
 
 **-e**, **--disable-emojis**
-> Disable emoji conversion in output.
+> عطّل تحويل الرموز التعبيرية في الإخراج.
 
 **-d**, **--disable-history**
 > Disable marking submissions as read.

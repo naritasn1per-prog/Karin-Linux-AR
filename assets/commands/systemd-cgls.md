@@ -40,7 +40,7 @@ Recursively show control group contents in a tree
 > Do not ellipsize (truncate) process tree members.
 
 **-k**
-> Include kernel threads in the output.
+> تضمين خيوط النواة في الإخراج.
 
 **--no-pager**
 > Do not pipe output into a pager.

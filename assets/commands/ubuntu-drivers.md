@@ -53,7 +53,7 @@ Show **devices** and available drivers
 > Install recommended drivers for all detected hardware
 
 **install DRIVER**
-> Install a specific driver package
+> تثبيت حزمة برنامج تشغيل محددة
 
 **devices**
 > Show devices and available drivers

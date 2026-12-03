@@ -54,7 +54,7 @@ Start a **public, password-protected** server
 > Server play style tag (**Serious**, **Casual**, **Roleplay**, **Rampage**, **SomethingDifferent**).
 
 **-karma** **true**|**false**
-> Enable or disable the karma system.
+> تمكين أو تعطيل نظام الكارما.
 
 **-karmapreset** _name_
 > Karma preset to use.

@@ -60,7 +60,7 @@ Developed by Facebook and released as open source, codemod was designed for thei
 > Exclude paths matching pattern
 
 **--include-extensionless**
-> Process files without extensions
+> ملفات العملية بدون ملحقات
 
 # INTERACTIVE PROMPTS
 

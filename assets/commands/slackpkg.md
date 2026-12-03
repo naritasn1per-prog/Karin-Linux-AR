@@ -108,10 +108,10 @@ Automated Slackware package management tool
 > Install all packages in a template from /etc/slackpkg/templates
 
 **remove-template** _name_
-> Remove all packages in a template
+> إزالة جميع الحزم في قالب
 
 **help**
-> Show actions with a short description
+> إظهار الإجراءات مع وصف قصير
 
 # DESCRIPTION
 

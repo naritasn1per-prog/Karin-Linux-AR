@@ -12,7 +12,7 @@ Wireless network detector, sniffer, and intrusion detection system
 
 ```kismet -c [wlan0]```
 
-**Start with multiple capture sources**
+**ابدأ بمصادر التقاط متعددة**
 
 ```kismet -c [wlan0] -c [wlan1]```
 
@@ -32,7 +32,7 @@ Wireless network detector, sniffer, and intrusion detection system
 
 ```kismet -T [kismet,pcapng]```
 
-**Use an alternate log directory**
+**استخدم دليل سجل بديل**
 
 ```kismet -p [path/to/logs]```
 

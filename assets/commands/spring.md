@@ -114,7 +114,7 @@ Spring Boot application framework CLI
 > Create executable JAR.
 
 **spring-boot:start** / **bootStart**
-> Start application in background.
+> ابدأ التطبيق في الخلفية.
 
 **spring-boot:stop** / **bootStop**
 > أوقف تطبيق الخلفية.

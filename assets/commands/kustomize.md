@@ -98,7 +98,7 @@ customizes Kubernetes YAML configurations without templates
 > Add a patch file.
 
 **edit set namespace** _name_
-> Set the namespace for all resources.
+> تعيين مساحة الاسم لجميع الموارد.
 
 **edit set image** _name:tag_
 > Set or override an image tag.

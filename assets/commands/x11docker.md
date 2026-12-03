@@ -79,13 +79,13 @@ Run GUI Docker containers securely
 > Choose container backend: docker, podman, or host.
 
 **--webcam**
-> Share webcams with the container.
+> مشاركة كاميرات الويب مع الحاوية.
 
 **--printer**
 > Share host CUPS printers.
 
 **--user** _USER_
-> Run the container as a specific user.
+> قم بتشغيل الحاوية كمستخدم محدد.
 
 # DESCRIPTION
 

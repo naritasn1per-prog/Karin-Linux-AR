@@ -70,7 +70,7 @@ Genomic position file indexer
 > Overwrite existing index.
 
 **-h**, **--print-header**
-> Print header lines with output.
+> طباعة رأس خطوط مع الإخراج.
 
 **-H**, **--only-header**
 > Print only header/meta lines.

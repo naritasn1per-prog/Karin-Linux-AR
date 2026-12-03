@@ -42,7 +42,7 @@ Check if image is **attached**
 > Detach image from system
 
 **inspect**
-> Show image details and metadata
+> اعرض تفاصيل الصورة والبيانات الوصفية
 
 **is-attached**
 > Check attachment status

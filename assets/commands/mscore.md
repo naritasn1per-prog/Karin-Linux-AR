@@ -41,7 +41,7 @@ _FILES_
 > Output file (format from extension).
 
 **--no-gui**
-> Run without graphical interface.
+> تشغيل بدون واجهة رسومية.
 
 **-S** _STYLE_
 > Use style file.

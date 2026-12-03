@@ -85,7 +85,7 @@ unzip is part of the InfoZip project and is the standard ZIP extraction tool on 
 > Extract to stdout (pipe).
 
 **-P** _password_
-> Use password for encrypted files.
+> استخدم كلمة المرور للملفات المشفرة.
 
 **-x** _files_
 > Exclude specified files.

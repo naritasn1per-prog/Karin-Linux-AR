@@ -16,7 +16,7 @@ fast-paced terminal real-time strategy game
 
 ```curseofwar -q [4]```
 
-**Start a game with a specific map seed**
+**بدء لعبة مع البذور خريطة محددة**
 
 ```curseofwar -r [12345]```
 

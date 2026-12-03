@@ -47,7 +47,7 @@ creates and restores backups of iOS devices running iOS 4 and later
 > Unpack a completed backup.
 
 **encryption** on|off [_PWD_]
-> Enable or disable backup encryption.
+> تمكين أو تعطيل تشفير النسخ الاحتياطي.
 
 **changepw** [_OLD_] [_NEW_]
 > Change backup password on target device.

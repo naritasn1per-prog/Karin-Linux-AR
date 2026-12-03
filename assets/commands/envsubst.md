@@ -12,7 +12,7 @@ substitute environment variables in text
 
 ```envsubst < [template.txt] > [output.txt]```
 
-**Substitute only specific variables**
+**عوّض بمتغيرات محددة فقط**
 
 ```envsubst '$USER $HOME' < [template.txt]```
 

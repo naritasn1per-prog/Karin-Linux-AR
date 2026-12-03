@@ -54,7 +54,7 @@ system information fetcher written in Rust
 > Check configuration for issues.
 
 **-m**, **--memory-percentage**
-> Display memory usage as a percentage.
+> عرض استخدام الذاكرة كنسبة مئوية.
 
 **-p**, **--disk-space-percentage**
 > Display disk-space usage as a percentage.

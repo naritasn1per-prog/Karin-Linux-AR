@@ -96,7 +96,7 @@ Purge **configuration files** left behind by removed packages
 > Upgrade packages conservatively
 
 **clean**
-> Remove downloaded package files
+> إزالة ملفات الحزمة التي تم تنزيلها
 
 **autoclean**
 > Remove old downloaded package files

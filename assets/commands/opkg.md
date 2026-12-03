@@ -101,7 +101,7 @@ List configuration files **changed since install**
 > تجاهل أخطاء التبعية
 
 **--force-overwrite**
-> Overwrite files from other packages
+> الكتابة فوق الملفات من الحزم الأخرى
 
 # DESCRIPTION
 

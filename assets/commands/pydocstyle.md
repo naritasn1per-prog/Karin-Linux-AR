@@ -52,7 +52,7 @@ Check Python docstring conventions
 > Check only the comma-separated _CODES_.
 
 **-s**, **--source**
-> Show the source code for each error.
+> اعرض الكود المصدري لكل خطأ.
 
 **-e**, **--explain**
 > Show an explanation of each error.

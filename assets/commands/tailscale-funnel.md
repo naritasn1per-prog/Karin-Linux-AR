@@ -47,7 +47,7 @@ Expose local services to internet
 > Disable funnel.
 
 **status**
-> Show current funnel configuration.
+> اعرض الحالي قمع تشكيل.
 
 **reset**
 > Reset all funnel configuration.

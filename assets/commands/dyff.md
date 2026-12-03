@@ -65,7 +65,7 @@ The tool is particularly useful for comparing Kubernetes manifests, configuratio
 # COMMANDS
 
 **between** _FILE1_ _FILE2_
-> Compare two files and show differences
+> قارن بين ملفين واظهر الاختلافات
 
 **json** _FILE_
 > Parse and validate JSON file

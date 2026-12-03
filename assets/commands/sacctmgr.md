@@ -52,7 +52,7 @@ Manage Slurm accounts, users, and clusters
 > تعديل الإدخالات الموجودة.
 
 **delete** / **remove**
-> Remove entries from the database.
+> إزالة الإدخالات من قاعدة البيانات.
 
 **dump**
 > Export cluster association data to a file.

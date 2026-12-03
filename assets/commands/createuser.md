@@ -12,7 +12,7 @@ PostgreSQL user creation utility
 
 ```createuser -s [username]```
 
-**Create user with password prompt**
+**إنشاء مستخدم مع موجه كلمة المرور**
 
 ```createuser -P [username]```
 
@@ -20,7 +20,7 @@ PostgreSQL user creation utility
 
 ```createuser -d [username]```
 
-**Create user with connection options**
+**إنشاء مستخدم مع خيارات الاتصال**
 
 ```createuser -h [localhost] -p [5432] -U [admin] [username]```
 

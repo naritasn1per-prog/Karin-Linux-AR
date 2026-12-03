@@ -90,7 +90,7 @@ Block traffic entirely if the **tunnel drops**
 > Display current settings
 
 **whitelist**
-> Manage whitelisted ports and subnets
+> إدارة المنافذ والشبكات الفرعية المدرجة في القائمة البيضاء
 
 # DESCRIPTION
 

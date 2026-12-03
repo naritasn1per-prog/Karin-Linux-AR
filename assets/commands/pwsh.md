@@ -16,7 +16,7 @@ Cross-platform PowerShell shell
 
 ```pwsh -File [script.ps1]```
 
-**Run without loading the profile**
+**تشغيل دون تحميل الملف الشخصي**
 
 ```pwsh -NoProfile -Command "[command]"```
 

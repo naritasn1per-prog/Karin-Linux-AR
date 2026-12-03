@@ -83,7 +83,7 @@ Fast minimalist directory tree viewer
 > عكس ترتيب الفرز.
 
 **--dotfiles-first**
-> Sort hidden files and folders first.
+> فرز الملفات والمجلدات المخفية أولا.
 
 **--color** _WHEN_
 > Colorize output (**always**, **auto**, **never**).

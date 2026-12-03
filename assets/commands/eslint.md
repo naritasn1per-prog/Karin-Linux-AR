@@ -66,7 +66,7 @@ _FILES_
 > Load additional custom rules from a directory (deprecated).
 
 **--stdin**
-> Lint source read from standard input.
+> مصدر الوبر قراءة من المدخلات القياسية.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -49,7 +49,7 @@ A value is described by its name (**/v**), its type (**/t**), and its data (**/d
 > Character used to separate the elements of a **REG_MULTI_SZ** value. Defaults to **\0**.
 
 **/d**  _data_
-> The data to store in the value.
+> البيانات لتخزينها في القيمة.
 
 **/f**
 > Force the operation, overwriting an existing value without a confirmation prompt.

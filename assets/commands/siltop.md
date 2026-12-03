@@ -224,7 +224,7 @@ Numbers come from macOS APIs a normal user may call: the SMC for fans, temperatu
 
 **e**
 
-> Expand or collapse the focused panel.
+> توسيع أو انهيار لوحة مركزة.
 
 **p**
 

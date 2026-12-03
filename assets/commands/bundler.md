@@ -79,7 +79,7 @@ Since Ruby 2.6, Bundler is part of Ruby's standard library.
 > Remove unused gems
 
 **doctor**
-> Display warnings about common problems
+> عرض تحذيرات حول المشاكل الشائعة
 
 **gem**
 > Create a simple gem skeleton

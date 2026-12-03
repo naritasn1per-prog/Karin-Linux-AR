@@ -48,7 +48,7 @@ Structural diff tool with syntax awareness
 > Tab width for display (default: 4)
 
 **--width** _N_
-> Maximum width of output display
+> أقصى عرض لعرض الإخراج
 
 **--list-languages**
 > طباعة جميع اللغات المدعومة

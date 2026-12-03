@@ -12,7 +12,7 @@ Linux video stream processing tool
 
 ```transcode -i [input.vob] -x [vob] -y [xvid,lame] -o [output.avi]```
 
-**Extract audio to a separate file**
+**استخراج الصوت إلى ملف منفصل**
 
 ```transcode -i [video.avi] -y null,tcaud -m [audio.mp3]```
 

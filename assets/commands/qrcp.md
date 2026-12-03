@@ -52,7 +52,7 @@ Open QR code in **browser**
 > ضغط الملفات قبل النقل
 
 **-k**, **--keep-alive**
-> Keep server running after transfer
+> حافظ على سير الخادم بعد النقل
 
 **-q**, **--quiet**
 > Only print errors

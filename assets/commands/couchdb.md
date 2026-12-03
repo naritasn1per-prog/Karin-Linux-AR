@@ -41,7 +41,7 @@ Document-oriented NoSQL database server
 > Shutdown a running CouchDB instance.
 
 **-c** _FILE_
-> Use additional configuration file.
+> استخدم ملف تكوين إضافي.
 
 **-i**
 > Start an interactive Erlang shell.

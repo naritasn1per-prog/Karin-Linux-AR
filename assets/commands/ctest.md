@@ -71,7 +71,7 @@ CMake test driver program
 > تشغيل الاختبارات مع تسمية محددة.
 
 **--output-on-failure**
-> Show output only for failed tests.
+> اعرض المخرجات فقط للاختبارات الفاشلة.
 
 **-C** _config_, **--build-config** _config_
 > Choose configuration to test (e.g., Debug, Release).

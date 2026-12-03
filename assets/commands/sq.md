@@ -41,7 +41,7 @@ Modern Sequoia OpenPGP command-line tool
 > Encrypt data for one or more recipients.
 
 **decrypt**
-> Decrypt data using a secret key.
+> فك تشفير البيانات باستخدام مفتاح سري.
 
 **sign**
 > Create an OpenPGP signature (inline, detached, or cleartext).

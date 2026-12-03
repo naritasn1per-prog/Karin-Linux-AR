@@ -55,7 +55,7 @@ _FILES_
 > Don't load fonts.
 
 **--verbose**
-> Show detailed startup messages.
+> اعرض رسائل بدء التشغيل التفصيلية.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -4,7 +4,7 @@ Secure copy files over SSH
 
 # TLDR
 
-**Copy a local file to a remote host**
+**انسخ ملف محلي إلى مضيف بعيد**
 
 ```scp [path/to/file] [user]@[host]:[path/to/destination]```
 

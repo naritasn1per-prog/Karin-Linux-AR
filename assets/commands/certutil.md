@@ -46,7 +46,7 @@ Trust flags follow the format "SSL,Email,Object Signing" where `C` marks a trust
 > إضافة شهادة إلى قاعدة البيانات
 
 **-D**
-> Delete certificate from database
+> احذف الشهادة من قاعدة البيانات
 
 **-L**
 > List certificates

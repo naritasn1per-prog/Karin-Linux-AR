@@ -78,7 +78,7 @@ Reinstall **over an existing copy**
 > إزالة امتداد
 
 **create**
-> Create a new extension from template
+> أنشئ امتدادا جديدا من القالب
 
 **pack**
 > Package extension for distribution

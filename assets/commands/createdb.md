@@ -8,7 +8,7 @@ Create a new PostgreSQL database
 
 ```createdb```
 
-**Create a database with a specific name**
+**إنشاء قاعدة بيانات باسم معين**
 
 ```createdb [dbname]```
 
@@ -24,7 +24,7 @@ Create a new PostgreSQL database
 
 ```createdb -T [template0] [dbname]```
 
-**Create a database on a remote server**
+**إنشاء قاعدة بيانات على خادم بعيد**
 
 ```createdb -h [hostname] -p [5432] -U [user] [dbname]```
 

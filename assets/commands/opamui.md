@@ -21,7 +21,7 @@ It does **not** install or remove packages; it is a read-only browser built on t
 # KEY BINDINGS
 
 **Up** / **Down**
-> Move selection in the package list.
+> انقل التحديد في قائمة الحزم.
 
 **Typing**
 > Filter packages by name in real time.

@@ -110,7 +110,7 @@ Rotunda is also importable as a Python library (**NewBrowser**, **NewContext**) 
 > Arm how the next browser dialog is handled; unarmed dialogs are dismissed.
 
 **downloads**, **save-download** _download_ _path_
-> List and save downloaded files.
+> قائمة وحفظ الملفات التي تم تنزيلها.
 
 **back**, **forward**, **reload**, **close-page** _page_
 > Standard navigation primitives.

@@ -8,7 +8,7 @@ shell history year-in-review summary generator
 
 ```cmd-wrapped```
 
-**Show statistics for a specific year**
+**إظهار إحصائيات لسنة محددة**
 
 ```cmd-wrapped [2024]```
 

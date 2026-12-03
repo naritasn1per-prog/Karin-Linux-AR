@@ -12,7 +12,7 @@ Go version manager
 
 ```goenv install [1.21.0]```
 
-**Install the latest stable version**
+**تثبيت أحدث إصدار مستقر**
 
 ```goenv install latest```
 

@@ -208,7 +208,7 @@ With no command, **rdst** opens a numbered menu of these commands. **rdst** _COM
 
 **-f** _FILE_, **--file** _FILE_
 
-> Read the statement from a file.
+> اقرأ البيان من ملف.
 
 **--stdin**
 

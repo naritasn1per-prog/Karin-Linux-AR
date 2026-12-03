@@ -37,7 +37,7 @@ Customizable Chromium-based web browser
 > Open a new window in private browsing mode.
 
 **--profile-directory** _DIR_
-> Use the specified profile directory.
+> استخدم دليل الملف الشخصي المحدد.
 
 **--app** _URL_
 > Launch URL in app mode (minimal UI, no tabs or address bar).
@@ -46,7 +46,7 @@ Customizable Chromium-based web browser
 > Disable the security sandbox.
 
 **--user-data-dir** _DIR_
-> Use a custom user data directory.
+> استخدم دليل بيانات مستخدم مخصص.
 
 **--help**
 > يعرض المساعدة.

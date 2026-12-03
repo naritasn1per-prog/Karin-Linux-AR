@@ -98,7 +98,7 @@ Remote Windows registry manipulation tool
 > Specific value to delete.
 
 **-va**
-> Delete all values under the key.
+> حذف جميع القيم تحت المفتاح.
 
 **-ve**
 > احذف القيمة الافتراضية.

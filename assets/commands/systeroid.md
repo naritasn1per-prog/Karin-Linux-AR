@@ -16,7 +16,7 @@ Powerful alternative to sysctl with TUI
 
 ```systeroid [kernel.hostname]=[myhost]```
 
-**Search parameters matching a pattern**
+**معلمات البحث مطابقة نمط**
 
 ```systeroid -r [net.ipv4]```
 

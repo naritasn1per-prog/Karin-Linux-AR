@@ -63,7 +63,7 @@ _COMMAND_
 > List available zones.
 
 **limits**
-> Show current account resource limits.
+> إظهار حدود موارد الحساب الجاري.
 
 **status**
 > Show Exoscale platform status.

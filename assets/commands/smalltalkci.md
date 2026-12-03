@@ -50,7 +50,7 @@ Continuous integration for Smalltalk projects
 > Use a custom VM for the build (Squeak/Pharo).
 
 **--clean**
-> Clear the cache and delete builds.
+> مسح ذاكرة التخزين المؤقت وحذف يبني.
 
 **--force-cache**
 > Force use of the cache for all images (overrides **--overwrite-cache**).

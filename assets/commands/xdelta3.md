@@ -47,7 +47,7 @@ VCDIFF binary delta encoding
 > Print information about the first window.
 
 **printhdrs**
-> Print information about all windows.
+> طباعة معلومات عن جميع النوافذ.
 
 **config**
 > Print xdelta3 configuration.

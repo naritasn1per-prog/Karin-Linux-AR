@@ -50,7 +50,7 @@ converts Markdown documents to PDF
 > Use a built-in theme such as github or academic.
 
 **--page-numbers**
-> Add page numbers to the output.
+> إضافة أرقام الصفحات إلى الإخراج.
 
 **-c** _file_
 > Load settings from a TOML configuration file.

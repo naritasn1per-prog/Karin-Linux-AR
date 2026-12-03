@@ -12,7 +12,7 @@ Modern HTTP benchmarking tool
 
 ```wrk -t [12] -c [400] -d [30s] [http://localhost:8080/]```
 
-**Show detailed latency statistics**
+**اعرض إحصائيات الكمون التفصيلية**
 
 ```wrk -t [4] -c [100] -d [10s] --latency [http://localhost:8080/]```
 

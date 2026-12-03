@@ -20,7 +20,7 @@ Interactive find-and-replace in the terminal
 
 ```scooter --fixed-strings```
 
-**Include hidden files in the search**
+**تضمين الملفات المخفية في البحث**
 
 ```scooter --hidden```
 

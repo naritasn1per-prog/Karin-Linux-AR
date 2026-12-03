@@ -54,7 +54,7 @@ Data-driven workflow orchestration for scalable scientific pipelines
 > Execute a pipeline project (local path, script, or GitHub repo).
 
 **pull** _PROJECT_
-> Download or update a remote project.
+> تنزيل أو تحديث مشروع بعيد.
 
 **info** [_PROJECT_]
 > Show system or pipeline info.

@@ -30,10 +30,10 @@ Environment variable management tool
 > Load environment variables from file
 
 **export** [_FILE_]
-> Export current environment to file
+> صدِّر البيئة الحالية إلى ملف
 
 **run** [_options_] -- _COMMAND_
-> Run command with modified environment
+> تشغيل الأمر مع بيئة معدلة
 
 **check** _VARIABLES_
 > Verify required variables are set

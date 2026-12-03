@@ -20,7 +20,7 @@ Highly parallelized, fast directory tree disk usage analyzer
 
 ```pdu --quantity=apparent-size [path/to/directory]```
 
-**Show all entries regardless of size**
+**اعرض كل الإدخالات بغض النظر عن الحجم**
 
 ```pdu --min-ratio=0 [path/to/directory]```
 

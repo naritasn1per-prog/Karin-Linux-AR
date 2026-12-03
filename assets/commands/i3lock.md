@@ -8,7 +8,7 @@ Improved screen locker
 
 ```i3lock```
 
-**Lock with a solid color background**
+**قفل مع خلفية ملونة صلبة**
 
 ```i3lock -c [000000]```
 
@@ -16,7 +16,7 @@ Improved screen locker
 
 ```i3lock -i [path/to/image.png]```
 
-**Lock with a tiled background image**
+**قفل مع صورة خلفية مبلطة**
 
 ```i3lock -t -i [path/to/image.png]```
 

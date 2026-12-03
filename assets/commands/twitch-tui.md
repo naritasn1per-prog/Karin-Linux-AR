@@ -34,7 +34,7 @@ Twitch chat client in the terminal
 > Channel to connect to on launch (overrides config).
 
 **-C** _PATH_, **--config** _PATH_
-> Path to a custom configuration file.
+> المسار إلى ملف تكوين مخصص.
 
 **-t** _TOKEN_, **--token** _TOKEN_
 > Twitch OAuth token (overrides config token).

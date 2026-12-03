@@ -32,7 +32,7 @@ Display all GRUB **environment variables**
 > إزالة متغير
 
 **create**
-> Create a new empty environment file
+> أنشئ ملف بيئة فارغ جديد
 
 **-v**, **--verbose**
 > Print verbose messages

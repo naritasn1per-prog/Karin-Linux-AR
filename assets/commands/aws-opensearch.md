@@ -51,13 +51,13 @@ The service supports use cases including log analytics, full-text search, applic
 # PARAMETERS
 
 **list-domain-names**
-> List all domains in the account.
+> قم بإدراج جميع النطاقات في الحساب.
 
 **describe-domain**
-> Get domain status and configuration.
+> الحصول على حالة المجال والتكوين.
 
 **describe-domain-config**
-> Get detailed configuration settings.
+> الحصول على إعدادات التكوين مفصلة.
 
 **create-domain**
 > Create a new OpenSearch domain.

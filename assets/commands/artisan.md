@@ -103,7 +103,7 @@ Laravel's command-line interface for PHP development tasks.
 > Open an interactive REPL shell
 
 **key:generate**
-> Generate application encryption key
+> توليد مفتاح تشفير التطبيق
 
 **optimize**
 > Cache configuration, routes, and views

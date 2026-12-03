@@ -16,7 +16,7 @@ Needleman-Wunsch global pairwise sequence alignment (EMBOSS)
 
 ```needle -asequence [a.fa] -bsequence [b.fa] -datafile [EBLOSUM62] -gapopen [10] -gapextend [0.5] -outfile [out.needle]```
 
-**Choose an alternative output format**
+**اختر تنسيق إخراج بديل**
 
 ```needle -asequence [a.fa] -bsequence [b.fa] -gapopen [10] -gapextend [0.5] -aformat3 [markx10] -outfile [out.txt]```
 

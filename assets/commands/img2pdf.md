@@ -8,7 +8,7 @@ converts images to PDF without re-encoding, preserving the original image
 
 ```img2pdf [image1.jpg] [image2.png] -o [output.pdf]```
 
-**Convert all images in directory**
+**تحويل جميع الصور في الدليل**
 
 ```img2pdf [*.jpg] -o [output.pdf]```
 
@@ -24,7 +24,7 @@ converts images to PDF without re-encoding, preserving the original image
 
 ```img2pdf --imgsize [150mmx100mm] [image.jpg] -o [output.pdf]```
 
-**Convert with custom page margins**
+**تحويل مع هوامش صفحة مخصصة**
 
 ```img2pdf --border [1cm:1cm] [image.jpg] -o [output.pdf]```
 

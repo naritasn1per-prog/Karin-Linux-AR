@@ -51,7 +51,7 @@ Monitor events in **all network namespaces** with an nsid
 > Monitor routing table changes
 
 **mroute**
-> Monitor multicast routing changes
+> مراقبة تغييرات توجيه الإرسال المتعدد
 
 **neigh**
 > Monitor neighbour/ARP table changes
@@ -60,7 +60,7 @@ Monitor events in **all network namespaces** with an nsid
 > Monitor policy routing rule changes
 
 **maddress**
-> Monitor multicast address changes
+> مراقبة تغييرات عنوان الإرسال المتعدد
 
 **nexthop**
 > Monitor nexthop object changes

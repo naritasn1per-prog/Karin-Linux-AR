@@ -12,7 +12,7 @@ restores an LXC container from a Proxmox backup file
 
 ```pct restore [VMID] [backup.tar.zst] --storage [local-lvm]```
 
-**Restore and start the container**
+**استعادة وبدء الحاوية**
 
 ```pct restore [VMID] [backup.tar.zst] --start 1```
 
@@ -24,7 +24,7 @@ restores an LXC container from a Proxmox backup file
 
 ```pct restore [VMID] [backup.tar.zst] --unprivileged 1```
 
-**Overwrite an existing container**
+**الكتابة فوق حاوية موجودة**
 
 ```pct restore [VMID] [backup.tar.zst] --force 1```
 

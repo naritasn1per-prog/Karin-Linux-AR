@@ -16,7 +16,7 @@ runs scripts defined in package
 
 ```npm run```
 
-**Run a script in every workspace**
+**تشغيل البرنامج النصي في كل مساحة عمل**
 
 ```npm run [script] --workspaces```
 

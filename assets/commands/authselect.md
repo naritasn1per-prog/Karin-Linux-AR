@@ -61,10 +61,10 @@ Configure system authentication sources via profiles
 > Disable a feature on the current profile
 
 **backup** [_name_]
-> Backup current system configuration
+> النسخ الاحتياطي الحالي تكوين النظام
 
 **backup-restore** _name_
-> Restore configuration from backup
+> استعادة التكوين من النسخ الاحتياطي
 
 **backup-list**
 > List available backups
@@ -76,7 +76,7 @@ Configure system authentication sources via profiles
 > Overwrite existing non-authselect configuration
 
 **-b**, **--backup**
-> Create backup before making changes
+> إنشاء نسخة احتياطية قبل إجراء تغييرات
 
 **-q**, **--quiet**
 > Suppress output messages
@@ -101,10 +101,10 @@ Configure system authentication sources via profiles
 > Automatically create home directories on first login
 
 **with-fingerprint**
-> Enable fingerprint authentication
+> مكّن مصادقة بصمة الإصبع
 
 **with-smartcard**
-> Enable smart card authentication
+> تمكين مصادقة البطاقة الذكية
 
 **with-faillock**
 > Enable account lockout after failed attempts

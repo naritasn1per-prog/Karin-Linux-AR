@@ -8,7 +8,7 @@ Transparent encryption for yadm files
 
 ```yadm transcrypt -c aes-256-cbc -p [password]```
 
-**Show the configuration and password**
+**اعرض التهيئة وكلمة المرور**
 
 ```yadm transcrypt --display```
 
@@ -37,7 +37,7 @@ Transparent encryption for yadm files
 > Set the password used to derive the key.
 
 **-d**, **--display**
-> Show the configuration and password.
+> اعرض التهيئة وكلمة المرور.
 
 **-l**, **--list**
 > List files managed by transcrypt.

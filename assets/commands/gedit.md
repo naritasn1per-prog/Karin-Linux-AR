@@ -69,7 +69,7 @@ Read the text from a **pipe**
 > Create a new document in an existing instance
 
 **+LINE**
-> Open file at specified line number
+> افتح الملف عند رقم سطر محدد
 
 **+LINE:COLUMN**
 > Open file at specified line and column

@@ -60,7 +60,7 @@ Configuration files define record layouts with field names, widths, and types. T
 > Replace field contents with the given value in output.
 
 **-l**, **--loose**
-> Do not abort on invalid input lines.
+> لا تُجهض على خطوط الإدخال غير صالحة.
 
 **-d**, **--debug**
 > Write invalid input lines to `ffe_error_<pid>.log`.

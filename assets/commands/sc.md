@@ -8,7 +8,7 @@ Terminal-based spreadsheet calculator
 
 ```sc```
 
-**Open an existing spreadsheet file**
+**افتح ملف جدول بيانات موجود**
 
 ```sc [file.sc]```
 
@@ -54,7 +54,7 @@ Terminal-based spreadsheet calculator
 > Go to specified cell (e.g., gA1, gD3)
 
 **e**
-> Enter edit mode for current cell
+> أدخل وضع التحرير للخلية الحالية
 
 **=**
 > أدخل صيغة

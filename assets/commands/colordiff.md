@@ -4,7 +4,7 @@ colored syntax highlighting wrapper for diff
 
 # TLDR
 
-**Compare files with colored output**
+**مقارنة الملفات مع الإخراج الملونة**
 
 ```colordiff [file1] [file2]```
 

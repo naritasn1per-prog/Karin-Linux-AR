@@ -4,7 +4,7 @@ Run a command for each file matched by glob expressions
 
 # TLDR
 
-**Run a command for each matching file**
+**تشغيل أمر لكل ملف مطابق**
 
 ```cada '[command] [*.txt]'```
 

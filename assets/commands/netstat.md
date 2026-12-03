@@ -24,7 +24,7 @@ displays network connections, routing tables, interface statistics, masquerade
 
 ```netstat -r```
 
-**Show network interface statistics**
+**إظهار إحصائيات واجهة الشبكة**
 
 ```netstat -i```
 
@@ -70,7 +70,7 @@ displays network connections, routing tables, interface statistics, masquerade
 > Display kernel routing table
 
 **-i**, **--interfaces**
-> Display network interface table
+> عرض جدول واجهة الشبكة
 
 **-g**, **--groups**
 > Display multicast group membership

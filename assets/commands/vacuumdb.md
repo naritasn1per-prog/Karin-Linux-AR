@@ -101,7 +101,7 @@ Garbage-collect and analyze a PostgreSQL database
 > Only process tables with a multixact ID age of at least AGE.
 
 **-e**, **--echo**
-> Echo the commands sent to the server.
+> صدى الأوامر المرسلة إلى الخادم.
 
 **-q**, **--quiet**
 > Do not display progress messages.

@@ -47,7 +47,7 @@ Since version 0.37.0, Carthage supports building XCFrameworks, which bundle bina
 # COMMANDS
 
 **update**
-> Update and rebuild dependencies
+> تحديث وإعادة بناء التبعيات
 
 **bootstrap**
 > Build dependencies without updating

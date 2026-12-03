@@ -61,7 +61,7 @@ Store and manage secrets securely
 > ضع علامة على سر للحذف.
 
 **restore-secret**
-> Restore a previously deleted secret.
+> استعادة سر تم حذفه مسبقًا.
 
 **rotate-secret**
 > Trigger secret rotation.
