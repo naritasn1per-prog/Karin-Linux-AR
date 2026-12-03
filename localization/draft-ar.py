@@ -26,15 +26,34 @@ def draft_line(source, translate):
 
     masked = PROTECTED.sub(mask, source)
     translated = translate(masked)
-    if not localizer.ARABIC.search(translated):
-        raise ValueError("the model returned no Arabic text")
     references = re.findall(r"KARINKEEP\d+", translated)
     labels = [f"KARINKEEP{number:04d}" for number in range(1, len(protected) + 1)]
-    if references != labels:
-        raise ValueError("the model changed a protected token")
-    for label, token in zip(labels, protected):
-        translated = translated.replace(label, token, 1)
-    return translated.strip()
+    if references == labels and localizer.ARABIC.search(translated):
+        for label, token in zip(labels, protected):
+            translated = translated.replace(label, token, 1)
+        return translated.strip()
+
+    # Some models copy a sentence containing an unfamiliar placeholder. Translate the
+    # surrounding fragments individually as a fallback, keeping the code verbatim.
+    result = []
+    position = 0
+
+    def fragment(text):
+        stripped = text.strip()
+        if not re.search(r"[A-Za-z]{2,}", stripped):
+            return text
+        leading = len(text) - len(text.lstrip())
+        trailing = len(text.rstrip())
+        return text[:leading] + translate(stripped).strip() + text[trailing:]
+
+    for match in PROTECTED.finditer(source):
+        result.extend((fragment(source[position:match.start()]), match[0]))
+        position = match.end()
+    result.append(fragment(source[position:]))
+    translated = "".join(result)
+    if not localizer.ARABIC.search(translated):
+        raise ValueError("the model returned no Arabic text")
+    return translated
 
 
 def main():
