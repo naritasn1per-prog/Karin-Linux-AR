@@ -12,7 +12,7 @@ launches MATLAB, a computing environment for numerical computation
 
 ```matlab -nodesktop```
 
-**Run script and exit**
+**تشغيل السيناريو والخروج**
 
 ```matlab -batch "[script_name]"```
 
@@ -24,7 +24,7 @@ launches MATLAB, a computing environment for numerical computation
 
 ```matlab -nosplash```
 
-**Run script with arguments**
+**تشغيل البرنامج النصي مع الحجج**
 
 ```matlab -batch "[myscript('[arg1]', '[arg2]')]"```
 

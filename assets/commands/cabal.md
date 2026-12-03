@@ -48,7 +48,7 @@ Haskell package manager and build system
 > Install package
 
 **update**
-> Update package index
+> فهرس حزمة التحديث
 
 **test**
 > Run test suite

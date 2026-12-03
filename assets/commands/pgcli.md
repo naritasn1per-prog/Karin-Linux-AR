@@ -4,7 +4,7 @@ enhanced PostgreSQL client with auto-completion and syntax highlighting
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```pgcli [database]```
 

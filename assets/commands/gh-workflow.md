@@ -12,7 +12,7 @@ Manage GitHub Actions workflows from the command line
 
 ```gh workflow view [workflow-name]```
 
-**Run a workflow**
+**تشغيل سير عمل**
 
 ```gh workflow run [workflow-name]```
 

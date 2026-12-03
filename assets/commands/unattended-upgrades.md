@@ -20,7 +20,7 @@ Automatic security update installer
 
 ```sudo unattended-upgrades -v```
 
-**Run with debug output**
+**تشغيل مع إخراج التصحيح**
 
 ```sudo unattended-upgrades -d```
 

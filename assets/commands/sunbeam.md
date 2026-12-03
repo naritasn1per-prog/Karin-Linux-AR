@@ -28,7 +28,7 @@ General purpose command-line launcher
 
 ```sunbeam extension list```
 
-**Upgrade all extensions**
+**ترقية جميع الامتدادات**
 
 ```sunbeam extension upgrade --all```
 

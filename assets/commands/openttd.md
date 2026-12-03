@@ -24,7 +24,7 @@ transport simulation
 
 ```openttd -G [12345]```
 
-**Connect to a network game**
+**الاتصال إلى لعبة شبكة**
 
 ```openttd -n [host:3979]```
 

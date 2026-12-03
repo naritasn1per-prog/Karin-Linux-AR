@@ -51,7 +51,7 @@ _ARGS_
 > Keep the variable when using --ignore-env.
 
 **-s**, **--set-env-var** _NAME_ _VALUE_
-> Set an environment variable.
+> تعيين متغير البيئة.
 
 **-u**, **--unset-env-var** _NAME_
 > Unset an environment variable.

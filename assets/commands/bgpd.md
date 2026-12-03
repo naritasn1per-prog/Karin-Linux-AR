@@ -8,7 +8,7 @@ Border Gateway Protocol routing daemon
 
 ```bgpd```
 
-**Start with a specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```bgpd -f [/etc/bgpd.conf]```
 

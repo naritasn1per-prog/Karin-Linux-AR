@@ -4,11 +4,11 @@ SQLite CLI with auto-completion
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```litecli [database.db]```
 
-**Create new database**
+**إنشاء قاعدة بيانات جديدة**
 
 ```litecli [new.db]```
 
@@ -38,7 +38,7 @@ _DATABASE_
 > SQLite database file path.
 
 **-e**, **--execute** _QUERY_
-> Execute query and exit.
+> تنفيذ الاستعلام والخروج.
 
 **--table**
 > Output as table format.

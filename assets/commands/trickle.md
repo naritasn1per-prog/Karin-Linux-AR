@@ -16,7 +16,7 @@ Userspace bandwidth shaper for applications
 
 ```trickle -d [100] -u [50] [command]```
 
-**Run in standalone mode**
+**تشغيل في وضع مستقل**
 
 ```trickle -s -d [100] -u [50] [command]```
 

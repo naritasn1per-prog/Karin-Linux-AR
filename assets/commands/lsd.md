@@ -70,7 +70,7 @@ _FILES_
 > Sort by modification time.
 
 **-S**, **--sizesort**
-> Sort by file size.
+> ترتيب حسب حجم الملف.
 
 **-X**, **--extensionsort**
 > Sort by file extension.
@@ -82,7 +82,7 @@ _FILES_
 > Sort by: size, time, version, extension, or git.
 
 **-r**, **--reverse**
-> Reverse the sort order.
+> عكس ترتيب الفرز.
 
 **-U**, **--no-sort**
 > Do not sort; list entries in directory order.
@@ -148,7 +148,7 @@ _FILES_
 > Enable classic mode (no colors or icons, like plain ls).
 
 **--config-file** _PATH_
-> Use a custom configuration file.
+> استخدم ملف تكوين مخصص.
 
 **--ignore-config**
 > Ignore the configuration file and use defaults.

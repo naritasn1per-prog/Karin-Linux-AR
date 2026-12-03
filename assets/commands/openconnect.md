@@ -8,7 +8,7 @@ SSL VPN client
 
 ```openconnect [vpn.example.com]```
 
-**Connect with username**
+**الاتصال مع اسم المستخدم**
 
 ```openconnect -u [username] [vpn.example.com]```
 

@@ -24,7 +24,7 @@ Mail indexer and searcher for Maildir
 
 ```mu find --format=links [query]```
 
-**Search by date range**
+**البحث عن طريق نطاق التاريخ**
 
 ```mu find date:2024-01-01..2024-12-31```
 

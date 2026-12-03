@@ -30,7 +30,7 @@
 > Password on command line.
 
 **-f** _FILE_
-> Read password from file.
+> قراءة كلمة المرور من الملف.
 
 **-e**
 > Read from SSHPASS env variable.

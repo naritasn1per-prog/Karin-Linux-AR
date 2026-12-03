@@ -4,11 +4,11 @@ Cross-platform multimedia player and streamer
 
 # TLDR
 
-**Play a media file**
+**تشغيل ملف الوسائط**
 
 ```vlc [file]```
 
-**Play multiple files**
+**تشغيل ملفات متعددة**
 
 ```vlc [file1] [file2] [file3]```
 

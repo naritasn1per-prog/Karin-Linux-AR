@@ -12,7 +12,7 @@ creates composite images by joining multiple images together
 
 ```montage [*.jpg] -tile [3x2] [output.jpg]```
 
-**Set thumbnail size**
+**ضبط حجم الصورة المصغرة**
 
 ```montage [*.jpg] -geometry [200x200+5+5] [output.jpg]```
 
@@ -20,7 +20,7 @@ creates composite images by joining multiple images together
 
 ```montage [*.jpg] -label "%f" [output.jpg]```
 
-**Set background color**
+**ضبط لون الخلفية**
 
 ```montage [*.jpg] -background [white] [output.jpg]```
 

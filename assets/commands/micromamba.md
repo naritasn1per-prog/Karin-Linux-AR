@@ -43,7 +43,7 @@ tiny, statically linked reimplementation of the conda package manager
 # PARAMETERS
 
 **create**
-> Create new environment.
+> خلق بيئة جديدة.
 
 **activate** _ENV_
 > Activate environment.

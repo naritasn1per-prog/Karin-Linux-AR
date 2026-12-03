@@ -16,7 +16,7 @@ manage DigitalOcean CLI authentication contexts
 
 ```doctl auth list```
 
-**Switch to context**
+**التبديل إلى السياق**
 
 ```doctl auth switch --context [context_name]```
 

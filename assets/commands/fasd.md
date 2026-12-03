@@ -72,7 +72,7 @@ The tool integrates with the shell to track cd and file access, enabling fast na
 > Match by recency only.
 
 **-A**
-> Add path to database.
+> إضافة مسار إلى قاعدة البيانات.
 
 **-D**
 > Remove path from database.

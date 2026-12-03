@@ -58,7 +58,7 @@ LLVM C++ compiler frontend
 > Generate debug information.
 
 **-Wall**
-> Enable most warnings.
+> تمكين معظم التحذيرات.
 
 **-Wextra**
 > Enable extra warnings.
@@ -67,7 +67,7 @@ LLVM C++ compiler frontend
 > Add include directory.
 
 **-L** _path_
-> Add library search path.
+> إضافة مسار بحث المكتبة.
 
 **-l** _library_
 > Link with library.

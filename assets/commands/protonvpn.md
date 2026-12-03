@@ -36,7 +36,7 @@ Show **connection status**
 
 ```protonvpn disconnect```
 
-**Enable kill switch**
+**تمكين مفتاح القتل**
 
 ```protonvpn config set kill-switch standard```
 

@@ -8,11 +8,11 @@ DJ mixing software
 
 ```mixxx```
 
-**Open specific file**
+**افتح ملفًا محددًا**
 
 ```mixxx [music.mp3]```
 
-**Full screen mode**
+**وضع ملء الشاشة**
 
 ```mixxx --fullScreen```
 

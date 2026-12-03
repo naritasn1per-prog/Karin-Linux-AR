@@ -24,7 +24,7 @@ container-based continuous integration server
 
 ```concourse generate-key -t ssh -f [/path/to/tsa_host_key]```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```concourse migrate --postgres-host [localhost] --postgres-user [concourse]```
 

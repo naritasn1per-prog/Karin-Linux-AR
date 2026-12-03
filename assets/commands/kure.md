@@ -16,7 +16,7 @@ CLI password manager with sessions
 
 ```kure copy [entry_name]```
 
-**Generate a random password**
+**توليد كلمة مرور عشوائية**
 
 ```kure gen```
 

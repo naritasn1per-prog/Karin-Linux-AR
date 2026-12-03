@@ -8,7 +8,7 @@ command-line client for etcd key-value store
 
 ```etcdctl put [mykey] "[myvalue]"```
 
-**Get a key**
+**احصل على مفتاح**
 
 ```etcdctl get [mykey]```
 
@@ -16,7 +16,7 @@ command-line client for etcd key-value store
 
 ```etcdctl get --prefix [/myapp/]```
 
-**Delete a key**
+**احذف مفتاح**
 
 ```etcdctl del [mykey]```
 

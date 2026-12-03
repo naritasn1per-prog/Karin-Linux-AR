@@ -24,7 +24,7 @@ Manage Azure CLI extensions
 
 ```az extension update --name [extension_name]```
 
-**Remove an extension**
+**إزالة امتداد**
 
 ```az extension remove --name [extension_name]```
 

@@ -35,7 +35,7 @@ simple command-line note-taking application
 # PARAMETERS
 
 **new** _title_
-> Create new note.
+> إنشاء ملاحظة جديدة.
 
 **ls**
 > List notes.

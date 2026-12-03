@@ -8,7 +8,7 @@ source code line counter
 
 ```cloc [directory]```
 
-**Count lines in file**
+**عد الخطوط في الملف**
 
 ```cloc [file.cpp]```
 
@@ -20,7 +20,7 @@ source code line counter
 
 ```cloc [archive.tar.gz]```
 
-**Compare two versions**
+**قارن بين نسختين**
 
 ```cloc --diff [old/] [new/]```
 

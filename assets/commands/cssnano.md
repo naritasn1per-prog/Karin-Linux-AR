@@ -40,7 +40,7 @@ modular CSS minifier built on PostCSS
 > Disable advanced optimizations that are not always safe.
 
 **--version, -v**
-> Output the version number.
+> إخراج رقم الإصدار.
 
 **--help, -h**
 > Output the help screen.

@@ -8,11 +8,11 @@ create and start containers from images
 
 ```docker run -it [image] [bash]```
 
-**Run container in background**
+**تشغيل الحاوية في الخلفية**
 
 ```docker run -d [image]```
 
-**Run with port mapping**
+**تشغيل مع تعيين المنفذ**
 
 ```docker run -p [8080:80] [image]```
 
@@ -20,7 +20,7 @@ create and start containers from images
 
 ```docker run -v [/host/path:/container/path] [image]```
 
-**Run with environment variables**
+**تشغيل مع متغيرات البيئة**
 
 ```docker run -e [VAR=value] [image]```
 
@@ -55,7 +55,7 @@ create and start containers from images
 > Bind mount a volume.
 
 **-e**, **--env** _VAR=value_
-> Set environment variable.
+> تعيين متغير البيئة.
 
 **--name** _name_
 > Assign container name.

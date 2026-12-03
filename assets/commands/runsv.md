@@ -8,7 +8,7 @@ Supervise a single runit service process
 
 ```runsv [/etc/service/myservice]```
 
-**Check service status**
+**تحقق من حالة الخدمة**
 
 ```sv status [myservice]```
 

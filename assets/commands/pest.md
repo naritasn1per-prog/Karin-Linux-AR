@@ -16,7 +16,7 @@ elegant PHP testing framework
 
 ```pest --coverage```
 
-**Run in parallel**
+**تشغيل بالتوازي**
 
 ```pest --parallel```
 
@@ -46,7 +46,7 @@ elegant PHP testing framework
 > Filter tests by name.
 
 **--parallel**
-> Run in parallel.
+> تشغيل بالتوازي.
 
 **--coverage**
 > Generate coverage report.

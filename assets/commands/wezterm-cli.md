@@ -12,7 +12,7 @@ WezTerm terminal control CLI
 
 ```wezterm ssh [user@host]```
 
-**Connect to serial port**
+**الاتصال بالمنفذ التسلسلي**
 
 ```wezterm serial [/dev/ttyUSB0]```
 

@@ -33,7 +33,7 @@ Launch MOC in a **specific directory**
 ```mocp --play```
 ```mocp --stop```
 
-**Stop the server**
+**أوقف الخادم**
 
 ```mocp -x```
 

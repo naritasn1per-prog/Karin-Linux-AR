@@ -60,7 +60,7 @@ resizes NTFS filesystems without data loss
 > Support disks with bad sectors that would otherwise be refused.
 
 **-P**, **--no-progress-bar**
-> Disable the progress bar.
+> عطّل شريط التقدّم.
 
 **-v**, **--verbose**
 > يزيد مستوى تفصيل المخرجات.

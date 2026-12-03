@@ -8,7 +8,7 @@ prompt theme engine
 
 ```eval "$(oh-my-posh init [bash|zsh|fish])"```
 
-**Use specific theme**
+**استخدم سمة محددة**
 
 ```eval "$(oh-my-posh init bash --config [theme.json])"```
 

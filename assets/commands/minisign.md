@@ -4,7 +4,7 @@ creates and verifies signatures
 
 # TLDR
 
-**Generate key pair**
+**توليد زوج المفاتيح**
 
 ```minisign -G```
 
@@ -61,7 +61,7 @@ creates and verifies signatures
 > Secret key file (default `~/.minisign/minisign.key`).
 
 **-p** _FILE_
-> Public key file.
+> ملف المفتاح العام.
 
 **-P** _KEY_
 > Public key supplied on the command line (base64).

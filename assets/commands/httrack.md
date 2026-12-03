@@ -86,7 +86,7 @@ website copier that downloads websites to a local directory for offline browsing
 > Number of retry attempts
 
 **-P**, **--proxy** _HOST:PORT_
-> Use proxy server
+> استخدم خادم الوكيل
 
 **-K** _N_, **--keep-links** _N_
 > Keep original link format (0=relative, 2=absolute)

@@ -12,7 +12,7 @@ TUI for analyzing restic backup repository disk usage
 
 ```redu -r [path/to/restic/repo]```
 
-**Use a password file**
+**استخدم ملف كلمة مرور**
 
 ```redu -r [path/to/repo] --password-file [path/to/pwfile]```
 

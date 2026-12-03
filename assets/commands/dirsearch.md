@@ -24,7 +24,7 @@ web path brute-force scanner for content discovery
 
 ```dirsearch -u [https://example.com] -t [50]```
 
-**Output results to a file**
+**نتائج الإخراج إلى ملف**
 
 ```dirsearch -u [https://example.com] -o [results.txt]```
 
@@ -70,7 +70,7 @@ web path brute-force scanner for content discovery
 > Include only these status codes.
 
 **-o**, **--output** _file_
-> Save results to file.
+> حفظ النتائج إلى ملف.
 
 **--format** _type_
 > Output format: plain, simple, json, xml, md, csv, html.
@@ -79,7 +79,7 @@ web path brute-force scanner for content discovery
 > Custom header (can be used multiple times).
 
 **--cookie** _cookie_
-> Set cookies for requests.
+> تعيين الكوكيز للطلبات.
 
 **--user-agent** _ua_
 > Custom User-Agent string.

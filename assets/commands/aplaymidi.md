@@ -41,7 +41,7 @@ Unlike audio players, aplaymidi only sends MIDI messages; actual sound generatio
 > Print a list of options.
 
 **-V**, **--version**
-> Print the current version.
+> طباعة النسخة الحالية.
 
 # CAVEATS
 

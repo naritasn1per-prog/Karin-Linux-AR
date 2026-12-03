@@ -8,11 +8,11 @@ captures and displays HTTP traffic in real-time
 
 ```sudo httpflow -i [eth0]```
 
-**Filter by port**
+**تصفية حسب المنفذ**
 
 ```sudo httpflow -i [eth0] 'port 80'```
 
-**Save to file**
+**حفظ إلى ملف**
 
 ```sudo httpflow -i [eth0] -w [output]```
 

@@ -82,7 +82,7 @@ Unofficial Bitwarden CLI password manager
 > Display the TOTP authenticator code for a given entry.
 
 **list**
-> List all entries.
+> قائمة بجميع الإدخالات.
 
 **add** _NAME_
 > Add a new entry.
@@ -91,7 +91,7 @@ Unofficial Bitwarden CLI password manager
 > Modify an existing entry.
 
 **remove** _NAME_
-> Delete an entry.
+> حذف إدخال.
 
 **generate** _NAME_ _USER_
 > Generate a new password and store it.

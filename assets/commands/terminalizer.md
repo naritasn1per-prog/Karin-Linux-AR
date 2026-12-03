@@ -28,7 +28,7 @@ Record terminal sessions as GIF
 
 ```terminalizer render [filename.yml] -q [50] -s [2] -o [output.gif]```
 
-**Play at double speed**
+**اللعب بسرعة مضاعفة**
 
 ```terminalizer play [filename.yml] -s [0.5]```
 

@@ -20,7 +20,7 @@ Calculate IP network information
 
 ```ipcalc -c [192.168.1.100] [192.168.1.0/24]```
 
-**Show binary representation**
+**إظهار التمثيل الثنائي**
 
 ```ipcalc -b [192.168.1.0/24]```
 

@@ -38,7 +38,7 @@ _COMMAND_
 > Ember CLI command: new, generate, serve, build, test, install.
 
 **new** _NAME_
-> Create new application.
+> إنشاء تطبيق جديد.
 
 **generate** _TYPE_ _NAME_
 > Generate blueprint (component, route, etc.).
@@ -50,7 +50,7 @@ _COMMAND_
 > Build application.
 
 **test**, **t**
-> Run test suite.
+> تشغيل جناح الاختبار.
 
 **install** _ADDON_
 > Install Ember addon.

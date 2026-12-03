@@ -48,7 +48,7 @@ Control Omnibus GitLab services
 > Restart all services.
 
 **status**
-> Show service status.
+> إظهار حالة الخدمة.
 
 **reconfigure**
 > Apply configuration.

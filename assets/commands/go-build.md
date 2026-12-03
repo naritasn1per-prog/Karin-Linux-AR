@@ -8,7 +8,7 @@ compile Go packages and dependencies
 
 ```go build```
 
-**Build specific file**
+**بناء ملف محدد**
 
 ```go build [main.go]```
 
@@ -48,7 +48,7 @@ _PACKAGES_
 > يعرض مخرجات مفصّلة.
 
 **-race**
-> Enable race detector.
+> تمكين كاشف السباق.
 
 **-ldflags** _FLAGS_
 > Linker flags.

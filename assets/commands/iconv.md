@@ -65,7 +65,7 @@ iconv is essential for handling files from different systems, migrating legacy d
 > يحجب التحذيرات.
 
 **--verbose**
-> Print progress information.
+> طباعة معلومات التقدم.
 
 **//TRANSLIT**
 > Transliterate unconvertible characters.

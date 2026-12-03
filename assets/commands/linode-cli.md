@@ -41,7 +41,7 @@ _COMMAND_
 > Manage Linode instances.
 
 **volumes**
-> Manage block storage volumes.
+> إدارة أحجام تخزين كتلة.
 
 **domains**
 > Manage DNS domains.

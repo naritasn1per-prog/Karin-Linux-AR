@@ -8,7 +8,7 @@ Run multi-container applications with Podman
 
 ```podman-compose up```
 
-**Start in background**
+**ابدأ في الخلفية**
 
 ```podman-compose up -d```
 

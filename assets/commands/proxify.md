@@ -12,7 +12,7 @@ HTTP/HTTPS proxy for traffic capture
 
 ```proxify -p [8888]```
 
-**Output to directory**
+**إخراج إلى الدليل**
 
 ```proxify -o [logs/]```
 

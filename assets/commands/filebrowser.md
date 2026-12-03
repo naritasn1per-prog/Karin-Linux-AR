@@ -20,7 +20,7 @@ web-based file management interface
 
 ```filebrowser -c [config.json]```
 
-**Create admin user**
+**إنشاء مستخدم المشرف**
 
 ```filebrowser users add [admin] [password] --perm.admin```
 

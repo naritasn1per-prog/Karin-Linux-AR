@@ -4,11 +4,11 @@ Fast async terminal file manager
 
 # TLDR
 
-**Start file manager**
+**ابدأ مدير الملفات**
 
 ```yazi```
 
-**Open specific directory**
+**افتح دليلًا محددًا**
 
 ```yazi [/path/to/directory]```
 

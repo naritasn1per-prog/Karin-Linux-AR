@@ -69,7 +69,7 @@ AKS handles critical tasks like health monitoring, maintenance, and upgrades. Az
 # PARAMETERS
 
 **-g**, **--resource-group** _VALUE_
-> Name of the resource group.
+> اسم مجموعة الموارد.
 
 **-n**, **--name** _VALUE_
 > Name of the managed cluster.

@@ -76,7 +76,7 @@ creates supply chain attestations for build steps
 > يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Suppress all output.
+> قمع كل الإخراج.
 
 **--version**
 > يعرض معلومات الإصدار.

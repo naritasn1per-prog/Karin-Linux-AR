@@ -68,7 +68,7 @@ Web reconnaissance and OSINT framework
 > List available workspaces
 
 **workspaces create** _name_
-> Create a new workspace
+> إنشاء مساحة عمل جديدة
 
 **marketplace search** [_term_]
 > Search available modules in marketplace

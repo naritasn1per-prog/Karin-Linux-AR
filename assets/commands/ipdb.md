@@ -8,7 +8,7 @@ IPython-enhanced Python debugger
 
 ```python -m ipdb [script.py]```
 
-**Set breakpoint in code**
+**اضبط نقطة التوقف في الكود**
 
 ```import ipdb; ipdb.set_trace()```
 

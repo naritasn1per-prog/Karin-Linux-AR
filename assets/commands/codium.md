@@ -36,7 +36,7 @@ privacy-focused VS Code without Microsoft telemetry
 
 ```[command] | codium -```
 
-**Open in new window**
+**افتح في نافذة جديدة**
 
 ```codium -n [path/to/project]```
 

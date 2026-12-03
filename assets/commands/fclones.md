@@ -44,7 +44,7 @@ _PATHS_
 > Maximum directory depth.
 
 **--min** _SIZE_
-> Minimum file size.
+> الحد الأدنى لحجم الملف.
 
 **--max** _SIZE_
 > Maximum file size.
@@ -53,7 +53,7 @@ _PATHS_
 > Output format: default, fdupes, csv, json.
 
 **-R**, **--follow-links**
-> Follow symbolic links.
+> اتبع الروابط الرمزية.
 
 **--threads** _N_
 > عدد خيوط التنفيذ.

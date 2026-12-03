@@ -24,7 +24,7 @@ distributed SQL database CLI
 
 ```cockroach init --insecure --host=[localhost]```
 
-**Show node status**
+**أظهر حالة العقدة**
 
 ```cockroach node status --insecure```
 

@@ -8,7 +8,7 @@ updates packages to latest versions within semver range specified in package
 
 ```npm update```
 
-**Update specific package**
+**تحديث حزمة محددة**
 
 ```npm update [package-name]```
 

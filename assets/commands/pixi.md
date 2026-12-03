@@ -56,7 +56,7 @@ Fast cross-platform conda package manager
 > Remove dependencies.
 
 **install**
-> Install all dependencies.
+> تثبيت جميع التبعيات.
 
 **run** _task_
 > Run a project task.

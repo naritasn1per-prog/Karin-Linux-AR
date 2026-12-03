@@ -24,11 +24,11 @@ Daemonless container engine for OCI containers
 
 ```podman build -t [tag] [path]```
 
-**Stop a container**
+**أوقف الحاوية**
 
 ```podman stop [container]```
 
-**Remove a container**
+**إزالة حاوية**
 
 ```podman rm [container]```
 

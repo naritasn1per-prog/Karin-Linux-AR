@@ -105,7 +105,7 @@ SQLite database manipulation CLI and library
 > يعرض المخرجات بتنسيق JSON.
 
 **--table**
-> Output as table.
+> الناتج كما الجدول.
 
 **-c**, **--csv**
 > Output as CSV.

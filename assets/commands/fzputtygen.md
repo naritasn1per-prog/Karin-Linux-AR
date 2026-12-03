@@ -12,7 +12,7 @@ SSH key generator and format converter
 
 ```fzputtygen [key] -o [key.ppk]```
 
-**Export public key**
+**المفتاح العام للتصدير**
 
 ```fzputtygen [key.ppk] -L```
 

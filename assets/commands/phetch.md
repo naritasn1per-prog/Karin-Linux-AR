@@ -84,7 +84,7 @@ Quick terminal client for browsing the Gopher protocol
 > Use FILE for color theme or print current theme.
 
 **-h**, **--help**
-> Show help screen.
+> اعرض شاشة المساعدة.
 
 **-v**, **--version**
 > يعرض الإصدار.

@@ -8,7 +8,7 @@ Text-based web browser and pager
 
 ```w3m [https://example.com]```
 
-**Open a local file**
+**افتح ملف محلي**
 
 ```w3m [file.html]```
 

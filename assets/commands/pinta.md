@@ -12,7 +12,7 @@ simple image editing program
 
 ```pinta [image.png]```
 
-**Open multiple images**
+**افتح صور متعددة**
 
 ```pinta [image1.png] [image2.jpg]```
 

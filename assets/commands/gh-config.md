@@ -12,7 +12,7 @@ manage GitHub CLI settings and preferences
 
 ```gh config set [key] [value]```
 
-**List all configuration**
+**قائمة كل التكوين**
 
 ```gh config list```
 

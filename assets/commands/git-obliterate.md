@@ -8,7 +8,7 @@ Remove file from entire history
 
 ```git obliterate [filename]```
 
-**Remove multiple files**
+**إزالة ملفات متعددة**
 
 ```git obliterate [file1] [file2]```
 

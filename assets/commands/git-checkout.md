@@ -8,7 +8,7 @@ Switch branches or restore working tree files
 
 ```git checkout [branch-name]```
 
-**Create and switch to branch**
+**إنشاء والتبديل إلى فرع**
 
 ```git checkout -b [new-branch]```
 

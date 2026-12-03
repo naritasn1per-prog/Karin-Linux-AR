@@ -12,7 +12,7 @@ simple password manager that stores passwords in GPG-encrypted files organized
 
 ```pass```
 
-**Show a password**
+**اعرض كلمة مرور**
 
 ```pass [folder/name]```
 
@@ -20,7 +20,7 @@ simple password manager that stores passwords in GPG-encrypted files organized
 
 ```pass -c [folder/name]```
 
-**Generate new password**
+**توليد كلمة مرور جديدة**
 
 ```pass generate [folder/name] [20]```
 
@@ -78,7 +78,7 @@ pass provides a simple, Unix-philosophy approach to password management, using e
 > Edit password with editor.
 
 **generate** _name_ [_length_]
-> Generate new password.
+> توليد كلمة مرور جديدة.
 
 **rm** _name_
 > Remove password.

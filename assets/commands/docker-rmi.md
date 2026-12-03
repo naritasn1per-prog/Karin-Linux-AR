@@ -8,7 +8,7 @@ remove Docker images from local storage
 
 ```docker rmi [image]```
 
-**Remove multiple images**
+**إزالة صور متعددة**
 
 ```docker rmi [image1] [image2]```
 

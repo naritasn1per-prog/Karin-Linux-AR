@@ -12,11 +12,11 @@ high-level, high-performance programming language for technical computing
 
 ```julia [script.jl]```
 
-**Run with multiple threads**
+**تشغيل مع المواضيع متعددة**
 
 ```julia --threads [4] [script.jl]```
 
-**Evaluate an expression**
+**تقييم تعبير ما**
 
 ```julia -e '[println("Hello")]'```
 

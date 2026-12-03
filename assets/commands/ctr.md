@@ -44,7 +44,7 @@ Unlike Docker CLI, ctr is designed for debugging and direct containerd interacti
 > List all containers
 
 **containers rm** _id_
-> Remove a container
+> إزالة حاوية
 
 **images list**
 > List all images

@@ -16,7 +16,7 @@ python package manager following PEP standards
 
 ```pdm add -d [pytest]```
 
-**Install all dependencies**
+**تثبيت جميع التبعيات**
 
 ```pdm install```
 

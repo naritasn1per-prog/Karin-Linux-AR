@@ -49,7 +49,7 @@ Server-side data processing pipeline for ingesting, transforming, and shipping d
 > Inline configuration string.
 
 **-t**, **--config.test_and_exit**
-> Test configuration and exit.
+> اختبار التكوين والخروج.
 
 **-r**, **--config.reload.automatic**
 > Automatically reload config on changes.
@@ -73,7 +73,7 @@ Server-side data processing pipeline for ingesting, transforming, and shipping d
 > Log level: fatal, error, warn, info, debug, trace.
 
 **--path.data** _PATH_
-> Data directory path.
+> مسار مجلد البيانات.
 
 **--path.plugins** _PATH_
 > Custom plugins directory.

@@ -8,7 +8,7 @@ unix port of 7-Zip, providing high-ratio compression
 
 ```7z x [archive.7z]```
 
-**Extract to specific directory**
+**مقتطف إلى دليل محدد**
 
 ```7z x [archive.7z] -o[/path/to/output]```
 
@@ -43,7 +43,7 @@ unix port of 7-Zip, providing high-ratio compression
 # PARAMETERS
 
 **a**
-> Add files to archive.
+> إضافة ملفات إلى الأرشيف.
 
 **x**
 > Extract with full paths.

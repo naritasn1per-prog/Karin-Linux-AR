@@ -36,7 +36,7 @@ Cinnamon desktop window manager and compositor
 > Specify a session management client ID.
 
 **--sm-disable**
-> Disable session management.
+> تعطيل إدارة الجلسة.
 
 **--sm-save-file**=_FILENAME_
 > Load a previously saved session from file.

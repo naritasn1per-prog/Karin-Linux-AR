@@ -24,7 +24,7 @@ Fast CSV command-line toolkit
 
 ```xsv search "[pattern]" [file.csv]```
 
-**Sort by column**
+**رتّب حسب العمود**
 
 ```xsv sort -s [column] [file.csv]```
 
@@ -85,7 +85,7 @@ Fast CSV command-line toolkit
 > Slice rows from the CSV.
 
 **sort**
-> Sort rows by columns.
+> فرز الصفوف حسب الأعمدة.
 
 **split**
 > Split CSV into multiple files.

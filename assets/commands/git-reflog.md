@@ -12,7 +12,7 @@ Record and recover reference movements
 
 ```git reflog [branch]```
 
-**Show with timestamps**
+**اعرض مع الطوابع الزمنية**
 
 ```git reflog --date=relative```
 

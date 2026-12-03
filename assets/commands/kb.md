@@ -24,7 +24,7 @@ Minimalist command line knowledge base manager
 
 ```kb view "[title]"```
 
-**Edit a note**
+**تحرير ملاحظة**
 
 ```kb edit "[title]"```
 

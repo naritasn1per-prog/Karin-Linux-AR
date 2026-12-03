@@ -57,7 +57,7 @@ Escape strings for systemd unit names
 > Used with **--unescape --template=**: print only the instance portion of a template unit name.
 
 **-h**, **--help**
-> Show help text.
+> أظهر نص المساعدة.
 
 **--version**
 > يعرض معلومات الإصدار.

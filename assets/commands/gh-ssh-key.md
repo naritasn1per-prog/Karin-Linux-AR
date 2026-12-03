@@ -12,7 +12,7 @@ Manage SSH keys for GitHub authentication
 
 ```gh ssh-key add [key.pub]```
 
-**Add with title**
+**إضافة مع العنوان**
 
 ```gh ssh-key add [key.pub] -t "[title]"```
 

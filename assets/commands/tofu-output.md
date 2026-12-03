@@ -8,7 +8,7 @@ Display OpenTofu state output values
 
 ```tofu output```
 
-**Show specific output**
+**أظهر مخرجات محددة**
 
 ```tofu output [name]```
 

@@ -8,7 +8,7 @@ performs three-way file merge
 
 ```merge [file] [base] [other]```
 
-**Output to different file**
+**إخراج إلى ملفّ مختلف**
 
 ```merge -p [file] [base] [other] > [merged]```
 

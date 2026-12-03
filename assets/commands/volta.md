@@ -28,7 +28,7 @@ JavaScript toolchain version manager
 
 ```volta list```
 
-**Show current versions**
+**اعرض الإصدارات الحالية**
 
 ```volta which node```
 

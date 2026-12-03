@@ -20,7 +20,7 @@ starts a built-in HTTP server for the repository
 
 ```hg serve --config web.push_ssl=false --config web.allow_push=*```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```hg serve -d```
 

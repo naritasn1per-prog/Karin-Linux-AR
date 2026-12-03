@@ -4,11 +4,11 @@ Package manager for bash scripts.
 
 # TLDR
 
-**Install a package globally**
+**تثبيت حزمة على مستوى العالم**
 
 ```bpkg install [package-name] -g```
 
-**Install a specific version**
+**تثبيت إصدار معين**
 
 ```bpkg install [package-name]@[version]```
 
@@ -24,7 +24,7 @@ Package manager for bash scripts.
 
 ```bpkg run [script-name]```
 
-**Run a script with arguments**
+**تشغيل برنامج نصي مع الحجج**
 
 ```bpkg run [script-name] "[arg1]" "[arg2]"```
 

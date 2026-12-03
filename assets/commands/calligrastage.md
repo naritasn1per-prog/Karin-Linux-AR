@@ -16,7 +16,7 @@ Presentation application from Calligra suite
 
 ```calligrastage --version```
 
-**Show all available options**
+**اعرض كل الخيارات المتاحة**
 
 ```calligrastage --help-all```
 
@@ -39,13 +39,13 @@ Presentation application from Calligra suite
 > Show all options.
 
 **--author**
-> Show author information.
+> اعرض معلومات المؤلف.
 
 **-v**, **--version**
 > يعرض معلومات الإصدار.
 
 **--license**
-> Show license information.
+> اعرض معلومات الترخيص.
 
 # DESCRIPTION
 

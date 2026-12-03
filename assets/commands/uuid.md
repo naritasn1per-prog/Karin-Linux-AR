@@ -50,7 +50,7 @@ Generate **UUIDv5** with namespace
 > Output format (BIN, STR, or SIV)
 
 **-o** _FILE_
-> Write output to file
+> اكتب الإخراج إلى ملف
 
 **ns:** _NAMESPACE_
 > Namespace prefix for v3/v5

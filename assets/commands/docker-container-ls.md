@@ -24,7 +24,7 @@ list containers on the system
 
 ```docker container ls -q```
 
-**Filter by name**
+**تصفية حسب الاسم**
 
 ```docker container ls -f name=[container_name]```
 

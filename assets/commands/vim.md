@@ -69,7 +69,7 @@ Highly configurable modal text editor
 > Binary mode
 
 **-x**
-> Edit encrypted file
+> تحرير ملف مشفر
 
 **-u** _vimrc_
 > Use specified vimrc file

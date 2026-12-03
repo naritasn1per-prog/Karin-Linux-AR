@@ -4,7 +4,7 @@ ASCII art ski jumping game
 
 # TLDR
 
-**Start the game**
+**ابدأ اللعبة**
 
 ```asciijump```
 

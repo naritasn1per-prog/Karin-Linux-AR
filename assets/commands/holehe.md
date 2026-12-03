@@ -16,7 +16,7 @@ checks if an email is registered on various websites
 
 ```holehe --only-used [email@example.com]```
 
-**Disable colored output**
+**تعطيل الإخراج الملونة**
 
 ```holehe --no-color [email@example.com]```
 

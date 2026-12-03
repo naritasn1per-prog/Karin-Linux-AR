@@ -8,7 +8,7 @@ Bundle JavaScript modules for distribution
 
 ```rollup [main.js] --file [bundle.js]```
 
-**Use configuration file**
+**استخدم ملف التكوين**
 
 ```rollup -c```
 

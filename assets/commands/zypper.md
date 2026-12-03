@@ -44,7 +44,7 @@ SUSE and openSUSE package manager
 > يزيل الحزم
 
 **up, update**
-> Update installed packages
+> تحديث الحزم المثبتة
 
 **se, search _pattern_**
 > يبحث عن الحزم

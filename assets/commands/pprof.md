@@ -4,7 +4,7 @@ Visualize and analyze profiling data
 
 # TLDR
 
-**Start web interface**
+**ابدأ واجهة الويب**
 
 ```pprof -http=[localhost:8080] [profile.pb.gz]```
 
@@ -39,7 +39,7 @@ Visualize and analyze profiling data
 # PARAMETERS
 
 **-http** _ADDR_
-> Start web server.
+> ابدأ خادم الويب.
 
 **-top**
 > Show top functions.

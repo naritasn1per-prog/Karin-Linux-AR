@@ -16,7 +16,7 @@ Secure interactive file transfer over SSH
 
 ```sftp> put [local_file] [remote_path]```
 
-**Download a file**
+**تحميل ملف**
 
 ```sftp> get [remote_file] [local_path]```
 
@@ -32,7 +32,7 @@ Secure interactive file transfer over SSH
 
 ```sftp> ls```
 
-**Change remote directory**
+**تغيير الدليل البعيد**
 
 ```sftp> cd [remote_path]```
 

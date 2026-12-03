@@ -87,7 +87,7 @@ Inspect the **neighbour (ARP) cache**
 > Print output in brief format
 
 **-c, -color**
-> Use color output
+> استخدام إخراج اللون
 
 **-4**
 > IPv4 only

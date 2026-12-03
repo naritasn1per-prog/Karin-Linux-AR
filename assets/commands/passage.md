@@ -12,15 +12,15 @@ Age-based password and secret manager (pass-compatible)
 
 ```passage insert path/to/entry```
 
-**Show a password**
+**اعرض كلمة مرور**
 
 ```passage path/to/entry```
 
-**Copy password to clipboard**
+**انسخ كلمة المرور إلى الحافظة**
 
 ```passage -c path/to/entry```
 
-**Generate a password**
+**توليد كلمة مرور**
 
 ```passage generate path/to/entry 20```
 
@@ -68,7 +68,7 @@ Common subcommands and flags (password-store–compatible where applicable):
 > Show the store tree.
 
 **rm**, **remove** _name_
-> Delete an entry.
+> حذف إدخال.
 
 **show** _name_ (or just _name_)
 > Decrypt and print an entry.

@@ -31,7 +31,7 @@ professional digital painting application
 # PARAMETERS
 
 _FILES_
-> Image files to open.
+> ملفات الصور لفتحها.
 
 **--export**
 > Export mode.
@@ -43,7 +43,7 @@ _FILES_
 > Disable splash screen.
 
 **--new-image** _SPEC_
-> Create new image.
+> إنشاء صورة جديدة.
 
 **--help**
 > يعرض معلومات المساعدة.

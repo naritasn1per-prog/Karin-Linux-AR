@@ -32,7 +32,7 @@ command-line HTTP client from the LWP suite
 
 ```lwp-request -H 'Authorization: Bearer [token]' [https://api.example.com/]```
 
-**Save to file**
+**حفظ إلى ملف**
 
 ```lwp-request [https://example.com/file] > [output]```
 
@@ -49,7 +49,7 @@ command-line HTTP client from the LWP suite
 > Follow redirects.
 
 **-H** _HEADER_
-> Add custom header.
+> أضف ترويسة مخصصة.
 
 **-c** _TYPE_
 > Content-Type for request body.

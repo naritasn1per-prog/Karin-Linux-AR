@@ -43,7 +43,7 @@ Graph visualization toolkit
 > Set graph attribute.
 
 **-N** _name=value_
-> Set node attribute.
+> تعيين سمة العقدة.
 
 **-E** _name=value_
 > Set edge attribute.

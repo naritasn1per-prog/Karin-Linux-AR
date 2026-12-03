@@ -29,7 +29,7 @@ compiles MPI Java programs
 > Classpath for compilation.
 
 **-sourcepath** _path_
-> Source file path.
+> مسار الملف المصدر.
 
 **--showme**
 > Show underlying javac command.

@@ -69,7 +69,7 @@ The tool can also securely shred individual files to prevent recovery. It provid
 > Wipe free disk space in the given path's partition
 
 **--sysinfo**
-> Show system information
+> اعرض معلومات النظام
 
 **--all-but-warning**
 > Enable all cleaners except those with warnings

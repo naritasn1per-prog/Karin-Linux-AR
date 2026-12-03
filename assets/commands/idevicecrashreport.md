@@ -42,7 +42,7 @@ move crash reports from a device to a local directory
 > Target specific device by UDID.
 
 **-n**, **--network**
-> Connect to network device.
+> الاتصال بجهاز الشبكة.
 
 **-e**, **--extract**
 > Extract raw crash report into separate '.crash' files.

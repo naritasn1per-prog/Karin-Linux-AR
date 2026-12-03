@@ -43,7 +43,7 @@ Concord workflow CLI for linting and running flows locally
 # PARAMETERS
 
 **-h**, **--help**
-> Show help text.
+> أظهر نص المساعدة.
 
 **-v**, **--verbose**
 > Verbose output (lint command).

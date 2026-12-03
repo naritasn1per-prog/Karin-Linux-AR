@@ -71,7 +71,7 @@ Hacker News client for the terminal
 > Disable syntax highlighting in headlines.
 
 **-v**, **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 # SUBCOMMANDS
 

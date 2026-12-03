@@ -12,7 +12,7 @@ Fast local neural text-to-speech engine
 
 ```piper --list-models```
 
-**Use specific model**
+**استخدم نموذجًا محددًا**
 
 ```piper -m [model.onnx] -c [model.json] < [input.txt] > [output.wav]```
 
@@ -20,7 +20,7 @@ Fast local neural text-to-speech engine
 
 ```piper --model [model.onnx] --speaker [0] < [input.txt]```
 
-**Adjust speaking rate**
+**ضبط معدل التحدث**
 
 ```piper --model [model.onnx] --length_scale [1.5] < [input.txt]```
 

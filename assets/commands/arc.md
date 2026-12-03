@@ -33,7 +33,7 @@ The tool handles various compression methods used in historical ARC files, inclu
 # PARAMETERS
 
 **a**
-> Add files to archive
+> إضافة ملفات إلى الأرشيف
 
 **x**
 > Extract files

@@ -32,7 +32,7 @@ Build and deploy Go container images without a Dockerfile
 
 ```ko login [registry.example.com] -u [username] -p [password]```
 
-**Print the version**
+**طباعة النسخة**
 
 ```ko version```
 

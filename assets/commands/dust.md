@@ -96,7 +96,7 @@ The tool is written in Rust for performance and handles large directory trees ef
 > Stay on one filesystem.
 
 **-j**, **--threads** _n_
-> Number of threads to use.
+> عدد الخيوط التي يجب استخدامها.
 
 **-z** _size_, **--min-size** _size_
 > Minimum size to display (e.g., 1M).

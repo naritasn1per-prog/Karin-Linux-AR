@@ -8,11 +8,11 @@ Extract files from shell archives
 
 ```unshar [archive.shar]```
 
-**Extract to specific directory**
+**مقتطف إلى دليل محدد**
 
 ```unshar -d [/path/to/directory] [archive.shar]```
 
-**Overwrite existing files**
+**الكتابة فوق الملفات الموجودة**
 
 ```unshar -c [archive.shar]```
 

@@ -20,7 +20,7 @@ filesystem backup and restore tool
 
 ```fsarchiver archinfo [archive.fsa]```
 
-**Save with compression**
+**حفظ مع ضغط**
 
 ```sudo fsarchiver savefs -z9 [archive.fsa] [/dev/sda1]```
 

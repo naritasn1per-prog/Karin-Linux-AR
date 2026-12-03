@@ -56,7 +56,7 @@ Display Slurm cluster partition and node status
 > Display node-centric output
 
 **-o, --format _format_**
-> Customize output format
+> تخصيص تنسيق المخرجات
 
 # DESCRIPTION
 

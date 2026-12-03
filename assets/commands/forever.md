@@ -151,7 +151,7 @@ Node.js process daemon and monitor
 > Disable output coloring.
 
 **--version**
-> Print the current version.
+> طباعة النسخة الحالية.
 
 **-h**, **--help**
 > يعرض المساعدة.

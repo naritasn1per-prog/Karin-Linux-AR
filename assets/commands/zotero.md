@@ -16,7 +16,7 @@ Open-source reference management software
 
 ```zotero -ProfileManager```
 
-**Import from file**
+**استيراد من ملف**
 
 ```zotero -import [file.bib]```
 

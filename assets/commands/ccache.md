@@ -4,7 +4,7 @@ compiler cache for faster recompilation
 
 # TLDR
 
-**Show cache statistics**
+**اعرض إحصائيات ذاكرة التخزين المؤقت**
 
 ```ccache -s```
 
@@ -12,7 +12,7 @@ compiler cache for faster recompilation
 
 ```ccache -sv```
 
-**Clear the cache**
+**مسح ذاكرة التخزين المؤقت**
 
 ```ccache -C```
 
@@ -20,7 +20,7 @@ compiler cache for faster recompilation
 
 ```ccache -M [5G]```
 
-**Show current configuration**
+**اعرض التشكيل الحالي**
 
 ```ccache -p```
 

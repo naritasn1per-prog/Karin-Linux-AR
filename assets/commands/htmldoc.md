@@ -12,7 +12,7 @@ converts HTML files to PDF or PostScript
 
 ```htmldoc --webpage --format ps -f [output.ps] [input.html]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```htmldoc --book -f [output.pdf] [chapter1.html] [chapter2.html]```
 

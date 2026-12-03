@@ -12,7 +12,7 @@ performs API endpoint discovery
 
 ```kr scan [url] -A apiroutes-210228```
 
-**Scan with authentication**
+**المسح الضوئي مع المصادقة**
 
 ```kr scan [url] -w [list] -H "Authorization: Bearer [token]"```
 

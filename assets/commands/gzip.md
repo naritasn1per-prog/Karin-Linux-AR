@@ -61,7 +61,7 @@ gzip is widely supported and commonly used for compressing individual files, cre
 > Write to stdout, keep original files.
 
 **-k**, **--keep**
-> Keep original files.
+> احتفظ بالملفات الأصلية.
 
 **-l**, **--list**
 > List compression info.

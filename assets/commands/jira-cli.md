@@ -32,7 +32,7 @@ Feature-rich interactive Jira command line tool
 
 ```jira sprint list```
 
-**Add a comment**
+**إضافة تعليق**
 
 ```jira issue comment add [ISSUE-123]```
 
@@ -64,7 +64,7 @@ The tool uses Jira's REST API and supports both Jira Cloud and Jira Server. Conf
 > Transition an issue
 
 **issue comment add** _KEY_
-> Add a comment
+> إضافة تعليق
 
 **sprint list**
 > List sprints

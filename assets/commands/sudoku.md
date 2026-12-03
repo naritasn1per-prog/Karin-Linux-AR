@@ -12,7 +12,7 @@ Terminal-based ncurses Sudoku game (nudoku)
 
 ```nudoku -d [hard]```
 
-**Resume the last saved game**
+**استئناف آخر لعبة المحفوظة**
 
 ```nudoku -r```
 
@@ -41,7 +41,7 @@ Terminal-based ncurses Sudoku game (nudoku)
 > Do not use colors
 
 **-r**
-> Resume the last saved game
+> استئناف آخر لعبة المحفوظة
 
 **-s** _STREAM_
 > Use a user-provided sudoku stream
@@ -100,7 +100,7 @@ Terminal-based ncurses Sudoku game (nudoku)
 > Solve the puzzle
 
 **r**
-> Redraw the screen
+> أعد رسم الشاشة
 
 **Q** or **Esc**
 > Quit the game

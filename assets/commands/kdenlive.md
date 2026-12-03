@@ -23,7 +23,7 @@ non-linear video editor for KDE
 # PARAMETERS
 
 _file_
-> Project file to open.
+> ملف المشروع لفتحه.
 
 **--config** _file_
 > Use alternative config.

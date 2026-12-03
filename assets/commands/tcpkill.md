@@ -15,7 +15,7 @@ Terminate TCP connections with resets
 # PARAMETERS
 
 **-i** _INTERFACE_
-> Network interface to use
+> واجهة الشبكة لاستخدامها
 
 **-1** to **-9**
 > Aggressiveness level (default: 3)

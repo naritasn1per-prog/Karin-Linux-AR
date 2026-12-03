@@ -4,7 +4,7 @@ Chat with AI models from the terminal
 
 # TLDR
 
-**Ask a question**
+**اطرح سؤالاً**
 
 ```aichat "[explain quicksort]"```
 
@@ -60,7 +60,7 @@ Chat with AI models from the terminal
 > List available roles.
 
 **--info**
-> Show current configuration.
+> اعرض الحالي تشكيل.
 
 # DESCRIPTION
 

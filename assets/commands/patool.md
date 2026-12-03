@@ -35,7 +35,7 @@ portable archive file manager that provides a unified interface for numerous
 # COMMANDS
 
 **extract**
-> Extract files from archive
+> استخراج الملفات من الأرشيف
 
 **create**
 > Create new archive from files

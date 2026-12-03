@@ -66,7 +66,7 @@ Destroy Terraform-managed infrastructure
 > Path to the state file. Default: **terraform.tfstate**.
 
 **-no-color**
-> Disable color output
+> عطّل إخراج اللون
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Manage PlatformIO system information and maintenance
 
 # TLDR
 
-**Show system information**
+**اعرض معلومات النظام**
 
 ```pio system info```
 

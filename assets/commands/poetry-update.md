@@ -4,7 +4,7 @@ Update project dependencies
 
 # TLDR
 
-**Update all dependencies**
+**تحديث جميع التبعيات**
 
 ```poetry update```
 
@@ -40,7 +40,7 @@ Update project dependencies
 > Include optional dependency groups.
 
 **--without** _groups_
-> Exclude dependency groups.
+> استبعاد مجموعات التبعية.
 
 **--only** _groups_
 > Only update the specified dependency groups.

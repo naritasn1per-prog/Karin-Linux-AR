@@ -4,7 +4,7 @@ Type-aware CSV file sorter
 
 # TLDR
 
-**Sort by column**
+**رتّب حسب العمود**
 
 ```csvsort -c [column] [data.csv]```
 

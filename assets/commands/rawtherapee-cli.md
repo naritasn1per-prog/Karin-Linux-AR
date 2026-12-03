@@ -30,7 +30,7 @@ Batch process RAW photos from the command line
 > Specify input files/directories to convert. Must be the **last** argument.
 
 **-o** _PATH_
-> Output file or directory.
+> ملف الإخراج أو الدليل.
 
 **-O** _PATH_
 > Like **-o** but also copies the applied .pp3 profile as a sidecar file next to the output.

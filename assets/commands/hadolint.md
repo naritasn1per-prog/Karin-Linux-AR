@@ -12,7 +12,7 @@ dockerfile linter that validates best practices and common mistakes
 
 ```cat Dockerfile | hadolint -```
 
-**Ignore specific rules**
+**تجاهل قواعد محددة**
 
 ```hadolint --ignore [DL3008] --ignore [DL3009] [path/to/Dockerfile]```
 

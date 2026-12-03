@@ -38,7 +38,7 @@ _FILE_
 > الملفات المطلوب تحريرها.
 
 **+**_LINE_
-> Go to line number.
+> اذهب إلى رقم السطر.
 
 **-e** _CMD_
 > Execute command after startup.

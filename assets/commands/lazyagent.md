@@ -79,7 +79,7 @@ Monitor all your coding agent sessions from one terminal
 > Use generated fake data instead of real sessions
 
 **--version**
-> Print the version and exit
+> طباعة النسخة والخروج
 
 **--help**
 > يعرض معلومات المساعدة

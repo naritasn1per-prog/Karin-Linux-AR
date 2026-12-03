@@ -4,7 +4,7 @@ create image from container changes
 
 # TLDR
 
-**Create image from container**
+**إنشاء صورة من الحاوية**
 
 ```docker commit [container_id] [image_name:tag]```
 

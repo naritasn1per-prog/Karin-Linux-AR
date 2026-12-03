@@ -8,7 +8,7 @@ PHP Extension and Application Repository manager
 
 ```pear install [package]```
 
-**Upgrade a package**
+**ترقية حزمة**
 
 ```pear upgrade [package]```
 
@@ -20,7 +20,7 @@ PHP Extension and Application Repository manager
 
 ```pear search [keyword]```
 
-**Uninstall a package**
+**إلغاء تثبيت حزمة**
 
 ```pear uninstall [package]```
 

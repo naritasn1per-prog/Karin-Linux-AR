@@ -47,7 +47,7 @@ Common use cases include examining unfamiliar packages for security auditing, ex
 # PARAMETERS
 
 **-I, --info** _archive_
-> Show package information
+> اعرض معلومات الحزمة
 
 **-W, --show** _archive_
 > Show package name and version

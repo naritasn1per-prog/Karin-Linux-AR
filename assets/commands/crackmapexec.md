@@ -71,7 +71,7 @@ The tool supports SMB, WinRM, LDAP, MSSQL, SSH, RDP and FTP protocols. It's desi
 > Dump LSA secrets.
 
 **--local-auth**
-> Use local authentication.
+> استخدم المصادقة المحلية.
 
 **-M** _module_
 > Run specific module.

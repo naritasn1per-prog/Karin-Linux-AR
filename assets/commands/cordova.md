@@ -24,7 +24,7 @@ hybrid mobile app development framework
 
 ```cordova run [android]```
 
-**Add a plugin**
+**إضافة ملحق**
 
 ```cordova plugin add [cordova-plugin-camera]```
 

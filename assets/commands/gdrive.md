@@ -24,7 +24,7 @@ command-line client for Google Drive
 
 ```gdrive account list```
 
-**Show file info**
+**اعرض ملف معلومات**
 
 ```gdrive files info [file_id]```
 

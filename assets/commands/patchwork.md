@@ -32,7 +32,7 @@ graphviz layout program for squarified treemaps
 > Set graph attribute.
 
 **-N** _attr=val_
-> Set node attribute.
+> تعيين سمة العقدة.
 
 # DESCRIPTION
 

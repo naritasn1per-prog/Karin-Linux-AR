@@ -8,7 +8,7 @@ Manage GitLab repositories from the command line
 
 ```glab repo clone [owner/repo]```
 
-**Create a new repository**
+**أنشئ مستودعاً جديداً**
 
 ```glab repo create [name]```
 
@@ -43,10 +43,10 @@ Manage GitLab repositories from the command line
 # SUBCOMMANDS
 
 **clone**
-> Clone a repository.
+> استنسخ مستودعاً.
 
 **create**
-> Create new repository.
+> أنشئ مستودعاً جديداً.
 
 **fork**
 > Fork a repository.

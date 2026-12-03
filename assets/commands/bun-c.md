@@ -20,7 +20,7 @@ Scaffold new projects from templates (alias of bun create)
 
 ```bun c [template] [destination] --no-git```
 
-**Overwrite existing files**
+**الكتابة فوق الملفات الموجودة**
 
 ```bun c [template] [destination] --force```
 

@@ -34,7 +34,7 @@ Open **GUI** dialog
 > Add and deploy an extension
 
 **remove**
-> Remove an extension
+> إزالة امتداد
 
 **list**
 > List deployed extensions

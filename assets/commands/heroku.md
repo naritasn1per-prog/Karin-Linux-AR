@@ -32,7 +32,7 @@ CLI for Heroku platform-as-a-service
 
 ```heroku ps:scale web=[2]```
 
-**Set environment variable**
+**تعيين متغير البيئة**
 
 ```heroku config:set [KEY]=[VALUE] -a [app-name]```
 
@@ -69,10 +69,10 @@ _COMMAND_
 > Authenticate with Heroku.
 
 **create**
-> Create new application.
+> إنشاء تطبيق جديد.
 
 **logs**
-> View application logs.
+> عرض سجلات التطبيق.
 
 **run**
 > Run one-off command.

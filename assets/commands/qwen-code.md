@@ -4,7 +4,7 @@ AI-powered agentic coding assistant from Alibaba
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```qwen```
 
@@ -58,7 +58,7 @@ AI-powered agentic coding assistant from Alibaba
 > Submit a bug report
 
 **/exit**, **/quit**
-> Exit the application
+> الخروج من التطبيق
 
 # KEYBOARD SHORTCUTS
 

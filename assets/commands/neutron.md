@@ -24,7 +24,7 @@ openStack networking service
 
 ```openstack port list```
 
-**Show network details**
+**إظهار تفاصيل الشبكة**
 
 ```openstack network show [network_name]```
 
@@ -44,7 +44,7 @@ openStack networking service
 > Delete network.
 
 **show**
-> Show network details.
+> إظهار تفاصيل الشبكة.
 
 **set**
 > Modify network.

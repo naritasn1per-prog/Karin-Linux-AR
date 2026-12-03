@@ -16,7 +16,7 @@ terminal reversi (othello) game
 
 ```nbreversi -p [5]```
 
-**Play two humans**
+**لعب اثنين من البشر**
 
 ```nbreversi -1 h -2 h```
 

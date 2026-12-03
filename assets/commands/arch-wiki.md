@@ -20,7 +20,7 @@ Search the Arch Linux Wiki from the terminal
 
 ```arch-wiki -r [search_term]```
 
-**Limit number of results**
+**الحد من عدد النتائج**
 
 ```arch-wiki -n [10] [search_term]```
 

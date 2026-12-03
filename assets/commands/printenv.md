@@ -12,7 +12,7 @@ Display environment variable values
 
 ```printenv [HOME]```
 
-**Print multiple variables**
+**طباعة متغيرات متعددة**
 
 ```printenv [PATH] [USER] [SHELL]```
 

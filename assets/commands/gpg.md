@@ -4,7 +4,7 @@ GNU Privacy Guard encryption and signing tool
 
 # TLDR
 
-**Generate a new key pair**
+**توليد زوج مفاتيح جديد**
 
 ```gpg --gen-key```
 
@@ -16,7 +16,7 @@ GNU Privacy Guard encryption and signing tool
 
 ```gpg -e -r [recipient_email] [file]```
 
-**Decrypt a file**
+**فك تشفير ملف**
 
 ```gpg -d [file.gpg]```
 
@@ -70,7 +70,7 @@ GNU Privacy Guard encryption and signing tool
 > Write output to specified file
 
 **--gen-key**
-> Generate a new key pair
+> توليد زوج مفاتيح جديد
 
 **--full-gen-key**
 > Generate a new key pair with dialog for all options

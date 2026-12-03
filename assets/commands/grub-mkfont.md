@@ -33,7 +33,7 @@ _FONT-FILE_
 > Output PF2 file.
 
 **-s**, **--size** _N_
-> Font size in pixels.
+> حجم الخط بالبكسل.
 
 **-i**, **--index** _N_
 > Face index for TTC.

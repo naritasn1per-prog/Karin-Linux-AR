@@ -16,7 +16,7 @@ generates password hashes suitable for /etc/shadow or similar uses
 
 ```mkpasswd -S [salt] [password]```
 
-**Generate random password**
+**توليد كلمة مرور عشوائية**
 
 ```mkpasswd -l [16]```
 

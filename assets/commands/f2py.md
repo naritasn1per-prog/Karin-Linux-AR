@@ -8,7 +8,7 @@ Fortran to Python interface generator
 
 ```f2py -c [module.f90] -m [module_name]```
 
-**Create signature file**
+**أنشئ ملف توقيع**
 
 ```f2py [module.f90] -h [module.pyf]```
 
@@ -52,7 +52,7 @@ _FORTRAN-FILES_
 > Library search path.
 
 **-I** _PATH_
-> Include search path.
+> تضمين مسار البحث.
 
 **--help-fcompiler**
 > List available Fortran compilers.

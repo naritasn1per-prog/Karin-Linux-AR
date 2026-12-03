@@ -8,11 +8,11 @@ Laravel's command-line interface for PHP development tasks.
 
 ```php artisan list```
 
-**Start the development server**
+**ابدأ خادم التطوير**
 
 ```php artisan serve```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```php artisan migrate```
 
@@ -49,7 +49,7 @@ Laravel's command-line interface for PHP development tasks.
 > Start the built-in development server
 
 **migrate**
-> Run database migrations
+> تشغيل ترحيلات قاعدة البيانات
 
 **migrate:rollback**
 > Rollback the last database migration

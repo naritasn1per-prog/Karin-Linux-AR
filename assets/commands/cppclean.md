@@ -43,7 +43,7 @@ The tool identifies which headers can be safely removed, reducing compilation de
 > Enable verbose output for debugging.
 
 **--quiet**
-> Suppress output messages.
+> قمع رسائل الإخراج.
 
 # CAVEATS
 

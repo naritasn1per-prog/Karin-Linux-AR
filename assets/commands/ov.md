@@ -4,7 +4,7 @@ Feature-rich terminal pager alternative to less
 
 # TLDR
 
-**View a file**
+**عرض ملف**
 
 ```ov [path/to/file]```
 
@@ -12,7 +12,7 @@ Feature-rich terminal pager alternative to less
 
 ```ov [file.gz]```
 
-**View multiple files**
+**عرض ملفات متعددة**
 
 ```ov [file1] [file2]```
 

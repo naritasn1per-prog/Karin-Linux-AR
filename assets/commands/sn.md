@@ -31,7 +31,7 @@
 # PARAMETERS
 
 **-k** _FILE_
-> Generate key pair.
+> توليد زوج المفاتيح.
 
 **-p** _IN OUT_
 > Extract public key.
@@ -40,7 +40,7 @@
 > Show token.
 
 **-tp** _FILE_
-> Show public key.
+> إظهار المفتاح العمومي.
 
 **-v** _FILE_
 > Verify assembly.

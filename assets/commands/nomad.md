@@ -12,7 +12,7 @@ workload orchestrator by HashiCorp
 
 ```nomad job run [job.nomad]```
 
-**Show job status**
+**اعرض حالة الوظيفة**
 
 ```nomad job status [job_name]```
 
@@ -24,7 +24,7 @@ workload orchestrator by HashiCorp
 
 ```nomad job status```
 
-**Show node status**
+**أظهر حالة العقدة**
 
 ```nomad node status```
 

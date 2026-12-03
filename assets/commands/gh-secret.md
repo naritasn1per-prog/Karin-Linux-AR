@@ -8,7 +8,7 @@ Manage GitHub secrets
 
 ```gh secret list```
 
-**Set a secret**
+**تعيين سر**
 
 ```gh secret set [SECRET_NAME]```
 
@@ -24,7 +24,7 @@ Manage GitHub secrets
 
 ```gh secret set --env-file [.env]```
 
-**Delete a secret**
+**حذف سر**
 
 ```gh secret delete [SECRET_NAME]```
 

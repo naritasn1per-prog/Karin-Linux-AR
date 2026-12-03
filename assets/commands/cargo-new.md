@@ -20,7 +20,7 @@ Create a new Cargo package
 
 ```cargo new [project_name] --edition [2021]```
 
-**Create with custom name**
+**إنشاء مع اسم مخصص**
 
 ```cargo new [path] --name [custom_name]```
 

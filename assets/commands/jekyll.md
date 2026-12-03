@@ -4,7 +4,7 @@ static site generator
 
 # TLDR
 
-**Create new site**
+**إنشاء موقع جديد**
 
 ```jekyll new [site_name]```
 
@@ -35,7 +35,7 @@ static site generator
 # PARAMETERS
 
 **new** _NAME_
-> Create new site.
+> إنشاء موقع جديد.
 
 **build**
 > Build site to _site/.

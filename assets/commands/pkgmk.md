@@ -35,7 +35,7 @@ Build and **upgrade** existing package
 # PARAMETERS
 
 **-d**
-> Download source files
+> تحميل الملفات المصدر
 
 **-i**
 > Install package after build

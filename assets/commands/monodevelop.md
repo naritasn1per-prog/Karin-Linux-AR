@@ -12,7 +12,7 @@ Cross-platform IDE for .NET, Mono, C#, and F#
 
 ```monodevelop [solution.sln]```
 
-**Open a project file**
+**افتح ملف مشروع**
 
 ```monodevelop [project.csproj]```
 

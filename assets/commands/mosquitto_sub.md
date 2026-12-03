@@ -20,7 +20,7 @@ subscribes to MQTT topics and prints received messages
 
 ```mosquitto_sub -h [broker.example.com] -t [topic]```
 
-**Subscribe with authentication**
+**الاشتراك مع المصادقة**
 
 ```mosquitto_sub -h [broker] -u [username] -P [password] -t [topic]```
 

@@ -37,7 +37,7 @@ great Internet Mersenne Prime Search client
 > يشغّل البرنامج كخدمة في الخلفية.
 
 **-w** _n_
-> Number of workers.
+> عدد العمال.
 
 **-W** _type_
 > Torture test type.

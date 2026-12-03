@@ -12,7 +12,7 @@ HTTP proxy and network traffic monitor
 
 ```charles -headless```
 
-**Start with a custom configuration file**
+**ابدأ بملف تكوين مخصص**
 
 ```charles -headless -config [config.xml]```
 

@@ -8,7 +8,7 @@ compact open-source speech synthesizer
 
 ```espeak "[Hello world]"```
 
-**Speak from file**
+**تحدث من ملف**
 
 ```espeak -f [text.txt]```
 

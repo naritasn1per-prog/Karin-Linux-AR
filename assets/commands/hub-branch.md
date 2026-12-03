@@ -8,7 +8,7 @@ runs git's own branch command unmodified through hub
 
 ```hub branch -a```
 
-**Create a new branch**
+**إنشاء فرع جديد**
 
 ```hub branch [branch-name]```
 
@@ -20,7 +20,7 @@ runs git's own branch command unmodified through hub
 
 ```hub branch -D [branch-name]```
 
-**Rename current branch**
+**إعادة تسمية الفرع الحالي**
 
 ```hub branch -m [new-name]```
 

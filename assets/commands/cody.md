@@ -24,7 +24,7 @@ Sourcegraph Cody AI coding assistant CLI
 
 ```git diff | cody chat --stdin -m "Write a commit message for this diff"```
 
-**Check authentication status**
+**تحقق من حالة المصادقة**
 
 ```cody auth whoami```
 

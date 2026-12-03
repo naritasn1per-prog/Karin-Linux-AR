@@ -82,7 +82,7 @@ The companion tool cfssljson extracts certificates and keys from cfssl's JSON ou
 > CA private key file (default: ca_key.pem)
 
 **-config** _file_
-> Path to configuration file
+> المسار إلى ملف التكوين
 
 **-hostname** _names_
 > Comma-separated hostnames for SAN

@@ -38,7 +38,7 @@ safe-rm accepts all standard **rm** options and passes them through to the real 
 > Prompt before every removal
 
 **-v**, **--verbose**
-> Explain what is being done
+> شرح ما يجري القيام به
 
 # DESCRIPTION
 

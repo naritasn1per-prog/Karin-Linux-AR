@@ -30,7 +30,7 @@ Display project dependency tree
 > Limit tree depth.
 
 **--invert**
-> Show reverse dependencies.
+> إظهار التبعيات العكسية.
 
 **--package** _name_
 > Show specific package.

@@ -20,7 +20,7 @@ JavaScript testing framework with focus on simplicity
 
 ```npx jest --watch```
 
-**Generate coverage report**
+**توليد تقرير التغطية**
 
 ```npx jest --coverage```
 

@@ -48,7 +48,7 @@ Tables store items identified by primary keys (partition key, or partition + sor
 > Create a new DynamoDB table
 
 **delete-table**
-> Delete a table
+> احذف جدول
 
 **describe-table**
 > Get table metadata and status

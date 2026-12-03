@@ -92,7 +92,7 @@ AppImage and portable application manager for local installations
 > Change the local installation directory for apps
 
 **-h**, **help**
-> Show all available options
+> اعرض كل الخيارات المتاحة
 
 **-v**, **version**
 > يطبع معلومات الإصدار

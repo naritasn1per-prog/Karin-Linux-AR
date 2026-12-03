@@ -77,7 +77,7 @@ terminal RSS/Atom feed reader forked from Newsbeuter
 > Reload current feed.
 
 **R**
-> Reload all feeds.
+> أعد تحميل كلّ التلقيمات.
 
 **Enter**
 > Open selected item.

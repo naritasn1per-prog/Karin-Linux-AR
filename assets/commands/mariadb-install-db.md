@@ -30,7 +30,7 @@ initializes the MariaDB data directory and system tables
 > User for database files.
 
 **--datadir** _dir_
-> Data directory path.
+> مسار مجلد البيانات.
 
 **--basedir** _dir_
 > MariaDB base directory.

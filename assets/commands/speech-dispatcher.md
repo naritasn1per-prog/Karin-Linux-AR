@@ -16,7 +16,7 @@ Text-to-speech server daemon
 
 ```speech-dispatcher -c [unix_socket|inet_socket]```
 
-**Start with a custom configuration file**
+**ابدأ بملف تكوين مخصص**
 
 ```speech-dispatcher -C [path/to/speechd.conf]```
 
@@ -52,7 +52,7 @@ Text-to-speech server daemon
 > Network address to listen on.
 
 **-C**, **--config-file** _path_
-> Use a custom configuration file.
+> استخدم ملف تكوين مخصص.
 
 **-P**, **--pid-file** _path_
 > موضع ملف PID.

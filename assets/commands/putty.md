@@ -8,7 +8,7 @@ SSH and Telnet terminal emulator
 
 ```putty -ssh [user@host]```
 
-**Connect with specific port**
+**الاتصال مع منفذ معين**
 
 ```putty -ssh -P [2222] [user@host]```
 
@@ -20,7 +20,7 @@ SSH and Telnet terminal emulator
 
 ```putty -serial [/dev/ttyUSB0]```
 
-**Use private key**
+**استخدم المفتاح الخاص**
 
 ```putty -ssh -i [key.ppk] [user@host]```
 

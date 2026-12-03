@@ -4,7 +4,7 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 
 # TLDR
 
-**Start a server**
+**ابدأ خادم**
 
 ```iperf3 -s```
 
@@ -43,7 +43,7 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 # PARAMETERS
 
 **-s**, **--server**
-> Run in server mode.
+> تشغيل في وضع الخادم.
 
 **-c**, **--client** _host_
 > Run as client, connect to server.

@@ -4,11 +4,11 @@ Package manager for the Haxe programming language
 
 # TLDR
 
-**Install a library**
+**تثبيت مكتبة**
 
 ```haxelib install [library]```
 
-**Install a specific version**
+**تثبيت إصدار معين**
 
 ```haxelib install [library] [version]```
 
@@ -28,7 +28,7 @@ Package manager for the Haxe programming language
 
 ```haxelib list```
 
-**Search for libraries**
+**البحث عن المكتبات**
 
 ```haxelib search [query]```
 

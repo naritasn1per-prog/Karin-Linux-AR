@@ -12,7 +12,7 @@ displays hardware topology including CPUs, caches, memory, and I/O devices
 
 ```lstopo-no-graphics```
 
-**Output as image**
+**الإخراج كصورة**
 
 ```lstopo [topology.png]```
 

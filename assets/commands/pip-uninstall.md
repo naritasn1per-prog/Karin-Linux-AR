@@ -4,7 +4,7 @@ Remove installed Python packages
 
 # TLDR
 
-**Uninstall a package**
+**إلغاء تثبيت حزمة**
 
 ```pip uninstall [package]```
 

@@ -16,7 +16,7 @@ Curl statistics made simple and visual
 
 ```httpstat -X POST -d "[data]" [https://example.com/api]```
 
-**Use custom headers**
+**استخدم ترويسات مخصصة**
 
 ```httpstat -H "Authorization: Bearer [token]" [https://example.com/api]```
 

@@ -32,7 +32,7 @@ development platform for embedded systems
 
 ```pio test```
 
-**Check for updates**
+**تحقق من التحديثات**
 
 ```pio pkg update```
 

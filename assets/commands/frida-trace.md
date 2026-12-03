@@ -103,7 +103,7 @@ Dynamic function call tracer using Frida
 > Attach to frontmost application
 
 **-n** _NAME_, **--attach-name** _NAME_
-> Attach to process by name
+> إرفاق إلى عملية بواسطة الاسم
 
 **-N** _IDENTIFIER_, **--attach-identifier** _IDENTIFIER_
 > Attach to process by identifier

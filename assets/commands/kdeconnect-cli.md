@@ -47,7 +47,7 @@ controls KDE Connect from the command line
 > Target device ID.
 
 **--share** _FILE_
-> Send file to device.
+> إرسال الملف إلى الجهاز.
 
 **--ring**
 > Ring device.

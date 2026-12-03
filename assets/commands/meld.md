@@ -4,11 +4,11 @@ visual diff and merge tool
 
 # TLDR
 
-**Compare two files**
+**قارن ملفين**
 
 ```meld [file1] [file2]```
 
-**Compare three files**
+**قارن بين ثلاثة ملفات**
 
 ```meld [file1] [file2] [file3]```
 

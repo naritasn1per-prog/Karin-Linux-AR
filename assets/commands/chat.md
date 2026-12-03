@@ -47,7 +47,7 @@ chat is part of the ppp package and is typically invoked by pppd rather than run
 # PARAMETERS
 
 **-f** _file_
-> Read script from file
+> قراءة السيناريو من ملف
 
 **-t** _seconds_
 > Timeout for expecting responses

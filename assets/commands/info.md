@@ -24,7 +24,7 @@ reads documentation in GNU's texinfo format
 
 ```info -o - [command]```
 
-**Use specific file**
+**استخدم ملفاً محدداً**
 
 ```info -f [file.info]```
 

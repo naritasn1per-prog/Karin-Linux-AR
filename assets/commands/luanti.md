@@ -4,15 +4,15 @@ voxel game engine and sandbox game
 
 # TLDR
 
-**Start the game**
+**ابدأ اللعبة**
 
 ```luanti```
 
-**Start with specific game**
+**ابدأ بلعبة محددة**
 
 ```luanti --game [minetest_game]```
 
-**Start server only**
+**ابدأ الخادم فقط**
 
 ```luanti --server```
 
@@ -20,7 +20,7 @@ voxel game engine and sandbox game
 
 ```luanti --address [server.example.com] --port [30000]```
 
-**Start with specific world**
+**ابدأ بعالم محدد**
 
 ```luanti --world [/path/to/world]```
 

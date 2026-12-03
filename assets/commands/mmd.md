@@ -8,7 +8,7 @@ creates directories on MS-DOS filesystems
 
 ```mmd [a:dirname]```
 
-**Create multiple directories**
+**إنشاء أدلة متعددة**
 
 ```mmd [a:dir1] [a:dir2]```
 

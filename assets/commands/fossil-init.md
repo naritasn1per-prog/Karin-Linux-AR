@@ -12,7 +12,7 @@ create new Fossil repository
 
 ```fossil init --admin-user [admin] [repo.fossil]```
 
-**Create with project name**
+**إنشاء مع اسم المشروع**
 
 ```fossil init --project-name "[name]" [repo.fossil]```
 

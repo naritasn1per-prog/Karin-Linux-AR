@@ -70,7 +70,7 @@ Run **one command** inside it
 > List all containers
 
 **create _name_**
-> Create a new container
+> أنشئ حاوية جديدة
 
 **start _name_**
 > Start a stopped container

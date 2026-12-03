@@ -28,7 +28,7 @@ Static module bundler for JavaScript
 
 ```webpack --output-path [path/to/dist]```
 
-**Start the development server**
+**ابدأ خادم التطوير**
 
 ```webpack serve```
 

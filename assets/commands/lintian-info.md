@@ -8,7 +8,7 @@ provides information about lintian tags
 
 ```lintian-info [tag-name]```
 
-**List all tags**
+**قائمة كل العلامات**
 
 ```lintian-info --list-tags```
 

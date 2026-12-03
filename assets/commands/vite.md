@@ -4,7 +4,7 @@ Next-generation frontend build tool
 
 # TLDR
 
-**Start the development server**
+**ابدأ خادم التطوير**
 
 ```vite```
 

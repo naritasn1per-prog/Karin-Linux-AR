@@ -67,7 +67,7 @@ The tool helps measure project size, estimate development effort, and track code
 > Add to existing data directory instead of clearing it.
 
 **--follow**
-> Follow symbolic links.
+> اتبع الروابط الرمزية.
 
 **--autogen**
 > Count auto-generated source files (normally excluded).

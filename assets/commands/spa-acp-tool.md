@@ -105,7 +105,7 @@ List available **devices**
 > Toggle device mute state
 
 **help, h**
-> Show available commands
+> اعرض الأوامر المتاحة
 
 **quit, q**
 > Exit the tool

@@ -33,7 +33,7 @@ Create React App build and development scripts
 > Create production build.
 
 **test**
-> Run test suite.
+> تشغيل جناح الاختبار.
 
 **eject**
 > Expose configuration files.

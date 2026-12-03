@@ -16,7 +16,7 @@ Multi-cloud security assessment tool
 
 ```prowler aws -M json -o [report.json]```
 
-**Use specific profile**
+**استخدم ملف تعريف محدد**
 
 ```prowler aws -p [profile_name]```
 

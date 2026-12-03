@@ -12,7 +12,7 @@ Authenticate with container registries
 
 ```podman login [registry.example.com]```
 
-**Login with credentials**
+**تسجيل الدخول مع بيانات الاعتماد**
 
 ```podman login -u [username] -p [password] [registry]```
 

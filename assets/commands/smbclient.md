@@ -66,7 +66,7 @@ Connect with username and **password**
 > Maximum SMB protocol (NT1, SMB2, SMB3)
 
 **-A, --authentication-file** _file_
-> Read credentials from file
+> قراءة بيانات الاعتماد من الملف
 
 **-T, --tar** _options_
 > Tar backup mode with flags
@@ -89,7 +89,7 @@ Connect with username and **password**
 > List directory contents
 
 **cd** _directory_
-> Change remote directory
+> تغيير الدليل البعيد
 
 **lcd** _directory_
 > Change local directory

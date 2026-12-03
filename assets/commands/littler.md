@@ -46,7 +46,7 @@ provides a shebang-capable scripting interface for R
 > No implicit printing.
 
 **-t**
-> Use temporary directory.
+> استخدم دليل مؤقت.
 
 **-v**
 > يعرض مخرجات مفصّلة.

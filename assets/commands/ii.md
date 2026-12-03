@@ -8,7 +8,7 @@ minimalist filesystem-based IRC client
 
 ```ii -s [irc.libera.chat] -n [nickname]```
 
-**Connect with port**
+**الاتصال مع المنفذ**
 
 ```ii -s [irc.libera.chat] -p [6697] -n [nickname]```
 

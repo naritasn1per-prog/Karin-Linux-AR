@@ -8,7 +8,7 @@ Upload patches to IMAP drafts folder
 
 ```git format-patch origin | git imap-send```
 
-**Send from file**
+**إرسال من ملف**
 
 ```git imap-send < [patches.mbox]```
 

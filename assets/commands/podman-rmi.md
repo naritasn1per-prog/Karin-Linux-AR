@@ -8,7 +8,7 @@ Remove container images from local storage
 
 ```podman rmi [image]```
 
-**Remove multiple images**
+**إزالة صور متعددة**
 
 ```podman rmi [image1] [image2]```
 

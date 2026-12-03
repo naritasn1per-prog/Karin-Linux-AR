@@ -43,13 +43,13 @@ The tool is commonly used for compressing tarballs and large files.
 > Decompress file
 
 **-k**, **--keep**
-> Keep original files
+> احتفظ بالملفات الأصلية
 
 **-f**, **--force**
 > يستبدل الملفات الموجودة
 
 **-c**, **--stdout**
-> Write to standard output
+> اكتب إلى الإخراج القياسي
 
 **-t**, **--test**
 > Test compressed file integrity

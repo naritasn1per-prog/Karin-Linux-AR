@@ -4,7 +4,7 @@ enters a development shell
 
 # TLDR
 
-**Enter development shell**
+**أدخل قذيفة التطوير**
 
 ```nix develop```
 

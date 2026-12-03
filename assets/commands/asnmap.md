@@ -68,7 +68,7 @@ This is useful for reconnaissance, network mapping, and understanding organizati
 > Display silent output (results only)
 
 **-o**, **-output** _file_
-> Write output to a file
+> اكتب الإخراج إلى ملف
 
 **-up**, **-update**
 > Update asnmap to the latest version

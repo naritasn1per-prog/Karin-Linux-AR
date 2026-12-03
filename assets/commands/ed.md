@@ -43,7 +43,7 @@ standard Unix line editor
 # PARAMETERS
 
 _FILE_
-> File to edit.
+> ملف إلى تحرير.
 
 **-p** _STRING_, **--prompt=**_STRING_
 > Use STRING as the command prompt (there is no prompt by default).

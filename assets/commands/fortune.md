@@ -16,7 +16,7 @@ random quotation and fortune display
 
 ```fortune -o```
 
-**Use specific database**
+**استخدم قاعدة بيانات محددة**
 
 ```fortune [literature]```
 

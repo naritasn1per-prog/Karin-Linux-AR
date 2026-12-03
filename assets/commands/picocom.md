@@ -4,11 +4,11 @@ minimal serial port terminal emulator
 
 # TLDR
 
-**Connect to serial port**
+**الاتصال بالمنفذ التسلسلي**
 
 ```picocom [/dev/ttyUSB0]```
 
-**Connect with baud rate**
+**الاتصال مع معدل الباود**
 
 ```picocom -b [115200] [/dev/ttyUSB0]```
 
@@ -20,7 +20,7 @@ minimal serial port terminal emulator
 
 ```picocom -y e [/dev/ttyUSB0]```
 
-**Enable local echo**
+**مكّن الصدى المحلي**
 
 ```picocom -c [/dev/ttyUSB0]```
 
@@ -59,7 +59,7 @@ The tool focuses on simplicity and reliability, useful for debugging and configu
 > Escape character (default: a, meaning C-a).
 
 **-c**, **--echo**
-> Enable local echo.
+> مكّن الصدى المحلي.
 
 **-g**, **--logfile** _file_
 > Log serial I/O to file.

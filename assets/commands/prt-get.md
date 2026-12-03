@@ -68,10 +68,10 @@ Show **info** about a package
 > Install packages in the given order, stopping at the first failure
 
 **update**
-> Update installed packages
+> تحديث الحزم المثبتة
 
 **remove**
-> Remove installed packages
+> إزالة الحزم المثبتة
 
 **sysup**
 > Update all outdated packages, sorted by dependencies; locked packages are skipped

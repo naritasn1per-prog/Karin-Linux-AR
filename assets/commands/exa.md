@@ -12,7 +12,7 @@ modern ls replacement written in Rust
 
 ```exa -l```
 
-**Show hidden files**
+**اعرض الملفات المخفية**
 
 ```exa -a```
 
@@ -58,7 +58,7 @@ _FILES_
 > Show git status.
 
 **-s**, **--sort** _FIELD_
-> Sort by field.
+> فرز حسب الحقل.
 
 **-h**, **--header**
 > Show header row.

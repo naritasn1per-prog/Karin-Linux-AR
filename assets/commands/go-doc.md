@@ -20,7 +20,7 @@ display Go package and symbol documentation
 
 ```go doc -u [package]```
 
-**Show source code**
+**اعرض مصدر الكود**
 
 ```go doc -src [fmt.Println]```
 
@@ -43,7 +43,7 @@ _SYMBOL_
 > Include unexported.
 
 **-src**
-> Show source code.
+> أظهر شفرة المصدر.
 
 **-c**
 > Case-sensitive matching.

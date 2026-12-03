@@ -68,7 +68,7 @@ The tool is designed for authorized security assessments and bug bounty hunting.
 > Threads.
 
 **-timeout** _n_
-> Timeout in seconds.
+> مهلة في ثوان.
 
 **-rl** _n_
 > Rate limit.

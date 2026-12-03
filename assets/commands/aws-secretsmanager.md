@@ -4,7 +4,7 @@ Store and manage secrets securely
 
 # TLDR
 
-**Create a new secret**
+**أنشئ سرًا جديدًا**
 
 ```aws secretsmanager create-secret --name [secret-name] --secret-string "[secret-value]"```
 
@@ -28,11 +28,11 @@ Store and manage secrets securely
 
 ```aws secretsmanager delete-secret --secret-id [secret-name] --force-delete-without-recovery```
 
-**Rotate a secret**
+**تدوير سر**
 
 ```aws secretsmanager rotate-secret --secret-id [secret-name]```
 
-**Generate a random password**
+**توليد كلمة مرور عشوائية**
 
 ```aws secretsmanager get-random-password --password-length [32]```
 

@@ -16,7 +16,7 @@ Steam command-line dedicated server tool
 
 ```steamcmd +login anonymous +app_update [740] +quit```
 
-**Install to directory**
+**تثبيت إلى الدليل**
 
 ```steamcmd +force_install_dir [/path/to/server] +login anonymous +app_update [740] +quit```
 
@@ -24,7 +24,7 @@ Steam command-line dedicated server tool
 
 ```steamcmd +login anonymous +app_update [740] validate +quit```
 
-**Login with credentials**
+**تسجيل الدخول مع بيانات الاعتماد**
 
 ```steamcmd +login [username] [password]```
 

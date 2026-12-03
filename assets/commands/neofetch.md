@@ -28,7 +28,7 @@ command-line system information tool with ASCII art
 
 ```neofetch --off```
 
-**Save output to file**
+**احفظ المخرجات إلى ملف**
 
 ```neofetch --stdout > [neofetch.txt]```
 

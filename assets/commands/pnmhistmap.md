@@ -25,7 +25,7 @@ Generate pixel value histogram images
 > ارتفاع المخرجات.
 
 **-white**
-> Use white background.
+> استخدم الخلفية البيضاء.
 
 **-verbose**
 > Print statistics.

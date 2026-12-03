@@ -12,7 +12,7 @@ A nested X server that runs as a client window
 
 ```Xnest :1 -geometry [800x600]```
 
-**Start with multiple screens**
+**ابدأ بشاشات متعددة**
 
 ```Xnest :1 -scrns [2]```
 

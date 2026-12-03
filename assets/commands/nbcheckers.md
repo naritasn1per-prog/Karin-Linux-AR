@@ -16,7 +16,7 @@ terminal checkers (draughts) game
 
 ```nbcheckers -p [5]```
 
-**Play two humans**
+**لعب اثنين من البشر**
 
 ```nbcheckers -1 h -2 h```
 

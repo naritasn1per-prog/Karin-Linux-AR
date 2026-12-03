@@ -4,7 +4,7 @@ Non-interactive network file downloader
 
 # TLDR
 
-**Download a file**
+**تحميل ملف**
 
 ```wget [https://example.com/file]```
 

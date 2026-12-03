@@ -16,7 +16,7 @@ DNS enumeration and reconnaissance tool
 
 ```dnsenum --enum -f [wordlist.txt] [domain.com]```
 
-**Save output to file**
+**احفظ المخرجات إلى ملف**
 
 ```dnsenum -o [output.xml] [domain.com]```
 

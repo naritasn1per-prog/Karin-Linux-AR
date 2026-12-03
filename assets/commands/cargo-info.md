@@ -4,7 +4,7 @@ Display information about a Rust crate
 
 # TLDR
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```cargo info [serde]```
 

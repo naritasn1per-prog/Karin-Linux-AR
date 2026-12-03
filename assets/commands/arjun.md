@@ -24,7 +24,7 @@ Discover hidden HTTP parameters in web applications
 
 ```arjun -u [https://example.com/api] -m JSON```
 
-**Set custom headers**
+**تعيين ترويسات مخصصة**
 
 ```arjun -u [https://example.com] --headers "[Cookie: session=abc]"```
 

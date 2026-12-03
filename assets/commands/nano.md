@@ -39,7 +39,7 @@ simple text editor
 # PARAMETERS
 
 _FILE_
-> File to edit.
+> ملف إلى تحرير.
 
 **+** _LINE_
 > Start at line number.
@@ -54,7 +54,7 @@ _FILE_
 > Don't wrap long lines.
 
 **-B**
-> Create backup files.
+> إنشاء ملفات النسخ الاحتياطي.
 
 **-T** _NUM_
 > Tab size.

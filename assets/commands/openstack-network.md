@@ -12,7 +12,7 @@ manages virtual networks in OpenStack Neutron
 
 ```openstack network list --external```
 
-**Create a network**
+**إنشاء شبكة**
 
 ```openstack network create [network_name]```
 
@@ -20,7 +20,7 @@ manages virtual networks in OpenStack Neutron
 
 ```openstack network create --external --provider-network-type flat --provider-physical-network [physnet1] [network_name]```
 
-**Show network details**
+**إظهار تفاصيل الشبكة**
 
 ```openstack network show [network_name]```
 
@@ -42,16 +42,16 @@ manages virtual networks in OpenStack Neutron
 > List networks.
 
 **create** _name_
-> Create a network.
+> إنشاء شبكة.
 
 **set** _network_
 > Change network properties.
 
 **show** _network_
-> Show network details.
+> إظهار تفاصيل الشبكة.
 
 **delete** _network_
-> Delete a network.
+> حذف شبكة.
 
 **--external** / **--internal**
 > Mark the network as external or internal (default: internal).

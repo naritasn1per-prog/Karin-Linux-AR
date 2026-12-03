@@ -20,7 +20,7 @@ starts a local Kubernetes cluster
 
 ```minikube start --cpus=[4] --memory=[8192]```
 
-**Start with specific profile**
+**ابدأ بملف تعريف محدد**
 
 ```minikube start -p [profile-name]```
 

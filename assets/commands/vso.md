@@ -107,10 +107,10 @@ List scheduled **tasks**
 > List all scheduled tasks
 
 **tasks new**
-> Create a new task
+> أنشئ مهمة جديدة
 
 **tasks rm** [**-n** _NAME_] [**-f**]
-> Remove a task
+> أزل مهمة
 
 **tasks rotate**
 > Rotate tasks
@@ -145,7 +145,7 @@ List scheduled **tasks**
 > With **tasks list**: output in JSON format
 
 **-h**, **--help**
-> Show help information
+> اعرض معلومات المساعدة
 
 **--version**
 > يعرض معلومات الإصدار

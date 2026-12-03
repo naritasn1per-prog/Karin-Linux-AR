@@ -47,7 +47,7 @@ List **global** plasmoids (all users)
 > Update existing package
 
 **-r**, **--remove** _NAME_
-> Remove installed package
+> إزالة الحزمة المثبتة
 
 **-l**, **--list**
 > يسرد الحزم المثبّتة

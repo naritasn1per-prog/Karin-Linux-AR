@@ -4,7 +4,7 @@ Display audio file format information
 
 # TLDR
 
-**Show file info**
+**اعرض ملف معلومات**
 
 ```soxi [audio.wav]```
 
@@ -43,7 +43,7 @@ Display audio file format information
 # PARAMETERS
 
 **-D**
-> Duration in seconds.
+> المدة بالثواني.
 
 **-d**
 > Duration in time format.
@@ -55,7 +55,7 @@ Display audio file format information
 > Channel count.
 
 **-b**
-> Bits per sample.
+> بت لكل عينة.
 
 **-e**
 > Encoding type.

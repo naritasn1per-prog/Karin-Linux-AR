@@ -4,7 +4,7 @@ Extremely fast Python linter and formatter
 
 # TLDR
 
-**Check current directory**
+**تحقق من المجلد الحالي**
 
 ```ruff check```
 

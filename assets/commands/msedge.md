@@ -12,7 +12,7 @@ launches Microsoft Edge browser from command line
 
 ```msedge [https://example.com]```
 
-**Open in new window**
+**افتح في نافذة جديدة**
 
 ```msedge --new-window [https://example.com]```
 
@@ -47,7 +47,7 @@ Enable **remote debugging** for automation tools
 # PARAMETERS
 
 **--new-window**
-> Open in new window.
+> افتح في نافذة جديدة.
 
 **--inprivate**
 > Open in InPrivate mode.

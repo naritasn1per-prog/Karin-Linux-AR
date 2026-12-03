@@ -63,7 +63,7 @@ SQL query builder for Node
 > Undo the last migration batch (or all completed migrations).
 
 **seed:make** _name_
-> Create seed file.
+> إنشاء ملف البذور.
 
 **seed:run** [**--specific** _file_]
 > Run all seed files, or only one.
@@ -96,7 +96,7 @@ SQL query builder for Node
 > Override the database connection string.
 
 **--cwd** _PATH_
-> Set the working directory.
+> ضبط دليل العمل.
 
 **--esm**
 > Enable ESM interop (for ES module knexfiles).

@@ -8,7 +8,7 @@ Simplified CLI for HashiCorp Vault
 
 ```safe set [secret/path] [key]=[value]```
 
-**Read a secret**
+**اقرأ سر**
 
 ```safe get [secret/path]```
 
@@ -16,7 +16,7 @@ Simplified CLI for HashiCorp Vault
 
 ```safe tree```
 
-**Delete a secret**
+**حذف سر**
 
 ```safe rm [secret/path]```
 
@@ -32,7 +32,7 @@ Simplified CLI for HashiCorp Vault
 
 ```safe cp [secret/old/path] [secret/new/path]```
 
-**Generate a random password**
+**توليد كلمة مرور عشوائية**
 
 ```safe gen [secret/path] [key]```
 

@@ -48,10 +48,10 @@ The tool uses graph theory to identify attack paths in Active Directory environm
 > Target Active Directory domain
 
 **-u, --username** _user_
-> Username for authentication
+> اسم المستخدم للمصادقة
 
 **-p, --password** _pass_
-> Password for authentication
+> كلمة المرور للمصادقة
 
 **--hashes** _LMHASH:NTHASH_
 > NTLM hashes for pass-the-hash authentication. The LM portion may be left blank

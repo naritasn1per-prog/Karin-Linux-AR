@@ -8,11 +8,11 @@ device-mapper low-level administration
 
 ```dmsetup ls```
 
-**Show device status**
+**اعرض حالة الجهاز**
 
 ```dmsetup status [device_name]```
 
-**Show detailed information**
+**اعرض معلومات مفصلة**
 
 ```dmsetup info```
 
@@ -45,7 +45,7 @@ _COMMAND_
 > List device mapper devices.
 
 **status** [_DEVICE_]
-> Show device status.
+> اعرض حالة الجهاز.
 
 **info** [_DEVICE_]
 > Show detailed information.

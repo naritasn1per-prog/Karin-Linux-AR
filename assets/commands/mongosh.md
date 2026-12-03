@@ -4,7 +4,7 @@ modern MongoDB shell
 
 # TLDR
 
-**Connect to local database**
+**الاتصال بقاعدة البيانات المحلية**
 
 ```mongosh```
 
@@ -12,7 +12,7 @@ modern MongoDB shell
 
 ```mongosh [mongodb://host:27017/dbname]```
 
-**Connect with authentication**
+**الاتصال مع المصادقة**
 
 ```mongosh -u [user] -p [password] [dbname]```
 

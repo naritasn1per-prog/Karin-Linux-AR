@@ -28,7 +28,7 @@ creates BitTorrent metainfo files
 
 ```mktorrent -w [http://example.com/file] -a [tracker] [file]```
 
-**Create with comment**
+**إنشاء مع تعليق**
 
 ```mktorrent -c "[My torrent]" -a [tracker] [file]```
 
@@ -80,7 +80,7 @@ creates BitTorrent metainfo files
 > Don't write creation date.
 
 **-h**
-> Show help screen.
+> اعرض شاشة المساعدة.
 
 # DESCRIPTION
 

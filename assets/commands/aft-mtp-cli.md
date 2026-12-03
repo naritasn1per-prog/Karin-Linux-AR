@@ -46,7 +46,7 @@ Show **debug** output
 > Show this help and exit.
 
 **-v**, **--verbose**
-> Show debug output.
+> أظهر مخرجات التصحيح.
 
 **-i**, **--interactive**
 > Force interactive mode even when stdin is not a terminal.

@@ -65,13 +65,13 @@ KubeVela application delivery CLI
 > Show application status and health.
 
 **ls**
-> List all applications.
+> قائمة بجميع التطبيقات.
 
 **delete**
 > Remove an application.
 
 **logs**
-> View application logs.
+> عرض سجلات التطبيق.
 
 **exec**
 > Execute a command in an application container.

@@ -61,7 +61,7 @@ multimedia packager from the GPAC framework
 > Create new output file.
 
 **-out** _file_
-> Specify output file name.
+> حدّد مخرجات ملفّ الاسم.
 
 **-split** _seconds_
 > Split file at time intervals.

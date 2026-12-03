@@ -12,7 +12,7 @@ lightweight system monitor
 
 ```conky -C```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```conky -c [path/to/config]```
 

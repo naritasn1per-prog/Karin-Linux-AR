@@ -49,10 +49,10 @@ A Perl wrapper around tools like smbclient, rpcclient, and nmblookup for penetra
 > Get OS information
 
 **-u** _user_
-> Username for authentication
+> اسم المستخدم للمصادقة
 
 **-p** _password_
-> Password for authentication
+> كلمة المرور للمصادقة
 
 **-G**
 > Get group information

@@ -43,7 +43,7 @@ React-based static site generator
 # SUBCOMMANDS
 
 **new** [_rootPath_] [_starter_]
-> Create new site.
+> إنشاء موقع جديد.
 
 **develop**
 > يشغّل خادم التطوير.

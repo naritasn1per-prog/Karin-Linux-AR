@@ -45,7 +45,7 @@ Dynamic instrumentation toolkit for developers and security researchers
 > Attach to the frontmost application
 
 **-n** _NAME_, **--attach-name** _NAME_
-> Attach to process by name
+> إرفاق إلى عملية بواسطة الاسم
 
 **-p** _PID_, **--attach-pid** _PID_
 > Attach to process by PID

@@ -12,7 +12,7 @@ launches JupyterLab, an interactive development environment
 
 ```jupyter lab --port [8888]```
 
-**Start without opening browser**
+**ابدأ بدون فتح المتصفح**
 
 ```jupyter lab --no-browser```
 

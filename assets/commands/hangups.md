@@ -24,7 +24,7 @@ terminal-based Google Hangouts client (defunct: Hangouts was shut down in 2022)
 
 ```hangups --key-quit [ctrl q]```
 
-**Show the installed version**
+**اعرض النسخة المثبتة**
 
 ```hangups --version```
 

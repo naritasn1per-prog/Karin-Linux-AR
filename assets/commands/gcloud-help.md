@@ -30,7 +30,7 @@ _COMMAND_
 > Command to get help for.
 
 **--all**
-> List all available commands.
+> قائمة بجميع الأوامر المتاحة.
 
 **--** _KEYWORD_
 > Search for keyword in help.

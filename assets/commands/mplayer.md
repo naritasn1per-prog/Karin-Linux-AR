@@ -4,11 +4,11 @@ powerful media player
 
 # TLDR
 
-**Play video file**
+**تشغيل ملف الفيديو**
 
 ```mplayer [video.mp4]```
 
-**Play audio file**
+**تشغيل ملف الصوت**
 
 ```mplayer [audio.mp3]```
 
@@ -45,7 +45,7 @@ _FILE_
 > Fullscreen mode.
 
 **-ao** _DRIVER_
-> Audio output driver.
+> سائق إخراج الصوت.
 
 **-vo** _DRIVER_
 > Video output driver.

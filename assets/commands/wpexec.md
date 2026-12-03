@@ -8,7 +8,7 @@ run a WirePlumber Lua script outside of the daemon
 
 ```wpexec [path/to/script.lua]```
 
-**Run a script with arguments**
+**تشغيل برنامج نصي مع الحجج**
 
 ```wpexec [path/to/script.lua] [arg1] [arg2]```
 

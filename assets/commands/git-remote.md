@@ -31,7 +31,7 @@ Manage remote repository connections
 # PARAMETERS
 
 **add** _NAME_ _URL_
-> Add new remote.
+> إضافة جهاز تحكم عن بعد جديد.
 
 **remove** _NAME_
 > Remove remote.

@@ -8,7 +8,7 @@ SMART disk monitoring daemon
 
 ```smartd -d```
 
-**Start with a specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```smartd -c [/etc/smartd.conf]```
 

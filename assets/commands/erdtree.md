@@ -31,7 +31,7 @@ Modern filesystem tree utility with git integration
 # PARAMETERS
 
 **-d, --dirs-only**
-> Show only directories
+> اعرض الدلائل فقط
 
 **-L, --level** _N_
 > Limit tree depth to N levels
@@ -55,7 +55,7 @@ Modern filesystem tree utility with git integration
 > Respect .gitignore rules
 
 **-a, --all**
-> Show hidden files
+> اعرض الملفات المخفية
 
 **-P, --prune**
 > Prune empty directories

@@ -4,7 +4,7 @@ file and directory comparison and merge tool
 
 # TLDR
 
-**Compare two files**
+**قارن ملفين**
 
 ```kdiff3 [file1] [file2]```
 

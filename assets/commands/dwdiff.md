@@ -8,7 +8,7 @@ word-by-word file comparison
 
 ```dwdiff [file1.txt] [file2.txt]```
 
-**Use color output**
+**استخدام إخراج اللون**
 
 ```dwdiff -c [file1.txt] [file2.txt]```
 

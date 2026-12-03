@@ -20,7 +20,7 @@ Manipulate WebP metadata and animation
 
 ```webpmux -frame [1.webp] +[100] -frame [2.webp] +[100] -loop [0] -o [output.webp]```
 
-**Show file info**
+**اعرض ملف معلومات**
 
 ```webpmux -info [input.webp]```
 
@@ -66,7 +66,7 @@ Manipulate WebP metadata and animation
 > ملف المخرجات.
 
 **-version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 # DESCRIPTION
 

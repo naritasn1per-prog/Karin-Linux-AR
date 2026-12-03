@@ -4,7 +4,7 @@ Manage globally installed Pixi packages
 
 # TLDR
 
-**Install package globally**
+**تثبيت حزمة على الصعيد العالمي**
 
 ```pixi global install [package]```
 

@@ -36,7 +36,7 @@ Compile and run Vala source code directly
 > Look for GIR files in the given directory.
 
 **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 # DESCRIPTION
 

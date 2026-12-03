@@ -8,7 +8,7 @@ Fast disk-efficient Node.js package manager
 
 ```pnpm install```
 
-**Add a package**
+**إضافة حزمة**
 
 ```pnpm add [package]```
 
@@ -35,7 +35,7 @@ Fast disk-efficient Node.js package manager
 # PARAMETERS
 
 **install**
-> Install all dependencies.
+> تثبيت جميع التبعيات.
 
 **add** _PACKAGE_
 > Add a package.

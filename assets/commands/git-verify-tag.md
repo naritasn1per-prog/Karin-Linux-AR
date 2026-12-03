@@ -12,7 +12,7 @@ Verify GPG signatures of tags
 
 ```git verify-tag [tag1] [tag2]```
 
-**Show raw signature**
+**اعرض توقيع خام**
 
 ```git verify-tag --raw [tag]```
 
@@ -30,7 +30,7 @@ Verify GPG signatures of tags
 > Print tag contents.
 
 **--raw**
-> Print raw signature.
+> طباعة توقيع خام.
 
 **--format** _format_
 > Format output.

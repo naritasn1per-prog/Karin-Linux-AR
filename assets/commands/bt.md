@@ -4,7 +4,7 @@ Bittensor blockchain CLI tool
 
 # TLDR
 
-**Check wallet balance**
+**تحقق من رصيد المحفظة**
 
 ```btcli wallet balance --wallet.name [default]```
 

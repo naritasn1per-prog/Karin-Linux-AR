@@ -8,7 +8,7 @@ remove groups from the system
 
 ```sudo delgroup [groupname]```
 
-**Remove user from group**
+**إزالة المستخدم من المجموعة**
 
 ```sudo delgroup [username] [groupname]```
 

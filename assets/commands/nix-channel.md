@@ -8,7 +8,7 @@ manages Nix channel subscriptions
 
 ```nix-channel --list```
 
-**Add a channel**
+**إضافة قناة**
 
 ```nix-channel --add [https://nixos.org/channels/nixpkgs-unstable] [nixpkgs]```
 
@@ -20,7 +20,7 @@ manages Nix channel subscriptions
 
 ```nix-channel --update [nixpkgs]```
 
-**Remove a channel**
+**إزالة قناة**
 
 ```nix-channel --remove [nixpkgs]```
 

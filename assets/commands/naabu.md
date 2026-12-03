@@ -12,7 +12,7 @@ fast port scanner written in Go
 
 ```naabu -host [example.com] -p [80,443,8080]```
 
-**Scan port range**
+**مسح نطاق منفذ**
 
 ```naabu -host [example.com] -p [1-1000]```
 

@@ -8,7 +8,7 @@ manages named branches in Mercurial
 
 ```hg branch```
 
-**Create a new branch**
+**إنشاء فرع جديد**
 
 ```hg branch [branch-name]```
 

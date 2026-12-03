@@ -85,7 +85,7 @@ duf automatically handles various filesystem types and units, displaying sizes i
 > Colour theme: `dark`, `light`, or `ansi`.
 
 **--width** _n_
-> Maximum output width.
+> أقصى عرض الإخراج.
 
 **--avail-threshold** _sizes_
 > Colouring thresholds (yellow, red) for the available column. Defaults to `10G,1G`.

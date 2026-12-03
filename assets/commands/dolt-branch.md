@@ -28,7 +28,7 @@ List, create, or delete database branches
 
 ```dolt branch -D [name]```
 
-**Rename the current branch**
+**إعادة تسمية الفرع الحالي**
 
 ```dolt branch -m [new_name]```
 
@@ -65,7 +65,7 @@ List, create, or delete database branches
 > Shortcut for **--delete --force**.
 
 **-m**, **--move**
-> Rename a branch.
+> إعادة تسمية فرع.
 
 **-c**, **--copy**
 > Copy a branch to a new name.

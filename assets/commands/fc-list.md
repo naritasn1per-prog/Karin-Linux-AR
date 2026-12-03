@@ -4,7 +4,7 @@ list available fonts
 
 # TLDR
 
-**List all fonts**
+**قائمة بجميع الخطوط**
 
 ```fc-list```
 
@@ -42,7 +42,7 @@ list available fonts
 > Verbose output with all properties.
 
 **-f** _format_
-> Custom output format.
+> تنسيق مخصّص للمخرجات.
 
 **-q**, **--quiet**
 > يحجب المخرجات العادية.

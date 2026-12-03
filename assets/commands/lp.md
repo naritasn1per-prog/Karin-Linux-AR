@@ -8,7 +8,7 @@ prints files to a printer
 
 ```lp [file.pdf]```
 
-**Print to specific printer**
+**طباعة إلى طابعة محددة**
 
 ```lp -d [printer_name] [file]```
 

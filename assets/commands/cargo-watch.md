@@ -28,7 +28,7 @@ Watch source files and run Cargo commands on changes
 
 ```cargo watch -w [src/] -w [tests/]```
 
-**Ignore specific patterns**
+**تجاهل أنماط محددة**
 
 ```cargo watch -i "*.txt" -i "target/"```
 

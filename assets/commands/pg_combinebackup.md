@@ -40,7 +40,7 @@ merges incremental backups with a full backup
 > Do not generate a backup manifest in the output.
 
 **-d**, **--debug**
-> Print debug output.
+> طباعة مخرجات التصحيح.
 
 **-V**, **--version**
 > يطبع الإصدار ثم ينهي التنفيذ.

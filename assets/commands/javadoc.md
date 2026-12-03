@@ -8,7 +8,7 @@ generates API documentation from Java source code
 
 ```javadoc [*.java]```
 
-**Output to directory**
+**إخراج إلى الدليل**
 
 ```javadoc -d [docs/] [*.java]```
 
@@ -42,7 +42,7 @@ generates API documentation from Java source code
 > مجلد المخرجات.
 
 **--source-path**, **-sourcepath** _PATH_
-> Source file path.
+> مسار الملف المصدر.
 
 **--class-path**, **-classpath**, **-cp** _PATH_
 > Classpath for dependencies.

@@ -12,7 +12,7 @@ modern ls replacement with git integration
 
 ```eza -l --git```
 
-**Show hidden files**
+**اعرض الملفات المخفية**
 
 ```eza -a```
 

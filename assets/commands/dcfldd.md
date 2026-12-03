@@ -51,7 +51,7 @@ dcfldd provides progress output during copying, addressing one of dd's most comm
 # PARAMETERS
 
 **if=** _file_
-> Input file or device.
+> ملف الإدخال أو الجهاز.
 
 **of=** _file_
 > Output file (can specify multiple).

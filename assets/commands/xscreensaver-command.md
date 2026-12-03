@@ -24,7 +24,7 @@ Control running xscreensaver daemon
 
 ```xscreensaver-command -exit```
 
-**Show current status**
+**اعرض الحالة الحالية**
 
 ```xscreensaver-command -time```
 

@@ -24,7 +24,7 @@ lightweight web browser
 
 ```midori --new-tab [https://example.com]```
 
-**Open a local file**
+**افتح ملف محلي**
 
 ```midori [file.html]```
 

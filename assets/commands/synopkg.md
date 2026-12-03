@@ -60,7 +60,7 @@ Show the installed **version** of a package
 > Download and install a package and its dependencies from the Synology server
 
 **uninstall** _package_
-> Remove installed package
+> إزالة الحزمة المثبتة
 
 **start** _package_
 > Start a package service
@@ -69,7 +69,7 @@ Show the installed **version** of a package
 > Stop a package service
 
 **restart** _package_
-> Restart a package service
+> إعادة تشغيل خدمة حزمة
 
 **status** _package_
 > Show package running status

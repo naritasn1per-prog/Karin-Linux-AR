@@ -8,7 +8,7 @@ Graphical ping with live terminal graph
 
 ```gping [example.com]```
 
-**Ping multiple hosts**
+**بينغ مضيفين متعددين**
 
 ```gping [example.com] [google.com] [cloudflare.com]```
 

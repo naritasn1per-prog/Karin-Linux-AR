@@ -112,7 +112,7 @@ List **devices**
 > Register or unregister agent
 
 **help**
-> Show available commands
+> اعرض الأوامر المتاحة
 
 # CAVEATS
 

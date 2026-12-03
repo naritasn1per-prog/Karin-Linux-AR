@@ -79,7 +79,7 @@ pikman handles privilege escalation internally and must **not** be run with sudo
 > Install the specified package(s)
 
 **remove**, **r**
-> Remove an installed package
+> إزالة حزمة مثبتة
 
 **purge**
 > Fully purge a package including config files

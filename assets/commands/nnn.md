@@ -4,7 +4,7 @@ terminal file manager
 
 # TLDR
 
-**Start file manager**
+**ابدأ مدير الملفات**
 
 ```nnn```
 
@@ -12,7 +12,7 @@ terminal file manager
 
 ```nnn [/path/to/dir]```
 
-**Show hidden files**
+**اعرض الملفات المخفية**
 
 ```nnn -H```
 

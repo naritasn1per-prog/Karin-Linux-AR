@@ -43,7 +43,7 @@ Google Python code formatter
 # PARAMETERS
 
 **-i**, **--in-place**
-> Modify files in place
+> تعديل الملفات في مكانها
 
 **-d**, **--diff**
 > Print diff of changes without modifying files

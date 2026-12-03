@@ -4,7 +4,7 @@ PostgreSQL interactive terminal client
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```psql -d [database]```
 

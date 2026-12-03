@@ -8,7 +8,7 @@ Configure system authentication sources via profiles
 
 ```authselect list```
 
-**Show current configuration**
+**اعرض التشكيل الحالي**
 
 ```authselect current```
 
@@ -32,7 +32,7 @@ Configure system authentication sources via profiles
 
 ```sudo authselect backup [backup-name]```
 
-**Restore from backup**
+**استعادة من النسخ الاحتياطي**
 
 ```sudo authselect backup-restore [backup-name]```
 

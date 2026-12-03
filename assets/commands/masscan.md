@@ -8,7 +8,7 @@ fastest asynchronous Internet port scanner
 
 ```sudo masscan [192.168.1.0/24] -p [80]```
 
-**Scan port range**
+**مسح نطاق منفذ**
 
 ```sudo masscan [192.168.1.0/24] -p [1-65535]```
 

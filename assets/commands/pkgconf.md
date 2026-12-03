@@ -20,7 +20,7 @@ Query library compile and link flags
 
 ```pkgconf --modversion [library]```
 
-**List all packages**
+**قائمة جميع الحزم**
 
 ```pkgconf --list-all```
 

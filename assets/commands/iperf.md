@@ -49,7 +49,7 @@ measures network bandwidth between two endpoints
 # PARAMETERS
 
 **-s**
-> Run in server mode.
+> تشغيل في وضع الخادم.
 
 **-c** _HOST_
 > Run in client mode, connecting to server at HOST.

@@ -46,7 +46,7 @@ Manage Vagrant base box images
 > Remove old box versions.
 
 **outdated**
-> Check for updates.
+> تحقق من التحديثات.
 
 **--provider** _name_
 > Specify provider.

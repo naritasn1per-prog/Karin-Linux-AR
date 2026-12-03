@@ -16,7 +16,7 @@ Manage Pulumi stack configuration values
 
 ```pulumi config get [key]```
 
-**List all configuration**
+**قائمة كل التكوين**
 
 ```pulumi config```
 

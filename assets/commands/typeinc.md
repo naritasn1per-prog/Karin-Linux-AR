@@ -27,7 +27,7 @@ Terminal typing speed trainer
 # PARAMETERS
 
 **-t** _SEC_
-> Duration in seconds.
+> المدة بالثواني.
 
 **-w** _COUNT_
 > Word count.

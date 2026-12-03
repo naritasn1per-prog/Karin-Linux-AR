@@ -39,7 +39,7 @@ _volume_
 > Add a timestamp to every logging output
 
 **-h**
-> Show help and exit
+> اعرض المساعدة والخروج
 
 # SHELL COMMANDS
 

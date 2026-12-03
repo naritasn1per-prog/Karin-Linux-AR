@@ -16,7 +16,7 @@ Fast and friendly HTTP client
 
 ```xh POST [https://api.example.com/users] < [data.json]```
 
-**Set custom headers**
+**تعيين ترويسات مخصصة**
 
 ```xh [https://api.example.com] Authorization:"Bearer [token]"```
 

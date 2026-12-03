@@ -4,7 +4,7 @@ reproducible development environments on any infrastructure
 
 # TLDR
 
-**Create a new workspace**
+**إنشاء مساحة عمل جديدة**
 
 ```devpod up [github.com/user/repo]```
 

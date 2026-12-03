@@ -47,7 +47,7 @@ Batch rename utility for developers
 > Store a JSON map file after renaming.
 
 **-d**, **--dir** _PATH_
-> Set the working directory.
+> ضبط دليل العمل.
 
 **-E**, **--no-extension**
 > Do not preserve file extensions in sort and regex modes.

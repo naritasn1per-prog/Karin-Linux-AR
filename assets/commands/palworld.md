@@ -38,7 +38,7 @@ Start with **multi-threaded** optimizations
 > Port the server listens on (default: UDP 8211)
 
 **-players=_count_**
-> Maximum number of players
+> الحد الأقصى لعدد اللاعبين
 
 **-publiclobby**
 > Run as a community server, visible in the community server list

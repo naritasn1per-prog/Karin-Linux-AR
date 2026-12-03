@@ -38,7 +38,7 @@ _ARGUMENTS_
 > يعرض معلومات المساعدة.
 
 **--version**
-> Output version information.
+> معلومات إصدار الإخراج.
 
 # DESCRIPTION
 

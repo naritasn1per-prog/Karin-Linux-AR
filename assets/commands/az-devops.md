@@ -16,11 +16,11 @@ Manage Azure DevOps organizations and projects
 
 ```az devops project show --project [MyProject]```
 
-**Create a new project**
+**إنشاء مشروع جديد**
 
 ```az devops project create --name [MyProject] --org [https://dev.azure.com/contoso]```
 
-**Delete a project**
+**احذف مشروع**
 
 ```az devops project delete --id [project-id] --yes```
 

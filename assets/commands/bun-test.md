@@ -73,7 +73,7 @@ Tests execute with the Bun runtime, providing significantly improved performance
 > Stop after n test failures
 
 **--rerun-each** _n_
-> Run each test n times.
+> تشغيل كل اختبار ن مرات.
 
 **--preload** _module_
 > Preload a module before tests run.

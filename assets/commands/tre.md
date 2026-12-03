@@ -4,7 +4,7 @@ Modern tree replacement with editor integration
 
 # TLDR
 
-**Show directory tree**
+**اعرض شجرة الدليل**
 
 ```tre```
 
@@ -24,7 +24,7 @@ Modern tree replacement with editor integration
 
 ```tre [path/to/directory]```
 
-**Show only directories**
+**اعرض الدلائل فقط**
 
 ```tre -d```
 
@@ -47,7 +47,7 @@ Modern tree replacement with editor integration
 # PARAMETERS
 
 **-a, --all**
-> Include hidden files.
+> تضمين الملفات المخفية.
 
 **-d, --directories**
 > Only list directories.

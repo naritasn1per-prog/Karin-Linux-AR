@@ -30,7 +30,7 @@ shorthand for fossil commit
 > رسالة الالتزام.
 
 **--branch** _name_
-> Create new branch.
+> إنشاء فرع جديد.
 
 **--private**
 > Make commit private.

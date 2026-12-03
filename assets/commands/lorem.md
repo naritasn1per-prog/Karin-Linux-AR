@@ -20,7 +20,7 @@ generates Lorem Ipsum placeholder text
 
 ```lorem -b [500]```
 
-**Copy to clipboard**
+**نسخ إلى الحافظة**
 
 ```lorem [3] | pbcopy```
 

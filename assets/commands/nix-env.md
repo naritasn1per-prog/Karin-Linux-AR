@@ -20,7 +20,7 @@ manages Nix user environments
 
 ```nix-env -qaP [pattern]```
 
-**Upgrade all packages**
+**ترقية جميع الحزم**
 
 ```nix-env -u```
 

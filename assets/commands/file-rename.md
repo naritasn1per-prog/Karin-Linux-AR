@@ -24,7 +24,7 @@ Perl regex-based file renaming
 
 ```file-rename 's/^/prefix_/' [files]```
 
-**Change file extension**
+**تغيير ملحق الملف**
 
 ```file-rename 's/\.jpeg$/.jpg/' [*.jpeg]```
 

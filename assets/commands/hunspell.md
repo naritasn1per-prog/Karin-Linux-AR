@@ -8,7 +8,7 @@ spell checker and morphological analyzer
 
 ```hunspell [file.txt]```
 
-**Use specific dictionary**
+**استخدم قاموساً محدداً**
 
 ```hunspell -d [en_US] [file.txt]```
 
@@ -82,7 +82,7 @@ _FILES_
 > Also check URLs, e-mail addresses, and file paths.
 
 **-v**, **--version**
-> Print version number.
+> طباعة رقم الإصدار.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

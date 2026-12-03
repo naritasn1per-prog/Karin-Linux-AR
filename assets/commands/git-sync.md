@@ -33,7 +33,7 @@ _REMOTE_ _BRANCH_
 > Skip `git clean -d -f -x` after resetting, keeping untracked and ignored files.
 
 **-f**, **--force**
-> Skip the confirmation prompt.
+> تخطي تأكيد موجه.
 
 **-h**, **--help**
 > يعرض معلومات الاستخدام.

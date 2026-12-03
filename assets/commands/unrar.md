@@ -8,7 +8,7 @@ Extract RAR archive files
 
 ```unrar x [archive.rar]```
 
-**Extract to directory**
+**استخراج إلى الدليل**
 
 ```unrar x [archive.rar] [destination/]```
 
@@ -24,7 +24,7 @@ Extract RAR archive files
 
 ```unrar t [archive.rar]```
 
-**Extract with password**
+**استخراج مع كلمة المرور**
 
 ```unrar x -p[password] [archive.rar]```
 

@@ -16,11 +16,11 @@ GNOME graphical archive manager
 
 ```file-roller --extract-here [archive.tar.gz]```
 
-**Extract to directory**
+**استخراج إلى الدليل**
 
 ```file-roller --extract-to=[directory] [archive.zip]```
 
-**Create new archive**
+**إنشاء أرشيف جديد**
 
 ```file-roller --add [file1] [file2]```
 

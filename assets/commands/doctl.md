@@ -71,7 +71,7 @@ _COMMAND_
 > Manage Droplets (create, list, delete, get, etc.).
 
 **compute** **volume** _ACTION_
-> Manage block storage volumes.
+> إدارة أحجام تخزين كتلة.
 
 **compute** **domain** _ACTION_
 > Manage DNS domains and records.

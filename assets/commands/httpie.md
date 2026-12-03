@@ -16,7 +16,7 @@ user-friendly HTTP client for the command line
 
 ```http -f POST [url] name=John email=john@example.com```
 
-**Add custom header**
+**إضافة ترويسة مخصصة**
 
 ```http [url] Authorization:"Bearer [token]"```
 

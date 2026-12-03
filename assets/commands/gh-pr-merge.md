@@ -8,7 +8,7 @@ Merge pull requests using GitHub API
 
 ```gh pr merge```
 
-**Merge with squash**
+**دمج مع الاسكواش**
 
 ```gh pr merge --squash```
 

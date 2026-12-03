@@ -20,7 +20,7 @@ Create new GitHub repositories
 
 ```gh repo create [name] --private```
 
-**Create from template**
+**إنشاء من قالب**
 
 ```gh repo create [name] --template [owner/template]```
 
@@ -28,7 +28,7 @@ Create new GitHub repositories
 
 ```gh repo create [name] --clone```
 
-**Create with description**
+**إنشاء مع الوصف**
 
 ```gh repo create [name] -d "[description]"```
 

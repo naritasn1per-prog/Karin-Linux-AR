@@ -88,7 +88,7 @@ Default config path is **$HOME/.config/kafkactl/config.yml** (also looked up und
 
 **completion** bash|zsh|fish
 
-> Generate shell completion scripts.
+> توليد نصوص إكمال قذيفة.
 
 **--config-file=**_path_
 

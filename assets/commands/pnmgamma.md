@@ -27,7 +27,7 @@ Apply gamma correction to PNM images
 # PARAMETERS
 
 _GAMMA_
-> Gamma correction value.
+> قيمة تصحيح جاما.
 
 _FILE_
 > ملف PNM للإدخال.

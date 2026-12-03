@@ -56,7 +56,7 @@ System-level event capture and analysis
 > Stop after num events
 
 **-p _format_**
-> Custom output format
+> تنسيق مخصّص للمخرجات
 
 **-j, --json**
 > يعرض المخرجات بتنسيق JSON

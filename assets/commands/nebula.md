@@ -44,7 +44,7 @@ scalable overlay networking tool for connecting hosts across networks
 > مسار ملف الإعدادات.
 
 **-test**
-> Test configuration and exit.
+> اختبار التكوين والخروج.
 
 **-print-default**
 > Print default configuration.

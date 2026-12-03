@@ -12,7 +12,7 @@ GNOME Virtual File System command that moves files and directories
 
 ```gvfs-trash [file1] [file2] [file3]```
 
-**Empty the trash**
+**أفرغ القمامة**
 
 ```gvfs-trash --empty```
 
@@ -36,7 +36,7 @@ GNOME Virtual File System command that moves files and directories
 > Ignore nonexistent and non-deletable files
 
 **--empty**
-> Empty the trash
+> أفرغ القمامة
 
 **-h**, **--help**
 > Print help text and exit

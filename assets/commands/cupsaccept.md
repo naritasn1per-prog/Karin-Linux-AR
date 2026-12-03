@@ -25,7 +25,7 @@ allow printer queues to accept jobs
 > Set reason message for accepting.
 
 **-h** _server[:port]_
-> Connect to specific server.
+> الاتصال بخادم معين.
 
 # DESCRIPTION
 

@@ -60,7 +60,7 @@ _COMMAND_
 > يثبّت الحزمة.
 
 **status**
-> Show service status.
+> إظهار حالة الخدمة.
 
 **service register**
 > Register espanso to start automatically on login.

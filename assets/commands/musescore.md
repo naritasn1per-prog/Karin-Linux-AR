@@ -16,7 +16,7 @@ free music notation software
 
 ```musescore [score.mscz] -o [output.pdf]```
 
-**Export to audio**
+**تصدير إلى الصوت**
 
 ```musescore [score.mscz] -o [output.mp3]```
 

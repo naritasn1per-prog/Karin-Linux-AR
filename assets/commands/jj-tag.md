@@ -4,7 +4,7 @@ manages tags in a Jujutsu repository
 
 # TLDR
 
-**List all tags**
+**قائمة كل العلامات**
 
 ```jj tag list```
 

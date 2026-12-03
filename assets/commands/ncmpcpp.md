@@ -16,7 +16,7 @@ ncurses-based MPD client
 
 ```ncmpcpp -s [playlist]```
 
-**Show current song**
+**اعرض الأغنية الحالية**
 
 ```ncmpcpp --current-song```
 

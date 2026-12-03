@@ -4,7 +4,7 @@ Build project and install artifact to local Maven repository
 
 # TLDR
 
-**Install to local repository**
+**تثبيت إلى مستودع محلي**
 
 ```mvn install```
 

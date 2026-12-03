@@ -16,7 +16,7 @@ web directory brute-force scanner
 
 ```dirb [https://example.org] -r```
 
-**Scan with authentication**
+**المسح الضوئي مع المصادقة**
 
 ```dirb [https://example.org] -u [admin:password]```
 
@@ -24,7 +24,7 @@ web directory brute-force scanner
 
 ```dirb [https://example.org] -X [.php,.html,.txt]```
 
-**Save results to a file**
+**حفظ النتائج إلى ملف**
 
 ```dirb [https://example.org] -o [results.txt]```
 

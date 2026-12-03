@@ -12,7 +12,7 @@ flexible Mail Transfer Agent
 
 ```echo "Test" | exim [user@example.com]```
 
-**Show mail queue**
+**اعرض قائمة انتظار البريد**
 
 ```exim -bp```
 

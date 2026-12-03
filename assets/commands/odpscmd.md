@@ -12,7 +12,7 @@ maxCompute Console
 
 ```odpscmd -e "[SELECT * FROM table]"```
 
-**Run script file**
+**تشغيل ملف البرنامج النصي**
 
 ```odpscmd -f [script.sql]```
 
@@ -39,7 +39,7 @@ maxCompute Console
 > Service endpoint.
 
 **-u** _CONFIG_
-> User configuration file.
+> ملف تكوين المستخدم.
 
 **--help**
 > يعرض معلومات المساعدة.

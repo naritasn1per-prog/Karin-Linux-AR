@@ -8,7 +8,7 @@ Build desktop apps with web technologies
 
 ```tauri init```
 
-**Start the development server**
+**ابدأ خادم التطوير**
 
 ```tauri dev```
 
@@ -32,7 +32,7 @@ Build desktop apps with web technologies
 
 ```tauri build --no-bundle```
 
-**Add a plugin**
+**إضافة ملحق**
 
 ```tauri add [plugin]```
 

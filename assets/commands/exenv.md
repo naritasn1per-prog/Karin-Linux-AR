@@ -20,11 +20,11 @@ Elixir version manager
 
 ```exenv global [1.14.0]```
 
-**Set local version**
+**عيّن الإصدار المحلي**
 
 ```exenv local [1.14.0]```
 
-**Show current version**
+**اعرض النسخة الحالية**
 
 ```exenv version```
 
@@ -42,7 +42,7 @@ Elixir version manager
 > يسرد الإصدارات المثبّتة.
 
 **version**
-> Show current version.
+> اعرض النسخة الحالية.
 
 **install**
 > Install a version.

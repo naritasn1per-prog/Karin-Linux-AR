@@ -20,7 +20,7 @@ Manage Amazon Elastic Kubernetes Service clusters
 
 ```aws eks update-kubeconfig --name [my-cluster]```
 
-**Create a managed node group**
+**أنشئ مجموعة عقدة مدارة**
 
 ```aws eks create-nodegroup --cluster-name [my-cluster] --nodegroup-name [my-nodes] --node-role [arn:aws:iam::account:role/node-role] --subnets [subnet-1] [subnet-2] --instance-types [t3.medium]```
 
@@ -60,7 +60,7 @@ EKS integrates with AWS services for networking (VPC), security (IAM), load bala
 > Configure kubectl for cluster access
 
 **create-nodegroup**
-> Create a managed node group
+> أنشئ مجموعة عقدة مدارة
 
 **delete-nodegroup**
 > Delete a node group

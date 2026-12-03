@@ -16,7 +16,7 @@ HashiCorp secrets management tool
 
 ```vault kv put secret/[path] [key]=[value]```
 
-**Read a secret**
+**اقرأ سر**
 
 ```vault kv get secret/[path]```
 
@@ -24,7 +24,7 @@ HashiCorp secrets management tool
 
 ```vault kv list secret/```
 
-**Delete a secret**
+**حذف سر**
 
 ```vault kv delete secret/[path]```
 

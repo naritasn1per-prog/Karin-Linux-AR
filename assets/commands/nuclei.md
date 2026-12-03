@@ -54,7 +54,7 @@ fast vulnerability scanner
 > Filter templates by tags (comma-separated).
 
 **-o** _FILE_
-> Output results to file.
+> نتائج الإخراج إلى ملف.
 
 **-jsonl**
 > Output results in JSONL format.

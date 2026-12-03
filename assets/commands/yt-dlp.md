@@ -4,7 +4,7 @@ Feature-rich video downloader fork
 
 # TLDR
 
-**Download a video**
+**تحميل فيديو**
 
 ```yt-dlp [https://youtube.com/watch?v=VIDEO_ID]```
 
@@ -20,7 +20,7 @@ Feature-rich video downloader fork
 
 ```yt-dlp -F [url]```
 
-**Download specific format**
+**نزّل تنسيقاً محدداً**
 
 ```yt-dlp -f [format_code] [url]```
 

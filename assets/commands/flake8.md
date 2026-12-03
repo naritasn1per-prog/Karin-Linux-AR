@@ -16,7 +16,7 @@ Python code linter and style checker
 
 ```flake8 --select=[E,W] [file.py]```
 
-**Ignore specific errors**
+**تجاهل أخطاء محددة**
 
 ```flake8 --ignore=[E501] [file.py]```
 

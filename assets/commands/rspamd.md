@@ -43,7 +43,7 @@ Advanced spam filtering daemon
 > يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **-g**, **--group** _group_
-> Run as group.
+> اركض كمجموعة.
 
 # DESCRIPTION
 

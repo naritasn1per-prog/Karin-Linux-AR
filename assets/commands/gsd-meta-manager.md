@@ -32,7 +32,7 @@ Terminal dashboard for multiple GSD workflow projects
 
 ```gsd-meta-manager --config [path/to/config.json]```
 
-**Show the version**
+**أظهر النسخة**
 
 ```gsd-meta-manager --version```
 

@@ -48,7 +48,7 @@ saves and restores KDE Plasma desktop customizations
 > List all saved profiles
 
 **-r**, **--remove** _NAME_
-> Remove a profile
+> إزالة ملف تعريف
 
 **-e**, **--export-profile** _NAME_
 > Export profile to .knsv file

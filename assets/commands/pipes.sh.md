@@ -69,7 +69,7 @@ Animated pipes terminal screensaver
 > No change of colors and types when hitting screen edges.
 
 **-v**
-> Print version number.
+> طباعة رقم الإصدار.
 
 **-h**
 > يعرض المساعدة.

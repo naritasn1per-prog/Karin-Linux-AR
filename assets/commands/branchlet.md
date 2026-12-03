@@ -66,7 +66,7 @@ Interactive Git worktree manager
 > يعرض المساعدة
 
 **-v**, **--version**
-> Show the version
+> أظهر النسخة
 
 # DESCRIPTION
 

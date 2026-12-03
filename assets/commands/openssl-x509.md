@@ -4,7 +4,7 @@ multi-purpose certificate utility
 
 # TLDR
 
-**View certificate details**
+**عرض تفاصيل الشهادة**
 
 ```openssl x509 -in [certificate.crt] -text -noout```
 
@@ -41,7 +41,7 @@ multi-purpose certificate utility
 > ملف المخرجات.
 
 **-text**
-> Print text form.
+> طباعة نموذج النص.
 
 **-noout**
 > Don't output certificate.

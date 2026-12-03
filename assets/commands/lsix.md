@@ -16,7 +16,7 @@ displays images in the terminal
 
 ```lsix [image1.png] [image2.png]```
 
-**Set thumbnail size**
+**ضبط حجم الصورة المصغرة**
 
 ```LSIX_SIZE=[200x200] lsix```
 

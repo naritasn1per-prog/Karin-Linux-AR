@@ -40,7 +40,7 @@ Concurrent Ruby web server
 > ملف الإعدادات.
 
 **-w**, **--workers** _n_
-> Number of workers.
+> عدد العمال.
 
 **-t**, **--threads** _min:max_
 > Thread pool size.

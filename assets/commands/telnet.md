@@ -88,7 +88,7 @@ When in telnet command mode (press escape character):
 > Exit telnet
 
 **status**
-> Show connection status
+> اعرض حالة الاتصال
 
 **send** _chars_
 > Send special characters

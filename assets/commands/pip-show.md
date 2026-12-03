@@ -4,7 +4,7 @@ Display metadata for installed packages
 
 # TLDR
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```pip show [package]```
 

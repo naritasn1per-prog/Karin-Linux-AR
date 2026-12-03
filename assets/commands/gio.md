@@ -86,7 +86,7 @@ Mark a launcher **trusted** so it can be run
 > Move files
 
 **trash** _FILE_
-> Move file to trash
+> نقل الملف إلى سلة المهملات
 
 **remove** _FILE_
 > Delete file permanently

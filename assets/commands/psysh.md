@@ -41,7 +41,7 @@ Interactive PHP shell and runtime debugger
 > Use alternate working directory.
 
 **-V**, **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 **-i**, **-a**, **--interactive**
 > Force interactive mode.

@@ -54,7 +54,7 @@ pg_dump does not block readers or writers during the dump, making it suitable fo
 > Output format (p=plain, c=custom, d=directory, t=tar).
 
 **-f** _file_
-> Output file or directory.
+> ملف الإخراج أو الدليل.
 
 **-t** _table_
 > Dump specific table(s).
@@ -87,7 +87,7 @@ pg_dump does not block readers or writers during the dump, making it suitable fo
 > مضيف خادم قاعدة البيانات.
 
 **-p** _port_
-> Database server port.
+> قاعدة بيانات خادم منفذ.
 
 **-U** _user_
 > Connect as user.

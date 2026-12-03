@@ -52,10 +52,10 @@ The tool provides security, efficiency, and reliability for local and remote bac
 > Initialize repository
 
 **create**
-> Create new archive
+> إنشاء أرشيف جديد
 
 **extract**
-> Extract archive contents
+> استخراج محتويات أرشيف
 
 **list**
 > List archives or contents

@@ -77,7 +77,7 @@ Compress and specify **output file**
 > Show compression information about a compressed file
 
 **-k, --keep**
-> Keep original file
+> حافظ على الملف الأصلي
 
 **-L** _N_, **--level** _N_
 > Set compression level 1-9 (default 7)

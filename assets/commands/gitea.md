@@ -16,7 +16,7 @@ Self-hosted Git service with web interface
 
 ```gitea generate secret [INTERNAL_TOKEN]```
 
-**Create admin user**
+**إنشاء مستخدم المشرف**
 
 ```gitea admin user create --username [admin] --password [password] --email [admin@example.com] --admin```
 

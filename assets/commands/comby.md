@@ -45,7 +45,7 @@ structural code search and replace tool
 > Only show matches, don't rewrite
 
 **-in-place**
-> Modify files in place
+> تعديل الملفات في مكانها
 
 **-diff**
 > Show unified diff output

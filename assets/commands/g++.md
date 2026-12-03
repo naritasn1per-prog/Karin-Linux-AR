@@ -40,7 +40,7 @@ _FILES_
 > Compile only, no linking.
 
 **-Wall**
-> Enable common warnings.
+> تمكين التحذيرات الشائعة.
 
 **-Wextra**
 > Enable additional warnings beyond -Wall.

@@ -8,7 +8,7 @@ remote debugging stub for GDB
 
 ```gdbserver :[port] [program]```
 
-**Attach to process**
+**إرفاق إلى عملية**
 
 ```gdbserver --attach :[port] [pid]```
 

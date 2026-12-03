@@ -22,7 +22,7 @@ Install and update Void Linux packages
 > Synchronize repository index
 
 **-u, --update**
-> Update installed packages
+> تحديث الحزم المثبتة
 
 **-y, --yes**
 > Assume yes to all questions

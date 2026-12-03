@@ -79,7 +79,7 @@ adds an OCR text layer to scanned PDFs, making them searchable and selectable
 > Compression: jpeg, lossless.
 
 **-j** _NUM_, **--jobs** _NUM_
-> Number of parallel jobs.
+> عدد الوظائف الموازية.
 
 **--image-dpi** _DPI_
 > DPI for images without metadata.

@@ -28,7 +28,7 @@ command-line interface for Mullvad VPN, a privacy-focused VPN service
 
 ```mullvad auto-connect set on```
 
-**Enable kill switch**
+**تمكين مفتاح القتل**
 
 ```mullvad lockdown-mode set on```
 

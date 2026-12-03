@@ -16,7 +16,7 @@ development server with live reload
 
 ```live-server --port=[8080]```
 
-**Open specific file**
+**افتح ملفًا محددًا**
 
 ```live-server --open=[index.html]```
 
@@ -88,7 +88,7 @@ _DIRECTORY_
 > Delay (ms) before reloading (default: 100).
 
 **-q**, **--quiet**
-> Suppress log output.
+> قمع إخراج سجل.
 
 **-V**, **--verbose**
 > التسجيل المفصّل.

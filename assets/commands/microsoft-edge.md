@@ -38,10 +38,10 @@ _URL_
 > URL to open.
 
 **--inprivate**
-> Private browsing mode.
+> وضع التصفح الخاص.
 
 **--new-window**
-> Open in new window.
+> افتح في نافذة جديدة.
 
 **--user-data-dir** _DIR_
 > Profile directory.

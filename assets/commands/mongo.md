@@ -4,7 +4,7 @@ legacy MongoDB shell
 
 # TLDR
 
-**Connect to local database**
+**الاتصال بقاعدة البيانات المحلية**
 
 ```mongo```
 
@@ -12,7 +12,7 @@ legacy MongoDB shell
 
 ```mongo [mongodb://host:27017/dbname]```
 
-**Connect with authentication**
+**الاتصال مع المصادقة**
 
 ```mongo --host [host] -u [user] -p --authenticationDatabase admin [dbname]```
 

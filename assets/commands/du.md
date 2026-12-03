@@ -60,7 +60,7 @@ The command reports disk usage (actual blocks consumed) rather than apparent fil
 > Maximum directory depth
 
 **-b**, **--bytes**
-> Print sizes in bytes
+> أحجام الطباعة في بايت
 
 **-k**, **--kilobytes**
 > Print sizes in kilobytes
@@ -81,7 +81,7 @@ The command reports disk usage (actual blocks consumed) rather than apparent fil
 > Like -h but use powers of 1000 (not 1024)
 
 **-L**, **--dereference**
-> Follow symbolic links
+> اتبع الروابط الرمزية
 
 **--exclude=**_pattern_
 > يستبعد الملفات المطابقة للنمط

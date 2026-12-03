@@ -20,7 +20,7 @@ standalone file archiver from the 7-Zip family
 
 ```7za a -tzip [archive.zip] [files]```
 
-**Extract with password**
+**استخراج مع كلمة المرور**
 
 ```7za x -p[password] [archive.7z]```
 
@@ -31,7 +31,7 @@ standalone file archiver from the 7-Zip family
 # COMMANDS
 
 **a**
-> Add files to archive
+> إضافة ملفات إلى الأرشيف
 
 **x**
 > Extract with full paths

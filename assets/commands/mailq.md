@@ -4,7 +4,7 @@ displays the mail queue
 
 # TLDR
 
-**Show mail queue**
+**اعرض قائمة انتظار البريد**
 
 ```mailq```
 

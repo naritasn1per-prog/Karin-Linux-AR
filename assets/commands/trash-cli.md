@@ -4,7 +4,7 @@ FreeDesktop.org trash command-line tools
 
 # TLDR
 
-**Move file to trash**
+**نقل الملف إلى سلة المهملات**
 
 ```trash-put [file]```
 

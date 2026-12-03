@@ -41,7 +41,7 @@ modify image metadata without rebuilding
 > Set the user.
 
 **--workdir** _dir_
-> Set the working directory.
+> ضبط دليل العمل.
 
 # DESCRIPTION
 

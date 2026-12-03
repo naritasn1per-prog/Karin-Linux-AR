@@ -24,7 +24,7 @@ Open-source AI coding agent for the terminal
 
 ```qwen --continue```
 
-**Resume a specific session**
+**استئناف جلسة محددة**
 
 ```qwen --resume [session_id]```
 

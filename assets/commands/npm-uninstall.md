@@ -16,7 +16,7 @@ removes packages from node_modules and optionally from package
 
 ```npm uninstall -g [package-name]```
 
-**Uninstall multiple packages**
+**إلغاء تثبيت حزم متعددة**
 
 ```npm uninstall [pkg1] [pkg2]```
 

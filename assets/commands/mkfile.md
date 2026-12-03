@@ -20,7 +20,7 @@ creates files of specified size
 
 ```mkfile [2048]b [filename]```
 
-**Create multiple files**
+**إنشاء ملفات متعددة**
 
 ```mkfile [10m] [file1] [file2]```
 

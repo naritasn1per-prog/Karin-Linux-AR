@@ -47,7 +47,7 @@ _FILES_
 > Library search path.
 
 **-shared**
-> Create shared library.
+> إنشاء مكتبة مشتركة.
 
 **-e** _SYMBOL_
 > Entry point symbol.

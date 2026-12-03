@@ -12,7 +12,7 @@ Pull container images from registries
 
 ```podman pull [registry.example.com/image:tag]```
 
-**Pull all tags**
+**اسحب كل الوسوم**
 
 ```podman pull --all-tags [image]```
 

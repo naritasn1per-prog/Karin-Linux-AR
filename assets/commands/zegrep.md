@@ -16,7 +16,7 @@ Search gzip-compressed files with extended regex
 
 ```zegrep -n "[pattern]" [file.gz]```
 
-**Search multiple files**
+**بحث في ملفات متعددة**
 
 ```zegrep "[pattern]" [file1.gz] [file2.gz]```
 

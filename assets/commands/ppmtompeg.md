@@ -33,7 +33,7 @@ _parameter_file_
 > Append encoding statistics to a file.
 
 **-realquiet**
-> Suppress all output except errors.
+> قمع جميع الإخراج باستثناء الأخطاء.
 
 **-quiet** _n_
 > Limit time-remaining reports to every n seconds.

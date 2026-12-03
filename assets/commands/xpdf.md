@@ -16,7 +16,7 @@ Lightweight X11 PDF viewer
 
 ```xpdf -z [150] [document.pdf]```
 
-**Full screen mode**
+**وضع ملء الشاشة**
 
 ```xpdf -fullscreen [document.pdf]```
 
@@ -42,7 +42,7 @@ Lightweight X11 PDF viewer
 > Initial zoom (percent, page, width).
 
 **-fullscreen**
-> Full screen mode.
+> وضع ملء الشاشة.
 
 **-opw** _PASSWORD_
 > Owner password.

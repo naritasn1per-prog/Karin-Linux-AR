@@ -36,7 +36,7 @@ CLI for building Angular web applications
 
 ```ng update @angular/core @angular/cli```
 
-**Run unit tests**
+**تشغيل اختبارات وحدة**
 
 ```ng test```
 

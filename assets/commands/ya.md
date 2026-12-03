@@ -57,7 +57,7 @@ Yazi file manager CLI companion
 > Install packages (owner/repo format).
 
 **pkg upgrade**
-> Update all installed packages.
+> تحديث كل الحزم المثبتة.
 
 **pkg delete** _package_ [_package_...]
 > Remove installed packages.

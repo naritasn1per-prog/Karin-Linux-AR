@@ -8,7 +8,7 @@ Convert PPM images to TGA format
 
 ```ppmtotga [input.ppm] > [output.tga]```
 
-**Convert with compression**
+**تحويل مع ضغط**
 
 ```ppmtotga -rle [input.ppm] > [output.tga]```
 

@@ -54,7 +54,7 @@ _PATTERN_
 > Regular expression pattern to match.
 
 _FILES_
-> Files to search.
+> الملفات للبحث.
 
 **-i**, **--ignore-case**
 > Case insensitive matching.

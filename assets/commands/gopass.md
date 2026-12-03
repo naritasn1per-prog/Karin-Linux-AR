@@ -8,7 +8,7 @@ Team-oriented password manager compatible with pass
 
 ```gopass init```
 
-**Generate new password**
+**توليد كلمة مرور جديدة**
 
 ```gopass generate [site/username]```
 
@@ -16,7 +16,7 @@ Team-oriented password manager compatible with pass
 
 ```gopass show [site/username]```
 
-**Copy password to clipboard**
+**انسخ كلمة المرور إلى الحافظة**
 
 ```gopass show -c [site/username]```
 
@@ -46,7 +46,7 @@ Team-oriented password manager compatible with pass
 > Initialize password store.
 
 **generate** _name_ [_length_]
-> Generate new password.
+> توليد كلمة مرور جديدة.
 
 **insert** _name_
 > Insert new secret.
@@ -73,7 +73,7 @@ Team-oriented password manager compatible with pass
 > Sync with git remote.
 
 **-c**, **--clip**
-> Copy to clipboard.
+> نسخ إلى الحافظة.
 
 # DESCRIPTION
 

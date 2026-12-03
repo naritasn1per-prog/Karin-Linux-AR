@@ -52,7 +52,7 @@ joins PDF files
 > Suffix for the output filename (pdfjoin defaults to joined).
 
 **--**
-> End of options.
+> نهاية الخيارات.
 
 # DESCRIPTION
 

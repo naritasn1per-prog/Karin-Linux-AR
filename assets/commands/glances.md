@@ -39,7 +39,7 @@ cross-platform system monitoring tool
 # PARAMETERS
 
 **-w**, **--webserver**
-> Start web server.
+> ابدأ خادم الويب.
 
 **-c** _SERVER_, **--client** _SERVER_
 > Connect to server.

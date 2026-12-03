@@ -61,7 +61,7 @@ Display **version**
 > Check binary security settings
 
 **update**
-> Check for updates
+> تحقق من التحديثات
 
 **version**
 > يعرض الإصدار

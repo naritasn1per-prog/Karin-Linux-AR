@@ -20,7 +20,7 @@ command-line interface for Hugging Face Hub
 
 ```huggingface-cli download [model-name] --local-dir [path]```
 
-**Download a dataset**
+**نزّل مجموعة بيانات**
 
 ```huggingface-cli download [dataset-name] --repo-type dataset```
 

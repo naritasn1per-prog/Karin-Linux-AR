@@ -28,7 +28,7 @@ Automatically fix compiler warnings in Rust code
 
 ```cargo fix --allow-dirty```
 
-**Allow uncommitted changes**
+**اسمح بالتغييرات غير الملتزم بها**
 
 ```cargo fix --allow-staged```
 

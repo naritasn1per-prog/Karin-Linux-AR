@@ -20,7 +20,7 @@ Multi-ecosystem package vulnerability checker
 
 ```deptrust suggest npm lodash```
 
-**Compare two versions**
+**قارن بين نسختين**
 
 ```deptrust compare npm lodash 4.17.20 4.17.21```
 

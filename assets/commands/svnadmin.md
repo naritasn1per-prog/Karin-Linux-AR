@@ -4,7 +4,7 @@ Subversion repository administration tool
 
 # TLDR
 
-**Create a new repository**
+**أنشئ مستودعاً جديداً**
 
 ```svnadmin create [/path/to/repo]```
 

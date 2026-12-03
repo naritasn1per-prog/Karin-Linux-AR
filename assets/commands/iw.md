@@ -55,10 +55,10 @@ Show **regulatory** domain
 > Connect to an open network
 
 **disconnect**
-> Disconnect from current network
+> افصل من الشبكة الحالية
 
 **link**
-> Show current connection status
+> اعرض حالة الاتصال الحالية
 
 **reg get**
 > Show regulatory domain information

@@ -80,7 +80,7 @@ Set **block size**
 > Set memory limit
 
 **-progress**
-> Show progress bar
+> أظهر شريط التقدم
 
 **-info**
 > Print files as they are added

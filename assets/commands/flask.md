@@ -28,7 +28,7 @@ Python web microframework CLI
 
 ```flask db init```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```flask db upgrade```
 

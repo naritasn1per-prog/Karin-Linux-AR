@@ -31,7 +31,7 @@ Drawing supports common image formats including PNG, JPEG, and BMP, making it su
 # PARAMETERS
 
 **--new-window**
-> Open files in a new window
+> افتح الملفات في نافذة جديدة
 
 _files_
 > Image files to open

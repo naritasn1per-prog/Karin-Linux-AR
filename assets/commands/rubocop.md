@@ -4,7 +4,7 @@ Ruby static code analyzer and formatter
 
 # TLDR
 
-**Check current directory**
+**تحقق من المجلد الحالي**
 
 ```rubocop```
 
@@ -76,7 +76,7 @@ Ruby static code analyzer and formatter
 > List files to check.
 
 **--parallel**
-> Run in parallel.
+> تشغيل بالتوازي.
 
 **--safe-auto-correct**
 > Only safe corrections.

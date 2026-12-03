@@ -8,7 +8,7 @@ show the status of modules currently loaded in the Linux kernel
 
 ```lsmod```
 
-**Filter by name**
+**تصفية حسب الاسم**
 
 ```lsmod | grep [nvidia]```
 

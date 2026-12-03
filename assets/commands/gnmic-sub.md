@@ -24,7 +24,7 @@ subscribe to gNMI streaming telemetry
 
 ```gnmic -a [host:port] sub --path [/path1] --path [/path2]```
 
-**Subscribe with authentication**
+**الاشتراك مع المصادقة**
 
 ```gnmic -a [host:port] -u [user] -p [pass] sub --path [/path]```
 

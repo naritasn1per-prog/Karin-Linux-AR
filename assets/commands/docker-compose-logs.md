@@ -8,7 +8,7 @@ view compose service logs
 
 ```docker compose logs```
 
-**Follow log output**
+**اتبع إخراج السجل**
 
 ```docker compose logs -f```
 
@@ -35,13 +35,13 @@ view compose service logs
 # PARAMETERS
 
 **-f**, **--follow**
-> Follow log output.
+> اتبع إخراج السجل.
 
 **-t**, **--timestamps**
 > Show timestamps.
 
 **--tail** _n_
-> Number of lines from end.
+> عدد الأسطر من النهاية.
 
 **--since** _time_
 > Show logs since timestamp or relative time.

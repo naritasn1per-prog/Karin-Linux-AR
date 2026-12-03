@@ -75,7 +75,7 @@ Reinstall **over an existing copy**
 > Disable an extension
 
 **uninstall** _UUID_
-> Remove an extension
+> إزالة امتداد
 
 **create**
 > Create a new extension from template

@@ -166,7 +166,7 @@ Install the optional **Qwen draft models** for faster raw completions
 > Print the full help document.
 
 **-V**, **--version**
-> Print the binary version.
+> طباعة النسخة الثنائية.
 
 # DESCRIPTION
 

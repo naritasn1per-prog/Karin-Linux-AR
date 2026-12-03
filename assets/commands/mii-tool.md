@@ -8,7 +8,7 @@ checks network link status
 
 ```mii-tool [eth0]```
 
-**Show all interfaces**
+**اعرض كل الواجهات**
 
 ```mii-tool```
 

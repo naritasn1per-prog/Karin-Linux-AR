@@ -20,11 +20,11 @@ NetExec FTP protocol module
 
 ```nxc ftp [target] -u [user] -p [password] --ls [/path]```
 
-**Print a remote file**
+**طباعة ملف بعيد**
 
 ```nxc ftp [target] -u [user] -p [password] --cat [/path/to/file]```
 
-**Download a file**
+**تحميل ملف**
 
 ```nxc ftp [target] -u [user] -p [password] --get [file]```
 

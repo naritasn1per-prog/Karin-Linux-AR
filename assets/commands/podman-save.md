@@ -16,7 +16,7 @@ Save container images to tar archives
 
 ```podman save [image:tag] | gzip > [image.tar.gz]```
 
-**Save multiple images**
+**حفظ صور متعددة**
 
 ```podman save -o [images.tar] [image1:tag] [image2:tag]```
 

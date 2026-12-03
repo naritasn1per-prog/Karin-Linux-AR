@@ -8,7 +8,7 @@ diagram and flowchart creation program
 
 ```dia```
 
-**Open a diagram file**
+**افتح ملف رسم تخطيطي**
 
 ```dia [diagram.dia]```
 

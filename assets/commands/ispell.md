@@ -16,7 +16,7 @@ interactive spell checker
 
 ```ispell -l < [file.txt]```
 
-**Use specific dictionary**
+**استخدم قاموساً محدداً**
 
 ```ispell -d [american] [file.txt]```
 
@@ -41,7 +41,7 @@ interactive spell checker
 > List misspelled words only.
 
 **-d** _DICT_
-> Use specific dictionary.
+> استخدم قاموساً محدداً.
 
 **-t**
 > TeX/LaTeX mode.

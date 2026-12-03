@@ -36,7 +36,7 @@ Display Linux console font glyphs
 > Be more verbose. Provides additional information about the font, such as whether it is a Unicode font.
 
 **-V**, **--version**
-> Print version number.
+> طباعة رقم الإصدار.
 
 **-h**, **--help**
 > Print usage message.

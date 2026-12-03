@@ -117,7 +117,7 @@ Unified code quality linting and formatting
 > Show existing issues otherwise hidden by hold-the-line.
 
 **-j**, **--jobs** _N_
-> Number of concurrent jobs.
+> عدد الوظائف المتزامنة.
 
 **--upstream** _branch_
 > Explicitly set the upstream branch for change detection (auto-detected by default).

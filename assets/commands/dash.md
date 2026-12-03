@@ -8,7 +8,7 @@ POSIX-compliant shell optimized for speed
 
 ```dash [script.sh]```
 
-**Run command string**
+**تشغيل سلسلة الأوامر**
 
 ```dash -c '[command]'```
 

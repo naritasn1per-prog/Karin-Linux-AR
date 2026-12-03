@@ -4,7 +4,7 @@ manage Docker system resources and disk usage
 
 # TLDR
 
-**Show disk usage**
+**أظهر استخدام القرص**
 
 ```docker system df```
 
@@ -20,7 +20,7 @@ manage Docker system resources and disk usage
 
 ```docker system prune -a --volumes```
 
-**Show system information**
+**اعرض معلومات النظام**
 
 ```docker system info```
 

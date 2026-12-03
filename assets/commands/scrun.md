@@ -39,7 +39,7 @@ Enable **debug** logging
 # PARAMETERS
 
 **create**
-> Create a new container
+> أنشئ حاوية جديدة
 
 **start**
 > Start a created container

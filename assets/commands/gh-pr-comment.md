@@ -30,7 +30,7 @@ Add comments to pull requests
 > Comment body.
 
 **-F**, **--body-file** _file_
-> Read body from file.
+> قراءة الجسم من الملف.
 
 **--edit-last**
 > Edit last comment.

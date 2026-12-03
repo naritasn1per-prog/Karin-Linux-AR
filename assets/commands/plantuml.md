@@ -16,7 +16,7 @@ Generate UML diagrams from text descriptions
 
 ```plantuml -tsvg [diagram.puml]```
 
-**Output to directory**
+**إخراج إلى الدليل**
 
 ```plantuml -o [output_dir] [diagram.puml]```
 
@@ -59,7 +59,7 @@ The tool uses a simple text-based syntax that can be version-controlled and inte
 > Include config file.
 
 **-checkversion**
-> Check for updates.
+> تحقق من التحديثات.
 
 **-verbose**
 > يعرض مخرجات مفصّلة.

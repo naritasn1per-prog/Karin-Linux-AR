@@ -12,7 +12,7 @@ Download and launch Tor Browser
 
 ```torbrowser-launcher --settings```
 
-**Check for updates**
+**تحقق من التحديثات**
 
 ```torbrowser-launcher```
 

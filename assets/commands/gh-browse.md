@@ -8,7 +8,7 @@ open repository pages in web browser
 
 ```gh browse```
 
-**Open specific file**
+**افتح ملفًا محددًا**
 
 ```gh browse [path/to/file]```
 
@@ -28,7 +28,7 @@ open repository pages in web browser
 
 ```gh browse --branch [branch_name]```
 
-**Open a specific repository**
+**افتح مستودعًا محددًا**
 
 ```gh browse --repo [owner/repo]```
 

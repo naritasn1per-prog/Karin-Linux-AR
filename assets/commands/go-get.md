@@ -8,7 +8,7 @@ download and manage Go package dependencies
 
 ```go get [github.com/pkg/errors]```
 
-**Download specific version**
+**تنزيل إصدار معين**
 
 ```go get [github.com/pkg/errors@v0.9.1]```
 
@@ -34,7 +34,7 @@ _PACKAGES_
 > Packages to download.
 
 **-u**
-> Update to latest version.
+> تحديث إلى أحدث إصدار.
 
 **-d**
 > Download only, don't install (default behavior since Go 1.16; the flag is now a deprecated no-op).

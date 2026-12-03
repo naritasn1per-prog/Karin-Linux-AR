@@ -54,7 +54,7 @@ Systems programming language and compiler
 > Compile and run immediately
 
 **test**
-> Run unit tests
+> تشغيل اختبارات وحدة
 
 **fmt**
 > Format source code

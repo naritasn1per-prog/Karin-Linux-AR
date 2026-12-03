@@ -12,7 +12,7 @@ interactive debugger for compiled programs
 
 ```gdb [program] [core]```
 
-**Attach to process**
+**إرفاق إلى عملية**
 
 ```gdb -p [pid]```
 
@@ -34,7 +34,7 @@ _PROGRAM_
 > Executable to debug.
 
 _CORE_
-> Core dump file.
+> ملف تفريغ الأساسية.
 
 **-p** _PID_
 > Attach to running process.

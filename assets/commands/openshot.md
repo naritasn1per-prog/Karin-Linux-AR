@@ -8,7 +8,7 @@ video Editor
 
 ```openshot-qt```
 
-**Open a project file**
+**افتح ملف مشروع**
 
 ```openshot-qt [project.osp]```
 

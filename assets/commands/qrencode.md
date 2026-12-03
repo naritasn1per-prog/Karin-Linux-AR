@@ -90,7 +90,7 @@ _STRING_
 > Disable automatic version adjustment.
 
 **-V**, **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 # DESCRIPTION
 

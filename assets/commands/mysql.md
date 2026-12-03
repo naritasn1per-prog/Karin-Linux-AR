@@ -4,7 +4,7 @@ command-line client
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```mysql -u [username] -p [database]```
 
@@ -20,7 +20,7 @@ command-line client
 
 ```mysql -u [user] -p [database] < [script.sql]```
 
-**Connect with specific port**
+**الاتصال مع منفذ معين**
 
 ```mysql -h [host] -P [3306] -u [user] -p```
 

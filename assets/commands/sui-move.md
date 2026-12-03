@@ -16,7 +16,7 @@ Sui Move smart contract development tools
 
 ```sui move publish --gas-budget [10000]```
 
-**Create new package**
+**إنشاء حزمة جديدة**
 
 ```sui move new [package_name]```
 
@@ -36,7 +36,7 @@ Sui Move smart contract development tools
 > Publish to network.
 
 **new** _name_
-> Create new package.
+> إنشاء حزمة جديدة.
 
 **prove**
 > Run Move Prover.

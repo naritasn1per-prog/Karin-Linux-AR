@@ -66,7 +66,7 @@ command-line interface for ChatGPT
 > Write response to file.
 
 **-i**, **--interactive**
-> Start interactive mode.
+> ابدأ الوضع التفاعلي.
 
 # DESCRIPTION
 

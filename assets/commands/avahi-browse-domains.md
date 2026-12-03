@@ -68,7 +68,7 @@ Discover mDNS browsing domains on the network
 > يعرض معلومات المساعدة
 
 **-V, --version**
-> Show version details
+> إظهار تفاصيل الإصدار
 
 # DESCRIPTION
 

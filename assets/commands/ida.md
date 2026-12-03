@@ -51,7 +51,7 @@ _file_
 > ملف السجل.
 
 **-c**
-> Create new database.
+> إنشاء قاعدة بيانات جديدة.
 
 **-o**_database_
 > Output database file.

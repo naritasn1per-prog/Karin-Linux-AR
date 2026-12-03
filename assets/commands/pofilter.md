@@ -46,7 +46,7 @@ Filter PO files for translation errors
 > Input file or directory.
 
 **-o**, **--output** _path_
-> Output file or directory.
+> ملف الإخراج أو الدليل.
 
 # DESCRIPTION
 

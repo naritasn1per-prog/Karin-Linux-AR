@@ -12,11 +12,11 @@ open-source voice chat application
 
 ```mumble [mumble://server.example.com]```
 
-**Connect with username**
+**الاتصال مع اسم المستخدم**
 
 ```mumble [mumble://user@server.example.com]```
 
-**Connect to specific port**
+**الاتصال بمنفذ محدد**
 
 ```mumble [mumble://server.example.com:64738]```
 

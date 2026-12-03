@@ -38,7 +38,7 @@ distributed key-value store with Raft consensus
 > Human-readable node name.
 
 **--data-dir** _path_
-> Data directory path.
+> مسار مجلد البيانات.
 
 **--listen-client-urls** _urls_
 > Client listen URLs.

@@ -20,7 +20,7 @@ command-line virus scanner
 
 ```clamscan -r --move=[/quarantine] [/path/to/scan]```
 
-**Remove infected files**
+**إزالة الملفات المصابة**
 
 ```clamscan -r --remove [/path/to/scan]```
 

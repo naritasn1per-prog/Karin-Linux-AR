@@ -12,7 +12,7 @@ Generate documentation from Rust source code
 
 ```rustdoc --crate-name [mylib] [lib.rs]```
 
-**Output to directory**
+**إخراج إلى الدليل**
 
 ```rustdoc -o [docs] [lib.rs]```
 

@@ -4,7 +4,7 @@ Django command-line utility for administrative tasks
 
 # TLDR
 
-**Start a new project**
+**ابدأ مشروع جديد**
 
 ```django-admin startproject [project_name]```
 
@@ -12,7 +12,7 @@ Django command-line utility for administrative tasks
 
 ```django-admin startapp [app_name]```
 
-**Run development server**
+**تشغيل خادم التطوير**
 
 ```django-admin runserver```
 

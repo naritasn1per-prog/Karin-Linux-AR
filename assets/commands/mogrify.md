@@ -4,7 +4,7 @@ modifies images in place
 
 # TLDR
 
-**Resize images in place**
+**تغيير حجم الصور في المكان**
 
 ```mogrify -resize [800x600] [*.jpg]```
 

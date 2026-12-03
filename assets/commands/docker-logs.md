@@ -8,7 +8,7 @@ fetch container logs from STDOUT and STDERR
 
 ```docker logs [container]```
 
-**Follow log output**
+**اتبع إخراج السجل**
 
 ```docker logs -f [container]```
 
@@ -35,7 +35,7 @@ fetch container logs from STDOUT and STDERR
 # PARAMETERS
 
 **-f**, **--follow**
-> Follow log output.
+> اتبع إخراج السجل.
 
 **--tail** _string_
 > Number of lines from end (default "all").

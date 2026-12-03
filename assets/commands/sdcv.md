@@ -42,7 +42,7 @@ Console dictionary using StarDict format
 > List available dictionaries.
 
 **-u** _DICT_
-> Use specific dictionary.
+> استخدم قاموساً محدداً.
 
 **-n**, **--non-interactive**
 > الوضع غير التفاعلي.

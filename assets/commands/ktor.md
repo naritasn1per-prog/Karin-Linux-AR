@@ -12,7 +12,7 @@ CLI for Ktor, a Kotlin framework for building asynchronous servers
 
 ```ktor new --plugins [routing,content-negotiation,ktor-serialization]```
 
-**Create with custom name**
+**إنشاء مع اسم مخصص**
 
 ```ktor new --name [myapp]```
 

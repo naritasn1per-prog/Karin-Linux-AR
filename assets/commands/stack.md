@@ -24,7 +24,7 @@ Haskell build tool and project manager
 
 ```stack ghci```
 
-**Install package globally**
+**تثبيت حزمة على الصعيد العالمي**
 
 ```stack install [package_name]```
 
@@ -32,7 +32,7 @@ Haskell build tool and project manager
 
 ```stack script [script.hs]```
 
-**Update package index**
+**فهرس حزمة التحديث**
 
 ```stack update```
 
@@ -59,7 +59,7 @@ Haskell build tool and project manager
 > Build and run executable.
 
 **test**
-> Build and run tests.
+> بناء وتشغيل الاختبارات.
 
 **bench**
 > Build and run benchmarks.
@@ -119,7 +119,7 @@ Haskell build tool and project manager
 > Additional GHC options.
 
 **--jobs** _N_, **-j** _N_
-> Number of concurrent jobs.
+> عدد الوظائف المتزامنة.
 
 **--stack-yaml** _FILE_
 > Override project stack.yaml file.

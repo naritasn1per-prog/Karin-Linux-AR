@@ -45,7 +45,7 @@ Capture as **JPEG** with quality setting
 > Capture specific window by ID
 
 **-d, --delay SECONDS**
-> Delay before capture
+> تأخير قبل الالتقاط
 
 **-u, --hidecursor**
 > Hide cursor in screenshot

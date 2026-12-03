@@ -37,7 +37,7 @@ Programmable configuration language from Apple
 > Validate syntax.
 
 **repl**
-> Start interactive mode.
+> ابدأ الوضع التفاعلي.
 
 **-f** _FORMAT_
 > تنسيق المخرجات.

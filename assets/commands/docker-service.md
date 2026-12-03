@@ -39,7 +39,7 @@ manage containerized services in Docker Swarm
 # SUBCOMMANDS
 
 **create**
-> Create a new service.
+> إنشاء خدمة جديدة.
 
 **ls**
 > List services.
@@ -80,7 +80,7 @@ manage containerized services in Docker Swarm
 > Attach the service to a swarm overlay network.
 
 **--env**, **-e** _KEY=VAL_ (create/update)
-> Set environment variables.
+> تعيين متغيرات البيئة.
 
 **--constraint** _expr_ (create)
 > Placement constraints (e.g. `node.role==worker`).

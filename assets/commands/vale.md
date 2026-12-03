@@ -12,7 +12,7 @@ Syntax-aware prose linter
 
 ```vale [docs/**/*.md]```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```vale --config [.vale.ini] [file.md]```
 

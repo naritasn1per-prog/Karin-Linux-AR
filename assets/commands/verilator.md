@@ -64,7 +64,7 @@ Verilog to C++ simulation compiler
 > Generate C++ and build a binary executable directly.
 
 **-Wall**
-> Enable all warnings.
+> تمكين جميع التحذيرات.
 
 **--top-module** _module_
 > Specify the top-level module name.

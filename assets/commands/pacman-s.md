@@ -50,7 +50,7 @@ View documentation for the original command
 > Overwrite conflicting files matching the given glob pattern.
 
 **--downloadonly**, **-w**
-> Download packages without installing them.
+> تنزيل الحزم دون تثبيتها.
 
 **--ignore** _package_
 > Skip upgrades for the specified package.

@@ -69,7 +69,7 @@ The command group enables full lifecycle management of Azure compute resources.
 > Get VM details
 
 **--resource-group**, **-g** _name_
-> Resource group name
+> اسم مجموعة الموارد
 
 **--name**, **-n** _name_
 > VM name

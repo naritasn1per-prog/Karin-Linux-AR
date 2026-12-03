@@ -47,7 +47,7 @@ _TARGET_
 > Show full NBT resource records.
 
 **-t** _SECS_
-> Timeout in seconds.
+> مهلة في ثوان.
 
 **--help**
 > يعرض معلومات المساعدة.

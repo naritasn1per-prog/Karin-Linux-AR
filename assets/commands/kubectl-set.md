@@ -34,10 +34,10 @@ updates resource fields
 > Update container image.
 
 **env** _RESOURCE_ _VAR=VALUE_
-> Set environment variables.
+> تعيين متغيرات البيئة.
 
 **resources** _RESOURCE_
-> Set resource limits.
+> تعيين حدود الموارد.
 
 **serviceaccount** _RESOURCE_ _SA_
 > Set service account.

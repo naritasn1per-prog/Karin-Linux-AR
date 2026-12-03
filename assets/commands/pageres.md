@@ -24,7 +24,7 @@ captures screenshots of websites at specified viewport sizes
 
 ```pageres [https://example.com] [1366x768] --filename='<%= date %> - <%= url %>'```
 
-**Delay before capture**
+**تأخير قبل الالتقاط**
 
 ```pageres [https://example.com] --delay=[3]```
 

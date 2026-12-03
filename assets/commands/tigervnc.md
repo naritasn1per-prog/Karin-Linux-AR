@@ -8,7 +8,7 @@ TigerVNC remote desktop viewer
 
 ```vncviewer [hostname:display]```
 
-**Connect to specific port**
+**الاتصال بمنفذ محدد**
 
 ```vncviewer [hostname::5901]```
 

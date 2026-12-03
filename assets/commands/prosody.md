@@ -31,16 +31,16 @@ Lightweight XMPP/Jabber chat server
 # PARAMETERS
 
 **start**
-> Start the server.
+> ابدأ تشغيل الخادم.
 
 **stop**
-> Stop the server.
+> أوقف الخادم.
 
 **restart**
 > Restart the server.
 
 **status**
-> Show server status.
+> أظهر حالة الخادم.
 
 **adduser** _jid_
 > Add XMPP user.

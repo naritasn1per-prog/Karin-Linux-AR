@@ -51,7 +51,7 @@ Memory debugging and profiling framework
 > Track origins of uninitialized values
 
 **--log-file=**_file_
-> Write output to file
+> اكتب الإخراج إلى ملف
 
 **--xml=**_yes_
 > Output in XML format

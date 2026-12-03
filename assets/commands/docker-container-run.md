@@ -12,11 +12,11 @@ create and start a new container
 
 ```docker container run -it [image] /bin/bash```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```docker container run -d [image]```
 
-**Run with port mapping**
+**تشغيل مع تعيين المنفذ**
 
 ```docker container run -p [8080:80] [image]```
 
@@ -24,7 +24,7 @@ create and start a new container
 
 ```docker container run -v [/host/path:/container/path] [image]```
 
-**Run with name**
+**تشغيل مع الاسم**
 
 ```docker container run --name [mycontainer] [image]```
 
@@ -58,7 +58,7 @@ create and start a new container
 > Bind mount a volume.
 
 **-e**, **--env** _var=value_
-> Set environment variable.
+> تعيين متغير البيئة.
 
 **--name** _name_
 > Assign container name.

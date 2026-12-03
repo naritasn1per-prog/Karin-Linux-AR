@@ -12,11 +12,11 @@ Oh My Zsh management CLI
 
 ```omz plugin list```
 
-**Enable a plugin**
+**مكّن ملحق**
 
 ```omz plugin enable [plugin_name]```
 
-**Disable a plugin**
+**عطّل ملحق**
 
 ```omz plugin disable [plugin_name]```
 
@@ -40,7 +40,7 @@ Oh My Zsh management CLI
 
 ```omz changelog```
 
-**Show the installed version**
+**اعرض النسخة المثبتة**
 
 ```omz version```
 

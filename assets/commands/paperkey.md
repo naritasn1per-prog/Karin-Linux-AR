@@ -23,7 +23,7 @@ extracts printable GPG key data
 # PARAMETERS
 
 **--secret-key** _FILE_
-> Secret key file.
+> ملف المفتاح السري.
 
 **--pubring** _FILE_
 > Public keyring for restore.

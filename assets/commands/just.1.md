@@ -120,7 +120,7 @@ Run a recipe from the **global justfile**
 > List recipes in justfile order instead of alphabetically.
 
 **-q**, **--quiet**
-> Suppress all output.
+> قمع كل الإخراج.
 
 **-v**, **--verbose**
 > Use verbose output; repeat for more.

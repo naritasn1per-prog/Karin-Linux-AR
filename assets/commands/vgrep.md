@@ -8,7 +8,7 @@ Interactive grep with editor integration
 
 ```vgrep "[pattern]"```
 
-**Search in directory**
+**البحث في الدليل**
 
 ```vgrep "[pattern]" [path]```
 

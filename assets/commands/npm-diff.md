@@ -44,7 +44,7 @@ shows differences between package versions or between local package and registry
 > Destination prefix in output (default "b/").
 
 **--diff-text**
-> Treat all files as text.
+> تعامل مع جميع الملفات كنص.
 
 # DESCRIPTION
 

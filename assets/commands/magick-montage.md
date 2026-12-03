@@ -12,7 +12,7 @@ creates composite images from multiple images arranged in a grid
 
 ```magick montage -tile [3x3] [*.jpg] [output.png]```
 
-**Set thumbnail size**
+**ضبط حجم الصورة المصغرة**
 
 ```magick montage -geometry [200x200+5+5] [*.jpg] [output.png]```
 
@@ -20,7 +20,7 @@ creates composite images from multiple images arranged in a grid
 
 ```magick montage -label '%f' [*.jpg] [output.png]```
 
-**Set background color**
+**ضبط لون الخلفية**
 
 ```magick montage -background white [*.jpg] [output.png]```
 

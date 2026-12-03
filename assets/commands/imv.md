@@ -46,7 +46,7 @@ Open images from **stdin**
 > Scaling mode (none, shrink, full, crop)
 
 **-b** _COLOR_
-> Set background color
+> ضبط لون الخلفية
 
 **-d**
 > Show overlay with image information

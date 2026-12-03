@@ -51,7 +51,7 @@ The command follows pacman's option syntax, making it familiar to Arch Linux use
 > Download fresh package databases
 
 **-u, --sysupgrade**
-> Upgrade installed packages
+> ترقية الحزم المثبتة
 
 **-s, --search**
 > Search for packages matching a pattern

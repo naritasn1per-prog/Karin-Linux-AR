@@ -32,7 +32,7 @@ Display **help**
 > Filter by host
 
 **-p** _PORT_
-> Filter by port
+> تصفية حسب المنفذ
 
 **-r** _FILE_
 > Read from pcap file

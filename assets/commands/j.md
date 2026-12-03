@@ -4,7 +4,7 @@ autojump shell function for quick directory navigation
 
 # TLDR
 
-**Jump to directory**
+**اقفز إلى الدليل**
 
 ```j [pattern]```
 
@@ -20,7 +20,7 @@ autojump shell function for quick directory navigation
 
 ```j -s [pattern]```
 
-**Add directory to database**
+**إضافة دليل إلى قاعدة البيانات**
 
 ```j -a [/path/to/dir]```
 
@@ -37,7 +37,7 @@ _PATTERN_
 > Show matching directories.
 
 **-a** _PATH_
-> Add path to database.
+> إضافة مسار إلى قاعدة البيانات.
 
 **-i**
 > Case-insensitive match.

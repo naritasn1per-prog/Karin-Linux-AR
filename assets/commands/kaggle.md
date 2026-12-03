@@ -4,7 +4,7 @@ CLI for Kaggle, a data science competition platform
 
 # TLDR
 
-**Download competition files**
+**تحميل ملفات المنافسة**
 
 ```kaggle competitions download -c [competition-name]```
 
@@ -16,7 +16,7 @@ CLI for Kaggle, a data science competition platform
 
 ```kaggle datasets list -s "[search-term]"```
 
-**Download a dataset**
+**نزّل مجموعة بيانات**
 
 ```kaggle datasets download -d [owner/dataset-name]```
 

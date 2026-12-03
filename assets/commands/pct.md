@@ -62,7 +62,7 @@ LXC container management tool for Proxmox VE
 > Start a container
 
 **stop** _vmid_
-> Stop a container
+> أوقف الحاوية
 
 **enter** _vmid_
 > Access container shell
@@ -74,7 +74,7 @@ LXC container management tool for Proxmox VE
 > Create a snapshot
 
 **destroy** _vmid_
-> Remove a container
+> إزالة حاوية
 
 **resize** _vmid_ _disk_ _size_
 > Resize container disk

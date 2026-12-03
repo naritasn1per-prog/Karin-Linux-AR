@@ -24,7 +24,7 @@ Open-source message broker server
 
 ```rabbitmq-plugins enable rabbitmq_management```
 
-**Check server status**
+**تحقق من حالة الخادم**
 
 ```rabbitmqctl status```
 

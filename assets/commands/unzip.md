@@ -8,7 +8,7 @@ Extract files from ZIP archives
 
 ```unzip [archive.zip]```
 
-**Extract to specific directory**
+**مقتطف إلى دليل محدد**
 
 ```unzip [archive.zip] -d [/path/to/directory]```
 
@@ -16,7 +16,7 @@ Extract files from ZIP archives
 
 ```unzip -l [archive.zip]```
 
-**Extract specific files**
+**استخراج ملفات محددة**
 
 ```unzip [archive.zip] [file1.txt] [file2.txt]```
 

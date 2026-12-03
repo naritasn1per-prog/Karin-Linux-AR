@@ -12,11 +12,11 @@ Execute commands inside running containers
 
 ```podman exec -it [container] /bin/bash```
 
-**Run as specific user**
+**تشغيل كمستخدم محدد**
 
 ```podman exec -u [root] [container] [command]```
 
-**Set environment variable**
+**تعيين متغير البيئة**
 
 ```podman exec -e [VAR=value] [container] [command]```
 
@@ -36,7 +36,7 @@ Execute commands inside running containers
 > يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **-e**, **--env** _var=val_
-> Set environment variable.
+> تعيين متغير البيئة.
 
 **-w**, **--workdir** _dir_
 > Working directory.

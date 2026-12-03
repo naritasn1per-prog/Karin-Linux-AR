@@ -8,7 +8,7 @@ View xz compressed files with paging
 
 ```xzless [file.xz]```
 
-**View multiple files**
+**عرض ملفات متعددة**
 
 ```xzless [file1.xz] [file2.xz]```
 

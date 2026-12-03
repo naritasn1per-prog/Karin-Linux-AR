@@ -31,7 +31,7 @@ minimal 7z-only file archiver
 # COMMANDS
 
 **a**
-> Add files to archive
+> إضافة ملفات إلى الأرشيف
 
 **x**
 > Extract with full paths

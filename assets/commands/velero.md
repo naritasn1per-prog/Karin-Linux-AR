@@ -12,7 +12,7 @@ Kubernetes cluster backup and restore
 
 ```velero backup get```
 
-**Restore from backup**
+**استعادة من النسخ الاحتياطي**
 
 ```velero restore create --from-backup [backup-name]```
 
@@ -49,7 +49,7 @@ Kubernetes cluster backup and restore
 > List backups.
 
 **restore create**
-> Restore from backup.
+> استعادة من النسخ الاحتياطي.
 
 **schedule create** _NAME_
 > Create schedule.

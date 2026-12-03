@@ -31,7 +31,7 @@ Display **help**
 # PARAMETERS
 
 **-p, --playback**
-> Play audio file
+> تشغيل ملف الصوت
 
 **-r, --record**
 > Record to audio file

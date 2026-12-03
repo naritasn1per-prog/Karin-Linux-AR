@@ -41,7 +41,7 @@ The tool evolved from the PiSi package manager originally developed for Pardus L
 > Remove packages (short alias: **rm**)
 
 **info** _package_
-> Show package information
+> اعرض معلومات الحزمة
 
 **list-installed**
 > List installed packages (short alias: **li**)

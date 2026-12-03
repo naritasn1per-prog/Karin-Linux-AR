@@ -32,7 +32,7 @@ Manage Azure Quantum workspaces and jobs
 
 ```az quantum job list```
 
-**Show job status**
+**اعرض حالة الوظيفة**
 
 ```az quantum job show --job-id [job_id]```
 

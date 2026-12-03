@@ -53,7 +53,7 @@ _COMMAND_
 > Delete email address.
 
 **me**
-> Show current address.
+> اعرض العنوان الحالي.
 
 **--help**
 > يعرض معلومات المساعدة.

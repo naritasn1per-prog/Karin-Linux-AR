@@ -4,7 +4,7 @@ Terminal coding agent for open and low-cost language models
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```interpreter```
 

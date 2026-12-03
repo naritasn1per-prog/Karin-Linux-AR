@@ -71,7 +71,7 @@ Tasks are stored as simple text files in a Git repository, making them portable 
 > Mark task as completed
 
 **rm** _ID_
-> Remove a task
+> أزل مهمة
 
 **list**
 > List tasks (default command)
@@ -80,7 +80,7 @@ Tasks are stored as simple text files in a Git repository, making them portable 
 > Show next actionable task
 
 **context** _CONTEXT_
-> Switch to context
+> التبديل إلى السياق
 
 **project** _PROJECT_
 > Switch to project view

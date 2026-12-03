@@ -24,7 +24,7 @@ package manager for OCaml libraries
 
 ```ocamlfind query -d [package]```
 
-**Show package dependencies**
+**أظهر تبعيات الحزمة**
 
 ```ocamlfind query -r [package]```
 

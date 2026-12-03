@@ -44,7 +44,7 @@ Deprecated Python 3.4 package installer
 > Display a graph.
 
 **create**
-> Create a project.
+> إنشاء مشروع.
 
 **generate-setup**
 > Generate a backward-compatible setup.py.

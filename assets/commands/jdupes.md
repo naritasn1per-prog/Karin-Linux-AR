@@ -67,7 +67,7 @@ fast duplicate file finder and remover
 > Replace duplicates with hard links.
 
 **-s**, **--symlinks**
-> Follow symbolic links.
+> اتبع الروابط الرمزية.
 
 **-H**, **--hardlinks**
 > Treat hard links as duplicates.

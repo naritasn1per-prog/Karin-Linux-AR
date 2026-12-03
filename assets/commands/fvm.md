@@ -46,7 +46,7 @@ _COMMAND_
 > يسرد الإصدارات المثبّتة.
 
 **releases**
-> Show available versions.
+> اعرض الإصدارات المتاحة.
 
 **remove** _VERSION_
 > Uninstall version.

@@ -4,7 +4,7 @@ Download videos from YouTube and other sites
 
 # TLDR
 
-**Download a video**
+**تحميل فيديو**
 
 ```youtube-dl "[url]"```
 
@@ -20,7 +20,7 @@ Download videos from YouTube and other sites
 
 ```youtube-dl -f [format_code] "[url]"```
 
-**Download a playlist**
+**تحميل قائمة التشغيل**
 
 ```youtube-dl "[playlist_url]"```
 

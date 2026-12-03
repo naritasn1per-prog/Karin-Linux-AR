@@ -42,7 +42,7 @@ Modern terminal file manager
 > Use a custom configuration file instead of the default
 
 **-hf**, **--hotkey-file** _path_
-> Use a custom hotkey file
+> استخدم ملف هوتكي مخصص
 
 **-fh**, **--fix-hotkeys**
 > Add any missing hotkeys to the hotkey file

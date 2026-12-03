@@ -8,7 +8,7 @@ Manage multiple Perl installations
 
 ```plenv versions```
 
-**Show current version**
+**اعرض النسخة الحالية**
 
 ```plenv version```
 
@@ -16,7 +16,7 @@ Manage multiple Perl installations
 
 ```plenv global [5.38.0]```
 
-**Set local version**
+**عيّن الإصدار المحلي**
 
 ```plenv local [5.36.0]```
 
@@ -52,7 +52,7 @@ Manage multiple Perl installations
 > يسرد الإصدارات المثبّتة.
 
 **version**
-> Show current version.
+> اعرض النسخة الحالية.
 
 **global** [_VERSION_]
 > Set/show global version.

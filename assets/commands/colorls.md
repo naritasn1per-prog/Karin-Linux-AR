@@ -61,10 +61,10 @@ enhanced ls with colors and icons
 > Show only files.
 
 **-s**, **--sort-size**
-> Sort by file size.
+> ترتيب حسب حجم الملف.
 
 **-1**
-> One entry per line.
+> مدخل واحد لكل سطر.
 
 **--tree** [_depth_]
 > Show directory tree (optional depth limit).

@@ -52,7 +52,7 @@ Display **help**
 > Remove user and home directory
 
 **passwd** _USER_
-> Change user password
+> تغيير كلمة مرور المستخدم
 
 **with** _USER_ **--** _CMD_
 > Run command with access to user's home

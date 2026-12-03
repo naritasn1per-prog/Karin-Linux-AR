@@ -87,7 +87,7 @@ SELinux persistent policy management tool
 > Modify an existing record.
 
 **-d**, **--delete**
-> Delete a record.
+> احذف سجلا.
 
 **-l**, **--list**
 > List records.

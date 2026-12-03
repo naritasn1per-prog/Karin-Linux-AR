@@ -16,7 +16,7 @@ fast mail indexing and searching tool for Maildir and MH mailboxes
 
 ```mairix f:[sender@example.com]```
 
-**Search by date range**
+**البحث عن طريق نطاق التاريخ**
 
 ```mairix d:[1w-]```
 

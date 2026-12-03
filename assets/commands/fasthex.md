@@ -20,7 +20,7 @@ High-performance hex dumper
 
 ```fasthex --color=always [path/to/file]```
 
-**Show binary representation**
+**إظهار التمثيل الثنائي**
 
 ```fasthex -b [path/to/file]```
 

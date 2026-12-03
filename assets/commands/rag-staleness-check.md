@@ -94,7 +94,7 @@ Cap **duplicate** search on a large index
 > Payload/metadata field for a per-chunk content hash (default **content_sha256**)
 
 **-h**, **--help**
-> Show help and exit
+> اعرض المساعدة والخروج
 
 # DESCRIPTION
 

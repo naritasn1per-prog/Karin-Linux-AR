@@ -27,7 +27,7 @@ Kubernetes cluster security assessment
 # PARAMETERS
 
 **--checks** _checks_
-> Specific checks to run.
+> عمليات فحص محددة لتشغيل.
 
 **--context** _name_
 > Kubernetes context.

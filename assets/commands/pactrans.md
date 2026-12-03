@@ -93,7 +93,7 @@ Install a **package file**
 > Mark all installed packages as dependencies or as explicitly installed.
 
 **--download-only**
-> Download packages without installing them.
+> تنزيل الحزم دون تثبيتها.
 
 **--cascade**
 > Uninstall all installed packages that depend on a package being uninstalled.

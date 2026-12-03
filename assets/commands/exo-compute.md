@@ -28,7 +28,7 @@ Exoscale compute instance and infrastructure management
 
 ```exo compute instance ssh [name]```
 
-**Show instance details**
+**اعرض تفاصيل المثيل**
 
 ```exo compute instance show [name]```
 

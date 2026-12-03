@@ -4,11 +4,11 @@ terminal file manager
 
 # TLDR
 
-**Start file manager**
+**ابدأ مدير الملفات**
 
 ```lf```
 
-**Open specific directory**
+**افتح دليلًا محددًا**
 
 ```lf [/path/to/dir]```
 

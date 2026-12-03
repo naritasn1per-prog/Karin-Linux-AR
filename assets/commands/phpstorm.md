@@ -16,7 +16,7 @@ launches PhpStorm IDE
 
 ```phpstorm diff [file1.php] [file2.php]```
 
-**Open in new window**
+**افتح في نافذة جديدة**
 
 ```phpstorm --new-window [path/to/project]```
 

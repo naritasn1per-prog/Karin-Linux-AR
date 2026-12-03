@@ -40,7 +40,7 @@ Display **version**
 > Use alternate pacman configuration file
 
 **--dbpath** _path_
-> Use alternate database path
+> استخدم مسار قاعدة بيانات بديل
 
 **--root** _path_
 > Use alternate installation root

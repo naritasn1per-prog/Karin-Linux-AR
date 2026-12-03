@@ -44,7 +44,7 @@ authenticated HTTP requests to GitHub REST and GraphQL APIs
 > Add a typed parameter (non-string values, file references with @, booleans, null).
 
 **--input** _file_
-> Read body from file.
+> قراءة الجسم من الملف.
 
 **--jq** _query_
 > Filter JSON output.

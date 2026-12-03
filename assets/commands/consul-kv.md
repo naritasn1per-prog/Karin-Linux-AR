@@ -12,7 +12,7 @@ distributed key-value store management
 
 ```consul kv put [key] [value]```
 
-**Delete a key**
+**احذف مفتاح**
 
 ```consul kv delete [key]```
 

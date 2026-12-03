@@ -24,7 +24,7 @@ Automate Python testing across versions
 
 ```tox -r```
 
-**Run in parallel**
+**تشغيل بالتوازي**
 
 ```tox -p```
 

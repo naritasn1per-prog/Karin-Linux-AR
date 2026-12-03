@@ -73,7 +73,7 @@ static site generator optimized for documentation
 > Specify locale for the command.
 
 **--config** _path_
-> Use a custom configuration file.
+> استخدم ملف تكوين مخصص.
 
 **--out-dir** _path_
 > Custom output directory for build (default: build/).

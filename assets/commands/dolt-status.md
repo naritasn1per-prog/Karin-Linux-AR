@@ -4,7 +4,7 @@ show working tree and staging status
 
 # TLDR
 
-**Show working tree status**
+**اعرض حالة شجرة العمل**
 
 ```dolt status```
 

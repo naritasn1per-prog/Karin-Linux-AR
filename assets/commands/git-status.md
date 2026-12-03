@@ -4,7 +4,7 @@ Show the working tree status
 
 # TLDR
 
-**Show working tree status**
+**اعرض حالة شجرة العمل**
 
 ```git status```
 

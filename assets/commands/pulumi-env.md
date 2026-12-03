@@ -28,7 +28,7 @@ Manage Pulumi ESC environments and secrets
 
 ```pulumi env edit [org/env]```
 
-**Remove an environment**
+**إزالة بيئة**
 
 ```pulumi env rm [org/env]```
 

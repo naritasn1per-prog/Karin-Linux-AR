@@ -8,7 +8,7 @@ Deduplicating backup with compression and encryption
 
 ```borg init --encryption=repokey [/path/to/repo]```
 
-**Create a backup**
+**إنشاء نسخة احتياطية**
 
 ```borg create [/path/to/repo]::[archive_name] [/path/to/source]```
 
@@ -24,7 +24,7 @@ Deduplicating backup with compression and encryption
 
 ```borg list [/path/to/repo]::[archive_name]```
 
-**Extract an archive**
+**استخراج أرشيف**
 
 ```borg extract [/path/to/repo]::[archive_name]```
 

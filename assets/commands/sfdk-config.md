@@ -4,7 +4,7 @@ Manage Sailfish SDK configuration settings
 
 # TLDR
 
-**Show current configuration**
+**اعرض التشكيل الحالي**
 
 ```sfdk config --show```
 
@@ -43,7 +43,7 @@ Manage Sailfish SDK configuration settings
 # PARAMETERS
 
 **--show**
-> Show the current configuration.
+> اعرض التشكيل الحالي.
 
 **--global**, **--session**
 > Select the scope to operate on. The default is **session**.

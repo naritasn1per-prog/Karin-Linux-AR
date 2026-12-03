@@ -24,7 +24,7 @@ D programming language reference compiler
 
 ```dmd -I[/path/to/imports] [file.d]```
 
-**Enable all warnings**
+**تمكين جميع التحذيرات**
 
 ```dmd -w [file.d]```
 
@@ -54,7 +54,7 @@ _FILE_
 > Add import path.
 
 **-w**
-> Enable all warnings.
+> تمكين جميع التحذيرات.
 
 **-g**
 > Generate debug information.

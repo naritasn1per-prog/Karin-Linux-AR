@@ -4,7 +4,7 @@ displays the print queue status
 
 # TLDR
 
-**Show print queue**
+**اعرض قائمة انتظار الطباعة**
 
 ```lpq```
 
@@ -12,7 +12,7 @@ displays the print queue status
 
 ```lpq -P [printer]```
 
-**Show all printers**
+**اعرض كل الطابعات**
 
 ```lpq -a```
 

@@ -114,7 +114,7 @@ Show a partition's **parents** instead of its children
 > Output SCSI device information
 
 **-r, --raw**
-> Use raw output format
+> استخدام تنسيق المخرجات الخام
 
 # AVAILABLE COLUMNS
 

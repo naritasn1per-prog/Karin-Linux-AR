@@ -23,10 +23,10 @@ Elliptic Curve key operations
 # PARAMETERS
 
 **-in** _FILE_
-> Input key file.
+> ملف مفتاح الإدخال.
 
 **-out** _FILE_
-> Output key file.
+> ملف مفتاح الإخراج.
 
 **-text**
 > Print key in text form.

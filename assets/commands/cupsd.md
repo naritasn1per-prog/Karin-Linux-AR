@@ -36,7 +36,7 @@ CUPS print server daemon
 > يستخدم ملف إعدادات بديلًا.
 
 **-t**
-> Test configuration and exit.
+> اختبار التكوين والخروج.
 
 **-h**
 > يعرض المساعدة.

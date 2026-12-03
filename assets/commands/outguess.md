@@ -16,7 +16,7 @@ steganography tool that hides data in JPEG images
 
 ```outguess -k "[password]" -d [secret.txt] [cover.jpg] [output.jpg]```
 
-**Extract with password**
+**استخراج مع كلمة المرور**
 
 ```outguess -k "[password]" -r [stego.jpg] [output.txt]```
 

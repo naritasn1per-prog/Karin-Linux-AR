@@ -30,7 +30,7 @@ _COMMAND_
 > الأمر المطلوب تنفيذه.
 
 _ARGS_
-> Arguments to pass.
+> الحجج لتمرير.
 
 # DESCRIPTION
 

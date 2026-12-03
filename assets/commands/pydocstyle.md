@@ -16,7 +16,7 @@ Check Python docstring conventions
 
 ```pydocstyle --convention [google] [module.py]```
 
-**Ignore specific errors**
+**تجاهل أخطاء محددة**
 
 ```pydocstyle --ignore [D100,D101] [module.py]```
 

@@ -24,7 +24,7 @@ Cloud Foundry CLI for application deployment
 
 ```cf scale [app-name] -i [3]```
 
-**Create service instance**
+**إنشاء مثيل الخدمة**
 
 ```cf create-service [service] [plan] [name]```
 
@@ -71,13 +71,13 @@ Services such as databases, message queues, and caches are provisioned from a ma
 > List service instances
 
 **create-service**
-> Create service instance
+> إنشاء مثيل الخدمة
 
 **bind-service**
 > Bind service to application
 
 **env**
-> Show environment variables
+> اعرض متغيرات البيئة
 
 **ssh**
 > SSH into application container

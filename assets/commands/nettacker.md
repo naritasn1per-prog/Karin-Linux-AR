@@ -54,7 +54,7 @@ automated penetration testing framework
 > Comma-separated targets (IP, range, CIDR, hostname, URL).
 
 **-l**, **--targets-list** _FILE_
-> Read targets from a file.
+> قراءة الأهداف من ملف.
 
 **-m**, **--modules** _MODULES_
 > Modules to run (comma-separated, or all).
@@ -87,7 +87,7 @@ automated penetration testing framework
 > Number of modules to run in parallel.
 
 **-T**, **--timeout** _SEC_
-> Request timeout in seconds.
+> طلب مهلة في ثوان.
 
 **-w**, **--time-sleep-between-requests** _SEC_
 > Delay between requests.

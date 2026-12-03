@@ -28,7 +28,7 @@ interactive man-in-the-middle proxy for HTTP and HTTPS traffic
 
 ```mitmproxy -r [flows.mitm]```
 
-**Ignore specific hosts**
+**تجاهل مضيفين محددين**
 
 ```mitmproxy --ignore-hosts '^example\.com$'```
 

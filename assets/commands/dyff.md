@@ -27,7 +27,7 @@ YAML/JSON diff tool for configuration files
 # PARAMETERS
 
 **between** _FILE1_ _FILE2_
-> Compare two files
+> قارن ملفين
 
 **-k, --kubernetes**
 > Compare Kubernetes manifests (ignore metadata timestamps)

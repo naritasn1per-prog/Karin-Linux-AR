@@ -12,7 +12,7 @@ command-line tool for working with OpenStreetMap data
 
 ```osmium cat [input.osm.pbf] -o [output.osm.xml]```
 
-**Merge multiple files**
+**دمج ملفات متعددة**
 
 ```osmium merge [file1.osm.pbf] [file2.osm.pbf] -o [merged.osm.pbf]```
 
@@ -20,7 +20,7 @@ command-line tool for working with OpenStreetMap data
 
 ```osmium tags-filter [input.osm.pbf] -o [output.osm.pbf] nwr/[highway]```
 
-**Show file info**
+**اعرض ملف معلومات**
 
 ```osmium fileinfo [file.osm.pbf]```
 
@@ -57,7 +57,7 @@ command-line tool for working with OpenStreetMap data
 > Extract region from file.
 
 **merge**
-> Merge sorted files.
+> دمج الملفات المفرزة.
 
 **tags-filter**
 > Filter by tags.
@@ -105,7 +105,7 @@ command-line tool for working with OpenStreetMap data
 > يعرض مخرجات مفصّلة.
 
 **--progress**
-> Show progress bar.
+> أظهر شريط التقدم.
 
 **-e** _STRATEGY_, **--strategy** _STRATEGY_
 > Extraction strategy: simple, complete_ways, or smart.

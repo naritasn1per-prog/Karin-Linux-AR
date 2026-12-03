@@ -12,7 +12,7 @@ AI-powered image upscaling with GPU acceleration
 
 ```realsr-ncnn-vulkan -i [input.jpg] -o [output.png] -s [4]```
 
-**Use specific model**
+**استخدم نموذجًا محددًا**
 
 ```realsr-ncnn-vulkan -i [input.jpg] -o [output.png] -m [models-DF2K]```
 
@@ -30,7 +30,7 @@ AI-powered image upscaling with GPU acceleration
 > Input image file.
 
 **-o** _path_
-> Output image file.
+> إخراج صورة ملفّ.
 
 **-s** _scale_
 > Upscale ratio (4 default).

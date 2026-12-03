@@ -50,7 +50,7 @@ Jump to a **named destination** inside the document
 > Open in fullscreen mode
 
 **-s, --presentation**
-> Open in presentation mode
+> افتح في وضع العرض التقديمي
 
 **-i, --page-index** _page_
 > Open at specific page

@@ -8,7 +8,7 @@ Python CLI for the GitLab API
 
 ```gitlab project list```
 
-**Create a project**
+**إنشاء مشروع**
 
 ```gitlab project create --name "[name]"```
 
@@ -16,7 +16,7 @@ Python CLI for the GitLab API
 
 ```gitlab project-merge-request list --project-id [id]```
 
-**Create a merge request**
+**أنشئ طلب دمج**
 
 ```gitlab project-merge-request create --project-id [id] --source-branch [feature] --target-branch [main] --title "[title]"```
 

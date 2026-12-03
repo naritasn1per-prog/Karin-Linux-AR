@@ -42,7 +42,7 @@ _FILES_
 > الملفات المطلوب تحريرها.
 
 **-p**
-> Open files in tabs.
+> افتح الملفات في الألسنة.
 
 **-o**
 > Open files in horizontal splits.

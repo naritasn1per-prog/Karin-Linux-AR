@@ -66,7 +66,7 @@ The compiler supports modern language standards (C17, C++20, C++23), sanitizers 
 > Add include directory
 
 **-L** _dir_
-> Add library directory
+> إضافة دليل المكتبة
 
 **-l** _lib_
 > Link library

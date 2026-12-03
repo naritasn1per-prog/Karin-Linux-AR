@@ -12,7 +12,7 @@ Download packages without installing them
 
 ```pip download -d [directory] [package]```
 
-**Download specific version**
+**تنزيل إصدار معين**
 
 ```pip download [package]==[version]```
 

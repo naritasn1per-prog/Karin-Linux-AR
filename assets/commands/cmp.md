@@ -4,7 +4,7 @@ byte-by-byte file comparison
 
 # TLDR
 
-**Compare two files**
+**قارن ملفين**
 
 ```cmp [file1] [file2]```
 

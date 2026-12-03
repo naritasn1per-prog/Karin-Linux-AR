@@ -4,7 +4,7 @@ modern Python web framework CLI
 
 # TLDR
 
-**Run development server**
+**تشغيل خادم التطوير**
 
 ```fastapi dev [main.py]```
 

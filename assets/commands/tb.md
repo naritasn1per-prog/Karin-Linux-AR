@@ -8,7 +8,7 @@ Terminal task and note board
 
 ```tb```
 
-**Create a new task**
+**أنشئ مهمة جديدة**
 
 ```tb -t [Buy groceries]```
 
@@ -70,7 +70,7 @@ Create a **high-priority** task
 > Create a new task; use @board to assign to boards
 
 **-n**, **--note** _body_
-> Create a new note
+> أنشئ ملاحظة جديدة
 
 **-c**, **--check** _ids_
 > Toggle completion status of tasks
@@ -118,7 +118,7 @@ Create a **high-priority** task
 > Use a custom taskbook storage directory (also settable with the **TASKBOOK_DIR** environment variable)
 
 **-h**, **--help**
-> Show help information
+> اعرض معلومات المساعدة
 
 **-v**, **--version**
 > يعرض رقم الإصدار

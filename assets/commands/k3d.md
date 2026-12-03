@@ -24,7 +24,7 @@ runs K3s Kubernetes clusters in Docker
 
 ```k3d cluster start [name]```
 
-**Create with port mapping**
+**إنشاء مع تعيين المنفذ**
 
 ```k3d cluster create [name] -p "[8080:80@loadbalancer]"```
 

@@ -4,7 +4,7 @@ GnuPG 2 encryption and digital signatures
 
 # TLDR
 
-**Generate key pair**
+**توليد زوج المفاتيح**
 
 ```gpg2 --full-generate-key```
 
@@ -28,7 +28,7 @@ GnuPG 2 encryption and digital signatures
 
 ```gpg2 --verify [file.sig]```
 
-**Export public key**
+**المفتاح العام للتصدير**
 
 ```gpg2 --armor --export [keyid] > [public.asc]```
 

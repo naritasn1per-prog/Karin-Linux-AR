@@ -8,7 +8,7 @@ Convert Unix line endings to DOS format
 
 ```u2d [path/to/file]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```u2d [file1] [file2] [file3]```
 

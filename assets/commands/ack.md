@@ -67,7 +67,7 @@ The tool provides built-in file type filtering, allowing searches limited to spe
 > Search only files of TYPE (perl, python, ruby, js, etc.)
 
 **--nocolor**
-> Disable color output
+> عطّل إخراج اللون
 
 **-f**
 > Print files that would be searched (dry run)

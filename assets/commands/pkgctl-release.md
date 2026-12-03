@@ -49,7 +49,7 @@ _PATH_
 > Release to the testing counterpart of the auto-detected repository.
 
 **-h**, **--help**
-> Show help text.
+> أظهر نص المساعدة.
 
 # DESCRIPTION
 

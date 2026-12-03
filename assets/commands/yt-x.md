@@ -12,7 +12,7 @@ Browse and download YouTube from your terminal
 
 ```yt-x --search "[linux tutorial]"```
 
-**Download a video**
+**تحميل فيديو**
 
 ```yt-x --download [url]```
 

@@ -32,7 +32,7 @@ Manage passwords and secrets from the terminal
 
 ```echo '[json]' | bw create item```
 
-**Generate a password**
+**توليد كلمة مرور**
 
 ```bw generate -ulns --length [20]```
 

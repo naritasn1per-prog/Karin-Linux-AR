@@ -55,7 +55,7 @@ The tool provides comprehensive system monitoring with mouse support and customi
 > I/O activity and space usage
 
 **Network**
-> Bandwidth by interface
+> عرض النطاق الترددي بواسطة واجهة
 
 **Processes**
 > Detailed process list

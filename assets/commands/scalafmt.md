@@ -39,7 +39,7 @@ Opinionated Scala code formatter
 # PARAMETERS
 
 **-i**, **--inplace**
-> Modify files in place.
+> تعديل الملفات في مكانها.
 
 **--check**
 > Check only, no changes.

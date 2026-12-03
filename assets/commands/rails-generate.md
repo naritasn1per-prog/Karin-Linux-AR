@@ -28,7 +28,7 @@ Scaffold Rails application components from templates
 
 ```rails generate```
 
-**Use the short alias**
+**استخدم الاسم المستعار القصير**
 
 ```rails g model [Name] [field:type]```
 

@@ -31,7 +31,7 @@ encodes video from MPlayer
 # PARAMETERS
 
 _INPUT_
-> Input media file.
+> ملف وسائط الإدخال.
 
 **-o** _FILE_
 > ملف المخرجات.

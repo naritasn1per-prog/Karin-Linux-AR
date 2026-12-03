@@ -8,7 +8,7 @@ displays statistics about NFS activity
 
 ```nfsstat```
 
-**Show server statistics**
+**اعرض إحصائيات الخادوم**
 
 ```nfsstat -s```
 

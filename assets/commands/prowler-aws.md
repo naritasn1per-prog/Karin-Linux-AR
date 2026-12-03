@@ -16,7 +16,7 @@ AWS cloud security assessment
 
 ```prowler aws -s [s3] [iam]```
 
-**Run with compliance framework**
+**تشغيل مع إطار الامتثال**
 
 ```prowler aws --compliance [cis_2.0_aws]```
 
@@ -39,7 +39,7 @@ AWS cloud security assessment
 # PARAMETERS
 
 **-c**, **--checks** _checks_
-> Specific checks to run.
+> عمليات فحص محددة لتشغيل.
 
 **-s**, **--services** _services_
 > Services to check (iam, s3, ec2, etc.).

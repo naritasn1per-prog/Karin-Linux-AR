@@ -8,7 +8,7 @@ DOS to Unix line ending converter (Cygwin alias of dos2unix)
 
 ```d2u [file.txt]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```d2u [file1.txt] [file2.txt] [file3.txt]```
 

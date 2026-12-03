@@ -4,7 +4,7 @@ Run Linux distributions in containers with host integration
 
 # TLDR
 
-**Create a new container**
+**أنشئ حاوية جديدة**
 
 ```distrobox create --name [mycontainer] --image [ubuntu:latest]```
 
@@ -28,11 +28,11 @@ Run Linux distributions in containers with host integration
 
 ```distrobox upgrade --all```
 
-**Stop a container**
+**أوقف الحاوية**
 
 ```distrobox stop [mycontainer]```
 
-**Remove a container**
+**إزالة حاوية**
 
 ```distrobox rm [mycontainer]```
 

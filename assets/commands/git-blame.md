@@ -4,7 +4,7 @@ Show what revision and author last modified each line
 
 # TLDR
 
-**Blame a file**
+**إلقاء اللوم على ملف**
 
 ```git blame [file.txt]```
 
@@ -12,7 +12,7 @@ Show what revision and author last modified each line
 
 ```git blame -L [10,20] [file.txt]```
 
-**Show email addresses**
+**أظهر عناوين البريد الإلكتروني**
 
 ```git blame -e [file.txt]```
 

@@ -8,7 +8,7 @@ submits print jobs
 
 ```lpr [file]```
 
-**Print to specific printer**
+**طباعة إلى طابعة محددة**
 
 ```lpr -P [printer] [file]```
 

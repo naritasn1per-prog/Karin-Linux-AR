@@ -55,7 +55,7 @@ windows password cracker that uses rainbow tables to recover passwords from LM
 > Log all output to file
 
 **-n** _NUM_
-> Number of threads to use
+> عدد الخيوط المراد استخدامها
 
 **-a**
 > Disable audit mode (default)

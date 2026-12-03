@@ -12,7 +12,7 @@ Automated PHP code refactoring and upgrades
 
 ```vendor/bin/rector process [src/] --dry-run```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```vendor/bin/rector process [src/] --config [rector.php]```
 

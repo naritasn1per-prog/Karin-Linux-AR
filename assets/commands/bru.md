@@ -16,7 +16,7 @@ Run API requests from Bruno collections
 
 ```bru run [folder/] --env [production]```
 
-**Run with environment variables**
+**تشغيل مع متغيرات البيئة**
 
 ```bru run [request.bru] --env-var [API_KEY=secret]```
 

@@ -50,7 +50,7 @@ Developed by Google as part of their Container Tools suite, container-diff helps
 > Analyze single image
 
 **diff**
-> Compare two images
+> قارن صورتين
 
 # PARAMETERS
 

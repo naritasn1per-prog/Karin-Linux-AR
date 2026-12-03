@@ -4,11 +4,11 @@ High-precision scientific calculator with physical units
 
 # TLDR
 
-**Start the interactive calculator**
+**ابدأ الآلة الحاسبة التفاعلية**
 
 ```numbat```
 
-**Evaluate an expression**
+**تقييم تعبير ما**
 
 ```numbat -e "[expression]"```
 

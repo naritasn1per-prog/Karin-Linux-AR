@@ -4,7 +4,7 @@ Sailfish OS application development toolkit
 
 # TLDR
 
-**Create a project**
+**إنشاء مشروع**
 
 ```sfdk init --type [qtquick2-app]```
 

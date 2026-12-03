@@ -33,7 +33,7 @@ Legacy Python 2.7 interpreter
 > Run library module.
 
 **-i**
-> Interactive after script.
+> التفاعلية بعد السيناريو.
 
 **-u**
 > Unbuffered I/O.

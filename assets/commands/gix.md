@@ -24,7 +24,7 @@ Pure Rust Git implementation CLI
 
 ```gix log```
 
-**Blame a file**
+**إلقاء اللوم على ملف**
 
 ```gix blame [path/to/file]```
 
@@ -109,7 +109,7 @@ This is a subset; run **gix --help** for the full, self-documenting list of subc
 > Use repository at specified path.
 
 **-t**, **--threads** _num_
-> Number of threads to use.
+> عدد الخيوط التي يجب استخدامها.
 
 **--progress**
 > Show progress information.

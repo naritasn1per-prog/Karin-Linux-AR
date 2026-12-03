@@ -12,7 +12,7 @@ RPN calculator with a TUI for your terminal
 
 ```vectro -q```
 
-**Show the version**
+**أظهر النسخة**
 
 ```vectro --version```
 

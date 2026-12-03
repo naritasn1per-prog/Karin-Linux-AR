@@ -120,7 +120,7 @@ Terminal-based graphical activity monitor
 > Sort by CPU.
 
 **m**
-> Sort by memory.
+> ترتيب حسب الذاكرة.
 
 **p**
 > Sort by PID.

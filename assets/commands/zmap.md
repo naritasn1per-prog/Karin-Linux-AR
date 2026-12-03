@@ -20,7 +20,7 @@ Fast internet-wide network scanner
 
 ```sudo zmap -p [80] -B [10M] [target_subnet]```
 
-**Use specific interface**
+**استخدم واجهة محددة**
 
 ```sudo zmap -p [80] -i [eth0] [target]```
 

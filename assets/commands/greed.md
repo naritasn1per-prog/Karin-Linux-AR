@@ -4,7 +4,7 @@ Terminal number-eating puzzle game
 
 # TLDR
 
-**Start a new game**
+**ابدأ لعبة جديدة**
 
 ```greed```
 

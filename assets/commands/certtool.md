@@ -39,7 +39,7 @@ The tool supports the full PKI workflow: generating private keys, creating self-
 # PARAMETERS
 
 **-p, --generate-privkey**
-> Generate a private key
+> توليد مفتاح خاص
 
 **-s, --generate-self-signed**
 > Generate a self-signed certificate

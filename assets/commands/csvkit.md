@@ -61,7 +61,7 @@ _tool_ [_options_] [_file_]
 > Filter rows by column values.
 
 **csvsort**
-> Sort rows by columns.
+> فرز الصفوف حسب الأعمدة.
 
 **csvjoin**
 > Join two CSV files on common columns.

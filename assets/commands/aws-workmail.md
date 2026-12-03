@@ -16,7 +16,7 @@ Manage business email and calendaring organizations and users.
 
 ```aws workmail list-users --organization-id [m-1234567890abcdef0]```
 
-**Create a user**
+**إنشاء مستخدم**
 
 ```aws workmail create-user --organization-id [m-1234567890abcdef0] --name [username] --display-name "[Display Name]" --password [password]```
 

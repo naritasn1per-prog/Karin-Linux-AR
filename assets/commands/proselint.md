@@ -24,7 +24,7 @@ Linter for English prose style
 
 ```cat [document.txt] | proselint```
 
-**Clear the cache**
+**مسح ذاكرة التخزين المؤقت**
 
 ```proselint --clean```
 

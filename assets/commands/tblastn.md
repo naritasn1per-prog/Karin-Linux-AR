@@ -12,7 +12,7 @@ Protein query to nucleotide database search
 
 ```tblastn -query [protein.fasta] -db [database] -outfmt [6]```
 
-**Save results to a file**
+**حفظ النتائج إلى ملف**
 
 ```tblastn -query [protein.fasta] -db [database] -out [results.txt]```
 

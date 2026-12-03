@@ -45,7 +45,7 @@ lightweight SMTP client for sending email from the command line
 > Set From address.
 
 **-C** _FILE_, **--file** _FILE_
-> Use configuration file.
+> استخدم ملف التكوين.
 
 **--serverinfo**
 > Print server information.

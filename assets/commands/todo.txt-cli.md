@@ -32,7 +32,7 @@ Shell-based todo.txt task management
 
 ```todo.sh archive```
 
-**Delete a task**
+**احذف مهمة**
 
 ```todo.sh del [1]```
 

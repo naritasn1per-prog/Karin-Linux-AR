@@ -8,7 +8,7 @@ Transform SVG files into React components
 
 ```svgr [icon.svg]```
 
-**Output to a file**
+**إخراج إلى ملف**
 
 ```svgr [icon.svg] > [Icon.jsx]```
 

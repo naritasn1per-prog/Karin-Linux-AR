@@ -44,7 +44,7 @@ Diagnose and tune PostgreSQL and MySQL queries from the terminal
 
 ```rdst web```
 
-**Show the version**
+**أظهر النسخة**
 
 ```rdst version```
 

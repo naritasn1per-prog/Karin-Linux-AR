@@ -51,7 +51,7 @@ extends pass with TOTP/HOTP support
 > Validate configuration.
 
 **-c**, **--clip**
-> Copy to clipboard.
+> نسخ إلى الحافظة.
 
 **-q**, **--qrcode**
 > Display QR code.

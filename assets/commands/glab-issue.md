@@ -24,7 +24,7 @@ Manage GitLab issues from the command line
 
 ```glab issue reopen [number]```
 
-**Create with title**
+**إنشاء مع العنوان**
 
 ```glab issue create -t "[title]" -d "[description]"```
 

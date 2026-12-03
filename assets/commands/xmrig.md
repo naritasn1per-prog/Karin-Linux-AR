@@ -20,7 +20,7 @@ Cryptocurrency mining software
 
 ```xmrig -o [pool:port] -u [wallet] -t [4]```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```xmrig -o [pool:port] -u [wallet] -B```
 

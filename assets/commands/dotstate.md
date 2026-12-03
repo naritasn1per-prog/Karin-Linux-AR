@@ -103,7 +103,7 @@ Dotfile manager with a TUI and Git sync
 > Generate shell completions
 
 **help** [_command_]
-> Show help for a command
+> أظهر المساعدة لأمر
 
 # DESCRIPTION
 

@@ -47,7 +47,7 @@ List commit objects in reverse chronological order
 > Commits before date.
 
 **--author** _pattern_
-> Filter by author.
+> تصفية حسب المؤلف.
 
 **--first-parent**
 > Follow first parent only.

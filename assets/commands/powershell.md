@@ -28,7 +28,7 @@ Cross-platform shell and scripting language
 
 ```pwsh -NonInteractive -Command "[command]"```
 
-**Output in specific format**
+**الإخراج في شكل محدد**
 
 ```pwsh -Command "[Get-Process | ConvertTo-Json]"```
 

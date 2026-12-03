@@ -53,7 +53,7 @@ Bookmarks can be organized with comma-separated tags and searched using keywords
 > List bookmarks
 
 **-o**, **--open** _index_
-> Open in browser
+> افتح في المتصفح
 
 **-s**, **--sany** _keywords_
 > Search (any keyword)
@@ -68,7 +68,7 @@ Bookmarks can be organized with comma-separated tags and searched using keywords
 > Import from HTML/Markdown
 
 **-t**, **--tags**
-> List all tags
+> قائمة كل العلامات
 
 # FEATURES
 

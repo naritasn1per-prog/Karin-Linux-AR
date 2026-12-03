@@ -16,7 +16,7 @@ lossless data compressor using the LZMA algorithm
 
 ```lzip -9 [file]```
 
-**Keep original file**
+**حافظ على الملف الأصلي**
 
 ```lzip -k [file]```
 
@@ -38,10 +38,10 @@ lossless data compressor using the LZMA algorithm
 > Decompress files.
 
 **-k**, **--keep**
-> Keep input files.
+> أبقِ ملفات الإدخال.
 
 **-c**, **--stdout**
-> Write to standard output.
+> اكتب إلى الإخراج القياسي.
 
 **-t**, **--test**
 > Test archive integrity.

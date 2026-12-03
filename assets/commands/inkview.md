@@ -8,7 +8,7 @@ simple SVG viewer bundled with Inkscape
 
 ```inkview [file.svg]```
 
-**View multiple files**
+**عرض ملفات متعددة**
 
 ```inkview [file1.svg] [file2.svg]```
 

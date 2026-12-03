@@ -20,7 +20,7 @@ Terminal-based Tetris game
 
 ```tetris listen [port]```
 
-**Connect to a network game**
+**الاتصال إلى لعبة شبكة**
 
 ```tetris connect [hostname]:[port]```
 

@@ -31,7 +31,7 @@ friendly interactive shell
 # PARAMETERS
 
 _FILE_
-> Script file to execute.
+> ملف سكربت إلى نفّذ.
 
 **-c** _COMMAND_
 > Execute command and exit.

@@ -12,7 +12,7 @@ Generate QR codes from the command line
 
 ```echo "[text]" | qr```
 
-**Output as image**
+**الإخراج كصورة**
 
 ```qr --output=[qr.png] "[text]"```
 

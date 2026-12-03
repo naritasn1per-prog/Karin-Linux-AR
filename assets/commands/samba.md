@@ -8,7 +8,7 @@ SMB/CIFS file sharing and Active Directory server
 
 ```samba -i```
 
-**Start with a specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```samba -s [/etc/samba/smb.conf]```
 

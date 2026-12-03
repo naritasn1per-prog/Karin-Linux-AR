@@ -112,7 +112,7 @@ The tool provides comprehensive system monitoring with GPU support, mouse intera
 > I/O activity, space usage
 
 **Network**
-> Bandwidth by interface
+> عرض النطاق الترددي بواسطة واجهة
 
 **Processes**
 > Detailed sortable list

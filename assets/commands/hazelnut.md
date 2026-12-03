@@ -50,7 +50,7 @@ Terminal-based automated file organizer
 > Dry-run or apply rules on a directory.
 
 **update**
-> Check for updates.
+> تحقق من التحديثات.
 
 **--config** _path_
 > Specify a custom config file.

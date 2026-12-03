@@ -4,7 +4,7 @@ Next-generation recursive metalink/file/website downloader
 
 # TLDR
 
-**Download a file**
+**تحميل ملف**
 
 ```wget2 [https://example.com/file.zip]```
 
@@ -79,7 +79,7 @@ Next-generation recursive metalink/file/website downloader
 > Do not overwrite existing files or truncate partial files.
 
 **-d**, **--debug**
-> Print debug output.
+> طباعة مخرجات التصحيح.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Terminal interface for viewing Git repositories
 
 ```grv```
 
-**Open a specific repository**
+**افتح مستودعًا محددًا**
 
 ```grv -repoFilePath [path/to/repo]```
 

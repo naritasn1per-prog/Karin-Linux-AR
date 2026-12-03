@@ -12,7 +12,7 @@ YAML syntax and style linter
 
 ```yamllint [path/to/directory]```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```yamllint -c [.yamllint.yaml] [file.yaml]```
 

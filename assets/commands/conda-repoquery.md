@@ -8,7 +8,7 @@ advanced package query tool
 
 ```conda repoquery search [package_name]```
 
-**Show package dependencies**
+**أظهر تبعيات الحزمة**
 
 ```conda repoquery depends [package_name]```
 
@@ -26,10 +26,10 @@ advanced package query tool
 > Search for packages.
 
 **depends**
-> Show package dependencies.
+> أظهر تبعيات الحزمة.
 
 **whoneeds**
-> Show reverse dependencies.
+> إظهار التبعيات العكسية.
 
 # CONFIGURATION
 

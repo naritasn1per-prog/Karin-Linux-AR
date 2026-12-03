@@ -68,7 +68,7 @@ Show connection **status**
 > Set ping interval in seconds
 
 **status**
-> Show current connection status
+> اعرض حالة الاتصال الحالية
 
 **scan**
 > Initiate a network scan
@@ -101,7 +101,7 @@ Show connection **status**
 > Reload configuration file
 
 **disconnect**
-> Disconnect from current network
+> افصل من الشبكة الحالية
 
 **reassociate**
 > Force reconnection

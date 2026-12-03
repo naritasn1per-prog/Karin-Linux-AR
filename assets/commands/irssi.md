@@ -20,7 +20,7 @@ terminal-based IRC client known for its scriptability, themability
 
 ```irssi -c [irc.libera.chat] -p [6697] --ssl```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```irssi --config=[path/to/config]```
 
@@ -38,7 +38,7 @@ terminal-based IRC client known for its scriptability, themability
 > Connect to server on startup.
 
 **-p**, **--port** _port_
-> Server port number.
+> رقم منفذ الخادم.
 
 **-n**, **--nick** _nick_
 > Nickname to use.

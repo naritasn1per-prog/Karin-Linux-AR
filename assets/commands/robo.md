@@ -16,7 +16,7 @@ PHP task runner framework
 
 ```robo [task-name] [--arg=value]```
 
-**Use specific file**
+**استخدم ملفاً محدداً**
 
 ```robo -f [RoboFile.php] [task]```
 

@@ -50,7 +50,7 @@ general-purpose key processing tool
 > Output public key.
 
 **-text**
-> Print text form.
+> طباعة نموذج النص.
 
 **-noout**
 > Don't output key.

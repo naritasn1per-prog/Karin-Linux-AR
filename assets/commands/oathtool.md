@@ -66,7 +66,7 @@ generates and validates one-time passwords for two-factor authentication
 > Window for validation.
 
 **-v**, **--verbose**
-> Show detailed output.
+> أظهر المخرجات التفصيلية.
 
 # DESCRIPTION
 

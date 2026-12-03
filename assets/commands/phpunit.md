@@ -8,7 +8,7 @@ PHP testing framework
 
 ```phpunit```
 
-**Run specific test file**
+**تشغيل ملف اختبار محدد**
 
 ```phpunit [tests/ExampleTest.php]```
 
@@ -20,7 +20,7 @@ PHP testing framework
 
 ```phpunit --filter [testMethodName]```
 
-**Generate coverage report**
+**توليد تقرير التغطية**
 
 ```phpunit --coverage-html [coverage/]```
 
@@ -35,7 +35,7 @@ PHP testing framework
 # PARAMETERS
 
 _FILES_
-> Test files or directories.
+> ملفات الاختبار أو الدلائل.
 
 **--filter** _PATTERN_
 > Filter tests.

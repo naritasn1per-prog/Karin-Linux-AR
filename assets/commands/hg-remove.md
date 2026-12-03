@@ -8,7 +8,7 @@ schedules files for removal from the repository
 
 ```hg remove [file]```
 
-**Remove with force**
+**إزالة مع القوة**
 
 ```hg remove -f [file]```
 

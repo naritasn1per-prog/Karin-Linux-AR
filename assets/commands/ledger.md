@@ -38,7 +38,7 @@ plain text accounting tool
 > Journal file.
 
 **balance**
-> Show account balances.
+> إظهار أرصدة الحسابات.
 
 **register**
 > Show transaction register.

@@ -8,7 +8,7 @@ TUI for the Jujutsu version control system
 
 ```lazyjj```
 
-**Open a specific repository**
+**افتح مستودعًا محددًا**
 
 ```lazyjj -p [path/to/repo]```
 

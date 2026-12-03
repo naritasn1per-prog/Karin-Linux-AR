@@ -37,7 +37,7 @@ tezos blockchain client
 > Send tokens.
 
 **gen keys** _ALIAS_
-> Create new account.
+> إنشاء حساب جديد.
 
 **show address** _ALIAS_
 > Display address.

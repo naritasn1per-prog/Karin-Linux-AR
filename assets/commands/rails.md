@@ -28,7 +28,7 @@ Ruby on Rails web application framework CLI
 
 ```rails generate controller [ControllerName] [action1] [action2]```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```rails db:migrate```
 

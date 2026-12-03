@@ -37,7 +37,7 @@ shows client and server versions
 > Output format (json, yaml).
 
 **--short**
-> Short output format.
+> تنسيق المخرجات القصير.
 
 **--help**
 > يعرض معلومات المساعدة.

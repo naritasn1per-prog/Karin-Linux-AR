@@ -16,7 +16,7 @@ processes gcov code coverage data
 
 ```lcov --remove [coverage.info] '*/test/*' -o [filtered.info]```
 
-**Extract specific files**
+**استخراج ملفات محددة**
 
 ```lcov --extract [coverage.info] '*/src/*' -o [src.info]```
 

@@ -4,7 +4,7 @@ create image from container state
 
 # TLDR
 
-**Create image from container**
+**إنشاء صورة من الحاوية**
 
 ```docker container commit [container] [image:tag]```
 

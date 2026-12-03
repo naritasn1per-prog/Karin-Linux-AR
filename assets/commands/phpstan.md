@@ -66,7 +66,7 @@ performs static analysis on PHP code, finding bugs without running the code
 > Output format (table, json, raw, etc.).
 
 **--no-progress**
-> Disable progress bar.
+> عطّل شريط التقدّم.
 
 **clear-result-cache**
 > Clear analysis cache.

@@ -4,7 +4,7 @@ Terminal-based Tetris clone
 
 # TLDR
 
-**Start the game**
+**ابدأ اللعبة**
 
 ```tint```
 
@@ -12,7 +12,7 @@ Terminal-based Tetris clone
 
 ```tint -l [5]```
 
-**Show high scores**
+**اظهر درجات عالية**
 
 ```tint -s```
 

@@ -8,7 +8,7 @@ File Transfer Protocol client
 
 ```ftp [ftp.example.com]```
 
-**Connect with username**
+**الاتصال مع اسم المستخدم**
 
 ```ftp [username]@[ftp.example.com]```
 

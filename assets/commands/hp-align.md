@@ -37,7 +37,7 @@ aligns print cartridges on HP printers
 > Device URI (e.g. `hp:/usb/...`).
 
 **-i**, **--interactive**
-> Run in interactive mode.
+> تشغيل في الوضع التفاعلي.
 
 **-l** _LEVEL_, **--logging=**_LEVEL_
 > Logging level: none, info, error, warn, debug.

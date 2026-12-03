@@ -12,7 +12,7 @@ Batch rename files using zsh patterns
 
 ```zmv '(*)' 'prefix_$1'```
 
-**Change file extension**
+**تغيير ملحق الملف**
 
 ```zmv '(*).txt' '$1.md'```
 

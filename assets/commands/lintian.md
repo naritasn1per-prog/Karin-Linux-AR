@@ -20,7 +20,7 @@ checks Debian packages for policy compliance
 
 ```lintian -I [package.deb]```
 
-**Show all tags**
+**اعرض كل الوسوم**
 
 ```lintian -iI [package.deb]```
 

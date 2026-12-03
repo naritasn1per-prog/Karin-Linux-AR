@@ -4,7 +4,7 @@ manages PlatformIO libraries (deprecated, use pio pkg)
 
 # TLDR
 
-**Search for libraries**
+**البحث عن المكتبات**
 
 ```pio lib search [mqtt]```
 

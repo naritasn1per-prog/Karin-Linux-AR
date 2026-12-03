@@ -4,7 +4,7 @@ Remote control interface for Unbound DNS resolver
 
 # TLDR
 
-**Check server status**
+**تحقق من حالة الخادم**
 
 ```unbound-control status```
 

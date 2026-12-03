@@ -16,7 +16,7 @@ creates and parses PKCS#12 files
 
 ```openssl pkcs12 -in [certificate.p12] -clcerts -nokeys -out [certificate.crt]```
 
-**Extract private key**
+**استخراج المفتاح الخاص**
 
 ```openssl pkcs12 -in [certificate.p12] -nocerts -out [private.key]```
 

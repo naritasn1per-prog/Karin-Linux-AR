@@ -43,16 +43,16 @@ distributed version control with integrated project management
 # SUBCOMMANDS
 
 **init**
-> Create new repository.
+> أنشئ مستودعاً جديداً.
 
 **clone**
-> Clone a repository.
+> استنسخ مستودعاً.
 
 **open**
 > Open repository checkout.
 
 **status**
-> Show working copy status.
+> إظهار حالة نسخة العمل.
 
 **add**
 > Add files.

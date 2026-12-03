@@ -12,7 +12,7 @@ lock-free cloud backup with deduplication
 
 ```duplicacy init [snapshot_id] [s3://bucket/path]```
 
-**Create a backup**
+**إنشاء نسخة احتياطية**
 
 ```duplicacy backup```
 

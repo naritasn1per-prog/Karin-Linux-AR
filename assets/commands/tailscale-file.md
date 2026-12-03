@@ -23,7 +23,7 @@ Transfer files between Tailscale devices
 # PARAMETERS
 
 **cp** _file_ _target_
-> Send file to device.
+> إرسال الملف إلى الجهاز.
 
 **get** _directory_
 > Receive pending files.

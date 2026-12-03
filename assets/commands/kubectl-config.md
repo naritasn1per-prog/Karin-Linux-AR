@@ -12,7 +12,7 @@ manage kubeconfig files: clusters, users, and contexts
 
 ```kubectl config view --raw```
 
-**Show current context**
+**أظهر السياق الحالي**
 
 ```kubectl config current-context```
 

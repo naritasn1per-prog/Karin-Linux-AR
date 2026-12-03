@@ -20,7 +20,7 @@ Container image signing and verification tool
 
 ```cosign verify --key [cosign.pub] [registry/image@sha256:digest]```
 
-**Generate key pair**
+**توليد زوج المفاتيح**
 
 ```cosign generate-key-pair```
 

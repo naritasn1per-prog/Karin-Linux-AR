@@ -8,7 +8,7 @@ Data-driven workflow orchestration for scalable scientific pipelines
 
 ```nextflow run [pipeline.nf]```
 
-**Run with parameters**
+**تشغيل مع المعلمات**
 
 ```nextflow run [pipeline.nf] --input [data.txt]```
 

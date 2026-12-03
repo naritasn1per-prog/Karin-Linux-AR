@@ -12,7 +12,7 @@ Hex viewer with syntax highlighting
 
 ```cat [path/to/file] | hevi```
 
-**Disable colored output**
+**تعطيل الإخراج الملونة**
 
 ```hevi --no-color [path/to/file]```
 

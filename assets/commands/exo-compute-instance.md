@@ -12,7 +12,7 @@ Exoscale virtual machine lifecycle management
 
 ```exo compute instance create [name] --zone [ch-gva-2] --template [Linux Ubuntu]```
 
-**Show instance details**
+**اعرض تفاصيل المثيل**
 
 ```exo compute instance show [name]```
 

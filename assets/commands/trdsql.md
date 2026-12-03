@@ -67,7 +67,7 @@ Execute SQL queries on CSV, JSON, LTSV, YAML, and TBLN files
 > Database connection string.
 
 **-debug**
-> Show debug output.
+> أظهر مخرجات التصحيح.
 
 # DESCRIPTION
 

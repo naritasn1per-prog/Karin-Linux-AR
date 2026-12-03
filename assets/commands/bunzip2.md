@@ -43,7 +43,7 @@ The tool is a companion to bzip2 for extracting compressed files.
 > يستبدل الملفات الموجودة
 
 **-c**, **--stdout**
-> Write to standard output
+> اكتب إلى الإخراج القياسي
 
 **-t**, **--test**
 > Test file integrity

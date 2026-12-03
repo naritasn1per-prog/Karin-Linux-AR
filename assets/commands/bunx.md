@@ -56,7 +56,7 @@ A locally installed package is used first; otherwise the package is installed in
 > Skip installation if the package is not already installed.
 
 **--cwd** _dir_
-> Set the working directory.
+> ضبط دليل العمل.
 
 **--env-file** _file_
 > Load environment variables from the specified file(s).

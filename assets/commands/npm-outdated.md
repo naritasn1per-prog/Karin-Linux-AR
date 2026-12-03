@@ -16,11 +16,11 @@ checks the registry for newer versions of installed packages
 
 ```npm outdated --json```
 
-**Check specific package**
+**تحقق من حزمة محددة**
 
 ```npm outdated [package]```
 
-**Long format output**
+**إخراج تنسيق طويل**
 
 ```npm outdated --long```
 

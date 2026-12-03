@@ -42,7 +42,7 @@ ethereum development environment
 > Compile Solidity contracts.
 
 **test**
-> Run test suite.
+> تشغيل جناح الاختبار.
 
 **node**
 > Start local Ethereum node.

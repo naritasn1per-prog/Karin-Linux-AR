@@ -16,7 +16,7 @@ Wikipedia summaries from the terminal
 
 ```wikit -l [es] [topic]```
 
-**Open in browser**
+**افتح في المتصفح**
 
 ```wikit -b [topic]```
 

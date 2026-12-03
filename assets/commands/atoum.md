@@ -37,7 +37,7 @@ The framework uses a natural, fluent assertion syntax and includes tools for tes
 # PARAMETERS
 
 **-f** _file_
-> Run specific test file
+> تشغيل ملف اختبار محدد
 
 **-d** _directory_
 > Run all tests in directory

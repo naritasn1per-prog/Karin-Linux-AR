@@ -16,7 +16,7 @@ display or set printer options and defaults
 
 ```lpoptions -d [printer]```
 
-**Set printer option**
+**اضبط خيار الطابعة**
 
 ```lpoptions -p [printer] -o [option=value]```
 

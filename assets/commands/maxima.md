@@ -12,7 +12,7 @@ computer algebra system for symbolic mathematics
 
 ```maxima --batch-string="[expand((x+1)^3)];"```
 
-**Run script file**
+**تشغيل ملف البرنامج النصي**
 
 ```maxima -b [script.mac]```
 

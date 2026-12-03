@@ -20,7 +20,7 @@ Report running process status
 
 ```ps -p [pid]```
 
-**Custom output format**
+**تنسيق مخصّص للمخرجات**
 
 ```ps -eo pid,ppid,cmd,%mem,%cpu```
 

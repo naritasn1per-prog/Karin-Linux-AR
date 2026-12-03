@@ -4,7 +4,7 @@ identifies outdated dependencies in package.json
 
 # TLDR
 
-**Check for updates**
+**تحقق من التحديثات**
 
 ```ncu```
 

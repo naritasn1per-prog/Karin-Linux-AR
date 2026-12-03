@@ -20,7 +20,7 @@ configures CUPS printers
 
 ```lpadmin -p [printer] -E```
 
-**Set printer option**
+**اضبط خيار الطابعة**
 
 ```lpadmin -p [printer] -o [option=value]```
 

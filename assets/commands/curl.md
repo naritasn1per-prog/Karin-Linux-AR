@@ -56,7 +56,7 @@ The tool is ubiquitous in scripts, CI/CD pipelines, and system administration.
 > Send POST data
 
 **-H**, **--header** _header_
-> Add custom header
+> إضافة ترويسة مخصصة
 
 **-u**, **--user** _user:pass_
 > Authentication

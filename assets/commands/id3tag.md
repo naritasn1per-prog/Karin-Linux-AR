@@ -51,7 +51,7 @@ command-line tool for writing ID3 tags to MP3 files
 > Set song title.
 
 **-A**, **--album** _ALBUM_
-> Set album name.
+> تعيين اسم الألبوم.
 
 **-y**, **--year** _NUM_
 > Set release year.

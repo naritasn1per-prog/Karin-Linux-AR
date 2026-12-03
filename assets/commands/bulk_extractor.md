@@ -8,11 +8,11 @@ High-performance digital forensics data extraction tool
 
 ```bulk_extractor -o [output_dir] [image.dd]```
 
-**Scan with multiple threads**
+**مسح مع المواضيع متعددة**
 
 ```bulk_extractor -o [output_dir] -j [8] [image.dd]```
 
-**Enable specific scanner**
+**تمكين ماسح ضوئي معين**
 
 ```bulk_extractor -o [output_dir] -e [exif] [image.dd]```
 
@@ -28,7 +28,7 @@ High-performance digital forensics data extraction tool
 
 ```bulk_extractor -o [output_dir] -R [directory]```
 
-**Search for specific pattern**
+**البحث عن نمط معين**
 
 ```bulk_extractor -o [output_dir] -f "[pattern]" [image.dd]```
 
@@ -52,13 +52,13 @@ The tool processes data in parallel across multiple CPU cores, making it signifi
 > Output directory (required)
 
 **-e** _scanner_
-> Enable specific scanner
+> تمكين ماسح ضوئي معين
 
 **-x** _scanner_
 > Disable specific scanner
 
 **-j** _threads_
-> Number of threads to use
+> عدد الخيوط المراد استخدامها
 
 **-G** _bytes_
 > Page size (default: 16777216)
@@ -70,7 +70,7 @@ The tool processes data in parallel across multiple CPU cores, making it signifi
 > Recursively scan directory
 
 **-f** _pattern_
-> Search for specific pattern
+> البحث عن نمط معين
 
 **-F** _file_
 > Read patterns from file

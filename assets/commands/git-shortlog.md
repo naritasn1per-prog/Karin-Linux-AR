@@ -12,7 +12,7 @@ Summarize git log output grouped by author
 
 ```git shortlog -sn```
 
-**Show email addresses**
+**أظهر عناوين البريد الإلكتروني**
 
 ```git shortlog -sne```
 

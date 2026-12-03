@@ -12,7 +12,7 @@ open-source voxel game engine and sandbox game similar to Minecraft
 
 ```minetest --address [server.example.com] --port [30000]```
 
-**Start with specific game**
+**ابدأ بلعبة محددة**
 
 ```minetest --gameid [minetest_game]```
 
@@ -48,7 +48,7 @@ open-source voxel game engine and sandbox game similar to Minecraft
 > ملف الإعدادات.
 
 **--terminal**
-> Run in terminal mode.
+> تشغيل في وضع المحطة الطرفية.
 
 **--go**
 > Disable main menu and connect directly to the specified server.

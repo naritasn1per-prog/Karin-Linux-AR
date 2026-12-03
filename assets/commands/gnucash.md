@@ -8,7 +8,7 @@ personal and small-business financial accounting
 
 ```gnucash```
 
-**Open a specific file**
+**افتح ملفاً محدداً**
 
 ```gnucash [file.gnucash]```
 

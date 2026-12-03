@@ -81,7 +81,7 @@ Run in **strict sandbox mode** (strip extra permissions)
 > Revoke filesystem access
 
 **--env** _var=value_
-> Set environment variable
+> تعيين متغير البيئة
 
 **--device** _device_
 > Expose device to application (dri, input, usb, kvm, shm, all)

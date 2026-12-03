@@ -8,7 +8,7 @@ eSpeak NG text-to-speech synthesizer
 
 ```speak-ng "[Hello world]"```
 
-**Speak from file**
+**تحدث من ملف**
 
 ```speak-ng -f [file.txt]```
 
@@ -38,10 +38,10 @@ eSpeak NG text-to-speech synthesizer
 > Voice/language.
 
 **-s** _SPEED_
-> Words per minute.
+> كلمات في الدقيقة.
 
 **-f** _FILE_
-> Read from file.
+> قراءة من ملف.
 
 **-w** _FILE_
 > Write WAV file.

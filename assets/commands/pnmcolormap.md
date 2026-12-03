@@ -39,7 +39,7 @@ Generate color palette from PNM images
 > Use mean weighted by pixel count.
 
 **-spreadbrightness**
-> Spread by brightness.
+> انتشار من قبل سطوع.
 
 **-spreadluminosity**
 > Spread by luminosity.

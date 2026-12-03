@@ -8,7 +8,7 @@ Lightweight Bitcoin wallet with SPV verification
 
 ```electrum```
 
-**Create a new wallet**
+**أنشئ محفظة جديدة**
 
 ```electrum create```
 
@@ -88,7 +88,7 @@ Lightweight Bitcoin wallet with SPV verification
 # COMMANDS
 
 **create**
-> Create a new wallet
+> أنشئ محفظة جديدة
 
 **restore**
 > Restore wallet from seed

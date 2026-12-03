@@ -12,7 +12,7 @@ ejabberd XMPP server control utility
 
 ```sudo ejabberdctl stop```
 
-**Check server status**
+**تحقق من حالة الخادم**
 
 ```ejabberdctl status```
 
@@ -48,7 +48,7 @@ ejabberd XMPP server control utility
 > Restart ejabberd server.
 
 **status**
-> Show server status.
+> أظهر حالة الخادم.
 
 **register** _user_ _host_ _password_
 > Register new user.

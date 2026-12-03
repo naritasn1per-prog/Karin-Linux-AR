@@ -8,7 +8,7 @@ Subdomain enumeration using search engines
 
 ```sublist3r -d [example.com]```
 
-**Save to file**
+**حفظ إلى ملف**
 
 ```sublist3r -d [example.com] -o [subdomains.txt]```
 

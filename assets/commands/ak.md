@@ -4,11 +4,11 @@ Manage the authentik identity provider
 
 # TLDR
 
-**Start the server**
+**ابدأ الخادم**
 
 ```ak server```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```ak migrate```
 

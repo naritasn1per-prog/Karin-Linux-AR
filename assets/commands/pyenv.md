@@ -36,7 +36,7 @@ Manage multiple Python versions
 
 ```pyenv version```
 
-**Uninstall a version**
+**إلغاء تثبيت إصدار**
 
 ```pyenv uninstall [3.9.0]```
 
@@ -68,10 +68,10 @@ The tool is essential for developers who need to test code against multiple Pyth
 > يسرد الإصدارات المثبّتة.
 
 **version**
-> Show current active version.
+> اعرض النسخة الحالية النشطة.
 
 **global** _version_
-> Set default version.
+> عيّن النسخة الافتراضية.
 
 **local** _version_
 > Set version for current directory.

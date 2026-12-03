@@ -48,7 +48,7 @@ kubernetes command-line tool
 > Apply configuration from file or directory.
 
 **delete** _TYPE_ _NAME_
-> Delete a resource.
+> حذف مورد.
 
 **logs** _POD_ [**-c** _container_]
 > Show pod logs, optionally for a specific container.

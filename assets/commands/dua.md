@@ -108,7 +108,7 @@ fast parallel disk usage analyzer
 > Toggle expansion.
 
 **s**
-> Sort by size.
+> فرز حسب الحجم.
 
 **r**
 > Refresh.

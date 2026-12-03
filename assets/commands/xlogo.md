@@ -50,7 +50,7 @@ Display X Window System logo
 > لون الخلفية.
 
 **-geometry** _geom_
-> Window size and position.
+> حجم النافذة والموقف.
 
 **-display** _name_
 > شاشة X المطلوب استخدامها.

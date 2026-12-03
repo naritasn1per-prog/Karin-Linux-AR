@@ -4,11 +4,11 @@ updatable project template tool
 
 # TLDR
 
-**Create project from template**
+**إنشاء مشروع من قالب**
 
 ```copier copy [gh:user/template] [destination/]```
 
-**Create from local template**
+**إنشاء من قالب محلي**
 
 ```copier copy [./template] [./project]```
 
@@ -16,7 +16,7 @@ updatable project template tool
 
 ```copier update```
 
-**Update to specific version**
+**تحديث إلى إصدار محدد**
 
 ```copier update --vcs-ref [v2.0.0]```
 

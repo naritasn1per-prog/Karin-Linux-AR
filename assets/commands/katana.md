@@ -50,7 +50,7 @@ next-generation web crawling and spidering framework by ProjectDiscovery
 > Enable JavaScript file crawling.
 
 **-o** _file_
-> Output file for results.
+> ملف الإخراج للنتائج.
 
 **-json**
 > يعرض المخرجات بتنسيق JSON.

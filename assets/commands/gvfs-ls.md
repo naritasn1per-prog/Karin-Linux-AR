@@ -12,7 +12,7 @@ lists files and directory contents using GVFS
 
 ```gvfs-ls smb://server/share/```
 
-**Show hidden files**
+**اعرض الملفات المخفية**
 
 ```gvfs-ls -h [directory]```
 

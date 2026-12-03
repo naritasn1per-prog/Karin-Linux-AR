@@ -8,7 +8,7 @@ Clojure CLI with readline support
 
 ```clj```
 
-**Run script file**
+**تشغيل ملف البرنامج النصي**
 
 ```clj -M [script.clj]```
 

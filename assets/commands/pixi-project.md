@@ -12,7 +12,7 @@ Manage Pixi project settings and platforms
 
 ```pixi project platform list```
 
-**Add a channel**
+**إضافة قناة**
 
 ```pixi project channel add [channel]```
 

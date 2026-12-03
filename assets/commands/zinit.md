@@ -58,7 +58,7 @@ Fast Zsh plugin manager with Turbo mode
 > Update specified plugin or all plugins.
 
 **delete** _plugin_
-> Remove a plugin.
+> أزل ملحق.
 
 **list**
 > List all loaded plugins.

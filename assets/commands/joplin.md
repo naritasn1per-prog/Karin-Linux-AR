@@ -8,7 +8,7 @@ open-source note-taking application supporting Markdown
 
 ```joplin```
 
-**Create a new note**
+**أنشئ ملاحظة جديدة**
 
 ```joplin mknote "[Note Title]"```
 
@@ -47,7 +47,7 @@ open-source note-taking application supporting Markdown
 # PARAMETERS
 
 **mknote** _title_
-> Create new note.
+> إنشاء ملاحظة جديدة.
 
 **mkbook** _name_
 > Create new notebook.

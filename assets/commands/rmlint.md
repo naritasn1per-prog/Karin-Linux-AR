@@ -67,7 +67,7 @@ Find duplicate files and filesystem lint
 > Don't write output files.
 
 **-g**, **--progress**
-> Show progress bar.
+> أظهر شريط التقدم.
 
 **-p**, **--paranoid**
 > Byte-by-byte comparison.
@@ -79,10 +79,10 @@ Find duplicate files and filesystem lint
 > Only files newer than file.
 
 **-r**, **--hidden**
-> Include hidden files.
+> تضمين الملفات المخفية.
 
 **-f**, **--followlinks**
-> Follow symbolic links.
+> اتبع الروابط الرمزية.
 
 # DESCRIPTION
 

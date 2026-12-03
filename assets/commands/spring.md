@@ -53,7 +53,7 @@ Spring Boot application framework CLI
 > Encode a password for use with Spring Security.
 
 **shell**
-> Start interactive shell.
+> ابدأ قذيفة التفاعلية.
 
 **version**
 > Show CLI version.

@@ -97,7 +97,7 @@ Open a **TTY shell** on the VM
 > Upload a local file to the VM.
 
 **download** [**-s** _NAME_] _REMOTE_ _LOCAL_
-> Download a remote file.
+> تنزيل ملف بعيد.
 
 **rm** [**-s** _NAME_] _PATH_
 > Delete a remote file.

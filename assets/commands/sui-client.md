@@ -31,7 +31,7 @@ Sui blockchain wallet and transaction client
 # PARAMETERS
 
 **active-address**
-> Show current address.
+> اعرض العنوان الحالي.
 
 **objects**
 > List owned objects.

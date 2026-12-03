@@ -32,7 +32,7 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 
 ```mitmdump --mode transparent```
 
-**Ignore specific hosts**
+**تجاهل مضيفين محددين**
 
 ```mitmdump --ignore-hosts "^example\.com$"```
 
@@ -46,10 +46,10 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 > Proxy listen port (default: 8080).
 
 **-w** _FILE_
-> Write flows to file.
+> اكتب التدفقات إلى ملف.
 
 **-r** _FILE_
-> Read flows from file.
+> قراءة التدفقات من الملف.
 
 **-s** _SCRIPT_
 > Run Python script.

@@ -4,11 +4,11 @@ Configurable and extensible terminal email client
 
 # TLDR
 
-**Launch the email client**
+**إطلاق عميل البريد الإلكتروني**
 
 ```meli```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```meli --config [path/to/config.toml]```
 

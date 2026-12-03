@@ -44,7 +44,7 @@ _COMMAND_
 > Disconnect from VPN.
 
 **status**
-> Show connection status.
+> اعرض حالة الاتصال.
 
 **select** _SERVER_
 > Choose server location.

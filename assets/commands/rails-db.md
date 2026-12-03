@@ -42,7 +42,7 @@ Open database console for Rails application
 > Show column headers (sqlite3)
 
 **-h**, **--help**
-> Show help information
+> اعرض معلومات المساعدة
 
 # DESCRIPTION
 

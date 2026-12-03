@@ -31,7 +31,7 @@ search Docker Hub for container images
 # PARAMETERS
 
 **-f**, **--filter** _filter_
-> Filter output based on conditions.
+> تصفية الإخراج على أساس الظروف.
 
 **--format** _string_
 > ينسّق المخرجات باستخدام قالب Go.

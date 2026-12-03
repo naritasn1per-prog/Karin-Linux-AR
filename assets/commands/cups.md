@@ -12,7 +12,7 @@ Common UNIX Printing System
 
 ```lp [file.pdf]```
 
-**Print to specific printer**
+**طباعة إلى طابعة محددة**
 
 ```lp -d [printer-name] [file.pdf]```
 
@@ -53,7 +53,7 @@ Common UNIX Printing System
 > Show printer status
 
 **lpq**
-> Show print queue
+> اعرض قائمة انتظار الطباعة
 
 **lprm**, **cancel**
 > Remove print jobs

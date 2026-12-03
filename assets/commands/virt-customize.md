@@ -85,10 +85,10 @@ Customize VM disk images offline
 > Edit file with Perl expression.
 
 **--delete** _path_
-> Delete file or directory.
+> حذف ملف أو دليل.
 
 **--commands-from-file** _file_
-> Read commands from file.
+> قراءة الأوامر من الملف.
 
 **-v**, **--verbose**
 > يفعّل المخرجات المفصّلة.

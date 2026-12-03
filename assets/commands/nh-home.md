@@ -35,7 +35,7 @@ manages home-manager configurations
 > Dry run.
 
 **--ask**
-> Ask before activation.
+> اسأل قبل التنشيط.
 
 # DESCRIPTION
 

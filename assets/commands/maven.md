@@ -16,7 +16,7 @@ build automation and project management tool for Java
 
 ```mvn package```
 
-**Install to local repository**
+**تثبيت إلى مستودع محلي**
 
 ```mvn install```
 

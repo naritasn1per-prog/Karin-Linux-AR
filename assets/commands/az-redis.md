@@ -103,7 +103,7 @@ Manage Azure Cache for Redis instances
 > Name of the Redis cache.
 
 **--resource-group** **-g**
-> Name of resource group.
+> اسم مجموعة الموارد.
 
 **--sku**
 > SKU tier: Basic, Standard, or Premium.

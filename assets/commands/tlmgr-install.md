@@ -8,7 +8,7 @@ Install TeX Live packages
 
 ```tlmgr install [package]```
 
-**Install multiple packages**
+**تثبيت حزم متعددة**
 
 ```tlmgr install [package1] [package2]```
 

@@ -8,7 +8,7 @@ Interactive Ruby console with Rails loaded
 
 ```rails console```
 
-**Use the short alias**
+**استخدم الاسم المستعار القصير**
 
 ```rails c```
 

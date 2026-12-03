@@ -4,7 +4,7 @@ control utility for Knot DNS server
 
 # TLDR
 
-**Check server status**
+**تحقق من حالة الخادم**
 
 ```knotc status```
 
@@ -41,7 +41,7 @@ control utility for Knot DNS server
 > Reload configuration and zones.
 
 **stop**
-> Stop the server.
+> أوقف الخادم.
 
 **zone-retransfer** _zone_
 > Force zone transfer from master.

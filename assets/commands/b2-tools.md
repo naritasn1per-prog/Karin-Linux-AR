@@ -20,7 +20,7 @@ Official Backblaze B2 cloud storage command-line tool
 
 ```b2 ls [bucketName]```
 
-**Create a new bucket**
+**أنشئ دلو جديد**
 
 ```b2 bucket create [bucketName] [allPrivate]```
 

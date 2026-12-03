@@ -8,15 +8,15 @@ Personal command-line key-value store
 
 ```skate set [key] [value]```
 
-**Get a value**
+**احصل على قيمة**
 
 ```skate get [key]```
 
-**List all keys**
+**قائمة بجميع المفاتيح**
 
 ```skate list```
 
-**Delete a key**
+**احذف مفتاح**
 
 ```skate delete [key]```
 
@@ -24,7 +24,7 @@ Personal command-line key-value store
 
 ```echo "[value]" | skate set [key]```
 
-**Use specific database**
+**استخدم قاعدة بيانات محددة**
 
 ```skate set [key] [value] -d [mydb]```
 
@@ -49,7 +49,7 @@ Personal command-line key-value store
 > Retrieve value.
 
 **list**
-> List all keys.
+> قائمة بجميع المفاتيح.
 
 **delete** _KEY_
 > Remove key.

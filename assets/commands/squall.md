@@ -4,7 +4,7 @@ TUI SQLite viewer and editor
 
 # TLDR
 
-**Open a database file**
+**افتح ملف قاعدة بيانات**
 
 ```squall -f [path/to/database.sqlite]```
 

@@ -58,7 +58,7 @@ checks PHP files for syntax errors in parallel
 > Disable colored console output.
 
 **--no-progress**
-> Disable progress output.
+> عطّل مخرجات التقدّم.
 
 **--checkstyle**
 > Output results as Checkstyle XML.

@@ -83,7 +83,7 @@ Serialize code repositories for LLM consumption
 > Skip loading configuration files
 
 **--config-file** _path_
-> Use specific configuration file
+> استخدم ملف تكوين محدد
 
 **--debug**
 > يفعّل تسجيل معلومات تصحيح الأخطاء

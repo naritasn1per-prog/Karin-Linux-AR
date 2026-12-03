@@ -12,7 +12,7 @@ build Debian packages from source
 
 ```debuild -b```
 
-**Build source package only**
+**بناء حزمة المصدر فقط**
 
 ```debuild -S```
 

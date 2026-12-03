@@ -62,7 +62,7 @@ The tool creates SQLite databases that aircrack-ng can use directly, trading sto
 > Verify database integrity
 
 **--stats**
-> Show database statistics
+> اعرض إحصائيات قاعدة البيانات
 
 **--clean** [_all_]
 > Remove computed PMKs

@@ -109,7 +109,7 @@ _TARGETS_
 > Skip host discovery (treat all hosts as online).
 
 **-iL** _FILE_
-> Read targets from a file.
+> قراءة الأهداف من ملف.
 
 **--open**
 > Only show open ports in results.

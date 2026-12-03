@@ -28,7 +28,7 @@ Cisco-compatible IPSec VPN client
 > IPSec group secret
 
 **--username** _USER_
-> Username for authentication
+> اسم المستخدم للمصادقة
 
 # DESCRIPTION
 

@@ -43,7 +43,7 @@ Display URL routing table for Rails application
 > Print unused routes, which have neither a controller action nor a view
 
 **-h**, **--help**
-> Show help information
+> اعرض معلومات المساعدة
 
 # DESCRIPTION
 

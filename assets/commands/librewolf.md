@@ -24,7 +24,7 @@ privacy-focused Firefox fork with enhanced security defaults
 
 ```librewolf --new-tab [url]```
 
-**Use specific profile**
+**استخدم ملف تعريف محدد**
 
 ```librewolf -P [profile-name]```
 
@@ -55,7 +55,7 @@ privacy-focused Firefox fork with enhanced security defaults
 > Use specified profile.
 
 **--ProfileManager**
-> Open profile manager.
+> افتح مدير الملف الشخصي.
 
 **--safe-mode**
 > Start with add-ons disabled.

@@ -67,7 +67,7 @@ Attach a **device** to a profile
 > Create a new empty profile
 
 **delete _profile_**
-> Remove a profile
+> إزالة ملف تعريف
 
 **copy _source_ _dest_**
 > Copy a profile to a new name

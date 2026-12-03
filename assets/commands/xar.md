@@ -20,7 +20,7 @@ Extensible archive format tool
 
 ```xar -xvf [archive.xar]```
 
-**Extract to directory**
+**استخراج إلى الدليل**
 
 ```xar -xf [archive.xar] -C [directory]```
 

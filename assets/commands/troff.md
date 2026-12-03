@@ -20,7 +20,7 @@ GNU roff typesetting processor
 
 ```troff -v```
 
-**Enable all warnings**
+**تمكين جميع التحذيرات**
 
 ```troff -w all [file]```
 
@@ -77,7 +77,7 @@ GNU roff typesetting processor
 > Enable unsafe mode (allows dangerous requests).
 
 **-v**
-> Print version number.
+> طباعة رقم الإصدار.
 
 **-w** _name_
 > Enable warning name. Use **-w all** for most warnings.

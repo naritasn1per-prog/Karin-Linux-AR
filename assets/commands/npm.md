@@ -56,7 +56,7 @@ node Package Manager
 
 ```npm audit```
 
-**Uninstall a package**
+**إلغاء تثبيت حزمة**
 
 ```npm uninstall [package]```
 

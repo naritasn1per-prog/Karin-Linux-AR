@@ -16,7 +16,7 @@ Command-line tool for Amazon S3 management
 
 ```s3cmd ls s3://[bucket_name]```
 
-**Create a bucket**
+**إنشاء دلو**
 
 ```s3cmd mb s3://[bucket_name]```
 
@@ -24,7 +24,7 @@ Command-line tool for Amazon S3 management
 
 ```s3cmd put [file] s3://[bucket_name]/```
 
-**Download a file**
+**تحميل ملف**
 
 ```s3cmd get s3://[bucket_name]/[file]```
 
@@ -32,7 +32,7 @@ Command-line tool for Amazon S3 management
 
 ```s3cmd sync [local_dir]/ s3://[bucket_name]/[path]/```
 
-**Delete a file**
+**احذف ملف**
 
 ```s3cmd del s3://[bucket_name]/[file]```
 

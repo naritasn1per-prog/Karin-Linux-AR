@@ -4,7 +4,7 @@ JavaScript task runner for automation
 
 # TLDR
 
-**Run default task**
+**تشغيل المهمة الافتراضية**
 
 ```grunt```
 

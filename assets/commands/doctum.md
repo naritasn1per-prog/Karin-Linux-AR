@@ -63,7 +63,7 @@ _CONFIG-FILE_
 > Restrict build to the specified version only.
 
 **--no-progress**
-> Disable the progress bar.
+> عطّل شريط التقدّم.
 
 **--ignore-parse-errors**
 > Ignore parse errors and exit with code 0.

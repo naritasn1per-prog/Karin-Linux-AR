@@ -8,11 +8,11 @@ lightweight text-to-speech synthesis
 
 ```flite -t "[Hello world]"```
 
-**Speak from file**
+**تحدث من ملف**
 
 ```flite -f [text.txt]```
 
-**Save to audio file**
+**حفظ إلى ملف صوتي**
 
 ```flite -t "[Hello world]" -o [output.wav]```
 
@@ -78,7 +78,7 @@ _TEXT_
 > وضع المخرجات المفصّلة.
 
 **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 **--help**
 > يعرض معلومات المساعدة.

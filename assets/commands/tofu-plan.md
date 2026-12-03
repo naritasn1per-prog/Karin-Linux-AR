@@ -8,11 +8,11 @@ Preview OpenTofu infrastructure changes
 
 ```tofu plan```
 
-**Save plan to file**
+**حفظ خطة للملف**
 
 ```tofu plan -out=[plan.tfplan]```
 
-**Plan with variable**
+**خطة مع متغير**
 
 ```tofu plan -var="[key]=[value]"```
 

@@ -12,7 +12,7 @@ user-space daemon for wireless access points and authentication servers
 
 ```sudo hostapd -d [hostapd.conf]```
 
-**Start in background**
+**ابدأ في الخلفية**
 
 ```sudo hostapd -B [hostapd.conf]```
 

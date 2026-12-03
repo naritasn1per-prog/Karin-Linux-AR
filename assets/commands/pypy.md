@@ -55,7 +55,7 @@ _ARGS_
 > Run module.
 
 **-i**
-> Interactive after script.
+> التفاعلية بعد السيناريو.
 
 **-O**
 > Optimize mode: removes assert statements and sets __debug__ to False.

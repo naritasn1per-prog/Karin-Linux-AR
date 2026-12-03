@@ -8,7 +8,7 @@ Yii framework console command runner
 
 ```php yii help```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```php yii migrate```
 

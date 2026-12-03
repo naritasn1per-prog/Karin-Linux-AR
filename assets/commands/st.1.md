@@ -37,10 +37,10 @@ Open a **serial line**
 > Reset font size
 
 **Ctrl+Shift+c**
-> Copy to clipboard
+> نسخ إلى الحافظة
 
 **Ctrl+Shift+v**
-> Paste from clipboard
+> لصق من الحافظة
 
 **Ctrl+Shift+y**, **Shift+Insert**
 > Paste from selection

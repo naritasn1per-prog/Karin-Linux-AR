@@ -51,7 +51,7 @@ execute a command in a running container
 > Working directory inside the container.
 
 **-e**, **--env** _list_
-> Set environment variables.
+> تعيين متغيرات البيئة.
 
 **--env-file** _file_
 > Read environment variables from a file.

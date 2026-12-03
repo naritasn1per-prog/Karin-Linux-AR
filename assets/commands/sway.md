@@ -8,7 +8,7 @@ i3-compatible tiling Wayland compositor
 
 ```sway```
 
-**Start with a custom configuration file**
+**ابدأ بملف تكوين مخصص**
 
 ```sway --config [path/to/config]```
 

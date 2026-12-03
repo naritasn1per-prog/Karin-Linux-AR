@@ -16,7 +16,7 @@ FreeBSD binary package manager
 
 ```pkg update```
 
-**Upgrade all installed packages**
+**ترقية جميع الحزم المثبتة**
 
 ```pkg upgrade```
 

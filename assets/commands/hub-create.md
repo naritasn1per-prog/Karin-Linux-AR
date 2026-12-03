@@ -8,7 +8,7 @@ creates a new GitHub repository and adds it as a remote
 
 ```hub create```
 
-**Create with description**
+**إنشاء مع الوصف**
 
 ```hub create -d "[description]"```
 

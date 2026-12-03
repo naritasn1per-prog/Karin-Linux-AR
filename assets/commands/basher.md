@@ -12,11 +12,11 @@ Package manager for shell scripts
 
 ```basher list```
 
-**Uninstall a package**
+**إلغاء تثبيت حزمة**
 
 ```basher uninstall [username/repository]```
 
-**Update a package**
+**تحديث حزمة**
 
 ```basher upgrade [username/repository]```
 
@@ -32,7 +32,7 @@ Package manager for shell scripts
 
 ```basher init - [bash]```
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```basher package-path [username/repository]```
 
@@ -54,7 +54,7 @@ Basher supports packages from GitHub, GitLab, Bitbucket, or any git URL. A packa
 > Install a package from repository.
 
 **uninstall** _package_
-> Remove an installed package.
+> إزالة حزمة مثبتة.
 
 **list**
 > Show all installed packages.
@@ -63,7 +63,7 @@ Basher supports packages from GitHub, GitLab, Bitbucket, or any git URL. A packa
 > Update a specific package.
 
 **upgrade --all**
-> Update all installed packages.
+> تحديث كل الحزم المثبتة.
 
 **link** _directory_ _name_
 > Link local directory as package.

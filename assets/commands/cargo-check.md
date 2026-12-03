@@ -12,11 +12,11 @@ Check a Rust package for errors without compiling
 
 ```cargo check --release```
 
-**Check all workspace members**
+**تحقق من جميع أعضاء مساحة العمل**
 
 ```cargo check --workspace```
 
-**Check specific package**
+**تحقق من حزمة محددة**
 
 ```cargo check -p [package]```
 
@@ -52,7 +52,7 @@ Check a Rust package for errors without compiling
 > Check only specified packages
 
 **--workspace**
-> Check all workspace members
+> تحقق من جميع أعضاء مساحة العمل
 
 **--all-targets**
 > Check all targets (lib, bins, tests, benches, examples)

@@ -28,7 +28,7 @@ Transform CSS with JavaScript plugins
 
 ```postcss [style.css] --replace```
 
-**With source maps**
+**مع خرائط المصدر**
 
 ```postcss [input.css] -o [output.css] --map```
 

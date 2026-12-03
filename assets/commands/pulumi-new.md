@@ -8,7 +8,7 @@ Create a new Pulumi project from template
 
 ```pulumi new```
 
-**Create from template**
+**إنشاء من قالب**
 
 ```pulumi new [template]```
 
@@ -20,7 +20,7 @@ Create a new Pulumi project from template
 
 ```pulumi new aws-python```
 
-**Create with project name**
+**إنشاء مع اسم المشروع**
 
 ```pulumi new [template] --name [project_name]```
 

@@ -16,7 +16,7 @@ statically-typed compiled language with Ruby-inspired syntax
 
 ```crystal build --release [path/to/file.cr]```
 
-**Start a new project**
+**ابدأ مشروع جديد**
 
 ```crystal init app [project_name]```
 

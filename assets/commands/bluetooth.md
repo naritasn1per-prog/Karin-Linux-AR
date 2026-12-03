@@ -32,7 +32,7 @@ Manage Bluetooth devices interactively
 
 ```bluetoothctl trust [MAC_address]```
 
-**Disconnect a device**
+**افصل جهاز**
 
 ```bluetoothctl disconnect [MAC_address]```
 

@@ -12,7 +12,7 @@ Manage file-based Elasticsearch users
 
 ```elasticsearch-users useradd [username] -p [password] -r [roles]```
 
-**Delete a user**
+**حذف مستخدم**
 
 ```elasticsearch-users userdel [username]```
 

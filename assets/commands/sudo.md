@@ -36,7 +36,7 @@ Execute commands with elevated privileges
 
 ```sudo -k```
 
-**Run command in background**
+**تشغيل الأمر في الخلفية**
 
 ```sudo -b [command]```
 
@@ -72,7 +72,7 @@ Execute commands with elevated privileges
 > Set HOME to target user's home directory
 
 **-b**, **--background**
-> Run command in background
+> تشغيل الأمر في الخلفية
 
 **-l**, **--list**
 > List allowed commands for user

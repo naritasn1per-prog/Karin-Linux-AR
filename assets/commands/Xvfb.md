@@ -12,7 +12,7 @@ Virtual framebuffer X server
 
 ```Xvfb :99 -screen 0 [1920x1080x24]```
 
-**Start with multiple screens**
+**ابدأ بشاشات متعددة**
 
 ```Xvfb :1 -screen 0 [1280x1024x24] -screen 1 [800x600x16]```
 

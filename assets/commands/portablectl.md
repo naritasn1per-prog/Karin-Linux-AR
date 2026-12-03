@@ -56,7 +56,7 @@ Check if image is **attached**
 > Copy mode: auto, copy, symlink
 
 **--profile _profile_**
-> Use specific profile
+> استخدم ملف تعريف محدد
 
 **--now**
 > Start/stop units immediately

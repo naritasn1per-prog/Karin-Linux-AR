@@ -8,7 +8,7 @@ Run Postman collections from the command line
 
 ```newman run [collection.json]```
 
-**Run with environment**
+**تشغيل مع البيئة**
 
 ```newman run [collection.json] -e [environment.json]```
 

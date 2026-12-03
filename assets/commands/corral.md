@@ -70,7 +70,7 @@ Print the **version**
 > Do not print the human summary line on stderr
 
 **--version**
-> Print the version and exit
+> طباعة النسخة والخروج
 
 **--help**
 > Print usage and exit

@@ -12,7 +12,7 @@ test runner for .NET projects
 
 ```dotnet test [tests/Tests.csproj]```
 
-**Run with filter**
+**تشغيل مع مرشح**
 
 ```dotnet test --filter "[FullyQualifiedName~UnitTests]"```
 
@@ -28,7 +28,7 @@ test runner for .NET projects
 
 ```dotnet test --no-build```
 
-**Generate coverage report**
+**توليد تقرير التغطية**
 
 ```dotnet test --collect:"XPlat Code Coverage"```
 

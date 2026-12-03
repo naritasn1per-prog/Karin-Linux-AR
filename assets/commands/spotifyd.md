@@ -12,7 +12,7 @@ Lightweight Spotify Connect daemon
 
 ```spotifyd --no-daemon```
 
-**Start with a specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```spotifyd --config-path [~/.config/spotifyd/spotifyd.conf]```
 

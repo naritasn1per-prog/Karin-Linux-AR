@@ -39,7 +39,7 @@ _FILES_
 > Set graph attribute.
 
 **-N** _ATTR=VALUE_
-> Set node attribute.
+> تعيين سمة العقدة.
 
 **-E** _ATTR=VALUE_
 > Set edge attribute.

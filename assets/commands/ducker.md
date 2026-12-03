@@ -45,7 +45,7 @@ The tool features a familiar UI pattern for those coming from k9s, with resource
 > Navigate resources
 
 **Enter**
-> View resource details
+> عرض تفاصيل الموارد
 
 **d**
 > Describe resource

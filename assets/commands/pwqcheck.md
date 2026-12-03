@@ -36,10 +36,10 @@ Validate password strength against policy
 > Use specified config file.
 
 **min=**_n_
-> Minimum password length.
+> الحد الأدنى لطول كلمة المرور.
 
 **max=**_n_
-> Maximum password length.
+> الحد الأقصى لطول كلمة المرور.
 
 # DESCRIPTION
 

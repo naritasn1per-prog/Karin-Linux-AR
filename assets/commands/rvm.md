@@ -12,11 +12,11 @@ Ruby version manager for multiple installations
 
 ```rvm list```
 
-**Use specific version**
+**استخدم إصدارًا محددًا**
 
 ```rvm use [3.2.0]```
 
-**Set default version**
+**عيّن الإصدار الافتراضي**
 
 ```rvm use [3.2.0] --default```
 

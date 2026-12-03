@@ -96,7 +96,7 @@ Common operations include searching for packages by name or description, inspect
 > List all package names in the cache, optionally filtered by prefix
 
 **stats**
-> Show cache statistics
+> اعرض إحصائيات ذاكرة التخزين المؤقت
 
 **dump**
 > Show a short listing of every package in the cache

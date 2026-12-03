@@ -35,7 +35,7 @@ LLVM's integrated tester
 # PARAMETERS
 
 _TESTS_
-> Test files or directories.
+> ملفات الاختبار أو الدلائل.
 
 **-v**
 > يعرض مخرجات مفصّلة.
@@ -44,13 +44,13 @@ _TESTS_
 > Show all output.
 
 **-j** _N_
-> Number of parallel jobs.
+> عدد الوظائف الموازية.
 
 **--filter** _PATTERN_
 > Run matching tests only.
 
 **--no-progress-bar**
-> Disable progress bar.
+> عطّل شريط التقدّم.
 
 **--help**
 > يعرض معلومات المساعدة.

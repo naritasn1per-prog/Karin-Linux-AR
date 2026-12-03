@@ -54,7 +54,7 @@ If the package contains multiple binary targets, a specific one must be selected
 > Run with release profile optimizations
 
 **--profile** _name_
-> Build with specific profile
+> بناء مع ملف تعريف محدد
 
 **-p**, **--package** _spec_
 > Run from specified package

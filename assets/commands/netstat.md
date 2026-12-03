@@ -20,7 +20,7 @@ displays network connections, routing tables, interface statistics, masquerade
 
 ```sudo netstat -tulnp```
 
-**Show routing table**
+**اعرض جدول التوجيه**
 
 ```netstat -r```
 

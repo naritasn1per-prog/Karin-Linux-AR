@@ -8,7 +8,7 @@ Generate HTML from PPD printer files
 
 ```ppdhtml [file.ppd] > [output.html]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```ppdhtml [file1.ppd] [file2.ppd]```
 

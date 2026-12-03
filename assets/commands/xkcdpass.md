@@ -51,7 +51,7 @@ Generate memorable XKCD-style passphrases
 > Number of passphrases.
 
 **--min** _N_
-> Minimum word length.
+> الحد الأدنى لطول الكلمة.
 
 **--max** _N_
 > Maximum word length.

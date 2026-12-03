@@ -4,7 +4,7 @@ Set pueue task concurrency level
 
 # TLDR
 
-**Set parallel tasks**
+**تعيين المهام المتوازية**
 
 ```pueue parallel [4]```
 

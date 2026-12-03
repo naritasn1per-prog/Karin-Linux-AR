@@ -59,7 +59,7 @@ Find which package **provides** a file
 # PARAMETERS
 
 **install** _package_
-> Install one or more packages.
+> تثبيت حزمة واحدة أو أكثر.
 
 **remove**, **erase** _package_
 > يزيل حزمة.
@@ -137,7 +137,7 @@ Find which package **provides** a file
 > Skip packages with dependency problems.
 
 **--downloadonly**
-> Download packages without installing them.
+> تنزيل الحزم دون تثبيتها.
 
 **--downloaddir=**_directory_
 > Directory to store downloaded packages.

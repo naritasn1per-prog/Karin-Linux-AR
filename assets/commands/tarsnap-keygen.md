@@ -4,7 +4,7 @@ Generate Tarsnap encryption keys
 
 # TLDR
 
-**Generate new key**
+**توليد مفتاح جديد**
 
 ```tarsnap-keygen --keyfile [/root/tarsnap.key] --user [email@example.com] --machine [hostname]```
 

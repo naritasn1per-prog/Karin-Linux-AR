@@ -35,10 +35,10 @@ ASCII file transfer over serial connections
 # PARAMETERS
 
 **-s**
-> Send a file
+> إرسال ملف
 
 **-r**
-> Receive a file
+> تلقي ملف
 
 **-e**
 > Send the End-Of-File character (Control-Z) when uploading has finished

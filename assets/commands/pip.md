@@ -8,7 +8,7 @@ Python package installer and manager
 
 ```pip install [package]```
 
-**Install a specific version**
+**تثبيت إصدار معين**
 
 ```pip install [package]==[1.0.0]```
 
@@ -16,11 +16,11 @@ Python package installer and manager
 
 ```pip install -r [requirements.txt]```
 
-**Upgrade a package**
+**ترقية حزمة**
 
 ```pip install --upgrade [package]```
 
-**Uninstall a package**
+**إلغاء تثبيت حزمة**
 
 ```pip uninstall [package]```
 
@@ -28,7 +28,7 @@ Python package installer and manager
 
 ```pip list```
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```pip show [package]```
 
@@ -60,7 +60,7 @@ Python package installer and manager
 > يسرد الحزم المثبّتة
 
 **show**
-> Show package information
+> اعرض معلومات الحزمة
 
 **freeze**
 > Output installed packages in requirements format

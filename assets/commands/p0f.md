@@ -20,7 +20,7 @@ performs passive OS fingerprinting
 
 ```p0f -i [eth0] "port 80"```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```p0f -i [eth0] -d```
 

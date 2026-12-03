@@ -8,7 +8,7 @@ lightweight BitTorrent client with plugin architecture
 
 ```deluge```
 
-**Add a torrent file**
+**إضافة ملف تورنت**
 
 ```deluge [file.torrent]```
 

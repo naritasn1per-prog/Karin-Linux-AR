@@ -4,7 +4,7 @@ Normalize contrast in PNM images
 
 # TLDR
 
-**Normalize image contrast**
+**تطبيع تباين الصورة**
 
 ```pnmnorm [input.pnm] > [output.pnm]```
 

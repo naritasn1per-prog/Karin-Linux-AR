@@ -42,7 +42,7 @@ Display from **pipe** input
 > Set text color (name or hex code like #RRGGBB)
 
 **-b, --background** _color_
-> Set background color
+> ضبط لون الخلفية
 
 **-i, --invert**
 > Swap foreground and background colors

@@ -37,7 +37,7 @@ Set **port** and **player** limit
 > Port to listen on (default: 7777)
 
 **-players**, **-maxplayers** _N_
-> Maximum number of players
+> الحد الأقصى لعدد اللاعبين
 
 **-pass**, **-password** _PASS_
 > Server password

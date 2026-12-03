@@ -8,7 +8,7 @@ starts a local development server with live reload
 
 ```hugo server```
 
-**Include draft content**
+**تضمين مسودة المحتوى**
 
 ```hugo server -D```
 
@@ -42,7 +42,7 @@ starts a local development server with live reload
 > Include draft content.
 
 **-E**, **--buildExpired**
-> Include expired content.
+> تضمين محتوى منتهي الصلاحية.
 
 **-F**, **--buildFuture**
 > Include content with future publish dates.

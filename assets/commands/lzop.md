@@ -12,7 +12,7 @@ compresses files using the LZO library
 
 ```lzop -d [file.lzo]```
 
-**Keep original file**
+**حافظ على الملف الأصلي**
 
 ```lzop -k [file]```
 
@@ -42,10 +42,10 @@ compresses files using the LZO library
 > Decompress files.
 
 **-k**, **--keep**
-> Keep input files.
+> أبقِ ملفات الإدخال.
 
 **-c**, **--stdout**
-> Write to standard output.
+> اكتب إلى الإخراج القياسي.
 
 **-t**, **--test**
 > Test archive integrity.

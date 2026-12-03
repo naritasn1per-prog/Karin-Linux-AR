@@ -16,7 +16,7 @@ WebAssembly runtime and package manager
 
 ```wasmer run [python/python]```
 
-**Install a package globally**
+**تثبيت حزمة على مستوى العالم**
 
 ```wasmer install -g [package]```
 

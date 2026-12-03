@@ -4,7 +4,7 @@ checks for outdated and unused packages
 
 # TLDR
 
-**Check for updates**
+**تحقق من التحديثات**
 
 ```npm-check```
 

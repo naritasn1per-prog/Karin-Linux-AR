@@ -4,7 +4,7 @@ Rename a Git branch locally and on the remote
 
 # TLDR
 
-**Rename current branch**
+**إعادة تسمية الفرع الحالي**
 
 ```git rename-branch [new_name]```
 

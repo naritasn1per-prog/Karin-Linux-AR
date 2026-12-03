@@ -8,7 +8,7 @@ Crystal language dependency manager
 
 ```shards install```
 
-**Update all dependencies**
+**تحديث جميع التبعيات**
 
 ```shards update```
 

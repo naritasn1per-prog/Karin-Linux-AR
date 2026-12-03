@@ -59,7 +59,7 @@ Buck supports many languages including C++, Java, Python, Go, Rust, and others t
 > Build and run a binary target.
 
 **test** _targets_
-> Build and run tests.
+> بناء وتشغيل الاختبارات.
 
 **clean**
 > Delete build artifacts.
@@ -86,7 +86,7 @@ Buck supports many languages including C++, Java, Python, Go, Rust, and others t
 > Ignore cached results.
 
 **-j** _jobs_
-> Number of parallel jobs.
+> عدد الوظائف الموازية.
 
 **-v** _verbosity_
 > Verbosity level (0-10).

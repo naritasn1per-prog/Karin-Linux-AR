@@ -8,15 +8,15 @@ Control runit-supervised services
 
 ```sv status [servicename]```
 
-**Start a service**
+**ابدأ خدمة**
 
 ```sv up [servicename]```
 
-**Stop a service**
+**أوقف الخدمة**
 
 ```sv down [servicename]```
 
-**Restart a service**
+**إعادة تشغيل الخدمة**
 
 ```sv restart [servicename]```
 

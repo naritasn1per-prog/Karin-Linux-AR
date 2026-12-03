@@ -39,7 +39,7 @@ Switch between branches
 # PARAMETERS
 
 **-c**, **--create** _branch_
-> Create new branch.
+> إنشاء فرع جديد.
 
 **-C**
 > Create or reset branch.

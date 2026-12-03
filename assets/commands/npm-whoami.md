@@ -4,7 +4,7 @@ displays the logged-in username
 
 # TLDR
 
-**Show current user**
+**أظهر المستخدم الحالي**
 
 ```npm whoami```
 

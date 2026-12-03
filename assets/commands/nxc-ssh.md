@@ -27,10 +27,10 @@ tests SSH credentials and executes commands
 # PARAMETERS
 
 **-u** _user_
-> Username or file.
+> اسم المستخدم أو الملف.
 
 **-p** _pass_
-> Password or file.
+> كلمة المرور أو الملف.
 
 **--key-file** _file_
 > SSH private key.

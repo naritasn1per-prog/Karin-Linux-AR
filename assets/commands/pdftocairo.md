@@ -20,7 +20,7 @@ converts PDF pages to various image and vector formats using the Cairo
 
 ```pdftocairo -png -f [1] -l [1] [document.pdf] [output]```
 
-**Convert with resolution**
+**تحويل مع القرار**
 
 ```pdftocairo -png -r [300] [document.pdf] [output]```
 

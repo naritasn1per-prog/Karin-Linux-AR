@@ -8,15 +8,15 @@ Synology NAS service management
 
 ```synoservicecfg --list```
 
-**Check service status**
+**تحقق من حالة الخدمة**
 
 ```synoservice --status [servicename]```
 
-**Start a service**
+**ابدأ خدمة**
 
 ```synoservicecfg --start [servicename]```
 
-**Stop a service**
+**أوقف الخدمة**
 
 ```synoservicecfg --stop [servicename]```
 
@@ -24,11 +24,11 @@ Synology NAS service management
 
 ```synoservicecfg --hard-stop [servicename]```
 
-**Restart a service**
+**إعادة تشغيل الخدمة**
 
 ```synoservice --restart [servicename]```
 
-**Restart a package service**
+**إعادة تشغيل خدمة حزمة**
 
 ```synoservicectl --restart [pkgctl-WebStation]```
 

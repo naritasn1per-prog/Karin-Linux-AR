@@ -8,7 +8,7 @@ creates and restores backups of iOS devices running iOS 4 and later
 
 ```idevicebackup2 backup [backup-dir]```
 
-**Restore from backup**
+**استعادة من النسخ الاحتياطي**
 
 ```idevicebackup2 restore [backup-dir]```
 
@@ -70,7 +70,7 @@ creates and restores backups of iOS devices running iOS 4 and later
 > Request passwords interactively on the command line.
 
 **-n**, **--network**
-> Connect to network device.
+> الاتصال بجهاز الشبكة.
 
 **-d**, **--debug**
 > Enable communication debugging.

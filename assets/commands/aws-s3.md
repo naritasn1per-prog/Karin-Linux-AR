@@ -32,7 +32,7 @@ High-level S3 file management commands
 
 ```aws s3 presign s3://[bucket-name]/[file.txt] --expires-in [3600]```
 
-**Create a new bucket**
+**أنشئ دلو جديد**
 
 ```aws s3 mb s3://[bucket-name]```
 

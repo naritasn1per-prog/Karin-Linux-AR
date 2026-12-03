@@ -8,7 +8,7 @@ Peer-to-peer continuous file synchronization
 
 ```syncthing```
 
-**Start without opening browser**
+**ابدأ بدون فتح المتصفح**
 
 ```syncthing --no-browser```
 
@@ -45,7 +45,7 @@ Peer-to-peer continuous file synchronization
 > مسار ملف الإعدادات.
 
 **--data** _DIR_
-> Data directory path.
+> مسار مجلد البيانات.
 
 **--no-browser**
 > Don't open browser on start.

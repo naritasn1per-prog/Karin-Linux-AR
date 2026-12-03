@@ -117,7 +117,7 @@ Show machine **status**
 # PARAMETERS
 
 **-p, --property**
-> Show specific property
+> اعرض خاصيّة معيّنة
 
 **-a, --all**
 > Show all properties

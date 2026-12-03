@@ -12,7 +12,7 @@ Terminal user interface for GnuPG key management
 
 ```gpg-tui --homedir [~/.gnupg]```
 
-**Use specific style**
+**استخدم أسلوبًا محددًا**
 
 ```gpg-tui --style [colored]```
 

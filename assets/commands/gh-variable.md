@@ -28,7 +28,7 @@ Manage GitHub Actions configuration variables
 
 ```gh variable set [name] -o [org] -b "[value]"```
 
-**Set environment variable**
+**تعيين متغير البيئة**
 
 ```gh variable set [name] -e [environment] -b "[value]"```
 

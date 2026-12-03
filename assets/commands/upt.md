@@ -16,7 +16,7 @@ Unified command interface for native package managers
 
 ```upt upgrade [package]```
 
-**Upgrade all packages**
+**ترقية جميع الحزم**
 
 ```upt upgrade```
 
@@ -32,7 +32,7 @@ Unified command interface for native package managers
 
 ```upt list```
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```upt info [package]```
 
@@ -62,7 +62,7 @@ Unified command interface for native package managers
 > Find packages.
 
 **list**
-> Show installed packages.
+> أظهر الحزم المثبتة.
 
 **info**, **show**
 > Show package details.

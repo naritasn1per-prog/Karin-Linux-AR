@@ -20,7 +20,7 @@ style checker and linter for Markdown files
 
 ```markdownlint --config [.markdownlint.json] [file.md]```
 
-**Ignore specific rules**
+**تجاهل قواعد محددة**
 
 ```markdownlint --disable [MD013] [MD033] -- [file.md]```
 

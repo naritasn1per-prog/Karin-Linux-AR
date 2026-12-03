@@ -12,7 +12,7 @@ extracts files from MIME-encoded messages
 
 ```cat [email.eml] | munpack```
 
-**Extract to specific directory**
+**مقتطف إلى دليل محدد**
 
 ```munpack -C [output_dir] [message.mime]```
 

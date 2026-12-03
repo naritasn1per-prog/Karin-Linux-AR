@@ -20,7 +20,7 @@ SQL Server command-line query tool
 
 ```sqlcmd -S [server] -U [user] -P "[password]" -i [script.sql]```
 
-**Output results to a file**
+**نتائج الإخراج إلى ملف**
 
 ```sqlcmd -S [server] -U [user] -P "[password]" -Q "[query]" -o [output.txt]```
 
@@ -54,7 +54,7 @@ SQL Server command-line query tool
 > Initial database to use.
 
 **-Q** _query_
-> Execute query and exit.
+> تنفيذ الاستعلام والخروج.
 
 **-q** _query_
 > Execute query and enter interactive mode.
@@ -63,7 +63,7 @@ SQL Server command-line query tool
 > Input file containing SQL statements.
 
 **-o** _file_
-> Output file for results.
+> ملف الإخراج للنتائج.
 
 **-N** _mode_
 > Encryption mode: **o** (optional), **m** (mandatory, default in SQL Server 2025), **s** (strict/TDS 8.0).

@@ -58,7 +58,7 @@ Manage Azure resource locks
 > Type of lock: CanNotDelete or ReadOnly.
 
 **--resource-group** **-g**
-> Name of resource group.
+> اسم مجموعة الموارد.
 
 **--resource-name** **--resource**
 > Name of the resource being locked.

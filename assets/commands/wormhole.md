@@ -4,7 +4,7 @@ Secure file transfer with human-readable codes
 
 # TLDR
 
-**Send a file**
+**إرسال ملف**
 
 ```wormhole send [file]```
 
@@ -20,7 +20,7 @@ Secure file transfer with human-readable codes
 
 ```wormhole send --code [custom-code] [file]```
 
-**Receive a file**
+**تلقي ملف**
 
 ```wormhole receive [code]```
 

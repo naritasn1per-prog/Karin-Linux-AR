@@ -24,7 +24,7 @@ Open-source web browser with extensive command-line controls
 
 ```chromium-browser --headless --screenshot [https://example.com]```
 
-**Use specific profile**
+**استخدم ملف تعريف محدد**
 
 ```chromium-browser --user-data-dir=[/path/to/profile]```
 
@@ -70,7 +70,7 @@ Chromium can be configured to use specific user profiles, proxy servers, and exp
 > Start in kiosk mode
 
 **--proxy-server** _server_
-> Use proxy server
+> استخدم خادم الوكيل
 
 **--enable-features** _features_
 > Enable experimental features

@@ -28,7 +28,7 @@ Terraform static security scanner
 
 ```tfsec --minimum-severity HIGH```
 
-**Save results to a file**
+**حفظ النتائج إلى ملف**
 
 ```tfsec --format json --out [results.json]```
 

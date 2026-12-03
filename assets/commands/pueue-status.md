@@ -27,7 +27,7 @@ Display pueue task queue state
 # PARAMETERS
 
 **-g**, **--group** _name_
-> Show specific group.
+> اعرض مجموعة محددة.
 
 **--json**
 > يعرض المخرجات بتنسيق JSON.

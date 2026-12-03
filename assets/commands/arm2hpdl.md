@@ -8,7 +8,7 @@ wrap an ARM ELF printer firmware image with HP download header/trailer
 
 ```arm2hpdl [sihp1005.img] > [sihp1005.dl]```
 
-**Enable debug output**
+**مكّن مخرجات التصحيح**
 
 ```arm2hpdl -D [1] [firmware.img] > [firmware.dl]```
 

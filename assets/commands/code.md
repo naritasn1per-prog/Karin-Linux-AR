@@ -16,7 +16,7 @@ Visual Studio Code editor launcher
 
 ```code -g [file.txt]:[line]:[column]```
 
-**Open a new window**
+**افتح نافذة جديدة**
 
 ```code -n```
 

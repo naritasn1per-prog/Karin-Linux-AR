@@ -4,7 +4,7 @@ AI-powered shell assistant using large language models
 
 # TLDR
 
-**Ask a question**
+**اطرح سؤالاً**
 
 ```sgpt "[How do I list files?]"```
 
@@ -74,7 +74,7 @@ AI-powered shell assistant using large language models
 > Use a system role.
 
 **--create-role** _NAME_
-> Create a custom role.
+> إنشاء دور مخصص.
 
 **--show-role** _NAME_
 > Show a role.

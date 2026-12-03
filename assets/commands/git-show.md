@@ -40,7 +40,7 @@ _OBJECT_
 > Show changed file names.
 
 **--name-status**
-> Show names and status.
+> إظهار الأسماء والحالة.
 
 **--format** _FORMAT_
 > تنسيق المخرجات.

@@ -16,7 +16,7 @@ Prepare patches for email submission
 
 ```git format-patch [commit1]..[commit2]```
 
-**Output to directory**
+**إخراج إلى الدليل**
 
 ```git format-patch -o [patches/] [commit]```
 

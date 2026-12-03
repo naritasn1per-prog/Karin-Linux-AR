@@ -20,7 +20,7 @@ Graphical Git repository browser
 
 ```gitk [v1.0..v2.0]```
 
-**Show since date**
+**اعرض منذ التاريخ**
 
 ```gitk --since="[2 weeks ago]"```
 

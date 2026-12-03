@@ -49,7 +49,7 @@ LZMA2 compression utility
 > Compress files (default)
 
 **-k**, **--keep**
-> Keep original file
+> حافظ على الملف الأصلي
 
 **-c**, **--stdout**
 > Write to stdout, keep original file

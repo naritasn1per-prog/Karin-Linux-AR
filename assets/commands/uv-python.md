@@ -31,7 +31,7 @@ Manage Python version installations
 # PARAMETERS
 
 **list**
-> Show available versions.
+> اعرض الإصدارات المتاحة.
 
 **install** _version_
 > Install Python version.

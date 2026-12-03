@@ -55,7 +55,7 @@ creates and processes certificate signing requests
 > Use existing key.
 
 **-keyout** _file_
-> Output key file.
+> ملف مفتاح الإخراج.
 
 **-out** _file_
 > ملف المخرجات.

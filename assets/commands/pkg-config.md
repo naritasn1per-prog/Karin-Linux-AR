@@ -24,7 +24,7 @@ Query library compiler and linker flags
 
 ```pkg-config --modversion [library]```
 
-**List all packages**
+**قائمة جميع الحزم**
 
 ```pkg-config --list-all```
 

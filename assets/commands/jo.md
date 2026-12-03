@@ -20,7 +20,7 @@ creates JSON from shell arguments
 
 ```echo "[value]" | jo name=@-```
 
-**Read from file**
+**قراءة من ملف**
 
 ```jo content=@[file.txt]```
 

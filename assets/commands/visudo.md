@@ -16,7 +16,7 @@ Safely edit sudoers configuration
 
 ```sudo visudo -c```
 
-**Check specific file**
+**تحقق من ملف معين**
 
 ```sudo visudo -c -f [/etc/sudoers.d/custom]```
 

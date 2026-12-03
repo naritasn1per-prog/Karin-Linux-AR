@@ -20,7 +20,7 @@ package installation manager
 
 ```conda install -n [env_name] [package_name]```
 
-**Install multiple packages**
+**تثبيت حزم متعددة**
 
 ```conda install [package1] [package2] [package3]```
 

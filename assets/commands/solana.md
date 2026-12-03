@@ -4,7 +4,7 @@ Solana blockchain command-line interface
 
 # TLDR
 
-**Check wallet balance**
+**تحقق من رصيد المحفظة**
 
 ```solana balance```
 

@@ -45,7 +45,7 @@ _FILE_
 > Evaluate expression from command line.
 
 **-f** _FILE_, **--file** _FILE_
-> Read commands from file.
+> قراءة الأوامر من الملف.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

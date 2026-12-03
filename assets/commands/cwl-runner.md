@@ -28,7 +28,7 @@ Common Workflow Language executor
 
 ```cwl-runner --make-template [workflow.cwl]```
 
-**Run in parallel**
+**تشغيل بالتوازي**
 
 ```cwl-runner --parallel [workflow.cwl] [inputs.yml]```
 

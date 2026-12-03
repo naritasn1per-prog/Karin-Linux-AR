@@ -53,7 +53,7 @@ _COMMAND_
 > يشغّل خادم التطوير.
 
 **repl**
-> Start interactive shell.
+> ابدأ قذيفة التفاعلية.
 
 **install** _PACKAGE_
 > Install Elm package.

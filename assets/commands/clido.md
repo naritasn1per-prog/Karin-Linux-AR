@@ -16,7 +16,7 @@ command-line todo list manager
 
 ```clido done [task_id]```
 
-**Remove a task**
+**أزل مهمة**
 
 ```clido remove [task_id]```
 

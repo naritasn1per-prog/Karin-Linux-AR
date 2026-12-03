@@ -16,7 +16,7 @@ Sublime Text command-line launcher
 
 ```subl [path/to/directory]```
 
-**Open files in a new window**
+**افتح الملفات في نافذة جديدة**
 
 ```subl -n [file1] [file2]```
 

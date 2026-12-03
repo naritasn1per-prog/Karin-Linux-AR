@@ -8,7 +8,7 @@ Merge a GitLab merge request
 
 ```glab mr merge [number]```
 
-**Merge with squash**
+**دمج مع الاسكواش**
 
 ```glab mr merge [number] --squash```
 

@@ -74,7 +74,7 @@ The tool can list services, monitor message traffic, inspect object hierarchies,
 > Read a property value
 
 **set-property**
-> Set a property value
+> تعيين قيمة خاصية
 
 **call**
 > Invoke a method

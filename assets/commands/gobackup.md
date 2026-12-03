@@ -33,7 +33,7 @@ Backup tool for databases and files
 > List all backups
 
 **restore** _ID_
-> Restore from backup
+> استعادة من النسخ الاحتياطي
 
 **-c, --config** _FILE_
 > Configuration file (default: ~/.gobackup/gobackup.yml)

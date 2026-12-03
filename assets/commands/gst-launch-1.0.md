@@ -12,7 +12,7 @@ build and run GStreamer multimedia pipelines
 
 ```gst-launch-1.0 videotestsrc ! autovideosink```
 
-**Play audio file**
+**تشغيل ملف الصوت**
 
 ```gst-launch-1.0 filesrc location=[audio.mp3] ! decodebin ! autoaudiosink```
 

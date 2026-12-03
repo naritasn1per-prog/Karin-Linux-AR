@@ -60,7 +60,7 @@ Cross-platform graphical system and process monitor
 > Set the default widget to focus on startup.
 
 **-C** _FILE_, **--config** _FILE_
-> Use a custom configuration file.
+> استخدم ملف تكوين مخصص.
 
 **--color** _SCHEME_
 > Use a color scheme (default, gruvbox, nord, etc.).

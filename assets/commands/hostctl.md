@@ -12,15 +12,15 @@ Manage /etc/hosts with profiles
 
 ```hostctl add [profile_name] [ip] [hostname]```
 
-**Enable a profile**
+**مكّن ملف تعريف**
 
 ```hostctl enable [profile_name]```
 
-**Disable a profile**
+**عطّل ملف التعريف**
 
 ```hostctl disable [profile_name]```
 
-**Remove a profile**
+**إزالة ملف تعريف**
 
 ```hostctl remove [profile_name]```
 
@@ -55,10 +55,10 @@ Profiles allow grouping host entries for different environments (development, st
 > Add an entry to a profile
 
 **enable** _profile_
-> Enable a profile
+> مكّن ملف تعريف
 
 **disable** _profile_
-> Disable a profile
+> عطّل ملف التعريف
 
 **remove** _profile_
 > Remove a profile entirely

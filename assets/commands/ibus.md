@@ -28,7 +28,7 @@ input method framework for Linux
 
 ```ibus version```
 
-**Print current configuration**
+**اطبع التكوين الحالي**
 
 ```ibus read-config```
 

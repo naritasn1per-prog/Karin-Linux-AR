@@ -16,7 +16,7 @@ finds files by searching a pre-built database rather than scanning
 
 ```sudo updatedb```
 
-**Show only existing files**
+**اعرض الملفات الموجودة فقط**
 
 ```locate -e [pattern]```
 

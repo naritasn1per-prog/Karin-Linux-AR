@@ -57,7 +57,7 @@ _FILE_
 > Show only filenames.
 
 **-c**
-> Count matching lines.
+> عد خطوط مطابقة.
 
 **-v**
 > Invert match (non-matching lines).

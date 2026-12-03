@@ -12,7 +12,7 @@ Go cross-compilation tool
 
 ```gox -osarch="linux/amd64 darwin/amd64"```
 
-**Build specific package**
+**بناء حزمة محددة**
 
 ```gox [./cmd/app]```
 

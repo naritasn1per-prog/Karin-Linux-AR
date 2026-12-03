@@ -189,7 +189,7 @@ Guided **first-run** setup (config, timer, notification test)
 > يعرض طريقة الاستخدام.
 
 **--version**
-> Show the version number.
+> اعرض رقم الإصدار.
 
 # DESCRIPTION
 

@@ -41,7 +41,7 @@ Minimal and customizable weather CLI
 > Open the configuration file in the default editor.
 
 **-i**, **--interactive**
-> Start interactive mode.
+> ابدأ الوضع التفاعلي.
 
 **-c**, **--config**
 > Show the configuration.

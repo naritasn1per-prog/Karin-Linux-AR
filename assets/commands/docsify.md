@@ -90,7 +90,7 @@ _PATH_
 > يعرض معلومات المساعدة.
 
 **--version, -v**
-> Display the version number.
+> عرض رقم الإصدار.
 
 # DESCRIPTION
 

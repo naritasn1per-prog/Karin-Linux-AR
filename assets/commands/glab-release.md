@@ -16,7 +16,7 @@ Manage GitLab project releases
 
 ```glab release create [tag] -N "[notes]"```
 
-**Create with assets**
+**إنشاء مع الأصول**
 
 ```glab release create [tag] [file1] [file2]```
 
@@ -48,7 +48,7 @@ Manage GitLab project releases
 > View release details.
 
 **delete**
-> Delete a release.
+> حذف الإفراج.
 
 **upload**
 > Upload assets to an existing release.

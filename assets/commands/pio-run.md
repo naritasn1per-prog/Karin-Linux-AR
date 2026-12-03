@@ -61,7 +61,7 @@ builds PlatformIO projects
 > Verbose output showing full compiler commands.
 
 **-s**, **--silent**
-> Suppress all output except errors.
+> قمع جميع الإخراج باستثناء الأخطاء.
 
 **--disable-auto-clean**
 > Disable automatic cleaning if environment configuration has changed.

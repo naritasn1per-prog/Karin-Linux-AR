@@ -52,7 +52,7 @@ Manipulate SAM/BAM/CRAM sequence alignment files
 > Create BAM index.
 
 **merge**
-> Merge sorted files.
+> دمج الملفات المفرزة.
 
 **flagstat**
 > Statistics from FLAG field.

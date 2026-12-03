@@ -8,11 +8,11 @@ Preview Terraform infrastructure changes
 
 ```terraform plan```
 
-**Save plan to file**
+**حفظ خطة للملف**
 
 ```terraform plan -out=[plan.tfplan]```
 
-**Plan with variable**
+**خطة مع متغير**
 
 ```terraform plan -var="[key]=[value]"```
 

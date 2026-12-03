@@ -32,7 +32,7 @@ Official command-line tool for Arduino development
 
 ```arduino-cli lib search [servo]```
 
-**Install a library**
+**تثبيت مكتبة**
 
 ```arduino-cli lib install "[Servo]"```
 
@@ -75,7 +75,7 @@ Official command-line tool for Arduino development
 > Install a library from the library manager
 
 **lib search** _query_
-> Search for libraries
+> البحث عن المكتبات
 
 **lib list**
 > List installed libraries

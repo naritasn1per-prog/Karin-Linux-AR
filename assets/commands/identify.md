@@ -12,7 +12,7 @@ describes image format and characteristics
 
 ```identify -verbose [image.png]```
 
-**Show specific property**
+**اعرض خاصيّة معيّنة**
 
 ```identify -format "%wx%h" [image.jpg]```
 
@@ -37,7 +37,7 @@ _FILES_
 > Detailed output.
 
 **-format** _STRING_
-> Custom output format.
+> تنسيق مخصّص للمخرجات.
 
 **-quiet**
 > يحجب التحذيرات.

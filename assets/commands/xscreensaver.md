@@ -16,7 +16,7 @@ X11 screen saver and locker
 
 ```xscreensaver-command -activate```
 
-**Lock the screen**
+**قفل الشاشة**
 
 ```xscreensaver-command -lock```
 

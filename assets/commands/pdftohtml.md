@@ -45,7 +45,7 @@ Emit **XML** instead of HTML
 > First page to convert
 
 **-l _n_**
-> Last page to convert
+> الصفحة الأخيرة لتحويلها
 
 **-zoom _factor_**
 > Zoom factor (default: 1.5)

@@ -8,7 +8,7 @@ Search inside PDFs, archives, and documents
 
 ```rga [pattern]```
 
-**Search in directory**
+**البحث في الدليل**
 
 ```rga [pattern] [directory/]```
 

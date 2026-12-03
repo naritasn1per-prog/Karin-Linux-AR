@@ -46,7 +46,7 @@ The game features permadeath, ASCII graphics, and an incredibly deep gameplay sy
 > Player name.
 
 **-s**
-> Show high scores.
+> اظهر درجات عالية.
 
 **-n**
 > Start with no stripes (simpler display).

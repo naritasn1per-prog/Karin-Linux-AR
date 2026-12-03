@@ -50,7 +50,7 @@ read, write, and edit meta information in files
 > Extract specific tag.
 
 **-**_tag_**=** _value_
-> Set tag to value.
+> اضبط العلامة على القيمة.
 
 **-all=**
 > Remove all writable metadata.
@@ -86,7 +86,7 @@ read, write, and edit meta information in files
 > Disable print conversion.
 
 **-s**
-> Short output format.
+> تنسيق المخرجات القصير.
 
 **-G**
 > Show group name for each tag.

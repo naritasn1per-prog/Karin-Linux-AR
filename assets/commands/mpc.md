@@ -4,7 +4,7 @@ command-line client for MPD
 
 # TLDR
 
-**Show current song**
+**اعرض الأغنية الحالية**
 
 ```mpc```
 

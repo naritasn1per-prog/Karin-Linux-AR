@@ -12,7 +12,7 @@ Check Python code against PEP 8 style
 
 ```pycodestyle [src/]```
 
-**Show source code**
+**اعرض مصدر الكود**
 
 ```pycodestyle --show-source [script.py]```
 
@@ -20,7 +20,7 @@ Check Python code against PEP 8 style
 
 ```pycodestyle --show-pep8 [script.py]```
 
-**Ignore specific errors**
+**تجاهل أخطاء محددة**
 
 ```pycodestyle --ignore=[E501,W503] [script.py]```
 
@@ -52,7 +52,7 @@ Check Python code against PEP 8 style
 > Line length limit (default 79).
 
 **--show-source**
-> Show source code.
+> أظهر شفرة المصدر.
 
 **--show-pep8**
 > Show PEP8 documentation.

@@ -32,7 +32,7 @@ manages Jira issues from the command line
 
 ```jira issue assign [ISSUE-123] $(jira me)```
 
-**Add a comment**
+**إضافة تعليق**
 
 ```jira issue comment add [ISSUE-123] "[Comment text]"```
 

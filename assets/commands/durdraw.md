@@ -76,7 +76,7 @@ _FILENAME_
 > Use the largest canvas that fits the terminal.
 
 **--nomouse**
-> Disable mouse support.
+> تعطيل دعم الماوس.
 
 **--cursor** _STYLE_
 > Cursor style: block, underscore, or pipe.

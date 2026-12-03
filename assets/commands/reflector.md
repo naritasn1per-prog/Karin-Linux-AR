@@ -43,7 +43,7 @@ Display **help**
 > Sort by: rate, country, score, delay
 
 **--save _file_**
-> Save output to file
+> احفظ المخرجات إلى ملف
 
 **--age _hours_**
 > Only mirrors synced within N hours

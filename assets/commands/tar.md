@@ -20,7 +20,7 @@ Archive and compress files
 
 ```tar -cJvf [archive.tar.xz] [directory/]```
 
-**Extract an archive**
+**استخراج أرشيف**
 
 ```tar -xvf [archive.tar]```
 
@@ -36,7 +36,7 @@ Archive and compress files
 
 ```tar -tvf [archive.tar]```
 
-**Extract specific files**
+**استخراج ملفات محددة**
 
 ```tar -xvf [archive.tar] [file1] [file2]```
 
@@ -50,7 +50,7 @@ Archive and compress files
 > Create a new archive
 
 **-x**, **--extract**
-> Extract files from archive
+> استخراج الملفات من الأرشيف
 
 **-t**, **--list**
 > يسرد محتويات الأرشيف

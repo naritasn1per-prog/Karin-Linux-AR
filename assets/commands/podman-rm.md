@@ -12,7 +12,7 @@ Remove one or more containers
 
 ```podman rm -f [container]```
 
-**Remove multiple containers**
+**إزالة حاويات متعددة**
 
 ```podman rm [container1] [container2]```
 

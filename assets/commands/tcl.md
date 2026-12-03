@@ -12,7 +12,7 @@ Tcl scripting language shell
 
 ```tclsh [script.tcl]```
 
-**Run a script with arguments**
+**تشغيل برنامج نصي مع الحجج**
 
 ```tclsh [script.tcl] [arg1] [arg2]```
 

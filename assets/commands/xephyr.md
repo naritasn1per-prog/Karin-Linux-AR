@@ -42,7 +42,7 @@ Nested X server in a window
 > Screen size.
 
 **-fullscreen**
-> Full screen mode.
+> وضع ملء الشاشة.
 
 **-output** _name_
 > Full screen restricted to the given output's geometry.

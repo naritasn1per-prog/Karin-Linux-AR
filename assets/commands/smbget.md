@@ -73,7 +73,7 @@ Write to **stdout**
 > Specify SMB workgroup/domain
 
 **-A, --authentication-file=FILE**
-> Read credentials from file
+> قراءة بيانات الاعتماد من الملف
 
 **--limit-rate=INT**
 > Limit download bandwidth in KB/s

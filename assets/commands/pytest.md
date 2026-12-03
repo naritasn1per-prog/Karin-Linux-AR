@@ -8,7 +8,7 @@ Python testing framework with fixtures and plugins
 
 ```pytest```
 
-**Run specific test file**
+**تشغيل ملف اختبار محدد**
 
 ```pytest [test_file.py]```
 

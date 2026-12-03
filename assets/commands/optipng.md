@@ -12,7 +12,7 @@ PNG optimizer that reduces file size without losing quality
 
 ```optipng -o7 [image.png]```
 
-**Optimize multiple files**
+**تحسين ملفات متعددة**
 
 ```optipng [*.png]```
 

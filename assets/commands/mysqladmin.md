@@ -4,7 +4,7 @@ administers MySQL servers
 
 # TLDR
 
-**Check server status**
+**تحقق من حالة الخادم**
 
 ```mysqladmin -u [user] -p status```
 
@@ -55,7 +55,7 @@ _COMMAND_
 > اسم مضيف الخادم.
 
 **status**
-> Show server status.
+> أظهر حالة الخادم.
 
 **create** _DB_
 > Create database.

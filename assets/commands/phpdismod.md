@@ -29,7 +29,7 @@ Disable **several extensions** at once
 > SAPI type (cli, fpm, apache2, cgi). Use ALL for all SAPIs. Can be repeated.
 
 **-q**
-> Suppress output messages.
+> قمع رسائل الإخراج.
 
 _module_
 > One or more extension names to disable.

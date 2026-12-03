@@ -20,7 +20,7 @@ distributed C/C++ compilation across network hosts
 
 ```distccmon-text [1]```
 
-**Show host status**
+**اعرض حالة المضيف**
 
 ```distcc --show-hosts```
 

@@ -40,7 +40,7 @@ compositing window manager with 3D effects
 > Use loose texture binding.
 
 **--sm-disable**
-> Disable session management.
+> تعطيل إدارة الجلسة.
 
 **--no-fbo**
 > Disable framebuffer objects.

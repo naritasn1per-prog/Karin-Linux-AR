@@ -16,7 +16,7 @@ searches for patterns in lzip-compressed files
 
 ```lzgrep -n [pattern] [file.lz]```
 
-**Search multiple files**
+**بحث في ملفات متعددة**
 
 ```lzgrep [pattern] [*.lz]```
 

@@ -53,7 +53,7 @@ java HotSpot Serviceability Agent debugger
 > Target process ID.
 
 **--core** _FILE_
-> Core dump file.
+> ملف تفريغ الأساسية.
 
 **--help**
 > يعرض معلومات المساعدة.

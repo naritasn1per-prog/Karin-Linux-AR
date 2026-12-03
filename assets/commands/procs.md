@@ -24,7 +24,7 @@ Modern Rust-based process viewer
 
 ```procs --sortd cpu```
 
-**Sort by memory usage**
+**فرز حسب استخدام الذاكرة**
 
 ```procs --sortd mem```
 

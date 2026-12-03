@@ -30,7 +30,7 @@ Display hardware sensor readings
 > Show temperatures in Fahrenheit
 
 **-u**
-> Raw output format
+> تنسيق المخرجات الخام
 
 **-A**
 > Do not show chip adapters

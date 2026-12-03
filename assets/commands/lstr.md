@@ -80,7 +80,7 @@ Fast minimalist directory tree viewer
 > Use version-aware ("natural") sort ordering.
 
 **-r**, **--reverse**
-> Reverse the sort order.
+> عكس ترتيب الفرز.
 
 **--dotfiles-first**
 > Sort hidden files and folders first.

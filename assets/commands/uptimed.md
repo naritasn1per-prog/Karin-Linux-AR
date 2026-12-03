@@ -69,7 +69,7 @@ Uptime record tracking daemon
 > Show downtime between reboots.
 
 **-s**
-> Short output format.
+> تنسيق المخرجات القصير.
 
 **-a**
 > Show all records.

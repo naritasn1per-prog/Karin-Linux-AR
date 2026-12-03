@@ -79,7 +79,7 @@ Sequelize ORM migration and model CLI
 > Drop the database specified by the configuration.
 
 **seed:generate**
-> Create seed file.
+> إنشاء ملف البذور.
 
 **db:seed:all**
 > Run all seeds.

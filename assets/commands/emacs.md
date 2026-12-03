@@ -99,7 +99,7 @@ extensible, customizable text editor and computing environment
 > Set foreground color
 
 **-bg** _COLOR_
-> Set background color
+> ضبط لون الخلفية
 
 **-d** _DISPLAY_, **--display** _DISPLAY_
 > Use specified X display

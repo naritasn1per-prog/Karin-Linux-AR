@@ -16,7 +16,7 @@ terminal SOS game
 
 ```nbsos -1 h -2 h```
 
-**Set board dimensions**
+**تعيين أبعاد المجلس**
 
 ```nbsos -l [10] -w [10]```
 

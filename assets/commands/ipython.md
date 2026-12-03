@@ -12,7 +12,7 @@ Enhanced interactive Python shell
 
 ```ipython [script.py]```
 
-**Start with specific profile**
+**ابدأ بملف تعريف محدد**
 
 ```ipython --profile=[name]```
 

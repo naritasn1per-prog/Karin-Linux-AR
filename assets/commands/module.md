@@ -113,7 +113,7 @@ List the **collections saved**
 > يعرض المخرجات بتنسيق JSON
 
 **--long, -l**
-> Long format output
+> إخراج تنسيق طويل
 
 **--terse, -t**
 > Short format output

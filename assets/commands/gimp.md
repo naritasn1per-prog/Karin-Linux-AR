@@ -12,7 +12,7 @@ Open-source image editor for photo retouching and graphic design
 
 ```gimp [image.png]```
 
-**Open multiple images**
+**افتح صور متعددة**
 
 ```gimp [image1.png] [image2.jpg]```
 
@@ -31,7 +31,7 @@ Open-source image editor for photo retouching and graphic design
 # PARAMETERS
 
 _FILES_
-> Image files to open.
+> ملفات الصور لفتحها.
 
 **-b** _COMMAND_, **--batch** _COMMAND_
 > Run batch command non-interactively. May appear multiple times.

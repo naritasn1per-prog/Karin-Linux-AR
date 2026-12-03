@@ -4,7 +4,7 @@ Run Ruff linter on Python code
 
 # TLDR
 
-**Check current directory**
+**تحقق من المجلد الحالي**
 
 ```ruff check```
 

@@ -8,7 +8,7 @@ python workflow engine for building complex pipelines of batch jobs
 
 ```luigi --module [mymodule] [MyTask]```
 
-**Run with parameters**
+**تشغيل مع المعلمات**
 
 ```luigi --module [mymodule] [MyTask] --[param]=[value]```
 
@@ -34,7 +34,7 @@ python workflow engine for building complex pipelines of batch jobs
 > Python module containing tasks.
 
 **--workers** _n_
-> Number of workers.
+> عدد العمال.
 
 **--local-scheduler**
 > Use local instead of central scheduler.

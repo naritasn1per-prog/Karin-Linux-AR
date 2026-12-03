@@ -54,7 +54,7 @@ Standalone WebAssembly runtime
 > Grant access to host directory.
 
 **--env** _key=value_
-> Set environment variable.
+> تعيين متغير البيئة.
 
 **--invoke** _expr_
 > Invoke specific exported function.

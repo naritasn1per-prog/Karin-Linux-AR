@@ -8,7 +8,7 @@ Build Python packages for Debian
 
 ```pybuild --build```
 
-**Install to directory**
+**تثبيت إلى الدليل**
 
 ```pybuild --install --dest-dir [dir]```
 

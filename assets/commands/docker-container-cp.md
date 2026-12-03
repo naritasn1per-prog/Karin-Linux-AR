@@ -26,7 +26,7 @@ copy files between container and host
 > Archive mode (preserve permissions).
 
 **-L**, **--follow-link**
-> Follow symbolic links.
+> اتبع الروابط الرمزية.
 
 # DESCRIPTION
 

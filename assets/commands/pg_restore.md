@@ -46,7 +46,7 @@ restores PostgreSQL databases from archives created by pg_dump
 > Drop objects before creating.
 
 **-C**, **--create**
-> Create the database.
+> إنشاء قاعدة البيانات.
 
 **-l**, **--list**
 > يسرد محتويات الأرشيف.

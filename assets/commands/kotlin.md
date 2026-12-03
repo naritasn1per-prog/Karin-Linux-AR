@@ -8,7 +8,7 @@ Run Kotlin scripts and provide a REPL
 
 ```kotlin script.kts```
 
-**Run a script with arguments**
+**تشغيل برنامج نصي مع الحجج**
 
 ```kotlin script.kts [arg1] [arg2]```
 
@@ -16,7 +16,7 @@ Run Kotlin scripts and provide a REPL
 
 ```kotlin```
 
-**Evaluate an expression**
+**تقييم تعبير ما**
 
 ```kotlin -e "println(\"Hello\")"```
 

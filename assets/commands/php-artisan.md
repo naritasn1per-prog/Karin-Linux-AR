@@ -79,7 +79,7 @@ laravel framework's command line interface
 > List all routes.
 
 **tinker**
-> Start interactive shell.
+> ابدأ قذيفة التفاعلية.
 
 **queue:work**
 > Start processing jobs on the queue.

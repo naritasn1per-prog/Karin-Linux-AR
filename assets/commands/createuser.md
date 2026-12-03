@@ -66,7 +66,7 @@ The tool can create users with various privileges including superuser status, da
 > مضيف خادم قاعدة البيانات.
 
 **-p** _port_
-> Database server port.
+> قاعدة بيانات خادم منفذ.
 
 **-U** _user_
 > Connect as user.

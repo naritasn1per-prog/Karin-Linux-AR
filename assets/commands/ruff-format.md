@@ -36,7 +36,7 @@ Format Python code with Ruff
 > ملف الإعدادات.
 
 **--line-length** _n_
-> Maximum line length.
+> أقصى طول للخط.
 
 # DESCRIPTION
 

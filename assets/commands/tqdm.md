@@ -16,7 +16,7 @@ Add progress bars to command pipelines
 
 ```cat [files] | tqdm --unit files | process```
 
-**Write to file**
+**اكتب إلى ملف**
 
 ```cat [input] | tqdm > [output]```
 

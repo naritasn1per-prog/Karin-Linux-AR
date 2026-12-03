@@ -12,11 +12,11 @@ manage and export secret values
 
 ```doppler secrets get [SECRET_NAME]```
 
-**Set a secret**
+**تعيين سر**
 
 ```doppler secrets set [KEY]=[value]```
 
-**Delete a secret**
+**حذف سر**
 
 ```doppler secrets delete [SECRET_NAME]```
 

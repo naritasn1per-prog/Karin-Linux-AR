@@ -4,7 +4,7 @@ Run unit tests for PlatformIO projects
 
 # TLDR
 
-**Run unit tests**
+**تشغيل اختبارات وحدة**
 
 ```pio test```
 

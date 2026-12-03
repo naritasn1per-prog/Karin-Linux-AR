@@ -41,7 +41,7 @@ Search xz compressed files with grep
 > يعرض أرقام الأسطر.
 
 **-c**
-> Count matching lines.
+> عد خطوط مطابقة.
 
 **-l**
 > List only filenames containing matches.

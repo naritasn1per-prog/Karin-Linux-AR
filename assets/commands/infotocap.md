@@ -30,7 +30,7 @@ _FILE_
 > Terminfo source file to convert.
 
 **-1**
-> One entry per line.
+> مدخل واحد لكل سطر.
 
 **-v**
 > يعرض مخرجات مفصّلة.
@@ -39,7 +39,7 @@ _FILE_
 > يعرض الإصدار.
 
 **-w** _N_
-> Set output width.
+> ضبط عرض الإخراج.
 
 # DESCRIPTION
 

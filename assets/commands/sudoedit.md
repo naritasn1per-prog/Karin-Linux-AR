@@ -12,7 +12,7 @@ Safely edit files with elevated privileges
 
 ```SUDO_EDITOR=[vim] sudoedit [/etc/fstab]```
 
-**Edit multiple files**
+**تحرير ملفات متعددة**
 
 ```sudoedit [/etc/file1] [/etc/file2]```
 

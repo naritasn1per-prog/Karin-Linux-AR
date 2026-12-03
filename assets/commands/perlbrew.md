@@ -52,7 +52,7 @@ manages multiple Perl installations in user space
 > يسرد الإصدارات المثبّتة.
 
 **switch** _VERSION_
-> Set default version.
+> عيّن النسخة الافتراضية.
 
 **use** _VERSION_
 > Use version in current shell.

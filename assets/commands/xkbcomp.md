@@ -47,7 +47,7 @@ Compile XKB keyboard descriptions
 > Add directory to include search path.
 
 **-o** _file_
-> Specify output file name.
+> حدّد مخرجات ملفّ الاسم.
 
 **-v** _level_
 > Set verbosity level (0-10).

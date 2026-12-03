@@ -4,7 +4,7 @@ Elixir build tool and task runner
 
 # TLDR
 
-**Create a new project**
+**إنشاء مشروع جديد**
 
 ```mix new [project_name]```
 

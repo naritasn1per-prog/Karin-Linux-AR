@@ -16,7 +16,7 @@ package manager CLI
 
 ```nix build```
 
-**Enter development shell**
+**أدخل قذيفة التطوير**
 
 ```nix develop```
 

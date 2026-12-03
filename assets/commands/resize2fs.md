@@ -46,7 +46,7 @@ Resize to **specific size** with progress
 > Shrink to minimum size
 
 **-p**
-> Show progress bar
+> أظهر شريط التقدم
 
 **-P**
 > Print minimum size and exit

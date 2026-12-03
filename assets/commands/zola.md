@@ -88,7 +88,7 @@ Fast Rust-based static site generator
 > Overwrite existing output directory without prompting
 
 **--drafts**
-> Include draft content
+> تضمين مسودة المحتوى
 
 **--skip-external-links**
 > Skip external link validation (check only)

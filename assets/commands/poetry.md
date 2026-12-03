@@ -16,7 +16,7 @@ Python dependency management and packaging tool
 
 ```poetry install```
 
-**Add a package**
+**إضافة حزمة**
 
 ```poetry add [package]```
 

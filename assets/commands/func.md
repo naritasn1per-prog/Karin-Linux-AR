@@ -8,7 +8,7 @@ Azure Functions development CLI
 
 ```func new```
 
-**Start local server**
+**بدء خادم محلي**
 
 ```func start```
 

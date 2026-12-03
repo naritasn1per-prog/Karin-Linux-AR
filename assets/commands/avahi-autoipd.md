@@ -74,7 +74,7 @@ Acquire IPv4 link-local addresses automatically
 > يعرض معلومات المساعدة
 
 **-v, --version**
-> Show version details
+> إظهار تفاصيل الإصدار
 
 # DESCRIPTION
 

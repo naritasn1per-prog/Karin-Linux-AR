@@ -8,11 +8,11 @@ Convert PostScript and PDF to PNM format
 
 ```pstopnm [input.ps]```
 
-**Convert with resolution**
+**تحويل مع القرار**
 
 ```pstopnm -dpi [300] [input.ps]```
 
-**Convert to specific format**
+**تحويل إلى تنسيق محدد**
 
 ```pstopnm -ppm [input.ps]```
 

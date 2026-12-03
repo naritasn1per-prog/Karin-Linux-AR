@@ -28,7 +28,7 @@ compiles NSIS installer scripts
 
 ```makensis /WX [script.nsi]```
 
-**Show help for a command**
+**أظهر المساعدة لأمر**
 
 ```makensis /CMDHELP [command]```
 

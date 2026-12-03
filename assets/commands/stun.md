@@ -8,7 +8,7 @@ Test NAT traversal and external addressing
 
 ```stun [stun.example.com]```
 
-**Use specific port**
+**استخدم منفذًا محددًا**
 
 ```stun -p [3478] [stun.example.com]```
 

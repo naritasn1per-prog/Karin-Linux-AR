@@ -16,7 +16,7 @@ netExec, a network service exploitation tool
 
 ```nxc smb [target] -u [user] -p [password] -x "[command]"```
 
-**Scan multiple hosts**
+**مسح مضيفين متعددين**
 
 ```nxc smb [targets.txt] -u [user] -p [password]```
 

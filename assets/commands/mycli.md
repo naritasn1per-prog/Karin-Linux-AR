@@ -4,7 +4,7 @@ MySQL client with autocompletion and syntax highlighting
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```mycli -u [username] [database]```
 
@@ -24,7 +24,7 @@ MySQL client with autocompletion and syntax highlighting
 
 ```mycli -S [/var/run/mysqld/mysqld.sock] -u [user]```
 
-**Use specific port**
+**استخدم منفذًا محددًا**
 
 ```mycli -h [host] -P [3306] -u [user] [database]```
 

@@ -36,7 +36,7 @@ The tool is part of htslib and commonly used for genomics data files (VCF, SAM, 
 > Decompress file
 
 **-c**, **--stdout**
-> Write to standard output
+> اكتب إلى الإخراج القياسي
 
 **-@**, **--threads** _n_
 > Number of threads

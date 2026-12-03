@@ -12,11 +12,11 @@ High-performance monorepo build system
 
 ```turbo run [build] [test]```
 
-**Run with filter**
+**تشغيل مع مرشح**
 
 ```turbo run [build] --filter=[package-name]```
 
-**Run in parallel**
+**تشغيل بالتوازي**
 
 ```turbo run [build] --parallel```
 

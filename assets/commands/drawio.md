@@ -8,7 +8,7 @@ diagram editor for flowcharts and diagrams
 
 ```drawio```
 
-**Open a specific file**
+**افتح ملفاً محدداً**
 
 ```drawio [diagram.drawio]```
 

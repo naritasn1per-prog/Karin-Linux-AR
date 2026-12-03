@@ -51,7 +51,7 @@ modern Linux firewall framework replacing iptables
 > Flush objects.
 
 **-f** _file_
-> Read commands from file.
+> قراءة الأوامر من الملف.
 
 **-i**
 > الوضع التفاعلي.

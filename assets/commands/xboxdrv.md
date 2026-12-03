@@ -16,7 +16,7 @@ Userspace Xbox controller driver
 
 ```sudo xboxdrv --daemon --detach --pid-file [/var/run/xboxdrv.pid]```
 
-**Use configuration file**
+**استخدم ملف التكوين**
 
 ```sudo xboxdrv -c [/etc/default/xboxdrv]```
 
@@ -52,7 +52,7 @@ Userspace Xbox controller driver
 > Write PID to file.
 
 **-c**, **--config** _file_
-> Use configuration file.
+> استخدم ملف التكوين.
 
 **--silent**
 > يحجب المخرجات العادية.

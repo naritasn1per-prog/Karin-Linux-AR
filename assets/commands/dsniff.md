@@ -12,7 +12,7 @@ network password sniffer
 
 ```dsniff -p [capture.pcap]```
 
-**Write to file**
+**اكتب إلى ملف**
 
 ```sudo dsniff -i [eth0] -w [output.txt]```
 

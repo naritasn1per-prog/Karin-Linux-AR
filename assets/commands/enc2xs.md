@@ -8,7 +8,7 @@ Perl utility for creating custom Encode modules
 
 ```enc2xs -M [ModuleName] [encoding.ucm]```
 
-**Build and install**
+**بناء وتثبيت**
 
 ```enc2xs -C [encoding.ucm]```
 

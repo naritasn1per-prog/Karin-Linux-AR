@@ -4,7 +4,7 @@ provides interactive computing environments
 
 # TLDR
 
-**Start notebook server**
+**ابدأ خادم دفتر الملاحظات**
 
 ```jupyter notebook```
 

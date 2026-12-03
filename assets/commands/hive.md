@@ -12,7 +12,7 @@ data warehouse system for Hadoop
 
 ```hive -e "SELECT * FROM [table]"```
 
-**Run script file**
+**تشغيل ملف البرنامج النصي**
 
 ```hive -f [script.hql]```
 

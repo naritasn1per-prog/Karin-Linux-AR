@@ -60,7 +60,7 @@ Find and handle duplicate files efficiently
 > Results filename.
 
 **-minsize** _BYTES_
-> Minimum file size.
+> الحد الأدنى لحجم الملف.
 
 # DESCRIPTION
 

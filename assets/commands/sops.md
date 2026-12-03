@@ -12,7 +12,7 @@ Encrypt secrets in structured config files
 
 ```sops -d [secrets.enc.yaml]```
 
-**Edit encrypted file**
+**تحرير ملف مشفر**
 
 ```sops [secrets.enc.yaml]```
 
@@ -50,7 +50,7 @@ The tool supports multiple key sources including AWS KMS, GCP KMS, Azure Key Vau
 > Rotate data key.
 
 **-i**, **--in-place**
-> Modify file in place.
+> تعديل الملف في مكانه.
 
 **--age** _key_
 > Age public key.

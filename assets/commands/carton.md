@@ -8,7 +8,7 @@ Perl module dependency manager
 
 ```carton install```
 
-**Update all dependencies**
+**تحديث جميع التبعيات**
 
 ```carton update```
 

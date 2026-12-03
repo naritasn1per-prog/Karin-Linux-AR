@@ -12,7 +12,7 @@ Terminal note taking with journals, tasks, and Zettelkasten
 
 ```nkt read [note_name]```
 
-**Edit a note**
+**تحرير ملاحظة**
 
 ```nkt edit [note_name]```
 

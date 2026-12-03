@@ -38,7 +38,7 @@ displays information about logged-in users
 > Long output format.
 
 **-s**
-> Short output format.
+> تنسيق المخرجات القصير.
 
 **-f**
 > Omit full name.

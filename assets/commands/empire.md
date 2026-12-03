@@ -4,7 +4,7 @@ classic full-scale war strategy game
 
 # TLDR
 
-**Start a new game**
+**ابدأ لعبة جديدة**
 
 ```vms-empire```
 

@@ -28,7 +28,7 @@ command-line HTML5 validation tool using the Nu Html Checker
 
 ```html5validator --format json [file.html]```
 
-**Ignore specific errors**
+**تجاهل أخطاء محددة**
 
 ```html5validator --ignore-re 'Attribute "ng-[a-z-]+" not allowed' [file.html]```
 

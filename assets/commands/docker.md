@@ -85,7 +85,7 @@ The Docker ecosystem includes Docker Engine (the runtime), Docker Hub (image reg
 # RUN OPTIONS
 
 **-d**, **--detach**
-> Run in background
+> تشغيل في الخلفية
 
 **-it**
 > Interactive with TTY
@@ -100,7 +100,7 @@ The Docker ecosystem includes Docker Engine (the runtime), Docker Hub (image reg
 > Assign name to container
 
 **-e** _var_**=**_value_
-> Set environment variable
+> تعيين متغير البيئة
 
 **--rm**
 > Automatically remove on exit

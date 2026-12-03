@@ -19,7 +19,7 @@ converts PBM bitmaps to HP PPA format for certain HP DeskJet printers
 # PARAMETERS
 
 **-g** _value_
-> Gamma correction value.
+> قيمة تصحيح جاما.
 
 **-b** _n_
 > Blackness value.

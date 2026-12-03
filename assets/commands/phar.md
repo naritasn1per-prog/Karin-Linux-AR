@@ -57,7 +57,7 @@ Display **help**
 > Sign archive with hash or key
 
 **extract**
-> Extract archive contents
+> استخراج محتويات أرشيف
 
 # PARAMETERS
 

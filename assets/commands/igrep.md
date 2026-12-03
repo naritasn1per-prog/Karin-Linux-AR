@@ -16,7 +16,7 @@ Interactive grep with TUI for browsing results
 
 ```igrep -i "[pattern]"```
 
-**Search hidden files**
+**البحث في الملفات المخفية**
 
 ```igrep --hidden "[pattern]"```
 

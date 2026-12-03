@@ -4,7 +4,7 @@ Glamorous AI coding agent for the terminal
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```crush```
 

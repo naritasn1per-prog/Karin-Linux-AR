@@ -8,11 +8,11 @@ Universal multi-format archive extractor
 
 ```unar [archive.zip]```
 
-**Extract to directory**
+**استخراج إلى الدليل**
 
 ```unar -o [output_dir] [archive.rar]```
 
-**Extract with password**
+**استخراج مع كلمة المرور**
 
 ```unar -p [password] [encrypted.zip]```
 

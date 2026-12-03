@@ -24,7 +24,7 @@ portable x86 and x86-64 assembler using Intel syntax
 
 ```nasm -D [MACRO_NAME]=[value] [source.asm]```
 
-**Include search path**
+**تضمين مسار البحث**
 
 ```nasm -I [/path/to/includes/] [source.asm]```
 

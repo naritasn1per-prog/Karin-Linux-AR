@@ -4,7 +4,7 @@ Show installed Rust toolchains and active version
 
 # TLDR
 
-**Show installed toolchains**
+**اعرض سلاسل الأدوات المثبتة**
 
 ```rustup show```
 

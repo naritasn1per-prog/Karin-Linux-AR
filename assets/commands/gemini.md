@@ -4,7 +4,7 @@ AI-powered agentic coding assistant from Google
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```gemini```
 

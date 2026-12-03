@@ -36,7 +36,7 @@ GNU C/C++ compiler collection
 
 ```gcc -std=c11 [source.c] -o [output]```
 
-**Include header directory**
+**تضمين رأس الدليل**
 
 ```gcc -I[/path/to/headers] [source.c] -o [output]```
 
@@ -64,7 +64,7 @@ GCC is the standard compiler on most Unix-like systems and supports extensive op
 > Include debugging information.
 
 **-Wall**
-> Enable common warnings.
+> تمكين التحذيرات الشائعة.
 
 **-Wextra**
 > Enable additional warnings.

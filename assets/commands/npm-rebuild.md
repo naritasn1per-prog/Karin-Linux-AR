@@ -8,7 +8,7 @@ rebuilds native addon modules for the current Node
 
 ```npm rebuild```
 
-**Rebuild specific package**
+**إعادة بناء حزمة محددة**
 
 ```npm rebuild [package]```
 

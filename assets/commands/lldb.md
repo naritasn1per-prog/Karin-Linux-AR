@@ -12,7 +12,7 @@ LLVM debugger
 
 ```lldb -- [program] [arg1] [arg2]```
 
-**Attach to process**
+**إرفاق إلى عملية**
 
 ```lldb -p [pid]```
 

@@ -12,7 +12,7 @@ Create new Python project structure
 
 ```poetry new --src [project-name]```
 
-**Create with custom name**
+**إنشاء مع اسم مخصص**
 
 ```poetry new --name [package-name] [directory]```
 

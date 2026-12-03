@@ -47,7 +47,7 @@ load generation and benchmarking tool for Redis and Memcached
 > عدد خيوط التنفيذ.
 
 **-d** _size_
-> Data size in bytes.
+> حجم البيانات في بايت.
 
 **--protocol** _proto_
 > redis, memcache_text, memcache_binary.

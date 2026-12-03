@@ -4,7 +4,7 @@ Modern terminal workspace multiplexer
 
 # TLDR
 
-**Start a new session**
+**ابدأ جلسة جديدة**
 
 ```zellij```
 

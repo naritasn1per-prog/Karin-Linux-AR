@@ -8,7 +8,7 @@ Decode Samsung QPDL printer data format
 
 ```qpdldecode [input.qpdl] > [output.pbm]```
 
-**Show file info**
+**اعرض ملف معلومات**
 
 ```qpdldecode -i [input.qpdl]```
 

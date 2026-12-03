@@ -52,7 +52,7 @@ plugin manager for Hyprland, a dynamic tiling Wayland compositor
 > Enable a plugin.
 
 **disable** _NAME_|_AUTHOR/NAME_
-> Disable a plugin.
+> عطّل ملحق.
 
 **update**
 > Check and update all plugins if needed, rebuilding them against current headers.

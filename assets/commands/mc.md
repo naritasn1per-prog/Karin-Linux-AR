@@ -50,7 +50,7 @@ _PATH1_ _PATH2_
 > Specify a different color set.
 
 **-d**, **--nomouse**
-> Disable mouse support.
+> تعطيل دعم الماوس.
 
 **-e** _FILE_
 > Start the internal editor on the specified file.
@@ -103,7 +103,7 @@ _PATH1_ _PATH2_
 > Create directory.
 
 **F8**
-> Delete file or directory.
+> حذف ملف أو دليل.
 
 **F9**
 > Access top menu bar.

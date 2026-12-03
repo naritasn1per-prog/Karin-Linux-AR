@@ -28,7 +28,7 @@ convert text files to PostScript for printing
 
 ```enscript -b "[Header Text]" [file]```
 
-**Print line numbers**
+**اطبع أرقام الأسطر**
 
 ```enscript -C [file]```
 

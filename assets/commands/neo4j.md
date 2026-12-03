@@ -44,7 +44,7 @@ native graph database platform for connected data
 > Restart server.
 
 **status**
-> Check server status.
+> تحقق من حالة الخادم.
 
 **console**
 > يشغّل العملية في المقدّمة.

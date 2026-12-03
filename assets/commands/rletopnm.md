@@ -19,7 +19,7 @@ Convert Utah RLE images to PNM format
 # PARAMETERS
 
 **-verbose**
-> Print image information.
+> طباعة معلومات الصورة.
 
 **-headerdump**
 > Dump RLE header information.

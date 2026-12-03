@@ -12,7 +12,7 @@ switches the default Kubernetes namespace
 
 ```kubens [namespace]```
 
-**Switch to previous**
+**التبديل إلى السابق**
 
 ```kubens -```
 

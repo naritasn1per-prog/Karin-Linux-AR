@@ -41,7 +41,7 @@ converts compiled gettext MO files back to human-readable PO format
 > Do not break long message lines.
 
 **--sort-output**
-> Generate sorted output.
+> توليد الناتج فرزها.
 
 **-v, --verbose**
 > يزيد مستوى تفصيل المخرجات.

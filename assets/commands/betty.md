@@ -20,7 +20,7 @@ Natural language interface for the command line
 
 ```betty [what time is it]```
 
-**Count lines in file**
+**عد الخطوط في الملف**
 
 ```betty [count lines in myfile.txt]```
 

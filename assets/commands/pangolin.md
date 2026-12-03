@@ -56,7 +56,7 @@ command-line client for the Pangolin tunneled reverse proxy and VPN platform
 > Stop a connection.
 
 **status**
-> Show connection status.
+> اعرض حالة الاتصال.
 
 **logs**
 > View client logs.
@@ -80,7 +80,7 @@ command-line client for the Pangolin tunneled reverse proxy and VPN platform
 > Update Pangolin CLI to the latest version.
 
 **version**
-> Print the version number.
+> طباعة رقم الإصدار.
 
 **--id** _ID_
 > Client ID for machine clients.

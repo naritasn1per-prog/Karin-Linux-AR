@@ -16,7 +16,7 @@ Manage Azure CLI configuration settings
 
 ```az config get [core.no_color]```
 
-**Disable color output**
+**عطّل إخراج اللون**
 
 ```az config set core.no_color=true```
 

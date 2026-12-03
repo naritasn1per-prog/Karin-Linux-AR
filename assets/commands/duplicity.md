@@ -12,11 +12,11 @@ encrypted bandwidth-efficient backup tool
 
 ```duplicity --full-if-older-than [30D] [/path/to/source] [file:///backup/destination]```
 
-**Restore from backup**
+**استعادة من النسخ الاحتياطي**
 
 ```duplicity restore [sftp://user@host/backup] [/path/to/restore]```
 
-**Restore specific file**
+**استعادة ملف معين**
 
 ```duplicity restore --file-to-restore [relative/path/file] [backup_url] [/path/to/restore]```
 
@@ -57,7 +57,7 @@ A full backup is periodically created, with subsequent incremental backups stori
 > Force incremental backup.
 
 **restore**
-> Restore from backup.
+> استعادة من النسخ الاحتياطي.
 
 **verify**
 > Verify backup integrity.

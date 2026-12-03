@@ -47,7 +47,7 @@ All vim options are available. Common ones include:
 > Open files in vertical splits.
 
 **-p**
-> Open files in tabs.
+> افتح الملفات في الألسنة.
 
 # DESCRIPTION
 

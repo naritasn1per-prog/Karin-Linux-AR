@@ -73,7 +73,7 @@ Side-by-side file comparison and merge
 > Strip trailing carriage returns.
 
 **-a**, **--text**
-> Treat all files as text.
+> تعامل مع جميع الملفات كنص.
 
 **-d**, **--minimal**
 > Find minimal set of changes.

@@ -24,7 +24,7 @@ Pretty fancy and modern terminal file manager
 
 ```spf --config-file [/path/to/config.toml]```
 
-**Use a custom hotkey file**
+**استخدم ملف هوتكي مخصص**
 
 ```spf --hotkey-file [/path/to/hotkeys.toml]```
 

@@ -16,7 +16,7 @@ Generate beautiful source code images
 
 ```silicon --language [python] -o [code.png] < [code.py]```
 
-**Use specific theme**
+**استخدم سمة محددة**
 
 ```silicon --theme [Dracula] [source.rs] -o [code.png]```
 
@@ -43,7 +43,7 @@ Generate beautiful source code images
 # PARAMETERS
 
 **-o** _FILE_, **--output** _FILE_
-> Output image file.
+> إخراج صورة ملفّ.
 
 **-l** _LANG_, **--language** _LANG_
 > Source language for highlighting.

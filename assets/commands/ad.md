@@ -52,7 +52,7 @@ Adaptable modal text editor
 > يعرض معلومات الاستخدام
 
 **-v**, **--version**
-> Show version details
+> إظهار تفاصيل الإصدار
 
 # DESCRIPTION
 

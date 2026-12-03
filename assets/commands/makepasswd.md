@@ -4,11 +4,11 @@ generates random passwords suitable for user accounts
 
 # TLDR
 
-**Generate random password**
+**توليد كلمة مرور عشوائية**
 
 ```makepasswd```
 
-**Generate multiple passwords**
+**توليد كلمات مرور متعددة**
 
 ```makepasswd --count [5]```
 

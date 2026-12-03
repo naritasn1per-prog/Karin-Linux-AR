@@ -8,7 +8,7 @@ package updater
 
 ```conda update --all```
 
-**Update specific package**
+**تحديث حزمة محددة**
 
 ```conda update [package_name]```
 
@@ -31,7 +31,7 @@ package updater
 # PARAMETERS
 
 **--all**
-> Update all installed packages.
+> تحديث كل الحزم المثبتة.
 
 **-n**, **--name** _name_
 > Update in named environment.

@@ -28,7 +28,7 @@ C# compiler from .NET SDK
 
 ```csc -optimize [Program.cs]```
 
-**Enable all warnings**
+**تمكين جميع التحذيرات**
 
 ```csc -warn:4 [Program.cs]```
 
@@ -39,7 +39,7 @@ C# compiler from .NET SDK
 # PARAMETERS
 
 **-out:**_FILE_
-> Specify output file name.
+> حدّد مخرجات ملفّ الاسم.
 
 **-target:**_TYPE_
 > Output type: exe, winexe, library, module.

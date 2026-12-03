@@ -20,7 +20,7 @@ converts source code to formatted output with syntax highlighting
 
 ```highlight --syntax=[python] [file]```
 
-**Use specific theme**
+**استخدم سمة محددة**
 
 ```highlight --style=[molokai] [file.py]```
 

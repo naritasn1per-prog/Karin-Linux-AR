@@ -12,7 +12,7 @@ compresses files using the Lempel-Ziv-Markov chain Algorithm
 
 ```lzma -d [file.lzma]```
 
-**Keep original file**
+**حافظ على الملف الأصلي**
 
 ```lzma -k [file]```
 
@@ -45,7 +45,7 @@ compresses files using the Lempel-Ziv-Markov chain Algorithm
 > Compress (default).
 
 **-k**, **--keep**
-> Keep original files.
+> احتفظ بالملفات الأصلية.
 
 **-c**, **--stdout**
 > يكتب إلى الإخراج القياسي stdout.

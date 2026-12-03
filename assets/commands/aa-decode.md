@@ -33,7 +33,7 @@ AppArmor encodes certain characters (like spaces and special characters) in hexa
 # PARAMETERS
 
 **--help**
-> Displays usage information
+> يعرض معلومات الاستخدام
 
 # CAVEATS
 

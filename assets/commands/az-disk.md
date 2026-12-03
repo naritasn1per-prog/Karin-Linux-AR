@@ -76,7 +76,7 @@ Manage Azure managed disks
 > The name of the managed disk.
 
 **--resource-group** **-g**
-> Name of resource group.
+> اسم مجموعة الموارد.
 
 **--size-gb** **-z**
 > Size in GB of the managed disk.

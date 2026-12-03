@@ -37,7 +37,7 @@ The editor emphasized community packages and Git integration.
 # PARAMETERS
 
 **-n**, **--new-window**
-> Open in new window
+> افتح في نافذة جديدة
 
 **-a**, **--add**
 > Add to current window

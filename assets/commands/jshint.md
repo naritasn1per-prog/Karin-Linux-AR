@@ -76,7 +76,7 @@ _FILE_
 > Show additional analysis data (functions, globals).
 
 **--version**
-> Print the installed version.
+> طباعة النسخة المثبتة.
 
 **--help**
 > يعرض معلومات المساعدة.

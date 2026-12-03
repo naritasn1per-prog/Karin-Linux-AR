@@ -4,7 +4,7 @@ lightweight package manager for embedded Linux systems
 
 # TLDR
 
-**Update package list**
+**تحديث قائمة الحزم**
 
 ```ipkg update```
 
@@ -24,7 +24,7 @@ lightweight package manager for embedded Linux systems
 
 ```ipkg list | grep [pattern]```
 
-**Upgrade all packages**
+**ترقية جميع الحزم**
 
 ```ipkg upgrade```
 
@@ -53,7 +53,7 @@ lightweight package manager for embedded Linux systems
 > يسرد الحزم المثبّتة.
 
 **info** _package_
-> Show package information.
+> اعرض معلومات الحزمة.
 
 **status** _package_
 > Show package status.

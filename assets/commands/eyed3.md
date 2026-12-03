@@ -36,7 +36,7 @@ Useful for organizing music libraries and batch tagging MP3 collections.
 > Set track title.
 
 **-A, --album** _text_
-> Set album name.
+> تعيين اسم الألبوم.
 
 **-a, --artist** _text_
 > Set artist name.

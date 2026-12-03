@@ -12,7 +12,7 @@ Manage Azure DevOps Git repositories and pull requests
 
 ```az repos show --repository [MyRepo] --project [MyProject]```
 
-**Create a new repository**
+**أنشئ مستودعاً جديداً**
 
 ```az repos create --name [MyRepo] --project [MyProject]```
 

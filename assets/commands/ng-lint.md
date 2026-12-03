@@ -20,7 +20,7 @@ runs linting on Angular project source code
 
 ```ng lint --fix```
 
-**Output in specific format**
+**الإخراج في شكل محدد**
 
 ```ng lint --format json```
 

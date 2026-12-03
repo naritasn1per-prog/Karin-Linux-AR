@@ -85,7 +85,7 @@ Empty the **caches**
 > Remove specified packages
 
 **upgrade, up**
-> Upgrade all installed packages
+> ترقية جميع الحزم المثبتة
 
 **search, se keyword**
 > Search for packages matching keyword
@@ -106,7 +106,7 @@ Empty the **caches**
 > Display configured repositories
 
 **history**
-> View transaction history
+> عرض تاريخ المعاملات
 
 **autoremove**
 > Remove unneeded packages

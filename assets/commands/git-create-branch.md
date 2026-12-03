@@ -4,7 +4,7 @@ Create and optionally switch to new branch
 
 # TLDR
 
-**Create and switch to branch**
+**إنشاء والتبديل إلى فرع**
 
 ```git create-branch [branch_name]```
 

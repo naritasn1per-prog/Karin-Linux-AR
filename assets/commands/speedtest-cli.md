@@ -16,7 +16,7 @@ Command-line internet speed test client
 
 ```speedtest-cli --list```
 
-**Use specific server**
+**استخدم خادماً محدداً**
 
 ```speedtest-cli --server [12345]```
 

@@ -24,7 +24,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 
 ```opencode --continue```
 
-**Resume a specific session**
+**استئناف جلسة محددة**
 
 ```opencode --session [session_id]```
 

@@ -43,10 +43,10 @@ F5 BIG-IP SSL VPN client
 > VPN server URL [https://]hostname[:port] (required for --start)
 
 **-u**, **--user** _username_
-> Username for authentication
+> اسم المستخدم للمصادقة
 
 **-p**, **--password** _password_
-> Password for authentication
+> كلمة المرور للمصادقة
 
 **-r**, **--cert** _file_
 > Client certificate file

@@ -44,7 +44,7 @@ All **fgrep** options are supported, including:
 > المطابقة دون تمييز حالة الأحرف
 
 **-n**
-> Print line numbers
+> اطبع أرقام الأسطر
 
 **-c**
 > Print only a count of matching lines

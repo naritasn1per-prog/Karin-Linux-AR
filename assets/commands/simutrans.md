@@ -52,7 +52,7 @@ Open-source transportation simulation game
 > Refresh the display n times per second.
 
 **-nosound**
-> Disable sound effects.
+> تعطيل المؤثرات الصوتية.
 
 **-nomidi**
 > Disable music. Also helps prevent crashes from buggy sound drivers on 64-bit Linux.

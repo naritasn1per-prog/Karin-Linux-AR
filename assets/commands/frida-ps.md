@@ -78,7 +78,7 @@ List processes on local and remote devices using Frida
 > Text file containing additional command-line options.
 
 **--version**
-> Show the version number.
+> اعرض رقم الإصدار.
 
 # DESCRIPTION
 

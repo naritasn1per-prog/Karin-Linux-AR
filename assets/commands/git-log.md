@@ -43,7 +43,7 @@ Display commit history
 > Limit to N commits.
 
 **--author** _AUTHOR_
-> Filter by author.
+> تصفية حسب المؤلف.
 
 **--since** _DATE_
 > Show commits since date.

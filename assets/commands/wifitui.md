@@ -16,7 +16,7 @@ Terminal UI for managing WiFi connections
 
 ```wifitui connect "[SSID]"```
 
-**Disconnect from current network**
+**افصل من الشبكة الحالية**
 
 ```wifitui disconnect```
 

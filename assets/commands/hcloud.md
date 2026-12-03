@@ -44,7 +44,7 @@ _COMMAND_
 > Manage server images and snapshots.
 
 **volume**
-> Manage block storage volumes.
+> إدارة أحجام تخزين كتلة.
 
 **network**
 > Manage private networks.

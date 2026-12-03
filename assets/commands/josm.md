@@ -43,7 +43,7 @@ java OpenStreetMap Editor, a feature-rich desktop application for editing
 > Set window size and position.
 
 **--language=**_lang_
-> Set interface language.
+> ضبط لغة الواجهة.
 
 **--selection=**_query_
 > Select objects matching search.

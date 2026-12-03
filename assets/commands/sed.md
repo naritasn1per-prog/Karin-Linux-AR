@@ -49,7 +49,7 @@ Use a **custom delimiter** (useful when pattern contains slashes)
 > Add script commands to execute
 
 **-f** _file_, **--file=**_file_
-> Read script from file
+> قراءة السيناريو من ملف
 
 **-n**, **--quiet**, **--silent**
 > Suppress automatic printing; only print when p command used

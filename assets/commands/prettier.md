@@ -38,7 +38,7 @@ _FILES_
 > Files to format.
 
 **--write**
-> Edit files in place.
+> تحرير الملفات في مكانها.
 
 **--check**
 > Check if formatted.

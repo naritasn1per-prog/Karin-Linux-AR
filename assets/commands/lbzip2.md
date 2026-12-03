@@ -16,7 +16,7 @@ parallel bzip2 compressor and decompressor
 
 ```lbzip2 -n [4] [file]```
 
-**Keep original file**
+**حافظ على الملف الأصلي**
 
 ```lbzip2 -k [file]```
 
@@ -41,7 +41,7 @@ parallel bzip2 compressor and decompressor
 > Compress (default).
 
 **-k**, **--keep**
-> Keep input files.
+> أبقِ ملفات الإدخال.
 
 **-c**, **--stdout**
 > Output to stdout.

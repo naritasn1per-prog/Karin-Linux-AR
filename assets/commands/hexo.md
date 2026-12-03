@@ -16,7 +16,7 @@ fast, simple static blog framework
 
 ```hexo generate```
 
-**Start local server**
+**بدء خادم محلي**
 
 ```hexo server```
 
@@ -50,7 +50,7 @@ _COMMAND_
 > Move a draft into the posts folder as a published post.
 
 **server**, **s**
-> Start local server.
+> بدء الخادم المحلي.
 
 **deploy**, **d**
 > Deploy to remote.

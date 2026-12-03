@@ -12,7 +12,7 @@ fast, secure backup tool with encryption, deduplication, and compression
 
 ```kopia repository connect filesystem --path [/path/to/repo]```
 
-**Create a backup snapshot**
+**إنشاء لقطة احتياطية**
 
 ```kopia snapshot create [/path/to/backup]```
 

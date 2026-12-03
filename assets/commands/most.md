@@ -4,11 +4,11 @@ paging program for viewing text files, designed as an alternative
 
 # TLDR
 
-**View a file**
+**عرض ملف**
 
 ```most [file]```
 
-**View multiple files**
+**عرض ملفات متعددة**
 
 ```most [file1] [file2]```
 

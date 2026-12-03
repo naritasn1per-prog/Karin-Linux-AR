@@ -22,7 +22,7 @@ drug trading strategy game set in New York City
 > Text-mode (curses) interface.
 
 **-n** _NAME_
-> Set player name.
+> تعيين اسم اللاعب.
 
 **-s**
 > Run as server for multiplayer.

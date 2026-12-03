@@ -37,7 +37,7 @@ _CONTROLLER_
 > Show all controllers.
 
 **-g** _GROUP_
-> Show specific group.
+> اعرض مجموعة محددة.
 
 **--help**
 > يعرض معلومات المساعدة.

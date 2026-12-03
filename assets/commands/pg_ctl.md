@@ -31,10 +31,10 @@ utility for initializing, starting, stopping, and controlling a PostgreSQL
 # PARAMETERS
 
 **start**
-> Start the server.
+> ابدأ تشغيل الخادم.
 
 **stop**
-> Stop the server.
+> أوقف الخادم.
 
 **restart**
 > Stop then start.
@@ -43,7 +43,7 @@ utility for initializing, starting, stopping, and controlling a PostgreSQL
 > يعيد تحميل الإعدادات.
 
 **status**
-> Check server status.
+> تحقق من حالة الخادم.
 
 **-D** _directory_
 > مجلد البيانات.

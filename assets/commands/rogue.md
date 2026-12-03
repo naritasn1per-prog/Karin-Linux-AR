@@ -4,7 +4,7 @@ Classic dungeon crawling adventure game
 
 # TLDR
 
-**Start a new game**
+**ابدأ لعبة جديدة**
 
 ```rogue```
 

@@ -28,7 +28,7 @@ Start the Rails development web server
 
 ```rails server -d```
 
-**Use the short alias**
+**استخدم الاسم المستعار القصير**
 
 ```rails s```
 
@@ -69,7 +69,7 @@ Start the Rails development web server
 > Enable HTTP/2 early hints
 
 **-h**, **--help**
-> Show help information
+> اعرض معلومات المساعدة
 
 # DESCRIPTION
 

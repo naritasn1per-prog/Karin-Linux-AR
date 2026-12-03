@@ -16,7 +16,7 @@ Execute command periodically and display output
 
 ```watch -d [command]```
 
-**Exit when output changes**
+**الخروج عند تغيير المخرجات**
 
 ```watch -g [command]```
 
@@ -49,7 +49,7 @@ Execute command periodically and display output
 > Highlight differences; permanent shows all changes since start
 
 **-g**, **--chgexit**
-> Exit when output changes
+> الخروج عند تغيير المخرجات
 
 **-e**, **--errexit**
 > Freeze on error and exit after key press

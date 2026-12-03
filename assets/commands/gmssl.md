@@ -20,7 +20,7 @@ Chinese national cryptographic algorithms toolkit
 
 ```gmssl sm4 -decrypt -in [ciphertext.bin] -out [plaintext.txt]```
 
-**Generate random bytes**
+**توليد بايت عشوائي**
 
 ```gmssl rand -hex [32]```
 

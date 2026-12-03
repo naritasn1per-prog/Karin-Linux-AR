@@ -42,7 +42,7 @@ Select specific **output columns**
 > يعرض المخرجات بتنسيق JSON
 
 **-b, --bytes**
-> Print sizes in bytes
+> أحجام الطباعة في بايت
 
 **-o, --output COLUMNS**
 > Specify output columns

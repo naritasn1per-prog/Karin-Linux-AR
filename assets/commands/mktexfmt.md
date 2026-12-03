@@ -34,7 +34,7 @@ _FORMAT.fmt_ | _BASE.base_ | _FMTNAME_
 > Name of the format or base to build. With an extension, the dump file name is used; without, the name is treated as a **--byfmt** argument
 
 **--help**
-> Show help and exit
+> اعرض المساعدة والخروج
 
 **--version**
 > Show version and exit

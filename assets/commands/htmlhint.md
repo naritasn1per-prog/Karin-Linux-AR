@@ -20,7 +20,7 @@ static code analysis tool for HTML
 
 ```htmlhint --format json [file.html]```
 
-**Ignore specific patterns**
+**تجاهل أنماط محددة**
 
 ```htmlhint --ignore [**/vendor/**] [file.html]```
 
@@ -57,7 +57,7 @@ _FILES_
 > Load custom rules from file or folder.
 
 **-l**, **--list**
-> Show all available rules.
+> إظهار جميع القواعد المتاحة.
 
 **--init**
 > Create a new .htmlhintrc config file with default rules.
@@ -69,7 +69,7 @@ _FILES_
 > Warn only, exit with code 0.
 
 **-V**, **--version**
-> Output the version number.
+> إخراج رقم الإصدار.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

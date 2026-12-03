@@ -32,7 +32,7 @@ standalone Ethereum account manager and transaction signer
 
 ```clef --stdio-ui```
 
-**Create a new account**
+**إنشاء حساب جديد**
 
 ```clef newaccount```
 

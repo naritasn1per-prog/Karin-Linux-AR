@@ -12,7 +12,7 @@ source code to LLM prompt converter
 
 ```code2prompt [path] -t [template.hbs]```
 
-**Write output to a file**
+**اكتب الإخراج إلى ملف**
 
 ```code2prompt [path] --output-file [prompt.txt]```
 

@@ -99,7 +99,7 @@ Execute on a **remote host**
 > Show all properties
 
 **-p, --property**
-> Show specific property
+> اعرض خاصيّة معيّنة
 
 **-H, --host**
 > Execute on remote host

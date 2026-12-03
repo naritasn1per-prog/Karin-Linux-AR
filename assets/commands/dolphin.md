@@ -56,7 +56,7 @@ Part of the KDE Plasma desktop environment but can be used in other desktop envi
 > يعرض معلومات المساعدة.
 
 **--author**
-> Show author information.
+> اعرض معلومات المؤلف.
 
 **--version**
 > يعرض معلومات الإصدار.

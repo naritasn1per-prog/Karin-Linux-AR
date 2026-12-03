@@ -66,7 +66,7 @@ Purge configuration left behind by **already-removed** packages
 > Update package lists
 
 **install**
-> Install or upgrade package
+> تثبيت أو ترقية حزمة
 
 **purge**
 > Remove package and configuration

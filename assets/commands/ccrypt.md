@@ -4,11 +4,11 @@ AES-based file encryption and decryption
 
 # TLDR
 
-**Encrypt a file**
+**تشفير ملف**
 
 ```ccrypt [file.txt]```
 
-**Decrypt a file**
+**فك تشفير ملف**
 
 ```ccrypt -d [file.txt.cpt]```
 

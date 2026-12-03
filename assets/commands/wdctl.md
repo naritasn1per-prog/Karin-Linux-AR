@@ -38,7 +38,7 @@ Display hardware watchdog timer status
 > Define output columns
 
 **-r, --raw**
-> Raw output format
+> تنسيق المخرجات الخام
 
 **-n, --noheadings**
 > Don't print headings

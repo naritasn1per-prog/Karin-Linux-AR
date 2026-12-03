@@ -20,7 +20,7 @@ searches the npm registry for packages matching the given terms
 
 ```npm search --searchlimit=[20] [query]```
 
-**Long format output**
+**إخراج تنسيق طويل**
 
 ```npm search --long [query]```
 

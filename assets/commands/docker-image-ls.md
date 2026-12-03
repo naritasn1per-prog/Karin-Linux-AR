@@ -40,7 +40,7 @@ list Docker images on the system
 > Show digests.
 
 **-f**, **--filter** _filter_
-> Filter output based on conditions.
+> تصفية الإخراج على أساس الظروف.
 
 **--format** _string_
 > ينسّق المخرجات باستخدام قالب Go.

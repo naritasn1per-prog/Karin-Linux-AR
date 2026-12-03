@@ -30,7 +30,7 @@ _FILES_
 > Spreadsheet files to open.
 
 **-n**, **--new**
-> Open new window.
+> افتح نافذة جديدة.
 
 **--no-splash**
 > Start without showing the splash screen.

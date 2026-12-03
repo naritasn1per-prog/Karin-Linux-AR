@@ -18,7 +18,7 @@ Compare traceroute paths from scamper data
 > Show all differences.
 
 **-d**
-> Show detailed output.
+> أظهر المخرجات التفصيلية.
 
 # DESCRIPTION
 

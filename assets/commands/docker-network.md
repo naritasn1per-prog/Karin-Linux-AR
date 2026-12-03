@@ -8,7 +8,7 @@ manage container networking and connectivity
 
 ```docker network ls```
 
-**Create a network**
+**إنشاء شبكة**
 
 ```docker network create [name]```
 
@@ -42,7 +42,7 @@ manage container networking and connectivity
 > List networks.
 
 **create**
-> Create a network.
+> إنشاء شبكة.
 
 **rm**
 > Remove networks.

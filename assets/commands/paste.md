@@ -20,7 +20,7 @@ merges lines from multiple files side by side
 
 ```paste - - < [file.txt]```
 
-**Merge multiple files**
+**دمج ملفات متعددة**
 
 ```paste [file1] [file2] [file3]```
 

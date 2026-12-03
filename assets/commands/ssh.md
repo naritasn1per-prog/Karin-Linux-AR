@@ -82,7 +82,7 @@
 > Verbose mode (use -vvv for more detail)
 
 **-o** _option_
-> Set configuration option
+> ضبط خيار الإعدادات
 
 **-J** _jump_host_
 > Connect via jump host (ProxyJump)

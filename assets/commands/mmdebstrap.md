@@ -77,7 +77,7 @@ Create **minimal chroot** with essential packages only
 > يحجب المخرجات
 
 **-v, --verbose**
-> Show detailed output
+> أظهر المخرجات التفصيلية
 
 # DESCRIPTION
 

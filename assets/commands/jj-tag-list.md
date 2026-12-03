@@ -4,7 +4,7 @@ displays all tags in the repository
 
 # TLDR
 
-**List all tags**
+**قائمة كل العلامات**
 
 ```jj tag list```
 

@@ -84,7 +84,7 @@ Run from **cron** reporting warnings only
 > Use package manager verification (RPM, DPKG, BSD, SOLARIS, NONE).
 
 **-q**, **--quiet**
-> Suppress all output.
+> قمع كل الإخراج.
 
 **--nocolors**
 > يعطّل تلوين المخرجات.

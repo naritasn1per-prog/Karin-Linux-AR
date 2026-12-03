@@ -39,7 +39,7 @@ The tool uses terminal colors effectively to highlight what changed within lines
 > يعطّل تلوين المخرجات.
 
 **--colors**
-> Enable color output.
+> تمكين إخراج اللون.
 
 **--set-defaults**
 > Configure git to use diff-so-fancy.

@@ -8,7 +8,7 @@ Display Terraform output values
 
 ```terraform output```
 
-**Show specific output**
+**أظهر مخرجات محددة**
 
 ```terraform output [name]```
 

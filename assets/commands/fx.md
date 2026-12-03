@@ -16,7 +16,7 @@ interactive JSON viewer and processor
 
 ```cat [data.json] | fx '.[] | select(.active)'```
 
-**Select multiple fields**
+**انتقِ متعدد حقول**
 
 ```cat [data.json] | fx '.name' '.age'```
 

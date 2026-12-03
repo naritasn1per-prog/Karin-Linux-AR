@@ -8,7 +8,7 @@ python debugger
 
 ```python3.4 -m pdb [script.py]```
 
-**Set breakpoint in code**
+**اضبط نقطة التوقف في الكود**
 
 ```import pdb; pdb.set_trace()```
 

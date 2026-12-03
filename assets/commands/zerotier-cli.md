@@ -4,7 +4,7 @@ Manage ZeroTier virtual network connections
 
 # TLDR
 
-**Show node status**
+**أظهر حالة العقدة**
 
 ```sudo zerotier-cli status```
 

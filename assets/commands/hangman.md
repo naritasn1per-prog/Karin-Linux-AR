@@ -26,7 +26,7 @@ classic word-guessing game
 > Word list file.
 
 **-l** _LEN_
-> Minimum word length.
+> الحد الأدنى لطول الكلمة.
 
 **-k**
 > Show keyboard.

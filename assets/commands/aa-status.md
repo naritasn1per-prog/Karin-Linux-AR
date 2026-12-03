@@ -98,7 +98,7 @@ Count processes that have a profile but are running **unconfined**
 > Filter output by executable name using a POSIX regular expression
 
 **--help**
-> Displays usage information
+> يعرض معلومات الاستخدام
 
 # CAVEATS
 

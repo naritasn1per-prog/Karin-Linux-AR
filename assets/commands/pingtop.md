@@ -4,7 +4,7 @@ Ping multiple servers and show results in a top-like terminal UI
 
 # TLDR
 
-**Ping multiple hosts**
+**بينغ مضيفين متعددين**
 
 ```pingtop [host1] [host2] [host3]```
 

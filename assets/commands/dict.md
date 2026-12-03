@@ -20,7 +20,7 @@ DICT protocol dictionary client
 
 ```dict -m [word*]```
 
-**Use specific server**
+**استخدم خادماً محدداً**
 
 ```dict -h [dict.org] [word]```
 

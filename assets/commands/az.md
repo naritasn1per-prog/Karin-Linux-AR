@@ -50,7 +50,7 @@ The CLI enables automation, scripting, and management of Azure resources without
 > Subscription name or ID
 
 **--resource-group**, **-g** _name_
-> Resource group name
+> اسم مجموعة الموارد
 
 **--location**, **-l** _region_
 > Azure region

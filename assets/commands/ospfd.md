@@ -42,7 +42,7 @@ OSPF routing daemon from FRRouting
 > يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **-g** _group_
-> Run as group.
+> اركض كمجموعة.
 
 # DESCRIPTION
 

@@ -24,7 +24,7 @@ terminal-based graphical activity monitor written in Node
 > Sort by CPU.
 
 **m**
-> Sort by memory.
+> ترتيب حسب الذاكرة.
 
 # DESCRIPTION
 

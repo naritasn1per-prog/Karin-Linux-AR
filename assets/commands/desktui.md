@@ -20,7 +20,7 @@ Pixel-exact VNC client for the terminal (Kitty graphics)
 
 ```desktui [desk:1] --view-only```
 
-**Use a password file**
+**استخدم ملف كلمة مرور**
 
 ```desktui [desk:1] --password-file [~/.vnc/passwd.txt]```
 

@@ -20,7 +20,7 @@ autotools build configuration script
 
 ```./configure --with-[lib]=[/path/to/lib]```
 
-**Show all options**
+**اعرض كل الخيارات**
 
 ```./configure --help```
 

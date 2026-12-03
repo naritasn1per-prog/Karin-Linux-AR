@@ -20,7 +20,7 @@ unified CLI for OpenStack cloud services
 
 ```openstack flavor list```
 
-**Show server details**
+**أظهر تفاصيل الخادم**
 
 ```openstack server show [server_name]```
 

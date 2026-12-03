@@ -12,7 +12,7 @@ Tcl/Tk graphical interpreter
 
 ```wish [script.tcl]```
 
-**Run script with arguments**
+**تشغيل البرنامج النصي مع الحجج**
 
 ```wish [script.tcl] [arg1] [arg2]```
 

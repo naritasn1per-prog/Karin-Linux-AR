@@ -87,7 +87,7 @@ The tool scrapes anime streaming sites to find available content, presenting opt
 > Update ani-cli
 
 **-h**, **--help**
-> Show help information
+> اعرض معلومات المساعدة
 
 # CONFIGURATION
 

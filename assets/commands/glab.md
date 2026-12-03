@@ -8,7 +8,7 @@ Official GitLab CLI tool
 
 ```glab auth login```
 
-**Create a merge request**
+**أنشئ طلب دمج**
 
 ```glab mr create```
 

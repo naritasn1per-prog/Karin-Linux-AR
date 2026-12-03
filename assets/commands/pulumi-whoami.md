@@ -4,7 +4,7 @@ Show current Pulumi user and backend
 
 # TLDR
 
-**Show current user**
+**أظهر المستخدم الحالي**
 
 ```pulumi whoami```
 

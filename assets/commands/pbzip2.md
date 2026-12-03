@@ -12,7 +12,7 @@ parallel implementation of bzip2 compression
 
 ```pbzip2 -d [file.bz2]```
 
-**Keep original file**
+**حافظ على الملف الأصلي**
 
 ```pbzip2 -k [file]```
 
@@ -49,7 +49,7 @@ parallel implementation of bzip2 compression
 > Compress (default).
 
 **-k**
-> Keep original files.
+> احتفظ بالملفات الأصلية.
 
 **-p** _N_
 > Number of processors to use.

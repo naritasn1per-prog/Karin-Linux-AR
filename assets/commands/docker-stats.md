@@ -16,7 +16,7 @@ display live container resource usage statistics
 
 ```docker stats --no-stream```
 
-**Custom output format**
+**تنسيق مخصّص للمخرجات**
 
 ```docker stats --format "table {{.Name}}\t{{.CPUPerc}}\t{{.MemUsage}}"```
 

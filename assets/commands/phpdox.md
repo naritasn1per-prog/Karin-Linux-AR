@@ -8,7 +8,7 @@ Generate PHP API documentation from source code
 
 ```phpdox```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```phpdox -f [phpdox.xml]```
 

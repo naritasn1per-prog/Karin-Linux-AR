@@ -16,7 +16,7 @@ Text-based console interface for the Deluge BitTorrent client
 
 ```deluge-console "add [file.torrent]"```
 
-**Pause a torrent**
+**أوقف مؤقتاً التورنت**
 
 ```deluge-console "pause [torrent_id]"```
 

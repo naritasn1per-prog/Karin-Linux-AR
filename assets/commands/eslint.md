@@ -42,7 +42,7 @@ _FILES_
 > Files or directories to lint.
 
 **--fix**
-> Automatically fix problems.
+> إصلاح المشاكل تلقائيا.
 
 **-c**, **--config** _FILE_
 > ملف الإعدادات.

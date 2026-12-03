@@ -37,7 +37,7 @@ Run PostgreSQL database server process
 > رقم المنفذ.
 
 **-c** _NAME=VALUE_
-> Set runtime parameter.
+> ضبط وقت التشغيل معلمة.
 
 **-h** _HOST_
 > Listen addresses.

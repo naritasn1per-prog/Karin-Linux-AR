@@ -40,7 +40,7 @@ _FILES_
 > Report format.
 
 **--report-file** _FILE_
-> Save report to file.
+> حفظ التقرير إلى ملف.
 
 **-n**
 > Ignore warnings.

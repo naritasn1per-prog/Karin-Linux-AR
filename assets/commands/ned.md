@@ -8,7 +8,7 @@ text editor
 
 ```ned [file.txt]```
 
-**Edit multiple files**
+**تحرير ملفات متعددة**
 
 ```ned [file1.txt] [file2.txt]```
 

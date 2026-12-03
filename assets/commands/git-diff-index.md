@@ -16,7 +16,7 @@ Compare tree to working tree or index
 
 ```git diff-index --quiet HEAD```
 
-**Raw output format**
+**تنسيق المخرجات الخام**
 
 ```git diff-index --raw HEAD```
 

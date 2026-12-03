@@ -20,7 +20,7 @@ HTTP load generator written in Rust, inspired by hey and rakyll/hey
 
 ```oha -m POST -d '[{"key":"value"}]' -T application/json [https://example.com/api]```
 
-**Use custom headers**
+**استخدم ترويسات مخصصة**
 
 ```oha -H "Authorization: Bearer [token]" [https://example.com]```
 
@@ -73,7 +73,7 @@ HTTP load generator written in Rust, inspired by hey and rakyll/hey
 > Accept header value.
 
 **-t**, **--timeout** _secs_
-> Request timeout in seconds.
+> طلب مهلة في ثوان.
 
 **--latency-correction**
 > Enable coordinated omission correction.

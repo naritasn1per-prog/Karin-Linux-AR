@@ -16,7 +16,7 @@ GitHub release binary downloader
 
 ```eget [owner/repo] --to [/usr/local/bin]```
 
-**Download specific version**
+**تنزيل إصدار معين**
 
 ```eget [owner/repo] --tag [v1.2.3]```
 

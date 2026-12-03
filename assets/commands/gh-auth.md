@@ -12,7 +12,7 @@ manage GitHub CLI authentication and credentials
 
 ```gh auth login --hostname [github.example.com]```
 
-**Check authentication status**
+**تحقق من حالة المصادقة**
 
 ```gh auth status```
 

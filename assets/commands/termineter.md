@@ -4,7 +4,7 @@ smart meter security testing framework
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```termineter```
 

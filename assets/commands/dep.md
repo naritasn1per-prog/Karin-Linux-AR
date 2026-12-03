@@ -12,7 +12,7 @@ legacy dependency management for Go
 
 ```dep ensure -add [github.com/pkg/errors]```
 
-**Update all dependencies**
+**تحديث جميع التبعيات**
 
 ```dep ensure -update```
 

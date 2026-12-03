@@ -12,7 +12,7 @@ Asynchronous stateless network port scanner
 
 ```unicornscan [192.168.1.1]:[22,80,443]```
 
-**Scan port range**
+**مسح نطاق منفذ**
 
 ```unicornscan [192.168.1.1]:[1-1000]```
 

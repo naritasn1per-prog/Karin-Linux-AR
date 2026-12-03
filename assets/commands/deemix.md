@@ -12,7 +12,7 @@ download tool for Deezer music streaming service
 
 ```deemix [https://www.deezer.com/album/12345]```
 
-**Download a playlist**
+**تحميل قائمة التشغيل**
 
 ```deemix [https://www.deezer.com/playlist/12345]```
 

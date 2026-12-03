@@ -16,7 +16,7 @@ Unicode TeX engine with system fonts
 
 ```xetex -interaction=nonstopmode [document.tex]```
 
-**Output to specific directory**
+**الإخراج إلى دليل محدد**
 
 ```xetex -output-directory=[path/to/dir] [document.tex]```
 

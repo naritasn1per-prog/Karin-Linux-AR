@@ -20,7 +20,7 @@ Fast TLS certificate and cipher probing
 
 ```tlsx -u [example.com] -json```
 
-**Check specific port**
+**تحقق من منفذ معين**
 
 ```tlsx -u [example.com:8443]```
 

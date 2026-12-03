@@ -39,7 +39,7 @@ Korn shell, combining features of sh and csh
 # PARAMETERS
 
 _SCRIPT_
-> Script file to execute.
+> ملف سكربت إلى نفّذ.
 
 **-c** _CMD_
 > Execute command string.

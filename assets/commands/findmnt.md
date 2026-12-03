@@ -65,7 +65,7 @@ Output as **JSON**
 > Don't print column headings
 
 **-r, --raw**
-> Use raw output format
+> استخدام تنسيق المخرجات الخام
 
 **-J, --json**
 > Use JSON output format

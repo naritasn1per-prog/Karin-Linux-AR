@@ -4,7 +4,7 @@ Roguelike dungeon exploration game
 
 # TLDR
 
-**Start a new game**
+**ابدأ لعبة جديدة**
 
 ```zangband```
 

@@ -20,7 +20,7 @@ interactive process viewer and system monitor
 
 ```htop -t```
 
-**Sort by memory usage**
+**فرز حسب استخدام الذاكرة**
 
 ```htop -s PERCENT_MEM```
 

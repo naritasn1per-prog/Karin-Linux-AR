@@ -40,7 +40,7 @@ Manage TeX Live platform binaries
 > List platforms available at the repository; installed ones are marked with (i). This is the default.
 
 **add** _platform_...
-> Add platform binaries.
+> إضافة ثنائيات منصة.
 
 **remove** _platform_...
 > Remove platform binaries; the currently running platform is always kept.

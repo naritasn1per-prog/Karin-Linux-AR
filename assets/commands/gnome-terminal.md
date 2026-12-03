@@ -30,7 +30,7 @@ Set the **title** of the new tab
 > Open a new tab in existing window
 
 **--window**
-> Open a new window
+> افتح نافذة جديدة
 
 **-t**, **--title** _TITLE_
 > Set initial terminal title

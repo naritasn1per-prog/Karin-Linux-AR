@@ -4,7 +4,7 @@ microPython remote control tool
 
 # TLDR
 
-**Connect to device**
+**الاتصال بالجهاز**
 
 ```mpremote```
 

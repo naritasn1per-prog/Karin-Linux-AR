@@ -104,7 +104,7 @@ Free the **download cache**
 > يسرد الحزم المثبّتة
 
 **depends** _package_
-> Show package dependencies
+> أظهر تبعيات الحزمة
 
 **rdepends** _package_
 > Show reverse dependencies

@@ -8,7 +8,7 @@ displays information about object files
 
 ```llvm-objdump -d [file.o]```
 
-**Show all headers**
+**أظهر كل الترويسات**
 
 ```llvm-objdump -x [file]```
 

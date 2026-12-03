@@ -4,11 +4,11 @@ terminal-based game
 
 # TLDR
 
-**Start the game**
+**ابدأ اللعبة**
 
 ```moon-buggy```
 
-**Show high scores**
+**اظهر درجات عالية**
 
 ```moon-buggy -s```
 
@@ -27,10 +27,10 @@ terminal-based game
 # PARAMETERS
 
 **-s**
-> Show high scores.
+> اظهر درجات عالية.
 
 **-n**
-> Disable sound effects.
+> تعطيل المؤثرات الصوتية.
 
 **-V**
 > يعرض الإصدار.

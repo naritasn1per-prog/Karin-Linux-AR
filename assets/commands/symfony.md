@@ -36,11 +36,11 @@ Start the server **in the background** and open the browser
 
 ```symfony server:stop```
 
-**Show server status**
+**اعرض حالة الخادوم**
 
 ```symfony server:status```
 
-**Open in browser**
+**افتح في المتصفح**
 
 ```symfony open:local```
 
@@ -70,7 +70,7 @@ Run **Composer** with the project's PHP version
 > Create project.
 
 **server:start**
-> Start local server.
+> بدء الخادم المحلي.
 
 **server:stop**
 > Stop server.

@@ -12,7 +12,7 @@ Kubernetes Cluster API management CLI
 
 ```clusterctl init --infrastructure [aws:v2.0.0]```
 
-**Generate cluster template**
+**توليد قالب عنقودي**
 
 ```clusterctl generate cluster [mycluster] --kubernetes-version [v1.28.0]```
 
@@ -50,7 +50,7 @@ clusterctl also supports moving Cluster API resources between management cluster
 > Install Cluster API components
 
 **generate cluster**
-> Generate cluster template
+> توليد قالب عنقودي
 
 **generate yaml**
 > Process YAML templates

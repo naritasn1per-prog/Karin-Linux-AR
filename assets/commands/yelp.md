@@ -12,7 +12,7 @@ GNOME desktop help browser
 
 ```yelp [help:gnome-terminal]```
 
-**Open man page**
+**صفحة الرجل المفتوح**
 
 ```yelp [man:ls]```
 

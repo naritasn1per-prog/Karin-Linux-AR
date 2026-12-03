@@ -12,7 +12,7 @@ Kubernetes developer tool with hot reloading
 
 ```devspace deploy```
 
-**Start development mode**
+**ابدأ وضع التطوير**
 
 ```devspace dev```
 

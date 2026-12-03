@@ -75,7 +75,7 @@ Create a new PostgreSQL database
 > Server hostname or socket directory.
 
 **-p** _port_, **--port** _port_
-> Server port number.
+> رقم منفذ الخادم.
 
 **-U** _user_, **--username** _user_
 > User name to connect as.

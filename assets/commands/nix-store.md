@@ -50,7 +50,7 @@ manages the Nix store
 > Show dependencies.
 
 **--referrers**
-> Show reverse dependencies.
+> إظهار التبعيات العكسية.
 
 **--tree**
 > Show dependency tree.

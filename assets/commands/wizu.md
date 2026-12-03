@@ -82,7 +82,7 @@ _PATH_
 > Sort entries by `name` (default), `size`, `accessed`, `created`, `modified` or `extension`.
 
 **-r**, **--reverse**
-> Reverse the sort order.
+> عكس ترتيب الفرز.
 
 **--dirs-first**
 > Sort directories before files.

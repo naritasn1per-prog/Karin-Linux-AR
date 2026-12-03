@@ -12,11 +12,11 @@ Enhanced mail command for sending and receiving Internet mail
 
 ```echo "[message]" | mailx -s "[Subject]" [recipient@example.com]```
 
-**Send from file**
+**إرسال من ملف**
 
 ```mailx -s "[Subject]" [recipient@example.com] < [message.txt]```
 
-**Send with attachment**
+**إرسال مع المرفق**
 
 ```mailx -s "[Subject]" -a [file.pdf] [recipient@example.com]```
 

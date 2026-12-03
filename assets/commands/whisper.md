@@ -24,7 +24,7 @@ AI-powered speech recognition and transcription
 
 ```whisper --model medium --task translate [audio.mp3]```
 
-**Output to specific directory**
+**الإخراج إلى دليل محدد**
 
 ```whisper --output_dir [/path/to/output] [audio.mp3]```
 

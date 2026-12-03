@@ -76,10 +76,10 @@ Model-agnostic AI coding agent for the terminal
 > Custom configuration directory.
 
 **-c**, **--cwd** _PATH_
-> Set the working directory.
+> ضبط دليل العمل.
 
 **-v**, **--verbose**
-> Show detailed output.
+> أظهر المخرجات التفصيلية.
 
 **--help**
 > يعرض معلومات المساعدة.

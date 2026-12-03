@@ -12,7 +12,7 @@ Download videos from streaming sites
 
 ```you-get -i [https://example.com/video]```
 
-**Download specific format**
+**نزّل تنسيقاً محدداً**
 
 ```you-get --format [dash-flv720] [url]```
 

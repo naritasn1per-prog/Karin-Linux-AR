@@ -28,7 +28,7 @@ Teleport unified infrastructure access client
 
 ```tsh db ls```
 
-**Connect to a database**
+**الاتصال بقاعدة بيانات**
 
 ```tsh db connect [database-name]```
 

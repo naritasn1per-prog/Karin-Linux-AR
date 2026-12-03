@@ -24,7 +24,7 @@ official Clojure language launcher
 
 ```clojure -A:[alias]```
 
-**Evaluate an expression**
+**تقييم تعبير ما**
 
 ```clojure -M -e '(println "Hello, World!")'```
 

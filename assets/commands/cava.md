@@ -29,7 +29,7 @@ The visualizer supports multiple audio backends including ALSA, PulseAudio, Pipe
 # PARAMETERS
 
 **-p** _path_
-> Path to configuration file
+> المسار إلى ملف التكوين
 
 **-v**
 > يطبع الإصدار

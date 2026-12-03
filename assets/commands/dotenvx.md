@@ -24,7 +24,7 @@ encrypted environment variable manager
 
 ```dotenvx set [KEY] [value]```
 
-**Get a key**
+**احصل على مفتاح**
 
 ```dotenvx get [KEY]```
 
@@ -45,7 +45,7 @@ encrypted environment variable manager
 > Get environment variable.
 
 **set**
-> Set environment variable.
+> تعيين متغير البيئة.
 
 **encrypt**
 > Encrypt .env file.

@@ -16,7 +16,7 @@ discovers network hosts using ARP
 
 ```netdiscover -p```
 
-**Use specific interface**
+**استخدم واجهة محددة**
 
 ```netdiscover -i [eth0]```
 

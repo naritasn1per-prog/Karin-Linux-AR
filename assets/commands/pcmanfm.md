@@ -8,7 +8,7 @@ lightweight file manager
 
 ```pcmanfm```
 
-**Open specific directory**
+**افتح دليلًا محددًا**
 
 ```pcmanfm [/path/to/directory]```
 

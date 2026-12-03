@@ -24,7 +24,7 @@ Exoscale managed database service operations
 
 ```exo dbaas type list [--zone ch-gva-2]```
 
-**Delete a database**
+**احذف قاعدة بيانات**
 
 ```exo dbaas delete [name] --zone [ch-gva-2]```
 
@@ -51,7 +51,7 @@ Exoscale managed database service operations
 > Update database settings.
 
 **delete**
-> Delete a database.
+> احذف قاعدة بيانات.
 
 **type**
 > List and show available database types and plans.

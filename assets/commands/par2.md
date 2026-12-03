@@ -54,7 +54,7 @@ creates and uses PAR2 files for data recovery
 > Block count.
 
 **-b** _SIZE_
-> Block size in bytes.
+> حجم كتلة في بايت.
 
 **-n** _COUNT_
 > Number of recovery files.
@@ -69,7 +69,7 @@ creates and uses PAR2 files for data recovery
 > يعرض مخرجات مفصّلة.
 
 **--**
-> End of options.
+> نهاية الخيارات.
 
 # DESCRIPTION
 

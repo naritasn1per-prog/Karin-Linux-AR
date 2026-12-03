@@ -8,7 +8,7 @@ queries package metadata
 
 ```mamba repoquery search [package]```
 
-**Show package dependencies**
+**أظهر تبعيات الحزمة**
 
 ```mamba repoquery depends [package]```
 
@@ -20,7 +20,7 @@ queries package metadata
 
 ```mamba repoquery info [package]```
 
-**Query installed packages**
+**استعلام الحزم المثبتة**
 
 ```mamba repoquery search --installed [pattern]```
 
@@ -43,7 +43,7 @@ _QUERY_
 > Show dependencies.
 
 **whoneeds**
-> Show reverse dependencies.
+> إظهار التبعيات العكسية.
 
 **info**
 > Package information.

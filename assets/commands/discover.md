@@ -16,7 +16,7 @@ hardware identification system for Linux
 
 ```discover --list```
 
-**Show detailed information**
+**اعرض معلومات مفصلة**
 
 ```discover -v [device_type]```
 

@@ -16,7 +16,7 @@ manages compute instances in OpenStack clouds
 
 ```openstack server create --flavor [m1.small] --image [ubuntu] --network [private] --key-name [mykey] --wait [server_name]```
 
-**Show server details**
+**أظهر تفاصيل الخادم**
 
 ```openstack server show [server_name]```
 

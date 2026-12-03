@@ -16,7 +16,7 @@ Remove a Rust binary installed by cargo install
 
 ```cargo uninstall [package] --root [~/.local]```
 
-**Uninstall multiple packages**
+**إلغاء تثبيت حزم متعددة**
 
 ```cargo uninstall [pkg1] [pkg2]```
 

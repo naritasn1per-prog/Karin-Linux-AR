@@ -36,7 +36,7 @@ Manage RabbitMQ virtual hosts
 > Remove virtual host.
 
 **set_vhost_limits** _json_
-> Set resource limits.
+> تعيين حدود الموارد.
 
 **clear_vhost_limits**
 > Remove limits.

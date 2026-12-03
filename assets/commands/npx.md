@@ -12,7 +12,7 @@ executes npm packages
 
 ```npx [package]@[version]```
 
-**Run without installing**
+**تشغيل دون تثبيت**
 
 ```npx --no-install [package]```
 
@@ -42,7 +42,7 @@ _PACKAGE_
 > Package to execute.
 
 _ARGS_
-> Arguments to pass.
+> الحجج لتمرير.
 
 **--no-install**
 > Don't install missing.

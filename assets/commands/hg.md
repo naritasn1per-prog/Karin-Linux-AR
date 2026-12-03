@@ -79,7 +79,7 @@ _COMMAND_
 > يحجب المخرجات.
 
 **--version**
-> Output version information.
+> معلومات إصدار الإخراج.
 
 **--help**
 > يعرض معلومات المساعدة.

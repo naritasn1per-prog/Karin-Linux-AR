@@ -16,7 +16,7 @@ show changes in tracked data files
 
 ```dvc diff [rev1] [rev2]```
 
-**Show detailed output**
+**أظهر المخرجات التفصيلية**
 
 ```dvc diff --json```
 

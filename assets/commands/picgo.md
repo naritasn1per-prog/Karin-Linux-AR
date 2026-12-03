@@ -51,13 +51,13 @@ Upload images to various image hosting services
 > Install a plugin.
 
 **uninstall** _plugin_
-> Remove a plugin.
+> أزل ملحق.
 
 **set** _type_
 > Interactively configure uploader settings.
 
 **config**
-> Show current configuration.
+> اعرض الحالي تشكيل.
 
 **-v**, **--version**
 > يعرض رقم الإصدار.

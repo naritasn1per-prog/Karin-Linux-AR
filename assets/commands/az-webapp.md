@@ -85,7 +85,7 @@ The command group enables full web application lifecycle management without usin
 > Create and deploy from the current local directory (deprecated; prefer create + deploy)
 
 **--resource-group**, **-g** _name_
-> Resource group name
+> اسم مجموعة الموارد
 
 **--name**, **-n** _name_
 > Web app name (globally unique)

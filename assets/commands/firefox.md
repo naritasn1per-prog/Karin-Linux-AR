@@ -20,7 +20,7 @@ Mozilla's open source web browser
 
 ```firefox --private-window```
 
-**Use specific profile**
+**استخدم ملف تعريف محدد**
 
 ```firefox -P [profilename]```
 
@@ -46,7 +46,7 @@ _URLS_
 > Use named profile.
 
 **--ProfileManager**
-> Open profile manager.
+> افتح مدير الملف الشخصي.
 
 **--safe-mode**
 > Start with extensions disabled.

@@ -35,7 +35,7 @@ GStreamer media transcoder
 # PARAMETERS
 
 **-h**, **--help**
-> Show help options.
+> اعرض خيارات المساعدة.
 
 **--help-all**
 > Show all help options.

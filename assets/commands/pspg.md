@@ -142,7 +142,7 @@ Unix pager designed for tables and PostgreSQL output
 > مضيف خادم قاعدة البيانات.
 
 **-p**, **--port** _PORT_
-> Database server port.
+> قاعدة بيانات خادم منفذ.
 
 **-U**, **--username** _USER_
 > Database user name.

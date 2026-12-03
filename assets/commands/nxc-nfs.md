@@ -20,11 +20,11 @@ NetExec NFS protocol module
 
 ```nxc nfs [target] --share [/export] --ls [/]```
 
-**Print a remote file**
+**طباعة ملف بعيد**
 
 ```nxc nfs [target] --share [/export] --cat [/path/to/file]```
 
-**Download a file**
+**تحميل ملف**
 
 ```nxc nfs [target] --share [/export] --get-file [remote_file] [local_file]```
 
@@ -63,7 +63,7 @@ _target_
 > Display the contents of a file.
 
 **--get-file** _remote_ _local_
-> Download a remote file.
+> تنزيل ملف بعيد.
 
 **--put-file** _local_ _remote_
 > Upload a file (created with mode 777).

@@ -46,7 +46,7 @@ _PATH_
 > Show only names.
 
 **--name-status**
-> Show names and status.
+> إظهار الأسماء والحالة.
 
 **-l**, **--long**
 > Show object sizes.

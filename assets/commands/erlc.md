@@ -16,7 +16,7 @@ Erlang compiler for BEAM bytecode
 
 ```erlc +debug_info [module.erl]```
 
-**Include header directory**
+**تضمين رأس الدليل**
 
 ```erlc -I [include] [module.erl]```
 

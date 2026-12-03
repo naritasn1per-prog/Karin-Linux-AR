@@ -12,7 +12,7 @@ Query and set terminal capabilities
 
 ```tput setaf [2]```
 
-**Set background color**
+**ضبط لون الخلفية**
 
 ```tput setab [4]```
 
@@ -78,7 +78,7 @@ Query and set terminal capabilities
 > Set foreground color (0-7 or 0-255)
 
 **setab** _n_
-> Set background color
+> ضبط لون الخلفية
 
 **clear**
 > Clear screen and move cursor home

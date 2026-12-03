@@ -4,19 +4,19 @@ execute commands in a running container
 
 # TLDR
 
-**Run command in container**
+**تشغيل الأمر في الحاوية**
 
 ```docker exec [container] [command]```
 
-**Open interactive shell**
+**فتح قذيفة التفاعلية**
 
 ```docker exec -it [container] /bin/bash```
 
-**Run as specific user**
+**تشغيل كمستخدم محدد**
 
 ```docker exec -u [root] [container] [command]```
 
-**Set environment variable**
+**تعيين متغير البيئة**
 
 ```docker exec -e [VAR=value] [container] [command]```
 
@@ -46,7 +46,7 @@ execute commands in a running container
 > Working directory inside container.
 
 **-e**, **--env** _list_
-> Set environment variables.
+> تعيين متغيرات البيئة.
 
 **--env-file** _file_
 > Read environment variables from a file.

@@ -8,7 +8,7 @@ Validate and reformat HTML markup
 
 ```tidy [input.html]```
 
-**Write to file**
+**اكتب إلى ملف**
 
 ```tidy -o [output.html] [input.html]```
 
@@ -20,7 +20,7 @@ Validate and reformat HTML markup
 
 ```tidy -asxhtml [input.html]```
 
-**Show only errors**
+**اعرض الأخطاء فقط**
 
 ```tidy -e [input.html]```
 

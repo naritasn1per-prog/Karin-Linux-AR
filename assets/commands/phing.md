@@ -20,7 +20,7 @@ PHP build tool based on Apache Ant
 
 ```phing -l```
 
-**Set a property value**
+**تعيين قيمة خاصية**
 
 ```phing -D[name]=[value] [target]```
 

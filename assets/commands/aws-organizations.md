@@ -16,7 +16,7 @@ Manage multi-account AWS environments
 
 ```aws organizations list-organizational-units-for-parent --parent-id [r-xxxx|ou-xxxx-xxxxxxxx]```
 
-**Create a new account**
+**إنشاء حساب جديد**
 
 ```aws organizations create-account --account-name "[Account Name]" --email [admin@example.com]```
 

@@ -4,7 +4,7 @@ Manage project version numbers
 
 # TLDR
 
-**Show current version**
+**اعرض النسخة الحالية**
 
 ```poetry version```
 
@@ -20,7 +20,7 @@ Manage project version numbers
 
 ```poetry version patch```
 
-**Set specific version**
+**عيّن إصدارة محددة**
 
 ```poetry version [1.2.3]```
 

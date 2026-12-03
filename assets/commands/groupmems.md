@@ -8,7 +8,7 @@ manage group membership
 
 ```sudo groupmems -g [group] -a [user]```
 
-**Remove user from group**
+**إزالة المستخدم من المجموعة**
 
 ```sudo groupmems -g [group] -d [user]```
 

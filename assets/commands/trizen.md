@@ -41,7 +41,7 @@ Show package **info**
 > يبحث عن الحزم
 
 **-Si**
-> Show package information
+> اعرض معلومات الحزمة
 
 **-Syua**
 > Sync databases and upgrade all AUR packages

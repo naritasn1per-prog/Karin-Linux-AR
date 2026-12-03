@@ -4,7 +4,7 @@ provides a web interface for hledger
 
 # TLDR
 
-**Start web interface**
+**ابدأ واجهة الويب**
 
 ```hledger-web```
 

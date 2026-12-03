@@ -8,7 +8,7 @@ Replay terminal sessions recorded by ttyrec
 
 ```ttyplay [recording.tty]```
 
-**Play at double speed**
+**اللعب بسرعة مضاعفة**
 
 ```ttyplay -s [2] [recording.tty]```
 

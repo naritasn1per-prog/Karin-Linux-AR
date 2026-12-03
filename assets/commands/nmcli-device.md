@@ -62,7 +62,7 @@ Show **detailed information** about a device
 > Reapply connection settings to a device
 
 **disconnect ifname**
-> Disconnect a device
+> افصل جهاز
 
 **delete ifname**
 > Delete a software device

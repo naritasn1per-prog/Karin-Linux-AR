@@ -4,11 +4,11 @@ creates directories with the specified names
 
 # TLDR
 
-**Create a directory**
+**إنشاء دليل**
 
 ```mkdir [directory]```
 
-**Create multiple directories**
+**إنشاء أدلة متعددة**
 
 ```mkdir [dir1] [dir2] [dir3]```
 

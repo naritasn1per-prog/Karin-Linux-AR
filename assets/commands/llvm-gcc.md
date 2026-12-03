@@ -43,7 +43,7 @@ Modern equivalent using **clang**
 > Compile only, no linking.
 
 **-S**
-> Generate assembly output.
+> توليد الناتج التجمع.
 
 **-I** _directory_
 > Add a directory to the header search path.
@@ -58,7 +58,7 @@ Modern equivalent using **clang**
 > Include debug information.
 
 **--help**
-> Print a summary of command line options.
+> طباعة ملخص خيارات سطر الأوامر.
 
 # DESCRIPTION
 

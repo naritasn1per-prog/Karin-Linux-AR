@@ -12,7 +12,7 @@ GPU-accelerated terminal emulator
 
 ```wezterm start -- [command]```
 
-**Open new tab**
+**افتح لسان جديد**
 
 ```wezterm cli spawn```
 

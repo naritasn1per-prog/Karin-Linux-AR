@@ -53,7 +53,7 @@ The player can scan your music library, fetch album art and lyrics, and provides
 > Stop playback
 
 **--next**
-> Skip to next track
+> تخطي إلى المسار التالي
 
 **--previous**
 > Go to previous track

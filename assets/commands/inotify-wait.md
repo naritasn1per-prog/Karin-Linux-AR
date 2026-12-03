@@ -44,13 +44,13 @@ waits for filesystem events using Linux's inotify interface
 > Events to watch (access, modify, create, delete, move).
 
 **-t** _SECONDS_
-> Timeout in seconds.
+> مهلة في ثوان.
 
 **--csv**
 > Output in CSV format.
 
 **--format** _FMT_
-> Custom output format.
+> تنسيق مخصّص للمخرجات.
 
 **-q**, **--quiet**
 > Suppress non-essential output.

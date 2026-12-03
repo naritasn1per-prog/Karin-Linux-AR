@@ -16,7 +16,7 @@ copies standard input to the macOS clipboard
 
 ```ls -la | pbcopy```
 
-**Paste from clipboard**
+**لصق من الحافظة**
 
 ```pbpaste```
 

@@ -8,7 +8,7 @@ checks, repairs, and optimizes MySQL tables
 
 ```mysqlcheck -u [user] -p [database]```
 
-**Check all databases**
+**تحقق من جميع قواعد البيانات**
 
 ```mysqlcheck -u [user] -p --all-databases```
 
@@ -45,7 +45,7 @@ _TABLES_
 > Specific tables to check.
 
 **--all-databases**
-> Check all databases.
+> تحقق من جميع قواعد البيانات.
 
 **--repair**
 > Repair corrupted tables.

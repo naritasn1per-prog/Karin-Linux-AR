@@ -12,11 +12,11 @@ Create and start containers from images
 
 ```podman run -it [image] [/bin/bash]```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```podman run -d [image]```
 
-**Run with port mapping**
+**تشغيل مع تعيين المنفذ**
 
 ```podman run -p [8080:80] [image]```
 
@@ -24,7 +24,7 @@ Create and start containers from images
 
 ```podman run -v [/host/path:/container/path] [image]```
 
-**Run with name**
+**تشغيل مع الاسم**
 
 ```podman run --name [mycontainer] [image]```
 

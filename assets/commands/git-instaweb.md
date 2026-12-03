@@ -4,7 +4,7 @@ Browse repository via web interface
 
 # TLDR
 
-**Start web interface**
+**ابدأ واجهة الويب**
 
 ```git instaweb```
 

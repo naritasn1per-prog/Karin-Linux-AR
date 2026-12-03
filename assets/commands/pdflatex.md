@@ -16,7 +16,7 @@ compiles LaTeX documents directly to PDF format
 
 ```pdflatex -shell-escape [document.tex]```
 
-**Output to specific directory**
+**الإخراج إلى دليل محدد**
 
 ```pdflatex -output-directory=[outdir] [document.tex]```
 

@@ -8,7 +8,7 @@ full-stack JavaScript framework
 
 ```meteor create [project-name]```
 
-**Run development server**
+**تشغيل خادم التطوير**
 
 ```meteor```
 

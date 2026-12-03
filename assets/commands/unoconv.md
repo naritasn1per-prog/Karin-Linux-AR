@@ -8,15 +8,15 @@ Convert documents between formats via LibreOffice
 
 ```unoconv -f pdf [document.docx]```
 
-**Convert to specific format**
+**تحويل إلى تنسيق محدد**
 
 ```unoconv -f [odt] [document.docx]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```unoconv -f pdf [*.docx]```
 
-**Output to specific directory**
+**الإخراج إلى دليل محدد**
 
 ```unoconv -o [/output/dir] -f pdf [document.docx]```
 

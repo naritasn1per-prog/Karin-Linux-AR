@@ -8,7 +8,7 @@ deprecated HTTP/RTSP streaming server
 
 ```ffserver -f [ffserver.conf]```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```ffserver -f [ffserver.conf] &```
 

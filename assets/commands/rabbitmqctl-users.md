@@ -16,7 +16,7 @@ Manage RabbitMQ users and permissions
 
 ```rabbitmqctl delete_user [username]```
 
-**Change user password**
+**تغيير كلمة مرور المستخدم**
 
 ```rabbitmqctl change_password [username] [new_password]```
 

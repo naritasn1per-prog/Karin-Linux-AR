@@ -12,7 +12,7 @@ JSON query language tool written in Rust
 
 ```cat [data.json] | jql '"users".[0]."name"'```
 
-**Select multiple fields**
+**انتقِ متعدد حقول**
 
 ```cat [data.json] | jql '"name" "age"'```
 

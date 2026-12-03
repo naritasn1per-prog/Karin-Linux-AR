@@ -16,7 +16,7 @@ netExec VNC module
 
 ```nxc vnc [target] --screenshot```
 
-**Scan multiple hosts**
+**مسح مضيفين متعددين**
 
 ```nxc vnc [targets.txt]```
 

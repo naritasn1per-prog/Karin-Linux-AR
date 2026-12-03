@@ -54,7 +54,7 @@ List **persistent** namespaces only
 > يعرض المخرجات بتنسيق JSON
 
 **-r, --raw**
-> Use raw output format
+> استخدام تنسيق المخرجات الخام
 
 **-n, --noheadings**
 > Do not print headers

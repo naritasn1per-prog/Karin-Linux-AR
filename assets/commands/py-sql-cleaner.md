@@ -94,7 +94,7 @@ The `check` subcommand exits non-zero when formatting would change a file, makin
 > How `extract` rewrites the Python string: `path` (default, the `.sql` path as a string) or `read-text` (a `Path(...).read_text()` call, requires `from pathlib import Path`).
 
 **--version**
-> Print the installed version.
+> طباعة النسخة المثبتة.
 
 # INSTALLATION
 

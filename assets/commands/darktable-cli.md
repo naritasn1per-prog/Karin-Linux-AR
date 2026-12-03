@@ -35,7 +35,7 @@ command-line interface for batch RAW photo processing
 # PARAMETERS
 
 **--width** _pixels_
-> Maximum output width.
+> أقصى عرض الإخراج.
 
 **--height** _pixels_
 > Maximum output height.

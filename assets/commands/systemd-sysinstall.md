@@ -32,7 +32,7 @@ Install a root **SSH authorized key**
 
 ```systemd-sysinstall -h```
 
-**Show the version**
+**أظهر النسخة**
 
 ```systemd-sysinstall --version```
 

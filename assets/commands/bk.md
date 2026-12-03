@@ -67,7 +67,7 @@ BitKeeper provides a simple command-line interface for managing source code hist
 > Show commit history
 
 **status**
-> Show working tree status
+> اعرض حالة شجرة العمل
 
 **diff**
 > Show differences between revisions

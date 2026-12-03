@@ -4,7 +4,7 @@ Terminal email client for Linux and macOS
 
 # TLDR
 
-**Launch the email client**
+**إطلاق عميل البريد الإلكتروني**
 
 ```nmail```
 

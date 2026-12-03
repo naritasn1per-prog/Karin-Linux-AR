@@ -27,7 +27,7 @@ Manage Pixi package manager configuration
 # PARAMETERS
 
 **list**
-> Show current configuration.
+> اعرض الحالي تشكيل.
 
 **get** _key_
 > Get specific config value.
@@ -39,7 +39,7 @@ Manage Pixi package manager configuration
 > Open config file in editor.
 
 **--global**
-> Use global configuration.
+> استخدم التهيئة العالمية.
 
 **--local**
 > Use project configuration.

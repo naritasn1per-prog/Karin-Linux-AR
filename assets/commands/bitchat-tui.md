@@ -61,7 +61,7 @@ Written in Rust, bitchat-tui runs on Linux, macOS, and Windows.
 # COMMANDS
 
 **/help**
-> List all available commands.
+> قائمة بجميع الأوامر المتاحة.
 
 **/name** _nick_
 > Change your nickname for the current session.

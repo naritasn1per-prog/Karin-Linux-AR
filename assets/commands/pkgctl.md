@@ -50,7 +50,7 @@ Display **pkgctl version** information
 > Show pkgctl version information.
 
 **-h**, **--help**
-> Show help text.
+> أظهر نص المساعدة.
 
 # COMMANDS
 

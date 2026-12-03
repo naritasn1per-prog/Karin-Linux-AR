@@ -43,7 +43,7 @@ Modern equivalent using **clang++**
 > Compile only, no linking.
 
 **-S**
-> Generate assembly output.
+> توليد الناتج التجمع.
 
 **-std=** _standard_
 > C++ standard version (at most c++98 / gnu++98 and partial c++0x, as in GCC 4.2).
@@ -61,7 +61,7 @@ Modern equivalent using **clang++**
 > Include debug information.
 
 **--help**
-> Print a summary of command line options.
+> طباعة ملخص خيارات سطر الأوامر.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ shell-like command-line file manager
 
 # TLDR
 
-**Start file manager**
+**ابدأ مدير الملفات**
 
 ```clifm```
 
@@ -12,7 +12,7 @@ shell-like command-line file manager
 
 ```clifm [/path/to/dir]```
 
-**Start with specific profile**
+**ابدأ بملف تعريف محدد**
 
 ```clifm -P [profile_name]```
 
@@ -20,7 +20,7 @@ shell-like command-line file manager
 
 ```clifm -S```
 
-**Show hidden files**
+**اعرض الملفات المخفية**
 
 ```clifm -a```
 
@@ -39,7 +39,7 @@ clifm runs on Linux, BSD, macOS, and even VT100 terminals, making it one of the 
 # PARAMETERS
 
 **-a**, **--show-hidden**
-> Show hidden files
+> اعرض الملفات المخفية
 
 **-P** _profile_
 > Use specified profile
@@ -60,7 +60,7 @@ clifm runs on Linux, BSD, macOS, and even VT100 terminals, making it one of the 
 > Disable auto-cd
 
 **--disk-usage**
-> Show disk usage
+> أظهر استخدام القرص
 
 # NAVIGATION
 
@@ -71,7 +71,7 @@ clifm runs on Linux, BSD, macOS, and even VT100 terminals, making it one of the 
 > Back/forward in history
 
 **j** _pattern_
-> Jump to directory
+> اقفز إلى الدليل
 
 **/pattern**
 > Filter entries

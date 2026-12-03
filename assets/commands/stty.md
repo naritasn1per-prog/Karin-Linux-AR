@@ -4,7 +4,7 @@ Display and change terminal line settings
 
 # TLDR
 
-**Show all settings**
+**أظهر كل الإعدادات**
 
 ```stty -a```
 

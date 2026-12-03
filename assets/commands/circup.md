@@ -12,7 +12,7 @@ Package manager for CircuitPython libraries
 
 ```circup update```
 
-**Install a library**
+**تثبيت مكتبة**
 
 ```circup install [library_name]```
 

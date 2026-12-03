@@ -24,7 +24,7 @@ system fact gathering tool for Puppet
 
 ```facter --list```
 
-**Show timing information**
+**اعرض معلومات التوقيت**
 
 ```facter --timing```
 

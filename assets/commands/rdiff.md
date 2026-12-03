@@ -4,7 +4,7 @@ Compute and apply rsync-style file deltas
 
 # TLDR
 
-**Create signature file**
+**أنشئ ملف توقيع**
 
 ```rdiff signature [original] [signature.sig]```
 

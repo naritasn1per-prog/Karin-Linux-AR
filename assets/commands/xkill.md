@@ -33,7 +33,7 @@ Force-close X11 windows by clicking
 > Button to use (any, 1, 2, 3).
 
 **-frame**
-> Include window frame.
+> تضمين إطار النافذة.
 
 **-all**
 > Kill all matching clients.

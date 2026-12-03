@@ -136,7 +136,7 @@ zero-configuration web application bundler
 > Enable build tracing.
 
 **-V**, **--version**
-> Output the version number.
+> إخراج رقم الإصدار.
 
 **--log-level** _level_
 > Set the log level (none, error, warn, info, verbose).

@@ -62,7 +62,7 @@ Access the serial console of Azure virtual machines
 > Name of the virtual machine or virtual machine scale set.
 
 **--resource-group** **-g**
-> Name of the resource group.
+> اسم مجموعة الموارد.
 
 **--instance-id**
 > ID of the VMSS instance. Not needed when connecting to a single virtual machine.

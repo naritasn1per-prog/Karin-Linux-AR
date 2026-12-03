@@ -104,7 +104,7 @@ rustc uses LLVM for code generation, providing excellent optimization and suppor
 > Explain an error code.
 
 **-L** _path_
-> Add library search path.
+> إضافة مسار بحث المكتبة.
 
 **--extern** _name=path_
 > Specify external crate location.

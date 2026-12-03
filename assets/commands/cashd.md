@@ -48,7 +48,7 @@ TUI personal finance manager for ledger, hledger and CSV data
 > يعرض المساعدة
 
 **-v**, **--version**
-> Show the version
+> أظهر النسخة
 
 # DESCRIPTION
 

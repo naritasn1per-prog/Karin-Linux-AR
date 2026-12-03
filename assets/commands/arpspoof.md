@@ -27,7 +27,7 @@ Poison specific **target**
 # PARAMETERS
 
 **-i** _interface_
-> Network interface to use
+> واجهة الشبكة لاستخدامها
 
 **-c** _own_|_host_|_both_
 > Which hardware address to use when restoring the ARP configuration on cleanup (default: own)

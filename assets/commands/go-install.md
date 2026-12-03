@@ -8,7 +8,7 @@ compile and install Go packages and binaries
 
 ```go install```
 
-**Install specific package**
+**تثبيت حزمة محددة**
 
 ```go install [package]```
 

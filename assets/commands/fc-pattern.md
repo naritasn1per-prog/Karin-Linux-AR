@@ -16,7 +16,7 @@ parse and display fontconfig patterns
 
 ```fc-pattern --config [pattern]```
 
-**Custom format output**
+**إخراج تنسيق مخصص**
 
 ```fc-pattern --format "%{family}" [pattern]```
 
@@ -33,7 +33,7 @@ parse and display fontconfig patterns
 > Apply config substitutions.
 
 **-f**, **--format** _format_
-> Custom output format.
+> تنسيق مخصّص للمخرجات.
 
 # DESCRIPTION
 

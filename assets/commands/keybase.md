@@ -46,7 +46,7 @@ command-line client for Keybase, providing end-to-end encrypted chat, file
 > Log in to Keybase.
 
 **signup**
-> Create new account.
+> إنشاء حساب جديد.
 
 **status**
 > Show account status.

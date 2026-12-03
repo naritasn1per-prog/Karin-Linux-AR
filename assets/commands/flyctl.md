@@ -51,7 +51,7 @@ _COMMAND_
 > Manage applications.
 
 **logs**
-> View application logs.
+> عرض سجلات التطبيق.
 
 **ssh** _SUBCMD_
 > SSH access to machines.

@@ -72,10 +72,10 @@ Containers can have different access levels: private (default), blob (anonymous 
 > Name of the container
 
 **--account-name** _value_
-> Storage account name
+> اسم حساب التخزين
 
 **--account-key** _value_
-> Storage account key
+> مفتاح حساب التخزين
 
 **--public-access** _value_
 > Public access level: blob, container, off. Default off (private).

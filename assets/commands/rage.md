@@ -16,7 +16,7 @@ Simple modern file encryption tool
 
 ```rage -d -i [key.txt] [encrypted.age]```
 
-**Generate new key**
+**توليد مفتاح جديد**
 
 ```rage-keygen -o [key.txt]```
 

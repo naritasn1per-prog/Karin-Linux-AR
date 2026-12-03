@@ -41,7 +41,7 @@ The tool is useful for data recovery and forensic analysis, recovering files eve
 # PARAMETERS
 
 **-i** _input_
-> Input file or device.
+> ملف الإدخال أو الجهاز.
 
 **-o** _directory_
 > مجلد المخرجات.

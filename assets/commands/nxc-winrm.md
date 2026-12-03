@@ -16,7 +16,7 @@ netExec WinRM module
 
 ```nxc winrm [target] -u [user] -p [password] -X "[ps_command]"```
 
-**Use hash authentication**
+**استخدم مصادقة التجزئة**
 
 ```nxc winrm [target] -u [user] -H [hash]```
 

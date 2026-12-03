@@ -16,7 +16,7 @@ displays information about previously executed commands from process
 
 ```lastcomm --command [vim]```
 
-**Show from specific file**
+**اعرض من ملفّ معيّن**
 
 ```lastcomm -f [/var/account/pacct]```
 
@@ -34,7 +34,7 @@ displays information about previously executed commands from process
 > Filter by command name.
 
 **--user** _name_
-> Filter by user.
+> تصفية حسب المستخدم.
 
 **--tty** _name_
 > Filter by terminal.

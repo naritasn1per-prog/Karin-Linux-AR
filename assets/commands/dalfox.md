@@ -53,10 +53,10 @@ _TARGET_
 > Output format: plain, json, xml.
 
 **--cookie** _STRING_
-> Set cookies for requests.
+> تعيين الكوكيز للطلبات.
 
 **-H**, **--header** _STRING_
-> Add custom header.
+> أضف ترويسة مخصصة.
 
 **--proxy** _URL_
 > HTTP proxy to use.

@@ -12,11 +12,11 @@ Display directory contents in tree format
 
 ```tree [path/to/directory]```
 
-**Include hidden files**
+**تضمين الملفات المخفية**
 
 ```tree -a```
 
-**Show only directories**
+**اعرض الدلائل فقط**
 
 ```tree -d```
 

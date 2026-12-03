@@ -16,7 +16,7 @@ Install packages (alias for bun install)
 
 ```bun i -d [package]```
 
-**Install a specific version**
+**تثبيت إصدار معين**
 
 ```bun i [package]@[version]```
 

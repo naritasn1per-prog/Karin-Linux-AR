@@ -28,7 +28,7 @@ wrapper around pacman, the Arch Linux package manager
 
 ```paci -Q```
 
-**Clean package cache**
+**مخبأ حزمة نظيفة**
 
 ```paci -Sc```
 
@@ -52,7 +52,7 @@ wrapper around pacman, the Arch Linux package manager
 > Query installed packages.
 
 **-Qi** _PACKAGE_
-> Show package information.
+> اعرض معلومات الحزمة.
 
 **-Qs** _QUERY_
 > Search installed packages.

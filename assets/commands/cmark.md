@@ -8,7 +8,7 @@ CommonMark Markdown parser and renderer
 
 ```cmark [input.md]```
 
-**Convert to specific format**
+**تحويل إلى تنسيق محدد**
 
 ```cmark --to [html|xml|man|latex] [input.md]```
 

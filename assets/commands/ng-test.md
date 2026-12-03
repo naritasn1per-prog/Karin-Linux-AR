@@ -4,7 +4,7 @@ Runs unit tests for an Angular project
 
 # TLDR
 
-**Run unit tests**
+**تشغيل اختبارات وحدة**
 
 ```ng test```
 

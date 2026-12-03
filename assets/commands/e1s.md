@@ -77,7 +77,7 @@ The tool allows users to view resource status, view logs, execute commands in co
 > Vim-style navigation (left/down/up/right)
 
 **Enter**
-> View resource details
+> عرض تفاصيل الموارد
 
 **/**
 > Filter resources

@@ -65,7 +65,7 @@ Common use cases include rebalancing after adding or removing devices, convertin
 > Apply filters to system block groups
 
 **--bg, --background**
-> Run in background
+> تشغيل في الخلفية
 
 **usage=** _percent_
 > Balance chunks with usage below percentage

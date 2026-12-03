@@ -24,7 +24,7 @@ Manage custom virtual machine images in Azure
 
 ```az image update --name [MyImage] --resource-group [MyResourceGroup] --tags [env=prod]```
 
-**Delete an image**
+**احذف صورة**
 
 ```az image delete --name [MyImage] --resource-group [MyResourceGroup]```
 
@@ -41,7 +41,7 @@ Manage custom virtual machine images in Azure
 > Create a custom virtual machine image from managed disks or snapshots.
 
 **delete**
-> Delete an image.
+> احذف صورة.
 
 **list**
 > List images in a resource group or subscription.
@@ -61,7 +61,7 @@ Manage custom virtual machine images in Azure
 > The name of the image.
 
 **--resource-group** **-g**
-> Name of resource group.
+> اسم مجموعة الموارد.
 
 **--source**
 > Source VM, managed disk, or snapshot to create the image from.

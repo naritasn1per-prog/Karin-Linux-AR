@@ -24,11 +24,11 @@ Find files quickly using indexed database
 
 ```plocate --regex "[.*\.pdf$]"```
 
-**Show only existing files**
+**اعرض الملفات الموجودة فقط**
 
 ```plocate -e [pattern]```
 
-**Show database statistics**
+**اعرض إحصائيات قاعدة البيانات**
 
 ```plocate -S```
 

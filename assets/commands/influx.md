@@ -4,7 +4,7 @@ command-line interface for InfluxDB time-series database
 
 # TLDR
 
-**Start interactive shell**
+**ابدأ قذيفة تفاعلية**
 
 ```influx```
 
@@ -16,7 +16,7 @@ command-line interface for InfluxDB time-series database
 
 ```influx -execute "[SELECT * FROM measurement]"```
 
-**Use specific database**
+**استخدم قاعدة بيانات محددة**
 
 ```influx -database [mydb]```
 
@@ -45,10 +45,10 @@ command-line interface for InfluxDB time-series database
 > Server port (default 8086).
 
 **-database** _DB_
-> Database to use.
+> قاعدة بيانات لاستخدامها.
 
 **-execute** _QUERY_
-> Execute query and exit.
+> تنفيذ الاستعلام والخروج.
 
 **-import**
 > Import data from file.

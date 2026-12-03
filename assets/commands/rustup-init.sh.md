@@ -38,7 +38,7 @@ Bootstrap installer script for rustup
 > Accept defaults without prompting.
 
 **-q**, **--quiet**
-> Disable progress output.
+> عطّل مخرجات التقدّم.
 
 **-v**, **--verbose**
 > يفعّل المخرجات المفصّلة.

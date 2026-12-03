@@ -16,7 +16,7 @@ Manage parallel SDK versions for JVM languages
 
 ```sdk install java```
 
-**Install a specific version**
+**تثبيت إصدار معين**
 
 ```sdk install java [21.0.4-tem]```
 
@@ -46,7 +46,7 @@ Manage parallel SDK versions for JVM languages
 > Install a candidate version; latest stable if version omitted
 
 **uninstall** _candidate_ _version_
-> Remove an installed version
+> إزالة إصدار مثبت
 
 **list** [_candidate_]
 > List available candidates or versions of a specific candidate

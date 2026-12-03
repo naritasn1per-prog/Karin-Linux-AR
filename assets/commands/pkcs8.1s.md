@@ -30,7 +30,7 @@ Convert private keys to PKCS#8 format
 > Convert to PKCS#8.
 
 **-in** _FILE_
-> Input key file.
+> ملف مفتاح الإدخال.
 
 **-out** _FILE_
 > ملف المخرجات.

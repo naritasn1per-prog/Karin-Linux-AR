@@ -16,7 +16,7 @@ ISC DHCP server daemon for IP address assignment
 
 ```sudo dhcpd -f -d```
 
-**Test configuration file**
+**ملف تكوين الاختبار**
 
 ```sudo dhcpd -t```
 
@@ -41,7 +41,7 @@ ISC DHCP server daemon for IP address assignment
 > Log to stderr (implies -f).
 
 **-t**
-> Test configuration and exit.
+> اختبار التكوين والخروج.
 
 **-T**
 > Test lease file and exit.

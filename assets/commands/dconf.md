@@ -55,7 +55,7 @@ For most users, gsettings provides a higher-level, schema-validated interface. d
 > List keys and subdirectories
 
 **watch** _path_
-> Watch for changes
+> راقب التغييرات
 
 **dump** _dir_
 > Dump directory as INI

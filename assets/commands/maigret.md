@@ -27,7 +27,7 @@ OSINT tool for collecting information about usernames across social
 # PARAMETERS
 
 **-o** _file_
-> Output results to file.
+> نتائج الإخراج إلى ملف.
 
 **--html**
 > Generate HTML report.

@@ -36,7 +36,7 @@ Export GNU recutils records to CSV format
 > Include column headers.
 
 **-s**, **--sort** _field_
-> Sort by field.
+> فرز حسب الحقل.
 
 **-n**, **--num** _n_
 > Limit number of records.

@@ -47,7 +47,7 @@ Smarter cd command that learns directory habits
 # SUBCOMMANDS
 
 **add** _path_
-> Add directory to database
+> إضافة دليل إلى قاعدة البيانات
 
 **edit**
 > Edit database interactively

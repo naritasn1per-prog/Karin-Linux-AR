@@ -16,7 +16,7 @@ checks MATLAB code for issues
 
 ```mh_lint [file.m] > [report.txt]```
 
-**Enable all checks**
+**مكّن كلّ الشيكات**
 
 ```mh_lint --all [file.m]```
 

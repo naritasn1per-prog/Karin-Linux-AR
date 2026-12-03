@@ -48,7 +48,7 @@ TUI disk space analyzer and cleanup tool
 > Toggle trash mode (permanent vs. recoverable deletion)
 
 **q**
-> Exit the application
+> الخروج من التطبيق
 
 # DESCRIPTION
 

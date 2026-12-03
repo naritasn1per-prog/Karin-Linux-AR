@@ -37,7 +37,7 @@ _FILES_
 > Page header text.
 
 **-NUM**
-> Number of columns.
+> عدد الأعمدة.
 
 **-d**
 > Double space.

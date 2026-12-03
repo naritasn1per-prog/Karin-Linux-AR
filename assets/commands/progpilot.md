@@ -12,7 +12,7 @@ Static security analyzer for PHP code
 
 ```progpilot [file.php] [folder/]```
 
-**Use a configuration file**
+**استخدم ملف التكوين**
 
 ```progpilot --configuration [configuration.yml] [src/]```
 

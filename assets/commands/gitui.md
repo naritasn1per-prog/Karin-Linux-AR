@@ -12,7 +12,7 @@ Fast terminal UI for Git written in Rust
 
 ```gitui -d [path]```
 
-**Use custom theme**
+**استخدم سمة مخصصة**
 
 ```gitui --theme [theme.ron]```
 

@@ -43,7 +43,7 @@ Rather than acting as a thin API client, braindrop downloads your bookmark data 
 > List the commands that can have their key bindings changed, with their defaults.
 
 **--license**, **--licence**
-> Show license information.
+> اعرض معلومات الترخيص.
 
 **-v**, **--version**
 > يعرض معلومات الإصدار.

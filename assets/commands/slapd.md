@@ -8,7 +8,7 @@ OpenLDAP stand-alone directory server
 
 ```sudo slapd```
 
-**Start with a specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```sudo slapd -f [/etc/openldap/slapd.conf]```
 

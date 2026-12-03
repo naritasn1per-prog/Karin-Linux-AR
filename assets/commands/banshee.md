@@ -38,7 +38,7 @@ The application uses Mono and GTK+ to provide a feature-rich media experience.
 > يوقف التشغيل مؤقتًا
 
 **--next**
-> Skip to next track
+> تخطي إلى المسار التالي
 
 **--previous**
 > Previous track

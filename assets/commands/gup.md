@@ -64,7 +64,7 @@ Update binaries installed by "go install" in parallel
 > Generate man pages (Linux/macOS).
 
 **completion**
-> Generate shell completion scripts.
+> توليد نصوص إكمال قذيفة.
 
 **version**
 > يطبع معلومات الإصدار.

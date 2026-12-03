@@ -74,7 +74,7 @@ Capture kernel stack traces for selected processes (Oracle Linux Enhanced Diagno
 > Refuse to run when the destination filesystem usage exceeds _PERCENT_ (default **85**).
 
 **-h**, **--help**
-> Show help text.
+> أظهر نص المساعدة.
 
 **-v**, **--verbose**
 > Print debugging information.

@@ -62,7 +62,7 @@ Log in with a **service account** client secret
 > Update a resource.
 
 **delete** _ENDPOINT_
-> Delete a resource.
+> حذف مورد.
 
 **get-roles**, **add-roles**, **remove-roles**
 > List, add or remove realm or client roles of a user, group or composite role.

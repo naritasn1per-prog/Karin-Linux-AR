@@ -20,7 +20,7 @@ Output last part of files
 
 ```tail -f [file]```
 
-**Follow multiple files**
+**اتبع ملفات متعددة**
 
 ```tail -f [file1] [file2]```
 

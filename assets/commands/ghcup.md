@@ -50,7 +50,7 @@ Universal installer for the Haskell toolchain
 > Install tool.
 
 **set**
-> Set default version.
+> عيّن النسخة الافتراضية.
 
 **list**
 > List versions.

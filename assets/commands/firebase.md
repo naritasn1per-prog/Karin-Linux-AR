@@ -83,7 +83,7 @@ Firebase platform management CLI
 > Use the given project or alias for this command.
 
 **serve**
-> Start local development server.
+> بدء خادم التنمية المحلية.
 
 **emulators:start**
 > Start Firebase emulators.

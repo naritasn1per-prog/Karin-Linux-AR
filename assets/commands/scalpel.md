@@ -39,7 +39,7 @@ The tool extracts files from disk images or devices regardless of filesystem sta
 > ملف الإعدادات.
 
 **-b** _num_
-> Block size in bytes.
+> حجم كتلة في بايت.
 
 **-p**
 > Preview mode (no extraction).

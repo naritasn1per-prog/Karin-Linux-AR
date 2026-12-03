@@ -20,7 +20,7 @@ Fast TypeScript execution with esbuild
 
 ```node --import tsx [script.ts]```
 
-**Run with environment variables**
+**تشغيل مع متغيرات البيئة**
 
 ```tsx [script.ts] --env-file [.env]```
 

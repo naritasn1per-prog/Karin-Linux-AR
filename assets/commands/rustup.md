@@ -16,7 +16,7 @@ Rust toolchain installer and manager
 
 ```rustup update```
 
-**Show installed toolchains**
+**اعرض سلاسل الأدوات المثبتة**
 
 ```rustup show```
 

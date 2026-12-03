@@ -24,7 +24,7 @@ Braille display daemon for console access
 
 ```brltty -t [en-us-g2]```
 
-**Enable speech support**
+**تمكين دعم الكلام**
 
 ```brltty -e```
 
@@ -61,7 +61,7 @@ The daemon supports connections via serial port, USB, or Bluetooth and works wit
 > Contraction table
 
 **-e**
-> Enable speech support
+> تمكين دعم الكلام
 
 **-s** _driver_
 > Speech synthesizer driver

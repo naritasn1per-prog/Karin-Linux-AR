@@ -45,7 +45,7 @@ _FILE_
 > ملف المخرجات.
 
 **-D** _ASSIGNMENT_
-> Set variable value.
+> اضبط القيمة المتغيرة.
 
 **--preview**
 > Preview render mode.

@@ -16,7 +16,7 @@ manages GitHub issues from the command line
 
 ```hub issue create```
 
-**Create with title and body**
+**إنشاء مع العنوان والجسم**
 
 ```hub issue create -m "[title]" -m "[body]"```
 

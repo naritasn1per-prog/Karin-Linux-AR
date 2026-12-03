@@ -4,7 +4,7 @@ robust toolkit for cryptographic operations, SSL/TLS protocols
 
 # TLDR
 
-**Generate a private key**
+**توليد مفتاح خاص**
 
 ```openssl genrsa -out [private.key] [2048]```
 
@@ -16,7 +16,7 @@ robust toolkit for cryptographic operations, SSL/TLS protocols
 
 ```openssl req -x509 -newkey rsa:4096 -keyout [key.pem] -out [cert.pem] -days [365] -nodes```
 
-**View certificate details**
+**عرض تفاصيل الشهادة**
 
 ```openssl x509 -in [certificate.crt] -text -noout```
 
@@ -32,15 +32,15 @@ robust toolkit for cryptographic operations, SSL/TLS protocols
 
 ```openssl s_client -connect [host:443]```
 
-**Encrypt a file**
+**تشفير ملف**
 
 ```openssl enc -aes-256-cbc -salt -in [plaintext.txt] -out [encrypted.enc]```
 
-**Decrypt a file**
+**فك تشفير ملف**
 
 ```openssl enc -aes-256-cbc -d -in [encrypted.enc] -out [decrypted.txt]```
 
-**Generate random bytes**
+**توليد بايت عشوائي**
 
 ```openssl rand -base64 [32]```
 

@@ -4,7 +4,7 @@ Normalize PPM image contrast range
 
 # TLDR
 
-**Normalize image contrast**
+**تطبيع تباين الصورة**
 
 ```ppmnorm [input.ppm] > [output.ppm]```
 

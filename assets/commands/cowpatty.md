@@ -12,7 +12,7 @@ WPA/WPA2 PSK offline auditing tool
 
 ```cowpatty -d [hashfile] -r [capture.cap] -s [SSID]```
 
-**Generate hash table**
+**توليد جدول التجزئة**
 
 ```genpmk -f [wordlist.txt] -d [hashfile] -s [SSID]```
 

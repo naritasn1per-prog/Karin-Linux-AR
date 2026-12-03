@@ -63,7 +63,7 @@ The tool simplifies software installation and maintenance on Unix-like systems.
 > يسرد الحزم المثبّتة
 
 **info** _formula_
-> Show package information
+> اعرض معلومات الحزمة
 
 **doctor**
 > Check system for problems

@@ -4,7 +4,7 @@ Terminal multiplexer with session persistence
 
 # TLDR
 
-**Start a new session**
+**ابدأ جلسة جديدة**
 
 ```tmux```
 

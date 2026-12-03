@@ -4,7 +4,7 @@ command-line client for MariaDB database server
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```mariadb -u [user] -p [database]```
 
@@ -58,7 +58,7 @@ command-line client for MariaDB database server
 > Unix socket file.
 
 **-D** _DB_, **--database** _DB_
-> Database to use.
+> قاعدة بيانات لاستخدامها.
 
 **-e** _CMD_, **--execute** _CMD_
 > Execute command and exit.
@@ -70,7 +70,7 @@ command-line client for MariaDB database server
 > Don't show column names.
 
 **-t**, **--table**
-> Output as table.
+> الناتج كما الجدول.
 
 **--ssl**
 > Enable SSL for the connection.

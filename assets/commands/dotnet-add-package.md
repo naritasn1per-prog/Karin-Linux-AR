@@ -8,7 +8,7 @@ Add or update a NuGet package reference in a project
 
 ```dotnet add package [package_name]```
 
-**Add specific version**
+**إضافة إصدارة محددة**
 
 ```dotnet add package [package_name] --version [1.0.0]```
 

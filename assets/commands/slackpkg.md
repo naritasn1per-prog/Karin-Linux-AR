@@ -20,11 +20,11 @@ Automated Slackware package management tool
 
 ```slackpkg install [package_name]```
 
-**Upgrade a package**
+**ترقية حزمة**
 
 ```slackpkg upgrade [package_name]```
 
-**Upgrade all installed packages**
+**ترقية جميع الحزم المثبتة**
 
 ```slackpkg upgrade-all```
 

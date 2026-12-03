@@ -63,7 +63,7 @@ manage Docker images
 > Create image tag.
 
 **prune**
-> Remove unused images.
+> إزالة الصور غير المستخدمة.
 
 **save**
 > Save image to tar archive.

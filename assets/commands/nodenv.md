@@ -52,7 +52,7 @@ Manage your app's Node.js environment
 > يسرد الإصدارات المثبّتة.
 
 **version**
-> Show current version.
+> اعرض النسخة الحالية.
 
 **global** [_VERSION_]
 > Set/show global version.

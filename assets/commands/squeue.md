@@ -48,7 +48,7 @@ View Slurm job queue status
 > Long output format
 
 **-o, --format _format_**
-> Customize output format
+> تخصيص تنسيق المخرجات
 
 **-S, --sort _field_**
 > Sort output by field

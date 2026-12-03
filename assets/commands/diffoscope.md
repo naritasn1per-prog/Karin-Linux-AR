@@ -4,7 +4,7 @@ deep recursive file comparison tool
 
 # TLDR
 
-**Compare two files**
+**قارن ملفين**
 
 ```diffoscope [file1] [file2]```
 

@@ -8,7 +8,7 @@ moves and renames files and directories
 
 ```mv [source] [directory/]```
 
-**Rename a file**
+**إعادة تسمية ملف**
 
 ```mv [oldname.txt] [newname.txt]```
 

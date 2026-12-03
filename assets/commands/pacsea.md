@@ -58,7 +58,7 @@ TUI package searcher for Arch Linux repositories and AUR
 > Search for packages in official repositories and the AUR.
 
 **-i**, **--install** _package_...
-> Install one or more packages.
+> تثبيت حزمة واحدة أو أكثر.
 
 **-I** _file_
 > Install packages listed in a file (supports `#` comments).

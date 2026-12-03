@@ -4,7 +4,7 @@ Manage Solo FIDO2 security keys
 
 # TLDR
 
-**Connect to device**
+**الاتصال بالجهاز**
 
 ```solo ls```
 
@@ -24,7 +24,7 @@ Manage Solo FIDO2 security keys
 
 ```solo key reset```
 
-**Generate random bytes**
+**توليد بايت عشوائي**
 
 ```solo key rng```
 

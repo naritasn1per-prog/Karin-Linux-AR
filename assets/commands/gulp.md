@@ -4,7 +4,7 @@ JavaScript task runner for automating development workflows
 
 # TLDR
 
-**Run default task**
+**تشغيل المهمة الافتراضية**
 
 ```gulp```
 

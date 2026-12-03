@@ -8,7 +8,7 @@ reference manager and academic social network
 
 ```mendeleydesktop```
 
-**Open specific database**
+**افتح قاعدة بيانات محددة**
 
 ```mendeleydesktop --db [database.sqlite]```
 

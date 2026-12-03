@@ -48,7 +48,7 @@ The tool supports compression levels from 0 (fast) to 11 (maximum compression).
 > Decompress file
 
 **-c**, **--stdout**
-> Write to standard output
+> اكتب إلى الإخراج القياسي
 
 **-f**, **--force**
 > يستبدل الملفات الموجودة

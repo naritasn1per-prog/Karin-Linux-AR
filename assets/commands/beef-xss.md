@@ -8,7 +8,7 @@ Browser exploitation framework for penetration testing
 
 ```beef-xss```
 
-**Start with a custom configuration file**
+**ابدأ بملف تكوين مخصص**
 
 ```beef-xss -c [/path/to/config.yaml]```
 
@@ -33,7 +33,7 @@ The framework provides a web-based control panel for managing hooked browsers, e
 # PARAMETERS
 
 **-c, --config** _file_
-> Use custom configuration file
+> استخدم ملف التكوين المخصص
 
 **-x, --resetdb**
 > Reset the BeEF database

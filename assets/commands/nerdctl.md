@@ -94,7 +94,7 @@ docker-compatible CLI for containerd, the industry-standard container runtime
 > Allocate a pseudo-TTY
 
 **-d**, **--detach**
-> Run container in background
+> تشغيل الحاوية في الخلفية
 
 **--name** _name_
 > Assign name to container
@@ -106,13 +106,13 @@ docker-compatible CLI for containerd, the industry-standard container runtime
 > Bind mount a volume (host:container)
 
 **-f**, **--follow**
-> Follow log output
+> اتبع إخراج السجل
 
 **--rm**
 > Remove container after exit
 
 **-e**, **--env** _VAR=VALUE_
-> Set environment variable
+> تعيين متغير البيئة
 
 **--network** _network_
 > Connect to a network

@@ -71,7 +71,7 @@ List only **customized** definitions
 > Select an alternate SELinux policy store to manage
 
 **-h**, **--help**
-> Show help and exit
+> اعرض المساعدة والخروج
 
 # DESCRIPTION
 

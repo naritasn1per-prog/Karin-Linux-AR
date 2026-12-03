@@ -61,7 +61,7 @@ HashiCorp's tool for creating machine images across multiple platforms
 > Interactive HCL console.
 
 **-var** _key=value_
-> Set variable value.
+> اضبط القيمة المتغيرة.
 
 **-var-file** _file_
 > Variable definitions file.

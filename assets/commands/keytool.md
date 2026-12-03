@@ -4,7 +4,7 @@ manages Java keystores and certificates
 
 # TLDR
 
-**Generate key pair**
+**توليد زوج المفاتيح**
 
 ```keytool -genkeypair -alias [mykey] -keyalg [RSA] -keysize [2048] -validity [365] -keystore [keystore.p12]```
 
@@ -47,7 +47,7 @@ manages Java keystores and certificates
 # PARAMETERS
 
 **-genkeypair**
-> Generate key pair.
+> توليد زوج المفاتيح.
 
 **-list**
 > List keystore entries.

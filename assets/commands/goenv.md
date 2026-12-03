@@ -28,11 +28,11 @@ Go version manager
 
 ```goenv local [1.21.0]```
 
-**Show current version**
+**اعرض النسخة الحالية**
 
 ```goenv version```
 
-**Uninstall a version**
+**إلغاء تثبيت إصدار**
 
 ```goenv uninstall [1.21.0]```
 
@@ -52,10 +52,10 @@ Go version manager
 > يسرد الإصدارات المثبّتة.
 
 **version**
-> Show current active version.
+> اعرض النسخة الحالية النشطة.
 
 **global** _version_
-> Set global default version.
+> عيّن النسخة الافتراضية العالمية.
 
 **local** _version_
 > Set directory-specific version (writes a `.go-version` file).

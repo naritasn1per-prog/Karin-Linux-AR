@@ -8,7 +8,7 @@ Monitor RSS feeds like tail monitors files
 
 ```rsstail -u [https://example.com/feed.rss]```
 
-**Show with timestamps**
+**اعرض مع الطوابع الزمنية**
 
 ```rsstail -u [url] -p```
 

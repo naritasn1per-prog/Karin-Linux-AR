@@ -40,7 +40,7 @@ The application provides a web interface for configuration and statistics, suppo
 > Service control: start, stop, restart, status, install, uninstall
 
 **-c** _path_
-> Path to configuration file
+> المسار إلى ملف التكوين
 
 **-w** _path_
 > Path to working directory

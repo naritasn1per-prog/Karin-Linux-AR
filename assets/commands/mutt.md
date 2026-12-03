@@ -12,7 +12,7 @@ text-based email client
 
 ```echo "[body]" | mutt -s "[subject]" [recipient@example.com]```
 
-**Send with attachment**
+**إرسال مع المرفق**
 
 ```mutt -s "[subject]" -a [file.pdf] -- [recipient@example.com]```
 

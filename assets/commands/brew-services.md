@@ -8,15 +8,15 @@ Manage background services for Homebrew packages
 
 ```brew services list```
 
-**Start a service**
+**ابدأ خدمة**
 
 ```brew services start [postgresql]```
 
-**Stop a service**
+**أوقف الخدمة**
 
 ```brew services stop [postgresql]```
 
-**Restart a service**
+**إعادة تشغيل الخدمة**
 
 ```brew services restart [postgresql]```
 

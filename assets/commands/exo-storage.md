@@ -8,7 +8,7 @@ Exoscale S3-compatible object storage management
 
 ```exo storage list```
 
-**Create a bucket**
+**إنشاء دلو**
 
 ```exo storage mb --zone [ch-gva-2] sos://[bucket-name]```
 

@@ -60,7 +60,7 @@ Rust ORM command-line interface
 > Output database schema as Rust code.
 
 **database setup**
-> Create the database.
+> إنشاء قاعدة البيانات.
 
 **database reset**
 > Drop and recreate database.

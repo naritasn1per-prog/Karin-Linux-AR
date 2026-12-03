@@ -16,7 +16,7 @@ Discover NAT type using STUN protocol
 
 ```pystun3 -p [54320]```
 
-**Use specific interface**
+**استخدم واجهة محددة**
 
 ```pystun3 -i [192.168.1.100]```
 

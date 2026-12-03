@@ -43,7 +43,7 @@ _FILES_
 > Start in fullscreen.
 
 **-n**, **--new-window**
-> Open new window.
+> افتح نافذة جديدة.
 
 **--help**
 > يعرض معلومات المساعدة.

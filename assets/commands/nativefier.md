@@ -8,7 +8,7 @@ wraps websites as desktop applications using Electron
 
 ```nativefier "[https://example.com]"```
 
-**Create with custom name**
+**إنشاء مع اسم مخصص**
 
 ```nativefier --name "[App Name]" "[https://example.com]"```
 

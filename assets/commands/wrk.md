@@ -35,7 +35,7 @@ Modern HTTP benchmarking tool
 # PARAMETERS
 
 **-t**, **--threads** _n_
-> Number of threads to use.
+> عدد الخيوط التي يجب استخدامها.
 
 **-c**, **--connections** _n_
 > Number of HTTP connections to keep open.

@@ -59,7 +59,7 @@ Lightweight terminal RSS feed reader
 > Reload the highlighted feed.
 
 **R**
-> Reload all feeds.
+> أعد تحميل كلّ التلقيمات.
 
 **T**
 > Force refresh ignoring cache.

@@ -20,7 +20,7 @@ museScore music notation software
 
 ```mscore [score.mscz] -o [output.mid]```
 
-**Export to audio**
+**تصدير إلى الصوت**
 
 ```mscore [score.mscz] -o [output.mp3]```
 

@@ -28,7 +28,7 @@ Lightweight Subversion repository server
 
 ```svnserve -t```
 
-**Use custom configuration file**
+**استخدم ملف التكوين المخصص**
 
 ```svnserve -d -r [/path/to/repos] --config-file [/etc/svnserve.conf]```
 

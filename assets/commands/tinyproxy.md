@@ -8,7 +8,7 @@ Lightweight HTTP and HTTPS proxy daemon
 
 ```tinyproxy```
 
-**Start with a custom configuration file**
+**ابدأ بملف تكوين مخصص**
 
 ```tinyproxy -c [path/to/tinyproxy.conf]```
 

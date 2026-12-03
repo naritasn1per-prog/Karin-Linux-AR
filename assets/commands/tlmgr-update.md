@@ -8,11 +8,11 @@ Update TeX Live packages
 
 ```tlmgr update --self --all```
 
-**Update specific package**
+**تحديث حزمة محددة**
 
 ```tlmgr update [package]```
 
-**Check for updates**
+**تحقق من التحديثات**
 
 ```tlmgr update --list```
 

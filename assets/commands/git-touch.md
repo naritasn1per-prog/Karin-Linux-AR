@@ -8,7 +8,7 @@ Create files and stage them for commit
 
 ```git touch [file.txt]```
 
-**Create multiple files**
+**إنشاء ملفات متعددة**
 
 ```git touch [file1.txt] [file2.txt]```
 

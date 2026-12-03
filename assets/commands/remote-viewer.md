@@ -53,7 +53,7 @@ View remote virtual machine displays
 > يعرض المساعدة.
 
 **-V**, **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 # DESCRIPTION
 

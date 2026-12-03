@@ -20,7 +20,7 @@ captures screenshots from iOS devices
 
 ```idevicescreenshot -n [output.tiff]```
 
-**Enable debug output**
+**مكّن مخرجات التصحيح**
 
 ```idevicescreenshot -d [output.tiff]```
 

@@ -8,7 +8,7 @@ displays information about object files
 
 ```objdump -d [binary]```
 
-**Show all headers**
+**أظهر كل الترويسات**
 
 ```objdump -x [binary]```
 

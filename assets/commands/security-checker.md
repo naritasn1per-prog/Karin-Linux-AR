@@ -8,7 +8,7 @@ Audit PHP dependencies for known vulnerabilities
 
 ```security-checker security:check```
 
-**Check specific file**
+**تحقق من ملف معين**
 
 ```security-checker security:check [composer.lock]```
 

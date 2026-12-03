@@ -86,7 +86,7 @@ Add a user to a **group**
 > List roles.
 
 **role** **add** _role_ **--privs** _privileges_
-> Create a custom role.
+> إنشاء دور مخصص.
 
 **realm** **list**
 > List authentication realms.

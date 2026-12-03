@@ -12,7 +12,7 @@ switches between Kubernetes contexts quickly
 
 ```kubectx [context-name]```
 
-**Switch to previous**
+**التبديل إلى السابق**
 
 ```kubectx -```
 
@@ -24,7 +24,7 @@ switches between Kubernetes contexts quickly
 
 ```kubectx [new-name]=[old-name]```
 
-**Show current context**
+**أظهر السياق الحالي**
 
 ```kubectx -c```
 

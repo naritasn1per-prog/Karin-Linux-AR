@@ -20,7 +20,7 @@ Embeddable Common Lisp interpreter
 
 ```ecl -compile [file.lisp]```
 
-**Run script and exit**
+**تشغيل السيناريو والخروج**
 
 ```ecl -shell [script.lisp]```
 

@@ -8,7 +8,7 @@ manage Docker daemon connection contexts
 
 ```docker context ls```
 
-**Show current context**
+**أظهر السياق الحالي**
 
 ```docker context show```
 
@@ -16,7 +16,7 @@ manage Docker daemon connection contexts
 
 ```docker context create [name] --docker "host=ssh://[user@host]"```
 
-**Switch to context**
+**التبديل إلى السياق**
 
 ```docker context use [name]```
 

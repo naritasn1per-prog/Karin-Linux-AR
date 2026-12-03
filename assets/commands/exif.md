@@ -39,7 +39,7 @@ Show **raw contents** of a tag
 # PARAMETERS
 
 **-v**, **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 **-l**, **--list-tags**
 > List known EXIF tags.
@@ -54,7 +54,7 @@ Show **raw contents** of a tag
 > Insert file as thumbnail.
 
 **-o**, **--output** _file_
-> Output file for operations.
+> ملف الإخراج للعمليات.
 
 **-t**, **--tag** _tag_
 > Specify tag name or number.
@@ -63,7 +63,7 @@ Show **raw contents** of a tag
 > Show description of tag.
 
 **--set-value** _value_
-> Set tag to value.
+> اضبط العلامة على القيمة.
 
 **--remove**
 > Remove tag or entire IFD.

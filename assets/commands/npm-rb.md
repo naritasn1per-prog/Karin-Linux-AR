@@ -8,7 +8,7 @@ Rebuild packages with native addons
 
 ```npm rb```
 
-**Rebuild specific package**
+**إعادة بناء حزمة محددة**
 
 ```npm rb [package-name]```
 

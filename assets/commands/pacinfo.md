@@ -56,7 +56,7 @@ Display **help**
 > Use alternate pacman configuration file
 
 **--dbpath** _path_
-> Use alternate database path
+> استخدم مسار قاعدة بيانات بديل
 
 **--dbext** _ext_
 > Use alternate sync database extension

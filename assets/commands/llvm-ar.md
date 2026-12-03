@@ -12,11 +12,11 @@ archiver for creating and manipulating static library archives
 
 ```llvm-ar t [archive.a]```
 
-**Extract files from archive**
+**استخراج الملفات من الأرشيف**
 
 ```llvm-ar x [archive.a]```
 
-**Add files to archive**
+**إضافة ملفات إلى الأرشيف**
 
 ```llvm-ar r [archive.a] [file.o]```
 

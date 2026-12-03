@@ -74,7 +74,7 @@ CLI for Linkerd, a lightweight service mesh for Kubernetes
 > Troubleshooting and debugging commands.
 
 **completion**
-> Generate shell completion scripts.
+> توليد نصوص إكمال قذيفة.
 
 # VIZ EXTENSION COMMANDS
 

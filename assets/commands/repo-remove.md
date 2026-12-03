@@ -23,7 +23,7 @@ Remove packages from Arch Linux repository
 # PARAMETERS
 
 **-q**, **--quiet**
-> Suppress output messages.
+> قمع رسائل الإخراج.
 
 **-s**, **--sign**
 > Sign the database file using GnuPG after the update.

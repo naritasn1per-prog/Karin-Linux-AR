@@ -12,7 +12,7 @@ enhanced interactive Python shell
 
 ```ipython3 [script.py]```
 
-**Start with specific profile**
+**ابدأ بملف تعريف محدد**
 
 ```ipython3 --profile=[myprofile]```
 
@@ -24,7 +24,7 @@ enhanced interactive Python shell
 
 ```ipython3 qtconsole```
 
-**Start notebook server**
+**ابدأ خادم دفتر الملاحظات**
 
 ```jupyter notebook```
 

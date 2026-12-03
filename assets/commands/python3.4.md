@@ -33,7 +33,7 @@ Python 3.4 interpreter with asyncio and pathlib
 > Run library module.
 
 **-i**
-> Interactive after script.
+> التفاعلية بعد السيناريو.
 
 **-u**
 > Unbuffered I/O.

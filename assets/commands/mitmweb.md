@@ -55,10 +55,10 @@ Man-in-the-middle proxy with a web interface
 > Proxy listen port (default: 8080).
 
 **-w** _FILE_
-> Write flows to file.
+> اكتب التدفقات إلى ملف.
 
 **-r** _FILE_
-> Read flows from file.
+> قراءة التدفقات من الملف.
 
 **--mode** _MODE_
 > Proxy mode: regular, transparent, socks5, reverse:SPEC, upstream:SPEC, wireguard.

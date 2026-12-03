@@ -16,7 +16,7 @@ web server vulnerability scanner
 
 ```nikto -h [https://example.com]```
 
-**Output results to a file**
+**نتائج الإخراج إلى ملف**
 
 ```nikto -h [example.com] -o [report.html] -Format htm```
 

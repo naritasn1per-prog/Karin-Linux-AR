@@ -60,7 +60,7 @@ Interact with Sigstore transparency log
 > Signature file.
 
 **--public-key** _FILE_
-> Public key file.
+> ملف المفتاح العام.
 
 **--uuid** _UUID_
 > Entry UUID.

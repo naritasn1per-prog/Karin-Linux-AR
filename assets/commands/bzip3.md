@@ -36,13 +36,13 @@ The tool is backward incompatible with bzip2 but provides significantly better c
 > Decompress file
 
 **-k**, **--keep**
-> Keep original files
+> احتفظ بالملفات الأصلية
 
 **-f**, **--force**
 > يستبدل الملفات الموجودة
 
 **-c**, **--stdout**
-> Write to standard output
+> اكتب إلى الإخراج القياسي
 
 **-b**, **--block** _size_
 > Block size in MiB (1-511, default 16)

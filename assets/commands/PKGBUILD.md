@@ -8,7 +8,7 @@ Arch Linux package build script format
 
 ```makepkg```
 
-**Build and install**
+**بناء وتثبيت**
 
 ```makepkg -si```
 

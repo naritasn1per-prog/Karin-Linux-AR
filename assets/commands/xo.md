@@ -24,7 +24,7 @@ Opinionated JavaScript and TypeScript linter
 
 ```xo --print-config=[file.js]```
 
-**Show only errors**
+**اعرض الأخطاء فقط**
 
 ```xo --quiet```
 

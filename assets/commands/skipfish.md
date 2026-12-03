@@ -8,7 +8,7 @@ Web application security scanner
 
 ```skipfish -o [output_dir] [https://example.com]```
 
-**Scan with authentication**
+**المسح الضوئي مع المصادقة**
 
 ```skipfish -o [output_dir] -A [user]:[password] [https://example.com]```
 

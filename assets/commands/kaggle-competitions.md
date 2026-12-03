@@ -8,7 +8,7 @@ manages Kaggle machine learning competitions from the command line
 
 ```kaggle competitions list```
 
-**Download competition files**
+**تحميل ملفات المنافسة**
 
 ```kaggle competitions download -c [competition-name]```
 

@@ -41,7 +41,7 @@ idempotent command-line tool for managing /etc/hosts
 > Remove host entry.
 
 **ls**
-> List all entries.
+> قائمة بجميع الإدخالات.
 
 **on** _hostname_
 > Enable a disabled entry.

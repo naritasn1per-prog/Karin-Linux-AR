@@ -16,7 +16,7 @@ Network traffic statistics collection daemon
 
 ```vnstatd -n```
 
-**Run with debug output**
+**تشغيل مع إخراج التصحيح**
 
 ```vnstatd -D```
 

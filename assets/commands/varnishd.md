@@ -66,7 +66,7 @@ Varnish HTTP reverse proxy cache daemon
 > Instance name and working directory.
 
 **-p** _param=value_
-> Set runtime parameter.
+> ضبط وقت التشغيل معلمة.
 
 **-r** _param[,param...]_
 > Make parameters read-only.

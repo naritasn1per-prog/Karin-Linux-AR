@@ -48,7 +48,7 @@ Exactly one command must be given (except in **mktexfmt** mode). Configuration i
 > Recreate all format files
 
 **--missing**
-> Create all missing format files
+> إنشاء كل ملفات التنسيق المفقودة
 
 **--byfmt** _FORMAT_
 > (Re)create format FORMAT
@@ -93,7 +93,7 @@ Exactly one command must be given (except in **mktexfmt** mode). Configuration i
 > Exit successfully even if a format fails to build
 
 **--version**, **--help**
-> Show version or help and exit
+> اعرض الإصدار أو المساعدة والخروج
 
 # CAVEATS
 

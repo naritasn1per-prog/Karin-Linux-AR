@@ -12,7 +12,7 @@ node Version Manager
 
 ```nvm install --lts```
 
-**Use specific version**
+**استخدم إصدارًا محددًا**
 
 ```nvm use [version]```
 
@@ -24,7 +24,7 @@ node Version Manager
 
 ```nvm ls-remote```
 
-**Set default version**
+**عيّن الإصدار الافتراضي**
 
 ```nvm alias default [version]```
 

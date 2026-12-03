@@ -74,7 +74,7 @@ cron job monitoring service CLI
 > Run cron-like shell.
 
 **update**
-> Update to latest version.
+> تحديث إلى أحدث إصدار.
 
 **monitor**, **statuspage**, **issue**, **notification**, **integration**, **connect**
 > Manage Cronitor resources from the command line.

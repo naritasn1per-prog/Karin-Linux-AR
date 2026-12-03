@@ -8,7 +8,7 @@ Haskell type-safe web framework CLI
 
 ```yesod init```
 
-**Run development server**
+**تشغيل خادم التطوير**
 
 ```yesod devel```
 

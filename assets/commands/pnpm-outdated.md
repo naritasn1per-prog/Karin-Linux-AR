@@ -8,7 +8,7 @@ List outdated pnpm packages
 
 ```pnpm outdated```
 
-**Check specific package**
+**تحقق من حزمة محددة**
 
 ```pnpm outdated [package-name]```
 
@@ -24,7 +24,7 @@ List outdated pnpm packages
 
 ```pnpm outdated -g```
 
-**Long format output**
+**إخراج تنسيق طويل**
 
 ```pnpm outdated --long```
 

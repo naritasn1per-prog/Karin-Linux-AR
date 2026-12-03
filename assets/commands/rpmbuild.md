@@ -64,7 +64,7 @@ Build for **specific architecture**
 > Verify that all files listed in %files exist
 
 **-bs**
-> Build source package only
+> بناء حزمة المصدر فقط
 
 **-br**
 > Build source package with dynamic build dependency resolution

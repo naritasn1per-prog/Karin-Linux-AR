@@ -43,7 +43,7 @@ manages multiple Erlang/OTP installations
 # PARAMETERS
 
 **list releases**
-> Show available versions.
+> اعرض الإصدارات المتاحة.
 
 **list builds**
 > Show completed builds.

@@ -24,7 +24,7 @@ controls liquid coolers and RGB devices
 
 ```liquidctl set led color fixed [ff0000]```
 
-**Show device status**
+**اعرض حالة الجهاز**
 
 ```liquidctl status```
 
@@ -44,7 +44,7 @@ _COMMAND_
 > Initialize device.
 
 **status**
-> Show device status.
+> اعرض حالة الجهاز.
 
 **set** _CHANNEL_ _MODE_ _VALUE_
 > Configure device settings.

@@ -16,7 +16,7 @@ Mozilla email and calendar client
 
 ```thunderbird -ProfileManager```
 
-**Use specific profile**
+**استخدم ملف تعريف محدد**
 
 ```thunderbird -P [profile-name]```
 

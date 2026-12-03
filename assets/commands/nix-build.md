@@ -8,7 +8,7 @@ builds Nix expressions
 
 ```nix-build```
 
-**Build specific file**
+**بناء ملف محدد**
 
 ```nix-build [path/to/file.nix]```
 

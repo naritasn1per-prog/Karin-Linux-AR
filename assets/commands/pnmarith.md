@@ -27,13 +27,13 @@ Perform pixel arithmetic on PNM images
 # PARAMETERS
 
 **-add**
-> Add pixel values.
+> أضف قيم بكسل.
 
 **-subtract**
-> Subtract pixel values.
+> اطرح قيم بكسل.
 
 **-multiply**
-> Multiply pixel values.
+> اضرب قيم البكسل.
 
 **-difference**
 > Absolute difference.

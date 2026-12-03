@@ -16,7 +16,7 @@ Network intrusion detection and prevention engine
 
 ```suricata -c /etc/suricata/suricata.yaml -q [0]```
 
-**Test configuration file**
+**ملف تكوين الاختبار**
 
 ```suricata -c /etc/suricata/suricata.yaml -T```
 
@@ -46,7 +46,7 @@ Network intrusion detection and prevention engine
 > مسار ملف الإعدادات.
 
 **-T**
-> Test configuration and exit.
+> اختبار التكوين والخروج.
 
 **-i** _interface_
 > Network interface for packet capture.

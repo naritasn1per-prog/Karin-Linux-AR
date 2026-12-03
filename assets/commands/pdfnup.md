@@ -39,7 +39,7 @@ arranges multiple PDF pages onto single sheets
 > Paper size.
 
 **--frame** _true_|_false_
-> Draw frames around pages.
+> رسم إطارات حول الصفحات.
 
 **--delta** _x_ _y_
 > Space between pages.

@@ -75,10 +75,10 @@ The command group supports uploading, downloading, copying, and managing blob pr
 > Path to the local file for upload/download
 
 **--account-name** _value_
-> Storage account name
+> اسم حساب التخزين
 
 **--account-key** _value_
-> Storage account key
+> مفتاح حساب التخزين
 
 **--sas-token** _value_
 > Shared Access Signature token

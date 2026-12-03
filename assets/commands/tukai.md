@@ -15,7 +15,7 @@ Terminal-based touch typing practice application
 # KEYBOARD CONTROLS
 
 **Ctrl+C** / **Esc**
-> Exit the application.
+> الخروج من التطبيق.
 
 **Ctrl+R**
 > Restart and generate new text.

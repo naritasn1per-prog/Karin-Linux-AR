@@ -24,7 +24,7 @@ Manage and switch between Neovim versions
 
 ```bob list-remote```
 
-**Uninstall a version**
+**إلغاء تثبيت إصدار**
 
 ```bob uninstall [nightly]```
 
@@ -62,7 +62,7 @@ The tool manages multiple Neovim installations, automatically downloading and se
 > Run a specific version with arguments
 
 **uninstall**
-> Remove an installed version
+> إزالة إصدار مثبت
 
 **list**
 > Show installed and active versions

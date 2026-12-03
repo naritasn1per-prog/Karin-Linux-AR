@@ -12,7 +12,7 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 
 ```jupyter lab --port [8889]```
 
-**Start without opening browser**
+**ابدأ بدون فتح المتصفح**
 
 ```jupyter lab --no-browser```
 
@@ -32,7 +32,7 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 
 ```jupyter lab list```
 
-**Stop a server**
+**أوقف الخادم**
 
 ```jupyter lab stop [8888]```
 

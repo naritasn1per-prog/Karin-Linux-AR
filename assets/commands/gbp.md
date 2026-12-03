@@ -82,7 +82,7 @@ Git integration for Debian package building
 > Import several Debian source packages into a Git repository, sorted by version.
 
 **--list-cmds**
-> List all available commands.
+> قائمة بجميع الأوامر المتاحة.
 
 **--version**
 > Print the program version.

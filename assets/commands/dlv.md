@@ -16,7 +16,7 @@ Go programming language debugger
 
 ```dlv debug [package]```
 
-**Attach to process**
+**إرفاق إلى عملية**
 
 ```dlv attach [pid]```
 

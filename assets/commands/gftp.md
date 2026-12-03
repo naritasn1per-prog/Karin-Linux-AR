@@ -12,7 +12,7 @@ graphical FTP and SFTP client
 
 ```gftp [ftp.example.com]```
 
-**Connect with port**
+**الاتصال مع المنفذ**
 
 ```gftp [ftp://server:2121]```
 

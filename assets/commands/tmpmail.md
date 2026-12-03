@@ -38,7 +38,7 @@ Temporary disposable email from terminal
 > Generate address.
 
 **-c**
-> Copy to clipboard.
+> نسخ إلى الحافظة.
 
 **-r**
 > Recent emails.

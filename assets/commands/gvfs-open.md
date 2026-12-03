@@ -12,7 +12,7 @@ opens files and URIs with their default applications (removed, use gio open)
 
 ```gvfs-open [https://example.com]```
 
-**Open remote file**
+**افتح ملف بعيد**
 
 ```gvfs-open smb://server/share/document.docx```
 

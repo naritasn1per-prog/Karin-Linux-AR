@@ -16,7 +16,7 @@ Upload a package to a registry
 
 ```cargo publish --no-verify```
 
-**Allow uncommitted changes**
+**اسمح بالتغييرات غير الملتزم بها**
 
 ```cargo publish --allow-dirty```
 

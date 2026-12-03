@@ -4,7 +4,7 @@ Move or rename tracked files
 
 # TLDR
 
-**Rename a file**
+**إعادة تسمية ملف**
 
 ```git mv [old-name.txt] [new-name.txt]```
 

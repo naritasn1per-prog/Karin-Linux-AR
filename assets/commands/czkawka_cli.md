@@ -70,7 +70,7 @@ fast multi-function file cleaner written in Rust
 > Directories to exclude.
 
 **-f**, **--file-to-save** _file_
-> Save results to file.
+> حفظ النتائج إلى ملف.
 
 **-D**, **--delete-files**
 > Delete found files.

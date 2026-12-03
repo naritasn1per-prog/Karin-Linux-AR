@@ -45,7 +45,7 @@ See **broot** for all available options. Common options:
 > Show hidden files and directories
 
 **-f, --only-folders**
-> Show only directories
+> اعرض الدلائل فقط
 
 **-p, --permissions**
 > Display file permissions

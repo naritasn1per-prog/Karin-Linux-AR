@@ -12,7 +12,7 @@ Static analysis tool for C/C++
 
 ```cppcheck [src/]```
 
-**Enable all checks**
+**مكّن كلّ الشيكات**
 
 ```cppcheck --enable=all [file.cpp]```
 

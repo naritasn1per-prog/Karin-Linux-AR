@@ -43,7 +43,7 @@ Build cross-platform mobile apps from web code
 # PARAMETERS
 
 **-V**, **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 **-h**, **--help**
 > Show usage information. Works with individual commands.

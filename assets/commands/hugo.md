@@ -4,7 +4,7 @@ fast static site generator written in Go
 
 # TLDR
 
-**Create new site**
+**إنشاء موقع جديد**
 
 ```hugo new site [site-name]```
 
@@ -54,7 +54,7 @@ fast static site generator written in Go
 > Include content marked as draft.
 
 **-E**, **--buildExpired**
-> Include expired content.
+> تضمين محتوى منتهي الصلاحية.
 
 **-F**, **--buildFuture**
 > Include content with future publish dates.

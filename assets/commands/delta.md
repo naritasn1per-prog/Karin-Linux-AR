@@ -8,7 +8,7 @@ syntax-highlighting pager for diffs
 
 ```git diff | delta```
 
-**Compare two files**
+**قارن ملفين**
 
 ```delta [file1.txt] [file2.txt]```
 

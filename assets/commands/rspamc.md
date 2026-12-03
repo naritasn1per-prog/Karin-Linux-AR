@@ -48,7 +48,7 @@ Check **fuzzy hash**
 > Generate a detailed spam analysis report
 
 **stat**
-> Show server statistics
+> اعرض إحصائيات الخادوم
 
 **fuzzy_add FILE**
 > Add email to fuzzy hash storage

@@ -8,7 +8,7 @@ extract font file information
 
 ```fc-query [font.ttf]```
 
-**Show specific property**
+**اعرض خاصيّة معيّنة**
 
 ```fc-query --format '%{family}\n' [font.ttf]```
 

@@ -50,7 +50,7 @@ data templating language that generates JSON
 > External code variable.
 
 **-J** _dir_
-> Add library search path.
+> إضافة مسار بحث المكتبة.
 
 **-S**, **--string**
 > Output as string.

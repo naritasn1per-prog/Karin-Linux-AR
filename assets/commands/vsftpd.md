@@ -8,7 +8,7 @@ Lightweight secure FTP server daemon
 
 ```vsftpd```
 
-**Start with a specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```vsftpd [/etc/vsftpd.conf]```
 
@@ -49,7 +49,7 @@ vsftpd supports anonymous FTP, local user authentication, virtual users via PAM,
 Key settings in **/etc/vsftpd.conf**:
 
 **listen=YES**
-> Run in standalone mode
+> تشغيل في وضع مستقل
 
 **anonymous_enable=NO**
 > Disable anonymous access

@@ -4,7 +4,7 @@ Terminal typing speed game
 
 # TLDR
 
-**Start the game**
+**ابدأ اللعبة**
 
 ```typespeed```
 

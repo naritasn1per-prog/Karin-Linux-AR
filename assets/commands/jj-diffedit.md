@@ -8,7 +8,7 @@ opens a diff editor to interactively modify the changes in a revision
 
 ```jj diffedit```
 
-**Edit specific revision**
+**تحرير تنقيح محدد**
 
 ```jj diffedit -r [revision]```
 

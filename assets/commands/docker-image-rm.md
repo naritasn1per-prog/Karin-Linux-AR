@@ -8,7 +8,7 @@ remove one or more images
 
 ```docker image rm [image]```
 
-**Remove multiple images**
+**إزالة صور متعددة**
 
 ```docker image rm [image1] [image2]```
 

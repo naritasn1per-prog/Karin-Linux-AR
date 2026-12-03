@@ -39,7 +39,7 @@ Environment variable management tool
 > Verify required variables are set
 
 **-e, --env** _KEY=VALUE_
-> Set environment variable
+> تعيين متغير البيئة
 
 **-f, --file** _FILE_
 > Specify environment file

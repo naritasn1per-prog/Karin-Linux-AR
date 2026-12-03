@@ -42,7 +42,7 @@ mySQL server daemon
 > ملف الإعدادات.
 
 **--datadir** _DIR_
-> Data directory path.
+> مسار مجلد البيانات.
 
 **--user** _USER_
 > يشغّل العملية بصلاحيات المستخدم المحدّد.

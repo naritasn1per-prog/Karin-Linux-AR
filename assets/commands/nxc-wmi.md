@@ -16,7 +16,7 @@ netExec WMI module
 
 ```nxc wmi [target] -u [user] -p [password] --wmi "[query]"```
 
-**Use hash authentication**
+**استخدم مصادقة التجزئة**
 
 ```nxc wmi [target] -u [user] -H [hash]```
 

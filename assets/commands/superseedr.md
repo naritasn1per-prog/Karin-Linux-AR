@@ -8,11 +8,11 @@ Modern BitTorrent client for the terminal
 
 ```superseedr```
 
-**Add a magnet link**
+**إضافة رابط المغناطيس**
 
 ```superseedr add "[magnet:?xt=urn:btih:...]"```
 
-**Add a torrent file**
+**إضافة ملف تورنت**
 
 ```superseedr add [/path/to/file.torrent]```
 

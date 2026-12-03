@@ -4,11 +4,11 @@ configures network interfaces
 
 # TLDR
 
-**Show all interfaces**
+**اعرض كل الواجهات**
 
 ```ifconfig```
 
-**Show specific interface**
+**اعرض واجهة محددة**
 
 ```ifconfig [eth0]```
 

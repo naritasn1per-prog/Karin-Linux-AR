@@ -36,7 +36,7 @@ Terminal interface for Hardcover book tracking
 > With **auth login**: the API token to save
 
 **-v**, **--version**
-> Show the version
+> أظهر النسخة
 
 # KEYBINDINGS
 

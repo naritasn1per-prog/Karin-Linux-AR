@@ -8,7 +8,7 @@ Redirect application file paths using Linux namespaces.
 
 ```boxxy [application]```
 
-**Use custom configuration file**
+**استخدم ملف التكوين المخصص**
 
 ```boxxy --config [boxxy.yaml] [application]```
 

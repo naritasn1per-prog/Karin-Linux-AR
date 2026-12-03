@@ -42,7 +42,7 @@ Multithreaded zstd compression
 > Keep source files (don't delete after compression).
 
 **-c**, **--stdout**
-> Write to standard output.
+> اكتب إلى الإخراج القياسي.
 
 **-o** _FILE_
 > Write output to FILE.

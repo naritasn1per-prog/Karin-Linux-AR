@@ -56,7 +56,7 @@ terminal chat interface for Cohere AI models
 > Toggle debug mode to view API requests and responses.
 
 **:q**
-> Exit the application.
+> الخروج من التطبيق.
 
 # DESCRIPTION
 

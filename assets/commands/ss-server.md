@@ -33,7 +33,7 @@
 > Server address to bind to.
 
 **-p**, **--server-port** _port_
-> Server port number.
+> رقم منفذ الخادم.
 
 **-k**, **--password** _password_
 > Password for encryption.

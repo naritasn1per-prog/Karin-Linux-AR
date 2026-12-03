@@ -28,7 +28,7 @@ compiles Java source files into bytecode class files that run on the Java
 
 ```javac --release [11] [File.java]```
 
-**Enable all warnings**
+**تمكين جميع التحذيرات**
 
 ```javac -Xlint:all [File.java]```
 

@@ -12,7 +12,7 @@ TUI for deploying NixOS systems based on flakes
 
 ```labcoat [path/to/flake]```
 
-**Run without installing**
+**تشغيل دون تثبيت**
 
 ```nix run github:jhillyerd/labcoat```
 
@@ -20,7 +20,7 @@ TUI for deploying NixOS systems based on flakes
 
 ```labcoat -defaults > [~/.config/labcoat/config.toml]```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```labcoat -config [path/to/config.toml]```
 

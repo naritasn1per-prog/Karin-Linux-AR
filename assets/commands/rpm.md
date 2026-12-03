@@ -43,7 +43,7 @@ Show **changelog**
 # MODES
 
 **-q, --query**
-> Query installed packages
+> استعلام الحزم المثبتة
 
 **-i, --install**
 > Install package

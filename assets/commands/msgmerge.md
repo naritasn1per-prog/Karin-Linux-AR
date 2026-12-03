@@ -75,7 +75,7 @@ _REF.POT_
 > Do not break long message lines.
 
 **-s**, **--sort-output**
-> Generate sorted output.
+> توليد الناتج فرزها.
 
 **-F**, **--sort-by-file**
 > Sort output by file location.

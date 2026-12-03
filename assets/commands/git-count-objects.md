@@ -12,7 +12,7 @@ Report repository object counts and sizes
 
 ```git count-objects -v```
 
-**Human readable sizes**
+**أحجام قابلة للقراءة الإنسان**
 
 ```git count-objects -vH```
 

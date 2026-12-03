@@ -8,7 +8,7 @@ testing framework for Ruby that provides a complete suite of testing facilities
 
 ```ruby -Ilib:test [test/test_*.rb]```
 
-**Run specific test file**
+**تشغيل ملف اختبار محدد**
 
 ```ruby -Ilib:test [test/test_example.rb]```
 

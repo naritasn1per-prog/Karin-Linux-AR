@@ -16,7 +16,7 @@ Generate Ruby documentation from source code
 
 ```rdoc --title "[Project Name]" [lib/]```
 
-**Output to directory**
+**إخراج إلى الدليل**
 
 ```rdoc -o [doc/] [lib/]```
 

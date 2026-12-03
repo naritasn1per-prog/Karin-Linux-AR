@@ -46,7 +46,7 @@ Shared compilation cache for C/C++ and Rust
 > Start the server daemon.
 
 **--stop-server**
-> Stop the server.
+> أوقف الخادم.
 
 **--show-stats**
 > Show cache statistics.

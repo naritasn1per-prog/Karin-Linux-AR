@@ -38,7 +38,7 @@ Output without **headers**
 > Include all dependency types (not just Requires and Wants)
 
 **-t, --type=** _TYPE_
-> Filter by unit type
+> تصفية حسب نوع الوحدة
 
 **--reverse**
 > Show units that depend on this unit instead

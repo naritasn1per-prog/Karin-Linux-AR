@@ -16,7 +16,7 @@ Assemble a local package into a distributable archive
 
 ```cargo package --list```
 
-**Allow uncommitted changes**
+**اسمح بالتغييرات غير الملتزم بها**
 
 ```cargo package --allow-dirty```
 

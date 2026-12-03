@@ -28,7 +28,7 @@ Swift language compiler and package manager
 
 ```swift test```
 
-**Create new package**
+**إنشاء حزمة جديدة**
 
 ```swift package init --type [executable]```
 
@@ -52,7 +52,7 @@ Swift language compiler and package manager
 > يشغّل الاختبارات.
 
 **package init**
-> Create new package.
+> إنشاء حزمة جديدة.
 
 **package update**
 > يحدّث التبعيات.

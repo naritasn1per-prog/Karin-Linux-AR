@@ -32,7 +32,7 @@ HTTP load testing and benchmarking tool
 
 ```siege -g [https://example.com/]```
 
-**Show current configuration**
+**اعرض التشكيل الحالي**
 
 ```siege -C```
 

@@ -77,7 +77,7 @@ Set hardware clock to **local time**
 > Execute operation on container
 
 **-p, --property**
-> Show specific property
+> اعرض خاصيّة معيّنة
 
 **--value**
 > Show only property values

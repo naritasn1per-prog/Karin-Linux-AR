@@ -4,7 +4,7 @@ compares two images and outputs their differences
 
 # TLDR
 
-**Compare two images**
+**قارن صورتين**
 
 ```magick compare [image1.png] [image2.png] [diff.png]```
 

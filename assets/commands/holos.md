@@ -4,7 +4,7 @@ Holistic Kubernetes platform manager using CUE
 
 # TLDR
 
-**Show the installed version**
+**اعرض النسخة المثبتة**
 
 ```holos --version```
 

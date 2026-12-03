@@ -12,7 +12,7 @@ Command-line time tracking tool
 
 ```watson stop```
 
-**Show current status**
+**اعرض الحالة الحالية**
 
 ```watson status```
 

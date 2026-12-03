@@ -28,7 +28,7 @@ Package Pygame games for web browsers
 
 ```pygbag --template [template.tmpl] [path/to/game]```
 
-**Show all options**
+**اعرض كل الخيارات**
 
 ```pygbag --help [path/to/game]```
 

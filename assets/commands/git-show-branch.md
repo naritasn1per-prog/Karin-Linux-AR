@@ -20,7 +20,7 @@ Show branches and their commits with relationship indicators
 
 ```git show-branch --more=[10]```
 
-**Show with color**
+**اعرض مع اللون**
 
 ```git show-branch --color```
 

@@ -4,7 +4,7 @@ Generate memorable or random passwords
 
 # TLDR
 
-**Generate a password**
+**توليد كلمة مرور**
 
 ```pwgen```
 
@@ -12,7 +12,7 @@ Generate memorable or random passwords
 
 ```pwgen [16]```
 
-**Generate multiple passwords**
+**توليد كلمات مرور متعددة**
 
 ```pwgen [16] [5]```
 

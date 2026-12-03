@@ -20,7 +20,7 @@ reformats C source code according to specified style guidelines
 
 ```indent -orig [source.c]```
 
-**Output to different file**
+**إخراج إلى ملفّ مختلف**
 
 ```indent [input.c] -o [output.c]```
 
@@ -57,7 +57,7 @@ reformats C source code according to specified style guidelines
 > Set indentation level.
 
 **-l** _N_
-> Maximum line length.
+> أقصى طول للخط.
 
 **-o** _FILE_
 > ملف المخرجات.

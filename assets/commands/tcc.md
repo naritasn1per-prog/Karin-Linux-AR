@@ -48,7 +48,7 @@ Tiny C Compiler
 > Compile to object file only.
 
 **-shared**
-> Create shared library.
+> إنشاء مكتبة مشتركة.
 
 **-l** _LIB_
 > Link library.
@@ -57,7 +57,7 @@ Tiny C Compiler
 > Library search path.
 
 **-I** _DIR_
-> Include search path.
+> تضمين مسار البحث.
 
 **-D** _NAME_
 > يعرّف ماكرو للمعالج المسبق.

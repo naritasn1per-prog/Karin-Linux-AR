@@ -42,7 +42,7 @@ _COMMAND_
 > Operation: list, create, get, delete, update, logs, etc.
 
 **list**
-> List all applications.
+> قائمة بجميع التطبيقات.
 
 **create** **--spec** _FILE_
 > Create app from specification.
@@ -57,7 +57,7 @@ _COMMAND_
 > List app deployments.
 
 **logs** _APP_ID_
-> View application logs.
+> عرض سجلات التطبيق.
 
 **--spec** _FILE_
 > App specification file (YAML).

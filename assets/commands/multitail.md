@@ -4,7 +4,7 @@ allows viewing multiple log files in a single terminal window
 
 # TLDR
 
-**Follow multiple files**
+**اتبع ملفات متعددة**
 
 ```multitail [file1.log] [file2.log]```
 

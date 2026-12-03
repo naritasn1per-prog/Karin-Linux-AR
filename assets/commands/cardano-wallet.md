@@ -28,7 +28,7 @@ Wallet server and CLI for managing Cardano wallets
 
 ```cardano-wallet transaction create --id [wallet_id] --payment [addr1...@amount]```
 
-**Submit a transaction**
+**تقديم معاملة**
 
 ```cardano-wallet transaction submit --id [wallet_id] --transaction [tx_binary]```
 

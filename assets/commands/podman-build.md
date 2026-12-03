@@ -12,7 +12,7 @@ Build container images from Containerfiles
 
 ```podman build -f [Containerfile.dev] -t [image:tag] [path]```
 
-**Build without cache**
+**بناء بدون ذاكرة التخزين المؤقت**
 
 ```podman build --no-cache -t [image:tag] [path]```
 

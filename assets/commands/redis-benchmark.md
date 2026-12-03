@@ -58,7 +58,7 @@ Benchmark Redis server performance
 > Test commands.
 
 **-d** _SIZE_
-> Data size in bytes.
+> حجم البيانات في بايت.
 
 **-P** _N_
 > Pipeline N requests.

@@ -44,7 +44,7 @@ COPR build system client
 
 ```copr-cli download-build [build_id]```
 
-**Delete a project**
+**احذف مشروع**
 
 ```copr-cli delete [project_name]```
 
@@ -70,7 +70,7 @@ COPR build system client
 > Modify settings of an existing project.
 
 **delete** _PROJECT_
-> Delete a project.
+> حذف مشروع.
 
 **build** _PROJECT_ _SRPM_|_URL_
 > Submit a build from a local SRPM or an SRPM URL.

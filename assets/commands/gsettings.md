@@ -83,7 +83,7 @@ Use schemas from a **directory that is not installed system-wide**
 > Show human-readable description
 
 **monitor** _SCHEMA_ [_KEY_]
-> Watch for changes
+> راقب التغييرات
 
 # DESCRIPTION
 

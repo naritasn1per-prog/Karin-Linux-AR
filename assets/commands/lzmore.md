@@ -8,7 +8,7 @@ displays contents of lzip-compressed files using more
 
 ```lzmore [file.lz]```
 
-**View multiple files**
+**عرض ملفات متعددة**
 
 ```lzmore [file1.lz] [file2.lz]```
 

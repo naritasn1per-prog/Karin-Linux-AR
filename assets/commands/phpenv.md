@@ -8,7 +8,7 @@ manages multiple PHP versions per-project
 
 ```phpenv versions```
 
-**Show current version**
+**اعرض النسخة الحالية**
 
 ```phpenv version```
 
@@ -52,7 +52,7 @@ manages multiple PHP versions per-project
 > يسرد الإصدارات المثبّتة.
 
 **version**
-> Show current version.
+> اعرض النسخة الحالية.
 
 **global** [_VERSION_]
 > Set/show global version.

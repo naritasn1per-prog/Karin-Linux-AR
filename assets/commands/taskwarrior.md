@@ -36,7 +36,7 @@ Command-line task and todo manager
 
 ```task [1] info```
 
-**Delete a task**
+**احذف مهمة**
 
 ```task [1] delete```
 

@@ -20,7 +20,7 @@ manages lightweight microVMs
 
 ```krunvm delete [myvm]```
 
-**Create with port mapping**
+**إنشاء مع تعيين المنفذ**
 
 ```krunvm create [image] --name [vm] -p [8080:80]```
 

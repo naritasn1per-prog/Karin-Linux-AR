@@ -32,7 +32,7 @@ C/C++ cross-platform package manager
 
 ```vcpkg integrate install```
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```vcpkg search [package_name] --x-full-desc```
 
@@ -49,7 +49,7 @@ C/C++ cross-platform package manager
 > Install a package, optionally specifying a target triplet.
 
 **remove** _package_
-> Remove an installed package.
+> إزالة حزمة مثبتة.
 
 **list**
 > List all installed packages.

@@ -8,7 +8,7 @@ Faster experimental Homebrew alternative written in Rust
 
 ```zb install [ripgrep] [jq]```
 
-**Uninstall a package**
+**إلغاء تثبيت حزمة**
 
 ```zb uninstall [ripgrep]```
 
@@ -41,7 +41,7 @@ Faster experimental Homebrew alternative written in Rust
 # PARAMETERS
 
 **install** _PACKAGE_...
-> Install one or more packages.
+> تثبيت حزمة واحدة أو أكثر.
 
 **uninstall** _PACKAGE_...
 > يزيل الحزم.

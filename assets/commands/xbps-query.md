@@ -69,10 +69,10 @@ Query Void Linux package information
 > List files installed by package.
 
 **-x** _package_
-> Show package dependencies.
+> أظهر تبعيات الحزمة.
 
 **-X** _package_
-> Show reverse dependencies.
+> إظهار التبعيات العكسية.
 
 **-R**, **--repository**
 > Query remote repositories instead of local.

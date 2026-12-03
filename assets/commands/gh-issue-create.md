@@ -8,7 +8,7 @@ create new GitHub issues with metadata
 
 ```gh issue create```
 
-**Create with title and body**
+**إنشاء مع العنوان والجسم**
 
 ```gh issue create -t "[title]" -b "[body]"```
 

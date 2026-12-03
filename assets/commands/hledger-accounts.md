@@ -47,7 +47,7 @@ lists account names from the journal
 # PARAMETERS
 
 **-f**, **--file** _file_
-> Use specified journal file.
+> استخدم ملف دفتر اليومية المحدد.
 
 **--depth** _n_
 > Limit account depth shown.

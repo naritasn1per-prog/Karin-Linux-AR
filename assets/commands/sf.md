@@ -82,7 +82,7 @@ Salesforce development command-line interface
 > Create a record in an org
 
 **package create**
-> Create a package
+> إنشاء حزمة
 
 **package install**
 > Install a package in an org

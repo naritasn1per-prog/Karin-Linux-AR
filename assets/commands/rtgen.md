@@ -33,10 +33,10 @@ Generate rainbow tables for password cracking
 > Character set (loweralpha, numeric, etc.).
 
 **min_len**
-> Minimum password length.
+> الحد الأدنى لطول كلمة المرور.
 
 **max_len**
-> Maximum password length.
+> الحد الأقصى لطول كلمة المرور.
 
 **table_index**
 > Table index for multiple tables.

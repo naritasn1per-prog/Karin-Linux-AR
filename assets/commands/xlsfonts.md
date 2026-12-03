@@ -66,7 +66,7 @@ List available X11 fonts
 > Maximum width for multi-column output.
 
 **-n** _COLUMNS_
-> Number of columns.
+> عدد الأعمدة.
 
 **-u**
 > Leave output unsorted.

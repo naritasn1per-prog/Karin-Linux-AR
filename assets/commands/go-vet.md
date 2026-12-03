@@ -8,7 +8,7 @@ Static analysis for Go source code
 
 ```go vet```
 
-**Check specific package**
+**تحقق من حزمة محددة**
 
 ```go vet [package]```
 

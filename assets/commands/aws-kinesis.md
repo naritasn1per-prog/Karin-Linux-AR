@@ -4,7 +4,7 @@ Manage real-time data streaming with Kinesis Data Streams.
 
 # TLDR
 
-**Create a new data stream**
+**إنشاء دفق بيانات جديد**
 
 ```aws kinesis create-stream --stream-name [my-stream] --shard-count 1```
 
@@ -49,7 +49,7 @@ Data streams consist of shards that provide throughput capacity. Each shard supp
 # COMMANDS
 
 **create-stream**
-> Create a new data stream
+> إنشاء دفق بيانات جديد
 
 **delete-stream**
 > Delete a stream

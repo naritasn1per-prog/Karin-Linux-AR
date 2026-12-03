@@ -12,7 +12,7 @@ manages MaxCompute authentication
 
 ```odps auth config --access-id [id] --access-key [key]```
 
-**Show current user**
+**أظهر المستخدم الحالي**
 
 ```odps auth whoami```
 

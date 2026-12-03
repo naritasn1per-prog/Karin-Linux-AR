@@ -20,7 +20,7 @@ self-hosted Platform-as-a-Service powered by Docker
 
 ```dokku logs [app_name]```
 
-**Set environment variable**
+**تعيين متغير البيئة**
 
 ```dokku config:set [app_name] [KEY]=[value]```
 

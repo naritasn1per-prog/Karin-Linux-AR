@@ -12,7 +12,7 @@ KDE Plasma screenshot capture tool
 
 ```spectacle -f```
 
-**Capture active window**
+**التقاط نافذة نشطة**
 
 ```spectacle -a```
 
@@ -58,7 +58,7 @@ KDE Plasma screenshot capture tool
 > Save to file.
 
 **-c**, **--clipboard**
-> Copy to clipboard.
+> نسخ إلى الحافظة.
 
 **-b**, **--background**
 > No GUI.

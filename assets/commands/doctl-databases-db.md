@@ -8,11 +8,11 @@ manage individual databases within a cluster
 
 ```doctl databases db list [cluster_id]```
 
-**Create a database**
+**إنشاء قاعدة بيانات**
 
 ```doctl databases db create [cluster_id] [db_name]```
 
-**Delete a database**
+**احذف قاعدة بيانات**
 
 ```doctl databases db delete [cluster_id] [db_name]```
 
@@ -37,7 +37,7 @@ manage individual databases within a cluster
 > Create a database.
 
 **delete**
-> Delete a database.
+> احذف قاعدة بيانات.
 
 **get**
 > Get database info.

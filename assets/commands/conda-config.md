@@ -12,11 +12,11 @@ manage conda configuration settings
 
 ```conda config --show [channels]```
 
-**Add a channel**
+**إضافة قناة**
 
 ```conda config --add channels [conda-forge]```
 
-**Remove a channel**
+**إزالة قناة**
 
 ```conda config --remove channels [channel_name]```
 

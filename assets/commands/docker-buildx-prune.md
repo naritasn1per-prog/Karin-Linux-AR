@@ -38,7 +38,7 @@ Remove Docker Buildx build cache
 > Remove all cache including internal and frontend images.
 
 **-f**, **--force**
-> Skip the confirmation prompt.
+> تخطي تأكيد موجه.
 
 **--filter** _key=value_
 > Filter cache records to prune (e.g., until=24h, type, inuse, shared).
@@ -56,7 +56,7 @@ Remove Docker Buildx build cache
 > Override default timeout for loading builder status (default: 20s).
 
 **--verbose**
-> Show detailed output.
+> أظهر المخرجات التفصيلية.
 
 # DESCRIPTION
 

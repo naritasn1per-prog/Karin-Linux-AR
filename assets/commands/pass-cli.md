@@ -20,7 +20,7 @@ Secure CLI and TUI password and API key manager
 
 ```pass-cli get [name]```
 
-**Generate a random password**
+**توليد كلمة مرور عشوائية**
 
 ```pass-cli generate --length [32]```
 

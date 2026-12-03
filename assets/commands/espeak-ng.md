@@ -12,7 +12,7 @@ next-generation formant-based speech synthesis
 
 ```espeak-ng -v [en-gb] "[Hello]"```
 
-**Read from file**
+**قراءة من ملف**
 
 ```espeak-ng -f [document.txt]```
 
@@ -20,7 +20,7 @@ next-generation formant-based speech synthesis
 
 ```espeak-ng -w [output.wav] "[Hello]"```
 
-**Adjust speaking rate**
+**ضبط معدل التحدث**
 
 ```espeak-ng -s [175] "[Hello]"```
 
@@ -45,13 +45,13 @@ _WORDS_
 > Select voice/language.
 
 **-f** _FILE_
-> Read from file.
+> قراءة من ملف.
 
 **-w** _FILE_
 > Write to WAV file.
 
 **-s** _SPEED_
-> Words per minute.
+> كلمات في الدقيقة.
 
 **-p** _PITCH_
 > Pitch adjustment.

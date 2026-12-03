@@ -12,7 +12,7 @@ command-line interface for LastPass password manager
 
 ```lpass show --password [sitename]```
 
-**Copy password to clipboard**
+**انسخ كلمة المرور إلى الحافظة**
 
 ```lpass show --clip --password [sitename]```
 
@@ -28,7 +28,7 @@ command-line interface for LastPass password manager
 
 ```lpass add [Folder/sitename]```
 
-**Generate a password**
+**توليد كلمة مرور**
 
 ```lpass generate [sitename] [20]```
 

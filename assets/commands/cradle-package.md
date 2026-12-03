@@ -4,7 +4,7 @@ manage Cradle framework packages
 
 # TLDR
 
-**Create a package**
+**إنشاء حزمة**
 
 ```cradle package create [package_name]```
 
@@ -12,7 +12,7 @@ manage Cradle framework packages
 
 ```cradle package list```
 
-**Update a package**
+**تحديث حزمة**
 
 ```cradle package update [package_name]```
 

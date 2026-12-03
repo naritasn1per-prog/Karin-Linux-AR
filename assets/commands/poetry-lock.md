@@ -4,7 +4,7 @@ Generate and update the dependency lock file
 
 # TLDR
 
-**Generate lock file**
+**توليد قفل ملفّ**
 
 ```poetry lock```
 

@@ -4,7 +4,7 @@ Interactive SQL client for multiple databases
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```rsql --url [postgres://user:pass@host/db]```
 

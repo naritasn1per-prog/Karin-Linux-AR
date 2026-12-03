@@ -20,7 +20,7 @@ provides Docker-based development environments
 
 ```lando rebuild```
 
-**Run command in container**
+**تشغيل الأمر في الحاوية**
 
 ```lando [npm|composer|php] [command]```
 

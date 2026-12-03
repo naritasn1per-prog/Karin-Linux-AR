@@ -40,7 +40,7 @@ Open and go to **line number**
 > Open file at specific line number
 
 **--new-window**
-> Open in new window
+> افتح في نافذة جديدة
 
 **--new-document**
 > Open new document in existing window

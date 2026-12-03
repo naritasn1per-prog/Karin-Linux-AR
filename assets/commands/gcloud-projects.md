@@ -12,7 +12,7 @@ Google Cloud project management
 
 ```gcloud projects list --filter="name:[my-app*]" --format="value(projectId)"```
 
-**Create a project**
+**إنشاء مشروع**
 
 ```gcloud projects create [project_id]```
 
@@ -24,7 +24,7 @@ Google Cloud project management
 
 ```gcloud projects describe [project_id]```
 
-**Delete a project**
+**احذف مشروع**
 
 ```gcloud projects delete [project_id]```
 

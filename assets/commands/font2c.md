@@ -36,7 +36,7 @@ _OUTPUT-FILE_
 > Character range to include.
 
 **--size** _PIXELS_
-> Font size in pixels.
+> حجم الخط بالبكسل.
 
 **--header**
 > Generate header file.

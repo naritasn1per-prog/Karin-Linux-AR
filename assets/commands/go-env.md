@@ -12,7 +12,7 @@ print and manage Go environment variables
 
 ```go env GOPATH```
 
-**Print multiple variables**
+**طباعة متغيرات متعددة**
 
 ```go env GOROOT GOPATH GOBIN```
 

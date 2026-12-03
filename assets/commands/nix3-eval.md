@@ -24,7 +24,7 @@ man page for nix eval, the Nix expression evaluator
 
 ```nix eval --raw nixpkgs#hello.name```
 
-**Read from file**
+**قراءة من ملف**
 
 ```nix eval -f [file.nix]```
 
@@ -55,7 +55,7 @@ man page for nix eval, the Nix expression evaluator
 > Raw output (no quotes). The result must be a string.
 
 **--apply** _expr_
-> Apply function to result.
+> تطبيق الدالة إلى نتيجة.
 
 **--write-to** _path_
 > Write a string or attribute set of strings to files under path.

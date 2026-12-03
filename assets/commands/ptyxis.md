@@ -31,7 +31,7 @@ Set **working directory**
 # PARAMETERS
 
 **--new-window**
-> Open in new window
+> افتح في نافذة جديدة
 
 **--tab**
 > Open new tab in last window

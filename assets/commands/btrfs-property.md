@@ -43,7 +43,7 @@ Different object types support different properties. The list command shows what
 > Get property values
 
 **set**
-> Set a property value
+> تعيين قيمة خاصية
 
 # PARAMETERS
 

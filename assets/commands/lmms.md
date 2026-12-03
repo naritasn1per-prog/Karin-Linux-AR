@@ -35,7 +35,7 @@ digital audio workstation
 # PARAMETERS
 
 _FILE_
-> Project file to open.
+> ملف المشروع لفتحه.
 
 **-r** _FILE_
 > Render project to audio.

@@ -24,7 +24,7 @@ framework for managing Zsh configuration
 
 ```omz plugin enable [git]```
 
-**Disable a plugin**
+**عطّل ملحق**
 
 ```omz plugin disable [git]```
 

@@ -4,7 +4,7 @@ Retrieve SNMP agent status summary
 
 # TLDR
 
-**Show host status**
+**اعرض حالة المضيف**
 
 ```snmpstatus -v [2c] -c [public] [host]```
 

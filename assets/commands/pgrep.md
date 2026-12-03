@@ -32,7 +32,7 @@ searches for processes by name or attributes, returning their PIDs
 
 ```pgrep -c [apache]```
 
-**Exact name match**
+**تطابق الاسم الدقيق**
 
 ```pgrep -x [bash]```
 

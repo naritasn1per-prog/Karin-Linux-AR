@@ -36,7 +36,7 @@ _INPUT-FILES_
 > يعرض مخرجات مفصّلة.
 
 **-g** _N_
-> Gamma correction value.
+> قيمة تصحيح جاما.
 
 **-m**
 > Merge glyphs into single font.

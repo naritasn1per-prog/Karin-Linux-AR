@@ -8,7 +8,7 @@ Manage GitHub repositories from the command line
 
 ```gh repo clone [owner]/[repo]```
 
-**Create a new repository**
+**أنشئ مستودعاً جديداً**
 
 ```gh repo create [name] --public```
 

@@ -70,7 +70,7 @@ Execute the default runscript of a container.
 > Clean environment before running.
 
 **--env** _VAR=value_
-> Set an environment variable.
+> تعيين متغير البيئة.
 
 **--home**, **-H** _path_
 > Specify a custom home directory.

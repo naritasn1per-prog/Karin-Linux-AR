@@ -36,7 +36,7 @@ Process PKCS#7 certificate chain structures
 > Print certificates.
 
 **-text**
-> Print text form.
+> طباعة نموذج النص.
 
 **-inform** _FORMAT_
 > Input format (PEM, DER).

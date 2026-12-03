@@ -4,7 +4,7 @@ checks PostgreSQL database corruption using Access Method verification
 
 # TLDR
 
-**Check all databases**
+**تحقق من جميع قواعد البيانات**
 
 ```pg_amcheck --all```
 
@@ -31,7 +31,7 @@ checks PostgreSQL database corruption using Access Method verification
 # PARAMETERS
 
 **-a**, **--all**
-> Check all databases.
+> تحقق من جميع قواعد البيانات.
 
 **-d**, **--database** _name_
 > Database to check.

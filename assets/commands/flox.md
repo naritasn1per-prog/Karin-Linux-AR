@@ -46,7 +46,7 @@ _COMMAND_
 > Search for packages.
 
 **list**
-> Show installed packages.
+> أظهر الحزم المثبتة.
 
 **uninstall** _PACKAGES_
 > يزيل الحزم.

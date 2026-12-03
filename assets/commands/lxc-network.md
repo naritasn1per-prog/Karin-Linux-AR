@@ -77,7 +77,7 @@ Configuration keys such as **ipv4.address**, **ipv4.nat**, **ipv4.dhcp**, **ipv6
 > Create a new managed network. **--type**/**-t** sets the network type.
 
 **delete** _network_
-> Delete a network.
+> حذف شبكة.
 
 **rename** _network_ _new-name_
 > Rename a network.

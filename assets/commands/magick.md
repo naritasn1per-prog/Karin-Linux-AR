@@ -4,7 +4,7 @@ Primary command for ImageMagick 7+, replacing convert, mogrify, and identify
 
 # TLDR
 
-**Convert image format**
+**تحويل تنسيق الصورة**
 
 ```magick [input.png] [output.jpg]```
 

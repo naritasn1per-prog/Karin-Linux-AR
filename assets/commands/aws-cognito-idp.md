@@ -4,7 +4,7 @@ Manage user pools for authentication and user directories.
 
 # TLDR
 
-**Create a new user pool**
+**إنشاء تجمع مستخدم جديد**
 
 ```aws cognito-idp create-user-pool --pool-name [my-pool]```
 
@@ -53,7 +53,7 @@ Cognito User Pools provides features including multi-factor authentication, pass
 # COMMANDS
 
 **create-user-pool**
-> Create a new user pool
+> إنشاء تجمع مستخدم جديد
 
 **admin-create-user**
 > Create a user as an administrator
@@ -80,7 +80,7 @@ Cognito User Pools provides features including multi-factor authentication, pass
 > Set or reset a user's password
 
 **create-group**
-> Create a user group
+> إنشاء مجموعة مستخدمين
 
 **admin-add-user-to-group**
 > Add a user to a group

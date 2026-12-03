@@ -16,7 +16,7 @@ Just-In-Time Compiler for the Lua Language
 
 ```luajit -e "[print('Hello')]"```
 
-**Run a script with arguments**
+**تشغيل برنامج نصي مع الحجج**
 
 ```luajit [script.lua] [arg1] [arg2]```
 

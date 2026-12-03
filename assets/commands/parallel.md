@@ -28,7 +28,7 @@ runs jobs in parallel, utilizing multiple CPU cores
 
 ```parallel -S [host1,host2] [command] ::: [args]```
 
-**Show progress bar**
+**أظهر شريط التقدم**
 
 ```parallel --bar [command] ::: [args]```
 
@@ -49,7 +49,7 @@ runs jobs in parallel, utilizing multiple CPU cores
 > Remote hosts for distributed execution.
 
 **-a**, **--arg-file** _FILE_
-> Read arguments from file.
+> قراءة الحجج من الملف.
 
 **:::**, **:::::**
 > Argument separators (inline or from file).
@@ -73,7 +73,7 @@ runs jobs in parallel, utilizing multiple CPU cores
 > Directory of argument.
 
 **--bar**
-> Show progress bar.
+> أظهر شريط التقدم.
 
 **--eta**
 > Show estimated time of arrival.

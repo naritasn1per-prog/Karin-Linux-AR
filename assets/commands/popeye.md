@@ -40,7 +40,7 @@ Scan Kubernetes clusters for issues
 > Output format (json, yaml, html).
 
 **--save**
-> Save report to file.
+> حفظ التقرير إلى ملف.
 
 **-A**, **--all-namespaces**
 > Scan all namespaces.

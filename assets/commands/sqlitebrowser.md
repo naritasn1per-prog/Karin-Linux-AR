@@ -4,7 +4,7 @@ GUI editor for SQLite databases
 
 # TLDR
 
-**Open a database file**
+**افتح ملف قاعدة بيانات**
 
 ```sqlitebrowser [database.db]```
 

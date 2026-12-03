@@ -12,11 +12,11 @@ List available Python interpreter versions on Debian
 
 ```pyversions -i -v```
 
-**Show supported versions**
+**اعرض الإصدارات المدعومة**
 
 ```pyversions -s```
 
-**Show default version**
+**اعرض النسخة المبدئية**
 
 ```pyversions -d```
 

@@ -44,7 +44,7 @@ Command-line client for Atlassian Jira
 
 ```jira issue assign [PROJ-123] $(jira me)```
 
-**Add a comment**
+**إضافة تعليق**
 
 ```jira issue comment add [PROJ-123] "[comment body]"```
 
@@ -90,7 +90,7 @@ Command-line client for Atlassian Jira
 > Open an issue in the default web browser.
 
 **completion**
-> Generate shell completion scripts.
+> توليد نصوص إكمال قذيفة.
 
 # PARAMETERS
 

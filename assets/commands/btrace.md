@@ -20,7 +20,7 @@ Dynamic tracing tool for Java applications
 
 ```btracec [script.java]```
 
-**Run with debug output**
+**تشغيل مع إخراج التصحيح**
 
 ```btrace -v [pid] [script.java]```
 

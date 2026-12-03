@@ -30,10 +30,10 @@ Compute and verify SHA-224 checksums
 > Verify checksums from file.
 
 **-b**, **--binary**
-> Read in binary mode.
+> قراءة في وضع ثنائي.
 
 **-t**, **--text**
-> Read in text mode.
+> قراءة في وضع النص.
 
 **--quiet**
 > Don't print OK for verified files.

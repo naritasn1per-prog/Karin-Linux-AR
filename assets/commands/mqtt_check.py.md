@@ -12,7 +12,7 @@ nagios plugin for MQTT monitoring
 
 ```mqtt_check.py -H [host] -u [user] -p [password]```
 
-**Check specific port**
+**تحقق من منفذ معين**
 
 ```mqtt_check.py -H [host] -P [1883]```
 

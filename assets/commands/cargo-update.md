@@ -4,15 +4,15 @@ Update dependencies in Cargo.lock
 
 # TLDR
 
-**Update all dependencies**
+**تحديث جميع التبعيات**
 
 ```cargo update```
 
-**Update specific package**
+**تحديث حزمة محددة**
 
 ```cargo update -p [package]```
 
-**Update to specific version**
+**تحديث إلى إصدار محدد**
 
 ```cargo update -p [package] --precise [1.2.3]```
 

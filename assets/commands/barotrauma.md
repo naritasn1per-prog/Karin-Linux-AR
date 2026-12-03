@@ -45,7 +45,7 @@ Start a **public, password-protected** server
 > Start without a password.
 
 **-maxplayers** _n_
-> Maximum number of players.
+> الحد الأقصى لعدد اللاعبين.
 
 **-enableupnp** **true**|**false**
 > Try to forward ports automatically via UPnP.

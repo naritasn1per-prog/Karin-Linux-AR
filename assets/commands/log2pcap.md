@@ -43,7 +43,7 @@ _pcap_file_
 > Quiet mode. Suppress warnings about missing or incomplete data.
 
 **-?**, **--help**
-> Print a summary of command line options.
+> طباعة ملخص خيارات سطر الأوامر.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ provides a unified interface to various spell checkers
 
 ```ispell-wrapper -l < [file.txt]```
 
-**Use specific dictionary**
+**استخدم قاموساً محدداً**
 
 ```ispell-wrapper -d [english] [file.txt]```
 

@@ -46,7 +46,7 @@ _COMMAND_
 > العملية المطلوب تنفيذها.
 
 **create**
-> Create new environment.
+> خلق بيئة جديدة.
 
 **install**
 > يثبّت الحزم.

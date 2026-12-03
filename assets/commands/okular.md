@@ -12,7 +12,7 @@ KDE's universal document viewer
 
 ```okular -p [5] [document.pdf]```
 
-**Open in presentation mode**
+**افتح في وضع العرض التقديمي**
 
 ```okular --presentation [document.pdf]```
 

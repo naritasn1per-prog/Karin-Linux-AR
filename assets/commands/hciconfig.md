@@ -8,7 +8,7 @@ configures Bluetooth devices
 
 ```hciconfig```
 
-**Show specific interface**
+**اعرض واجهة محددة**
 
 ```hciconfig [hci0]```
 

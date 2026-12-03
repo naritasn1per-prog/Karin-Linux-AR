@@ -4,11 +4,11 @@ modern media player based on MPlayer and mplayer2
 
 # TLDR
 
-**Play video file**
+**تشغيل ملف الفيديو**
 
 ```mpv [video.mp4]```
 
-**Play audio file**
+**تشغيل ملف الصوت**
 
 ```mpv [audio.mp3]```
 

@@ -71,7 +71,7 @@ Set transfer **mode** (interactive)
 > Set transfer mode
 
 **status**
-> Show current status
+> اعرض الحالة الحالية
 
 **ascii**
 > Shorthand for "mode ascii"

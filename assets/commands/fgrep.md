@@ -8,7 +8,7 @@ fixed-string search without regex
 
 ```fgrep "[search string]" [file.txt]```
 
-**Search multiple files**
+**بحث في ملفات متعددة**
 
 ```fgrep "[pattern]" [file1.txt] [file2.txt]```
 
@@ -34,7 +34,7 @@ _PATTERN_
 > Fixed string to search for.
 
 _FILES_
-> Files to search.
+> الملفات للبحث.
 
 **-i**, **--ignore-case**
 > Case insensitive matching.
@@ -49,7 +49,7 @@ _FILES_
 > Show only filenames.
 
 **-c**, **--count**
-> Count matching lines.
+> عد خطوط مطابقة.
 
 **-v**, **--invert-match**
 > Show non-matching lines.

@@ -8,15 +8,15 @@ Create a new GitLab merge request
 
 ```glab mr create```
 
-**Create with title**
+**إنشاء مع العنوان**
 
 ```glab mr create -t "[title]"```
 
-**Create as draft**
+**إنشاء كمسودة**
 
 ```glab mr create --draft -t "[title]"```
 
-**Create with reviewers**
+**إنشاء مع المراجعين**
 
 ```glab mr create -t "[title]" --reviewer [user1],[user2]```
 

@@ -12,7 +12,7 @@ Fast log viewer and processor for JSON and logfmt
 
 ```hl -l [error] [path/to/logfile]```
 
-**Filter by field value**
+**تصفية حسب قيمة الحقل**
 
 ```hl -f [key]=[value] [path/to/logfile]```
 
@@ -42,7 +42,7 @@ Fast log viewer and processor for JSON and logfmt
 > Filter by log level (debug, info, warn, error)
 
 **-f** _KEY=VALUE_
-> Filter by field value
+> تصفية حسب قيمة الحقل
 
 **--since** _TIME_
 > Show logs after this timestamp

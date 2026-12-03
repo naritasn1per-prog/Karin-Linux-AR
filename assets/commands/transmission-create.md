@@ -16,7 +16,7 @@ Create BitTorrent torrent files
 
 ```transmission-create -p -o [output.torrent] -t [tracker] [file_or_directory]```
 
-**Create with comment**
+**إنشاء مع تعليق**
 
 ```transmission-create -c "[My torrent description]" -o [output.torrent] -t [tracker] [file]```
 
@@ -24,7 +24,7 @@ Create BitTorrent torrent files
 
 ```transmission-create -s [2048] -o [output.torrent] -t [tracker] [file]```
 
-**Create with custom name**
+**إنشاء مع اسم مخصص**
 
 ```transmission-create -n "[Custom Name]" -o [output.torrent] -t [tracker] [file]```
 

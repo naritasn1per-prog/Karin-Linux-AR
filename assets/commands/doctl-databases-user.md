@@ -8,7 +8,7 @@ manage database cluster users
 
 ```doctl databases user list [cluster_id]```
 
-**Create a user**
+**إنشاء مستخدم**
 
 ```doctl databases user create [cluster_id] [username]```
 
@@ -28,7 +28,7 @@ manage database cluster users
 
 ```doctl databases user list [cluster_id] --format Name,Role```
 
-**Delete a user**
+**حذف مستخدم**
 
 ```doctl databases user delete [cluster_id] [username]```
 

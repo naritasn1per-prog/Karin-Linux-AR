@@ -16,7 +16,7 @@ TUI for tracking GitHub pull requests from the terminal
 
 ```prs -m repos --repos='[owner/repo1,owner/repo2]'```
 
-**Limit number of results**
+**الحد من عدد النتائج**
 
 ```prs -q '[type:pr state:open]' -n [30]```
 

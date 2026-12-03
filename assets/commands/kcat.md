@@ -20,7 +20,7 @@ generic non-JVM producer and consumer for Apache Kafka
 
 ```kcat -b [localhost:9092] -t [topic] -C -f '%k: %s\n'```
 
-**Consume from beginning**
+**تستهلك من البداية**
 
 ```kcat -b [localhost:9092] -t [topic] -C -o beginning```
 
@@ -50,7 +50,7 @@ generic non-JVM producer and consumer for Apache Kafka
 > Producer mode.
 
 **-L**
-> Metadata list mode.
+> نمط قائمة البيانات الوصفية.
 
 **-Q**
 > Query offsets by timestamp.

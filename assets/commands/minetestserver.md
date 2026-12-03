@@ -8,7 +8,7 @@ runs a dedicated Minetest game server
 
 ```minetestserver```
 
-**Start with specific world**
+**ابدأ بعالم محدد**
 
 ```minetestserver --world [/path/to/world]```
 
@@ -42,7 +42,7 @@ runs a dedicated Minetest game server
 > Log output file.
 
 **--terminal**
-> Run in terminal mode.
+> تشغيل في وضع المحطة الطرفية.
 
 **--migrate** _backend_
 > Migrate map data to backend.

@@ -8,7 +8,7 @@ Cross-platform TUI database management tool
 
 ```lazysql```
 
-**Connect to a database**
+**الاتصال بقاعدة بيانات**
 
 ```lazysql -u [connection_string]```
 

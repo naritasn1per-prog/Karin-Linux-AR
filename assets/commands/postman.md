@@ -12,7 +12,7 @@ API development and testing platform
 
 ```newman run [collection.json]```
 
-**Run with environment**
+**تشغيل مع البيئة**
 
 ```newman run [collection.json] -e [environment.json]```
 

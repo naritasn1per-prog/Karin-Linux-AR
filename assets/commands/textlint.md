@@ -52,7 +52,7 @@ Pluggable natural language linter
 > Create configuration file if not exists.
 
 **--fix**
-> Automatically fix problems.
+> إصلاح المشاكل تلقائيا.
 
 **--dry-run**
 > Preview fixes without writing.

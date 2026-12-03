@@ -8,7 +8,7 @@ list Go packages and module information
 
 ```go list```
 
-**List all packages**
+**قائمة جميع الحزم**
 
 ```go list ./...```
 
@@ -28,7 +28,7 @@ list Go packages and module information
 
 ```go list -m -u all```
 
-**Custom format output**
+**إخراج تنسيق مخصص**
 
 ```go list -f '{{.ImportPath}}: {{.Dir}}'```
 

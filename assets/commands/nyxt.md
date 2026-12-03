@@ -30,7 +30,7 @@ _URL_
 > URL to open.
 
 **--config** _FILE_
-> Use configuration file.
+> استخدم ملف التكوين.
 
 **--headless**
 > Run without GUI.

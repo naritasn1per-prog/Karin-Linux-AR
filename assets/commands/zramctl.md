@@ -49,7 +49,7 @@ Set up and control zram devices
 > Define output columns
 
 **--raw**
-> Raw output format
+> تنسيق المخرجات الخام
 
 **-n, --no-headings**
 > Do not print column headings

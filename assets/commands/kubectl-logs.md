@@ -44,7 +44,7 @@ prints container logs from a pod
 > Print previous container logs.
 
 **--tail** _lines_
-> Number of lines from end.
+> عدد الأسطر من النهاية.
 
 **--since** _duration_
 > Show logs newer than duration.

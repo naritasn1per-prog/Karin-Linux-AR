@@ -12,7 +12,7 @@ Verify GPG signatures of commits
 
 ```git verify-commit [commit1] [commit2]```
 
-**Show raw signature**
+**اعرض توقيع خام**
 
 ```git verify-commit --raw [commit]```
 
@@ -30,7 +30,7 @@ Verify GPG signatures of commits
 > Print commit contents.
 
 **--raw**
-> Print raw signature.
+> طباعة توقيع خام.
 
 # DESCRIPTION
 

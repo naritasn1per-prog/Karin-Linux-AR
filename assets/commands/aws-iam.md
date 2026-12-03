@@ -66,7 +66,7 @@ IAM is global (not region-specific) and provides fine-grained access control thr
 > Create a custom managed policy
 
 **create-group**
-> Create a user group
+> إنشاء مجموعة مستخدمين
 
 **add-user-to-group**
 > Add user to a group

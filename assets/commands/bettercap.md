@@ -69,7 +69,7 @@ The tool is designed for security research, penetration testing, and network ana
 > Suppress all logs which are not errors
 
 **-version**
-> Print the version and exit
+> طباعة النسخة والخروج
 
 # MODULES
 

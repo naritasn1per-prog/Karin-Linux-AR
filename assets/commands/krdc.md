@@ -40,10 +40,10 @@ KDE remote desktop client
 > يعرض معلومات الإصدار.
 
 **--author**
-> Show author information.
+> اعرض معلومات المؤلف.
 
 **--license**
-> Show license information.
+> اعرض معلومات الترخيص.
 
 # DESCRIPTION
 

@@ -73,7 +73,7 @@ RDS provides automated backups, point-in-time recovery, read replicas for scalin
 > Create a manual backup
 
 **restore-db-instance-from-db-snapshot**
-> Restore from backup
+> استعادة من النسخ الاحتياطي
 
 **create-db-instance-read-replica**
 > Create a read replica

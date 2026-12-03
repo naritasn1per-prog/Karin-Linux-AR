@@ -62,7 +62,7 @@ Interact with the diagnostics interface of an iOS device
 > Target specific device by its UDID.
 
 **-n**, **--network**
-> Connect to network device.
+> الاتصال بجهاز الشبكة.
 
 **-d**, **--debug**
 > Enable communication debugging.

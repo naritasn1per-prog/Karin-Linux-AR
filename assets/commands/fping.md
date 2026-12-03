@@ -4,7 +4,7 @@ parallel ping utility for multiple hosts
 
 # TLDR
 
-**Ping multiple hosts**
+**بينغ مضيفين متعددين**
 
 ```fping [host1] [host2] [host3]```
 

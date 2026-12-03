@@ -8,7 +8,7 @@ alias for fossil init
 
 ```fossil new [repo.fossil]```
 
-**Create with project name**
+**إنشاء مع اسم المشروع**
 
 ```fossil new --project-name "[name]" [repo.fossil]```
 

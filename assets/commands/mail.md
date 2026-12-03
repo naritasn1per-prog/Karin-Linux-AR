@@ -16,7 +16,7 @@ sends and reads email
 
 ```mail -s "[Subject]" [recipient@example.com] < [message.txt]```
 
-**Send with attachment**
+**إرسال مع المرفق**
 
 ```mail -s "[Subject]" -A [file.pdf] [recipient@example.com]```
 

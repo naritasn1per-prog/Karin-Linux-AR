@@ -108,7 +108,7 @@ PVM provides a single logical parallel computer from networked workstations, mak
 > Spawn a task. Options: **-**_count_ (number of copies), **-**_host_ (target host), **-**_ARCH_ (architecture).
 
 **unalias** _name_
-> Remove an alias.
+> إزالة اسم مستعار.
 
 **version**
 > Print the PVM version.

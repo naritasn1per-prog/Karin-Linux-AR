@@ -16,7 +16,7 @@ bumps package version
 
 ```npm version major```
 
-**Set specific version**
+**عيّن إصدارة محددة**
 
 ```npm version [1.2.3]```
 

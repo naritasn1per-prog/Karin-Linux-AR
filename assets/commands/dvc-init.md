@@ -36,7 +36,7 @@ Initialize Data Version Control in a repository
 > Force re-initialization, overwriting any existing .dvc directory.
 
 **-q**, **--quiet**
-> Suppress all output except errors.
+> قمع جميع الإخراج باستثناء الأخطاء.
 
 **-v**, **--verbose**
 > Display detailed tracing information.

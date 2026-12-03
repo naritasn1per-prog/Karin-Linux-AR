@@ -12,7 +12,7 @@ interactive Cassandra Query Language shell
 
 ```cqlsh [hostname] [9042]```
 
-**Connect with authentication**
+**الاتصال مع المصادقة**
 
 ```cqlsh -u [username] -p [password]```
 
@@ -24,7 +24,7 @@ interactive Cassandra Query Language shell
 
 ```cqlsh -e "SELECT * FROM [keyspace].[table]"```
 
-**Check node status**
+**تحقق من حالة العقدة**
 
 ```nodetool status```
 

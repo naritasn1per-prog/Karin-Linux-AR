@@ -44,7 +44,7 @@ XSLT and XQuery processor for XML transformation
 > XQuery file to execute
 
 **-o:**_file_
-> Output file for results
+> ملف الإخراج للنتائج
 
 **-sa**
 > Enable schema-aware processing

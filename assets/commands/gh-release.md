@@ -16,7 +16,7 @@ Manage GitHub releases and distribution assets
 
 ```gh release create [tag] -t "[title]" -n "[notes]"```
 
-**Create with assets**
+**إنشاء مع الأصول**
 
 ```gh release create [tag] [file1] [file2]```
 
@@ -55,7 +55,7 @@ Manage GitHub releases and distribution assets
 > Download assets.
 
 **delete**
-> Delete a release.
+> حذف الإفراج.
 
 **upload**
 > Upload assets.

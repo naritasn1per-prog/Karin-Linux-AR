@@ -16,7 +16,7 @@ CLI tool for log stream splitting and visualization
 
 ```logss -C "[command]" -c "[pattern]"```
 
-**Use a configuration file**
+**استخدم ملف التكوين**
 
 ```logss -f [config.yaml]```
 

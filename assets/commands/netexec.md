@@ -73,10 +73,10 @@ network security tool for Windows/Active Directory environments
 > NFS protocol.
 
 **-u** _USER_
-> Username or file.
+> اسم المستخدم أو الملف.
 
 **-p** _PASS_
-> Password or file.
+> كلمة المرور أو الملف.
 
 **-H** _HASH_
 > NTLM hash.
@@ -100,7 +100,7 @@ network security tool for Windows/Active Directory environments
 > Enumerate groups.
 
 **--local-auth**
-> Use local authentication.
+> استخدم المصادقة المحلية.
 
 **--sam**
 > Dump SAM database.

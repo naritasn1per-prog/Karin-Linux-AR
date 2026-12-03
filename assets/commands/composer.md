@@ -44,7 +44,7 @@ The tool is essential for modern PHP development and used by virtually all PHP f
 > Install dependencies from composer.json
 
 **require** _package_
-> Add package to dependencies
+> إضافة حزمة إلى التبعيات
 
 **update** [_packages_]
 > Update dependencies
@@ -53,7 +53,7 @@ The tool is essential for modern PHP development and used by virtually all PHP f
 > يزيل الحزمة
 
 **create-project** _package_ _dir_
-> Create new project
+> إنشاء مشروع جديد
 
 **show** [_package_]
 > Show packages

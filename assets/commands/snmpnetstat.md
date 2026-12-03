@@ -4,11 +4,11 @@ Display remote network status via SNMP
 
 # TLDR
 
-**Show network connections**
+**اعرض شبكة الاتصالات**
 
 ```snmpnetstat -v [2c] -c [public] [host]```
 
-**Show routing table**
+**اعرض جدول التوجيه**
 
 ```snmpnetstat -v [2c] -c [public] -Cr [host]```
 

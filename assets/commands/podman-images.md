@@ -24,7 +24,7 @@ List locally stored container images
 
 ```podman images -a```
 
-**Custom output format**
+**تنسيق مخصّص للمخرجات**
 
 ```podman images --format "{{.Repository}}:{{.Tag}} {{.Size}}"```
 

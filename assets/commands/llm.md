@@ -8,7 +8,7 @@ CLI for interacting with large language models
 
 ```llm "[prompt]"```
 
-**Use specific model**
+**استخدم نموذجًا محددًا**
 
 ```llm -m [gpt-4o] "[prompt]"```
 

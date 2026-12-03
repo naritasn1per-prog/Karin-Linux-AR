@@ -29,7 +29,7 @@ GitHub organization security assessment
 > Specific repository.
 
 **--checks** _checks_
-> Specific checks to run.
+> عمليات فحص محددة لتشغيل.
 
 **-M**, **--output-modes** _format_
 > تنسيق المخرجات.

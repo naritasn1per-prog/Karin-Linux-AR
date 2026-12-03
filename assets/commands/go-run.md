@@ -33,7 +33,7 @@ _ARGUMENTS_
 > Arguments passed to program.
 
 **-race**
-> Enable race detector.
+> تمكين كاشف السباق.
 
 **-exec** _CMD_
 > Execution wrapper.

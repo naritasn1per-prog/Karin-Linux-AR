@@ -38,7 +38,7 @@ Open **multiple** tabs
 > Set initial window title
 
 **--tab**
-> Open new tab
+> افتح لسان جديد
 
 **--command** _COMMAND_
 > Execute command in terminal

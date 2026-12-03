@@ -16,7 +16,7 @@ display command documentation and usage
 
 ```gh help [pr] [create]```
 
-**Show environment variables**
+**اعرض متغيرات البيئة**
 
 ```gh help environment```
 

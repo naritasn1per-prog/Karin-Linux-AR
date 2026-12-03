@@ -12,7 +12,7 @@ Extract Microsoft cabinet archives
 
 ```cabextract -l [file.cab]```
 
-**Extract to specific directory**
+**مقتطف إلى دليل محدد**
 
 ```cabextract -d [output_dir] [file.cab]```
 

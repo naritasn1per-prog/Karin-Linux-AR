@@ -4,7 +4,7 @@ PAM module that denies access after multiple failed authentication attempts
 
 # TLDR
 
-**Show failed login attempts**
+**اعرض محاولات الولوج الفاشلة**
 
 ```sudo faillock --user [username]```
 

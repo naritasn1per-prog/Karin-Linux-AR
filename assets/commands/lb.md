@@ -100,10 +100,10 @@ creates Debian live system images
 > Enable or disable color in messages.
 
 **--quiet**
-> Suppress output messages.
+> قمع رسائل الإخراج.
 
 **--verbose**
-> Show detailed output.
+> أظهر المخرجات التفصيلية.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

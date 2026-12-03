@@ -24,7 +24,7 @@ Manage FSFE REUSE software licensing compliance
 
 ```reuse init```
 
-**Show file status**
+**اعرض حالة الملف**
 
 ```reuse status```
 

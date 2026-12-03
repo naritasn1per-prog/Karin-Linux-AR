@@ -20,7 +20,7 @@ Compiler for the Haskell functional programming language
 
 ```ghc -o [program] [file.hs]```
 
-**Enable all warnings**
+**تمكين جميع التحذيرات**
 
 ```ghc -Wall [file.hs]```
 
@@ -57,7 +57,7 @@ _FILES_
 > Disable optimization (default).
 
 **-Wall**
-> Enable most warnings.
+> تمكين معظم التحذيرات.
 
 **-w**
 > Suppress all warnings.

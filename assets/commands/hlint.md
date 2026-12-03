@@ -28,7 +28,7 @@ Run using **all available processors**
 
 ```hlint [path/to/directory] -j```
 
-**Ignore a specific hint**
+**تجاهل تلميحا محددا**
 
 ```hlint [path/to/file.hs] --ignore="Use camelCase"```
 
@@ -58,7 +58,7 @@ Output suggestions as **JSON**
 > Use hints from the specified file
 
 **-i**, **--ignore** _HINT_
-> Ignore a specific hint
+> تجاهل تلميحا محددا
 
 **-s**, **--show**
 > Show all hints, including those normally skipped

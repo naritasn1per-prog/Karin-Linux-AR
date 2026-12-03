@@ -4,7 +4,7 @@ Normalize the contrast in a Netpbm image
 
 # TLDR
 
-**Normalize image contrast**
+**تطبيع تباين الصورة**
 
 ```pgmnorm [input.pgm] > [output.pgm]```
 

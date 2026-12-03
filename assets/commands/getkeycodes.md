@@ -15,7 +15,7 @@ Print the kernel scancode-to-keycode mapping table
 # PARAMETERS
 
 **-V**, **--version**
-> Print version number.
+> طباعة رقم الإصدار.
 
 **-h**, **--help**
 > Print usage message.

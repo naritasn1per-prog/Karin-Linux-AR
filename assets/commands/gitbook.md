@@ -44,7 +44,7 @@ Build books and documentation from Markdown
 
 ```gitbook ls-remote```
 
-**Install a specific version**
+**تثبيت إصدار معين**
 
 ```gitbook fetch [version]```
 

@@ -12,7 +12,7 @@ Show logged-in users
 
 ```who am i```
 
-**Show with column headers**
+**أظهر مع رؤوس الأعمدة**
 
 ```who -H```
 

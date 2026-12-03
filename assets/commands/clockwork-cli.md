@@ -31,7 +31,7 @@ Running it with no arguments monitors the Clockwork logs of the current project.
 > Show requests from the last 10 minutes
 
 **Escape**
-> Exit the application
+> الخروج من التطبيق
 
 # CAVEATS
 

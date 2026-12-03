@@ -67,7 +67,7 @@ Install the CLI via Cargo with the **cli** feature (**cargo install edky --locke
 > يطبع معلومات الإصدار.
 
 **--license**
-> Show license information.
+> اعرض معلومات الترخيص.
 
 **--color** _auto|always|never_
 > Control color output (default **auto**).

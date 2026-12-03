@@ -43,7 +43,7 @@ _INODE_
 > Show deleted entries.
 
 **-l**
-> Long format output.
+> إخراج تنسيق طويل.
 
 **-p**
 > Show full paths.

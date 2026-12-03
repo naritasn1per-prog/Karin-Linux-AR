@@ -96,7 +96,7 @@ The wallet features include address generation, transaction history, coin contro
 > Show data directory chooser on startup.
 
 **-lang=** _lang_
-> Set interface language.
+> ضبط لغة الواجهة.
 
 # CONFIGURATION
 

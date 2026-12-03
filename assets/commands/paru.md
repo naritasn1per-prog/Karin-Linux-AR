@@ -63,7 +63,7 @@ Download **PKGBUILD** from AUR
 # COMMON OPTIONS
 
 **-u, --sysupgrade**
-> Upgrade installed packages
+> ترقية الحزم المثبتة
 
 **-a, --aur**
 > Limit operation to AUR packages

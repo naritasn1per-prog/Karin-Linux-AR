@@ -41,10 +41,10 @@ APT-like package manager for Slackware
 > Install or upgrade a package
 
 **--remove _package_**
-> Remove an installed package
+> إزالة حزمة مثبتة
 
 **--upgrade**
-> Upgrade all installed packages
+> ترقية جميع الحزم المثبتة
 
 **--install-set _disk_set_**
 > Install all packages from the given disk sets
@@ -56,7 +56,7 @@ APT-like package manager for Slackware
 > يعرض معلومات الحزمة
 
 **--clean**
-> Clean package cache
+> مخبأ حزمة نظيفة
 
 **--autoclean**
 > Remove only cached packages that can no longer be downloaded

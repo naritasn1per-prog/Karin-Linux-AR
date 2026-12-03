@@ -42,7 +42,7 @@ Display **help**
 > يبدأ في وضع ملء الشاشة
 
 **-c, --config _file_**
-> Use specific configuration file
+> استخدم ملف تكوين محدد
 
 **-L, --libretro _core_**
 > Load specific libretro core

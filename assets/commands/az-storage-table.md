@@ -12,7 +12,7 @@ Manage Azure Table Storage tables
 
 ```az storage table list --account-name [mystorageaccount]```
 
-**Delete a table**
+**احذف جدول**
 
 ```az storage table delete --name [mytable] --account-name [mystorageaccount]```
 

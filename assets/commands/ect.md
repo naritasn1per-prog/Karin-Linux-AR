@@ -12,7 +12,7 @@ lossless image compression optimizer
 
 ```ect -9 [image.png]```
 
-**Optimize multiple files**
+**تحسين ملفات متعددة**
 
 ```ect [*.png]```
 

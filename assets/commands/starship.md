@@ -20,7 +20,7 @@ Cross-shell customizable prompt in Rust
 
 ```Invoke-Expression (&starship init powershell)```
 
-**Print current configuration**
+**اطبع التكوين الحالي**
 
 ```starship print-config```
 

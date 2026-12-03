@@ -16,7 +16,7 @@ Fast Rust-based JavaScript and TypeScript compiler
 
 ```swc [src/] -d [dist/] -w```
 
-**With source maps**
+**مع خرائط المصدر**
 
 ```swc [input.js] -o [output.js] --source-maps```
 

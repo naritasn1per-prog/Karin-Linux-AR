@@ -4,7 +4,7 @@ Display TeX Live package information
 
 # TLDR
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```tlmgr info [package]```
 

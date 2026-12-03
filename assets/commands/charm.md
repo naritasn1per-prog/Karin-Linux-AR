@@ -12,11 +12,11 @@ Encrypted cloud storage and key-value database
 
 ```charm kv get [key]```
 
-**List all keys**
+**قائمة بجميع المفاتيح**
 
 ```charm kv list```
 
-**Delete a key**
+**احذف مفتاح**
 
 ```charm kv delete [key]```
 
@@ -80,7 +80,7 @@ Encrypted cloud storage and key-value database
 > Access Charm file system.
 
 **-o**, **--output** _file_
-> Output file for operations.
+> ملف الإخراج للعمليات.
 
 # DESCRIPTION
 

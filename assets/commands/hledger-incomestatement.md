@@ -8,7 +8,7 @@ displays an income statement showing revenues and expenses for the report
 
 ```hledger incomestatement```
 
-**Show from specific file**
+**اعرض من ملفّ معيّن**
 
 ```hledger incomestatement -f [journal.ledger]```
 
@@ -31,7 +31,7 @@ displays an income statement showing revenues and expenses for the report
 # PARAMETERS
 
 **-f**, **--file** _file_
-> Use specified journal file.
+> استخدم ملف دفتر اليومية المحدد.
 
 **-p**, **--period** _expr_
 > Report period (e.g., "this month", "2024").

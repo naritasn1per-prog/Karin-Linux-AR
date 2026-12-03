@@ -58,10 +58,10 @@ Go package testing framework
 > Write coverage to file.
 
 **-race**
-> Enable race detector.
+> تمكين كاشف السباق.
 
 **-count** _n_
-> Run each test n times.
+> تشغيل كل اختبار ن مرات.
 
 **-timeout** _d_
 > Test timeout (default 10m).

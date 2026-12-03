@@ -24,7 +24,7 @@ runs TPC-B-like benchmarks on PostgreSQL databases
 
 ```pgbench -S -c [10] -T [30] [database]```
 
-**Run with multiple threads**
+**تشغيل مع المواضيع متعددة**
 
 ```pgbench -c [20] -j [4] -T [60] [database]```
 
@@ -51,7 +51,7 @@ runs TPC-B-like benchmarks on PostgreSQL databases
 > Transactions per client (default: 10).
 
 **-T** _SECONDS_
-> Duration in seconds.
+> المدة بالثواني.
 
 **-j** _THREADS_
 > عدد خيوط التنفيذ.

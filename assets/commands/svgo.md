@@ -16,7 +16,7 @@ Node.js-based SVG optimization tool
 
 ```svgo -f [./icons] -o [./optimized]```
 
-**Show file info**
+**اعرض ملف معلومات**
 
 ```svgo [file.svg] --show-plugins```
 

@@ -4,7 +4,7 @@ Convert markdown to man pages and HTML
 
 # TLDR
 
-**Convert to man page**
+**تحويل إلى صفحة رجل**
 
 ```ronn [file.ronn]```
 

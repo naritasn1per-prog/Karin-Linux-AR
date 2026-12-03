@@ -181,7 +181,7 @@ Language servers start for languages in the diff when a matching program is on *
 > Serve the client through Vite (development). Also on when **DIFFLE_DEV=1**
 
 **-v**, **--version**
-> Print the version and exit
+> طباعة النسخة والخروج
 
 **-h**, **--help**
 > Print usage

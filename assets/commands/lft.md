@@ -8,7 +8,7 @@ layer Four Traceroute
 
 ```lft [hostname]```
 
-**Use specific port**
+**استخدم منفذًا محددًا**
 
 ```lft -d [80] [hostname]```
 

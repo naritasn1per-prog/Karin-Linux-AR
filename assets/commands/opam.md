@@ -16,7 +16,7 @@ OCaml Package Manager
 
 ```opam search [query]```
 
-**Update package list**
+**تحديث قائمة الحزم**
 
 ```opam update```
 

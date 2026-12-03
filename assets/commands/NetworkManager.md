@@ -4,7 +4,7 @@ daemon that manages network connections
 
 # TLDR
 
-**Show connection status**
+**اعرض حالة الاتصال**
 
 ```nmcli general status```
 

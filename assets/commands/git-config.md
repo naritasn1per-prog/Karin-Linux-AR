@@ -8,11 +8,11 @@ Get and set repository or global options
 
 ```git config --global user.name "[Name]"```
 
-**Set user email**
+**تعيين البريد الإلكتروني للمستخدم**
 
 ```git config --global user.email "[email@example.com]"```
 
-**Get a value**
+**احصل على قيمة**
 
 ```git config user.name```
 
@@ -58,7 +58,7 @@ _VALUE_
 > System-wide config.
 
 **--list**, **-l**
-> List all variables.
+> قائمة بجميع المتغيرات.
 
 **--edit**, **-e**
 > Open config in editor.

@@ -73,7 +73,7 @@ While emerge is used for normal package management, ebuild gives fine-grained co
 > Remove temporary build files
 
 **fetch**
-> Download source files
+> تحميل الملفات المصدر
 
 **unpack**
 > Extract sources

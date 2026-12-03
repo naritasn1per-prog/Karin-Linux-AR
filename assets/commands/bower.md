@@ -52,7 +52,7 @@ The tool was popular for front-end dependency management but is now deprecated i
 > يسرد الحزم المثبّتة
 
 **info** _package_
-> Show package information
+> اعرض معلومات الحزمة
 
 **init**
 > Create bower.json

@@ -12,7 +12,7 @@ lists directory contents as a tree
 
 ```lt [directory/]```
 
-**Show hidden files**
+**اعرض الملفات المخفية**
 
 ```lt -a```
 
@@ -47,7 +47,7 @@ _PATH_
 > Long listing format.
 
 **--color**
-> Enable color output.
+> تمكين إخراج اللون.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -12,7 +12,7 @@ Convert XML to various output formats
 
 ```xmlto pdf [document.xml]```
 
-**Convert to man page**
+**تحويل إلى صفحة رجل**
 
 ```xmlto man [document.xml]```
 

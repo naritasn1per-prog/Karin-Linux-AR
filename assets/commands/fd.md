@@ -16,7 +16,7 @@ fast and user-friendly file finder
 
 ```fd [pattern] [directory]```
 
-**Include hidden files**
+**تضمين الملفات المخفية**
 
 ```fd -H [pattern]```
 
@@ -43,7 +43,7 @@ _PATH_
 > Filter by type: f (file), d (directory), l (symlink).
 
 **-H**, **--hidden**
-> Include hidden files.
+> تضمين الملفات المخفية.
 
 **-I**, **--no-ignore**
 > Don't respect .gitignore.

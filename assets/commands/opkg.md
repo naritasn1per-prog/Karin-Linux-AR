@@ -80,7 +80,7 @@ List configuration files **changed since install**
 > Update package lists from repositories
 
 **upgrade**
-> Upgrade installed packages
+> ترقية الحزم المثبتة
 
 **info**
 > يعرض معلومات الحزمة

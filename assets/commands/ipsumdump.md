@@ -71,7 +71,7 @@ summarizes network traffic by extracting and displaying selected
 > Don't set interface to promiscuous mode
 
 **-o** _file_
-> Write output to file
+> اكتب الإخراج إلى ملف
 
 # DESCRIPTION
 

@@ -43,7 +43,7 @@ Lightweight YAML and JSON processor
 # PARAMETERS
 
 **-i**, **--inplace**
-> Edit files in place.
+> تحرير الملفات في مكانها.
 
 **-p**, **--input-format** _format_
 > Input format: yaml, json, xml, props, csv, tsv, toml.

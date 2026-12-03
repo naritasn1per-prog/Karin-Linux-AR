@@ -8,7 +8,7 @@ Command-line WebDAV client
 
 ```cadaver [http://dav.example.com/]```
 
-**Connect with specific port**
+**الاتصال مع منفذ معين**
 
 ```cadaver [http://example.com:8080/path/]```
 

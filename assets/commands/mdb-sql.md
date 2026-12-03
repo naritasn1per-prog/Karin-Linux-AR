@@ -24,7 +24,7 @@ SQL interface to MDB Tools for Access databases
 
 ```mdb-sql -d [,] -H [database.mdb]```
 
-**Write output to file**
+**اكتب الإخراج إلى ملف**
 
 ```mdb-sql -o [output.csv] [database.mdb]```
 

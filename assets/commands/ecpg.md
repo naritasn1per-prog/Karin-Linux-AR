@@ -12,7 +12,7 @@ PostgreSQL embedded SQL preprocessor
 
 ```ecpg -o [output.c] [input.pgc]```
 
-**Include search path**
+**تضمين مسار البحث**
 
 ```ecpg -I [/include/path] [file.pgc]```
 
@@ -38,7 +38,7 @@ PostgreSQL embedded SQL preprocessor
 > يكتب المخرجات إلى ملف.
 
 **-I** _directory_
-> Include search path.
+> تضمين مسار البحث.
 
 **-c**
 > Automatically generate C code from SQL code, currently for EXEC SQL TYPE declarations.

@@ -28,7 +28,7 @@ creates presentations from Markdown
 
 ```marp -p [slides.md]```
 
-**Use custom theme**
+**استخدم سمة مخصصة**
 
 ```marp --theme [theme.css] [slides.md] -o [output.html]```
 

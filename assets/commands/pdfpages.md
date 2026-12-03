@@ -38,7 +38,7 @@ LaTeX package for including external PDF documents
 > الاتجاه الأفقي.
 
 **frame**
-> Draw frames around pages.
+> رسم إطارات حول الصفحات.
 
 **scale**
 > Scale factor.

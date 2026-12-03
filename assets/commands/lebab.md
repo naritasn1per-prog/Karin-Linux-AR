@@ -12,7 +12,7 @@ converts JavaScript code from ES5 to ES6/ES2015+
 
 ```lebab [input.js] -o [output.js] --transform arrow,let```
 
-**Convert in place**
+**تحويل في المكان**
 
 ```lebab --replace [file.js] --transform arrow```
 

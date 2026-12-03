@@ -28,7 +28,7 @@ Generate documentation from reStructuredText
 
 ```sphinx-build -b linkcheck [source/] [build/linkcheck]```
 
-**Set configuration option**
+**ضبط خيار الإعدادات**
 
 ```sphinx-build -D [key=value] -b html [source/] [build/]```
 

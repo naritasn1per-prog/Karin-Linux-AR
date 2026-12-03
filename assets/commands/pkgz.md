@@ -24,7 +24,7 @@ Unified CLI for multiple Linux package managers
 
 ```pkgz search [query]```
 
-**Check for available updates**
+**تحقق من وجود تحديثات متوفرة**
 
 ```pkgz refresh```
 
@@ -49,7 +49,7 @@ Unified CLI for multiple Linux package managers
 # PARAMETERS
 
 **install** _PACKAGE_...
-> Install one or more packages.
+> تثبيت حزمة واحدة أو أكثر.
 
 **remove** _PACKAGE_
 > يزيل حزمة.

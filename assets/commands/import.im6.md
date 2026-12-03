@@ -4,7 +4,7 @@ ImageMagick 6 version of the import screen capture tool
 
 # TLDR
 
-**Capture entire screen**
+**التقاط الشاشة بأكملها**
 
 ```import.im6 screenshot.png```
 
@@ -33,7 +33,7 @@ ImageMagick 6 version of the import screen capture tool
 > Delay before capture.
 
 **-frame**
-> Include window frame.
+> تضمين إطار النافذة.
 
 **-crop** _GEOMETRY_
 > Crop captured image.

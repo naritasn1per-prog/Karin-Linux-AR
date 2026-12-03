@@ -60,7 +60,7 @@ Concurrent Versions System for version control
 > Show revision history.
 
 **status**
-> Show working copy status.
+> إظهار حالة نسخة العمل.
 
 **tag**
 > Add a symbolic tag to revisions.

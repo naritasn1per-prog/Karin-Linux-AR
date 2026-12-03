@@ -24,7 +24,7 @@ Embedded development platform and build system
 
 ```pio device list```
 
-**Install a library**
+**تثبيت مكتبة**
 
 ```pio pkg install --library "[library_name]"```
 

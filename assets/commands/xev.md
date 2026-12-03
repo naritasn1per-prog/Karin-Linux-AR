@@ -46,7 +46,7 @@ X11 event monitoring tool
 > Name to assign to the created window.
 
 **-geometry** _GEOM_
-> Window size and position.
+> حجم النافذة والموقف.
 
 **-bw** _PIXELS_
 > Border width for the window.

@@ -8,7 +8,7 @@ terminal audio player
 
 ```mocp```
 
-**Start server only**
+**ابدأ الخادم فقط**
 
 ```mocp -S```
 

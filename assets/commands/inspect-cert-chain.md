@@ -87,7 +87,7 @@ Inspect and debug TLS certificate chains without OpenSSL
 > يعرض المساعدة
 
 **-V**, **--version**
-> Show the version
+> أظهر النسخة
 
 # DESCRIPTION
 

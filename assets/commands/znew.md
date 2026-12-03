@@ -8,11 +8,11 @@ Convert compress (.Z) files to gzip format
 
 ```znew [file.Z]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```znew [*.Z]```
 
-**Keep original file**
+**حافظ على الملف الأصلي**
 
 ```znew -K [file.Z]```
 

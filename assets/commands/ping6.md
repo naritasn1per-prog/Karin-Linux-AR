@@ -64,7 +64,7 @@ sends ICMPv6 echo requests to IPv6 hosts
 > Time to live.
 
 **-w** _DEADLINE_
-> Timeout in seconds.
+> مهلة في ثوان.
 
 # DESCRIPTION
 

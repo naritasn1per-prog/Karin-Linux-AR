@@ -12,7 +12,7 @@ ANSI Common Lisp implementation
 
 ```clisp [script.lisp]```
 
-**Evaluate an expression**
+**تقييم تعبير ما**
 
 ```clisp -x "(print \"Hello World\")"```
 

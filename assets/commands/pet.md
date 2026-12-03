@@ -67,7 +67,7 @@ Simple command-line snippet manager
 > Sync snippets via Gist, GitLab Snippets, or GitHub Enterprise.
 
 **version**
-> Print the version number.
+> طباعة رقم الإصدار.
 
 **--config** _string_
 > Specify config file (default $HOME/.config/pet/config.toml).

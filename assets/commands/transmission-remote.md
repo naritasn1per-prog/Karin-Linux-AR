@@ -12,7 +12,7 @@ Control Transmission daemon remotely
 
 ```transmission-remote -a [path/to/file.torrent]```
 
-**Add a magnet link**
+**إضافة رابط المغناطيس**
 
 ```transmission-remote -a "[magnet:?xt=urn:btih:...]"```
 
@@ -20,7 +20,7 @@ Control Transmission daemon remotely
 
 ```transmission-remote -t [id] -s```
 
-**Pause a torrent**
+**أوقف مؤقتاً التورنت**
 
 ```transmission-remote -t [id] -S```
 

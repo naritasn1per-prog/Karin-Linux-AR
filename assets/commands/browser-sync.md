@@ -81,7 +81,7 @@ The tool works by injecting an asynchronous script tag after the body tag during
 > Browser to open (chrome, firefox, etc.)
 
 **--config** _file_
-> Path to configuration file
+> المسار إلى ملف التكوين
 
 **--reload-delay** _ms_
 > Milliseconds to wait before reloading

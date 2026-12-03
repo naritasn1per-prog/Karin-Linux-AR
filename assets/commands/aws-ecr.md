@@ -8,7 +8,7 @@ Manage Docker container image repositories on AWS.
 
 ```aws ecr get-login-password | docker login --username AWS --password-stdin [account-id].dkr.ecr.[region].amazonaws.com```
 
-**Create a new repository**
+**أنشئ مستودعاً جديداً**
 
 ```aws ecr create-repository --repository-name [my-repo]```
 

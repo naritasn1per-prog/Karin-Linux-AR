@@ -80,7 +80,7 @@ The tool is optimized for speed, using multiple threads and memory-mapped I/O. I
 > Search file names matching pattern
 
 **--hidden**
-> Search hidden files
+> البحث في الملفات المخفية
 
 **-u**, **--unrestricted**
 > Search all files (ignore .gitignore)

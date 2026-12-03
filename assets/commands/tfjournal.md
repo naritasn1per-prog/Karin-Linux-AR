@@ -56,7 +56,7 @@ Record Terraform runs with git context and timing
 > Filter by status: success or failed.
 
 **--user** _USER_
-> Filter by user.
+> تصفية حسب المستخدم.
 
 **--program** _PROGRAM_
 > Filter by program: terraform, tofu, or terragrunt.

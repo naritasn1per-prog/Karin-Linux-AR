@@ -24,7 +24,7 @@ Run SQL queries on data stored in Amazon S3
 
 ```aws athena list-query-executions --work-group [primary]```
 
-**Create a database**
+**إنشاء قاعدة بيانات**
 
 ```aws athena start-query-execution --query-string "CREATE DATABASE [mydb]" --work-group [primary]```
 

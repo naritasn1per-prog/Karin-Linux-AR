@@ -34,7 +34,7 @@ record changes to repository
 > رسالة الالتزام.
 
 **--branch** _name_
-> Create new branch.
+> إنشاء فرع جديد.
 
 **--tag** _name_
 > Add tag.

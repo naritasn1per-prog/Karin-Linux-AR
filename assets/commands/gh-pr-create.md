@@ -8,15 +8,15 @@ Create new pull requests on GitHub
 
 ```gh pr create```
 
-**Create with title and body**
+**إنشاء مع العنوان والجسم**
 
 ```gh pr create -t "[title]" -b "[body]"```
 
-**Create as draft**
+**إنشاء كمسودة**
 
 ```gh pr create --draft -t "[title]"```
 
-**Create with reviewers**
+**إنشاء مع المراجعين**
 
 ```gh pr create -t "[title]" -r [reviewer1],[reviewer2]```
 

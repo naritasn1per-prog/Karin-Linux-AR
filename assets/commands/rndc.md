@@ -12,7 +12,7 @@ Control BIND DNS server remotely
 
 ```rndc reload [example.com]```
 
-**Show server status**
+**اعرض حالة الخادوم**
 
 ```rndc status```
 

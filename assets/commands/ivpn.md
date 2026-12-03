@@ -49,7 +49,7 @@ command-line client for IVPN service
 > Disconnect from VPN.
 
 **status**
-> Show connection status.
+> اعرض حالة الاتصال.
 
 **servers**
 > List available servers.

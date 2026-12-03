@@ -45,7 +45,7 @@ The tool integrates with editors and CI pipelines to enforce consistent Python s
 # PARAMETERS
 
 **-i**, **--in-place**
-> Modify files in place.
+> تعديل الملفات في مكانها.
 
 **-d**, **--diff**
 > Print the unified diff of changes instead of modifying the file.

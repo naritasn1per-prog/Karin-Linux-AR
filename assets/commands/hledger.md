@@ -47,7 +47,7 @@ plain text accounting tool
 # PARAMETERS
 
 **balance**, **bal**
-> Show account balances.
+> إظهار أرصدة الحسابات.
 
 **register**, **reg**
 > Show transaction register with running total.

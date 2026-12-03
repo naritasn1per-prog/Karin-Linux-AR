@@ -79,7 +79,7 @@ Paced resonance breathing pacer for the terminal
 > Show the built-in presets and goal words, then exit.
 
 **-v**, **--version**
-> Display the version number.
+> عرض رقم الإصدار.
 
 # PRESETS
 

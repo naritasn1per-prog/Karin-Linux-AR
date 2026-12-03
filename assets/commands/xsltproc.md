@@ -28,7 +28,7 @@ Command-line XSLT processor
 
 ```xsltproc --html [stylesheet.xsl] [input.html]```
 
-**Show timing information**
+**اعرض معلومات التوقيت**
 
 ```xsltproc --timing [stylesheet.xsl] [input.xml]```
 

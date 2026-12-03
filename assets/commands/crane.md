@@ -28,7 +28,7 @@ interact with container registries without Docker
 
 ```crane manifest [registry/image:tag]```
 
-**Get image configuration**
+**الحصول على تكوين الصورة**
 
 ```crane config [registry/image:tag]```
 

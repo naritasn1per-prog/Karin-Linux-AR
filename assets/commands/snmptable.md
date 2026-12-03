@@ -8,7 +8,7 @@ Display SNMP MIB data in table format
 
 ```snmptable -v [2c] -c [public] [host] [TABLE_OID]```
 
-**Show with column headers**
+**أظهر مع رؤوس الأعمدة**
 
 ```snmptable -v [2c] -c [public] -Cb [host] [TABLE_OID]```
 

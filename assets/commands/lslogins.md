@@ -28,7 +28,7 @@ display information about known users and groups on the system
 
 ```lslogins --last```
 
-**Show failed login attempts**
+**اعرض محاولات الولوج الفاشلة**
 
 ```lslogins --failed```
 

@@ -35,7 +35,7 @@ This is useful for debugging APT behavior, understanding which settings are acti
 > Output shell-compatible variable assignment
 
 **-o** _option_
-> Set configuration option
+> ضبط خيار الإعدادات
 
 **-c** _file_
 > Read additional configuration file

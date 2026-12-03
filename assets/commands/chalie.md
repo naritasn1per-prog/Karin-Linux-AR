@@ -74,7 +74,7 @@ It is a single Python process (Flask + WebSocket) with SQLite storage (including
 
 **version**, **-V**, **--version**
 
-> Print the installed version.
+> طباعة النسخة المثبتة.
 
 **--port=**_N_, **--port** _N_
 

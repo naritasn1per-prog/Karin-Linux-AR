@@ -12,7 +12,7 @@ Compile a Rust package and its dependencies
 
 ```cargo build --release```
 
-**Build specific package**
+**بناء حزمة محددة**
 
 ```cargo build -p [package]```
 
@@ -52,7 +52,7 @@ Debug builds compile faster but run slower. Release builds are optimized but tak
 > Build with optimizations (release profile)
 
 **--profile** _name_
-> Build with specific profile
+> بناء مع ملف تعريف محدد
 
 **-p**, **--package** _spec_
 > Build only specified packages

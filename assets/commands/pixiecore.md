@@ -24,7 +24,7 @@ All-in-one PXE network boot server
 
 ```sudo pixiecore boot [vmlinuz] [initrd.img] --listen-addr [192.168.1.1]```
 
-**Enable debug output**
+**مكّن مخرجات التصحيح**
 
 ```sudo pixiecore boot [vmlinuz] [initrd.img] --debug```
 

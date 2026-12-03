@@ -8,7 +8,7 @@ CLI for Kubernetes-native Java framework
 
 ```quarkus create app [com.example:myapp]```
 
-**Start development mode**
+**ابدأ وضع التطوير**
 
 ```quarkus dev```
 
@@ -43,7 +43,7 @@ CLI for Kubernetes-native Java framework
 # PARAMETERS
 
 **create app** _NAME_
-> Create new application.
+> إنشاء تطبيق جديد.
 
 **create cli**
 > Create CLI application.

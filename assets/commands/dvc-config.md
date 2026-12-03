@@ -41,7 +41,7 @@ _VALUE_
 > Configuration value.
 
 **--global**
-> Use global configuration.
+> استخدم التهيئة العالمية.
 
 **--system**
 > Use system configuration.

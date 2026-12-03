@@ -12,7 +12,7 @@ controls Private Internet Access VPN from the command line
 
 ```piactl disconnect```
 
-**Show connection status**
+**اعرض حالة الاتصال**
 
 ```piactl get connectionstate```
 
@@ -28,7 +28,7 @@ controls Private Internet Access VPN from the command line
 
 ```piactl get region```
 
-**Enable kill switch**
+**تمكين مفتاح القتل**
 
 ```piactl set killswitch on```
 

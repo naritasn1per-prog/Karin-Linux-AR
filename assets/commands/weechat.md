@@ -64,7 +64,7 @@ Extensible terminal-based chat client
 > Don't load scripts.
 
 **-t**, **--temp-dir**
-> Use temporary directory.
+> استخدم دليل مؤقت.
 
 **-u**, **--upgrade**
 > Upgrade from previous session.

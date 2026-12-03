@@ -24,7 +24,7 @@ Force **yarn** (for example from a sub-directory)
 
 ```zapier-platform test --yarn```
 
-**Run with environment variables**
+**تشغيل مع متغيرات البيئة**
 
 ```CLIENT_ID=[1234] CLIENT_SECRET=[abcd] zapier-platform test```
 
