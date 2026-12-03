@@ -1,22 +1,22 @@
 # TAGLINE
 
-lightweight terminal session manager
+مدير خفيف الوزن لجلسات الطرفية
 
 # TLDR
 
-**Create** a new session with a command
+**إنشاء** جلسة جديدة لتشغيل أمر
 
 ```abduco -c [session_name] [command]```
 
-**Attach** to an existing session
+**الاتصال** بجلسة قائمة
 
 ```abduco -a [session_name]```
 
-**List** all active sessions
+**سرد** جميع الجلسات النشطة
 
 ```abduco```
 
-Create a session and **detach** immediately
+إنشاء جلسة و**الانفصال** عنها فورًا
 
 ```abduco -n [session_name] [command]```
 
@@ -26,43 +26,43 @@ Create a session and **detach** immediately
 
 # DESCRIPTION
 
-**abduco** (Latin: "to lead away, carry off") is a lightweight session management tool that provides terminal session detachment and reattachment. It allows processes to continue running when you disconnect from a terminal and reattach later.
+**abduco**، واسمه باللاتينية يعني «يقود بعيدًا أو يحمل بعيدًا»، أداة خفيفة لإدارة جلسات الطرفية بالانفصال عنها والاتصال بها مجددًا. تتيح للعمليات مواصلة التشغيل عند قطع الاتصال بالطرفية ثم استعادته لاحقًا.
 
-Unlike **screen** or **tmux**, abduco focuses solely on session management without window multiplexing or split panes. This minimalist approach results in a small, fast, and reliable tool. For multiplexing features, it pairs well with **dvtm**.
+بخلاف **screen** أو **tmux**، يركّز abduco على إدارة الجلسات دون تعدّد النوافذ أو تقسيم الشاشة إلى أجزاء. ينتج عن هذا النهج أداة صغيرة وسريعة وموثوقة. وللحصول على ميزات تعدّد النوافذ، يمكن استخدامها مع **dvtm**.
 
 # PARAMETERS
 
 **-c** _session_
-> Create a new session with the given name
+> ينشئ جلسة جديدة بالاسم المحدّد
 
 **-a** _session_
-> Attach to an existing session (read-only if already attached)
+> يتصل بجلسة قائمة، في وضع القراءة فقط إذا كان هناك اتصال قائم بها
 
 **-A** _session_
-> Attach to existing session or create if it doesn't exist
+> يتصل بجلسة قائمة أو ينشئها إذا لم تكن موجودة
 
 **-n** _session_
-> Create a new detached session
+> ينشئ جلسة جديدة منفصلة
 
 **-e** _key_
-> Set the detach key (default: Ctrl+\\)
+> يضبط مفتاح الانفصال، وهو افتراضيًا Ctrl+\
 
 **-r**
-> Enable read-only mode when attaching
+> يفعّل وضع القراءة فقط عند الاتصال
 
 **-f**
-> Force creation even if session exists
+> يفرض إنشاء الجلسة حتى إن كانت موجودة
 
 **-l**
-> Low bandwidth mode (reduced screen updates)
+> يفعّل وضع النطاق الترددي المنخفض، فيقلّل تحديثات الشاشة
 
 # CAVEATS
 
-**abduco** only handles session management; it does not provide window splitting or multiplexing. For those features, combine it with **dvtm**. Sessions are stored in /tmp or $ABDUCO_SOCKET_DIR and may be lost on system reboot unless configured otherwise.
+**abduco** يدير الجلسات فقط دون تقسيم النوافذ أو تعدّدها. للحصول على هاتين الميزتين، استخدمه مع **dvtm**. تُخزَّن الجلسات في /tmp أو في $ABDUCO_SOCKET_DIR، وقد تُفقد عند إعادة تشغيل النظام ما لم تغيّر الإعدادات.
 
 # HISTORY
 
-**abduco** was written by Marc Andre Tanner and first released in **2014**. It was designed as a minimal alternative to GNU Screen and tmux, following the Unix philosophy of doing one thing well. The tool is often paired with **dvtm** (dynamic virtual terminal manager) by the same author.
+**abduco** كتبه Marc Andre Tanner وصدر أول مرة عام **2014**. صُمّم بديلًا بسيطًا لـGNU Screen وtmux، وفق فلسفة Unix التي تقضي بأداء وظيفة واحدة بإتقان. ويُستخدم غالبًا مع **dvtm**، أي مدير الطرفيات الافتراضية الديناميكي، من المؤلف نفسه.
 
 # INSTALL
 

@@ -1,0 +1,19 @@
+[
+  "assets/commands/2048.md",
+  "assets/commands/3d-ascii-viewer.md",
+  "assets/commands/a2p.md",
+  "assets/commands/abduco.md",
+  "assets/commands/basename.md",
+  "assets/commands/clear.md",
+  "assets/commands/dirname.md",
+  "assets/commands/false.md",
+  "assets/commands/logname.md",
+  "assets/commands/ls.md",
+  "assets/commands/nproc.md",
+  "assets/commands/pwd.md",
+  "assets/commands/sleep.md",
+  "assets/commands/true.md",
+  "assets/commands/tty.md",
+  "assets/commands/whoami.md",
+  "assets/tips.md"
+]

@@ -1,22 +1,22 @@
 # TAGLINE
 
-clear the terminal screen
+يمسح شاشة الطرفية
 
 # TLDR
 
-**Clear the terminal screen**
+**مسح شاشة الطرفية**
 
 ```clear```
 
-**Clear and reset scrollback buffer**
+**مسح مخزن سجل التمرير وإعادة ضبطه**
 
 ```clear -x```
 
-**Clear for a specific terminal type**
+**المسح لنوع طرفية محدّد**
 
 ```clear -T [xterm-256color]```
 
-**Alternative using ANSI escape codes**
+**بديل يستخدم تسلسلات الإفلات ANSI**
 
 ```printf '\033[2J\033[H'```
 
@@ -27,29 +27,29 @@ clear the terminal screen
 # PARAMETERS
 
 **-T** _type_
-> Specify the terminal type to use instead of $TERM
+> يحدّد نوع الطرفية المطلوب استخدامه بدلًا من $TERM
 
 **-V**
-> Print version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 **-x**
-> Don't attempt to clear the terminal's scrollback buffer
+> لا يحاول مسح مخزن سجل التمرير في الطرفية
 
 # DESCRIPTION
 
-**clear** clears the terminal screen if this is possible, including its scrollback buffer (if the extended E3 capability is defined). It looks in the environment for the terminal type given by the environment variable TERM and then queries the terminfo database to determine how to clear the screen.
+**clear** يمسح شاشة الطرفية متى أمكن، بما فيها مخزن سجل التمرير إذا كانت الإمكانية الموسّعة E3 معرّفة. يستعلم من البيئة عن نوع الطرفية المحدّد في متغير البيئة TERM، ثم يرجع إلى قاعدة بيانات terminfo لمعرفة كيفية مسح الشاشة.
 
-The command outputs escape sequences that instruct the terminal emulator to clear the visible screen area and, by default, the scrollback buffer as well. This is equivalent to pressing Ctrl+L in many shells, though Ctrl+L typically only clears the visible portion without affecting scrollback.
+يطبع الأمر تسلسلات إفلات تطلب من محاكي الطرفية مسح الجزء الظاهر من الشاشة، وكذلك مخزن سجل التمرير افتراضيًا. يشبه ذلك الضغط على Ctrl+L في صدفات كثيرة، لكن Ctrl+L يمسح عادةً الجزء الظاهر وحده دون التأثير في سجل التمرير.
 
-The clear command is useful for privacy (removing sensitive output from view), reducing visual clutter during long terminal sessions, and resetting the terminal to a known state.
+يفيد clear في الخصوصية بإخفاء المخرجات الحساسة عن الأنظار، وتقليل ازدحام الشاشة خلال جلسات الطرفية الطويلة، وإعادة الطرفية إلى حالة معروفة.
 
 # CAVEATS
 
-Not all terminals support clearing the scrollback buffer; in such cases only the visible screen is cleared. The behavior depends on the terminal emulator's implementation of the clear sequence. In some configurations, Ctrl+L provides similar functionality but may behave differently regarding scrollback. The cleared content is not securely erased from memory; for sensitive data, consider closing the terminal entirely.
+قد لا تدعم بعض الطرفيات مسح مخزن سجل التمرير، وفي هذه الحالة يُمسح الجزء الظاهر وحده. يعتمد السلوك على طريقة تنفيذ محاكي الطرفية لتسلسل المسح. في بعض الإعدادات، يوفّر Ctrl+L وظيفة شبيهة وقد يختلف سلوكه تجاه سجل التمرير. لا يُمحى المحتوى الممسوح من الذاكرة مسحًا آمنًا. عند التعامل مع بيانات حساسة يمكن إغلاق الطرفية بالكامل.
 
 # HISTORY
 
-The **clear** command has been part of Unix systems since the early days, originating from the **termcap** library system for terminal-independent screen handling. The modern implementation is part of the **ncurses** package, which provides terminal handling capabilities for Unix-like systems. The command has remained essentially unchanged in functionality over the decades, though the underlying terminal handling mechanisms have evolved from termcap to terminfo.
+كان الأمر **clear** جزءًا من أنظمة Unix منذ بداياتها. نشأ من نظام مكتبة **termcap** للتعامل مع الشاشة دون الارتباط بنوع طرفية معيّن. التطبيق الحديث جزء من حزمة **ncurses** التي توفر وظائف التعامل مع الطرفيات في الأنظمة الشبيهة بـUnix. ظلت وظيفة الأمر على حالها تقريبًا على مدى عقود، بينما تطوّرت آليات التعامل مع الطرفية من termcap إلى terminfo.
 
 # INSTALL
 

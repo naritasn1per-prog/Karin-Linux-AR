@@ -241,7 +241,18 @@ private fun CommandSectionColumn(
             text = when (section.title.uppercase()) {
                 "TLDR" -> "أمثلة عملية"
                 "SYNOPSIS" -> "صيغة الاستخدام"
-                "PARAMETERS" -> "المعاملات والخيارات"
+                "PARAMETERS", "OPTIONS", "COMMON OPTIONS" -> "المعاملات والخيارات"
+                "EXAMPLE", "EXAMPLES" -> "أمثلة"
+                "CONTROLS", "KEY BINDINGS", "KEYBINDINGS", "KEYBOARD SHORTCUTS" -> "التحكم واختصارات لوحة المفاتيح"
+                "EXIT STATUS", "EXIT CODES" -> "حالة الخروج"
+                "CONFIGURATION" -> "الإعدادات"
+                "COMMANDS", "SUBCOMMANDS" -> "الأوامر"
+                "ENVIRONMENT", "ENVIRONMENT VARIABLES" -> "متغيرات البيئة"
+                "WORKFLOW" -> "خطوات العمل"
+                "FEATURES" -> "الميزات"
+                "PREVIEW" -> "معاينة"
+                "OUTPUT" -> "المخرجات"
+                "OUTPUT FORMAT", "OUTPUT FORMATS" -> "تنسيقات المخرجات"
                 "DESCRIPTION" -> "الوصف"
                 "CAVEATS" -> "تنبيهات"
                 "HISTORY" -> "التاريخ"
@@ -281,7 +292,15 @@ private fun CommandSectionColumn(
                 )
 
                 section.title == "RESOURCES" && resources.isNotEmpty() -> ChipFlowRow(
-                    labels = resources.map { it.label },
+                    labels = resources.map { resource ->
+                        when (resource.label.trim().lowercase()) {
+                            "homepage", "website" -> "الموقع الرسمي"
+                            "source code" -> "الكود المصدري"
+                            "documentation" -> "التوثيق"
+                            "manual", "man page" -> "صفحة الدليل"
+                            else -> resource.label
+                        }
+                    },
                     onClick = { uriHandler.openUri(resources[it].url) },
                 )
 

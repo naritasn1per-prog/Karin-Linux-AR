@@ -1,0 +1,33 @@
+{
+  "assets/commands/3d-ascii-viewer.md": [
+    "29"
+  ],
+  "assets/commands/a2p.md": [
+    "31",
+    "34"
+  ],
+  "assets/commands/abduco.md": [
+    "35",
+    "38",
+    "41",
+    "44",
+    "47"
+  ],
+  "assets/commands/basename.md": [
+    "38"
+  ],
+  "assets/commands/clear.md": [
+    "29"
+  ],
+  "assets/commands/ls.md": [
+    "41",
+    "71"
+  ],
+  "assets/commands/sleep.md": [
+    "39",
+    "54"
+  ],
+  "assets/tips.md": [
+    "144"
+  ]
+}

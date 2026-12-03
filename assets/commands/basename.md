@@ -1,22 +1,22 @@
 # TAGLINE
 
-Strip directory and suffix from filenames.
+يزيل مكوّنات المجلد واللاحقة من أسماء الملفات.
 
 # TLDR
 
-**Extract** filename from path
+**استخراج** اسم الملف من المسار
 
 ```basename [/path/to/file.txt]```
 
-**Remove** suffix
+**إزالة** اللاحقة
 
 ```basename [/path/to/file.txt] [.txt]```
 
-**Multiple** files
+**معالجة ملفات متعددة**
 
 ```basename -a [/path/to/file1.txt] [/path/to/file2.txt]```
 
-Remove **any suffix**
+إزالة **أي لاحقة**
 
 ```basename -s [.txt] [/path/to/file.txt]```
 
@@ -26,34 +26,34 @@ Remove **any suffix**
 
 # DESCRIPTION
 
-**basename** removes directory components from a pathname, leaving only the final filename. It can optionally remove a trailing suffix, making it useful for extracting filenames in shell scripts.
+**basename** يزيل مكوّنات المجلد من المسار ويُبقي اسم الملف الأخير فقط. ويمكنه إزالة لاحقة من نهاية الاسم عند الطلب، مما يفيد في استخراج أسماء الملفات في سكربتات الصدفة.
 
-The tool is part of GNU coreutils and commonly used in build scripts and file processing pipelines.
+الأداة جزء من GNU coreutils، ويشيع استخدامها في سكربتات البناء وسلاسل معالجة الملفات.
 
 # PARAMETERS
 
 **-a**, **--multiple**
-> Process multiple arguments
+> يعالج عدة معاملات
 
 **-s**, **--suffix=**_suffix_
-> Remove trailing suffix
+> يزيل اللاحقة من نهاية الاسم
 
 **-z**, **--zero**
-> Separate output with NUL instead of newline
+> يفصل عناصر المخرجات بالمحرف NUL بدلًا من محرف السطر الجديد
 
 # BEHAVIOR
 
-Given `/path/to/file.txt`:
-- **basename** returns `file.txt`
-- **basename** with suffix `.txt` returns `file`
+عند استخدام المسار `/path/to/file.txt`:
+- يعيد **basename** القيمة `file.txt`
+- يعيد **basename** عند تحديد اللاحقة `.txt` القيمة `file`
 
 # CAVEATS
 
-Only removes a single trailing suffix exactly matching the argument — `basename file.tar.gz .gz` yields `file.tar`, not `file`. The path does not need to exist on disk. The two-argument form (positional suffix) is the POSIX behavior; `-s` plus `-a` is the GNU extension that supports multiple inputs and a non-positional suffix. In Bash scripts the parameter-expansion forms `${filepath##*/}` and `${name%.txt}` are faster than spawning `basename`.
+لا يزيل الأمر سوى لاحقة واحدة في نهاية الاسم تطابق المعامل تمامًا. يُرجع `basename file.tar.gz .gz` القيمة `file.tar` بدلًا من `file`. لا يلزم وجود المسار على القرص. الصيغة ذات المعاملين، حيث تحدَّد اللاحقة بحسب موضعها، هي صيغة POSIX. أما استخدام `-s` مع `-a` فهو امتداد GNU يتيح مدخلات متعددة ويحدّد اللاحقة بخيار صريح. في سكربتات Bash، صيغتا توسيع المعاملات `${filepath##*/}` و`${name%.txt}` أسرع من تشغيل عملية منفصلة لتنفيذ `basename`.
 
 # HISTORY
 
-**basename** has been part of Unix since the early days, included in POSIX standards, and is available in GNU coreutils since **1992**.
+**basename** كان جزءًا من Unix منذ بداياته، وهو مشمول في معايير POSIX ومتوفر في GNU coreutils منذ **1992**.
 
 # INSTALL
 

@@ -1,26 +1,26 @@
 # TAGLINE
 
-Return successful exit status
+يعيد حالة خروج تدل على النجاح
 
 # TLDR
 
-**Return success** exit status
+**إرجاع حالة خروج ناجحة**
 
 ```true```
 
-**Use in infinite loop**
+**الاستخدام في حلقة لا نهائية**
 
 ```while true; do [command]; sleep [1]; done```
 
-**Use in conditional** as placeholder
+**الاستخدام في شرط** بصفته عنصرًا نائبًا
 
 ```if true; then echo "always runs"; fi```
 
-**Ignore command failure** in scripts
+**تجاهل إخفاق أمر** في السكربتات
 
 ```command || true```
 
-**As no-op command** in shell
+**الاستخدام في الصدفة كأمر لا ينفّذ أي إجراء**
 
 ```true; echo "continues regardless"```
 
@@ -30,24 +30,24 @@ Return successful exit status
 
 # DESCRIPTION
 
-**true** does nothing except return an exit status of 0 (success). Any arguments provided are ignored.
+**true** لا ينفّذ أي إجراء سوى إرجاع حالة الخروج 0 (النجاح). ويتجاهل أي معاملات تُمرّر إليه.
 
-The command is used in shell scripts where a command is syntactically required but no action is needed. Common uses include:
+يُستخدم الأمر في سكربتات الصدفة عندما تتطلب الصيغة وجود أمر دون الحاجة إلى إجراء. من الاستخدامات الشائعة:
 
-- Infinite loops: **while true; do ...; done**
-- Ignoring failures: **command || true** (prevents script exit with set -e)
-- Placeholder in conditionals when logic is still being developed
-- Initializing variables with command substitution that must succeed
+- الحلقات اللانهائية: **while true; do ...; done**
+- تجاهل الإخفاقات: **command || true** (يمنع إنهاء السكربت عند تفعيل set -e)
+- استخدامه عنصرًا نائبًا في العبارات الشرطية أثناء تطوير منطقها
+- تهيئة المتغيرات باستخدام استبدال أمر يجب أن ينجح
 
-As a shell builtin in most shells, true executes without spawning a subprocess, making it efficient for frequent use in loops.
+يعمل true في معظم الصدفات كأمر مدمج دون إنشاء عملية فرعية، مما يجعله مناسبًا للاستخدام المتكرر داخل الحلقات.
 
 # CAVEATS
 
-Although true ignores all arguments, it still parses them. Some implementations treat **--help** and **--version** specially. The external binary /usr/bin/true exists for use when a builtin is not available or when exec is needed.
+رغم أن true يتجاهل جميع المعاملات، فإنه يحلّلها. تتعامل بعض تطبيقاته مع **--help** و**--version** معاملة خاصة. يتوفر الملف التنفيذي الخارجي /usr/bin/true لاستخدامه عند غياب الأمر المدمج أو الحاجة إلى exec.
 
 # HISTORY
 
-true has been part of Unix since Version 7 Unix in **1979**. It was originally implemented as an empty shell script or a program that simply called exit(0). The companion command **false** returns exit status 1. Both are specified by POSIX and exist as both shell builtins and standalone binaries.
+كان true جزءًا من Unix منذ Version 7 Unix عام **1979**. نُفّذ في الأصل كسكربت صدفة فارغ أو برنامج يستدعي exit(0) فقط. ويعيد الأمر المقابل **false** حالة الخروج 1. يحدّد POSIX الأمرين، ويتوفر كلاهما مدمجًا في الصدفة وفي ملف تنفيذي مستقل.
 
 # INSTALL
 

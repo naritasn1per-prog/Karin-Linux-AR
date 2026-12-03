@@ -1,18 +1,18 @@
 # TAGLINE
 
-directory path extraction utility
+أداة لاستخراج مسار المجلد من مسار كامل
 
 # TLDR
 
-**Get** directory path
+**استخراج** مسار المجلد
 
 ```dirname [/path/to/file.txt]```
 
-**Multiple** paths at once
+**معالجة عدة مسارات** دفعة واحدة
 
 ```dirname [/path/one/file1] [/path/two/file2]```
 
-**NUL-separated** output (for scripting)
+**مخرجات يفصلها المحرف NUL** للاستخدام في السكربتات
 
 ```dirname -z [/path/to/file]```
 
@@ -22,28 +22,28 @@ directory path extraction utility
 
 # DESCRIPTION
 
-**dirname** extracts the directory portion of a pathname, removing the last component. It's commonly used in shell scripts to find the directory containing a file or script.
+**dirname** يستخرج جزء المجلد من المسار بإزالة مكوّنه الأخير. يشيع استخدامه في سكربتات الصدفة لتحديد المجلد الذي يحتوي ملفًا أو سكربتًا.
 
-The command is the complement to basename.
+الأمر مكمّل للأمر basename.
 
 # PARAMETERS
 
 **-z**, **--zero**
-> Separate output with NUL instead of newline
+> يفصل عناصر المخرجات بالمحرف NUL بدلًا من محرف السطر الجديد
 
 # BEHAVIOR
 
-Given `/path/to/file.txt`:
-- **dirname** returns `/path/to`
+عند استخدام المسار `/path/to/file.txt`:
+- يعيد **dirname** القيمة `/path/to`
 
-Given `/path/to/`:
-- **dirname** returns `/path`
+عند استخدام المسار `/path/to/`:
+- يعيد **dirname** القيمة `/path`
 
-Given `file.txt`:
-- **dirname** returns `.`
+عند استخدام الاسم `file.txt`:
+- يعيد **dirname** القيمة `.`
 
-Given `/`:
-- **dirname** returns `/`
+عند استخدام المسار `/`:
+- يعيد **dirname** القيمة `/`
 
 # WORKFLOW
 
@@ -67,19 +67,19 @@ cd "$(dirname "$0")"  # Change to script's directory
 
 # COMMON USES
 
-**Script directory:**
+**مجلد السكربت:**
 ```bash
 #!/bin/bash
 SCRIPT_DIR=$(dirname "$0")
 source "$SCRIPT_DIR/config.sh"
 ```
 
-**Parent directory:**
+**المجلد الأب:**
 ```bash
 parent=$(dirname "/path/to/file")
 ```
 
-**Multiple levels:**
+**عدة مستويات:**
 ```bash
 # Go up two directories
 grandparent=$(dirname "$(dirname "/path/to/file")")
@@ -87,11 +87,11 @@ grandparent=$(dirname "$(dirname "/path/to/file")")
 
 # CAVEATS
 
-Doesn't resolve symbolic links (use readlink). Doesn't check if path exists. Trailing slashes affect output. Doesn't handle all edge cases (empty strings, etc.). Path doesn't need to exist.
+لا يحلّ الروابط الرمزية (استخدم readlink لذلك). لا يتحقق من وجود المسار. تؤثر الشرطات المائلة الأخيرة في المخرجات. ولا يعالج جميع الحالات الحدّية، مثل السلاسل الفارغة. لا يلزم وجود المسار.
 
 # HISTORY
 
-**dirname** has been part of Unix since the early days, included in POSIX standards alongside basename.
+**dirname** كان جزءًا من Unix منذ بداياته، وهو مشمول في معايير POSIX إلى جانب basename.
 
 # INSTALL
 

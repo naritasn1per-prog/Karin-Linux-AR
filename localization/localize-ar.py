@@ -15,6 +15,8 @@ ARABIC = re.compile(r"[\u0621-\u064A]")
 TOKENS = re.compile(r"`+[^`]*`+|\]\([^)]*\)|(?:https?://|(?<![\w/])/)[\w./%#?&=~+-]+|(?<!\w)--?[\w][\w-]*|\$\{?\w+\}?")
 REVIEW = ROOT / 'localization/ar/reviewed.json'
 MEMORY = ROOT / 'localization/ar/memory.json'
+PAGE_REVIEWS = ROOT / 'localization/ar/complete-pages.json'
+PRESERVED = ROOT / 'localization/ar/preserved-lines.json'
 LOCKED = re.compile(r"^\s*(?:`{3,}|<!--|# |\|)|^\s*$")
 
 
@@ -109,11 +111,16 @@ def main():
     batch.add_argument("--import-reviewed", type=Path, help="validate and checkpoint a translated batch")
     parser.add_argument("--limit", type=int, default=250, help="maximum exported source lines")
     parser.add_argument("--scope", choices=("all", "commands", "basics", "tips"), default="all")
+    parser.add_argument("--whole-pages", action="store_true", help="export all pending segments in each selected page")
+    parser.add_argument("--after", help="resume export after this asset path")
+    parser.add_argument("--path", action="append", default=[], help="select a specific asset path (repeatable)")
     args = parser.parse_args()
     if args.limit < 1:
         parser.error("--limit must be positive")
     reviewed = json.loads(REVIEW.read_text())
     memory = json.loads(MEMORY.read_text())
+    page_reviews = set(json.loads(PAGE_REVIEWS.read_text()))
+    preserved = json.loads(PRESERVED.read_text())
     incoming = {}
     if args.import_reviewed:
         payload = json.loads(args.import_reviewed.read_text())
@@ -138,18 +145,29 @@ def main():
     touched = set(git("diff", "--name-only", BASE, "--", *ASSETS).decode().splitlines())
     markdown = {path for path in baseline if path.endswith(".md")}
     commands = {path for path in markdown if path.startswith("assets/commands/")}
+    unknown = (set(args.path) | page_reviews | preserved.keys()) - markdown
+    if unknown:
+        parser.error(f"unknown content paths: {', '.join(sorted(unknown))}")
     pending = []
+    last_page = None
+    batch_full = False
     incomplete = {}
     index = []
     rendered = {}
     reviewed_pages = set()
     changed = set()
-    manual_lines = memory_lines = 0
+    manual_lines = memory_lines = preserved_lines = 0
     for path, original in originals(sorted(markdown)):
         manual = reviewed.get(path, {})
         changes = {}
+        page_pending = []
         missing = 0
+        preserved_here = set(preserved.get(path, []))
         for line, source in segments(path, original):
+            if line in preserved_here:
+                preserved_here.remove(line)
+                preserved_lines += 1
+                continue
             if (path, line) in incoming:
                 item = incoming.pop((path, line))
                 if item["source"] != source or (line in manual and item["arabic"] != manual[line]):
@@ -165,10 +183,24 @@ def main():
             else:
                 missing += 1
                 scope = "commands" if path in commands else "tips" if path == "assets/tips.md" else "basics"
-                if args.export and len(pending) < args.limit and args.scope in {"all", scope}:
-                    pending.append({"path": path, "line": line, "source": source, "arabic": ""})
+                if (
+                    args.export and not batch_full and args.scope in {"all", scope}
+                    and (not args.path or path in args.path)
+                    and (not args.after or path > args.after)
+                ):
+                    page_pending.append({"path": path, "line": line, "source": source, "arabic": ""})
+        if page_pending:
+            capacity = args.limit - len(pending)
+            if args.whole_pages and pending and len(page_pending) > capacity:
+                batch_full = True
+            else:
+                pending.extend(page_pending if args.whole_pages else page_pending[:capacity])
+                last_page = path
+                batch_full = len(pending) >= args.limit
         if missing:
             incomplete[path] = missing
+        if preserved_here:
+            raise ValueError(f"{path}: invalid preserved line numbers: {sorted(preserved_here)}")
         if manual.keys() - changes.keys():
             raise ValueError(f"{path}: review flags a protected or missing line")
         if changes:
@@ -185,8 +217,13 @@ def main():
     if touched - changed:
         raise SystemExit(f"Changes lack review records: {sorted(touched-changed)}")
     if args.export:
-        args.export.write_text(json.dumps({"base": BASE, "items": pending}, ensure_ascii=False, indent=2) + "\n")
+        args.export.write_text(json.dumps({
+            "base": BASE, "last_page": last_page if args.whole_pages else None, "items": pending,
+        }, ensure_ascii=False, indent=2) + "\n")
         return
+    remaining_reviewed = page_reviews & incomplete.keys()
+    if remaining_reviewed or page_reviews - reviewed_pages:
+        raise ValueError(f"Page review is incomplete: {sorted(remaining_reviewed | (page_reviews - reviewed_pages))}")
     if args.import_reviewed:
         save_review(reviewed)
     for path, expected in rendered.items():
@@ -203,12 +240,23 @@ def main():
         index_path.write_bytes(index_contents)
     elif index_path.read_bytes() != index_contents:
         raise SystemExit("Arabic search index differs from the reviewed taglines")
+    reviewed_lines = manual_lines + memory_lines
+    remaining_lines = sum(incomplete.values())
+    candidate_lines = reviewed_lines + remaining_lines
     print(json.dumps({
         "command_pages": len(commands),
         "content_pages": len(markdown),
         "pages_with_reviewed_prose": len(reviewed_pages),
-        "reviewed_lines": manual_lines + memory_lines,
+        "reviewed_lines": reviewed_lines,
+        "remaining_candidate_lines": remaining_lines,
+        "total_candidate_lines": candidate_lines,
+        "candidate_lines_reviewed_pct": round(100 * reviewed_lines / candidate_lines, 4) if candidate_lines else 0,
+        "fully_reviewed_pages": len(page_reviews),
+        "partially_reviewed_pages": len(reviewed_pages - page_reviews),
+        "untranslated_pages": len(markdown - reviewed_pages),
+        "fully_reviewed_page_paths": sorted(page_reviews),
         "manual_lines": manual_lines,
+        "audited_non_prose_lines": preserved_lines,
         "exact_memory_lines": memory_lines,
         "unreviewed_pages": sorted(markdown - reviewed_pages),
         "remaining_candidate_lines_by_page": incomplete,

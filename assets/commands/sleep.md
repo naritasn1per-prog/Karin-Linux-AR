@@ -1,30 +1,30 @@
 # TAGLINE
 
-Pause execution for specified duration
+يوقف التنفيذ مؤقتًا للمدة المحدّدة
 
 # TLDR
 
-Delay in **seconds**
+التأخير **بالثواني**
 
 ```sleep [seconds]```
 
-Delay in **minutes** (other units: d=day, h=hour, s=second)
+التأخير **بالدقائق** (الوحدات الأخرى: d لليوم وh للساعة وs للثانية)
 
 ```sleep [minutes]m```
 
-Delay for **1 day 3 hours**
+التأخير لمدة **يوم واحد وثلاث ساعات**
 
 ```sleep 1d 3h```
 
-Execute a command after **20 minutes** delay
+تنفيذ أمر بعد تأخير مدته **20 دقيقة**
 
 ```sleep 20m && [command]```
 
-Delay **forever**
+التأخير **إلى أجل غير محدد**
 
 ```sleep infinity```
 
-Display **help**
+عرض **المساعدة**
 
 ```sleep --help```
 
@@ -37,42 +37,42 @@ Display **help**
 # PARAMETERS
 
 **NUMBER**
-> Amount of time to sleep
+> مدة التوقّف المؤقت
 
 **s**
-> Seconds (default if no suffix)
+> الثواني، وهي الوحدة الافتراضية عند غياب اللاحقة
 
 **m**
-> Minutes
+> الدقائق
 
 **h**
-> Hours
+> الساعات
 
 **d**
-> Days
+> الأيام
 
 **infinity** / **inf**
-> Sleep forever (until interrupted)
+> التوقّف إلى أجل غير محدّد حتى المقاطعة
 
 **--help**
 > يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
-> Output version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 
-**sleep** pauses execution for a specified amount of time. It accepts floating-point numbers and multiple time arguments which are summed together. The command is commonly used in shell scripts to add delays between operations or to wait for external processes.
+**sleep** يوقف التنفيذ مؤقتًا لمدة محدّدة. يقبل أعدادًا بالفاصلة العائمة وعدة معاملات زمنية يجمع مددها. يشيع استخدامه في سكربتات الصدفة لإضافة فواصل زمنية بين العمليات أو انتظار عمليات خارجية.
 
-GNU sleep supports time suffixes (s, m, h, d) and the special value infinity for indefinite pausing. Multiple arguments are added together, allowing expressions like **sleep 1h 30m** for 90 minutes.
+يدعم GNU sleep لواحق الوحدات الزمنية (s وm وh وd) والقيمة الخاصة infinity للتوقّف إلى أجل غير محدّد. تُجمع المدد عند تمرير عدة معاملات. مثلًا، يحدّد **sleep 1h 30m** مدة قدرها 90 دقيقة.
 
 # CAVEATS
 
-Time precision depends on system capabilities; very small fractions may not be honored exactly. The infinity option keeps the process running until killed, consuming minimal resources. Not all implementations support suffixes or multiple arguments (POSIX only requires seconds).
+تعتمد دقة التوقيت على قدرات النظام، وقد يتعذّر الالتزام بالكسور الزمنية الصغيرة جدًا بدقة. تُبقي القيمة infinity العملية قيد التشغيل إلى أن تُنهى، مع استهلاك قدر ضئيل من الموارد. قد لا تدعم بعض التطبيقات اللواحق أو تعدّد المعاملات، إذ إن POSIX لا يشترط سوى دعم الثواني.
 
 # HISTORY
 
-Sleep has been part of Unix since **Version 4 Unix (1973)**. The original implementation only accepted integer seconds. GNU coreutils extended it with floating-point support, time suffixes, and multiple arguments. The infinity feature was added to simplify scripts that need indefinite waits.
+كان sleep جزءًا من Unix منذ **Version 4 Unix (1973)**. لم يقبل تطبيقه الأصلي إلا أعدادًا صحيحة من الثواني. وسّع GNU coreutils إمكاناته ليدعم الأعداد بالفاصلة العائمة واللواحق الزمنية وتعدّد المعاملات. أضيفت ميزة infinity لتبسيط السكربتات التي تحتاج إلى انتظار غير محدّد المدة.
 
 # INSTALL
 

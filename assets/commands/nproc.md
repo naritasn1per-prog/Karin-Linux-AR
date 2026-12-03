@@ -1,22 +1,22 @@
 # TAGLINE
 
-prints the number of processing units available to the current process
+يطبع عدد وحدات المعالجة المتاحة للعملية الحالية
 
 # TLDR
 
-**Print number of processing units**
+**طباعة عدد وحدات المعالجة**
 
 ```nproc```
 
-**Print all installed processors** (ignoring cgroups)
+**طباعة عدد المعالجات المثبّتة كلها** مع تجاهل قيود cgroups
 
 ```nproc --all```
 
-**Print number minus N**
+**طباعة العدد بعد طرح N**
 
 ```nproc --ignore [2]```
 
-**Use in make for parallel jobs**
+**الاستخدام في make لتشغيل المهام بالتوازي**
 
 ```make -j$(nproc)```
 
@@ -27,10 +27,10 @@ prints the number of processing units available to the current process
 # PARAMETERS
 
 **--all**
-> Print total number of installed processors, ignoring cgroup limits.
+> يطبع إجمالي عدد المعالجات المثبّتة مع تجاهل قيود cgroup.
 
 **--ignore=** _N_
-> Exclude N processors from count.
+> يستبعد N معالجات من العدد.
 
 **--help**
 > يعرض المساعدة.
@@ -40,23 +40,23 @@ prints the number of processing units available to the current process
 
 # DESCRIPTION
 
-**nproc** prints the number of processing units available to the current process. This is useful for parallelizing builds and other workloads.
+**nproc** يطبع عدد وحدات المعالجة المتاحة للعملية الحالية. يفيد ذلك في تشغيل عمليات البناء وأعباء العمل الأخرى بالتوازي.
 
-By default, nproc respects cgroup limits, returning the number of CPUs available within containerized environments. This makes it container-aware - a container limited to 4 CPUs will see 4, not the host's full CPU count.
+يراعي nproc افتراضيًا قيود cgroup، فيعيد العدد المتاح من وحدات المعالجة المركزية ضمن بيئات الحاويات. فإذا حُدّدت الحاوية بأربع وحدات، فسيرى البرنامج أربع وحدات بدلًا من العدد الكامل في المضيف.
 
-The **--all** option ignores cgroup limits and returns the total number of installed processors. This is useful when you need to know the actual hardware regardless of containerization.
+يتجاهل الخيار **--all** قيود cgroup ويعيد إجمالي عدد المعالجات المثبّتة. يفيد ذلك في معرفة العتاد الفعلي بغض النظر عن استخدام الحاويات.
 
-Combined with **--ignore**, you can reserve CPUs for system tasks. For example, `nproc --ignore=1` leaves one core free.
+يتيح الجمع مع **--ignore** حجز وحدات معالجة لمهام النظام. مثلًا، يترك `nproc --ignore=1` نواة واحدة متاحة.
 
-Common usage is setting parallel build jobs: `make -j$(nproc)` compiles with one job per available processor. This maximizes build speed while respecting system limits.
+من الاستخدامات الشائعة تحديد عدد مهام البناء المتوازية: ينفّذ `make -j$(nproc)` البناء بمهمة واحدة لكل معالج متاح. يرفع ذلك سرعة البناء مع مراعاة قيود النظام.
 
 # CAVEATS
 
-Does not account for hyperthreading - two hyperthreads on one core count as two processors. May not reflect current CPU frequency or thermal throttling. SMT siblings are counted as separate processors. Results may vary in virtualized environments.
+لا يخصّص الأمر معاملة لتقنية hyperthreading، فيُحسب خيطان على نواة واحدة كمعالجين. وقد لا تعكس النتيجة تردّد وحدات المعالجة الحالي أو خفض الأداء بسبب الحرارة. وتُحسب خيوط SMT التي تتشارك نواة واحدة معالجات منفصلة. قد تختلف النتائج في البيئات الافتراضية.
 
 # HISTORY
 
-**nproc** is part of **GNU coreutils**. It was added to provide a portable way to query CPU count, replacing platform-specific methods. The command became essential for build systems and parallel processing scripts, providing consistent behavior across systems.
+**nproc** جزء من **GNU coreutils**. أضيف لتوفير طريقة قابلة للنقل للاستعلام عن عدد وحدات المعالجة بدلًا من الأساليب الخاصة بكل نظام تشغيل. وأصبح مكوّنًا أساسيًا في أنظمة البناء وسكربتات المعالجة المتوازية لأنه يعطي سلوكًا متّسقًا على أنظمة مختلفة.
 
 # INSTALL
 

@@ -1,22 +1,22 @@
 # TAGLINE
 
-return failure exit status
+يعيد حالة خروج تدل على الإخفاق
 
 # TLDR
 
-**Return failure status**
+**إرجاع حالة إخفاق**
 
 ```false```
 
-**Use in conditional**
+**الاستخدام في شرط**
 
 ```if false; then echo "never"; fi```
 
-**Chain with or**
+**ربط الأوامر باستخدام «أو»**
 
 ```false || echo "false returned failure"```
 
-**Infinite loop idiom** (until never succeeds)
+**صيغة حلقة لا نهائية** (لا ينجح شرط until أبدًا)
 
 ```until false; do :; done```
 
@@ -34,19 +34,19 @@ return failure exit status
 
 # DESCRIPTION
 
-**false** does nothing and returns a failure exit status (1). It's the counterpart to true and is used in shell scripts for flow control, testing, and as a placeholder.
+**false** لا ينفّذ أي إجراء ويعيد حالة خروج تدل على الإخفاق (1). وهو المقابل للأمر true، ويُستخدم في سكربتات الصدفة للتحكم في سير التنفيذ والاختبار وبصفته عنصرًا نائبًا.
 
-The command takes no operands and always exits with status 1, indicating failure. This makes it useful in conditional statements, loops that should never execute, and testing error handling.
+لا يأخذ الأمر أي معاملات تشغيل، وينهي عمله دائمًا بالحالة 1، أي الإخفاق. يفيد ذلك في العبارات الشرطية والحلقات التي يجب ألا تُنفّذ، وعند اختبار معالجة الأخطاء.
 
-false is a POSIX-standard command and shell builtin, providing a guaranteed failure exit status.
+الأمر false معياري في POSIX ومدمج في الصدفة، ويضمن إرجاع حالة خروج تدل على الإخفاق.
 
 # CAVEATS
 
-As a builtin, behavior may vary slightly between shells. Exit status is always 1 (or non-zero). Does absolutely nothing else.
+قد يختلف سلوك الأمر المدمج قليلًا بين الصدفات. تكون حالة الخروج دائمًا 1 (أو قيمة غير صفرية). ولا ينفّذ أي إجراء آخر.
 
 # HISTORY
 
-false has been part of Unix since **Version 7** (1979). It's one of the simplest Unix commands, existing solely to return a failure status. It's specified by POSIX and implemented as both a standalone utility and shell builtin.
+كان false جزءًا من Unix منذ **Version 7** عام 1979. وهو من أبسط أوامر Unix، إذ يقتصر عمله على إرجاع حالة إخفاق. يحدّده POSIX ويتوفر كأداة مستقلة وأمر مدمج في الصدفة.
 
 # INSTALL
 
