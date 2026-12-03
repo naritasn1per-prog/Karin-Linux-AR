@@ -20,7 +20,7 @@ Command-line internet speed test client
 
 ```speedtest-cli --server [12345]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```speedtest-cli --json```
 

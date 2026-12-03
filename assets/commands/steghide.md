@@ -83,7 +83,7 @@ Extract to **specific file**
 > Don't embed original filename
 
 **-f, --force**
-> Overwrite existing files
+> يستبدل الملفات الموجودة
 
 **-v, --verbose**
 > Detailed output

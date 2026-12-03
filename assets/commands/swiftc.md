@@ -20,7 +20,7 @@ Compile Swift source code to executables
 
 ```swiftc -g [file.swift] -o [program]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```swiftc -O [file.swift] -o [program]```
 

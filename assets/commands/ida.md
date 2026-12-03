@@ -16,7 +16,7 @@ disassembler and debugger for analyzing binary executables
 
 ```ida -B [binary]```
 
-**Run script**
+**تشغيل سكربت**
 
 ```ida -S[script.py] [binary]```
 
@@ -48,7 +48,7 @@ _file_
 > Run script on startup.
 
 **-L**_logfile_
-> Log file.
+> ملف السجل.
 
 **-c**
 > Create new database.

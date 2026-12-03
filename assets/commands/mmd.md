@@ -16,7 +16,7 @@ creates directories on MS-DOS filesystems
 
 ```mmd [a:path/to/dir]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mmd -v [a:dirname]```
 

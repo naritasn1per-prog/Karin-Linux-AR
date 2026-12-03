@@ -20,7 +20,7 @@ Android DEX file analysis and disassembly tool
 
 ```dexdump -e -d [classes.dex]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```dexdump [classes.dex] -o [output.txt]```
 

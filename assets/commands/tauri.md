@@ -89,7 +89,7 @@ Build desktop apps with web technologies
 # PARAMETERS
 
 **-v**, **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **-d**, **--debug**
 > Build with the debug profile (build and bundle).

@@ -16,7 +16,7 @@ Detect steganography in PNG and BMP images
 
 ```zsteg -E "[b1,rgb,lsb]" [image.png]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```zsteg -v [image.png]```
 

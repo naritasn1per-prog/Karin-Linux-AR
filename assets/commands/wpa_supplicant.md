@@ -8,7 +8,7 @@ WPA/WPA2 wireless network authentication
 
 ```wpa_supplicant -i [wlan0] -c [/etc/wpa_supplicant.conf]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```wpa_supplicant -i [wlan0] -c [config.conf] -d```
 

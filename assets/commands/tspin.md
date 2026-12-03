@@ -12,7 +12,7 @@ Log file syntax highlighter and viewer
 
 ```tspin -f [logfile.log]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [log] | tspin```
 

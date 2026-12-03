@@ -16,7 +16,7 @@ executes npm packages
 
 ```npx --no-install [package]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```npx [create-react-app] [my-app]```
 

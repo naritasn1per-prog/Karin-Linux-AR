@@ -8,7 +8,7 @@ Automated PHP code refactoring and upgrades
 
 ```vendor/bin/rector process [src/]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```vendor/bin/rector process [src/] --dry-run```
 
@@ -63,7 +63,7 @@ Automated PHP code refactoring and upgrades
 > Only show the diff of changes, without saving them.
 
 **--config**, **-c** _FILE_
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **--autoload-file**, **-a** _FILE_
 > Extra autoload file to include.

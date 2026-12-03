@@ -28,7 +28,7 @@ Find ROP gadgets in binary executables
 
 ```ROPgadget --binary [binary] --ropchain```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```ROPgadget --binary [binary] > [gadgets.txt]```
 

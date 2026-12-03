@@ -32,7 +32,7 @@ Benchmark Redis server performance
 
 ```redis-benchmark -P [16]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```redis-benchmark -q```
 
@@ -67,7 +67,7 @@ Benchmark Redis server performance
 > Quiet, show query/sec.
 
 **-a** _PASSWORD_
-> Authentication password.
+> كلمة مرور المصادقة.
 
 **--csv**
 > CSV output.

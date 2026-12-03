@@ -12,7 +12,7 @@ interactive Elixir shell
 
 ```iex -S mix```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```iex -e "IO.puts(:hello)"```
 

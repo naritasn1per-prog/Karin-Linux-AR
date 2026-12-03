@@ -12,7 +12,7 @@ deletes directories from MS-DOS filesystems
 
 ```mdeltree [a:dir1] [a:dir2]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mdeltree -v [a:dirname]```
 

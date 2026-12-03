@@ -28,7 +28,7 @@ Run Postman collections from the command line
 
 ```newman run [collection.json] -d [data.csv]```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```newman run [collection.json] --timeout-request [5000]```
 

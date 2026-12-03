@@ -8,11 +8,11 @@ Convert Ghostscript pbmraw or bitcmyk format into a LAVAFLOW printer stream
 
 ```foo2lava [options] < [input.pbm] > [output.prn]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2lava -r [600] < [input.pbm] > [output.prn]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```foo2lava -p [letter] < [input.pbm] > [output.prn]```
 

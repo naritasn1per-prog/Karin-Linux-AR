@@ -4,11 +4,11 @@ simple static file server
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```http-server```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```http-server -p [8080]```
 

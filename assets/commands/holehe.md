@@ -8,7 +8,7 @@ checks if an email is registered on various websites
 
 ```holehe [email@example.com]```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```holehe [email@example.com] --csv```
 
@@ -43,7 +43,7 @@ _EMAIL_
 > يعطّل تلوين المخرجات.
 
 **-t**, **--timeout** _SEC_
-> Request timeout.
+> المهلة الزمنية للطلب.
 
 **--help**
 > يعرض معلومات المساعدة.

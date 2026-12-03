@@ -4,7 +4,7 @@ Apache Maven build automation and dependency management tool
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```mvn package```
 
@@ -12,7 +12,7 @@ Apache Maven build automation and dependency management tool
 
 ```mvn clean install```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```mvn test```
 
@@ -63,7 +63,7 @@ _PHASES_
 > Compile project sources.
 
 **test**
-> Run unit tests.
+> يشغّل اختبارات الوحدات.
 
 **package**
 > Package compiled code (JAR, WAR, etc.).

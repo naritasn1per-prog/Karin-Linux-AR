@@ -8,7 +8,7 @@ Convert Ghostscript pbmraw or bitcmyk format into a QPDL printer stream
 
 ```foo2qpdl [options] < [input.pbm] > [output.prn]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2qpdl -r [600] < [input.pbm] > [output.prn]```
 

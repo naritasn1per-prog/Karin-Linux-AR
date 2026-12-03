@@ -20,7 +20,7 @@ character encoding detection and conversion
 
 ```enca -d [file.txt]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```enca -L [russian] [*.txt]```
 

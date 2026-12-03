@@ -24,7 +24,7 @@ manages Linode Kubernetes Engine clusters
 
 ```linode-cli lke pools-list [cluster_id]```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```linode-cli lke cluster-delete [cluster_id]```
 

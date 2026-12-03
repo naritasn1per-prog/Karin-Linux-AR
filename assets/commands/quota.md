@@ -16,7 +16,7 @@ Display disk usage and quota limits
 
 ```quota -g [groupname]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```quota -v```
 

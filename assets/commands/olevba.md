@@ -16,7 +16,7 @@ extracts and analyzes VBA macros
 
 ```olevba -d [document.doc]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```olevba --json [document.docm]```
 

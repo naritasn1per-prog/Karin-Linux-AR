@@ -67,10 +67,10 @@ This command is similar to `cargo doc` but provides fine-grained control over ru
 > Enable features
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 # OUTPUT FORMATS
 

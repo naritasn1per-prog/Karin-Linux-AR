@@ -8,7 +8,7 @@ open-source voice chat application
 
 ```mumble```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```mumble [mumble://server.example.com]```
 

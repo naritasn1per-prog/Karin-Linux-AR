@@ -8,7 +8,7 @@ opens files and URIs with their default applications (removed, use gio open)
 
 ```gvfs-open [file.pdf]```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```gvfs-open [https://example.com]```
 
@@ -37,7 +37,7 @@ _FILE_
 > يعرض معلومات المساعدة.
 
 **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

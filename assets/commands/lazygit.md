@@ -24,7 +24,7 @@ terminal user interface for git commands that simplifies common git workflows
 
 ```lazygit -c```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```lazygit -v```
 

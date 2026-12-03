@@ -4,7 +4,7 @@ POSIX-compliant shell optimized for speed
 
 # TLDR
 
-**Run script**
+**تشغيل سكربت**
 
 ```dash [script.sh]```
 

@@ -68,7 +68,7 @@ Run QGIS Processing algorithms from the command line
 > يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Show version details.
+> يعرض تفاصيل الإصدار.
 
 # DESCRIPTION
 

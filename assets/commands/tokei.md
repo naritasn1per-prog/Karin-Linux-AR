@@ -28,7 +28,7 @@ Fast source code line counter
 
 ```tokei -s [code]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```tokei -o json```
 

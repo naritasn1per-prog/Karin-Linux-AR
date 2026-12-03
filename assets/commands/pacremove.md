@@ -64,7 +64,7 @@ Remove without saving **.pacsave** backups
 > Set an alternate configuration file path.
 
 **--help**
-> Display usage information and exit.
+> يعرض معلومات الاستخدام ثم ينهي التنفيذ.
 
 **--version**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.

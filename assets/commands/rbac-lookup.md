@@ -50,7 +50,7 @@ _subject_query_
 > Kubeconfig file location.
 
 **--context** _NAME_
-> Kubeconfig context to use.
+> السياق المطلوب استخدامه من ملف kubeconfig.
 
 # DESCRIPTION
 

@@ -24,7 +24,7 @@ Fast internet-wide network scanner
 
 ```sudo zmap -p [80] -i [eth0] [target]```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```sudo zmap -p [80] -o [results.csv] -O csv [target]```
 

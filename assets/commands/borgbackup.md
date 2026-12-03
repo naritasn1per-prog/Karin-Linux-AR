@@ -80,13 +80,13 @@ Deduplicating backup with compression and encryption
 > Compression: none, lz4, zstd, zlib, lzma.
 
 **--exclude** _pattern_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **--progress**
 > Show progress during operations.
 
 **-v**, **--verbose**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **--stats**
 > Print statistics about the created archive (file count, size, dedup ratio).

@@ -33,7 +33,7 @@ The tool is a GNU replacement for yacc with additional features and better error
 # PARAMETERS
 
 **-o**, **--output=**_file_
-> Output file name
+> اسم ملف المخرجات
 
 **-d**, **--defines**
 > Generate a header file with token definitions (also spelled **--header**)

@@ -19,10 +19,10 @@ Convert raw RGB data to PPM format
 # PARAMETERS
 
 _width_
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 _height_
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **-headerskip** _bytes_
 > Skip header bytes.

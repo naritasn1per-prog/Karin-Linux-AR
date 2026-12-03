@@ -16,7 +16,7 @@ Simple Git protocol server for repository access
 
 ```git daemon --enable=receive-pack --base-path=[/repos]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```git daemon --verbose --base-path=[/repos]```
 

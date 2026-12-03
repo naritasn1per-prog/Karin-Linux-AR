@@ -20,7 +20,7 @@ Enable disk quota enforcement on filesystems
 
 ```sudo quotaon -g [/home]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sudo quotaon -v [/home]```
 

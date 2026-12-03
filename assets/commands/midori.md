@@ -8,7 +8,7 @@ lightweight web browser
 
 ```midori```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```midori [https://example.com]```
 

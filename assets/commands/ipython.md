@@ -8,7 +8,7 @@ Enhanced interactive Python shell
 
 ```ipython```
 
-**Run script**
+**تشغيل سكربت**
 
 ```ipython [script.py]```
 

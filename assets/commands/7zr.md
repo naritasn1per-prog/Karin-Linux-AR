@@ -12,11 +12,11 @@ minimal 7z-only file archiver
 
 ```7zr x [archive.7z]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```7zr l [archive.7z]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```7zr t [archive.7z]```
 
@@ -40,7 +40,7 @@ minimal 7z-only file archiver
 > Extract (flat, no paths)
 
 **l**
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **t**
 > Test archive integrity

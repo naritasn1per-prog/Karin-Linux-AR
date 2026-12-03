@@ -4,15 +4,15 @@ Create React App build and development scripts
 
 # TLDR
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```react-scripts start```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```react-scripts build```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```react-scripts test```
 
@@ -27,7 +27,7 @@ Create React App build and development scripts
 # COMMANDS
 
 **start**
-> Start development server.
+> يشغّل خادم التطوير.
 
 **build**
 > Create production build.

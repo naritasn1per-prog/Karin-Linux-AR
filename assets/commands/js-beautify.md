@@ -28,7 +28,7 @@ formats JavaScript, HTML, and CSS files with consistent indentation and style
 
 ```js-beautify -t [file.js]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```js-beautify [input.js] -o [output.js]```
 

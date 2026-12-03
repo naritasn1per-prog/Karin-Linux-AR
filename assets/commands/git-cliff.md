@@ -12,7 +12,7 @@ Generate highly customizable changelogs from commits
 
 ```git cliff --tag [v1.0.0]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```git cliff -o CHANGELOG.md```
 

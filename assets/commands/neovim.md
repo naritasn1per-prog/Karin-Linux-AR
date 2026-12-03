@@ -4,7 +4,7 @@ Hyperextensible Vim-based text editor
 
 # TLDR
 
-**Open a file**
+**فتح ملف**
 
 ```neovim [path/to/file]```
 

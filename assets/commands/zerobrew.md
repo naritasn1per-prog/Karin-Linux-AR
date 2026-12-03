@@ -44,7 +44,7 @@ Faster experimental Homebrew alternative written in Rust
 > Install one or more packages.
 
 **uninstall** _PACKAGE_...
-> Remove packages.
+> يزيل الحزم.
 
 **bundle**
 > Install packages listed in a Brewfile.

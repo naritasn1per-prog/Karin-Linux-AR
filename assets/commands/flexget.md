@@ -48,7 +48,7 @@ multipurpose media automation tool
 > Manage daemon.
 
 **status**
-> Show status.
+> يعرض الحالة.
 
 **series**
 > Manage series.

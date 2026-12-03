@@ -28,7 +28,7 @@ Compile shell scripts to binary executables
 
 ```shc -U -H -f [script.sh]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```shc -v -f [script.sh]```
 

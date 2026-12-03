@@ -12,7 +12,7 @@ netExec, a network service exploitation tool
 
 ```nxc smb [target] -u [user] -p [password] --shares```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```nxc smb [target] -u [user] -p [password] -x "[command]"```
 
@@ -40,7 +40,7 @@ _TARGET_
 > اسم المستخدم.
 
 **-p** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-H** _HASH_
 > NT hash for pass-the-hash.

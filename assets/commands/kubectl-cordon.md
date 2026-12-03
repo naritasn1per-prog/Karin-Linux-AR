@@ -16,7 +16,7 @@ marks a node as unschedulable
 
 ```kubectl cordon -l [key=value]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```kubectl cordon [node-name] --dry-run=client```
 

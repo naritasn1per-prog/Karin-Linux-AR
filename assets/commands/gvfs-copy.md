@@ -63,7 +63,7 @@ _DESTINATION_
 > Never follow symbolic links.
 
 **--version**
-> Show program version.
+> يعرض إصدار البرنامج.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -63,7 +63,7 @@ Remove **orphan** packages
 > Sync database and upgrade packages
 
 **-R, --remove**
-> Remove packages
+> يزيل الحزم
 
 **-s, --recursive**
 > Remove dependencies recursively

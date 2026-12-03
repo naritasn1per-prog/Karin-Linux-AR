@@ -89,7 +89,7 @@ List available **events**
 > Profile at specified frequency (samples per second)
 
 **-o _file_**, **--output _file_**
-> Output file name
+> اسم ملف المخرجات
 
 **-c _count_**, **--count _count_**
 > Collect a sample after every _count_ events

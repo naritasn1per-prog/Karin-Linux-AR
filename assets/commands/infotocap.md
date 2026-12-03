@@ -12,7 +12,7 @@ converts terminal descriptions from terminfo format to termcap format
 
 ```infotocap -1 [term_name]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```infotocap [input] > [output.cap]```
 

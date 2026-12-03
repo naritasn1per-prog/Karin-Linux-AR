@@ -8,7 +8,7 @@ Distributed Zabbix monitoring data proxy
 
 ```sudo systemctl start zabbix-proxy```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```zabbix_proxy -f```
 
@@ -35,7 +35,7 @@ Distributed Zabbix monitoring data proxy
 # PARAMETERS
 
 **-c**, **--config** _file_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-f**, **--foreground**
 > يشغّل العملية في المقدّمة.

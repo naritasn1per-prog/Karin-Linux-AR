@@ -12,7 +12,7 @@ submits print jobs
 
 ```lpr -P [printer] [file]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```lpr -# [3] [file]```
 

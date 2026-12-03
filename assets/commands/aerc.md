@@ -20,7 +20,7 @@ Terminal email client with tabs and embedded terminal
 
 ```aerc mbox:[path/to/file.mbox]```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```aerc -C [path/to/aerc.conf]```
 

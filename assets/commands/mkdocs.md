@@ -4,7 +4,7 @@ generates documentation websites
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```mkdocs new [project-name]```
 
@@ -38,7 +38,7 @@ _COMMAND_
 > MkDocs operation.
 
 **new** _NAME_
-> Create new project.
+> ينشئ مشروعًا جديدًا.
 
 **serve**
 > Start dev server.

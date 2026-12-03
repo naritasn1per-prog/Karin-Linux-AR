@@ -16,7 +16,7 @@ ClamAV virus database updater
 
 ```freshclam -d```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```freshclam -v```
 
@@ -67,7 +67,7 @@ ClamAV virus database updater
 > Only print error messages.
 
 **--no-warnings**
-> Suppress warning messages.
+> يحجب رسائل التحذير.
 
 **--update-db** _NAME_
 > Only update the named database (`main`, `daily`, `bytecode`).

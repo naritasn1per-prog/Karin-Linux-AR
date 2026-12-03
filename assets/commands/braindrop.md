@@ -16,7 +16,7 @@ Launch with the **API token** taken from the environment
 
 ```braindrop --theme [textual-dark]```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```braindrop --theme ?```
 

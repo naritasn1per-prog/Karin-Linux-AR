@@ -4,7 +4,7 @@ Decompress LZMA compressed files
 
 # TLDR
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```unlzma [file.lzma]```
 
@@ -16,7 +16,7 @@ Decompress LZMA compressed files
 
 ```unlzma -c [file.lzma]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```unlzma -f [file.lzma]```
 
@@ -34,10 +34,10 @@ Decompress LZMA compressed files
 > Keep original.
 
 **-c**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **-f**
-> Force overwrite.
+> يفرض استبدال المحتوى الموجود.
 
 **-v**
 > وضع المخرجات المفصّلة.

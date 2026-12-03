@@ -27,10 +27,10 @@ Enable the user **systemd** unit (when Hyprland is started via uwsm)
 # PARAMETERS
 
 **-c**, **--config** _file_
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **-v**, **--verbose**
-> Verbose logging.
+> التسجيل المفصّل.
 
 **-h**, **--help**
 > يعرض المساعدة.

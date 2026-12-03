@@ -24,7 +24,7 @@ python tool that identifies hash types by analyzing their length and character
 
 ```hashid -j '[hash]'```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```hashid -o [output.txt] '[hash]'```
 
@@ -44,13 +44,13 @@ python tool that identifies hash types by analyzing their length and character
 > Show John the Ripper formats.
 
 **-o**, **--outfile** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.
 
 **--version**
-> Show program version.
+> يعرض إصدار البرنامج.
 
 # DESCRIPTION
 

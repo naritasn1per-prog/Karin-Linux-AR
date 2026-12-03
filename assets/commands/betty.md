@@ -28,7 +28,7 @@ Natural language interface for the command line
 
 ```betty [compress this directory]```
 
-**Download file**
+**تنزيل ملف**
 
 ```betty [download https://example.com/file.zip]```
 

@@ -76,7 +76,7 @@ Spring Boot application framework CLI
 > Language: java, kotlin, groovy.
 
 **-n**, **--name** _name_
-> Project name.
+> اسم المشروع.
 
 **-g**, **--group-id** _group_
 > Maven group ID.

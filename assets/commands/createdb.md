@@ -84,7 +84,7 @@ Create a new PostgreSQL database
 > Never prompt for password.
 
 **-W**, **--password**
-> Force password prompt.
+> يفرض إظهار مطالبة إدخال كلمة المرور.
 
 **--maintenance-db** _db_
 > Database to connect to when creating the new database. Defaults to postgres, or template1 if postgres does not exist.

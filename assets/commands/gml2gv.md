@@ -31,7 +31,7 @@ _FILES_
 > وضع المخرجات المفصّلة.
 
 **-?**
-> Display usage information and exit.
+> يعرض معلومات الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -73,7 +73,7 @@ Transparent file-level encryption for Git, powered by age
 > Internal helper used by **git diff** to render encrypted blobs as plaintext for diffing without leaking ciphertext into the working copy.
 
 **-v**, **--verbose**
-> Increase logging verbosity.
+> يزيد مستوى تفصيل السجل.
 
 **--help**
 > Print help for the chosen subcommand.

@@ -32,7 +32,7 @@ Check Python code against PEP 8 style
 
 ```pycodestyle --max-line-length=[120] [script.py]```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```pycodestyle --statistics [src/]```
 

@@ -79,7 +79,7 @@ List **orphan** packages
 > Search for packages matching a pattern
 
 **-i, --info**
-> Display package information
+> يعرض معلومات الحزمة
 
 **-l, --list**
 > List files owned by a package

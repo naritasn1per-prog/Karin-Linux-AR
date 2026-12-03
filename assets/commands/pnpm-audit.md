@@ -12,7 +12,7 @@ Check pnpm dependencies for vulnerabilities
 
 ```pnpm audit --fix```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```pnpm audit --json```
 

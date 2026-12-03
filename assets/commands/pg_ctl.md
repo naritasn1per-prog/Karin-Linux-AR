@@ -16,11 +16,11 @@ utility for initializing, starting, stopping, and controlling a PostgreSQL
 
 ```pg_ctl restart -D [/var/lib/postgresql/data]```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```pg_ctl reload -D [/var/lib/postgresql/data]```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```pg_ctl status -D [/var/lib/postgresql/data]```
 
@@ -40,19 +40,19 @@ utility for initializing, starting, stopping, and controlling a PostgreSQL
 > Stop then start.
 
 **reload**
-> Reload configuration.
+> يعيد تحميل الإعدادات.
 
 **status**
 > Check server status.
 
 **-D** _directory_
-> Data directory.
+> مجلد البيانات.
 
 **-m** _mode_
 > Shutdown mode (smart, fast, immediate).
 
 **-l** _file_
-> Log file.
+> ملف السجل.
 
 **-w**
 > Wait for completion.

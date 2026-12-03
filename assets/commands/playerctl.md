@@ -45,7 +45,7 @@ Display **metadata**
 > Start playback
 
 **pause**
-> Pause playback
+> يوقف التشغيل مؤقتًا
 
 **stop**
 > Stop playback

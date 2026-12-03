@@ -20,7 +20,7 @@ alias or variant of HTTPie for HTTPS requests
 
 ```https [url] Authorization:"Bearer token"```
 
-**Download file**
+**تنزيل ملف**
 
 ```https --download [url]```
 

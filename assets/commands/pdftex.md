@@ -20,7 +20,7 @@ TeX engine that produces PDF output directly
 
 ```pdftex -draftmode [document.tex]```
 
-**Show version**
+**عرض الإصدار**
 
 ```pdftex --version```
 

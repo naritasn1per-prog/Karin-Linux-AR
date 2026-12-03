@@ -90,7 +90,7 @@ Since Ruby 2.6, Bundler is part of Ruby's standard library.
 # PARAMETERS
 
 **--no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 **--verbose**
 > يفعّل المخرجات المفصّلة

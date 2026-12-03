@@ -8,7 +8,7 @@ build and execute .NET projects
 
 ```dotnet run```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```dotnet run -- [arg1] [arg2]```
 

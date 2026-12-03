@@ -40,7 +40,7 @@ Rust programming language compiler
 
 ```rustc --emit=metadata [main.rs]```
 
-**Show version**
+**عرض الإصدار**
 
 ```rustc --version```
 
@@ -98,7 +98,7 @@ rustc uses LLVM for code generation, providing excellent optimization and suppor
 > Forbid lint (cannot be overridden).
 
 **--target=** _triple_
-> Target platform.
+> المنصة المستهدفة.
 
 **--explain** _code_
 > Explain an error code.

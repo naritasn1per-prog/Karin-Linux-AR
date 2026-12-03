@@ -49,7 +49,7 @@ Play MIDI 2 (UMP) files through PipeWire
 > Set node latency, e.g. **100ms**, **2048** samples.
 
 **-P**, **--properties** _JSON_
-> Extra stream properties as a JSON object.
+> خصائص تدفّق إضافية في صيغة كائن JSON.
 
 **-M**, **--force-midi** _FORMAT_
 > Force MIDI format, **midi** (legacy bytes) or **ump** (Universal MIDI Packets, default).

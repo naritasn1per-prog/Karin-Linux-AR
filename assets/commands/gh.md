@@ -4,7 +4,7 @@ GitHub official command line interface
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```gh repo clone [owner]/[repo]```
 

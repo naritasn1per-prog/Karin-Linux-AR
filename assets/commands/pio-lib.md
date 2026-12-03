@@ -12,7 +12,7 @@ manages PlatformIO libraries (deprecated, use pio pkg)
 
 ```pio lib install [PubSubClient]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```pio lib install "[email protected]"```
 

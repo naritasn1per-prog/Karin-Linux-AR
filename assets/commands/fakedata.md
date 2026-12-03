@@ -20,7 +20,7 @@ test data generator for development
 
 ```fakedata -l [10] name email```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```fakedata -f csv name email```
 

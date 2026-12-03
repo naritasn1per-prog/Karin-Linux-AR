@@ -4,11 +4,11 @@ Manage multiple Ruby versions per project
 
 # TLDR
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```rbenv versions```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```rbenv install -l```
 

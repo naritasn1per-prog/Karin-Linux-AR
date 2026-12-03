@@ -12,7 +12,7 @@ provides a shebang-capable scripting interface for R
 
 ```r [script.R]```
 
-**Install package**
+**تثبيت حزمة**
 
 ```r -e "install.packages('[package]')"```
 
@@ -20,7 +20,7 @@ provides a shebang-capable scripting interface for R
 
 ```echo "[1,2,3]" | r -e "sum(scan())"```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```r [script.R] [arg1] [arg2]```
 

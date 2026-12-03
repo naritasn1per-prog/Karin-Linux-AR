@@ -16,11 +16,11 @@ PostScript to HP ZjStream wrapper script
 
 ```foo2hp2600-wrapper -p 9 [file.ps] > [/dev/usb/lp0]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2hp2600-wrapper -r [1200x600] [file.ps] > [/dev/usb/lp0]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```foo2hp2600-wrapper -n [3] [file.ps] > [/dev/usb/lp0]```
 

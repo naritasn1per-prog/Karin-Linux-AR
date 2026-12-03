@@ -12,7 +12,7 @@ Fastest way to identify mysterious text and encoded strings
 
 ```lemmeknow [path/to/file]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```lemmeknow -j "[string]"```
 

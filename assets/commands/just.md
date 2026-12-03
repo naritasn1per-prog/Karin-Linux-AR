@@ -16,7 +16,7 @@ command runner similar to make but focused on running project-specific
 
 ```just [recipe_name]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```just [recipe_name] [arg1] [arg2]```
 

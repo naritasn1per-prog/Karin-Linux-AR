@@ -24,7 +24,7 @@ mono C# compiler
 
 ```mcs -debug [program.cs]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```mcs [file1.cs] [file2.cs] -out:[program.exe]```
 

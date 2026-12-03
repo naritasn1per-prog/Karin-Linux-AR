@@ -16,11 +16,11 @@ extracts files from MIME-encoded messages
 
 ```munpack -C [output_dir] [message.mime]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```munpack -q [message.mime]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```munpack -f [message.mime]```
 

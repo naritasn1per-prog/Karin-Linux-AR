@@ -45,7 +45,7 @@ Useful for preparing to work offline with the --offline flag.
 > Equivalent to --locked and --offline
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة

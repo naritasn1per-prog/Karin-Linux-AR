@@ -28,7 +28,7 @@ Mass upload media folders to Google Photos
 
 ```gphotos-uploader-cli list albums```
 
-**Show version**
+**عرض الإصدار**
 
 ```gphotos-uploader-cli version```
 

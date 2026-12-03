@@ -8,7 +8,7 @@ Vi/Vim-inspired terminal text editor
 
 ```amp [path/to/file]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```amp [file1] [file2]```
 

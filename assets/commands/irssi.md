@@ -53,7 +53,7 @@ terminal-based IRC client known for its scriptability, themability
 > Verify SSL certificate.
 
 **--config** _file_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **--home** _dir_
 > Use alternate irssi home directory.

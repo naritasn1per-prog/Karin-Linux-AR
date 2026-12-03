@@ -40,7 +40,7 @@ Open an **interactive console** with the app loaded
 
 ```middleman console```
 
-**Show version**
+**عرض الإصدار**
 
 ```middleman version```
 

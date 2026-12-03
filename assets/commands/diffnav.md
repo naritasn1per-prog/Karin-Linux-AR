@@ -33,7 +33,7 @@ Git diff pager with file tree UI
 > Set display width for side-by-side view
 
 **--no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 **-h, --help**
 > يعرض المساعدة ثم ينهي التنفيذ

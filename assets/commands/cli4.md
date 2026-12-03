@@ -107,7 +107,7 @@ Cloudflare API v4 command-line client
 > يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show usage.
+> يعرض طريقة الاستخدام.
 
 # DESCRIPTION
 

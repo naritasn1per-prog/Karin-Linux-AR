@@ -38,7 +38,7 @@ List **all packages**
 > Install packages
 
 **remove**
-> Remove packages
+> يزيل الحزم
 
 **update**
 > Update all installed packages

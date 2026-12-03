@@ -8,7 +8,7 @@ command-line client for Keybase, providing end-to-end encrypted chat, file
 
 ```keybase login```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```keybase status```
 

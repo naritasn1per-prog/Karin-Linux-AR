@@ -32,7 +32,7 @@ reactive Python notebook that stores notebooks as pure Python files
 
 ```marimo new```
 
-**Show version**
+**عرض الإصدار**
 
 ```marimo --version```
 

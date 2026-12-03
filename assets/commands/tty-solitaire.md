@@ -4,7 +4,7 @@ terminal-based Klondike solitaire card game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```ttysolitaire```
 

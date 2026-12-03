@@ -47,7 +47,7 @@ Manage FSFE REUSE software licensing compliance
 > Generate SPDX file.
 
 **init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **--license** _ID_
 > SPDX license identifier.

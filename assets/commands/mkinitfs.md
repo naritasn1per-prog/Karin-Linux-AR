@@ -51,7 +51,7 @@ Specify **output file** path
 > Specify alternate fstab file
 
 **-F _features_**
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **-i _initfile_**
 > Use custom init script

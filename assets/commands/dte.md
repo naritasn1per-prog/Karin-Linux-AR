@@ -33,7 +33,7 @@ Small configurable terminal text editor
 > Open in read-only mode
 
 **-c, --config** _FILE_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **-h, --help**
 > يعرض المساعدة ثم ينهي التنفيذ

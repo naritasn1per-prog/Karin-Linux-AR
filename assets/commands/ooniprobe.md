@@ -4,11 +4,11 @@ detects internet censorship and network interference
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```ooniprobe run```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```ooniprobe run [websites]```
 
@@ -24,7 +24,7 @@ detects internet censorship and network interference
 
 ```ooniprobe upload```
 
-**Show version**
+**عرض الإصدار**
 
 ```ooniprobe version```
 
@@ -50,7 +50,7 @@ detects internet censorship and network interference
 > ملف الإعدادات.
 
 **--batch**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

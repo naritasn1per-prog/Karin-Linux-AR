@@ -50,7 +50,7 @@ Upload Python packages to PyPI
 > اسم المستخدم.
 
 **-p** _PASS_, **--password** _PASS_
-> Password.
+> كلمة المرور.
 
 **--non-interactive**
 > Don't prompt for credentials.

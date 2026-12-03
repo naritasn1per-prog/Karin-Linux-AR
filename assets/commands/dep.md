@@ -47,7 +47,7 @@ _COMMAND_
 > Add a dependency.
 
 **-update** [_PACKAGE_]
-> Update dependencies.
+> يحدّث التبعيات.
 
 **status**
 > Show status of dependencies.

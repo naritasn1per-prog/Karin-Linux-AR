@@ -34,7 +34,7 @@ search Docker Hub for container images
 > Filter output based on conditions.
 
 **--format** _string_
-> Format output using Go template.
+> ينسّق المخرجات باستخدام قالب Go.
 
 **--limit** _int_
 > Max number of results (default 25).

@@ -8,7 +8,7 @@ Extract translatable strings from Python code
 
 ```pygettext [script.py]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```pygettext -o [messages.pot] [script.py]```
 

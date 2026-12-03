@@ -8,7 +8,7 @@ programming language interpreter
 
 ```lua```
 
-**Run script**
+**تشغيل سكربت**
 
 ```lua [script.lua]```
 
@@ -16,11 +16,11 @@ programming language interpreter
 
 ```lua -e "[print('Hello')]"```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```lua [script.lua] [arg1] [arg2]```
 
-**Show version**
+**عرض الإصدار**
 
 ```lua -v```
 

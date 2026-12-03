@@ -120,7 +120,7 @@ Use a **scratch database** and skip ingesting the default source trees
 > List or mark persisted recommendations.
 
 **completion** _bash_|_zsh_|_fish_|_powershell_|_elvish_
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 # DESCRIPTION
 

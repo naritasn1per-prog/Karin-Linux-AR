@@ -20,7 +20,7 @@ deallocate unused virtual terminal memory
 
 ```sudo deallocvt -C [/dev/tty1]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```deallocvt -V```
 
@@ -40,7 +40,7 @@ _N_
 > يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Print usage information and exit.
+> يطبع معلومات الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

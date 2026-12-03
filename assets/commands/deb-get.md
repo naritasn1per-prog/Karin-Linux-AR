@@ -72,16 +72,16 @@ Supports popular applications like Chrome, Discord, Slack, VS Code, and many oth
 > Update package list
 
 **search** _pattern_
-> Search for packages
+> يبحث عن الحزم
 
 **show** _package_
-> Display package information
+> يعرض معلومات الحزمة
 
 **install** _package_
 > Install or upgrade package
 
 **remove** _package_
-> Remove package
+> يزيل الحزمة
 
 **purge** _package_
 > Remove package and configuration

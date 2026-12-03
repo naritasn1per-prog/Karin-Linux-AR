@@ -82,10 +82,10 @@ WebSocket client and server for the terminal
 > Set Origin header.
 
 **-q**, **--quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **-v**, **--verbose**
-> Increase verbosity level.
+> يزيد مستوى تفصيل المخرجات.
 
 # ADDRESS TYPES
 

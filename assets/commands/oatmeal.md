@@ -48,7 +48,7 @@ Terminal UI for chatting with large language models
 > Editor to integrate with: clipboard (default), neovim or none.
 
 **-c**, **--config-file** _FILE_
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **-t**, **--theme** _THEME_
 > Code syntax highlighting theme.

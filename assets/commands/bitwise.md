@@ -37,7 +37,7 @@ Convert **hexadecimal**
 > Set the bit width of the calculation
 
 **--no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 **-v, --version**
 > يطبع معلومات الإصدار

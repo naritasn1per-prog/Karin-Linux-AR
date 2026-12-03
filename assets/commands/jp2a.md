@@ -24,7 +24,7 @@ converts JPEG images to ASCII art
 
 ```jp2a --chars="[.:-=+*#%@]" [image.jpg]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```jp2a [image.jpg] --output=[output.txt]```
 

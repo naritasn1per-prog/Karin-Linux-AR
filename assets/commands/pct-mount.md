@@ -19,7 +19,7 @@ mounts a stopped container's filesystem on the Proxmox host
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the container
+> المعرّف الرقمي للحاوية
 
 # CAVEATS
 

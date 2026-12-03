@@ -8,7 +8,7 @@ Convert Utah RLE images to PNM format
 
 ```rletopnm [input.rle] > [output.pnm]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```rletopnm -verbose [input.rle] > [output.pnm]```
 

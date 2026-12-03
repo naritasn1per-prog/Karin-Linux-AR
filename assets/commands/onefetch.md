@@ -28,7 +28,7 @@ command-line Git information tool that displays repository summary with ASCII
 
 ```onefetch --hide-info [authors,commits]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```onefetch --output json```
 

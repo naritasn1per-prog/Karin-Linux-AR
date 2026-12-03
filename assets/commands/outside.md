@@ -20,7 +20,7 @@ Multi-purpose weather client for the terminal
 
 ```outside -o simple```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```outside -o json```
 

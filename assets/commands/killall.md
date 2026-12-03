@@ -54,7 +54,7 @@ sends a signal to all processes running the specified command
 > Require exact name match for very long names. By default, killall truncates names to 15 characters.
 
 **-I**, **--ignore-case**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-i**, **--interactive**
 > Ask for confirmation before killing.

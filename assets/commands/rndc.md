@@ -34,7 +34,7 @@ Control BIND DNS server remotely
 > Server address.
 
 **-p** _port_
-> Port number.
+> رقم المنفذ.
 
 **-k** _keyfile_
 > Key file.

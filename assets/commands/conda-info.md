@@ -72,7 +72,7 @@ Display information about the current conda installation
 # CONFIGURATION
 
 **~/.condarc**
-> User-level conda configuration for channels, package settings, and solver options.
+> إعدادات conda على مستوى المستخدم للقنوات وإعدادات الحزم وخيارات محلّل التبعيات.
 
 **/opt/conda/.condarc**
 > إعدادات conda على مستوى النظام.

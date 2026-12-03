@@ -16,7 +16,7 @@ Elixir build tool and task runner
 
 ```mix compile```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```mix test```
 

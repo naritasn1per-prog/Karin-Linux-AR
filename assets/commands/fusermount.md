@@ -12,7 +12,7 @@ FUSE filesystem mount manager
 
 ```fusermount -uz [mountpoint]```
 
-**Show version**
+**عرض الإصدار**
 
 ```fusermount -V```
 

@@ -41,7 +41,7 @@ portable archive file manager that provides a unified interface for numerous
 > Create new archive from files
 
 **list**
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **diff**
 > Compare contents of two archives

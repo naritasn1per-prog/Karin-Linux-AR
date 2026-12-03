@@ -8,7 +8,7 @@ livecoding environment
 
 ```orca-c```
 
-**Open file**
+**فتح ملف**
 
 ```orca-c [file.orca]```
 

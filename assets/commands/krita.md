@@ -8,11 +8,11 @@ professional digital painting application
 
 ```krita```
 
-**Open file**
+**فتح ملف**
 
 ```krita [image.kra]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```krita [file1.png] [file2.kra]```
 

@@ -20,7 +20,7 @@ Send Wake-on-LAN magic packets
 
 ```wakeonlan -f [hosts.txt]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```wakeonlan -v [00:11:22:33:44:55]```
 

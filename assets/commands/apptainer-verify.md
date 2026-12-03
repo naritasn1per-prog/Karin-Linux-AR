@@ -76,7 +76,7 @@ Verification can use PGP public keys, X.509 certificates, or keys fetched from a
 > Verify only a specific object by ID
 
 **-j, --json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 **-l, --local**
 > Only verify with local key(s) in keyring

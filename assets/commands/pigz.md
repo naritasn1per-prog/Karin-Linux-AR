@@ -8,7 +8,7 @@ compresses files using multiple processors
 
 ```pigz [file]```
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```pigz -d [file.gz]```
 
@@ -43,13 +43,13 @@ compresses files using multiple processors
 # PARAMETERS
 
 **-d**, **--decompress**
-> Decompress.
+> يفك الضغط.
 
 **-k**, **--keep**
 > Keep original file.
 
 **-c**, **--stdout**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **-p** _NUM_, **--processes** _NUM_
 > Number of compression threads.
@@ -61,7 +61,7 @@ compresses files using multiple processors
 > Force compression even if file exists.
 
 **-r**, **--recursive**
-> Process directories recursively.
+> يعالج المجلدات ومجلداتها الفرعية تكراريًا.
 
 **-t**, **--test**
 > Test compressed file integrity.

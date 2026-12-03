@@ -27,7 +27,7 @@ Destroy and **purge** references
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the container
+> المعرّف الرقمي للحاوية
 
 **--force**
 > Destroy even if the container is running

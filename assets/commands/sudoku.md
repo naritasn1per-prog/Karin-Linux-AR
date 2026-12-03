@@ -24,7 +24,7 @@ Terminal-based ncurses Sudoku game (nudoku)
 
 ```nudoku -i [sudoku.png] -d [easy]```
 
-**Display help**
+**عرض المساعدة**
 
 ```nudoku -h```
 

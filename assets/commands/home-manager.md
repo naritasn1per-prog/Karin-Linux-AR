@@ -40,7 +40,7 @@ nix-based tool for managing user environment configuration declaratively
 
 ```home-manager edit```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```home-manager packages```
 

@@ -39,7 +39,7 @@ PipeWire node manager for Electron audio streams
 > يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Show version details.
+> يعرض تفاصيل الإصدار.
 
 # DESCRIPTION
 

@@ -44,7 +44,7 @@ Bulk data transfer for MaxCompute tables
 > Resume an interrupted upload session.
 
 **-fd** _CHAR_
-> Field delimiter (default: comma).
+> محرف الفصل بين الحقول (الفاصلة افتراضيًا).
 
 **-rd** _CHAR_
 > Record delimiter (default: newline).

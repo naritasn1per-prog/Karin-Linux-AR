@@ -12,7 +12,7 @@ word processor component of LibreOffice
 
 ```lowriter [document.odt]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```lowriter --convert-to pdf [document.odt]```
 

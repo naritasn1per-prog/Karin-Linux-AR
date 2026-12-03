@@ -16,7 +16,7 @@ lightweight GNOME spreadsheet application
 
 ```ssconvert [input.xlsx] [output.csv]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```ssconvert [input.xlsx] [output.pdf]```
 

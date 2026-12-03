@@ -32,7 +32,7 @@ HTTP load generator written in Rust, inspired by hey and rakyll/hey
 
 ```oha --insecure [https://example.com]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```oha -n [100] --json [https://example.com]```
 
@@ -85,7 +85,7 @@ HTTP load generator written in Rust, inspired by hey and rakyll/hey
 > يعرض النتائج بتنسيق JSON.
 
 **--insecure**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **--http2**
 > Use HTTP/2.

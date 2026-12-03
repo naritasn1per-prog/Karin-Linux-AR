@@ -8,15 +8,15 @@ driver for Minolta PagePro printers
 
 ```min12xxw [file.prn]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```min12xxw -r [600] [file.prn]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```min12xxw -p [a4] [file.prn]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```min12xxw -v [file.prn]```
 

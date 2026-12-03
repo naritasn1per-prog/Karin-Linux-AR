@@ -20,7 +20,7 @@ CLI tool for searching Homebrew and Linuxbrew formulae and casks
 
 ```bbrew search --no-formulae [query]```
 
-**Display help**
+**عرض المساعدة**
 
 ```bbrew --help```
 

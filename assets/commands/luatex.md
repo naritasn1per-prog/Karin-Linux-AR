@@ -20,7 +20,7 @@ extended TeX engine with embedded Lua scripting
 
 ```luatex --output-format=dvi [document.tex]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```luatex --output-directory=[dir] [document.tex]```
 

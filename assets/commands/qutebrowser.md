@@ -8,7 +8,7 @@ Keyboard-driven web browser with vim keybindings
 
 ```qutebrowser```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```qutebrowser [https://example.com]```
 

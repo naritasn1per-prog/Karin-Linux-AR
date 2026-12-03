@@ -61,10 +61,10 @@ Search and download torrents from your terminal
 > Disable the search cache.
 
 **--version**
-> Show the version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Show the help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

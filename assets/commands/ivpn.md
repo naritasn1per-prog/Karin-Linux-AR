@@ -16,7 +16,7 @@ command-line client for IVPN service
 
 ```ivpn disconnect```
 
-**Show status**
+**عرض الحالة**
 
 ```ivpn status```
 

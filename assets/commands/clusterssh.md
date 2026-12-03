@@ -47,7 +47,7 @@ simultaneous SSH to multiple hosts
 > List configured clusters.
 
 **-c** _config_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-o** _options_
 > Pass options to SSH.

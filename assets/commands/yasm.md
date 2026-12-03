@@ -66,7 +66,7 @@ Modular x86 and AMD64 assembler
 > Output list file name.
 
 **-D** _macro[=value]_
-> Define preprocessor macro.
+> يعرّف ماكرو للمعالج المسبق.
 
 **-U** _macro_
 > Undefine macro.

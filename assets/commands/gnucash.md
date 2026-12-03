@@ -20,7 +20,7 @@ personal and small-business financial accounting
 
 ```gnucash --debug```
 
-**Show version**
+**عرض الإصدار**
 
 ```gnucash --version```
 

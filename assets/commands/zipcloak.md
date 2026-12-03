@@ -16,7 +16,7 @@ Encrypt or decrypt ZIP archives
 
 ```zipcloak -O [encrypted.zip] [archive.zip]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```zipcloak -q [archive.zip]```
 

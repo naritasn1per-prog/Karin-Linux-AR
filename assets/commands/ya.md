@@ -16,7 +16,7 @@ Yazi file manager CLI companion
 
 ```ya pkg delete [owner/repo]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```ya pkg list```
 
@@ -32,7 +32,7 @@ Yazi file manager CLI companion
 
 ```ya emit [command] [args]```
 
-**Show version**
+**عرض الإصدار**
 
 ```ya --version```
 

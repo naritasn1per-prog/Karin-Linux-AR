@@ -24,7 +24,7 @@ container image analysis and comparison
 
 ```container-diff diff [image1] [image2] --type=apt --type=pip --type=node```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```container-diff diff [image1] [image2] --type=apt -j```
 

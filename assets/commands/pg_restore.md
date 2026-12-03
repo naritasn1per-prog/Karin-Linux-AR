@@ -40,7 +40,7 @@ restores PostgreSQL databases from archives created by pg_dump
 > Restore specific schema.
 
 **-j**, **--jobs** _num_
-> Parallel jobs.
+> المهام المتوازية.
 
 **-c**, **--clean**
 > Drop objects before creating.
@@ -49,7 +49,7 @@ restores PostgreSQL databases from archives created by pg_dump
 > Create the database.
 
 **-l**, **--list**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **-L** _file_
 > Use table of contents file.

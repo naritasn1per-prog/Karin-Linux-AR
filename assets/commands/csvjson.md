@@ -73,10 +73,10 @@ _FILE_
 > Disable the calculation of a bounding box.
 
 **-d** _CHAR_, **--delimiter** _CHAR_
-> Field delimiter (default: comma).
+> محرف الفصل بين الحقول (الفاصلة افتراضيًا).
 
 **-e** _ENCODING_, **--encoding** _ENCODING_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 **-I**, **--no-inference**
 > Disable type inference (keep all values as strings).

@@ -12,7 +12,7 @@ Display Terraform output values
 
 ```terraform output [name]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```terraform output -json```
 

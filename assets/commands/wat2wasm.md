@@ -8,7 +8,7 @@ Assemble WebAssembly text to binary
 
 ```wat2wasm [input.wat]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```wat2wasm [input.wat] -o [output.wasm]```
 
@@ -16,7 +16,7 @@ Assemble WebAssembly text to binary
 
 ```wat2wasm --validate [input.wat]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```wat2wasm -v [input.wat]```
 

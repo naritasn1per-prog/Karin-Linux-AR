@@ -33,7 +33,7 @@ create image from container changes
 > Apply Dockerfile instructions to the image.
 
 **-m**, **--message** _string_
-> Commit message.
+> رسالة الالتزام.
 
 **-p**, **--pause**
 > Pause container during commit (default true).

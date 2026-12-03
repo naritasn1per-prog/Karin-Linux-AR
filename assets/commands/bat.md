@@ -41,7 +41,7 @@ The tool provides a more user-friendly file viewing experience for developers an
 # PARAMETERS
 
 **-n**, **--number**
-> Show line numbers
+> يعرض أرقام الأسطر
 
 **-A**, **--show-all**
 > Show non-printable characters

@@ -16,11 +16,11 @@ high-performance, distributed memory caching system
 
 ```memcached -p [11211]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```memcached -d -u [memcache]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```memcached -vv```
 
@@ -47,7 +47,7 @@ high-performance, distributed memory caching system
 > يشغّل البرنامج كخدمة في الخلفية.
 
 **-u** _user_
-> Run as user.
+> يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **-l** _ip_
 > عنوان الاستماع.

@@ -58,7 +58,7 @@ Open with **x-ray** mode (group by file type first)
 > Include files listed in **.git/info/exclude**
 
 **-h**, **--help**
-> Print help
+> يطبع المساعدة
 
 **-V**, **--version**
 > يطبع الإصدار

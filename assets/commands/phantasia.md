@@ -4,7 +4,7 @@ multiplayer terminal fantasy RPG game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```phantasia```
 

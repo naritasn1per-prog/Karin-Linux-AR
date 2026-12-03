@@ -51,7 +51,7 @@ The tool supports compression levels from 0 (fast) to 11 (maximum compression).
 > Write to standard output
 
 **-f**, **--force**
-> Overwrite existing files
+> يستبدل الملفات الموجودة
 
 **-j**, **--rm**
 > Remove source file(s) after processing

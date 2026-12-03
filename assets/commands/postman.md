@@ -44,7 +44,7 @@ API development and testing platform
 > Output reporters.
 
 **--timeout** _ms_
-> Request timeout.
+> المهلة الزمنية للطلب.
 
 # DESCRIPTION
 

@@ -35,7 +35,7 @@ Shutdown with **timeout**
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the virtual machine
+> المعرّف الرقمي للآلة الافتراضية
 
 **--timeout** _seconds_
 > Maximum time to wait for the VM to shut down

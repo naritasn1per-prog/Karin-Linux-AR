@@ -12,7 +12,7 @@ performs three-way file merge
 
 ```merge -p [file] [base] [other] > [merged]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```merge -q [file] [base] [other]```
 

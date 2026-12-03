@@ -32,7 +32,7 @@ Modern typesetting system and compiler
 
 ```typst compile --font-path [/path/to/fonts] [document.typ]```
 
-**Initialize new project**
+**تهيئة مشروع جديد**
 
 ```typst init```
 

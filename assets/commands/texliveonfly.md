@@ -16,7 +16,7 @@ Auto-install missing LaTeX packages
 
 ```texliveonfly --arguments="[-shell-escape]" [document.tex]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```texliveonfly --dry-run [document.tex]```
 

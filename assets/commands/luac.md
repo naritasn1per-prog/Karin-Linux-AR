@@ -28,7 +28,7 @@ compiles Lua source code into bytecode
 
 ```luac -s -o [stripped.luac] [script.lua]```
 
-**Show version**
+**عرض الإصدار**
 
 ```luac -v```
 

@@ -16,7 +16,7 @@ secure runtime for JavaScript and TypeScript
 
 ```deno run -A [script.ts]```
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```deno repl```
 
@@ -32,7 +32,7 @@ secure runtime for JavaScript and TypeScript
 
 ```deno fmt```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```deno test```
 

@@ -28,7 +28,7 @@ Classic Unix spell-checking utility
 
 ```spell -d [path/to/dictionary] [file.txt]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```spell [file1.txt] [file2.txt]```
 

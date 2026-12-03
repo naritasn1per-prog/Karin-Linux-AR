@@ -24,7 +24,7 @@ CSV table renderer for terminal viewing
 
 ```csvlook -d ";" [data.csv]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [data.csv] | csvlook```
 
@@ -59,7 +59,7 @@ The tool auto-sizes columns based on content and displays data with ASCII border
 > Don't display row numbers.
 
 **-d** _char_
-> Field delimiter.
+> محرف الفصل بين الحقول.
 
 **-q** _char_
 > Quote character.

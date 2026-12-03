@@ -12,7 +12,7 @@ sends commands to a running i3 window manager
 
 ```i3-msg move left```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```i3-msg exec [firefox]```
 

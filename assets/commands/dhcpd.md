@@ -47,7 +47,7 @@ ISC DHCP server daemon for IP address assignment
 > Test lease file and exit.
 
 **-cf** _file_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-lf** _file_
 > Use alternate lease database.

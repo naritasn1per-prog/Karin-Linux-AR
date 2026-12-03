@@ -8,7 +8,7 @@ distributed version control with integrated project management
 
 ```fossil init [repo.fossil]```
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```fossil clone [url] [repo.fossil]```
 
@@ -16,7 +16,7 @@ distributed version control with integrated project management
 
 ```fossil open [repo.fossil]```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```fossil status```
 

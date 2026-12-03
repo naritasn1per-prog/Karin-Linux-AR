@@ -16,7 +16,7 @@ Scan Kubernetes clusters for issues
 
 ```popeye --context [context]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```popeye -o json```
 

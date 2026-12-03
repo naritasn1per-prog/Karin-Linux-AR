@@ -67,7 +67,7 @@ manage repository issues and bug reports
 > Delete an issue.
 
 **status**
-> Show status.
+> يعرض الحالة.
 
 # PARAMETERS
 

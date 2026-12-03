@@ -63,7 +63,7 @@ Daemonless container engine for OCI containers
 > Execute in container.
 
 **-d**, **--detach**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 # DESCRIPTION
 

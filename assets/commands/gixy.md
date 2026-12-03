@@ -12,7 +12,7 @@ Nginx configuration security analyzer
 
 ```gixy --tests [http_splitting,ssrf] [/etc/nginx/nginx.conf]```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```gixy -f json [/etc/nginx/nginx.conf]```
 

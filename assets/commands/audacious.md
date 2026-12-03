@@ -49,7 +49,7 @@ The player emphasizes customization through skins and plugins while maintaining 
 > Start playback
 
 **-u**, **--pause**
-> Pause playback
+> يوقف التشغيل مؤقتًا
 
 **-s**, **--stop**
 > Stop playback

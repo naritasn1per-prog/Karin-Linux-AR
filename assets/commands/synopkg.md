@@ -51,7 +51,7 @@ Show the installed **version** of a package
 # COMMANDS
 
 **list** [**--name**] [**--depend-on** _pkg_]
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **install** _file.spk_
 > Install package from SPK file

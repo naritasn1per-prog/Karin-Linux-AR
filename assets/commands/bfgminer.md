@@ -95,7 +95,7 @@ modular multi-threaded Bitcoin miner
 > يعرض الإصدار ثم ينهي التنفيذ
 
 **-h**, **--help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

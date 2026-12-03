@@ -28,11 +28,11 @@ Test TLS/SSL server configurations
 
 ```testssl --html [example.com]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```testssl --jsonfile [output.json] [example.com]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```testssl --quiet [example.com]```
 
@@ -79,7 +79,7 @@ Test TLS/SSL server configurations
 > Color mode (0-3).
 
 **--connect-timeout** _SEC_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **--openssl** _PATH_
 > Custom OpenSSL path.

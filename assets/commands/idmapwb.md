@@ -25,7 +25,7 @@ refers to Winbind's ID mapping functionality in Samba
 > UID/GID range allocation.
 
 **read only**
-> Read-only mode.
+> وضع القراءة فقط.
 
 # DESCRIPTION
 

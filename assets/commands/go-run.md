@@ -12,7 +12,7 @@ Compile and run Go programs
 
 ```go run .```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```go run [main.go] [arg1] [arg2]```
 

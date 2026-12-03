@@ -28,7 +28,7 @@ saves complete webpages as single HTML files
 
 ```monolith [file:///path/to/page.html] -o [output.html]```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```monolith -t [30] [https://example.com] -o [page.html]```
 
@@ -69,7 +69,7 @@ saves complete webpages as single HTML files
 > Continue on resource errors.
 
 **-t** _SEC_, **--timeout** _SEC_
-> Request timeout.
+> المهلة الزمنية للطلب.
 
 **-u** _AGENT_, **--user-agent** _AGENT_
 > Custom User-Agent.

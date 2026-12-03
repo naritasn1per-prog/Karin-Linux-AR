@@ -4,7 +4,7 @@ network performance measurement tool
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```nuttcp -S```
 

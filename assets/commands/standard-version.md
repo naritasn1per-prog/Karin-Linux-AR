@@ -16,7 +16,7 @@ Automated semantic versioning from commits
 
 ```standard-version --prerelease alpha```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```standard-version --dry-run```
 

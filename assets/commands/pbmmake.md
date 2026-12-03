@@ -23,10 +23,10 @@ creates PBM images
 # PARAMETERS
 
 _WIDTH_
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 _HEIGHT_
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **-white**
 > White background.

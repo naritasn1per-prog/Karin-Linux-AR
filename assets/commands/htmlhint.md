@@ -12,11 +12,11 @@ static code analysis tool for HTML
 
 ```htmlhint [*.html]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```htmlhint -c [.htmlhintrc] [file.html]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```htmlhint --format json [file.html]```
 

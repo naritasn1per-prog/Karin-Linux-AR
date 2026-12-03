@@ -37,7 +37,7 @@ Create bootable **partition** (no format)
 > يفعّل المخرجات المفصّلة
 
 **--no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 **-h**, **--help**
 > يعرض رسالة المساعدة

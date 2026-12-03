@@ -12,11 +12,11 @@ infrastructure monitoring system that tracks hosts, services, and network
 
 ```nagios -d [/etc/nagios/nagios.cfg]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```nagios [/etc/nagios/nagios.cfg]```
 
-**Show version**
+**عرض الإصدار**
 
 ```nagios --version```
 

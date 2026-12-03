@@ -24,11 +24,11 @@ amateur radio programming tool
 
 ```chirpw --restore```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```chirpw -v```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```chirpw --version```
 

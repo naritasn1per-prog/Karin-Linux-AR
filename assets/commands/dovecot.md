@@ -32,7 +32,7 @@ secure IMAP and POP3 email server
 
 ```dovecot stop```
 
-**Show version**
+**عرض الإصدار**
 
 ```dovecot --version```
 

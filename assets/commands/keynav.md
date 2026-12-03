@@ -26,7 +26,7 @@ _commands_
 > Keynav commands to execute.
 
 **daemonize**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 # DESCRIPTION
 

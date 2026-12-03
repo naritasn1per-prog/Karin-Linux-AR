@@ -8,7 +8,7 @@ C# compiler from .NET SDK
 
 ```csc [Program.cs]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```csc [File1.cs] [File2.cs] [File3.cs]```
 

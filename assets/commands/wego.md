@@ -24,7 +24,7 @@ Terminal weather forecast with ASCII art
 
 ```wego -f emoji```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```wego -f json```
 

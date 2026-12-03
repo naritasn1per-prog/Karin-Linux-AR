@@ -16,7 +16,7 @@ formats LaTeX source code with consistent indentation
 
 ```latexindent -l [document.tex]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```latexindent [input.tex] -o [output.tex]```
 

@@ -24,7 +24,7 @@ Bind keys to commands in X11
 
 ```xbindkeys -s```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```killall -HUP xbindkeys```
 

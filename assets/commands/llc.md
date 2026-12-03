@@ -8,7 +8,7 @@ compiles LLVM intermediate representation to machine code
 
 ```llc [input.ll]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```llc -o [output.s] [input.ll]```
 

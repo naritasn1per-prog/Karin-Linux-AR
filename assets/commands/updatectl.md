@@ -86,7 +86,7 @@ List optional **features**
 > Do not query the user for authentication for privileged operations
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 **--no-legend**
 > Do not print column headers and footer hints

@@ -4,7 +4,7 @@ fast-paced terminal real-time strategy game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```curseofwar```
 

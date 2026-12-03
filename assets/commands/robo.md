@@ -12,7 +12,7 @@ PHP task runner framework
 
 ```robo [task-name]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```robo [task-name] [--arg=value]```
 
@@ -20,11 +20,11 @@ PHP task runner framework
 
 ```robo -f [RoboFile.php] [task]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```robo [task] -v```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```robo [task] --simulate```
 

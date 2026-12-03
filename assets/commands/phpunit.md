@@ -4,7 +4,7 @@ PHP testing framework
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```phpunit```
 
@@ -16,7 +16,7 @@ PHP testing framework
 
 ```phpunit [tests/]```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```phpunit --filter [testMethodName]```
 

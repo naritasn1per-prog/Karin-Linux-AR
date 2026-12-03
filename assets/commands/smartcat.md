@@ -20,11 +20,11 @@ AI-powered Unix pipe text processor
 
 ```echo "[text]" | sc -c [my_template]```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```echo "[text]" | sc -m [claude]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```sc -i "[explain Kubernetes networking]"```
 

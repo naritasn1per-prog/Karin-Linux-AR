@@ -24,7 +24,7 @@ Automatically create fixup commits for staged changes
 
 ```git absorb --force```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```git absorb --verbose```
 

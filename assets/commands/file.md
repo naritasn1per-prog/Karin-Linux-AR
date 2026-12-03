@@ -8,7 +8,7 @@ content-based file type identification
 
 ```file [filename]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```file [file1] [file2] [file3]```
 
@@ -20,7 +20,7 @@ content-based file type identification
 
 ```file -L [symlink]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [file] | file -```
 

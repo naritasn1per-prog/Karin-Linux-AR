@@ -20,7 +20,7 @@ file carving and data recovery tool
 
 ```foremost -h```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```foremost -v -i [disk.img] -o [output_dir]```
 

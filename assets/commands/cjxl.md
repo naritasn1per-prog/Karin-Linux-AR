@@ -59,7 +59,7 @@ JPEG XL image encoder
 > Premultiply alpha channel (0=no, 1=yes, -1=auto).
 
 **-h**, **--help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--verbose**
 > يفعّل المخرجات المفصّلة.

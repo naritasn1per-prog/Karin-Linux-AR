@@ -20,7 +20,7 @@ C source code beautifier
 
 ```cb -j < [path/to/source.c]```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```cb -V```
 

@@ -16,7 +16,7 @@ dockerfile linter that validates best practices and common mistakes
 
 ```hadolint --ignore [DL3008] --ignore [DL3009] [path/to/Dockerfile]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```hadolint --format json [path/to/Dockerfile]```
 
@@ -24,7 +24,7 @@ dockerfile linter that validates best practices and common mistakes
 
 ```hadolint --trusted-registry [docker.io] [path/to/Dockerfile]```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```hadolint --config [path/to/.hadolint.yaml] [path/to/Dockerfile]```
 

@@ -35,7 +35,7 @@ Display **help**
 # PARAMETERS
 
 **-n, --name NAME**
-> Container name
+> اسم الحاوية
 
 **-F, --foreground**
 > Run in foreground

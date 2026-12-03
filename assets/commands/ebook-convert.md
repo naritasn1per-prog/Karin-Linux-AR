@@ -118,7 +118,7 @@ The tool handles format-specific optimizations and allows customization of outpu
 > Show help; with input and output files given, lists all options for that conversion.
 
 **--version**
-> Show program version.
+> يعرض إصدار البرنامج.
 
 # CAVEATS
 

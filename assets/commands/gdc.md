@@ -8,7 +8,7 @@ GNU D Compiler for the D programming language
 
 ```gdc [source.d] -o [output]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```gdc -O2 [source.d] -o [output]```
 

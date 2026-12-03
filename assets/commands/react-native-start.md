@@ -8,7 +8,7 @@ Start the React Native Metro bundler server
 
 ```npx react-native start```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```npx react-native start --port [8082]```
 

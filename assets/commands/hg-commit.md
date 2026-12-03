@@ -31,7 +31,7 @@ saves changes to the repository as a new changeset
 # PARAMETERS
 
 **-m**, **--message** _text_
-> Commit message.
+> رسالة الالتزام.
 
 **-A**, **--addremove**
 > Add/remove files before committing.

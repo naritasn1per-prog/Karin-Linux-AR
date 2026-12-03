@@ -61,7 +61,7 @@ portable x86 and x86-64 assembler using Intel syntax
 > Preprocess only, no output.
 
 **-D** _macro_[=_value_]
-> Define preprocessor macro.
+> يعرّف ماكرو للمعالج المسبق.
 
 **-U** _macro_
 > Undefine preprocessor macro.

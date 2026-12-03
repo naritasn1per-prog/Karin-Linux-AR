@@ -4,11 +4,11 @@ Gleam programming language compiler and build tool
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```gleam new [project_name]```
 
-**Build project**
+**بناء المشروع**
 
 ```gleam build```
 
@@ -16,7 +16,7 @@ Gleam programming language compiler and build tool
 
 ```gleam run```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```gleam test```
 

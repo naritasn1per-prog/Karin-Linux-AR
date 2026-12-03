@@ -76,7 +76,7 @@ Python memory profiler that tracks allocations
 > Follow child processes.
 
 **-f**, **--force**
-> Overwrite existing output.
+> يستبدل المخرجات الموجودة.
 
 # DESCRIPTION
 

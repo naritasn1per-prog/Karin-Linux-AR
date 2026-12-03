@@ -90,7 +90,7 @@ Retrieve Arch Linux package build files
 > Use a non-default architecture.
 
 **-h**
-> Display help text.
+> يعرض نص المساعدة.
 
 **-V**
 > يعرض معلومات الإصدار.

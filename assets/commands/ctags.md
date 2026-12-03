@@ -65,7 +65,7 @@ Modern editors like Vim, Emacs, and many IDEs use ctags files for features like 
 > Force specific language
 
 **--exclude** _pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **--extras** _flags_
 > Extra tag entries

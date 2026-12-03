@@ -4,7 +4,7 @@ Command-line interface for Plesk hosting panel
 
 # TLDR
 
-**Show version**
+**عرض الإصدار**
 
 ```plesk version```
 

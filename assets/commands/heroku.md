@@ -16,7 +16,7 @@ CLI for Heroku platform-as-a-service
 
 ```git push heroku main```
 
-**View logs**
+**عرض السجلات**
 
 ```heroku logs --tail```
 

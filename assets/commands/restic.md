@@ -88,7 +88,7 @@ Restore operations can target the entire snapshot or specific files. The mount c
 > Mount repository as FUSE filesystem.
 
 **--exclude** _pattern_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **--keep-last** _n_
 > Keep last n snapshots.

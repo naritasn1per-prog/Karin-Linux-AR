@@ -8,7 +8,7 @@ Convert byte values to human-readable strings
 
 ```pretty-bytes [1024]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```echo [1048576] | pretty-bytes```
 

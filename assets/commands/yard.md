@@ -8,7 +8,7 @@ Ruby documentation generator
 
 ```yard doc```
 
-**Start server**
+**تشغيل الخادم**
 
 ```yard server```
 

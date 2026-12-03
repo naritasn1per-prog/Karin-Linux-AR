@@ -58,7 +58,7 @@ _HOST_
 > Read password from the first line of _FILE_.
 
 **-P** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-i** _KEY_
 > Private key file (PPK format).

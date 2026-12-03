@@ -4,11 +4,11 @@ Mono ASP.NET development web server
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```xsp```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```xsp --port [8080]```
 

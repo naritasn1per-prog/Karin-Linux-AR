@@ -48,7 +48,7 @@ list containers on the system
 > Filter output based on conditions (e.g., status, name, label, ancestor, network, exited).
 
 **--format** _string_
-> Format output using Go template.
+> ينسّق المخرجات باستخدام قالب Go.
 
 **-n**, **--last** _n_
 > Show n last created containers (includes all states).

@@ -8,7 +8,7 @@ inspect age-encrypted files without decrypting them
 
 ```age-inspect [secrets.age]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [secrets.age] | age-inspect```
 

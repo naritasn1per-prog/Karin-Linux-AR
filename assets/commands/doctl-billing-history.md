@@ -12,7 +12,7 @@ retrieve DigitalOcean account billing history
 
 ```doctl billing-history list --format Date,Description```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```doctl billing-history list --output json```
 

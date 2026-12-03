@@ -67,7 +67,7 @@ Reclaim disk space by **emptying the downloaded .deb cache**
 > Install or upgrade specified packages
 
 **remove package**
-> Remove packages
+> يزيل الحزم
 
 **purge package**
 > Remove packages and configuration files

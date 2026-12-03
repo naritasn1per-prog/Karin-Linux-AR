@@ -23,7 +23,7 @@ enables, disables, or verifies data checksums
 # PARAMETERS
 
 **-D**, **--pgdata** _dir_
-> Data directory.
+> مجلد البيانات.
 
 **-c**, **--check**
 > Verify checksums.

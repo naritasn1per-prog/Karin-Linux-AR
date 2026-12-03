@@ -28,7 +28,7 @@ displays vector data information
 
 ```ogrinfo [file.shp] -sql "[SELECT * FROM layer]"```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```ogrinfo -json [file.shp]```
 

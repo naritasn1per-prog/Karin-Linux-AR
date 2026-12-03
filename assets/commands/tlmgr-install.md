@@ -4,7 +4,7 @@ Install TeX Live packages
 
 # TLDR
 
-**Install package**
+**تثبيت حزمة**
 
 ```tlmgr install [package]```
 
@@ -16,7 +16,7 @@ Install TeX Live packages
 
 ```tlmgr install --reinstall --with-doc --with-src [package]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```tlmgr install --dry-run [package]```
 

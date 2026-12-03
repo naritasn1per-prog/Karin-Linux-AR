@@ -12,7 +12,7 @@ runs a dedicated Luanti game server
 
 ```luantiserver --world [/path/to/world] --gameid [minetest_game]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```luantiserver --port [30000]```
 

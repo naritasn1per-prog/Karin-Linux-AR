@@ -53,7 +53,7 @@ Common use cases include examining unfamiliar packages for security auditing, ex
 > Show package name and version
 
 **-c, --contents** _archive_
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **-x, --extract** _archive_ _dir_
 > Extract files to directory

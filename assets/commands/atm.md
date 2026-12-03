@@ -4,7 +4,7 @@ Generate and work with MIDI melody files
 
 # TLDR
 
-**Show help**
+**عرض المساعدة**
 
 ```atm -h```
 

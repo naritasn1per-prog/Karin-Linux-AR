@@ -40,7 +40,7 @@ voice, video, and text communication platform
 > Disable hardware acceleration.
 
 **--enable-logging**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **--no-sandbox**
 > Disable sandbox (not recommended).

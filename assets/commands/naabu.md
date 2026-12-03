@@ -24,7 +24,7 @@ fast port scanner written in Go
 
 ```naabu -list [targets.txt]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```naabu -host [example.com] -o [results.txt]```
 
@@ -32,7 +32,7 @@ fast port scanner written in Go
 
 ```naabu -host [example.com] -rate [1000]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```naabu -host [example.com] -json```
 

@@ -8,11 +8,11 @@ Journaling archiver with high compression
 
 ```zpaq add [archive.zpaq] [files...]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```zpaq extract [archive.zpaq]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```zpaq list [archive.zpaq]```
 
@@ -41,7 +41,7 @@ Journaling archiver with high compression
 > Extract files from archive
 
 **list**
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **compare**
 > Compare archive with filesystem
@@ -61,7 +61,7 @@ Journaling archiver with high compression
 > Include hidden files and empty directories
 
 **-not** _pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **-only** _pattern_
 > Include only matching files

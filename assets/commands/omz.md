@@ -20,7 +20,7 @@ Oh My Zsh management CLI
 
 ```omz plugin disable [plugin_name]```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```omz theme list```
 

@@ -53,7 +53,7 @@ Discover NAT type using STUN protocol
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Show program version.
+> يعرض إصدار البرنامج.
 
 # DESCRIPTION
 

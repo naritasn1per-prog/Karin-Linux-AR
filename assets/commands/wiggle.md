@@ -67,7 +67,7 @@ Apply rejected patches with conflict resolution
 > Mark hunks that were wiggled into place.
 
 **-q**, **--quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **-v**, **--verbose**
 > يزيد مستوى تفصيل المخرجات.

@@ -47,7 +47,7 @@ The player can scan your music library, fetch album art and lyrics, and provides
 > Toggle play/pause
 
 **--pause**
-> Pause playback
+> يوقف التشغيل مؤقتًا
 
 **--stop**
 > Stop playback

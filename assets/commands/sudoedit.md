@@ -36,7 +36,7 @@ Safely edit files with elevated privileges
 > Set HOME.
 
 **-n**, **--non-interactive**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 # ENVIRONMENT
 

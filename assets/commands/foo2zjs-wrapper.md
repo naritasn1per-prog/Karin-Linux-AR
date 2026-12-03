@@ -8,7 +8,7 @@ PostScript/PDF to ZjStream wrapper script
 
 ```foo2zjs-wrapper [file.ps]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```foo2zjs-wrapper -p [a4] [file.ps]```
 
@@ -16,7 +16,7 @@ PostScript/PDF to ZjStream wrapper script
 
 ```foo2zjs-wrapper -c [file.ps]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2zjs-wrapper -r [1200x600] [file.ps]```
 
@@ -35,7 +35,7 @@ PostScript/PDF to ZjStream wrapper script
 # PARAMETERS
 
 _FILES_
-> PostScript or PDF files to print.
+> ملفات PostScript أو PDF المطلوب طباعتها.
 
 **-p** _CODE_
 > Paper size code (e.g., letter, a4, legal).

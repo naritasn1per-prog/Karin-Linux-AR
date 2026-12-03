@@ -139,7 +139,7 @@ Unix pager designed for tables and PostgreSQL output
 > Specify database name for direct queries.
 
 **-h**, **--host** _HOST_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-p**, **--port** _PORT_
 > Database server port.

@@ -8,7 +8,7 @@ Run R scripts non-interactively
 
 ```Rscript [script.R]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```Rscript [script.R] [arg1] [arg2]```
 

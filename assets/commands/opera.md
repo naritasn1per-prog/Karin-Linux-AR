@@ -8,7 +8,7 @@ web browser
 
 ```opera```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```opera [https://example.com]```
 

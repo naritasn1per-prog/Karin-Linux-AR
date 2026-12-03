@@ -47,10 +47,10 @@ Without `--pre` it connects to the cluster and reports on the installed Flux com
 > How often the health checker polls the cluster for resource state (default `5s`).
 
 **--timeout** _duration_
-> Timeout for the operation (default `5m0s`).
+> المهلة الزمنية للعملية (القيمة الافتراضية `5m0s`).
 
 **-n**, **--namespace** _ns_
-> Namespace scope for the CLI request (default `flux-system`).
+> حيّز الأسماء الذي ينطبق عليه طلب سطر الأوامر (القيمة الافتراضية `flux-system`).
 
 # INSTALL
 

@@ -69,10 +69,10 @@ Download **PKGBUILD** from AUR
 > Limit operation to AUR packages
 
 **-s, --search**
-> Search for packages
+> يبحث عن الحزم
 
 **-i, --info**
-> Display package information
+> يعرض معلومات الحزمة
 
 **-c, --clean**
 > Remove unneeded dependencies

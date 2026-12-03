@@ -12,7 +12,7 @@ Generate language bindings for C/C++ code
 
 ```swig -c++ -python [interface.i]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```swig -python -o [wrap.c] [interface.i]```
 

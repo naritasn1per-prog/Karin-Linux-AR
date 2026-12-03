@@ -4,7 +4,7 @@ displays the dependency tree of installed packages
 
 # TLDR
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```npm list```
 

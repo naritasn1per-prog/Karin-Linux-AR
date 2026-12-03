@@ -38,7 +38,7 @@ Highly configurable tiling window manager for X11
 > يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 **-h**, **--help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 **-c** _FILE_, **--config** _FILE_
 > Use specified Lua configuration file instead of default

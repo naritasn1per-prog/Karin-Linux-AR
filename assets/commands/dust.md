@@ -57,7 +57,7 @@ The tool is written in Rust for performance and handles large directory trees ef
 > Number of items to show.
 
 **-r**, **--reverse**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **-s**, **--apparent-size**
 > Show apparent size instead of disk usage.

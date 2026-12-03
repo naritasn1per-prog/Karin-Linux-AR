@@ -24,7 +24,7 @@ Maven and Ivy dependency resolver
 
 ```cs resolve --conflicts [app:version]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```cs resolve --json [app:version]```
 

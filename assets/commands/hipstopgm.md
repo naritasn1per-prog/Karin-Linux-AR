@@ -8,7 +8,7 @@ converts a HIPS image file to PGM format
 
 ```hipstopgm [file.hip] > [output.pgm]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [file.hip] | hipstopgm > [output.pgm]```
 

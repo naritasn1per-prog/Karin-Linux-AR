@@ -4,11 +4,11 @@ Shared compilation cache for C/C++ and Rust
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```sccache --start-server```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```sccache --show-stats```
 

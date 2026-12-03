@@ -29,7 +29,7 @@ Show **global** manpath
 > Print debugging information
 
 **-q, --quiet**
-> Suppress warnings
+> يحجب التحذيرات
 
 **-c, --catpath**
 > Show catpath instead of manpath

@@ -46,7 +46,7 @@ Simple serial device terminal emulator
 > Enable local echo.
 
 **-l** _file_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **-t**
 > Enable timestamps.

@@ -28,7 +28,7 @@ Console dictionary using StarDict format
 
 ```sdcv --data-dir [/path/to/dicts] [word]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```sdcv --json [word]```
 
@@ -45,7 +45,7 @@ Console dictionary using StarDict format
 > Use specific dictionary.
 
 **-n**, **--non-interactive**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 **-e**, **--exact-search**
 > Exact matches only.

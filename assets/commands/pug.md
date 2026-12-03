@@ -12,7 +12,7 @@ Compile Pug templates to HTML
 
 ```pug [file.pug] -o [output/]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```pug -w [file.pug]```
 

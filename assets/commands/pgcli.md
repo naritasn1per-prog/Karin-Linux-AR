@@ -39,7 +39,7 @@ enhanced PostgreSQL client with auto-completion and syntax highlighting
 # PARAMETERS
 
 **-h** _HOST_, **--host** _HOST_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-p** _PORT_, **--port** _PORT_
 > Database port.
@@ -66,7 +66,7 @@ enhanced PostgreSQL client with auto-completion and syntax highlighting
 > Limit displayed rows.
 
 **-l**, **--log-file** _FILE_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--pgclirc** _FILE_
 > مسار ملف الإعدادات.

@@ -96,7 +96,7 @@ command-line tool for working with OpenStreetMap data
 > Polygon file for extraction.
 
 **--overwrite**
-> Overwrite existing output.
+> يستبدل المخرجات الموجودة.
 
 **-f** _FORMAT_
 > تنسيق المخرجات.

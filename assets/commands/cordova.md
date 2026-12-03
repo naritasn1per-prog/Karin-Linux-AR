@@ -28,7 +28,7 @@ hybrid mobile app development framework
 
 ```cordova plugin add [cordova-plugin-camera]```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```cordova plugin list```
 

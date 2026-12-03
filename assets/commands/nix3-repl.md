@@ -4,7 +4,7 @@ starts interactive Nix shell
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```nix repl```
 

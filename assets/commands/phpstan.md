@@ -28,7 +28,7 @@ performs static analysis on PHP code, finding bugs without running the code
 
 ```phpstan clear-result-cache```
 
-**Show version**
+**عرض الإصدار**
 
 ```phpstan --version```
 

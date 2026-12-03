@@ -89,7 +89,7 @@ Terminal digital clock
 > يعرض معلومات الإصدار.
 
 **-h**
-> Display help text.
+> يعرض نص المساعدة.
 
 # DESCRIPTION
 

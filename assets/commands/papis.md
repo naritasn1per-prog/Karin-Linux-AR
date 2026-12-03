@@ -54,7 +54,7 @@ command-line bibliography manager
 > List documents.
 
 **browse**
-> Open in browser.
+> يفتح في المتصفح.
 
 **rm**
 > Remove document.

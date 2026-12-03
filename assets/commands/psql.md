@@ -24,7 +24,7 @@ PostgreSQL interactive terminal client
 
 ```psql -l```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```psql [database]```
 
@@ -41,7 +41,7 @@ _DBNAME_
 > اسم مضيف الخادم.
 
 **-p** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-U** _USER_
 > اسم المستخدم.

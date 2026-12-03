@@ -12,7 +12,7 @@ Extract network traces from Samba log files
 
 ```log2pcap [samba.log] [output.pcap]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```log2pcap < [/var/log/samba/log.smbd] > [output.pcap]```
 

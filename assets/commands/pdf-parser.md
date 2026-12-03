@@ -20,7 +20,7 @@ analyzes PDF file structure
 
 ```pdf-parser -d [output.bin] -o [5] [file.pdf]```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```pdf-parser -a [file.pdf]```
 

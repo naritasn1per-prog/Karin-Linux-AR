@@ -16,7 +16,7 @@ Run multi-container applications with Podman
 
 ```podman-compose down```
 
-**View logs**
+**عرض السجلات**
 
 ```podman-compose logs```
 

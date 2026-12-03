@@ -12,7 +12,7 @@ Extract sections from Perl POD files
 
 ```podselect -section [NAME] -section [SYNOPSIS] [file.pod]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```podselect -section [NAME] [*.pod]```
 

@@ -4,7 +4,7 @@ joe's Own Editor, a terminal text editor
 
 # TLDR
 
-**Open file**
+**فتح ملف**
 
 ```joe [file.txt]```
 
@@ -31,13 +31,13 @@ joe's Own Editor, a terminal text editor
 # PARAMETERS
 
 _FILE_
-> Files to edit.
+> الملفات المطلوب تحريرها.
 
 **+**_LINE_
 > Go to line number.
 
 **-rdonly**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **-syntax** _NAME_
 > Syntax highlighting mode.

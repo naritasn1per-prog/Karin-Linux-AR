@@ -24,7 +24,7 @@ system information fetcher written in Rust
 
 ```macchina --long-kernel --long-uptime```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```macchina --list-themes```
 
@@ -45,7 +45,7 @@ system information fetcher written in Rust
 > Show only the listed readouts (comma-separated).
 
 **-c**, **--config** _FILE_
-> Use an alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-l**, **--list-themes**
 > List available themes and exit.

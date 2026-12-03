@@ -44,7 +44,7 @@ cpio is the preferred format for Linux initial ramdisk images because of its sim
 > Copy files (pass-through mode)
 
 **-t**, **--list**
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **-v**, **--verbose**
 > وضع المخرجات المفصّلة

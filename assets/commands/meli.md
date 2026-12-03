@@ -20,7 +20,7 @@ Configurable and extensible terminal email client
 
 ```meli --print-default-config```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```meli --print-default-theme```
 

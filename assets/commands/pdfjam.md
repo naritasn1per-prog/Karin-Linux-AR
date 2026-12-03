@@ -24,7 +24,7 @@ manipulates PDF pages using LaTeX and pdfpages
 
 ```pdfjam --scale [0.8] [input.pdf] -o [output.pdf]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```pdfjam --paper [a4paper] [input.pdf] -o [output.pdf]```
 
@@ -54,7 +54,7 @@ manipulates PDF pages using LaTeX and pdfpages
 > Paper size.
 
 **--landscape**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **--frame** _true|false_
 > Frame around pages.

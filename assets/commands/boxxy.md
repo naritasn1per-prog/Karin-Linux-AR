@@ -37,7 +37,7 @@ The tool is designed to manage applications that create dotfiles or directories 
 # PARAMETERS
 
 **--config** _file_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **--rule** _rule_
 > Add rule at command line (format: name:target:rewrite)

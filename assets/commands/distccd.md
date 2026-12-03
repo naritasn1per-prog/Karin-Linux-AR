@@ -12,7 +12,7 @@ distcc server daemon for distributed compilation
 
 ```distccd --daemon --allow [192.168.1.0/24]```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```distccd --no-detach --daemon --allow [0.0.0.0/0]```
 

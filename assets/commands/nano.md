@@ -4,7 +4,7 @@ simple text editor
 
 # TLDR
 
-**Open file**
+**فتح ملف**
 
 ```nano [file.txt]```
 

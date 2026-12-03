@@ -26,7 +26,7 @@ _PATTERN_
 > Process name pattern.
 
 **-i**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 **-f**
 > Full command line.

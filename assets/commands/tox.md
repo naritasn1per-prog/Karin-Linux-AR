@@ -70,7 +70,7 @@ Automate Python testing across versions
 > يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Quiet output.
+> مخرجات مقتضبة.
 
 **--notest**
 > Install but don't test.

@@ -46,7 +46,7 @@ converts HTML files to PDF or PostScript
 > Page size: letter, a4, legal.
 
 **--landscape**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **--header** _format_
 > Header format.

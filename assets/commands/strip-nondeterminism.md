@@ -16,11 +16,11 @@ Remove non-deterministic data for reproducible builds
 
 ```strip-nondeterminism --timestamp [1234567890] [file]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```strip-nondeterminism -v [file]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```strip-nondeterminism -n [file]```
 

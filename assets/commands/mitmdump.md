@@ -8,7 +8,7 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 
 ```mitmdump```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```mitmdump -p [8888]```
 

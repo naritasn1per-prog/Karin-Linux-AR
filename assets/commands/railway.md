@@ -91,7 +91,7 @@ Deploy and manage apps on Railway platform
 > يعرض معلومات المساعدة
 
 **--version**, **-v**
-> Display version number
+> يعرض رقم الإصدار
 
 # DESCRIPTION
 

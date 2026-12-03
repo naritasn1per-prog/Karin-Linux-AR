@@ -40,7 +40,7 @@ joins PDF files
 > Paper size (a4, letter).
 
 **--landscape**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **--tidy**, **--no-tidy**
 > Remove or keep temporary files.

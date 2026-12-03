@@ -16,7 +16,7 @@ disassembles
 
 ```monodis --typedef [assembly.dll]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```monodis [assembly.dll] > [output.il]```
 

@@ -4,11 +4,11 @@ Vite-powered static site generator
 
 # TLDR
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```vitepress dev [docs]```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```vitepress build [docs]```
 
@@ -16,7 +16,7 @@ Vite-powered static site generator
 
 ```vitepress preview [docs]```
 
-**Initialize new project**
+**تهيئة مشروع جديد**
 
 ```vitepress init```
 

@@ -4,11 +4,11 @@ modal text editor inspired by Vim
 
 # TLDR
 
-**Open file**
+**فتح ملف**
 
 ```kak [file.txt]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```kak [file1] [file2]```
 
@@ -16,7 +16,7 @@ modal text editor inspired by Vim
 
 ```kak +[50] [file.txt]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```kak -e "[command]" [file.txt]```
 
@@ -35,7 +35,7 @@ modal text editor inspired by Vim
 # PARAMETERS
 
 _FILE_
-> Files to edit.
+> الملفات المطلوب تحريرها.
 
 **+**_LINE_
 > Go to line number.

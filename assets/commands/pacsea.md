@@ -106,7 +106,7 @@ TUI package searcher for Arch Linux repositories and AUR
 > يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show the help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

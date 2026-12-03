@@ -29,7 +29,7 @@ Graphical editor for gettext PO translations
 > Open file at the specified line number.
 
 **--help**
-> Display usage information and exit.
+> يعرض معلومات الاستخدام ثم ينهي التنفيذ.
 
 **--version**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.

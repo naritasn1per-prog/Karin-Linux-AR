@@ -33,7 +33,7 @@ Execute commands inside running containers
 > Allocate TTY.
 
 **-u**, **--user** _user_
-> Run as user.
+> يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **-e**, **--env** _var=val_
 > Set environment variable.

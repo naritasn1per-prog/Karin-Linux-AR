@@ -4,7 +4,7 @@ Unified CLI for multiple Linux package managers
 
 # TLDR
 
-**Install a package**
+**تثبيت حزمة**
 
 ```pkgz install [package]```
 
@@ -16,11 +16,11 @@ Unified CLI for multiple Linux package managers
 
 ```pkgz install [package1] [package2]```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```pkgz remove [package]```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```pkgz search [query]```
 
@@ -52,7 +52,7 @@ Unified CLI for multiple Linux package managers
 > Install one or more packages.
 
 **remove** _PACKAGE_
-> Remove a package.
+> يزيل حزمة.
 
 **search** _QUERY_
 > Search enabled sources.

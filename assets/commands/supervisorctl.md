@@ -4,7 +4,7 @@ Control Supervisor managed processes
 
 # TLDR
 
-**Show status**
+**عرض الحالة**
 
 ```supervisorctl status```
 
@@ -20,7 +20,7 @@ Control Supervisor managed processes
 
 ```supervisorctl restart [process_name]```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```supervisorctl reread && supervisorctl update```
 

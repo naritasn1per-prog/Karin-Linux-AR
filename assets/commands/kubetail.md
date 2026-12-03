@@ -49,7 +49,7 @@ _PATTERN_
 > Container name (repeatable for multiple containers).
 
 **-t**, **--context** _CONTEXT_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **-l**, **--selector** _SELECTOR_
 > Label selector (e.g., app=myapp).

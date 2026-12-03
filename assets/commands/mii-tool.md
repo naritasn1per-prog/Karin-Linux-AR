@@ -12,7 +12,7 @@ checks network link status
 
 ```mii-tool```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mii-tool -v [eth0]```
 
@@ -35,7 +35,7 @@ checks network link status
 # PARAMETERS
 
 _INTERFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-v**
 > يعرض مخرجات مفصّلة.

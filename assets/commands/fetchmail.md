@@ -20,11 +20,11 @@ retrieve mail from remote servers
 
 ```fetchmail -c```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```fetchmail -v```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```fetchmail -d [300]```
 

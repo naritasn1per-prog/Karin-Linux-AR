@@ -43,7 +43,7 @@ microPython remote control tool
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **connect** _DEVICE_
 > Connect to specific device.

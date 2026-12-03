@@ -26,7 +26,7 @@ _AMOUNT_
 > Spread radius in pixels.
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 # DESCRIPTION
 

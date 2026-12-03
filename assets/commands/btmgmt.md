@@ -4,7 +4,7 @@ Low-level Bluetooth adapter management tool
 
 # TLDR
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```btmgmt```
 

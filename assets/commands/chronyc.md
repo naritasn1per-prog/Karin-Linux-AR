@@ -36,7 +36,7 @@ Command-line interface for the chrony NTP daemon
 
 ```chronyc -h [remote-host]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```chronyc```
 

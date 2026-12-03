@@ -4,7 +4,7 @@ lists the contents of archive files
 
 # TLDR
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```lsar [archive.zip]```
 
@@ -16,7 +16,7 @@ lists the contents of archive files
 
 ```lsar -L [archive.7z]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```lsar -t [archive.zip]```
 

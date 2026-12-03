@@ -45,7 +45,7 @@ _FILES_
 > Compression level (1 = fast, 9 = slowest/strongest). Default is **-3**.
 
 **-recurse**
-> Process directories recursively.
+> يعالج المجلدات ومجلداتها الفرعية تكراريًا.
 
 **-keep**
 > Preserve file modification time.

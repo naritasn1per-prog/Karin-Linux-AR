@@ -16,7 +16,7 @@ orchestrates application deployment and management
 
 ```juju add-machine```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```juju status```
 

@@ -19,10 +19,10 @@ Retrieve next SNMP OID value sequentially
 # PARAMETERS
 
 **-v** _version_
-> SNMP version (1, 2c, 3).
+> إصدار SNMP ‏(1, 2c, 3).
 
 **-c** _community_
-> Community string.
+> سلسلة المجموعة.
 
 **-u** _user_
 > SNMPv3 username.

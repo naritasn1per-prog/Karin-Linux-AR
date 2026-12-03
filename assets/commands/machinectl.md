@@ -138,7 +138,7 @@ Show machine **status**
 > Execute in local container.
 
 **-h**, **--help**
-> Print a short help text and exit.
+> يطبع نص مساعدة موجزًا ثم ينهي التنفيذ.
 
 **--version**
 > Print a short version string and exit.

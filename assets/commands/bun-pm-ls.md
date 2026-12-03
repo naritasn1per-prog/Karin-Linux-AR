@@ -4,7 +4,7 @@ List installed packages
 
 # TLDR
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```bun pm ls```
 

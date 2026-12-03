@@ -16,7 +16,7 @@ arch Linux Package Management library
 
 ```pacman -Sy```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```pacman -Ss [pattern]```
 

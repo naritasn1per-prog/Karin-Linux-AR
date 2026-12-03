@@ -8,7 +8,7 @@ graphical IRC client for Linux, Windows, and macOS
 
 ```hexchat```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```hexchat [irc://irc.libera.chat/channel]```
 
@@ -30,7 +30,7 @@ _url_
 > IRC URL to connect to.
 
 **-d**, **--cfgdir** _dir_
-> Configuration directory.
+> مجلد الإعدادات.
 
 **-n**, **--no-plugins**
 > Don't load plugins.

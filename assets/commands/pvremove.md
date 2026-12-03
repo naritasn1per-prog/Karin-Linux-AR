@@ -34,7 +34,7 @@ Output in **JSON** format
 > Display detailed output during operation
 
 **-y, --yes**
-> Answer yes to all prompts
+> يجيب بنعم عن جميع المطالبات
 
 **-f, --force**
 > Force removal even with warnings

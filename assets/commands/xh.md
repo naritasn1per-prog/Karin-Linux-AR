@@ -20,7 +20,7 @@ Fast and friendly HTTP client
 
 ```xh [https://api.example.com] Authorization:"Bearer [token]"```
 
-**Download file**
+**تنزيل ملف**
 
 ```xh --download [https://example.com/file.zip]```
 
@@ -52,7 +52,7 @@ Fast and friendly HTTP client
 > Show only response headers.
 
 **-d**, **--download**
-> Download file.
+> ينزّل الملف.
 
 **-c**, **--continue**
 > Resume download.
@@ -79,7 +79,7 @@ Fast and friendly HTTP client
 > Show request and response.
 
 **--timeout** _SECS_
-> Request timeout.
+> المهلة الزمنية للطلب.
 
 **-A** _TYPE_, **--auth-type** _TYPE_
 > Auth type: basic, bearer, digest.

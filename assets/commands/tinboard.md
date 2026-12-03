@@ -32,7 +32,7 @@ Terminal-based client for Pinboard bookmarks
 > يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show the help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

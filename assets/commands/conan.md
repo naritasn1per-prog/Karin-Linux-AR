@@ -16,11 +16,11 @@ C/C++ package manager for all platforms
 
 ```conan create [.]```
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```conan search "[boost/*]"```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```conan list "*"```
 
@@ -60,7 +60,7 @@ Conan uses a decentralized repository model similar to Git, where teams can host
 > Build package locally
 
 **search**
-> Search for packages
+> يبحث عن الحزم
 
 **list**
 > List packages in cache

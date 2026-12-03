@@ -12,7 +12,7 @@ Customizable status bar for X11 window managers
 
 ```polybar [bar_name]```
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```polybar -c [~/.config/polybar/config.ini] [bar_name]```
 
@@ -20,7 +20,7 @@ Customizable status bar for X11 window managers
 
 ```polybar -m```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```polybar-msg cmd restart```
 
@@ -28,7 +28,7 @@ Customizable status bar for X11 window managers
 
 ```polybar-msg action [module_name] [action]```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```polybar -c [config.ini] --check```
 

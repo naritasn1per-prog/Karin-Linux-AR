@@ -12,7 +12,7 @@ enumerates RPC endpoints on a target system
 
 ```impacket-rpcdump [domain]/[user]:[password]@[target]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```impacket-rpcdump -port [135] [target]```
 

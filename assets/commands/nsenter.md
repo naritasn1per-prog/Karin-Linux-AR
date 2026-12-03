@@ -78,7 +78,7 @@ Enter namespace via **procfs reference**
 > Do not fork before executing the program
 
 **-w, --wd[=directory]**
-> Set working directory
+> يضبط مجلد العمل
 
 **-r, --root[=directory]**
 > Set root directory

@@ -110,7 +110,7 @@ Garbage-collect and analyze a PostgreSQL database
 > Print detailed information during processing.
 
 **-h** _HOST_, **--host** _HOST_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-p** _PORT_, **--port** _PORT_
 > منفذ الخادم.
@@ -122,7 +122,7 @@ Garbage-collect and analyze a PostgreSQL database
 > Never prompt for password.
 
 **-W**, **--password**
-> Force password prompt.
+> يفرض إظهار مطالبة إدخال كلمة المرور.
 
 **--maintenance-db** _DBNAME_
 > Database to connect to when using --all.

@@ -4,11 +4,11 @@ Install Python packages from PyPI and other sources
 
 # TLDR
 
-**Install package**
+**تثبيت حزمة**
 
 ```pip install [package]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```pip install [package]==[version]```
 

@@ -16,11 +16,11 @@ GNU C/C++ compiler collection
 
 ```gcc -g [source.c] -o [output]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```gcc -O2 [source.c] -o [output]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```gcc [file1.c] [file2.c] -o [output]```
 
@@ -85,7 +85,7 @@ GCC is the standard compiler on most Unix-like systems and supports extensive op
 > Link with library.
 
 **-D** _name_[=_value_]
-> Define preprocessor macro.
+> يعرّف ماكرو للمعالج المسبق.
 
 **-std=** _standard_
 > C language standard (c89, c99, c11, c17, c23).

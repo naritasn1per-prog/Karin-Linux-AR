@@ -8,7 +8,7 @@ plugin manager for fish shell
 
 ```fisher install [jorgebucaran/nvm.fish]```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```fisher list```
 

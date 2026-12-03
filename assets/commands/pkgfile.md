@@ -64,7 +64,7 @@ Print **unformatted output** for scripts
 > Only search/list executables
 
 **-i, --ignorecase**
-> Case-insensitive matching
+> المطابقة دون تمييز حالة الأحرف
 
 **-v, --verbose**
 > Show package version

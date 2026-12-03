@@ -12,7 +12,7 @@ runs programs from Nix packages
 
 ```nix run [.#default]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```nix run nixpkgs#[cowsay] -- "[Hello]"```
 

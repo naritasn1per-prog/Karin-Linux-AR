@@ -46,7 +46,7 @@ Show the **version**
 > Show help for ikaros or a subcommand.
 
 **-v**, **--version**
-> Show the version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

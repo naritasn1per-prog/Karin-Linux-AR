@@ -8,11 +8,11 @@ Next.js command-line interface
 
 ```npx create-next-app@latest [app-name]```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```next dev```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```next build```
 

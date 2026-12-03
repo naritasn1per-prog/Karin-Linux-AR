@@ -12,7 +12,7 @@ Run and test HTTP requests with plain text
 
 ```hurl --test [path/to/file.hurl]```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```hurl --verbose [path/to/file.hurl]```
 
@@ -24,7 +24,7 @@ Run and test HTTP requests with plain text
 
 ```hurl --parallel [path/to/file1.hurl] [path/to/file2.hurl]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```hurl --json [path/to/file.hurl]```
 
@@ -51,7 +51,7 @@ Run and test HTTP requests with plain text
 > Activate test mode with progress reporting
 
 **--json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 **--parallel**
 > Run files concurrently

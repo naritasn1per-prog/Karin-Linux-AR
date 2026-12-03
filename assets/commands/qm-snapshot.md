@@ -35,7 +35,7 @@ Include **vmstate**
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the virtual machine
+> المعرّف الرقمي للآلة الافتراضية
 
 **snapname**
 > Name for the snapshot (must start with a letter)

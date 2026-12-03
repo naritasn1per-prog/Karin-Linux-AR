@@ -32,7 +32,7 @@ squash container layers into one
 > Allow connections to registries without valid TLS certificates.
 
 **-v**, **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 # DESCRIPTION
 

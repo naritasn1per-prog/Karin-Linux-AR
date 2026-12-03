@@ -4,7 +4,7 @@ Steam command-line dedicated server tool
 
 # TLDR
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```steamcmd```
 

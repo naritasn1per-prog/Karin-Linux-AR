@@ -86,7 +86,7 @@ Configuration is defined in **/etc/btrbk/btrbk.conf**, specifying source subvolu
 > Same as dryrun command
 
 **-c** _file_
-> Use alternate configuration file
+> يستخدم ملف إعدادات بديلًا
 
 **-p**, **--preserve**
 > Preserve all snapshots and backups (no cleanup)

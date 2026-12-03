@@ -20,7 +20,7 @@ Package Electron apps for distribution
 
 ```electron-packager [.] [app_name] --icon=[icon.icns]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```electron-packager [.] [app_name] --out=[dist]```
 
@@ -50,7 +50,7 @@ Package Electron apps for distribution
 > مجلد المخرجات.
 
 **--overwrite**
-> Overwrite existing output.
+> يستبدل المخرجات الموجودة.
 
 **--asar**
 > Package as ASAR archive.

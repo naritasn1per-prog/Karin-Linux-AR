@@ -4,7 +4,7 @@ builds PlatformIO projects
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```pio run```
 

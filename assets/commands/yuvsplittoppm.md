@@ -22,10 +22,10 @@ _basename_
 > Base name of the component files. Reads _basename_.Y, _basename_.U, and _basename_.V.
 
 _width_
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 _height_
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **-ccir601**
 > Interpret YUV values using the CCIR 601 (MPEG) range rather than the default JFIF (JPEG) range.

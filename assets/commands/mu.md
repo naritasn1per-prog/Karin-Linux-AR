@@ -43,7 +43,7 @@ Mail indexer and searcher for Maildir
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **init**
 > Initialize the mu database.
@@ -85,7 +85,7 @@ _COMMAND_
 > Sort by field (date, from, to, subject, size).
 
 **--reverse**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **-d**, **--debug**
 > Generate extra debug information.

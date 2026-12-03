@@ -8,7 +8,7 @@ Userspace Xbox controller driver
 
 ```sudo xboxdrv```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```sudo xboxdrv --daemon --detach```
 
@@ -55,7 +55,7 @@ Userspace Xbox controller driver
 > Use configuration file.
 
 **--silent**
-> Suppress normal output.
+> يحجب المخرجات العادية.
 
 **--list-controller**
 > List connected controllers.

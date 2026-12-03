@@ -12,7 +12,7 @@ checks Debian packages for policy compliance
 
 ```lintian [package.changes]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```lintian -v [package.deb]```
 

@@ -4,7 +4,7 @@ starts a local development server with live reload
 
 # TLDR
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```hugo server```
 

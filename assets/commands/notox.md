@@ -53,7 +53,7 @@ Output **only errors** as JSON
 > يعرض المساعدة.
 
 **-v**, **--version**
-> Show the version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

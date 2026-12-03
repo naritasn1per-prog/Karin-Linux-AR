@@ -30,7 +30,7 @@ Display **version**
 > Write the generated configuration to FILE instead of stdout
 
 **-h, --help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 **-V, --version**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ

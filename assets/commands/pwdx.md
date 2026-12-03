@@ -23,7 +23,7 @@ Print working directory of **multiple processes**
 # PARAMETERS
 
 **-V, --version**
-> Output version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
 > Output help screen and exit

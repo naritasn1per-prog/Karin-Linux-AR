@@ -16,7 +16,7 @@ Google Cloud Platform diagnostics tool
 
 ```gcpdiag lint --project [project_id] --exclude [gke/*]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```gcpdiag lint --project [project_id] --output json```
 

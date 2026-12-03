@@ -4,11 +4,11 @@ nim package manager
 
 # TLDR
 
-**Install package**
+**تثبيت حزمة**
 
 ```nimble install [package]```
 
-**Build project**
+**بناء المشروع**
 
 ```nimble build```
 
@@ -20,11 +20,11 @@ nim package manager
 
 ```nimble init```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```nimble search [query]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```nimble list --installed```
 
@@ -32,7 +32,7 @@ nim package manager
 
 ```nimble refresh```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```nimble test```
 
@@ -58,10 +58,10 @@ _COMMAND_
 > Initialize new project.
 
 **search** _QUERY_
-> Search packages.
+> يبحث عن الحزم.
 
 **test**
-> Run tests.
+> يشغّل الاختبارات.
 
 **--help**
 > يعرض معلومات المساعدة.

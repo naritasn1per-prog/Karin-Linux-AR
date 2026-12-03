@@ -28,7 +28,7 @@ CLI for Ktor, a Kotlin framework for building asynchronous servers
 
 ```ktor plugins search [auth]```
 
-**Show version**
+**عرض الإصدار**
 
 ```ktor --version```
 
@@ -53,7 +53,7 @@ CLI for Ktor, a Kotlin framework for building asynchronous servers
 # NEW OPTIONS
 
 **--name** _name_
-> Project name.
+> اسم المشروع.
 
 **--package** _package_
 > Base package name.

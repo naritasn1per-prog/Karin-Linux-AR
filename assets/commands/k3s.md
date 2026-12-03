@@ -4,7 +4,7 @@ lightweight Kubernetes distribution
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```sudo k3s server```
 

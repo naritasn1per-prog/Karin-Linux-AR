@@ -20,7 +20,7 @@ Inspect Linux namespaces and cgroups from the CLI
 
 ```sudo cinf --cgroup [27681:3]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```sudo DEBUG=true cinf```
 

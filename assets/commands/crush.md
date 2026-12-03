@@ -58,7 +58,7 @@ Glamorous AI coding agent for the terminal
 > يعرض معلومات المساعدة
 
 **--version**
-> Show version number
+> يعرض رقم الإصدار
 
 # COMMANDS
 

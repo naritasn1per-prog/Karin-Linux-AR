@@ -58,7 +58,7 @@ Fast incremental file transfer and synchronization
 > Delete files in destination that don't exist in source
 
 **--exclude**=_pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **--include**=_pattern_
 > Include files matching pattern (after excludes)

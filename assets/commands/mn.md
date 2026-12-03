@@ -32,7 +32,7 @@ micronaut CLI for scaffolding applications and generating code
 
 ```mn feature-diff --features```
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```mn```
 

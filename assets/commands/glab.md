@@ -24,7 +24,7 @@ Official GitLab CLI tool
 
 ```glab issue create```
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```glab repo clone [owner/repo]```
 

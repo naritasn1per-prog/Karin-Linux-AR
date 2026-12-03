@@ -8,11 +8,11 @@ Transform CSS with JavaScript plugins
 
 ```postcss [input.css] -o [output.css]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```postcss [input.css] -o [output.css] -c [postcss.config.js]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```postcss [input.css] -o [output.css] --watch```
 

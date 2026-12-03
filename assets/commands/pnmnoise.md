@@ -33,10 +33,10 @@ Create **reproducible** noise with a fixed seed
 # PARAMETERS
 
 **width**
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 **height**
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **-maxval=**_n_
 > Maximum sample value of the generated image (default 255).

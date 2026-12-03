@@ -8,7 +8,7 @@ distributed search and analytics engine
 
 ```elasticsearch```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```elasticsearch -Epath.conf=[/etc/elasticsearch]```
 
@@ -44,7 +44,7 @@ distributed search and analytics engine
 > Configure setting.
 
 **-q**, **--quiet**
-> Quiet output.
+> مخرجات مقتضبة.
 
 **-s**, **--silent**
 > Silent output.

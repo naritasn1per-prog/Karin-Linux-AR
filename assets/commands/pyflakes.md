@@ -8,7 +8,7 @@ Fast static error checker for Python
 
 ```pyflakes [file.py]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```pyflakes [file1.py] [file2.py]```
 

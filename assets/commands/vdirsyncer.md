@@ -20,7 +20,7 @@ Synchronize calendars and contacts
 
 ```vdirsyncer repair [storage_name]```
 
-**Show version**
+**عرض الإصدار**
 
 ```vdirsyncer --version```
 

@@ -8,7 +8,7 @@ Convert deskjet brush files to PBM images
 
 ```brushtopbm [brushfile] > [output.pbm]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [brushfile] | brushtopbm > [output.pbm]```
 

@@ -35,7 +35,7 @@ muPDF command-line tool
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **draw**
 > Render document to image/text.

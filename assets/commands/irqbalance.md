@@ -8,7 +8,7 @@ distributes hardware interrupts across CPUs
 
 ```sudo irqbalance```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```sudo irqbalance --foreground```
 
@@ -16,7 +16,7 @@ distributes hardware interrupts across CPUs
 
 ```sudo irqbalance --oneshot```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```sudo irqbalance --debug```
 

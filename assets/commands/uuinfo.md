@@ -12,7 +12,7 @@ Debug and inspect unique identifiers (UUID, ULID, etc.)
 
 ```echo "[some-uuid]" | uuinfo -```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```uuinfo -o json [id]```
 

@@ -12,7 +12,7 @@ distributed version control system
 
 ```hg clone [url]```
 
-**Show status**
+**عرض الحالة**
 
 ```hg status```
 

@@ -42,7 +42,7 @@ Remove LVM volume groups
 > يعرض مخرجات مفصّلة
 
 **-y, --yes**
-> Answer yes to all prompts
+> يجيب بنعم عن جميع المطالبات
 
 # DESCRIPTION
 

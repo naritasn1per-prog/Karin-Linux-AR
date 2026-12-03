@@ -12,7 +12,7 @@ KDE drop-down terminal emulator
 
 ```yakuake --version```
 
-**Show help**
+**عرض المساعدة**
 
 ```yakuake --help```
 

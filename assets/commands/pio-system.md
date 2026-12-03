@@ -32,7 +32,7 @@ Manage PlatformIO system information and maintenance
 > Show what would be removed.
 
 **--force**
-> Skip confirmation.
+> يتجاوز طلب التأكيد.
 
 # DESCRIPTION
 

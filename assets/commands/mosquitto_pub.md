@@ -47,7 +47,7 @@ publishes messages to an MQTT broker
 > اسم المستخدم.
 
 **-P** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-q** _QOS_
 > Quality of service (0, 1, 2).

@@ -74,7 +74,7 @@ Start with a **search filter**
 > يعرض المساعدة.
 
 **-V**, **--version**
-> Show the version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

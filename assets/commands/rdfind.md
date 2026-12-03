@@ -24,7 +24,7 @@ Find and handle duplicate files efficiently
 
 ```rdfind -makesymlinks true [directory]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```rdfind -dryrun true [directory]```
 

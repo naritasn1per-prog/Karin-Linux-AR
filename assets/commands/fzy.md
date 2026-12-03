@@ -16,7 +16,7 @@ Simple, fast fuzzy text selector for the terminal
 
 ```[command] | fzy -l [20]```
 
-**Show help**
+**عرض المساعدة**
 
 ```fzy --help```
 

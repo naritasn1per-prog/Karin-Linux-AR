@@ -38,7 +38,7 @@ Unlike **otpu-diag**, this command does not continue past the first failure and 
 > Use the Verilator board model instead of hardware.
 
 **--dev** _path_
-> XDMA device prefix (default `/dev/xdma0`).
+> بادئة جهاز XDMA (القيمة الافتراضية `/dev/xdma0`).
 
 **--model** _name_
 > Short name (**qwen3**, **lfm2**, **qwen35**) or a checkpoint directory: run the model stage.

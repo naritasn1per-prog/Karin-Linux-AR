@@ -4,7 +4,7 @@ Angular CLI
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```ng new [project-name]```
 
@@ -24,7 +24,7 @@ Angular CLI
 
 ```ng generate service [name]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```ng test```
 
@@ -59,7 +59,7 @@ Angular CLI
 > Generate or modify files (component, service, directive, pipe, guard, etc.).
 
 **test** [_project_] (alias **t**)
-> Run unit tests.
+> يشغّل اختبارات الوحدات.
 
 **e2e** [_project_] (alias **e**)
 > Build, serve and run end-to-end tests (requires an e2e package to be added).

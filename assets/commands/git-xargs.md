@@ -12,7 +12,7 @@ Make the same change across many GitHub repositories
 
 ```git-xargs --repos [repos.txt] --branch-name [chore] --commit-message "[msg]" -- [./script.sh]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```git-xargs --dry-run --github-org [org] -- [true]```
 

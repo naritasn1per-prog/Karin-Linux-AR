@@ -20,7 +20,7 @@ Web Application Firewall detection and bypass
 
 ```whatwaf -u [url] --payload "[<script>]"```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```whatwaf -u [url] --json```
 

@@ -8,7 +8,7 @@ ImageMagick 6 version of identify
 
 ```identify.im6 [image.jpg]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```identify.im6 -verbose [image.png]```
 

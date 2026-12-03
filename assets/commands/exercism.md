@@ -62,7 +62,7 @@ CLI for Exercism coding practice platform
 > API token for authentication.
 
 **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 # DESCRIPTION
 

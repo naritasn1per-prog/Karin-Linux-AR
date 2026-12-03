@@ -93,7 +93,7 @@ authentication key generation, management and conversion for OpenSSH
 > Search for host in known_hosts
 
 **-q**
-> Quiet mode
+> الوضع الصامت
 
 # DESCRIPTION
 

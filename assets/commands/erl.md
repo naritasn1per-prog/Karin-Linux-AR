@@ -28,7 +28,7 @@ Erlang runtime system and interactive shell
 
 ```erl -pa [ebin/]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```erl -eval "[io:format(\"Hello~n\")]"```
 

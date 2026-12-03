@@ -35,7 +35,7 @@ Enable **verbose** output
 # PARAMETERS
 
 **-h**, **--help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 **-V**, **--version**
 > Show version information and exit
@@ -47,7 +47,7 @@ Enable **verbose** output
 > Suppress output messages
 
 **-c** _FILE_, **--config**=_FILE_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **-C**, **--no-config**
 > Ignore all configuration files

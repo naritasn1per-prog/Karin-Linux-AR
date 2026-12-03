@@ -12,7 +12,7 @@ scans and lists all logical volumes in all volume groups
 
 ```sudo lvscan --all```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```sudo lvscan --reportformat json```
 

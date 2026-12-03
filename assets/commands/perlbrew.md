@@ -8,11 +8,11 @@ manages multiple Perl installations in user space
 
 ```perlbrew install perl-[5.38.0]```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```perlbrew available```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```perlbrew list```
 
@@ -46,7 +46,7 @@ manages multiple Perl installations in user space
 > Install Perl version.
 
 **available**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **list**
 > يسرد الإصدارات المثبّتة.

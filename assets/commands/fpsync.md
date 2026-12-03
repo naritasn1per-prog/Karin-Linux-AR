@@ -16,7 +16,7 @@ parallel rsync synchronization tool
 
 ```fpsync -f [1000] [source/] [destination/]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```fpsync -v [source/] [destination/]```
 

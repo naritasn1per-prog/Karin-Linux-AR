@@ -59,7 +59,7 @@ read, write, and edit meta information in files
 > Copy tags from another file.
 
 **-r**, **-recurse**
-> Process directories recursively.
+> يعالج المجلدات ومجلداتها الفرعية تكراريًا.
 
 **-overwrite_original**
 > Overwrite file instead of creating backup.

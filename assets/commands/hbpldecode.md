@@ -12,7 +12,7 @@ decodes HP Business Inkjet Printer Language files
 
 ```hbpldecode [input.hbp] > [output.pbm]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```hbpldecode -v [input.hbp]```
 

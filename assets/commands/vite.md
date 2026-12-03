@@ -12,7 +12,7 @@ Next-generation frontend build tool
 
 ```vite --port [3000]```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```vite build```
 

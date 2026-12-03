@@ -24,7 +24,7 @@ renders Mermaid diagrams from text definitions to images
 
 ```mmdc -i [input.mmd] -o [output.png] -b [white]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "graph LR; A-->B" | mmdc -i - -o [diagram.png]```
 

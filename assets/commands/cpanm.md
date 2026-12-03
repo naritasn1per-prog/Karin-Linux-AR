@@ -16,7 +16,7 @@ Zero-configuration CPAN installer
 
 ```cpanm --installdeps .```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```cpanm [Module::Name]@[1.23]```
 
@@ -52,7 +52,7 @@ Zero-configuration CPAN installer
 > Skip running tests.
 
 **-q**, **--quiet**
-> Quiet output.
+> مخرجات مقتضبة.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

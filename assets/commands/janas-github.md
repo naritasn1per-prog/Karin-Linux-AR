@@ -34,7 +34,7 @@ A repository is `owner/name`, a github.com link, or a name alone. A bare name is
 # PARAMETERS
 
 **-h**, **--help**
-> Print usage and exit 0. Any other argument exits 2.
+> يطبع طريقة الاستخدام وينهي التنفيذ بحالة الخروج 0. عند تمرير أي معامل آخر ينهي التنفيذ بحالة الخروج 2.
 
 # CONFIGURATION
 

@@ -12,11 +12,11 @@ Validate SPF email authentication records
 
 ```spfquery -ip [ip] -sender [email] -helo [mail.example.com]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```spfquery -debug -ip [ip] -sender [email]```
 
-**Show version**
+**عرض الإصدار**
 
 ```spfquery -version```
 

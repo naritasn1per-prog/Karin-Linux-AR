@@ -24,7 +24,7 @@ Tiny C Compiler
 
 ```tcc -o [program] [program.c] -l[m]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```tcc -run [program.c] -- [arg1] [arg2]```
 
@@ -60,7 +60,7 @@ Tiny C Compiler
 > Include search path.
 
 **-D** _NAME_
-> Define preprocessor macro.
+> يعرّف ماكرو للمعالج المسبق.
 
 **-g**
 > Generate debug info.

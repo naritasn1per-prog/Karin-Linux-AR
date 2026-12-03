@@ -20,11 +20,11 @@ manages SSH and GPG agent processes
 
 ```keychain --clear```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```eval $(keychain -q --eval [id_rsa])```
 
-**Show status**
+**عرض الحالة**
 
 ```keychain -l```
 

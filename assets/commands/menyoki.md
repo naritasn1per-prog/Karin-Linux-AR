@@ -35,7 +35,7 @@ Screenshot, screencast, and image operations on the command line
 # PARAMETERS
 
 **-v**, **--verbose**
-> Increase logging verbosity.
+> يزيد مستوى تفصيل السجل.
 
 **-q**, **--quiet**
 > Do not show output.

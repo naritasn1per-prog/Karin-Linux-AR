@@ -58,7 +58,7 @@ Resolve symbolic links and canonical paths
 > يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
-> Output version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

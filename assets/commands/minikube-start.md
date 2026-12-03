@@ -37,7 +37,7 @@ starts a local Kubernetes cluster
 > Kubernetes version.
 
 **--cpus** _count_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--memory** _mb_
 > Memory in MB.

@@ -8,11 +8,11 @@ POSIX archiver
 
 ```pax -wf [archive.pax] [directory]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```pax -rf [archive.pax]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```pax -f [archive.pax]```
 

@@ -32,7 +32,7 @@ Synchronize a single time allowing **big adjustments**
 > Run in foreground, don't daemonize
 
 **-c _file_, --configfile _file_**
-> Use alternate configuration file
+> يستخدم ملف إعدادات بديلًا
 
 **-p _file_, --pidfile _file_**
 > Specify PID file location

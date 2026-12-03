@@ -12,7 +12,7 @@ Varnish HTTP reverse proxy cache daemon
 
 ```varnishd -a :80 -f /etc/varnish/default.vcl```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```varnishd -F -a :80 -b localhost:8080```
 

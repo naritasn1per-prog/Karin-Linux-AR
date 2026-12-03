@@ -12,7 +12,7 @@ software-defined radio signal processing toolkit
 
 ```python3 [flowgraph.py]```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```gnuradio-config-info --version```
 

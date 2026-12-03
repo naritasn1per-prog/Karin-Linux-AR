@@ -8,7 +8,7 @@ Automate tmux session configuration
 
 ```tmuxinator start [project]```
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```tmuxinator new [project]```
 
@@ -46,7 +46,7 @@ Automate tmux session configuration
 > Start project session.
 
 **new** _PROJECT_
-> Create new project.
+> ينشئ مشروعًا جديدًا.
 
 **edit** _PROJECT_
 > Edit project config.

@@ -4,7 +4,7 @@ Decompress XZ compressed files
 
 # TLDR
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```unxz [file.xz]```
 
@@ -16,7 +16,7 @@ Decompress XZ compressed files
 
 ```unxz -c [file.xz]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```unxz -f [file.xz]```
 
@@ -34,10 +34,10 @@ Decompress XZ compressed files
 > Keep original.
 
 **-c**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **-f**
-> Force overwrite.
+> يفرض استبدال المحتوى الموجود.
 
 **-v**
 > وضع المخرجات المفصّلة.

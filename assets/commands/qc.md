@@ -8,7 +8,7 @@ Quick command-line calculator
 
 ```qc "[expression]"```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```qc```
 

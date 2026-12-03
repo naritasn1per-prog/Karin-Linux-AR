@@ -24,7 +24,7 @@ generate C/C++ headers from Rust FFI libraries
 
 ```cbindgen --crate [crate_name] -o [header.h]```
 
-**Show help**
+**عرض المساعدة**
 
 ```cbindgen --help```
 

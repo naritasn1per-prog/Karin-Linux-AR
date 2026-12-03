@@ -20,7 +20,7 @@ Opinionated Scala code formatter
 
 ```scalafmt [src/]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```scalafmt -c [.scalafmt.conf] [file.scala]```
 
@@ -54,7 +54,7 @@ Opinionated Scala code formatter
 > Read from stdin.
 
 **--stdout**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **--exclude** _PATTERN_
 > Exclude files.

@@ -16,7 +16,7 @@ CLI for the Cradle PHP framework
 
 ```cradle server -h [127.0.0.1] -p [8888]```
 
-**Update all packages**
+**تحديث جميع الحزم**
 
 ```cradle update```
 
@@ -70,7 +70,7 @@ CLI for the Cradle PHP framework
 > List the available packages.
 
 **package** **remove** _PACKAGE_
-> Remove a package.
+> يزيل حزمة.
 
 **package** **search** _TERM_
 > Search Packagist for a package.

@@ -12,7 +12,7 @@ Debug gitignore patterns and ignored files
 
 ```git check-ignore -v [file.txt]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```git check-ignore [file1.txt] [file2.txt]```
 

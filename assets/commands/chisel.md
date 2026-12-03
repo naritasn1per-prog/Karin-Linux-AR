@@ -4,7 +4,7 @@ TCP/UDP tunnel over HTTP secured via SSH
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```chisel server --port [8080]```
 

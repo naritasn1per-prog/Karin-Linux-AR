@@ -28,7 +28,7 @@ Build Xcode projects from command line
 
 ```xcodebuild -exportArchive -archivePath [App.xcarchive] -exportPath [output] -exportOptionsPlist [options.plist]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```xcodebuild test -scheme [SchemeName] -destination "platform=iOS Simulator,name=iPhone 15"```
 
@@ -92,7 +92,7 @@ Build Xcode projects from command line
 > Create an archive for distribution.
 
 **test**
-> Run unit tests.
+> يشغّل اختبارات الوحدات.
 
 **clean**
 > Remove build products.

@@ -16,7 +16,7 @@ word-by-word file comparison
 
 ```dwdiff -3 [file1.txt] [file2.txt]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```dwdiff -L [file1.txt] [file2.txt]```
 

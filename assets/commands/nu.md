@@ -8,11 +8,11 @@ nushell, a modern shell with structured data
 
 ```nu```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```nu -c "[command]"```
 
-**Run script**
+**تشغيل سكربت**
 
 ```nu [script.nu]```
 

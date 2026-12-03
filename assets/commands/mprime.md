@@ -16,7 +16,7 @@ great Internet Mersenne Prime Search client
 
 ```mprime -t -W[1]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```mprime -d```
 

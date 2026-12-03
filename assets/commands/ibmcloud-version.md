@@ -4,7 +4,7 @@ displays the IBM Cloud CLI version
 
 # TLDR
 
-**Show version**
+**عرض الإصدار**
 
 ```ibmcloud version```
 

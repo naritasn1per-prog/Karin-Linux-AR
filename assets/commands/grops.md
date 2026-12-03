@@ -36,7 +36,7 @@ _FILE_
 > Font directory.
 
 **-l**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **-p** _SIZE_
 > حجم الورق (letter, a4, legal).

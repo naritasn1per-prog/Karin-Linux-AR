@@ -16,7 +16,7 @@ GPU-accelerated terminal emulator with modern features
 
 ```ghostty --working-directory=[/path/to/directory]```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```ghostty --config-file=[path/to/config]```
 
@@ -32,7 +32,7 @@ GPU-accelerated terminal emulator with modern features
 
 ```ghostty -o [font-size=14]```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```ghostty +list-themes```
 
@@ -59,13 +59,13 @@ GPU-accelerated terminal emulator with modern features
 > Override a configuration option.
 
 **--config-file** _path_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **--working-directory** _path_
 > Set initial working directory.
 
 **--fullscreen**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **--title** _string_
 > Set window title.

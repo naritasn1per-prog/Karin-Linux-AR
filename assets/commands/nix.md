@@ -4,7 +4,7 @@ package manager CLI
 
 # TLDR
 
-**Search packages**
+**البحث عن الحزم**
 
 ```nix search nixpkgs [package]```
 
@@ -28,7 +28,7 @@ package manager CLI
 
 ```nix flake update```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```nix eval --expr "[1 + 1]"```
 

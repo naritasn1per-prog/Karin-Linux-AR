@@ -16,7 +16,7 @@ CLI for deploying apps on the Fly.io platform
 
 ```flyctl apps list```
 
-**View logs**
+**عرض السجلات**
 
 ```flyctl logs```
 

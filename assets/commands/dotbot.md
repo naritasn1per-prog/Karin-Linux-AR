@@ -12,7 +12,7 @@ dotfiles bootstrapping automation tool
 
 ```dotbot -d [~/dotfiles] -c [install.conf.yaml]```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```dotbot -v -c [install.conf.yaml]```
 

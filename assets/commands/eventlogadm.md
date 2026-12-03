@@ -26,7 +26,7 @@ _OPERATION_
 > Operation: addsource, dump, write.
 
 **-o** _OP_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **-s** _CONF_
 > Samba config file.

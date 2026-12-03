@@ -24,7 +24,7 @@ command-line tool for reconfiguring PulseAudio at runtime
 
 ```pacmd move-sink-input [index] [sink_name]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```pacmd```
 

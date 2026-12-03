@@ -20,7 +20,7 @@ free, open-source office productivity suite including word processor
 
 ```libreoffice --headless --convert-to pdf [*.docx]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```libreoffice --headless --convert-to pdf --outdir [/output] [document.docx]```
 

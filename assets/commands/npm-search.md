@@ -4,7 +4,7 @@ searches the npm registry for packages matching the given terms
 
 # TLDR
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```npm search [query]```
 
@@ -12,7 +12,7 @@ searches the npm registry for packages matching the given terms
 
 ```npm search [react] [router]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```npm search --json [query]```
 

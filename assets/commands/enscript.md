@@ -48,7 +48,7 @@ convert text files to PostScript for printing
 > Two-column output.
 
 **-r**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **-b** _header_
 > Page header.

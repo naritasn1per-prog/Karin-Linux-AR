@@ -16,7 +16,7 @@ filesystem backup and restore tool
 
 ```sudo fsarchiver savefs [archive.fsa] [/dev/sda1] [/dev/sda2]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```fsarchiver archinfo [archive.fsa]```
 

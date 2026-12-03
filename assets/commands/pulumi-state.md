@@ -39,10 +39,10 @@ Directly manipulate stack state
 > Upgrade state schema.
 
 **-s**, **--stack** _name_
-> Target stack.
+> المكدّس المستهدف.
 
 **-y**, **--yes**
-> Skip confirmation.
+> يتجاوز طلب التأكيد.
 
 **--force**
 > Force operation.

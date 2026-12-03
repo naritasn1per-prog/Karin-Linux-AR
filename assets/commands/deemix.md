@@ -16,7 +16,7 @@ download tool for Deezer music streaming service
 
 ```deemix [https://www.deezer.com/playlist/12345]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```deemix -p [/path/to/music] [url]```
 

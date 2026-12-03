@@ -85,7 +85,7 @@ Static Composer repository generator
 > يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Quiet output.
+> مخرجات مقتضبة.
 
 # DESCRIPTION
 

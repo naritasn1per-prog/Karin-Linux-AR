@@ -28,7 +28,7 @@ Stripe payment platform developer CLI
 
 ```stripe payment_intents create --amount [1000] --currency [usd]```
 
-**View logs**
+**عرض السجلات**
 
 ```stripe logs tail```
 

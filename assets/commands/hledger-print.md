@@ -20,7 +20,7 @@ outputs transactions from the journal
 
 ```hledger print --cost```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```hledger print -O csv```
 

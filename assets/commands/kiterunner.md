@@ -20,7 +20,7 @@ discovers API endpoints through context-aware scanning
 
 ```kr scan [url] -w [list] -H "Authorization: Bearer [token]"```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```kr scan [url] -w [list] -o [results.txt]```
 

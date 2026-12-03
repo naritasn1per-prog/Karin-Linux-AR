@@ -12,7 +12,7 @@ Embedded Ruby template processor
 
 ```erb -r [./vars.rb] [template.erb]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```erb [template.erb] > [output.html]```
 

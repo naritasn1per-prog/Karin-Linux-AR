@@ -8,7 +8,7 @@ CMU window manager bitmap to PBM converter
 
 ```cmuwmtopbm [input.cmuwm] > [output.pbm]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [input.cmuwm] | cmuwmtopbm > [output.pbm]```
 

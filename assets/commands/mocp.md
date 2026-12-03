@@ -59,7 +59,7 @@ Launch MOC in a **specific directory**
 > Stop playback
 
 **-P, --pause**
-> Pause playback
+> يوقف التشغيل مؤقتًا
 
 **-U, --unpause**
 > Resume from pause
@@ -95,7 +95,7 @@ Launch MOC in a **specific directory**
 > Load specified theme file
 
 **-C _file_, --config**
-> Use alternate configuration file
+> يستخدم ملف إعدادات بديلًا
 
 **-m, --music-dir**
 > Start in configured MusicDir

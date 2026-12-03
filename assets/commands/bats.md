@@ -79,7 +79,7 @@ The tool enables test-driven development and continuous integration for shell sc
 > Automatically print $output on failed tests
 
 **-v**, **--version**
-> Display version number
+> يعرض رقم الإصدار
 
 # TEST SYNTAX
 

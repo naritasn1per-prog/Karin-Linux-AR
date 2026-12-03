@@ -33,7 +33,7 @@ Browse Reddit in the terminal
 > Deprecated; pass the link as a positional argument instead.
 
 **--log** _file_
-> Log file.
+> ملف السجل.
 
 **--config** _file_
 > ملف الإعدادات.

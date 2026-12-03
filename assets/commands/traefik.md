@@ -32,7 +32,7 @@ Cloud-native HTTP reverse proxy
 
 ```traefik healthcheck```
 
-**Display help**
+**عرض المساعدة**
 
 ```traefik --help```
 

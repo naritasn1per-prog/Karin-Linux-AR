@@ -35,7 +35,7 @@ lightweight, highly configurable window manager
 # PARAMETERS
 
 **--reconfigure**
-> Reload configuration.
+> يعيد تحميل الإعدادات.
 
 **--restart**
 > Restart Openbox.
@@ -62,7 +62,7 @@ lightweight, highly configurable window manager
 > Display debugging output for focus handling.
 
 **--version**
-> Show the version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > Show command line options summary and exit.

@@ -28,7 +28,7 @@ Automate Kubernetes development workflows
 
 ```skaffold delete```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```skaffold debug```
 

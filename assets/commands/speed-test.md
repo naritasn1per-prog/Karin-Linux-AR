@@ -8,7 +8,7 @@ Measure internet connection speed
 
 ```speed-test```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```speed-test --json```
 
@@ -16,7 +16,7 @@ Measure internet connection speed
 
 ```speed-test --bytes```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```speed-test --verbose```
 

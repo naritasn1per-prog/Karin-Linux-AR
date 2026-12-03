@@ -28,7 +28,7 @@ Server-side data processing pipeline for ingesting, transforming, and shipping d
 
 ```logstash -f [config.conf] --config.reload.automatic```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```logstash-plugin list```
 

@@ -8,7 +8,7 @@ high-performance TCP/HTTP load balancer and proxy
 
 ```haproxy -f [/etc/haproxy/haproxy.cfg]```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```haproxy -c -f [/etc/haproxy/haproxy.cfg]```
 
@@ -24,7 +24,7 @@ high-performance TCP/HTTP load balancer and proxy
 
 ```haproxy -Ws -f [/etc/haproxy/haproxy.cfg] -p [/run/haproxy.pid]```
 
-**Show version**
+**عرض الإصدار**
 
 ```haproxy -v```
 

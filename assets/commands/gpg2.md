@@ -92,7 +92,7 @@ GnuPG 2 encryption and digital signatures
 > Keyserver to use.
 
 **-o**, **--output** _file_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **--clearsign**
 > Make a cleartext signature.

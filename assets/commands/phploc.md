@@ -8,7 +8,7 @@ measures PHP project size and complexity
 
 ```phploc [src/]```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```phploc --log-csv [stats.csv] [src/]```
 

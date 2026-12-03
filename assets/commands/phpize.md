@@ -12,7 +12,7 @@ prepares PHP extensions for compilation
 
 ```phpize --clean```
 
-**Show version**
+**عرض الإصدار**
 
 ```phpize --version```
 

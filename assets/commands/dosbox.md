@@ -49,7 +49,7 @@ DOS emulator for classic games and applications
 > Execute a DOS command after startup. Can be specified multiple times.
 
 **-fullscreen**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **-exit**
 > Exit DOSBox when the program terminates.

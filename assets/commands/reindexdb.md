@@ -63,7 +63,7 @@ Rebuild PostgreSQL database indexes
 > منفذ الخادم.
 
 **-j**, **--jobs** _N_
-> Parallel jobs.
+> المهام المتوازية.
 
 # DESCRIPTION
 

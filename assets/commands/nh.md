@@ -24,7 +24,7 @@ nix helper tool
 
 ```nh clean all```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```nh search [package]```
 
@@ -47,7 +47,7 @@ _COMMAND_
 > Clean generations.
 
 **search** _QUERY_
-> Search packages.
+> يبحث عن الحزم.
 
 **--flake** _PATH_
 > Use flake at path.

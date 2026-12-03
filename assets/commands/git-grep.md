@@ -40,7 +40,7 @@ _REVISION_
 > يعرض أرقام الأسطر.
 
 **-i**, **--ignore-case**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 **-l**, **--files-with-matches**
 > Show only filenames.

@@ -49,7 +49,7 @@ Create empty repository
 > Hash algorithm for objects: sha1 (default) or sha256.
 
 **-q**, **--quiet**
-> Quiet output.
+> مخرجات مقتضبة.
 
 # DESCRIPTION
 

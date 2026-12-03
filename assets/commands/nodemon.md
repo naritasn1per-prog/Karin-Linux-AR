@@ -28,7 +28,7 @@ automatically restarts Node
 
 ```nodemon --delay [2] [app.js]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```nodemon --config [nodemon.json]```
 

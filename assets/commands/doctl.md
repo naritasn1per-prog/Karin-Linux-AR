@@ -48,7 +48,7 @@ official DigitalOcean command-line interface
 
 ```doctl compute ssh-key list```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```doctl compute droplet list --output json```
 

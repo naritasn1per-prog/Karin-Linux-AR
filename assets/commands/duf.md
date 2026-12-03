@@ -24,7 +24,7 @@ modern disk usage and free space utility
 
 ```duf --hide-fs tmpfs,devtmpfs```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```duf --json```
 

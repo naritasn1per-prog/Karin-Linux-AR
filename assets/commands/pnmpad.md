@@ -23,7 +23,7 @@ Add padding to PNM images
 # PARAMETERS
 
 _FILE_
-> Input PNM file.
+> ملف PNM للإدخال.
 
 **-left** _N_
 > Pixels to add on left.

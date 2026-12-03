@@ -28,7 +28,7 @@ NetExec NFS protocol module
 
 ```nxc nfs [target] --share [/export] --get-file [remote_file] [local_file]```
 
-**Upload a file**
+**رفع ملف**
 
 ```nxc nfs [target] --share [/export] --put-file [local_file] [remote_file]```
 

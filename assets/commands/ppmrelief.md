@@ -15,7 +15,7 @@ Apply embossed relief effect to images
 # PARAMETERS
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 # DESCRIPTION
 

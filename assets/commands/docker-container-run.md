@@ -43,7 +43,7 @@ create and start a new container
 # PARAMETERS
 
 **-d**, **--detach**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 **-i**, **--interactive**
 > Keep STDIN open.

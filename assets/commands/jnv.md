@@ -16,7 +16,7 @@ interactive JSON viewer and jq filter editor
 
 ```jnv --default-filter '.[0]' [path/to/data.json]```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```jnv -c [path/to/config.toml] [path/to/data.json]```
 

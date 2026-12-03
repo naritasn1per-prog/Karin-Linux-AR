@@ -66,7 +66,7 @@ ejabberd XMPP server control utility
 > Disconnect user.
 
 **reload_config**
-> Reload configuration.
+> يعيد تحميل الإعدادات.
 
 **backup** _file_
 > Backup database.

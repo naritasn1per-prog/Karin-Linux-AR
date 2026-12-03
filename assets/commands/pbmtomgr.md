@@ -8,7 +8,7 @@ Convert PBM bitmaps to MGR window system format
 
 ```pbmtomgr [input.pbm] > [output.mgr]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [input.pbm] | pbmtomgr > [output.mgr]```
 

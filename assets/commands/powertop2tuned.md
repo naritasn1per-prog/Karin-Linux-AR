@@ -57,7 +57,7 @@ Convert PowerTOP suggestions into a TuneD profile
 > Enable every tuning that PowerTOP suggests. Tunings considered harmful (like **USB_AUTOSUSPEND**) remain disabled.
 
 **-h**, **--help**
-> Show usage and exit.
+> يعرض طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

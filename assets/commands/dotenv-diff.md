@@ -122,7 +122,7 @@ It is distributed via npm and can be run without installation using ```npx doten
 
 **--json**
 
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 **--ci**
 

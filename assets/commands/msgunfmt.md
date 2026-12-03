@@ -44,7 +44,7 @@ converts compiled gettext MO files back to human-readable PO format
 > Generate sorted output.
 
 **-v, --verbose**
-> Increase verbosity level.
+> يزيد مستوى تفصيل المخرجات.
 
 # DESCRIPTION
 

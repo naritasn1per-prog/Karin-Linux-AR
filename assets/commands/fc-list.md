@@ -45,7 +45,7 @@ list available fonts
 > Custom output format.
 
 **-q**, **--quiet**
-> Suppress normal output.
+> يحجب المخرجات العادية.
 
 **--version**
 > يعرض الإصدار.

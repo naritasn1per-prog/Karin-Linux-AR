@@ -26,7 +26,7 @@ Write **each frame** to its own file
 > Recording duration (default 5sec; plain numbers are milliseconds)
 
 **-o**, **--output** _file_
-> Output file path
+> مسار ملف المخرجات
 
 **--width** _pixels_
 > Video width

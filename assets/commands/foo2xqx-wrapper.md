@@ -8,15 +8,15 @@ PostScript/PDF to XQX wrapper script
 
 ```foo2xqx-wrapper [file.ps]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```foo2xqx-wrapper -p [a4] [file.ps]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2xqx-wrapper -r [600] [file.ps]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```foo2xqx-wrapper -n [3] [file.ps]```
 
@@ -27,19 +27,19 @@ PostScript/PDF to XQX wrapper script
 # PARAMETERS
 
 _FILES_
-> PostScript or PDF files to print.
+> ملفات PostScript أو PDF المطلوب طباعتها.
 
 **-p** _PAPER_
 > حجم الورق (letter, a4, legal).
 
 **-r** _DPI_
-> Resolution.
+> الدقة.
 
 **-n** _COPIES_
 > عدد النسخ.
 
 **-m** _MEDIA_
-> Media type.
+> نوع الوسائط.
 
 **--help**
 > يعرض معلومات المساعدة.

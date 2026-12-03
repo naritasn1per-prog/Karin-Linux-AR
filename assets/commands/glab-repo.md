@@ -4,7 +4,7 @@ Manage GitLab repositories from the command line
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```glab repo clone [owner/repo]```
 

@@ -47,7 +47,7 @@ Positions come from adsb.lol (Open Database License), with adsb.fi if that does 
 > File that holds `aviationstack_key = KEY`. Default: `$XDG_CONFIG_HOME/janas/flights.conf`, or `~/.config/janas/flights.conf`. **JANAS_FLIGHTS_CONFIG** names another file. **JANAS_AVIATIONSTACK_KEY** wins over the file.
 
 **-h**, **--help**
-> Print usage and exit 0. Any other argument exits 2.
+> يطبع طريقة الاستخدام وينهي التنفيذ بحالة الخروج 0. عند تمرير أي معامل آخر ينهي التنفيذ بحالة الخروج 2.
 
 # CONFIGURATION
 

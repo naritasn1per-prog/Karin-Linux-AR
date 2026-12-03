@@ -20,7 +20,7 @@ Kubernetes developer tool with hot reloading
 
 ```devspace enter```
 
-**View logs**
+**عرض السجلات**
 
 ```devspace logs```
 

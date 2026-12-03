@@ -55,7 +55,7 @@ _TARGET_
 > MITM attack method.
 
 **-i** _INTERFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-P** _PLUGIN_
 > Load plugin.

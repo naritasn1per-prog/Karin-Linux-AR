@@ -36,7 +36,7 @@ embedded analytical database engine
 
 ```duckdb -readonly [database.db]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```duckdb -json -c "[SELECT * FROM 'data.csv' LIMIT 10]"```
 

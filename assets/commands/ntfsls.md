@@ -33,7 +33,7 @@ _DEVICE_
 > Directory path to list.
 
 **-a**, **--all**
-> Show hidden files.
+> يعرض الملفات المخفية.
 
 **-l**, **--long**
 > Long listing format.

@@ -4,15 +4,15 @@ manages user package profiles in Nix
 
 # TLDR
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```nix profile list```
 
-**Install package**
+**تثبيت حزمة**
 
 ```nix profile install [nixpkgs#hello]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```nix profile remove [hello]```
 
@@ -37,7 +37,7 @@ manages user package profiles in Nix
 > يثبّت الحزمة.
 
 **remove** _package_
-> Remove package.
+> يزيل الحزمة.
 
 **upgrade** _regex_
 > Upgrade matching packages.

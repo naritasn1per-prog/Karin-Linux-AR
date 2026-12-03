@@ -35,7 +35,7 @@ creates temporary disposable emails
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **generate**
 > Create new temp email.

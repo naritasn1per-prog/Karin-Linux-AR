@@ -16,7 +16,7 @@ fast reverse proxy server
 
 ```frps --bind_port [7000]```
 
-**Show version**
+**عرض الإصدار**
 
 ```frps -v```
 

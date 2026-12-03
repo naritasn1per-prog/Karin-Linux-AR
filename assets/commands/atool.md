@@ -8,7 +8,7 @@ Manage archives in various formats with a unified interface
 
 ```atool -x [archive.tar.gz]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```atool -l [archive.zip]```
 

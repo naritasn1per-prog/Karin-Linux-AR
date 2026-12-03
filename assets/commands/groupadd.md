@@ -54,7 +54,7 @@ Create group with **initial members**
 > Apply changes in prefix directory
 
 **-h, --help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

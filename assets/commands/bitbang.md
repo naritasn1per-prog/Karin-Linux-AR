@@ -79,7 +79,7 @@ peer-to-peer remote shell, files, and proxy without accounts
 > Dial timeout (default **30s**).
 
 **-v**
-> Verbose logging.
+> التسجيل المفصّل.
 
 # DESCRIPTION
 

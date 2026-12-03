@@ -8,7 +8,7 @@ Twitch chat client in the terminal
 
 ```twt```
 
-**Display help**
+**عرض المساعدة**
 
 ```twt --help```
 
@@ -20,7 +20,7 @@ Twitch chat client in the terminal
 
 ```twt -c [channel_name]```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```twt --config [path/to/config.toml]```
 

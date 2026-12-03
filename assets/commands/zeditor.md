@@ -4,7 +4,7 @@ Launch Zed code editor from terminal
 
 # TLDR
 
-**Open file**
+**فتح ملف**
 
 ```zeditor [file]```
 
@@ -12,7 +12,7 @@ Launch Zed code editor from terminal
 
 ```zeditor [file]:[line]:[column]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```zeditor [file1] [file2]```
 
@@ -32,7 +32,7 @@ Launch Zed code editor from terminal
 
 ```zeditor --diff [old_file] [new_file]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```ps axf | zeditor -```
 

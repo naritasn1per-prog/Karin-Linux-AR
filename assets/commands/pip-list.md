@@ -4,7 +4,7 @@ List installed Python packages with versions
 
 # TLDR
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pip list```
 

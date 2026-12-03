@@ -20,7 +20,7 @@ CLI for CircleCI continuous integration platform
 
 ```circleci config process [.circleci/config.yml]```
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```circleci project create```
 

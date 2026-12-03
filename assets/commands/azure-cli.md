@@ -63,7 +63,7 @@ The package can be installed via pip, OS package managers, or standalone install
 > Show help for the command or group.
 
 **--verbose**
-> Increase logging verbosity.
+> يزيد مستوى تفصيل السجل.
 
 **--debug**
 > Show full debug logs, useful when filing issues.

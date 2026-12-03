@@ -48,7 +48,7 @@ Format Rust source code with rustfmt
 > Format specific package
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة

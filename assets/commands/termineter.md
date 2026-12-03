@@ -26,7 +26,7 @@ smart meter security testing framework
 > يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 **-L** _LEVEL_, **--log** _LEVEL_
 > Set the logging level (DEBUG, INFO, WARNING, ERROR, CRITICAL).

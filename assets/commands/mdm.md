@@ -20,11 +20,11 @@ MDM Display Manager, Linux Mint's former login screen
 
 ```sudo mdm-safe-restart```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```systemctl status mdm```
 
-**View logs**
+**عرض السجلات**
 
 ```journalctl -u mdm```
 

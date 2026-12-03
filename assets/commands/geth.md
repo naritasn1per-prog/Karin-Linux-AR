@@ -37,7 +37,7 @@ _COMMAND_
 > Sync mode: full, snap (light mode is deprecated post-Merge).
 
 **--datadir** _PATH_
-> Data directory.
+> مجلد البيانات.
 
 **--http**
 > Enable HTTP RPC.

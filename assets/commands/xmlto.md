@@ -8,7 +8,7 @@ Convert XML to various output formats
 
 ```xmlto html [document.xml]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```xmlto pdf [document.xml]```
 

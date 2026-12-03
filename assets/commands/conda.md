@@ -52,10 +52,10 @@ Conda distributes binary packages rather than building from source, which dramat
 > Update package
 
 **remove** _package_
-> Remove package
+> يزيل الحزمة
 
 **list**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **search** _package_
 > Search for package

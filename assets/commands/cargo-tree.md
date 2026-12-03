@@ -78,7 +78,7 @@ The command supports several analysis modes: `--invert` traces which packages de
 > Filter for target platform
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--features** _features_
 > Enable specific features

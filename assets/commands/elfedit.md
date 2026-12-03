@@ -84,7 +84,7 @@ Show **help**
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
-> Show the version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **@**_file_
 > Read more options from _file_. The file may itself contain **@file** options.

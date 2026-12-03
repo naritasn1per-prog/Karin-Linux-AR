@@ -8,7 +8,7 @@ converts an Img-whatnot image file to PPM format
 
 ```imgtoppm [file.img] > [output.ppm]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [file.img] | imgtoppm > [output.ppm]```
 

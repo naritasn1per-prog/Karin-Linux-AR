@@ -76,7 +76,7 @@ Detect memory errors at runtime via compiler instrumentation.
 > Write reports to _path_.pid instead of stderr.
 
 **verbosity=1**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **symbolize=1**
 > Enable symbolization of stack traces.

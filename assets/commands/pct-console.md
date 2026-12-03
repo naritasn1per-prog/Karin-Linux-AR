@@ -23,7 +23,7 @@ attaches to a container's TTY console, providing direct terminal access
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the container
+> المعرّف الرقمي للحاوية
 
 **--escape** _prefix_
 > Escape sequence prefix, in the form `^a` to `^z` (default: `^a`). For example, `^b` makes **Ctrl+b** then **q** the detach sequence.

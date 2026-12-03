@@ -16,7 +16,7 @@ Compute and verify SHA-224 checksums
 
 ```sha224sum [file1] [file2]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "[text]" | sha224sum```
 

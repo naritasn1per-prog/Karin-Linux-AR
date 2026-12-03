@@ -4,7 +4,7 @@ complex roguelike RPG with city and dungeon exploration
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```omega-rpg```
 

@@ -20,7 +20,7 @@ monitors MIDI messages
 
 ```midisnoop -x```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```midisnoop -v```
 

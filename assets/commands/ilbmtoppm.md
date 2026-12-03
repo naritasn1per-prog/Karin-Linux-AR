@@ -8,7 +8,7 @@ Convert an IFF ILBM file into a PPM image
 
 ```ilbmtoppm [file.ilbm] > [output.ppm]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [file.ilbm] | ilbmtoppm > [output.ppm]```
 

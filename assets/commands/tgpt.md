@@ -8,7 +8,7 @@ Terminal AI chatbot client
 
 ```tgpt "[What is Linux?]"```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```tgpt -i```
 

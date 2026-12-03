@@ -8,11 +8,11 @@ open-source text editor inspired by Sublime Text
 
 ```lime```
 
-**Open file**
+**فتح ملف**
 
 ```lime [file.txt]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```lime [file1.txt] [file2.txt]```
 

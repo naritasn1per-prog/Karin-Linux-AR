@@ -12,7 +12,7 @@ AI-powered agentic coding assistant from Google
 
 ```gemini -p "[explain this code]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```gemini -m [flash]```
 

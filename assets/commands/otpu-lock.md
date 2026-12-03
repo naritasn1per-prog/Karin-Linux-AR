@@ -35,7 +35,7 @@ While the lock is held, **OTPU_LOCK_HELD** is the device name and **OTPU_LOCK_PI
 # PARAMETERS
 
 **--dev** _path_
-> XDMA device prefix (default `/dev/xdma0`).
+> بادئة جهاز XDMA (القيمة الافتراضية `/dev/xdma0`).
 
 **--wait** _SEC_
 > Seconds to wait for the lock (default **3600**).

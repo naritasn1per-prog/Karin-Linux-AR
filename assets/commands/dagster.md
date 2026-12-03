@@ -4,7 +4,7 @@ data orchestration platform for software-defined assets
 
 # TLDR
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```dagster dev```
 

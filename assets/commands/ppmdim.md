@@ -26,7 +26,7 @@ _FACTOR_
 > Dimming factor (0.0-1.0).
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 # DESCRIPTION
 

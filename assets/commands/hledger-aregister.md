@@ -28,7 +28,7 @@ shows transactions and running balance for a single account in bank-statement fo
 
 ```hledger aregister [checking] -E```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```hledger aregister [checking] -O csv```
 

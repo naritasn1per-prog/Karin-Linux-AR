@@ -20,7 +20,7 @@ return low-level information on Docker objects
 
 ```docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' [container]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```docker inspect --format '{{json .Config}}' [container]```
 
@@ -31,7 +31,7 @@ return low-level information on Docker objects
 # PARAMETERS
 
 **-f**, **--format** _string_
-> Format output using Go template.
+> ينسّق المخرجات باستخدام قالب Go.
 
 **-s**, **--size**
 > Display total file sizes (containers only).

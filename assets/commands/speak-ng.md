@@ -20,7 +20,7 @@ eSpeak NG text-to-speech synthesizer
 
 ```speak-ng -v [en-us] "[text]"```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```speak-ng -w [output.wav] "[text]"```
 

@@ -16,7 +16,7 @@ fixed-string search without regex
 
 ```fgrep -i "[pattern]" [file.txt]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```fgrep -n "[pattern]" [file.txt]```
 

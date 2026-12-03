@@ -16,7 +16,7 @@ Encrypt or sign files into a GPG archive (deprecated)
 
 ```gpg-zip --decrypt [archive.gpg]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```gpg-zip --list-archive [archive.gpg]```
 
@@ -43,7 +43,7 @@ Encrypt or sign files into a GPG archive (deprecated)
 > Sign data.
 
 **--list-archive**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **-o**, **--output** _file_
 > ملف المخرجات.

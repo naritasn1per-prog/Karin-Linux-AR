@@ -32,7 +32,7 @@ WordPress security vulnerability scanner
 
 ```wpscan --url [https://example.com] --api-token [TOKEN]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```wpscan --url [https://example.com] -o [output.txt]```
 

@@ -16,7 +16,7 @@ Search inside ZIP archives
 
 ```zipgrep -i [pattern] [archive.zip]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```zipgrep -n [pattern] [archive.zip]```
 
@@ -39,7 +39,7 @@ Search inside ZIP archives
 # PARAMETERS
 
 **-i**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 **-n**
 > يعرض أرقام الأسطر.

@@ -8,7 +8,7 @@ open-source voxel game engine and sandbox game similar to Minecraft
 
 ```minetest```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```minetest --address [server.example.com] --port [30000]```
 

@@ -50,7 +50,7 @@ Minimal and customizable weather CLI
 > With **--config**, show the contents of the **.env** file.
 
 **-v**, **--version**
-> Show the version.
+> يعرض الإصدار.
 
 **-h**, **--help**
 > يعرض المساعدة.

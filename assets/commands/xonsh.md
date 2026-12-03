@@ -12,7 +12,7 @@ Python-powered cross-platform shell
 
 ```xonsh -c "[print('hello')]"```
 
-**Run script**
+**تشغيل سكربت**
 
 ```xonsh [script.xsh]```
 

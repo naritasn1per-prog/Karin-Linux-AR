@@ -12,7 +12,7 @@ JavaScript bundler used by React Native
 
 ```npx react-native start --reset-cache```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```npx react-native start --port [8082]```
 

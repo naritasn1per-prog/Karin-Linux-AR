@@ -4,7 +4,7 @@ Manage multiple Perl installations
 
 # TLDR
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```plenv versions```
 
@@ -24,7 +24,7 @@ Manage multiple Perl installations
 
 ```plenv install [5.38.0]```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```plenv install --list```
 
@@ -46,7 +46,7 @@ Manage multiple Perl installations
 > Install Perl version.
 
 **install --list**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **versions**
 > يسرد الإصدارات المثبّتة.

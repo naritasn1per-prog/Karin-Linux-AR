@@ -71,7 +71,7 @@ screen color temperature adjuster
 > يعرض مخرجات مفصّلة.
 
 **-V**
-> Show program version.
+> يعرض إصدار البرنامج.
 
 **-r**
 > Disable fading between color temperatures.

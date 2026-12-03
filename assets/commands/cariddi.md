@@ -77,7 +77,7 @@ Designed for bug bounty hunting and authorized penetration testing, cariddi outp
 > Request timeout
 
 **-o** _file_
-> Output file
+> ملف المخرجات
 
 **-json**
 > JSON output format

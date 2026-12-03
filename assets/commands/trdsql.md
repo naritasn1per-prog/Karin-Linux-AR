@@ -12,7 +12,7 @@ Execute SQL queries on CSV, JSON, LTSV, YAML, and TBLN files
 
 ```trdsql -ijson "SELECT * FROM [file.json]"```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```trdsql -ojson "SELECT * FROM [file.csv]"```
 

@@ -24,7 +24,7 @@ PHP build tool based on Apache Ant
 
 ```phing -D[name]=[value] [target]```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```phing -verbose [target]```
 

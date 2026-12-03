@@ -16,7 +16,7 @@ Synchronize environment with lock file
 
 ```poetry sync --with [group]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```poetry sync --dry-run```
 

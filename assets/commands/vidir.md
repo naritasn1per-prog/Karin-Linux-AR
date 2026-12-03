@@ -34,7 +34,7 @@ Edit filenames in a text editor
 > يعرض مخرجات مفصّلة.
 
 _files_
-> Files to edit.
+> الملفات المطلوب تحريرها.
 
 _directory_
 > Directory to edit.

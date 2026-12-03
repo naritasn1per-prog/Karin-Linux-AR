@@ -61,7 +61,7 @@ multithreaded PNG optimization tool written in Rust
 > Recursively process directory.
 
 **-r**, **--recursive**
-> Process directories recursively.
+> يعالج المجلدات ومجلداتها الفرعية تكراريًا.
 
 **--reduce**
 > Attempt bit depth reduction.

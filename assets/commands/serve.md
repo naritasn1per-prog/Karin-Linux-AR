@@ -35,7 +35,7 @@ Static file server for local development
 # PARAMETERS
 
 **-p** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-l** _ADDRESS_
 > عنوان الاستماع.

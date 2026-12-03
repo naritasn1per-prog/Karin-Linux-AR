@@ -54,7 +54,7 @@ deep recursive file comparison tool
 > Maximum report size.
 
 **--exclude** _pattern_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **--exclude-directory-metadata**
 > Ignore directory metadata differences.

@@ -8,7 +8,7 @@ keyboard-oriented web browser
 
 ```nyxt```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```nyxt [https://example.com]```
 

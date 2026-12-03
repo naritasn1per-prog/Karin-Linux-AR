@@ -99,7 +99,7 @@ Run a recipe from the **global justfile**
 > List recipe groups.
 
 **--completions** _shell_
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 **--man**
 > Print the man page.

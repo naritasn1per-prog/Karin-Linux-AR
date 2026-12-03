@@ -16,7 +16,7 @@ interactive Ruby shell
 
 ```irb -r [library]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```irb -e "[puts 'hello']"```
 

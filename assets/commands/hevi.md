@@ -8,7 +8,7 @@ Hex viewer with syntax highlighting
 
 ```hevi [path/to/file]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [path/to/file] | hevi```
 

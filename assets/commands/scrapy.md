@@ -4,7 +4,7 @@ Python web scraping and crawling framework
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```scrapy startproject [project_name]```
 

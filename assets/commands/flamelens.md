@@ -29,7 +29,7 @@ Interactive flamegraph viewer in the terminal
 > Use ASCII instead of Unicode characters
 
 **--no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 **-h, --help**
 > يعرض المساعدة ثم ينهي التنفيذ

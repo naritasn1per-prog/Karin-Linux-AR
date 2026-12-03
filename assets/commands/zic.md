@@ -62,7 +62,7 @@ Compile timezone data files
 > Set file permissions on created TZif files.
 
 **--version**
-> Output version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -20,15 +20,15 @@ cross-platform text expansion tool
 
 ```espanso edit```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```espanso package search [keyword]```
 
-**Install package**
+**تثبيت حزمة**
 
 ```espanso package install [package_name]```
 
-**Show status**
+**عرض الحالة**
 
 ```espanso status```
 
@@ -54,7 +54,7 @@ _COMMAND_
 > Open config in editor.
 
 **package search** _KEYWORD_
-> Search packages.
+> يبحث عن الحزم.
 
 **package install** _NAME_
 > يثبّت الحزمة.

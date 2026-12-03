@@ -24,7 +24,7 @@ Count words in LaTeX documents
 
 ```texcount -merge [file1.tex] [file2.tex]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```texcount -v [document.tex]```
 

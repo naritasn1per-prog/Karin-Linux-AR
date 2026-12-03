@@ -8,7 +8,7 @@ Compile Sass and SCSS stylesheets to CSS
 
 ```sass [input.scss] [output.css]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```sass --watch [input.scss]:[output.css]```
 

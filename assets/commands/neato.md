@@ -16,7 +16,7 @@ graphviz layout program for undirected graphs
 
 ```neato -Tpdf [graph.dot] -o [output.pdf]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "graph { a -- b }" | neato -Tpng -o [output.png]```
 

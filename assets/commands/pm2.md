@@ -24,7 +24,7 @@ Production process manager for Node.js
 
 ```pm2 restart [name|id]```
 
-**View logs**
+**عرض السجلات**
 
 ```pm2 logs```
 
@@ -51,7 +51,7 @@ Production process manager for Node.js
 > List processes.
 
 **logs**
-> View logs.
+> يعرض السجلات.
 
 **monit**
 > Monitor dashboard.

@@ -24,7 +24,7 @@ Remote execution and configuration management system
 
 ```salt '*' state.apply [webserver]```
 
-**Install package**
+**تثبيت حزمة**
 
 ```salt '*' pkg.install [nginx]```
 

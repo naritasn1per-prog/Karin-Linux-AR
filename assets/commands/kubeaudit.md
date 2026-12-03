@@ -20,7 +20,7 @@ audits Kubernetes clusters and manifests for security vulnerabilities
 
 ```kubeaudit all -c [cluster]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```kubeaudit all -f [manifest.yaml] -p json```
 
@@ -57,7 +57,7 @@ audits Kubernetes clusters and manifests for security vulnerabilities
 > Output format: logrus, json, sarif.
 
 **--kubeconfig** _path_
-> Path to kubeconfig file.
+> مسار ملف kubeconfig.
 
 **--minSeverity** _level_
 > Minimum severity to report (error, warning, info).

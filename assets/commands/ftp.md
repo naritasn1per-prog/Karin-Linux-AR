@@ -4,7 +4,7 @@ File Transfer Protocol client
 
 # TLDR
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```ftp [ftp.example.com]```
 
@@ -16,7 +16,7 @@ File Transfer Protocol client
 
 ```ftp -n [ftp.example.com]```
 
-**Download file**
+**تنزيل ملف**
 
 ```ftp> get [remote_file] [local_file]```
 
@@ -46,7 +46,7 @@ _HOST_
 > Passive mode.
 
 **get** _FILE_
-> Download file.
+> ينزّل الملف.
 
 **put** _FILE_
 > Upload file.

@@ -8,11 +8,11 @@ PBM to SLX converter for Lexmark printers
 
 ```foo2slx [options] < [input.pbm] > [output.prn]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2slx -r [600] < [input.pbm] > [output.prn]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```foo2slx -p [letter] < [input.pbm] > [output.prn]```
 
@@ -27,7 +27,7 @@ PBM to SLX converter for Lexmark printers
 # PARAMETERS
 
 **-r** _DPI_
-> Resolution.
+> الدقة.
 
 **-p** _PAPER_
 > حجم الورق (letter, a4, legal).
@@ -36,7 +36,7 @@ PBM to SLX converter for Lexmark printers
 > Color mode.
 
 **-m** _MEDIA_
-> Media type.
+> نوع الوسائط.
 
 **-n** _COPIES_
 > عدد النسخ.

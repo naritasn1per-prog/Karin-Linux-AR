@@ -4,11 +4,11 @@ Python 3 package installer
 
 # TLDR
 
-**Install package**
+**تثبيت حزمة**
 
 ```pip3 install [package]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```pip3 install [package]==[version]```
 
@@ -20,7 +20,7 @@ Python 3 package installer
 
 ```pip3 uninstall [package]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pip3 list```
 
@@ -34,7 +34,7 @@ Python 3 package installer
 > يثبّت الحزمة.
 
 **uninstall** _package_
-> Remove package.
+> يزيل الحزمة.
 
 **list**
 > يسرد الحزم المثبّتة.

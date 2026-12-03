@@ -48,7 +48,7 @@ While primarily intended to assemble output from compilers like **gcc**, it can 
 > Generate 32-bit or 64-bit code (x86)
 
 **-W**, **--no-warn**
-> Suppress warning messages.
+> يحجب رسائل التحذير.
 
 **--warn**
 > Do not suppress warnings (default).

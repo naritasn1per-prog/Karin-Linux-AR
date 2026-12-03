@@ -39,7 +39,7 @@ GVFS daemon that handles virtual filesystem operations
 > يعرض معلومات المساعدة.
 
 **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

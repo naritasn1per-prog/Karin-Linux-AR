@@ -4,7 +4,7 @@ Vue-powered static documentation generator
 
 # TLDR
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```vuepress dev [docs]```
 

@@ -12,7 +12,7 @@ bitmap font to SFNT converter
 
 ```fonttosfnt -o [output.otb] [input.pcf]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```fonttosfnt -v -o [output.ttf] [input.bdf]```
 

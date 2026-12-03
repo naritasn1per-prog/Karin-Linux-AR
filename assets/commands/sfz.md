@@ -32,7 +32,7 @@ Simple static file server for local development
 
 **-p**, **--port** *port*
 
-> Listen port.
+> منفذ الاستماع.
 
 Additional flags control address, CORS, and cache headers—**sfz --help**.
 

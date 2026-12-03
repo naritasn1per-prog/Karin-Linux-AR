@@ -8,11 +8,11 @@ create GRUB device mapping file
 
 ```sudo grub-mkdevicemap```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```sudo grub-mkdevicemap -m /boot/grub/device.map```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sudo grub-mkdevicemap -v```
 

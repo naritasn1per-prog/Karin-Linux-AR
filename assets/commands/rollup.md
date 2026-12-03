@@ -16,7 +16,7 @@ Bundle JavaScript modules for distribution
 
 ```rollup [main.js] -o [bundle.js] -f [es]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```rollup -c --watch```
 

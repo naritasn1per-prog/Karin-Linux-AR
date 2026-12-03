@@ -8,7 +8,7 @@ Overclock NVIDIA GPUs on Linux (X11 and Wayland)
 
 ```nvidia_oc set --index [0] --power-limit [200000] --freq-offset [160] --mem-offset [850] --min-clock [0] --max-clock [2000]```
 
-**Show help**
+**عرض المساعدة**
 
 ```nvidia_oc --help```
 

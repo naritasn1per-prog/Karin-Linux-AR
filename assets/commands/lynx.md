@@ -20,7 +20,7 @@ text-based web browser
 
 ```lynx -accept_all_cookies [url]```
 
-**Download file**
+**تنزيل ملف**
 
 ```lynx -source [url] > [file]```
 

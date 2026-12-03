@@ -82,7 +82,7 @@ Calculate and verify file checksums
 > Run benchmark for selected hash algorithm(s).
 
 **-r**, **--recursive**
-> Process directories recursively.
+> يعالج المجلدات ومجلداتها الفرعية تكراريًا.
 
 **--follow**
 > Follow symbolic links when processing recursively.

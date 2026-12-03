@@ -12,7 +12,7 @@ repairs corrupted packet captures
 
 ```pcapfix -o [fixed.pcap] [corrupted.pcap]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```pcapfix -v [corrupted.pcap]```
 

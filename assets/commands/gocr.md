@@ -12,7 +12,7 @@ Optical character recognition program
 
 ```gocr -m [mode] [image.pbm]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```gocr -o [output.txt] [image.pbm]```
 

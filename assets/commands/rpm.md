@@ -52,7 +52,7 @@ Show **changelog**
 > Upgrade or install package
 
 **-e, --erase**
-> Remove package
+> يزيل الحزمة
 
 **-V, --verify**
 > Verify package integrity

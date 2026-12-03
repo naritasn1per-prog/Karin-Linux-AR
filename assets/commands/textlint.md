@@ -28,7 +28,7 @@ Pluggable natural language linter
 
 ```cat [README.md] | textlint --stdin --stdin-filename "README.md"```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```textlint --format json [docs/]```
 

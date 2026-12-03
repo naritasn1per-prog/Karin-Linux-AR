@@ -16,7 +16,7 @@ interactive debugger for compiled programs
 
 ```gdb -p [pid]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```gdb --args [program] [arg1] [arg2]```
 

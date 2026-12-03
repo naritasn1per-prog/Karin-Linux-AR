@@ -8,7 +8,7 @@ Customizable status bar for Wayland
 
 ```waybar```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```waybar -c [~/.config/waybar/config]```
 
@@ -40,7 +40,7 @@ Customizable status bar for Wayland
 > Bar name.
 
 **-l** _FILE_
-> Log file.
+> ملف السجل.
 
 **-h**, **--help**
 > يعرض المساعدة.

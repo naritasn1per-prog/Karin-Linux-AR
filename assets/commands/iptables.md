@@ -109,7 +109,7 @@ Add a **NAT masquerade** rule
 > Load extended match module (e.g., state, conntrack, multiport)
 
 **--line-numbers**
-> Show line numbers
+> يعرض أرقام الأسطر
 
 # CAVEATS
 

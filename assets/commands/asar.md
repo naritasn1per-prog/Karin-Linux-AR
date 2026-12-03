@@ -43,7 +43,7 @@ The format allows Electron to read files directly from the archive without extra
 > Extract archive to directory
 
 **list** _archive_ (alias **l**)
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **extract-file** _archive_ _file_ _dest_ (alias **ef**)
 > Extract single file

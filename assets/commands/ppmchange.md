@@ -29,7 +29,7 @@ _NEWCOLOR_
 > Replacement color.
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 **-closeness** _N_
 > Color matching tolerance.

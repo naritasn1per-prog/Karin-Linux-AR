@@ -28,7 +28,7 @@ converts text files from one character encoding to another
 
 ```iconv -f CP1252 -t UTF-8 [windows.txt]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [file.txt] | iconv -f UTF-8 -t UTF-16```
 

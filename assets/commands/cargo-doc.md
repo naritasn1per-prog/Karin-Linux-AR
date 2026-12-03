@@ -76,13 +76,13 @@ Generate documentation for a Rust package
 > Parallel jobs (default: CPU count)
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 # ENVIRONMENT
 

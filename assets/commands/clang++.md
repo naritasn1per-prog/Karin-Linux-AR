@@ -73,7 +73,7 @@ LLVM C++ compiler frontend
 > Link with library.
 
 **-D** _macro=value_
-> Define preprocessor macro.
+> يعرّف ماكرو للمعالج المسبق.
 
 **-Werror**
 > يعامل التحذيرات كأخطاء.

@@ -20,7 +20,7 @@ Execute SQL queries on CSV files
 
 ```textql -save-to [output.db] [data.csv]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```textql -output-file [result.csv] -sql "[query]" [data.csv]```
 
@@ -37,7 +37,7 @@ Execute SQL queries on CSV files
 > First row is header.
 
 **-dlm** _CHAR_
-> Field delimiter.
+> محرف الفصل بين الحقول.
 
 **-save-to** _FILE_
 > Save to SQLite.

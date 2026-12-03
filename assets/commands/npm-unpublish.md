@@ -12,7 +12,7 @@ removes a package from registry
 
 ```npm unpublish [package] --force```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```npm unpublish [package]@[version] --dry-run```
 

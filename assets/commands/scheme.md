@@ -4,7 +4,7 @@ Scheme programming language interpreter
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```scheme```
 

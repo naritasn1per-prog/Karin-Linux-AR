@@ -45,7 +45,7 @@ Multi-layer Linux sandbox for native code execution
 > Print build ID and exit.
 
 **--help**
-> Show usage and exit.
+> يعرض طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -37,7 +37,7 @@ Filter platforms from a container image manifest index
 > Tag to apply to the resulting filtered image. Without it, the source reference is updated in place.
 
 **--insecure**
-> Allow image references to be fetched without TLS.
+> يسمح بجلب مراجع الصور دون TLS.
 
 **--allow-nondistributable-artifacts**
 > Allow pushing non-distributable (foreign) layers.

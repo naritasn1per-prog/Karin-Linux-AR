@@ -37,7 +37,7 @@ Add packages **without color** output
 > Minimize output except for warnings and errors
 
 **--nocolor**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 # DESCRIPTION
 

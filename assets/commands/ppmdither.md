@@ -23,7 +23,7 @@ Reduce colors with dithering patterns
 # PARAMETERS
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 **-red** _N_
 > Red channel levels.

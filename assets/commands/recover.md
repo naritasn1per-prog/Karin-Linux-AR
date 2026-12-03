@@ -16,7 +16,7 @@ interactively undelete files on ext2 filesystems
 
 ```sudo recover [/dev/sdXN] --all```
 
-**Show help**
+**عرض المساعدة**
 
 ```recover --help```
 

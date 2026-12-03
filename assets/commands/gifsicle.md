@@ -126,7 +126,7 @@ create, edit, and optimize GIF images and animations
 > Use less memory at the cost of speed, for very large GIFs.
 
 **-w**, **--no-warnings**
-> Suppress warning messages.
+> يحجب رسائل التحذير.
 
 # DESCRIPTION
 

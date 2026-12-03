@@ -23,7 +23,7 @@ Move and **delete** old volume
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the container
+> المعرّف الرقمي للحاوية
 
 **volume**
 > The volume to move (rootfs or mpN for mount points)

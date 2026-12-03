@@ -20,7 +20,7 @@ mail delivery agent with filtering
 
 ```maildrop -d [user] [filter.rc]```
 
-**Show version**
+**عرض الإصدار**
 
 ```maildrop -v```
 

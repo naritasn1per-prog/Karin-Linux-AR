@@ -31,7 +31,7 @@ Microsoft terminal-based text editor
 # PARAMETERS
 
 **-h**, **--help**
-> Print help information
+> يطبع معلومات المساعدة
 
 **-v**, **--version**
 > يطبع معلومات الإصدار

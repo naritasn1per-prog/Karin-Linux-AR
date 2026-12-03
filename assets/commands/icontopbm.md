@@ -8,7 +8,7 @@ converts a Sun icon file to PBM format
 
 ```icontopbm [file.icon] > [output.pbm]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [file.icon] | icontopbm > [output.pbm]```
 

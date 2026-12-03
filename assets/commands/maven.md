@@ -8,7 +8,7 @@ build automation and project management tool for Java
 
 ```mvn compile```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```mvn test```
 
@@ -45,7 +45,7 @@ build automation and project management tool for Java
 > Compile source code.
 
 **test**
-> Run unit tests.
+> يشغّل اختبارات الوحدات.
 
 **package**
 > Create JAR/WAR.

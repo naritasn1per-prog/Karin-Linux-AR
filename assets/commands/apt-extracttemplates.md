@@ -32,7 +32,7 @@ For each package, it outputs four lines: package name, version, template filenam
 > Directory for extracted files
 
 **-c** _file_, **--config-file** _file_
-> Configuration file
+> ملف الإعدادات
 
 **-o** _option_
 > Set an arbitrary APT configuration option

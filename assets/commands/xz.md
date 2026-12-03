@@ -76,7 +76,7 @@ LZMA2 compression utility
 > يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress warnings
+> يحجب التحذيرات
 
 # DESCRIPTION
 

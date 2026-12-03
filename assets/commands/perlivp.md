@@ -8,7 +8,7 @@ verifies Perl installation
 
 ```perlivp```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```perlivp -v```
 

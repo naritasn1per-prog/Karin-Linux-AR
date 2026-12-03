@@ -65,7 +65,7 @@ Show a single named **attribute** for a device
 > Show the absolute sysfs path to the resource.
 
 **-h**
-> Show usage.
+> يعرض طريقة الاستخدام.
 
 # DESCRIPTION
 

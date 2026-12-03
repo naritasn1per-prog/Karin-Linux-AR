@@ -76,7 +76,7 @@ Run in all **new namespaces**
 > Set root directory
 
 **-w, --wd=DIR**
-> Set working directory
+> يضبط مجلد العمل
 
 **--propagation private|shared|slave|unchanged**
 > Set mount propagation

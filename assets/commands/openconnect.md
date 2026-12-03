@@ -43,7 +43,7 @@ _SERVER_
 > VPN protocol.
 
 **-b**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 **--help**
 > يعرض معلومات المساعدة.

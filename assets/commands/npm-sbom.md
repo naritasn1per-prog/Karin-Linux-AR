@@ -16,7 +16,7 @@ Generate a Software Bill of Materials for the project
 
 ```npm sbom --sbom-format cyclonedx```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```npm sbom --sbom-format cyclonedx > [sbom.json]```
 

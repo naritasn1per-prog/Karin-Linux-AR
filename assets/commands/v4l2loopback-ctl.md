@@ -53,7 +53,7 @@ Control v4l2 loopback devices
 # PARAMETERS
 
 **-h**, **-?**, **--help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
 > يعرض الإصدار ثم ينهي التنفيذ.

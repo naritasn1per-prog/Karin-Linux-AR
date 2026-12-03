@@ -47,7 +47,7 @@ display or set FAT filesystem labels
 > يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

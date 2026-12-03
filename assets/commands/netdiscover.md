@@ -41,7 +41,7 @@ discovers network hosts using ARP
 > Passive mode (listen only).
 
 **-i** _IFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-f**
 > Fast mode.

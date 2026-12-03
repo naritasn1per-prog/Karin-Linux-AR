@@ -52,7 +52,7 @@ Lossy PNG compression via color quantization
 > Set output filename suffix (default: -or8.png or -fs8.png depending on dithering).
 
 **-f**, **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **-s** _N_, **--speed** _N_
 > Speed/quality tradeoff (1=slowest/best, 10=fastest; default 3).

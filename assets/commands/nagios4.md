@@ -12,11 +12,11 @@ current stable IT infrastructure monitoring system
 
 ```nagios4 [/etc/nagios4/nagios.cfg]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```nagios4 -d [/etc/nagios4/nagios.cfg]```
 
-**Show version**
+**عرض الإصدار**
 
 ```nagios4 -V```
 

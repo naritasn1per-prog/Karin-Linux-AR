@@ -39,7 +39,7 @@ Display **help**
 # PARAMETERS
 
 **--config** _file_
-> Use alternate configuration file
+> يستخدم ملف إعدادات بديلًا
 
 **--root** _path_
 > Use alternate installation root

@@ -20,11 +20,11 @@ Lightweight HTTP and HTTPS proxy daemon
 
 ```tinyproxy -d -c [path/to/tinyproxy.conf]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```tinyproxy -v```
 
-**Show help**
+**عرض المساعدة**
 
 ```tinyproxy -h```
 

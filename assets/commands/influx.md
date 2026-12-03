@@ -57,10 +57,10 @@ command-line interface for InfluxDB time-series database
 > File path for import.
 
 **-username** _USER_
-> Authentication username.
+> اسم المستخدم للمصادقة.
 
 **-password** _PASS_
-> Authentication password.
+> كلمة مرور المصادقة.
 
 **-precision** _UNIT_
 > Timestamp precision (ns, u, ms, s, m, h).

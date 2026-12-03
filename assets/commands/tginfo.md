@@ -20,7 +20,7 @@ Fetch info about a Telegram username or URL
 
 ```tginfo https://t.me/+[invite_code]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```tginfo [username] --json```
 

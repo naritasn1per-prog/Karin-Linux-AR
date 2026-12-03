@@ -20,7 +20,7 @@ nagios plugin for MQTT monitoring
 
 ```mqtt_check.py -H [host] --ssl```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```mqtt_check.py -H [host] -t [10]```
 
@@ -46,7 +46,7 @@ nagios plugin for MQTT monitoring
 > Use SSL/TLS connection.
 
 **-t** _SECONDS_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **--help**
 > يعرض معلومات المساعدة.

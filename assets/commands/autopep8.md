@@ -99,7 +99,7 @@ The tool integrates with editors and CI pipelines to enforce consistent Python s
 > Skip reading local configuration files.
 
 **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > يعرض معلومات المساعدة.

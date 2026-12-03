@@ -69,7 +69,7 @@ queries NetBIOS names and resolves them to IP addresses
 > Translate to DNS names.
 
 **--usage**
-> Show usage.
+> يعرض طريقة الاستخدام.
 
 # DESCRIPTION
 

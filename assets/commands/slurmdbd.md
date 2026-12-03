@@ -53,7 +53,7 @@ Display **help**
 > Verbose operation (up to 6 levels with multiple v's)
 
 **-V**
-> Print version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

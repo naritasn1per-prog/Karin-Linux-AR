@@ -63,7 +63,7 @@ Work in a specific **namespace and context**
 > Kubernetes namespace (default: default).
 
 **--context** _CONTEXT_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **--kubeconfig** _PATH_
 > Path to kubeconfig (default: ~/.kube/config).

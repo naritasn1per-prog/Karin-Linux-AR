@@ -12,7 +12,7 @@ Download music with automatic metadata tagging
 
 ```ytmdl [https://youtube.com/watch?v=VIDEO_ID]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```ytmdl -o [~/Music] [song name]```
 

@@ -34,7 +34,7 @@ Create non-interactively, **pulling the image** and installing extra packages
 > Container image to use
 
 **-n, --name** _name_
-> Container name
+> اسم الحاوية
 
 **-c, --clone** _container_
 > Clone existing container

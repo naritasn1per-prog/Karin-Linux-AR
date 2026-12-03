@@ -83,7 +83,7 @@ terminal RSS/Atom feed reader forked from Newsbeuter
 > Open selected item.
 
 **o**
-> Open in browser.
+> يفتح في المتصفح.
 
 **n / p**
 > Next / previous unread.

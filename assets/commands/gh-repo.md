@@ -4,7 +4,7 @@ Manage GitHub repositories from the command line
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```gh repo clone [owner]/[repo]```
 

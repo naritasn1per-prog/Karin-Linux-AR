@@ -4,7 +4,7 @@ Super Lotsa Added Stuff Hack roguelike game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```slashem```
 

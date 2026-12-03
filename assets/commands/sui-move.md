@@ -8,7 +8,7 @@ Sui Move smart contract development tools
 
 ```sui move build```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```sui move test```
 

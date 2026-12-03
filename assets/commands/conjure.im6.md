@@ -20,7 +20,7 @@ ImageMagick MSL script interpreter
 
 ```conjure.im6 -debug all [script.msl]```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```conjure.im6 -version```
 

@@ -150,7 +150,7 @@ Commands use the active gateway. **-g** or **OPENSHELL_GATEWAY** selects another
 
 **completions** _shell_
 
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 # CONFIGURATION
 

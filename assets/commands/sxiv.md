@@ -84,7 +84,7 @@ Open in **thumbnail** mode
 > Clean thumbnail cache
 
 **-q**
-> Suppress warnings
+> يحجب التحذيرات
 
 # CAVEATS
 

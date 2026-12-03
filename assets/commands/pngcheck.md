@@ -12,7 +12,7 @@ Verify PNG file integrity and structure
 
 ```pngcheck -v [image.png]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```pngcheck [*.png]```
 

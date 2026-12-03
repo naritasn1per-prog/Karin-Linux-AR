@@ -16,7 +16,7 @@ Scala build tool for JVM projects
 
 ```sbt run```
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```sbt test```
 

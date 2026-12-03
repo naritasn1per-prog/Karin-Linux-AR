@@ -56,7 +56,7 @@ Generate software bill of materials from images
 > Set version of target being analyzed.
 
 **--file** _path_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **--from** _source_
 > Explicitly specify the source type (e.g., docker, registry, dir).

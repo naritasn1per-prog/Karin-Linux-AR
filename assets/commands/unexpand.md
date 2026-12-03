@@ -20,11 +20,11 @@ Convert spaces to tabs in text files
 
 ```unexpand [input.txt] > [output.txt]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```unexpand [file1] [file2]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [file] | unexpand```
 

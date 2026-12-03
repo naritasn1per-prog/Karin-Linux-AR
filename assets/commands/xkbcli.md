@@ -45,7 +45,7 @@ Query, compile and test XKB keymaps from the command line
 # PARAMETERS
 
 **--help**
-> Show usage and exit.
+> يعرض طريقة الاستخدام ثم ينهي التنفيذ.
 
 **--version**
 > Print the libxkbcommon version and exit.

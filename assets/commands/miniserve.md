@@ -38,7 +38,7 @@ _PATH_
 > File or directory to serve.
 
 **-p** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-u**
 > Enable uploads.

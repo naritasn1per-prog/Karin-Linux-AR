@@ -12,7 +12,7 @@ fast parallel disk usage analyzer
 
 ```dua [/path/to/directory]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```dua i```
 
@@ -36,7 +36,7 @@ fast parallel disk usage analyzer
 
 ```dua -x [/path/to/directory]```
 
-**Show version**
+**عرض الإصدار**
 
 ```dua --version```
 

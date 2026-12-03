@@ -24,7 +24,7 @@ Roguelike dungeon crawler in Middle Earth
 
 ```tome -M[module]```
 
-**Display help**
+**عرض المساعدة**
 
 ```tome -h```
 

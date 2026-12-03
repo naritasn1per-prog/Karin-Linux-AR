@@ -16,7 +16,7 @@ Open-source AI coding agent for the terminal
 
 ```qwen -i "[prompt]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```qwen -m [model] -p "[prompt]"```
 
@@ -78,7 +78,7 @@ Open-source AI coding agent for the terminal
 > يفعّل مخرجات تصحيح الأخطاء.
 
 **--version**
-> Show the version.
+> يعرض الإصدار.
 
 **-h**, **--help**
 > يعرض المساعدة.

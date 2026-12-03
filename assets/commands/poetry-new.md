@@ -4,7 +4,7 @@ Create new Python project structure
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```poetry new [project-name]```
 

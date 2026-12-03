@@ -4,11 +4,11 @@ JVM build automation tool
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```gradle build```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```gradle test```
 

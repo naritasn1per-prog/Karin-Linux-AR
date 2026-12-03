@@ -55,7 +55,7 @@ Customize VM disk images offline
 > Install packages (comma-separated).
 
 **--uninstall** _packages_
-> Remove packages.
+> يزيل الحزم.
 
 **--update**
 > Update all packages.

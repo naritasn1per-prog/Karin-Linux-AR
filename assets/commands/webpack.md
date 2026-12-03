@@ -12,7 +12,7 @@ Static module bundler for JavaScript
 
 ```webpack --config [webpack.config.js]```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```webpack --mode production```
 
@@ -24,7 +24,7 @@ Static module bundler for JavaScript
 
 ```webpack --watch```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```webpack --output-path [path/to/dist]```
 

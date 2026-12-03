@@ -4,7 +4,7 @@ play the classic Go Fish card game against the computer
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```go-fish```
 

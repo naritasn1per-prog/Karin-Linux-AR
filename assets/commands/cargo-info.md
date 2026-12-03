@@ -39,7 +39,7 @@ For local workspace packages, displays information from the local manifest. Crea
 > Use specified registry index
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة

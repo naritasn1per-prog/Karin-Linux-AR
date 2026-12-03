@@ -4,7 +4,7 @@ small, fast build system
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```ninja```
 
@@ -24,11 +24,11 @@ small, fast build system
 
 ```ninja -t clean```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```ninja -n```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```ninja -v```
 

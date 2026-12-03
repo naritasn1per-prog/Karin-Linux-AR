@@ -70,7 +70,7 @@ Print the **version**
 > Help for gopls or for a subcommand (for example **gopls help serve**).
 
 **-v**, **--verbose**
-> Verbose logging.
+> التسجيل المفصّل.
 
 **--remote** _addr_
 > Forward commands to a remote gopls (**tcp** address, **unix;**_path_, or **auto**).

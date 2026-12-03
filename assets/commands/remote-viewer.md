@@ -35,7 +35,7 @@ View remote virtual machine displays
 # PARAMETERS
 
 **-f**, **--full-screen**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **-t** _TITLE_, **--title** _TITLE_
 > Set the window title.

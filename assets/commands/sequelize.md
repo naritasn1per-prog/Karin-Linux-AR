@@ -55,7 +55,7 @@ Sequelize ORM migration and model CLI
 # PARAMETERS
 
 **init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **model:generate**
 > Create model.

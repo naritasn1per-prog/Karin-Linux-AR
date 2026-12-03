@@ -20,7 +20,7 @@ creates MS-DOS FAT filesystems
 
 ```mkdosfs -n "[LABEL]" [/dev/sdb1]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mkdosfs -v [/dev/sdb1]```
 

@@ -31,7 +31,7 @@ record changes to repository
 # PARAMETERS
 
 **-m**, **--comment** _text_
-> Commit message.
+> رسالة الالتزام.
 
 **--branch** _name_
 > Create new branch.

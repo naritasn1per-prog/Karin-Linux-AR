@@ -4,7 +4,7 @@ Python package installer and manager
 
 # TLDR
 
-**Install a package**
+**تثبيت حزمة**
 
 ```pip install [package]```
 
@@ -24,7 +24,7 @@ Python package installer and manager
 
 ```pip uninstall [package]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pip list```
 
@@ -54,10 +54,10 @@ Python package installer and manager
 > Install packages
 
 **uninstall**
-> Remove packages
+> يزيل الحزم
 
 **list**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **show**
 > Show package information

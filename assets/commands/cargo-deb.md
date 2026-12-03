@@ -28,7 +28,7 @@ Build Debian packages from Rust projects
 
 ```cargo deb --no-default-features```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```cargo deb --verbose```
 

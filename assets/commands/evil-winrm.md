@@ -20,7 +20,7 @@ penetration testing shell for WinRM
 
 ```upload [local_file] [remote_path]```
 
-**Download file**
+**تنزيل ملف**
 
 ```download [remote_file] [local_path]```
 
@@ -53,7 +53,7 @@ penetration testing shell for WinRM
 > اسم المستخدم.
 
 **-p** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-H** _HASH_
 > NTLM hash for pass-the-hash.

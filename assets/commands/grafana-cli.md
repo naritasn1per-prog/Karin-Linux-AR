@@ -8,7 +8,7 @@ Grafana plugin and administration manager
 
 ```grafana-cli plugins install [plugin-id]```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```grafana-cli plugins ls```
 

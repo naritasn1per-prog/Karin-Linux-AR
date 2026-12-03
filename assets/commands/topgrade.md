@@ -67,7 +67,7 @@ upgrade everything on a system with a single command
 > Open the topgrade configuration file in `$EDITOR`.
 
 **--config** _FILE_
-> Use an alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **--no-retry**
 > Do not prompt to retry failed steps.

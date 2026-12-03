@@ -8,7 +8,7 @@ converts document formats
 
 ```pandoc [input.md] -o [output.html]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```pandoc [input.md] -o [output.pdf]```
 

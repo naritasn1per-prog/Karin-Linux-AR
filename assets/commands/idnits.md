@@ -8,7 +8,7 @@ checks Internet-Drafts for formatting issues
 
 ```idnits [draft.txt]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```idnits --verbose [draft.txt]```
 

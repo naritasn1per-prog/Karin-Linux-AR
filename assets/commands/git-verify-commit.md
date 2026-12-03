@@ -16,7 +16,7 @@ Verify GPG signatures of commits
 
 ```git verify-commit --raw [commit]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```git verify-commit -v [commit]```
 

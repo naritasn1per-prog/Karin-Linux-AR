@@ -12,7 +12,7 @@ ask kernel to forget about a partition
 
 ```sudo delpart [/dev/nvme0n1] [3]```
 
-**Show help**
+**عرض المساعدة**
 
 ```delpart --help```
 

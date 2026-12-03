@@ -8,7 +8,7 @@ Doctest-style automatic testing for Unix command lines
 
 ```clitest [examples/intro.txt]```
 
-**Show help**
+**عرض المساعدة**
 
 ```clitest --help```
 

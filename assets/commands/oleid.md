@@ -12,7 +12,7 @@ analyze Microsoft Office documents to detect potential security issues
 
 ```oleid [file1.docx] [file2.xlsx]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```oleid -j [document.xlsm]```
 

@@ -45,7 +45,7 @@ Convert PostScript and PDF to PNM format
 > Force PBM output.
 
 **-stdout**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 # DESCRIPTION
 

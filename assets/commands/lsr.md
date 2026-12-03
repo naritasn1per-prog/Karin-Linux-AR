@@ -37,7 +37,7 @@ Colorized ls alternative with Git integration and Lua extensibility
 > Show Git status indicators for staged and unstaged changes.
 
 **-a**, **--all**
-> Show hidden files.
+> يعرض الملفات المخفية.
 
 # DESCRIPTION
 

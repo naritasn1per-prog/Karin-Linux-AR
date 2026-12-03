@@ -55,7 +55,7 @@ _COMMAND_
 > Create new site.
 
 **open**
-> Open in browser.
+> يفتح في المتصفح.
 
 **dev**
 > Start dev server.

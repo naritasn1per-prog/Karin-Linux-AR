@@ -8,11 +8,11 @@ Caching HTTP proxy server
 
 ```squid```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```squid -k parse```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```squid -k reconfigure```
 
@@ -20,15 +20,15 @@ Caching HTTP proxy server
 
 ```squid -k shutdown```
 
-**Show version**
+**عرض الإصدار**
 
 ```squid -v```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```squid -N```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```squid -d [5]```
 

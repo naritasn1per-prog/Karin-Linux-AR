@@ -8,7 +8,7 @@ builds Debian packages in chroot
 
 ```pbuilder create```
 
-**Build package**
+**بناء حزمة**
 
 ```pbuilder build [package.dsc]```
 

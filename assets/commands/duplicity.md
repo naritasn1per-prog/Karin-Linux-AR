@@ -87,7 +87,7 @@ A full backup is periodically created, with subsequent incremental backups stori
 > Include files matching pattern.
 
 **--exclude** _pattern_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **--file-to-restore** _path_
 > Restore specific file.

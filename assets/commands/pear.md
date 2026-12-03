@@ -4,7 +4,7 @@ PHP Extension and Application Repository manager
 
 # TLDR
 
-**Install a package**
+**تثبيت حزمة**
 
 ```pear install [package]```
 
@@ -12,11 +12,11 @@ PHP Extension and Application Repository manager
 
 ```pear upgrade [package]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pear list```
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```pear search [keyword]```
 
@@ -31,13 +31,13 @@ PHP Extension and Application Repository manager
 # PARAMETERS
 
 **install**
-> Install packages.
+> يثبّت الحزم.
 
 **upgrade**
 > Upgrade packages.
 
 **uninstall**
-> Remove packages.
+> يزيل الحزم.
 
 **list**
 > يسرد الحزم المثبّتة.

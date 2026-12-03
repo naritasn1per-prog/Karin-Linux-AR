@@ -24,7 +24,7 @@ Secure file deletion with overwriting
 
 ```srm -z [file.txt]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```srm -v [file.txt]```
 

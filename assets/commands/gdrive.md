@@ -8,7 +8,7 @@ command-line client for Google Drive
 
 ```gdrive files list```
 
-**Upload a file**
+**رفع ملف**
 
 ```gdrive files upload [file.txt]```
 

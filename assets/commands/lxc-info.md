@@ -23,7 +23,7 @@ Display **help**
 # PARAMETERS
 
 **-n, --name NAME**
-> Container name
+> اسم الحاوية
 
 **-s, --state**
 > Show state only

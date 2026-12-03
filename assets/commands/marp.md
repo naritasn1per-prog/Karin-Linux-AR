@@ -8,7 +8,7 @@ creates presentations from Markdown
 
 ```marp [slides.md] -o [slides.html]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```marp [slides.md] --pdf -o [slides.pdf]```
 

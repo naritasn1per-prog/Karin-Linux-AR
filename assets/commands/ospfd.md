@@ -8,7 +8,7 @@ OSPF routing daemon from FRRouting
 
 ```ospfd -d```
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```ospfd -f [/etc/frr/ospfd.conf]```
 
@@ -16,7 +16,7 @@ OSPF routing daemon from FRRouting
 
 ```ospfd -d -A [127.0.0.1]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```ospfd -A [127.0.0.1]```
 
@@ -39,7 +39,7 @@ OSPF routing daemon from FRRouting
 > VTY port.
 
 **-u** _user_
-> Run as user.
+> يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **-g** _group_
 > Run as group.

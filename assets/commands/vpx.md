@@ -63,7 +63,7 @@ With nothing to run, **vpx** exits with an error and prints usage.
 > Print usage
 
 **-v**, **--version**
-> Print the version
+> يطبع الإصدار
 
 _pkg_**@**_version_
 > Download and run that package. Extra arguments are the package's arguments

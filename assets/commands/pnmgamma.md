@@ -30,7 +30,7 @@ _GAMMA_
 > Gamma correction value.
 
 _FILE_
-> Input PNM file.
+> ملف PNM للإدخال.
 
 **-ungamma**
 > Remove gamma correction.

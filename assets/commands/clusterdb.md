@@ -72,7 +72,7 @@ PostgreSQL table reclustering utility
 > Never prompt for password.
 
 **-W**, **--password**
-> Force password prompt.
+> يفرض إظهار مطالبة إدخال كلمة المرور.
 
 **--maintenance-db** _dbname_
 > Database to connect to when using `-a`/`--all` (defaults to `postgres` or `template1`).

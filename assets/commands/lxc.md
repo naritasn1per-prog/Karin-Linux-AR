@@ -111,7 +111,7 @@ Take **snapshot**
 > Force using the local unix socket
 
 **-h**, **--help**
-> Print help
+> يطبع المساعدة
 
 **--project** _PROJECT_
 > Override the source project

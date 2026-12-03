@@ -16,7 +16,7 @@ pipe command output and files to Slack channels
 
 ```[command] | slackcat -c [channel]```
 
-**Upload a file**
+**رفع ملف**
 
 ```slackcat -c [channel] [file.txt]```
 

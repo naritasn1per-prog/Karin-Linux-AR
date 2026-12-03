@@ -4,7 +4,7 @@ post-modern modal text editor inspired by Kakoune and Vim
 
 # TLDR
 
-**Open file**
+**فتح ملف**
 
 ```hx [file]```
 
@@ -12,7 +12,7 @@ post-modern modal text editor inspired by Kakoune and Vim
 
 ```hx [file]:[line]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```hx [file1] [file2]```
 

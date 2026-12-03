@@ -66,7 +66,7 @@ Manage restic backup profiles and schedules
 > Simulate only.
 
 **-l**, **--log** _FILE_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--no-ansi**
 > Disable ANSI color output.

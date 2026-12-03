@@ -24,7 +24,7 @@ Render images in terminal using ANSI colors
 
 ```pixterm -m [0] [image.png]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```pixterm [image.png] > [output.txt]```
 

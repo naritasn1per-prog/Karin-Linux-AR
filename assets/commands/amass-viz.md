@@ -58,7 +58,7 @@ Visual representations help understand the relationships between discovered asse
 > Use specific enumeration
 
 **-o** _file_
-> Output file path
+> مسار ملف المخرجات
 
 **-dir** _path_
 > Database directory

@@ -12,7 +12,7 @@ interactive cheatsheet manager for the terminal
 
 ```cheatshh -g```
 
-**Show help**
+**عرض المساعدة**
 
 ```cheatshh -h```
 

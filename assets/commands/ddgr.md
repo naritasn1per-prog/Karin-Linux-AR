@@ -28,7 +28,7 @@ DuckDuckGo search from the command line
 
 ```ddgr ![w] [wikipedia search]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```ddgr --json [search terms]```
 

@@ -20,7 +20,7 @@ static site generator
 
 ```jekyll serve --livereload```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```JEKYLL_ENV=production jekyll build```
 

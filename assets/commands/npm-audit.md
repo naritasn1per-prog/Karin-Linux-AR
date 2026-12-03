@@ -16,7 +16,7 @@ scans for security vulnerabilities
 
 ```npm audit fix --force```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```npm audit --json```
 

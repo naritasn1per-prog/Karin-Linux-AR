@@ -20,7 +20,7 @@ Reconfigure Void Linux packages
 
 ```sudo xbps-reconfigure -f linux[5.15]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sudo xbps-reconfigure -v [package_name]```
 

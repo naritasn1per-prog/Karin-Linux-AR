@@ -89,7 +89,7 @@ checks installed packages for missing files, broken dependencies and modificatio
 > Use an alternate configuration file, database, installation root or system root.
 
 **--help**
-> Display usage information and exit.
+> يعرض معلومات الاستخدام ثم ينهي التنفيذ.
 
 **--version**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.

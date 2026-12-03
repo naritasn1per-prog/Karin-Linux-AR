@@ -24,7 +24,7 @@ build and run GStreamer multimedia pipelines
 
 ```gst-launch-1.0 rtspsrc location=[rtsp://url] ! decodebin ! autovideosink```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```gst-launch-1.0 -v videotestsrc ! autovideosink```
 

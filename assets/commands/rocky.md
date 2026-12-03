@@ -65,7 +65,7 @@ Programmatic HTTP and WebSocket reverse proxy CLI
 > Disable HTTP traffic logging.
 
 **-d**, **--debug**
-> Enable verbose debug output.
+> يفعّل مخرجات تصحيح الأخطاء المفصّلة.
 
 **-v**, **--version**
 > يطبع الإصدار ثم ينهي التنفيذ.

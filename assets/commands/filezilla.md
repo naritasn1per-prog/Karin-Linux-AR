@@ -8,7 +8,7 @@ graphical FTP/SFTP client
 
 ```filezilla```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```filezilla [ftp://user@host]```
 

@@ -36,7 +36,7 @@ Set the **title** of the new tab
 > Set initial terminal title
 
 **--working-directory** _DIR_
-> Set working directory
+> يضبط مجلد العمل
 
 **--geometry** _GEOMETRY_
 > Set window size and position (WIDTHxHEIGHT+X+Y)

@@ -47,7 +47,7 @@ _SCRIPT_
 > Pass argument to JVM (e.g., -J-Xmx512m).
 
 **-nowarn**
-> Suppress warning messages.
+> يحجب رسائل التحذير.
 
 **-version**
 > Display the Kotlin version.

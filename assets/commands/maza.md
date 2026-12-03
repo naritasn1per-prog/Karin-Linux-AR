@@ -16,7 +16,7 @@ local ad blocker that works by modifying /etc/hosts
 
 ```sudo maza update```
 
-**Show status**
+**عرض الحالة**
 
 ```sudo maza status```
 
@@ -43,7 +43,7 @@ Check that an ad domain is **blocked**
 > Show whether blocking is enabled.
 
 **--help**
-> Show usage.
+> يعرض طريقة الاستخدام.
 
 # DESCRIPTION
 

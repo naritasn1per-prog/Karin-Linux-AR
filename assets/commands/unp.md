@@ -4,7 +4,7 @@ Shell frontend for uncompressing/unpacking tools
 
 # TLDR
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```unp [archive.tar.gz]```
 
@@ -54,7 +54,7 @@ Shell frontend for uncompressing/unpacking tools
 > Display the calculated commands without running them.
 
 **-v**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **--**
 > Pass subsequent arguments to the backend tool (e.g., tar options).

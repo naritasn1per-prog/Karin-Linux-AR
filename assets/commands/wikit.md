@@ -38,7 +38,7 @@ Wikipedia summaries from the terminal
 > Wikipedia language.
 
 **-b**, **--browser**
-> Open in browser.
+> يفتح في المتصفح.
 
 **-a**, **--all**
 > Full article.

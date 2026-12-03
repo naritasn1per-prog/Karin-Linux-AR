@@ -51,7 +51,7 @@ Run development dependencies inside pre-configured Docker containers
 > Show help for the command or subcommand.
 
 **--version**
-> Show the version.
+> يعرض الإصدار.
 
 # PARAMETERS
 

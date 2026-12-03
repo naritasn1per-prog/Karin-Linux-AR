@@ -90,10 +90,10 @@ CLI for Istio, a service mesh that provides traffic management
 > Target specific Istio revision.
 
 **--context** _name_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **--kubeconfig** _path_
-> Path to kubeconfig file.
+> مسار ملف kubeconfig.
 
 **--namespace**, **-n** _namespace_
 > حيّز الأسماء المستهدف.

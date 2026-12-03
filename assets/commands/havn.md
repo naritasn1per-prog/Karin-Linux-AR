@@ -44,7 +44,7 @@ Fast configurable port scanner with reasonable defaults
 > Timeout in milliseconds per port
 
 **-h**, **--help**
-> Print help
+> يطبع المساعدة
 
 **-V**, **--version**
 > يطبع الإصدار

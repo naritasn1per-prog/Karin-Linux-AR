@@ -20,7 +20,7 @@ cracks MIFARE Classic cards
 
 ```mfoc -T [40] -O [output.mfd]```
 
-**Show help**
+**عرض المساعدة**
 
 ```mfoc -h```
 

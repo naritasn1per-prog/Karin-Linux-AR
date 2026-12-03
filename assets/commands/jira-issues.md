@@ -24,7 +24,7 @@ alias of jira issue for managing Jira issues
 
 ```jira issues list --plain --no-headers --columns key,summary,status```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```jira issues list --raw```
 

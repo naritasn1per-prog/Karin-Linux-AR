@@ -20,7 +20,7 @@ Analyze Python code for errors and style
 
 ```pylint --generate-rcfile > [.pylintrc]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```pylint --output-format=json [file.py]```
 

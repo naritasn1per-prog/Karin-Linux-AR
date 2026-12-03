@@ -30,7 +30,7 @@ _FILTER_
 > BPF filter expression.
 
 **-i** _INTERFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-r** _FILE_
 > Read from pcap file.

@@ -12,7 +12,7 @@ Extract Windows password hashes for auditing
 
 ```pwdump localhost```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```pwdump [target] > [hashes.txt]```
 

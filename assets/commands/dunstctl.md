@@ -36,7 +36,7 @@ runtime control interface for dunst
 
 ```dunstctl history-clear```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```dunstctl reload```
 
@@ -71,7 +71,7 @@ runtime control interface for dunst
 > Delete all notifications from history.
 
 **reload**
-> Reload configuration.
+> يعيد تحميل الإعدادات.
 
 **rule** _NAME_ _enable_|_disable_|_toggle_
 > Enable, disable, or toggle a named rule.

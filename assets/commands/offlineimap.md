@@ -67,7 +67,7 @@ synchronizes IMAP mailboxes with local Maildir storage
 > Show account/folder info.
 
 **-l** _FILE_
-> Log file.
+> ملف السجل.
 
 **--version**
 > يعرض الإصدار.

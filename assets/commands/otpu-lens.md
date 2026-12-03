@@ -58,7 +58,7 @@ Lost events are reported in each profile's **hwtrace** metadata, as notes, and o
 > Profile file to write (required for **record**).
 
 **record** **--dev** _path_
-> XDMA device prefix (default `/dev/xdma0`).
+> بادئة جهاز XDMA (القيمة الافتراضية `/dev/xdma0`).
 
 **record** **--sim**
 > Use the Verilator board model instead of a card.

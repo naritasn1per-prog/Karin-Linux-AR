@@ -44,7 +44,7 @@ Sources, all without a key except shares: ECB reference rates through Frankfurte
 > File that holds `alphavantage_key = KEY`. Default: `$XDG_CONFIG_HOME/janas/prices.conf`, or `~/.config/janas/prices.conf`. **JANAS_ALPHAVANTAGE_KEY** supplies the same key from the environment.
 
 **-h**, **--help**
-> Print usage and exit 0. Any other argument exits 2.
+> يطبع طريقة الاستخدام وينهي التنفيذ بحالة الخروج 0. عند تمرير أي معامل آخر ينهي التنفيذ بحالة الخروج 2.
 
 # CONFIGURATION
 

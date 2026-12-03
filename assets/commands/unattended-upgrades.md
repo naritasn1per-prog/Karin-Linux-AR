@@ -16,7 +16,7 @@ Automatic security update installer
 
 ```sudo unattended-upgrades --download-only```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```sudo unattended-upgrades -v```
 

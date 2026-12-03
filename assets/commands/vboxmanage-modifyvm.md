@@ -51,7 +51,7 @@ Configure VirtualBox VM settings
 > RAM size in MB.
 
 **--cpus**=_n_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--cpu-execution-cap**=_percent_
 > Limit CPU time per virtual CPU.

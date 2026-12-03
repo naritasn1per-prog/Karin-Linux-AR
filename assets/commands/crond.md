@@ -60,7 +60,7 @@ Enable **clustering** support
 > يعرض معلومات المساعدة
 
 **-V**
-> Display version number
+> يعرض رقم الإصدار
 
 # CONFIGURATION
 

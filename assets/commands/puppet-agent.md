@@ -8,7 +8,7 @@ Apply configuration from Puppet server
 
 ```puppet agent --test```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```puppet agent --no-daemonize --verbose```
 

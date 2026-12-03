@@ -16,7 +16,7 @@ moves files using GVFS
 
 ```gvfs-move -p [source] [destination]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```gvfs-move -i [source] [destination]```
 
@@ -45,7 +45,7 @@ _DESTINATION_
 > Don't move into destination even if it is a directory.
 
 **-h**, **--help**
-> Print a short help text and exit.
+> يطبع نص مساعدة موجزًا ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

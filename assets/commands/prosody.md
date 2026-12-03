@@ -16,11 +16,11 @@ Lightweight XMPP/Jabber chat server
 
 ```prosodyctl adduser [user@domain]```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```prosodyctl check```
 
-**Show status**
+**عرض الحالة**
 
 ```prosodyctl status```
 

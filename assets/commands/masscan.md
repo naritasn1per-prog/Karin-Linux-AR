@@ -20,7 +20,7 @@ fastest asynchronous Internet port scanner
 
 ```sudo masscan [192.168.1.0/24] -p [80] --rate [10000]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```sudo masscan [192.168.1.0/24] -p [80] -oL [results.txt]```
 
@@ -65,7 +65,7 @@ The tool is designed for large-scale network reconnaissance during authorized se
 > Exclude addresses.
 
 **--adapter** _name_
-> Network interface.
+> واجهة الشبكة.
 
 **-c** _file_
 > ملف الإعدادات.

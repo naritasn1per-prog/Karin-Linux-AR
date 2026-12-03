@@ -54,7 +54,7 @@ _COMMAND_
 > Issue operations.
 
 **browse**
-> Open in browser.
+> يفتح في المتصفح.
 
 **release**
 > Release management.

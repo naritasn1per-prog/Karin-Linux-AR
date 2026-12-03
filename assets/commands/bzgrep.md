@@ -41,7 +41,7 @@ All options are passed directly to grep:
 > Invert match
 
 **-n**
-> Show line numbers
+> يعرض أرقام الأسطر
 
 **-c**
 > Count matches

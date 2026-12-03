@@ -54,7 +54,7 @@ Process **user databases** only
 > Test validity without updating
 
 **-q, --quiet**
-> Suppress warnings
+> يحجب التحذيرات
 
 **-d, --debug**
 > Print debugging information

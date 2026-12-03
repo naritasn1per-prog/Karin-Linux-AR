@@ -27,7 +27,7 @@ command repetition utility
 # PARAMETERS
 
 _COMMAND_
-> Command to execute.
+> الأمر المطلوب تنفيذه.
 
 _ARGS_
 > Arguments to pass to command.

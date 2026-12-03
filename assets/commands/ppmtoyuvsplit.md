@@ -8,7 +8,7 @@ Split PPM into YUV component files for MPEG encoding
 
 ```ppmtoyuvsplit [base] [input.ppm]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [input.ppm] | ppmtoyuvsplit [base]```
 

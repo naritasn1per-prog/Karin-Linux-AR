@@ -24,7 +24,7 @@ Systems programming language and compiler
 
 ```zig fmt [file.zig]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```zig test [file.zig]```
 

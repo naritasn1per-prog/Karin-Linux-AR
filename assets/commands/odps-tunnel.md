@@ -36,7 +36,7 @@ transfers data to/from MaxCompute
 > Show tunnel status.
 
 **-fd** _DELIMITER_
-> Field delimiter.
+> محرف الفصل بين الحقول.
 
 **-rd** _DELIMITER_
 > Record delimiter.

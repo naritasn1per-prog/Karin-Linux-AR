@@ -8,7 +8,7 @@ Generate diagnostic information for reporting Git bugs
 
 ```git bugreport```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```git bugreport --output-directory [path]```
 

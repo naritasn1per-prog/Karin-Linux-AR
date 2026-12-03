@@ -46,7 +46,7 @@ Fold **stdin** input
 > يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
-> Output version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

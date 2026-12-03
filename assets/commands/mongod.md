@@ -12,7 +12,7 @@ MongoDB database server daemon
 
 ```mongod --dbpath [/data/db]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```mongod --port [27017]```
 
@@ -24,7 +24,7 @@ MongoDB database server daemon
 
 ```mongod --auth```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```mongod --config [/etc/mongod.conf]```
 

@@ -16,7 +16,7 @@ plugin manager for kubectl, the Kubernetes command-line tool
 
 ```kubectl krew install [plugin-name]```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```kubectl krew list```
 

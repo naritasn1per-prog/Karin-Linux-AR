@@ -8,7 +8,7 @@ garbage collects untagged images
 
 ```gcrane gc [gcr.io/project/repo]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```gcrane gc --dry-run [gcr.io/project/repo]```
 

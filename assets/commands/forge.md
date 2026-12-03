@@ -69,7 +69,7 @@ open-source AI coding assistant for terminals
 > Enable verbose output mode
 
 **-h**, **--help**
-> Print help information
+> يطبع معلومات المساعدة
 
 **-V**, **--version**
 > يطبع الإصدار

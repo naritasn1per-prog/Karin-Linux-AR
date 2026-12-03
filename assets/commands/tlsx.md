@@ -16,7 +16,7 @@ Fast TLS certificate and cipher probing
 
 ```tlsx -l [hosts.txt]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```tlsx -u [example.com] -json```
 

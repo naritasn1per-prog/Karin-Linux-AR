@@ -12,7 +12,7 @@ Multi-cloud security assessment tool
 
 ```prowler aws --services [s3] [iam] [ec2]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```prowler aws -M json -o [report.json]```
 

@@ -28,7 +28,7 @@ manages npm registry user profile
 
 ```npm profile disable-2fa```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```npm profile get --json```
 
@@ -66,7 +66,7 @@ manages npm registry user profile
 > Provide a one-time password for 2FA-protected actions.
 
 **--json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 # DESCRIPTION
 

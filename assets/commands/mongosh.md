@@ -20,7 +20,7 @@ modern MongoDB shell
 
 ```mongosh [dbname] [script.js]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```mongosh --eval "[db.collection.find()]"```
 

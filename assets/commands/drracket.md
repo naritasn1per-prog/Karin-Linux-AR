@@ -8,11 +8,11 @@ integrated development environment for Racket
 
 ```drracket```
 
-**Open a file**
+**فتح ملف**
 
 ```drracket [file.rkt]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```drracket [file1.rkt] [file2.rkt]```
 

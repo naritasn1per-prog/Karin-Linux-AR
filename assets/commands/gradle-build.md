@@ -4,7 +4,7 @@ Gradle full build lifecycle task
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```gradle build```
 

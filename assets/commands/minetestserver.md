@@ -12,7 +12,7 @@ runs a dedicated Minetest game server
 
 ```minetestserver --world [/path/to/world]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```minetestserver --port [30000]```
 

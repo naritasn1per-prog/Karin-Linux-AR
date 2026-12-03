@@ -20,7 +20,7 @@ simplifies Docker-based development environments
 
 ```kool exec [service] [command]```
 
-**View logs**
+**عرض السجلات**
 
 ```kool logs [service]```
 
@@ -73,7 +73,7 @@ simplifies Docker-based development environments
 > Helper for `docker run` with simplified options.
 
 **--verbose**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **--help**
 > يعرض معلومات المساعدة.

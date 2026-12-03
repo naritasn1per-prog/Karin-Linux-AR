@@ -8,7 +8,7 @@ Obsolete G++-based C++ front-end for LLVM, superseded by clang++
 
 ```llvm-g++ -o [program] [source.cpp]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```llvm-g++ -O2 -o [program] [source.cpp]```
 

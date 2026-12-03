@@ -67,7 +67,7 @@ create and start containers from images
 > Memory limit (e.g., 512m, 1g).
 
 **--cpus** _n_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--network** _network_
 > Connect to network.

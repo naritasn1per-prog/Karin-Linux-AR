@@ -20,7 +20,7 @@ mass moves and renames files
 
 ```mmv -n '[*.JPG]' '#1.jpg'```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```mmv -o '[*.old]' '#1.new'```
 

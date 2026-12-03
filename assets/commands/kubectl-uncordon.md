@@ -16,7 +16,7 @@ marks a node as schedulable
 
 ```kubectl uncordon -l [key=value]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```kubectl uncordon [node-name] --dry-run=client```
 

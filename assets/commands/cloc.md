@@ -24,11 +24,11 @@ source code line counter
 
 ```cloc --diff [old/] [new/]```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```cloc --csv [directory]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```cloc --json [directory]```
 

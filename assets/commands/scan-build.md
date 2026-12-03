@@ -28,7 +28,7 @@ Clang static analyzer build integration tool
 
 ```scan-build --list-checkers```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```scan-build -v make```
 

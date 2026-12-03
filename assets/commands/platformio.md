@@ -8,7 +8,7 @@ Embedded development platform and build system
 
 ```pio init --board [uno]```
 
-**Build project**
+**بناء المشروع**
 
 ```pio run```
 
@@ -49,7 +49,7 @@ The tool supports Arduino, ESP32, STM32, and hundreds of other boards with integ
 # PARAMETERS
 
 **init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **run**
 > Build project.
@@ -82,7 +82,7 @@ The tool supports Arduino, ESP32, STM32, and hundreds of other boards with integ
 > Start debugger.
 
 **test**
-> Run unit tests.
+> يشغّل اختبارات الوحدات.
 
 **home**
 > Launch PlatformIO Home web UI.

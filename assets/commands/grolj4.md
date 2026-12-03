@@ -35,7 +35,7 @@ _FILE_
 > Font directory.
 
 **-l**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **-p** _SIZE_
 > Paper size.

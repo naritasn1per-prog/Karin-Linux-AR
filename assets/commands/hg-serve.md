@@ -8,7 +8,7 @@ starts a built-in HTTP server for the repository
 
 ```hg serve```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```hg serve -p [8080]```
 
@@ -37,7 +37,7 @@ starts a built-in HTTP server for the repository
 > عنوان الاستماع.
 
 **-d**, **--daemon**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 **--pid-file** _FILE_
 > موضع ملف PID.

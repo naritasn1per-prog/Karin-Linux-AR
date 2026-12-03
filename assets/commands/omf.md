@@ -4,11 +4,11 @@ oh My Fish, a Fish shell framework
 
 # TLDR
 
-**Install package**
+**تثبيت حزمة**
 
 ```omf install [package]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```omf list```
 
@@ -16,11 +16,11 @@ oh My Fish, a Fish shell framework
 
 ```omf update```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```omf search [query]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```omf remove [package]```
 
@@ -52,7 +52,7 @@ oh My Fish, a Fish shell framework
 > Update framework.
 
 **search** _QUERY_
-> Search packages.
+> يبحث عن الحزم.
 
 **remove** _PACKAGE_
 > Uninstall package.

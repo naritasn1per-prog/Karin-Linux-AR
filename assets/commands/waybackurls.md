@@ -20,7 +20,7 @@ Fetch archived URLs from the Wayback Machine
 
 ```echo "[example.com]" | waybackurls -dates```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```echo "[example.com]" | waybackurls -json```
 

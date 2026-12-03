@@ -27,7 +27,7 @@ Interactively select and copy terminal output
 # PARAMETERS
 
 **-d** _DELIM_
-> Field delimiter.
+> محرف الفصل بين الحقول.
 
 **-x**
 > X clipboard.

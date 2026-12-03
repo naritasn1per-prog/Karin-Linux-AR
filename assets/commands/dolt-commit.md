@@ -31,7 +31,7 @@ record staged database table changes
 # PARAMETERS
 
 **-m**, **--message** _string_
-> Commit message.
+> رسالة الالتزام.
 
 **-a**, **--all**
 > Stage all modified tables and commit.

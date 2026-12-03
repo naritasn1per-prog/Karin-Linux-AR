@@ -8,7 +8,7 @@ Find files quickly using indexed database
 
 ```plocate [filename]```
 
-**Case-insensitive search**
+**البحث دون تمييز حالة الأحرف**
 
 ```plocate -i [filename]```
 
@@ -43,7 +43,7 @@ Find files quickly using indexed database
 # PARAMETERS
 
 **-i**, **--ignore-case**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-c**, **--count**
 > Print count of matches.

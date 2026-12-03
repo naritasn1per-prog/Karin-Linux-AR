@@ -20,7 +20,7 @@ extracts detailed information about the hardware configuration of the machine
 
 ```sudo lshw -class network```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```sudo lshw -json```
 

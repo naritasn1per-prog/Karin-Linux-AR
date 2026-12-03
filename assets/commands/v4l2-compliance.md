@@ -24,11 +24,11 @@ Test Video4Linux2 driver API compliance
 
 ```v4l2-compliance -c```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```v4l2-compliance -v```
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```v4l2-compliance -s -f -c```
 

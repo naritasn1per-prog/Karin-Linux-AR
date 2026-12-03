@@ -64,7 +64,7 @@ Google Python code formatter
 > Format only specified lines (e.g., 1-10,15-20)
 
 **-e**, **--exclude** _pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **--version**
 > Show version and exit

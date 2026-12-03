@@ -66,7 +66,7 @@ View TeX/LaTeX package documentation from TeX Live
 > Print debug output to stderr.
 
 **-q**, **--quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **-v**, **--verbose**
 > يزيد مستوى تفصيل المخرجات.

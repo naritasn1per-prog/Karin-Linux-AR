@@ -39,7 +39,7 @@ Set **tags**
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the container
+> المعرّف الرقمي للحاوية
 
 **--onboot** _boolean_
 > Start container on host boot

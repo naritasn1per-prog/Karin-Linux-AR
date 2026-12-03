@@ -49,7 +49,7 @@ Adjust X11 display gamma correction
 > Screen number to adjust.
 
 **-quiet**
-> Suppress normal output.
+> يحجب المخرجات العادية.
 
 **-help**
 > Show usage summary and exit.

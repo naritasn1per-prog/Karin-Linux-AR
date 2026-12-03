@@ -33,7 +33,7 @@ Global DNS propagation checker
 > Comma-separated list of resolvers to query
 
 **--json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 **--csv**
 > Output results in CSV format

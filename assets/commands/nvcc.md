@@ -28,7 +28,7 @@ NVIDIA's CUDA compiler driver
 
 ```nvcc -ptx [kernel.cu]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```nvcc -O3 [program.cu] -o [program]```
 

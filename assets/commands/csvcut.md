@@ -24,7 +24,7 @@ CSV column selector and reorderer
 
 ```csvcut -c [1-5] [data.csv]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [data.csv] | csvcut -c [name]```
 
@@ -56,7 +56,7 @@ The tool correctly handles CSV edge cases like embedded commas and newlines with
 > Quote character.
 
 **-e** _encoding_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 **-n**
 > Display column names and indices.

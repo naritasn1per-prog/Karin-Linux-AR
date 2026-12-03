@@ -28,7 +28,7 @@ Secret and credential scanner for code
 
 ```trufflehog git --only-verified [https://github.com/user/repo]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```trufflehog git --json [https://github.com/user/repo]```
 

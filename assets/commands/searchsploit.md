@@ -32,7 +32,7 @@ search Exploit Database archive locally
 
 ```searchsploit -p [39446]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```searchsploit -j [linux kernel] [3.2]```
 

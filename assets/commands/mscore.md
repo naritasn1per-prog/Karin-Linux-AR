@@ -12,7 +12,7 @@ museScore music notation software
 
 ```mscore [score.mscz]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```mscore [score.mscz] -o [output.pdf]```
 

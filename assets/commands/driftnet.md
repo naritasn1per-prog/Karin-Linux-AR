@@ -20,7 +20,7 @@ capture images from network traffic
 
 ```driftnet -f [capture.pcap]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```driftnet -v -i [eth0]```
 

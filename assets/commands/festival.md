@@ -12,7 +12,7 @@ general-purpose speech synthesis system
 
 ```festival --tts [file.txt]```
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```festival```
 

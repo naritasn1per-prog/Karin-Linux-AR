@@ -49,7 +49,7 @@ This is primarily used for offline builds, air-gapped environments, and reproduc
 > Respect [source] config when vendoring
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة

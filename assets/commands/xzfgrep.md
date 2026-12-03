@@ -12,7 +12,7 @@ Search compressed files for fixed strings
 
 ```xzfgrep -e "[str1]" -e "[str2]" [file.xz]```
 
-**Case-insensitive search**
+**البحث دون تمييز حالة الأحرف**
 
 ```xzfgrep -i "[string]" [file.xz]```
 
@@ -20,7 +20,7 @@ Search compressed files for fixed strings
 
 ```xzfgrep -c "[string]" [file.xz]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```xzfgrep -n "[string]" [file.xz]```
 

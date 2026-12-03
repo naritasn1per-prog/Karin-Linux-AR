@@ -4,7 +4,7 @@ Build Python packages from source
 
 # TLDR
 
-**Build package**
+**بناء حزمة**
 
 ```uv build```
 

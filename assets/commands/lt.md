@@ -38,7 +38,7 @@ _PATH_
 > Directory to list.
 
 **-a**
-> Show hidden files.
+> يعرض الملفات المخفية.
 
 **-L** _DEPTH_
 > Maximum depth.

@@ -59,7 +59,7 @@ _DBNAME_
 > Never prompt for password.
 
 **-W**, **--password**
-> Force password prompt.
+> يفرض إظهار مطالبة إدخال كلمة المرور.
 
 **--maintenance-db** _dbname_
 > Database to connect to for issuing the drop (default: postgres).

@@ -8,15 +8,15 @@ Linter for English prose style
 
 ```proselint [document.txt]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```proselint [*.md]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```proselint --json [document.txt]```
 
-**Show version**
+**عرض الإصدار**
 
 ```proselint --version```
 

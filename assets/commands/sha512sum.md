@@ -24,7 +24,7 @@ Compute and verify SHA-512 checksums
 
 ```sha512sum -c --quiet [checksums.sha512]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo -n "[text]" | sha512sum```
 

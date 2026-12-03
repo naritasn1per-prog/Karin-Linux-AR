@@ -42,7 +42,7 @@ Network intrusion detection and prevention system
 > ملف الإعدادات.
 
 **-i** _INTERFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-l** _DIR_
 > Log directory.

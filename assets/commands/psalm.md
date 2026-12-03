@@ -28,7 +28,7 @@ Static analysis tool for PHP type safety
 
 ```psalm --show-info=true```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```psalm --output-format=json```
 

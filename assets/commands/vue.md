@@ -4,7 +4,7 @@ Vue.js project management CLI
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```vue create [project-name]```
 

@@ -8,7 +8,7 @@ scalable build system for monorepos
 
 ```pants list ::```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```pants test ::```
 
@@ -20,7 +20,7 @@ scalable build system for monorepos
 
 ```pants lint ::```
 
-**Build package**
+**بناء حزمة**
 
 ```pants package [path/to:target]```
 

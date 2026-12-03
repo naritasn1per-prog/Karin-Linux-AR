@@ -4,11 +4,11 @@ Haskell build tool and project manager
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```stack new [project_name]```
 
-**Build project**
+**بناء المشروع**
 
 ```stack build```
 
@@ -16,7 +16,7 @@ Haskell build tool and project manager
 
 ```stack run```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```stack test```
 
@@ -47,7 +47,7 @@ Haskell build tool and project manager
 # PARAMETERS
 
 **new** _NAME_ [_TEMPLATE_]
-> Create new project.
+> ينشئ مشروعًا جديدًا.
 
 **init**
 > Initialize stack in existing project.

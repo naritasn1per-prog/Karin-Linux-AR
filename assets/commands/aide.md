@@ -78,7 +78,7 @@ Once an initial database is created, AIDE can compare the current state of the f
 > Set config parameters after file reading
 
 **-v, --version**
-> Print version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # CONFIGURATION
 

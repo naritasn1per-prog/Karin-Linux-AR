@@ -30,7 +30,7 @@ _LOCKFILE_
 > Lock file path.
 
 _COMMAND_
-> Command to execute.
+> الأمر المطلوب تنفيذه.
 
 **-n**
 > Non-blocking (fail if locked).

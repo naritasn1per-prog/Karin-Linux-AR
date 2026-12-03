@@ -12,7 +12,7 @@ Resolve canonical author and committer identities
 
 ```git check-mailmap "[Name1] <email1>" "[Name2] <email2>"```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "[Name] <email>" | git check-mailmap --stdin```
 

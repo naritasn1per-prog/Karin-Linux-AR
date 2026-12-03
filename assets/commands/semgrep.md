@@ -24,7 +24,7 @@ Lightweight static analysis for code security and quality
 
 ```semgrep scan -e '[pattern]' --lang [python]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```semgrep scan --json --config auto```
 

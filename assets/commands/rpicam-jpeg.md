@@ -27,7 +27,7 @@ Capture with **long exposure** and gain
 # PARAMETERS
 
 **-o**, **--output** _file_
-> Output file path
+> مسار ملف المخرجات
 
 **-t**, **--timeout** _time_
 > How long the program runs before capturing (default 5sec; plain numbers are milliseconds)

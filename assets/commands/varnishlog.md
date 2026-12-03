@@ -62,7 +62,7 @@ Display Varnish HTTP request logs
 > Process old log entries first.
 
 **-w** _FILENAME_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 # DESCRIPTION
 

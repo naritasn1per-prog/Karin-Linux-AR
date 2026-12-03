@@ -4,11 +4,11 @@ Modal text editor with multiple selections as a core concept
 
 # TLDR
 
-**Open a file**
+**فتح ملف**
 
 ```kak [path/to/file]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```kak [file1] [file2]```
 

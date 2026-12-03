@@ -16,7 +16,7 @@ syntax-highlighting pager for diffs
 
 ```delta -s [file1.txt] [file2.txt]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```delta -n [file1.txt] [file2.txt]```
 

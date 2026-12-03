@@ -4,7 +4,7 @@ Bun's built-in Jest-compatible test runner
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```bun test```
 

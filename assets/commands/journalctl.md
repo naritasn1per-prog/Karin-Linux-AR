@@ -86,7 +86,7 @@ Show messages by a specific **executable**
 > Filter entries by regular expression (PCRE2)
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 **--list-boots**
 > Show a list of boot IDs with timestamps

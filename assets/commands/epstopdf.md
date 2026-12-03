@@ -8,7 +8,7 @@ Encapsulated PostScript to PDF converter
 
 ```epstopdf [image.eps]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```epstopdf --outfile=[output.pdf] [image.eps]```
 

@@ -43,7 +43,7 @@ Change the **group ID**
 > Apply changes in prefix directory (uses config files there without chrooting)
 
 **-h**, **--help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

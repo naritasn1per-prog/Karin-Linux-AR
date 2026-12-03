@@ -12,7 +12,7 @@ Terminal coding agent for open and low-cost language models
 
 ```interpreter "[fix the failing test]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```interpreter --model [model]```
 

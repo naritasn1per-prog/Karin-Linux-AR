@@ -16,7 +16,7 @@ Control Omnibus GitLab services
 
 ```sudo gitlab-ctl restart```
 
-**Show status**
+**عرض الحالة**
 
 ```sudo gitlab-ctl status```
 
@@ -24,7 +24,7 @@ Control Omnibus GitLab services
 
 ```sudo gitlab-ctl reconfigure```
 
-**View logs**
+**عرض السجلات**
 
 ```sudo gitlab-ctl tail```
 
@@ -54,7 +54,7 @@ Control Omnibus GitLab services
 > Apply configuration.
 
 **tail**
-> View logs.
+> يعرض السجلات.
 
 **hup**
 > Send HUP signal.

@@ -12,7 +12,7 @@ executes scripts defined in package
 
 ```npm run```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```npm run [script] -- [--flag]```
 

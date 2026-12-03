@@ -30,10 +30,10 @@ Multithreaded zstd compression
 > Number of threads (0 = auto).
 
 **-d**
-> Decompress.
+> يفك الضغط.
 
 **-1** to **-19**
-> Compression level.
+> مستوى الضغط.
 
 **--ultra**
 > Enable ultra mode (levels 20-22).

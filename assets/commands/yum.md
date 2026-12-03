@@ -62,7 +62,7 @@ Find which package **provides** a file
 > Install one or more packages.
 
 **remove**, **erase** _package_
-> Remove a package.
+> يزيل حزمة.
 
 **autoremove**
 > Remove packages that were installed as dependencies and are no longer needed.

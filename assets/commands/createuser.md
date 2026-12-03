@@ -63,7 +63,7 @@ The tool can create users with various privileges including superuser status, da
 > Show generated SQL.
 
 **-h** _host_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-p** _port_
 > Database server port.
@@ -72,7 +72,7 @@ The tool can create users with various privileges including superuser status, da
 > Connect as user.
 
 **-W**
-> Force password prompt.
+> يفرض إظهار مطالبة إدخال كلمة المرور.
 
 **-i**, **--inherit**
 > Role inherits privileges (default).

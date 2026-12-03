@@ -68,7 +68,7 @@ CSV format and delimiter converter
 > Input field delimiter (default: comma).
 
 **-e** _ENCODING_, **--encoding** _ENCODING_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 # DESCRIPTION
 

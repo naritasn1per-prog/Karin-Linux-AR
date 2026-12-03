@@ -20,7 +20,7 @@ Send request with **custom header**
 
 ```curlie [httpbin.org/get] [X-Custom-Header:value]```
 
-**Upload a file**
+**رفع ملف**
 
 ```curlie post [httpbin.org/post] < [file.json]```
 

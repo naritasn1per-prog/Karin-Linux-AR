@@ -47,7 +47,7 @@ Publish static sites to GitHub Pages branch
 > Remote name (default: origin).
 
 **-m**, **--message** _msg_
-> Commit message.
+> رسالة الالتزام.
 
 **-u**, **--user** _name_
 > Git user name.

@@ -8,7 +8,7 @@ package manager for Ruby libraries
 
 ```gem install [package_name]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```gem install [package_name] -v [1.2.3]```
 

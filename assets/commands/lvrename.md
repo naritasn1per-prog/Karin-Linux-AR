@@ -27,7 +27,7 @@ Rename with **auto-confirm**
 # PARAMETERS
 
 **-y, --yes**
-> Answer yes to all prompts
+> يجيب بنعم عن جميع المطالبات
 
 **-A, --autobackup y|n**
 > Automatically back up metadata after the change (default y).

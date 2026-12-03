@@ -24,7 +24,7 @@ Privacy-focused anonymous web browser
 
 ```tor-browser --new-instance```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```tor-browser --version```
 

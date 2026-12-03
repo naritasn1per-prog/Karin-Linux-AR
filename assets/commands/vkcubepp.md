@@ -24,7 +24,7 @@ Vulkan cube demo in C++
 
 ```vkcubepp --suppress_popups```
 
-**Display help**
+**عرض المساعدة**
 
 ```vkcubepp --help```
 

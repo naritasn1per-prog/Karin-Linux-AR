@@ -36,7 +36,7 @@ Load an **additional module path**
 
 ```msfconsole -m [path/to/modules]```
 
-**Show version**
+**عرض الإصدار**
 
 ```msfconsole -v```
 

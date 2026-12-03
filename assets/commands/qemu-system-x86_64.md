@@ -34,7 +34,7 @@ Emulate x86_64 systems with QEMU
 > RAM size (e.g., 2G, 4096M).
 
 **-smp** _cpus_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **-hda** _file_
 > Primary hard disk image.

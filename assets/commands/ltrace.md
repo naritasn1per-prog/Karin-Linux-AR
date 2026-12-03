@@ -122,7 +122,7 @@ Intercepts and records dynamic library calls made by a process
 > Qualifying expression for tracing symbol table entry points.
 
 **-V**, **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.

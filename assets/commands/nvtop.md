@@ -52,7 +52,7 @@ The tool supports a wide range of accelerators: NVIDIA (Kepler and newer, propri
 > Show only processes.
 
 **-f** _file_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--no-header**
 > Hide header.

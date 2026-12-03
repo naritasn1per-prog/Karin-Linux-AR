@@ -20,7 +20,7 @@ creates a tarball of a package exactly as it would be published
 
 ```npm pack --dry-run```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```npm pack --json```
 

@@ -24,7 +24,7 @@ Terminal stock and crypto price tracker
 
 ```ticker -w [BTC-USD,ETH-USD]```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```ticker -c [path/to/config.yaml]```
 

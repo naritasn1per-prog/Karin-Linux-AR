@@ -160,7 +160,7 @@ Start the **HTTP API** and browser app
 
 **--port** _port_
 
-> Listen port.
+> منفذ الاستماع.
 
 **--version**
 

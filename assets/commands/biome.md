@@ -28,7 +28,7 @@ Fast code formatter and linter for JavaScript, TypeScript, and CSS
 
 ```biome check [path/to/file.js]```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```biome check --reporter=json [path/to/directory]```
 

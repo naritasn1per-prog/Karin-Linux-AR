@@ -27,7 +27,7 @@ Automatically crop borders from PNM images
 # PARAMETERS
 
 _FILE_
-> Input PNM file.
+> ملف PNM للإدخال.
 
 **-white**
 > Crop white borders.

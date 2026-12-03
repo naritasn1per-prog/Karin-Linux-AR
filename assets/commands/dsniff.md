@@ -49,7 +49,7 @@ dsniff was designed for authorized network security auditing and penetration tes
 > Read from pcap file.
 
 **-w** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 **-m**
 > Enable automatic protocol detection.

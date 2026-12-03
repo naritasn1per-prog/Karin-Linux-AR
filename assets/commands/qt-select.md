@@ -8,7 +8,7 @@ Switch between Qt installation versions
 
 ```qtchooser -print-env```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```qtchooser -l```
 

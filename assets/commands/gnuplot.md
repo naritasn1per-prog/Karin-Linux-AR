@@ -4,11 +4,11 @@ command-driven graphing and plotting utility
 
 # TLDR
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```gnuplot```
 
-**Run script**
+**تشغيل سكربت**
 
 ```gnuplot [script.gp]```
 

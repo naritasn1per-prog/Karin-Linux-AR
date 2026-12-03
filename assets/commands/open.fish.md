@@ -20,7 +20,7 @@ Fish shell function that opens files with the default application
 
 ```open .```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```open [file1] [file2] [file3]```
 

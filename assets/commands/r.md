@@ -8,7 +8,7 @@ Statistical computing and graphics language
 
 ```R```
 
-**Run script**
+**تشغيل سكربت**
 
 ```R --file=[script.R]```
 

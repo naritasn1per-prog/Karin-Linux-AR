@@ -12,7 +12,7 @@ Audit PHP dependencies for known vulnerabilities
 
 ```security-checker security:check [composer.lock]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```security-checker security:check --format=json```
 
@@ -36,7 +36,7 @@ Audit PHP dependencies for known vulnerabilities
 > Custom vulnerability DB.
 
 **--timeout** _SEC_
-> Request timeout.
+> المهلة الزمنية للطلب.
 
 **-v**
 > يعرض مخرجات مفصّلة.

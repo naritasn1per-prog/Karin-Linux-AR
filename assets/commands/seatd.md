@@ -31,7 +31,7 @@ Minimal seat management daemon for Wayland
 # PARAMETERS
 
 **-h**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 **-v**
 > Display version number and exit.

@@ -8,7 +8,7 @@ Gould scanner file to PPM converter
 
 ```gouldtoppm [file.gould] > [output.ppm]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [file.gould] | gouldtoppm > [output.ppm]```
 

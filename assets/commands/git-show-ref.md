@@ -20,7 +20,7 @@ List references in the local repository
 
 ```git show-ref --verify refs/heads/main```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```git show-ref -q --verify refs/heads/main```
 

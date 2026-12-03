@@ -4,7 +4,7 @@ DLNA/UPnP media server
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```minidlnad```
 
@@ -20,7 +20,7 @@ DLNA/UPnP media server
 
 ```minidlnad -R```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```minidlnad -p [8200]```
 

@@ -20,7 +20,7 @@ simple DNS lookup utility
 
 ```host -t [MX] [example.com]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```host -v [example.com]```
 

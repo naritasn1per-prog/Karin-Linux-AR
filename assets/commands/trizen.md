@@ -38,7 +38,7 @@ Show package **info**
 > Sync/install package
 
 **-Ss**
-> Search for packages
+> يبحث عن الحزم
 
 **-Si**
 > Show package information

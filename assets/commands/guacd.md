@@ -8,7 +8,7 @@ guacamole proxy daemon, the core component of Apache Guacamole
 
 ```guacd```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```guacd -f```
 

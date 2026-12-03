@@ -12,7 +12,7 @@ Static type checker for Python
 
 ```pyright [file.py]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```pyright --watch```
 
@@ -20,7 +20,7 @@ Static type checker for Python
 
 ```pyright --outputjson```
 
-**Show version**
+**عرض الإصدار**
 
 ```pyright --version```
 
@@ -50,7 +50,7 @@ The tool implements the Python type system from PEP 484 and subsequent typing PE
 > Project root directory.
 
 **--pythonplatform** _platform_
-> Target platform.
+> المنصة المستهدفة.
 
 **--pythonversion** _version_
 > Target Python version.

@@ -94,7 +94,7 @@ open-source load testing tool written in Python
 > Generate HTML report.
 
 **--json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 **--loglevel** _LEVEL_
 > Log level: DEBUG, INFO, WARNING, ERROR.

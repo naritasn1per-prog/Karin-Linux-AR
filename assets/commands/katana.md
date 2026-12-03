@@ -20,7 +20,7 @@ next-generation web crawling and spidering framework by ProjectDiscovery
 
 ```katana -u [https://example.com] -depth [3]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```katana -u [https://example.com] -o [output.txt]```
 

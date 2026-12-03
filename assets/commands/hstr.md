@@ -40,7 +40,7 @@ The tool integrates with bash and zsh, replacing or augmenting Ctrl+R with a mor
 > Show favorite commands.
 
 **-n**, **--non-interactive**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 **-s**, **--show-configuration**
 > Show shell configuration.

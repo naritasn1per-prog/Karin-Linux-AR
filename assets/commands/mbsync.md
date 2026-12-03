@@ -20,7 +20,7 @@ synchronizes IMAP mailboxes with local Maildir folders
 
 ```mbsync -V [channel]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```mbsync -n [channel]```
 

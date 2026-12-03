@@ -12,7 +12,7 @@ command-line webcam image capture
 
 ```fswebcam -d [/dev/video0] [image.jpg]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```fswebcam -r [1280x720] [image.jpg]```
 

@@ -12,7 +12,7 @@ Build data web apps from Python scripts
 
 ```streamlit run [app.py] --server.port [8501]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```streamlit run [app.py] -- [--arg1] [--arg2]```
 
@@ -28,7 +28,7 @@ Build data web apps from Python scripts
 
 ```streamlit cache clear```
 
-**Show version**
+**عرض الإصدار**
 
 ```streamlit version```
 

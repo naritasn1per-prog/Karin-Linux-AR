@@ -47,7 +47,7 @@ Open **multiple** tabs
 > Keep terminal open after command exits
 
 **--working-directory** _DIR_
-> Set working directory
+> يضبط مجلد العمل
 
 **--geometry** _WxH+X+Y_
 > Window geometry

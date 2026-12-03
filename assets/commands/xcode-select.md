@@ -24,7 +24,7 @@ Manage macOS developer tool directories
 
 ```sudo xcode-select -r```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```xcode-select --version```
 

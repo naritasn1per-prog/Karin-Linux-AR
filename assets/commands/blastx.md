@@ -28,7 +28,7 @@ Translated nucleotide-to-protein sequence search
 
 ```blastx -query [sequences.fasta] -db [nr] -num_threads [8] -out [results.txt]```
 
-**Show help**
+**عرض المساعدة**
 
 ```blastx -help```
 

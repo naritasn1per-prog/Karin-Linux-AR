@@ -20,7 +20,7 @@ Resolve file inclusions in roff documents
 
 ```soelim -t [path/to/file]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```soelim [file1] [file2] [file3]```
 

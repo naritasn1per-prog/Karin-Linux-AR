@@ -16,7 +16,7 @@ style checker and linter for Markdown files
 
 ```markdownlint --fix [file.md]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```markdownlint --config [.markdownlint.json] [file.md]```
 

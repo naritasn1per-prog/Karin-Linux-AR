@@ -28,7 +28,7 @@ Translated nucleotide to nucleotide search
 
 ```tblastx -query [sequence.fasta] -db [database] -max_target_seqs [10]```
 
-**Display help**
+**عرض المساعدة**
 
 ```tblastx -help```
 

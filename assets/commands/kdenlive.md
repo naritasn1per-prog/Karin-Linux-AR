@@ -8,7 +8,7 @@ non-linear video editor for KDE
 
 ```kdenlive```
 
-**Open project**
+**فتح مشروع**
 
 ```kdenlive [project.kdenlive]```
 

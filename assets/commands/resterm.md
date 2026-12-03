@@ -77,7 +77,7 @@ Terminal API client for HTTP, GraphQL, gRPC, WebSocket, and SSE
 > Set the request timeout.
 
 **--insecure**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **--follow**
 > Follow redirects.

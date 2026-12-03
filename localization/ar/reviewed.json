@@ -37,6 +37,22 @@
     "52": "**3d-ascii-viewer** تجربة مفتوحة المصدر من `autopawn` تبيّن كيفية تحويل الرسوم ثلاثية الأبعاد إلى محارف ASCII في الزمن الحقيقي دون مكتبات رسوميات. تواصل هذه التجربة تقليدًا عريقًا من عوارض الرسوم ثلاثية الأبعاد في الطرفية لدى مجتمعات demoscene وفن ASCII.",
     "7": "**عرض نموذج OBJ** بفن ASCII في الطرفية"
   },
+  "assets/commands/7z.md": {
+    "11": "**استخراج الأرشيف**",
+    "19": "**سرد محتويات الأرشيف**",
+    "23": "**التحقّق من سلامة الأرشيف**"
+  },
+  "assets/commands/7za.md": {
+    "11": "**استخراج الأرشيف**",
+    "15": "**سرد محتويات الأرشيف**"
+  },
+  "assets/commands/7zr.md": {
+    "15": "**سرد محتويات الأرشيف**",
+    "19": "**التحقّق من سلامة الأرشيف**"
+  },
+  "assets/commands/PKGBUILD.md": {
+    "7": "**بناء حزمة**"
+  },
   "assets/commands/a2disconf.md": {
     "11": "إخفاء **الرسائل الإعلامية**",
     "15": "تعطيل الإعدادات و**إزالة** جميع آثارها من قاعدة بيانات الحالة الداخلية",
@@ -122,6 +138,24 @@
     "3": "مراقب جلسات وكلاء البرمجة بالذكاء الاصطناعي على غرار htop",
     "7": "**مراقبة** جلسات الوكلاء"
   },
+  "assets/commands/ad.md": {
+    "11": "**فتح عدة ملفات**"
+  },
+  "assets/commands/aerc.md": {
+    "23": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/age-inspect.md": {
+    "11": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/aichat.md": {
+    "15": "**استخدام نموذج محدّد**"
+  },
+  "assets/commands/air.md": {
+    "27": "**عرض المساعدة**"
+  },
+  "assets/commands/ak.md": {
+    "31": "**عرض الإصدار**"
+  },
   "assets/commands/alr-version.md": {
     "11": "**عرض الإصدار** مع معلومات التشخيص",
     "21": "**alr version** يعرض رقم الإصدار ومعلومات البناء لأداة سطر الأوامر Alire. يفيد في تشخيص المشكلات والإبلاغ عنها والتحقّق من التثبيت.",
@@ -135,6 +169,9 @@
     "3": "يدير الروابط الرمزية للأوامر الافتراضية",
     "7": "هذا الأمر **اسم مستعار** للأمر update-alternatives",
     "9": "عرض توثيق الأمر الأصلي"
+  },
+  "assets/commands/amp.md": {
+    "11": "**فتح عدة ملفات**"
   },
   "assets/commands/apt-moo.md": {
     "17": "**apt moo** ميزة طريفة مخفية معروفة في APT، تعرض رسمة بقرة بمحارف ASCII مع السؤال \"Have you mooed today?\". ينتج كلٌّ من **apt moo** و**apt-get moo** رسمة البقرة نفسها.",
@@ -155,6 +192,9 @@
     "42": "**apt-sortpkgs** جزء من مجموعة أدوات APT ويفيد مشرفي المستودعات الذين يحتاجون إلى ترتيب ثابت لمحتوى ملفات الفهرس.",
     "7": "**ترتيب** ملف Packages"
   },
+  "assets/commands/asciidoc.md": {
+    "27": "**تحديد ملف المخرجات**"
+  },
   "assets/commands/atktopbm.md": {
     "17": "**atktopbm** يحوّل ملفات الصور النقطية بتنسيق Andrew Toolkit إلى صيغة PBM (Portable Bitmap). كانت Andrew Toolkit مجموعة عناصر واجهة وإطارًا للتطبيقات من جامعة Carnegie Mellon.",
     "19": "يدعم هذا المحوّل الرسوم القديمة بتنسيق ATK.",
@@ -163,6 +203,12 @@
     "3": "يحوّل الصور النقطية من Andrew Toolkit إلى صيغة PBM",
     "32": "هذه أداة من Netpbm لدعم تنسيق Andrew Toolkit الذي طُوّر في جامعة Carnegie Mellon في **ثمانينيات القرن العشرين**.",
     "7": "**تحويل** صورة نقطية من Andrew Toolkit إلى PBM"
+  },
+  "assets/commands/atm.md": {
+    "7": "**عرض المساعدة**"
+  },
+  "assets/commands/atool.md": {
+    "11": "**سرد محتويات الأرشيف**"
   },
   "assets/commands/atrm.md": {
     "11": "حذف **عدة** مهام",
@@ -173,6 +219,12 @@
     "32": "يتعذّر حذف المهام التي بدأ تشغيلها بالفعل. يعرض atq أرقام المهام. يسري الحذف فورًا ولا يمكن التراجع عنه.",
     "36": "**atrm** جزء من مجموعة أوامر **at** لجدولة المهام التي تُشغّل مرة واحدة. وهي متاحة في أنظمة Unix منذ أوائل ثمانينيات القرن العشرين.",
     "7": "**حذف** مهمة مجدولة"
+  },
+  "assets/commands/auggie.md": {
+    "27": "**استخدام نموذج محدّد**"
+  },
+  "assets/commands/authelia.md": {
+    "31": "**عرض الإصدار**"
   },
   "assets/commands/basename.md": {
     "11": "**إزالة** اللاحقة",
@@ -191,6 +243,200 @@
     "56": "**basename** كان جزءًا من Unix منذ بداياته، وهو مشمول في معايير POSIX ومتوفر في GNU coreutils منذ **1992**.",
     "7": "**استخراج** اسم الملف من المسار"
   },
+  "assets/commands/basher.md": {
+    "11": "**سرد الحزم المثبّتة**",
+    "23": "**تحديث جميع الحزم**"
+  },
+  "assets/commands/bbrew.md": {
+    "23": "**عرض المساعدة**"
+  },
+  "assets/commands/betty.md": {
+    "31": "**تنزيل ملف**"
+  },
+  "assets/commands/biome.md": {
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/biosdecode.md": {
+    "15": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/bk.md": {
+    "7": "**استنساخ مستودع**"
+  },
+  "assets/commands/blastx.md": {
+    "31": "**عرض المساعدة**"
+  },
+  "assets/commands/bluetui.md": {
+    "15": "**عرض المساعدة**"
+  },
+  "assets/commands/bmptoppm.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/bob.md": {
+    "19": "**سرد الإصدارات المثبّتة**"
+  },
+  "assets/commands/bombardier.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/box.md": {
+    "55": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/braindrop.md": {
+    "19": "**سرد السمات المتاحة**"
+  },
+  "assets/commands/brew-outdated.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/briskdb.md": {
+    "31": "**عرض الإصدار**"
+  },
+  "assets/commands/brltty.md": {
+    "35": "**عرض المساعدة**"
+  },
+  "assets/commands/brushtopbm.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/btmgmt.md": {
+    "7": "**بدء الوضع التفاعلي**"
+  },
+  "assets/commands/buck.md": {
+    "15": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/buddy-ng.md": {
+    "15": "**عرض المساعدة**"
+  },
+  "assets/commands/bun-outdated.md": {
+    "11": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/bun-pm-ls.md": {
+    "7": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/bun-pm.md": {
+    "15": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/bun-remove.md": {
+    "7": "**إزالة حزمة**"
+  },
+  "assets/commands/bun-rm.md": {
+    "7": "**إزالة حزمة**"
+  },
+  "assets/commands/bun-test.md": {
+    "7": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/c2hs.md": {
+    "19": "**تحديد مجلد المخرجات**",
+    "23": "**عرض المساعدة**"
+  },
+  "assets/commands/c99.md": {
+    "27": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/cabextract.md": {
+    "19": "**التحقّق من سلامة الأرشيف**"
+  },
+  "assets/commands/calibre-server.md": {
+    "11": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/calligrastage.md": {
+    "15": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/carbon-now.md": {
+    "11": "**الوضع التفاعلي**"
+  },
+  "assets/commands/cargo-binstall.md": {
+    "11": "**تثبيت إصدار محدّد**"
+  },
+  "assets/commands/cargo-build.md": {
+    "7": "**بناء المشروع**"
+  },
+  "assets/commands/cargo-deb.md": {
+    "31": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/cargo-install.md": {
+    "11": "**تثبيت إصدار محدّد**",
+    "27": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/cargo-locate-project.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/cargo-remove.md": {
+    "27": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/cargo-test.md": {
+    "11": "**تشغيل اختبار محدّد**",
+    "7": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/catchsegv.md": {
+    "11": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/cava.md": {
+    "15": "**عرض الإصدار**"
+  },
+  "assets/commands/cavezofphear.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/cb.md": {
+    "23": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/cbindgen.md": {
+    "27": "**عرض المساعدة**"
+  },
+  "assets/commands/ccrypt.md": {
+    "27": "**فرض استبدال المحتوى الموجود**"
+  },
+  "assets/commands/cdecl.md": {
+    "7": "**بدء الوضع التفاعلي**"
+  },
+  "assets/commands/cdparanoia.md": {
+    "27": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/chalk-cli.md": {
+    "19": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/chardet.md": {
+    "15": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/chatgpt.md": {
+    "19": "**استخدام نموذج محدّد**"
+  },
+  "assets/commands/cheatshh.md": {
+    "15": "**عرض المساعدة**"
+  },
+  "assets/commands/chem.md": {
+    "19": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/chirpw.md": {
+    "27": "**التشغيل مع مخرجات مفصّلة**",
+    "31": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/chisel.md": {
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/chromium-browser.md": {
+    "7": "**فتح عنوان URL**"
+  },
+  "assets/commands/chronyc.md": {
+    "39": "**الوضع التفاعلي**"
+  },
+  "assets/commands/cifs.idmap.md": {
+    "11": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/cinf.md": {
+    "23": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/circleci.md": {
+    "23": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/civo.md": {
+    "27": "**حذف عنقود**"
+  },
+  "assets/commands/clamd.md": {
+    "11": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/clang-cpp.md": {
+    "19": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/clangd.md": {
+    "31": "**التحقّق من الإصدار**"
+  },
   "assets/commands/clear.md": {
     "11": "**مسح مخزن سجل التمرير وإعادة ضبطه**",
     "15": "**المسح لنوع طرفية محدّد**",
@@ -205,6 +451,185 @@
     "48": "قد لا تدعم بعض الطرفيات مسح مخزن سجل التمرير، وفي هذه الحالة يُمسح الجزء الظاهر وحده. يعتمد السلوك على طريقة تنفيذ محاكي الطرفية لتسلسل المسح. في بعض الإعدادات، يوفّر Ctrl+L وظيفة شبيهة وقد يختلف سلوكه تجاه سجل التمرير. لا يُمحى المحتوى الممسوح من الذاكرة مسحًا آمنًا. عند التعامل مع بيانات حساسة يمكن إغلاق الطرفية بالكامل.",
     "52": "كان الأمر **clear** جزءًا من أنظمة Unix منذ بداياتها. نشأ من نظام مكتبة **termcap** للتعامل مع الشاشة دون الارتباط بنوع طرفية معيّن. التطبيق الحديث جزء من حزمة **ncurses** التي توفر وظائف التعامل مع الطرفيات في الأنظمة الشبيهة بـUnix. ظلت وظيفة الأمر على حالها تقريبًا على مدى عقود، بينما تطوّرت آليات التعامل مع الطرفية من termcap إلى terminfo.",
     "7": "**مسح شاشة الطرفية**"
+  },
+  "assets/commands/clitest.md": {
+    "11": "**عرض المساعدة**"
+  },
+  "assets/commands/clj.md": {
+    "7": "**بدء جلسة REPL**"
+  },
+  "assets/commands/cloc.md": {
+    "27": "**إخراج النتائج بتنسيق CSV**",
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/cmark.md": {
+    "15": "**القراءة من الإدخال القياسي stdin**",
+    "19": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/cmctl.md": {
+    "31": "**عرض الإصدار**"
+  },
+  "assets/commands/cmuwmtopbm.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/cntlm.md": {
+    "7": "**التشغيل باستخدام ملف إعدادات**"
+  },
+  "assets/commands/code-server.md": {
+    "11": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/codex.md": {
+    "19": "**استخدام نموذج محدّد**"
+  },
+  "assets/commands/collectdmon.md": {
+    "11": "**التشغيل بإعدادات محدّدة**",
+    "15": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/comfyui.md": {
+    "11": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/composer-require-checker.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/conan.md": {
+    "19": "**البحث عن الحزم**",
+    "23": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/conda-install.md": {
+    "11": "**تثبيت إصدار محدّد**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/conda-remove.md": {
+    "7": "**إزالة حزمة**"
+  },
+  "assets/commands/conda-repoquery.md": {
+    "7": "**البحث عن الحزم**"
+  },
+  "assets/commands/conda-update.md": {
+    "7": "**تحديث جميع الحزم**"
+  },
+  "assets/commands/conjure.im6.md": {
+    "23": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/container-diff.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/cordova.md": {
+    "31": "**سرد الإضافات المثبّتة**"
+  },
+  "assets/commands/cpanm.md": {
+    "19": "**تثبيت إصدار محدّد**"
+  },
+  "assets/commands/cppclean.md": {
+    "19": "**التشغيل مع مخرجات مفصّلة**"
+  },
+  "assets/commands/cpplint.md": {
+    "11": "**فحص عدة ملفات**"
+  },
+  "assets/commands/crackmapexec.md": {
+    "15": "**تنفيذ أمر**"
+  },
+  "assets/commands/cradle.md": {
+    "19": "**تحديث جميع الحزم**"
+  },
+  "assets/commands/cribbage.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/cs-resolve.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/csc.md": {
+    "11": "**تصريف عدة ملفات**"
+  },
+  "assets/commands/cscope.md": {
+    "11": "**بدء الوضع التفاعلي**"
+  },
+  "assets/commands/csv-diff.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/csv2tsv.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/csvcut.md": {
+    "27": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/csvlook.md": {
+    "27": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/csvq.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**",
+    "35": "**بدء الوضع التفاعلي**"
+  },
+  "assets/commands/csvsort.md": {
+    "27": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/cups.md": {
+    "19": "**طباعة عدة نسخ**"
+  },
+  "assets/commands/cupsd.md": {
+    "11": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/curl-impersonate.md": {
+    "19": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/curlie.md": {
+    "23": "**رفع ملف**"
+  },
+  "assets/commands/curseofwar.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/cythonize.md": {
+    "15": "**تصريف عدة ملفات**"
+  },
+  "assets/commands/dagster.md": {
+    "7": "**تشغيل خادم التطوير**"
+  },
+  "assets/commands/dart.md": {
+    "35": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/dash.md": {
+    "7": "**تشغيل سكربت**"
+  },
+  "assets/commands/ddgr.md": {
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/deallocvt.md": {
+    "23": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/deemix.md": {
+    "19": "**تحديد مجلد المخرجات**"
+  },
+  "assets/commands/delpart.md": {
+    "15": "**عرض المساعدة**"
+  },
+  "assets/commands/delta.md": {
+    "19": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/deluged.md": {
+    "15": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/deno.md": {
+    "19": "**بدء جلسة REPL**",
+    "35": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/deptrust.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/detox.md": {
+    "19": "**عرض مخرجات مفصّلة**"
+  },
+  "assets/commands/devspace.md": {
+    "23": "**عرض السجلات**"
+  },
+  "assets/commands/dex2jar.md": {
+    "15": "**تحديد ملف المخرجات**",
+    "19": "**فرض استبدال المحتوى الموجود**"
+  },
+  "assets/commands/dexdump.md": {
+    "23": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/dictd.md": {
+    "11": "**التشغيل بإعدادات محدّدة**"
   },
   "assets/commands/dirname.md": {
     "11": "**معالجة عدة مسارات** دفعة واحدة",
@@ -228,6 +653,194 @@
     "90": "لا يحلّ الروابط الرمزية (استخدم readlink لذلك). لا يتحقق من وجود المسار. تؤثر الشرطات المائلة الأخيرة في المخرجات. ولا يعالج جميع الحالات الحدّية، مثل السلاسل الفارغة. لا يلزم وجود المسار.",
     "94": "**dirname** كان جزءًا من Unix منذ بداياته، وهو مشمول في معايير POSIX إلى جانب basename."
   },
+  "assets/commands/display3d.md": {
+    "7": "**عرض المساعدة**"
+  },
+  "assets/commands/distccd.md": {
+    "15": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/dnswalk.md": {
+    "19": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/docker-inspect.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/doctl-1-click.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/doctl-billing-history.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/doctl-databases-options.md": {
+    "19": "**سرد الإصدارات المتاحة**"
+  },
+  "assets/commands/doctl-databases-sql-mode.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/doctl.md": {
+    "51": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/doctum.md": {
+    "31": "**عرض مخرجات مفصّلة**"
+  },
+  "assets/commands/dolt.md": {
+    "11": "**استنساخ مستودع**",
+    "15": "**التحقّق من الحالة**"
+  },
+  "assets/commands/dotbot.md": {
+    "15": "**التشغيل مع مخرجات مفصّلة**"
+  },
+  "assets/commands/dotnet-run.md": {
+    "11": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/dotnet-test.md": {
+    "19": "**تشغيل اختبار محدّد**",
+    "7": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/dotnet.md": {
+    "11": "**بناء المشروع**",
+    "19": "**تشغيل الاختبارات**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/dovecot.md": {
+    "35": "**عرض الإصدار**"
+  },
+  "assets/commands/dpkg-buildpackage.md": {
+    "7": "**بناء حزمة**"
+  },
+  "assets/commands/driftnet.md": {
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/dropbear.md": {
+    "11": "**التشغيل على منفذ محدّد**",
+    "15": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/drracket.md": {
+    "11": "**فتح ملف**",
+    "15": "**فتح عدة ملفات**"
+  },
+  "assets/commands/dua.md": {
+    "15": "**الوضع التفاعلي**",
+    "39": "**عرض الإصدار**"
+  },
+  "assets/commands/dub.md": {
+    "15": "**تهيئة مشروع جديد**",
+    "27": "**تشغيل الاختبارات**",
+    "7": "**بناء المشروع**"
+  },
+  "assets/commands/duckdb.md": {
+    "39": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/duf.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/dune.md": {
+    "11": "**تشغيل الاختبارات**",
+    "31": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/dunstctl.md": {
+    "39": "**إعادة تحميل الإعدادات**"
+  },
+  "assets/commands/dunstify.md": {
+    "19": "**ضبط المهلة الزمنية**"
+  },
+  "assets/commands/dwdiff.md": {
+    "19": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/ecl.md": {
+    "15": "**تقييم تعبير**"
+  },
+  "assets/commands/ecpg.md": {
+    "11": "**تحديد ملف المخرجات**"
+  },
+  "assets/commands/eksctl.md": {
+    "19": "**حذف عنقود**"
+  },
+  "assets/commands/elasticsearch-saml-metadata.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/elasticsearch.md": {
+    "11": "**التشغيل بإعدادات محدّدة**"
+  },
+  "assets/commands/electron-packager.md": {
+    "23": "**تحديد مجلد المخرجات**"
+  },
+  "assets/commands/electron.md": {
+    "19": "**عرض الإصدار**"
+  },
+  "assets/commands/elixir.md": {
+    "11": "**تقييم تعبير**"
+  },
+  "assets/commands/elm.md": {
+    "27": "**تثبيت حزمة**"
+  },
+  "assets/commands/ember.md": {
+    "19": "**البناء لبيئة الإنتاج**",
+    "23": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/emulationstation.md": {
+    "23": "**عرض المساعدة**"
+  },
+  "assets/commands/enca.md": {
+    "23": "**معالجة عدة ملفات**"
+  },
+  "assets/commands/epstopdf.md": {
+    "11": "**تحديد ملف المخرجات**"
+  },
+  "assets/commands/erb.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/erl.md": {
+    "31": "**تقييم تعبير**"
+  },
+  "assets/commands/erlc.md": {
+    "23": "**تصريف عدة ملفات**"
+  },
+  "assets/commands/es.md": {
+    "15": "**تشغيل سكربت**"
+  },
+  "assets/commands/espanso.md": {
+    "23": "**البحث عن الحزم**",
+    "27": "**تثبيت حزمة**",
+    "31": "**عرض الحالة**"
+  },
+  "assets/commands/etcdctl.md": {
+    "23": "**مراقبة التغييرات**"
+  },
+  "assets/commands/etherwake.md": {
+    "23": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/evil-winrm.md": {
+    "23": "**تنزيل ملف**"
+  },
+  "assets/commands/exenv.md": {
+    "11": "**سرد الإصدارات المتاحة**",
+    "7": "**سرد الإصدارات المثبّتة**"
+  },
+  "assets/commands/exim.md": {
+    "35": "**التحقّق من الإعدادات**"
+  },
+  "assets/commands/exo-compute-sks.md": {
+    "27": "**حذف عنقود**"
+  },
+  "assets/commands/exo-storage.md": {
+    "19": "**تنزيل ملف**"
+  },
+  "assets/commands/expand.md": {
+    "19": "**معالجة عدة ملفات**",
+    "27": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/expo.md": {
+    "19": "**البناء لبيئة الإنتاج**",
+    "31": "**تثبيت حزمة**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/faked-sysv.md": {
+    "15": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/fakedata.md": {
+    "23": "**إخراج النتائج بتنسيق CSV**"
+  },
   "assets/commands/false.md": {
     "11": "**الاستخدام في شرط**",
     "15": "**ربط الأوامر باستخدام «أو»**",
@@ -240,6 +853,1068 @@
     "49": "كان false جزءًا من Unix منذ **Version 7** عام 1979. وهو من أبسط أوامر Unix، إذ يقتصر عمله على إرجاع حالة إخفاق. يحدّده POSIX ويتوفر كأداة مستقلة وأمر مدمج في الصدفة.",
     "7": "**إرجاع حالة إخفاق**"
   },
+  "assets/commands/fastd.md": {
+    "19": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/fc-match.md": {
+    "19": "**عرض مخرجات مفصّلة**"
+  },
+  "assets/commands/fcitx.md": {
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/festival.md": {
+    "15": "**بدء الوضع التفاعلي**"
+  },
+  "assets/commands/fetchmail.md": {
+    "23": "**مخرجات مفصّلة**",
+    "27": "**التشغيل كخدمة في الخلفية**"
+  },
+  "assets/commands/ffmpeg-utils.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/ffsend.md": {
+    "19": "**تنزيل ملف**"
+  },
+  "assets/commands/fgrep.md": {
+    "19": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/fierce.md": {
+    "23": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/file-roller.md": {
+    "15": "**استخراج الأرشيف**"
+  },
+  "assets/commands/file.md": {
+    "11": "**فحص عدة ملفات**",
+    "23": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/filebrowser.md": {
+    "19": "**استخدام ملف إعدادات**"
+  },
+  "assets/commands/filen.md": {
+    "7": "**بدء الوضع التفاعلي**"
+  },
+  "assets/commands/filezilla.md": {
+    "11": "**الاتصال بالخادم**"
+  },
+  "assets/commands/findomain.md": {
+    "11": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/fish.md": {
+    "11": "**تنفيذ أمر**",
+    "15": "**تشغيل سكربت**"
+  },
+  "assets/commands/fisher.md": {
+    "11": "**سرد الإضافات المثبّتة**"
+  },
+  "assets/commands/flavours.md": {
+    "11": "**سرد السمات المتاحة**"
+  },
+  "assets/commands/flit.md": {
+    "11": "**بناء حزمة**",
+    "7": "**تهيئة مشروع جديد**"
+  },
+  "assets/commands/flox.md": {
+    "11": "**تثبيت حزمة**",
+    "19": "**البحث عن الحزم**",
+    "23": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/flutter-pub.md": {
+    "19": "**إزالة حزمة**"
+  },
+  "assets/commands/flutter.md": {
+    "23": "**تشغيل الاختبارات**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/flyctl.md": {
+    "19": "**عرض السجلات**"
+  },
+  "assets/commands/fnm.md": {
+    "23": "**سرد الإصدارات المثبّتة**"
+  },
+  "assets/commands/fontforge.md": {
+    "19": "**تشغيل سكربت**"
+  },
+  "assets/commands/fonttosfnt.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/foo2hbpl2-wrapper.md": {
+    "11": "**ضبط حجم الورق**",
+    "15": "**طباعة عدة نسخ**",
+    "19": "**ضبط الدقة**"
+  },
+  "assets/commands/foo2hbpl2.md": {
+    "11": "**ضبط الدقة**",
+    "19": "**طباعة عدة نسخ**"
+  },
+  "assets/commands/foo2hp.md": {
+    "11": "**ضبط الدقة**",
+    "15": "**ضبط حجم الورق**"
+  },
+  "assets/commands/foo2hp2600-wrapper.md": {
+    "19": "**ضبط الدقة**",
+    "23": "**طباعة عدة نسخ**"
+  },
+  "assets/commands/foo2lava-wrapper.md": {
+    "11": "**ضبط حجم الورق**",
+    "19": "**طباعة عدة نسخ**"
+  },
+  "assets/commands/foo2lava.md": {
+    "11": "**ضبط الدقة**",
+    "15": "**ضبط حجم الورق**"
+  },
+  "assets/commands/foo2oak-wrapper.md": {
+    "11": "**ضبط حجم الورق**",
+    "19": "**ضبط الدقة**"
+  },
+  "assets/commands/foo2oak.md": {
+    "11": "**ضبط الدقة**",
+    "15": "**ضبط حجم الورق**"
+  },
+  "assets/commands/foo2qpdl-wrapper.md": {
+    "11": "**ضبط حجم الورق**",
+    "19": "**طباعة عدة نسخ**"
+  },
+  "assets/commands/foo2qpdl.md": {
+    "11": "**ضبط الدقة**"
+  },
+  "assets/commands/foo2slx-wrapper.md": {
+    "11": "**ضبط حجم الورق**",
+    "19": "**ضبط الدقة**"
+  },
+  "assets/commands/foo2slx.md": {
+    "11": "**ضبط الدقة**",
+    "15": "**ضبط حجم الورق**"
+  },
+  "assets/commands/foo2xqx-wrapper.md": {
+    "11": "**ضبط حجم الورق**",
+    "15": "**ضبط الدقة**",
+    "19": "**طباعة عدة نسخ**"
+  },
+  "assets/commands/foo2xqx.md": {
+    "11": "**ضبط الدقة**",
+    "15": "**ضبط حجم الورق**"
+  },
+  "assets/commands/foo2zjs-wrapper.md": {
+    "11": "**ضبط حجم الورق**",
+    "19": "**ضبط الدقة**"
+  },
+  "assets/commands/foo2zjs.md": {
+    "11": "**ضبط الدقة**",
+    "23": "**طباعة عدة نسخ**"
+  },
+  "assets/commands/foremost.md": {
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/forth.md": {
+    "15": "**تقييم تعبير**"
+  },
+  "assets/commands/fossil.md": {
+    "11": "**استنساخ مستودع**",
+    "19": "**التحقّق من الحالة**"
+  },
+  "assets/commands/fprind.md": {
+    "11": "**التشغيل في المقدّمة**",
+    "15": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/fpsync.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/freecad.md": {
+    "11": "**فتح ملف**"
+  },
+  "assets/commands/freshclam.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/frpc.md": {
+    "15": "**إعادة تحميل الإعدادات**",
+    "19": "**عرض الحالة**",
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/frps.md": {
+    "19": "**عرض الإصدار**"
+  },
+  "assets/commands/fsarchiver.md": {
+    "19": "**سرد محتويات الأرشيف**"
+  },
+  "assets/commands/fswebcam.md": {
+    "15": "**ضبط الدقة**"
+  },
+  "assets/commands/ftp.md": {
+    "19": "**تنزيل ملف**",
+    "7": "**الاتصال بالخادم**"
+  },
+  "assets/commands/fusermount.md": {
+    "15": "**عرض الإصدار**"
+  },
+  "assets/commands/fvm.md": {
+    "15": "**سرد الإصدارات المثبّتة**"
+  },
+  "assets/commands/fvwm.md": {
+    "11": "**التشغيل بإعدادات محدّدة**",
+    "19": "**عرض الإصدار**"
+  },
+  "assets/commands/fzf-make.md": {
+    "11": "**عرض المساعدة**"
+  },
+  "assets/commands/fzsftp.md": {
+    "7": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/fzy.md": {
+    "19": "**عرض المساعدة**"
+  },
+  "assets/commands/g++.md": {
+    "15": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/galleta.md": {
+    "11": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/ganache-cli.md": {
+    "11": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/ganache.md": {
+    "11": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/gatsby.md": {
+    "15": "**تشغيل خادم التطوير**",
+    "23": "**البناء لبيئة الإنتاج**"
+  },
+  "assets/commands/gau.md": {
+    "11": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/gcc.md": {
+    "19": "**التصريف مع تفعيل التحسين**",
+    "23": "**تصريف عدة ملفات**"
+  },
+  "assets/commands/gcloud-container.md": {
+    "19": "**حذف عنقود**"
+  },
+  "assets/commands/gcore.md": {
+    "11": "**تحديد ملف المخرجات**"
+  },
+  "assets/commands/gcpdiag.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/gcrane-gc.md": {
+    "11": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/gdalinfo.md": {
+    "11": "**عرض الإحصاءات**"
+  },
+  "assets/commands/gdb.md": {
+    "19": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/gdc.md": {
+    "11": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/gdm.md": {
+    "23": "**التحقّق من الحالة**"
+  },
+  "assets/commands/gdown.md": {
+    "19": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/gdrive.md": {
+    "11": "**رفع ملف**"
+  },
+  "assets/commands/gdu.md": {
+    "35": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/gem.md": {
+    "11": "**تثبيت إصدار محدّد**"
+  },
+  "assets/commands/gemini.md": {
+    "15": "**استخدام نموذج محدّد**"
+  },
+  "assets/commands/gfortran.md": {
+    "11": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/gftp.md": {
+    "11": "**الاتصال بالخادم**"
+  },
+  "assets/commands/gh-repo.md": {
+    "7": "**استنساخ مستودع**"
+  },
+  "assets/commands/gh.md": {
+    "7": "**استنساخ مستودع**"
+  },
+  "assets/commands/ghc.md": {
+    "11": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/ghost.md": {
+    "23": "**التحقّق من الحالة**"
+  },
+  "assets/commands/ghostty.md": {
+    "19": "**استخدام ملف إعدادات مخصّص**",
+    "35": "**سرد السمات المتاحة**"
+  },
+  "assets/commands/ghq.md": {
+    "7": "**استنساخ مستودع**"
+  },
+  "assets/commands/git-absorb.md": {
+    "27": "**عرض مخرجات مفصّلة**"
+  },
+  "assets/commands/git-bugreport.md": {
+    "11": "**تحديد مجلد المخرجات**"
+  },
+  "assets/commands/git-check-ignore.md": {
+    "15": "**فحص عدة ملفات**"
+  },
+  "assets/commands/git-check-mailmap.md": {
+    "15": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/git-cliff.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/git-clone.md": {
+    "7": "**استنساخ مستودع**"
+  },
+  "assets/commands/git-daemon.md": {
+    "19": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/git-fetch.md": {
+    "31": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/git-merge-file.md": {
+    "19": "**الوضع الصامت**"
+  },
+  "assets/commands/git-mv.md": {
+    "15": "**فرض استبدال المحتوى الموجود**",
+    "23": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/git-quiltimport.md": {
+    "15": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/git-rm.md": {
+    "23": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/git-send-email.md": {
+    "19": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/git-show-ref.md": {
+    "23": "**الوضع الصامت**"
+  },
+  "assets/commands/git-verify-commit.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/git-verify-tag.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/git-xargs.md": {
+    "15": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/git.md": {
+    "7": "**استنساخ مستودع**"
+  },
+  "assets/commands/gitlab-ctl.md": {
+    "19": "**عرض الحالة**",
+    "27": "**عرض السجلات**"
+  },
+  "assets/commands/gix.md": {
+    "7": "**استنساخ مستودع**"
+  },
+  "assets/commands/gixy-next.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/gixy.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/glab-repo.md": {
+    "7": "**استنساخ مستودع**"
+  },
+  "assets/commands/glab.md": {
+    "27": "**استنساخ مستودع**"
+  },
+  "assets/commands/gladtex.md": {
+    "11": "**تحديد ملف المخرجات**",
+    "19": "**ضبط الدقة**"
+  },
+  "assets/commands/glances.md": {
+    "31": "**الوضع الصامت**"
+  },
+  "assets/commands/gleam.md": {
+    "11": "**بناء المشروع**",
+    "19": "**تشغيل الاختبارات**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/glow.md": {
+    "31": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/gnatmake.md": {
+    "11": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/gnome-open.md": {
+    "11": "**فتح عنوان URL**"
+  },
+  "assets/commands/gnucash.md": {
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/gnumeric.md": {
+    "19": "**التحويل إلى PDF**"
+  },
+  "assets/commands/gnuplot.md": {
+    "11": "**تشغيل سكربت**",
+    "7": "**بدء الوضع التفاعلي**"
+  },
+  "assets/commands/gnuradio.md": {
+    "15": "**التحقّق من الإصدار**"
+  },
+  "assets/commands/go-fish.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/go-generate.md": {
+    "23": "**التشغيل مع مخرجات مفصّلة**"
+  },
+  "assets/commands/go-install.md": {
+    "19": "**تثبيت إصدار محدّد**"
+  },
+  "assets/commands/go-run.md": {
+    "15": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/go.md": {
+    "15": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/gobang.md": {
+    "15": "**عرض المساعدة**"
+  },
+  "assets/commands/gocr.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/godot.md": {
+    "11": "**فتح مشروع**",
+    "23": "**تشغيل سكربت**"
+  },
+  "assets/commands/goenv.md": {
+    "19": "**سرد الإصدارات المثبّتة**"
+  },
+  "assets/commands/gotty.md": {
+    "15": "**تحديد المنفذ**"
+  },
+  "assets/commands/gouldtoppm.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/gpg-zip.md": {
+    "19": "**سرد محتويات الأرشيف**"
+  },
+  "assets/commands/gpgv.md": {
+    "23": "**الوضع الصامت**"
+  },
+  "assets/commands/gphotos-uploader-cli.md": {
+    "31": "**عرض الإصدار**"
+  },
+  "assets/commands/gprbuild.md": {
+    "7": "**بناء المشروع**"
+  },
+  "assets/commands/gprof.md": {
+    "23": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/gpustat.md": {
+    "23": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/gqrx.md": {
+    "11": "**التشغيل بإعدادات محدّدة**"
+  },
+  "assets/commands/gradle-build.md": {
+    "7": "**بناء المشروع**"
+  },
+  "assets/commands/gradle-dependencies.md": {
+    "19": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/gradle-test.md": {
+    "7": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/gradle.md": {
+    "11": "**تشغيل الاختبارات**",
+    "7": "**بناء المشروع**"
+  },
+  "assets/commands/grafana-cli.md": {
+    "11": "**سرد الإضافات المثبّتة**"
+  },
+  "assets/commands/grafana.md": {
+    "15": "**التشغيل باستخدام ملف إعدادات**",
+    "19": "**التحقّق من الإصدار**"
+  },
+  "assets/commands/graphml2gv.md": {
+    "15": "**معالجة عدة ملفات**"
+  },
+  "assets/commands/grep.md": {
+    "19": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/grub-mkdevicemap.md": {
+    "11": "**تحديد ملف المخرجات**",
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/grub-mklayout.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/grunt.md": {
+    "23": "**التشغيل مع مخرجات مفصّلة**"
+  },
+  "assets/commands/gsa.md": {
+    "19": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/gst-discoverer-1.0.md": {
+    "27": "**ضبط المهلة الزمنية**"
+  },
+  "assets/commands/gst-launch-1.0.md": {
+    "27": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/gtf.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/guacd.md": {
+    "11": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/gv2gml.md": {
+    "15": "**معالجة عدة ملفات**"
+  },
+  "assets/commands/gv2gxl.md": {
+    "15": "**معالجة عدة ملفات**"
+  },
+  "assets/commands/gvfs-move.md": {
+    "19": "**الوضع التفاعلي**"
+  },
+  "assets/commands/gvfs-open.md": {
+    "11": "**فتح عنوان URL**"
+  },
+  "assets/commands/gvmap.md": {
+    "19": "**تحديد ملف المخرجات**"
+  },
+  "assets/commands/gvpr.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/gxl2gv.md": {
+    "15": "**معالجة عدة ملفات**"
+  },
+  "assets/commands/hadolint.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**",
+    "27": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/hangups.md": {
+    "15": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/haproxy.md": {
+    "11": "**التحقّق من الإعدادات**",
+    "27": "**عرض الإصدار**"
+  },
+  "assets/commands/hardhat.md": {
+    "15": "**تشغيل الاختبارات**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/hashid.md": {
+    "27": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/hatch.md": {
+    "11": "**بناء حزمة**",
+    "15": "**تشغيل الاختبارات**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/hazelnut.md": {
+    "31": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/hbpldecode.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/helix.md": {
+    "15": "**فتح عدة ملفات**",
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/hello.md": {
+    "19": "**عرض الإصدار**"
+  },
+  "assets/commands/heroku.md": {
+    "19": "**عرض السجلات**"
+  },
+  "assets/commands/hevi.md": {
+    "11": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/hexabyte.md": {
+    "19": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/hexchat.md": {
+    "11": "**الاتصال بالخادم**"
+  },
+  "assets/commands/hexyl.md": {
+    "23": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/hg-remove.md": {
+    "23": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/hg-serve.md": {
+    "11": "**تحديد المنفذ**"
+  },
+  "assets/commands/hg.md": {
+    "15": "**عرض الحالة**"
+  },
+  "assets/commands/highlight.md": {
+    "31": "**سرد السمات المتاحة**"
+  },
+  "assets/commands/hipstopgm.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/hl.md": {
+    "31": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/hledger-aregister.md": {
+    "31": "**إخراج النتائج بتنسيق CSV**"
+  },
+  "assets/commands/hledger-print.md": {
+    "23": "**إخراج النتائج بتنسيق CSV**"
+  },
+  "assets/commands/hledger-ui.md": {
+    "23": "**مراقبة التغييرات**"
+  },
+  "assets/commands/hledger-web.md": {
+    "11": "**تحديد المنفذ**"
+  },
+  "assets/commands/holehe.md": {
+    "11": "**إخراج النتائج بتنسيق CSV**"
+  },
+  "assets/commands/home-manager.md": {
+    "43": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/host.md": {
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/hostid.md": {
+    "11": "**عرض الإصدار**",
+    "15": "**عرض المساعدة**"
+  },
+  "assets/commands/hours.md": {
+    "15": "**عرض الإحصاءات**"
+  },
+  "assets/commands/hp-align.md": {
+    "15": "**الوضع التفاعلي**"
+  },
+  "assets/commands/hp-scan.md": {
+    "11": "**تحديد ملف المخرجات**"
+  },
+  "assets/commands/html5validator.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/htmlhint.md": {
+    "15": "**استخدام ملف إعدادات**",
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/htop.md": {
+    "31": "**عرض المساعدة**"
+  },
+  "assets/commands/http-server.md": {
+    "11": "**تحديد المنفذ**",
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/http.md": {
+    "23": "**تنزيل ملف**",
+    "31": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/httpie.md": {
+    "23": "**تنزيل ملف**"
+  },
+  "assets/commands/httping.md": {
+    "31": "**ضبط المهلة الزمنية**"
+  },
+  "assets/commands/httprobe.md": {
+    "23": "**ضبط المهلة الزمنية**"
+  },
+  "assets/commands/https.md": {
+    "23": "**تنزيل ملف**"
+  },
+  "assets/commands/hub-ci-status.md": {
+    "15": "**عرض مخرجات مفصّلة**"
+  },
+  "assets/commands/hugo-server.md": {
+    "7": "**تشغيل خادم التطوير**"
+  },
+  "assets/commands/hugo.md": {
+    "19": "**تشغيل خادم التطوير**"
+  },
+  "assets/commands/hunt.md": {
+    "11": "**الاتصال بالخادم**"
+  },
+  "assets/commands/hurl.md": {
+    "15": "**التشغيل مع مخرجات مفصّلة**",
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/hx.md": {
+    "15": "**فتح عدة ملفات**",
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/hydra.md": {
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/hyprland.md": {
+    "11": "**إعادة تحميل الإعدادات**"
+  },
+  "assets/commands/i3-msg.md": {
+    "15": "**تنفيذ أمر**"
+  },
+  "assets/commands/i3.md": {
+    "23": "**التحقّق من الإصدار**"
+  },
+  "assets/commands/ibmcloud-version.md": {
+    "7": "**عرض الإصدار**"
+  },
+  "assets/commands/ibmcloud.md": {
+    "35": "**سرد الإضافات المثبّتة**"
+  },
+  "assets/commands/icinga2.md": {
+    "15": "**إعادة تحميل الإعدادات**",
+    "7": "**التحقّق من الإعدادات**"
+  },
+  "assets/commands/icontopbm.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/iconv.md": {
+    "31": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/ida.md": {
+    "19": "**تشغيل سكربت**"
+  },
+  "assets/commands/idea.md": {
+    "11": "**فتح ملف**",
+    "7": "**فتح مشروع**"
+  },
+  "assets/commands/ident.md": {
+    "11": "**معالجة عدة ملفات**",
+    "15": "**الوضع الصامت**"
+  },
+  "assets/commands/identify.im6.md": {
+    "11": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/ideviceenterrecovery.md": {
+    "15": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/idnits.md": {
+    "11": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/iex.md": {
+    "15": "**تقييم تعبير**"
+  },
+  "assets/commands/ilbmtoppm.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/imagemin.md": {
+    "15": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/imapsync.md": {
+    "11": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/imgtoppm.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/immich.md": {
+    "15": "**عرض السجلات**"
+  },
+  "assets/commands/impacket-mssqlclient.md": {
+    "15": "**تحديد المنفذ**"
+  },
+  "assets/commands/impacket-rpcdump.md": {
+    "15": "**تحديد المنفذ**"
+  },
+  "assets/commands/infotocap.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/initramfs-tools.md": {
+    "23": "**عرض مخرجات مفصّلة**"
+  },
+  "assets/commands/interpreter.md": {
+    "15": "**استخدام نموذج محدّد**"
+  },
+  "assets/commands/iperf.md": {
+    "35": "**تحديد المنفذ**"
+  },
+  "assets/commands/ipkg.md": {
+    "11": "**تثبيت حزمة**",
+    "15": "**إزالة حزمة**",
+    "19": "**سرد الحزم المثبّتة**",
+    "23": "**البحث عن الحزم**"
+  },
+  "assets/commands/ipsec.md": {
+    "15": "**التحقّق من الحالة**",
+    "23": "**إعادة تحميل الإعدادات**",
+    "35": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/ipython.md": {
+    "11": "**تشغيل سكربت**"
+  },
+  "assets/commands/irb.md": {
+    "19": "**تقييم تعبير**"
+  },
+  "assets/commands/irqbalance.md": {
+    "11": "**التشغيل في المقدّمة**",
+    "19": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/isutf8.md": {
+    "11": "**فحص عدة ملفات**"
+  },
+  "assets/commands/iverilog.md": {
+    "11": "**تصريف عدة ملفات**"
+  },
+  "assets/commands/ivpn.md": {
+    "19": "**عرض الحالة**"
+  },
+  "assets/commands/java.md": {
+    "27": "**عرض الإصدار**"
+  },
+  "assets/commands/javac.md": {
+    "11": "**تصريف عدة ملفات**"
+  },
+  "assets/commands/jekyll.md": {
+    "23": "**البناء لبيئة الإنتاج**"
+  },
+  "assets/commands/jenkins.md": {
+    "11": "**التشغيل على منفذ محدّد**",
+    "15": "**التشغيل كخدمة في الخلفية**"
+  },
+  "assets/commands/jenv.md": {
+    "11": "**سرد الإصدارات المثبّتة**",
+    "35": "**التحقّق من الإعدادات**"
+  },
+  "assets/commands/jest.md": {
+    "7": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/jira-issues.md": {
+    "27": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/jj-git-push.md": {
+    "27": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/jnv.md": {
+    "19": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/jo.md": {
+    "19": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/joe.md": {
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/jp2a.md": {
+    "27": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/jqp.md": {
+    "23": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/js-beautify.md": {
+    "31": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/jshint.md": {
+    "15": "**استخدام ملف إعدادات**",
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/json5.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/jsonnet.md": {
+    "11": "**كتابة المخرجات إلى ملف**",
+    "23": "**تقييم تعبير**"
+  },
+  "assets/commands/juju.md": {
+    "19": "**التحقّق من الحالة**"
+  },
+  "assets/commands/jupyter-lab.md": {
+    "11": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/jupyter.md": {
+    "15": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/jupyterlab.md": {
+    "11": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/jupyterlite.md": {
+    "27": "**التحقّق من الإعدادات**"
+  },
+  "assets/commands/just.md": {
+    "19": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/k3d.md": {
+    "19": "**حذف عنقود**"
+  },
+  "assets/commands/k3s.md": {
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/kak.md": {
+    "11": "**فتح عدة ملفات**",
+    "19": "**تنفيذ أمر**",
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/kakoune.md": {
+    "11": "**فتح عدة ملفات**",
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/katana.md": {
+    "23": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/kdenlive.md": {
+    "11": "**فتح مشروع**"
+  },
+  "assets/commands/keybase.md": {
+    "11": "**التحقّق من الحالة**"
+  },
+  "assets/commands/keychain.md": {
+    "23": "**الوضع الصامت**",
+    "27": "**عرض الحالة**"
+  },
+  "assets/commands/keycloak.md": {
+    "31": "**عرض الإصدار**"
+  },
+  "assets/commands/kibi.md": {
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/kind.md": {
+    "23": "**حذف عنقود**"
+  },
+  "assets/commands/kite.md": {
+    "11": "**التحقّق من الحالة**"
+  },
+  "assets/commands/kiterunner.md": {
+    "23": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/koji-taginfo.md": {
+    "15": "**عرض المساعدة**"
+  },
+  "assets/commands/kool.md": {
+    "23": "**عرض السجلات**"
+  },
+  "assets/commands/kops.md": {
+    "19": "**حذف عنقود**"
+  },
+  "assets/commands/kotlinc.md": {
+    "15": "**تصريف عدة ملفات**"
+  },
+  "assets/commands/kplay.md": {
+    "39": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/krew.md": {
+    "19": "**سرد الإضافات المثبّتة**"
+  },
+  "assets/commands/krita.md": {
+    "11": "**فتح ملف**",
+    "15": "**فتح عدة ملفات**"
+  },
+  "assets/commands/ktor.md": {
+    "31": "**عرض الإصدار**"
+  },
+  "assets/commands/kube-linter.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/kubeaudit.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/kubectl-apply.md": {
+    "23": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/kubectl-cordon.md": {
+    "19": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/kubectl-events.md": {
+    "35": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/kubectl-uncordon.md": {
+    "19": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/kubectl-version.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/kubectl.md": {
+    "23": "**عرض السجلات**"
+  },
+  "assets/commands/l2ping.md": {
+    "23": "**ضبط المهلة الزمنية**"
+  },
+  "assets/commands/lando.md": {
+    "31": "**عرض السجلات**"
+  },
+  "assets/commands/latexindent.md": {
+    "19": "**تحديد ملف المخرجات**"
+  },
+  "assets/commands/latexpand.md": {
+    "19": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/lazygit.md": {
+    "27": "**التحقّق من الإصدار**"
+  },
+  "assets/commands/lbzip2.md": {
+    "11": "**فك ضغط ملف**",
+    "27": "**التحقّق من سلامة الأرشيف**"
+  },
+  "assets/commands/ldapadd.md": {
+    "19": "**مخرجات مفصّلة**",
+    "23": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/ldapmodify.md": {
+    "15": "**الوضع التفاعلي**"
+  },
+  "assets/commands/ldc.md": {
+    "15": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/lein.md": {
+    "15": "**بدء جلسة REPL**",
+    "19": "**تشغيل الاختبارات**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/lemmeknow.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/libalpm.md": {
+    "19": "**البحث عن الحزم**"
+  },
+  "assets/commands/libreoffice.md": {
+    "23": "**تحديد مجلد المخرجات**"
+  },
+  "assets/commands/lighthouse.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/lime.md": {
+    "11": "**فتح ملف**",
+    "15": "**فتح عدة ملفات**"
+  },
+  "assets/commands/linkchecker.md": {
+    "19": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/linode-cli-lke.md": {
+    "27": "**حذف عنقود**"
+  },
+  "assets/commands/lint-staged.md": {
+    "27": "**التشغيل مع مخرجات مفصّلة**"
+  },
+  "assets/commands/lintian.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/lispmtopgm.md": {
+    "11": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/lit.md": {
+    "11": "**تشغيل اختبار محدّد**",
+    "15": "**مخرجات مفصّلة**",
+    "7": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/littler.md": {
+    "15": "**تثبيت حزمة**",
+    "23": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/llc.md": {
+    "11": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/llvm-ar.md": {
+    "11": "**سرد محتويات الأرشيف**"
+  },
+  "assets/commands/llvm-dis.md": {
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/llvm-g++.md": {
+    "11": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/llvm-gcc.md": {
+    "11": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/lmms.md": {
+    "11": "**فتح مشروع**"
+  },
+  "assets/commands/ln.md": {
+    "27": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/log2pcap.md": {
+    "15": "**القراءة من الإدخال القياسي stdin**"
+  },
   "assets/commands/logname.md": {
     "25": "**logname** يطبع اسم المستخدم الذي سجّل دخوله أصلًا على الطرفية المتحكّمة. يستخدم استدعاء النظام `getlogin` الذي يستخرج اسم تسجيل الدخول من سجل utmp الخاص بالجلسة بدلًا من متغيرات البيئة التي لا يمكن الوثوق بها.",
     "27": "يعرض **whoami** المستخدم الفعلي الحالي، بينما يظل **logname** يعرض اسم تسجيل الدخول الأصلي حتى بعد تبديل المستخدم الفعلي باستخدام **su** أو **sudo**.",
@@ -247,6 +1922,18 @@
     "31": "يُخفق ويُظهر الرسالة \"no login name\" عند غياب طرفية متحكّمة، مثل بعض مهام cron أو الخدمات الخلفية. تختلف نتيجته عن **whoami** بعد استخدام **su**. وهو أمر معياري في POSIX.",
     "35": "أمر logname من أوامر **Unix** التقليدية التي يحدّدها POSIX. يعرض الاسم المُستخدم لتسجيل الدخول إلى النظام.",
     "7": "**طباعة اسم تسجيل الدخول**"
+  },
+  "assets/commands/logstash.md": {
+    "31": "**سرد الإضافات المثبّتة**"
+  },
+  "assets/commands/lowriter.md": {
+    "15": "**التحويل إلى PDF**"
+  },
+  "assets/commands/lp.md": {
+    "15": "**طباعة عدة نسخ**"
+  },
+  "assets/commands/lpr.md": {
+    "15": "**طباعة عدة نسخ**"
   },
   "assets/commands/ls.md": {
     "11": "**العرض بالتفاصيل**",
@@ -275,6 +1962,567 @@
     "88": "تختلف المخرجات حسب تنفيذ الأمر. يتطلب عرض الألوان دعم الطرفية. تبدأ أسماء الملفات المخفية بنقطة.",
     "92": "يعود أمر ls إلى نظام **Unix** الأصلي في AT&T Bell Labs عام 1971، ولا يزال من الأوامر الأساسية."
   },
+  "assets/commands/lsar.md": {
+    "19": "**التحقّق من سلامة الأرشيف**",
+    "7": "**سرد محتويات الأرشيف**"
+  },
+  "assets/commands/lshw.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/lua.md": {
+    "11": "**تشغيل سكربت**",
+    "19": "**التشغيل مع تمرير معاملات**",
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/luac.md": {
+    "31": "**عرض الإصدار**"
+  },
+  "assets/commands/lualatex.md": {
+    "31": "**عرض الإصدار**"
+  },
+  "assets/commands/luanti.md": {
+    "19": "**الاتصال بالخادم**"
+  },
+  "assets/commands/luantiserver.md": {
+    "15": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/luatex.md": {
+    "23": "**تحديد مجلد المخرجات**"
+  },
+  "assets/commands/lumen.md": {
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/lvs.md": {
+    "39": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/lvscan.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/lynx.md": {
+    "23": "**تنزيل ملف**"
+  },
+  "assets/commands/lz4.md": {
+    "11": "**فك ضغط ملف**"
+  },
+  "assets/commands/lzcat.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/lzegrep.md": {
+    "11": "**البحث دون تمييز حالة الأحرف**",
+    "15": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/lzfgrep.md": {
+    "11": "**البحث دون تمييز حالة الأحرف**"
+  },
+  "assets/commands/lzgrep.md": {
+    "11": "**البحث دون تمييز حالة الأحرف**",
+    "15": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/lzip.md": {
+    "11": "**فك ضغط ملف**",
+    "23": "**التحقّق من سلامة الأرشيف**"
+  },
+  "assets/commands/lzma.md": {
+    "11": "**فك ضغط ملف**",
+    "31": "**التحقّق من سلامة الأرشيف**"
+  },
+  "assets/commands/lzop.md": {
+    "11": "**فك ضغط ملف**",
+    "23": "**التحقّق من سلامة الأرشيف**"
+  },
+  "assets/commands/m4.md": {
+    "11": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/macchina.md": {
+    "27": "**سرد السمات المتاحة**"
+  },
+  "assets/commands/machma.md": {
+    "15": "**عرض المساعدة**"
+  },
+  "assets/commands/maigret.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/maildrop.md": {
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/mailq.md": {
+    "15": "**عرض مخرجات مفصّلة**"
+  },
+  "assets/commands/mamba.md": {
+    "11": "**تثبيت حزمة**",
+    "19": "**إزالة حزمة**"
+  },
+  "assets/commands/marimo.md": {
+    "35": "**عرض الإصدار**"
+  },
+  "assets/commands/markdown.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**",
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/markdownlint.md": {
+    "19": "**استخدام ملف إعدادات**"
+  },
+  "assets/commands/marp.md": {
+    "11": "**التحويل إلى PDF**"
+  },
+  "assets/commands/masscan.md": {
+    "23": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/massdns.md": {
+    "11": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/matlab.md": {
+    "35": "**عرض الإصدار**"
+  },
+  "assets/commands/maven.md": {
+    "11": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/maxima.md": {
+    "11": "**تقييم تعبير**"
+  },
+  "assets/commands/maza.md": {
+    "19": "**عرض الحالة**"
+  },
+  "assets/commands/mbsync.md": {
+    "23": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/mcs.md": {
+    "27": "**تصريف عدة ملفات**"
+  },
+  "assets/commands/mdel.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/mdeltree.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/mdm.md": {
+    "23": "**التحقّق من الحالة**",
+    "27": "**عرض السجلات**"
+  },
+  "assets/commands/mediainfo.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/meilisearch.md": {
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/meli.md": {
+    "23": "**سرد السمات المتاحة**"
+  },
+  "assets/commands/memcached.md": {
+    "19": "**التشغيل كخدمة في الخلفية**",
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/merge.md": {
+    "15": "**الوضع الصامت**"
+  },
+  "assets/commands/mermaid.md": {
+    "27": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/meson.md": {
+    "19": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/meteor.md": {
+    "19": "**إزالة حزمة**",
+    "23": "**البناء لبيئة الإنتاج**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/metro.md": {
+    "15": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/mfoc.md": {
+    "23": "**عرض المساعدة**"
+  },
+  "assets/commands/mg.md": {
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/mh_lint.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/micro.md": {
+    "15": "**فتح عدة ملفات**",
+    "27": "**عرض الإصدار**",
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/micromamba.md": {
+    "35": "**تحديث جميع الحزم**"
+  },
+  "assets/commands/microsoft-edge.md": {
+    "11": "**فتح عنوان URL**",
+    "19": "**فتح ملف**"
+  },
+  "assets/commands/middleman.md": {
+    "43": "**عرض الإصدار**"
+  },
+  "assets/commands/midisnoop.md": {
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/midori.md": {
+    "11": "**فتح عنوان URL**"
+  },
+  "assets/commands/mii-tool.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/min12xxw.md": {
+    "11": "**ضبط الدقة**",
+    "15": "**ضبط حجم الورق**",
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/minetest.md": {
+    "11": "**الاتصال بالخادم**"
+  },
+  "assets/commands/minetestserver.md": {
+    "15": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/minidlna.md": {
+    "23": "**تحديد المنفذ**",
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/miniflare.md": {
+    "11": "**تحديد المنفذ**",
+    "27": "**مراقبة التغييرات**"
+  },
+  "assets/commands/minitest.md": {
+    "7": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/mitmdump.md": {
+    "11": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/mix.md": {
+    "19": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/mixxx.md": {
+    "23": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/mk.md": {
+    "23": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/mkdocs.md": {
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/mkdosfs.md": {
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/mkntfs.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/mkreiserfs.md": {
+    "23": "**الوضع الصامت**"
+  },
+  "assets/commands/mktorrent.md": {
+    "39": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/mkzftree.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/mlocate.md": {
+    "11": "**البحث دون تمييز حالة الأحرف**"
+  },
+  "assets/commands/mmd.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/mmv.md": {
+    "23": "**فرض استبدال المحتوى الموجود**"
+  },
+  "assets/commands/mn.md": {
+    "35": "**بدء الوضع التفاعلي**"
+  },
+  "assets/commands/mocha.md": {
+    "7": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/moe.md": {
+    "11": "**فتح عدة ملفات**"
+  },
+  "assets/commands/mongod.md": {
+    "15": "**تحديد المنفذ**",
+    "27": "**استخدام ملف إعدادات**"
+  },
+  "assets/commands/mongosh.md": {
+    "23": "**تقييم تعبير**"
+  },
+  "assets/commands/monodis.md": {
+    "19": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/monolith.md": {
+    "31": "**ضبط المهلة الزمنية**"
+  },
+  "assets/commands/moon-buggy.md": {
+    "19": "**عرض الإصدار**"
+  },
+  "assets/commands/mosquitto.md": {
+    "11": "**التشغيل باستخدام ملف إعدادات**",
+    "19": "**تحديد المنفذ**",
+    "23": "**التشغيل كخدمة في الخلفية**"
+  },
+  "assets/commands/mosquitto_sub.md": {
+    "31": "**عرض مخرجات مفصّلة**"
+  },
+  "assets/commands/mpd.md": {
+    "11": "**التشغيل باستخدام ملف إعدادات**",
+    "19": "**التشغيل في المقدّمة**",
+    "23": "**عرض الإصدار**",
+    "27": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/mpic++.md": {
+    "11": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/mpicc.md": {
+    "11": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/mpicxx.md": {
+    "11": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/mprime.md": {
+    "19": "**التشغيل كخدمة في الخلفية**"
+  },
+  "assets/commands/mqtt_check.py.md": {
+    "23": "**ضبط المهلة الزمنية**"
+  },
+  "assets/commands/mraptor.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/mrd.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/mren.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/mscore.md": {
+    "15": "**التحويل إلى PDF**"
+  },
+  "assets/commands/msedge.md": {
+    "11": "**فتح عنوان URL**"
+  },
+  "assets/commands/msfconsole.md": {
+    "39": "**عرض الإصدار**"
+  },
+  "assets/commands/msgfmt.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/msginit.md": {
+    "19": "**تحديد مجلد المخرجات**"
+  },
+  "assets/commands/msgmerge.md": {
+    "31": "**الوضع الصامت**"
+  },
+  "assets/commands/mtr.md": {
+    "35": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/mumble.md": {
+    "11": "**الاتصال بالخادم**"
+  },
+  "assets/commands/munpack.md": {
+    "19": "**الوضع الصامت**",
+    "23": "**فرض استبدال المحتوى الموجود**"
+  },
+  "assets/commands/musl-gcc.md": {
+    "15": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/mvn-package.md": {
+    "7": "**بناء حزمة**"
+  },
+  "assets/commands/mvn.md": {
+    "15": "**تشغيل الاختبارات**",
+    "7": "**بناء المشروع**"
+  },
+  "assets/commands/mysqld.md": {
+    "11": "**التشغيل بإعدادات محدّدة**"
+  },
+  "assets/commands/n.md": {
+    "15": "**تثبيت إصدار محدّد**",
+    "19": "**سرد الإصدارات المثبّتة**"
+  },
+  "assets/commands/naabu.md": {
+    "27": "**كتابة المخرجات إلى ملف**",
+    "35": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/naemon.md": {
+    "19": "**التحقّق من الحالة**"
+  },
+  "assets/commands/nagios.md": {
+    "15": "**التشغيل في المقدّمة**",
+    "19": "**عرض الإصدار**"
+  },
+  "assets/commands/nagios3.md": {
+    "15": "**التشغيل كخدمة في الخلفية**"
+  },
+  "assets/commands/nagios4.md": {
+    "15": "**التشغيل كخدمة في الخلفية**",
+    "19": "**عرض الإصدار**"
+  },
+  "assets/commands/nano.md": {
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/nbpipes.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/nbtscan.md": {
+    "15": "**مخرجات مفصّلة**",
+    "27": "**ضبط المهلة الزمنية**"
+  },
+  "assets/commands/neato.md": {
+    "19": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/neo4j.md": {
+    "15": "**التحقّق من الحالة**"
+  },
+  "assets/commands/neovim.md": {
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/nest.md": {
+    "27": "**تشغيل خادم التطوير**",
+    "31": "**البناء لبيئة الإنتاج**",
+    "35": "**عرض المساعدة**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/netexec.md": {
+    "15": "**تنفيذ أمر**"
+  },
+  "assets/commands/nethack-console.md": {
+    "27": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/nethack.md": {
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/netserver.md": {
+    "11": "**تحديد المنفذ**",
+    "15": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/newman.md": {
+    "31": "**ضبط المهلة الزمنية**"
+  },
+  "assets/commands/newusers.md": {
+    "11": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/next.md": {
+    "11": "**تشغيل خادم التطوير**",
+    "15": "**البناء لبيئة الإنتاج**"
+  },
+  "assets/commands/ng-build.md": {
+    "7": "**البناء لبيئة الإنتاج**"
+  },
+  "assets/commands/ng-generate.md": {
+    "31": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/ng.md": {
+    "27": "**تشغيل الاختبارات**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/nginx.md": {
+    "15": "**إعادة تحميل الإعدادات**",
+    "27": "**عرض الإصدار**"
+  },
+  "assets/commands/nh-search.md": {
+    "7": "**البحث عن الحزم**"
+  },
+  "assets/commands/nh.md": {
+    "27": "**البحث عن الحزم**"
+  },
+  "assets/commands/nicotine.md": {
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/nimble.md": {
+    "11": "**بناء المشروع**",
+    "23": "**البحث عن الحزم**",
+    "27": "**سرد الحزم المثبّتة**",
+    "35": "**تشغيل الاختبارات**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/ninja.md": {
+    "27": "**محاكاة التشغيل دون تطبيق التغييرات**",
+    "31": "**مخرجات مفصّلة**",
+    "7": "**بناء المشروع**"
+  },
+  "assets/commands/ninvaders.md": {
+    "15": "**عرض الإصدار**"
+  },
+  "assets/commands/nix-collect-garbage.md": {
+    "19": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/nix-env.md": {
+    "15": "**سرد الحزم المثبّتة**",
+    "19": "**البحث عن الحزم**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/nix-profile.md": {
+    "11": "**تثبيت حزمة**",
+    "15": "**إزالة حزمة**",
+    "7": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/nix-run.md": {
+    "15": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/nix.md": {
+    "31": "**تقييم تعبير**",
+    "7": "**البحث عن الحزم**"
+  },
+  "assets/commands/nix3-eval.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/nix3-repl.md": {
+    "7": "**بدء جلسة REPL**"
+  },
+  "assets/commands/nodemon.md": {
+    "31": "**استخدام ملف إعدادات**"
+  },
+  "assets/commands/npm-audit.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/npm-init.md": {
+    "7": "**تهيئة مشروع جديد**"
+  },
+  "assets/commands/npm-install.md": {
+    "19": "**تثبيت إصدار محدّد**"
+  },
+  "assets/commands/npm-list.md": {
+    "7": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/npm-ls.md": {
+    "23": "**مخرجات بتنسيق JSON**",
+    "7": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/npm-outdated.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/npm-pack.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/npm-profile.md": {
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/npm-prune.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/npm-run.md": {
+    "15": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/npm-sbom.md": {
+    "19": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/npm-search.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**",
+    "7": "**البحث عن الحزم**"
+  },
+  "assets/commands/npm-test.md": {
+    "7": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/npm-unpublish.md": {
+    "15": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/npm-update.md": {
+    "7": "**تحديث جميع الحزم**"
+  },
+  "assets/commands/npm-view.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/npm-why.md": {
+    "15": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/npm.md": {
+    "11": "**تثبيت حزمة**",
+    "23": "**تشغيل سكربت**",
+    "31": "**تشغيل الاختبارات**",
+    "47": "**سرد الحزم المثبّتة**"
+  },
   "assets/commands/nproc.md": {
     "11": "**طباعة عدد المعالجات المثبّتة كلها** مع تجاهل قيود cgroups",
     "15": "**طباعة العدد بعد طرح N**",
@@ -291,6 +2539,625 @@
     "59": "**nproc** جزء من **GNU coreutils**. أضيف لتوفير طريقة قابلة للنقل للاستعلام عن عدد وحدات المعالجة بدلًا من الأساليب الخاصة بكل نظام تشغيل. وأصبح مكوّنًا أساسيًا في أنظمة البناء وسكربتات المعالجة المتوازية لأنه يعطي سلوكًا متّسقًا على أنظمة مختلفة.",
     "7": "**طباعة عدد وحدات المعالجة**"
   },
+  "assets/commands/npx.md": {
+    "19": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/nslookup.md": {
+    "31": "**الوضع التفاعلي**",
+    "35": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/ntl.md": {
+    "7": "**تشغيل خادم التطوير**"
+  },
+  "assets/commands/nu.md": {
+    "11": "**تنفيذ أمر**",
+    "15": "**تشغيل سكربت**"
+  },
+  "assets/commands/nuttcp.md": {
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/nvcc.md": {
+    "31": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/nvidia_oc.md": {
+    "11": "**عرض المساعدة**"
+  },
+  "assets/commands/nvim.md": {
+    "11": "**فتح عدة ملفات**",
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/nvm.md": {
+    "19": "**سرد الإصدارات المثبّتة**",
+    "23": "**سرد الإصدارات المتاحة**"
+  },
+  "assets/commands/nxc-ftp.md": {
+    "31": "**رفع ملف**"
+  },
+  "assets/commands/nxc-nfs.md": {
+    "31": "**رفع ملف**"
+  },
+  "assets/commands/nxc-ssh.md": {
+    "15": "**تنفيذ أمر**"
+  },
+  "assets/commands/nxc-winrm.md": {
+    "11": "**تنفيذ أمر**"
+  },
+  "assets/commands/nxc.md": {
+    "15": "**تنفيذ أمر**"
+  },
+  "assets/commands/nyxt.md": {
+    "11": "**فتح عنوان URL**"
+  },
+  "assets/commands/o.md": {
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/oathtool.md": {
+    "31": "**عرض مخرجات مفصّلة**"
+  },
+  "assets/commands/obexftp.md": {
+    "11": "**تنزيل ملف**"
+  },
+  "assets/commands/oc.md": {
+    "23": "**عرض السجلات**"
+  },
+  "assets/commands/ocamlc.md": {
+    "11": "**تصريف عدة ملفات**"
+  },
+  "assets/commands/ocamlfind.md": {
+    "15": "**سرد الحزم المثبّتة**",
+    "31": "**تثبيت حزمة**",
+    "35": "**إزالة حزمة**"
+  },
+  "assets/commands/ocamlopt.md": {
+    "11": "**تصريف عدة ملفات**",
+    "15": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/ods-control.md": {
+    "15": "**التحقّق من الحالة**",
+    "19": "**إعادة تحميل الإعدادات**"
+  },
+  "assets/commands/ogrinfo.md": {
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/oh-my-posh.md": {
+    "15": "**سرد السمات المتاحة**"
+  },
+  "assets/commands/oh-my-zsh.md": {
+    "19": "**سرد الإضافات المثبّتة**",
+    "31": "**سرد السمات المتاحة**"
+  },
+  "assets/commands/oha.md": {
+    "35": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/oleid.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/olevba.md": {
+    "19": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/omega-rpg.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/omf.md": {
+    "11": "**سرد الحزم المثبّتة**",
+    "19": "**البحث عن الحزم**",
+    "23": "**إزالة حزمة**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/omshell.md": {
+    "11": "**الاتصال بالخادم**"
+  },
+  "assets/commands/omz.md": {
+    "23": "**سرد السمات المتاحة**"
+  },
+  "assets/commands/onefetch.md": {
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/ooniprobe.md": {
+    "11": "**تشغيل اختبار محدّد**",
+    "27": "**عرض الإصدار**",
+    "7": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/opam.md": {
+    "11": "**تثبيت حزمة**",
+    "15": "**البحث عن الحزم**"
+  },
+  "assets/commands/open.fish.md": {
+    "23": "**فتح عدة ملفات**"
+  },
+  "assets/commands/openai.md": {
+    "23": "**رفع ملف**"
+  },
+  "assets/commands/opencode.md": {
+    "19": "**استخدام نموذج محدّد**"
+  },
+  "assets/commands/opensc-tool.md": {
+    "27": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/opensearch.md": {
+    "11": "**التشغيل بإعدادات محدّدة**"
+  },
+  "assets/commands/opera.md": {
+    "11": "**فتح عنوان URL**"
+  },
+  "assets/commands/orbiton.md": {
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/orca-c.md": {
+    "11": "**فتح ملف**"
+  },
+  "assets/commands/osmconvert.md": {
+    "27": "**عرض الإحصاءات**"
+  },
+  "assets/commands/ospfd.md": {
+    "11": "**التشغيل باستخدام ملف إعدادات**",
+    "19": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/osv-scanner.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/ouch.md": {
+    "15": "**سرد محتويات الأرشيف**"
+  },
+  "assets/commands/outside.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/ox.md": {
+    "11": "**فتح عدة ملفات**",
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/p7zip.md": {
+    "23": "**سرد محتويات الأرشيف**",
+    "27": "**التحقّق من سلامة الأرشيف**",
+    "7": "**استخراج الأرشيف**"
+  },
+  "assets/commands/paci.md": {
+    "11": "**تثبيت حزمة**",
+    "15": "**إزالة حزمة**",
+    "19": "**تحديث جميع الحزم**",
+    "27": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/packagist.md": {
+    "7": "**البحث عن الحزم**"
+  },
+  "assets/commands/pacman-r.md": {
+    "7": "**إزالة حزمة**"
+  },
+  "assets/commands/pacmd.md": {
+    "27": "**الوضع التفاعلي**"
+  },
+  "assets/commands/pambrighten.md": {
+    "19": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/pandoc.md": {
+    "11": "**التحويل إلى PDF**"
+  },
+  "assets/commands/pangolin.md": {
+    "31": "**عرض المساعدة**"
+  },
+  "assets/commands/pants.md": {
+    "11": "**تشغيل الاختبارات**",
+    "23": "**بناء حزمة**"
+  },
+  "assets/commands/parallel-lint.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/parcel.md": {
+    "11": "**البناء لبيئة الإنتاج**",
+    "15": "**تحديد مجلد المخرجات**",
+    "7": "**تشغيل خادم التطوير**"
+  },
+  "assets/commands/pax.md": {
+    "11": "**استخراج الأرشيف**",
+    "15": "**سرد محتويات الأرشيف**"
+  },
+  "assets/commands/pbmtogem.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/pbmtomgr.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/pbmtoplot.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/pbuilder.md": {
+    "11": "**بناء حزمة**"
+  },
+  "assets/commands/pbzip2.md": {
+    "11": "**فك ضغط ملف**"
+  },
+  "assets/commands/pcapfix.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/pdf-parser.md": {
+    "23": "**عرض الإحصاءات**"
+  },
+  "assets/commands/pdfbook.md": {
+    "11": "**تحديد ملف المخرجات**"
+  },
+  "assets/commands/pdfjam.md": {
+    "27": "**ضبط حجم الورق**"
+  },
+  "assets/commands/pdfnup.md": {
+    "15": "**تحديد ملف المخرجات**"
+  },
+  "assets/commands/pdftex.md": {
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/pdm.md": {
+    "31": "**سرد الحزم المثبّتة**",
+    "35": "**بناء حزمة**"
+  },
+  "assets/commands/pdu.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/pear.md": {
+    "15": "**سرد الحزم المثبّتة**",
+    "19": "**البحث عن الحزم**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/peplum.md": {
+    "19": "**سرد السمات المتاحة**"
+  },
+  "assets/commands/perlbrew.md": {
+    "11": "**سرد الإصدارات المتاحة**",
+    "15": "**سرد الإصدارات المثبّتة**"
+  },
+  "assets/commands/perlivp.md": {
+    "11": "**التشغيل مع مخرجات مفصّلة**"
+  },
+  "assets/commands/pest.md": {
+    "11": "**تشغيل اختبار محدّد**",
+    "27": "**مراقبة التغييرات**",
+    "7": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/pg_archivecleanup.md": {
+    "11": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/pg_config.md": {
+    "27": "**عرض الإصدار**"
+  },
+  "assets/commands/pg_ctl.md": {
+    "19": "**إعادة تحميل الإعدادات**",
+    "23": "**التحقّق من الحالة**"
+  },
+  "assets/commands/pg_isready.md": {
+    "19": "**الوضع الصامت**"
+  },
+  "assets/commands/pgmenhance.md": {
+    "15": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/phantasia.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/pharo.md": {
+    "15": "**تقييم تعبير**"
+  },
+  "assets/commands/phing.md": {
+    "27": "**التشغيل مع مخرجات مفصّلة**"
+  },
+  "assets/commands/php-artisan.md": {
+    "11": "**تشغيل خادم التطوير**"
+  },
+  "assets/commands/phpcpd.md": {
+    "23": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/phpenv.md": {
+    "31": "**سرد الإصدارات المتاحة**"
+  },
+  "assets/commands/phpize.md": {
+    "15": "**عرض الإصدار**"
+  },
+  "assets/commands/phploc.md": {
+    "11": "**إخراج النتائج بتنسيق CSV**"
+  },
+  "assets/commands/phpstan.md": {
+    "31": "**عرض الإصدار**"
+  },
+  "assets/commands/phpstorm.md": {
+    "7": "**فتح مشروع**"
+  },
+  "assets/commands/phpunit.md": {
+    "19": "**تشغيل اختبار محدّد**",
+    "7": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/pic.md": {
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/picard.md": {
+    "19": "**عرض الإصدار**",
+    "23": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/pigz.md": {
+    "11": "**فك ضغط ملف**"
+  },
+  "assets/commands/pint.md": {
+    "15": "**مراقبة التغييرات**"
+  },
+  "assets/commands/pio-lib.md": {
+    "15": "**تثبيت إصدار محدّد**"
+  },
+  "assets/commands/pio-pkg.md": {
+    "19": "**سرد الحزم المثبّتة**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/pio-run.md": {
+    "7": "**بناء المشروع**"
+  },
+  "assets/commands/pio-test.md": {
+    "15": "**تشغيل اختبار محدّد**"
+  },
+  "assets/commands/pio-update.md": {
+    "7": "**تحديث جميع الحزم**"
+  },
+  "assets/commands/pio.md": {
+    "11": "**بناء المشروع**",
+    "31": "**تشغيل الاختبارات**",
+    "7": "**تهيئة مشروع جديد**"
+  },
+  "assets/commands/pip-freeze.md": {
+    "7": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/pip-inspect.md": {
+    "11": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/pip-install.md": {
+    "11": "**تثبيت إصدار محدّد**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/pip-list.md": {
+    "7": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/pip-search.md": {
+    "7": "**البحث عن الحزم**"
+  },
+  "assets/commands/pip.md": {
+    "27": "**سرد الحزم المثبّتة**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/pip3.md": {
+    "11": "**تثبيت إصدار محدّد**",
+    "23": "**سرد الحزم المثبّتة**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/pipewire-aes67.md": {
+    "11": "**استخدام ملف إعدادات مخصّص**",
+    "19": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/pipewire-avb.md": {
+    "11": "**استخدام ملف إعدادات مخصّص**",
+    "19": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/pixi.md": {
+    "39": "**البحث عن الحزم**",
+    "7": "**تهيئة مشروع جديد**"
+  },
+  "assets/commands/pixterm.md": {
+    "27": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/pkg.md": {
+    "11": "**البحث عن الحزم**",
+    "23": "**إزالة حزمة**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/pkgutil.md": {
+    "7": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/pkgz.md": {
+    "19": "**إزالة حزمة**",
+    "23": "**البحث عن الحزم**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/pkl.md": {
+    "11": "**إخراج النتائج بتنسيق JSON**",
+    "23": "**بدء جلسة REPL**"
+  },
+  "assets/commands/plantuml.md": {
+    "23": "**القراءة من الإدخال القياسي stdin**",
+    "27": "**مراقبة التغييرات**"
+  },
+  "assets/commands/platformio.md": {
+    "11": "**بناء المشروع**"
+  },
+  "assets/commands/playwright.md": {
+    "11": "**تشغيل الاختبارات**",
+    "15": "**تشغيل اختبار محدّد**"
+  },
+  "assets/commands/plenv.md": {
+    "27": "**سرد الإصدارات المتاحة**",
+    "7": "**سرد الإصدارات المثبّتة**"
+  },
+  "assets/commands/plesk.md": {
+    "7": "**عرض الإصدار**"
+  },
+  "assets/commands/plocate.md": {
+    "11": "**البحث دون تمييز حالة الأحرف**"
+  },
+  "assets/commands/pm2.md": {
+    "27": "**عرض السجلات**"
+  },
+  "assets/commands/pngcheck.md": {
+    "15": "**فحص عدة ملفات**"
+  },
+  "assets/commands/pnmhisteq.md": {
+    "11": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/pnmtoddif.md": {
+    "15": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/pnpm-audit.md": {
+    "15": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/pnpm.md": {
+    "19": "**تشغيل سكربت**",
+    "27": "**إزالة حزمة**"
+  },
+  "assets/commands/pod2text.md": {
+    "11": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/podchecker.md": {
+    "11": "**فحص عدة ملفات**"
+  },
+  "assets/commands/podman-compose.md": {
+    "19": "**عرض السجلات**"
+  },
+  "assets/commands/podselect.md": {
+    "15": "**معالجة عدة ملفات**"
+  },
+  "assets/commands/poetry-build.md": {
+    "7": "**بناء حزمة**"
+  },
+  "assets/commands/poetry-new.md": {
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/poetry-publish.md": {
+    "19": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/poetry-remove.md": {
+    "19": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/poetry-run.md": {
+    "19": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/poetry-search.md": {
+    "7": "**البحث عن الحزم**"
+  },
+  "assets/commands/poetry-sync.md": {
+    "19": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/poetry.md": {
+    "23": "**إزالة حزمة**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/polybar.md": {
+    "15": "**التشغيل باستخدام ملف إعدادات**",
+    "23": "**إعادة تحميل الإعدادات**",
+    "31": "**التحقّق من الإعدادات**"
+  },
+  "assets/commands/popeye.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/postcss.md": {
+    "11": "**استخدام ملف إعدادات**",
+    "15": "**مراقبة التغييرات**"
+  },
+  "assets/commands/postgres.md": {
+    "15": "**التشغيل على منفذ محدّد**",
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/posting.md": {
+    "23": "**عرض المساعدة**"
+  },
+  "assets/commands/potrace.md": {
+    "11": "**التحويل إلى PDF**"
+  },
+  "assets/commands/powerline.md": {
+    "15": "**التحقّق من الإعدادات**",
+    "19": "**إعادة تحميل الإعدادات**"
+  },
+  "assets/commands/powershell.md": {
+    "35": "**التحقّق من الإصدار**"
+  },
+  "assets/commands/ppdc.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/ppmtoeyuv.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/ppmtoyuvsplit.md": {
+    "11": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/pppd.md": {
+    "15": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/pppoe-relay.md": {
+    "15": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/pppoe-sniff.md": {
+    "11": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/pppoe.md": {
+    "11": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/preconv.md": {
+    "15": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/prename.md": {
+    "11": "**محاكاة التشغيل دون تطبيق التغييرات**",
+    "31": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/pretty-bytes.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/privoxy.md": {
+    "11": "**التشغيل في المقدّمة**",
+    "15": "**التحقّق من الإعدادات**",
+    "19": "**عرض الإصدار**"
+  },
+  "assets/commands/projucer.md": {
+    "27": "**عرض الحالة**",
+    "7": "**فتح مشروع**"
+  },
+  "assets/commands/proselint.md": {
+    "11": "**فحص عدة ملفات**",
+    "15": "**إخراج النتائج بتنسيق JSON**",
+    "19": "**عرض الإصدار**"
+  },
+  "assets/commands/prosody.md": {
+    "19": "**التحقّق من الإعدادات**",
+    "23": "**عرض الحالة**"
+  },
+  "assets/commands/prosodyctl.md": {
+    "15": "**التحقّق من الحالة**",
+    "31": "**التحقّق من الإعدادات**",
+    "35": "**إعادة تحميل الإعدادات**",
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/prowler.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/proxify.md": {
+    "11": "**تحديد المنفذ**"
+  },
+  "assets/commands/prqlc.md": {
+    "19": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/prs.md": {
+    "23": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/psalm.md": {
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/pscp.md": {
+    "23": "**تحديد المنفذ**"
+  },
+  "assets/commands/psql.md": {
+    "27": "**الوضع التفاعلي**"
+  },
+  "assets/commands/ptargrep.md": {
+    "15": "**البحث دون تمييز حالة الأحرف**"
+  },
+  "assets/commands/pug.md": {
+    "15": "**مراقبة التغييرات**"
+  },
+  "assets/commands/pulumi-plugin.md": {
+    "7": "**سرد الإضافات المثبّتة**"
+  },
+  "assets/commands/pulumi.md": {
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/puma.md": {
+    "15": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/puppet-agent.md": {
+    "11": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/pwa.md": {
+    "15": "**تشغيل خادم التطوير**"
+  },
+  "assets/commands/pwck.md": {
+    "19": "**الوضع الصامت**"
+  },
   "assets/commands/pwd.md": {
     "11": "**طباعة المسار الفعلي دون الروابط الرمزية**",
     "15": "**طباعة المسار المنطقي مع الروابط الرمزية**",
@@ -302,6 +3169,372 @@
     "39": "يتوفر أمرًا مدمجًا في الصدفة وأمرًا خارجيًا، وقد يختلف سلوكهما.",
     "43": "أمر pwd من أوامر **Unix** التقليدية لعرض مسار المجلد.",
     "7": "**طباعة مسار مجلد العمل**"
+  },
+  "assets/commands/pwdump.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/pwsh.md": {
+    "35": "**عرض الإصدار**"
+  },
+  "assets/commands/py3clean.md": {
+    "15": "**محاكاة التشغيل دون تطبيق التغييرات**",
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/pycodestyle.md": {
+    "35": "**عرض الإحصاءات**"
+  },
+  "assets/commands/pyenv.md": {
+    "15": "**سرد الإصدارات المثبّتة**"
+  },
+  "assets/commands/pyflakes.md": {
+    "11": "**فحص عدة ملفات**"
+  },
+  "assets/commands/pygettext.md": {
+    "11": "**تحديد ملف المخرجات**"
+  },
+  "assets/commands/pygmentize.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/pyhtmlizer.md": {
+    "11": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/pylint.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/pymol.md": {
+    "15": "**تشغيل سكربت**"
+  },
+  "assets/commands/pypy.md": {
+    "11": "**بدء الوضع التفاعلي**",
+    "15": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/pyright.md": {
+    "15": "**مراقبة التغييرات**",
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/pytest.md": {
+    "23": "**التشغيل مع مخرجات مفصّلة**",
+    "7": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/python2.7.md": {
+    "11": "**الوضع التفاعلي**",
+    "15": "**تنفيذ أمر**"
+  },
+  "assets/commands/python3.4.md": {
+    "11": "**الوضع التفاعلي**",
+    "15": "**تنفيذ أمر**"
+  },
+  "assets/commands/pytorch.md": {
+    "15": "**التحقّق من الإصدار**"
+  },
+  "assets/commands/qalc.md": {
+    "15": "**الوضع التفاعلي**"
+  },
+  "assets/commands/qc.md": {
+    "11": "**الوضع التفاعلي**"
+  },
+  "assets/commands/qmv.md": {
+    "31": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/qoitopam.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/qrencode.md": {
+    "31": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/qt-select.md": {
+    "11": "**سرد الإصدارات المتاحة**"
+  },
+  "assets/commands/qtcreator.md": {
+    "11": "**فتح مشروع**",
+    "19": "**فتح ملف**"
+  },
+  "assets/commands/qtgrace.md": {
+    "23": "**عرض المساعدة**"
+  },
+  "assets/commands/quarkus.md": {
+    "35": "**تشغيل الاختبارات**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/quarto.md": {
+    "19": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/quota.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/quotaon.md": {
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/qutebrowser.md": {
+    "11": "**فتح عنوان URL**"
+  },
+  "assets/commands/qwen.md": {
+    "19": "**استخدام نموذج محدّد**"
+  },
+  "assets/commands/r.md": {
+    "11": "**تشغيل سكربت**"
+  },
+  "assets/commands/r2.md": {
+    "19": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/racket.md": {
+    "11": "**تشغيل سكربت**",
+    "15": "**تقييم تعبير**",
+    "7": "**بدء جلسة REPL**"
+  },
+  "assets/commands/raco.md": {
+    "15": "**إزالة حزمة**",
+    "27": "**تشغيل الاختبارات**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/radiusd.md": {
+    "15": "**التحقّق من الإعدادات**"
+  },
+  "assets/commands/rar.md": {
+    "11": "**استخراج الأرشيف**"
+  },
+  "assets/commands/rbenv.md": {
+    "11": "**سرد الإصدارات المتاحة**",
+    "7": "**سرد الإصدارات المثبّتة**"
+  },
+  "assets/commands/rcsmerge.md": {
+    "19": "**الوضع الصامت**"
+  },
+  "assets/commands/rdap.md": {
+    "19": "**مخرجات بتنسيق JSON**",
+    "27": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/rdfind.md": {
+    "27": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/react-native-start.md": {
+    "11": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/react-native.md": {
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/react-scripts.md": {
+    "11": "**البناء لبيئة الإنتاج**",
+    "15": "**تشغيل الاختبارات**",
+    "7": "**تشغيل خادم التطوير**"
+  },
+  "assets/commands/recover.md": {
+    "19": "**عرض المساعدة**"
+  },
+  "assets/commands/rector.md": {
+    "11": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/redis-benchmark.md": {
+    "35": "**الوضع الصامت**"
+  },
+  "assets/commands/reflac.md": {
+    "23": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/resolved.conf.md": {
+    "19": "**التحقّق من الحالة**"
+  },
+  "assets/commands/rgrep.md": {
+    "15": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/ripd.md": {
+    "11": "**التشغيل باستخدام ملف إعدادات**"
+  },
+  "assets/commands/rletopnm.md": {
+    "11": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/rmlint.md": {
+    "35": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/robo.md": {
+    "15": "**التشغيل مع تمرير معاملات**",
+    "23": "**مخرجات مفصّلة**",
+    "27": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/robotfindskitten.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/robots.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/rollup.md": {
+    "19": "**مراقبة التغييرات**"
+  },
+  "assets/commands/ronn.md": {
+    "23": "**تحديد مجلد المخرجات**"
+  },
+  "assets/commands/ropgadget.md": {
+    "31": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/ropper.md": {
+    "19": "**الوضع التفاعلي**"
+  },
+  "assets/commands/roswell.md": {
+    "19": "**تشغيل سكربت**"
+  },
+  "assets/commands/rpcbind.md": {
+    "11": "**التشغيل في المقدّمة**",
+    "15": "**وضع تصحيح الأخطاء**",
+    "19": "**التحقّق من الحالة**"
+  },
+  "assets/commands/rscript.md": {
+    "11": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/rspamadm.md": {
+    "7": "**التحقّق من الإعدادات**"
+  },
+  "assets/commands/rspamd.md": {
+    "11": "**التشغيل باستخدام ملف إعدادات**"
+  },
+  "assets/commands/rsql.md": {
+    "19": "**إخراج النتائج بتنسيق CSV**",
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/rsvg-convert.md": {
+    "11": "**التحويل إلى PDF**"
+  },
+  "assets/commands/ruff-check.md": {
+    "23": "**مراقبة التغييرات**"
+  },
+  "assets/commands/runghc.md": {
+    "11": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/rustc.md": {
+    "43": "**عرض الإصدار**"
+  },
+  "assets/commands/rustfmt.md": {
+    "35": "**استخدام ملف إعدادات**"
+  },
+  "assets/commands/rvm.md": {
+    "11": "**سرد الإصدارات المثبّتة**",
+    "31": "**سرد الإصدارات المتاحة**"
+  },
+  "assets/commands/s3cmd.md": {
+    "23": "**رفع ملف**"
+  },
+  "assets/commands/sail.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/sails.md": {
+    "15": "**تشغيل خادم التطوير**",
+    "39": "**عرض الإصدار**"
+  },
+  "assets/commands/salt.md": {
+    "27": "**تثبيت حزمة**"
+  },
+  "assets/commands/sass.md": {
+    "11": "**مراقبة التغييرات**"
+  },
+  "assets/commands/sbcl.md": {
+    "7": "**بدء جلسة REPL**"
+  },
+  "assets/commands/sbt.md": {
+    "19": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/scala-cli.md": {
+    "15": "**بدء جلسة REPL**",
+    "23": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/scala.md": {
+    "11": "**تشغيل سكربت**",
+    "19": "**تقييم تعبير**",
+    "7": "**بدء جلسة REPL**"
+  },
+  "assets/commands/scalafmt.md": {
+    "23": "**استخدام ملف إعدادات**"
+  },
+  "assets/commands/scamper.md": {
+    "19": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/scan-build.md": {
+    "31": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/scc.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/sccache.md": {
+    "11": "**عرض الإحصاءات**",
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/sccmap.md": {
+    "11": "**كتابة المخرجات إلى ملف**",
+    "15": "**عرض الإحصاءات**"
+  },
+  "assets/commands/scheme.md": {
+    "7": "**بدء جلسة REPL**"
+  },
+  "assets/commands/scrapy.md": {
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/sdcv.md": {
+    "31": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/searchsploit.md": {
+    "35": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/security-checker.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/semgrep.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/sequin.md": {
+    "19": "**التحقّق من الحالة**",
+    "23": "**عرض السجلات**"
+  },
+  "assets/commands/serverless.md": {
+    "23": "**عرض السجلات**"
+  },
+  "assets/commands/sftp.md": {
+    "15": "**رفع ملف**"
+  },
+  "assets/commands/sg_inq.md": {
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/sg_raw.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/sha1sum.md": {
+    "27": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/sha224sum.md": {
+    "19": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/sha384sum.md": {
+    "23": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/sha512sum.md": {
+    "27": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/shc.md": {
+    "31": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/shiori.md": {
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/shotcut.md": {
+    "11": "**فتح مشروع**"
+  },
+  "assets/commands/silicon.md": {
+    "35": "**سرد السمات المتاحة**"
+  },
+  "assets/commands/singularity.md": {
+    "11": "**تنفيذ أمر**"
+  },
+  "assets/commands/skaffold.md": {
+    "31": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/slack.md": {
+    "35": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/slackcat.md": {
+    "19": "**رفع ملف**"
+  },
+  "assets/commands/slackpkg.md": {
+    "19": "**تثبيت حزمة**",
+    "35": "**إزالة حزمة**"
+  },
+  "assets/commands/slashem.md": {
+    "7": "**بدء لعبة**"
   },
   "assets/commands/sleep.md": {
     "11": "التأخير **بالدقائق** (الوحدات الأخرى: d لليوم وh للساعة وs للثانية)",
@@ -323,6 +3556,343 @@
     "71": "تعتمد دقة التوقيت على قدرات النظام، وقد يتعذّر الالتزام بالكسور الزمنية الصغيرة جدًا بدقة. تُبقي القيمة infinity العملية قيد التشغيل إلى أن تُنهى، مع استهلاك قدر ضئيل من الموارد. قد لا تدعم بعض التطبيقات اللواحق أو تعدّد المعاملات، إذ إن POSIX لا يشترط سوى دعم الثواني.",
     "75": "كان sleep جزءًا من Unix منذ **Version 4 Unix (1973)**. لم يقبل تطبيقه الأصلي إلا أعدادًا صحيحة من الثواني. وسّع GNU coreutils إمكاناته ليدعم الأعداد بالفاصلة العائمة واللواحق الزمنية وتعدّد المعاملات. أضيفت ميزة infinity لتبسيط السكربتات التي تحتاج إلى انتظار غير محدّد المدة."
   },
+  "assets/commands/slocate.md": {
+    "19": "**عرض الإحصاءات**"
+  },
+  "assets/commands/smalltalkci.md": {
+    "19": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/smartcat.md": {
+    "23": "**استخدام نموذج محدّد**",
+    "27": "**الوضع التفاعلي**"
+  },
+  "assets/commands/smbmap.md": {
+    "19": "**تنزيل ملف**",
+    "23": "**تنفيذ أمر**"
+  },
+  "assets/commands/snakefmt.md": {
+    "31": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/snap.md": {
+    "11": "**تثبيت حزمة**",
+    "19": "**تحديث جميع الحزم**",
+    "31": "**إزالة حزمة**"
+  },
+  "assets/commands/soelim.md": {
+    "23": "**معالجة عدة ملفات**"
+  },
+  "assets/commands/soffice.md": {
+    "15": "**التحويل إلى PDF**"
+  },
+  "assets/commands/solo.md": {
+    "31": "**عرض الإصدار**"
+  },
+  "assets/commands/sonar-scanner.md": {
+    "27": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/soupault.md": {
+    "19": "**مخرجات مفصّلة**",
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/spark.md": {
+    "23": "**عرض المساعدة**"
+  },
+  "assets/commands/spd-say.md": {
+    "35": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/speak-ng.md": {
+    "23": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/speed-test.md": {
+    "11": "**مخرجات بتنسيق JSON**",
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/speedtest-cli.md": {
+    "23": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/speedtest.md": {
+    "19": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/spell.md": {
+    "31": "**فحص عدة ملفات**"
+  },
+  "assets/commands/spf.md": {
+    "23": "**استخدام ملف إعدادات مخصّص**",
+    "27": "**عرض معلومات الإصدار**",
+    "31": "**عرض المساعدة**"
+  },
+  "assets/commands/spfquery.md": {
+    "15": "**وضع تصحيح الأخطاء**",
+    "19": "**عرض الإصدار**"
+  },
+  "assets/commands/sphinx-build.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/spicetify.md": {
+    "35": "**مراقبة التغييرات**"
+  },
+  "assets/commands/squid.md": {
+    "11": "**التحقّق من الإعدادات**",
+    "15": "**إعادة تحميل الإعدادات**",
+    "23": "**عرض الإصدار**",
+    "27": "**التشغيل في المقدّمة**",
+    "31": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/srm.md": {
+    "27": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/ss-local.md": {
+    "11": "**استخدام ملف إعدادات**",
+    "15": "**التشغيل في المقدّمة**",
+    "31": "**التشغيل كخدمة في الخلفية**"
+  },
+  "assets/commands/ss-server.md": {
+    "19": "**التشغيل كخدمة في الخلفية**"
+  },
+  "assets/commands/stack.md": {
+    "11": "**بناء المشروع**",
+    "19": "**تشغيل الاختبارات**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/stalonetray.md": {
+    "31": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/standard-version.md": {
+    "19": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/standard.md": {
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/steamcmd.md": {
+    "7": "**بدء الوضع التفاعلي**"
+  },
+  "assets/commands/streamlit.md": {
+    "15": "**التشغيل مع تمرير معاملات**",
+    "31": "**عرض الإصدار**"
+  },
+  "assets/commands/stressapptest.md": {
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/strip-nondeterminism.md": {
+    "19": "**مخرجات مفصّلة**",
+    "23": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/stripe.md": {
+    "31": "**عرض السجلات**"
+  },
+  "assets/commands/stun.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/stunnel.md": {
+    "27": "**عرض المساعدة**"
+  },
+  "assets/commands/subfinder.md": {
+    "11": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/sublist3r.md": {
+    "27": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/sudoku.md": {
+    "27": "**عرض المساعدة**"
+  },
+  "assets/commands/sui-move.md": {
+    "11": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/sum.md": {
+    "19": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/sunicontopnm.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/superfile.md": {
+    "23": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/supervisorctl.md": {
+    "23": "**إعادة تحميل الإعدادات**",
+    "7": "**عرض الحالة**"
+  },
+  "assets/commands/supervisord.md": {
+    "11": "**استخدام ملف إعدادات**",
+    "15": "**التشغيل في المقدّمة**",
+    "19": "**وضع تصحيح الأخطاء**",
+    "23": "**التحقّق من الإعدادات**"
+  },
+  "assets/commands/suricata.md": {
+    "23": "**التشغيل كخدمة في الخلفية**"
+  },
+  "assets/commands/svgcleaner.md": {
+    "23": "**الوضع الصامت**"
+  },
+  "assets/commands/svgo.md": {
+    "23": "**استخدام ملف إعدادات**"
+  },
+  "assets/commands/swaymsg.md": {
+    "23": "**إعادة تحميل الإعدادات**"
+  },
+  "assets/commands/swc.md": {
+    "23": "**استخدام ملف إعدادات**"
+  },
+  "assets/commands/swift.md": {
+    "11": "**تشغيل سكربت**",
+    "15": "**بناء حزمة**",
+    "27": "**تشغيل الاختبارات**",
+    "7": "**بدء جلسة REPL**"
+  },
+  "assets/commands/swiftc.md": {
+    "23": "**التصريف مع تفعيل التحسين**"
+  },
+  "assets/commands/swig.md": {
+    "15": "**تحديد ملف المخرجات**"
+  },
+  "assets/commands/symfony.md": {
+    "19": "**تشغيل خادم التطوير**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/syncthing.md": {
+    "31": "**عرض الإصدار**"
+  },
+  "assets/commands/systemd-sysinstall.md": {
+    "31": "**عرض المساعدة**"
+  },
+  "assets/commands/tabula.md": {
+    "11": "**إخراج النتائج بتنسيق CSV**",
+    "19": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/tailscale.md": {
+    "15": "**عرض الحالة**"
+  },
+  "assets/commands/talosctl.md": {
+    "27": "**عرض السجلات**"
+  },
+  "assets/commands/tarsnap.md": {
+    "19": "**استخراج الأرشيف**",
+    "27": "**عرض الإحصاءات**"
+  },
+  "assets/commands/tatuin.md": {
+    "11": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/tblastx.md": {
+    "31": "**عرض المساعدة**"
+  },
+  "assets/commands/tcc.md": {
+    "27": "**التشغيل مع تمرير معاملات**"
+  },
+  "assets/commands/tea.md": {
+    "35": "**استنساخ مستودع**"
+  },
+  "assets/commands/telegram-desktop.md": {
+    "23": "**وضع تصحيح الأخطاء**"
+  },
+  "assets/commands/terraform-output.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/terrascan.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/testssl.md": {
+    "31": "**مخرجات بتنسيق JSON**",
+    "35": "**الوضع الصامت**"
+  },
+  "assets/commands/texcount.md": {
+    "27": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/texliveonfly.md": {
+    "19": "**محاكاة التشغيل دون تطبيق التغييرات**"
+  },
+  "assets/commands/textlint.md": {
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/textql.md": {
+    "23": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/tginfo.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/tgpt.md": {
+    "11": "**الوضع التفاعلي**"
+  },
+  "assets/commands/ticker.md": {
+    "27": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/tidy.md": {
+    "31": "**الوضع الصامت**"
+  },
+  "assets/commands/tilda.md": {
+    "27": "**عرض الإصدار**",
+    "31": "**عرض المساعدة**"
+  },
+  "assets/commands/tinyproxy.md": {
+    "23": "**عرض معلومات الإصدار**",
+    "27": "**عرض المساعدة**"
+  },
+  "assets/commands/tldr-lint.md": {
+    "15": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/tlmgr-info.md": {
+    "15": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/tlmgr-install.md": {
+    "19": "**محاكاة التشغيل دون تطبيق التغييرات**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/tlmgr-remove.md": {
+    "19": "**محاكاة التشغيل دون تطبيق التغييرات**",
+    "7": "**إزالة حزمة**"
+  },
+  "assets/commands/tlmgr.md": {
+    "15": "**تثبيت حزمة**",
+    "19": "**إزالة حزمة**",
+    "23": "**البحث عن الحزم**",
+    "27": "**سرد الحزم المثبّتة**"
+  },
+  "assets/commands/tlsx.md": {
+    "19": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/tmuxinator.md": {
+    "11": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/tofu-output.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/tokei.md": {
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/tome.md": {
+    "27": "**عرض المساعدة**"
+  },
+  "assets/commands/topydo.md": {
+    "27": "**الوضع التفاعلي**"
+  },
+  "assets/commands/tor-browser.md": {
+    "27": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/traefik.md": {
+    "35": "**عرض المساعدة**"
+  },
+  "assets/commands/trans.md": {
+    "35": "**بدء الوضع التفاعلي**"
+  },
+  "assets/commands/transfersh.md": {
+    "7": "**رفع ملف**"
+  },
+  "assets/commands/transmission-daemon.md": {
+    "31": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/trdsql.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/tre.md": {
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/tree.md": {
+    "35": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/treemd.md": {
+    "23": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/trek.md": {
+    "7": "**بدء لعبة**"
+  },
   "assets/commands/true.md": {
     "11": "**الاستخدام في حلقة لا نهائية**",
     "15": "**الاستخدام في شرط** بصفته عنصرًا نائبًا",
@@ -339,6 +3909,24 @@
     "46": "رغم أن true يتجاهل جميع المعاملات، فإنه يحلّلها. تتعامل بعض تطبيقاته مع **--help** و**--version** معاملة خاصة. يتوفر الملف التنفيذي الخارجي /usr/bin/true لاستخدامه عند غياب الأمر المدمج أو الحاجة إلى exec.",
     "50": "كان true جزءًا من Unix منذ Version 7 Unix عام **1979**. نُفّذ في الأصل كسكربت صدفة فارغ أو برنامج يستدعي exit(0) فقط. ويعيد الأمر المقابل **false** حالة الخروج 1. يحدّد POSIX الأمرين، ويتوفر كلاهما مدمجًا في الصدفة وفي ملف تنفيذي مستقل.",
     "7": "**إرجاع حالة خروج ناجحة**"
+  },
+  "assets/commands/truffle.md": {
+    "19": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/trufflehog.md": {
+    "31": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/ts-node.md": {
+    "11": "**بدء جلسة REPL**"
+  },
+  "assets/commands/tslint.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/tspin.md": {
+    "15": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/tty-solitaire.md": {
+    "7": "**بدء لعبة**"
   },
   "assets/commands/tty.md": {
     "11": "**التحقّق دون طباعة** مما إذا كان الإدخال القياسي طرفية، باستخدام حالة الخروج فقط",
@@ -359,6 +3947,222 @@
     "76": "يفحص tty الإدخال القياسي فقط. إذا أُعيد توجيه stdin وظلّ stdout/stderr متصلًا بطرفية، فسيُبلغ tty بالرسالة \"not a tty\". لإجراء فحوص أكثر تفصيلًا للطرفية، يمكن استخدام **test -t** أو فحص **/proc/self/fd/**.",
     "80": "يعود الأمر **tty** إلى أوائل إصدارات Unix في Bell Labs في **سبعينيات القرن العشرين**. اسمه مشتقّ من \"teletypewriter\"، أي جهاز الطباعة البرقية الذي استُخدم طرفيةً في البداية. كتب **David MacKenzie** نسخة GNU coreutils من الأمر. ويحدّد POSIX مواصفاته."
   },
+  "assets/commands/tuisky.md": {
+    "19": "**عرض الإصدار**"
+  },
+  "assets/commands/tw.md": {
+    "43": "**عرض الإصدار**"
+  },
+  "assets/commands/twitch-tui.md": {
+    "11": "**عرض المساعدة**",
+    "23": "**استخدام ملف إعدادات مخصّص**"
+  },
+  "assets/commands/typst.md": {
+    "35": "**تهيئة مشروع جديد**"
+  },
+  "assets/commands/typtea.md": {
+    "27": "**عرض المساعدة**"
+  },
+  "assets/commands/u3d.md": {
+    "7": "**سرد الإصدارات المثبّتة**"
+  },
+  "assets/commands/ug.md": {
+    "15": "**البحث دون تمييز حالة الأحرف**",
+    "19": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/ugrep.md": {
+    "15": "**الوضع التفاعلي**"
+  },
+  "assets/commands/unar.md": {
+    "19": "**فرض استبدال المحتوى الموجود**",
+    "7": "**استخراج الأرشيف**"
+  },
+  "assets/commands/unattended-upgrades.md": {
+    "19": "**التشغيل مع مخرجات مفصّلة**"
+  },
+  "assets/commands/unbound-control.md": {
+    "15": "**إعادة تحميل الإعدادات**"
+  },
+  "assets/commands/unbound.md": {
+    "27": "**عرض الإصدار**"
+  },
+  "assets/commands/unexpand.md": {
+    "23": "**معالجة عدة ملفات**",
+    "27": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/unlink.md": {
+    "15": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/unlzma.md": {
+    "19": "**فرض استبدال المحتوى الموجود**",
+    "7": "**فك ضغط ملف**"
+  },
+  "assets/commands/unp.md": {
+    "7": "**استخراج الأرشيف**"
+  },
+  "assets/commands/unrar.md": {
+    "7": "**استخراج الأرشيف**"
+  },
+  "assets/commands/unxz.md": {
+    "19": "**فرض استبدال المحتوى الموجود**",
+    "7": "**فك ضغط ملف**"
+  },
+  "assets/commands/unzip.md": {
+    "35": "**التحقّق من سلامة الأرشيف**"
+  },
+  "assets/commands/unzstd.md": {
+    "19": "**فرض استبدال المحتوى الموجود**",
+    "7": "**فك ضغط ملف**"
+  },
+  "assets/commands/update-mime-database.md": {
+    "15": "**عرض الإصدار**",
+    "19": "**عرض المساعدة**"
+  },
+  "assets/commands/updog.md": {
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/upt.md": {
+    "11": "**إزالة حزمة**",
+    "31": "**سرد الحزم المثبّتة**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/uuinfo.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/uv-build.md": {
+    "7": "**بناء حزمة**"
+  },
+  "assets/commands/uv-init.md": {
+    "7": "**تهيئة مشروع جديد**"
+  },
+  "assets/commands/v.md": {
+    "23": "**بدء جلسة REPL**"
+  },
+  "assets/commands/v4l2-compliance.md": {
+    "27": "**مخرجات مفصّلة**",
+    "31": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/vale.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/valkey-cli.md": {
+    "15": "**تنفيذ أمر**",
+    "7": "**الاتصال بالخادم**"
+  },
+  "assets/commands/valkey-server.md": {
+    "15": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/varnishd.md": {
+    "15": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/varnishstat.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/vcluster.md": {
+    "19": "**حذف عنقود**"
+  },
+  "assets/commands/vcpkg.md": {
+    "11": "**تثبيت حزمة**",
+    "19": "**سرد الحزم المثبّتة**",
+    "23": "**إزالة حزمة**"
+  },
+  "assets/commands/vd.md": {
+    "15": "**فتح عدة ملفات**"
+  },
+  "assets/commands/vdirsyncer.md": {
+    "23": "**عرض الإصدار**"
+  },
+  "assets/commands/vi.md": {
+    "19": "**فتح عدة ملفات**",
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/vite.md": {
+    "15": "**البناء لبيئة الإنتاج**"
+  },
+  "assets/commands/vitepress.md": {
+    "11": "**البناء لبيئة الإنتاج**",
+    "19": "**تهيئة مشروع جديد**",
+    "7": "**تشغيل خادم التطوير**"
+  },
+  "assets/commands/vivaldi.md": {
+    "11": "**فتح عنوان URL**"
+  },
+  "assets/commands/vkcubepp.md": {
+    "27": "**عرض المساعدة**"
+  },
+  "assets/commands/vmtouch.md": {
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/volta.md": {
+    "11": "**تثبيت إصدار محدّد**"
+  },
+  "assets/commands/vt.md": {
+    "27": "**تنزيل ملف**"
+  },
+  "assets/commands/vue-build.md": {
+    "7": "**البناء لبيئة الإنتاج**"
+  },
+  "assets/commands/vue.md": {
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/vuepress.md": {
+    "7": "**تشغيل خادم التطوير**"
+  },
+  "assets/commands/vultr-cli.md": {
+    "23": "**مخرجات بتنسيق JSON**",
+    "27": "**عرض الإصدار**"
+  },
+  "assets/commands/wakeonlan.md": {
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/wapm.md": {
+    "15": "**البحث عن الحزم**",
+    "7": "**تثبيت حزمة**"
+  },
+  "assets/commands/warp-cli.md": {
+    "15": "**التحقّق من الحالة**"
+  },
+  "assets/commands/wasm2wat.md": {
+    "11": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/wat2wasm.md": {
+    "11": "**كتابة المخرجات إلى ملف**",
+    "19": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/watchdog.md": {
+    "19": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/watchman.md": {
+    "35": "**التحقّق من الإصدار**"
+  },
+  "assets/commands/waybackurls.md": {
+    "23": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/waybar.md": {
+    "11": "**التشغيل بإعدادات محدّدة**"
+  },
+  "assets/commands/wcurl.md": {
+    "7": "**تنزيل ملف**"
+  },
+  "assets/commands/web-ext.md": {
+    "31": "**التشغيل مع مخرجات مفصّلة**"
+  },
+  "assets/commands/webpack.md": {
+    "15": "**البناء لبيئة الإنتاج**",
+    "27": "**تحديد مجلد المخرجات**"
+  },
+  "assets/commands/webstorm.md": {
+    "7": "**فتح مشروع**"
+  },
+  "assets/commands/wego.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/whatwaf.md": {
+    "23": "**مخرجات بتنسيق JSON**"
+  },
+  "assets/commands/whatweb.md": {
+    "11": "**مخرجات مفصّلة**"
+  },
   "assets/commands/whoami.md": {
     "18": "> يعرض المساعدة ثم ينهي التنفيذ.",
     "21": "> يعرض الإصدار ثم ينهي التنفيذ.",
@@ -369,6 +4173,183 @@
     "33": "بعد استخدام **sudo**، يعرض whoami اسم المستخدم الهدف، وهو عادةً root، بدلًا من المستخدم الأصلي. استخدم **logname** أو **who am i** لمعرفة اسم تسجيل الدخول الأصلي.",
     "35": "يعرض الأمر اسم المستخدم المرتبط بمعرّف المستخدم **الفعلي**. وقد يختلف هذا المعرّف عن معرّف المستخدم الحقيقي في برامج setuid.",
     "7": "**طباعة اسم المستخدم الحالي**"
+  },
+  "assets/commands/wipe.md": {
+    "31": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/wpa_supplicant.md": {
+    "11": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/wpexec.md": {
+    "15": "**عرض المساعدة**"
+  },
+  "assets/commands/wpscan.md": {
+    "35": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/wump.md": {
+    "7": "**بدء لعبة**"
+  },
+  "assets/commands/x8.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/xar.md": {
+    "11": "**استخراج الأرشيف**"
+  },
+  "assets/commands/xbindkeys.md": {
+    "27": "**إعادة تحميل الإعدادات**"
+  },
+  "assets/commands/xboxdrv.md": {
+    "11": "**التشغيل كخدمة في الخلفية**"
+  },
+  "assets/commands/xbps-reconfigure.md": {
+    "23": "**مخرجات مفصّلة**"
+  },
+  "assets/commands/xcode-select.md": {
+    "27": "**عرض معلومات الإصدار**"
+  },
+  "assets/commands/xcodebuild.md": {
+    "31": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/xfs.md": {
+    "11": "**التشغيل بإعدادات محدّدة**",
+    "15": "**التشغيل على منفذ محدّد**",
+    "19": "**التشغيل كخدمة في الخلفية**"
+  },
+  "assets/commands/xh.md": {
+    "23": "**تنزيل ملف**"
+  },
+  "assets/commands/xmake.md": {
+    "11": "**بناء المشروع**",
+    "23": "**تثبيت حزمة**",
+    "7": "**إنشاء مشروع جديد**"
+  },
+  "assets/commands/xml-c14n.md": {
+    "27": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/xml-canonic.md": {
+    "19": "**القراءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/xml-depyx.md": {
+    "11": "**تحويل البيانات المقروءة من الإدخال القياسي stdin**"
+  },
+  "assets/commands/xml-transform.md": {
+    "15": "**كتابة المخرجات إلى ملف**"
+  },
+  "assets/commands/xmlto.md": {
+    "11": "**التحويل إلى PDF**"
+  },
+  "assets/commands/xonsh.md": {
+    "15": "**تشغيل سكربت**"
+  },
+  "assets/commands/xsp.md": {
+    "11": "**تحديد المنفذ**",
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/xvnc.md": {
+    "23": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/xzfgrep.md": {
+    "15": "**البحث دون تمييز حالة الأحرف**",
+    "23": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/ya.md": {
+    "19": "**سرد الحزم المثبّتة**",
+    "35": "**عرض الإصدار**"
+  },
+  "assets/commands/yacas.md": {
+    "11": "**تقييم تعبير**",
+    "15": "**تشغيل سكربت**",
+    "19": "**الوضع الصامت**"
+  },
+  "assets/commands/yakuake.md": {
+    "15": "**عرض المساعدة**"
+  },
+  "assets/commands/yarac.md": {
+    "11": "**تصريف عدة ملفات**"
+  },
+  "assets/commands/yard.md": {
+    "11": "**تشغيل الخادم**"
+  },
+  "assets/commands/yarn.md": {
+    "19": "**إزالة حزمة**"
+  },
+  "assets/commands/yek.md": {
+    "35": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/ytmdl.md": {
+    "15": "**تحديد مجلد المخرجات**"
+  },
+  "assets/commands/zabbix_agent2.md": {
+    "11": "**التشغيل باستخدام ملف إعدادات**"
+  },
+  "assets/commands/zabbix_proxy.md": {
+    "11": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/zabbix_server.md": {
+    "7": "**تشغيل الخادم**"
+  },
+  "assets/commands/zapier-test.md": {
+    "7": "**تشغيل جميع الاختبارات**"
+  },
+  "assets/commands/zapier-versions.md": {
+    "15": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/zebra.md": {
+    "15": "**التشغيل في المقدّمة**"
+  },
+  "assets/commands/zeditor.md": {
+    "15": "**فتح عدة ملفات**",
+    "35": "**القراءة من الإدخال القياسي stdin**",
+    "7": "**فتح ملف**"
+  },
+  "assets/commands/zegrep.md": {
+    "11": "**البحث دون تمييز حالة الأحرف**",
+    "15": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/zfgrep.md": {
+    "11": "**البحث دون تمييز حالة الأحرف**",
+    "15": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/zgrep.md": {
+    "11": "**البحث دون تمييز حالة الأحرف**",
+    "15": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/zig.md": {
+    "27": "**تشغيل الاختبارات**"
+  },
+  "assets/commands/zinc.md": {
+    "11": "**التشغيل على منفذ محدّد**"
+  },
+  "assets/commands/zinit.md": {
+    "35": "**سرد الإضافات المثبّتة**"
+  },
+  "assets/commands/zip.md": {
+    "51": "**التحقّق من سلامة الأرشيف**"
+  },
+  "assets/commands/zipcloak.md": {
+    "19": "**الوضع الصامت**"
+  },
+  "assets/commands/zipgrep.md": {
+    "19": "**عرض أرقام الأسطر**"
+  },
+  "assets/commands/zmap.md": {
+    "27": "**إخراج النتائج بتنسيق CSV**"
+  },
+  "assets/commands/zola.md": {
+    "15": "**تشغيل خادم التطوير**"
+  },
+  "assets/commands/zpaq.md": {
+    "11": "**استخراج الأرشيف**",
+    "15": "**سرد محتويات الأرشيف**"
+  },
+  "assets/commands/zpool-status.md": {
+    "27": "**إخراج النتائج بتنسيق JSON**"
+  },
+  "assets/commands/zstd.md": {
+    "43": "**التحقّق من سلامة الأرشيف**"
+  },
+  "assets/commands/zsteg.md": {
+    "19": "**مخرجات مفصّلة**"
   },
   "assets/tips.md": {
     "100": "| **ctrl + w** | قصّ الكلمة السابقة |",

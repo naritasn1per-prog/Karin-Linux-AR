@@ -16,7 +16,7 @@ terminal string styling with colors and formatting
 
 ```chalk -t "{red.bold Unicorns} are {blue fun}"```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "text" | chalk --stdin green```
 

@@ -81,7 +81,7 @@ customizes Kubernetes YAML configurations without templates
 > Control file loading: LoadRestrictionsRootOnly or LoadRestrictionsNone.
 
 **-o**, **--output** _path_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **--stack-trace**
 > Print stack trace on error.

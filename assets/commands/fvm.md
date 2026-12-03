@@ -12,7 +12,7 @@ Flutter version manager
 
 ```fvm use [3.0.0]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```fvm list```
 

@@ -87,7 +87,7 @@ Build and install SlackBuild packages
 > Skip slackbuilds available via slapt-get; applies to **--upgrade-all**
 
 **-c, --config** _file_
-> Use alternate configuration file
+> يستخدم ملف إعدادات بديلًا
 
 **-v, --version**
 > يعرض معلومات الإصدار

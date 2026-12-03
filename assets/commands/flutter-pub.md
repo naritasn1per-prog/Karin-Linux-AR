@@ -16,7 +16,7 @@ Dart package dependency manager for Flutter
 
 ```flutter pub add [package_name]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```flutter pub remove [package_name]```
 

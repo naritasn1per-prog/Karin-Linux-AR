@@ -12,7 +12,7 @@ Display Varnish cache statistics
 
 ```varnishstat -1```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```varnishstat -j```
 

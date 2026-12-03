@@ -32,7 +32,7 @@ Cross-platform shell and scripting language
 
 ```pwsh -Command "[Get-Process | ConvertTo-Json]"```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```pwsh -Version```
 

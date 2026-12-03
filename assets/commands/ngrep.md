@@ -58,7 +58,7 @@ _FILTER_
 > Output mode: normal (default), byline (honor linefeeds), single (one line per packet), none.
 
 **-i**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-I** _FILE_
 > Read packets from a pcap dump file.

@@ -4,7 +4,7 @@ NTLM/NTLMv2 authenticating HTTP proxy
 
 # TLDR
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```cntlm -c [/etc/cntlm.conf]```
 
@@ -61,7 +61,7 @@ In addition to HTTP proxying, cntlm provides SOCKS5 proxy support and TCP/IP tun
 > Generate password hashes
 
 **-c** _file_
-> Configuration file
+> ملف الإعدادات
 
 **-l** _[addr:]port_
 > Listen on port

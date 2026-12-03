@@ -28,7 +28,7 @@ terminal markdown renderer
 
 ```glow github.com/charmbracelet/glow```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [file.md] | glow -```
 
@@ -63,7 +63,7 @@ _SOURCE_
 > Show local files only, disabling network sources (TUI mode only).
 
 **--config** _FILE_
-> Use an alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

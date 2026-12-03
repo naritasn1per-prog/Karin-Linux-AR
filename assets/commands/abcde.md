@@ -64,7 +64,7 @@ automated CD ripper and encoder
 > Encode entire CD as a single track
 
 **-c** _file_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **-C** _discid_
 > Use specified CDDB disc ID for lookup

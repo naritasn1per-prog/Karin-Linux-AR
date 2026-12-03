@@ -55,7 +55,7 @@ Command-line download/upload tool with resume
 > Download the source, extract it if it is an archive, and install the binary to ~/.local/bin
 
 **-v**, **--version**
-> Print the version
+> يطبع الإصدار
 
 **--no-follow-redirects**
 > Disable automatic HTTP redirect following

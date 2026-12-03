@@ -24,7 +24,7 @@ launches Java applications
 
 ```java -D[property=value] [ClassName]```
 
-**Show version**
+**عرض الإصدار**
 
 ```java -version```
 

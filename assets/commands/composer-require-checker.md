@@ -12,7 +12,7 @@ verify all PHP dependencies are declared
 
 ```composer-require-checker check [/path/to/composer.json]```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```composer-require-checker check --output=json```
 

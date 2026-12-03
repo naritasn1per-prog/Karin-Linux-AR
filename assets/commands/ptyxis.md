@@ -40,7 +40,7 @@ Set **working directory**
 > Execute command in new terminal
 
 **-d, --working-directory _dir_**
-> Set working directory
+> يضبط مجلد العمل
 
 **-T, --title _title_**
 > Set terminal title

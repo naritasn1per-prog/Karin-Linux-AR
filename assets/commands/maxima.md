@@ -8,7 +8,7 @@ computer algebra system for symbolic mathematics
 
 ```maxima```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```maxima --batch-string="[expand((x+1)^3)];"```
 

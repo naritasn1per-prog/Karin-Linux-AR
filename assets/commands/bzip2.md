@@ -46,7 +46,7 @@ The tool is commonly used for compressing tarballs and large files.
 > Keep original files
 
 **-f**, **--force**
-> Overwrite existing files
+> يستبدل الملفات الموجودة
 
 **-c**, **--stdout**
 > Write to standard output

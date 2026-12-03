@@ -4,7 +4,7 @@ Command-line client for Valkey data store
 
 # TLDR
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```valkey-cli```
 
@@ -12,7 +12,7 @@ Command-line client for Valkey data store
 
 ```valkey-cli -h [host] -p [6379]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```valkey-cli SET [key] [value]```
 

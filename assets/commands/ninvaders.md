@@ -12,7 +12,7 @@ terminal Space Invaders game
 
 ```ninvaders -l [5]```
 
-**Show version**
+**عرض الإصدار**
 
 ```ninvaders -v```
 

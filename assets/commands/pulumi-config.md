@@ -49,7 +49,7 @@ Manage Pulumi stack configuration values
 > Store unencrypted.
 
 **-s**, **--stack** _name_
-> Target stack.
+> المكدّس المستهدف.
 
 **--json**
 > يعرض المخرجات بتنسيق JSON.

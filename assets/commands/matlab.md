@@ -32,7 +32,7 @@ launches MATLAB, a computing environment for numerical computation
 
 ```matlab -nojvm```
 
-**Show version**
+**عرض الإصدار**
 
 ```matlab -help```
 

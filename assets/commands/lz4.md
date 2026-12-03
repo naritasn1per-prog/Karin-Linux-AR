@@ -8,7 +8,7 @@ extremely fast lossless compression algorithm
 
 ```lz4 [file]```
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```lz4 -d [file.lz4]```
 
@@ -43,7 +43,7 @@ extremely fast lossless compression algorithm
 # PARAMETERS
 
 **-d**, **--decompress**
-> Decompress.
+> يفك الضغط.
 
 **-z**, **--compress**
 > Compress (default).
@@ -52,7 +52,7 @@ extremely fast lossless compression algorithm
 > Keep source file.
 
 **-c**, **--stdout**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **-#** (1-12)
 > Compression level (1=fastest, 12=best).

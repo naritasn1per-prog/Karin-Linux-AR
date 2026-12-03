@@ -32,7 +32,7 @@ _REFERENCE_
 > Apply Dockerfile instruction.
 
 **-m**, **--message** _MSG_
-> Commit message.
+> رسالة الالتزام.
 
 # DESCRIPTION
 

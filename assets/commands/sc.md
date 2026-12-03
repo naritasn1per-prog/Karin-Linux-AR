@@ -43,7 +43,7 @@ Terminal-based spreadsheet calculator
 > Start with color disabled
 
 **-q**
-> Quiet mode
+> الوضع الصامت
 
 # KEYBOARD COMMANDS
 

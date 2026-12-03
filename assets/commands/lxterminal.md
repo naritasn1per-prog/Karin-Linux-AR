@@ -44,7 +44,7 @@ Set **working directory**
 > Set window title
 
 **--working-directory=DIR**
-> Set working directory
+> يضبط مجلد العمل
 
 **--geometry=WxH**
 > Window geometry

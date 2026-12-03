@@ -16,7 +16,7 @@ TUI client for the Bluesky social network
 
 ```tuisky -n [3]```
 
-**Show version**
+**عرض الإصدار**
 
 ```tuisky -V```
 

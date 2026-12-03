@@ -8,11 +8,11 @@ searches for extended regular expression patterns in lzip-compressed files
 
 ```lzegrep [pattern] [file.lz]```
 
-**Case-insensitive search**
+**البحث دون تمييز حالة الأحرف**
 
 ```lzegrep -i [pattern] [file.lz]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```lzegrep -n [pattern] [file.lz]```
 
@@ -23,7 +23,7 @@ searches for extended regular expression patterns in lzip-compressed files
 # PARAMETERS
 
 **-i**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-n**
 > Prefix each matching line with its line number.

@@ -68,7 +68,7 @@ Features include resumable transfers (if interrupted, transfers can continue fro
 > Output directory for received files
 
 **--overwrite**
-> Overwrite existing files
+> يستبدل الملفات الموجودة
 
 **--curve** _type_
 > Encryption curve (p256, p384, p521, siec)

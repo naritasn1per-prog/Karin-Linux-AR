@@ -49,7 +49,7 @@ renames files using Perl regular expressions
 > Show renames as they occur.
 
 **-f**, **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **-0**, **--null**
 > Read null-terminated filenames from stdin.

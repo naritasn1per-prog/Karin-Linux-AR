@@ -4,7 +4,7 @@ Racket package and project management tool
 
 # TLDR
 
-**Install package**
+**تثبيت حزمة**
 
 ```raco pkg install [package-name]```
 
@@ -12,7 +12,7 @@ Racket package and project management tool
 
 ```raco pkg update```
 
-**Remove package**
+**إزالة حزمة**
 
 ```raco pkg remove [package-name]```
 
@@ -24,7 +24,7 @@ Racket package and project management tool
 
 ```raco exe [program.rkt]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```raco test [file.rkt]```
 
@@ -49,7 +49,7 @@ Racket package and project management tool
 > Create executable.
 
 **test**
-> Run tests.
+> يشغّل الاختبارات.
 
 **docs**
 > Documentation.

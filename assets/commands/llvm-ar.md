@@ -8,7 +8,7 @@ archiver for creating and manipulating static library archives
 
 ```llvm-ar rcs [libname.a] [file1.o] [file2.o]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```llvm-ar t [archive.a]```
 
@@ -40,7 +40,7 @@ archiver for creating and manipulating static library archives
 > Create archive index.
 
 **t**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **x**
 > Extract files from archive.

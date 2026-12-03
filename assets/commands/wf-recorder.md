@@ -43,7 +43,7 @@ Record and **overwrite** existing file
 # PARAMETERS
 
 **-f, --file** _PATH_
-> Output file path
+> مسار ملف المخرجات
 
 **-a, --audio**
 > Include audio in recording
@@ -85,7 +85,7 @@ Record and **overwrite** existing file
 > Force overwrite the output file without prompting
 
 **-h**
-> Print help information
+> يطبع معلومات المساعدة
 
 **-v**
 > يطبع معلومات الإصدار

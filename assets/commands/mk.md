@@ -20,7 +20,7 @@ plan 9's make replacement
 
 ```mk -f [mkfile.custom]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```mk -n```
 

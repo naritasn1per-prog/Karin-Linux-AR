@@ -56,7 +56,7 @@ All-in-one PXE network boot server
 > Add timestamps to log output.
 
 **--debug**
-> Enable verbose debug output.
+> يفعّل مخرجات تصحيح الأخطاء المفصّلة.
 
 # DESCRIPTION
 

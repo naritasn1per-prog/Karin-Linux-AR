@@ -66,7 +66,7 @@ Create new pull requests on GitHub
 > Fill from commits.
 
 **-w**, **--web**
-> Open in browser.
+> يفتح في المتصفح.
 
 **-R**, **--repo** _owner/repo_
 > Repository.

@@ -16,7 +16,7 @@ checks PostgreSQL server connection readiness
 
 ```pg_isready -t [seconds]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```pg_isready -q```
 
@@ -33,7 +33,7 @@ checks PostgreSQL server connection readiness
 > منفذ الخادم.
 
 **-t**, **--timeout** _seconds_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **-q**, **--quiet**
 > يحجب المخرجات.

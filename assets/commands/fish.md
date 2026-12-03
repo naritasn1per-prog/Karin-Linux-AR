@@ -8,11 +8,11 @@ friendly interactive shell
 
 ```fish```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```fish -c "[echo hello]"```
 
-**Run script**
+**تشغيل سكربت**
 
 ```fish [script.fish]```
 

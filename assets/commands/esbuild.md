@@ -54,7 +54,7 @@ _ENTRY_POINTS_
 > Rebuild on changes.
 
 **--serve** [_PORT_]
-> Start development server.
+> يشغّل خادم التطوير.
 
 **--platform** _PLATFORM_
 > Target: browser, node, neutral.

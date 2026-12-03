@@ -42,7 +42,7 @@ The tool is useful for scripts, keybindings, and automation.
 > Start playback
 
 **playback-pause**
-> Pause playback
+> يوقف التشغيل مؤقتًا
 
 **playback-playpause**
 > Toggle play/pause

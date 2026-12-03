@@ -4,7 +4,7 @@ Control and manage the Prosody XMPP server
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```prosodyctl start```
 
@@ -12,7 +12,7 @@ Control and manage the Prosody XMPP server
 
 ```prosodyctl stop```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```prosodyctl status```
 
@@ -28,11 +28,11 @@ Control and manage the Prosody XMPP server
 
 ```prosodyctl passwd [user@domain.com]```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```prosodyctl check```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```prosodyctl reload```
 
@@ -52,10 +52,10 @@ Control and manage the Prosody XMPP server
 > Restart Prosody.
 
 **status**
-> Show status.
+> يعرض الحالة.
 
 **reload**
-> Reload configuration.
+> يعيد تحميل الإعدادات.
 
 **adduser** _JID_
 > Create user account.

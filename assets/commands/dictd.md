@@ -8,7 +8,7 @@ DICT protocol dictionary server daemon
 
 ```dictd```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```dictd -c [/etc/dictd/dictd.conf]```
 

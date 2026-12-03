@@ -82,7 +82,7 @@ On installation the snap inspects the host and picks a matching **engine**, a co
 > Remove cached resources of the snap or of one engine.
 
 **-v**, **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **-h**, **--help**
 > Show help for the CLI or a subcommand.

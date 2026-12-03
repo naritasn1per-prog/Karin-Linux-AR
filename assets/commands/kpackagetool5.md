@@ -50,7 +50,7 @@ List **global** plasmoids (all users)
 > Remove installed package
 
 **-l**, **--list**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **-g**, **--global**
 > Operate on global (system-wide) packages

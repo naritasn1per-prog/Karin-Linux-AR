@@ -8,7 +8,7 @@ was an AI-powered code completion engine
 
 ```kite```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```kite status```
 

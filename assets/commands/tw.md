@@ -40,7 +40,7 @@ Twigg CLI for trunk-based version control and stacked commits
 
 ```tw rebase [target]```
 
-**Show version**
+**عرض الإصدار**
 
 ```tw version```
 

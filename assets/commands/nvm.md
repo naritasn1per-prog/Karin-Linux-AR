@@ -16,11 +16,11 @@ node Version Manager
 
 ```nvm use [version]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```nvm ls```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```nvm ls-remote```
 
@@ -44,7 +44,7 @@ node Version Manager
 > يسرد الإصدارات المثبّتة.
 
 **ls-remote**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **alias** _NAME_ _VERSION_
 > Create version alias.

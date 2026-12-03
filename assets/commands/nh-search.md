@@ -4,7 +4,7 @@ searches Nix packages interactively
 
 # TLDR
 
-**Search packages**
+**البحث عن الحزم**
 
 ```nh search [query]```
 

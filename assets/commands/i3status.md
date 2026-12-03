@@ -23,7 +23,7 @@ Display **help** and version
 # PARAMETERS
 
 **-c** _CONFIG_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **-h**
 > Display help and version

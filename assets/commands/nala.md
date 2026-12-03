@@ -70,7 +70,7 @@ Delete the **downloaded archives**
 > Install packages or update to latest version
 
 **remove _packages_**
-> Remove packages
+> يزيل الحزم
 
 **purge _packages_**
 > Remove packages and their configuration files
@@ -85,7 +85,7 @@ Delete the **downloaded archives**
 > Search package names and descriptions using regex or glob
 
 **show _packages_**
-> Display package information
+> يعرض معلومات الحزمة
 
 **autoremove**
 > Remove unused packages and dependencies

@@ -53,7 +53,7 @@ _IMAGE_
 > Interactive terminal.
 
 **-d**, **--detach**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 **-p**, **--publish** _PORT_
 > Port mapping.

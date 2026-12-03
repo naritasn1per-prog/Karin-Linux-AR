@@ -16,7 +16,7 @@ Execute commands in virtual environment
 
 ```poetry run pytest```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```poetry run python -m [module] [args]```
 
@@ -27,7 +27,7 @@ Execute commands in virtual environment
 # PARAMETERS
 
 _COMMAND_
-> Command to execute.
+> الأمر المطلوب تنفيذه.
 
 _ARGS_
 > Arguments to pass.

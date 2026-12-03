@@ -20,7 +20,7 @@ sends L2CAP echo requests to a Bluetooth device, similar to ping for IP networks
 
 ```l2ping -i [hci0] [AA:BB:CC:DD:EE:FF]```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```l2ping -t [10] [AA:BB:CC:DD:EE:FF]```
 

@@ -79,7 +79,7 @@ Run a command through a **SOCKS5** proxy over the tunnel
 > JSON DERP map used to resolve or auto-select a relay region. Default **https://tailcat.dev/derpmap.json**.
 
 **--verbose**
-> Verbose logging.
+> التسجيل المفصّل.
 
 **--readme**
 > Print the project README and exit.

@@ -16,7 +16,7 @@ Maintained fork of gixy for nginx security analysis
 
 ```gixy-next --skips [http_splitting] [config.conf]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```gixy-next -f json [config.conf]```
 

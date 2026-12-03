@@ -23,7 +23,7 @@ resets write-ahead log and control information
 # PARAMETERS
 
 **-D**, **--pgdata** _dir_
-> Data directory.
+> مجلد البيانات.
 
 **-n**, **--dry-run**
 > Show what would be done.

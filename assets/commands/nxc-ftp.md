@@ -28,7 +28,7 @@ NetExec FTP protocol module
 
 ```nxc ftp [target] -u [user] -p [password] --get [file]```
 
-**Upload a file**
+**رفع ملف**
 
 ```nxc ftp [target] -u [user] -p [password] --put [local_file] [remote_file]```
 

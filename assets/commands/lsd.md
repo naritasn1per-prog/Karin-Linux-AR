@@ -58,7 +58,7 @@ _FILES_
 > Display one entry per line.
 
 **-R**, **--recursive**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **--tree**
 > Display directory contents as a tree structure.

@@ -12,7 +12,7 @@ Run unit tests for PlatformIO projects
 
 ```pio test -e [native]```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```pio test -f [test_example]```
 

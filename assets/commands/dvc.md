@@ -88,7 +88,7 @@ _COMMAND_
 > Change to directory before executing the command.
 
 **-v**, **--verbose**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
 > يحجب المخرجات.

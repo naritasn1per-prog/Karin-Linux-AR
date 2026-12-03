@@ -12,7 +12,7 @@ System V IPC-based fakeroot daemon
 
 ```faked-sysv --socket [/tmp/fakeroot.sock]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```faked-sysv --debug```
 

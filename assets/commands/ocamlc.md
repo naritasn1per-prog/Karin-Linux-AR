@@ -8,7 +8,7 @@ OCaml bytecode compiler
 
 ```ocamlc -o [program] [source.ml]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```ocamlc -o [program] [file1.ml] [file2.ml]```
 

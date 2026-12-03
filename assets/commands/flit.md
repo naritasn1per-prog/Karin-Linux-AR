@@ -4,11 +4,11 @@ simple Python packaging and publishing
 
 # TLDR
 
-**Initialize new project**
+**تهيئة مشروع جديد**
 
 ```flit init```
 
-**Build package**
+**بناء حزمة**
 
 ```flit build```
 

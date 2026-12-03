@@ -8,7 +8,7 @@ Advanced spam filtering daemon
 
 ```rspamd```
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```rspamd -c [/etc/rspamd/rspamd.conf]```
 
@@ -40,7 +40,7 @@ Advanced spam filtering daemon
 > Test configuration.
 
 **-u**, **--user** _user_
-> Run as user.
+> يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **-g**, **--group** _group_
 > Run as group.

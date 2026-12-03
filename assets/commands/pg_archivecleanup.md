@@ -8,7 +8,7 @@ removes old WAL archive files no longer needed by standby servers
 
 ```pg_archivecleanup [archive_dir] [oldest_kept_wal]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```pg_archivecleanup -n [archive_dir] [oldest_kept_wal]```
 

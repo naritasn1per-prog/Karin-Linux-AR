@@ -28,7 +28,7 @@ creates Angular artifacts using schematics
 
 ```ng generate component [path/name]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```ng generate component [name] --dry-run```
 
@@ -74,7 +74,7 @@ creates Angular artifacts using schematics
 > Disable interactive prompts for options that have a default.
 
 **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **--skip-tests**
 > Do not generate .spec.ts test files.

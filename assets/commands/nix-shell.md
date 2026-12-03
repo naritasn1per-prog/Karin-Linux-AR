@@ -41,7 +41,7 @@ _PATH_
 > Packages to include.
 
 **--run** _CMD_
-> Command to execute.
+> الأمر المطلوب تنفيذه.
 
 **--pure**
 > Clear environment.

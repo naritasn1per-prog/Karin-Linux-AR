@@ -28,7 +28,7 @@ API documentation generator for PHP
 
 ```doctum update [doctum.php] --ignore-parse-errors --no-progress```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```doctum update -v [doctum.php]```
 

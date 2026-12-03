@@ -67,7 +67,7 @@ VCDIFF binary delta encoding
 > Source file to copy from.
 
 **-0** to **-9**
-> Compression level.
+> مستوى الضغط.
 
 **-f**
 > Force overwrite of existing files.

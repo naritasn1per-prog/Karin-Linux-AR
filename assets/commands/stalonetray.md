@@ -28,7 +28,7 @@ Stand-alone X11 system tray
 
 ```stalonetray --icon-gravity [SE]```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```stalonetray --config [~/.config/stalonetray/stalonetrayrc]```
 

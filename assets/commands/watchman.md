@@ -32,7 +32,7 @@ File watching service for large codebases
 
 ```watchman shutdown-server```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```watchman version```
 

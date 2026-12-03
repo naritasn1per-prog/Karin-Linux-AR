@@ -20,7 +20,7 @@ JavaScript task runner for automation
 
 ```grunt --help```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```grunt --verbose```
 

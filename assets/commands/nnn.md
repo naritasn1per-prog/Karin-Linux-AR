@@ -42,7 +42,7 @@ _DIRECTORY_
 > Starting directory.
 
 **-H**
-> Show hidden files.
+> يعرض الملفات المخفية.
 
 **-d**
 > Detail mode.

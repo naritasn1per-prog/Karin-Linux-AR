@@ -4,11 +4,11 @@ Elixir version manager
 
 # TLDR
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```exenv versions```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```exenv install --list```
 

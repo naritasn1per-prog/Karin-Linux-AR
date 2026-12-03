@@ -4,7 +4,7 @@ Hunt the Wumpus cave exploration game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```wump```
 

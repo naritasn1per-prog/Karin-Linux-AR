@@ -8,7 +8,7 @@ simulator for Cloudflare Workers
 
 ```miniflare [worker.js]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```miniflare [worker.js] --port [8787]```
 
@@ -24,7 +24,7 @@ simulator for Cloudflare Workers
 
 ```miniflare [worker.js] --env [.env]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```miniflare [worker.js] --watch```
 

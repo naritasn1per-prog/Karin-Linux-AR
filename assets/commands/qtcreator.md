@@ -8,7 +8,7 @@ Integrated development environment for Qt
 
 ```qtcreator```
 
-**Open project**
+**فتح مشروع**
 
 ```qtcreator [project.pro]```
 
@@ -16,7 +16,7 @@ Integrated development environment for Qt
 
 ```qtcreator [CMakeLists.txt]```
 
-**Open file**
+**فتح ملف**
 
 ```qtcreator [file.cpp]```
 

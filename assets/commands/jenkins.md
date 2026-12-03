@@ -8,11 +8,11 @@ continuous integration and delivery server
 
 ```java -jar jenkins.war```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```java -jar jenkins.war --httpPort=[8888]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```java -jar jenkins.war &```
 

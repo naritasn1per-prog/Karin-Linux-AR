@@ -4,7 +4,7 @@ Search for packages on PyPI
 
 # TLDR
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```poetry search [query]```
 

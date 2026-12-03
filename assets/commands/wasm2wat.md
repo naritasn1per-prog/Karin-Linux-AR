@@ -8,7 +8,7 @@ Disassemble WebAssembly binary to text
 
 ```wasm2wat [input.wasm]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```wasm2wat [input.wasm] -o [output.wat]```
 

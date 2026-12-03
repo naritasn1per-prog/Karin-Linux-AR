@@ -28,7 +28,7 @@ interactive process viewer and system monitor
 
 ```htop -C```
 
-**Show help**
+**عرض المساعدة**
 
 ```htop -h```
 

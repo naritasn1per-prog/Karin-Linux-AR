@@ -164,7 +164,7 @@ With no command, **rdst** opens a numbered menu of these commands. **rdst** _COM
 
 **--config** _FILE_
 
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **-v**, **--verbose**
 

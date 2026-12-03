@@ -4,7 +4,7 @@ terminal bombing arcade game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```bombardier```
 

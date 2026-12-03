@@ -91,7 +91,7 @@ _DIRECTORY_
 > Suppress log output.
 
 **-V**, **--verbose**
-> Verbose logging.
+> التسجيل المفصّل.
 
 **-v**, **--version**
 > يعرض الإصدار.

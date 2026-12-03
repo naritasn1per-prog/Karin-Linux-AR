@@ -24,7 +24,7 @@ AI-powered agentic coding CLI from Augment Code
 
 ```auggie --resume [session_id]```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```auggie --model [sonnet4.5]```
 

@@ -12,7 +12,7 @@ Bun package manager utilities
 
 ```bun pm bin -g```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```bun pm ls```
 

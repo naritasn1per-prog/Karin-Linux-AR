@@ -15,7 +15,7 @@ Start with **config** file
 # PARAMETERS
 
 **-c** _FILE_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ runs K3s Kubernetes clusters in Docker
 
 ```k3d cluster list```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```k3d cluster delete [name]```
 

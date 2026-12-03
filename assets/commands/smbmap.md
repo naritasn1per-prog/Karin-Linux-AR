@@ -16,11 +16,11 @@ Enumerate SMB share permissions and access
 
 ```smbmap -H [192.168.1.100] -u [user] -p [password] -r [share]```
 
-**Download file**
+**تنزيل ملف**
 
 ```smbmap -H [192.168.1.100] -u [user] -p [password] --download '[share/file.txt]'```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```smbmap -H [192.168.1.100] -u [admin] -p [password] -x '[whoami]'```
 
@@ -37,7 +37,7 @@ Enumerate SMB share permissions and access
 > اسم المستخدم.
 
 **-p** _pass_
-> Password.
+> كلمة المرور.
 
 **-d** _domain_
 > Domain.
@@ -46,7 +46,7 @@ Enumerate SMB share permissions and access
 > Recursively list share.
 
 **--download** _path_
-> Download file.
+> ينزّل الملف.
 
 **--upload** _src_ _dst_
 > Upload file.

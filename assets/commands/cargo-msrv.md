@@ -77,7 +77,7 @@ Maintaining an accurate MSRV is important for library authors who want to suppor
 > Target platform
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **--write-msrv**
 > Write found MSRV to Cargo.toml after find

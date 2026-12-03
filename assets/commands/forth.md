@@ -12,7 +12,7 @@ stack-based interactive programming language
 
 ```gforth [script.fs]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```gforth -e "[1 2 + .] [bye]"```
 

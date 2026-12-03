@@ -12,19 +12,19 @@ TeX Live package manager
 
 ```tlmgr update --list```
 
-**Install package**
+**تثبيت حزمة**
 
 ```tlmgr install [package-name]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```tlmgr remove [package-name]```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```tlmgr search [pattern]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```tlmgr list --only-installed```
 
@@ -120,7 +120,7 @@ TeX Live package manager
 > Skip post-install actions; formats and the filename database can go stale.
 
 **-q**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **-v**
 > Show debugging messages; can be repeated.

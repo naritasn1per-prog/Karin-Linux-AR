@@ -16,11 +16,11 @@ musicBrainz's music tagger application
 
 ```picard [/path/to/music/]```
 
-**Show version**
+**عرض الإصدار**
 
 ```picard --version```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```picard -d```
 

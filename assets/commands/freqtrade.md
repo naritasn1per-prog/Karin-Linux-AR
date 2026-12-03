@@ -91,7 +91,7 @@ cryptocurrency trading bot framework
 > Timeframe for backtesting and hyperopt, e.g. _5m_, _1h_
 
 **-V**, **--version**
-> Show version number
+> يعرض رقم الإصدار
 
 **-h**, **--help**
 > يعرض رسالة المساعدة

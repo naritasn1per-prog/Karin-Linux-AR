@@ -42,7 +42,7 @@ WebKit web page to image converter
 > URL to capture (http://, file://, etc.)
 
 **--out** _file_
-> Output file path
+> مسار ملف المخرجات
 
 **--out-format** _format_
 > Output format (overrides extension)

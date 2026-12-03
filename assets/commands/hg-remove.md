@@ -20,7 +20,7 @@ schedules files for removal from the repository
 
 ```hg remove [directory]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```hg remove -n [file]```
 

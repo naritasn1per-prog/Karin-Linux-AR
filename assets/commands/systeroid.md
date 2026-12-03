@@ -61,7 +61,7 @@ Powerful alternative to sysctl with TUI
 > Load parameter values from a configuration file.
 
 **-q**, **--quiet**
-> Suppress normal output.
+> يحجب المخرجات العادية.
 
 **-N**, **--names**
 > Print only parameter names, not values.

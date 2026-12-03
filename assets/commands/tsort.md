@@ -29,7 +29,7 @@ _FILE_
 > يعرض معلومات المساعدة.
 
 **--version**
-> Output version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

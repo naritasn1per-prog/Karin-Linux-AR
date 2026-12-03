@@ -32,7 +32,7 @@ Fast Zsh plugin manager with Turbo mode
 
 ```zinit update [username/repository]```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```zinit list```
 

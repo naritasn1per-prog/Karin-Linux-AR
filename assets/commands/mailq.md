@@ -12,7 +12,7 @@ displays the mail queue
 
 ```mailq -p```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```mailq -v```
 

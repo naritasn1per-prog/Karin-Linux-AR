@@ -16,7 +16,7 @@ Common UNIX Printing System
 
 ```lp -d [printer-name] [file.pdf]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```lp -n [3] [file.pdf]```
 

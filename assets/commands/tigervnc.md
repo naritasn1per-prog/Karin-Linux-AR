@@ -47,7 +47,7 @@ TigerVNC remote desktop viewer
 # PARAMETERS
 
 **-FullScreen**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **-FullScreenAllMonitors**
 > Use all monitors in fullscreen.

@@ -12,7 +12,7 @@ Terminal-based data exploration spreadsheet
 
 ```vd [file.json]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```vd [file1.csv] [file2.xlsx]```
 

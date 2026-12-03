@@ -29,7 +29,7 @@ inspects PlatformIO project configuration and metadata
 > Show project metadata.
 
 **init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **-e**, **--environment** _name_
 > Target environment.

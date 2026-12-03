@@ -12,7 +12,7 @@ daemon component for Deluge BitTorrent client
 
 ```deluged -p [58846]```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```deluged -d```
 
@@ -44,7 +44,7 @@ daemon component for Deluge BitTorrent client
 > يشغّل العملية في المقدّمة.
 
 **-c**, **--config** _DIR_
-> Configuration directory.
+> مجلد الإعدادات.
 
 **-l**, **--logfile** _FILE_
 > Log to specified file.

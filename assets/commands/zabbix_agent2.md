@@ -8,7 +8,7 @@ Next-generation Zabbix monitoring agent
 
 ```zabbix_agent2 -f```
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```zabbix_agent2 -c [/etc/zabbix/zabbix_agent2.conf]```
 

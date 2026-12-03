@@ -20,7 +20,7 @@ Convert markdown to man pages and HTML
 
 ```ronn --server [file.ronn]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```ronn --output-dir [man/] [file.ronn]```
 

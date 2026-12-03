@@ -55,7 +55,7 @@ _DATABASE_
 > Password (prompt if no value).
 
 **-P** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-S** _SOCKET_
 > Unix socket path.

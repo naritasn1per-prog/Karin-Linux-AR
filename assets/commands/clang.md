@@ -39,7 +39,7 @@ The compiler supports modern language standards (C17, C++20, C++23), sanitizers 
 # PARAMETERS
 
 **-o** _file_
-> Output file name
+> اسم ملف المخرجات
 
 **-c**
 > Compile without linking

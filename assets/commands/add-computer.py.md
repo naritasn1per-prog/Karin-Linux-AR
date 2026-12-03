@@ -65,7 +65,7 @@ This is commonly used in penetration testing for resource-based constrained dele
 > AES128 or AES256 hex key for Kerberos pass-the-key authentication.
 
 **-debug**
-> Enable verbose debug output.
+> يفعّل مخرجات تصحيح الأخطاء المفصّلة.
 
 # CAVEATS
 

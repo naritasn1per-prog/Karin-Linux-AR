@@ -75,7 +75,7 @@ Export the **entire symbol library** as SVG
 > Machine-readable JSON description of every subcommand and flag, for automation.
 
 **completions** _bash_|_zsh_|_fish_
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 # PARAMETERS
 

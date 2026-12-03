@@ -8,7 +8,7 @@ Generate beautiful images of source code
 
 ```carbon-now [file.js]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```carbon-now [file.py] --interactive```
 

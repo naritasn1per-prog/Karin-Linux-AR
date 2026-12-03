@@ -4,7 +4,7 @@ JetBrains JavaScript IDE launcher
 
 # TLDR
 
-**Open project**
+**فتح مشروع**
 
 ```webstorm [path/to/project]```
 

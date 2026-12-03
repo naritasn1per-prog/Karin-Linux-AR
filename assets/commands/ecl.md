@@ -12,7 +12,7 @@ Embeddable Common Lisp interpreter
 
 ```ecl -load [file.lisp]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```ecl -eval "(print \"Hello\")"```
 

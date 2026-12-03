@@ -12,7 +12,7 @@ utility functions for ffmpeg processing
 
 ```ffprobe -show_streams [input.mp4]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```ffprobe -print_format json -show_format [input.mp4]```
 

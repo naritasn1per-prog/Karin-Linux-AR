@@ -12,7 +12,7 @@ aligns print cartridges on HP printers
 
 ```hp-align -p [printer-name]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```hp-align -i```
 

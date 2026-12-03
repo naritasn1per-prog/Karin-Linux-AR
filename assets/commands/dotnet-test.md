@@ -4,7 +4,7 @@ test runner for .NET projects
 
 # TLDR
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```dotnet test```
 
@@ -16,7 +16,7 @@ test runner for .NET projects
 
 ```dotnet test --filter "[FullyQualifiedName~UnitTests]"```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```dotnet test --filter "Name=[TestMethodName]"```
 

@@ -37,7 +37,7 @@ The command provides access to the C++ compiler with standard naming convention.
 # PARAMETERS
 
 **-o** _file_
-> Output file name
+> اسم ملف المخرجات
 
 **-c**
 > Compile without linking

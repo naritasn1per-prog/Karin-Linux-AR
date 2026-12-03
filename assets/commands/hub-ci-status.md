@@ -12,7 +12,7 @@ displays the combined CI status for a commit or branch on GitHub
 
 ```hub ci-status [branch-name]```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```hub ci-status -v```
 

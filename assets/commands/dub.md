@@ -4,7 +4,7 @@ D language package manager and build tool
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```dub build```
 
@@ -12,7 +12,7 @@ D language package manager and build tool
 
 ```dub run```
 
-**Initialize new project**
+**تهيئة مشروع جديد**
 
 ```dub init [name]```
 
@@ -24,7 +24,7 @@ D language package manager and build tool
 
 ```dub upgrade```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```dub test```
 
@@ -49,7 +49,7 @@ D language package manager and build tool
 > Build and run.
 
 **test**
-> Run unit tests.
+> يشغّل اختبارات الوحدات.
 
 **init**
 > Initialize new project.

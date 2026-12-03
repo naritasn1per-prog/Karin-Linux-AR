@@ -62,7 +62,7 @@ Terminal weather app with ASCII animations
 > Suppress non-error messages
 
 **-h**, **--help**
-> Print help information
+> يطبع معلومات المساعدة
 
 **-V**, **--version**
 > يطبع معلومات الإصدار

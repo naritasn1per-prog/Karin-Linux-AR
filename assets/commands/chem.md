@@ -16,7 +16,7 @@ groff preprocessor for chemical structure diagrams
 
 ```echo '.cstart\nCH3\nbond\nCH3\n.cend' | chem | groffer```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```chem --version```
 

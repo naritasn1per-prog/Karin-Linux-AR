@@ -8,7 +8,7 @@ HTTP/HTTPS proxy for traffic capture
 
 ```proxify```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```proxify -p [8888]```
 
@@ -39,7 +39,7 @@ HTTP/HTTPS proxy for traffic capture
 # PARAMETERS
 
 **-p**, **--port** _PORT_
-> Listen port.
+> منفذ الاستماع.
 
 **-o**, **--output** _DIR_
 > مجلد المخرجات.

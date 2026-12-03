@@ -20,7 +20,7 @@ Run Ruff linter on Python code
 
 ```ruff check --select [E,F]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```ruff check --watch```
 

@@ -35,7 +35,7 @@ Expose local services to internet
 # PARAMETERS
 
 **--bg**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 **--serve-port** _port_
 > The public-facing port (443, 8443, or 10000; default 443).

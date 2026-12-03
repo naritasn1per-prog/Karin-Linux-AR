@@ -8,7 +8,7 @@ multi-threaded antivirus scanning daemon
 
 ```clamd```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```clamd --foreground```
 

@@ -12,7 +12,7 @@ network security tool for Windows/Active Directory environments
 
 ```netexec smb [target] -u [user] -p [password]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```netexec smb [target] -u [admin] -p [password] -x "[whoami]"```
 

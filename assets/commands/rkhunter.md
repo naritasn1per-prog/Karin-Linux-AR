@@ -66,7 +66,7 @@ Run from **cron** reporting warnings only
 > Optimize output for cron execution (no colors, no keypress).
 
 **--configfile** _file_
-> Use an alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-l**, **--logfile** _file_
 > Write log output to a specific file.

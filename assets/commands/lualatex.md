@@ -28,7 +28,7 @@ teX engine that combines LaTeX with the Lua programming language
 
 ```lualatex -jobname=[output] [document.tex]```
 
-**Show version**
+**عرض الإصدار**
 
 ```lualatex --version```
 

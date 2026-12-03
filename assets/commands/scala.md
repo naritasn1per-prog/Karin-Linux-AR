@@ -4,11 +4,11 @@ Scala programming language interpreter and REPL
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```scala```
 
-**Run script**
+**تشغيل سكربت**
 
 ```scala [script.scala]```
 
@@ -16,7 +16,7 @@ Scala programming language interpreter and REPL
 
 ```scala -cp [lib.jar] [script.scala]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```scala -e "println(1 + 2)"```
 

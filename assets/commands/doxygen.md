@@ -64,7 +64,7 @@ _CONFIGFILE_
 > Run with unbuffered output, so progress appears immediately when piped.
 
 **-v**, **--version**
-> Show the version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > يعرض معلومات المساعدة.

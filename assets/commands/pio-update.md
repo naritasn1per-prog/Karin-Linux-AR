@@ -4,7 +4,7 @@ Update PlatformIO packages and libraries (deprecated)
 
 # TLDR
 
-**Update all packages**
+**تحديث جميع الحزم**
 
 ```pio update```
 

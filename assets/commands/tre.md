@@ -28,7 +28,7 @@ Modern tree replacement with editor integration
 
 ```tre -d```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```tre -j```
 

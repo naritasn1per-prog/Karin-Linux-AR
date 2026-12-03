@@ -32,7 +32,7 @@ Find duplicate files and filesystem lint
 
 ```rmlint --dry-run [/path/to/directory]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```rmlint -o json [/path/to/directory]```
 

@@ -32,7 +32,7 @@ flexible Mail Transfer Agent
 
 ```exim -bt [user@example.com]```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```exim -bV```
 

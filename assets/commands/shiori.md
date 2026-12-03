@@ -4,7 +4,7 @@ Self-hosted bookmark manager with web interface
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```shiori serve```
 

@@ -24,7 +24,7 @@ minimal terminal typing speed test with programming-language word lists
 
 ```typtea start --list-langs```
 
-**Show help**
+**عرض المساعدة**
 
 ```typtea --help```
 

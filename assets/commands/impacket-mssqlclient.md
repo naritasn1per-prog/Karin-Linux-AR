@@ -12,7 +12,7 @@ connects to Microsoft SQL Server databases for executing queries and database
 
 ```impacket-mssqlclient -windows-auth [domain]/[user]:[password]@[target]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```impacket-mssqlclient -port [1433] [user]:[password]@[target]```
 

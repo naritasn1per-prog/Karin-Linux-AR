@@ -43,7 +43,7 @@ Supabase local development and deployment CLI
 # PARAMETERS
 
 **init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **start**
 > Start local stack.
@@ -64,7 +64,7 @@ Supabase local development and deployment CLI
 > Create migration.
 
 **status**
-> Show status.
+> يعرض الحالة.
 
 **--project-ref** _ID_
 > Project reference.

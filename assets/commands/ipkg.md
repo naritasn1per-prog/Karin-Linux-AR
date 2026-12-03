@@ -8,19 +8,19 @@ lightweight package manager for embedded Linux systems
 
 ```ipkg update```
 
-**Install package**
+**تثبيت حزمة**
 
 ```ipkg install [package]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```ipkg remove [package]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```ipkg list_installed```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```ipkg list | grep [pattern]```
 
@@ -41,7 +41,7 @@ lightweight package manager for embedded Linux systems
 > يثبّت الحزمة.
 
 **remove** _package_
-> Remove package.
+> يزيل الحزمة.
 
 **upgrade**
 > Upgrade all packages.

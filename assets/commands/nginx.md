@@ -12,7 +12,7 @@ web server and reverse proxy
 
 ```nginx -t```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```nginx -s reload```
 
@@ -24,7 +24,7 @@ web server and reverse proxy
 
 ```nginx -s quit```
 
-**Show version**
+**عرض الإصدار**
 
 ```nginx -v```
 

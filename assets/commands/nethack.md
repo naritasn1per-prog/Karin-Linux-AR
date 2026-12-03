@@ -20,7 +20,7 @@ classic roguelike dungeon exploration game
 
 ```nethack -u [playername]```
 
-**Show version**
+**عرض الإصدار**
 
 ```nethack --version```
 

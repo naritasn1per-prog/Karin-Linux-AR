@@ -8,7 +8,7 @@ PBM to ZjStream converter for HP and Minolta printers
 
 ```foo2zjs [options] < [input.pbm] > [output.prn]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2zjs -r [600] < [input.pbm] > [output.prn]```
 
@@ -20,7 +20,7 @@ PBM to ZjStream converter for HP and Minolta printers
 
 ```foo2zjs -c < [input.ppm] > [output.prn]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```foo2zjs -n [3] < [input.pbm] > [output.prn]```
 

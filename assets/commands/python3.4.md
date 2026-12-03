@@ -8,11 +8,11 @@ Python 3.4 interpreter with asyncio and pathlib
 
 ```python3.4 [script.py]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```python3.4```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```python3.4 -c "[print('hello')]"```
 

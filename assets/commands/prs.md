@@ -20,7 +20,7 @@ TUI for tracking GitHub pull requests from the terminal
 
 ```prs -q '[type:pr state:open]' -n [30]```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```prs --config-path [path/to/prs.yml]```
 

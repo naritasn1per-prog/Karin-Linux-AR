@@ -8,7 +8,7 @@ Trace bitmaps into vector graphics
 
 ```potrace -s [input.bmp] -o [output.svg]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```potrace -b pdf [input.bmp] -o [output.pdf]```
 

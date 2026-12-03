@@ -20,7 +20,7 @@ Wake-on-LAN magic packet sender
 
 ```sudo etherwake -p [password] [00:11:22:33:44:55]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```sudo etherwake -D [00:11:22:33:44:55]```
 

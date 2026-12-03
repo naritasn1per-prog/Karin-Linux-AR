@@ -8,11 +8,11 @@ Legacy Python 2.7 interpreter
 
 ```python2.7 [script.py]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```python2.7```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```python2.7 -c "[print 'hello']"```
 

@@ -12,7 +12,7 @@ control interface for strongSwan/Libreswan IPsec VPN implementations
 
 ```sudo ipsec stop```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```sudo ipsec status```
 
@@ -20,7 +20,7 @@ control interface for strongSwan/Libreswan IPsec VPN implementations
 
 ```sudo ipsec statusall```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```sudo ipsec reload```
 
@@ -32,7 +32,7 @@ control interface for strongSwan/Libreswan IPsec VPN implementations
 
 ```sudo ipsec down [connection]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```ipsec --version```
 
@@ -62,7 +62,7 @@ control interface for strongSwan/Libreswan IPsec VPN implementations
 > Show detailed status.
 
 **reload**
-> Reload configuration.
+> يعيد تحميل الإعدادات.
 
 **up** _connection_
 > Start connection.

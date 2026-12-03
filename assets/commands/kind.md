@@ -20,7 +20,7 @@ runs Kubernetes clusters in Docker containers
 
 ```kind get clusters```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```kind delete cluster --name [my-cluster]```
 

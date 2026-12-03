@@ -42,7 +42,7 @@ ABC music notation to LilyPond converter
 > يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -43,7 +43,7 @@ SMB/CIFS file sharing and Active Directory server
 > Set debug logging level (0-10)
 
 **-s** _file_, **--configfile**=_file_
-> Use alternate configuration file
+> يستخدم ملف إعدادات بديلًا
 
 **--no-process-group**
 > Don't create a new process group

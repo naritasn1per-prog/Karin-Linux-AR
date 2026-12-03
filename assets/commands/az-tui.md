@@ -30,7 +30,7 @@ Terminal UI for managing Azure Container Apps
 > Use mock data instead of connecting to Azure CLI
 
 **-version**
-> Print version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

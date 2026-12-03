@@ -48,7 +48,7 @@ Task runner for local and remote hosts via SSH
 > Open the corresponding sake.yaml entry in **$EDITOR**.
 
 **completion** _bash_|_zsh_|_fish_
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 **--all**
 > Target all servers.

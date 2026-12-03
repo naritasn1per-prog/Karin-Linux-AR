@@ -8,7 +8,7 @@ compresses files using the LZO library
 
 ```lzop [file]```
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```lzop -d [file.lzo]```
 
@@ -20,7 +20,7 @@ compresses files using the LZO library
 
 ```lzop -9 [file]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```lzop -t [file.lzo]```
 

@@ -43,7 +43,7 @@ Interactive grep with editor integration
 > Line numbers.
 
 **-i**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 # DESCRIPTION
 

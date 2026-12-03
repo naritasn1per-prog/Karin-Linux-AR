@@ -35,10 +35,10 @@ Walk SNMP MIB trees retrieving all values
 # PARAMETERS
 
 **-v** _VERSION_
-> SNMP version (1, 2c, 3).
+> إصدار SNMP ‏(1, 2c, 3).
 
 **-c** _COMMUNITY_
-> Community string.
+> سلسلة المجموعة.
 
 **-u** _USER_
 > SNMPv3 username.

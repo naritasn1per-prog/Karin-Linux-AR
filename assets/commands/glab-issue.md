@@ -88,7 +88,7 @@ Manage GitLab issues from the command line
 > Create as a confidential issue.
 
 **-w**, **--web**
-> Open in browser.
+> يفتح في المتصفح.
 
 # DESCRIPTION
 

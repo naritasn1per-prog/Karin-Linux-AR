@@ -23,10 +23,10 @@ Cancel an ongoing Pulumi stack update
 # PARAMETERS
 
 **-s**, **--stack** _name_
-> Target stack.
+> المكدّس المستهدف.
 
 **-y**, **--yes**
-> Skip confirmation.
+> يتجاوز طلب التأكيد.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ fast static site generator written in Go
 
 ```hugo new content [posts/my-post.md]```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```hugo server```
 

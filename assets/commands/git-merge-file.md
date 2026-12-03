@@ -16,7 +16,7 @@ Three-way file merging
 
 ```git merge-file -p [current] [base] [other]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```git merge-file -q [current] [base] [other]```
 

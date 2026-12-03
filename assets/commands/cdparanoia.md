@@ -24,7 +24,7 @@ CD audio ripper with error correction
 
 ```cdparanoia -r [1] [track.raw]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```cdparanoia -v [1]```
 

@@ -12,7 +12,7 @@ detect character encoding of text files
 
 ```chardet [file1.txt] [file2.txt] [file3.txt]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [file.txt] | chardet```
 

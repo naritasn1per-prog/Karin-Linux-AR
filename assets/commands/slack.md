@@ -32,7 +32,7 @@ Slack app development command-line interface
 
 ```slack login```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```slack version```
 

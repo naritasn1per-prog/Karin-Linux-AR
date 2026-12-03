@@ -8,11 +8,11 @@ JIT-compiled Python interpreter for speed
 
 ```pypy [script.py]```
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```pypy```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```pypy [script.py] [arg1] [arg2]```
 

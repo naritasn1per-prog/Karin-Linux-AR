@@ -12,7 +12,7 @@ package manager for OCaml libraries
 
 ```ocamlfind ocamlopt -package [core,yojson] -linkpkg [program.ml] -o [program]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```ocamlfind list```
 
@@ -28,11 +28,11 @@ package manager for OCaml libraries
 
 ```ocamlfind query -r [package]```
 
-**Install package**
+**تثبيت حزمة**
 
 ```ocamlfind install [package] META [*.cmi] [*.cmo] [*.cma]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```ocamlfind remove [package]```
 
@@ -58,7 +58,7 @@ package manager for OCaml libraries
 > يثبّت الحزمة.
 
 **remove** _PKG_
-> Remove package.
+> يزيل الحزمة.
 
 **-package** _PKGS_
 > Packages to use (comma-separated).

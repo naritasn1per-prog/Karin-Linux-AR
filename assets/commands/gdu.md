@@ -32,7 +32,7 @@ Fast disk usage analyzer with interactive TUI
 
 ```gdu -x [/]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```gdu -v```
 

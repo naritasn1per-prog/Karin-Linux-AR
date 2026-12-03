@@ -45,7 +45,7 @@ The application supports over 20 visual effects including distortions, color fil
 > Print help information and exit
 
 **-v, --version**
-> Print version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # CAVEATS
 

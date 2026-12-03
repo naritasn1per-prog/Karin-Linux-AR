@@ -8,11 +8,11 @@ server for netperf testing
 
 ```netserver```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```netserver -p [12865]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```netserver -D```
 

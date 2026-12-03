@@ -98,7 +98,7 @@ _FILENAME_
 > Keep data URIs, such as base64 images, in the output. By default they are truncated.
 
 **-v**, **--version**
-> Show the version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.

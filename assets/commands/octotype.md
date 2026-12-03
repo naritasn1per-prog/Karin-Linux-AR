@@ -56,7 +56,7 @@ Terminal typing trainer inspired by Monkeytype
 > يعرض المساعدة.
 
 **-V**, **--version**
-> Show the version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

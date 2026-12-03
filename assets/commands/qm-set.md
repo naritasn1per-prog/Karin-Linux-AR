@@ -43,7 +43,7 @@ Add **network** device
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the virtual machine
+> المعرّف الرقمي للآلة الافتراضية
 
 **--name** _string_
 > Set the VM name displayed in the GUI

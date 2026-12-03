@@ -24,7 +24,7 @@ GStreamer media file metadata analyzer
 
 ```gst-discoverer-1.0 -c [video.mp4]```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```gst-discoverer-1.0 -t [30] [video.mp4]```
 

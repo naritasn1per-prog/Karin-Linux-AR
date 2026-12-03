@@ -4,7 +4,7 @@ Open-source web browser with extensive command-line controls
 
 # TLDR
 
-**Open URL**
+**فتح عنوان URL**
 
 ```chromium-browser [https://example.com]```
 

@@ -8,7 +8,7 @@ displays raster dataset information
 
 ```gdalinfo [file.tif]```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```gdalinfo -stats [file.tif]```
 

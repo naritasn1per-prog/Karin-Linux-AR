@@ -38,7 +38,7 @@ Retrieve and display channel notices
 > Select the backend used for normal output rendering.
 
 **-v**, **--verbose**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
 > Do not display the progress bar.
@@ -46,7 +46,7 @@ Retrieve and display channel notices
 # CONFIGURATION
 
 **~/.condarc**
-> User-level conda configuration for channels, package settings, and solver options.
+> إعدادات conda على مستوى المستخدم للقنوات وإعدادات الحزم وخيارات محلّل التبعيات.
 
 **/etc/conda/.condarc**
 > System-wide conda configuration (also searched in **$CONDA_ROOT/.condarc**).

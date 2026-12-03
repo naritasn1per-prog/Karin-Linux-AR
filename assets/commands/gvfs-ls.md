@@ -34,7 +34,7 @@ _LOCATION_
 > File or directory path or URI (defaults to the current directory).
 
 **-h**, **--hidden**
-> Show hidden files.
+> يعرض الملفات المخفية.
 
 **-l**, **--long**
 > Long listing format.

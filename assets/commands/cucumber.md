@@ -51,7 +51,7 @@ Features describe behavior in Given/When/Then format that both developers and st
 > Output format (pretty, progress, html, json).
 
 **-o**, **--out** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 **-r**, **--require** _path_
 > Require files before execution.

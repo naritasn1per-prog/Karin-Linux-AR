@@ -48,7 +48,7 @@ Create thumbnail contact sheets from images
 > Enable color quantization (default for PPM input).
 
 **-quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 # DESCRIPTION
 

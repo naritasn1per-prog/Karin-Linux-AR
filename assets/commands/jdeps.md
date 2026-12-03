@@ -113,7 +113,7 @@ _PATH_
 > Write DOT files for graph visualization.
 
 **-q**, **-quiet**
-> Suppress warning messages.
+> يحجب رسائل التحذير.
 
 **--help**
 > يعرض معلومات المساعدة.

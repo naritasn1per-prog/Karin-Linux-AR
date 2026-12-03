@@ -16,7 +16,7 @@ removes packages not in dependencies
 
 ```npm prune --dry-run```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```npm prune --json```
 

@@ -29,7 +29,7 @@ list repositories in container registries
 > Specifies the platform in the form os/arch (e.g., linux/amd64).
 
 **--insecure**
-> Allow image references to be fetched without TLS.
+> يسمح بجلب مراجع الصور دون TLS.
 
 # DESCRIPTION
 

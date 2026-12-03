@@ -43,7 +43,7 @@ _QUERY_
 > Limit to website.
 
 **--open**
-> Open in browser.
+> يفتح في المتصفح.
 
 **-l** _LANG_
 > Language code (e.g., en, fr, de).
@@ -55,7 +55,7 @@ _QUERY_
 > Country code for localized results.
 
 **--json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 **--noprompt**
 > Non-interactive mode (no prompt, print results and exit).

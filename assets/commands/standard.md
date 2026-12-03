@@ -20,7 +20,7 @@ Zero-configuration JavaScript style linter
 
 ```standard --parser [babel-eslint]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```standard --verbose```
 

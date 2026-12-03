@@ -16,7 +16,7 @@ command-line interface for OpenAI language models
 
 ```cat [file.txt] | chatgpt "[Summarize this text]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```chatgpt --model [gpt-4] "[prompt]"```
 

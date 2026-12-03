@@ -106,7 +106,7 @@ Private certificate authority server
 > Key size.
 
 **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 # DESCRIPTION
 

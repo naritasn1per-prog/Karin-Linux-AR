@@ -12,7 +12,7 @@ prints files to a printer
 
 ```lp -d [printer_name] [file]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```lp -n [3] [file]```
 

@@ -4,7 +4,7 @@ command-line tool for the Flutter UI framework
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```flutter create [app_name]```
 
@@ -20,7 +20,7 @@ command-line tool for the Flutter UI framework
 
 ```flutter pub get```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```flutter test```
 

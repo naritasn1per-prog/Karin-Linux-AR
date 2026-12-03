@@ -16,7 +16,7 @@ Google memory and hardware stress tester
 
 ```stressapptest -f [/tmp/testfile] -s [60]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```stressapptest -v [2] -s [60]```
 
@@ -66,7 +66,7 @@ Google memory and hardware stress tester
 > Verbosity level.
 
 **-l** _FILE_
-> Log file.
+> ملف السجل.
 
 **-W**
 > Use warm copy (memory copy with cache warming).

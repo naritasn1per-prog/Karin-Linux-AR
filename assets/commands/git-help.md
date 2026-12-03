@@ -43,7 +43,7 @@ _GUIDE_
 > List available guides.
 
 **--web**, **-w**
-> Open in browser.
+> يفتح في المتصفح.
 
 **--man**, **-m**
 > Use man format (default).

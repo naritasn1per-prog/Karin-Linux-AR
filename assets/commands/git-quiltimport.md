@@ -12,7 +12,7 @@ Import quilt patches to commits
 
 ```git quiltimport --patches [patches/]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```git quiltimport -n```
 

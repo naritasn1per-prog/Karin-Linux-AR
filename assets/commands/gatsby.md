@@ -12,7 +12,7 @@ React-based static site generator
 
 ```gatsby new [site-name] [https://github.com/user/starter]```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```gatsby develop```
 
@@ -20,7 +20,7 @@ React-based static site generator
 
 ```gatsby develop -H [0.0.0.0] -p [8000]```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```gatsby build```
 
@@ -46,7 +46,7 @@ React-based static site generator
 > Create new site.
 
 **develop**
-> Start development server.
+> يشغّل خادم التطوير.
 
 **build**
 > Build production site.

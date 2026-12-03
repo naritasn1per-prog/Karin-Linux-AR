@@ -24,7 +24,7 @@ pushes changes to Git remotes
 
 ```jj git push --change [change_id]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```jj git push --dry-run```
 

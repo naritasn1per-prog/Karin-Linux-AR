@@ -8,11 +8,11 @@ PBM to XQX converter for HP LaserJet printers
 
 ```foo2xqx [options] < [input.pbm] > [output.prn]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2xqx -r [600] < [input.pbm] > [output.prn]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```foo2xqx -p [letter] < [input.pbm] > [output.prn]```
 
@@ -29,7 +29,7 @@ PBM to XQX converter for HP LaserJet printers
 > حجم الورق (letter, a4, legal).
 
 **-m** _MEDIA_
-> Media type.
+> نوع الوسائط.
 
 **-n** _COPIES_
 > عدد النسخ.

@@ -101,7 +101,7 @@ Free the **download cache**
 > Display detailed information about a package
 
 **list**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **depends** _package_
 > Show package dependencies

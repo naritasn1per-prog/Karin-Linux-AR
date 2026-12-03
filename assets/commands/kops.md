@@ -16,7 +16,7 @@ manages production Kubernetes clusters
 
 ```kops validate cluster [cluster.example.com]```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```kops delete cluster [cluster.example.com] --yes```
 

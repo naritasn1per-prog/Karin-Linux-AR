@@ -20,7 +20,7 @@ Concise NVIDIA GPU status monitor
 
 ```gpustat -cp```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```gpustat --json```
 

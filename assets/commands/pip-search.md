@@ -4,7 +4,7 @@ Search PyPI for packages (deprecated)
 
 # TLDR
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```pip search [query]```
 

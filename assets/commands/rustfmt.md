@@ -32,7 +32,7 @@ Format Rust source code automatically
 
 ```rustfmt --emit diff [main.rs]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```rustfmt --config-path [rustfmt.toml] [main.rs]```
 

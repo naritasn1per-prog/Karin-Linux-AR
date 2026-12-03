@@ -42,7 +42,7 @@ _targets_
 > Read target paths from file, one per line.
 
 **--quiet**, **-q**
-> Suppress normal output.
+> يحجب المخرجات العادية.
 
 # DESCRIPTION
 

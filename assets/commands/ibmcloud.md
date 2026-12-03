@@ -32,7 +32,7 @@ CLI for managing resources on IBM Cloud
 
 ```ibmcloud plugin install [plugin-name]```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```ibmcloud plugin list```
 

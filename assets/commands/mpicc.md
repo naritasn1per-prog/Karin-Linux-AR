@@ -8,7 +8,7 @@ compiles MPI C programs
 
 ```mpicc -o [program] [source.c]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```mpicc -O2 -o [program] [source.c]```
 

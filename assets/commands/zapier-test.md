@@ -4,7 +4,7 @@ Run Zapier integration tests
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```zapier-platform test```
 

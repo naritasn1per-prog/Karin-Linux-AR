@@ -46,7 +46,7 @@ fast web crawler for gathering URLs and JavaScript file references
 > Number of concurrent workers (default 8).
 
 **-insecure**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **-dr**
 > Disable following redirects.

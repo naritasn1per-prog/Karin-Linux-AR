@@ -35,7 +35,7 @@ Interactive PHP shell and runtime debugger
 # PARAMETERS
 
 **-c**, **--config** _FILE_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **--cwd** _PATH_
 > Use alternate working directory.

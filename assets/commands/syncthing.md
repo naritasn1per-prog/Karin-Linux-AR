@@ -28,7 +28,7 @@ Peer-to-peer continuous file synchronization
 
 ```syncthing --device-id```
 
-**Show version**
+**عرض الإصدار**
 
 ```syncthing --version```
 
@@ -39,7 +39,7 @@ Peer-to-peer continuous file synchronization
 # PARAMETERS
 
 **--home** _DIR_
-> Configuration directory.
+> مجلد الإعدادات.
 
 **--config** _DIR_
 > مسار ملف الإعدادات.
@@ -72,7 +72,7 @@ Peer-to-peer continuous file synchronization
 > Reset delta index.
 
 **--logfile** _FILE_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--logflags** _FLAGS_
 > Log flags.

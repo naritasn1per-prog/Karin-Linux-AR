@@ -8,7 +8,7 @@ Ada program build utility
 
 ```gnatmake [main.adb]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```gnatmake -O2 [main.adb]```
 

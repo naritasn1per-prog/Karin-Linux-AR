@@ -12,7 +12,7 @@ deletes files from MS-DOS filesystems
 
 ```mdel [a:*.bak]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mdel -v [a:file.txt]```
 

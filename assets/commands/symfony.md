@@ -4,7 +4,7 @@ Symfony PHP framework development CLI
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```symfony new [project_name]```
 
@@ -16,7 +16,7 @@ Create a project with a **specific Symfony version**
 
 ```symfony new [project_name] --version=[lts]```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```symfony server:start```
 

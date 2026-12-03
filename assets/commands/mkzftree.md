@@ -16,7 +16,7 @@ creates compressed filesystem trees
 
 ```mkzftree -f [input/] [output/]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mkzftree -v [input/] [output/]```
 

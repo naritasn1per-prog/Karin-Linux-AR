@@ -28,7 +28,7 @@ cert-manager CLI for Kubernetes
 
 ```cmctl inspect secret [secret-name]```
 
-**Show version**
+**عرض الإصدار**
 
 ```cmctl version```
 

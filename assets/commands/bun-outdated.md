@@ -8,7 +8,7 @@ Check for outdated dependencies
 
 ```bun outdated```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```bun outdated --json```
 

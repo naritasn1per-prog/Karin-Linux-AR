@@ -12,7 +12,7 @@ Secure interactive file transfer over SSH
 
 ```sftp -P [port] [user]@[hostname]```
 
-**Upload a file**
+**رفع ملف**
 
 ```sftp> put [local_file] [remote_path]```
 

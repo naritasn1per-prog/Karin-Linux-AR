@@ -23,7 +23,7 @@ Discover PPPoE access concentrators
 # PARAMETERS
 
 **-I** _INTERFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-V**
 > يعرض مخرجات مفصّلة.

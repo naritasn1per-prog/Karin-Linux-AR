@@ -24,7 +24,7 @@ AES-based file encryption and decryption
 
 ```ccrypt -k [keyfile] [file.txt]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```ccrypt -f [file.txt]```
 
@@ -73,7 +73,7 @@ Keys are prompted interactively by default and must be entered twice for encrypt
 > Print progress info
 
 **-q**, **--quiet**
-> Suppress warnings
+> يحجب التحذيرات
 
 **-b**, **--brave**
 > Ask for key only once

@@ -20,7 +20,7 @@ GNU execution profiler
 
 ```gprof -a [program]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```gprof [program] > [profile.txt]```
 

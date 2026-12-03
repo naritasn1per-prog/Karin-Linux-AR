@@ -12,7 +12,7 @@ Syntax highlight source code
 
 ```pygmentize -f [html] [file.py]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```pygmentize -o [output.html] [file.py]```
 

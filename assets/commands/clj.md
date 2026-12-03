@@ -4,7 +4,7 @@ Clojure CLI with readline support
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```clj```
 

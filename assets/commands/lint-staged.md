@@ -24,7 +24,7 @@ Run linters on git staged files
 
 ```npx lint-staged --diff="[branch1]...[branch2]"```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```npx lint-staged --verbose```
 

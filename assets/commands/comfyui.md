@@ -8,7 +8,7 @@ node-based workflow system for Stable Diffusion
 
 ```python [main.py]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```python [main.py] --port [8188]```
 

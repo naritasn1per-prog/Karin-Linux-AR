@@ -16,7 +16,7 @@ validates links in websites and documents
 
 ```linkchecker -r [https://example.com]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```linkchecker -o html -F html/[report.html] [url]```
 

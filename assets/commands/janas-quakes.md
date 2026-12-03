@@ -33,7 +33,7 @@ Italy and the seas around it (about 35–48° N, 6–19° E, plus seas that reac
 # PARAMETERS
 
 **-h**, **--help**
-> Print usage and exit 0. Any other argument exits 2.
+> يطبع طريقة الاستخدام وينهي التنفيذ بحالة الخروج 0. عند تمرير أي معامل آخر ينهي التنفيذ بحالة الخروج 2.
 
 # CONFIGURATION
 

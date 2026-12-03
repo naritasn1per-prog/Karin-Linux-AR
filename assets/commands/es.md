@@ -12,7 +12,7 @@ Extensible shell with functional programming features
 
 ```es -c "[echo hello]"```
 
-**Run script**
+**تشغيل سكربت**
 
 ```es [script.es]```
 

@@ -12,7 +12,7 @@ Fast Rust-based static site generator
 
 ```zola build```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```zola serve```
 

@@ -109,7 +109,7 @@ Open-source Geographic Information System
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help text.
+> يعرض نص المساعدة.
 
 # DESCRIPTION
 

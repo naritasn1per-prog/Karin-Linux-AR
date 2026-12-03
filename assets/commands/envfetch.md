@@ -36,7 +36,7 @@ Cross-platform CLI for environment variables
 > Output as shell export commands
 
 **--no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 **-v, --version**
 > يعرض الإصدار ثم ينهي التنفيذ

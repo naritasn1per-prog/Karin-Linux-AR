@@ -84,7 +84,7 @@ The command reports disk usage (actual blocks consumed) rather than apparent fil
 > Follow symbolic links
 
 **--exclude=**_pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **--time**
 > Show last modification time

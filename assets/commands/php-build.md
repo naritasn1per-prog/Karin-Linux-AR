@@ -27,7 +27,7 @@ builds PHP versions from source for use with phpenv or standalone
 # PARAMETERS
 
 **--definitions**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **-v**
 > وضع المخرجات المفصّلة.

@@ -91,7 +91,7 @@ lightweight VM manager for Ubuntu instances
 > Instance name.
 
 **--cpus** _NUM_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--memory** _SIZE_
 > RAM allocation (e.g., 2G).

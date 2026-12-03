@@ -32,7 +32,7 @@ measures network bandwidth between two endpoints
 
 ```iperf -c [server_ip] -u -b [100M]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```iperf -c [server_ip] -p [5001]```
 

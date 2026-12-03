@@ -12,7 +12,7 @@ JavaScript code quality tool
 
 ```jshint [file1.js] [file2.js]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```jshint --config [.jshintrc] [file.js]```
 
@@ -20,7 +20,7 @@ JavaScript code quality tool
 
 ```jshint [src/]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```jshint --verbose [file.js]```
 

@@ -84,7 +84,7 @@ List runveil containers on this node
 
 **version**
 
-> Print the version
+> يطبع الإصدار
 
 # DESCRIPTION
 

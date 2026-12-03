@@ -24,7 +24,7 @@ Live-reloading development server for Go applications
 
 ```air --build.cmd "go build -o bin/api cmd/run.go" --build.bin "./bin/api"```
 
-**Show help**
+**عرض المساعدة**
 
 ```air -h```
 

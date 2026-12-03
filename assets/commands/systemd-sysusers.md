@@ -47,7 +47,7 @@ Specify **root directory**
 > Operate on a disk image
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 **-h, --help**
 > يعرض رسالة المساعدة

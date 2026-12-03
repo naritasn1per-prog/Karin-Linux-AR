@@ -65,7 +65,7 @@ Set hardware clock to **local time**
 # PARAMETERS
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 **--no-ask-password**
 > Do not prompt for password

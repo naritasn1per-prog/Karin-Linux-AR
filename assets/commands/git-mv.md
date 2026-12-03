@@ -12,7 +12,7 @@ Move or rename tracked files
 
 ```git mv [file.txt] [directory/]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```git mv -f [source] [destination]```
 
@@ -20,7 +20,7 @@ Move or rename tracked files
 
 ```git mv [file1.txt] [file2.txt] [directory/]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```git mv -n [source] [destination]```
 

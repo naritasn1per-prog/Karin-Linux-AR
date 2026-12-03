@@ -16,7 +16,7 @@ detects malicious VBA macros in Microsoft Office documents
 
 ```mraptor -r [directory/]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```mraptor -j [document.xlsm]```
 

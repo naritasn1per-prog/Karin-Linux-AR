@@ -12,7 +12,7 @@ Manage multiple Python versions
 
 ```pyenv install [3.12.0]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```pyenv versions```
 

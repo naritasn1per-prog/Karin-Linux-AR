@@ -4,7 +4,7 @@ Distributed version control system
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```bk clone [bk://server/repository]```
 

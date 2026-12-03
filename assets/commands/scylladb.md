@@ -55,10 +55,10 @@ High-performance Cassandra-compatible NoSQL database
 # CQLSH PARAMETERS
 
 **-u**, **--username** _user_
-> Authentication username.
+> اسم المستخدم للمصادقة.
 
 **-p**, **--password** _pass_
-> Authentication password.
+> كلمة مرور المصادقة.
 
 **-k**, **--keyspace** _keyspace_
 > Initial keyspace.

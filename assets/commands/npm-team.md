@@ -55,7 +55,7 @@ manages organization teams
 > Output in tab-separated parseable format.
 
 **--json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 **--help**
 > يعرض معلومات المساعدة.

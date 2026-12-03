@@ -24,7 +24,7 @@ Feature-rich todo.txt task manager
 
 ```topydo postpone [number] [1w]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```topydo prompt```
 

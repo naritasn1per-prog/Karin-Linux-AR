@@ -16,7 +16,7 @@ Publish packages to PyPI or repositories
 
 ```poetry publish -r [repository]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```poetry publish --dry-run```
 

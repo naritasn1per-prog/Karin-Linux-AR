@@ -8,7 +8,7 @@ laravel framework's command line interface
 
 ```php artisan list```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```php artisan serve```
 
@@ -55,7 +55,7 @@ laravel framework's command line interface
 # PARAMETERS
 
 **serve**
-> Start development server.
+> يشغّل خادم التطوير.
 
 **migrate**
 > Run database migrations.

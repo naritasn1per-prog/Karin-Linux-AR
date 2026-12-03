@@ -20,7 +20,7 @@ Modern API client that lives in your terminal
 
 ```posting import [postman_collection.json]```
 
-**Display help**
+**عرض المساعدة**
 
 ```posting --help```
 
@@ -37,7 +37,7 @@ Modern API client that lives in your terminal
 > Load environment variables from a .env file (may be repeated).
 
 **--config** _FILE_
-> Use an alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **import** _FILE_
 > Import a Postman v2.1 collection into a Posting collection.

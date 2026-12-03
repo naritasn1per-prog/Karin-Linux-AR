@@ -4,7 +4,7 @@ netlify CLI shorthand
 
 # TLDR
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```ntl dev```
 

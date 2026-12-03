@@ -12,7 +12,7 @@ google's automated web auditing tool
 
 ```lighthouse [https://example.com] --output-path [report.html]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```lighthouse [https://example.com] --output json```
 
@@ -68,7 +68,7 @@ google's automated web auditing tool
 > Path to a performance budget JSON file.
 
 **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Extensible archive format tool
 
 ```xar -cf [archive.xar] [files]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```xar -xf [archive.xar]```
 

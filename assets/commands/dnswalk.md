@@ -16,7 +16,7 @@ DNS zone validator and debugger
 
 ```dnswalk -l [domain.com.]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```dnswalk -d [domain.com.]```
 

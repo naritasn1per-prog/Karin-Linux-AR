@@ -31,7 +31,7 @@ Create a new Pulumi project from template
 # PARAMETERS
 
 **--name** _name_
-> Project name.
+> اسم المشروع.
 
 **--description** _desc_
 > Project description.
@@ -46,7 +46,7 @@ Create a new Pulumi project from template
 > Skip prompts with defaults.
 
 **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **-g**, **--generate-only**
 > Generate without creating stack.

@@ -8,7 +8,7 @@ provides a web interface for hledger
 
 ```hledger-web```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```hledger-web --port [5001]```
 

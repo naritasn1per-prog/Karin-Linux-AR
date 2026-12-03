@@ -20,7 +20,7 @@ Erlang compiler for BEAM bytecode
 
 ```erlc -I [include] [module.erl]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```erlc [*.erl]```
 

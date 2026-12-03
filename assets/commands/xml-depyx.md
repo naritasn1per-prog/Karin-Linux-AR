@@ -8,7 +8,7 @@ Convert PYX notation back to XML
 
 ```xml depyx [file.pyx]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [file.pyx] | xml depyx```
 

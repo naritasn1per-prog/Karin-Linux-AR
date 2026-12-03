@@ -24,11 +24,11 @@ Drop-down terminal emulator
 
 ```tilda -c [~/.config/tilda/config_0]```
 
-**Show version**
+**عرض الإصدار**
 
 ```tilda --version```
 
-**Display help**
+**عرض المساعدة**
 
 ```tilda --help```
 

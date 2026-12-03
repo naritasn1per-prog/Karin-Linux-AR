@@ -39,7 +39,7 @@ GUI version of Vim
 # PARAMETERS
 
 _FILES_
-> Files to edit.
+> الملفات المطلوب تحريرها.
 
 **-p**
 > Open files in tabs.
@@ -51,7 +51,7 @@ _FILES_
 > Open files in vertical splits.
 
 **-R**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **-d**
 > Diff mode.

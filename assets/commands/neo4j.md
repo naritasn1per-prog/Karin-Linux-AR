@@ -12,7 +12,7 @@ native graph database platform for connected data
 
 ```neo4j stop```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```neo4j status```
 

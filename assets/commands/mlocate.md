@@ -8,7 +8,7 @@ finds files by searching a pre-built database rather than scanning
 
 ```locate [pattern]```
 
-**Case-insensitive search**
+**البحث دون تمييز حالة الأحرف**
 
 ```locate -i [pattern]```
 

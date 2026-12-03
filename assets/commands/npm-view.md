@@ -24,7 +24,7 @@ View npm registry information for a package
 
 ```npm view [package] repository.url```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```npm view [package] --json```
 

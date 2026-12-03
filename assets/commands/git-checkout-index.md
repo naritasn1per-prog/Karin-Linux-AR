@@ -34,7 +34,7 @@ Copy files from index to working directory
 > Check out all files.
 
 **-f**, **--force**
-> Force overwrite.
+> يفرض استبدال المحتوى الموجود.
 
 **--prefix** _string_
 > Output prefix.

@@ -65,7 +65,7 @@ The tool supports multiple search algorithms including megablast (default, for h
 > Output format (0=pairwise, 6=tabular, 7=tabular with headers, 11=BLAST archive)
 
 **-out** _file_
-> Output file name
+> اسم ملف المخرجات
 
 **-num_threads** _n_
 > Number of CPU threads to use

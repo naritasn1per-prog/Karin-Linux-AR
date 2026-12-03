@@ -20,7 +20,7 @@ Remove files from the working tree and index
 
 ```git rm -f [file.txt]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```git rm -n [file.txt]```
 

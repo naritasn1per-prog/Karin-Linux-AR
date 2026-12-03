@@ -16,7 +16,7 @@ creates NTFS filesystems
 
 ```mkntfs -L "[Label]" [/dev/sdb1]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mkntfs -v [/dev/sdb1]```
 

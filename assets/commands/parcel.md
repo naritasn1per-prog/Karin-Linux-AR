@@ -4,15 +4,15 @@ zero-configuration web application bundler
 
 # TLDR
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```parcel [index.html]```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```parcel build [index.html]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```parcel build [index.html] --dist-dir [dist]```
 

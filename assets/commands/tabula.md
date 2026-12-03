@@ -8,7 +8,7 @@ Extract tables from PDF documents
 
 ```tabula [document.pdf]```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```tabula -o [output.csv] [document.pdf]```
 
@@ -16,7 +16,7 @@ Extract tables from PDF documents
 
 ```tabula -p [1,2,3] [document.pdf]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```tabula -f JSON [document.pdf]```
 

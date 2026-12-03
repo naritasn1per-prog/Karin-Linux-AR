@@ -23,7 +23,7 @@ fast terminal dashboard for Kubernetes written in Rust
 # PARAMETERS
 
 **-c**, **--config** _file_
-> Path to kubeconfig file.
+> مسار ملف kubeconfig.
 
 **-t**, **--tick-rate** _seconds_
 > Refresh interval in seconds.

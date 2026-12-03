@@ -52,7 +52,7 @@ Safely edit sudoers configuration
 > Show a short help message and exit.
 
 **-V**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

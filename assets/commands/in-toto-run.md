@@ -39,7 +39,7 @@ executes a command while recording supply chain metadata
 > Products (outputs) to record.
 
 **--exclude** _PATTERN_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **-c** _COMMAND_
 > Command to run (alternative to --).

@@ -24,7 +24,7 @@ command-line HTML5 validation tool using the Nu Html Checker
 
 ```html5validator --root [path] --blacklist "node_modules vendor"```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```html5validator --format json [file.html]```
 

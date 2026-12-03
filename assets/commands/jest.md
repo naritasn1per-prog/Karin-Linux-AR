@@ -4,7 +4,7 @@ JavaScript testing framework with focus on simplicity
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```npx jest```
 

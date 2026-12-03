@@ -66,13 +66,13 @@ If the package contains multiple binary targets, a specific one must be selected
 > Parallel build jobs
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة

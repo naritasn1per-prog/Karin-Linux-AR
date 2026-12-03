@@ -12,11 +12,11 @@ Build shared MIME-Info database cache
 
 ```update-mime-database ~/.local/share/mime```
 
-**Show version**
+**عرض الإصدار**
 
 ```update-mime-database -v```
 
-**Display help**
+**عرض المساعدة**
 
 ```update-mime-database -h```
 

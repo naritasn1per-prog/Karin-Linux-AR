@@ -71,7 +71,7 @@ Directory and DNS brute-forcing tool
 > Follow redirects.
 
 **-k**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **-o** _file_
 > ملف المخرجات.

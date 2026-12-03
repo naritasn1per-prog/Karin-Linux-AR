@@ -71,7 +71,7 @@ Processes serialize with an flock on `<run dir>/<device>.i2c.lock`. The SMBus wa
 # PARAMETERS
 
 **--dev** _path_
-> XDMA device prefix (default `/dev/xdma0`).
+> بادئة جهاز XDMA (القيمة الافتراضية `/dev/xdma0`).
 
 **--fake**
 > In-memory demo buses. No hardware.

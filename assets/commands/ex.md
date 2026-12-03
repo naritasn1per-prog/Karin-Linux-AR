@@ -27,7 +27,7 @@ Line-oriented text editor, the predecessor of vi
 # PARAMETERS
 
 _FILES_
-> Files to edit.
+> الملفات المطلوب تحريرها.
 
 **-c** _COMMAND_
 > Execute command after loading the first file.

@@ -8,7 +8,7 @@ highly configurable X11 window manager
 
 ```fvwm```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```fvwm -f [~/.fvwm/config]```
 
@@ -16,7 +16,7 @@ highly configurable X11 window manager
 
 ```fvwm --replace```
 
-**Show version**
+**عرض الإصدار**
 
 ```fvwm --version```
 

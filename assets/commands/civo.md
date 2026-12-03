@@ -24,7 +24,7 @@ cloud platform CLI for Kubernetes and infrastructure
 
 ```civo kubernetes config [cluster-name] --save```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```civo kubernetes delete [cluster-name]```
 

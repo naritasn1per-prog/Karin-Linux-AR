@@ -28,7 +28,7 @@ Manage Solo FIDO2 security keys
 
 ```solo key rng```
 
-**Show version**
+**عرض الإصدار**
 
 ```solo version```
 

@@ -44,7 +44,7 @@ _UI_
 > Set the default UI to be run when no UI is specified.
 
 **-c**, **--config** _DIR_
-> Configuration directory.
+> مجلد الإعدادات.
 
 **-l**, **--logfile** _FILE_
 > Output log to file.

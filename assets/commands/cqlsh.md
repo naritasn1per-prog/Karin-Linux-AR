@@ -45,10 +45,10 @@ interactive Cassandra Query Language shell
 # CQLSH PARAMETERS
 
 **-u**, **--username** _user_
-> Authentication username.
+> اسم المستخدم للمصادقة.
 
 **-p**, **--password** _pass_
-> Authentication password.
+> كلمة مرور المصادقة.
 
 **-k**, **--keyspace** _keyspace_
 > Initial keyspace.
@@ -63,7 +63,7 @@ interactive Cassandra Query Language shell
 > Use SSL connection.
 
 **--connect-timeout** _secs_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **--request-timeout** _secs_
 > Query timeout.

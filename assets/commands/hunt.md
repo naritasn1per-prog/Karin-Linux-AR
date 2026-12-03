@@ -8,7 +8,7 @@ multiplayer terminal game where players hunt each other in a maze
 
 ```hunt```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```hunt -h [hostname]```
 

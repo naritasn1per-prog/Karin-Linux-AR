@@ -99,7 +99,7 @@ Salesforce development command-line interface
 > Specify the target org by username or alias
 
 **--json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 **--help**
 > Display help for a command

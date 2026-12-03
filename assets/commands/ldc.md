@@ -12,7 +12,7 @@ LLVM-based D compiler
 
 ```ldc2 -of=[output] [source.d]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```ldc2 -O2 [source.d]```
 

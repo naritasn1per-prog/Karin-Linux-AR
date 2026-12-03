@@ -12,7 +12,7 @@ Go programming language toolchain
 
 ```go build```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```go test```
 
@@ -37,7 +37,7 @@ Go programming language toolchain
 > Compile and run program.
 
 **test**
-> Run tests.
+> يشغّل الاختبارات.
 
 **mod**
 > Module maintenance.

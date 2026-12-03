@@ -16,7 +16,7 @@ Verify GPG signatures of tags
 
 ```git verify-tag --raw [tag]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```git verify-tag -v [tag]```
 

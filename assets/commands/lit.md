@@ -4,15 +4,15 @@ LLVM's integrated tester
 
 # TLDR
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```lit [tests/]```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```lit [test.py]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```lit -v [tests/]```
 

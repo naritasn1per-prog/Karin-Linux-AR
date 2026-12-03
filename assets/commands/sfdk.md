@@ -99,7 +99,7 @@ Sailfish OS application development toolkit
 > Shorthand for the **specfile** configuration option.
 
 **--quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **--debug**
 > Enable diagnostic messages and disable reverse path mapping in command output.

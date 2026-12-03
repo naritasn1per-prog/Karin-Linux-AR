@@ -4,7 +4,7 @@ short form of **pacman --remove**, which removes packages from the system
 
 # TLDR
 
-**Remove a package**
+**إزالة حزمة**
 
 ```sudo pacman -R [package]```
 

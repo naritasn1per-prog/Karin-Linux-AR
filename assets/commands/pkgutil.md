@@ -4,7 +4,7 @@ Query and manage macOS package receipts
 
 # TLDR
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pkgutil --pkgs```
 

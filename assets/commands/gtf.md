@@ -16,7 +16,7 @@ calculates VESA Generalized Timing Formula modelines
 
 ```gtf 1920 1080 60 -x```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```gtf 1920 1080 60 -v```
 

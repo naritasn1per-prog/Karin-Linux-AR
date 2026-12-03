@@ -12,7 +12,7 @@ validates Prometheus alerting and recording rules
 
 ```pint -c [config.yaml] lint [rules.yaml]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```pint watch [rules/]```
 

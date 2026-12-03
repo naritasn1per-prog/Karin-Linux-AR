@@ -12,7 +12,7 @@ self-hosted photo and video backup solution
 
 ```docker compose down```
 
-**View logs**
+**عرض السجلات**
 
 ```docker compose logs -f```
 

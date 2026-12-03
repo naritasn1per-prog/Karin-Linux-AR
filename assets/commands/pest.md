@@ -4,11 +4,11 @@ elegant PHP testing framework
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```pest```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```pest --filter [test_name]```
 
@@ -24,7 +24,7 @@ elegant PHP testing framework
 
 ```pest --bail```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```pest --watch```
 

@@ -12,7 +12,7 @@ shows client and server versions
 
 ```kubectl version --client```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```kubectl version -o json```
 

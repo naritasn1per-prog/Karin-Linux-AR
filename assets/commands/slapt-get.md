@@ -53,7 +53,7 @@ APT-like package manager for Slackware
 > Search package names, versions, locations, and descriptions with a regular expression
 
 **--show _package_**
-> Display package information
+> يعرض معلومات الحزمة
 
 **--clean**
 > Clean package cache

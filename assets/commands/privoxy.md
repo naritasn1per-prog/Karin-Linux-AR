@@ -8,15 +8,15 @@ Privacy-enhancing filtering web proxy
 
 ```privoxy [/etc/privoxy/config]```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```privoxy --no-daemon [config]```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```privoxy --config-test [config]```
 
-**Show version**
+**عرض الإصدار**
 
 ```privoxy --version```
 
@@ -39,7 +39,7 @@ The tool works between the browser and the internet, inspecting and modifying HT
 > موضع ملف PID.
 
 **--user** _user_
-> Run as user.
+> يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **--chroot**
 > Chroot to home directory.

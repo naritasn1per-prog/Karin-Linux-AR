@@ -8,11 +8,11 @@ PBM to OAKT converter for Oak Technology printers
 
 ```foo2oak [options] < [input.pbm] > [output.prn]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2oak -r [600] < [input.pbm] > [output.prn]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```foo2oak -p [letter] < [input.pbm] > [output.prn]```
 
@@ -27,7 +27,7 @@ PBM to OAKT converter for Oak Technology printers
 # PARAMETERS
 
 **-r** _DPI_
-> Resolution.
+> الدقة.
 
 **-p** _PAPER_
 > حجم الورق (letter, a4, legal).
@@ -36,7 +36,7 @@ PBM to OAKT converter for Oak Technology printers
 > Color mode.
 
 **-m** _MEDIA_
-> Media type.
+> نوع الوسائط.
 
 **-n** _COPIES_
 > عدد النسخ.

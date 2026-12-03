@@ -16,7 +16,7 @@ Google Kubernetes Engine cluster management
 
 ```gcloud container clusters get-credentials [name] --zone=[zone]```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```gcloud container clusters delete [name] --zone=[zone]```
 

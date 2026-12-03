@@ -16,7 +16,7 @@ creates JSON from shell arguments
 
 ```jo name=[test] config=$(jo debug:=[true])```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "[value]" | jo name=@-```
 

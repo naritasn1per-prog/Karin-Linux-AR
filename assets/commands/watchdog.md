@@ -16,7 +16,7 @@ System health monitoring and reset daemon
 
 ```sudo watchdog -v```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```sudo watchdog -f```
 

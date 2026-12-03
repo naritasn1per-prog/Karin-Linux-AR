@@ -12,7 +12,7 @@ puts an iOS device into recovery mode
 
 ```ideviceenterrecovery -n [device-name]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```ideviceenterrecovery -d [udid]```
 

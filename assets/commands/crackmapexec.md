@@ -12,7 +12,7 @@ post-exploitation tool for Windows/AD networks
 
 ```crackmapexec smb [hosts.txt] -u [user] -p [password]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```crackmapexec smb [target] -u [user] -p [password] -x "[whoami]"```
 

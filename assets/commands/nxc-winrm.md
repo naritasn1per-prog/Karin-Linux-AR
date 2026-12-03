@@ -8,7 +8,7 @@ netExec WinRM module
 
 ```nxc winrm [target] -u [user] -p [password]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```nxc winrm [target] -u [user] -p [password] -x "[command]"```
 
@@ -33,7 +33,7 @@ _TARGET_
 > اسم المستخدم.
 
 **-p** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-x** _COMMAND_
 > Execute cmd command.

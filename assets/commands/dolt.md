@@ -8,11 +8,11 @@ SQL database with Git-like version control
 
 ```dolt init```
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```dolt clone [owner/repo]```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```dolt status```
 

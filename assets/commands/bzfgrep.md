@@ -41,7 +41,7 @@ If no file is specified, bzfgrep reads from standard input, decompressing if nec
 All **fgrep** options are supported, including:
 
 **-i**
-> Case-insensitive matching
+> المطابقة دون تمييز حالة الأحرف
 
 **-n**
 > Print line numbers

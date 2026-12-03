@@ -4,7 +4,7 @@ Build Python distribution packages
 
 # TLDR
 
-**Build package**
+**بناء حزمة**
 
 ```poetry build```
 

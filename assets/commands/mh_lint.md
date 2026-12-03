@@ -12,7 +12,7 @@ checks MATLAB code for issues
 
 ```mh_lint [src/]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```mh_lint [file.m] > [report.txt]```
 

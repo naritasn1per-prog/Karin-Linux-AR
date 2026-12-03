@@ -4,7 +4,7 @@ Distributed version control system for tracking code changes
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```git clone [https://github.com/owner/repo.git]```
 

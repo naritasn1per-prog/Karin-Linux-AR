@@ -24,7 +24,7 @@ Remove dependencies from a Cargo.toml manifest
 
 ```cargo remove --target [x86_64-pc-windows-gnu] [winapi]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```cargo remove --dry-run [package]```
 
@@ -56,7 +56,7 @@ The command modifies Cargo.toml directly but does not update Cargo.lock until th
 > Show changes without modifying manifest
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة

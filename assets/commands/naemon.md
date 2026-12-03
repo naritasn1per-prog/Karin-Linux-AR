@@ -16,7 +16,7 @@ network monitoring application that monitors hosts and services and alerts
 
 ```sudo systemctl start naemon```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```sudo systemctl status naemon```
 

@@ -12,7 +12,7 @@ WireGuard-based mesh VPN
 
 ```tailscale down```
 
-**Show status**
+**عرض الحالة**
 
 ```tailscale status```
 

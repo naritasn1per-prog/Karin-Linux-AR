@@ -12,7 +12,7 @@ Test NAT traversal and external addressing
 
 ```stun -p [3478] [stun.example.com]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```stun -v [stun.example.com]```
 

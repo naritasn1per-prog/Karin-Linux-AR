@@ -16,7 +16,7 @@ web-based file management interface
 
 ```filebrowser -a [0.0.0.0] -p [8080]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```filebrowser -c [config.json]```
 
@@ -41,7 +41,7 @@ web-based file management interface
 > عنوان الاستماع.
 
 **-p**, **--port** _port_
-> Listen port.
+> منفذ الاستماع.
 
 **-d**, **--database** _file_
 > Database file path.

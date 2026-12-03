@@ -31,10 +31,10 @@ Delete all resources in a Pulumi stack
 # PARAMETERS
 
 **-s**, **--stack** _name_
-> Target stack.
+> المكدّس المستهدف.
 
 **-y**, **--yes**
-> Skip confirmation.
+> يتجاوز طلب التأكيد.
 
 **--preview-only**
 > Preview without executing.

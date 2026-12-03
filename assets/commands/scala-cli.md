@@ -12,7 +12,7 @@ Modern Scala command-line runner and build tool
 
 ```scala-cli run [Main.scala]```
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```scala-cli repl```
 
@@ -20,7 +20,7 @@ Modern Scala command-line runner and build tool
 
 ```scala-cli package [src/] -o [app.jar]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```scala-cli test [src/]```
 
@@ -51,7 +51,7 @@ Modern Scala command-line runner and build tool
 > Create JAR or native image.
 
 **test**
-> Run tests.
+> يشغّل الاختبارات.
 
 **fmt**
 > Format code.

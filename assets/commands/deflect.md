@@ -38,7 +38,7 @@ Agentless SSH-based DevOps command center for Linux infrastructure
 > Run in demonstration mode without any SSH access. Useful for evaluation or training.
 
 **-h**, **--help**
-> Print usage information and exit.
+> يطبع معلومات الاستخدام ثم ينهي التنفيذ.
 
 # KEYBOARD SHORTCUTS
 

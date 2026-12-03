@@ -121,7 +121,7 @@ Create a **high-priority** task
 > Show help information
 
 **-v**, **--version**
-> Show version number
+> يعرض رقم الإصدار
 
 # DESCRIPTION
 

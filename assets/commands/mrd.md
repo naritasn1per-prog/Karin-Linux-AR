@@ -12,7 +12,7 @@ removes directories from MS-DOS filesystems
 
 ```mrd [b:/path/to/dir]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mrd -v [a:/dirname]```
 

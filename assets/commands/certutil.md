@@ -79,7 +79,7 @@ Trust flags follow the format "SSL,Email,Object Signing" where `C` marks a trust
 > Input file
 
 **-o** _file_
-> Output file
+> ملف المخرجات
 
 **-x**
 > Self-sign certificate

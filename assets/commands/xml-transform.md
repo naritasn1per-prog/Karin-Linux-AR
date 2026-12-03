@@ -12,7 +12,7 @@ Apply XSLT stylesheets to XML
 
 ```xml transform --xinclude -p "[param=value]" [stylesheet.xsl] [input.xml]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```xml transform [stylesheet.xsl] [input.xml] > [output.xml]```
 

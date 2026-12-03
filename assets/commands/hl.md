@@ -28,7 +28,7 @@ Fast log viewer and processor for JSON and logfmt
 
 ```hl -L [path/to/logfile]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [path/to/logfile] | hl```
 

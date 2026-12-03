@@ -72,7 +72,7 @@ Display ZIP archive information
 > Pipe output through internal pager (like more).
 
 **-x** _PATTERN_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 # OUTPUT FIELDS
 

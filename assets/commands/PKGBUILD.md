@@ -4,7 +4,7 @@ Arch Linux package build script format
 
 # TLDR
 
-**Build package**
+**بناء حزمة**
 
 ```makepkg```
 

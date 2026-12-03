@@ -76,7 +76,7 @@ Perl module installer from CPAN
 > Recompile dynamically loaded modules.
 
 **-j** _file_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-g** _module_
 > Download to current directory without installing.

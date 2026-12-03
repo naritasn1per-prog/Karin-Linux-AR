@@ -12,7 +12,7 @@ No-frills time tracking toolkit for the command line
 
 ```hours report```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```hours stats```
 

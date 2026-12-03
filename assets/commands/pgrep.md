@@ -88,7 +88,7 @@ searches for processes by name or attributes, returning their PIDs
 > Invert match (negation).
 
 **-i**, **--ignore-case**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 # DESCRIPTION
 

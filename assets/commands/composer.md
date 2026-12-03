@@ -50,7 +50,7 @@ The tool is essential for modern PHP development and used by virtually all PHP f
 > Update dependencies
 
 **remove** _package_
-> Remove package
+> يزيل الحزمة
 
 **create-project** _package_ _dir_
 > Create new project

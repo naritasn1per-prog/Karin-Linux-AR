@@ -8,7 +8,7 @@ scans documents from HP all-in-one devices
 
 ```hp-scan```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```hp-scan -o [output.pdf]```
 

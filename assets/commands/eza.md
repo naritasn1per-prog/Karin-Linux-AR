@@ -58,7 +58,7 @@ _FILES_
 > Sort by: name, size, modified, accessed, created.
 
 **-r**, **--reverse**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **--group-directories-first**
 > List directories before files.

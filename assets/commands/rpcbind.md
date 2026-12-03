@@ -8,15 +8,15 @@ RPC port mapper service daemon
 
 ```sudo rpcbind```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```sudo rpcbind -f```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```sudo rpcbind -d```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```rpcinfo -p```
 

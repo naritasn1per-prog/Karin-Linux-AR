@@ -28,7 +28,7 @@ Merge two Uniforum style PO files
 
 ```msgmerge -C [compendium.po] [old.po] [new.pot] -o [merged.po]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```msgmerge -q [old.po] [new.pot] -o [merged.po]```
 
@@ -69,7 +69,7 @@ _REF.POT_
 > Suppress progress indicators.
 
 **-v**, **--verbose**
-> Increase verbosity level.
+> يزيد مستوى تفصيل المخرجات.
 
 **--no-wrap**
 > Do not break long message lines.

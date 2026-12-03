@@ -12,7 +12,7 @@ In-memory key-value data store server
 
 ```valkey-server [/etc/valkey/valkey.conf]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```valkey-server --port [6379]```
 

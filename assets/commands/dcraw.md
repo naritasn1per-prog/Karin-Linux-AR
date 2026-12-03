@@ -39,7 +39,7 @@ universal RAW camera image decoder
 # PARAMETERS
 
 **-c**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **-e**
 > Extract embedded thumbnail.

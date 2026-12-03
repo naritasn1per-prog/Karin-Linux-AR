@@ -12,7 +12,7 @@ LibreOffice suite launcher and converter
 
 ```soffice [document.odt]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```soffice --convert-to pdf [document.docx]```
 

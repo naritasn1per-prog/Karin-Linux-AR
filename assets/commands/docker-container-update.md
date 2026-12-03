@@ -27,7 +27,7 @@ dynamically update container resource limits
 # PARAMETERS
 
 **--cpus** _decimal_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--memory** **-m** _bytes_
 > Memory limit.

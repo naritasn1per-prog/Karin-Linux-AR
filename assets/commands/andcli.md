@@ -43,7 +43,7 @@
 > يطبع معلومات الإصدار
 
 **-h**, **--help**
-> Print help information
+> يطبع معلومات المساعدة
 
 # DESCRIPTION
 

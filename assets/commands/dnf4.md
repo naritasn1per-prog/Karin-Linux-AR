@@ -61,7 +61,7 @@ On Fedora 41+, dnf defaults to version 5. Use dnf4 explicitly for the older vers
 > Install packages
 
 **remove** _packages_
-> Remove packages
+> يزيل الحزم
 
 **list**
 > List packages

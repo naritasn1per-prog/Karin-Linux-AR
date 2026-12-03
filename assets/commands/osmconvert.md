@@ -24,7 +24,7 @@ converts and filters OpenStreetMap data files
 
 ```osmconvert [file1.pbf] [file2.pbf] -o=[merged.pbf]```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```osmconvert [input.pbf] --out-statistics```
 

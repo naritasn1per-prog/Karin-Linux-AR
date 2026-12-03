@@ -4,7 +4,7 @@ Compile an Angular application
 
 # TLDR
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```ng build --configuration production```
 

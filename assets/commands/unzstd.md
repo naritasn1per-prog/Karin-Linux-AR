@@ -4,7 +4,7 @@ Decompress Zstandard compressed files
 
 # TLDR
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```unzstd [file.zst]```
 
@@ -16,7 +16,7 @@ Decompress Zstandard compressed files
 
 ```unzstd -c [file.zst]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```unzstd -f [file.zst]```
 
@@ -34,10 +34,10 @@ Decompress Zstandard compressed files
 > Keep original.
 
 **-c**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **-f**
-> Force overwrite.
+> يفرض استبدال المحتوى الموجود.
 
 **-v**
 > وضع المخرجات المفصّلة.

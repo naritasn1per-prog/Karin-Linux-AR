@@ -4,7 +4,7 @@ Build Vue.js applications for production
 
 # TLDR
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```vue build```
 

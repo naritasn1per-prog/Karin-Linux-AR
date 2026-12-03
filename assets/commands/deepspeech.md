@@ -43,7 +43,7 @@ open-source speech-to-text engine
 > Output word timing and confidence.
 
 **--json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 **--beam_width** _n_
 > Beam width for the CTC decoder.

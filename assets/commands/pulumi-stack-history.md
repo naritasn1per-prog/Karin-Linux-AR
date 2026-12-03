@@ -27,7 +27,7 @@ View stack deployment history
 # PARAMETERS
 
 **-s**, **--stack** _name_
-> Target stack.
+> المكدّس المستهدف.
 
 **--json**
 > يعرض المخرجات بتنسيق JSON.

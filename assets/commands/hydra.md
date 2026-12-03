@@ -20,7 +20,7 @@ fast network login cracker supporting many protocols
 
 ```hydra -t [4] -l [user] -P [pass.txt] [target] [service]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```hydra -v -l [user] -P [pass.txt] [target] ssh```
 

@@ -50,7 +50,7 @@ The tool aims to be a complete toolkit for JavaScript/TypeScript development wit
 > Add package to dependencies
 
 **remove** _package_
-> Remove package
+> يزيل الحزمة
 
 **test**
 > Run tests

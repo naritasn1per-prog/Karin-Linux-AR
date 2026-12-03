@@ -32,7 +32,7 @@ Display directory contents in tree format
 
 ```tree -h```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```tree -J```
 
@@ -89,7 +89,7 @@ Display directory contents in tree format
 > Print group name
 
 **-I** _pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **-P** _pattern_
 > List only files matching pattern

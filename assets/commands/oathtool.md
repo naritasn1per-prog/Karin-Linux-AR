@@ -28,7 +28,7 @@ generates and validates one-time passwords for two-factor authentication
 
 ```oathtool --totp=sha256 --base32 [SECRET_KEY]```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```oathtool --totp --base32 -v [SECRET_KEY]```
 

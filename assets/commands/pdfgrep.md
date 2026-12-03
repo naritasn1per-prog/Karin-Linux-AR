@@ -53,7 +53,7 @@ searches for text patterns in PDF files, similar to grep but for PDFs
 > Read patterns from a file, one per line.
 
 **-i**, **--ignore-case**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-F**, **--fixed-strings**
 > Treat the pattern as a fixed string (no regular expression interpretation).

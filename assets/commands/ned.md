@@ -23,10 +23,10 @@ text editor
 # PARAMETERS
 
 _FILES_
-> Files to edit.
+> الملفات المطلوب تحريرها.
 
 **-R**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **--help**
 > يعرض معلومات المساعدة.

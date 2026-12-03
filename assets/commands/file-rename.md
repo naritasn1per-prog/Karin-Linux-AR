@@ -45,7 +45,7 @@ Perl regex-based file renaming
 > Print names of files renamed.
 
 **-f**, **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **-0**, **--null**
 > Expect null-terminated input from stdin (for use with find -print0).

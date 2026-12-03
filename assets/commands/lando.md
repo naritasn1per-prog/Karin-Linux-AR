@@ -28,7 +28,7 @@ provides Docker-based development environments
 
 ```lando ssh```
 
-**View logs**
+**عرض السجلات**
 
 ```lando logs```
 
@@ -54,7 +54,7 @@ provides Docker-based development environments
 > SSH into service.
 
 **logs** [_SERVICE_]
-> View logs.
+> يعرض السجلات.
 
 **destroy**
 > Remove containers.

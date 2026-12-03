@@ -107,7 +107,7 @@ create and manage GitHub Gists from the command line
 > Authenticate gist on this computer and store a token.
 
 **-h**, **--help**
-> Show the help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
 > يطبع الإصدار.

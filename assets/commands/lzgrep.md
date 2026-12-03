@@ -8,11 +8,11 @@ searches for patterns in lzip-compressed files
 
 ```lzgrep [pattern] [file.lz]```
 
-**Case-insensitive search**
+**البحث دون تمييز حالة الأحرف**
 
 ```lzgrep -i [pattern] [file.lz]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```lzgrep -n [pattern] [file.lz]```
 

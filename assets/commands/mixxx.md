@@ -20,7 +20,7 @@ DJ mixing software
 
 ```mixxx --settingsPath [/path/to/config]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```mixxx --debugAssertBreak```
 
@@ -37,7 +37,7 @@ _FILE_
 > Start full screen.
 
 **--settingsPath** _DIR_
-> Configuration directory.
+> مجلد الإعدادات.
 
 **--midiDebug**
 > Enable MIDI debugging.

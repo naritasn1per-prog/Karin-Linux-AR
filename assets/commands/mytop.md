@@ -93,7 +93,7 @@ displays MySQL server activity in real-time, similar to top for processes
 > Change sort column.
 
 **r**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **p**
 > Pause display.

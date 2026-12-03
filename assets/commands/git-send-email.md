@@ -16,7 +16,7 @@ Send patches as emails via SMTP
 
 ```git send-email --cover-letter [*.patch]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```git send-email --dry-run [patch]```
 

@@ -16,7 +16,7 @@ voxel game engine and sandbox game
 
 ```luanti --server```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```luanti --address [server.example.com] --port [30000]```
 

@@ -122,7 +122,7 @@ WordPress command-line management tool
 > Show debugging output, optionally for one group.
 
 **--quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **--allow-root**
 > Allow running as root (not recommended).

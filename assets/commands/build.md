@@ -53,7 +53,7 @@ Build Python packages for distribution
 > Pass settings to the build backend.
 
 **-v**, **--verbose**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-C** _setting_
 > Short form of --config-setting.

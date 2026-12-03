@@ -20,7 +20,7 @@ List Homebrew packages with available updates
 
 ```brew outdated --verbose```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```brew outdated --json```
 

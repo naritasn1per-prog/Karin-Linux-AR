@@ -20,15 +20,15 @@ Modern terminal file manager
 
 ```spf path-list```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```spf -c [/path/to/config.toml]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```spf --version```
 
-**Show help**
+**عرض المساعدة**
 
 ```spf --help```
 

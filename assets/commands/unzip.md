@@ -32,7 +32,7 @@ Extract files from ZIP archives
 
 ```unzip -o [archive.zip]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```unzip -t [archive.zip]```
 
@@ -55,7 +55,7 @@ unzip is part of the InfoZip project and is the standard ZIP extraction tool on 
 # PARAMETERS
 
 **-l**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **-v**
 > Verbose listing with compression info.
@@ -91,7 +91,7 @@ unzip is part of the InfoZip project and is the standard ZIP extraction tool on 
 > Exclude specified files.
 
 **-C**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-a**
 > Convert text file line endings.

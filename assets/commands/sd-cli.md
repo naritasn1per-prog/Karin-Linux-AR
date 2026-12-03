@@ -56,10 +56,10 @@ Stable Diffusion image generation CLI
 > RNG seed (-1 for random).
 
 **--width** _PX_
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 **--height** _PX_
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **--sampling-method** _METHOD_
 > Sampling method: euler, euler_a, heun, dpm2, dpm++2s_a, dpm++2m, dpm++2mv2, lcm.

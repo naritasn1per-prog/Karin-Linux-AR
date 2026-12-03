@@ -86,7 +86,7 @@ builds container images from Dockerfiles inside containers or Kubernetes
 > Push to insecure (HTTP) registry.
 
 **--skip-tls-verify**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **--insecure-pull**
 > Pull from insecure (HTTP) registry.

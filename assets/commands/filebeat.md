@@ -99,7 +99,7 @@ lightweight log shipper for Elastic Stack
 > Enforce strict permission checking on config files (default: true).
 
 **-v**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **-d** _SELECTOR_
 > Enable debug output for specific components.

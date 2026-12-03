@@ -63,7 +63,7 @@ The **mem** algorithm is recommended for most applications, supporting reads fro
 > Read group header line
 
 **-o** _file_
-> Output file name
+> اسم ملف المخرجات
 
 # CAVEATS
 

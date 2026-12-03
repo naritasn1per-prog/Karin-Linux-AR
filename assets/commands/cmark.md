@@ -12,11 +12,11 @@ CommonMark Markdown parser and renderer
 
 ```cmark --to [html|xml|man|latex] [input.md]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [input.md] | cmark```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```cmark [input.md] > [output.html]```
 

@@ -12,7 +12,7 @@ Recursive grep through directories
 
 ```rgrep -i "[pattern]" [path]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```rgrep -n "[pattern]" [path]```
 

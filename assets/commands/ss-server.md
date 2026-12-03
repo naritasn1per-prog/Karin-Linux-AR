@@ -16,7 +16,7 @@
 
 ```ss-server -c [config.json] -a [nobody]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```ss-server -c [config.json] -f [/var/run/ss-server.pid]```
 
@@ -63,7 +63,7 @@
 > Enable UDP relay.
 
 **-v**, **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

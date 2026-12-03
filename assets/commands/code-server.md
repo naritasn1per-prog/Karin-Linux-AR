@@ -8,7 +8,7 @@ VS Code in the browser on a remote server
 
 ```code-server```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```code-server --bind-addr [0.0.0.0:8080]```
 

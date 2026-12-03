@@ -4,7 +4,7 @@ Uninstall TeX Live packages
 
 # TLDR
 
-**Remove package**
+**إزالة حزمة**
 
 ```tlmgr remove [package]```
 
@@ -16,7 +16,7 @@ Uninstall TeX Live packages
 
 ```tlmgr remove --force [package]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```tlmgr remove --dry-run [package]```
 

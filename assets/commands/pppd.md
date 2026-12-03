@@ -12,7 +12,7 @@ Point-to-Point Protocol connection daemon
 
 ```pppd call [provider]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```pppd debug [device] [speed]```
 

@@ -8,7 +8,7 @@ mySQL server daemon
 
 ```mysqld```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```mysqld --defaults-file=[/etc/mysql/my.cnf]```
 
@@ -45,13 +45,13 @@ mySQL server daemon
 > Data directory path.
 
 **--user** _USER_
-> Run as user.
+> يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **--initialize**
 > Initialize data directory.
 
 **--port** _PORT_
-> Listen port.
+> منفذ الاستماع.
 
 **--verbose**
 > وضع المخرجات المفصّلة.

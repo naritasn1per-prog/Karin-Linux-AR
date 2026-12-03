@@ -12,7 +12,7 @@ List Zapier integration versions
 
 ```zapier-platform versions --all```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```zapier-platform versions --format json```
 

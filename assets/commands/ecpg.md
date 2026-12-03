@@ -8,7 +8,7 @@ PostgreSQL embedded SQL preprocessor
 
 ```ecpg [file.pgc]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```ecpg -o [output.c] [input.pgc]```
 
@@ -35,7 +35,7 @@ PostgreSQL embedded SQL preprocessor
 # PARAMETERS
 
 **-o** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 **-I** _directory_
 > Include search path.

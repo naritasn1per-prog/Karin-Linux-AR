@@ -29,7 +29,7 @@ _LOCATION_
 > Ignore nonexistent and non-deletable files.
 
 **-?**, **--help**
-> Print a short help text and exit.
+> يطبع نص مساعدة موجزًا ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

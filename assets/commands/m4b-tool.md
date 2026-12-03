@@ -84,7 +84,7 @@ build, split, and tag M4B audiobooks from MP3 or other audio sources
 > Merge every audiobook in a directory tree matching placeholders like **%a** (author), **%n** (name), **%s** (series), **%p** (series part).
 
 **-f**, **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **--jobs** _N_
 > Number of parallel encoding jobs.

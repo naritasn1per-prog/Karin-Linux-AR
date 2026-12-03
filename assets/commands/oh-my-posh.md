@@ -12,7 +12,7 @@ prompt theme engine
 
 ```eval "$(oh-my-posh init bash --config [theme.json])"```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```oh-my-posh get themes```
 

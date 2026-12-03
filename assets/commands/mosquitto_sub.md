@@ -28,7 +28,7 @@ subscribes to MQTT topics and prints received messages
 
 ```mosquitto_sub -h [broker] --cafile [ca.crt] -t [topic]```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```mosquitto_sub -v -t '[sensors/#]'```
 
@@ -55,7 +55,7 @@ subscribes to MQTT topics and prints received messages
 > اسم المستخدم.
 
 **-P** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-i** _ID_
 > Client ID.

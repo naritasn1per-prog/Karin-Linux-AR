@@ -8,7 +8,7 @@ Validate Perl POD documentation syntax
 
 ```podchecker [file.pod]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```podchecker [*.pod]```
 

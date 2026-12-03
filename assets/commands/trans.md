@@ -32,7 +32,7 @@ Command-line language translator
 
 ```trans -id "[text]"```
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```trans -shell```
 

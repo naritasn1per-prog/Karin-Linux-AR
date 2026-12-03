@@ -16,7 +16,7 @@ Fast and user-friendly build system
 
 ```meson compile -C [builddir]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```meson test -C [builddir]```
 

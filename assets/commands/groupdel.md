@@ -18,7 +18,7 @@ Remove a group from the system by **name**
 > Force removal of the group, even if a user has it as their primary group
 
 **-h**, **--help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 **-R**, **--root** _CHROOT_DIR_
 > Apply changes in the CHROOT_DIR directory and use its configuration files. Only absolute paths are supported

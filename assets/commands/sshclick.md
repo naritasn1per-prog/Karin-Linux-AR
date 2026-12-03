@@ -107,7 +107,7 @@ Terminal-based SSH config manager with groups
 > Skip confirmation prompts on delete and bulk set.
 
 **--version**
-> Show the version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

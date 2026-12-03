@@ -77,7 +77,7 @@ _parent.csv a.csv b.csv_
 > Show daff version.
 
 **--output** _FILE_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **--output-format** _FORMAT_
 > Output format: csv, tsv, ssv, psv, json, copy, or html.

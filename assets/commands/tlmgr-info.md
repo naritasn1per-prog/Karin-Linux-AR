@@ -12,7 +12,7 @@ Display TeX Live package information
 
 ```tlmgr info```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```tlmgr info --only-installed```
 

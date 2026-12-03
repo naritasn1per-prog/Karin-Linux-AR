@@ -36,7 +36,7 @@ creates BitTorrent metainfo files
 
 ```mktorrent -o [output.torrent] -a [tracker] [file]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mktorrent -v -a [tracker] [file]```
 

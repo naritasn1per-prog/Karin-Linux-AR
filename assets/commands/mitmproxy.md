@@ -92,7 +92,7 @@ interactive man-in-the-middle proxy for HTTP and HTTPS traffic
 > Disable HTTP/2 support
 
 **-q**, **--quiet**
-> Quiet mode
+> الوضع الصامت
 
 **-n**, **--no-server**
 > Don't start a proxy server

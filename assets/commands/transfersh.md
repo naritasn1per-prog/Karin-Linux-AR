@@ -4,7 +4,7 @@ Self-hosted file sharing via command-line uploads
 
 # TLDR
 
-**Upload a file**
+**رفع ملف**
 
 ```curl --upload-file [file.txt] https://[transfer.example.com]/[file.txt]```
 

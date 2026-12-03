@@ -20,7 +20,7 @@ DNS reconnaissance and subdomain discovery tool
 
 ```fierce --domain [example.com] --wide```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```fierce --domain [example.com] > [output.txt]```
 

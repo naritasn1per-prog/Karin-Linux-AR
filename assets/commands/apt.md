@@ -78,7 +78,7 @@ List packages that **can be upgraded**
 > Search for packages matching a pattern
 
 **show package**
-> Display package information
+> يعرض معلومات الحزمة
 
 **list**
 > List packages matching criteria (use **--installed**, **--upgradable**, or **--all-versions**)

@@ -8,7 +8,7 @@ C/C++ cross-platform package manager
 
 ```vcpkg search [package_name]```
 
-**Install a package**
+**تثبيت حزمة**
 
 ```vcpkg install [package_name]```
 
@@ -16,11 +16,11 @@ C/C++ cross-platform package manager
 
 ```vcpkg install [package_name]:[triplet]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```vcpkg list```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```vcpkg remove [package_name]```
 

@@ -53,7 +53,7 @@ Rust linter for catching common mistakes
 > Enable all available features
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--release**
 > Lint in release mode

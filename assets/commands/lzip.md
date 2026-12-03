@@ -8,7 +8,7 @@ lossless data compressor using the LZMA algorithm
 
 ```lzip [file]```
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```lzip -d [file.lz]```
 
@@ -20,7 +20,7 @@ lossless data compressor using the LZMA algorithm
 
 ```lzip -k [file]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```lzip -t [file.lz]```
 

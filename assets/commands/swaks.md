@@ -61,10 +61,10 @@ Set a custom **EHLO/HELO** greeting
 > Authentication type (PLAIN, LOGIN, CRAM-MD5, DIGEST-MD5, NTLM).
 
 **-au**, **--auth-user** _user_
-> Authentication username.
+> اسم المستخدم للمصادقة.
 
 **-ap**, **--auth-password** _pass_
-> Authentication password.
+> كلمة مرور المصادقة.
 
 **--auth-optional**
 > Attempt authentication but continue if unavailable.

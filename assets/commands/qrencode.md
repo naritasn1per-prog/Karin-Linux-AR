@@ -28,7 +28,7 @@ Encode text into QR code images
 
 ```qrencode -M -o [qr.png] "[text]"```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "[text]" | qrencode -o [qr.png]```
 

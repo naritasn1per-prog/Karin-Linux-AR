@@ -20,7 +20,7 @@ Control file system page cache
 
 ```vmtouch -l [file]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```vmtouch -v [file]```
 

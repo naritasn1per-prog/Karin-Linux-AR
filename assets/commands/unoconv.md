@@ -81,7 +81,7 @@ Convert documents between formats via LibreOffice
 > List available output formats.
 
 **-T**, **--timeout** _seconds_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

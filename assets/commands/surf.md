@@ -58,7 +58,7 @@ Minimalist suckless WebKit web browser
 > Start in windowed mode (not fullscreen).
 
 **-F**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **-g** _geometry_
 > Set window geometry (WIDTHxHEIGHT).

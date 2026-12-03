@@ -23,10 +23,10 @@ Display SNMP MIB data in table format
 # PARAMETERS
 
 **-v** _version_
-> SNMP version (1, 2c, 3).
+> إصدار SNMP ‏(1, 2c, 3).
 
 **-c** _community_
-> Community string.
+> سلسلة المجموعة.
 
 **-Cb**
 > Brief column names.

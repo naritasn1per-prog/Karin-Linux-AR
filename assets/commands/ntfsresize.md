@@ -63,7 +63,7 @@ resizes NTFS filesystems without data loss
 > Disable the progress bar.
 
 **-v**, **--verbose**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-V**, **--version**
 > Display version number and exit.

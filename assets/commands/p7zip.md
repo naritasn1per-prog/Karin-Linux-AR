@@ -4,7 +4,7 @@ unix port of 7-Zip, providing high-ratio compression
 
 # TLDR
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```7z x [archive.7z]```
 
@@ -20,11 +20,11 @@ unix port of 7-Zip, providing high-ratio compression
 
 ```7z a -mx=9 [archive.7z] [files]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```7z l [archive.7z]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```7z t [archive.7z]```
 
@@ -52,7 +52,7 @@ unix port of 7-Zip, providing high-ratio compression
 > Extract to current directory.
 
 **l**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **t**
 > Test archive integrity.

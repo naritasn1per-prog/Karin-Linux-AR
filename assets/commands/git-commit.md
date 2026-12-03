@@ -43,7 +43,7 @@ Record changes to the repository
 # PARAMETERS
 
 **-m**, **--message** _msg_
-> Commit message.
+> رسالة الالتزام.
 
 **-a**, **--all**
 > Stage all modified files.

@@ -51,7 +51,7 @@ The interactive selector fuzzy-matches names, ranks recently used directories hi
 > Override the tries root for this invocation.
 
 **--help**
-> Show usage.
+> يعرض طريقة الاستخدام.
 
 # CONFIGURATION
 

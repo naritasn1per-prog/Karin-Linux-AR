@@ -8,7 +8,7 @@ CUPS print server daemon
 
 ```cupsd```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```cupsd -f```
 
@@ -33,7 +33,7 @@ CUPS print server daemon
 > Run in foreground with no forking.
 
 **-c** _config_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-t**
 > Test configuration and exit.

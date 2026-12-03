@@ -100,7 +100,7 @@ The tool reports counts, unique values, min/max, mean, median, standard deviatio
 > Output results as CSV table.
 
 **--json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 **-i**, **--indent** _n_
 > Indent JSON output by this many spaces.
@@ -115,7 +115,7 @@ The tool reports counts, unique values, min/max, mean, median, standard deviatio
 > Do not use grouping separators in decimal numbers.
 
 **-d**, **--delimiter** _char_
-> Field delimiter.
+> محرف الفصل بين الحقول.
 
 **-e**, **--encoding** _encoding_
 > Character encoding of the input file.

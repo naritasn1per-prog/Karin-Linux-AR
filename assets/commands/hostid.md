@@ -8,11 +8,11 @@ displays the current host's unique identifier as a 32-bit hexadecimal value
 
 ```hostid```
 
-**Show version**
+**عرض الإصدار**
 
 ```hostid --version```
 
-**Show help**
+**عرض المساعدة**
 
 ```hostid --help```
 

@@ -4,7 +4,7 @@ Extract RAR archive files
 
 # TLDR
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```unrar x [archive.rar]```
 
@@ -56,7 +56,7 @@ Extract RAR archive files
 # PARAMETERS
 
 **-p** [_PASSWORD_]
-> Password.
+> كلمة المرور.
 
 **-o+**
 > Overwrite existing.

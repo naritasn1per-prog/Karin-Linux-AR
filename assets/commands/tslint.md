@@ -20,7 +20,7 @@ Deprecated TypeScript linter
 
 ```tslint -p [tsconfig.json]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```tslint --format json [file.ts]```
 

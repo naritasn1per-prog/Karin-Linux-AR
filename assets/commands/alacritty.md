@@ -49,7 +49,7 @@ Configuration is done through a TOML or YAML file (depending on version), suppor
 > Start the shell in the specified working directory.
 
 **--config-file** _file_
-> Use an alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-T**, **--title** _title_
 > Set the window title.

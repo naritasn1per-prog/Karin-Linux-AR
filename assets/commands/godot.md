@@ -8,7 +8,7 @@ Open-source game engine and editor
 
 ```godot```
 
-**Open project**
+**فتح مشروع**
 
 ```godot --path [project-dir]```
 
@@ -20,7 +20,7 @@ Open-source game engine and editor
 
 ```godot --headless --export-release "[preset]" [output]```
 
-**Run script**
+**تشغيل سكربت**
 
 ```godot --script [script.gd]```
 

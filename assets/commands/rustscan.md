@@ -51,7 +51,7 @@ Fast port scanner written in Rust
 > Concurrent connections.
 
 **--timeout** _MS_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **-u**, **--ulimit** _N_
 > File descriptor limit.

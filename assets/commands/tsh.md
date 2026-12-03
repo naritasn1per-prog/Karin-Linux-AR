@@ -112,7 +112,7 @@ Teleport unified infrastructure access client
 > Authentication connector name.
 
 **--insecure**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **--debug**
 > Enable verbose debug logging.

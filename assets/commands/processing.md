@@ -41,7 +41,7 @@ Visual arts programming language and IDE
 > Run in presentation mode.
 
 **--platform** _os_
-> Target platform.
+> المنصة المستهدفة.
 
 **--output** _dir_
 > مجلد المخرجات.

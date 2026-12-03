@@ -45,7 +45,7 @@ execute commands with injected secrets
 > Configuration environment to use.
 
 **--project** _NAME_
-> Project name.
+> اسم المشروع.
 
 **--fallback** _FILE_
 > Fallback file if Doppler unavailable.

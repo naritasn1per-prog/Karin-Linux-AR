@@ -49,13 +49,13 @@ The command takes no positional arguments. The namespace defaults to `flux-syste
 > Namespace that holds the Flux components (default `flux-system`).
 
 **--timeout** _duration_
-> Timeout for the operation (default `5m0s`).
+> المهلة الزمنية للعملية (القيمة الافتراضية `5m0s`).
 
 **--kubeconfig** _file_
-> Path to the kubeconfig file.
+> مسار ملف kubeconfig.
 
 **--context** _name_
-> Kubeconfig context to use.
+> السياق المطلوب استخدامه من ملف kubeconfig.
 
 # CAVEATS
 

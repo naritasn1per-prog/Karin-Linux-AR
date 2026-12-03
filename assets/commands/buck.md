@@ -12,7 +12,7 @@ Fast multi-language build system
 
 ```buck run //[path/to:target]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```buck test //[path/to:target]```
 

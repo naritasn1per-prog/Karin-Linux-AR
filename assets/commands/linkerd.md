@@ -102,10 +102,10 @@ CLI for Linkerd, a lightweight service mesh for Kubernetes
 # PARAMETERS
 
 **--context** _name_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **--kubeconfig** _path_
-> Path to kubeconfig file.
+> مسار ملف kubeconfig.
 
 **--api-addr** _address_
 > Override API server address.

@@ -8,7 +8,7 @@ Software defined radio receiver
 
 ```gqrx```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```gqrx -c [config.conf]```
 

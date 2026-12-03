@@ -12,7 +12,7 @@ Cython compilation wrapper for building extensions
 
 ```cythonize -b [module.pyx]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```cythonize -i [*.pyx]```
 

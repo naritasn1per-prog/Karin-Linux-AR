@@ -8,7 +8,7 @@ launches Microsoft Edge browser from command line
 
 ```msedge```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```msedge [https://example.com]```
 

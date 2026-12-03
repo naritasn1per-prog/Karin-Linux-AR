@@ -70,7 +70,7 @@ plugin manager for Hyprland, a dynamic tiling Wayland compositor
 > Show the help menu.
 
 **-v**, **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **-f**, **--force**
 > Force an operation, ignoring checks (for example `hyprpm update -f`).

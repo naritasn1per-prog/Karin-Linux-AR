@@ -8,7 +8,7 @@ compiles MPI C++ programs
 
 ```mpicxx -o [program] [source.cpp]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```mpicxx -O3 -o [program] [source.cpp]```
 

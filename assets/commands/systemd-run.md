@@ -76,7 +76,7 @@ Run commands in transient units
 > Run interactively with a PTY attached (alias variant).
 
 **-q, --quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **--scope**
 > Create a transient .scope unit instead of a .service unit.

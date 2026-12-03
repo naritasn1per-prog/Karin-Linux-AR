@@ -12,11 +12,11 @@ Analytics and monitoring visualization platform
 
 ```grafana-server```
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```grafana server --config [/etc/grafana/grafana.ini]```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```grafana server -v```
 

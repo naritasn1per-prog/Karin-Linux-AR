@@ -8,7 +8,7 @@ creates multiple users at once
 
 ```newusers [users.txt]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "[user:password:uid:gid:gecos:home:shell]" | newusers```
 

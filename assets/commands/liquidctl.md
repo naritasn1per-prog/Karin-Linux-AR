@@ -35,7 +35,7 @@ controls liquid coolers and RGB devices
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **list**
 > List supported devices.

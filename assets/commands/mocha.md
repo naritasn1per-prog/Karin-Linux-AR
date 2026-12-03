@@ -4,7 +4,7 @@ JavaScript test framework
 
 # TLDR
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```mocha```
 

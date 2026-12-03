@@ -24,7 +24,7 @@ classic roguelike dungeon exploration game where you descend through the Mazes
 
 ```nethack -d [path/to/directory]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```nethack --version```
 

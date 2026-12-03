@@ -12,7 +12,7 @@ Terminal user interface for Bluetooth management
 
 ```bluetui -c [/path/to/config.toml]```
 
-**Display help**
+**عرض المساعدة**
 
 ```bluetui -h```
 

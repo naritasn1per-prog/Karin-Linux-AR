@@ -41,7 +41,7 @@ ICU character encoding converter and transliterator
 > Target encoding.
 
 **-o**, **--output** _file_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **-x** _transliteration_
 > Apply transliteration rules.

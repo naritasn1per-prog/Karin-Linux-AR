@@ -20,7 +20,7 @@ list DigitalOcean 1-Click applications
 
 ```doctl 1-click list --format SLUG --no-header```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```doctl 1-click list --output json```
 

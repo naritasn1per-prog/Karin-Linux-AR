@@ -12,7 +12,7 @@ Decode and display BIOS data structures
 
 ```sudo biosdecode --dev-mem [bios.bin]```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```biosdecode --version```
 

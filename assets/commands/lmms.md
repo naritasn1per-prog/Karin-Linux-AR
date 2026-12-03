@@ -8,7 +8,7 @@ digital audio workstation
 
 ```lmms```
 
-**Open project**
+**فتح مشروع**
 
 ```lmms [project.mmp]```
 

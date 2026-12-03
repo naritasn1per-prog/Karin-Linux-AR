@@ -16,7 +16,7 @@ Manage and switch between Neovim versions
 
 ```bob use [stable]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```bob list```
 

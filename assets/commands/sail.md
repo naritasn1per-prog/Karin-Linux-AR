@@ -4,7 +4,7 @@ age-of-sail naval warfare simulation game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```sail```
 

@@ -57,10 +57,10 @@ This command is typically used at the beginning of reconnaissance to identify al
 > Show the IP addresses for discovered names
 
 **-o** _file_
-> Output file
+> ملف المخرجات
 
 **-config** _file_
-> Configuration file
+> ملف الإعدادات
 
 # CONFIGURATION
 

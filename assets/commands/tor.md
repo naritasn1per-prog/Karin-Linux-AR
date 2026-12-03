@@ -35,7 +35,7 @@ Display **version** information
 # PARAMETERS
 
 **-h, --help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 **-f, --torrc-file FILE**
 > Specify configuration file location

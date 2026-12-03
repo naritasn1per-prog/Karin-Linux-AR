@@ -43,7 +43,7 @@ TUI to explore Crossplane traces like k9s
 > Kubernetes namespace to use.
 
 **--ctx**, **--context** _CONTEXT_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **--in**, **--stdin**
 > Read a JSON trace piped into stdin.

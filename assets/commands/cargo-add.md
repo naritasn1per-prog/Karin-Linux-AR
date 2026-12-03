@@ -68,7 +68,7 @@ Add dependencies to a Rust project
 > Enable specific features
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 **--default-features**
 > Re-enable default features

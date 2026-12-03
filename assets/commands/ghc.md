@@ -8,7 +8,7 @@ Compiler for the Haskell functional programming language
 
 ```ghc [file.hs]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```ghc -O2 [file.hs]```
 

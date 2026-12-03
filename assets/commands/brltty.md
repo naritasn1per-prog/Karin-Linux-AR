@@ -32,7 +32,7 @@ Braille display daemon for console access
 
 ```brltty -v [5]```
 
-**Display help**
+**عرض المساعدة**
 
 ```brltty -h```
 

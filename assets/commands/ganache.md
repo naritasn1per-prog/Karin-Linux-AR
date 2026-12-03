@@ -8,7 +8,7 @@ personal Ethereum blockchain for development
 
 ```ganache```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```ganache -p [8545]```
 

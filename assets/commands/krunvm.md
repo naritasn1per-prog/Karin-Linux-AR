@@ -50,7 +50,7 @@ manages lightweight microVMs
 > VM name.
 
 **--cpus** _N_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--mem** _MB_
 > Memory in MB.

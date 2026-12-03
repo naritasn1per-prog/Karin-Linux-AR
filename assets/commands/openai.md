@@ -20,7 +20,7 @@ official command-line client for the OpenAI API
 
 ```openai models list --format jsonl```
 
-**Upload a file**
+**رفع ملف**
 
 ```openai files upload [report.txt] --purpose user_data```
 

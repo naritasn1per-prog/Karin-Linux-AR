@@ -47,7 +47,7 @@ Note that **track** is a legacy subcommand. In Amass v4 it was moved out of the 
 > Show all historical changes
 
 **-o** _file_
-> Output file
+> ملف المخرجات
 
 **-dir** _path_
 > Database directory

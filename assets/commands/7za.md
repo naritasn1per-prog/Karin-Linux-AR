@@ -8,11 +8,11 @@ standalone file archiver from the 7-Zip family
 
 ```7za a [archive.7z] [files...]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```7za x [archive.7z]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```7za l [archive.7z]```
 
@@ -40,7 +40,7 @@ standalone file archiver from the 7-Zip family
 > Extract (flat, no paths)
 
 **l**
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **t**
 > Test archive integrity

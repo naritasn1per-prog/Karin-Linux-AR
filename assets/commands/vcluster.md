@@ -16,7 +16,7 @@ Create virtual Kubernetes clusters
 
 ```vcluster list```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```vcluster delete [name]```
 

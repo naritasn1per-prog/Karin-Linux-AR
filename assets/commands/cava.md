@@ -12,7 +12,7 @@ cross-platform audio spectrum visualizer for the terminal
 
 ```cava -p [/path/to/config]```
 
-**Show version**
+**عرض الإصدار**
 
 ```cava -v```
 

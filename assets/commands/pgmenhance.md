@@ -12,7 +12,7 @@ Edge-enhance a PGM grayscale image
 
 ```pgmenhance -[3] [input.pgm] > [output.pgm]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [input.pgm] | pgmenhance -[5] > [output.pgm]```
 

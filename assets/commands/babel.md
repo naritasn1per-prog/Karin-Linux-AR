@@ -37,7 +37,7 @@ The tool is essential for modern JavaScript development, enabling use of latest 
 # PARAMETERS
 
 **-o**, **--out-file** _file_
-> Output file
+> ملف المخرجات
 
 **-d**, **--out-dir** _dir_
 > Output directory

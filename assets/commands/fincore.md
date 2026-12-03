@@ -70,7 +70,7 @@ Useful for understanding memory usage and cache behavior.
 > Use JSON output format.
 
 **-R**, **--recursive**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **-h**, **--help**
 > يعرض المساعدة.

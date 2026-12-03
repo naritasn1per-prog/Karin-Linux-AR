@@ -20,7 +20,7 @@ user-friendly HTTP client
 
 ```http [url] Authorization:"Bearer [token]"```
 
-**Download file**
+**تنزيل ملف**
 
 ```http --download [url]```
 
@@ -28,7 +28,7 @@ user-friendly HTTP client
 
 ```http --auth [user]:[password] [url]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```http --verbose [url]```
 
@@ -52,7 +52,7 @@ _DATA_
 > Request data (key=value pairs).
 
 **-d**, **--download**
-> Download file.
+> ينزّل الملف.
 
 **-f**, **--form**
 > Form encoded data.

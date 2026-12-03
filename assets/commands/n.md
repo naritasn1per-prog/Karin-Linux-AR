@@ -12,11 +12,11 @@ node
 
 ```n lts```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```n [18.16.0]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```n ls```
 

@@ -12,7 +12,7 @@ Cross-platform TUI database management tool
 
 ```gobang -c [path/to/config.toml]```
 
-**Display help**
+**عرض المساعدة**
 
 ```gobang -h```
 

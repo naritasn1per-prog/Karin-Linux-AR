@@ -28,7 +28,7 @@ Install a root **SSH authorized key**
 
 ```sudo systemd-sysinstall --load-credential ssh.authorized_keys.root:[path/to/key] /dev/disk/by-id/[disk]```
 
-**Show help**
+**عرض المساعدة**
 
 ```systemd-sysinstall -h```
 

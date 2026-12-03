@@ -12,7 +12,7 @@ Validate TLDR page formatting
 
 ```tldr-lint [pages/]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```tldr-lint -v [page.md]```
 

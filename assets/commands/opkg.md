@@ -74,7 +74,7 @@ List configuration files **changed since install**
 > Install packages
 
 **remove**
-> Remove packages
+> يزيل الحزم
 
 **update**
 > Update package lists from repositories
@@ -83,13 +83,13 @@ List configuration files **changed since install**
 > Upgrade installed packages
 
 **info**
-> Display package information
+> يعرض معلومات الحزمة
 
 **list**
 > List available packages
 
 **list-installed**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **search**
 > Find which package owns a file

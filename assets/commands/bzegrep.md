@@ -45,7 +45,7 @@ The command is equivalent to running **bzgrep** but using **egrep** (extended gr
 All **egrep** options are supported, including:
 
 **-i**
-> Case-insensitive matching
+> المطابقة دون تمييز حالة الأحرف
 
 **-n**
 > Print line numbers

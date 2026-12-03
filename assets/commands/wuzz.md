@@ -49,7 +49,7 @@ Interactive terminal HTTP client
 > Use the specified configuration file.
 
 **--insecure**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 # DESCRIPTION
 

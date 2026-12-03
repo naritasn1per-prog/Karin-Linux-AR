@@ -4,7 +4,7 @@ C and C++ type declaration translator
 
 # TLDR
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```cdecl```
 

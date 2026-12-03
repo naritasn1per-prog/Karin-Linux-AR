@@ -63,7 +63,7 @@ lightweight SMTP client for sending email from the command line
 > Read recipients from message.
 
 **-X** _FILE_, **--logfile** _FILE_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--tls**
 > Use TLS encryption.
@@ -78,7 +78,7 @@ lightweight SMTP client for sending email from the command line
 > SMTP server port.
 
 **--user** _USER_
-> Authentication username.
+> اسم المستخدم للمصادقة.
 
 **--passwordeval** _CMD_
 > Get password from command.

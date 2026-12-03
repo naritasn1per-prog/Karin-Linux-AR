@@ -67,13 +67,13 @@ gzip is widely supported and commonly used for compressing individual files, cre
 > List compression info.
 
 **-t**, **--test**
-> Test integrity.
+> يتحقّق من سلامة البيانات.
 
 **-f**, **--force**
 > Force compression/decompression.
 
 **-r**, **--recursive**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **-n**, **--no-name**
 > Don't save original name/timestamp.

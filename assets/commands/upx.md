@@ -59,10 +59,10 @@ Ultimate Packer for eXecutables
 > Even more exhaustive search (extremely slow).
 
 **-d**
-> Decompress.
+> يفك الضغط.
 
 **-t**
-> Test integrity.
+> يتحقّق من سلامة البيانات.
 
 **-l**
 > List compression info.

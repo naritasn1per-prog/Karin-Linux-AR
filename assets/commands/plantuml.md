@@ -20,11 +20,11 @@ Generate UML diagrams from text descriptions
 
 ```plantuml -o [output_dir] [diagram.puml]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "@startuml\nA -> B\n@enduml" | plantuml -pipe > [diagram.png]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```plantuml -gui```
 
@@ -47,7 +47,7 @@ The tool uses a simple text-based syntax that can be version-controlled and inte
 > مجلد المخرجات.
 
 **-charset** _encoding_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 **-pipe**
 > Use stdin/stdout.

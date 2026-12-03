@@ -16,7 +16,7 @@ man page for nix eval, the Nix expression evaluator
 
 ```nix eval nixpkgs#hello.version```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```nix eval --json nixpkgs#hello.meta.license```
 

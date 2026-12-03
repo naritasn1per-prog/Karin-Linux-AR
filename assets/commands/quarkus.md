@@ -4,7 +4,7 @@ CLI for Kubernetes-native Java framework
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```quarkus create app [com.example:myapp]```
 
@@ -32,7 +32,7 @@ CLI for Kubernetes-native Java framework
 
 ```quarkus build```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```quarkus test```
 
@@ -58,7 +58,7 @@ CLI for Kubernetes-native Java framework
 > Build native executable.
 
 **test**
-> Run tests.
+> يشغّل الاختبارات.
 
 **extension add** _EXT_
 > Add extension.

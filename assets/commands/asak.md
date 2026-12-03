@@ -56,7 +56,7 @@ Cross-platform audio recording/playback CLI tool with TUI
 > Buffer size for audio input monitoring. Defaults to 1024. Higher values increase latency.
 
 **-h**, **--help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.

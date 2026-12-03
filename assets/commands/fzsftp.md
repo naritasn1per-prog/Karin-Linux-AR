@@ -4,7 +4,7 @@ SFTP connection handler of FileZilla
 
 # TLDR
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```fzsftp -V```
 

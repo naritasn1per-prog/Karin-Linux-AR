@@ -20,7 +20,7 @@ Generate directory trees in markdown format
 
 ```treemd -d [2]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```treemd > [tree.md]```
 

@@ -20,7 +20,7 @@ creates or updates Kubernetes resources
 
 ```kubectl apply -k [directory/]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```kubectl apply -f [manifest.yaml] --dry-run=client```
 

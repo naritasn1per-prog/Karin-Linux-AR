@@ -54,7 +54,7 @@ Without arguments, it lists all locally available formulae.
 > Include package descriptions in search
 
 **--json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 **--pull-request**
 > Search for GitHub pull requests containing text

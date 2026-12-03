@@ -39,7 +39,7 @@ The tool is backward incompatible with bzip2 but provides significantly better c
 > Keep original files
 
 **-f**, **--force**
-> Overwrite existing files
+> يستبدل الملفات الموجودة
 
 **-c**, **--stdout**
 > Write to standard output

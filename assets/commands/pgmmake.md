@@ -30,10 +30,10 @@ creates a solid color PGM grayscale image of specified dimensions
 > Gray level (0.0 = black, 1.0 = white).
 
 **width**
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 **height**
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **-maxval** _n_
 > Maximum gray value (default 255).

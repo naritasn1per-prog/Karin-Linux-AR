@@ -46,7 +46,7 @@ Bulk rename specific **files**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h, --help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

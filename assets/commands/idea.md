@@ -4,11 +4,11 @@ command-line launcher for IntelliJ IDEA
 
 # TLDR
 
-**Open project**
+**فتح مشروع**
 
 ```idea [project-directory]```
 
-**Open file**
+**فتح ملف**
 
 ```idea [file.java]```
 

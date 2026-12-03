@@ -32,7 +32,7 @@ Gitea command-line client
 
 ```tea repos```
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```tea clone [owner/repo]```
 

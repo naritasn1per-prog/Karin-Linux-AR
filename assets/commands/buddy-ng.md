@@ -12,7 +12,7 @@ Companion server for easside-ng WEP attacks
 
 ```buddy-ng -p```
 
-**Show help**
+**عرض المساعدة**
 
 ```buddy-ng -h```
 

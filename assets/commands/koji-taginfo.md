@@ -12,7 +12,7 @@ print tag information from a Koji build system
 
 ```koji taginfo [tag1] [tag2]```
 
-**Display help**
+**عرض المساعدة**
 
 ```koji taginfo --help```
 

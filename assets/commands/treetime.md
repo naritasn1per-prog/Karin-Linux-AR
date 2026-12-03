@@ -43,7 +43,7 @@ Map discrete **characters**
 > Map discrete characters (host, country) to tree
 
 **version**
-> Print the version
+> يطبع الإصدار
 
 Without a command, treetime infers a time-scaled phylogeny.
 

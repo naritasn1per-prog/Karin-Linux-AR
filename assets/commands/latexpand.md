@@ -16,7 +16,7 @@ Flatten LaTeX source by expanding \input and \include directives
 
 ```latexpand --expand-bbl [input.bbl] [input.tex]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```latexpand -o [output.tex] [input.tex]```
 

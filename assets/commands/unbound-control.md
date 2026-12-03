@@ -12,7 +12,7 @@ Remote control interface for Unbound DNS resolver
 
 ```unbound-control stats```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```unbound-control reload```
 

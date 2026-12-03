@@ -121,7 +121,7 @@ export CXX="ccache g++"
 > Path to the cache directory (default: ~/.cache/ccache or ~/.ccache).
 
 **CCACHE_CONFIGPATH**
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **CCACHE_MAXSIZE**
 > Maximum cache size (overrides config file).

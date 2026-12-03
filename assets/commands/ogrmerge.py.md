@@ -44,7 +44,7 @@ merges vector datasets
 > Merge into single layer.
 
 **-overwrite_ds**
-> Overwrite existing output.
+> يستبدل المخرجات الموجودة.
 
 **-a_srs** _SRS_
 > Assign coordinate reference system.

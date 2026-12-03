@@ -24,7 +24,7 @@ Display ZFS pool health status
 
 ```zpool status -D```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```zpool status -j```
 

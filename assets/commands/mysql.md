@@ -47,7 +47,7 @@ _DATABASE_
 > Password (prompts if empty).
 
 **-P** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-e** _COMMAND_
 > Execute SQL and exit.

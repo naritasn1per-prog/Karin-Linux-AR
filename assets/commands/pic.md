@@ -20,7 +20,7 @@ troff preprocessor for drawing diagrams
 
 ```pic -n [diagram.pic]```
 
-**Show version**
+**عرض الإصدار**
 
 ```pic --version```
 

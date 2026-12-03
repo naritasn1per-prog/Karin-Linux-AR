@@ -8,7 +8,7 @@ edge browser for Linux
 
 ```microsoft-edge```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```microsoft-edge [https://example.com]```
 
@@ -16,7 +16,7 @@ edge browser for Linux
 
 ```microsoft-edge --inprivate```
 
-**Open file**
+**فتح ملف**
 
 ```microsoft-edge [file.html]```
 

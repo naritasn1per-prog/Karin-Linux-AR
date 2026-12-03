@@ -16,7 +16,7 @@ Generate documentation from reStructuredText
 
 ```sphinx-build -E -b html [source/] [build/html]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sphinx-build -v -b html [source/] [build/html]```
 
@@ -60,7 +60,7 @@ Generate documentation from reStructuredText
 > Config directory.
 
 **-j** _N_
-> Parallel jobs.
+> المهام المتوازية.
 
 # BUILDERS
 

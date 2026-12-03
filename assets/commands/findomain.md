@@ -8,7 +8,7 @@ fast cross-platform subdomain enumerator
 
 ```findomain -t [example.com]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```findomain -t [example.com] -o```
 

@@ -32,7 +32,7 @@ Cross-platform PowerShell shell
 
 ```pwsh -WorkingDirectory [/path/to/dir]```
 
-**Show version**
+**عرض الإصدار**
 
 ```pwsh -Version```
 

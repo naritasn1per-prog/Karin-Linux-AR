@@ -35,7 +35,7 @@ The application uses Mono and GTK+ to provide a feature-rich media experience.
 > Start playback
 
 **--pause**
-> Pause playback
+> يوقف التشغيل مؤقتًا
 
 **--next**
 > Skip to next track

@@ -53,7 +53,7 @@ Archive and compress files
 > Extract files from archive
 
 **-t**, **--list**
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة
@@ -80,7 +80,7 @@ Archive and compress files
 > Preserve file permissions
 
 **--exclude**=_pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **-r**, **--append**
 > Append files to archive

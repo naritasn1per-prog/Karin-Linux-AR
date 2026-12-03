@@ -60,7 +60,7 @@ Zabbix monitoring agent daemon
 > يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Output version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ compresses and decompresses archives
 
 ```ouch decompress [archive.zip]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```ouch list [archive.tar.gz]```
 

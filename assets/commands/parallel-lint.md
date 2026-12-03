@@ -20,7 +20,7 @@ checks PHP files for syntax errors in parallel
 
 ```parallel-lint --blame [src/]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```parallel-lint --json [src/]```
 

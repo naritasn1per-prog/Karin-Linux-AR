@@ -4,7 +4,7 @@ Simple HTTP file server with upload support
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```updog```
 
@@ -31,7 +31,7 @@ Simple HTTP file server with upload support
 # PARAMETERS
 
 **-p** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-d** _DIR_
 > Directory to serve.

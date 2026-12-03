@@ -8,7 +8,7 @@ Serve ebook libraries over the network
 
 ```calibre-server [/path/to/library]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```calibre-server --port [8080] [/path/to/library]```
 

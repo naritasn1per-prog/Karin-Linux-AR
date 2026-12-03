@@ -60,7 +60,7 @@ manage cloud-hosted development environments
 > Manage ports.
 
 **logs**
-> View logs.
+> يعرض السجلات.
 
 # PARAMETERS
 

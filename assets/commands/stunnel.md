@@ -24,7 +24,7 @@ Universal TLS/SSL tunneling proxy
 
 ```stunnel -options```
 
-**Display help**
+**عرض المساعدة**
 
 ```stunnel -help```
 

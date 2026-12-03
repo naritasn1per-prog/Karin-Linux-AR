@@ -32,7 +32,7 @@ lists cluster events
 
 ```kubectl events --sort-by=[lastTimestamp]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```kubectl events -o json```
 

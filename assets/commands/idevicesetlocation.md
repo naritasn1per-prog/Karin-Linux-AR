@@ -29,7 +29,7 @@ sets or resets simulated GPS location on iOS devices
 > Connect to the device over the network instead of USB.
 
 **-d**, **--debug**
-> Enable verbose debug output.
+> يفعّل مخرجات تصحيح الأخطاء المفصّلة.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

@@ -45,7 +45,7 @@ Search inside PDFs, archives, and documents
 > Context lines.
 
 **-i**, **--ignore-case**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 **--no-cache**
 > Disable caching.

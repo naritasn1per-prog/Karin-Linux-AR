@@ -49,10 +49,10 @@ attaches to a running container in a pod
 > Namespace scope for the request.
 
 **--context** _name_
-> Kubeconfig context to use.
+> السياق المطلوب استخدامه من ملف kubeconfig.
 
 **--kubeconfig** _path_
-> Path to the kubeconfig file.
+> مسار ملف kubeconfig.
 
 # DESCRIPTION
 

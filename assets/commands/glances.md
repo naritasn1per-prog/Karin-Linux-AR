@@ -28,7 +28,7 @@ cross-platform system monitoring tool
 
 ```glances -s -p [61210]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```glances -q```
 

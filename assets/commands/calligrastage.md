@@ -12,7 +12,7 @@ Presentation application from Calligra suite
 
 ```calligrastage [presentation.odp]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```calligrastage --version```
 

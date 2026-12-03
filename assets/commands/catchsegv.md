@@ -8,7 +8,7 @@ catch segmentation faults and print backtraces
 
 ```catchsegv [./program]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```catchsegv [./program] [arg1] [arg2]```
 

@@ -8,11 +8,11 @@ Shadowsocks local SOCKS5 proxy client
 
 ```ss-local -s [server] -p [8388] -l [1080] -k [password] -m [aes-256-gcm]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```ss-local -c [/etc/shadowsocks/config.json]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```ss-local -c [config.json] -v```
 
@@ -28,7 +28,7 @@ Shadowsocks local SOCKS5 proxy client
 
 ```ss-local -c [config.json] --plugin [v2ray-plugin] --plugin-opts "[tls;host=example.com]"```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```ss-local -c [config.json] -f [/var/run/ss-local.pid]```
 
@@ -84,7 +84,7 @@ Shadowsocks local SOCKS5 proxy client
 > Prefer IPv6 for hostname resolution.
 
 **-v**
-> Verbose logging.
+> التسجيل المفصّل.
 
 **--fast-open**
 > Enable TCP Fast Open.

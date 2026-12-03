@@ -8,7 +8,7 @@ dynamic tiling Wayland compositor with smooth animations, eye-candy
 
 ```Hyprland```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```hyprctl reload```
 
@@ -43,7 +43,7 @@ dynamic tiling Wayland compositor with smooth animations, eye-candy
 > Set config option at runtime.
 
 **hyprctl reload**
-> Reload configuration.
+> يعيد تحميل الإعدادات.
 
 **hyprctl clients**
 > List windows.

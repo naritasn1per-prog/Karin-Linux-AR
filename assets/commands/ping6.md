@@ -55,7 +55,7 @@ sends ICMPv6 echo requests to IPv6 hosts
 > Source interface.
 
 **-q**
-> Quiet output.
+> مخرجات مقتضبة.
 
 **-f**
 > Flood mode.

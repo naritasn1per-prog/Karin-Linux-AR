@@ -28,7 +28,7 @@ Manage the authentik identity provider
 
 ```ak create_recovery_key [minutes] [username]```
 
-**Show version**
+**عرض الإصدار**
 
 ```ak version```
 

@@ -8,7 +8,7 @@ compresses files using the Lempel-Ziv-Markov chain Algorithm
 
 ```lzma [file]```
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```lzma -d [file.lzma]```
 
@@ -28,7 +28,7 @@ compresses files using the Lempel-Ziv-Markov chain Algorithm
 
 ```lzma -l [file.lzma]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```lzma -t [file.lzma]```
 
@@ -39,7 +39,7 @@ compresses files using the Lempel-Ziv-Markov chain Algorithm
 # PARAMETERS
 
 **-d**, **--decompress**
-> Decompress.
+> يفك الضغط.
 
 **-z**, **--compress**
 > Compress (default).
@@ -48,19 +48,19 @@ compresses files using the Lempel-Ziv-Markov chain Algorithm
 > Keep original files.
 
 **-c**, **--stdout**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **-1** to **-9**
-> Compression level.
+> مستوى الضغط.
 
 **-e**, **--extreme**
 > Maximum compression.
 
 **-t**, **--test**
-> Test integrity.
+> يتحقّق من سلامة البيانات.
 
 **-f**, **--force**
-> Force overwrite.
+> يفرض استبدال المحتوى الموجود.
 
 **-v**, **--verbose**
 > Verbose mode; show compression ratio and other details.

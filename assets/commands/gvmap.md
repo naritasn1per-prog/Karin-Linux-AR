@@ -16,7 +16,7 @@ creates geographical-style maps from graphs
 
 ```gvmap -c [2] [input.gv] > colored.gv```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```gvmap -o [output.gv] [input.gv]```
 

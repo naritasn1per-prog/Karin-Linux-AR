@@ -12,7 +12,7 @@ Multi-ecosystem package vulnerability checker
 
 ```deptrust check pypi requests latest```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```deptrust check --json cargo serde latest```
 

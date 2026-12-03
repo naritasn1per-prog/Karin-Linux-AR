@@ -20,7 +20,7 @@ Pretty fancy and modern terminal file manager
 
 ```spf path-list```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```spf --config-file [/path/to/config.toml]```
 

@@ -37,7 +37,7 @@ creates virtual raster mosaics
 > Resolution calculation (highest, lowest, average, user).
 
 **-overwrite**
-> Overwrite existing output.
+> يستبدل المخرجات الموجودة.
 
 **-b** _band_
 > Select specific band.

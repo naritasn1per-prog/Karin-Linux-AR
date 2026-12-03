@@ -8,7 +8,7 @@ Create and manage RAR compressed archives
 
 ```rar a [archive.rar] [files]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```rar x [archive.rar]```
 
@@ -52,7 +52,7 @@ Create and manage RAR compressed archives
 > Extract without paths.
 
 **l**, **v**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **t**
 > Test archive.

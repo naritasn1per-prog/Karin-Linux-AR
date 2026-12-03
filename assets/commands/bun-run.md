@@ -62,7 +62,7 @@ The command can be shortened to just **bun** followed by the file or script name
 > Load environment variables from file
 
 **--cwd** _directory_
-> Set working directory
+> يضبط مجلد العمل
 
 **--silent**
 > Suppress script output

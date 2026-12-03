@@ -12,7 +12,7 @@ Compile CUPS PPD printer driver files
 
 ```ppdc -d [output_dir] [driver.drv]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```ppdc -v [driver.drv]```
 

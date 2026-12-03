@@ -76,7 +76,7 @@ Official command-line interface for bunny.net
 > Send a raw request to **https://api.bunny.net**.
 
 **completion**
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 **-p**, **--profile** _NAME_
 > Configuration profile to use (default **default**).

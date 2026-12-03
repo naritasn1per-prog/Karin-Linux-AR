@@ -20,7 +20,7 @@ Compute and verify SHA-384 checksums
 
 ```sha384sum -c --quiet [checksums.txt]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "[text]" | sha384sum```
 

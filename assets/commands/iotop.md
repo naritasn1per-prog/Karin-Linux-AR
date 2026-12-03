@@ -84,7 +84,7 @@ Top-like utility for monitoring disk I/O usage by processes in real-time
 > Change sort column.
 
 **r**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **o**
 > Toggle showing only active processes.

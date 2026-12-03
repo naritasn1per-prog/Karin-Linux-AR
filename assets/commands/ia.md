@@ -100,7 +100,7 @@ _COMMAND_
 > Configure Internet Archive credentials.
 
 **-c**, **--config-file** _FILE_
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **-l**, **--log**
 > Enable logging.

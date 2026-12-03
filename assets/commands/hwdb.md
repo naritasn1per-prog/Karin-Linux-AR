@@ -46,7 +46,7 @@ systemd component that maps hardware properties to udev device attributes
 > Generate the binary database in /usr/lib/udev instead of /etc/udev.
 
 **-h**, **--help**
-> Print a short help text and exit.
+> يطبع نص مساعدة موجزًا ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -57,7 +57,7 @@ convert ASCII art diagrams to graphics
 > Disable shape edge separation.
 
 **-e**, **--encoding** _enc_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 **--svg**
 > Output as SVG instead of PNG.

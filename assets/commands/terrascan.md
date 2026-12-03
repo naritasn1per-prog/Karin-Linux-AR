@@ -24,7 +24,7 @@ Static security scanner for IaC
 
 ```terrascan scan -i k8s -d [/path/to/manifests]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```terrascan scan -o json```
 

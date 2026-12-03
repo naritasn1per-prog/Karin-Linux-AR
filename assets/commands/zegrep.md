@@ -8,11 +8,11 @@ Search gzip-compressed files with extended regex
 
 ```zegrep "[pattern]" [file.gz]```
 
-**Case-insensitive search**
+**البحث دون تمييز حالة الأحرف**
 
 ```zegrep -i "[pattern]" [file.gz]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```zegrep -n "[pattern]" [file.gz]```
 
@@ -31,10 +31,10 @@ Search gzip-compressed files with extended regex
 # PARAMETERS
 
 **-i**
-> Case-insensitive matching
+> المطابقة دون تمييز حالة الأحرف
 
 **-n**
-> Show line numbers
+> يعرض أرقام الأسطر
 
 **-l**
 > List filenames with matches only

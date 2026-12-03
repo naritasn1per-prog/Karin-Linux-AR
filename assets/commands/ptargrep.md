@@ -12,7 +12,7 @@ Apply pattern matching to the contents of files in a tar archive
 
 ```ptargrep --list-only "[pattern]" [archive.tar]```
 
-**Case-insensitive search**
+**البحث دون تمييز حالة الأحرف**
 
 ```ptargrep -i "[pattern]" [archive.tar.gz]```
 

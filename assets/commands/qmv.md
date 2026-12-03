@@ -28,7 +28,7 @@ rename files by editing their names in a text editor
 
 ```qmv --dummy [files]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```qmv -v [files]```
 

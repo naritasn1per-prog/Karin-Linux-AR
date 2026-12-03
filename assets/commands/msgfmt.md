@@ -12,7 +12,7 @@ compiles message catalog files from human-readable PO format to binary MO
 
 ```msgfmt --check [messages.po]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```msgfmt -v -o [messages.mo] [messages.po]```
 

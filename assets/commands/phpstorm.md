@@ -4,7 +4,7 @@ launches PhpStorm IDE
 
 # TLDR
 
-**Open project**
+**فتح مشروع**
 
 ```phpstorm [path/to/project]```
 

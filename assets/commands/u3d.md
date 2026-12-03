@@ -4,7 +4,7 @@ Unity Editor version manager
 
 # TLDR
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```u3d list```
 

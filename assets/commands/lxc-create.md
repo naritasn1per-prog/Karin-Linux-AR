@@ -31,7 +31,7 @@ Display **help**
 # PARAMETERS
 
 **-n, --name NAME**
-> Container name
+> اسم الحاوية
 
 **-t, --template TEMPLATE**
 > Template to use (download, ubuntu, debian, etc.)

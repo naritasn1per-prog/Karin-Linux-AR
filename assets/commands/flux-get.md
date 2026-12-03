@@ -84,16 +84,16 @@ Short aliases are accepted. `kustomizations` also accepts `ks` and `kustomizatio
 > Skip the table header.
 
 **-n**, **--namespace** _ns_
-> Namespace scope for the CLI request (default `flux-system`).
+> حيّز الأسماء الذي ينطبق عليه طلب سطر الأوامر (القيمة الافتراضية `flux-system`).
 
 **--timeout** _duration_
-> Timeout for the operation (default `5m0s`).
+> المهلة الزمنية للعملية (القيمة الافتراضية `5m0s`).
 
 **--kubeconfig** _file_
-> Path to the kubeconfig file.
+> مسار ملف kubeconfig.
 
 **--context** _name_
-> Kubeconfig context to use.
+> السياق المطلوب استخدامه من ملف kubeconfig.
 
 # CAVEATS
 

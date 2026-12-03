@@ -70,7 +70,7 @@ Python dependency management with virtual environments
 > Generate requirements.txt output.
 
 **update** [_packages_]
-> Update packages.
+> يحدّث الحزم.
 
 **clean**
 > Remove packages not in Pipfile.lock.

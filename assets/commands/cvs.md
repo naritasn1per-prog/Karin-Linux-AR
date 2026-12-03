@@ -69,7 +69,7 @@ Concurrent Versions System for version control
 > Specify the repository root.
 
 **-m** _MESSAGE_
-> Commit message.
+> رسالة الالتزام.
 
 # DESCRIPTION
 

@@ -57,7 +57,7 @@ The tool supports the full PKI workflow: generating private keys, creating self-
 > Use template file for certificate info
 
 **--outfile** _file_
-> Output file path
+> مسار ملف المخرجات
 
 **--verify**
 > Verify certificate chain

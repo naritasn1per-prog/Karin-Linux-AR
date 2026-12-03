@@ -73,10 +73,10 @@ creates binary exports of MongoDB databases
 > Query filter from file.
 
 **--username**, **-u** _USER_
-> Authentication username.
+> اسم المستخدم للمصادقة.
 
 **--password**, **-p** _PASS_
-> Authentication password.
+> كلمة مرور المصادقة.
 
 **--authenticationDatabase** _DB_
 > Authentication database.

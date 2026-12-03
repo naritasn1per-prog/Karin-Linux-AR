@@ -73,7 +73,7 @@ cryptocurrency trading engine with CLI client
 > Enable the gRPC proxy server.
 
 **-verbose**
-> Increase logging verbosity.
+> يزيد مستوى تفصيل السجل.
 
 **-version**
 > يعرض الإصدار.

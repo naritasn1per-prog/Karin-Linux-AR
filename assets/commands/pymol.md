@@ -12,7 +12,7 @@ Visualize molecular 3D structures
 
 ```pymol [structure.pdb]```
 
-**Run script**
+**تشغيل سكربت**
 
 ```pymol [script.pml]```
 

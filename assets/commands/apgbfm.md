@@ -75,13 +75,13 @@ This tool can be used standalone or with apg/apgd to avoid generating passwords 
 > Create filter in case-insensitive mode
 
 **-q**
-> Quiet mode
+> الوضع الصامت
 
 **-v**
 > يطبع معلومات الإصدار
 
 **-h**
-> Print help information
+> يطبع معلومات المساعدة
 
 # CAVEATS
 

@@ -32,7 +32,7 @@ Network diagnostic tool combining traceroute and ping
 
 ```mtr --no-dns [hostname]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```mtr --json [hostname]```
 

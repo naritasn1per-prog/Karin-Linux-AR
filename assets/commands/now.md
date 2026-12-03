@@ -50,7 +50,7 @@ _COMMAND_
 > Remove deployment.
 
 **logs** _URL_
-> View logs.
+> يعرض السجلات.
 
 **--help**
 > يعرض معلومات المساعدة.

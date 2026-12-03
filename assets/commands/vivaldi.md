@@ -8,7 +8,7 @@ Customizable Chromium-based web browser
 
 ```vivaldi```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```vivaldi [https://example.com]```
 

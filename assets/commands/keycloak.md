@@ -28,7 +28,7 @@ CLI for Keycloak, an open-source identity and access management
 
 ```kc.sh start --help```
 
-**Show version**
+**عرض الإصدار**
 
 ```kc.sh --version```
 

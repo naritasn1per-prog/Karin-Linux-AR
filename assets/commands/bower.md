@@ -43,13 +43,13 @@ The tool was popular for front-end dependency management but is now deprecated i
 > Update package
 
 **uninstall** _package_
-> Remove package
+> يزيل الحزمة
 
 **search** _query_
-> Search for packages
+> يبحث عن الحزم
 
 **list**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **info** _package_
 > Show package information

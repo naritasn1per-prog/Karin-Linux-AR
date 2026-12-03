@@ -16,7 +16,7 @@ Scientific and technical publishing system
 
 ```quarto preview [document.qmd]```
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```quarto create project [website]```
 
@@ -91,7 +91,7 @@ Scientific and technical publishing system
 > Preview server port.
 
 **--browser**
-> Open in browser.
+> يفتح في المتصفح.
 
 # DESCRIPTION
 

@@ -12,15 +12,15 @@ fast reverse proxy client
 
 ```frpc verify -c [frpc.ini]```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```frpc reload -c [frpc.ini]```
 
-**Show status**
+**عرض الحالة**
 
 ```frpc status -c [frpc.ini]```
 
-**Show version**
+**عرض الإصدار**
 
 ```frpc -v```
 

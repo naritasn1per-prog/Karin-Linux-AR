@@ -97,13 +97,13 @@ Fast CSV command-line toolkit
 > Format as aligned ASCII table.
 
 **-d**, **--delimiter** _char_
-> Field delimiter (default: comma).
+> محرف الفصل بين الحقول (الفاصلة افتراضيًا).
 
 **--no-headers**
 > Input has no header row.
 
 **-o**, **--output** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ end-to-end encrypted cloud storage CLI
 
 # TLDR
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```filen```
 

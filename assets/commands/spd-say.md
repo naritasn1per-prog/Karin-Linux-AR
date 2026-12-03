@@ -32,7 +32,7 @@ Text-to-speech via Speech Dispatcher
 
 ```spd-say -o [output.wav] "[Hello]"```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "[Hello world]" | spd-say -e```
 

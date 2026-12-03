@@ -34,7 +34,7 @@ _FILES_
 > Images to display.
 
 **-F**, **--fullscreen**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **-D** _SEC_, **--slideshow-delay** _SEC_
 > Slideshow delay in seconds.
@@ -64,7 +64,7 @@ _FILES_
 > Zoom to fit window.
 
 **-r**, **--recursive**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **--help**
 > يعرض معلومات المساعدة.

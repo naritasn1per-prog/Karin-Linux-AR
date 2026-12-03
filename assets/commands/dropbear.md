@@ -8,11 +8,11 @@ lightweight SSH server
 
 ```dropbear```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```dropbear -p [2222]```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```dropbear -F```
 

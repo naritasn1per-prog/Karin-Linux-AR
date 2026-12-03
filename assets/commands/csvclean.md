@@ -79,7 +79,7 @@ _FILE_
 > Strip leading/trailing whitespace and normalize whitespace in headers.
 
 **-d** _CHAR_, **--delimiter** _CHAR_
-> Field delimiter (default: comma).
+> محرف الفصل بين الحقول (الفاصلة افتراضيًا).
 
 **-t**, **--tabs**
 > Use tabs as delimiter. Overrides **-d**.
@@ -100,7 +100,7 @@ _FILE_
 > Maximum length of a single field in the input.
 
 **-e** _ENCODING_, **--encoding** _ENCODING_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 **-S**, **--skipinitialspace**
 > Ignore whitespace immediately following the delimiter.

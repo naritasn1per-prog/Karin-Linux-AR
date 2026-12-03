@@ -8,7 +8,7 @@ data templating language that generates JSON
 
 ```jsonnet [file.jsonnet]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```jsonnet [file.jsonnet] -o [output.json]```
 
@@ -20,7 +20,7 @@ data templating language that generates JSON
 
 ```jsonnet -m [output_dir] [file.jsonnet]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```jsonnet -e "[{a: 1, b: 2}]"```
 

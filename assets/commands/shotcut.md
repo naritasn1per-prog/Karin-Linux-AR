@@ -8,7 +8,7 @@ Free cross-platform video editor
 
 ```shotcut```
 
-**Open project**
+**فتح مشروع**
 
 ```shotcut [project.mlt]```
 

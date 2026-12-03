@@ -4,7 +4,7 @@ Central Zabbix monitoring server daemon
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```zabbix_server```
 

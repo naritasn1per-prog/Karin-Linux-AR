@@ -28,7 +28,7 @@ Firefox WebExtension development tool
 
 ```web-ext run -s [extension/]```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```web-ext run -v```
 

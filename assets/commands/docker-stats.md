@@ -40,7 +40,7 @@ display live container resource usage statistics
 > Don't truncate output.
 
 **--format** _string_
-> Format output using Go template.
+> ينسّق المخرجات باستخدام قالب Go.
 
 # DESCRIPTION
 

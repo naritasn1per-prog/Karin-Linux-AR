@@ -4,7 +4,7 @@ ethereum development environment
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```npx hardhat init```
 
@@ -12,7 +12,7 @@ ethereum development environment
 
 ```npx hardhat compile```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```npx hardhat test```
 

@@ -49,7 +49,7 @@ Requires authentication via cargo login.
 > API token
 
 **-h**, **--help**
-> Print help information
+> يطبع معلومات المساعدة
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة

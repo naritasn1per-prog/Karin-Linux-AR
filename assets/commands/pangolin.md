@@ -28,7 +28,7 @@ command-line client for the Pangolin tunneled reverse proxy and VPN platform
 
 ```pangolin down```
 
-**Display help**
+**عرض المساعدة**
 
 ```pangolin --help```
 

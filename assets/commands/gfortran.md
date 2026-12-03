@@ -8,7 +8,7 @@ GNU Fortran compiler
 
 ```gfortran [source.f90] -o [output]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```gfortran -O3 [source.f90] -o [output]```
 

@@ -8,7 +8,7 @@ Translate Windows SIDs to Linux UIDs/GIDs for CIFS mounts
 
 ```cifs.idmap --help```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```cifs.idmap --version```
 

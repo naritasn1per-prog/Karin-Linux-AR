@@ -28,11 +28,11 @@ python package manager following PEP standards
 
 ```pdm run [python] [script.py]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pdm list```
 
-**Build package**
+**بناء حزمة**
 
 ```pdm build```
 
@@ -55,7 +55,7 @@ python package manager following PEP standards
 > Install dependencies from lock file.
 
 **update** [_packages_]
-> Update dependencies.
+> يحدّث التبعيات.
 
 **lock**
 > Generate or update lock file.

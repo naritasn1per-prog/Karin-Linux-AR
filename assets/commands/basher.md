@@ -8,7 +8,7 @@ Package manager for shell scripts
 
 ```basher install [username/repository]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```basher list```
 
@@ -20,7 +20,7 @@ Package manager for shell scripts
 
 ```basher upgrade [username/repository]```
 
-**Update all packages**
+**تحديث جميع الحزم**
 
 ```basher upgrade --all```
 

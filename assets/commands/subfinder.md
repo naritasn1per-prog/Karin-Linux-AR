@@ -8,7 +8,7 @@ Passive subdomain discovery tool
 
 ```subfinder -d [example.com]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```subfinder -d [example.com] -o [subdomains.txt]```
 

@@ -12,7 +12,7 @@ Share terminal as a web application
 
 ```gotty -w [bash]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```gotty -p [8080] [command]```
 

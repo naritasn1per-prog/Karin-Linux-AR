@@ -73,7 +73,7 @@ Terraform wrapper for DRY configurations
 > Module source override.
 
 **--terragrunt-non-interactive**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 **--terragrunt-parallelism** _N_
 > Parallel operations.

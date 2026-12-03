@@ -43,7 +43,7 @@ In **janas-chat** a changing call is shown whole and waits for `y`, including wi
 # PARAMETERS
 
 **-h**, **--help**
-> Print usage and exit 0. Any other argument exits 2.
+> يطبع طريقة الاستخدام وينهي التنفيذ بحالة الخروج 0. عند تمرير أي معامل آخر ينهي التنفيذ بحالة الخروج 2.
 
 # CONFIGURATION
 

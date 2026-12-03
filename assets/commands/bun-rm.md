@@ -4,7 +4,7 @@ Alias for removing packages from a project
 
 # TLDR
 
-**Remove a package**
+**إزالة حزمة**
 
 ```bun rm [package]```
 

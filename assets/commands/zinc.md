@@ -8,7 +8,7 @@ Lightweight full-text search engine
 
 ```ZINC_FIRST_ADMIN_USER=[admin] ZINC_FIRST_ADMIN_PASSWORD=[password] zinc```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```ZINC_SERVER_PORT=[4080] zinc```
 

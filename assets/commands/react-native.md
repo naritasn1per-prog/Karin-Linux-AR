@@ -4,7 +4,7 @@ Build native mobile apps using React
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```npx @react-native-community/cli@latest init [ProjectName]```
 

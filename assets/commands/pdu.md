@@ -24,7 +24,7 @@ Highly parallelized, fast directory tree disk usage analyzer
 
 ```pdu --min-ratio=0 [path/to/directory]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```pdu --json-output [path/to/directory]```
 

@@ -48,7 +48,7 @@ dependency license and security scanner
 # PARAMETERS
 
 **--project** _name_
-> Project name.
+> اسم المشروع.
 
 **--revision** _rev_
 > Project revision.

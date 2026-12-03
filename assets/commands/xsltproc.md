@@ -43,7 +43,7 @@ Command-line XSLT processor
 # PARAMETERS
 
 **-o**, **--output** _file_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **--stringparam** _name_ _value_
 > Pass a string parameter to the stylesheet.

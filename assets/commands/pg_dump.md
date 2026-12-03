@@ -84,7 +84,7 @@ pg_dump does not block readers or writers during the dump, making it suitable fo
 > Parallel dump jobs (directory format).
 
 **-h** _host_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-p** _port_
 > Database server port.
@@ -93,7 +93,7 @@ pg_dump does not block readers or writers during the dump, making it suitable fo
 > Connect as user.
 
 **-W**
-> Force password prompt.
+> يفرض إظهار مطالبة إدخال كلمة المرور.
 
 **-Z** _level_
 > Compression level (0-9).

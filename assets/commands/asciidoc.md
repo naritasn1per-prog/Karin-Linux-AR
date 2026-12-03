@@ -24,7 +24,7 @@ Convert AsciiDoc markup to HTML and DocBook
 
 ```asciidoc -a toc -a icons [document.txt]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```asciidoc -o [output.html] [document.txt]```
 

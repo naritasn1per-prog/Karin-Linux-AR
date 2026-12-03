@@ -28,7 +28,7 @@ converts source code to formatted output with syntax highlighting
 
 ```highlight --list-scripts=langs```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```highlight --list-scripts=themes```
 

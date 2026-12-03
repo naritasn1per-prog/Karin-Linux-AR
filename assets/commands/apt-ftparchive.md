@@ -51,7 +51,7 @@ This tool is essential for creating and maintaining local APT repositories or mi
 > Clean up database files
 
 **-c** _file_
-> Configuration file
+> ملف الإعدادات
 
 **-d** _db_
 > Database directory

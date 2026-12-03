@@ -28,7 +28,7 @@ Opinionated code formatter for Snakemake workflow files
 
 ```cat [Snakefile] | snakefmt -```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```snakefmt -v [Snakefile]```
 

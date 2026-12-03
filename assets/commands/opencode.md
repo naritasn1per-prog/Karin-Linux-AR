@@ -16,7 +16,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 
 ```opencode run "[fix the bug in main.go]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```opencode --model [anthropic/claude-sonnet-4]```
 
@@ -64,7 +64,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 > يعرض معلومات المساعدة
 
 **--version**, **-v**
-> Show version number
+> يعرض رقم الإصدار
 
 # COMMANDS
 

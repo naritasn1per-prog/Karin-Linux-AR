@@ -24,7 +24,7 @@ diagnostic tool for smart cards
 
 ```opensc-tool --send-apdu [00:A4:04:00:00]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```opensc-tool -v --info```
 

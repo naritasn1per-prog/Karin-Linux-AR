@@ -28,11 +28,11 @@ queries DNS servers for hostname and IP information
 
 ```nslookup -vc [example.com]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```nslookup```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```nslookup -debug [example.com]```
 

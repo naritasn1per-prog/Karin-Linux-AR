@@ -8,7 +8,7 @@ graphical FTP and SFTP client
 
 ```gftp```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```gftp [ftp.example.com]```
 

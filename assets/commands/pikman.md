@@ -65,7 +65,7 @@ PikaOS unified package manager
 > يعرض معلومات المساعدة
 
 **--version**, **-v**
-> Show version number
+> يعرض رقم الإصدار
 
 # DESCRIPTION
 

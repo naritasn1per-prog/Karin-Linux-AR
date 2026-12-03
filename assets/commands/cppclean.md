@@ -16,7 +16,7 @@ C++ unused code and header finder
 
 ```cppclean --include-path [/path/to/includes] [source/]```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```cppclean --verbose [path/to/source]```
 

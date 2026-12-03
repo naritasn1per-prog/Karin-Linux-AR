@@ -16,11 +16,11 @@ command-line interface for Ember.js framework
 
 ```ember serve```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```ember build --environment production```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```ember test```
 
@@ -44,7 +44,7 @@ _COMMAND_
 > Generate blueprint (component, route, etc.).
 
 **serve**, **s**
-> Start development server.
+> يشغّل خادم التطوير.
 
 **build**, **b**
 > Build application.

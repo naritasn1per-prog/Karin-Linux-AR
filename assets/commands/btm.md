@@ -44,7 +44,7 @@ The tool offers an alternative to htop and top with modern features and aestheti
 > Default time range
 
 **-c**, **--config** _path_
-> Configuration file
+> ملف الإعدادات
 
 # FEATURES
 

@@ -67,7 +67,7 @@ _directory_
 > Print the create-chkit version
 
 **-h**, **--help**
-> Print help
+> يطبع المساعدة
 
 # CAVEATS
 

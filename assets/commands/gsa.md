@@ -16,7 +16,7 @@ Analyze size breakdown of Go compiled binaries
 
 ```gsa --web [path/to/binary]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```gsa -f json [path/to/binary]```
 

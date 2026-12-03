@@ -28,7 +28,7 @@ Authentication and authorization server with multi-factor support
 
 ```authelia crypto hash generate argon2 --password```
 
-**Show version**
+**عرض الإصدار**
 
 ```authelia --version```
 

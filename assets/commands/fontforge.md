@@ -16,7 +16,7 @@ comprehensive font editor for creating and modifying fonts
 
 ```fontforge -c 'Open($1); Generate($2)' [input.otf] [output.ttf]```
 
-**Run script**
+**تشغيل سكربت**
 
 ```fontforge -script [convert.pe]```
 

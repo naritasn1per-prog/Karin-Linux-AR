@@ -23,7 +23,7 @@ Remap image colors to a specified palette
 # PARAMETERS
 
 _FILE_
-> Input PNM file.
+> ملف PNM للإدخال.
 
 **-mapfile** _FILE_
 > Color palette image.

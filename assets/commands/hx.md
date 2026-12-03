@@ -4,7 +4,7 @@ command for Helix editor
 
 # TLDR
 
-**Open file**
+**فتح ملف**
 
 ```hx [file]```
 
@@ -12,7 +12,7 @@ command for Helix editor
 
 ```hx [file]:[line]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```hx [file1] [file2]```
 

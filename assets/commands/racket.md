@@ -4,15 +4,15 @@ General-purpose multi-paradigm programming language
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```racket```
 
-**Run script**
+**تشغيل سكربت**
 
 ```racket [script.rkt]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```racket -e "(+ 1 2 3)"```
 

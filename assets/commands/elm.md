@@ -24,7 +24,7 @@ Functional frontend language compiler and toolchain
 
 ```elm repl```
 
-**Install package**
+**تثبيت حزمة**
 
 ```elm install [elm/http]```
 
@@ -50,7 +50,7 @@ _COMMAND_
 > Enable optimizations.
 
 **reactor**
-> Start development server.
+> يشغّل خادم التطوير.
 
 **repl**
 > Start interactive shell.

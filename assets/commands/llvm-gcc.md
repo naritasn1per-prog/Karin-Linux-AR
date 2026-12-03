@@ -8,7 +8,7 @@ Obsolete GCC-based C front-end for LLVM, superseded by clang
 
 ```llvm-gcc -o [program] [source.c]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```llvm-gcc -O2 -o [program] [source.c]```
 

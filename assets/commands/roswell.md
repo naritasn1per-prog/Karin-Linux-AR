@@ -16,7 +16,7 @@ Common Lisp implementation manager
 
 ```ros run```
 
-**Run script**
+**تشغيل سكربت**
 
 ```ros [script.ros]```
 

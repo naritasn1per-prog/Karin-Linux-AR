@@ -50,7 +50,7 @@ Wireless network detector, sniffer, and intrusion detection system
 > Define a data source (e.g., interface name). May be specified multiple times; takes priority over config file sources.
 
 **-f** _FILE_
-> Use an alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-n**, **--no-logging**
 > Disable all logging.

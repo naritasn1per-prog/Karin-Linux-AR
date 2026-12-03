@@ -8,15 +8,15 @@ X Window System font server
 
 ```xfs```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```xfs -config [/etc/X11/fs/config]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```xfs -port [7100]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```xfs -daemon```
 

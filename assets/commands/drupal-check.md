@@ -61,7 +61,7 @@ _PATH_...
 > Suppress the progress bar.
 
 **-v**, **-vv**, **-vvv**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

@@ -4,7 +4,7 @@ JUCE audio framework project manager
 
 # TLDR
 
-**Open project**
+**فتح مشروع**
 
 ```Projucer [project.jucer]```
 
@@ -24,7 +24,7 @@ JUCE audio framework project manager
 
 ```Projucer --bump-version [project.jucer]```
 
-**Show status**
+**عرض الحالة**
 
 ```Projucer --status [project.jucer]```
 

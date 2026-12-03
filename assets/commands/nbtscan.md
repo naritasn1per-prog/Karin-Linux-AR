@@ -12,7 +12,7 @@ scans networks for NetBIOS name information
 
 ```nbtscan [192.168.1.10]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```nbtscan -v [192.168.1.0/24]```
 
@@ -24,7 +24,7 @@ scans networks for NetBIOS name information
 
 ```nbtscan -f [192.168.1.0/24]```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```nbtscan -t [5] [192.168.1.0/24]```
 

@@ -30,13 +30,13 @@ _LOCATION_
 > Directory path or URI.
 
 **-h**, **--hidden**
-> Show hidden files.
+> يعرض الملفات المخفية.
 
 **-l**, **--follow-symlinks**
 > Follow symbolic links, mounts and shortcuts.
 
 **-?**, **--help**
-> Print a short help text and exit.
+> يطبع نص مساعدة موجزًا ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

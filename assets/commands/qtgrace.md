@@ -20,7 +20,7 @@ Plot as **X Y DY** with log scales on both axes
 
 ```qtgrace -log xy -settype xydy [path/to/file.dat]```
 
-**Show help**
+**عرض المساعدة**
 
 ```qtgrace -help```
 

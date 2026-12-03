@@ -28,7 +28,7 @@ Validate and reformat HTML markup
 
 ```tidy -i [input.html]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```tidy -q [input.html]```
 

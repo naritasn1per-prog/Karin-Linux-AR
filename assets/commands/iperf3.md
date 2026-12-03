@@ -94,7 +94,7 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 > Run server as daemon.
 
 **--logfile** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 # DESCRIPTION
 

@@ -54,7 +54,7 @@ Play MIDI files through PipeWire
 > Connect to a specific PipeWire instance.
 
 **-P**, **--properties** _json_
-> Extra stream properties as a JSON object.
+> خصائص تدفّق إضافية في صيغة كائن JSON.
 
 **-v**, **--verbose**
 > يفعّل المخرجات المفصّلة.
@@ -63,7 +63,7 @@ Play MIDI files through PipeWire
 > يعرض معلومات المساعدة.
 
 **--version**
-> Show version details.
+> يعرض تفاصيل الإصدار.
 
 # DESCRIPTION
 

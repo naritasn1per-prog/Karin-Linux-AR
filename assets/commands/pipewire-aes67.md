@@ -8,7 +8,7 @@ PipeWire daemon variant for AES67 audio-over-IP networking
 
 ```pipewire-aes67```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```pipewire-aes67 -c [path/to/pipewire-aes67.conf]```
 
@@ -16,7 +16,7 @@ PipeWire daemon variant for AES67 audio-over-IP networking
 
 ```pipewire-aes67 -v```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```pipewire-aes67 --version```
 

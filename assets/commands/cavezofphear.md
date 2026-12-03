@@ -4,7 +4,7 @@ ASCII Boulder Dash clone
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```phear```
 

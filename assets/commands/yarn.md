@@ -16,7 +16,7 @@ Fast JavaScript dependency manager
 
 ```yarn add --dev [package]```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```yarn remove [package]```
 

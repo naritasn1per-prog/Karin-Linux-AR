@@ -25,7 +25,7 @@ Terminal-based text presentations
 > يعرض معلومات المساعدة
 
 **--version**
-> Display version number
+> يعرض رقم الإصدار
 
 # DESCRIPTION
 

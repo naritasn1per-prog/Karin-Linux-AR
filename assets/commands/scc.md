@@ -24,7 +24,7 @@ Fast source code line counter
 
 ```scc --sort lines```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```scc --format json```
 

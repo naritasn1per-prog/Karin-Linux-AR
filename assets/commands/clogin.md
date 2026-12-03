@@ -53,7 +53,7 @@ automated login to Cisco network devices
 > Execute commands from file.
 
 **-f** _rcfile_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-t** _timeout_
 > Set login timeout in seconds.

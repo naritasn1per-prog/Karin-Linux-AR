@@ -16,7 +16,7 @@ Continuous integration for Smalltalk projects
 
 ```smalltalkci -s [Pharo64-stable] --headful [path/to/.smalltalk.ston]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```smalltalkci -d [path/to/.smalltalk.ston]```
 

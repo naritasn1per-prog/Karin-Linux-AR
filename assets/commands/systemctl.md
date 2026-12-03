@@ -74,7 +74,7 @@ Show **contents** of a unit file
 > Number of journal lines to show with status
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 **-o, --output=FORMAT**
 > Control journal output format (short, verbose, json, etc.)

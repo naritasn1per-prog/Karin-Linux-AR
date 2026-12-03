@@ -16,7 +16,7 @@ OpenAI terminal-based coding agent
 
 ```codex exec "[refactor this function]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```codex --model [gpt-5.2-codex]```
 

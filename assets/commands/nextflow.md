@@ -111,7 +111,7 @@ Data-driven workflow orchestration for scalable scientific pipelines
 > Generate a workflow DAG diagram.
 
 **-bg**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 **-r** _REV_
 > Use a specific Git revision/branch/tag.

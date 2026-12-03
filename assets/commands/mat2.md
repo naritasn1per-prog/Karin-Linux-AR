@@ -63,7 +63,7 @@ removes metadata from files to protect privacy
 > Show more verbose status information.
 
 **-v**, **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > يعرض رسالة المساعدة ثم ينهي التنفيذ.

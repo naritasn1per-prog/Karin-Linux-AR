@@ -8,7 +8,7 @@ Run Haskell programs without compilation
 
 ```runghc [script.hs]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```runghc [script.hs] [arg1] [arg2]```
 

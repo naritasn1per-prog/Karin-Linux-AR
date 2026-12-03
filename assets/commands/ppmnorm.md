@@ -19,7 +19,7 @@ Normalize PPM image contrast range
 # PARAMETERS
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 **-bpercent** _N_
 > Black percentage.

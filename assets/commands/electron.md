@@ -16,7 +16,7 @@ Cross-platform desktop apps with web technologies
 
 ```electron --remote-debugging-port=[9222] [.]```
 
-**Show version**
+**عرض الإصدار**
 
 ```electron --version```
 

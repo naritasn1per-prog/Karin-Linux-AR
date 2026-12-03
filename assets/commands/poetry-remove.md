@@ -16,7 +16,7 @@ Remove dependencies from a Poetry project
 
 ```poetry remove [package1] [package2]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```poetry remove --dry-run [package]```
 

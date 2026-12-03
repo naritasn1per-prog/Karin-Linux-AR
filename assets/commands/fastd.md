@@ -16,7 +16,7 @@ fast and secure VPN daemon
 
 ```fastd --show-key --secret [secret.key]```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```fastd --config [config] --log-level debug```
 

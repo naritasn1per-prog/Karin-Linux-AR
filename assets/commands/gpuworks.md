@@ -80,7 +80,7 @@ Collect a diagnostics archive
 
 **version**
 
-> Print the version
+> يطبع الإصدار
 
 # DESCRIPTION
 

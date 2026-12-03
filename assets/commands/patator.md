@@ -44,7 +44,7 @@ multi-purpose brute-forcer with modular design
 > Log directory.
 
 **--timeout** _SECS_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **--retries** _N_
 > Retry count.

@@ -20,7 +20,7 @@ fast Node.js version manager written in Rust
 
 ```fnm default [18]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```fnm list```
 

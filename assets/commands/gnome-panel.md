@@ -22,7 +22,7 @@ traditional GNOME desktop panel and taskbar
 > Replace running panel.
 
 **--version**
-> Print version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 **--help**
 > يعرض معلومات المساعدة

@@ -20,7 +20,7 @@ run code generation directives in Go source files
 
 ```go generate -n```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```go generate -v```
 

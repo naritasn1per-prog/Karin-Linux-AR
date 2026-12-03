@@ -12,7 +12,7 @@ Display OpenTofu state output values
 
 ```tofu output [name]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```tofu output -json```
 

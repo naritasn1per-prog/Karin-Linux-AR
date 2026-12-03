@@ -20,7 +20,7 @@ Command-line tool for Amazon S3 management
 
 ```s3cmd mb s3://[bucket_name]```
 
-**Upload a file**
+**رفع ملف**
 
 ```s3cmd put [file] s3://[bucket_name]/```
 
@@ -110,7 +110,7 @@ Command-line tool for Amazon S3 management
 > Make uploaded files private
 
 **--exclude** _pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **--include** _pattern_
 > Include files matching pattern

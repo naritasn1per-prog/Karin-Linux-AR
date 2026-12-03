@@ -8,7 +8,7 @@ checks whether files contain valid UTF-8 encoded text
 
 ```isutf8 [file]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```isutf8 [file1] [file2] [file3]```
 

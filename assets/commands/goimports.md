@@ -53,7 +53,7 @@ Go import line management and formatting
 > Do not fix imports; only format the code. In this mode goimports is effectively gofmt with grouped imports.
 
 **-v**
-> Verbose logging.
+> التسجيل المفصّل.
 
 **-srcdir** _dir_
 > Choose imports as if source code is from the specified directory.

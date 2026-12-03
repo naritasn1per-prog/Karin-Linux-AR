@@ -12,7 +12,7 @@ renames files and directories on MS-DOS filesystems
 
 ```mren [a:/olddir] [a:/newdir]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mren -v [a:/old] [a:/new]```
 

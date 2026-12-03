@@ -51,7 +51,7 @@ Terminal-based interactive SSH manager
 > Toggle sort field.
 
 **S**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **q**
 > إنهاء التنفيذ.

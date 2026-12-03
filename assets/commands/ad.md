@@ -8,7 +8,7 @@ Adaptable modal text editor
 
 ```ad [path/to/file]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```ad [file1] [file2]```
 

@@ -53,7 +53,7 @@ _EXECUTABLE_
 > Suppress the "see also info page" pointer.
 
 **-o**, **--output** _FILE_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **-m**, **--manual** _TEXT_
 > Name of the manual (e.g., "User Commands").

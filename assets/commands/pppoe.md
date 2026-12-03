@@ -8,7 +8,7 @@ Manage PPP over Ethernet connections
 
 ```pppoe -I [eth0]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```pppoe -I [eth0] -D [/tmp/pppoe.log]```
 

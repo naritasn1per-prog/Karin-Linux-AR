@@ -20,7 +20,7 @@ LLVM bitcode disassembler
 
 ```llvm-dis --time-passes [file.bc]```
 
-**Show version**
+**عرض الإصدار**
 
 ```llvm-dis --version```
 

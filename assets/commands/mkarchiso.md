@@ -81,7 +81,7 @@ Build with a **different pacman configuration**
 > Working directory. Default: **./work**.
 
 **-h**
-> Show the help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

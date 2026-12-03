@@ -12,7 +12,7 @@ Command-line calculator with unit conversion
 
 ```qalc "[5 kilometers to miles]"```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```qalc```
 

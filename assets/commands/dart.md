@@ -32,7 +32,7 @@ command-line interface for the Dart programming language
 
 ```dart format [path/to/directory]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```dart test```
 

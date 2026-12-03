@@ -8,7 +8,7 @@ Convert SVG images to other formats
 
 ```rsvg-convert [input.svg] -o [output.png]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```rsvg-convert -f pdf [input.svg] -o [output.pdf]```
 

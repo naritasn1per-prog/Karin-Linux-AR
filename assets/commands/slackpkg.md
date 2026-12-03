@@ -16,7 +16,7 @@ Automated Slackware package management tool
 
 ```slackpkg file-search [filename]```
 
-**Install a package**
+**تثبيت حزمة**
 
 ```slackpkg install [package_name]```
 
@@ -32,7 +32,7 @@ Automated Slackware package management tool
 
 ```slackpkg -batch=on -default_answer=y upgrade-all```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```slackpkg remove [package_name]```
 

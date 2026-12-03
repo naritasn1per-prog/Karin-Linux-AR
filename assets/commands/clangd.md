@@ -28,7 +28,7 @@ C/C++ language server for IDE features
 
 ```clangd --log=verbose --pretty```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```clangd --version```
 

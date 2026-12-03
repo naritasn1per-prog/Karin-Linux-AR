@@ -52,7 +52,7 @@ OpenCL platform and device information tool
 > Human-readable format (default).
 
 **-v**, **--version**
-> Show program version.
+> يعرض إصدار البرنامج.
 
 # DESCRIPTION
 

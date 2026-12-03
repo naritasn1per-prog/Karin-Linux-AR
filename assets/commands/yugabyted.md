@@ -70,7 +70,7 @@ Manage YugabyteDB distributed SQL clusters
 # YUGABYTED OPTIONS
 
 **--base_dir** _path_
-> Data directory.
+> مجلد البيانات.
 
 **--listen** _address_
 > Listen address for the node.
@@ -90,7 +90,7 @@ Manage YugabyteDB distributed SQL clusters
 # YSQLSH PARAMETERS
 
 **-h**, **--host** _host_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-p**, **--port** _port_
 > Database port. Default: 5433.

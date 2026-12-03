@@ -69,7 +69,7 @@ Check **fuzzy hash**
 > Use password for authentication
 
 **-j, --json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 # CAVEATS
 

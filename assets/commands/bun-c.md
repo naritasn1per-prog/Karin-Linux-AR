@@ -31,7 +31,7 @@ Scaffold new projects from templates (alias of bun create)
 # PARAMETERS
 
 **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **--no-install**
 > Skip installing node_modules and tasks.

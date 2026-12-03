@@ -77,7 +77,7 @@ open-source VPN solution using SSL/TLS for key exchange
 > Daemonize after initialization.
 
 **--log** _file_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--verb** _level_
 > Verbosity level (0-11).

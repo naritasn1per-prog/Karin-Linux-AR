@@ -89,7 +89,7 @@ The tool is used by Android Studio, the Android Gradle plugin, and Google Play t
 > Path to Android App Bundle (.aab)
 
 **--output** _file_
-> Output file path
+> مسار ملف المخرجات
 
 **--apks** _file_
 > Path to APK set archive

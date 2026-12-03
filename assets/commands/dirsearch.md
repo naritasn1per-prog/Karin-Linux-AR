@@ -91,7 +91,7 @@ web path brute-force scanner for content discovery
 > Follow HTTP redirects.
 
 **--timeout** _seconds_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **--proxy** _url_
 > Use HTTP/SOCKS proxy.

@@ -62,7 +62,7 @@ creates an initial ramdisk image for Linux
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display usage information and exit.
+> يعرض معلومات الاستخدام ثم ينهي التنفيذ.
 
 _VERSION_
 > Kernel version to generate initramfs for. Defaults to the currently running kernel.

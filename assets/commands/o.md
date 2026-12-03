@@ -4,7 +4,7 @@ snappy, configuration-free terminal text editor and mini-IDE (orbiton)
 
 # TLDR
 
-**Open a file**
+**فتح ملف**
 
 ```o [file]```
 

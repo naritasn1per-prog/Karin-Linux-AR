@@ -12,7 +12,7 @@ Convert encoding for groff input processing
 
 ```preconv -e [utf-8] [file]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```preconv -d [file]```
 

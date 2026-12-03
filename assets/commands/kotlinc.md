@@ -12,7 +12,7 @@ kotlin compiler
 
 ```kotlinc [file.kt] -d [output_dir]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```kotlinc [file1.kt] [file2.kt] -d [output.jar]```
 

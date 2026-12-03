@@ -12,7 +12,7 @@ Chat with AI models from the terminal
 
 ```cat [file.py] | aichat "[review this code]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```aichat --model [claude:claude-sonnet-4-20250514] "[question]"```
 

@@ -4,15 +4,15 @@ Swift language compiler and package manager
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```swift```
 
-**Run script**
+**تشغيل سكربت**
 
 ```swift [script.swift]```
 
-**Build package**
+**بناء حزمة**
 
 ```swift build```
 
@@ -24,7 +24,7 @@ Swift language compiler and package manager
 
 ```swift run```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```swift test```
 
@@ -49,13 +49,13 @@ Swift language compiler and package manager
 > Build and run.
 
 **test**
-> Run tests.
+> يشغّل الاختبارات.
 
 **package init**
 > Create new package.
 
 **package update**
-> Update dependencies.
+> يحدّث التبعيات.
 
 **package resolve**
 > Resolve dependencies.

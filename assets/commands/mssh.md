@@ -29,7 +29,7 @@ Connect to hosts on **specific ports**
 > يعرض المساعدة ثم ينهي التنفيذ
 
 **-V, --version**
-> Output version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # KEYBOARD SHORTCUTS
 

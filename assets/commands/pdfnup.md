@@ -12,7 +12,7 @@ arranges multiple PDF pages onto single sheets
 
 ```pdfnup --nup 2x2 [input.pdf]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```pdfnup -o [output.pdf] [input.pdf]```
 
@@ -33,7 +33,7 @@ arranges multiple PDF pages onto single sheets
 > اسم ملف المخرجات.
 
 **--landscape**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **--paper** _size_
 > Paper size.

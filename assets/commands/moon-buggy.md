@@ -16,7 +16,7 @@ terminal-based game
 
 ```moon-buggy -n```
 
-**Show version**
+**عرض الإصدار**
 
 ```moon-buggy -V```
 

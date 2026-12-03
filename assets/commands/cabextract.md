@@ -16,7 +16,7 @@ Extract Microsoft cabinet archives
 
 ```cabextract -d [output_dir] [file.cab]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```cabextract -t [file.cab]```
 

@@ -32,7 +32,7 @@ Generate beautiful source code images
 
 ```silicon --shadow-blur-radius [10] [source.rs] -o [code.png]```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```silicon --list-themes```
 

@@ -20,7 +20,7 @@ Lossless SVG file optimizer
 
 ```svgcleaner --indent [2] [input.svg] [output.svg]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```svgcleaner -q [input.svg] [output.svg]```
 

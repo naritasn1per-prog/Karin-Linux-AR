@@ -79,7 +79,7 @@ perl script that automates LaTeX document compilation
 > Reduce output verbosity.
 
 **-verbose**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-interaction=**_mode_
 > Set interaction mode: nonstopmode, batchmode, errorstopmode, scrollmode.

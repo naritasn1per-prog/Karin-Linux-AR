@@ -8,7 +8,7 @@ Functional language runtime on Erlang VM
 
 ```elixir [script.exs]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```elixir -e "[IO.puts \"Hello\"]"```
 

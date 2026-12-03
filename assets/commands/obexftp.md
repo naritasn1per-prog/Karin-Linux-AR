@@ -8,7 +8,7 @@ transfers files via OBEX protocol
 
 ```obexftp -b [device_address] -l [/]```
 
-**Download file**
+**تنزيل ملف**
 
 ```obexftp -b [device_address] -g [remote_file]```
 

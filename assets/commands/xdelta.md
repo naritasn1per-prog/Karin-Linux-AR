@@ -43,10 +43,10 @@ Binary delta compression and patching
 > Verify patch.
 
 **-0** to **-9**
-> Compression level.
+> مستوى الضغط.
 
 **-f**, **--force**
-> Force overwrite.
+> يفرض استبدال المحتوى الموجود.
 
 **-s** _SOURCE_
 > Source file.

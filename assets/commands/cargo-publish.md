@@ -71,7 +71,7 @@ Publishes are permanent and cannot be deleted or overwritten. Once a version is 
 > Enable features for verification
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 # CONFIGURATION
 

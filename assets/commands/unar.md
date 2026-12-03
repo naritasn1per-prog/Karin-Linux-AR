@@ -4,7 +4,7 @@ Universal multi-format archive extractor
 
 # TLDR
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```unar [archive.zip]```
 
@@ -16,7 +16,7 @@ Universal multi-format archive extractor
 
 ```unar -p [password] [encrypted.zip]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```unar -f [archive.zip]```
 

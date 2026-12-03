@@ -12,7 +12,7 @@ displays technical information about media files
 
 ```mediainfo -f [video.mp4]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```mediainfo --Output=JSON [video.mp4]```
 

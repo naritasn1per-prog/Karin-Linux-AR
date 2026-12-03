@@ -8,7 +8,7 @@ parses JSON5 format and outputs standard JSON
 
 ```json5 [file.json5]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```echo '{name: "test"}' | json5```
 
@@ -44,7 +44,7 @@ _FILE_
 > Validate JSON5 syntax without outputting JSON.
 
 **-o**, **--out-file** _FILE_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **-V**, **--version**
 > Display version number.

@@ -70,7 +70,7 @@ Start in **specific directory**
 > Execute command on startup
 
 **-c, --conf PATH**
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **--outcmd PATH**
 > Write command to file for shell integration

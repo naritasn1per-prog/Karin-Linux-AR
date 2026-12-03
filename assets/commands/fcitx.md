@@ -20,7 +20,7 @@ input method framework
 
 ```fcitx --replace```
 
-**Show version**
+**عرض الإصدار**
 
 ```fcitx -v```
 

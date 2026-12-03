@@ -16,7 +16,7 @@ compile and install Go packages and binaries
 
 ```go install [example.com/tool]@latest```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```go install [example.com/tool]@v1.2.3```
 

@@ -16,11 +16,11 @@ HTML-native static site generator
 
 ```soupault --force```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```soupault --verbose```
 
-**Show version**
+**عرض الإصدار**
 
 ```soupault --version```
 
@@ -44,7 +44,7 @@ HTML-native static site generator
 > يعرض مخرجات مفصّلة.
 
 **--init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **--site-dir** _DIR_
 > Site directory.

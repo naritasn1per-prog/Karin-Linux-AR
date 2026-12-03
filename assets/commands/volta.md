@@ -8,7 +8,7 @@ JavaScript toolchain version manager
 
 ```volta install node@[18]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```volta install node@[18.17.0]```
 

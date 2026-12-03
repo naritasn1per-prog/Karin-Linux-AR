@@ -8,7 +8,7 @@ open-source parametric 3D CAD modeler
 
 ```freecad```
 
-**Open file**
+**فتح ملف**
 
 ```freecad [model.FCStd]```
 

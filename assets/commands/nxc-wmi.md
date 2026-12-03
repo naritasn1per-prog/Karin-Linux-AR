@@ -33,7 +33,7 @@ _TARGET_
 > اسم المستخدم.
 
 **-p** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-x** _COMMAND_
 > ينفّذ الأمر.

@@ -20,7 +20,7 @@ user-friendly HTTP client for the command line
 
 ```http [url] Authorization:"Bearer [token]"```
 
-**Download file**
+**تنزيل ملف**
 
 ```http --download [https://example.com/file.zip]```
 
@@ -62,7 +62,7 @@ _method_
 > Print only body.
 
 **--download**, **-d**
-> Download file.
+> ينزّل الملف.
 
 **--follow**, **-F**
 > Follow redirects.

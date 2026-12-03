@@ -8,7 +8,7 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 
 ```jupyter lab```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```jupyter lab --port [8889]```
 

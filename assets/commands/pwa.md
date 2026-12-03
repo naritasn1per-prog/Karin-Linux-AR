@@ -12,7 +12,7 @@ Build installable offline web applications
 
 ```pwa build```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```pwa dev```
 

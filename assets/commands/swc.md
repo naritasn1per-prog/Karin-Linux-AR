@@ -20,7 +20,7 @@ Fast Rust-based JavaScript and TypeScript compiler
 
 ```swc [input.js] -o [output.js] --source-maps```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```swc [input.js] -o [output.js] --config-file [.swcrc]```
 

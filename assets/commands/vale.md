@@ -20,7 +20,7 @@ Syntax-aware prose linter
 
 ```vale --minAlertLevel error [file.md]```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```vale --output JSON [file.md]```
 

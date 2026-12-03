@@ -16,7 +16,7 @@ Exoscale S3-compatible object storage management
 
 ```exo storage upload [file] sos://[bucket]/[path]```
 
-**Download file**
+**تنزيل ملف**
 
 ```exo storage download sos://[bucket]/[file] [local_path]```
 

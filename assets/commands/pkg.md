@@ -4,11 +4,11 @@ FreeBSD binary package manager
 
 # TLDR
 
-**Install a package**
+**تثبيت حزمة**
 
 ```pkg install [package]```
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```pkg search [query]```
 
@@ -20,7 +20,7 @@ FreeBSD binary package manager
 
 ```pkg upgrade```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```pkg delete [package]```
 
@@ -59,7 +59,7 @@ FreeBSD binary package manager
 > Upgrade installed packages to latest available versions.
 
 **delete** _PACKAGE_
-> Remove a package.
+> يزيل حزمة.
 
 **info** [_PACKAGE_]
 > Show information about installed packages, or details for a specific package.

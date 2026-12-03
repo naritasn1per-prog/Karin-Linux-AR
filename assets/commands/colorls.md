@@ -49,7 +49,7 @@ enhanced ls with colors and icons
 > Display long format with permissions, owner, size, and date.
 
 **-r**, **--reverse**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **-t**, **--sort-time**
 > Sort by modification time (newest first).

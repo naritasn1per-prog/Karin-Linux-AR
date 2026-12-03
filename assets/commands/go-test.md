@@ -73,7 +73,7 @@ Go package testing framework
 > Max parallel test execution.
 
 **-json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 # DESCRIPTION
 

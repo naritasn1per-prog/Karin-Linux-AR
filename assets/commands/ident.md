@@ -8,11 +8,11 @@ extracts RCS keywords from files
 
 ```ident [file]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```ident [file1] [file2]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```ident -q [file]```
 

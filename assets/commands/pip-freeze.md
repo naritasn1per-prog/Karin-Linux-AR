@@ -4,7 +4,7 @@ Output installed packages in requirements format
 
 # TLDR
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pip freeze```
 

@@ -79,7 +79,7 @@ Manage your app's Node.js environment
 > Shell initialization.
 
 **install --list**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **install --list-all**
 > List all versions including old.

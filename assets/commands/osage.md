@@ -30,7 +30,7 @@ Graphviz layout engine for clustered graphs
 > Output format (png, svg, pdf, dot, ps, etc.)
 
 **-o** _file_
-> Output file
+> ملف المخرجات
 
 **-G** _attr=val_
 > Set graph attribute (e.g., pack, packmode)

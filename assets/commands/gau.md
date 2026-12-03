@@ -8,7 +8,7 @@ URL fetcher from multiple archive sources
 
 ```gau [example.com]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```gau [example.com] -o [urls.txt]```
 

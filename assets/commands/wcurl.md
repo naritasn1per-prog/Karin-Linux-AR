@@ -4,7 +4,7 @@ Simplified curl wrapper for downloading
 
 # TLDR
 
-**Download file**
+**تنزيل ملف**
 
 ```wcurl [https://example.com/file.zip]```
 

@@ -8,11 +8,11 @@ OCaml native-code compiler
 
 ```ocamlopt -o [program] [source.ml]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```ocamlopt -o [program] [file1.ml] [file2.ml]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```ocamlopt -O3 -o [program] [source.ml]```
 

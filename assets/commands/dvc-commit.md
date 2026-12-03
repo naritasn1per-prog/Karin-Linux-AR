@@ -30,7 +30,7 @@ record changes to DVC-tracked files
 > Force commit even if unchanged.
 
 **-m**, **--message** _msg_
-> Commit message.
+> رسالة الالتزام.
 
 **-R**, **--recursive**
 > Commit recursively.

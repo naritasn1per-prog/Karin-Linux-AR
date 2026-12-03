@@ -28,7 +28,7 @@ Headless BitTorrent client daemon
 
 ```transmission-daemon --watch-dir [/path/to/watch]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```transmission-daemon -f```
 
@@ -55,10 +55,10 @@ Headless BitTorrent client daemon
 > Require authentication.
 
 **-u**, **--username** _name_
-> Authentication username.
+> اسم المستخدم للمصادقة.
 
 **-v**, **--password** _pass_
-> Authentication password.
+> كلمة مرور المصادقة.
 
 **-p**, **--port** _port_
 > RPC/web interface port (default: 9091).

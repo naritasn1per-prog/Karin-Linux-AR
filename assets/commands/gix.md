@@ -4,7 +4,7 @@ Pure Rust Git implementation CLI
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```gix clone [https://github.com/user/repo]```
 

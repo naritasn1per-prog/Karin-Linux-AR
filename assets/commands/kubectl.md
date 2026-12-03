@@ -20,7 +20,7 @@ kubernetes command-line tool
 
 ```kubectl delete [pod] [name]```
 
-**View logs**
+**عرض السجلات**
 
 ```kubectl logs [pod-name]```
 
@@ -78,7 +78,7 @@ kubernetes command-line tool
 > Filter by label selector.
 
 **--context** _CONTEXT_
-> Kubeconfig context to use.
+> السياق المطلوب استخدامه من ملف kubeconfig.
 
 **-A**, **--all-namespaces**
 > List resources across all namespaces.

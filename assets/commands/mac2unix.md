@@ -49,7 +49,7 @@ Handle **BOM** (Byte Order Mark)
 > Keep original file date
 
 **-q, --quiet**
-> Quiet mode
+> الوضع الصامت
 
 # CAVEATS
 

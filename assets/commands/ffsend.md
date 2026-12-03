@@ -16,7 +16,7 @@ encrypted file sharing client
 
 ```ffsend upload -d [5] [file.zip]```
 
-**Download file**
+**تنزيل ملف**
 
 ```ffsend download [url]```
 

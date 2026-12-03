@@ -12,7 +12,7 @@ Concurrent Ruby web server
 
 ```puma -C [config/puma.rb]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```puma -p [3000]```
 
@@ -31,7 +31,7 @@ Concurrent Ruby web server
 # PARAMETERS
 
 **-p**, **--port** _port_
-> Listen port.
+> منفذ الاستماع.
 
 **-b**, **--bind** _uri_
 > Bind URI.

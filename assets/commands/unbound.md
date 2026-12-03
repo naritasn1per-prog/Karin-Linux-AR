@@ -24,7 +24,7 @@ Validating recursive caching DNS resolver
 
 ```unbound-checkconf [path/to/unbound.conf]```
 
-**Show version**
+**عرض الإصدار**
 
 ```unbound -V```
 

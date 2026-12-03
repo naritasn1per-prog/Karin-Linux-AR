@@ -65,7 +65,7 @@ explore and extract Docker registry contents
 > Custom request headers as JSON, e.g. '{"X-Custom": "Value"}'.
 
 **-insecure**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **-rate** _INT_
 > Requests per second. Default 3.

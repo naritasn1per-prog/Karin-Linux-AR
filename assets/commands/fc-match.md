@@ -16,7 +16,7 @@ find best matching font
 
 ```fc-match "DejaVu Sans"```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```fc-match -v [pattern]```
 

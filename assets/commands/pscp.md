@@ -20,7 +20,7 @@ PuTTY secure file copy client
 
 ```pscp -i [key.ppk] [file] [user]@[host]:[path]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```pscp -P [2222] [file] [user]@[host]:[path]```
 

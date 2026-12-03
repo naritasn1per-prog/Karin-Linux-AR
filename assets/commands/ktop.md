@@ -37,10 +37,10 @@ Top-like monitoring tool for Kubernetes clusters
 > Display pods across all namespaces.
 
 **--kubeconfig** _PATH_
-> Path to kubeconfig file.
+> مسار ملف kubeconfig.
 
 **--context** _NAME_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **--help**
 > يعرض معلومات المساعدة.

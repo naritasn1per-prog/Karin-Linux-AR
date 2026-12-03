@@ -141,7 +141,7 @@ Deploy and operate applications on Stackdome
 > Send an authenticated request to an API path. Mutating methods prompt unless **--yes** is set.
 
 **completion** [**bash**|**zsh**|**fish**]
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 **version**
 > Print the CLI version, commit, build date, and Go runtime.

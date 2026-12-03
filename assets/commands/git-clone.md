@@ -4,7 +4,7 @@ Clone a remote repository
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```git clone [https://github.com/owner/repo.git]```
 

@@ -12,11 +12,11 @@ ugrep with config file, pretty output, and sorted results
 
 ```ug -r "[pattern]"```
 
-**Case-insensitive search**
+**البحث دون تمييز حالة الأحرف**
 
 ```ug -i "[pattern]" [file]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```ug -n "[pattern]" [file]```
 

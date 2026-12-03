@@ -20,7 +20,7 @@ Simplified OpenPGP signature verifier
 
 ```gpgv -v [file.sig]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```gpgv -q [file.sig]```
 

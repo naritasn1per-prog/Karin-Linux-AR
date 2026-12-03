@@ -12,11 +12,11 @@ Android DEX to JAR file converter
 
 ```d2j-dex2jar [app.apk]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```d2j-dex2jar -o [output.jar] [classes.dex]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```d2j-dex2jar -f [classes.dex]```
 
@@ -40,7 +40,7 @@ The tool is commonly used for Android reverse engineering, security analysis, an
 > Output JAR file name.
 
 **-f**, **--force**
-> Overwrite existing output.
+> يستبدل المخرجات الموجودة.
 
 **-e** _file_
 > Output exception details to file.

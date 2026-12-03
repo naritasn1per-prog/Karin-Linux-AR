@@ -12,7 +12,7 @@ create GRUB keyboard layout files
 
 ```ckbcomp [us] | grub-mklayout -o [us.gkb]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```grub-mklayout -v -o [layout.gkb] < [input]```
 

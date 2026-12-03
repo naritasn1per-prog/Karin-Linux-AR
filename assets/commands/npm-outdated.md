@@ -12,7 +12,7 @@ checks the registry for newer versions of installed packages
 
 ```npm outdated -g```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```npm outdated --json```
 

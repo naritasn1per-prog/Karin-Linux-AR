@@ -73,13 +73,13 @@ Check a Rust package for errors without compiling
 > Parallel jobs
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 **--message-format** _FMT_
 > Error format: human, json, short

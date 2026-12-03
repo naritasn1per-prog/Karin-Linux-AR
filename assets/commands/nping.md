@@ -79,7 +79,7 @@ flexible packet generation and response analysis tool
 > Traceroute mode.
 
 **-e** _IFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-S** _ADDR_
 > Source address.

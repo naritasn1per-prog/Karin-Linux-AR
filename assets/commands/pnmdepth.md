@@ -26,7 +26,7 @@ _NEWMAXVAL_
 > New maximum sample value (depth).
 
 _FILE_
-> Input PNM file.
+> ملف PNM للإدخال.
 
 # DESCRIPTION
 

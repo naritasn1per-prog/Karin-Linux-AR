@@ -52,7 +52,7 @@ Unlike dmenu which only works on X11, bemenu provides native Wayland support, ma
 > Set the prompt text.
 
 **-i**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-l**, **--list** _lines_
 > Show items in a vertical list.

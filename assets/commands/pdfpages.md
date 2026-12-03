@@ -35,7 +35,7 @@ LaTeX package for including external PDF documents
 > Pages per sheet layout (2x2, 3x2).
 
 **landscape**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **frame**
 > Draw frames around pages.

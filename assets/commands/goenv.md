@@ -16,7 +16,7 @@ Go version manager
 
 ```goenv install latest```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```goenv versions```
 

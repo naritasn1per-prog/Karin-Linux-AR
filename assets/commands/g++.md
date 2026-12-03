@@ -12,7 +12,7 @@ GNU C++ compiler
 
 ```g++ -Wall -Wextra [source.cpp] -o [output]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```g++ -O2 [source.cpp] -o [output]```
 

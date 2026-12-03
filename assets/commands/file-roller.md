@@ -12,7 +12,7 @@ GNOME graphical archive manager
 
 ```file-roller [archive.zip]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```file-roller --extract-here [archive.tar.gz]```
 

@@ -8,11 +8,11 @@ monitoring daemon wrapper for collectd with auto-restart
 
 ```collectdmon```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```collectdmon -c [/etc/collectd.conf]```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```collectdmon -f```
 

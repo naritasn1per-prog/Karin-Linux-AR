@@ -8,7 +8,7 @@ Put pages of PDF files into 2-up signatures for booklet printing
 
 ```pdfbook [input.pdf]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```pdfbook -o [booklet.pdf] [input.pdf]```
 

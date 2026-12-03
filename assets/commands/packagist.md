@@ -4,7 +4,7 @@ main repository for PHP packages used by Composer
 
 # TLDR
 
-**Search packages**
+**البحث عن الحزم**
 
 ```composer search [query]```
 

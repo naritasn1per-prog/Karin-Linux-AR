@@ -92,7 +92,7 @@ Show **info** about a package
 > List ports available in the ports tree
 
 **listinst**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **listorphans**
 > List installed packages that no other package depends on

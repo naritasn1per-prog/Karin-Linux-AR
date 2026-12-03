@@ -16,7 +16,7 @@ installs packages and their dependencies
 
 ```npm install -D [package]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```npm install [package]@[version]```
 

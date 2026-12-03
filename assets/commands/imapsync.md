@@ -8,7 +8,7 @@ synchronizes IMAP mailboxes between servers
 
 ```imapsync --host1 [src] --user1 [user] --password1 [pass] --host2 [dst] --user2 [user] --password2 [pass]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```imapsync --dry --host1 [src] --user1 [user] ...```
 

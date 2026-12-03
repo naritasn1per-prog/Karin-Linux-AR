@@ -26,10 +26,10 @@ _COLOR_
 > Color specification: name (red, blue), hex (#rrggbb), or RGB triplet (rgb:rr/gg/bb).
 
 _WIDTH_
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 _HEIGHT_
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **-maxval** _val_
 > Maximum color component value in the output image (default 255).

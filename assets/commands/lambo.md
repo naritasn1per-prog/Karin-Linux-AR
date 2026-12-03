@@ -49,7 +49,7 @@ Push to a new **GitHub repository**
 # PARAMETERS
 
 _NAME_
-> Project name.
+> اسم المشروع.
 
 **-e**, **--editor** _EDITOR_
 > Editor command to run in the project directory after creation.

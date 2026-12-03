@@ -40,7 +40,7 @@ Simple and fast image viewer
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-?, --help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

@@ -47,7 +47,7 @@ Typically used in build.rs scripts to generate bindings at compile time, ensurin
 # PARAMETERS
 
 **-o** _file_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **--allowlist-function** _regex_
 > Only generate bindings for matching functions.

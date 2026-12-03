@@ -8,7 +8,7 @@ command-line Ethereum test blockchain
 
 ```ganache-cli```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```ganache-cli -p [8545]```
 
@@ -39,7 +39,7 @@ command-line Ethereum test blockchain
 # PARAMETERS
 
 **-p**, **--port** _port_
-> Port number.
+> رقم المنفذ.
 
 **-a**, **--accounts** _num_
 > Number of accounts.

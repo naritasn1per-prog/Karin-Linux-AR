@@ -39,7 +39,7 @@ Python AST viewer for the terminal
 > يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show the help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

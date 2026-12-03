@@ -16,7 +16,7 @@ Send raw SCSI commands to devices
 
 ```sg_raw -s [size] -i [file] [/dev/sg0] [command]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sg_raw -v [/dev/sg0] [command]```
 

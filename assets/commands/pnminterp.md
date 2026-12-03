@@ -26,7 +26,7 @@ _N_
 > Scaling factor (integer multiplier).
 
 _FILE_
-> Input PNM file.
+> ملف PNM للإدخال.
 
 # DESCRIPTION
 

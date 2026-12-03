@@ -42,7 +42,7 @@ The tool improves the standard Python interactive interpreter experience with mo
 > Execute command
 
 **--config** _file_
-> Configuration file
+> ملف الإعدادات
 
 # FEATURES
 

@@ -8,7 +8,7 @@ Search compressed files for fixed strings
 
 ```lzfgrep [string] [file.lz]```
 
-**Case-insensitive search**
+**البحث دون تمييز حالة الأحرف**
 
 ```lzfgrep -i [string] [file.lz]```
 
@@ -37,7 +37,7 @@ Search compressed files for fixed strings
 All options are passed directly to **grep**(1). Common options include:
 
 **-i**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-n**
 > يعرض أرقام الأسطر.

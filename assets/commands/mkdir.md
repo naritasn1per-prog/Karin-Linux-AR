@@ -46,7 +46,7 @@ creates directories with the specified names
 > Display help information and exit
 
 **--version**
-> Output version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

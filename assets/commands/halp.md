@@ -47,7 +47,7 @@ CLI tool to get help with CLI tools
 > Enable verbose logging
 
 **-h**, **--help**
-> Print help
+> يطبع المساعدة
 
 **-V**, **--version**
 > يطبع الإصدار

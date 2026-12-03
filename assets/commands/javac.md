@@ -8,7 +8,7 @@ compiles Java source files into bytecode class files that run on the Java
 
 ```javac [File.java]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```javac [File1.java] [File2.java]```
 

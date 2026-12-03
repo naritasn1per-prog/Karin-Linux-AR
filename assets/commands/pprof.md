@@ -57,7 +57,7 @@ Visualize and analyze profiling data
 > PNG output.
 
 **-web**
-> Open in browser.
+> يفتح في المتصفح.
 
 **-focus** _REGEX_
 > Focus on matching functions.

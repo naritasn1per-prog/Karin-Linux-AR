@@ -20,7 +20,7 @@ V programming language compiler
 
 ```v fmt [file.v]```
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```v repl```
 

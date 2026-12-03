@@ -22,7 +22,7 @@ _SHIFT_
 > Maximum shift amount.
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 **-seed** _N_
 > Random seed.

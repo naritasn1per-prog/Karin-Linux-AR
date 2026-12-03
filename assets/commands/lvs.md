@@ -36,7 +36,7 @@ Show **specific** fields
 
 ```sudo lvs -S 'lv_size>1g'```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```sudo lvs --reportformat json```
 

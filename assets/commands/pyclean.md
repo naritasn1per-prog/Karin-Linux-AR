@@ -77,7 +77,7 @@ _DIRECTORY_
 > Assume yes for interactive questions. Only valid with **--erase** or **--git-clean**.
 
 **--version**
-> Show the version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

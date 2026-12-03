@@ -72,7 +72,7 @@ Babo scripts can call other `.babo` modules via a generated `runtime.call_babo()
 
 **-h**, **--help**
 
-> Show usage.
+> يعرض طريقة الاستخدام.
 
 # CAVEATS
 

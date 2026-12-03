@@ -32,7 +32,7 @@ Customize Spotify desktop client
 
 ```spicetify upgrade```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```spicetify watch```
 

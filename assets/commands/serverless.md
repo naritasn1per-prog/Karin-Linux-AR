@@ -20,7 +20,7 @@ Deploy serverless functions to cloud providers
 
 ```serverless invoke -f [functionName]```
 
-**View logs**
+**عرض السجلات**
 
 ```serverless logs -f [functionName]```
 

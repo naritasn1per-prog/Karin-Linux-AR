@@ -12,7 +12,7 @@ tests SSH credentials and executes commands
 
 ```nxc ssh [target] -u [user] --key-file [id_rsa]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```nxc ssh [target] -u [user] -p [password] -x [id]```
 

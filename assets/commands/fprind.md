@@ -8,11 +8,11 @@ fingerprint reader daemon
 
 ```fprind```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```fprind -f```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```fprind -d```
 

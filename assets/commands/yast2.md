@@ -54,7 +54,7 @@ SUSE system configuration tool
 > يثبّت الحزمة.
 
 **--remove** _pkg_
-> Remove package.
+> يزيل الحزمة.
 
 **--update** _pkg_
 > Update package.

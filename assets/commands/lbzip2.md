@@ -8,7 +8,7 @@ parallel bzip2 compressor and decompressor
 
 ```lbzip2 [file]```
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```lbzip2 -d [file.bz2]```
 
@@ -24,7 +24,7 @@ parallel bzip2 compressor and decompressor
 
 ```lbzip2 -c [file] > [file.bz2]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```lbzip2 -t [file.bz2]```
 
@@ -35,7 +35,7 @@ parallel bzip2 compressor and decompressor
 # PARAMETERS
 
 **-d**, **--decompress**
-> Decompress.
+> يفك الضغط.
 
 **-z**, **--compress**
 > Compress (default).
@@ -47,16 +47,16 @@ parallel bzip2 compressor and decompressor
 > Output to stdout.
 
 **-t**, **--test**
-> Test integrity.
+> يتحقّق من سلامة البيانات.
 
 **-n** _threads_
 > عدد خيوط التنفيذ.
 
 **-1** to **-9**
-> Compression level.
+> مستوى الضغط.
 
 **-f**, **--force**
-> Force overwrite.
+> يفرض استبدال المحتوى الموجود.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

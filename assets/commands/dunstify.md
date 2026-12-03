@@ -16,7 +16,7 @@ desktop notification sender for dunst
 
 ```dunstify -u [critical] "[message]"```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```dunstify -t [5000] "[message]"```
 

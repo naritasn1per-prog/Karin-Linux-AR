@@ -30,7 +30,7 @@ Terminal spreadsheet with vim keybindings
 > Text delimiter.
 
 **-R**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **--nocurses**
 > No ncurses mode.

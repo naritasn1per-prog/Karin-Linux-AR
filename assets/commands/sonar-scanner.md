@@ -24,7 +24,7 @@ SonarQube static code analysis scanner
 
 ```sonar-scanner -Dsonar.sources=[src]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```sonar-scanner -X```
 

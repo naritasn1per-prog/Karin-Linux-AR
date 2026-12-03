@@ -20,7 +20,7 @@ modern hex viewer for the terminal
 
 ```hexyl --plain [file]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [file] | hexyl```
 

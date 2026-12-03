@@ -52,7 +52,7 @@ official CLI for interacting with Box cloud storage
 
 ```box users:get [user_id] --as-user [user_id]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```box files:get [file_id] --json```
 

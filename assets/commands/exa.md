@@ -49,7 +49,7 @@ _FILES_
 > Long format.
 
 **-a**, **--all**
-> Show hidden files.
+> يعرض الملفات المخفية.
 
 **--tree**
 > Tree view.

@@ -8,11 +8,11 @@ OCaml Package Manager
 
 ```opam init```
 
-**Install package**
+**تثبيت حزمة**
 
 ```opam install [package]```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```opam search [query]```
 
@@ -41,7 +41,7 @@ OCaml Package Manager
 > يثبّت الحزمة.
 
 **search** _QUERY_
-> Search packages.
+> يبحث عن الحزم.
 
 **update**
 > Update repository.

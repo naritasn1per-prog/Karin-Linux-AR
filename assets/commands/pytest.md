@@ -4,7 +4,7 @@ Python testing framework with fixtures and plugins
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```pytest```
 
@@ -20,7 +20,7 @@ Python testing framework with fixtures and plugins
 
 ```pytest -k "[keyword]"```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```pytest -v```
 

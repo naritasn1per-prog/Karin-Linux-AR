@@ -4,7 +4,7 @@ Remove packages from a project
 
 # TLDR
 
-**Remove a package**
+**إزالة حزمة**
 
 ```bun remove [package]```
 

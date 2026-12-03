@@ -16,7 +16,7 @@ Gradle dependency tree viewer
 
 ```gradle :module:dependencies```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```gradle dependencies > deps.txt```
 

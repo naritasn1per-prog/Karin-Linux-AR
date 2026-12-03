@@ -27,7 +27,7 @@ manages MCUboot firmware images
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **create**
 > Create signed image.

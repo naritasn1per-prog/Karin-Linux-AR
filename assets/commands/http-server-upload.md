@@ -60,7 +60,7 @@ Configuration is done by command line arguments or environment variables. If bot
 > Use a custom HTML file for the upload form.
 
 **-h**, **--help**
-> Display help text.
+> يعرض نص المساعدة.
 
 # DESCRIPTION
 

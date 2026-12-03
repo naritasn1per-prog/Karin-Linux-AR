@@ -28,7 +28,7 @@ Query SCSI device inquiry data
 
 ```sudo sg_inq --ata [/dev/sda]```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```sudo sg_inq --json [/dev/sda]```
 
@@ -93,7 +93,7 @@ Query SCSI device inquiry data
 > Display vendor-specific fields as ASCII.
 
 **-v**, **--verbose**
-> Increase verbosity level.
+> يزيد مستوى تفصيل المخرجات.
 
 **-V**, **--version**
 > يعرض معلومات الإصدار.

@@ -16,7 +16,7 @@ TUI for browsing and searching Python Enhancement Proposals
 
 ```peplum --sort-by ~created```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```peplum --theme "?"```
 

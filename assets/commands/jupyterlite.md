@@ -24,7 +24,7 @@ builds static JupyterLab sites that run entirely in the browser using
 
 ```jupyter lite clean```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```jupyter lite status```
 

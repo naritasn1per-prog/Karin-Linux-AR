@@ -39,7 +39,7 @@ CSV file viewer with search and navigation
 > Treat the first row as data, not headers
 
 **-n, --line-number**
-> Show line numbers
+> يعرض أرقام الأسطر
 
 **--tab**
 > Use tab as delimiter

@@ -16,7 +16,7 @@ Pattern-matching text search utility
 
 ```grep -r [pattern] [directory]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```grep -n [pattern] [file]```
 

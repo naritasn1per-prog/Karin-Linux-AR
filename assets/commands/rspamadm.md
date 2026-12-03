@@ -4,7 +4,7 @@ Administer Rspamd spam filtering daemon
 
 # TLDR
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```rspamadm configtest```
 

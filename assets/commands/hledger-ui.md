@@ -20,7 +20,7 @@ terminal interface for hledger
 
 ```hledger-ui [assets:bank]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```hledger-ui --watch```
 

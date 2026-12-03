@@ -28,7 +28,7 @@ manages multiple PHP versions per-project
 
 ```phpenv install [8.2.0]```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```phpenv install --list```
 
@@ -46,7 +46,7 @@ manages multiple PHP versions per-project
 > Install PHP version.
 
 **install --list**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **versions**
 > يسرد الإصدارات المثبّتة.

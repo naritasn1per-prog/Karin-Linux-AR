@@ -20,7 +20,7 @@ Network intrusion detection and prevention engine
 
 ```suricata -c /etc/suricata/suricata.yaml -T```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```suricata -c /etc/suricata/suricata.yaml -i [eth0] -D```
 

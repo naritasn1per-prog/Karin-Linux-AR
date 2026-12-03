@@ -85,7 +85,7 @@ windows password cracker that uses rainbow tables to recover passwords from LM
 > Preload level (0=none, 1=index, 2=index+end, 3=all)
 
 **-q**
-> Quiet mode
+> الوضع الصامت
 
 **-r**
 > Start cracking immediately (GUI only)

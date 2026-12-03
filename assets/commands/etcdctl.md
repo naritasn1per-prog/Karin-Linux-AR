@@ -20,7 +20,7 @@ command-line client for etcd key-value store
 
 ```etcdctl del [mykey]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```etcdctl watch [mykey]```
 

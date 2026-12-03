@@ -8,7 +8,7 @@ generates process core dumps
 
 ```gcore [pid]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```gcore -o [corefile] [pid]```
 

@@ -24,7 +24,7 @@ creates links between files
 
 ```ln -sr [target] [linkname]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```ln -sv [target] [linkname]```
 

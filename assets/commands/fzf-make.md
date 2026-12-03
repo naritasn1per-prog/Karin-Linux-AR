@@ -8,7 +8,7 @@ Fuzzy-find and run make, npm, just, and task targets
 
 ```fzf-make```
 
-**Show help**
+**عرض المساعدة**
 
 ```fzf-make --help```
 

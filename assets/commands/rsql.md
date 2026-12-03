@@ -16,11 +16,11 @@ Interactive SQL client for multiple databases
 
 ```rsql --url [postgres://user:pass@host/db] -f [query.sql]```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```rsql --url [postgres://user:pass@host/db] -c "[query]" --csv```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```rsql --url [postgres://user:pass@host/db] -c "[query]" --json```
 

@@ -140,7 +140,7 @@ The host directory is mounted at the same absolute path inside the sandbox. That
 > يطبع الإصدار.
 
 **completion** _shell_
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 **tui**
 > Open the interactive dashboard. This is also the default when no command is given.

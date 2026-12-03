@@ -48,7 +48,7 @@ Create and modify ZIP archives
 
 ```zip -s [100m] [archive.zip] [files]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```zip -T [archive.zip]```
 
@@ -67,7 +67,7 @@ zip can create new archives, add files to existing ones, update changed files, o
 # PARAMETERS
 
 **-r**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **-9**
 > Maximum compression.
@@ -91,7 +91,7 @@ zip can create new archives, add files to existing ones, update changed files, o
 > Delete entries from archive.
 
 **-x** _pattern_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **-i** _pattern_
 > Include only matching files.

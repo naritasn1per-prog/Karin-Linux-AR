@@ -8,7 +8,7 @@ provides OMAPI shell interface
 
 ```omshell```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```omshell
 > server [127.0.0.1]

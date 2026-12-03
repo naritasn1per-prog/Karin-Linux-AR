@@ -56,7 +56,7 @@ CLI for Apple Passwords on macOS
 > يعرض معلومات المساعدة
 
 **-V**, **--version**
-> Show version number
+> يعرض رقم الإصدار
 
 # DESCRIPTION
 

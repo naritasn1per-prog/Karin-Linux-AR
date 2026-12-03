@@ -41,7 +41,7 @@ terminal UI for Kubernetes
 > Kubernetes context.
 
 **--readonly**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **--command** _RESOURCE_
 > Initial resource view.

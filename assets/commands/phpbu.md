@@ -66,7 +66,7 @@ Print a **restore guide** for the configured backups
 > Output more verbose information.
 
 **-V**, **--version**
-> Output version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > يعرض معلومات الاستخدام.

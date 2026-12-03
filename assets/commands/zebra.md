@@ -12,7 +12,7 @@ Quagga routing manager daemon
 
 ```sudo zebra -d -f [/etc/quagga/zebra.conf]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```sudo zebra -A [127.0.0.1]```
 

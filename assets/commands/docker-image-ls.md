@@ -43,7 +43,7 @@ list Docker images on the system
 > Filter output based on conditions.
 
 **--format** _string_
-> Format output using Go template.
+> ينسّق المخرجات باستخدام قالب Go.
 
 **--no-trunc**
 > Don't truncate output.

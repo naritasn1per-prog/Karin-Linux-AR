@@ -4,7 +4,7 @@ Compile a Rust package and its dependencies
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```cargo build```
 
@@ -82,13 +82,13 @@ Debug builds compile faster but run slower. Release builds are optimized but tak
 > Parallel build jobs
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 **--offline**
 > Build without network access

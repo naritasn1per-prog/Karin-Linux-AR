@@ -37,7 +37,7 @@ TigerGraph graph database query shell
 > اسم المستخدم.
 
 **-p** _password_
-> Password.
+> كلمة المرور.
 
 **-ip** _host_
 > Server IP address.

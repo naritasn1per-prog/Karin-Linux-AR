@@ -8,7 +8,7 @@ Convert Python source to syntax-highlighted HTML
 
 ```pyhtmlizer [file.py]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```pyhtmlizer [file.py] > [output.html]```
 

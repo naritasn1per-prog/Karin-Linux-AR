@@ -55,7 +55,7 @@ CLI/TUI for launching VS Code dev containers
 > Show what would be launched without actually opening the editor.
 
 **-v**, **--verbose**
-> Increase logging verbosity.
+> يزيد مستوى تفصيل السجل.
 
 **-q**, **--quiet**
 > Decrease logging verbosity.

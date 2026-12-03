@@ -20,7 +20,7 @@ VNC-accessible virtual X server
 
 ```Xvnc :1 -PasswordFile [~/.vnc/passwd]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```Xvnc :1 -rfbport [5901]```
 

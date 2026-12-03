@@ -4,7 +4,7 @@ testing framework for Ruby that provides a complete suite of testing facilities
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```ruby -Ilib:test [test/test_*.rb]```
 

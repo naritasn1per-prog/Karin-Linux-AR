@@ -33,7 +33,7 @@ Install packages on OpenBSD and NetBSD
 > Force installation.
 
 **-I**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 **-u**
 > Update mode.

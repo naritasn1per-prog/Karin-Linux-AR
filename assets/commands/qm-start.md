@@ -27,7 +27,7 @@ Start with **timeout**
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the virtual machine
+> المعرّف الرقمي للآلة الافتراضية
 
 **--machine** _type_
 > Specify the QEMU machine type (e.g., q35, pc, pc-i440fx)

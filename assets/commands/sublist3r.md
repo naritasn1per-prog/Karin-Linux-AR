@@ -24,7 +24,7 @@ Subdomain enumeration using search engines
 
 ```sublist3r -d [example.com] -b```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sublist3r -d [example.com] -v```
 

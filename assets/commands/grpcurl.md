@@ -58,7 +58,7 @@ command-line gRPC client like curl
 > Use plaintext (no TLS) connection.
 
 **-insecure**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **-H** _header_
 > Add header as "name: value" (repeatable).
@@ -70,7 +70,7 @@ command-line gRPC client like curl
 > Set :authority pseudo-header.
 
 **-connect-timeout** _seconds_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **-max-time** _seconds_
 > Maximum time for the call.
