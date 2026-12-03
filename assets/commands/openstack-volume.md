@@ -64,7 +64,7 @@ manages block storage volumes in OpenStack Cinder
 > Create from an image.
 
 **--snapshot** _snapshot_
-> Create from a snapshot.
+> إنشاء من لقطة.
 
 **--source** _volume_
 > Clone an existing volume.

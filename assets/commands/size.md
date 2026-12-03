@@ -44,7 +44,7 @@ Use **System V** output format
 > Use GNU output format
 
 **-d, --radix=10**
-> Display sizes in decimal
+> أحجام العرض في عشري
 
 **-o, --radix=8**
 > Display sizes in octal

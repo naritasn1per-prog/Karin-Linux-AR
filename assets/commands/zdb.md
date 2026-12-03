@@ -56,7 +56,7 @@ ZFS pool debugging and diagnostics tool
 > Read and display vdev label contents
 
 **-L**
-> Disable leak tracking
+> تعطيل تتبع التسرب
 
 **-m**
 > Display metaslab information

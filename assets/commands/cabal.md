@@ -42,7 +42,7 @@ Haskell package manager and build system
 > Build project
 
 **run** [_target_]
-> Build and run executable
+> بناء وتشغيل قابل للتنفيذ
 
 **install** _package_
 > Install package

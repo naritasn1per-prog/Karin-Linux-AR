@@ -85,7 +85,7 @@ Run **one command** inside it
 > Remove a container and its configuration
 
 **status _name_**
-> Show container status
+> اعرض حالة الحاوية
 
 **run _name_ -- _command_**
 > Execute a command inside the container

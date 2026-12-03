@@ -8,7 +8,7 @@ Move or rename tracked files
 
 ```git mv [old-name.txt] [new-name.txt]```
 
-**Move file to directory**
+**نقل الملف إلى الدليل**
 
 ```git mv [file.txt] [directory/]```
 

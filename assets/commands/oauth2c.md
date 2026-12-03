@@ -8,11 +8,11 @@ OAuth2 CLI client
 
 ```oauth2c [client_id] [client_secret] --token-url [url]```
 
-**Authorization code flow**
+**تدفق رمز التفويض**
 
 ```oauth2c --auth-url [url] --token-url [url] --redirect-uri [uri]```
 
-**Client credentials flow**
+**تدفق بيانات اعتماد العميل**
 
 ```oauth2c [client_id] [client_secret] --token-url [url] --grant-type client_credentials```
 

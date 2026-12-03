@@ -51,7 +51,7 @@ Lightweight X11 PDF viewer
 > User password.
 
 **-remote** _NAME_
-> Start in remote mode.
+> ابدأ في الوضع البعيد.
 
 **-g** _GEOMETRY_
 > Window geometry.

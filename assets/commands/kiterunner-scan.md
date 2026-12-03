@@ -46,7 +46,7 @@ _TARGET_
 > Concurrent requests.
 
 **--fail-status-codes** _CODES_
-> Status codes to ignore.
+> رموز الحالة لتجاهلها.
 
 **--help**
 > يعرض معلومات المساعدة.

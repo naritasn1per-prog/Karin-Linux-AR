@@ -16,7 +16,7 @@ image gallery downloader for multiple sites
 
 ```gallery-dl --list-extractors```
 
-**Download with metadata**
+**تحميل مع البيانات الوصفية**
 
 ```gallery-dl --write-metadata [url]```
 

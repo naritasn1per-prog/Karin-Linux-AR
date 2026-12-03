@@ -12,7 +12,7 @@ removes print jobs from the queue
 
 ```lprm [job_id]```
 
-**Cancel jobs on printer**
+**إلغاء الوظائف على الطابعة**
 
 ```lprm -P [printer] -```
 

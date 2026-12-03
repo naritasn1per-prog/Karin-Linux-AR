@@ -24,7 +24,7 @@ Modern Scala command-line runner and build tool
 
 ```scala-cli test [src/]```
 
-**Add a dependency and run**
+**إضافة التبعية وتشغيل**
 
 ```scala-cli run --dep [com.lihaoyi::os-lib:0.9.1] [script.scala]```
 

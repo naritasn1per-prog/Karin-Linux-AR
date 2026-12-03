@@ -73,7 +73,7 @@ Display a **progress bar** (gauge)
 > Progress bar
 
 **--yes-button** _text_
-> Custom yes button label
+> مخصص نعم زر التسمية
 
 **--no-button** _text_
 > Custom no button label

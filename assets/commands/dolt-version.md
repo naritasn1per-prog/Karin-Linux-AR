@@ -22,7 +22,7 @@ display version and build information
 > Show detailed version information.
 
 **--feature**
-> Show feature version.
+> اعرض إصدارة الميزة.
 
 **--help**
 > يعرض معلومات المساعدة.

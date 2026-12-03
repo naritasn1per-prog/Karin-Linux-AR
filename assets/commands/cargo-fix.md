@@ -83,7 +83,7 @@ Automatically fix compiler warnings in Rust code
 > Fix all binaries.
 
 **--tests**
-> Fix all test targets.
+> إصلاح جميع أهداف الاختبار.
 
 **--benches**
 > Fix all benchmark targets.

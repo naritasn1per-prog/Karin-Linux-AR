@@ -12,7 +12,7 @@ Display gitattributes information for files
 
 ```git check-attr -a [file]```
 
-**Check for multiple files**
+**تحقق من وجود ملفات متعددة**
 
 ```git check-attr [attribute] [file1] [file2]```
 

@@ -12,7 +12,7 @@ identifies outdated dependencies in package.json
 
 ```ncu -u```
 
-**Check specific packages**
+**تحقق من حزم محددة**
 
 ```ncu [lodash] [react]```
 

@@ -8,7 +8,7 @@ lightweight SMTP client for sending email from the command line
 
 ```echo "[message]" | msmtp [recipient@example.com]```
 
-**Send email with subject**
+**إرسال بريد إلكتروني مع الموضوع**
 
 ```echo -e "Subject: [Hello]\n\n[Body]" | msmtp [recipient@example.com]```
 

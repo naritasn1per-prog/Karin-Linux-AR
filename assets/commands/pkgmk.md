@@ -56,7 +56,7 @@ Build and **upgrade** existing package
 > Update MD5 checksum file
 
 **-ns**
-> No stripping of binaries
+> لا تجريد من الثنائيات
 
 # DESCRIPTION
 

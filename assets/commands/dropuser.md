@@ -8,7 +8,7 @@ PostgreSQL user removal utility
 
 ```dropuser [username]```
 
-**Drop with confirmation**
+**إسقاط مع تأكيد**
 
 ```dropuser -i [username]```
 

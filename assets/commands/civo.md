@@ -68,7 +68,7 @@ cloud platform CLI for Kubernetes and infrastructure
 > Manage databases
 
 **objectstore**
-> Manage object storage
+> إدارة تخزين الكائن
 
 **region**
 > Manage regions

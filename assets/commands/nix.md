@@ -58,7 +58,7 @@ package manager CLI
 > Search packages in a flake.
 
 **run** _installable_
-> Build and run a package.
+> بناء وتشغيل حزمة.
 
 **build** [_installable_]
 > Build a derivation or fetch a store path.

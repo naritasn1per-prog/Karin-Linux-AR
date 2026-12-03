@@ -37,7 +37,7 @@ The output shows event type, channel, note numbers, velocity, control changes, a
 # PARAMETERS
 
 **-h**, **--help**
-> Print a list of options
+> طباعة قائمة من الخيارات
 
 **-V**, **--version**
 > Print the current version

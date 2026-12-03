@@ -8,7 +8,7 @@ analyze Microsoft Office documents to detect potential security issues
 
 ```oleid [document.doc]```
 
-**Analyze multiple files**
+**تحليل ملفات متعددة**
 
 ```oleid [file1.docx] [file2.xlsx]```
 

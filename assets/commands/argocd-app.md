@@ -41,13 +41,13 @@ Applications can be synced manually or automatically, with Argo CD monitoring fo
 # PARAMETERS
 
 **create** _name_
-> Create new application
+> إنشاء تطبيق جديد
 
 **list**
 > List all applications
 
 **get** _name_
-> Get application details
+> الحصول على تفاصيل التطبيق
 
 **sync** _name_
 > Sync application with Git

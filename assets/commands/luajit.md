@@ -63,7 +63,7 @@ Just-In-Time Compiler for the Lua Language
 > Ignore environment variables.
 
 **--**
-> Stop processing options.
+> إيقاف خيارات المعالجة.
 
 # DESCRIPTION
 

@@ -36,7 +36,7 @@
 > رقم منفذ الخادم.
 
 **-k**, **--password** _password_
-> Password for encryption.
+> كلمة المرور للتشفير.
 
 **-m**, **--encrypt-method** _method_
 > Encryption method (aes-256-gcm, chacha20-ietf-poly1305, etc.).

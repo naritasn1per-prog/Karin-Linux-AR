@@ -34,7 +34,7 @@ Interactive grep with editor integration
 > الوضع التفاعلي.
 
 **--show** _INDEX_
-> Show result by index.
+> إظهار النتيجة حسب الفهرس.
 
 **--no-git**
 > Don't use gitignore.

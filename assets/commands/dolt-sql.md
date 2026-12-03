@@ -70,7 +70,7 @@ execute SQL queries on versioned database
 > Execute the saved query with the given name.
 
 **-l**, **--list-saved**
-> List all saved queries.
+> قائمة كل الاستعلامات المحفوظة.
 
 **--binary-as-hex** / **--skip-binary-as-hex**
 > Print binary data as hex, or do not. Enabled by default on interactive terminals.

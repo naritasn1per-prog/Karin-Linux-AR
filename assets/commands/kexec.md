@@ -33,7 +33,7 @@ Load kernel with **current boot parameters**
 > Execute the currently loaded kernel
 
 **-u**, **--unload**
-> Unload the loaded kernel
+> أزل تحميل النواة المحملة
 
 **--initrd** _FILE_
 > Specify initramfs/initrd image

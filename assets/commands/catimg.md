@@ -65,7 +65,7 @@ sudo make install
 > Terminal image/video viewer
 
 **tiv**
-> Terminal image viewer
+> عارض صورة المحطة الطرفية
 
 **imcat**
 > Image to terminal

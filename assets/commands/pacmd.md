@@ -44,7 +44,7 @@ command-line tool for reconfiguring PulseAudio at runtime
 > List playback streams.
 
 **list-source-outputs**
-> List recording streams.
+> قائمة تسجيل تيارات.
 
 **list-modules**
 > List loaded PulseAudio modules.

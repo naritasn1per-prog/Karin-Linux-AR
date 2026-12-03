@@ -20,7 +20,7 @@ color scheme configurator for ls
 
 ```dircolors -c```
 
-**Print default database**
+**اطبع قاعدة البيانات الافتراضية**
 
 ```dircolors -p```
 

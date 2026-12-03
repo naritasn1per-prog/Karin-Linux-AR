@@ -49,7 +49,7 @@ F5 BIG-IP SSL VPN client
 > كلمة المرور للمصادقة
 
 **-r**, **--cert** _file_
-> Client certificate file
+> ملف شهادة العميل
 
 **-k**, **--key** _file_
 > Client certificate key file

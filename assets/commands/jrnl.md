@@ -64,10 +64,10 @@ simple command-line journal application for recording daily thoughts
 > Show only starred entries.
 
 **--edit**
-> Open entries in editor.
+> افتح الإدخالات في المحرر.
 
 **--delete**
-> Delete matching entries.
+> احذف إدخالات المطابقة.
 
 **--export** _format_
 > Export entries (json, markdown, text, xml, yaml, tags).

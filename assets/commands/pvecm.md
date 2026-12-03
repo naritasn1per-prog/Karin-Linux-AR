@@ -69,7 +69,7 @@ Display the cluster **status**
 > Remove a configured QDevice
 
 **updatecerts**
-> Update node certificates
+> تحديث شهادات العقدة
 
 **--link**_N_ _address_
 > Corosync link address, used with **create** and **add** (link0 to link7)

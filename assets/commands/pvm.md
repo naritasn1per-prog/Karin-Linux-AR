@@ -84,7 +84,7 @@ PVM provides a single logical parallel computer from networked workstations, mak
 > Terminate a task by its PVM task ID.
 
 **mstat** _host_
-> Show status of hosts.
+> إظهار حالة المضيفين.
 
 **pstat** _task-tid_
 > Show status of a specific task.
@@ -102,7 +102,7 @@ PVM provides a single logical parallel computer from networked workstations, mak
 > Display or set environment variables.
 
 **sig** _signum_ _task_
-> Send a signal to a task.
+> إرسال إشارة إلى مهمة.
 
 **spawn** [_options_] _a.out_
 > Spawn a task. Options: **-**_count_ (number of copies), **-**_host_ (target host), **-**_ARCH_ (architecture).

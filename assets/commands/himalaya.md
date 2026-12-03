@@ -8,7 +8,7 @@ CLI to manage emails
 
 ```himalaya envelope list```
 
-**Read a specific email**
+**اقرأ بريد إلكتروني محدد**
 
 ```himalaya message read [id]```
 
@@ -32,7 +32,7 @@ CLI to manage emails
 
 ```himalaya attachment download [id]```
 
-**Use a specific account**
+**استخدم حسابًا محددًا**
 
 ```himalaya -a [account_name] envelope list```
 

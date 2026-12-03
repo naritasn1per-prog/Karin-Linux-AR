@@ -12,7 +12,7 @@ Modern alternative to the watch command with diff history
 
 ```hwatch -n [5] [command]```
 
-**Watch with color output**
+**مشاهدة مع إخراج اللون**
 
 ```hwatch -c [command]```
 

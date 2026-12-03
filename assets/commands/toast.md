@@ -69,10 +69,10 @@ Defaults can be remapped or unbound in `~/.config/toast/config.json`. `Cmd` is a
 > Command palette over every editor action.
 
 **Ctrl+S**
-> Save the current buffer.
+> احفظ المخزن المؤقت الحالي.
 
 **Ctrl+W**
-> Close the current tab.
+> أغلق اللسان الحالي.
 
 **Ctrl+B**
 > Toggle the file-tree sidebar.

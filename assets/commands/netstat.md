@@ -28,7 +28,7 @@ displays network connections, routing tables, interface statistics, masquerade
 
 ```netstat -i```
 
-**Show protocol statistics**
+**اعرض إحصائيات البروتوكول**
 
 ```netstat -s```
 

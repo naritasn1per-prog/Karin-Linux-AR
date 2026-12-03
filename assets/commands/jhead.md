@@ -86,7 +86,7 @@ Set **EXIF date to file** date
 > Set comment from command line
 
 **-st FILE**
-> Save thumbnail to file
+> احفظ الصورة المصغرة للملف
 
 **-rgt SIZE**
 > Regenerate thumbnail with specified size

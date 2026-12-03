@@ -32,7 +32,7 @@ lightweight Dropbox client for Linux and macOS
 
 ```maestral activity```
 
-**Exclude folder from sync**
+**استثنِ المجلد من المزامنة**
 
 ```maestral excluded add [/path/to/folder]```
 
@@ -82,7 +82,7 @@ lightweight Dropbox client for Linux and macOS
 > List folder contents.
 
 **notify** _LEVEL_
-> Set notification level.
+> ضبط مستوى الإشعار.
 
 **autostart**
 > Configure automatic startup.

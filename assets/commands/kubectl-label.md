@@ -12,7 +12,7 @@ adds or updates labels on Kubernetes resources
 
 ```kubectl label [pod/name] [key]-```
 
-**Overwrite existing label**
+**الكتابة فوق التسمية الموجودة**
 
 ```kubectl label --overwrite [pod/name] [key]=[newvalue]```
 

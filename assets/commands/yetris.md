@@ -15,7 +15,7 @@ Terminal Tetris clone
 # PARAMETERS
 
 **Arrow Left/Right**
-> Move piece horizontally
+> نقل قطعة أفقيا
 
 **Arrow Down**
 > Soft drop

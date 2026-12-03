@@ -43,7 +43,7 @@ Fast source code line counter
 # PARAMETERS
 
 **--include-ext** _EXT_
-> Include only extensions.
+> تضمين ملحقات فقط.
 
 **--exclude-dir** _DIRS_
 > Exclude directories.
@@ -61,7 +61,7 @@ Fast source code line counter
 > Show per-file breakdown.
 
 **--no-duplicates**
-> Ignore duplicate files.
+> تجاهل الملفات المكررة.
 
 **--no-gen**
 > Ignore generated files.

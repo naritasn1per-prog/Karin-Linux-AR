@@ -69,7 +69,7 @@ Build and install SlackBuild packages
 > Do not prompt
 
 **-t, --simulate**
-> Show what will be done
+> إظهار ما سيتم القيام به
 
 **-n, --no-dep**
 > Do not look for dependencies

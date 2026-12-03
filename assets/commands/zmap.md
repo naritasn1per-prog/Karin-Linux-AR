@@ -38,7 +38,7 @@ Fast internet-wide network scanner
 > Port to scan
 
 **-o**, **--output-file** _file_
-> Output results to file
+> نتائج الإخراج إلى ملف
 
 **-b**, **--blacklist-file** _file_
 > File of addresses to exclude

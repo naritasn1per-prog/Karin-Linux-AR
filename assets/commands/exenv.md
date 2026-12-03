@@ -63,7 +63,7 @@ Elixir version manager
 > Rehash exenv shims.
 
 **which**
-> Show path to executable.
+> إظهار المسار إلى قابل للتنفيذ.
 
 # DESCRIPTION
 

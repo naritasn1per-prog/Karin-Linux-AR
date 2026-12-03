@@ -27,7 +27,7 @@ main configuration file for BIND, the most widely used DNS server software
 # PARAMETERS
 
 **options**
-> Global server options.
+> خيارات خادم عالمية.
 
 **zone**
 > Zone definition block.
@@ -42,7 +42,7 @@ main configuration file for BIND, the most widely used DNS server software
 > View definition.
 
 **include**
-> Include external file.
+> تضمين ملف خارجي.
 
 # DESCRIPTION
 

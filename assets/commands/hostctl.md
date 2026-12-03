@@ -8,7 +8,7 @@ Manage /etc/hosts with profiles
 
 ```hostctl list```
 
-**Add entries to a profile**
+**إضافة إدخالات إلى ملف شخصي**
 
 ```hostctl add [profile_name] [ip] [hostname]```
 

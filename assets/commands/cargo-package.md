@@ -4,7 +4,7 @@ Assemble a local package into a distributable archive
 
 # TLDR
 
-**Create package archive**
+**إنشاء أرشيف الحزمة**
 
 ```cargo package```
 

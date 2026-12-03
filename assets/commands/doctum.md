@@ -57,7 +57,7 @@ _CONFIG-FILE_
 > اعرض بيانات الإصدارة.
 
 **--force**
-> Rebuild from scratch.
+> إعادة البناء من الصفر.
 
 **--only-version** _VERSION_
 > Restrict build to the specified version only.

@@ -78,7 +78,7 @@ Show **connection status**
 > List cities with servers in a country.
 
 **config list**
-> Show current settings.
+> اعرض الحالي إعدادات.
 
 **config set** _option_ _value_
 > Change a setting: **kill-switch** _off_|_standard_, **netshield** _off_|_malware-only_|_malware-ads-trackers_, **custom-dns** _on_|_off_ [**--dns** _ips_], and _on_|_off_ toggles for **vpn-accelerator**, **moderate-nat**, **ipv6**, **port-forwarding** and **anonymous-crash-reports**.

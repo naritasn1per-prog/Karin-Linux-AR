@@ -16,7 +16,7 @@ OSINT email and subdomain gatherer
 
 ```theHarvester -d [example.com] -b [crtsh] -l [100]```
 
-**Save results to files**
+**حفظ النتائج إلى الملفات**
 
 ```theHarvester -d [example.com] -b all -f [report]```
 

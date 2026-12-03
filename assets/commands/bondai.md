@@ -44,7 +44,7 @@ Built-in tools include **DuckDuckGoSearchTool** and **GoogleSearchTool** for web
 > Query and extract content from webpages.
 
 **FileWriteTool**
-> Create and write files.
+> إنشاء وكتابة الملفات.
 
 **PythonREPLTool**
 > Execute Python code (Docker recommended).

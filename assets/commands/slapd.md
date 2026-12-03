@@ -63,10 +63,10 @@ OpenLDAP stand-alone directory server
 > Print version information. **-VV** prints and exits. **-VVV** includes static overlays and backends info.
 
 **-u**
-> Run as a specific user.
+> تشغيل كمستخدم معين.
 
 **-g**
-> Run as a specific group.
+> اركض كمجموعة محددة.
 
 **-r** _directory_
 > Chroot to the specified directory.

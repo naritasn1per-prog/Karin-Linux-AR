@@ -49,7 +49,7 @@ flexible Mail Transfer Agent
 > List messages in queue.
 
 **-bpc**
-> Count messages in queue.
+> عد الرسائل في قائمة الانتظار.
 
 **-bt** _address_
 > Test address routing.

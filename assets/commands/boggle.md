@@ -12,7 +12,7 @@ Word search game on a grid of letter cubes
 
 ```boggle -t [180]```
 
-**Set minimum word length**
+**حدّد الحد الأدنى لطول الكلمة**
 
 ```boggle -w [4]```
 

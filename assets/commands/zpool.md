@@ -43,7 +43,7 @@ Manage ZFS storage pools
 # SUBCOMMANDS
 
 **create** _pool_ _vdev_...
-> Create new storage pool
+> إنشاء بركة تخزين جديدة
 
 **destroy** _pool_
 > Destroy pool and all data
@@ -52,7 +52,7 @@ Manage ZFS storage pools
 > Add devices to pool
 
 **remove** _pool_ _device_
-> Remove device from pool
+> إزالة الجهاز من تجمع
 
 **list** [_pool_]
 > List pools and properties
@@ -79,7 +79,7 @@ Manage ZFS storage pools
 > Show pool command history
 
 **attach** _pool_ _device_ _new_device_
-> Attach mirror to device
+> إرفاق مرآة للجهاز
 
 **detach** _pool_ _device_
 > Detach mirror device

@@ -16,7 +16,7 @@ Smart directory changer with learning
 
 ```scd -ar [path/to/directory]```
 
-**Create a directory alias**
+**أنشئ اسماً مستعاراً للدليل**
 
 ```scd --alias=[name]```
 

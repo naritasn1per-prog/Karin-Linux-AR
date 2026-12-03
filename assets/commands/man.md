@@ -8,7 +8,7 @@ displays manual pages
 
 ```man [command]```
 
-**View specific section**
+**عرض قسم محدد**
 
 ```man [5 passwd]```
 
@@ -44,7 +44,7 @@ _SECTION_
 > البحث عن طريق الكلمة الرئيسية.
 
 **-a**
-> Show all matching pages.
+> اعرض كل الصفحات المطابقة.
 
 **-w**
 > أظهر موقع الملف.

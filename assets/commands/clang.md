@@ -54,7 +54,7 @@ The compiler supports modern language standards (C17, C++20, C++23), sanitizers 
 > Language standard (c11, c17, c++17, c++20)
 
 **-Wall**
-> Enable common warnings
+> تمكين التحذيرات الشائعة
 
 **-Wextra**
 > Enable extra warnings

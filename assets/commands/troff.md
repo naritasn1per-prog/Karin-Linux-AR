@@ -83,7 +83,7 @@ GNU roff typesetting processor
 > Enable warning name. Use **-w all** for most warnings.
 
 **-W** _name_
-> Disable warning name.
+> عطّل اسم التحذير.
 
 # DESCRIPTION
 

@@ -45,7 +45,7 @@ creates and uses PAR2 files for data recovery
 > Verify files using PAR2.
 
 **repair**, **r**
-> Repair damaged files.
+> إصلاح الملفات التالفة.
 
 **-r** _PERCENT_
 > Redundancy percentage.

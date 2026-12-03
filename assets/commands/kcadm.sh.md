@@ -28,7 +28,7 @@ Log in with a **service account** client secret
 
 ```kcadm.sh update users/[id] -r [realm] -s email=[email]```
 
-**Set a temporary password**
+**تعيين كلمة مرور مؤقتة**
 
 ```kcadm.sh set-password -r [realm] --username [user] --new-password [pass] --temporary```
 

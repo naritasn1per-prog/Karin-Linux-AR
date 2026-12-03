@@ -32,7 +32,7 @@ Manage Azure CLI extensions
 
 ```az extension add --source [path/to/extension.whl]```
 
-**Show extension details**
+**أظهر تفاصيل الامتداد**
 
 ```az extension show --name [extension_name]```
 

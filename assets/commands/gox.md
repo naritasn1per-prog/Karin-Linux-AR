@@ -4,7 +4,7 @@ Go cross-compilation tool
 
 # TLDR
 
-**Build for all platforms**
+**بناء لجميع المنصات**
 
 ```gox```
 

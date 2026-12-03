@@ -39,7 +39,7 @@ _TRACEFILE_
 > Include branch coverage.
 
 **--prefix** _PATH_
-> Remove source prefix.
+> أزل بادئة المصدر.
 
 **--legend**
 > Include coverage legend.

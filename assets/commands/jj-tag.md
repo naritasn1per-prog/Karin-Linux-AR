@@ -26,7 +26,7 @@ manages tags in a Jujutsu repository
 > List tags, optionally filtered.
 
 **set** _name_
-> Create or update a tag.
+> إنشاء أو تحديث علامة.
 
 **delete** _name_
 > Delete a tag.

@@ -42,7 +42,7 @@
 > Verify after write.
 
 **--reset**
-> Reset after operation.
+> إعادة تعيين بعد العملية.
 
 **--serial** _SN_
 > Device serial.

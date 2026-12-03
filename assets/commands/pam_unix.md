@@ -27,19 +27,19 @@ provides standard Unix authentication
 # PARAMETERS
 
 **nullok**
-> Allow empty passwords.
+> اسمح بكلمات مرور فارغة.
 
 **sha512**
 > Use SHA-512 hashing.
 
 **shadow**
-> Use shadow passwords.
+> استخدم كلمات سر الظل.
 
 **remember=**_N_
 > Remember N passwords.
 
 **try_first_pass**
-> Use previous password.
+> استخدم كلمة المرور السابقة.
 
 # DESCRIPTION
 

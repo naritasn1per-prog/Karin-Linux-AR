@@ -16,7 +16,7 @@ Fetch archived URLs from the Wayback Machine
 
 ```echo "[example.com]" | waybackurls -no-subs```
 
-**Include dates in output**
+**تضمين التواريخ في الإخراج**
 
 ```echo "[example.com]" | waybackurls -dates```
 

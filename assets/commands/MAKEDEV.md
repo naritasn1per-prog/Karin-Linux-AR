@@ -8,7 +8,7 @@ creates device files in /dev
 
 ```MAKEDEV std```
 
-**Create specific device**
+**إنشاء جهاز محدد**
 
 ```MAKEDEV [sda]```
 
@@ -16,7 +16,7 @@ creates device files in /dev
 
 ```MAKEDEV generic```
 
-**Create console devices**
+**إنشاء أجهزة وحدة التحكم**
 
 ```MAKEDEV console```
 

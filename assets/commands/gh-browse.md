@@ -46,7 +46,7 @@ open repository pages in web browser
 > Open repository Actions page.
 
 **-b**, **--branch** _branch_
-> Select branch by name.
+> اختر الفرع بالاسم.
 
 **-c**, **--commit** _sha_
 > Select commit by SHA (defaults to the last commit).

@@ -8,7 +8,7 @@ Application launcher and window switcher
 
 ```rofi -show drun```
 
-**Show command launcher**
+**أظهر قاذفة الأوامر**
 
 ```rofi -show run```
 

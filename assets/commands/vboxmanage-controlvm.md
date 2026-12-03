@@ -116,7 +116,7 @@ Add a **NAT port forward** on adapter 1
 > Add a NAT port forwarding rule to adapter N. Use **natpf**_N_ **delete** _rulename_ to remove one.
 
 **draganddrop** _disabled|hosttoguest|guesttohost|bidirectional_
-> Set drag and drop mode.
+> ضبط السحب والإفلات وضع.
 
 **usbattach** _uuid|address_
 > Attach a host USB device. Use **usbdetach** to detach.

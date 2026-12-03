@@ -4,7 +4,7 @@ opens the package's bug tracker URL in a web browser
 
 # TLDR
 
-**Open package bugs page**
+**افتح صفحة علل الحزمة**
 
 ```npm bugs [package-name]```
 

@@ -12,7 +12,7 @@ AI assistant for the command line by Charm
 
 ```cat [file.py] | mods "[review this code for bugs]"```
 
-**Select a specific model**
+**اختر نموذجًا محددًا**
 
 ```mods -m [gpt-4o] "[summarise this]"```
 

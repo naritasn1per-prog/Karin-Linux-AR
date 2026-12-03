@@ -77,7 +77,7 @@ Install via Homebrew (**huahaiy/brew/datalevin**), release binaries, Docker (**h
 > يعرض طريقة الاستخدام.
 
 **-d**, **--dir** _PATH_
-> Database directory path.
+> مسار دليل قاعدة البيانات.
 
 **-f**, **--file** _PATH_
 > Input/output file for dump/load and related operations.

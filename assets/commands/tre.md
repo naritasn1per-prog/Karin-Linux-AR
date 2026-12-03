@@ -16,7 +16,7 @@ Modern tree replacement with editor integration
 
 ```tre -l [2]```
 
-**With editor integration**
+**مع تكامل المحرر**
 
 ```tre -e```
 

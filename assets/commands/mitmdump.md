@@ -28,7 +28,7 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 
 ```mitmdump --set flow_detail=3 "~u example.com"```
 
-**Transparent proxy mode**
+**وضع الوكيل الشفاف**
 
 ```mitmdump --mode transparent```
 
@@ -70,7 +70,7 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 > Intercept flows matching filter.
 
 **--modify-body** _SPEC_
-> Modify response body.
+> تعديل هيئة الاستجابة.
 
 **--modify-headers** _SPEC_
 > Modify headers.

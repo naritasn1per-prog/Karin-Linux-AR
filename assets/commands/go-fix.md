@@ -8,7 +8,7 @@ modernize Go code using the fixers of the go toolchain
 
 ```go fix ./...```
 
-**Fix a specific package**
+**إصلاح حزمة محددة**
 
 ```go fix [package]```
 

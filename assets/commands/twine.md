@@ -20,7 +20,7 @@ Upload Python packages to PyPI
 
 ```twine check dist/*```
 
-**Upload specific files**
+**رفع ملفات محددة**
 
 ```twine upload [dist/package-1.0.tar.gz]```
 

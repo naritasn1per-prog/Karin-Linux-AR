@@ -8,7 +8,7 @@ command-line interface for LastPass password manager
 
 ```lpass login [user@example.com]```
 
-**Show password for a site**
+**اعرض كلمة سر لموقع**
 
 ```lpass show --password [sitename]```
 

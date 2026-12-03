@@ -41,7 +41,7 @@ Prevent committing secrets and credentials to Git
 > Add AWS secret patterns.
 
 **--add** _pattern_
-> Add forbidden pattern.
+> إضافة نمط ممنوع.
 
 **--add-allowed** _pattern_
 > Add allowed pattern (exception).

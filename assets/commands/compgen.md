@@ -65,7 +65,7 @@ generate completion matches in bash
 > Generate filenames.
 
 **-g**
-> Generate group names.
+> توليد أسماء المجموعات.
 
 **-j**
 > توليد أسماء الوظائف.
@@ -74,7 +74,7 @@ generate completion matches in bash
 > Generate shell reserved words (keywords).
 
 **-s**
-> Generate service names.
+> توليد أسماء الخدمات.
 
 **-u**
 > Generate usernames.

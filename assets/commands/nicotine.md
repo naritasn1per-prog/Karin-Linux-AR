@@ -8,7 +8,7 @@ graphical client for the Soulseek peer-to-peer file sharing network
 
 ```nicotine```
 
-**Start with headless mode**
+**ابدأ مع وضع مقطوع الرأس**
 
 ```nicotine --headless```
 

@@ -8,7 +8,7 @@ Manage ZeroTier cryptographic identities
 
 ```zerotier-idtool generate```
 
-**Generate identity files**
+**توليد ملفات الهوية**
 
 ```zerotier-idtool generate [identity.secret] [identity.public]```
 

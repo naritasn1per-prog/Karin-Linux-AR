@@ -64,7 +64,7 @@ Show **regulatory** domain
 > Show regulatory domain information
 
 **set** _parameter_ _value_
-> Set interface parameters
+> تعيين معلمات واجهة
 
 # CAVEATS
 

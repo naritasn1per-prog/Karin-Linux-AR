@@ -12,7 +12,7 @@ Concatenate PNM images horizontally or vertically
 
 ```pnmcat -tb [image1.pnm] [image2.pnm] > [result.pnm]```
 
-**With background color**
+**مع لون الخلفية**
 
 ```pnmcat -lr -white [image1.pnm] [image2.pnm] > [result.pnm]```
 

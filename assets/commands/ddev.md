@@ -12,11 +12,11 @@ Docker-based local development environment manager
 
 ```ddev stop```
 
-**Configure a new project**
+**اضبط مشروع جديد**
 
 ```ddev config```
 
-**Open project in browser**
+**افتح المشروع في المتصفح**
 
 ```ddev launch```
 
@@ -60,7 +60,7 @@ Docker-based local development environment manager
 > Create or modify project configuration.
 
 **launch**
-> Open project in browser.
+> افتح المشروع في المتصفح.
 
 **ssh**
 > SSH into the web container.

@@ -4,7 +4,7 @@ applies mathematical functions
 
 # TLDR
 
-**Multiply pixel values**
+**اضرب قيم البكسل**
 
 ```pamfunc -multiplier=[1.5] [input.pam] > [output.pam]```
 

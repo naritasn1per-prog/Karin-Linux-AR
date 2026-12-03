@@ -38,7 +38,7 @@ System-level event capture and analysis
 > Write captured events to file
 
 **-r, --read _file_**
-> Read events from file
+> قراءة الأحداث من الملف
 
 **-c, --chisel _name_**
 > Run specified chisel

@@ -20,7 +20,7 @@ plugin manager for fish shell
 
 ```fisher remove [jorgebucaran/nvm.fish]```
 
-**Update specific plugin**
+**تحديث ملحقة محددة**
 
 ```fisher update [jorgebucaran/nvm.fish]```
 

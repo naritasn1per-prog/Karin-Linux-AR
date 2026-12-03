@@ -96,7 +96,7 @@ Execute commands with elevated privileges
 > Read password from stdin
 
 **-p** _PROMPT_, **--prompt** _PROMPT_
-> Custom password prompt
+> مطالبة مخصّصة بإدخال كلمة المرور
 
 **-T** _TIMEOUT_
 > Command timeout in seconds

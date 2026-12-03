@@ -48,7 +48,7 @@ Convert HTML and CSS to PDF documents
 > PDF profile to produce.
 
 **--pdf-title** _title_
-> Set the document title.
+> قم بتعيين عنوان المستند.
 
 **--license-file** _file_
 > Use a license file from a non-standard location.

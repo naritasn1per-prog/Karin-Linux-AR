@@ -16,7 +16,7 @@ command-line tool for inspecting and converting Apache Parquet files
 
 ```parquet head -n [10] [file.parquet]```
 
-**Print selected columns**
+**اطبع الأعمدة المنتقاة**
 
 ```parquet cat -c [col1,col2] [file.parquet]```
 
@@ -52,7 +52,7 @@ command-line tool for inspecting and converting Apache Parquet files
 > Print the file footer in JSON format.
 
 **pages**
-> Print page summaries.
+> طباعة ملخصات الصفحات.
 
 **dictionary**
 > Print dictionaries for a column.
@@ -64,13 +64,13 @@ command-line tool for inspecting and converting Apache Parquet files
 > Scan all records from a file.
 
 **column-size**
-> Print the column sizes.
+> طباعة أحجام الأعمدة.
 
 **column-index**
 > Print the column and offset indexes.
 
 **size-stats**
-> Print size statistics.
+> احصائيات حجم الطباعة.
 
 **bloom-filter**
 > Check bloom filters for a column.

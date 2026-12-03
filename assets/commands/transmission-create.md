@@ -12,7 +12,7 @@ Create BitTorrent torrent files
 
 ```transmission-create -o [output.torrent] -t [tracker1] -t [tracker2] [file_or_directory]```
 
-**Create a private torrent**
+**إنشاء سيل خاص**
 
 ```transmission-create -p -o [output.torrent] -t [tracker] [file_or_directory]```
 

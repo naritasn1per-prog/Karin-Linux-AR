@@ -106,7 +106,7 @@ Get **mouse location**
 > Search only visible windows
 
 **--name**
-> Search by window name
+> البحث عن طريق اسم النافذة
 
 **--class**
 > Search by window class

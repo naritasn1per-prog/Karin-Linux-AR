@@ -24,7 +24,7 @@ Run commands on file system changes
 
 ```watchexec -c [command]```
 
-**Ignore specific paths**
+**تجاهل مسارات محددة**
 
 ```watchexec -i [node_modules] -i [*.log] [command]```
 

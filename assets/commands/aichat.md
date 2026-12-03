@@ -8,7 +8,7 @@ Chat with AI models from the terminal
 
 ```aichat "[explain quicksort]"```
 
-**Pipe input for analysis**
+**إدخال الأنابيب للتحليل**
 
 ```cat [file.py] | aichat "[review this code]"```
 

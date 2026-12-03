@@ -30,7 +30,7 @@ Apply **filter**
 > Use specified font file
 
 **-F, --filter** _NAME_
-> Apply filter to output
+> تطبيق المرشح على الإخراج
 
 **-w, --width** _N_
 > Set output width

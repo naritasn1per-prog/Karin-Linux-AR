@@ -57,7 +57,7 @@ Encrypted deduplicated online backup
 > List all archives.
 
 **--print-stats**
-> Show usage statistics.
+> إظهار إحصائيات الاستخدام.
 
 **--dry-run**
 > Simulation mode.

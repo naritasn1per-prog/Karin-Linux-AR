@@ -75,7 +75,7 @@ List available **devices**
 > Set paper size (a4, letter, legal, etc.)
 
 **-I DIRECTORIES**
-> Add library search paths
+> إضافة مسارات بحث المكتبة
 
 **-h or -?**
 > Display help and available devices

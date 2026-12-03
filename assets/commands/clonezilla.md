@@ -12,7 +12,7 @@ disk cloning and imaging solution
 
 ```ocs-sr -q2 -c -j2 -z1p -i 2000 -fsck-y -senc -p reboot savedisk [image_name] [sda]```
 
-**Restore image to disk**
+**استعادة الصورة إلى القرص**
 
 ```ocs-sr -g auto -e1 auto -e2 -r -j2 -c -p reboot restoredisk [image_name] [sda]```
 
@@ -20,7 +20,7 @@ disk cloning and imaging solution
 
 ```ocs-onthefly -g auto -e1 auto -e2 -r -j2 -sfsck -k -p reboot -f [sda] -d [sdb]```
 
-**Save partition to image**
+**احفظ القسم إلى صورة**
 
 ```ocs-sr -q2 -c -j2 -z1p -i 2000 -fsck-y -senc -p reboot saveparts [image_name] [sda1]```
 
@@ -38,7 +38,7 @@ disk cloning and imaging solution
 > Save entire disk to image.
 
 **restoredisk** _name_ _disk_
-> Restore image to disk.
+> استعادة الصورة إلى القرص.
 
 **saveparts** _name_ _parts_
 > Save partitions to image.

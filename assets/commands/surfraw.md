@@ -45,7 +45,7 @@ Search websites from the command line
 > Print URL only.
 
 **-browser** _BROWSER_
-> Use specific browser.
+> استخدم متصفحاً محدداً.
 
 **-g**, **--graphical**
 > Use graphical browser.

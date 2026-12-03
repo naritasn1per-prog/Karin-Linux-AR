@@ -8,7 +8,7 @@ runs a command only if there is input
 
 ```command1 | ifne command2```
 
-**Delete file if results**
+**حذف الملف إذا كانت النتائج**
 
 ```find . -empty | ifne xargs rm```
 

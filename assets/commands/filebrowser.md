@@ -4,7 +4,7 @@ web-based file management interface
 
 # TLDR
 
-**Start web file browser**
+**ابدأ متصفح ملف الويب**
 
 ```filebrowser```
 

@@ -78,7 +78,7 @@ IAM is global (not region-specific) and provides fine-grained access control thr
 > الحصول على تفاصيل المستخدم
 
 **simulate-principal-policy**
-> Test policy permissions
+> أذونات سياسة الاختبار
 
 # CAVEATS
 

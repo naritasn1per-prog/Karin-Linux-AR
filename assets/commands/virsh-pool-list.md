@@ -12,7 +12,7 @@ List libvirt storage pools
 
 ```virsh pool-list --all```
 
-**List only inactive pools**
+**قائمة فقط برك غير نشطة**
 
 ```virsh pool-list --inactive```
 

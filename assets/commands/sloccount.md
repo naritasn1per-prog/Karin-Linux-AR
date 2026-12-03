@@ -40,7 +40,7 @@ The tool helps measure project size, estimate development effort, and track code
 > Show per-file details.
 
 **--duplicates**
-> Count duplicate files.
+> عد الملفات المكررة.
 
 **--crossdups**
 > Count cross-directory duplicates.

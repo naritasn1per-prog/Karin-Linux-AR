@@ -8,11 +8,11 @@ imports OpenStreetMap data into a PostgreSQL/PostGIS database
 
 ```osm2pgsql -d [database] [file.osm.pbf]```
 
-**Import with slim mode**
+**استيراد مع وضع ضئيلة**
 
 ```osm2pgsql -d [database] -s [file.osm.pbf]```
 
-**Import with custom style**
+**استيراد مع نمط مخصص**
 
 ```osm2pgsql -d [database] -S [style.lua] [file.osm.pbf]```
 

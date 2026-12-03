@@ -12,7 +12,7 @@ Import PPD files into CUPS driver format
 
 ```ppdi -d [output_dir] [file.ppd]```
 
-**Import multiple files**
+**استيراد ملفات متعددة**
 
 ```ppdi [file1.ppd] [file2.ppd]```
 

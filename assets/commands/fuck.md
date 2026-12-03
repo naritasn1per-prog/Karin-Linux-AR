@@ -12,7 +12,7 @@ command correction suggester
 
 ```fuck --yeah```
 
-**Use specific correction**
+**استخدم تصحيحاً محدداً**
 
 ```fuck --yes [number]```
 

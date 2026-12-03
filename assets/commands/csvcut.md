@@ -8,7 +8,7 @@ CSV column selector and reorderer
 
 ```csvcut -c [1,3,5] [data.csv]```
 
-**Select columns by name**
+**اختر الأعمدة حسب الاسم**
 
 ```csvcut -c [name,email] [data.csv]```
 

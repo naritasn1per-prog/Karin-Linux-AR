@@ -36,7 +36,7 @@ manages PlatformIO organizations for team collaboration
 > List organizations.
 
 **add** _org_ _user_
-> Add a user as an owner.
+> إضافة مستخدم كصاحب.
 
 **remove** _org_ _user_
 > Remove an owner.

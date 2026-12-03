@@ -4,7 +4,7 @@ copies standard input to the macOS clipboard
 
 # TLDR
 
-**Copy text to clipboard**
+**انسخ النص إلى الحافظة**
 
 ```echo "[text]" | pbcopy```
 

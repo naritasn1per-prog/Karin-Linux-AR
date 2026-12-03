@@ -8,7 +8,7 @@ Format Python code with Ruff
 
 ```ruff format```
 
-**Format specific files**
+**تنسيق ملفات محددة**
 
 ```ruff format [file.py]```
 

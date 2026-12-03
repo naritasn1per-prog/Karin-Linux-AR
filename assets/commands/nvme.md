@@ -20,7 +20,7 @@ NVMe storage command line interface utility
 
 ```sudo nvme smart-log [/dev/nvme0]```
 
-**Show error log entries**
+**اعرض إدخالات سجل الخطأ**
 
 ```sudo nvme error-log [/dev/nvme0]```
 

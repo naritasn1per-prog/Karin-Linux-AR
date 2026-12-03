@@ -52,7 +52,7 @@ Clockify time tracking CLI client
 > Display currently running entry.
 
 **report** [_options_]
-> Show time entry reports.
+> اعرض تقارير دخول الوقت.
 
 **project list**
 > List all projects.

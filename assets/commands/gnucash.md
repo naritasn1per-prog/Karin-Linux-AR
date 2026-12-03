@@ -16,7 +16,7 @@ personal and small-business financial accounting
 
 ```gnucash --nofile```
 
-**Enable debugging mode**
+**مكّن وضع التصحيح**
 
 ```gnucash --debug```
 

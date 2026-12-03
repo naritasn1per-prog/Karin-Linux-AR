@@ -82,7 +82,7 @@ high-level, high-performance programming language for technical computing
 > Compilation mode.
 
 **--code-coverage** _none|user|all_
-> Enable code coverage.
+> تمكين تغطية التعليمات البرمجية.
 
 **--track-allocation** _none|user|all_
 > Track memory allocations.

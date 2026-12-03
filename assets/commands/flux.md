@@ -106,7 +106,7 @@ GitOps continuous delivery tool for Kubernetes
 > Timeout for operations (default: 5m0s).
 
 **--verbose**
-> Print generated objects.
+> طباعة الكائنات المتولدة.
 
 **-h**, **--help**
 > Display help for command.

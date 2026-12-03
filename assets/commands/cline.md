@@ -8,7 +8,7 @@ Model-agnostic AI coding agent for the terminal
 
 ```cline```
 
-**Run a task with a prompt**
+**تشغيل مهمة مع موجه**
 
 ```cline "[fix the login bug]"```
 

@@ -4,7 +4,7 @@ creates multiple users at once
 
 # TLDR
 
-**Create users from file**
+**إنشاء مستخدمين من الملف**
 
 ```newusers [users.txt]```
 
@@ -27,13 +27,13 @@ creates multiple users at once
 # PARAMETERS
 
 _FILE_
-> File with user entries.
+> ملف مع إدخالات المستخدم.
 
 **-c** _METHOD_
 > Encryption method.
 
 **-r**
-> Create system accounts.
+> إنشاء حسابات النظام.
 
 **--help**
 > يعرض معلومات المساعدة.

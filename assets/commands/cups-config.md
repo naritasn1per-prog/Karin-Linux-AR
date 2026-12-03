@@ -16,7 +16,7 @@ CUPS build configuration helper
 
 ```cups-config --version```
 
-**Get all configuration**
+**احصل على كل التكوين**
 
 ```cups-config --all```
 
@@ -45,7 +45,7 @@ CUPS build configuration helper
 > Print server root directory.
 
 **--datadir**
-> Print data directory.
+> اطبع دليل البيانات.
 
 # DESCRIPTION
 

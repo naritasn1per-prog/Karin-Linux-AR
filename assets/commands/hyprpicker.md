@@ -43,7 +43,7 @@ Store picked color in a **shell variable**
 > Render (freeze) inactive displays
 
 **-z**, **--no-zoom**
-> Disable the zoom lens
+> عطّل عدسة التكبير
 
 **-q**, **--quiet**
 > Disable most logging output

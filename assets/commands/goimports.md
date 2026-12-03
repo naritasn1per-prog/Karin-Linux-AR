@@ -20,7 +20,7 @@ Go import line management and formatting
 
 ```goimports -l [file.go]```
 
-**Separate local packages**
+**باقات محلية منفصلة**
 
 ```goimports -local [github.com/myorg] [file.go]```
 

@@ -30,7 +30,7 @@ _TARGETS_
 > DVC files to checkout.
 
 **-f**, **--force**
-> Overwrite local changes.
+> الكتابة فوق التغييرات المحلية.
 
 **--summary**
 > Show summary of changes.

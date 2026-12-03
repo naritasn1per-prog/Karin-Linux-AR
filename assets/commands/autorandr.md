@@ -52,7 +52,7 @@ Profiles are identified by the EDID fingerprint of connected displays, allowing 
 > Display the current setup's fingerprint
 
 **--remove** _name_
-> Remove a saved profile
+> أزل ملف تعريف محفوظ
 
 **--list**
 > List all saved profiles

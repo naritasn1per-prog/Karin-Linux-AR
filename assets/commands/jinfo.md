@@ -8,7 +8,7 @@ prints and modifies Java VM configuration
 
 ```jinfo [pid]```
 
-**Show system properties**
+**أظهر خصائص النظام**
 
 ```jinfo -sysprops [pid]```
 

@@ -60,7 +60,7 @@ If the package contains multiple binary targets, a specific one must be selected
 > Run from specified package
 
 **--target** _triple_
-> Run for target platform
+> تشغيل للمنصة المستهدفة
 
 **-j**, **--jobs** _n_
 > Parallel build jobs

@@ -34,10 +34,10 @@ _TAG_
 > Lintian tag name.
 
 **-t** _TAG_
-> Show tag description.
+> أظهر وصف العلامة.
 
 **--list-tags**
-> List all available tags.
+> قائمة بجميع العلامات المتاحة.
 
 **--tags** _PATTERN_
 > Search for matching tags.

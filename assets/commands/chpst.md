@@ -65,7 +65,7 @@ Environment directories (used with **-e**) contain files named for environment v
 > Limit number of processes.
 
 **-f** _bytes_
-> Limit output file size.
+> حدّ حجم ملف الإخراج.
 
 **-c** _bytes_
 > Limit core dump size.

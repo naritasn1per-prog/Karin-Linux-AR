@@ -34,7 +34,7 @@ Wake-on-LAN magic packet sender
 > Network interface to use.
 
 **-b**
-> Use broadcast address.
+> استخدم عنوان البث.
 
 **-D**
 > Increase debug level; show packet contents (repeat for more).

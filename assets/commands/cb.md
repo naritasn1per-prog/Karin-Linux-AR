@@ -12,7 +12,7 @@ C source code beautifier
 
 ```cb -s < [path/to/source.c]```
 
-**Set maximum line length**
+**تعيين الحد الأقصى لطول الخط**
 
 ```cb -l [80] < [path/to/source.c]```
 

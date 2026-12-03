@@ -61,7 +61,7 @@ GNU implementation of AWK text processor
 > Specify program text (can use multiple -e options).
 
 **-i** _file_
-> Include library file.
+> تضمين ملف المكتبة.
 
 **-l** _lib_
 > Load extension library.

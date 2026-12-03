@@ -45,10 +45,10 @@ manages network ports in OpenStack Neutron
 > إنشاء ميناء.
 
 **set** _port_
-> Change port properties.
+> تغيير خصائص المنفذ.
 
 **unset** _port_
-> Remove port properties.
+> إزالة خصائص المنفذ.
 
 **show** _port_
 > أظهر تفاصيل المنفذ.
@@ -78,7 +78,7 @@ manages network ports in OpenStack Neutron
 > ID of the device using this port.
 
 **--server** _server_
-> Filter list by server.
+> تصفية قائمة حسب الخادم.
 
 # DESCRIPTION
 

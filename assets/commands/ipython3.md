@@ -35,7 +35,7 @@ enhanced interactive Python shell
 # PARAMETERS
 
 **--profile** _name_
-> Use specific profile.
+> استخدم ملف تعريف محدد.
 
 **--no-banner**
 > Don't show startup banner.

@@ -80,7 +80,7 @@ QuickSight supports connections to various data sources including S3, Athena, Re
 > Update an existing dashboard
 
 **describe-data-source**
-> Get data source details
+> الحصول على تفاصيل مصدر البيانات
 
 # CAVEATS
 

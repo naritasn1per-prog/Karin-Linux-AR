@@ -8,7 +8,7 @@ Export GNU recutils records to CSV format
 
 ```rec2csv [file.rec] > [output.csv]```
 
-**Select specific fields**
+**اختر حقولاً محددة**
 
 ```rec2csv -f [field1,field2] [file.rec]```
 

@@ -39,7 +39,7 @@ TUI for viewing logs from journald, Docker, and Kubernetes
 > Write executed commands to a log file for debugging.
 
 **-m**
-> Disable mouse control.
+> تعطيل التحكم في الماوس.
 
 **-t**, **--timezone-filter** _offset_
 > Set UTC offset for date/time range filtering (default: `+00:00`).

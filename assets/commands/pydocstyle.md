@@ -20,7 +20,7 @@ Check Python docstring conventions
 
 ```pydocstyle --ignore [D100,D101] [module.py]```
 
-**Select specific errors**
+**اختر أخطاء معينة**
 
 ```pydocstyle --select [D200,D201] [module.py]```
 

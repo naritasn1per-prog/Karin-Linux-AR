@@ -44,7 +44,7 @@ Minimal and customizable weather CLI
 > ابدأ الوضع التفاعلي.
 
 **-c**, **--config**
-> Show the configuration.
+> أظهر التهيئة.
 
 **--show-full**
 > With **--config**, show the contents of the **.env** file.

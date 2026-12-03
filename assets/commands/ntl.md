@@ -40,7 +40,7 @@ netlify CLI shorthand
 > Deploy to production.
 
 **open**
-> Open site in browser.
+> افتح الموقع في المتصفح.
 
 **sites:list**
 > List all sites.

@@ -19,7 +19,7 @@ Terminal number-eating puzzle game
 # PARAMETERS
 
 **-s**
-> Show high score list.
+> إظهار قائمة النقاط العالية.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -16,7 +16,7 @@ Merge and pack disjoint graphs
 
 ```gvpack -n [graph1.dot] [graph2.dot] > [merged.dot]```
 
-**Combine without packing**
+**الجمع بين دون التعبئة**
 
 ```gvpack -u [graph1.dot] [graph2.dot] > [merged.dot]```
 

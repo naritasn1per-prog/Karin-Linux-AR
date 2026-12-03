@@ -73,7 +73,7 @@ Report running process status
 > Show threads with LWP and NLWP columns.
 
 **-C** _CMD_
-> Select by command name.
+> اختر من قبل اسم الأمر.
 
 **--sort** _KEY_
 > Sort output (e.g., --sort=-%mem).

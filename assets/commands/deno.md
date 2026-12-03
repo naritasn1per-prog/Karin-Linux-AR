@@ -12,7 +12,7 @@ secure runtime for JavaScript and TypeScript
 
 ```deno run --allow-net [script.ts]```
 
-**Run with all permissions**
+**تشغيل مع جميع الأذونات**
 
 ```deno run -A [script.ts]```
 
@@ -73,7 +73,7 @@ _SCRIPT_
 > Allow environment variable access.
 
 **-A**, **--allow-all**
-> Allow all permissions.
+> اسمح بكل الأذونات.
 
 **--unstable-**_FEATURE_
 > Enable a specific unstable API feature (e.g. `--unstable-kv`, `--unstable-ffi`). The generic `--unstable` flag was removed in Deno 2.

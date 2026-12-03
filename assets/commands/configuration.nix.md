@@ -72,10 +72,10 @@ NixOS system configuration file
 > List of system-wide packages.
 
 **services.<name>.enable**
-> Enable system services.
+> تمكين خدمات النظام.
 
 **programs.<name>.enable**
-> Enable system programs.
+> تمكين برامج النظام.
 
 **nixpkgs.config.allowUnfree**
 > Allow proprietary packages.

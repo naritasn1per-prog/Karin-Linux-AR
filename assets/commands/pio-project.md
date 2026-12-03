@@ -8,7 +8,7 @@ inspects PlatformIO project configuration and metadata
 
 ```pio project config```
 
-**Show project metadata**
+**اعرض بيانات المشروع الوصفية**
 
 ```pio project metadata -e [uno]```
 

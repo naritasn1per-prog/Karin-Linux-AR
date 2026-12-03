@@ -70,7 +70,7 @@ Developed by Google as part of their Container Tools suite, container-diff helps
 > Cache directory.
 
 **--filename** _path_
-> Compare specific file.
+> قارن ملف معين.
 
 # IMAGE SOURCES
 

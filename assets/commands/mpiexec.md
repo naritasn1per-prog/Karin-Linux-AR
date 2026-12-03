@@ -12,7 +12,7 @@ launches MPI parallel programs
 
 ```mpiexec -n [8] -f [hostfile] [program]```
 
-**Run on a specific host**
+**تشغيل على مضيف معين**
 
 ```mpiexec -host [host1,host2] -n [4] [program]```
 

@@ -47,7 +47,7 @@ Security research and recovery tool for forgotten passwords.
 > استخدم وضع القاموس
 
 **-l, --length** _min-max_
-> Password length range
+> نطاق طول كلمة المرور
 
 **-c, --charset** _set_
 > Character set (a=lowercase, A=uppercase, 1=digits, !=special)

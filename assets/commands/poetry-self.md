@@ -36,7 +36,7 @@ Manage Poetry installation and plugins
 > Remove plugin.
 
 **show**
-> Show installed plugins.
+> اعرض المُلحقات المُثبّتة.
 
 # DESCRIPTION
 

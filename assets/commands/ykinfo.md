@@ -16,7 +16,7 @@ Display YubiKey device information
 
 ```ykinfo -H```
 
-**Show firmware version**
+**أظهر إصدارة البرنامج الثابت**
 
 ```ykinfo -v```
 
@@ -44,7 +44,7 @@ Display YubiKey device information
 > Serial number in modhex.
 
 **-H**
-> Serial number in hex.
+> الرقم التسلسلي في عرافة.
 
 **-v**
 > Firmware version.

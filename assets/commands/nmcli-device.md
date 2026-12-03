@@ -65,7 +65,7 @@ Show **detailed information** about a device
 > افصل جهاز
 
 **delete ifname**
-> Delete a software device
+> حذف جهاز برمجي
 
 **monitor [ifname]**
 > Monitor device activity

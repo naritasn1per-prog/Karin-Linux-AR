@@ -38,7 +38,7 @@ Include **empty** properties
 > Show user service manager properties
 
 **-a, --all**
-> Include empty properties
+> تضمين خصائص فارغة
 
 **-p, --property=** _NAME_
 > Show only specified properties

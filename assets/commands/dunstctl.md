@@ -12,7 +12,7 @@ runtime control interface for dunst
 
 ```dunstctl close```
 
-**Close all notifications**
+**أغلق جميع الإشعارات**
 
 ```dunstctl close-all```
 
@@ -50,7 +50,7 @@ runtime control interface for dunst
 > Close current notification.
 
 **close-all**
-> Close all notifications.
+> أغلق جميع الإشعارات.
 
 **history-pop**
 > Show notification from history.

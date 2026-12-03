@@ -41,7 +41,7 @@ ctop is particularly useful for DevOps workflows, debugging performance issues, 
 > Reverse sort order
 
 **-i**
-> Invert default colors
+> عكس الألوان الافتراضية
 
 **-h**
 > يعرض المساعدة
@@ -61,7 +61,7 @@ ctop is particularly useful for DevOps workflows, debugging performance issues, 
 > Reverse sort order
 
 **Enter**
-> View container details
+> عرض تفاصيل الحاوية
 
 # CAVEATS
 

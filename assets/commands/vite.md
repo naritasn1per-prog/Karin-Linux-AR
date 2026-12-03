@@ -32,7 +32,7 @@ Next-generation frontend build tool
 
 ```vite --force```
 
-**Build in specific mode**
+**بناء في وضع محدد**
 
 ```vite build --mode [production]```
 

@@ -12,7 +12,7 @@ shows why a package is installed
 
 ```npm explain [package-name] --json```
 
-**Explain specific version**
+**شرح نسخة محددة**
 
 ```npm explain [package@version]```
 

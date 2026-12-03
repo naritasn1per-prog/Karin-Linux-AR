@@ -20,7 +20,7 @@ Generate API client code from OpenAPI specs
 
 ```swagger-codegen validate -i [api.yaml]```
 
-**Show help for language**
+**اعرض مساعدة للغة**
 
 ```swagger-codegen config-help -l [typescript-angular]```
 

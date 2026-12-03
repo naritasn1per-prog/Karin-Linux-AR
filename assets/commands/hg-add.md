@@ -16,7 +16,7 @@ schedules files to be added to the repository on the next commit
 
 ```hg add '*.py'```
 
-**Add files in directory**
+**إضافة ملفات في الدليل**
 
 ```hg add [path/to/directory]```
 

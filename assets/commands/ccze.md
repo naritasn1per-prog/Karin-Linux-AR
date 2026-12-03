@@ -8,7 +8,7 @@ A robust log colorizer
 
 ```cat [/var/log/syslog] | ccze```
 
-**Follow log with colors**
+**اتبع سجل مع الألوان**
 
 ```tail -f [/var/log/syslog] | ccze```
 

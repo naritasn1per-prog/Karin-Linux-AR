@@ -63,7 +63,7 @@ Services configured with this command start automatically on user login.
 > Remove unused service files
 
 **info** _formula_
-> Show service information
+> إظهار معلومات الخدمة
 
 # PARAMETERS
 
@@ -74,7 +74,7 @@ Services configured with this command start automatically on user login.
 > يعرض المخرجات بتنسيق JSON
 
 **--file** _path_
-> Use custom service file
+> استخدم ملف خدمة مخصص
 
 # SERVICE FILES
 

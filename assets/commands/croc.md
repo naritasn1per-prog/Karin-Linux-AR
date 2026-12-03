@@ -20,7 +20,7 @@ secure file transfer tool
 
 ```croc [code-phrase]```
 
-**Send with custom code**
+**إرسال مع رمز مخصص**
 
 ```croc send --code [my-secret-code] [file]```
 

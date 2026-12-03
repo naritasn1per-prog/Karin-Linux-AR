@@ -20,7 +20,7 @@ steganography tool that hides data in JPEG images
 
 ```outguess -k "[password]" -r [stego.jpg] [output.txt]```
 
-**Check embedding capacity**
+**تحقق من قدرة التضمين**
 
 ```outguess -c [cover.jpg]```
 
@@ -46,7 +46,7 @@ steganography tool that hides data in JPEG images
 > Force embedding.
 
 **-e**
-> Use error correction.
+> استخدم تصحيح الخطأ.
 
 # DESCRIPTION
 

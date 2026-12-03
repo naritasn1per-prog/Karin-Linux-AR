@@ -31,7 +31,7 @@ GNU C++ compiler
 # PARAMETERS
 
 _FILES_
-> Source files to compile.
+> ملفات المصدر لتجميعها.
 
 **-o** _FILE_
 > اسم ملف المخرجات.

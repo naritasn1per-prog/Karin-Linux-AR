@@ -143,7 +143,7 @@ graphical and command-line package manager for Arch-based
 > Search by file, or list a package's files.
 
 **-q**, **--quiet**
-> Print less information.
+> طباعة معلومات أقل.
 
 **-k**, **--keep** _number_
 > With clean, how many versions of each package to keep.

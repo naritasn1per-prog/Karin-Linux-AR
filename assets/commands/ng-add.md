@@ -20,7 +20,7 @@ adds npm packages with Angular schematics support to your project
 
 ```ng add @angular/ssr```
 
-**Add a specific version**
+**إضافة إصدارة محددة**
 
 ```ng add [package]@[version]```
 

@@ -76,7 +76,7 @@ Display **usage**
 > Get config.txt values by type (int, str) or by item name
 
 **version**
-> Print firmware version
+> طباعة إصدار البرنامج الثابت
 
 # DESCRIPTION
 

@@ -52,7 +52,7 @@ _HOST_
 > Upload file.
 
 **mget** _FILES_
-> Download multiple files.
+> تنزيل ملفات متعددة.
 
 **--help**
 > يعرض معلومات المساعدة.

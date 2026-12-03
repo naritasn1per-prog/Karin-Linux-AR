@@ -20,7 +20,7 @@ Create and modify ZIP archives
 
 ```zip -9 [archive.zip] [files]```
 
-**Create encrypted archive**
+**إنشاء أرشيف مشفر**
 
 ```zip -e [archive.zip] [files]```
 

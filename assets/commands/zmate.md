@@ -8,7 +8,7 @@ Instant terminal sharing using Zellij sessions
 
 ```zmate```
 
-**Share on a custom port**
+**حصة على منفذ مخصص**
 
 ```zmate -p [3333]```
 

@@ -45,10 +45,10 @@ command-line HTML5 validation tool using the Nu Html Checker
 > File patterns to match (default *.html).
 
 **--blacklist** _dirs_
-> Directory names to skip.
+> أسماء الدليل لتخطي.
 
 **--show-warnings**
-> Show warnings as errors.
+> إظهار التحذيرات كأخطاء.
 
 **--format** _fmt_
 > Output format: gnu, xml, json, text.

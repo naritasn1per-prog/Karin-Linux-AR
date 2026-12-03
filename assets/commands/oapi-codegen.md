@@ -20,7 +20,7 @@ generates Go code from OpenAPI 3
 
 ```oapi-codegen --config [config.yaml] [spec.yaml]```
 
-**Generate all components**
+**توليد جميع المكونات**
 
 ```oapi-codegen -generate server,client,types -package [api] [spec.yaml]```
 

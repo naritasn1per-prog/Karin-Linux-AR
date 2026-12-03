@@ -59,7 +59,7 @@ List **snapshots**
 > Delete disk image and EFI vars
 
 **--shortcut**
-> Create desktop shortcut
+> إنشاء اختصار سطح المكتب
 
 # DESCRIPTION
 

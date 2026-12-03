@@ -4,7 +4,7 @@ cryptocurrency trading engine with CLI client
 
 # TLDR
 
-**Start the trading engine**
+**بدء تشغيل محرك التداول**
 
 ```gocryptotrader```
 
@@ -58,7 +58,7 @@ cryptocurrency trading engine with CLI client
 > Dry run the bot without saving the config file.
 
 **-enableallexchanges**
-> Enable all exchanges.
+> تمكين جميع التبادلات.
 
 **-enableallpairs**
 > Enable all pairs for enabled exchanges.

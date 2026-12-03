@@ -64,7 +64,7 @@ CLI for NATS messaging system
 > Key-value store operations.
 
 **object** add|get|put|del|ls
-> Object store operations.
+> عمليات مخزن الكائن.
 
 **server** info|list|ping|report
 > Server information.

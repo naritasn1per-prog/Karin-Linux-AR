@@ -35,7 +35,7 @@ phylogenetic analysis tool for maximum likelihood tree inference
 # PARAMETERS
 
 **-s** _file_
-> Input alignment file.
+> ملف محاذاة الإدخال.
 
 **-m** _model_
 > Substitution model (or MFP for selection).

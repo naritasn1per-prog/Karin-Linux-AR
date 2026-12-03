@@ -88,7 +88,7 @@ _file_
 
 **-h**, **--no-filename**
 
-> Never prefix file names.
+> أبدا البادئة ملف الأسماء.
 
 **-q**, **--quiet**
 

@@ -53,7 +53,7 @@ Steam command-line dedicated server tool
 > Show app info.
 
 **+workshop_download_item** _APPID_ _ITEMID_
-> Download workshop item.
+> تحميل بند ورشة عمل.
 
 # DESCRIPTION
 

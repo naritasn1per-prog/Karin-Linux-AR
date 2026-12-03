@@ -53,7 +53,7 @@ _FILE_...
 > Add _DIR_ to the library search path.
 
 **--shared**, **--Bshareable**
-> Create a shared library.
+> إنشاء مكتبة مشتركة.
 
 **--static**
 > Do not link against shared libraries.
@@ -101,7 +101,7 @@ _FILE_...
 > Print performance statistics.
 
 **--stats**
-> Print input statistics.
+> إحصاءات مدخلات الطباعة.
 
 **--fork**, **--no-fork**
 > Do the link in a child process so the time the kernel spends tearing the process down is hidden. This is the default. **--no-fork** stays in the foreground so **time**(1) can report the linker's own resource use.

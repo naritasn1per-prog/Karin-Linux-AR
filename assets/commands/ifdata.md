@@ -12,7 +12,7 @@ retrieves network interface information in a script-friendly format
 
 ```ifdata -pn [eth0]```
 
-**Get broadcast address**
+**الحصول على عنوان البث**
 
 ```ifdata -pb [eth0]```
 
@@ -48,10 +48,10 @@ retrieves network interface information in a script-friendly format
 > Print netmask.
 
 **-pN**
-> Print network address.
+> طباعة عنوان الشبكة.
 
 **-pb**
-> Print broadcast address.
+> طباعة عنوان البث.
 
 **-pm**
 > Print MTU.

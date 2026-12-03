@@ -42,7 +42,7 @@ convert ASCII art diagrams to graphics
 > Disable antialiasing.
 
 **-S**, **--no-shadows**
-> Disable drop shadows.
+> تعطيل إسقاط الظلال.
 
 **-r**, **--round-corners**
 > Use rounded corners for boxes.

@@ -12,7 +12,7 @@ command-line client for etcd key-value store
 
 ```etcdctl get [mykey]```
 
-**Get all keys with prefix**
+**الحصول على جميع المفاتيح مع البادئة**
 
 ```etcdctl get --prefix [/myapp/]```
 
@@ -66,7 +66,7 @@ command-line client for etcd key-value store
 > Check endpoint health.
 
 **snapshot save** _file_
-> Save cluster snapshot.
+> حفظ لقطة عنقودية.
 
 **snapshot restore** _file_
 > Restore from snapshot.

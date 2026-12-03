@@ -8,7 +8,7 @@ Enable zsh shell options
 
 ```setopt [autocd]```
 
-**Enable multiple options**
+**مكّن خيارات متعددة**
 
 ```setopt [autocd] [extendedglob] [noclobber]```
 

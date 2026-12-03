@@ -46,7 +46,7 @@ _CONFIG_
 > Output format: text, json, console.
 
 **-o** _FILE_, **--output** _FILE_
-> Write report to a file.
+> اكتب تقريراً إلى ملف.
 
 **-c** _FILE_, **--config** _FILE_
 > مسار ملف الإعدادات.

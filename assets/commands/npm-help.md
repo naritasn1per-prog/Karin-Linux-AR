@@ -12,7 +12,7 @@ displays documentation for npm commands
 
 ```npm help-search [dependency]```
 
-**Open help in the browser**
+**افتح المساعدة في المتصفح**
 
 ```npm help [command] --viewer browser```
 

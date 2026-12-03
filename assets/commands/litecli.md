@@ -41,7 +41,7 @@ _DATABASE_
 > تنفيذ الاستعلام والخروج.
 
 **--table**
-> Output as table format.
+> الإخراج كتنسيق الجدول.
 
 **--csv**
 > Output as CSV.

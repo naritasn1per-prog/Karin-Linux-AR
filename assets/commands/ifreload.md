@@ -72,7 +72,7 @@ Leave one interface **out** of the reload
 > Print the installed ifupdown2 version.
 
 **-h**, **--help**
-> Show the option summary.
+> إظهار ملخص الخيار.
 
 # DESCRIPTION
 

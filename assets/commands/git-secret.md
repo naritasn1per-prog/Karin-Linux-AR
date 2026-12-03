@@ -57,7 +57,7 @@ Encrypt and store secrets in a Git repository
 > Remove a file from the secret list.
 
 **list**
-> List all secret files.
+> قائمة بجميع الملفات السرية.
 
 **whoknows**
 > List users who have access to secrets.

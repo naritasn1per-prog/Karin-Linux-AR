@@ -41,7 +41,7 @@ _path_
 > Show Electron version.
 
 **--remote-debugging-port** _port_
-> Enable remote debugging.
+> تمكين التصحيح عن بعد.
 
 **--enable-logging**
 > Enable logging to console.

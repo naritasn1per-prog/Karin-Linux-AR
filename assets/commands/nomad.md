@@ -4,7 +4,7 @@ workload orchestrator by HashiCorp
 
 # TLDR
 
-**Start development agent**
+**ابدأ وكيل التطوير**
 
 ```nomad agent -dev```
 

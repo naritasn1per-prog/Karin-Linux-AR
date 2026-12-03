@@ -20,7 +20,7 @@ lists files and directory contents using GVFS
 
 ```gvfs-ls -l [directory]```
 
-**Show specific attributes**
+**أظهر سمات محددة**
 
 ```gvfs-ls -a [standard::name,standard::size] [directory]```
 

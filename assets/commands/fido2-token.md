@@ -38,7 +38,7 @@ FIDO2/WebAuthn security key manager
 > List connected tokens.
 
 **-I** _device_
-> Get device information.
+> الحصول على معلومات الجهاز.
 
 **-S** _device_
 > Set new PIN.

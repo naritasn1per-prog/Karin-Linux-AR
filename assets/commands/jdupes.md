@@ -76,7 +76,7 @@ fast duplicate file finder and remover
 > Exclude zero-length files.
 
 **-A**, **--nohidden**
-> Exclude hidden files.
+> استبعاد الملفات المخفية.
 
 **-f**, **--omitfirst**
 > Omit the first file in each duplicate set.
@@ -88,7 +88,7 @@ fast duplicate file finder and remover
 > Use null character as line terminator.
 
 **-q**, **--quiet**
-> Hide progress indicator.
+> إخفاء مؤشر التقدم.
 
 **-T**, **--partial-only**
 > Match based on partial hash only, ignoring the rest.

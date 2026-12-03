@@ -46,7 +46,7 @@ Common Lisp implementation manager
 > List available.
 
 **init** _name_
-> Create script template.
+> أنشئ قالب سكربت.
 
 # DESCRIPTION
 

@@ -32,7 +32,7 @@ PHP Code Beautifier and Fixer
 
 ```phpcbf -p --ignore=[*/vendor/*,*/tests/*] [path/to/src/]```
 
-**Fix files in parallel**
+**إصلاح الملفات بالتوازي**
 
 ```phpcbf --parallel=[8] [path/to/src/]```
 

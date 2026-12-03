@@ -72,7 +72,7 @@ Create a **new** filesystem without appending
 > Disable inode compression
 
 **-noD**
-> Disable data compression
+> عطّل ضغط البيانات
 
 **-noF**
 > Disable fragment compression
@@ -81,7 +81,7 @@ Create a **new** filesystem without appending
 > Disable extended attribute compression
 
 **-no-compression**
-> Disable all compression
+> عطّل كل ضغط
 
 **-noappend**
 > Do not append to existing filesystem; create a new one

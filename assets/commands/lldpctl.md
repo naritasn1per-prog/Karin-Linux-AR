@@ -32,7 +32,7 @@ Display **help**
 > Configure specific settings
 
 **-L LOCATION**
-> Set location information
+> تعيين معلومات الموقع
 
 **-h, --help**
 > يعرض معلومات المساعدة

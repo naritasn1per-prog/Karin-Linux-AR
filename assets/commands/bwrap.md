@@ -69,7 +69,7 @@ The tool is commonly used by Flatpak and other sandboxing systems to isolate app
 > Create new cgroup namespace
 
 **--symlink** _SRC_ _DEST_
-> Create a symbolic link
+> إنشاء رابط رمزي
 
 **--dev** _DEST_
 > Mount new devtmpfs at destination

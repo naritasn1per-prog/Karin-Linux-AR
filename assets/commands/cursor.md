@@ -124,7 +124,7 @@ Cursor's AI-powered coding agent for the terminal
 > Continue the previous session (alias for `--resume=-1`).
 
 **--resume** [_chat-id_]
-> Resume a specific chat.
+> استئناف دردشة محددة.
 
 **-f**, **--force**, **--yolo**
 > Run all tool calls without prompting (except explicitly denied ones).

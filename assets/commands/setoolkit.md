@@ -26,7 +26,7 @@ Social engineering penetration testing framework
 > Additional community modules
 
 **4) Update the Social-Engineer Toolkit**
-> Update to latest version
+> تحديث إلى أحدث إصدار
 
 **5) Update SET configuration**
 > Modify configuration settings

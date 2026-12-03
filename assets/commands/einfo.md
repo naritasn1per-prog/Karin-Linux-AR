@@ -33,7 +33,7 @@ Part of the NCBI EDirect utilities for programmatic access to biological databas
 # PARAMETERS
 
 **-dbs**
-> List all database names.
+> قائمة بجميع أسماء قواعد البيانات.
 
 **-db** _database_
 > Specify database to query.

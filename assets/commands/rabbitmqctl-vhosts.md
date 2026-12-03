@@ -27,7 +27,7 @@ Manage RabbitMQ virtual hosts
 # PARAMETERS
 
 **list_vhosts**
-> List all virtual hosts.
+> قائمة بجميع المضيفين الظاهري.
 
 **add_vhost** _name_
 > إنشاء مضيف ظاهري.

@@ -8,7 +8,7 @@ Copy files from a remote repository's working directory via rsync
 
 ```git rscp [remote] [file]```
 
-**Copy a remote directory**
+**انسخ دليل بعيد**
 
 ```git rscp [remote] [directory]```
 

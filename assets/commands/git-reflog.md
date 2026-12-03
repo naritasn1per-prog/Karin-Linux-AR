@@ -37,7 +37,7 @@ Record and recover reference movements
 > Prune old reflog entries.
 
 **delete**
-> Delete specific entries.
+> حذف إدخالات محددة.
 
 **--all**
 > Process all refs.

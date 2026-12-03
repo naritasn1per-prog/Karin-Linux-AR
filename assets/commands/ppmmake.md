@@ -4,7 +4,7 @@ Create solid color PPM images
 
 # TLDR
 
-**Create solid color image**
+**إنشاء صورة ملونة صلبة**
 
 ```ppmmake [color] [width] [height] > [output.ppm]```
 

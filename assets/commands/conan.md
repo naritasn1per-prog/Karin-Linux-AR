@@ -75,7 +75,7 @@ Conan uses a decentralized repository model similar to Git, where teams can host
 > Download packages
 
 **export**
-> Export recipe to cache
+> تصدير الوصفة إلى ذاكرة التخزين المؤقت
 
 **profile**
 > Manage build profiles

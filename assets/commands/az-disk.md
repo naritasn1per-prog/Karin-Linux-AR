@@ -47,10 +47,10 @@ Manage Azure managed disks
 # SUBCOMMANDS
 
 **create**
-> Create a managed disk.
+> إنشاء قرص مُدار.
 
 **delete**
-> Delete a managed disk.
+> حذف قرص مُدار.
 
 **list**
 > List managed disks.
@@ -59,7 +59,7 @@ Manage Azure managed disks
 > Get information about a managed disk.
 
 **update**
-> Update a managed disk.
+> تحديث القرص المدارة.
 
 **grant-access**
 > Grant read or read-write access to a disk.

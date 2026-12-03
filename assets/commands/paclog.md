@@ -76,7 +76,7 @@ Reconstruct the **installed package list** from the log
 > Show entries before specified date
 
 **--logfile _file_**
-> Use alternate log file
+> استخدم ملف سجل بديل
 
 **--help**
 > يعرض معلومات المساعدة

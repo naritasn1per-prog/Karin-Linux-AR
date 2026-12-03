@@ -12,7 +12,7 @@ Remove shell command aliases
 
 ```unalias -a```
 
-**Remove multiple aliases**
+**إزالة أسماء مستعارة متعددة**
 
 ```unalias [name1] [name2]```
 

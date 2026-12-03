@@ -12,7 +12,7 @@ GStreamer media file metadata analyzer
 
 ```gst-discoverer-1.0 -v [video.mp4]```
 
-**Analyze entire directory**
+**تحليل الدليل بأكمله**
 
 ```gst-discoverer-1.0 [/path/to/directory]```
 

@@ -8,7 +8,7 @@ Command-line XSLT processor
 
 ```xsltproc [stylesheet.xsl] [input.xml]```
 
-**Save output to a file**
+**احفظ المخرجات إلى ملف**
 
 ```xsltproc -o [output.html] [stylesheet.xsl] [input.xml]```
 

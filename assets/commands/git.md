@@ -8,7 +8,7 @@ Distributed version control system for tracking code changes
 
 ```git clone [https://github.com/owner/repo.git]```
 
-**Stage and commit changes**
+**مرحلة وارتكاب التغييرات**
 
 ```git add . && git commit -m "[message]"```
 

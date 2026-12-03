@@ -36,10 +36,10 @@ manages PlatformIO account authentication
 > Show account information.
 
 **register**
-> Register new account.
+> تسجيل حساب جديد.
 
 **forgot**
-> Request password reset.
+> طلب إعادة تعيين كلمة المرور.
 
 **-u**, **--username** _user_
 > Account username.

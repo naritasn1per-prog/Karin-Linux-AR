@@ -154,7 +154,7 @@ Language servers start for languages in the diff when a matching program is on *
 > Trusted public HTTP(S) origin behind a reverse proxy, without a path (for example `https://proxy.example`)
 
 **--no-open**
-> Do not open a browser
+> لا تفتح متصفحاً
 
 **--keep-alive**
 > Keep the server running after all browser tabs close

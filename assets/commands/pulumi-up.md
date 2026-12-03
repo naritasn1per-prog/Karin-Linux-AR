@@ -12,7 +12,7 @@ Deploy infrastructure changes
 
 ```pulumi up --yes```
 
-**Deploy specific stack**
+**نشر كومة محددة**
 
 ```pulumi up -s [stack]```
 

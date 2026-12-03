@@ -8,7 +8,7 @@ removes a package from registry
 
 ```npm unpublish [package]@[version]```
 
-**Unpublish entire package**
+**إلغاء نشر الحزمة بأكملها**
 
 ```npm unpublish [package] --force```
 

@@ -60,7 +60,7 @@ The **mem** algorithm is recommended for most applications, supporting reads fro
 > Append FASTA/Q comment to output
 
 **-R** _string_
-> Read group header line
+> قراءة سطر ترويسة المجموعة
 
 **-o** _file_
 > اسم ملف المخرجات

@@ -73,7 +73,7 @@ Convert HTML pages to PDF
 > Don't run JavaScript.
 
 **--javascript-delay** _MS_
-> Wait before printing.
+> انتظر قبل الطباعة.
 
 **--header-html** _FILE_
 > HTML header file.

@@ -39,7 +39,7 @@ _FILE_
 > Auto-reload on changes.
 
 **-e**, **--execute**
-> Enable code execution.
+> تمكين تنفيذ التعليمات البرمجية.
 
 # DESCRIPTION
 

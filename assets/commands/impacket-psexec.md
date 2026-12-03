@@ -8,7 +8,7 @@ executes commands on remote Windows systems via SMB
 
 ```impacket-psexec [domain]/[user]:[password]@[target] [command]```
 
-**Get interactive shell**
+**الحصول على صدفة تفاعلية**
 
 ```impacket-psexec [domain]/[user]:[password]@[target]```
 

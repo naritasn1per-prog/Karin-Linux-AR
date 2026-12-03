@@ -12,11 +12,11 @@ Clang static analyzer build integration tool
 
 ```scan-build -o [reports/] make```
 
-**Use specific checkers**
+**استخدم الداما محددة**
 
 ```scan-build -enable-checker [alpha.security] make```
 
-**Open results in browser**
+**نتائج مفتوحة في المتصفح**
 
 ```scan-build --view make```
 
@@ -42,7 +42,7 @@ Clang static analyzer build integration tool
 > مجلد المخرجات.
 
 **--view**
-> Open results in browser.
+> افتح النتائج في المتصفح.
 
 **-v**
 > يعرض مخرجات مفصّلة.
@@ -54,7 +54,7 @@ Clang static analyzer build integration tool
 > Disable checker.
 
 **--list-checkers**
-> Show available checkers.
+> اعرض الداما المتاحة.
 
 **--status-bugs**
 > Exit non-zero if bugs found.

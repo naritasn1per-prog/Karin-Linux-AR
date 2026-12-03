@@ -4,7 +4,7 @@ Generate beautiful images of source code
 
 # TLDR
 
-**Generate image from file**
+**توليد صورة من ملف**
 
 ```carbon-now [file.js]```
 
@@ -16,7 +16,7 @@ Generate beautiful images of source code
 
 ```carbon-now [file.rs] --save-to [~/images]```
 
-**Save with custom name**
+**حفظ باسم مخصّص**
 
 ```carbon-now [file.go] --save-as [my-code]```
 
@@ -28,7 +28,7 @@ Generate beautiful images of source code
 
 ```echo '[code]' | carbon-now```
 
-**Copy result to clipboard**
+**انسخ النتيجة إلى الحافظة**
 
 ```carbon-now [file.ts] --to-clipboard```
 
@@ -75,7 +75,7 @@ The tool uses a headless browser (Playwright) to render images through the Carbo
 > Read input from clipboard
 
 **--to-clipboard**
-> Copy image to clipboard
+> نسخ الصورة إلى الحافظة
 
 **--open-in-browser**
 > افتح في المتصفح بدلاً من الحفظ

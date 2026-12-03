@@ -63,7 +63,7 @@ python automation tool similar to tox
 > Filter sessions by keyword expression.
 
 **-t**, **--tags** _tag_
-> Filter sessions by tag.
+> جلسات تصفية حسب العلامة.
 
 **-x**, **--stop-on-first-error**
 > Stop after the first session failure.

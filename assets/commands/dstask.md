@@ -65,7 +65,7 @@ Tasks are stored as simple text files in a Git repository, making them portable 
 > Add a new task
 
 **edit** _ID_
-> Edit an existing task
+> تحرير مهمة موجودة
 
 **done** _ID_
 > Mark task as completed
@@ -83,7 +83,7 @@ Tasks are stored as simple text files in a Git repository, making them portable 
 > التبديل إلى السياق
 
 **project** _PROJECT_
-> Switch to project view
+> التبديل إلى عرض المشروع
 
 **sync**
 > Sync with remote Git repository

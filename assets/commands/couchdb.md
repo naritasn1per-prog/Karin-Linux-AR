@@ -8,7 +8,7 @@ Document-oriented NoSQL database server
 
 ```couchdb```
 
-**Start in the background**
+**ابدأ في الخلفية**
 
 ```couchdb -b```
 

@@ -80,7 +80,7 @@ Set **default boot entry**
 > Set one-time boot entry
 
 **set-timeout SECS**
-> Set boot menu timeout
+> ضبط مهلة قائمة الإقلاع
 
 **set-timeout-oneshot SECS**
 > Set one-time boot menu timeout

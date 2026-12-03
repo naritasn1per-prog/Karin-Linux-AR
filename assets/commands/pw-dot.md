@@ -49,7 +49,7 @@ Generate graph and **render to PNG** image
 > Show all object types
 
 **-s**, **--smart**
-> Show only linked objects
+> اعرض فقط الكائنات المرتبطة
 
 **-d**, **--detail**
 > Show all object properties

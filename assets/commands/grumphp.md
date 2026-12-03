@@ -8,7 +8,7 @@ PHP code quality enforcement via git hooks
 
 ```grumphp configure```
 
-**Run all configured tasks**
+**تشغيل كل المهام التي تم تكوينها**
 
 ```grumphp run```
 

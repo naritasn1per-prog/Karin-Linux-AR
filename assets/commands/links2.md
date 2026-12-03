@@ -4,7 +4,7 @@ Web browser with both text and graphics mode support
 
 # TLDR
 
-**Browse in graphics mode**
+**تصفح في وضع الرسومات**
 
 ```links2 -g [https://example.com]```
 

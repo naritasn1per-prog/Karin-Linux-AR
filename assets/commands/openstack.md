@@ -44,7 +44,7 @@ unified CLI for OpenStack cloud services
 > Network commands.
 
 **volume**
-> Block storage commands.
+> أوامر تخزين كتلة.
 
 **flavor**
 > Flavor commands.

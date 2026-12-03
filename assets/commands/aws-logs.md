@@ -85,7 +85,7 @@ CloudWatch Logs Insights enables SQL-like queries across log data. Metric filter
 > Set logs to never expire.
 
 **put-metric-filter**
-> Create a metric filter.
+> أنشئ مرشح متري.
 
 **put-subscription-filter**
 > Stream logs to another service.

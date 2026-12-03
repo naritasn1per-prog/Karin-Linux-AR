@@ -54,7 +54,7 @@ system fact gathering tool for Puppet
 > مخرجات تصحيح الأخطاء.
 
 **--no-custom-facts**
-> Disable custom facts.
+> تعطيل الحقائق المخصصة.
 
 **--external-dir** _dir_
 > Directory for external facts.

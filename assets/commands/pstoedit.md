@@ -25,7 +25,7 @@ Convert **multiple pages** to numbered images
 > Output format driver
 
 **-dt**
-> Draw text as polygons
+> ارسم نصاً كمضلعات
 
 **-adt**
 > Approximate curves with lines

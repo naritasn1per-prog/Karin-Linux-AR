@@ -12,7 +12,7 @@ fast, simple static blog framework
 
 ```hexo new [post-title]```
 
-**Generate static files**
+**توليد ملفات ثابت**
 
 ```hexo generate```
 
@@ -44,7 +44,7 @@ _COMMAND_
 > Create new post/page.
 
 **generate**, **g**
-> Generate static files.
+> توليد ملفات ثابتة.
 
 **publish** _TITLE_
 > Move a draft into the posts folder as a published post.

@@ -8,7 +8,7 @@ Terminal typing speed test
 
 ```wpm```
 
-**Practice with text file**
+**الممارسة مع ملف نصي**
 
 ```wpm [text.txt]```
 

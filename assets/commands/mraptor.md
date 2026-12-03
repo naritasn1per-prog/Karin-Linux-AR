@@ -4,7 +4,7 @@ detects malicious VBA macros in Microsoft Office documents
 
 # TLDR
 
-**Scan document for macros**
+**امسح المستند ضوئياً لوحدات الماكرو**
 
 ```mraptor [document.doc]```
 
@@ -20,7 +20,7 @@ detects malicious VBA macros in Microsoft Office documents
 
 ```mraptor -j [document.xlsm]```
 
-**Match specific patterns**
+**تطابق أنماط محددة**
 
 ```mraptor -m [pattern] [document.doc]```
 

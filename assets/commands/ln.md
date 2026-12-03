@@ -16,7 +16,7 @@ creates links between files
 
 ```ln -sf [target] [linkname]```
 
-**Create link in directory**
+**إنشاء رابط في الدليل**
 
 ```ln -s [target] [directory/]```
 

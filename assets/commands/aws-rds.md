@@ -20,7 +20,7 @@ Manage relational database instances
 
 ```aws rds create-db-snapshot --db-instance-identifier [my-db] --db-snapshot-identifier [my-snapshot]```
 
-**Restore from a snapshot**
+**استعادة من لقطة**
 
 ```aws rds restore-db-instance-from-db-snapshot --db-instance-identifier [new-db] --db-snapshot-identifier [my-snapshot]```
 
@@ -70,7 +70,7 @@ RDS provides automated backups, point-in-time recovery, read replicas for scalin
 > Stop a running instance
 
 **create-db-snapshot**
-> Create a manual backup
+> إنشاء نسخة احتياطية يدوية
 
 **restore-db-instance-from-db-snapshot**
 > استعادة من النسخ الاحتياطي

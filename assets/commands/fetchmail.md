@@ -12,7 +12,7 @@ retrieve mail from remote servers
 
 ```fetchmail [mail.example.com]```
 
-**Keep messages on server**
+**حافظ على الرسائل على الخادم**
 
 ```fetchmail -k```
 
@@ -48,7 +48,7 @@ The tool is configured through ~/.fetchmailrc or command-line options. It can ru
 > Check for mail only, don't fetch.
 
 **-k**, **--keep**
-> Keep messages on server.
+> حافظ على الرسائل على الخادم.
 
 **-a**, **--all**
 > Fetch all messages (including seen).

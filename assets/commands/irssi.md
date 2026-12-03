@@ -24,7 +24,7 @@ terminal-based IRC client known for its scriptability, themability
 
 ```irssi --config=[path/to/config]```
 
-**Run a command on startup**
+**تشغيل أمر عند بدء التشغيل**
 
 ```irssi -c [server] -e "/join #[channel]"```
 
@@ -79,7 +79,7 @@ terminal-based IRC client known for its scriptability, themability
 > اترك قناة.
 
 **/msg** _nick message_
-> Send private message.
+> إرسال رسالة خاصة.
 
 **/query** _nick_
 > Open private query window.
@@ -88,7 +88,7 @@ terminal-based IRC client known for its scriptability, themability
 > Quit irssi.
 
 **/window** _number_
-> Switch to window number.
+> التبديل إلى رقم النافذة.
 
 **/wc**
 > أغلق النافذة الحالية.

@@ -23,7 +23,7 @@ Load container images from tar archives
 # PARAMETERS
 
 **-i**, **--input** _file_
-> Read from archive file.
+> قراءة من ملف الأرشيف.
 
 **-q**, **--quiet**
 > يحجب المخرجات.

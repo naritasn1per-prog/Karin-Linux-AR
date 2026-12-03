@@ -43,13 +43,13 @@ command-line tool for working with colors
 # PARAMETERS
 
 **color** _COLOR_
-> Show color information.
+> إظهار معلومات اللون.
 
 **list**
 > List named colors.
 
 **format** _FORMAT_ _COLOR_
-> Convert color to format.
+> تحويل اللون إلى تنسيق.
 
 **pick**
 > Interactive color picker.
@@ -76,13 +76,13 @@ command-line tool for working with colors
 > Rotate hue.
 
 **complement** _COLOR_
-> Get complementary color.
+> الحصول على لون مكمل.
 
 **distinct** _NUM_ [_COLORS_]
 > Generate distinct colors.
 
 **random**
-> Generate random color.
+> توليد لون عشوائي.
 
 **paint** _COLOR_ _TEXT_
 > طباعة النص الملون.

@@ -71,7 +71,7 @@ The Docker ecosystem includes Docker Engine (the runtime), Docker Hub (image reg
 > Stop running container
 
 **start** _container_
-> Start stopped container
+> بدء تشغيل الحاوية المتوقفة
 
 **rm** _container_
 > Remove container

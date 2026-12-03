@@ -16,7 +16,7 @@ colorizing cat with syntax highlighting
 
 ```ccat --html [file.rb]```
 
-**Dark background colors**
+**ألوان خلفية داكنة**
 
 ```ccat --bg=dark [file.c]```
 

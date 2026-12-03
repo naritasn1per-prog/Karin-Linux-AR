@@ -24,7 +24,7 @@ analyzes PDF file structure
 
 ```pdf-parser -a [file.pdf]```
 
-**Filter by object type**
+**تصفية حسب نوع الكائن**
 
 ```pdf-parser -t [/JavaScript] [file.pdf]```
 
@@ -54,7 +54,7 @@ analyzes PDF file structure
 > Dump stream to file.
 
 **-a**
-> Statistics and analysis.
+> الإحصاءات والتحليل.
 
 **-w**
 > Raw output.

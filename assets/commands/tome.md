@@ -20,7 +20,7 @@ Roguelike dungeon crawler in Middle Earth
 
 ```tome -o```
 
-**Use a specific module**
+**استخدم وحدة نمطية محددة**
 
 ```tome -M[module]```
 

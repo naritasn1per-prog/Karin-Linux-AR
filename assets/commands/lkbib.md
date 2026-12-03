@@ -8,11 +8,11 @@ searches bibliographic databases
 
 ```lkbib [keyword]```
 
-**Search specific database**
+**ابحث في قاعدة بيانات محددة**
 
 ```lkbib -p [database] [keyword]```
 
-**Search multiple keywords**
+**بحث في كلمات رئيسية متعددة**
 
 ```lkbib [keyword1] [keyword2]```
 

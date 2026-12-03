@@ -43,7 +43,7 @@ modular CSS minifier built on PostCSS
 > إخراج رقم الإصدار.
 
 **--help, -h**
-> Output the help screen.
+> إخراج شاشة المساعدة.
 
 # PRESETS
 

@@ -20,7 +20,7 @@ Google Chrome stable release browser
 
 ```google-chrome-stable --remote-debugging-port=[9222]```
 
-**Disable all extensions**
+**عطّل كل الامتدادات**
 
 ```google-chrome-stable --disable-extensions```
 

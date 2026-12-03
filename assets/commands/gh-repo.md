@@ -34,7 +34,7 @@ Manage GitHub repositories from the command line
 > Clone a repository locally.
 
 **create** _NAME_
-> Create a new repository.
+> أنشئ مستودع جديد.
 
 **fork** _REPO_
 > Fork a repository.

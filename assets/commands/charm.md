@@ -53,7 +53,7 @@ Encrypted cloud storage and key-value database
 > Retrieve value for key.
 
 **kv list**
-> List all stored keys.
+> قائمة بجميع المفاتيح المخزنة.
 
 **kv delete** _key_
 > Delete a key-value pair.
@@ -74,7 +74,7 @@ Encrypted cloud storage and key-value database
 > Link a new device to account.
 
 **backup-keys**
-> Export encryption keys.
+> تصدير مفاتيح التشفير.
 
 **fs**
 > Access Charm file system.

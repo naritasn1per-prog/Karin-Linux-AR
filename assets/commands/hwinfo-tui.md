@@ -8,7 +8,7 @@ Terminal visualization for real-time hardware sensor data from HWInfo
 
 ```hwinfo-tui monitor [sensors.csv] "[sensor_name]"```
 
-**Monitor multiple sensors**
+**مراقبة أجهزة استشعار متعددة**
 
 ```hwinfo-tui monitor [sensors.csv] "[CPU Temperature]" "[GPU Temperature]"```
 

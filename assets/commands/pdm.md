@@ -99,7 +99,7 @@ python package manager following PEP standards
 > Dependency group.
 
 **-L**, **--lockfile** _file_
-> Custom lock file path.
+> مسار ملف قفل مخصص.
 
 **--no-sync**
 > Don't sync after adding.

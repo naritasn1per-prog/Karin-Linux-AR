@@ -4,7 +4,7 @@ Install and manage macOS GUI applications via Homebrew
 
 # TLDR
 
-**Install an application**
+**تثبيت تطبيق**
 
 ```brew install --cask [firefox]```
 

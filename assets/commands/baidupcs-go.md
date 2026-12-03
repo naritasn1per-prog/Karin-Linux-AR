@@ -49,7 +49,7 @@ Open the **interactive** shell
 > List saved accounts.
 
 **who**
-> Show the active account.
+> أظهر الحساب النشط.
 
 **su** _uid_
 > Switch to another saved account.

@@ -4,7 +4,7 @@ general purpose syntax highlighter
 
 # TLDR
 
-**Highlight source file**
+**تسليط الضوء على ملف المصدر**
 
 ```chroma [file.go]```
 

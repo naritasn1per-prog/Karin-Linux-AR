@@ -4,7 +4,7 @@ Sourcegraph Cody AI coding assistant CLI
 
 # TLDR
 
-**Log in via web browser**
+**تسجيل الدخول عبر متصفح الويب**
 
 ```cody auth login --web```
 

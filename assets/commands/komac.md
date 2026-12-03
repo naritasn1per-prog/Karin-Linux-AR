@@ -16,7 +16,7 @@ community Manifest Creator for WinGet
 
 ```komac update [package-id] --version [1.0.0] --urls [url1] [url2]```
 
-**Remove package version**
+**إزالة إصدار الحزمة**
 
 ```komac remove [package-id] --version [1.0.0]```
 

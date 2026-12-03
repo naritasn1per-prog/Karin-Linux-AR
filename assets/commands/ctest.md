@@ -16,7 +16,7 @@ CMake test driver program
 
 ```ctest -R [test_name_pattern]```
 
-**Exclude tests by name**
+**استبعاد الاختبارات بالاسم**
 
 ```ctest -E [exclude_pattern]```
 

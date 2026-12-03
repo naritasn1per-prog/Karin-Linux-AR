@@ -32,7 +32,7 @@ displays hardware topology including CPUs, caches, memory, and I/O devices
 
 ```lstopo --whole-io```
 
-**Show physical indexes**
+**اعرض الفهارس الفيزيائية**
 
 ```lstopo -p```
 
@@ -58,16 +58,16 @@ displays hardware topology including CPUs, caches, memory, and I/O devices
 > Show physical/OS indexes.
 
 **-l**, **--logical**
-> Show logical indexes.
+> اعرض الفهارس المنطقية.
 
 **--merge**
-> Merge identical objects.
+> دمج الأجسام المتطابقة.
 
 **--no-legend**
 > إخفاء الأسطورة.
 
 **--no-caches**
-> Hide cache information.
+> إخفاء معلومات المخبأ.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

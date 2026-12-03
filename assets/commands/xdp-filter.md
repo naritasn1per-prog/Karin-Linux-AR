@@ -41,7 +41,7 @@ Show **statistics**
 > Unload filter from interface
 
 **port** _PORT_
-> Filter by port number
+> تصفية حسب رقم المنفذ
 
 **ip** _ADDRESS_
 > Filter by IP address

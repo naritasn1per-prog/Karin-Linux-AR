@@ -24,7 +24,7 @@ load testing tool for web applications
 
 ```jmeter -n -t [test.jmx] -J[threads=100]```
 
-**Remote distributed test**
+**اختبار الموزعة عن بعد**
 
 ```jmeter -n -t [test.jmx] -R [server1,server2]```
 

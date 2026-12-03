@@ -69,7 +69,7 @@ The tool provides both simple and full mixer interfaces. The simple interface (c
 > Display simple mixer control contents
 
 **controls**
-> List all card controls
+> قائمة بجميع عناصر التحكم في البطاقة
 
 **contents**
 > List card controls with their contents

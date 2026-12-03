@@ -44,7 +44,7 @@ Bidirectional text pager
 > Suppress underline processing for nroff output.
 
 **-n**
-> Display line numbers.
+> عرض أرقام الأسطر.
 
 **-q**
 > Only exit on explicit quit command.

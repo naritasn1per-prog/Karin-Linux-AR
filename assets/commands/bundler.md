@@ -67,7 +67,7 @@ Since Ruby 2.6, Bundler is part of Ruby's standard library.
 > Generate a simple Gemfile
 
 **list**
-> Show all installed gems
+> إظهار كل الأحجار الكريمة المثبتة
 
 **show**
 > Show gem installation location

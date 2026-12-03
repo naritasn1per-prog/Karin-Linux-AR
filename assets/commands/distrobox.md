@@ -24,7 +24,7 @@ Run Linux distributions in containers with host integration
 
 ```distrobox-export --app [application]```
 
-**Upgrade all containers**
+**ترقية جميع الحاويات**
 
 ```distrobox upgrade --all```
 
@@ -43,7 +43,7 @@ Run Linux distributions in containers with host integration
 # PARAMETERS
 
 **create**
-> Create a new container.
+> إنشاء حاوية جديدة.
 
 **enter**
 > Enter an existing container.

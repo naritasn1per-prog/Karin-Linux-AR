@@ -58,7 +58,7 @@ manage Docker Swarm cluster nodes
 > Demote managers to workers.
 
 **rm**
-> Remove nodes from swarm.
+> إزالة العقد من سرب.
 
 **ps**
 > List tasks running on nodes.

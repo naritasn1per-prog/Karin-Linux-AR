@@ -57,7 +57,7 @@ Command-line interface for the chrony NTP daemon
 > List NTP sources
 
 **sourcestats**
-> Show source statistics
+> اعرض إحصائيات المصدر
 
 **makestep**
 > Force immediate clock correction

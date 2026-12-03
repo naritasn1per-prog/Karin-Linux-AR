@@ -12,7 +12,7 @@ Manage TeX Live platform binaries (old name of tlmgr platform)
 
 ```tlmgr arch add [aarch64-linux]```
 
-**Remove platform binaries**
+**إزالة ثنائيات منصة**
 
 ```tlmgr arch remove [i386-linux]```
 

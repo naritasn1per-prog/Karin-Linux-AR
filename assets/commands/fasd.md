@@ -45,7 +45,7 @@ The tool integrates with the shell to track cd and file access, enabling fast na
 # PARAMETERS
 
 **-s**
-> Show ranks and paths.
+> اعرض الرتب والمسارات.
 
 **-l**
 > List paths only.

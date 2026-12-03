@@ -48,7 +48,7 @@ Encrypted files can be edited, viewed, and used in playbooks without manual decr
 > Create new encrypted file
 
 **encrypt** _files_
-> Encrypt existing files
+> تشفير الملفات الموجودة
 
 **decrypt** _files_
 > Decrypt files

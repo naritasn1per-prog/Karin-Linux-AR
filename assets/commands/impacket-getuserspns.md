@@ -33,7 +33,7 @@ finds and requests Kerberos service tickets for user accounts with SPNs
 > Request TGS tickets.
 
 **-outputfile** _file_
-> Save tickets to file.
+> حفظ التذاكر إلى ملف.
 
 **-hashes** _lm:nt_
 > Use NTLM hashes.

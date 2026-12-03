@@ -12,7 +12,7 @@ creates virtual raster mosaics
 
 ```gdalbuildvrt -input_file_list [files.txt] [output.vrt]```
 
-**Create with resolution**
+**إنشاء مع القرار**
 
 ```gdalbuildvrt -resolution [average] [output.vrt] [*.tif]```
 

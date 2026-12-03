@@ -60,7 +60,7 @@ Configuration is normally edited interactively with the **Setup** command (S) fr
 > Personal configuration file for Alpine. Stores mail server settings, folder collections, display preferences, and feature flags.
 
 **~/.addressbook**
-> Personal address book.
+> دفتر العناوين الشخصي.
 
 **/etc/pine.conf**
 > System-wide default configuration.

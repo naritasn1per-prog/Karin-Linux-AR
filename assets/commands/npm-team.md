@@ -20,7 +20,7 @@ manages organization teams
 
 ```npm team add [@org:team] [user]```
 
-**Remove user from team**
+**إزالة المستخدم من الفريق**
 
 ```npm team rm [@org:team] [user]```
 

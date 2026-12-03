@@ -54,7 +54,7 @@ _file_
 > إنشاء قاعدة بيانات جديدة.
 
 **-o**_database_
-> Output database file.
+> ملف قاعدة بيانات الإخراج.
 
 # DESCRIPTION
 

@@ -50,7 +50,7 @@ clamdscan requires a running clamd daemon and inherits most scan settings from t
 > Be verbose
 
 **-l** _file_, **--log** _file_
-> Save scan report to file
+> احفظ تقرير المسح الضوئي إلى ملف
 
 **-f** _file_, **--file-list** _file_
 > Scan files listed in file
@@ -71,7 +71,7 @@ clamdscan requires a running clamd daemon and inherits most scan settings from t
 > Only print infected files
 
 **--no-summary**
-> Disable summary at end
+> عطّل الملخص في النهاية
 
 **--fdpass**
 > Pass file descriptor to clamd

@@ -79,7 +79,7 @@ Show **disk usage** of a bucket
 > List differences between two buckets or directories.
 
 **du**
-> Summarize disk usage.
+> تلخيص استخدام القرص.
 
 **stat**
 > Show object or bucket metadata.

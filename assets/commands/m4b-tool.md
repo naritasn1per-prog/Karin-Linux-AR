@@ -20,7 +20,7 @@ build, split, and tag M4B audiobooks from MP3 or other audio sources
 
 ```m4b-tool merge --jobs=4 --batch-pattern="[input/%a/%s/%p - %n/]" --output-file=[output/] [input/]```
 
-**Merge with full metadata**
+**دمج مع البيانات الوصفية الكاملة**
 
 ```m4b-tool merge [folder/] --output-file=[book.m4b] --name="[Title]" --artist="[Author]" --album="[Series]"```
 

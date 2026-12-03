@@ -88,7 +88,7 @@ Hacker News client for the terminal
 > Open any URL in Reader Mode.
 
 **clear**
-> Delete browsing history.
+> احذف تاريخ التصفح.
 
 # DESCRIPTION
 

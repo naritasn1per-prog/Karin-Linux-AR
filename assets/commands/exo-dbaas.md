@@ -12,7 +12,7 @@ Exoscale managed database service operations
 
 ```exo dbaas create pg [name] --zone [ch-gva-2] --plan [hobbyist-2]```
 
-**Show database details**
+**اعرض تفاصيل قاعدة البيانات**
 
 ```exo dbaas show [name] --zone [ch-gva-2]```
 
@@ -45,7 +45,7 @@ Exoscale managed database service operations
 > Create a database service.
 
 **show**
-> Show database details.
+> اعرض تفاصيل قاعدة البيانات.
 
 **update**
 > Update database settings.

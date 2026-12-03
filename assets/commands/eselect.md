@@ -69,7 +69,7 @@ The tool's modular design means each aspect of system configuration is handled b
 > Set the specified target.
 
 **show**
-> Display current setting.
+> عرض الإعداد الحالي.
 
 **help**
 > اعرض مساعدة الوحدة النمطية.

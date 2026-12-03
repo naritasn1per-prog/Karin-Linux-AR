@@ -12,7 +12,7 @@ TELNET protocol client
 
 ```telnet [host] [port]```
 
-**Test if a port is open**
+**اختبار إذا كان المنفذ مفتوحًا**
 
 ```telnet [host] [80]```
 
@@ -57,7 +57,7 @@ TELNET protocol client
 > Set escape character (default: ^])
 
 **-E**
-> Disable escape character
+> عطّل شخصية الهروب
 
 **-d**
 > Enable debug mode
@@ -82,7 +82,7 @@ When in telnet command mode (press escape character):
 > Connect to a host
 
 **close**
-> Close current connection
+> أغلق الاتصال الحالي
 
 **quit**
 > Exit telnet

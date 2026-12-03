@@ -48,7 +48,7 @@ Unlike Docker, buildah does not require a background daemon process, making it w
 > Build image using Containerfile/Dockerfile
 
 **from** _image_
-> Create working container
+> إنشاء حاوية العمل
 
 **run** _container_ _cmd_
 > تشغيل الأمر في الحاوية

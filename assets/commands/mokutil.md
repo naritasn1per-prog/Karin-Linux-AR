@@ -58,7 +58,7 @@ Show if **Secure Boot is enabled**
 > Add key (DER format) to enrollment queue
 
 **-d, --delete _keyfile_**
-> Queue key for removal
+> مفتاح قائمة الانتظار للإزالة
 
 **-x, --export**
 > Extract stored keys from MokListRT

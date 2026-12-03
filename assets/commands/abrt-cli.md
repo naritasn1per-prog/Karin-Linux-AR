@@ -20,7 +20,7 @@ command-line interface for automatic bug reporting
 
 ```abrt-cli report [problem_dir]```
 
-**Remove a crash report**
+**إزالة تقرير الانهيار**
 
 ```abrt-cli remove [problem_dir]```
 

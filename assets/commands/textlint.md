@@ -73,7 +73,7 @@ Pluggable natural language linter
 > Output format: stylish, json, checkstyle, compact, junit, tap, unix.
 
 **-o**, **--output-file** _file_
-> Write report to file.
+> اكتب تقرير إلى ملف.
 
 **--no-color**
 > يعطّل تلوين المخرجات.

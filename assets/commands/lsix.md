@@ -31,7 +31,7 @@ displays images in the terminal
 # PARAMETERS
 
 _FILES_
-> Image files to display.
+> ملفات الصور لعرضها.
 
 **-b**
 > Show border around images.

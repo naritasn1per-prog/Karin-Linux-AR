@@ -64,7 +64,7 @@ runs large language models locally
 > Stop a running model.
 
 **rm** _MODEL_
-> Remove a local model.
+> إزالة نموذج محلي.
 
 **cp** _SOURCE_ _DESTINATION_
 > Copy a model locally under a new name.

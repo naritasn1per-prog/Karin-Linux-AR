@@ -71,7 +71,7 @@ Cloudflare API v4 command-line client
 > Output as newline-delimited JSON.
 
 **-i**, **--image**
-> Output an image result.
+> إخراج نتيجة صورة.
 
 **-r**, **--raw**
 > Return the raw API response, including paging information.

@@ -4,7 +4,7 @@ CI/CD job execution agent for GitLab
 
 # TLDR
 
-**Register a new runner**
+**تسجيل عداء جديد**
 
 ```sudo gitlab-runner register```
 
@@ -12,7 +12,7 @@ CI/CD job execution agent for GitLab
 
 ```gitlab-runner list```
 
-**Start the runner service**
+**ابدأ خدمة العدّاء**
 
 ```sudo gitlab-runner start```
 
@@ -83,7 +83,7 @@ CI/CD job execution agent for GitLab
 > Install as system service.
 
 **uninstall**
-> Remove system service.
+> إزالة خدمة النظام.
 
 **--debug**
 > يفعّل تسجيل معلومات تصحيح الأخطاء.

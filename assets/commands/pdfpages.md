@@ -8,11 +8,11 @@ LaTeX package for including external PDF documents
 
 ```\includepdf{[document.pdf]}```
 
-**Include specific pages**
+**تضمين صفحات محددة**
 
 ```\includepdf[pages={1,3,5}]{[document.pdf]}```
 
-**Multiple pages per sheet**
+**صفحات متعددة لكل ورقة**
 
 ```\includepdf[nup=2x2]{[document.pdf]}```
 

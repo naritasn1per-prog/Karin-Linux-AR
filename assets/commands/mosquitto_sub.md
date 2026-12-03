@@ -8,7 +8,7 @@ subscribes to MQTT topics and prints received messages
 
 ```mosquitto_sub -t [sensors/temperature]```
 
-**Subscribe to all topics**
+**اشترك في جميع المواضيع**
 
 ```mosquitto_sub -t '#'```
 
@@ -16,7 +16,7 @@ subscribes to MQTT topics and prints received messages
 
 ```mosquitto_sub -t '[sensors/+/temperature]'```
 
-**Connect to remote broker**
+**الاتصال بالوسيط البعيد**
 
 ```mosquitto_sub -h [broker.example.com] -t [topic]```
 

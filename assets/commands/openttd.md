@@ -12,7 +12,7 @@ transport simulation
 
 ```openttd -c [config.cfg]```
 
-**Start a dedicated server**
+**ابدأ خادم مخصص**
 
 ```openttd -D```
 
@@ -73,7 +73,7 @@ transport simulation
 > Select a blitter (graphics renderer).
 
 **-v** _DRIVER_
-> Select the video driver.
+> اختر سائق الفيديو.
 
 **-s** _DRIVER_
 > Select the sound driver.

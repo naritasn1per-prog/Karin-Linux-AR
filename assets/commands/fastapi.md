@@ -12,7 +12,7 @@ modern Python web framework CLI
 
 ```fastapi dev [main.py] --host [0.0.0.0] --port [8080]```
 
-**Run production server**
+**تشغيل خادم الإنتاج**
 
 ```fastapi run [main.py]```
 

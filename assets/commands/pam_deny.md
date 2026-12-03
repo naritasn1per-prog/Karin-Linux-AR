@@ -12,7 +12,7 @@ always returns failure
 
 ```account required pam_deny.so```
 
-**Disable password changes**
+**عطّل تغييرات كلمة المرور**
 
 ```password required pam_deny.so```
 

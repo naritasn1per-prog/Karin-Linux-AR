@@ -50,7 +50,7 @@ iPXE command-line or script commands
 > Automatically configure network interfaces (via DHCP).
 
 **ifopen**
-> Open network interface.
+> واجهة الشبكة المفتوحة.
 
 **ifstat**
 > Show interface status and statistics.
@@ -83,7 +83,7 @@ iPXE command-line or script commands
 > Boot system from network interface using standard PXE behavior.
 
 **imgstat**
-> Display loaded images.
+> عرض الصور المحملة.
 
 **imgfree**
 > Free loaded images.

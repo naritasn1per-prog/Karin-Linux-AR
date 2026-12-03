@@ -28,7 +28,7 @@ Transform SVG files into React components
 
 ```svgr --replace-attr-values "[#fff]=[currentColor]" [icon.svg]```
 
-**With a custom template**
+**مع قالب مخصص**
 
 ```svgr --template [template.js] [icon.svg]```
 

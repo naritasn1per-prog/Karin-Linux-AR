@@ -8,7 +8,7 @@ Bash-first CLI wrapper for OpenAI-compatible LLM APIs
 
 ```bash4llm "[prompt]"```
 
-**Run a prompt from a file**
+**تشغيل موجه من ملف**
 
 ```bash4llm -f [prompt.txt]```
 

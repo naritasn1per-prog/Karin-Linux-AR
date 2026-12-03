@@ -81,7 +81,7 @@ restores an LXC container from a Proxmox backup file
 > Set a mount point. **STORAGE_ID:SIZE_IN_GiB** allocates a new volume.
 
 **--net**_N_ _spec_
-> Set a network interface.
+> تعيين واجهة الشبكة.
 
 # DESCRIPTION
 

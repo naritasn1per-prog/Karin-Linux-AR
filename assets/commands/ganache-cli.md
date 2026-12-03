@@ -57,7 +57,7 @@ command-line Ethereum test blockchain
 > Block gas limit.
 
 **-e**, **--defaultBalanceEther** _amount_
-> Default account balance.
+> رصيد الحساب الافتراضي.
 
 **-i**, **--networkId** _id_
 > Network ID.

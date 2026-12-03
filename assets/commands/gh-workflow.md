@@ -8,7 +8,7 @@ Manage GitHub Actions workflows from the command line
 
 ```gh workflow list```
 
-**View workflow details**
+**عرض تفاصيل سير العمل**
 
 ```gh workflow view [workflow-name]```
 

@@ -8,7 +8,7 @@ reactive Python notebook that stores notebooks as pure Python files
 
 ```marimo edit [notebook.py]```
 
-**Open existing notebook**
+**افتح دفتر الملاحظات الموجود**
 
 ```marimo edit [notebook.py]```
 

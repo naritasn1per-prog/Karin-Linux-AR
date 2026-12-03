@@ -55,7 +55,7 @@ Caching HTTP proxy server
 > Debug level.
 
 **-z**
-> Create swap directories.
+> إنشاء أدلة المبادلة.
 
 **-v**
 > يعرض الإصدار.

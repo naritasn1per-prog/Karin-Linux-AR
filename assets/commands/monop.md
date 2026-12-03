@@ -50,7 +50,7 @@ Mono Class Outline Viewer
 > List all types in the assembly.
 
 **-a**
-> Show private members.
+> إظهار الأعضاء الخاصون.
 
 **-s**
 > Search for a type by partial name across all known assemblies.

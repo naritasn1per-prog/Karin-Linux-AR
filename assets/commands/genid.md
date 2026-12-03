@@ -12,7 +12,7 @@ random identifier and UUID generator
 
 ```genid --uuid```
 
-**Generate specific length**
+**توليد طول محدد**
 
 ```genid -l [32]```
 

@@ -41,7 +41,7 @@ Package Electron apps for distribution
 > Target architecture (x64, arm64, ia32).
 
 **--all**
-> Build for all platforms.
+> بناء لجميع المنصات.
 
 **--icon** _path_
 > Application icon.

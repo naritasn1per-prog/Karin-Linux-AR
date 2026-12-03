@@ -33,7 +33,7 @@ _NAME_
 > Target device by UDID.
 
 **-n**
-> Use network connection.
+> استخدم اتصال الشبكة.
 
 **-d**, **--debug**
 > مخرجات تصحيح الأخطاء.

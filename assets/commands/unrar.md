@@ -28,7 +28,7 @@ Extract RAR archive files
 
 ```unrar x -p[password] [archive.rar]```
 
-**Extract and overwrite**
+**استخراج والكتابة فوق**
 
 ```unrar x -o+ [archive.rar]```
 

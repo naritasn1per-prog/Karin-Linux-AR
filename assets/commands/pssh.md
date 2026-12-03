@@ -12,7 +12,7 @@ Run commands on multiple hosts in parallel
 
 ```pssh -H "[user@host1] [user@host2]" -i "[command]"```
 
-**Run with parallel limit**
+**تشغيل مع حد مواز**
 
 ```pssh -h [hosts.txt] -p [10] -i "[command]"```
 
@@ -60,7 +60,7 @@ Run commands on multiple hosts in parallel
 > مجلد المخرجات.
 
 **-e** _DIR_
-> Error output directory.
+> خطأ مخرجات دليل.
 
 **-A**
 > Prompt for password.

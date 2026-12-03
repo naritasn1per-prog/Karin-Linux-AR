@@ -20,7 +20,7 @@ Go package testing framework
 
 ```go test -bench .```
 
-**Run with race detector**
+**تشغيل مع كاشف السباق**
 
 ```go test -race```
 
@@ -55,7 +55,7 @@ Go package testing framework
 > Enable coverage analysis.
 
 **-coverprofile** _file_
-> Write coverage to file.
+> اكتب التغطية إلى ملف.
 
 **-race**
 > تمكين كاشف السباق.

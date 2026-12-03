@@ -53,7 +53,7 @@ Apache XSLT processor for XML transformation
 > Output as HTML.
 
 **-TEXT**
-> Output as plain text.
+> الإخراج كنص عادي.
 
 **-XSLTC**
 > Use XSLTC compiled transformation.

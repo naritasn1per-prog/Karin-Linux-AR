@@ -8,7 +8,7 @@ Encrypt or sign files into a GPG archive (deprecated)
 
 ```gpg-zip --symmetric --output [archive.gpg] [directory]```
 
-**Encrypt for a recipient**
+**تشفير لمستلم**
 
 ```gpg-zip --encrypt --output [archive.gpg] --gpg-args "-r [recipient]" [directory]```
 

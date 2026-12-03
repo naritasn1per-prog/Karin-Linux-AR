@@ -64,7 +64,7 @@ Generate a **PNG file** instead of PPM
 > Y resolution
 
 **-scale-to _size_**
-> Scale to specified size
+> مقياس إلى حجم مُحدّد
 
 # DESCRIPTION
 

@@ -20,7 +20,7 @@ Blazing-fast data-wrangling toolkit for CSV and tabular data
 
 ```qsv sqlp "SELECT * FROM data WHERE value > 100" [data.csv]```
 
-**Get summary statistics**
+**الحصول على إحصاءات موجزة**
 
 ```qsv stats [data.csv]```
 

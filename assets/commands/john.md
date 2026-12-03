@@ -8,7 +8,7 @@ the Ripper, a password security auditing tool
 
 ```john [hashes.txt]```
 
-**Show cracked passwords**
+**اعرض كلمات السر المتشققة**
 
 ```john --show [hashes.txt]```
 
@@ -24,7 +24,7 @@ the Ripper, a password security auditing tool
 
 ```john --incremental [hashes.txt]```
 
-**Resume cracking session**
+**استئناف جلسة تكسير**
 
 ```john --restore```
 
@@ -38,7 +38,7 @@ _PASSWORD_FILES_
 > Files containing hashes.
 
 **--show**
-> Show cracked passwords.
+> اعرض كلمات السر المتصدعة.
 
 **--wordlist** _FILE_
 > Use wordlist attack.

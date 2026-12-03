@@ -28,7 +28,7 @@ Before using bully, network information must be gathered using tools like **airm
 > Target access point MAC address
 
 **-c, --channel** _channel_
-> Target wireless channel
+> الهدف قناة لاسلكية
 
 **-B, --bruteforce**
 > Enable brute-force mode

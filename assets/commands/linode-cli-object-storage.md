@@ -51,7 +51,7 @@ manages Linode Object Storage
 > Create access key. Takes **--label**, and optionally **--regions** or bucket-limited access.
 
 **keys-update** _keyId_
-> Update an access key.
+> تحديث مفتاح الوصول.
 
 **keys-delete** _keyId_
 > Revoke an access key.

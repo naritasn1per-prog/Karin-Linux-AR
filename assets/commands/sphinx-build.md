@@ -39,13 +39,13 @@ Generate documentation from reStructuredText
 # PARAMETERS
 
 **-b** _BUILDER_
-> Output format builder.
+> منشئ تنسيق المخرجات.
 
 **-E**
 > إعادة بناء جميع الملفات.
 
 **-a**
-> Rebuild changed files.
+> إعادة بناء الملفات التي تم تغييرها.
 
 **-W**
 > التحذيرات كأخطاء.

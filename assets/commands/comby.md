@@ -51,7 +51,7 @@ structural code search and replace tool
 > Show unified diff output
 
 **-review**
-> Interactive review mode
+> وضع المراجعة التفاعلية
 
 **-stdin**
 > Read from stdin

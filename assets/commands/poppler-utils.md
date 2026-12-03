@@ -31,7 +31,7 @@ Collection of PDF utilities from Poppler library
 # UTILITIES
 
 **pdftotext**
-> Extract text content.
+> استخراج محتوى النص.
 
 **pdfinfo**
 > Display PDF metadata.
@@ -40,7 +40,7 @@ Collection of PDF utilities from Poppler library
 > Convert to PPM/PNG/JPEG images.
 
 **pdfimages**
-> Extract embedded images.
+> استخراج الصور المضمنة.
 
 **pdfunite**
 > Merge multiple PDFs.

@@ -24,7 +24,7 @@ Upload local commits to remote
 
 ```git push --force-with-lease```
 
-**Delete a remote branch**
+**احذف فرع بعيد**
 
 ```git push [origin] --delete [branch]```
 

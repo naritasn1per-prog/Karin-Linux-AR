@@ -58,7 +58,7 @@ KDE drop-down terminal emulator
 > Split the current session top/bottom.
 
 **Ctrl+Shift+X**
-> Close the active split.
+> أغلق الانقسام النشط.
 
 **Shift+Left / Shift+Right**
 > Switch to the previous/next session tab.

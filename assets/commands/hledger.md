@@ -4,7 +4,7 @@ plain text accounting tool
 
 # TLDR
 
-**Show account balances**
+**اعرض أرصدة الحسابات**
 
 ```hledger balance```
 

@@ -74,13 +74,13 @@ Follow the **logs**
 > Start the daemon process.
 
 **open** _window_
-> Open a widget window.
+> افتح نافذة القطعة.
 
 **open-many** _windows..._
 > Open multiple widget windows at once.
 
 **close** _window_
-> Close a widget window.
+> أغلق نافذة القطعة.
 
 **close-all**
 > Close all open widget windows.
@@ -98,7 +98,7 @@ Follow the **logs**
 > Print the current value of a variable.
 
 **update** _var=value_
-> Update a variable value.
+> تحديث قيمة متغيرة.
 
 **state**
 > Display the current state of all variables.

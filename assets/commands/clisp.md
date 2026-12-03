@@ -57,7 +57,7 @@ ANSI Common Lisp implementation
 > Set memory size limit.
 
 **-M** _file_
-> Use memory image file.
+> استخدم ملف صورة الذاكرة.
 
 **-modern**
 > Use modern (lowercase) symbol case.

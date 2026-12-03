@@ -35,7 +35,7 @@ processes gcov code coverage data
 # PARAMETERS
 
 **--capture**
-> Capture coverage data.
+> التقاط بيانات التغطية.
 
 **--directory** _DIR_
 > Source directory.
@@ -44,10 +44,10 @@ processes gcov code coverage data
 > Output trace file.
 
 **--remove** _FILE_ _PATTERN_
-> Remove matching files.
+> إزالة ملفات مطابقة.
 
 **--extract** _FILE_ _PATTERN_
-> Extract matching files.
+> استخراج ملفات مطابقة.
 
 **--add-tracefile** _FILE_
 > Add trace file.

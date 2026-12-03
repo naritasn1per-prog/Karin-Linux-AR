@@ -24,7 +24,7 @@ Data diff tool for comparing tables and CSV files
 
 ```daff patch [file.csv] [changes.csv]```
 
-**Apply a patch in place**
+**تطبيق التصحيح في المكان**
 
 ```daff patch --inplace [file.csv] [changes.csv]```
 

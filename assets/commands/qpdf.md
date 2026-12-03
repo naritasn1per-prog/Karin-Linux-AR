@@ -103,7 +103,7 @@ Transform and manipulate PDF file structure
 > Split into n-page files.
 
 **--overlay** _file_
-> Overlay pages from file.
+> صفحات تراكب من ملف.
 
 **--underlay** _file_
 > Underlay pages from file.

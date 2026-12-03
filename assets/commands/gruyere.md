@@ -16,7 +16,7 @@ View and kill processes listening on ports
 
 ```gruyere --port [8000]```
 
-**Filter by current user**
+**تصفية حسب المستخدم الحالي**
 
 ```gruyere --user```
 

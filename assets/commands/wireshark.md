@@ -56,7 +56,7 @@ Wireshark is the industry standard for network troubleshooting, security analysi
 > Display filter.
 
 **-w** _file_
-> Write capture to file.
+> اكتب التقاط إلى ملف.
 
 **-r** _file_
 > قراءة ملف القبض.

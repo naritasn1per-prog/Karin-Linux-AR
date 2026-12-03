@@ -36,7 +36,7 @@ Git-based dotfiles manager
 
 ```yadm list -a```
 
-**Encrypt sensitive files**
+**تشفير الملفات الحساسة**
 
 ```yadm encrypt```
 

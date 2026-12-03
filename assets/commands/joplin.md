@@ -68,7 +68,7 @@ open-source note-taking application supporting Markdown
 > Move note.
 
 **sync**
-> Synchronize with cloud.
+> مزامنة مع سحابة.
 
 **tag** _command_ [_tag_] [_note_]
 > Manage tags (add, remove, list, notetags).
@@ -104,7 +104,7 @@ open-source note-taking application supporting Markdown
 > Display summary of notes and notebooks.
 
 **use** _notebook_
-> Select default notebook.
+> انتقِ افتراضي دفتر ملاحظات.
 
 # DESCRIPTION
 

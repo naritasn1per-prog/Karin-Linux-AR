@@ -106,7 +106,7 @@ Unofficial Bitwarden CLI password manager
 > Output username, password, and notes.
 
 **--field** _FIELD_
-> Output a specific field.
+> إخراج حقل معين.
 
 **--folder** _FOLDER_
 > Restrict to a specific folder.

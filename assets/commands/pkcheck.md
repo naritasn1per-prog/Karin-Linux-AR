@@ -12,7 +12,7 @@ Check PolicyKit authorization for actions
 
 ```pkcheck --action-id [action] --user [username]```
 
-**Allow user interaction**
+**السماح بتفاعل المستخدم**
 
 ```pkcheck --action-id [action] --process [pid] --allow-user-interaction```
 

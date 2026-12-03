@@ -36,7 +36,7 @@ _COMMAND_
 > Non-blocking (fail if locked).
 
 **-W**
-> Wait forever for lock.
+> انتظر إلى الأبد للقفل.
 
 **-w** _SECONDS_
 > Wait timeout.

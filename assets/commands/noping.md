@@ -20,7 +20,7 @@ Ncurses-based visual ping tool for multiple hosts
 
 ```noping -4 [host]```
 
-**Read hosts from a file**
+**قراءة المضيفين من ملف**
 
 ```noping -f [hosts.txt]```
 

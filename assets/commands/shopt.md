@@ -12,7 +12,7 @@ Toggle Bash shell behavior options
 
 ```shopt -s [optname]```
 
-**Disable a shell option**
+**عطّل خيار صدفة**
 
 ```shopt -u [optname]```
 

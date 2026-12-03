@@ -28,7 +28,7 @@ HTTP/HTTPS proxy for traffic capture
 
 ```proxify -dump-resp```
 
-**Filter by content type**
+**تصفية حسب نوع المحتوى**
 
 ```proxify -match-resp-body "[text/html]"```
 

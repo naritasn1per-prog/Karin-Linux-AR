@@ -41,10 +41,10 @@ Display **help**
 > Baud rate (e.g., 9600, 115200)
 
 **-s, --setup**
-> Enter configuration menu
+> أدخل قائمة التهيئة
 
 **-C, --capturefile FILE**
-> Capture output to file
+> التقط الإخراج إلى ملف
 
 **-o, --noinit**
 > Skip modem initialization

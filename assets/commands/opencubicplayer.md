@@ -4,7 +4,7 @@ Text-based audio player and music visualizer
 
 # TLDR
 
-**Open the file selector**
+**افتح محدد الملف**
 
 ```ocp```
 

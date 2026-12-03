@@ -53,7 +53,7 @@ Optimize and clean SVG files
 > Replace IDs with shorter versions
 
 **--remove-metadata**
-> Remove metadata elements
+> إزالة عناصر البيانات الوصفية
 
 **--enable-viewboxing**
 > Enable automatic viewBox creation from width/height

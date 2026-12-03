@@ -98,7 +98,7 @@ List configuration files **changed since install**
 > List files installed by a package
 
 **--force-depends**
-> Ignore dependency errors
+> تجاهل أخطاء التبعية
 
 **--force-overwrite**
 > Overwrite files from other packages

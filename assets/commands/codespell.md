@@ -20,7 +20,7 @@ spelling checker for source code and text files
 
 ```codespell -w [path/to/directory]```
 
-**Ignore specific words**
+**تجاهل كلمات محددة**
 
 ```codespell -I [wordlist.txt] [path/to/directory]```
 

@@ -49,7 +49,7 @@ Use a specific **profile**
 > Use specified profile
 
 **--separate**
-> Run in separate process
+> تشغيل في عملية منفصلة
 
 **--show-tabbar**
 > أظهر شريط الألسنة

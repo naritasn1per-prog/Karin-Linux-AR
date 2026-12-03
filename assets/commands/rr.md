@@ -20,7 +20,7 @@ Record and replay program execution for debugging
 
 ```rr replay [trace-directory]```
 
-**Record with chaos mode**
+**سجل مع وضع الفوضى**
 
 ```rr record --chaos [./program]```
 

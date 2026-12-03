@@ -32,7 +32,7 @@ JavaScript code quality tool
 
 ```jshint --exclude [node_modules/,vendor/] [src/]```
 
-**Use a custom reporter**
+**استخدم مراسل مخصص**
 
 ```jshint --reporter [checkstyle] [src/]```
 

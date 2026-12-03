@@ -39,7 +39,7 @@ fast static site generator written in Go
 # PARAMETERS
 
 **new content**
-> Create new content file.
+> أنشئ ملف محتوى جديد.
 
 **new site**
 > Create a new site scaffold.

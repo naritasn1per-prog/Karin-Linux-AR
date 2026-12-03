@@ -16,7 +16,7 @@ Go source code style linter (deprecated)
 
 ```golint ./...```
 
-**Set minimum confidence**
+**حدّد الحد الأدنى من الثقة**
 
 ```golint -min_confidence [0.8] ./...```
 
@@ -33,7 +33,7 @@ Go source code style linter (deprecated)
 > Exit with non-zero status on issues.
 
 _packages_
-> Package paths to lint.
+> مسارات الحزمة إلى الوبر.
 
 # DESCRIPTION
 

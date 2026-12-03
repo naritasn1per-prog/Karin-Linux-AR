@@ -77,7 +77,7 @@ Server behaviour is driven mostly by **serversettings.xml** in the game director
 > Per-client permissions and admin rights.
 
 **Data/bannedplayers.xml**
-> List of banned players.
+> قائمة اللاعبين المحظورين.
 
 # CAVEATS
 

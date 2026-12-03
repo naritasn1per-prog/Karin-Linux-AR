@@ -119,7 +119,7 @@ manages Java keystores and certificates
 > Distinguished name for the certificate subject.
 
 **-file** _FILE_
-> Input or output file.
+> ملف الإدخال أو الإخراج.
 
 **-v**
 > يعرض مخرجات مفصّلة.

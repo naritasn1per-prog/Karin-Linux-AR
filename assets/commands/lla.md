@@ -40,7 +40,7 @@ Blazing fast ls replacement with superpowers
 > Display in table layout.
 
 **-g**, **--grid**
-> Display in grid layout.
+> العرض في تخطيط الشبكة.
 
 **-s**, **--sort** _CRITERIA_
 > Sort by criteria (name, size, date).

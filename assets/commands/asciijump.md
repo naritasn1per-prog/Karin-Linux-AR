@@ -8,7 +8,7 @@ ASCII art ski jumping game
 
 ```asciijump```
 
-**Start with a custom hill**
+**ابدأ مع تلة مخصصة**
 
 ```asciijump -n [hillname]```
 

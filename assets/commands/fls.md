@@ -40,7 +40,7 @@ _INODE_
 > Recursive listing.
 
 **-d**
-> Show deleted entries.
+> اعرض الإدخالات المحذوفة.
 
 **-l**
 > إخراج تنسيق طويل.

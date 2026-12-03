@@ -42,10 +42,10 @@ Run **headless** with command
 > يعرض معلومات المساعدة
 
 **-H**
-> Show internal help text
+> أظهر نص المساعدة الداخلي
 
 **-V**
-> Print version details
+> طباعة تفاصيل الإصدار
 
 **-n**
 > Run in headless mode without UI

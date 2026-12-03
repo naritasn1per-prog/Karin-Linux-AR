@@ -35,10 +35,10 @@ arch Linux's network profile manager
 # PARAMETERS
 
 **start** _profile_
-> Start network profile.
+> ابدأ ملف تعريف الشبكة.
 
 **stop** _profile_
-> Stop network profile.
+> أوقف ملف تعريف الشبكة.
 
 **enable** _profile_
 > Enable at boot.

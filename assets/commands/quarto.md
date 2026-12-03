@@ -70,7 +70,7 @@ Scientific and technical publishing system
 > Verify installation.
 
 **install** _tool_
-> Install optional tools.
+> تثبيت أدوات اختيارية.
 
 **--to** _FORMAT_
 > Output format (html, pdf, docx, etc.).

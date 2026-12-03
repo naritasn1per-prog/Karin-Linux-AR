@@ -55,7 +55,7 @@ A Perl wrapper around tools like smbclient, rpcclient, and nmblookup for penetra
 > كلمة المرور للمصادقة
 
 **-G**
-> Get group information
+> الحصول على معلومات المجموعة
 
 **-P**
 > Get password policy

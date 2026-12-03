@@ -64,7 +64,7 @@ Lightweight Spotify Connect daemon
 > Enable volume normalization.
 
 **--cache-path** _path_
-> Path to cache directory.
+> المسار إلى دليل ذاكرة التخزين المؤقت.
 
 **--username** _username_
 > Spotify username.

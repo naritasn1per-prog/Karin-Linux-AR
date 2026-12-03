@@ -38,7 +38,7 @@ fast and secure VPN daemon
 > مسار ملف الإعدادات.
 
 **--generate-key**
-> Generate new key pair.
+> توليد زوج مفاتيح جديد.
 
 **--show-key**
 > إظهار المفتاح العمومي.

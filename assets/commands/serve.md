@@ -47,7 +47,7 @@ Static file server for local development
 > Enable CORS.
 
 **-n**
-> Disable clipboard copy.
+> عطّل نسخة الحافظة.
 
 **-d**
 > وضع تصحيح الأخطاء.

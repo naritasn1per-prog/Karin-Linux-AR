@@ -23,7 +23,7 @@ checks if package names are available on npm
 # PARAMETERS
 
 _NAMES_
-> Package names to check.
+> أسماء الحزم للتحقق.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -8,7 +8,7 @@ TUI for searching, adding, and installing cargo crates
 
 ```cargo seek```
 
-**Start with a search term**
+**ابدأ بمصطلح بحث**
 
 ```cargo seek -s [query]```
 

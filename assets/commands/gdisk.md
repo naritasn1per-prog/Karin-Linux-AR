@@ -18,7 +18,7 @@ Start the **interactive** partition manipulator
 > افتح قائمة المساعدة
 
 **p**
-> Print partition table
+> طباعة جدول التقسيم
 
 **n**
 > Add new partition

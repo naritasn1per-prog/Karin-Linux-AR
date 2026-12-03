@@ -29,7 +29,7 @@ Create **booklet** (foldable book format)
 > Number of columns per page
 
 **-y, --rows _num_**
-> Number of rows per page
+> عدد الصفوف في كل صفحة
 
 **-b, --booklet**
 > Booklet mode for folding into a book

@@ -37,7 +37,7 @@ Network security monitoring and analysis framework
 > Capture from network interface
 
 **-C**
-> Ignore checksum errors
+> تجاهل أخطاء مجموع الشيكات
 
 **-e** _code_
 > Execute Zeek script code

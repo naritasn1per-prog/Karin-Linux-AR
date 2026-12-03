@@ -24,7 +24,7 @@ provides configuration information for building against LLVM
 
 ```llvm-config --cxxflags --ldflags --libs core```
 
-**Show installation prefix**
+**أظهر بادئة التثبيت**
 
 ```llvm-config --prefix```
 

@@ -8,11 +8,11 @@ Command-line interface for the Cardano blockchain
 
 ```cardano-cli query tip --mainnet```
 
-**Generate payment keys**
+**توليد مفاتيح الدفع**
 
 ```cardano-cli address key-gen --verification-key-file [payment.vkey] --signing-key-file [payment.skey]```
 
-**Build a payment address**
+**بناء عنوان الدفع**
 
 ```cardano-cli address build --payment-verification-key-file [payment.vkey] --out-file [payment.addr] --mainnet```
 
@@ -90,7 +90,7 @@ Cardano uses an extended UTxO (EUTxO) model where transactions consume and produ
 > Governance commands: actions, DRep registration, committee, and voting.
 
 **latest genesis**
-> Genesis file commands.
+> أوامر ملف جينيسيس.
 
 **version**
 > Show the CLI version.

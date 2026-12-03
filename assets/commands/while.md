@@ -12,7 +12,7 @@ Shell loop with conditional execution
 
 ```while true; do [command]; sleep [1]; done```
 
-**Read file line by line**
+**قراءة ملف سطرا سطرا**
 
 ```while IFS= read -r line; do echo "$line"; done < [file.txt]```
 

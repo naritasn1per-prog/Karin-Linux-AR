@@ -4,7 +4,7 @@ displays resource usage for nodes or pods
 
 # TLDR
 
-**Show node resource usage**
+**أظهر استخدام موارد العقدة**
 
 ```kubectl top nodes```
 
@@ -40,7 +40,7 @@ displays resource usage for nodes or pods
 > Show container-level metrics.
 
 **--sort-by** _field_
-> Sort by cpu or memory.
+> رتب حسب وحدة المعالجة المركزية أو الذاكرة.
 
 **-n**, **--namespace** _name_
 > حيّز أسماء Kubernetes.

@@ -12,7 +12,7 @@ Steam locomotive animation for typo correction
 
 ```sl -l```
 
-**Make the locomotive fly**
+**جعل قاطرة تطير**
 
 ```sl -F```
 

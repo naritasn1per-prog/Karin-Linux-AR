@@ -60,7 +60,7 @@ _COMMAND_
 > Exclude specific models from run.
 
 **--target**, **-t** _TARGET_
-> Target profile to use.
+> الملف الشخصي الهدف لاستخدام.
 
 **--profiles-dir** _DIR_
 > Directory containing profiles.yml.

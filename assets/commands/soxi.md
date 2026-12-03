@@ -46,7 +46,7 @@ Display audio file format information
 > المدة بالثواني.
 
 **-d**
-> Duration in time format.
+> المدة الزمنية في شكل زمني.
 
 **-r**
 > Sample rate.

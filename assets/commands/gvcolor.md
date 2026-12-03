@@ -8,7 +8,7 @@ graphviz filter that colors nodes in a ranked directed graph
 
 ```dot -Tcanon [graph.gv] | gvcolor | dot -Tpng -o [output.png]```
 
-**Color and output to file**
+**اللون والإخراج إلى ملف**
 
 ```dot -Tcanon [graph.gv] | gvcolor > [colored.gv]```
 

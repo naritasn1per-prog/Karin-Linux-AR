@@ -28,7 +28,7 @@ privacy-focused Firefox fork with enhanced security defaults
 
 ```librewolf -P [profile-name]```
 
-**Start profile manager**
+**ابدأ مدير الملف الشخصي**
 
 ```librewolf --ProfileManager```
 

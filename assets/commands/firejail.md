@@ -68,7 +68,7 @@ Provides per-application profiles for common programs like Firefox and VLC.
 > List running sandboxes
 
 **--netstats**
-> Show network activity
+> أظهر نشاط الشبكة
 
 **--shutdown** _pid_
 > Stop sandbox by PID

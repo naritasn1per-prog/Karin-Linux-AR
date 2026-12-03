@@ -16,7 +16,7 @@ Extract password hashes from ZIP files
 
 ```john [hash.txt]```
 
-**Show cracked password**
+**اعرض كلمة المرور المتشققة**
 
 ```john --show [hash.txt]```
 

@@ -99,7 +99,7 @@ fast parallel disk usage analyzer
 > Go up to parent.
 
 **o**
-> Open in file manager.
+> افتح في مدير الملفات.
 
 **d**
 > Mark for deletion.

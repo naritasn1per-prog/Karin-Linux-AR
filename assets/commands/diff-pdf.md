@@ -12,7 +12,7 @@ visual PDF comparison tool
 
 ```diff-pdf --output-diff=[diff.pdf] [file1.pdf] [file2.pdf]```
 
-**Show visual comparison**
+**اعرض مقارنة بصرية**
 
 ```diff-pdf --view [file1.pdf] [file2.pdf]```
 

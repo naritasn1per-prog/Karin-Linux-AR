@@ -8,11 +8,11 @@ classic roguelike dungeon exploration game
 
 ```nethack```
 
-**Start with specific role**
+**ابدأ بدور محدد**
 
 ```nethack -p [Wizard]```
 
-**Start with specific race**
+**ابدأ بسباق محدد**
 
 ```nethack -r [Elf]```
 

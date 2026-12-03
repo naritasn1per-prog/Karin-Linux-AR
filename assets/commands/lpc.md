@@ -12,7 +12,7 @@ Line printer control program
 
 ```lpc status [printer]```
 
-**Enter interactive mode**
+**أدخل الوضع التفاعلي**
 
 ```lpc```
 

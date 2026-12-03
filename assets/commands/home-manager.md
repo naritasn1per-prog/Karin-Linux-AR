@@ -36,7 +36,7 @@ nix-based tool for managing user environment configuration declaratively
 
 ```home-manager expire-generations "[30 days ago]"```
 
-**Edit configuration file**
+**تحرير ملف التكوين**
 
 ```home-manager edit```
 

@@ -38,7 +38,7 @@ daemon component for Deluge BitTorrent client
 > Daemon listen port (default: 58846).
 
 **-i**, **--interface** _IP_
-> Interface to listen on.
+> واجهة للاستماع على.
 
 **-d**, **--do-not-daemonize**
 > يشغّل العملية في المقدّمة.

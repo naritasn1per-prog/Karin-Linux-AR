@@ -80,10 +80,10 @@ Command-line interface for the Ghost publishing platform
 # PARAMETERS
 
 **--production**
-> Run in production mode.
+> تشغيل في وضع الإنتاج.
 
 **-D**, **--development**
-> Run in development mode.
+> تشغيل في وضع التنمية.
 
 **-d**, **--dir** _path_
 > Installation directory.

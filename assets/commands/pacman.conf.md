@@ -8,7 +8,7 @@ configuration file for pacman, the Arch Linux package manager
 
 ```[multilib]\nInclude = /etc/pacman.d/mirrorlist```
 
-**Set parallel downloads**
+**تعيين التنزيلات المتوازية**
 
 ```ParallelDownloads = 5```
 
@@ -31,7 +31,7 @@ configuration file for pacman, the Arch Linux package manager
 # PARAMETERS
 
 **[options]**
-> General options section.
+> قسم الخيارات العامة.
 
 **RootDir**, **DBPath**, **CacheDir**, **HookDir**, **GPGDir**, **LogFile**
 > Paths used by pacman. Defaults include **/var/lib/pacman/** (DBPath), **/var/cache/pacman/pkg/** (CacheDir) and **/var/log/pacman.log** (LogFile).

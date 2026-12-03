@@ -54,7 +54,7 @@ Offline speech recognition toolkit
 > Use a local model directory.
 
 **-n**, **--model-name** _name_
-> Select model by name.
+> اختر النموذج بالاسم.
 
 **--list-languages**
 > List available languages.

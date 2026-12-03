@@ -4,7 +4,7 @@ Create or update GitHub Actions encrypted secrets
 
 # TLDR
 
-**Set secret interactively**
+**ضبط السر بشكل تفاعلي**
 
 ```gh secret set [SECRET_NAME]```
 

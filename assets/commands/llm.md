@@ -4,7 +4,7 @@ CLI for interacting with large language models
 
 # TLDR
 
-**Chat with default model**
+**الدردشة مع النموذج الافتراضي**
 
 ```llm "[prompt]"```
 
@@ -12,7 +12,7 @@ CLI for interacting with large language models
 
 ```llm -m [gpt-4o] "[prompt]"```
 
-**Interactive chat session**
+**جلسة دردشة تفاعلية**
 
 ```llm chat```
 

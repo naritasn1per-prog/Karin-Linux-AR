@@ -8,11 +8,11 @@ opens a subshell in a package directory
 
 ```npm explore [package-name]```
 
-**Run command in package**
+**تشغيل الأمر في الحزمة**
 
 ```npm explore [package-name] -- [ls]```
 
-**Explore and run script**
+**استكشاف وتشغيل البرنامج النصي**
 
 ```npm explore [package-name] -- npm run build```
 

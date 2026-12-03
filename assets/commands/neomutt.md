@@ -8,7 +8,7 @@ Terminal email client based on Mutt
 
 ```neomutt```
 
-**Open a specific mailbox**
+**افتح صندوق بريد معين**
 
 ```neomutt -f [/path/to/mailbox]```
 

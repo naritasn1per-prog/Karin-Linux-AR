@@ -16,7 +16,7 @@ Remove one or more containers
 
 ```podman rm [container1] [container2]```
 
-**Remove all containers**
+**إزالة جميع الحاويات**
 
 ```podman rm -a```
 
@@ -35,7 +35,7 @@ Remove one or more containers
 # PARAMETERS
 
 **-a**, **--all**
-> Remove all containers.
+> إزالة جميع الحاويات.
 
 **--cidfile** _file_
 > Read container ID from file and remove it. Can be specified multiple times.

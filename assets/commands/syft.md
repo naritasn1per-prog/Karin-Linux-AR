@@ -20,7 +20,7 @@ Generate software bill of materials from images
 
 ```syft [alpine:latest] -o spdx-json```
 
-**Scan a local directory**
+**مسح دليل محلي**
 
 ```syft dir:[/path/to/project]```
 
@@ -28,7 +28,7 @@ Generate software bill of materials from images
 
 ```syft docker-archive:[image.tar]```
 
-**Output multiple formats**
+**إخراج تنسيقات متعددة**
 
 ```syft [image] -o spdx-json=[sbom.spdx.json] -o cyclonedx-json=[sbom.cdx.json]```
 

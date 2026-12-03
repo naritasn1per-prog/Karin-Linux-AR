@@ -28,7 +28,7 @@ create and start a new container
 
 ```docker container run --name [mycontainer] [image]```
 
-**Run and remove on exit**
+**تشغيل وإزالة على الخروج**
 
 ```docker container run --rm [image]```
 

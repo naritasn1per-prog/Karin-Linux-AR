@@ -4,7 +4,7 @@ backs up and restores video game save data
 
 # TLDR
 
-**Backup all known games**
+**النسخ الاحتياطي جميع الألعاب المعروفة**
 
 ```ludusavi backup```
 
@@ -16,7 +16,7 @@ backs up and restores video game save data
 
 ```ludusavi restore```
 
-**Restore specific game**
+**استعادة لعبة محددة**
 
 ```ludusavi restore --by-title "[Game Name]"```
 
@@ -76,7 +76,7 @@ backs up and restores video game save data
 > Merge with existing backup.
 
 **manifest update**
-> Update game database.
+> تحديث قاعدة بيانات اللعبة.
 
 **--config** _FILE_
 > Use custom config file.

@@ -45,7 +45,7 @@ All parameters and commands available in **less** are also available in zless, i
 > Search backward for pattern.
 
 **n**
-> Repeat previous search.
+> كرر البحث السابق.
 
 **N**
 > Repeat previous search in reverse direction.

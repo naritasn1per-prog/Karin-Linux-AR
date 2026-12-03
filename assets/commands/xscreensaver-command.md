@@ -45,7 +45,7 @@ Control running xscreensaver daemon
 > Simulate user activity; unblank screen.
 
 **-lock**
-> Lock screen immediately.
+> قفل الشاشة على الفور.
 
 **-cycle**
 > Switch to next screensaver hack.

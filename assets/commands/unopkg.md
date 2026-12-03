@@ -40,7 +40,7 @@ Open **GUI** dialog
 > List deployed extensions
 
 **gui**
-> Open extensions dialog
+> فتح مربع حوار الامتدادات
 
 **reinstall**
 > Reinstall all deployed extensions

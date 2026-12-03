@@ -61,10 +61,10 @@ launches MATLAB, a computing environment for numerical computation
 > Run command on startup.
 
 **-logfile** _FILE_
-> Copy output to log file.
+> انسخ الإخراج إلى ملف السجل.
 
 **-sd** _DIR_
-> Set startup directory.
+> ضبط بدء التشغيل دليل.
 
 **-useStartupFolderPref**
 > Use preference for startup folder.

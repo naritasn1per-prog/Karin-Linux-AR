@@ -29,7 +29,7 @@ Equation description to graphic image converter
 > Font point size.
 
 **-unsafe**
-> Allow unsafe operations.
+> السماح بعمليات غير آمنة.
 
 **-v**
 > وضع المخرجات المفصّلة.

@@ -82,7 +82,7 @@ GNU Privacy Guard encryption and signing tool
 > List all keys from the secret keyrings
 
 **--import**
-> Import keys from a file
+> استيراد مفاتيح من ملف
 
 **--export**
 > Export keys from the keyring

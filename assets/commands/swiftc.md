@@ -85,10 +85,10 @@ Compile Swift source code to executables
 > Define a conditional compilation flag
 
 **-I** _path_
-> Add import search path
+> إضافة استيراد بحث مسار
 
 **-L** _path_
-> Add library search path
+> إضافة مكتبة بحث مسار
 
 **-l** _library_
 > Link with specified library

@@ -37,7 +37,7 @@ remove unused packages and cached files
 > Remove cached package tarballs.
 
 **-p**, **--packages**
-> Remove unused packages.
+> أزل الحزم غير المستخدمة.
 
 **-i**, **--index-cache**
 > Remove cached channel index files.

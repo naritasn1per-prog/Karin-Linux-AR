@@ -20,7 +20,7 @@ converts document formats
 
 ```pandoc -f [latex] -t [html] [input.tex] -o [output.html]```
 
-**With table of contents**
+**مع جدول المحتويات**
 
 ```pandoc [input.md] --toc -o [output.html]```
 

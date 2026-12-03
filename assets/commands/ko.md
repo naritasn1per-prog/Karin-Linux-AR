@@ -67,7 +67,7 @@ Build and deploy Go container images without a Dockerfile
 > Print the Go module dependency tree that would be baked into the image.
 
 **ko version**
-> Print client version.
+> طباعة إصدار العميل.
 
 # PARAMETERS
 

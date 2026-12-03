@@ -24,7 +24,7 @@ Terminal Matrix falling code animation
 
 ```unimatrix -b```
 
-**Specific character set**
+**مجموعة أحرف محددة**
 
 ```unimatrix -u "[abc123]"```
 
@@ -50,7 +50,7 @@ Terminal Matrix falling code animation
 > Enable flashing characters.
 
 **-n**
-> Disable bold characters.
+> عطّل الشخصيات الجريئة.
 
 **-u** _CHARS_
 > Use a custom character set.

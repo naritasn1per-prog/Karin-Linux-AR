@@ -31,7 +31,7 @@ Manage project version numbers
 # PARAMETERS
 
 _VERSION_
-> Version or bump rule.
+> النسخة أو قاعدة عثرة.
 
 **major**
 > Bump major version.

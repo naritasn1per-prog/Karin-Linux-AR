@@ -27,7 +27,7 @@ Send IPC messages to running Polybar
 # PARAMETERS
 
 **action** _module_ _action_
-> Send action to module.
+> إرسال الإجراء إلى الوحدة النمطية.
 
 **hook** _module_ _index_
 > Trigger IPC hook.

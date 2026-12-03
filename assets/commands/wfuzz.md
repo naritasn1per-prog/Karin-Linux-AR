@@ -16,11 +16,11 @@ Web application fuzzing tool
 
 ```wfuzz -c -z file,[wordlist.txt] -d "user=admin&pass=FUZZ" "[http://target/login]"```
 
-**Filter by response code**
+**تصفية حسب رمز الاستجابة**
 
 ```wfuzz -c --hc 404 -z file,[wordlist.txt] "[http://target/FUZZ]"```
 
-**Filter by response size**
+**تصفية حسب حجم الاستجابة**
 
 ```wfuzz -c --hl 0 -z file,[wordlist.txt] "[http://target/FUZZ]"```
 

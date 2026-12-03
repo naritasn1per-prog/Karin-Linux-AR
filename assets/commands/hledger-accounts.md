@@ -16,7 +16,7 @@ lists account names from the journal
 
 ```hledger accounts [expenses]```
 
-**List with depth limit**
+**قائمة مع الحد من العمق**
 
 ```hledger accounts --depth [2]```
 

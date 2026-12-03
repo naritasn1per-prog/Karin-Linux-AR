@@ -67,13 +67,13 @@ Control v4l2 loopback devices
 > أقصى عرض الإطار.
 
 **-h** _h_, **--max-height** _h_
-> Maximum frame height.
+> أقصى ارتفاع الإطار.
 
 **--min-width** _w_
 > Minimum frame width.
 
 **--min-height** _h_
-> Minimum frame height.
+> الحد الأدنى لارتفاع الإطار.
 
 **-n** _name_, **--name** _name_
 > Device name shown in applications.

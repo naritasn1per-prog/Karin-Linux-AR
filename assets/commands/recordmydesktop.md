@@ -30,7 +30,7 @@ Record desktop screen to video file
 > ملف المخرجات.
 
 **--windowid** _id_
-> Record specific window.
+> سجل نافذة محددة.
 
 **-x**, **-y**
 > Starting position.

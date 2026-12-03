@@ -12,7 +12,7 @@ lists symbols from object files
 
 ```nm -g [binary]```
 
-**Show undefined symbols**
+**اعرض الرموز غير المعرفة**
 
 ```nm -u [binary]```
 

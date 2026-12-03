@@ -16,7 +16,7 @@ VNC-accessible virtual X server
 
 ```Xvnc :1 -depth [24]```
 
-**Start with password file**
+**ابدأ بملف كلمة المرور**
 
 ```Xvnc :1 -PasswordFile [~/.vnc/passwd]```
 

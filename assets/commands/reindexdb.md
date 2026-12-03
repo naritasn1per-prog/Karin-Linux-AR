@@ -48,7 +48,7 @@ Rebuild PostgreSQL database indexes
 > All databases.
 
 **-s**, **--system**
-> System catalogs only.
+> كتالوجات النظام فقط.
 
 **--concurrently**
 > Concurrent reindex.

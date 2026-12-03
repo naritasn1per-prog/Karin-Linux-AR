@@ -53,7 +53,7 @@ Runit logging daemon with auto-rotation
 > Character replacement specification.
 
 **-l** _len_
-> Set maximum line length.
+> ضبط الحد الأقصى لطول الخط.
 
 **-b** _buflen_
 > Set buffer length (default 1024).

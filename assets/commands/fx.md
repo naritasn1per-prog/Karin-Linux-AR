@@ -12,7 +12,7 @@ interactive JSON viewer and processor
 
 ```cat [data.json] | fx '.items'```
 
-**Filter with expression**
+**التصفية باستخدام تعبير**
 
 ```cat [data.json] | fx '.[] | select(.active)'```
 

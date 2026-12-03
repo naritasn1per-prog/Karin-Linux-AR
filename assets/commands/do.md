@@ -16,7 +16,7 @@ command repetition utility
 
 ```do -i [2] [command]```
 
-**Execute until success**
+**نفذ حتى النجاح**
 
 ```do -s [command]```
 

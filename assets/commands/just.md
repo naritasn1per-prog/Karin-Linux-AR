@@ -12,7 +12,7 @@ command runner similar to make but focused on running project-specific
 
 ```just```
 
-**Run a specific recipe**
+**تشغيل وصفة محددة**
 
 ```just [recipe_name]```
 
@@ -67,7 +67,7 @@ command runner similar to make but focused on running project-specific
 > Select recipe with chooser.
 
 **-s**, **--show** _recipe_
-> Show recipe definition.
+> اعرض تعريف الوصفة.
 
 **--summary**
 > List recipes one per line.

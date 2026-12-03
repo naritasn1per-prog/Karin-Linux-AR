@@ -24,7 +24,7 @@ displays a cute cat that chases the mouse cursor around the screen
 
 ```oneko -speed [16]```
 
-**Follow specific window**
+**اتبع نافذة محددة**
 
 ```oneko -name "[window_name]"```
 

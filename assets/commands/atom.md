@@ -46,7 +46,7 @@ The editor emphasized community packages and Git integration.
 > Wait for window to close
 
 **--dev**
-> Run in development mode
+> تشغيل في وضع التطوير
 
 **--safe**
 > عطّل كل الحزم

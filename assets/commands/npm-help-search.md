@@ -8,7 +8,7 @@ searches npm help documentation
 
 ```npm help-search [term]```
 
-**Search with long output**
+**البحث مع الانتاج الطويل**
 
 ```npm help-search -l [term]```
 
@@ -19,7 +19,7 @@ searches npm help documentation
 # PARAMETERS
 
 **-l**, **--long**
-> Show full descriptions.
+> اعرض الأوصاف الكاملة.
 
 # DESCRIPTION
 

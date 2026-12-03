@@ -8,7 +8,7 @@ manage Docker system resources and disk usage
 
 ```docker system df```
 
-**Show detailed disk usage**
+**أظهر استخدام القرص التفصيلي**
 
 ```docker system df -v```
 

@@ -73,7 +73,7 @@ package manager for OCaml libraries
 > Set syntax extension.
 
 **-d**
-> Show package directory.
+> اعرض دليل الحزم.
 
 **-r**
 > Recursive dependencies.

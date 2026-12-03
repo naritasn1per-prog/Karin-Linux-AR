@@ -37,7 +37,7 @@ Open with specific **window size**
 > Set initial window size (width x height)
 
 **--new-window**
-> Always open a new window
+> افتح دائما نافذة جديدة
 
 **--quit, -q**
 > Close all Nemo windows

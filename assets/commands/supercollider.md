@@ -39,7 +39,7 @@ Audio synthesis programming language interpreter
 # PARAMETERS
 
 **-d** _path_
-> Set runtime directory.
+> ضبط وقت التشغيل دليل.
 
 **-D**
 > Enter daemon mode (no user input).

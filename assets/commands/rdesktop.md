@@ -12,7 +12,7 @@ Open-source Remote Desktop Protocol (RDP) client
 
 ```rdesktop -u [username] -p [password] -f [host]```
 
-**Use a custom resolution**
+**استخدم قرار مخصص**
 
 ```rdesktop -u [username] -p [password] -g [1920]x[1080] [host]```
 

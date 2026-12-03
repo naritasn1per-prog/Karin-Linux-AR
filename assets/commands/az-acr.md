@@ -16,7 +16,7 @@ Manage Azure Container Registries
 
 ```az acr list -o table```
 
-**Build and push an image**
+**بناء صورة ورفعها**
 
 ```az acr build -t [image:tag] -r [registry-name] [./source-directory]```
 

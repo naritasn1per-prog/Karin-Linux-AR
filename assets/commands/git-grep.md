@@ -8,7 +8,7 @@ Search patterns in tracked files
 
 ```git grep "[pattern]"```
 
-**Search with line numbers**
+**البحث مع أرقام الأسطر**
 
 ```git grep -n "[pattern]"```
 

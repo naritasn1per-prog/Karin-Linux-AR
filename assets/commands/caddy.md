@@ -52,7 +52,7 @@ The server is designed for ease of use while maintaining high performance and se
 > Validate Caddyfile
 
 **file-server**
-> Quick file server mode
+> ملف سريع خادم الوضع
 
 **reverse-proxy**
 > Quick reverse proxy mode

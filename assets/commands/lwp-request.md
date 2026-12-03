@@ -67,16 +67,16 @@ command-line HTTP client from the LWP suite
 > Print request content/body.
 
 **-e**
-> Print response headers.
+> طباعة ترويسات الاستجابة.
 
 **-s**
-> Print response status.
+> حالة استجابة الطباعة.
 
 **-S**
 > Print request URL.
 
 **-U**
-> Print request headers.
+> طباعة ترويسات الطلب.
 
 **-t** _SECONDS_
 > Timeout.

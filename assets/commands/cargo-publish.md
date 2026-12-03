@@ -24,7 +24,7 @@ Upload a package to a registry
 
 ```cargo publish --registry [my-registry]```
 
-**Publish specific package**
+**انشر حزمة محددة**
 
 ```cargo publish -p [crate_name]```
 

@@ -55,7 +55,7 @@ Combine filters with **exact** matching
 > Search only sync databases
 
 **--name _pattern_**
-> Filter by package name
+> تصفية حسب اسم الحزمة
 
 **--group _name_**
 > Filter by group membership

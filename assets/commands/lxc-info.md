@@ -38,7 +38,7 @@ Display **help**
 > Show specific config value
 
 **-S, --stats**
-> Show usage statistics
+> اعرض إحصائيات الاستخدام
 
 **-?, --help**
 > يعرض معلومات المساعدة

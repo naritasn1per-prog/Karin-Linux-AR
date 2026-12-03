@@ -42,7 +42,7 @@ Display the number of **processes for each user**
 > Display memory consumption for each process
 
 **-d**
-> Display disk information
+> عرض معلومات القرص
 
 **-c**
 > Display the full command line (including arguments) for each process

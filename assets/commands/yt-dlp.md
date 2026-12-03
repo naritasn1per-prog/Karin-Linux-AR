@@ -28,11 +28,11 @@ Feature-rich video downloader fork
 
 ```yt-dlp -f "bestvideo+bestaudio" [url]```
 
-**Download entire playlist**
+**تحميل قائمة التشغيل بأكملها**
 
 ```yt-dlp [playlist_url]```
 
-**Download with subtitles**
+**تحميل مع ترجمات**
 
 ```yt-dlp --write-subs --sub-lang en [url]```
 

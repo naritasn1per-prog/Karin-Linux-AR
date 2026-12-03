@@ -34,7 +34,7 @@ Go programming language toolchain
 > Compile packages and dependencies.
 
 **run**
-> Compile and run program.
+> تجميع وتشغيل البرنامج.
 
 **test**
 > يشغّل الاختبارات.

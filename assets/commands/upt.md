@@ -20,7 +20,7 @@ Unified command interface for native package managers
 
 ```upt upgrade```
 
-**Update the package index**
+**تحديث فهرس الحزمة**
 
 ```upt update```
 

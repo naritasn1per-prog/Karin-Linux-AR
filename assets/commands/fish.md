@@ -49,7 +49,7 @@ _FILE_
 > Act as login shell.
 
 **-p**, **--profile** _FILE_
-> Output profiling data.
+> بيانات تحديد ملامح المخرجات.
 
 **--help**
 > يعرض معلومات المساعدة.

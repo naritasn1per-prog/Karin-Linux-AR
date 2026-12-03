@@ -12,7 +12,7 @@ Authentication and authorization server with multi-factor support
 
 ```authelia crypto hash generate argon2```
 
-**Generate random secret**
+**توليد سر عشوائي**
 
 ```authelia crypto rand --length [64]```
 

@@ -88,7 +88,7 @@ Start the **HTTP API** and browser app
 
 **--no-tables**
 
-> Skip table detection.
+> تخطي كشف الجدول.
 
 **--no-formulas**
 

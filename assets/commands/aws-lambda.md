@@ -67,7 +67,7 @@ Lambda supports multiple runtimes including Python, Node.js, Java, Go, Ruby, .NE
 > Deploy new function code
 
 **update-function-configuration**
-> Change function settings
+> تغيير إعدادات الدالة
 
 **publish-version**
 > Create an immutable version snapshot

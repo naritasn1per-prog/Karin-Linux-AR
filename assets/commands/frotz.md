@@ -66,7 +66,7 @@ The tool provides terminal and graphical interfaces for playing these games, wit
 > يعطّل تلوين المخرجات.
 
 **-e**
-> Enable sound effects.
+> تمكين المؤثرات الصوتية.
 
 **-f** _color_
 > Foreground color.
@@ -90,7 +90,7 @@ The tool provides terminal and graphical interfaces for playing these games, wit
 > Load a saved game file on startup.
 
 **-m**
-> Enable mouse support.
+> تمكين دعم الماوس.
 
 **-o**
 > Watch object movement.
@@ -123,7 +123,7 @@ The tool provides terminal and graphical interfaces for playing these games, wit
 > Set Tandy bit.
 
 **-u** _n_
-> Number of undo slots.
+> عدد فتحات التراجع.
 
 **-v**
 > يعرض معلومات الإصدار.

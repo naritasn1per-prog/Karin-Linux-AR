@@ -70,7 +70,7 @@ distributed version control with integrated project management
 > Revert files to their committed state.
 
 **branch**
-> Create or list branches.
+> إنشاء أو قائمة الفروع.
 
 **pull**
 > Pull from remote.

@@ -97,7 +97,7 @@ View page **source** code
 > Open menu
 
 **d**
-> Download current link
+> تحميل الرابط الحالي
 
 **q**
 > Quit browser

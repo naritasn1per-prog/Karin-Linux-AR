@@ -36,7 +36,7 @@ text-based web browser
 
 ```lynx -post_data [url] < [data_file]```
 
-**Set a custom user agent**
+**تعيين وكيل مستخدم مخصص**
 
 ```lynx -useragent="[MyAgent/1.0]" [url]```
 

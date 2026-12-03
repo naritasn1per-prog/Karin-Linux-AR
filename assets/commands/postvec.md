@@ -55,7 +55,7 @@ Point a database at a **remote** postvec server
 > Enable a model on disk and load it.
 
 **model deactivate** _name_
-> Stop serving a model.
+> توقف عن خدمة نموذج.
 
 **model upgrade --all**
 > Upgrade installed models.

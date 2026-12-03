@@ -4,7 +4,7 @@ dynamic linker/loader
 
 # TLDR
 
-**Run with library path**
+**تشغيل مع مسار المكتبة**
 
 ```LD_LIBRARY_PATH=[/path/to/libs] [program]```
 

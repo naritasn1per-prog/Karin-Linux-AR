@@ -22,7 +22,7 @@ Display with **dash** underlines
 > Use dashes (-) for underlining
 
 **-t, --terminal** _TYPE_
-> Override terminal type
+> تجاوز نوع المحطة الطرفية
 
 # DESCRIPTION
 

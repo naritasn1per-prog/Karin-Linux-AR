@@ -68,7 +68,7 @@ Both types use target groups to route requests to registered targets like EC2 in
 > Create a new target group.
 
 **delete-target-group**
-> Remove a target group.
+> إزالة مجموعة مستهدفة.
 
 **describe-target-health**
 > Check health of targets in a group.

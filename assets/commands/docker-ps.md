@@ -12,7 +12,7 @@ list Docker containers and their status
 
 ```docker ps -a```
 
-**List with custom format**
+**قائمة مع تنسيق مخصص**
 
 ```docker ps --format "{{.ID}}: {{.Names}}"```
 

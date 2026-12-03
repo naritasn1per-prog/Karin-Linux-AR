@@ -71,7 +71,7 @@ The tool can list services, monitor message traffic, inspect object hierarchies,
 > Examine object interfaces
 
 **get-property**
-> Read a property value
+> اقرأ قيمة العقار
 
 **set-property**
 > تعيين قيمة خاصية

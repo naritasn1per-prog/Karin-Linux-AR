@@ -113,7 +113,7 @@ Haskell build tool and project manager
 > Enable benchmark building.
 
 **--file-watch**
-> Rebuild on file changes.
+> إعادة بناء على تغييرات الملف.
 
 **--ghc-options** _OPTS_
 > Additional GHC options.

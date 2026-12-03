@@ -26,7 +26,7 @@ modify image metadata without rebuilding
 > Tag for the mutated image.
 
 **--label** _key=value_
-> Add or override a label.
+> إضافة أو تجاوز تسمية.
 
 **--entrypoint** _cmd_
 > Set the entrypoint.

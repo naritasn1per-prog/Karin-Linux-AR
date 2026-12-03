@@ -47,7 +47,7 @@ discovers network hosts using ARP
 > Fast mode.
 
 **-l** _FILE_
-> Read ranges from file.
+> قراءة نطاقات من الملف.
 
 **--help**
 > يعرض معلومات المساعدة.

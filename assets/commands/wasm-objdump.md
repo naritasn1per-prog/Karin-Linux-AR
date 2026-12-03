@@ -39,7 +39,7 @@ Display WebAssembly binary file information
 # PARAMETERS
 
 **-h**, **--headers**
-> Print section headers.
+> طباعة ترويسات القسم.
 
 **-d**, **--disassemble**
 > Disassemble function bodies.
@@ -51,7 +51,7 @@ Display WebAssembly binary file information
 > Print raw section contents.
 
 **-j**, **--section** _name_
-> Select specific section.
+> اختر قسماً محدداً.
 
 **-r**, **--reloc**
 > Show relocations with disassembly.

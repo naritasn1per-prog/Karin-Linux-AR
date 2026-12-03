@@ -20,7 +20,7 @@ Search and download torrents from your terminal
 
 ```torrra download "[path/to/file.torrent]" --save-path [path/to/directory]```
 
-**Open the downloads view**
+**افتح طريقة عرض التنزيلات**
 
 ```torrra downloads```
 

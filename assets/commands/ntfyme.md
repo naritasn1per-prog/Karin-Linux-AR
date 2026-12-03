@@ -36,7 +36,7 @@ sends desktop notifications when commands complete
 > Wait for process ID.
 
 **--sound**
-> Play notification sound.
+> تشغيل صوت الإخطار.
 
 **--help**
 > يعرض معلومات المساعدة.

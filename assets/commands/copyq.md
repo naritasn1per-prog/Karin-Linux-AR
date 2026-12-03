@@ -46,7 +46,7 @@ advanced clipboard manager
 > Show the main clipboard history window.
 
 **hide**
-> Hide the main window.
+> اخفِ النافذة الرئيسية.
 
 **toggle**
 > Toggle the main window visibility.

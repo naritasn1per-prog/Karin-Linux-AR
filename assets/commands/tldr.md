@@ -8,7 +8,7 @@ Simplified community-maintained man pages
 
 ```tldr [command]```
 
-**Update the local cache**
+**تحديث ذاكرة التخزين المؤقت المحلية**
 
 ```tldr --update```
 

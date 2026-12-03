@@ -67,7 +67,7 @@ Side-by-side file comparison and merge
 > Ignore all whitespace.
 
 **-t**, **--expand-tabs**
-> Expand tabs to spaces.
+> وسّع الألسنة إلى فراغات.
 
 **--strip-trailing-cr**
 > Strip trailing carriage returns.

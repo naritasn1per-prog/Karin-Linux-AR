@@ -15,7 +15,7 @@ Show available repository candidates for a TeX Live package
 # PARAMETERS
 
 _package_
-> Package name to check.
+> اسم الحزمة للتحقق.
 
 # DESCRIPTION
 

@@ -46,7 +46,7 @@ Docs: https://carvel.dev/ytt/
 
 **--output-files** *dir*
 
-> Write results as files.
+> اكتب النتائج كملفات.
 
 See **ytt --help** for strict mode, warnings, and library paths.
 

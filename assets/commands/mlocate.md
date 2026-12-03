@@ -53,7 +53,7 @@ finds files by searching a pre-built database rather than scanning
 > استخدم نمط ريجكس.
 
 **-d** _path_
-> Use specific database.
+> استخدم قاعدة بيانات محددة.
 
 # DESCRIPTION
 

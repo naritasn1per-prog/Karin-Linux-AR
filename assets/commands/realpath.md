@@ -20,7 +20,7 @@ Resolve absolute canonical file paths
 
 ```realpath --relative-to=[/base/path] [/full/path/file]```
 
-**Get relative base path**
+**الحصول على مسار قاعدة نسبي**
 
 ```realpath --relative-base=[/base] [/base/subdir/file]```
 
@@ -72,7 +72,7 @@ realpath is part of GNU coreutils and provides similar functionality to the read
 > Print relative path if below base.
 
 **-q**, **--quiet**
-> Suppress error messages.
+> قمع رسائل الخطأ.
 
 **-z**, **--zero**
 > End each output line with NUL.

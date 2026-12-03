@@ -53,7 +53,7 @@ TigerVNC remote desktop viewer
 > Use all monitors in fullscreen.
 
 **-Maximize**
-> Maximize viewer window.
+> تعظيم نافذة المشاهد.
 
 **-ViewOnly**
 > Disable keyboard and mouse input.
@@ -68,7 +68,7 @@ TigerVNC remote desktop viewer
 > Tunnel through SSH gateway.
 
 **-passwd** _file_
-> Password file location.
+> موقع ملف كلمة المرور.
 
 **-geometry** _WxH+X+Y_
 > Initial window position and size.

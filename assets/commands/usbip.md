@@ -62,7 +62,7 @@ List **attached** devices
 > List local devices
 
 **-r, --remote** _IP_
-> Remote server address
+> عنوان الخادم البعيد
 
 **-b, --busid** _ID_
 > Device bus ID

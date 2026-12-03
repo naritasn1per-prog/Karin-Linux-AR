@@ -40,7 +40,7 @@ manages Kaggle notebooks from the command line
 > Download kernel files.
 
 **output** _kernel_
-> Download kernel output.
+> نزّل مخرجات النواة.
 
 **status** _kernel_
 > Check kernel run status.

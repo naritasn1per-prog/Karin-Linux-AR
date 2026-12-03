@@ -87,7 +87,7 @@ Show overall **network status**
 > Show all links with status
 
 **-s, --stats**
-> Include link statistics
+> تضمين إحصاءات الارتباط
 
 **-l, --full**
 > Disable output truncation

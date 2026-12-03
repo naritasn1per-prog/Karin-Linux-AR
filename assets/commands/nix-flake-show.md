@@ -33,7 +33,7 @@ _FLAKE-URL_
 > يعرض المخرجات بتنسيق JSON.
 
 **--all-systems**
-> Show all system outputs.
+> اعرض كل مخرجات النظام.
 
 **--help**
 > يعرض معلومات المساعدة.

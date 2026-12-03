@@ -66,7 +66,7 @@ Detailed guide: https://github.com/humblepenguinn/envio/blob/main/docs/usage.md
 
 **set** *profile* *KEY[=value]*... [**-c**] [**-x**]
 
-> Add or update variables.
+> إضافة أو تحديث المتغيرات.
 
 **unset** *profile* *KEY*...
 

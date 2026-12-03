@@ -16,7 +16,7 @@ behavior-driven development test runner
 
 ```cucumber [features/login.feature]:[10]```
 
-**Run with specific tag**
+**تشغيل مع علامة محددة**
 
 ```cucumber --tags @[smoke]```
 

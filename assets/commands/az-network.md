@@ -24,7 +24,7 @@ Manage Azure networking resources
 
 ```az network vnet list -g [resource-group]```
 
-**Create a virtual network**
+**إنشاء شبكة افتراضية**
 
 ```az network vnet create -g [resource-group] --name [myVNet] --address-prefix [10.0.0.0/16]```
 

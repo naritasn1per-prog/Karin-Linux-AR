@@ -71,7 +71,7 @@ Display directory contents in tree format
 > Print full path prefix
 
 **-s**
-> Print size of each file
+> حجم طباعة كل ملف
 
 **-h**
 > Print sizes in human-readable format
@@ -80,7 +80,7 @@ Display directory contents in tree format
 > Print last modification date
 
 **-p**
-> Print file permissions
+> طباعة أذونات الملف
 
 **-u**
 > Print username
@@ -110,7 +110,7 @@ Display directory contents in tree format
 > Sort by last modification time
 
 **-o** _filename_
-> Send output to filename
+> أرسل الإخراج إلى اسم الملف
 
 **--du**
 > Show cumulative directory sizes

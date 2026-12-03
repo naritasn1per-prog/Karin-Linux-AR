@@ -16,7 +16,7 @@ Passive subdomain discovery tool
 
 ```subfinder -d [example.com] -all```
 
-**Show only active hosts**
+**اعرض فقط المضيفين النشطين**
 
 ```subfinder -d [example.com] -active```
 
@@ -59,7 +59,7 @@ The tool is designed for authorized security assessments and bug bounty hunting.
 > Verify active subdomains.
 
 **-silent**
-> Output subdomains only.
+> إخراج النطاقات الفرعية فقط.
 
 **-v**
 > يعرض مخرجات مفصّلة.

@@ -32,7 +32,7 @@ Unified command-line interface for Amazon Web Services.
 
 ```aws lambda invoke --function-name [function_name] [output.json]```
 
-**Use a specific profile**
+**استخدم ملف تعريف معين**
 
 ```aws --profile [profile_name] s3 ls```
 

@@ -60,7 +60,7 @@ Static analysis tool for PHP type safety
 > Initialize psalm.xml.
 
 **--set-baseline** _FILE_
-> Generate baseline file.
+> توليد ملف خط الأساس.
 
 **--use-baseline** _FILE_
 > استخدم ملف خط الأساس.

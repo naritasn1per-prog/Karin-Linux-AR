@@ -16,7 +16,7 @@ Pack repository into AI-friendly format
 
 ```repomix -o [output.txt]```
 
-**Include specific files**
+**تضمين ملفات محددة**
 
 ```repomix --include "[*.ts,*.js]"```
 

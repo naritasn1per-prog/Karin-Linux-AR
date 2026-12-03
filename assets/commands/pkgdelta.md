@@ -19,7 +19,7 @@ Create delta files between package versions
 # PARAMETERS
 
 _OLD_PKG_
-> Original package file.
+> ملف الحزمة الأصلي.
 
 _NEW_PKG_
 > ملف حزمة جديدة.

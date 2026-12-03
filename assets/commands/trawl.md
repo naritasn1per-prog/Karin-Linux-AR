@@ -8,7 +8,7 @@ Print network interface information
 
 ```trawl```
 
-**Show with column names**
+**أظهر مع أسماء الأعمدة**
 
 ```trawl -n```
 

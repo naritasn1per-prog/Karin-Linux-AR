@@ -78,7 +78,7 @@ Remove **orphan** packages
 > List orphan packages
 
 **-j, --abandon**
-> Remove orphan packages
+> إزالة حزم الأيتام
 
 **-k, --diff**
 > Show PKGBUILD diff before building

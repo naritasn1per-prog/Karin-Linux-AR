@@ -60,7 +60,7 @@ It is the main front-end of **Portage**, Gentoo's package management system, and
 > Synchronize the configured repositories (equivalent to **emaint sync --auto**).
 
 **-a**, **--ask**
-> Ask before proceeding.
+> اسأل قبل المتابعة.
 
 **-p**, **--pretend**
 > Show what would be done without doing it.

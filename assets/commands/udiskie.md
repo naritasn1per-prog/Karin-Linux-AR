@@ -65,7 +65,7 @@ Enable **verbose** output
 > Disable pop-up notifications
 
 **-t**, **--tray**
-> Show system tray icon
+> إظهار أيقونة صينية النظام
 
 **-s**, **--smart-tray**
 > Show tray icon that auto-hides when there is no action available
@@ -92,7 +92,7 @@ Enable **verbose** output
 > Cache passwords for the specified number of minutes
 
 **--no-password-cache**
-> Disable password caching
+> عطّل التخزين المؤقت لكلمة المرور
 
 **--event-hook** _COMMAND_
 > Execute command on device events

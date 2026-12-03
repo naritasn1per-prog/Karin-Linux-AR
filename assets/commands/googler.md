@@ -20,7 +20,7 @@ Google search from the terminal
 
 ```googler -n [5] [query]```
 
-**Open result in browser**
+**فتح النتيجة في المتصفح**
 
 ```googler --open [query]```
 

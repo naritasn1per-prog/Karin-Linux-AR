@@ -12,7 +12,7 @@ networkManager system tray applet
 
 ```nm-applet --indicator```
 
-**Start with debug output**
+**ابدأ مع إخراج التصحيح**
 
 ```nm-applet --debug```
 

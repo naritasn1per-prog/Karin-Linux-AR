@@ -40,7 +40,7 @@ gcloud CLI configuration management
 
 ```gcloud config configurations list```
 
-**Rename a configuration**
+**أعد تسمية إعداد**
 
 ```gcloud config configurations rename [name] --new-name=[new_name]```
 

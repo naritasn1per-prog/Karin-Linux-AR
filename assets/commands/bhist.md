@@ -16,7 +16,7 @@ Display historical information about LSF batch jobs
 
 ```bhist -a -u all```
 
-**Show detailed history**
+**أظهر التاريخ المفصل**
 
 ```bhist -l [job_id]```
 

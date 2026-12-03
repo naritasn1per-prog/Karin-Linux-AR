@@ -61,7 +61,7 @@ List containers matching a **regex filter**
 > Custom columns for fancy output
 
 **-1**
-> One container per line
+> حاوية واحدة لكل خط
 
 **--filter** _regex_
 > Filter container names by regular expression

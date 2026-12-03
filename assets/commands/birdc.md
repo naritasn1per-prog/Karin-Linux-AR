@@ -51,7 +51,7 @@ The tool is the primary interface for monitoring and controlling BIRD.
 > Display routing table
 
 **show interfaces**
-> Show network interfaces
+> أظهر واجهات الشبكة
 
 **show status**
 > Show daemon status

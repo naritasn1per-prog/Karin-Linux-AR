@@ -49,7 +49,7 @@ Secure tunneling and sharing platform
 > Copy files to/from shares
 
 **status**
-> Show environment status
+> أظهر حالة البيئة
 
 **disable**
 > Disable zrok environment

@@ -12,7 +12,7 @@ extracts specific fields from input
 
 ```nth -d "," [1] < [file.csv]```
 
-**Extract multiple fields**
+**استخراج حقول متعددة**
 
 ```nth [1] [3] [5] < [file.txt]```
 

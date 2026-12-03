@@ -16,7 +16,7 @@ Laravel's command-line interface for PHP development tasks.
 
 ```php artisan migrate```
 
-**Create a new controller**
+**إنشاء وحدة تحكم جديدة**
 
 ```php artisan make:controller [UserController]```
 
@@ -24,7 +24,7 @@ Laravel's command-line interface for PHP development tasks.
 
 ```php artisan make:model [Post] --migration```
 
-**Generate application key**
+**توليد مفتاح التطبيق**
 
 ```php artisan key:generate```
 

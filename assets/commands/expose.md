@@ -51,7 +51,7 @@ localhost tunneling service for public URL access
 > Set the authentication token manually.
 
 **--subdomain** _NAME_
-> Use a custom subdomain.
+> استخدم نطاق فرعي مخصص.
 
 **--basicAuth** _USER:PASS_
 > Add basic HTTP authentication to the tunnel.

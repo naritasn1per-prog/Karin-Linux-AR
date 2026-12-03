@@ -8,7 +8,7 @@ Fast and user-friendly build system
 
 ```meson setup [builddir]```
 
-**Configure with options**
+**اضبط مع خيارات**
 
 ```meson setup [builddir] -D[option=value]```
 

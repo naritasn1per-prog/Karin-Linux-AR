@@ -4,7 +4,7 @@ DICT protocol dictionary server daemon
 
 # TLDR
 
-**Start dictionary server**
+**ابدأ خادم القاموس**
 
 ```dictd```
 

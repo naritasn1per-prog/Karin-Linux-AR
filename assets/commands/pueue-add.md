@@ -37,7 +37,7 @@ Add commands to the pueue task queue
 > إضافة إلى المجموعة.
 
 **--delay** _duration_
-> Delay before starting.
+> تأخير قبل البدء.
 
 **--stashed**
 > Add as stashed (paused).

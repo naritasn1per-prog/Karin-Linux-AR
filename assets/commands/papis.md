@@ -4,7 +4,7 @@ command-line bibliography manager
 
 # TLDR
 
-**Add document from file**
+**إضافة مستند من ملف**
 
 ```papis add [document.pdf]```
 
@@ -60,7 +60,7 @@ command-line bibliography manager
 > Remove document.
 
 **rename**
-> Rename document folder.
+> أعد تسمية مجلد المستند.
 
 **doctor**
 > Check and fix document metadata.

@@ -12,7 +12,7 @@ lightweight web browser
 
 ```midori [https://example.com]```
 
-**Open a private window**
+**افتح نافذة خاصة**
 
 ```midori --private-window [https://example.com]```
 

@@ -72,7 +72,7 @@ Manage GitHub releases and distribution assets
 > Release notes.
 
 **-F**, **--notes-file** _file_
-> Read notes from file.
+> قراءة الملاحظات من الملف.
 
 **--draft**
 > Create as draft.
@@ -87,7 +87,7 @@ Manage GitHub releases and distribution assets
 > Target branch or commit SHA for tag creation.
 
 **--latest**
-> Mark as latest release.
+> مارك كآخر إصدار.
 
 **--verify-tag**
 > Abort release if the given tag does not exist in the remote repository.

@@ -65,7 +65,7 @@ Teleport unified infrastructure access client
 > Secure copy files.
 
 **join** _session-id_
-> Join an active session.
+> انضم إلى جلسة نشطة.
 
 **play** _session-id_
 > Replay a recorded session.
@@ -77,13 +77,13 @@ Teleport unified infrastructure access client
 > Manage Kubernetes access.
 
 **db** ls|login|connect|logout
-> Manage database access.
+> إدارة الوصول إلى قاعدة البيانات.
 
 **apps** ls|login|logout
 > Manage application access.
 
 **request** create|ls|show|review
-> Manage access requests.
+> إدارة طلبات الوصول.
 
 **config**
 > Generate SSH config for native SSH client.
@@ -106,7 +106,7 @@ Teleport unified infrastructure access client
 > Session credential TTL. Default: 12h.
 
 **--identity** _file_
-> Path to identity file.
+> المسار إلى ملف الهوية.
 
 **--auth** _connector_
 > Authentication connector name.

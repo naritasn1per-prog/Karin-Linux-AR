@@ -50,7 +50,7 @@ collection of programs automating Debian package building
 > Install into debian/tmp.
 
 **dh_auto_test**
-> Run upstream test suite.
+> تشغيل جناح اختبار المنبع.
 
 **dh_auto_clean**
 > Clean upstream build.
@@ -74,7 +74,7 @@ collection of programs automating Debian package building
 > Calculate shared library dependencies.
 
 **dh_gencontrol**
-> Generate control file.
+> توليد ملف التحكم.
 
 **dh_builddeb**
 > Build the .deb file.

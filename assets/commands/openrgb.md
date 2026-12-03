@@ -61,7 +61,7 @@ Open source RGB lighting control
 > Set zone size (for resizable zones).
 
 **-p** _PROFILE_
-> Load a saved profile.
+> حمّل ملف تعريف محفوظ.
 
 **--server**
 > Start the SDK server (default port 6742).

@@ -35,7 +35,7 @@ remote terminal application
 # PARAMETERS
 
 _USER@HOST_
-> Remote host connection.
+> اتصال المضيف البعيد.
 
 **--ssh** _CMD_
 > SSH command to use.

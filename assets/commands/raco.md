@@ -16,7 +16,7 @@ Racket package and project management tool
 
 ```raco pkg remove [package-name]```
 
-**Show installed packages**
+**أظهر الحزم المثبتة**
 
 ```raco pkg show```
 

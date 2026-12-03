@@ -12,7 +12,7 @@ Self-hosted Git service with web interface
 
 ```gitea --config [/etc/gitea/app.ini]```
 
-**Generate a secret key**
+**توليد مفتاح سري**
 
 ```gitea generate secret [INTERNAL_TOKEN]```
 
@@ -39,7 +39,7 @@ Self-hosted Git service with web interface
 # PARAMETERS
 
 **web**
-> Start the web server.
+> ابدأ تشغيل خادم الويب.
 
 **admin**
 > Perform admin operations: manage users (**user**), auth sources (**auth**), or regenerate hooks/keys (**regenerate**).

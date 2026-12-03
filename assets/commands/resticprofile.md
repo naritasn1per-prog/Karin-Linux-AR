@@ -28,7 +28,7 @@ Manage restic backup profiles and schedules
 
 ```resticprofile forget```
 
-**Unschedule all profiles**
+**ألغِ جدولة كل الملفات الشخصية**
 
 ```resticprofile unschedule --all```
 
@@ -101,7 +101,7 @@ Manage restic backup profiles and schedules
 > Display parsed configuration.
 
 **unschedule**
-> Remove scheduled tasks.
+> إزالة المهام المجدولة.
 
 **status**
 > Show scheduled job status.

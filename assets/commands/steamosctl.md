@@ -36,7 +36,7 @@ SteamOS system and hardware management tool
 
 ```steamosctl get-available-performance-profiles```
 
-**Switch to desktop mode**
+**التبديل إلى وضع سطح المكتب**
 
 ```steamosctl switch-to-desktop-mode```
 

@@ -16,7 +16,7 @@ manages MaxCompute authentication for the odpscmd console
 
 ```odpscmd auth whoami```
 
-**Clear stored credentials**
+**امسح بيانات الاعتماد المخزنة**
 
 ```odpscmd auth clear```
 

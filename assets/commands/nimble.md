@@ -49,7 +49,7 @@ _COMMAND_
 > يثبّت الحزمة.
 
 **build**
-> Build current project.
+> بناء المشروع الحالي.
 
 **run**
 > Build and run.

@@ -27,7 +27,7 @@ Mount with **keyfile**
 # PARAMETERS
 
 **-t, --text**
-> Use text user interface
+> استخدم واجهة مستخدم النص
 
 **-c, --create**
 > Create a new volume

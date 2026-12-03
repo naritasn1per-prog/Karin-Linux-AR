@@ -19,7 +19,7 @@ High-precision scientific calculator
 # PARAMETERS
 
 _file_
-> Session file to open.
+> ملف الجلسة لفتحه.
 
 **--help**
 > يعرض المساعدة.

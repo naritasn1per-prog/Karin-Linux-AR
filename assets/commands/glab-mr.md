@@ -65,7 +65,7 @@ Manage GitLab merge requests from the command line
 > Revoke approval of a merge request.
 
 **close**
-> Close a merge request.
+> أغلق طلب الدمج.
 
 **reopen**
 > Reopen a closed merge request.

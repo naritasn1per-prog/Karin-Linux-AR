@@ -57,10 +57,10 @@ test runner for .NET projects
 > Test logger.
 
 **--collect** _data_
-> Enable data collector.
+> تمكين جامع البيانات.
 
 **--blame**
-> Run tests in blame mode.
+> تشغيل الاختبارات في وضع اللوم.
 
 **-r**, **--results-directory** _dir_
 > Results directory.

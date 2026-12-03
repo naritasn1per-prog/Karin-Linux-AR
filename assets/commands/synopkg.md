@@ -63,7 +63,7 @@ Show the installed **version** of a package
 > إزالة الحزمة المثبتة
 
 **start** _package_
-> Start a package service
+> ابدأ خدمة الباقة
 
 **stop** _package_
 > Stop a package service

@@ -64,10 +64,10 @@ Available on most Linux distributions via package managers. For visual CIDR nota
 # OUTPUT FIELDS
 
 **Network**
-> First address in subnet
+> العنوان الأول في الشبكة الفرعية
 
 **Broadcast**
-> Last address in subnet
+> العنوان الأخير في الشبكة الفرعية
 
 **HostMin/HostMax**
 > Usable address range

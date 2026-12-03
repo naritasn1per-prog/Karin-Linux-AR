@@ -58,7 +58,7 @@ Manage custom virtual machine images in Azure
 # PARAMETERS
 
 **--name** **-n**
-> The name of the image.
+> اسم الصورة.
 
 **--resource-group** **-g**
 > اسم مجموعة الموارد.

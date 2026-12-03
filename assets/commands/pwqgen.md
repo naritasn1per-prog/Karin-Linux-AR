@@ -23,7 +23,7 @@ Create secure dictionary-based passphrases
 # PARAMETERS
 
 **random=N**
-> Number of random words.
+> عدد الكلمات العشوائية.
 
 **count=N**
 > Number of passphrases.

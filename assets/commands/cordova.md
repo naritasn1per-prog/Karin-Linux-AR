@@ -73,7 +73,7 @@ hybrid mobile app development framework
 > Copy files into platform directories for building.
 
 **--release**
-> Build in release mode.
+> بناء في وضع الإفراج.
 
 **--device**
 > Deploy to connected device instead of emulator.

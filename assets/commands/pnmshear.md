@@ -19,7 +19,7 @@ Shear PNM images horizontally
 # PARAMETERS
 
 _angle_
-> Shear angle in degrees.
+> زاوية القص في درجات.
 
 **-background** _color_
 > Fill color for new areas.

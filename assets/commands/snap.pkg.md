@@ -123,7 +123,7 @@ Review **recent system changes** made by snapd
 > Allow classic confinement
 
 **--devmode**
-> Enable development mode
+> تمكين وضع التطوير
 
 # DESCRIPTION
 

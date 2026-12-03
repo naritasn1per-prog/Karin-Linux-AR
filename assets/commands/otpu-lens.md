@@ -94,7 +94,7 @@ Lost events are reported in each profile's **hwtrace** metadata, as notes, and o
 > Listen port (default **0**, ephemeral).
 
 **open** **--no-browser**
-> Do not launch a browser.
+> لا تطلق متصفح.
 
 # CAVEATS
 

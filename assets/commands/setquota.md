@@ -8,7 +8,7 @@ Set disk quotas from the command line
 
 ```sudo setquota -u [username] [block-soft] [block-hard] [inode-soft] [inode-hard] [/path/to/filesystem]```
 
-**Set quota for a group**
+**تعيين حصة لمجموعة**
 
 ```sudo setquota -g [groupname] [block-soft] [block-hard] [inode-soft] [inode-hard] [/path/to/filesystem]```
 

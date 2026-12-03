@@ -51,7 +51,7 @@ Create **virtual interface** in monitor mode
 > Show connected station information
 
 **interface add** _NAME_ **type** _MODE_
-> Create virtual interface
+> إنشاء واجهة افتراضية
 
 **del**
 > Delete interface

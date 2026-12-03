@@ -70,7 +70,7 @@ _text_
 > Format message as fixed-width text.
 
 **--no-preview**
-> Disable link previews.
+> عطّل معاينات الارتباط.
 
 **--silent**
 > Send without a notification.

@@ -51,7 +51,7 @@ Manage Proxmox VE virtual machines
 > Modify VM configuration
 
 **start** _vmid_
-> Start a virtual machine
+> بدء تشغيل جهاز ظاهري
 
 **stop** _vmid_
 > Stop a virtual machine (hard shutdown)

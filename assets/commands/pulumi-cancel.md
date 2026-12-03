@@ -8,7 +8,7 @@ Cancel an ongoing Pulumi stack update
 
 ```pulumi cancel```
 
-**Cancel in specific stack**
+**إلغاء في كومة محددة**
 
 ```pulumi cancel -s [stack]```
 

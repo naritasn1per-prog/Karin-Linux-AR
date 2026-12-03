@@ -39,7 +39,7 @@ Submit to specific **queue**
 > Standard output file path
 
 **-e _path_**
-> Standard error file path
+> مسار ملف الخطأ القياسي
 
 **-j oe**
 > Join stdout and stderr

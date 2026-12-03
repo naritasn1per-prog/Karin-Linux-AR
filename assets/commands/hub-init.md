@@ -28,7 +28,7 @@ Initialize a git repository and add a GitHub remote
 > الوضع الصامت.
 
 **--template** _dir_
-> Use template directory.
+> استخدم دليل القالب.
 
 # DESCRIPTION
 

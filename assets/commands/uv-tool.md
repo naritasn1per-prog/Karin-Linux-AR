@@ -24,7 +24,7 @@ Install and run Python CLI tools
 
 ```uv tool list```
 
-**Upgrade a specific tool**
+**ترقية أداة محددة**
 
 ```uv tool upgrade [tool]```
 

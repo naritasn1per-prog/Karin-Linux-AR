@@ -32,7 +32,7 @@ microPython remote control tool
 
 ```mpremote ls```
 
-**Mount local directory**
+**جبل الدليل المحلي**
 
 ```mpremote mount [.]```
 

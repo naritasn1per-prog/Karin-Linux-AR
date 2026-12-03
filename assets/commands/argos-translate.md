@@ -12,7 +12,7 @@ Offline neural machine translation
 
 ```echo "[Text]" | argos-translate --from-lang [en] --to-lang [de]```
 
-**Translate from a file**
+**ترجمة من ملف**
 
 ```argos-translate --from-lang [en] --to-lang [fr] < [input.txt]```
 

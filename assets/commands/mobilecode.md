@@ -50,7 +50,7 @@ Open-source AI coding agent with iOS and Android device previews
 > Model to use, in **provider/model** form (for example **anthropic/claude-sonnet-4**).
 
 **--continue**, **-c**
-> Resume the last session.
+> استئناف الجلسة الأخيرة.
 
 **--session**, **-s** _ID_
 > Continue a specific session by ID.

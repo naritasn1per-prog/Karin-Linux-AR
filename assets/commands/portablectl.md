@@ -36,7 +36,7 @@ Check if image is **attached**
 > List discovered portable service images
 
 **attach**
-> Attach image to system
+> إرفاق صورة إلى النظام
 
 **detach**
 > Detach image from system

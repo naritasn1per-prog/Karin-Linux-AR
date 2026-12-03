@@ -39,7 +39,7 @@ _IP-ADDRESS_
 > Network port.
 
 **-s** _SERIAL_
-> Serial number filter.
+> مرشح الرقم التسلسلي.
 
 **--help**
 > يعرض معلومات المساعدة.

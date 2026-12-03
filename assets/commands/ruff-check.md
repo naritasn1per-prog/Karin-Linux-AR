@@ -34,10 +34,10 @@ Run Ruff linter on Python code
 > Auto-fix violations.
 
 **--select** _rules_
-> Enable specific rules.
+> تمكين قواعد محددة.
 
 **--ignore** _rules_
-> Ignore specific rules.
+> تجاهل القواعد المحددة.
 
 **--watch**
 > Watch for file changes.

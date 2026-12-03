@@ -20,7 +20,7 @@ runs jobs in parallel, utilizing multiple CPU cores
 
 ```parallel [wget {}] ::: [url1] [url2]```
 
-**Multiple input sources**
+**مصادر إدخال متعددة**
 
 ```parallel [convert {1} {2}] ::: [*.jpg] ::: [--resize 50%]```
 

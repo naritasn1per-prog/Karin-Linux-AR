@@ -4,7 +4,7 @@ Check and prepare RabbitMQ upgrades
 
 # TLDR
 
-**Check upgrade readiness**
+**تحقق من الاستعداد الترقية**
 
 ```rabbitmq-upgrade await_online_quorum_plus_one```
 

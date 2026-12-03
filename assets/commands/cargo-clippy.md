@@ -12,7 +12,7 @@ Rust linter for catching common mistakes
 
 ```cargo clippy --all-targets```
 
-**Lint with all features**
+**لينت مع جميع الميزات**
 
 ```cargo clippy --all-features```
 

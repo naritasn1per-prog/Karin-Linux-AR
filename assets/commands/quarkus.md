@@ -73,7 +73,7 @@ CLI for Kubernetes-native Java framework
 > Deploy application.
 
 **image build**
-> Build container image.
+> بناء صورة حاوية.
 
 **--help**
 > يعرض المساعدة.

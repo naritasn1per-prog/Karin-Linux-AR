@@ -52,7 +52,7 @@ Commonly used as an application launcher, file picker, or general selection inte
 > Font or font pattern
 
 **-nb** _color_
-> Normal background color
+> لون الخلفية العادي
 
 **-nf** _color_
 > Normal foreground color

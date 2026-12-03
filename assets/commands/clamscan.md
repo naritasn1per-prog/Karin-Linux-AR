@@ -12,7 +12,7 @@ command-line virus scanner
 
 ```clamscan -r [/path/to/dir]```
 
-**Show only infected files**
+**اعرض الملفات المصابة فقط**
 
 ```clamscan -ri [/path/to/dir]```
 

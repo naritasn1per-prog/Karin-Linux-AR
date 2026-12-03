@@ -12,7 +12,7 @@ Mark a Terraform resource as tainted to force replacement on next apply
 
 ```terraform taint -allow-missing module.foo.aws_instance.bar[0]```
 
-**Taint without state lock**
+**تاينت دون قفل الدولة**
 
 ```terraform taint -lock=false aws_instance.example```
 

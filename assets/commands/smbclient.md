@@ -80,7 +80,7 @@ Connect with username and **password**
 # INTERACTIVE COMMANDS
 
 **get** _remote_ [_local_]
-> Download file from share
+> تحميل الملف من حصة
 
 **put** _local_ [_remote_]
 > تحميل الملف للمشاركة
@@ -92,10 +92,10 @@ Connect with username and **password**
 > تغيير الدليل البعيد
 
 **lcd** _directory_
-> Change local directory
+> تغيير الدليل المحلي
 
 **mkdir** _directory_
-> Create remote directory
+> إنشاء دليل بعيد
 
 **rm** _file_
 > احذف الملف البعيد

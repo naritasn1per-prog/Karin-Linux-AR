@@ -20,7 +20,7 @@ Lossy PNG compression via color quantization
 
 ```pngquant [256] [image.png]```
 
-**Compress multiple files**
+**ضغط ملفات متعددة**
 
 ```pngquant [*.png]```
 

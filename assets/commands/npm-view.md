@@ -8,7 +8,7 @@ View npm registry information for a package
 
 ```npm view [package]```
 
-**View a specific field**
+**عرض حقل معين**
 
 ```npm view [package] version```
 

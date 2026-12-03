@@ -90,7 +90,7 @@ lightweight log shipper for Elastic Stack
 > Path to configuration files.
 
 **--path.data** _PATH_
-> Path to data directory.
+> المسار إلى دليل البيانات.
 
 **--path.logs** _PATH_
 > مسار إلى سجل ملفات.

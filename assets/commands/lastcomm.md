@@ -8,11 +8,11 @@ displays information about previously executed commands from process
 
 ```lastcomm```
 
-**Show commands by user**
+**أظهر الأوامر من قبل المستخدم**
 
 ```lastcomm [username]```
 
-**Show specific command**
+**أظهر أمر محدد**
 
 ```lastcomm --command [vim]```
 
@@ -31,7 +31,7 @@ displays information about previously executed commands from process
 # PARAMETERS
 
 **--command** _name_
-> Filter by command name.
+> تصفية حسب اسم الأمر.
 
 **--user** _name_
 > تصفية حسب المستخدم.

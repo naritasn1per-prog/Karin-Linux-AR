@@ -49,10 +49,10 @@ command-line benchmarking tool that measures command execution time
 > Minimum number of runs (default: 10).
 
 **-M**, **--max-runs** _n_
-> Maximum number of runs.
+> الحد الأقصى لعدد من أشواط.
 
 **-r**, **--runs** _n_
-> Exact number of runs.
+> العدد الدقيق للركض.
 
 **-p**, **--prepare** _cmd_
 > Command to run before each timing run.

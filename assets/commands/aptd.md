@@ -31,7 +31,7 @@ The daemon handles authentication through PolicyKit and queues package operation
 > يفعّل مخرجات تصحيح الأخطاء
 
 **--dummy**
-> Run in simulation mode
+> تشغيل في وضع المحاكاة
 
 **-h**, **--help**
 > يعرض المساعدة

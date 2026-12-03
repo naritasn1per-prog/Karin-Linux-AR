@@ -16,7 +16,7 @@ krypton CLI for SSH key management
 
 ```kr generate --email [email@example.com]```
 
-**Add public key to server**
+**إضافة مفتاح عام إلى الخادم**
 
 ```kr add [user@host]```
 
@@ -43,7 +43,7 @@ krypton CLI for SSH key management
 > إضافة مفتاح إلى المضيف.
 
 **unpair**
-> Remove device pairing.
+> إزالة الاقتران الجهاز.
 
 **--help**
 > يعرض معلومات المساعدة.

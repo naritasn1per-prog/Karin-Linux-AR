@@ -79,7 +79,7 @@ extract
 > Display current restore list
 
 **clear**
-> Clear the restore list
+> امسح قائمة الاستعادة
 
 **extract**
 > Begin extraction of files in restore list

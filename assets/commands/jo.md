@@ -47,7 +47,7 @@ _KEY:=VALUE_
 > Pretty print output.
 
 **@**_FILE_
-> Read value from file.
+> قراءة القيمة من الملف.
 
 **@-**
 > Read value from stdin.

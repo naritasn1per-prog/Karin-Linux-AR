@@ -12,7 +12,7 @@ Remove files from the working tree and index
 
 ```git rm -r [directory/]```
 
-**Remove from index only**
+**إزالة من الفهرس فقط**
 
 ```git rm --cached [file.txt]```
 

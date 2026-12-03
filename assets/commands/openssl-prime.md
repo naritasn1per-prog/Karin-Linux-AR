@@ -12,7 +12,7 @@ tests numbers for primality or generates prime numbers
 
 ```openssl prime -hex [hex-number]```
 
-**Generate random prime**
+**توليد عشوائي رئيس الوزراء**
 
 ```openssl prime -generate -bits [256]```
 
@@ -30,7 +30,7 @@ tests numbers for primality or generates prime numbers
 > Input/output in hexadecimal.
 
 **-generate**
-> Generate a prime number.
+> توليد عدد أولي.
 
 **-bits** _n_
 > Number of bits for generation.

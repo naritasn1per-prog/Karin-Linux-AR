@@ -42,7 +42,7 @@ Trust a gateway by its **certificate SHA256 sum**
 > Client certificate file for authentication
 
 **--user-key=**_file_
-> Client private key file
+> ملف مفتاح العميل الخاص
 
 **--realm=**_realm_
 > Specify authentication realm

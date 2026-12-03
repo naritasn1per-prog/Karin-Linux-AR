@@ -65,7 +65,7 @@ LXC container management tool for Proxmox VE
 > أوقف الحاوية
 
 **enter** _vmid_
-> Access container shell
+> صدفة حاوية الوصول
 
 **exec** _vmid_ _command_
 > Execute command in container
@@ -77,7 +77,7 @@ LXC container management tool for Proxmox VE
 > إزالة حاوية
 
 **resize** _vmid_ _disk_ _size_
-> Resize container disk
+> تغيير حجم قرص حاوية
 
 **shutdown** _vmid_
 > Shut down a container cleanly

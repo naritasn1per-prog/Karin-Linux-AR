@@ -84,7 +84,7 @@ CLI for Kaggle, a data science competition platform
 > Search term for listings.
 
 **--sort-by** _field_
-> Sort results by field.
+> فرز النتائج حسب الحقل.
 
 **--force**
 > Overwrite existing files without prompting.

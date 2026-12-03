@@ -57,7 +57,7 @@ _COMMAND_
 > Show site information.
 
 **update:execute**
-> Run database updates.
+> تشغيل تحديثات قاعدة البيانات.
 
 **--help**
 > يعرض معلومات المساعدة.

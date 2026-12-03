@@ -26,7 +26,7 @@ Transfer files between Tailscale devices
 > إرسال الملف إلى الجهاز.
 
 **get** _directory_
-> Receive pending files.
+> تلقي الملفات المعلقة.
 
 **--wait**
 > انتظر الملفات.

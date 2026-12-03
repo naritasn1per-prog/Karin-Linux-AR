@@ -77,7 +77,7 @@ The tool displays container metrics in a sortable table format with color-coded 
 > Restart selected container
 
 **k**
-> Kill selected container
+> قتل حاوية مختارة
 
 **l**
 > Show container logs

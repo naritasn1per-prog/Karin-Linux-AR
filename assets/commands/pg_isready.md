@@ -4,7 +4,7 @@ checks PostgreSQL server connection readiness
 
 # TLDR
 
-**Check if server is ready**
+**تحقق مما إذا كان الخادم جاهزًا**
 
 ```pg_isready```
 

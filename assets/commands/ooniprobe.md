@@ -20,7 +20,7 @@ detects internet censorship and network interference
 
 ```ooniprobe list results```
 
-**Upload pending results**
+**ارفع النتائج المعلقة**
 
 ```ooniprobe upload```
 
@@ -41,7 +41,7 @@ detects internet censorship and network interference
 > List tests or results.
 
 **upload**
-> Upload pending results.
+> ارفع النتائج المعلقة.
 
 **version**
 > يعرض الإصدار.

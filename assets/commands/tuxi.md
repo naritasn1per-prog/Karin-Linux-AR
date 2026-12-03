@@ -77,7 +77,7 @@ Quick Google answers from the terminal
 > Use most recent cached result instead of fetching.
 
 **-p**
-> Disable pipe support.
+> تعطيل دعم الأنابيب.
 
 **-v**
 > يعرض معلومات الإصدار.

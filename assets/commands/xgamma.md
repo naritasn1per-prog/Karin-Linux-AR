@@ -46,7 +46,7 @@ Adjust X11 display gamma correction
 > شاشة X المطلوب استخدامها.
 
 **-screen** _num_
-> Screen number to adjust.
+> رقم الشاشة لضبطه.
 
 **-quiet**
 > يحجب المخرجات العادية.

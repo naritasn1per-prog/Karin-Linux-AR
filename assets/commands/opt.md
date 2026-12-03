@@ -16,7 +16,7 @@ LLVM optimizer
 
 ```opt -O3 [input.bc] -o [output.bc]```
 
-**Print pass statistics**
+**إحصاءات تمرير الطباعة**
 
 ```opt -stats [input.bc] -o [output.bc]```
 

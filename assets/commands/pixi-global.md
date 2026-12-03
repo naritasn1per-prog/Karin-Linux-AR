@@ -12,7 +12,7 @@ Manage globally installed Pixi packages
 
 ```pixi global list```
 
-**Remove global package**
+**إزالة الحزمة العالمية**
 
 ```pixi global remove [package]```
 

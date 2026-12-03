@@ -8,7 +8,7 @@ Static Composer repository generator
 
 ```satis build [satis.json] [output-dir]```
 
-**Build specific packages**
+**بناء حزم محددة**
 
 ```satis build [satis.json] [output-dir] [vendor/package1] [vendor/package2]```
 

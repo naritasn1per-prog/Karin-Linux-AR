@@ -16,7 +16,7 @@ command-line client for the **aptdaemon** package management service
 
 ```aptdcon --purge "[package]"```
 
-**Upgrade named packages**
+**ترقية الحزم المسماة**
 
 ```aptdcon --upgrade "[package]"```
 

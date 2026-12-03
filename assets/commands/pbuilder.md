@@ -20,7 +20,7 @@ builds Debian packages in chroot
 
 ```pbuilder login```
 
-**Build with distribution**
+**بناء مع التوزيع**
 
 ```pbuilder build --distribution [sid] [package.dsc]```
 

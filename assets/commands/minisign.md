@@ -31,7 +31,7 @@ creates and verifies signatures
 # PARAMETERS
 
 **-G**
-> Generate a new key pair.
+> توليد زوج مفاتيح جديد.
 
 **-S**
 > وقع على ملف.

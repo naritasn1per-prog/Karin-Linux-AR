@@ -24,7 +24,7 @@ CLI application to easily create SSH tunnels
 
 ```mole start alias [name]```
 
-**Show all saved aliases**
+**أظهر كل الأسماء المستعارة المحفوظة**
 
 ```mole show alias```
 

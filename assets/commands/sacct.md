@@ -41,7 +41,7 @@ Display jobs from **one week ago**
 > Show specific job
 
 **-X**, **--allocations**
-> Show only allocations
+> اعرض المخصصات فقط
 
 **-o**, **--format** _fields_
 > تنسيق مخصّص للمخرجات

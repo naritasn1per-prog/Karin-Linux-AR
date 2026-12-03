@@ -70,7 +70,7 @@ shows a standard balance sheet report
 > Use Unicode box-drawing characters.
 
 **--transpose**
-> Swap rows and columns.
+> مبادلة الصفوف والأعمدة.
 
 **--invert**
 > Flip the sign on all amounts.

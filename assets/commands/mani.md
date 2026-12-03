@@ -20,7 +20,7 @@ CLI tool for managing multiple repositories
 
 ```mani exec --tags [frontend] "[command]"```
 
-**Run a predefined task**
+**تشغيل مهمة محددة مسبقا**
 
 ```mani run [task_name]```
 

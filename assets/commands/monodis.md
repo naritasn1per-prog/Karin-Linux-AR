@@ -12,7 +12,7 @@ disassembles
 
 ```monodis --assembly [assembly.dll]```
 
-**Show type definitions**
+**اعرض نوع تعريفات**
 
 ```monodis --typedef [assembly.dll]```
 
@@ -30,13 +30,13 @@ disassembles
 > اعرض طاولة التجميع.
 
 **--typedef**
-> Show type definitions.
+> اعرض نوع تعريفات.
 
 **--typeref**
-> Show type references.
+> أظهر مراجع النوع.
 
 **--methoddef**
-> Show method definitions.
+> اعرض تعريفات الأسلوب.
 
 **--method** _name_
 > Disassemble specific method.

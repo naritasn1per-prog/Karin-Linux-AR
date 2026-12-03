@@ -40,7 +40,7 @@ Navigation is entirely from the keyboard. Many tables are sortable: press **s** 
 > Turn the page on busy days
 
 **Enter**
-> Open the selected game
+> افتح اللعبة المحددة
 
 **←**/**h**, **→**/**l**
 > Previous or next day
@@ -55,7 +55,7 @@ Navigation is entirely from the keyboard. Many tables are sortable: press **s** 
 > Open the full-season schedule
 
 **t**
-> Open the team browser
+> افتح متصفح الفريق
 
 **/**
 > Filter games

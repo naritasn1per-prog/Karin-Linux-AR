@@ -4,7 +4,7 @@ File carving and data recovery tool
 
 # TLDR
 
-**Carve files from image**
+**نحت الملفات من الصورة**
 
 ```scalpel -o [output_dir] [disk.img]```
 
@@ -16,7 +16,7 @@ File carving and data recovery tool
 
 ```sudo scalpel -o [output] [/dev/sda]```
 
-**Preview without carving**
+**معاينة دون نحت**
 
 ```scalpel -p -o [output] [disk.img]```
 
@@ -45,7 +45,7 @@ The tool extracts files from disk images or devices regardless of filesystem sta
 > Preview mode (no extraction).
 
 **-e**
-> Skip block alignment.
+> تخطي محاذاة الكتلة.
 
 **-v**
 > يعرض مخرجات مفصّلة.

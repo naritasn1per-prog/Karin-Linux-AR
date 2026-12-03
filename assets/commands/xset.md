@@ -74,7 +74,7 @@ Set **LED** state
 > ضبط معلمات الجرس
 
 **b on|off**
-> Enable or disable bell
+> تمكين أو تعطيل الجرس
 
 **r [keycode] on|off**
 > Enable or disable auto-repeat for keys
@@ -98,7 +98,7 @@ Set **LED** state
 > Reset font path to default
 
 **q**
-> Query current settings
+> استعلام عن الإعدادات الحالية
 
 **-display display**
 > Specify X display

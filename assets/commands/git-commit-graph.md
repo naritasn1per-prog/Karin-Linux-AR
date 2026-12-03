@@ -43,7 +43,7 @@ Write and verify commit graph files
 > Add to existing graph.
 
 **--split**[=_STRATEGY_]
-> Use incremental graph.
+> استخدم الرسم البياني التزايدي.
 
 **--changed-paths**
 > Compute Bloom filters for changed paths, speeding up history queries like **git log -- path**.

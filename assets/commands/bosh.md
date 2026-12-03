@@ -49,7 +49,7 @@ The tool manages infrastructure provisioning, software deployment, and operation
 > JSON output
 
 **--column** _header_
-> Filter output columns
+> أعمدة إخراج المرشح
 
 # COMMON COMMANDS
 

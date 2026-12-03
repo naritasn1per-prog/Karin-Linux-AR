@@ -8,7 +8,7 @@ Remote execution and configuration management system
 
 ```salt '*' test.ping```
 
-**Run command on minions**
+**تشغيل الأمر على التوابع**
 
 ```salt '*' cmd.run '[command]'```
 

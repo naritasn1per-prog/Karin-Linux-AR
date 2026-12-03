@@ -75,7 +75,7 @@ Unlike compiler warnings, cppcheck performs deeper analysis including flow-sensi
 > Define preprocessor symbol
 
 **--force**
-> Check all configurations
+> تحقق من كل التكوينات
 
 **--inconclusive**
 > Report uncertain results

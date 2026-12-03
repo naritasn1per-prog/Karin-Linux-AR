@@ -24,7 +24,7 @@ Translate or delete characters
 
 ```tr -cd '[:print:]' < [file]```
 
-**Translate spaces to tabs**
+**ترجم المسافات إلى الألسنة**
 
 ```tr ' ' '\t' < [file]```
 

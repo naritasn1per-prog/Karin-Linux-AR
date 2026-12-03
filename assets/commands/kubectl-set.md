@@ -31,7 +31,7 @@ updates resource fields
 # PARAMETERS
 
 **image** _RESOURCE_ _CONTAINER=IMAGE_
-> Update container image.
+> تحديث صورة الحاوية.
 
 **env** _RESOURCE_ _VAR=VALUE_
 > تعيين متغيرات البيئة.

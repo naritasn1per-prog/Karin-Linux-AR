@@ -16,7 +16,7 @@ text-based email client
 
 ```mutt -s "[subject]" -a [file.pdf] -- [recipient@example.com]```
 
-**Open specific mailbox**
+**افتح صندوق بريد محدد**
 
 ```mutt -f [/path/to/mailbox]```
 
@@ -35,7 +35,7 @@ text-based email client
 # PARAMETERS
 
 _ADDRESS_
-> Email recipient address.
+> عنوان مستلم البريد الإلكتروني.
 
 **-s** _SUBJECT_
 > Email subject.

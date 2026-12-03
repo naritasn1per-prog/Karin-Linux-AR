@@ -57,7 +57,7 @@ manage container networking and connectivity
 > Disconnect container from network.
 
 **prune**
-> Remove unused networks.
+> إزالة الشبكات غير المستخدمة.
 
 # DESCRIPTION
 

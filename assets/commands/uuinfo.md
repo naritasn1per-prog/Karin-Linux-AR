@@ -24,7 +24,7 @@ Debug and inspect unique identifiers (UUID, ULID, etc.)
 
 ```uuinfo -f [xid] [id]```
 
-**Try every known format**
+**جرب كل تنسيق معروف**
 
 ```uuinfo -e [id]```
 

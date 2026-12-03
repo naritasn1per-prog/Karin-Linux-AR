@@ -24,7 +24,7 @@ interactive man-in-the-middle proxy for HTTP and HTTPS traffic
 
 ```mitmproxy -s [path/to/script.py]```
 
-**Read flows from a file**
+**قراءة التدفقات من ملف**
 
 ```mitmproxy -r [flows.mitm]```
 

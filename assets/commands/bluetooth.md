@@ -36,7 +36,7 @@ Manage Bluetooth devices interactively
 
 ```bluetoothctl disconnect [MAC_address]```
 
-**Remove a paired device**
+**إزالة جهاز مقترن**
 
 ```bluetoothctl remove [MAC_address]```
 

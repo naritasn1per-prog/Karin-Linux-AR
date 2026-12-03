@@ -4,7 +4,7 @@ displays paper size information
 
 # TLDR
 
-**Show default paper size**
+**اعرض افتراضي حجم ورقة**
 
 ```paperconf```
 

@@ -44,7 +44,7 @@ Cross-platform tabular data pretty-printer
 > Number of rows to display. Default: 25.
 
 **-t**, **--title** _TITLE_
-> Optional table title.
+> عنوان الجدول الاختياري.
 
 **-a**, **--color-always**
 > Force color output even when not a TTY.

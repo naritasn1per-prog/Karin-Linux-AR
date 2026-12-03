@@ -32,7 +32,7 @@ Download videos from streaming sites
 
 ```you-get -x [127.0.0.1:1080] [url]```
 
-**Download with cookies**
+**تحميل مع الكوكيز**
 
 ```you-get -c [cookies.txt] [url]```
 

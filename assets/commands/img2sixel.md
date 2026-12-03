@@ -31,7 +31,7 @@ converts images to Sixel format for terminal display
 # PARAMETERS
 
 _FILE_
-> Image file to display.
+> ملف الصورة لعرضه.
 
 **-w** _WIDTH_
 > Output width in pixels.

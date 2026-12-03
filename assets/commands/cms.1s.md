@@ -47,7 +47,7 @@ Cryptographic Message Syntax operations via OpenSSL
 > Decrypt a CMS encrypted message.
 
 **-in** _FILE_
-> Input file to process.
+> ملف الإدخال إلى معالجة.
 
 **-out** _FILE_
 > Output file for the result.

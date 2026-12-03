@@ -4,7 +4,7 @@ convert to shadow group format
 
 # TLDR
 
-**Convert to shadow groups**
+**تحويل إلى مجموعات ظل**
 
 ```sudo grpconv```
 

@@ -24,7 +24,7 @@ Secret and credential scanner for code
 
 ```trufflehog s3 --bucket [bucket-name]```
 
-**Only verified secrets**
+**الأسرار التي تم التحقق منها فقط**
 
 ```trufflehog git --only-verified [https://github.com/user/repo]```
 

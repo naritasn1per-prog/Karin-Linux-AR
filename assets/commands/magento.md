@@ -12,7 +12,7 @@ command-line interface for Magento/Adobe Commerce e-commerce platform
 
 ```bin/magento maintenance:enable --ip=[203.0.113.10]```
 
-**Disable maintenance mode**
+**عطّل وضع الصيانة**
 
 ```bin/magento maintenance:disable```
 

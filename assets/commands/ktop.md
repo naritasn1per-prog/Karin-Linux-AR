@@ -16,11 +16,11 @@ Top-like monitoring tool for Kubernetes clusters
 
 ```ktop --kubeconfig [path/to/config]```
 
-**Use a specific context**
+**استخدم سياقًا محددًا**
 
 ```ktop --context [context-name]```
 
-**Monitor all namespaces**
+**مراقبة جميع مساحات الأسماء**
 
 ```ktop -A```
 

@@ -42,7 +42,7 @@ _PACKAGE_
 > Package to find.
 
 **--all**
-> Show all dependencies.
+> إظهار جميع التبعيات.
 
 **-g**
 > Global packages.

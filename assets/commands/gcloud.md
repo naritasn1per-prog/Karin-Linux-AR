@@ -12,7 +12,7 @@ Google Cloud Platform command-line interface
 
 ```gcloud auth login```
 
-**Set the active project**
+**تعيين المشروع النشط**
 
 ```gcloud config set project [project-id]```
 

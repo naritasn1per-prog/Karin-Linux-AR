@@ -90,7 +90,7 @@ A full backup is periodically created, with subsequent incremental backups stori
 > يستبعد الملفات المطابقة للنمط.
 
 **--file-to-restore** _path_
-> Restore specific file.
+> استعادة ملف معين.
 
 **-t** _time_, **--restore-time** _time_
 > Restore from specific time.

@@ -36,7 +36,7 @@ displays the addresses of the control plane and cluster services
 > Namespaces to include in dump.
 
 **--all-namespaces**
-> Include all namespaces.
+> تضمين جميع مساحات الأسماء.
 
 # DESCRIPTION
 

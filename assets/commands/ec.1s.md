@@ -38,7 +38,7 @@ Elliptic Curve key operations
 > Output format: PEM, DER.
 
 **-param_enc** _TYPE_
-> Parameter encoding type.
+> نوع ترميز المعلمة.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -4,7 +4,7 @@ Modify torrent file metadata
 
 # TLDR
 
-**Add tracker to torrent**
+**أضف متعقب إلى التورنت**
 
 ```transmission-edit -a [http://tracker.example.com/announce] [file.torrent]```
 
@@ -36,7 +36,7 @@ Modify torrent file metadata
 > Substring search-and-replace within announce URLs.
 
 **-s**, **--list**
-> Show current trackers.
+> أظهر المتعقّبات الحالية.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.

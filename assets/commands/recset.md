@@ -8,7 +8,7 @@ Update field values in GNU recutils databases
 
 ```recset -f [Field] -v "[new_value]" -e "[condition]" [file.rec]```
 
-**Set field in all records**
+**تعيين الحقل في جميع السجلات**
 
 ```recset -f [Status] -v "[active]" [file.rec]```
 

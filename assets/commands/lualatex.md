@@ -51,7 +51,7 @@ teX engine that combines LaTeX with the Lua programming language
 > Enable \\write18 shell commands.
 
 **-no-shell-escape**
-> Disable shell commands.
+> عطّل أوامر الصدف.
 
 **-draftmode**
 > Run without output, for syntax checking.

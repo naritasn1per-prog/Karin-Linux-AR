@@ -20,7 +20,7 @@ AI-powered agentic coding assistant from Alibaba
 
 ```qwen``` then ```/auth```
 
-**Show session statistics**
+**اعرض إحصائيات الجلسات**
 
 ```qwen``` then ```/stats```
 

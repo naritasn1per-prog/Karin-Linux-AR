@@ -22,7 +22,7 @@ _MSG_
 > Output file for commit message.
 
 _PATCH_
-> Output file for patch.
+> ملف الإخراج للرقعة.
 
 **-k**
 > Keep subject line intact.

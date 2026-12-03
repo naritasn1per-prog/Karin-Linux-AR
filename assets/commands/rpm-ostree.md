@@ -39,7 +39,7 @@ Show **deployment status**
 # COMMANDS
 
 **status**
-> Show current deployments
+> أظهر عمليات النشر الحالية
 
 **upgrade**
 > Download and prepare upgrade
@@ -92,7 +92,7 @@ Show **deployment status**
 > Show what would be upgraded
 
 **--check**
-> Check for updates only
+> تحقق من وجود تحديثات فقط
 
 **--cache-only**
 > Use only cached data

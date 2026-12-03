@@ -12,7 +12,7 @@ Manage Linode (Akamai) account information and billing
 
 ```linode-cli account view-billing```
 
-**Show account settings**
+**أظهر إعدادات الحساب**
 
 ```linode-cli account settings```
 
@@ -24,7 +24,7 @@ Manage Linode (Akamai) account information and billing
 
 ```linode-cli account invoices-list```
 
-**View a specific invoice**
+**عرض فاتورة محددة**
 
 ```linode-cli account invoice-view [invoice_id]```
 

@@ -38,7 +38,7 @@ manage Docker daemon connection contexts
 > List contexts.
 
 **show**
-> Print current context.
+> طباعة السياق الحالي.
 
 **create**
 > خلق سياق جديد.

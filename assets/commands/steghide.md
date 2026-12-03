@@ -53,7 +53,7 @@ Extract to **specific file**
 # PARAMETERS
 
 **-cf, --coverfile** _file_
-> Cover file for embedding
+> ملف الغلاف للتضمين
 
 **-ef, --embedfile** _file_
 > File to embed (stdin if omitted)

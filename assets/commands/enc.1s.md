@@ -40,7 +40,7 @@ symmetric encryption and decryption utility
 > Encrypt the input data (default).
 
 **-d**
-> Decrypt the input data.
+> فك تشفير بيانات الإدخال.
 
 **-in** _FILE_
 > ملف الإدخال.

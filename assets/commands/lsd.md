@@ -73,7 +73,7 @@ _FILES_
 > ترتيب حسب حجم الملف.
 
 **-X**, **--extensionsort**
-> Sort by file extension.
+> رتّب حسب امتداد الملف.
 
 **-v**, **--versionsort**
 > Natural sort of version numbers within filenames.

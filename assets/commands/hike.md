@@ -47,7 +47,7 @@ _command_
 > List commands that can have their key bindings changed
 
 **--license**, **--licence**
-> Show license information
+> اعرض معلومات الترخيص
 
 **-v**, **--version**
 > يعرض معلومات الإصدار

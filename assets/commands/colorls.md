@@ -24,7 +24,7 @@ enhanced ls with colors and icons
 
 ```colorls -t```
 
-**List only directories**
+**قائمة فقط الدلائل**
 
 ```colorls -d```
 
@@ -76,7 +76,7 @@ enhanced ls with colors and icons
 > Show git status for each file.
 
 **--sd**, **--sort-dirs**
-> Sort directories first.
+> ترتيب الدلائل أولاً.
 
 **--sf**, **--sort-files**
 > فرز الملفات أولاً.

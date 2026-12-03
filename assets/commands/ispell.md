@@ -4,7 +4,7 @@ interactive spell checker
 
 # TLDR
 
-**Check file interactively**
+**تحقق من الملف بشكل تفاعلي**
 
 ```ispell [file.txt]```
 

@@ -20,7 +20,7 @@ synchronizes IMAP mailboxes between servers
 
 ```imapsync --ssl1 --ssl2 --host1 [src] ...```
 
-**Delete source after sync**
+**احذف المصدر بعد المزامنة**
 
 ```imapsync --delete1 --host1 [src] ...```
 

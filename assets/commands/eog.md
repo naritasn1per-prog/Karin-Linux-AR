@@ -44,7 +44,7 @@ The application integrates with GNOME desktop services and file managers, suppor
 > Open in fullscreen mode.
 
 **-s**, **--slide-show**
-> Open in slideshow mode.
+> افتح في وضع عرض الشرائح.
 
 **-g**, **--disable-gallery**
 > Disable the image gallery panel.

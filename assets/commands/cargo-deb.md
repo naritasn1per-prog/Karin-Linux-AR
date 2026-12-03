@@ -48,7 +48,7 @@ Output placed in target/debian/<name>_<version>-<revision>_<arch>.deb
 > Build and install package immediately
 
 **-o**, **--output** _path_
-> Custom output file path
+> مسار ملف الإخراج المخصص
 
 **--target** _triple_
 > Build for specified target

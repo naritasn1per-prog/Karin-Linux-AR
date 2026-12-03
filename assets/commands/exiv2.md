@@ -39,7 +39,7 @@ image metadata reader and editor for Exif, IPTC, and XMP
 # PARAMETERS
 
 _FILES_
-> Image files to process.
+> ملفات الصور إلى معالجة.
 
 **-pa**
 > Print all metadata (Exif, IPTC, and XMP tags).

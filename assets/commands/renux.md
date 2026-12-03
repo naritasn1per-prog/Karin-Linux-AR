@@ -20,7 +20,7 @@ Terminal-based bulk file renamer with TUI
 
 ```renux [path/to/directory] [IMG_] [Image_] -y```
 
-**Change file extensions**
+**تغيير امتدادات الملفات**
 
 ```renux [path/to/directory] [.txt] [.bak] --apply-to ext```
 

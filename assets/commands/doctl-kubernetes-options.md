@@ -20,7 +20,7 @@ enumerate available Kubernetes configuration values
 
 ```doctl kubernetes options versions --output json```
 
-**Use the short aliases**
+**استخدم الأسماء المستعارة القصيرة**
 
 ```doctl k8s o v```
 

@@ -20,7 +20,7 @@ Debug gitignore patterns and ignored files
 
 ```echo "[path]" | git check-ignore --stdin```
 
-**Check all ignored files**
+**تحقق من كل الملفات المتجاهلة**
 
 ```git check-ignore *```
 
@@ -34,7 +34,7 @@ _PATHSPEC_
 > مسارات الملفات للتحقق.
 
 **-v**, **--verbose**
-> Show source and pattern.
+> أظهر المصدر والنمط.
 
 **--stdin**
 > Read paths from stdin.

@@ -20,7 +20,7 @@ Fast terminal UI for Git written in Rust
 
 ```gitui --watcher```
 
-**Generate a bug report**
+**توليد تقرير علة**
 
 ```gitui --bugreport```
 

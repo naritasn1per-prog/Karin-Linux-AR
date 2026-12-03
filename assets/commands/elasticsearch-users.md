@@ -24,7 +24,7 @@ Manage file-based Elasticsearch users
 
 ```elasticsearch-users roles [username] -a [role]```
 
-**Remove role from user**
+**إزالة الدور من المستخدم**
 
 ```elasticsearch-users roles [username] -r [role]```
 

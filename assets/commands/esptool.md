@@ -8,7 +8,7 @@ Espressif chip firmware flashing utility
 
 ```esptool --port [/dev/ttyUSB0] write-flash 0x00000 [firmware.bin]```
 
-**Read chip information**
+**قراءة معلومات رقاقة**
 
 ```esptool --port [/dev/ttyUSB0] chip-id```
 

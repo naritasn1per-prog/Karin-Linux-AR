@@ -16,7 +16,7 @@ Gradle project properties viewer
 
 ```gradle build -PmyProp=value```
 
-**Set multiple properties**
+**تعيين خصائص متعددة**
 
 ```gradle build -Pprop1=val1 -Pprop2=val2```
 
@@ -29,7 +29,7 @@ Gradle project properties viewer
 # PARAMETERS
 
 **-P**_name_=_value_
-> Set project property.
+> تعيين خاصية المشروع.
 
 **-D**org.gradle.project._name_=_value_
 > Set property via system property.

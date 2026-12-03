@@ -63,7 +63,7 @@ Display ZIP archive information
 > Print timestamps in sortable decimal format (yymmdd.hhmmss).
 
 **-z**
-> Print archive comment.
+> طباعة تعليق الأرشيف.
 
 **-v**
 > Verbose multi-page format with all available info.

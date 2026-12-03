@@ -44,7 +44,7 @@ GTK+ webcam viewer and capture application
 > Request a video format/FourCC (e.g. MJPG, YUYV).
 
 **-F**, **--fps** _NUM[/DENOM]_
-> Request a frame rate.
+> طلب معدل إطار.
 
 **-g**, **--gui** _API_
 > Select the GUI toolkit: none, gtk3, or qt6.

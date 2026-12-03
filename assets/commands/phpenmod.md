@@ -25,7 +25,7 @@ Enable extension for **specific version** and SAPI
 > SAPI type (cli, fpm, apache2, cgi), or ALL
 
 **module**
-> Extension name to enable
+> اسم الامتداد لتمكين
 
 # DESCRIPTION
 

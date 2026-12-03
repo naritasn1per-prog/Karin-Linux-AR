@@ -46,13 +46,13 @@ Console-based network traffic monitor
 > Show daily statistics
 
 **-m, --months**
-> Show monthly statistics
+> اعرض الإحصائيات الشهرية
 
 **-t, --top**
 > Show top traffic days
 
 **-s, --short**
-> Use short output format
+> استخدم تنسيق المخرجات القصير
 
 **--json**
 > يعرض المخرجات بتنسيق JSON

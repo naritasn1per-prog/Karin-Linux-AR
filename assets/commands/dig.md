@@ -43,7 +43,7 @@ The command has largely replaced older tools like nslookup.
 > Brief output (just answer)
 
 **+noall +answer**
-> Show only answer section
+> اعرض قسم الإجابة فقط
 
 **-x** _ip_
 > Reverse lookup

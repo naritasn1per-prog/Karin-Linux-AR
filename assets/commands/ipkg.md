@@ -44,7 +44,7 @@ lightweight package manager for embedded Linux systems
 > يزيل الحزمة.
 
 **upgrade**
-> Upgrade all packages.
+> ترقية جميع الحزم.
 
 **list**
 > List available packages.

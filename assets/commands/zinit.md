@@ -28,7 +28,7 @@ Fast Zsh plugin manager with Turbo mode
 
 ```zinit update --all```
 
-**Update a specific plugin**
+**تحديث ملحقة معينة**
 
 ```zinit update [username/repository]```
 
@@ -61,7 +61,7 @@ Fast Zsh plugin manager with Turbo mode
 > أزل ملحق.
 
 **list**
-> List all loaded plugins.
+> قائمة كل الإضافات المحملة.
 
 **loaded**
 > Show currently loaded plugins.

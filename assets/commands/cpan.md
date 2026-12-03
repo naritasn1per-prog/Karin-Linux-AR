@@ -8,7 +8,7 @@ Perl module installer from CPAN
 
 ```cpan [Module::Name]```
 
-**Install multiple modules**
+**تثبيت وحدات متعددة**
 
 ```cpan [Module::One] [Module::Two]```
 
@@ -32,7 +32,7 @@ Perl module installer from CPAN
 
 ```cpan -D [Module::Name]```
 
-**Install without testing**
+**تثبيت دون اختبار**
 
 ```cpan -T [Module::Name]```
 

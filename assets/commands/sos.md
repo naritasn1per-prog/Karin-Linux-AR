@@ -51,7 +51,7 @@ Keep **full** logs and journals
 > Upload an existing archive.
 
 **help**
-> Help for a component.
+> مساعدة لمكون.
 
 # PARAMETERS
 

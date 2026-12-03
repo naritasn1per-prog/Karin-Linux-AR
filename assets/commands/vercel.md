@@ -49,7 +49,7 @@ Deploy to Vercel hosting platform
 > بدء خادم التنمية المحلية.
 
 **build**
-> Build project locally.
+> بناء المشروع محليا.
 
 **link**
 > Link to Vercel project.
@@ -91,7 +91,7 @@ Deploy to Vercel hosting platform
 > Local config file path.
 
 **--confirm**
-> Confirm default options.
+> أكّد الخيارات الافتراضية.
 
 **--scope** _TEAM_
 > Team or username scope.

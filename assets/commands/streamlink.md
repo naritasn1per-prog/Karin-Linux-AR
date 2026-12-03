@@ -51,7 +51,7 @@ Pipe live streams to media players
 > Record while also playing.
 
 **-f**, **--force**
-> Overwrite output file.
+> الكتابة فوق ملف الإخراج.
 
 **--default-stream** _QUALITY_
 > Default stream quality.
@@ -66,7 +66,7 @@ Pipe live streams to media players
 > Retry if stream offline.
 
 **--retry-max** _NUM_
-> Maximum retry attempts.
+> أقصى محاولات إعادة المحاولة.
 
 **--retry-open** _NUM_
 > Retry opening stream.
@@ -78,7 +78,7 @@ Pipe live streams to media players
 > Disable Twitch ads.
 
 **--twitch-low-latency**
-> Enable low latency mode.
+> تمكين وضع الكمون المنخفض.
 
 **--http-header** _HEADER_
 > Add HTTP header.

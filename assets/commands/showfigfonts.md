@@ -26,7 +26,7 @@ Preview available FIGlet fonts
 > Font directory.
 
 _text_
-> Sample text to display.
+> نص عينة لعرضها.
 
 # DESCRIPTION
 

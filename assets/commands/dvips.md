@@ -38,7 +38,7 @@ convert DVI to PostScript
 > Output file name (- for stdout).
 
 **-p** _num_
-> First page to output.
+> الصفحة الأولى إلى الإخراج.
 
 **-l** _num_
 > Last page to output.

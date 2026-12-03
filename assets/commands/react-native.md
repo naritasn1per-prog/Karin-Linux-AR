@@ -20,7 +20,7 @@ Build native mobile apps using React
 
 ```npx react-native run-ios```
 
-**Run on specific device**
+**تشغيل على جهاز معين**
 
 ```npx react-native run-ios --device "[iPhone 15]"```
 

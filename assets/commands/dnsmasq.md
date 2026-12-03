@@ -78,7 +78,7 @@ The DHCP server provides dynamic and static address assignment with support for 
 > Don't read /etc/hosts.
 
 **-H**, **--addn-hosts=** _file_
-> Additional hosts file.
+> ملف مضيفين إضافيين.
 
 **--local=** _domain_
 > Answer authoritatively for domain.

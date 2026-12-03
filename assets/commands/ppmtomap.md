@@ -8,7 +8,7 @@ Extract colormap from PPM image
 
 ```ppmtomap [input.ppm] > [colormap.ppm]```
 
-**Sort colors by frequency**
+**فرز الألوان حسب التردد**
 
 ```ppmtomap -sort [input.ppm] > [colormap.ppm]```
 

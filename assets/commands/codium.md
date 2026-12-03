@@ -74,7 +74,7 @@ privacy-focused VS Code without Microsoft telemetry
 > Open with the named profile, creating it if it does not exist.
 
 **--locale** _locale_
-> Set display language.
+> ضبط لغة العرض.
 
 **--user-data-dir** _dir_
 > Specify directory for user data; enables isolated instances.

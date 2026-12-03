@@ -29,7 +29,7 @@ create new Fossil repository
 > تعيين اسم المشروع.
 
 **--project-desc** _text_
-> Set project description.
+> تعيين وصف المشروع.
 
 **--template** _repo_
 > Use template repository.

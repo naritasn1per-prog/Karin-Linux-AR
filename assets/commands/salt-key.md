@@ -12,7 +12,7 @@ Manage Salt minion authentication keys
 
 ```salt-key -a [minion_id]```
 
-**Accept all pending keys**
+**قبول جميع المفاتيح المعلقة**
 
 ```salt-key -A```
 

@@ -20,7 +20,7 @@ Simple Git protocol server for repository access
 
 ```git daemon --verbose --base-path=[/repos]```
 
-**Export all directories**
+**تصدير جميع الدلائل**
 
 ```git daemon --export-all --base-path=[/repos]```
 

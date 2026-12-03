@@ -4,7 +4,7 @@ creates BitTorrent metainfo files
 
 # TLDR
 
-**Create torrent from file**
+**إنشاء سيل من ملف**
 
 ```mktorrent -a [http://tracker.example.com/announce] [file]```
 
@@ -16,7 +16,7 @@ creates BitTorrent metainfo files
 
 ```mktorrent -a [tracker1] -a [tracker2] [file]```
 
-**Create private torrent**
+**إنشاء سيل خاص**
 
 ```mktorrent -p -a [http://tracker.example.com/announce] [file]```
 

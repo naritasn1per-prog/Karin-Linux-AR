@@ -24,7 +24,7 @@ Manage ML-powered enterprise search indexes and data sources.
 
 ```aws kendra create-data-source --index-id [index-id] --name [s3-source] --type S3 --configuration file://[s3-config.json] --role-arn [arn:aws:iam::account:role/kendra-role]```
 
-**Start a data source sync**
+**ابدأ مصدر البيانات مزامنة**
 
 ```aws kendra start-data-source-sync-job --index-id [index-id] --id [data-source-id]```
 

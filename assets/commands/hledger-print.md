@@ -4,7 +4,7 @@ outputs transactions from the journal
 
 # TLDR
 
-**Print all transactions**
+**طباعة جميع المعاملات**
 
 ```hledger print```
 

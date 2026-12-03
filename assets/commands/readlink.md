@@ -49,7 +49,7 @@ Resolve symbolic links and canonical paths
 > Suppress error messages (same as -q)
 
 **-v**, **--verbose**
-> Report error messages
+> الإبلاغ عن رسائل الخطأ
 
 **-z**, **--zero**
 > End each output line with NUL, not newline

@@ -4,7 +4,7 @@ reduces PBM bitmap size by an integer factor
 
 # TLDR
 
-**Reduce bitmap by factor**
+**تقليل الصورة النقطية حسب العامل**
 
 ```pbmreduce [4] [input.pbm] > [output.pbm]```
 

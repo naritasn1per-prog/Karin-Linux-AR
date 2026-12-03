@@ -8,7 +8,7 @@ Generate beautiful source code images
 
 ```silicon [source.rs] -o [code.png]```
 
-**Generate from clipboard**
+**توليد من الحافظة**
 
 ```silicon --from-clipboard -o [code.png]```
 
@@ -24,7 +24,7 @@ Generate beautiful source code images
 
 ```silicon --line-number [source.rs] -o [code.png]```
 
-**Custom background color**
+**لون خلفية مخصص**
 
 ```silicon --background ["#1e1e2e"] [source.rs] -o [code.png]```
 
@@ -55,7 +55,7 @@ Generate beautiful source code images
 > Show available themes.
 
 **--list-fonts**
-> Show available fonts.
+> اعرض الخطوط المتاحة.
 
 **--from-clipboard**
 > Read code from clipboard.

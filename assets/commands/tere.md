@@ -16,7 +16,7 @@ Terminal file explorer for fast directory navigation
 
 ```cd "$(tere --autocd-timeout 500)"```
 
-**Enable mouse navigation**
+**مكّن الماوس الملاحة**
 
 ```cd "$(tere --mouse=on)"```
 

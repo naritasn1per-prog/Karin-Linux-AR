@@ -84,7 +84,7 @@ Automated PHP code refactoring and upgrades
 > Hide diffs of changed files.
 
 **--no-progress-bar**
-> Hide the progress bar.
+> اخف شريط التقدم.
 
 **--max-changes** _N_
 > Stop after this many changes. Forces a non-parallel run.

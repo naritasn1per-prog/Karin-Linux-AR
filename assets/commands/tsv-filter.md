@@ -8,7 +8,7 @@ Filter TSV files by column values
 
 ```tsv-filter --eq [1]:[100] [file.tsv]```
 
-**Filter by string value**
+**تصفية حسب قيمة السلسلة**
 
 ```tsv-filter --str-eq [1]:[value] [file.tsv]```
 
@@ -16,7 +16,7 @@ Filter TSV files by column values
 
 ```tsv-filter --gt [2]:[100] [file.tsv]```
 
-**Field contains a string**
+**يحتوي الحقل على سلسلة نصية**
 
 ```tsv-filter --str-in-fld [1]:[pattern] [file.tsv]```
 

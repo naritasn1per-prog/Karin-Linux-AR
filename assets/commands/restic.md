@@ -67,7 +67,7 @@ Restore operations can target the entire snapshot or specific files. The mount c
 > Initialize a new repository.
 
 **backup**
-> Create a new snapshot.
+> أنشئ لقطة جديدة.
 
 **restore**
 > Extract files from a snapshot.

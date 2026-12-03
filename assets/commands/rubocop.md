@@ -52,7 +52,7 @@ Ruby static code analyzer and formatter
 > Run specific cops only.
 
 **--except** _COPS_
-> Exclude specific cops.
+> استبعد رجال شرطة محددين.
 
 **-c** _FILE_
 > ملف الإعدادات.
@@ -79,7 +79,7 @@ Ruby static code analyzer and formatter
 > تشغيل بالتوازي.
 
 **--safe-auto-correct**
-> Only safe corrections.
+> تصحيحات آمنة فقط.
 
 # DESCRIPTION
 

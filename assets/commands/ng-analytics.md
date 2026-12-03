@@ -35,10 +35,10 @@ manages Angular CLI usage analytics
 # PARAMETERS
 
 **enable** (alias **on**)
-> Enable usage analytics.
+> تمكين تحليلات الاستخدام.
 
 **disable** (alias **off**)
-> Disable usage analytics.
+> تعطيل تحليلات الاستخدام.
 
 **info**
 > Show current analytics configuration.

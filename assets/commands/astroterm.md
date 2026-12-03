@@ -59,7 +59,7 @@ display real-time celestial maps in the terminal
 > Animation speed multiplier (default: 1.0).
 
 **-c**, **--color**
-> Enable terminal colors.
+> تمكين ألوان الطرفية.
 
 **-C**, **--constellations**
 > Draw constellation stick figures.

@@ -4,7 +4,7 @@ general-purpose command-line fuzzy finder
 
 # TLDR
 
-**Interactive file finder**
+**مكتشف الملفات التفاعلية**
 
 ```find . -type f | fzf```
 
@@ -49,7 +49,7 @@ general-purpose command-line fuzzy finder
 > Preview command.
 
 **-q** _QUERY_, **--query** _QUERY_
-> Initial search query.
+> استعلام البحث الأولي.
 
 **--height** _HEIGHT_
 > Display height (rows or percentage).

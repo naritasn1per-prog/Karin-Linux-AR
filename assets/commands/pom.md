@@ -12,7 +12,7 @@ Display the phase of the moon
 
 ```pom [YYYYMMDD]```
 
-**Show moon for date range**
+**اعرض القمر لـ تاريخ المدى**
 
 ```pom [start_date] [end_date]```
 

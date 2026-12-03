@@ -62,7 +62,7 @@ Delete **all** installed dependencies
 > Record the exact version of each dependency. Accepts _name_**@**_revision_ to lock to a commit, or to the latest revision of a tag or branch.
 
 **uninstall**
-> Delete all dependencies.
+> حذف جميع التبعيات.
 
 **show** [_name_]
 > Display the path to the dependency storage location, or to a specific dependency.

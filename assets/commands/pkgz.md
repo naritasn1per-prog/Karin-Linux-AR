@@ -12,7 +12,7 @@ Unified CLI for multiple Linux package managers
 
 ```pkgz install [package] --source [flatpak]```
 
-**Install several packages**
+**تثبيت عدة حزم**
 
 ```pkgz install [package1] [package2]```
 

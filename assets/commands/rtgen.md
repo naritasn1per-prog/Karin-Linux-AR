@@ -4,7 +4,7 @@ Generate rainbow tables for password cracking
 
 # TLDR
 
-**Generate rainbow table**
+**توليد طاولة قوس قزح**
 
 ```rtgen [hash_algorithm] [charset] [min_len] [max_len] [table_index] [chain_len] [chain_num] [part_index]```
 

@@ -20,7 +20,7 @@ Manage Pixi project settings and platforms
 
 ```pixi project version bump [major|minor|patch]```
 
-**Set project description**
+**تعيين وصف المشروع**
 
 ```pixi project description set "[description]"```
 

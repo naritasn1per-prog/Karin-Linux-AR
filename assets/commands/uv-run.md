@@ -4,7 +4,7 @@ Execute commands in project virtual environment
 
 # TLDR
 
-**Run command in project**
+**تشغيل الأمر في المشروع**
 
 ```uv run [command]```
 

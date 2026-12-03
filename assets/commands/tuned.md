@@ -24,7 +24,7 @@ Dynamic system performance tuning daemon
 
 ```sudo tuned-adm profile [throughput-performance]```
 
-**Get recommended profile**
+**الحصول على الملف الشخصي الموصى به**
 
 ```tuned-adm recommend```
 

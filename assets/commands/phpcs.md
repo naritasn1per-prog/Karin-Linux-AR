@@ -12,7 +12,7 @@ PHP CodeSniffer
 
 ```phpcs [src/]```
 
-**Use specific standard**
+**استخدم معيارًا محددًا**
 
 ```phpcs --standard=PSR12 [file.php]```
 
@@ -31,7 +31,7 @@ PHP CodeSniffer
 # PARAMETERS
 
 _FILES_
-> Files or directories.
+> الملفات أو الدلائل.
 
 **--standard** _NAME_
 > Coding standard.

@@ -50,7 +50,7 @@ _COMMAND_
 > Configure device settings.
 
 **--match** _PATTERN_
-> Match specific device.
+> تطابق جهاز معين.
 
 **--help**
 > يعرض معلومات المساعدة.

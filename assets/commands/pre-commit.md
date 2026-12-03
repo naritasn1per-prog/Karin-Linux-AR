@@ -70,13 +70,13 @@ Manage multi-language git hook scripts
 > Run on all files, not just staged.
 
 **--files** _FILES_
-> Run on specific files.
+> تشغيل على ملفات محددة.
 
 **--hook-stage** _STAGE_
 > Run hooks for stage: pre-commit, pre-push, commit-msg, post-commit, etc.
 
 **--hook-type** _TYPE_
-> Install hooks for type.
+> تثبيت السنانير لنوع.
 
 **--color** _WHEN_
 > Color output: auto, always, never.

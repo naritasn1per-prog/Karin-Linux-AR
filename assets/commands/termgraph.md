@@ -67,7 +67,7 @@ Draw graphs in the terminal
 > Bar color(s): red, blue, green, magenta, yellow, black, cyan.
 
 **--vertical**
-> Display vertical bars.
+> عرض أشرطة عمودية.
 
 **--stacked**
 > Display stacked bar chart.

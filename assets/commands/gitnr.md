@@ -39,7 +39,7 @@ Create .gitignore files from templates
 > Output to specific file
 
 **-f, --force**
-> Overwrite existing file
+> الكتابة فوق الملف الموجود
 
 **-v, --version**
 > يعرض الإصدار ثم ينهي التنفيذ

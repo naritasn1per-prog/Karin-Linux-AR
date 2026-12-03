@@ -36,7 +36,7 @@ _COMMAND_
 > Firebase project ID.
 
 **--platforms** _LIST_
-> Platforms to configure.
+> منصات لتكوين.
 
 **--yes**
 > Accept defaults without prompts.

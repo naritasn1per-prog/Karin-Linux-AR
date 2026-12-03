@@ -20,7 +20,7 @@ SQL-like query language for file searching
 
 ```fselect name, modified from [/path] where modified > [yesterday]```
 
-**Show image dimensions**
+**اعرض صورة الأبعاد**
 
 ```fselect name, width, height from [/path] where ext = '[png]'```
 

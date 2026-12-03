@@ -24,7 +24,7 @@ creates and restores backups of iOS devices running iOS 4 and later
 
 ```idevicebackup2 backup --full [backup-dir]```
 
-**Enable backup encryption**
+**تمكين تشفير النسخ الاحتياطي**
 
 ```idevicebackup2 encryption on [password]```
 

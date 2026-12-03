@@ -42,7 +42,7 @@ Switch between branches
 > إنشاء فرع جديد.
 
 **-C**
-> Create or reset branch.
+> إنشاء أو إعادة تعيين فرع.
 
 **-d**, **--detach**
 > Detach HEAD.

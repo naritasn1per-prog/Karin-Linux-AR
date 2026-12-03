@@ -74,7 +74,7 @@ Move between the **split panes**
 > Run command in the terminal
 
 **-l, --layout _layout_**
-> Load a specific layout
+> تحميل تخطيط معين
 
 **-p, --profile _profile_**
 > Use specified profile

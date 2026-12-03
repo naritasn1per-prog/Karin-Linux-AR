@@ -8,7 +8,7 @@ converts web pages to desktop apps
 
 ```pake [https://example.com]```
 
-**Package with custom name**
+**حزمة مع اسم مخصص**
 
 ```pake [url] --name [AppName]```
 

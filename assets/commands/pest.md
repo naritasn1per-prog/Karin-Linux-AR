@@ -43,7 +43,7 @@ elegant PHP testing framework
 # PARAMETERS
 
 **--filter** _PATTERN_
-> Filter tests by name.
+> اختبارات التصفية حسب الاسم.
 
 **--parallel**
 > تشغيل بالتوازي.

@@ -24,7 +24,7 @@ Midnight Commander, a visual file manager
 
 ```mc -e [file]```
 
-**Disable mouse support**
+**تعطيل دعم الماوس**
 
 ```mc -d```
 
@@ -94,7 +94,7 @@ _PATH1_ _PATH2_
 > Edit file.
 
 **F5**
-> Copy file or directory.
+> نسخ الملف أو الدليل.
 
 **F6**
 > Move/rename file or directory.

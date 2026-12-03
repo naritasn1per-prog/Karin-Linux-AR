@@ -31,7 +31,7 @@ Terminal system monitor with historical data
 # PARAMETERS
 
 **-d**, **--db** _path_
-> History database path.
+> مسار قاعدة بيانات التاريخ.
 
 **-r**, **--refresh-rate** _ms_
 > Refresh rate in milliseconds (default: 2000).

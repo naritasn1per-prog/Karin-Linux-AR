@@ -8,7 +8,7 @@ Presentation application from Calligra suite
 
 ```calligrastage```
 
-**Open a presentation file**
+**افتح ملف عرض تقديمي**
 
 ```calligrastage [presentation.odp]```
 

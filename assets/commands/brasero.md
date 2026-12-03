@@ -32,7 +32,7 @@ GNOME disc burning application
 
 ```brasero --check```
 
-**Burn and remove project**
+**حرق وإزالة المشروع**
 
 ```brasero --burn-and-remove-project [project.brasero]```
 

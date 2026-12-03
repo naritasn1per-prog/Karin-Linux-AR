@@ -122,7 +122,7 @@ APT-like package manager for Slackware
 > Use an alternate configuration file
 
 **--show-stats**, **-S**
-> Show download statistics
+> اعرض إحصائيات التنزيل
 
 # DESCRIPTION
 

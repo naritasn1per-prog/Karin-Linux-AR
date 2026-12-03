@@ -12,7 +12,7 @@ Lightweight X11 wallpaper setter
 
 ```xwallpaper --zoom [image.jpg]```
 
-**Stretch to fit screen**
+**تمتد لتناسب الشاشة**
 
 ```xwallpaper --stretch [image.jpg]```
 

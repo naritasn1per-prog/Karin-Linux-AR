@@ -47,7 +47,7 @@ checks authorization permissions
 > Impersonate group.
 
 **--list**
-> List all permissions.
+> قائمة كل الأذونات.
 
 **-n** _NAMESPACE_
 > حيّز الأسماء المستهدف.

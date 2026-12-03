@@ -28,7 +28,7 @@ Print system and kernel information
 
 ```uname -m```
 
-**Show operating system**
+**أظهر نظام التشغيل**
 
 ```uname -o```
 
@@ -39,7 +39,7 @@ Print system and kernel information
 # PARAMETERS
 
 **-a**, **--all**
-> Print all information
+> طباعة جميع المعلومات
 
 **-s**, **--kernel-name**
 > Print kernel name (e.g., Linux)
@@ -63,7 +63,7 @@ Print system and kernel information
 > Print hardware platform
 
 **-o**, **--operating-system**
-> Print operating system
+> نظام تشغيل الطباعة
 
 # DESCRIPTION
 

@@ -44,7 +44,7 @@ Read from **file**
 > Use specified port
 
 **-f, --file** _FILE_
-> Read addresses from file
+> قراءة العناوين من الملف
 
 **-v, --verbose**
 > يعرض مخرجات مفصّلة

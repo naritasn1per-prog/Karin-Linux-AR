@@ -46,7 +46,7 @@ Run validation tests defined in a container
 > Use minimal /dev and empty other directories.
 
 **--containall**, **-C**
-> Full containment mode.
+> وضع الاحتواء الكامل.
 
 **--cleanenv**, **-e**
 > Clean environment before testing.

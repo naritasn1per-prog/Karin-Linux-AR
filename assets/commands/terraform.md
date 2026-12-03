@@ -86,7 +86,7 @@ Infrastructure as code provisioning tool
 > Set input variable
 
 **-var-file** _file_
-> Load variables from file
+> تحميل المتغيرات من الملف
 
 **-target** _resource_
 > Target specific resource

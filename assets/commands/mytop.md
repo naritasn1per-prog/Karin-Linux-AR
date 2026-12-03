@@ -20,7 +20,7 @@ displays MySQL server activity in real-time, similar to top for processes
 
 ```mytop -s [5]```
 
-**Show idle connections**
+**اعرض اتصالات الخمول**
 
 ```mytop -i```
 
@@ -58,7 +58,7 @@ displays MySQL server activity in real-time, similar to top for processes
 > MySQL port.
 
 **-s** _SECONDS_
-> Slow query threshold.
+> عتبة الاستعلام البطيء.
 
 **-i**
 > Show idle connections.

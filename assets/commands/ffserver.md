@@ -4,7 +4,7 @@ deprecated HTTP/RTSP streaming server
 
 # TLDR
 
-**Start streaming server**
+**ابدأ خادم البث**
 
 ```ffserver -f [ffserver.conf]```
 

@@ -52,7 +52,7 @@ toolkit for image manipulation
 > Scale (resize) images.
 
 **pamflip**
-> Flip or rotate images.
+> قلب أو تدوير الصور.
 
 **pnmcrop**
 > Crop whitespace from edges.

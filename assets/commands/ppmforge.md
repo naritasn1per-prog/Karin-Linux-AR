@@ -27,7 +27,7 @@ Generate fractal terrain and cloud images
 # PARAMETERS
 
 **-clouds**
-> Generate cloud image.
+> توليد صورة سحابة.
 
 **-night**
 > Generate night view.

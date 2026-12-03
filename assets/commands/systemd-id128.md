@@ -69,7 +69,7 @@ Generate and print 128-bit identifiers
 > Output in JSON format. MODE is short, pretty, or off.
 
 **--no-pager**
-> Disable pager output.
+> عطّل مخرجات جهاز النداء.
 
 **--no-legend**
 > Omit column headers and footer with show command.

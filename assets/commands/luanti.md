@@ -43,7 +43,7 @@ voxel game engine and sandbox game
 # PARAMETERS
 
 **--server**
-> Run as dedicated server.
+> تشغيل كخادم مخصص.
 
 **--address** _ADDR_
 > Address to connect to or bind.
@@ -70,7 +70,7 @@ voxel game engine and sandbox game
 > ملف الإعدادات.
 
 **--info**
-> Print more information.
+> طباعة المزيد من المعلومات.
 
 **--verbose**
 > Print even more information.

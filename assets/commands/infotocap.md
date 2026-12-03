@@ -8,7 +8,7 @@ converts terminal descriptions from terminfo format to termcap format
 
 ```infotocap [terminfo_file]```
 
-**Convert specific entry**
+**تحويل إدخال محدد**
 
 ```infotocap -1 [term_name]```
 

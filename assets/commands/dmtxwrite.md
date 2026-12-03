@@ -49,7 +49,7 @@ Data Matrix barcode encoder
 > Module (cell) size in pixels.
 
 **-m**, **--margin** _pixels_
-> Margin size in pixels.
+> حجم الهامش بالبكسل.
 
 **-s**, **--symbol-size** _size_
 > Symbol size: s(quare auto), r(ectangle auto), or RxC (e.g., 24x24).

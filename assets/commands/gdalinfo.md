@@ -16,7 +16,7 @@ displays raster dataset information
 
 ```gdalinfo -json [file.tif]```
 
-**Check specific dataset**
+**افحص مجموعة بيانات محددة**
 
 ```gdalinfo [file.vrt]```
 

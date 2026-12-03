@@ -16,7 +16,7 @@ exports data from MongoDB collections to JSON or CSV files
 
 ```mongoexport --db=[database] --collection=[collection] --query='{"field":"value"}'```
 
-**Export from remote host**
+**تصدير من المضيف البعيد**
 
 ```mongoexport --host=[hostname] --port=[27017] --db=[database] --collection=[collection]```
 

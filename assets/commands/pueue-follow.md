@@ -26,7 +26,7 @@ _TASK_ID_
 > Task to follow.
 
 **--lines** _N_
-> Initial lines to show.
+> الخطوط الأولية لإظهار.
 
 # DESCRIPTION
 

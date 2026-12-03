@@ -8,7 +8,7 @@ Profile PHP application performance
 
 ```blackfire run php [script.php]```
 
-**Profile with arguments**
+**الملف الشخصي مع الحجج**
 
 ```blackfire run php [script.php] --arg1 [value]```
 

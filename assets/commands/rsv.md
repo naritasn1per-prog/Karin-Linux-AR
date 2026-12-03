@@ -64,7 +64,7 @@ Install from GitHub releases (add the binary to **PATH**). Use **rsv** *command*
 
 **headers** [**-s** *sep*] [*file*]
 
-> Print column headers.
+> اطبع ترويسات الأعمدة.
 
 **count** / **estimate** [*file*]
 

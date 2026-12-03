@@ -89,7 +89,7 @@ create and manage GitHub Gists from the command line
 > Open the resulting URL in a browser.
 
 **--no-open**
-> Do not open a browser.
+> لا تفتح متصفح.
 
 **-P**, **--paste**
 > Create the gist from the clipboard contents.

@@ -4,7 +4,7 @@ creates a solid color PGM grayscale image of specified dimensions
 
 # TLDR
 
-**Create solid gray image**
+**إنشاء صورة رمادية صلبة**
 
 ```pgmmake [0.5] [100] [100] > [gray.pgm]```
 

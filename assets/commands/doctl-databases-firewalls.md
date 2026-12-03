@@ -33,7 +33,7 @@ manage database cluster firewall rules
 > إضافة قاعدة جدار الحماية.
 
 **remove**
-> Remove firewall rule.
+> إزالة قاعدة جدار الحماية.
 
 # DESCRIPTION
 

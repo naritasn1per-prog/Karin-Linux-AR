@@ -20,7 +20,7 @@ View and manage Azure best-practice recommendations
 
 ```az advisor configuration list```
 
-**Disable a recommendation**
+**عطّل توصية**
 
 ```az advisor recommendation disable --name [recommendation-name] --resource-group [rg-name]```
 

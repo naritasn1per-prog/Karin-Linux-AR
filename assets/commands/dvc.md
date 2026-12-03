@@ -28,7 +28,7 @@ version control system for machine learning projects
 
 ```dvc dag```
 
-**Configure remote storage**
+**اضبط التخزين البعيد**
 
 ```dvc remote add -d [myremote] [s3://bucket/path]```
 

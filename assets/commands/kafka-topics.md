@@ -55,7 +55,7 @@ manages Kafka topics
 > Replication factor.
 
 **--bootstrap-server** _servers_
-> Kafka broker addresses.
+> عناوين سمسار كافكا.
 
 **--config** _key=value_
 > Topic configuration.

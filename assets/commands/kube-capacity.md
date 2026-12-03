@@ -16,7 +16,7 @@ provides a simple view of Kubernetes resource requests, limits, and utilization
 
 ```kube-capacity --util```
 
-**Show specific namespace**
+**اعرض مساحة اسم محددة**
 
 ```kube-capacity --namespace [default]```
 
@@ -43,10 +43,10 @@ provides a simple view of Kubernetes resource requests, limits, and utilization
 > تصفية حسب مساحة الاسم.
 
 **--node-labels** _selector_
-> Filter by node labels.
+> تصفية بواسطة تسميات العقدة.
 
 **--sort** _field_
-> Sort output by field.
+> فرز الإخراج حسب الحقل.
 
 # DESCRIPTION
 

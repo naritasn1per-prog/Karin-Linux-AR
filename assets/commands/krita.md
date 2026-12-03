@@ -16,7 +16,7 @@ professional digital painting application
 
 ```krita [file1.png] [file2.kra]```
 
-**Export from command line**
+**تصدير من سطر الأوامر**
 
 ```krita --export --export-filename [output.png] [input.kra]```
 

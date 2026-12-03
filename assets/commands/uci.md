@@ -75,7 +75,7 @@ Review the changes that are **staged but not yet written**
 > Add a new anonymous section
 
 **delete** _CONFIG.SECTION[.OPTION]_
-> Delete section or option
+> حذف القسم أو الخيار
 
 **rename** _CONFIG.SECTION[.OPTION]=NAME_
 > Rename a section or option

@@ -61,7 +61,7 @@ Ruby behavior-driven development testing framework
 > Show slowest examples.
 
 **--dry-run**
-> Show without running.
+> عرض بدون تشغيل.
 
 **-e**, **--example** _PATTERN_
 > Match example name.

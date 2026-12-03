@@ -97,7 +97,7 @@ List **devices**
 > Remove trust from device
 
 **info** _address_
-> Show device information
+> اعرض معلومات الجهاز
 
 **block** _address_
 > Block a device from connecting

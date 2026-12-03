@@ -28,7 +28,7 @@ Extremely fast Python linter and formatter
 
 ```ruff check --watch```
 
-**Select specific rules**
+**اختر قواعد محددة**
 
 ```ruff check --select [E,F,W]```
 

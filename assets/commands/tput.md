@@ -84,13 +84,13 @@ Query and set terminal capabilities
 > Clear screen and move cursor home
 
 **cup** _row_ _col_
-> Move cursor to position
+> حرّك المؤشر إلى الموضع
 
 **cols**
-> Print number of columns
+> طباعة عدد الأعمدة
 
 **lines**
-> Print number of lines
+> طباعة عدد الأسطر
 
 **sc** / **rc**
 > Save/restore cursor position

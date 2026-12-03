@@ -20,7 +20,7 @@ Host-based filesystem integrity monitoring
 
 ```sudo tripwire --update --twrfile [path/to/report.twr]```
 
-**Update the policy file**
+**تحديث ملف السياسة**
 
 ```sudo tripwire --update-policy [path/to/policy.txt]```
 

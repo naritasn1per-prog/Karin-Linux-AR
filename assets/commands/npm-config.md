@@ -24,7 +24,7 @@ manages npm configuration
 
 ```npm config edit```
 
-**List all with defaults**
+**قائمة الكل مع افتراضيات**
 
 ```npm config list -l```
 

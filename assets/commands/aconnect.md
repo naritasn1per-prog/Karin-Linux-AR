@@ -55,7 +55,7 @@ The tool is essential for setting up MIDI routing in Linux audio workflows, allo
 > Disconnect the specified ports
 
 **-x**, **--removeall**
-> Remove all connections
+> إزالة جميع الاتصالات
 
 **-e**, **--exclusive**
 > Connect ports exclusively (no other connections allowed)

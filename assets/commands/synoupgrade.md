@@ -55,7 +55,7 @@ Display **help**
 > Check for patches without upgrading the DSM version
 
 **--download**
-> Download latest upgrade
+> تحميل أحدث ترقية
 
 **--download-smallupdate**
 > Download patches only

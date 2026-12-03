@@ -41,7 +41,7 @@ _CONTEXT_
 > Switch to previous context.
 
 **-c**
-> Show current context.
+> اعرض السياق الحالي.
 
 **-d** _NAME_
 > Delete context.

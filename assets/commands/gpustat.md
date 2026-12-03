@@ -16,7 +16,7 @@ Concise NVIDIA GPU status monitor
 
 ```gpustat -i [1]```
 
-**Show full command names**
+**أظهر أسماء الأوامر الكاملة**
 
 ```gpustat -cp```
 

@@ -78,7 +78,7 @@ The tool makes it easier to manage complex rebases by providing a clear view of 
 > Redo
 
 **!**
-> Open in external editor
+> افتح في محرر خارجي
 
 **?**
 > Display built-in help

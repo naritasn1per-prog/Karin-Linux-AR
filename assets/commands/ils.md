@@ -12,7 +12,7 @@ lists inode information from filesystem images
 
 ```ils -a [image.dd]```
 
-**Show unallocated only**
+**اعرض غير مخصص فقط**
 
 ```ils -e [image.dd]```
 

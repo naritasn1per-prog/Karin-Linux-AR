@@ -12,7 +12,7 @@ Build Flux manifests locally for inspection or piping to kubectl
 
 ```flux build kustomization my-app --path ./path/to/local/manifests --kustomization-file ./my-app.yaml --dry-run```
 
-**Build and apply directly**
+**بناء وتطبيق مباشرة**
 
 ```flux build kustomization my-app --path ./kustomize | kubectl apply -f -```
 

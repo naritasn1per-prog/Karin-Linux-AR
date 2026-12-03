@@ -40,7 +40,7 @@ _URLS_
 > Open URL in new tab.
 
 **--private-window**
-> Start private browsing.
+> ابدأ التصفح الخاص.
 
 **-P** _PROFILE_
 > Use named profile.

@@ -72,7 +72,7 @@ high-performance password recovery tool that uses CPU, GPU, and other hardware
 > Remove hashes from file once cracked
 
 **--restore**
-> Restore previous session
+> استعادة الجلسة السابقة
 
 **--session** _NAME_
 > Name session for restore capability

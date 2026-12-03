@@ -46,7 +46,7 @@ manages user package profiles in Nix
 > Rollback to previous generation.
 
 **history**
-> Show profile history.
+> أظهر تاريخ الملف الشخصي.
 
 **diff-closures**
 > Show changes between generations.

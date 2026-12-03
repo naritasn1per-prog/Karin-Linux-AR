@@ -38,10 +38,10 @@ Compute Express Link device management utility
 > List CXL devices, regions, or decoders.
 
 **enable-memdev** _device_
-> Enable a memory device.
+> تمكين جهاز الذاكرة.
 
 **disable-memdev** _device_
-> Disable a memory device.
+> عطّل جهاز الذاكرة.
 
 **create-region**
 > Create a memory region.

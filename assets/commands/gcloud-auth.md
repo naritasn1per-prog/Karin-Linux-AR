@@ -16,7 +16,7 @@ Google Cloud authentication management
 
 ```gcloud auth application-default login```
 
-**Activate service account**
+**تفعيل حساب الخدمة**
 
 ```gcloud auth activate-service-account --key-file=[key.json]```
 

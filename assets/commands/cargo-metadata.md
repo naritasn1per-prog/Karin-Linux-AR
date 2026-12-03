@@ -4,7 +4,7 @@ Output workspace and dependency metadata as JSON
 
 # TLDR
 
-**Output project metadata**
+**بيانات وصفية لمشروع الناتج**
 
 ```cargo metadata```
 

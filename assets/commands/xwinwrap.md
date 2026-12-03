@@ -36,7 +36,7 @@ Run on **specific** monitor
 > Fullscreen
 
 **-ov**
-> Set override redirect
+> ضبط إعادة توجيه التجاوز
 
 **-o** _OPACITY_
 > Set opacity (0.0 to 1.0)

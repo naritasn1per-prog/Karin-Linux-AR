@@ -24,11 +24,11 @@ Manage passwords and secrets from the terminal
 
 ```bw get item [item_id]```
 
-**Get password for an item**
+**احصل على كلمة مرور لعنصر**
 
 ```bw get password [item_id]```
 
-**Create a new login item**
+**أنشئ عنصر تسجيل دخول جديد**
 
 ```echo '[json]' | bw create item```
 

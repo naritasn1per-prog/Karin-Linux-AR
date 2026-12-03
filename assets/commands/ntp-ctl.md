@@ -36,7 +36,7 @@ controls OpenNTPD
 > Display configured peers.
 
 **sensors**
-> Display time sensors.
+> عرض أجهزة استشعار الوقت.
 
 **all**
 > Display all information.

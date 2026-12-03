@@ -40,7 +40,7 @@ Command-line interface for Redis servers
 
 ```redis-cli MONITOR```
 
-**Get server statistics**
+**الحصول على إحصاءات الخادم**
 
 ```redis-cli INFO```
 

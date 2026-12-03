@@ -54,7 +54,7 @@ Stand-alone X11 system tray
 > Initial tray window geometry (WIDTHxHEIGHT+X+Y).
 
 **--max-geometry** _geometry_
-> Maximum tray dimensions.
+> أبعاد صينية الحد الأقصى.
 
 **--window-type** _type_
 > EWMH window type: **desktop**, **dock**, **normal**, **toolbar**, **utility**. Default: dock.

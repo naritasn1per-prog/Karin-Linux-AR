@@ -50,7 +50,7 @@ like awk, sed, cut, join, and sort for name-indexed data such as CSV
 > Pass through records.
 
 **filter**
-> Select matching records.
+> اختر سجلات مطابقة.
 
 **cut**
 > Select fields.

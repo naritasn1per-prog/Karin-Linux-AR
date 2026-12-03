@@ -20,7 +20,7 @@ Manage business email and calendaring organizations and users.
 
 ```aws workmail create-user --organization-id [m-1234567890abcdef0] --name [username] --display-name "[Display Name]" --password [password]```
 
-**Reset a user password**
+**إعادة تعيين كلمة مرور المستخدم**
 
 ```aws workmail reset-password --organization-id [m-1234567890abcdef0] --user-id [user-id] --password [new-password]```
 

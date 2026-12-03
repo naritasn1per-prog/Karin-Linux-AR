@@ -16,15 +16,15 @@ Remove build artifacts from a Rust project
 
 ```cargo clean --doc```
 
-**Clean specific package**
+**حزمة محددة نظيفة**
 
 ```cargo clean -p [package]```
 
-**Preview without deleting**
+**معاينة دون حذف**
 
 ```cargo clean --dry-run```
 
-**Clean specific profile**
+**تنظيف ملف تعريف معين**
 
 ```cargo clean --profile [dev]```
 

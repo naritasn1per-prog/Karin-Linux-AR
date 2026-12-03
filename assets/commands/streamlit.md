@@ -8,7 +8,7 @@ Build data web apps from Python scripts
 
 ```streamlit run [app.py]```
 
-**Run with specific port**
+**تشغيل مع منفذ محدد**
 
 ```streamlit run [app.py] --server.port [8501]```
 
@@ -63,7 +63,7 @@ Build data web apps from Python scripts
 > تشغيل بدون متصفح.
 
 **--browser.serverAddress** _ADDR_
-> Browser server address.
+> عنوان خادم المتصفح.
 
 **--theme.base** _THEME_
 > Theme (light/dark).

@@ -49,7 +49,7 @@ Shared compilation cache for C/C++ and Rust
 > أوقف الخادم.
 
 **--show-stats**
-> Show cache statistics.
+> اعرض إحصائيات ذاكرة التخزين المؤقت.
 
 **--zero-stats**
 > Reset statistics.

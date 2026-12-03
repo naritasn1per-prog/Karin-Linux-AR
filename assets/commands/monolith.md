@@ -20,7 +20,7 @@ saves complete webpages as single HTML files
 
 ```monolith -I [https://example.com] -o [page.html]```
 
-**Set custom user agent**
+**تعيين وكيل مستخدم مخصص**
 
 ```monolith -u "[Mozilla/5.0...]" [https://example.com] -o [page.html]```
 

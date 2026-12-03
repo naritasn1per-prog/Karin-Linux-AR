@@ -39,7 +39,7 @@ displays statistics about NFS activity
 # PARAMETERS
 
 **-s**, **--server**
-> Server statistics only.
+> إحصائيات الخادم فقط.
 
 **-c**, **--client**
 > Client statistics only.

@@ -68,7 +68,7 @@ Convert **DocBook XML** with the XSL stylesheets instead
 > Enable a warning type, or disable it with a **no-** prefix.
 
 **-e**, **--error** _type_|_list_
-> Disable an error type.
+> عطّل نوع الخطأ.
 
 **-h**, **--help**
 > يعرض المساعدة.

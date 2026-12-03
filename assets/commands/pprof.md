@@ -12,7 +12,7 @@ Visualize and analyze profiling data
 
 ```pprof -top [profile.pb.gz]```
 
-**Show call graph as text**
+**أظهر رسم بياني للمكالمة كنص**
 
 ```pprof -text [profile.pb.gz]```
 

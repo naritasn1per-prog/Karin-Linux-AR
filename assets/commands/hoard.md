@@ -16,7 +16,7 @@ CLI command organizer for saving and recalling snippets
 
 ```hoard edit```
 
-**Remove a saved command**
+**إزالة أمر محفوظ**
 
 ```hoard remove```
 

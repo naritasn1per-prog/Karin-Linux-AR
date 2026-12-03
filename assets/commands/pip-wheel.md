@@ -4,7 +4,7 @@ Build wheel archives from Python packages
 
 # TLDR
 
-**Build wheel from package**
+**بناء عجلة من حزمة**
 
 ```pip wheel [package]```
 

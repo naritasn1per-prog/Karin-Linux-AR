@@ -36,7 +36,7 @@ Fast source code line counter
 
 ```tokei -t [Rust,Python]```
 
-**Show supported languages**
+**إظهار اللغات المدعومة**
 
 ```tokei --languages```
 

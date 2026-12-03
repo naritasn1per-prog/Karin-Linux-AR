@@ -35,7 +35,7 @@ shows account balances from the journal
 # PARAMETERS
 
 _PATTERNS_
-> Account name patterns.
+> أنماط اسم الحساب.
 
 **--tree**
 > Hierarchical display.

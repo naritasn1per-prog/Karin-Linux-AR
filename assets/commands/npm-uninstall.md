@@ -12,7 +12,7 @@ removes packages from node_modules and optionally from package
 
 ```npm uninstall --save [package-name]```
 
-**Uninstall global package**
+**إلغاء تثبيت الحزمة العالمية**
 
 ```npm uninstall -g [package-name]```
 

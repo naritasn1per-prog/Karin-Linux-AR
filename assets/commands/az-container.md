@@ -28,7 +28,7 @@ Manage Azure Container Instances
 
 ```az container show -g [resource-group] --name [container-name]```
 
-**Stop a container group**
+**أوقف مجموعة حاويات**
 
 ```az container stop -g [resource-group] --name [container-name]```
 

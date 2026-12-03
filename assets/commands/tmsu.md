@@ -52,7 +52,7 @@ Tag-based file organization system
 > Query files matching tag expressions (supports and, or, not).
 
 **untag**
-> Remove tags from files.
+> إزالة العلامات من الملفات.
 
 **mount** _mountpoint_
 > Mount a FUSE virtual filesystem organized by tags.

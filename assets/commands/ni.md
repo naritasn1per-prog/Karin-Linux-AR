@@ -12,7 +12,7 @@ Uses the right package manager automatically
 
 ```ni [package-name] -D```
 
-**Add a package globally**
+**إضافة حزمة على مستوى العالم**
 
 ```ni -g [package-name]```
 

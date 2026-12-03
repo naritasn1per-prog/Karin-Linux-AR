@@ -23,7 +23,7 @@ Write to **stdout**
 # PARAMETERS
 
 **--prefix** _PATH_
-> Path to image directory
+> مسار إلى دليل الصور
 
 # DESCRIPTION
 

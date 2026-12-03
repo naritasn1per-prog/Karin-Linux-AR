@@ -24,7 +24,7 @@ Show **specific** fields
 
 ```sudo lvs -o +lv_path```
 
-**Show available fields**
+**اعرض الحقول المتاحة**
 
 ```sudo lvs -o help```
 

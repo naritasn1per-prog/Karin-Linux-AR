@@ -47,7 +47,7 @@ The tool emphasizes speed and reliability, with parallel downloading capabilitie
 > Stream anime episodes
 
 **download** _query_
-> Download anime episodes
+> تحميل حلقات أنيمي
 
 **-r** _range_, **--range** _range_
 > Episode range (e.g., 1-10, 5, 1-5,7,9)

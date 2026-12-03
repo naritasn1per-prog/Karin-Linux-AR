@@ -55,7 +55,7 @@ Key settings in **/etc/vsftpd.conf**:
 > Disable anonymous access
 
 **local_enable=YES**
-> Allow local user logins
+> اسمح بتسجيلات دخول المستخدم المحلية
 
 **write_enable=YES**
 > Allow upload operations
@@ -70,7 +70,7 @@ Key settings in **/etc/vsftpd.conf**:
 > Enable passive mode
 
 **pasv_min_port/pasv_max_port**
-> Passive mode port range
+> وضع السلبي نطاق المنفذ
 
 # CAVEATS
 

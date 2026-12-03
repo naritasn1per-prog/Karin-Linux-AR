@@ -4,11 +4,11 @@ Lock X display with screensaver
 
 # TLDR
 
-**Lock screen immediately**
+**قفل الشاشة على الفور**
 
 ```xlock```
 
-**Lock with specific mode**
+**قفل مع وضع محدد**
 
 ```xlock -mode [blank]```
 

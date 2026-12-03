@@ -51,7 +51,7 @@ Name the group's **administrators**
 > Set list of group members (replaces existing)
 
 **-r**, **--remove-password**
-> Remove group password
+> إزالة كلمة مرور المجموعة
 
 **-R**, **--restrict**
 > Restrict access to group (only members can use newgrp)

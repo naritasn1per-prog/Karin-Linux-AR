@@ -32,7 +32,7 @@ Live-reloading development server with browser synchronization
 
 ```browser-sync reload```
 
-**Start with custom port**
+**ابدأ مع منفذ مخصص**
 
 ```browser-sync start --server --port [3000]```
 

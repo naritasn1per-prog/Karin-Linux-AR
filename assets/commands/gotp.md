@@ -51,7 +51,7 @@ TOTP/MFA authenticator for command line
 > مسار ملف الإعدادات
 
 **--clip**
-> Copy code to clipboard
+> انسخ الشيفرة إلى الحافظة
 
 **-v, --version**
 > يعرض الإصدار ثم ينهي التنفيذ

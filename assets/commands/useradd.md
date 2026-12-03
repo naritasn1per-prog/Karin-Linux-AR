@@ -70,10 +70,10 @@ Create a **system user** without home directory
 > Do not create home directory
 
 **-p, --password PASSWORD**
-> Set encrypted password
+> تعيين كلمة مرور مشفرة
 
 **-r, --system**
-> Create a system account
+> إنشاء حساب نظام
 
 **-s, --shell SHELL**
 > Set login shell

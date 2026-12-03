@@ -37,7 +37,7 @@ Zsh enhanced text output built-in
 > Ignore the escape conventions of echo.
 
 **-l**
-> One argument per line.
+> حجة واحدة لكل سطر.
 
 **-u** _N_
 > File descriptor.

@@ -28,7 +28,7 @@ Grafana plugin and administration manager
 
 ```grafana-cli plugins list-remote```
 
-**Reset the admin password**
+**إعادة تعيين كلمة مرور المشرف**
 
 ```grafana-cli admin reset-admin-password [newpassword]```
 

@@ -55,7 +55,7 @@ _COMMAND_
 > Search for messages in the database.
 
 **view** _FILE_
-> Display message content.
+> عرض محتوى الرسالة.
 
 **extract** _FILE_
 > Extract attachments and other MIME parts from a message.

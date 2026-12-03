@@ -43,7 +43,7 @@ manages Kubernetes contexts with isolated shells
 # PARAMETERS
 
 **ctx** [_CONTEXT_]
-> Switch or list contexts.
+> تبديل أو قائمة السياقات.
 
 **ns** [_NAMESPACE_]
 > Switch or list namespaces.

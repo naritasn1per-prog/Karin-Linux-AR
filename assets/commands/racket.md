@@ -20,7 +20,7 @@ General-purpose multi-paradigm programming language
 
 ```racket -l [typed/racket] [script.rkt]```
 
-**Interactive with file**
+**التفاعلية مع ملف**
 
 ```racket -it [script.rkt]```
 

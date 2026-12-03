@@ -24,7 +24,7 @@ customizes Kubernetes YAML configurations without templates
 
 ```kustomize create --autodetect```
 
-**Edit to add a resource**
+**تحرير لإضافة مورد**
 
 ```kustomize edit add resource [deployment.yaml]```
 

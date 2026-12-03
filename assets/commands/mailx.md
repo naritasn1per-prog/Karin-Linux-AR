@@ -67,7 +67,7 @@ _RECIPIENTS_
 > Read recipients from To/Cc/Bcc headers in the message.
 
 **-f** _FILE_
-> Read from mailbox file.
+> اقرأ من ملف صندوق البريد.
 
 **-N**
 > Inhibit reading system-wide startup file.

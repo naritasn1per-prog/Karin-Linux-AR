@@ -25,7 +25,7 @@ shows the difference between the changes introduced by two revisions
 > Second revision to compare.
 
 **--context** _lines_
-> Number of context lines.
+> عدد خطوط السياق.
 
 # DESCRIPTION
 

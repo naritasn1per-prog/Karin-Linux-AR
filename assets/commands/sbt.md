@@ -55,7 +55,7 @@ Scala build tool for JVM projects
 > Disable ANSI color codes in output
 
 **--batch**
-> Disable interactive mode
+> عطّل الوضع التفاعلي
 
 **--sbt-version** _version_
 > Use specified sbt version

@@ -63,7 +63,7 @@ Long-range compression for large files
 > يعرض رقم الإصدار.
 
 **-h**
-> Print a help summary.
+> طباعة ملخص المساعدة.
 
 # DESCRIPTION
 

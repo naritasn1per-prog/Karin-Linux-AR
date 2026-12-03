@@ -8,7 +8,7 @@ Share terminal sessions over the web
 
 ```ttyd bash```
 
-**Share on a specific port**
+**حصة على ميناء معين**
 
 ```ttyd -p [8080] bash```
 

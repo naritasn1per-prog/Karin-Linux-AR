@@ -12,7 +12,7 @@ Manage large file storage
 
 ```git lfs track "*.psd"```
 
-**Show tracked patterns**
+**أظهر الأنماط المتعقبة**
 
 ```git lfs track```
 

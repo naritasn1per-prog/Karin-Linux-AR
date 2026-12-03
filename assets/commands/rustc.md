@@ -101,7 +101,7 @@ rustc uses LLVM for code generation, providing excellent optimization and suppor
 > المنصة المستهدفة.
 
 **--explain** _code_
-> Explain an error code.
+> شرح رمز الخطأ.
 
 **-L** _path_
 > إضافة مسار بحث المكتبة.

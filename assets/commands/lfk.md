@@ -66,7 +66,7 @@ Lightning-fast Miller-columns TUI for Kubernetes
 > Open a full-screen YAML view of the selected resource.
 
 **f**
-> Filter the current list.
+> تصفية القائمة الحالية.
 
 **/**
 > Incremental search and jump.
@@ -84,7 +84,7 @@ Lightning-fast Miller-columns TUI for Kubernetes
 > Cycle through bundled colour themes.
 
 **?**
-> Show the help screen.
+> اعرض شاشة المساعدة.
 
 # DESCRIPTION
 

@@ -64,7 +64,7 @@ With no argument, **hntui** starts the interface. **hntui update** checks GitHub
 > Switch to the saved list.
 
 **H**
-> Switch to view history.
+> بدّل لعرض التاريخ.
 
 **r**
 > Refresh the current feed. Ignored on Saved and History.

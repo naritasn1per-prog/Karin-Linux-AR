@@ -8,7 +8,7 @@ Fast and powerful SSL/TLS server scanning tool
 
 ```sslyze [www.example.com]```
 
-**Scan multiple servers**
+**مسح خوادم متعددة**
 
 ```sslyze [www.example.com] [www.google.com]```
 

@@ -60,7 +60,7 @@ Interactive emoji guide for commit messages
 > Sync emoji list with the repo.
 
 **-v**, **--version**
-> Print installed version.
+> طباعة النسخة المثبتة.
 
 **--help**
 > يعرض معلومات المساعدة.

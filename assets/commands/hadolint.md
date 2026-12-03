@@ -42,7 +42,7 @@ _DOCKERFILE_
 > Dockerfile to lint.
 
 **--ignore** _RULE_
-> Ignore specific rule.
+> تجاهل قاعدة محددة.
 
 **--format** _FMT_
 > Output format: tty, json, checkstyle, codeclimate, gitlab_codeclimate, gnu, codacy, sonarqube, sarif (default: tty).

@@ -12,7 +12,7 @@ displays information about object files
 
 ```objdump -x [binary]```
 
-**Show section contents**
+**اعرض محتويات القسم**
 
 ```objdump -s [binary]```
 

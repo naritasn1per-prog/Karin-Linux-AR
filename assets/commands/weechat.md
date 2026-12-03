@@ -24,7 +24,7 @@ Extensible terminal-based chat client
 
 ```weechat -d [~/.config/weechat]```
 
-**Run command on startup**
+**تشغيل الأمر عند بدء التشغيل**
 
 ```weechat -r "/connect libera"```
 
@@ -81,7 +81,7 @@ Extensible terminal-based chat client
 > Connect to server.
 
 **/disconnect**
-> Disconnect from server.
+> افصل من الخادم.
 
 **/join** _CHANNEL_
 > Join channel.

@@ -50,7 +50,7 @@ cmctl is particularly useful for debugging certificate issues, as the **status**
 > Verify cert-manager API is ready
 
 **status** certificate _name_
-> Show certificate status
+> اعرض حالة الشهادة
 
 **renew** _name_
 > Mark certificate for renewal

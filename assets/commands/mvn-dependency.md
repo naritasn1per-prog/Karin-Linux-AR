@@ -52,7 +52,7 @@ _GOAL_
 > Analyze used/unused deps.
 
 **list**
-> List all dependencies.
+> قائمة بجميع التبعيات.
 
 **copy-dependencies**
 > Copy deps to target.

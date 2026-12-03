@@ -12,7 +12,7 @@ manages PulseAudio X11 settings
 
 ```pax11publish -r```
 
-**Show current settings**
+**اعرض الحالي إعدادات**
 
 ```pax11publish -d```
 

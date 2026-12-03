@@ -91,7 +91,7 @@ Create a **high-priority** task
 > Delete items (moves to archive)
 
 **-e**, **--edit** @_id_ _description_
-> Edit item description
+> تحرير وصف البند
 
 **-f**, **--find** _keywords_
 > Search items by keywords

@@ -56,7 +56,7 @@ The tool supports reading images from local files or URLs and can output plain t
 > Display the version number
 
 **-h, --help**
-> Show the help message
+> اعرض رسالة المساعدة
 
 # CAVEATS
 

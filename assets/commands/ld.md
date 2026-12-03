@@ -35,7 +35,7 @@ GNU linker
 # PARAMETERS
 
 _FILES_
-> Object files to link.
+> ملفات كائن إلى وصلة.
 
 **-o** _FILE_
 > اسم ملف المخرجات.

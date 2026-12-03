@@ -8,7 +8,7 @@ testing framework for Ansible roles
 
 ```molecule init scenario```
 
-**Run full test sequence**
+**تشغيل تسلسل الاختبار الكامل**
 
 ```molecule test```
 
@@ -45,7 +45,7 @@ testing framework for Ansible roles
 > Add scenario to existing role.
 
 **test**
-> Run full test sequence.
+> تشغيل تسلسل الاختبار الكامل.
 
 **create**
 > Create instances.
@@ -54,7 +54,7 @@ testing framework for Ansible roles
 > Run playbook.
 
 **verify**
-> Run verification tests.
+> تشغيل اختبارات التحقق.
 
 **destroy**
 > Destroy instances.

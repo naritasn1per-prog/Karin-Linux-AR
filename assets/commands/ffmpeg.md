@@ -81,10 +81,10 @@ multimedia conversion and processing tool
 > Limit output to the given duration.
 
 **-vn**
-> Disable video output.
+> عطّل مخرجات الفيديو.
 
 **-an**
-> Disable audio output.
+> عطّل الصوت مخرج.
 
 **-map** _SPEC_
 > Explicit stream mapping from inputs to outputs.

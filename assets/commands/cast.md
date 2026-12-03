@@ -28,7 +28,7 @@ Ethereum blockchain interaction tool from Foundry
 
 ```cast to-wei [1.5]```
 
-**Get current gas price**
+**احصل على سعر الغاز الحالي**
 
 ```cast gas-price --rpc-url [rpc_url]```
 
@@ -67,13 +67,13 @@ The tool also provides utilities for working with Ethereum data formats, includi
 > Get block information.
 
 **tx** _hash_
-> Get transaction details.
+> الحصول على تفاصيل المعاملات.
 
 **receipt** _hash_
-> Get transaction receipt.
+> الحصول على إيصال المعاملة.
 
 **gas-price**
-> Get current gas price.
+> احصل على سعر الغاز الحالي.
 
 **abi-encode** _sig_ [_args_]
 > ABI encode function call data.

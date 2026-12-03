@@ -35,7 +35,7 @@ exposes your localhost to the world through a public URL
 # PARAMETERS
 
 **--port** _port_
-> Local port to expose.
+> ميناء محلي لفضح.
 
 **-s**, **--subdomain** _name_
 > Request specific subdomain. Default is random characters.

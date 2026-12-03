@@ -12,7 +12,7 @@ Send email via mail transfer agent
 
 ```printf "Subject: Test\n\nMessage body" | sendmail [recipient@example.com]```
 
-**Send email from a file**
+**إرسال بريد إلكتروني من ملف**
 
 ```sendmail [recipient@example.com] < [message.txt]```
 
@@ -65,7 +65,7 @@ Send email via mail transfer agent
 > وضع المخرجات المفصّلة
 
 **-O** _option_=_value_
-> Set mail server option
+> تعيين خادم البريد الخيار
 
 # DESCRIPTION
 

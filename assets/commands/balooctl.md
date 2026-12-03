@@ -58,10 +58,10 @@ The tool is useful for troubleshooting search issues, reclaiming disk space used
 > Display current indexer status, or the status of the given files
 
 **enable**
-> Enable the file indexer
+> مكّن مفهرس الملفات
 
 **disable**
-> Disable the file indexer
+> عطّل مفهرس الملفات
 
 **purge**
 > Delete the index database

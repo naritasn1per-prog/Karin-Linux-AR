@@ -28,7 +28,7 @@ launches Java applications
 
 ```java -version```
 
-**Run single source file**
+**تشغيل ملف مصدر واحد**
 
 ```java [Source.java]```
 

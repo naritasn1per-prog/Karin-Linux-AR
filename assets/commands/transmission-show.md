@@ -4,7 +4,7 @@ Display torrent file metadata
 
 # TLDR
 
-**Show torrent information**
+**اعرض معلومات التورنت**
 
 ```transmission-show [file.torrent]```
 

@@ -4,7 +4,7 @@ micronaut CLI for scaffolding applications and generating code
 
 # TLDR
 
-**Create a new application**
+**إنشاء تطبيق جديد**
 
 ```mn create-app [com.example.myapp]```
 
@@ -20,7 +20,7 @@ micronaut CLI for scaffolding applications and generating code
 
 ```mn create-cli-app [com.example.mycli]```
 
-**Generate a controller**
+**توليد وحدة تحكم**
 
 ```mn create-controller [User]```
 
@@ -101,7 +101,7 @@ micronaut CLI for scaffolding applications and generating code
 # FEATURES
 
 **data-jdbc**, **data-jpa**, **hibernate-jpa**
-> Database access options.
+> خيارات الوصول إلى قاعدة البيانات.
 
 **postgres**, **mysql**, **h2**
 > Database drivers.

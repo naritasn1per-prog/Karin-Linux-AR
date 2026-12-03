@@ -20,7 +20,7 @@ Context layer CLI for data and analytics agents
 
 ```ktx sl "revenue"```
 
-**Search local wiki pages**
+**ابحث في صفحات الويكي المحلية**
 
 ```ktx wiki "refund policy"```
 
@@ -51,7 +51,7 @@ Install globally with **npm install -g @kaelio/ktx**. Project resolution default
 > Full-text and semantic search over semantic-layer entities.
 
 **ktx wiki** _query_
-> Search local wiki pages.
+> ابحث في صفحات الويكي المحلية.
 
 **ktx mcp start**
 > Start the local MCP server; use the path printed by **ktx status** if needed.

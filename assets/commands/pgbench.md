@@ -16,7 +16,7 @@ runs TPC-B-like benchmarks on PostgreSQL databases
 
 ```pgbench -c [10] -T [60] [database]```
 
-**Run with custom script**
+**تشغيل مع البرنامج النصي المخصص**
 
 ```pgbench -f [script.sql] [database]```
 

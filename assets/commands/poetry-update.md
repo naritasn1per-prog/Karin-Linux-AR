@@ -8,7 +8,7 @@ Update project dependencies
 
 ```poetry update```
 
-**Update specific packages**
+**تحديث حزم محددة**
 
 ```poetry update [package1] [package2]```
 

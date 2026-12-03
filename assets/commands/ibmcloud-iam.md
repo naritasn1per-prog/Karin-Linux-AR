@@ -64,7 +64,7 @@ manages IBM Cloud Identity and Access Management
 > List access groups, optionally only those a user, service ID, or trusted profile belongs to.
 
 **access-group-create** _GROUP_NAME_ [**-d** _DESCRIPTION_]
-> Create an access group.
+> إنشاء مجموعة وصول.
 
 **access-group-user-add**, **access-group-user-remove**, **access-group-service-id-add**
 > Manage access group membership.

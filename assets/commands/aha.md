@@ -49,7 +49,7 @@ aha supports several output customizations such as forcing a black or pink backg
 > Use a black background with white text.
 
 **-p**, **--pink**
-> Use a pink background.
+> استخدم خلفية وردية.
 
 **-t**, **--title** _title_
 > Set the HTML `<title>` (default: stdin or the input filename).

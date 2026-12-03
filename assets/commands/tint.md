@@ -30,7 +30,7 @@ Terminal-based Tetris clone
 > Start at specified level (1-9).
 
 **-s**
-> Show high score table.
+> اظهري جدول النقاط العالية.
 
 **-n**
 > Disable colors.

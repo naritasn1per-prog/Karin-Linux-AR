@@ -37,7 +37,7 @@ The tool integrates with bash and zsh, replacing or augmenting Ctrl+R with a mor
 # PARAMETERS
 
 **-f**, **--favorites**
-> Show favorite commands.
+> أظهر الأوامر المفضلة.
 
 **-n**, **--non-interactive**
 > الوضع غير التفاعلي.

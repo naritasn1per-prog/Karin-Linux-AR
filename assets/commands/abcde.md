@@ -100,7 +100,7 @@ automated CD ripper and encoder
 > Keep wav files after encoding
 
 **-l**
-> Use low disk space mode
+> استخدم وضع مساحة القرص المنخفض
 
 **-V**
 > يعرض معلومات الإصدار

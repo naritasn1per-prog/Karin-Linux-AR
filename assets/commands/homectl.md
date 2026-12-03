@@ -70,7 +70,7 @@ Display **help**
 > Show user record details
 
 **update** _USER_
-> Update user properties
+> تحديث خصائص المستخدم
 
 **--storage=**_TYPE_
 > Storage type: luks, directory, subvolume, fscrypt, cifs

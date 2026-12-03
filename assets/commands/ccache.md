@@ -16,7 +16,7 @@ compiler cache for faster recompilation
 
 ```ccache -C```
 
-**Set maximum cache size**
+**ضبط الحد الأقصى لحجم ذاكرة التخزين المؤقت**
 
 ```ccache -M [5G]```
 

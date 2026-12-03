@@ -4,7 +4,7 @@ Check a Rust package for errors without compiling
 
 # TLDR
 
-**Check project for errors**
+**تحقق من المشروع للأخطاء**
 
 ```cargo check```
 

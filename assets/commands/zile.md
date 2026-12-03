@@ -47,7 +47,7 @@ Open at **line** number
 > Incremental search forward
 
 **Ctrl+g**
-> Cancel current command
+> ألغِ الأمر الحالي
 
 # DESCRIPTION
 

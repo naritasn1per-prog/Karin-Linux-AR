@@ -16,7 +16,7 @@ controls the hardware scaler for Intel GPUs
 
 ```sudo intel_panel_fitter -e```
 
-**Disable panel fitting**
+**تعطيل لوحة المناسب**
 
 ```sudo intel_panel_fitter -d```
 

@@ -12,7 +12,7 @@ debugging tool for ReiserFS filesystems
 
 ```debugreiserfs -d [/dev/sda1]```
 
-**Print journal contents**
+**طباعة محتويات دفتر اليومية**
 
 ```debugreiserfs -j [/dev/sda1]```
 

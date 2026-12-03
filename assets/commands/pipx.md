@@ -16,7 +16,7 @@ Install Python CLI apps in isolated environments
 
 ```pipx list```
 
-**Upgrade an application**
+**ترقية تطبيق**
 
 ```pipx upgrade [youtube-dl]```
 
@@ -70,7 +70,7 @@ Install Python CLI apps in isolated environments
 > Reinstall package.
 
 **reinstall-all**
-> Reinstall all packages.
+> أعد تثبيت كل الحزم.
 
 **ensurepath**
 > Add pipx directories to PATH.
@@ -82,7 +82,7 @@ Install Python CLI apps in isolated environments
 > Python interpreter to use.
 
 **--system-site-packages**
-> Include system packages.
+> تضمين حزم النظام.
 
 **--pip-args** _ARGS_
 > Arguments to pass to pip.

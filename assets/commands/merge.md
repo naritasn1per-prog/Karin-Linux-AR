@@ -31,7 +31,7 @@ performs three-way file merge
 # PARAMETERS
 
 _FILE1_
-> File to receive changes.
+> ملف لتلقي التغييرات.
 
 _FILE2_
 > Common ancestor file.

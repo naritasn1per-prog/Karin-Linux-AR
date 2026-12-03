@@ -70,7 +70,7 @@ The tool uses a domain-command structure where domains include node (windows), d
 > Focus the selected node/desktop
 
 **-c, --close**
-> Close the selected node
+> أغلق العقدة المحددة
 
 **-t, --state** _state_
 > Set node state (tiled, floating, fullscreen)

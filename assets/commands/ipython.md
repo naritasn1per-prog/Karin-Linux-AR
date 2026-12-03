@@ -24,7 +24,7 @@ Enhanced interactive Python shell
 
 ```ipython --no-banner```
 
-**Create a named profile**
+**إنشاء ملف تعريف مسمى**
 
 ```ipython profile create [name]```
 

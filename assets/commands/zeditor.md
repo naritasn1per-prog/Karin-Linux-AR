@@ -43,7 +43,7 @@ Launch Zed code editor from terminal
 # PARAMETERS
 
 **-n**, **--new**
-> Create a new workspace.
+> إنشاء مساحة عمل جديدة.
 
 **-a**, **--add**
 > Add files to the currently open workspace.

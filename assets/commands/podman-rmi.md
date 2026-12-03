@@ -16,7 +16,7 @@ Remove container images from local storage
 
 ```podman rmi -f [image]```
 
-**Remove all unused images**
+**إزالة جميع الصور غير المستخدمة**
 
 ```podman rmi -a```
 

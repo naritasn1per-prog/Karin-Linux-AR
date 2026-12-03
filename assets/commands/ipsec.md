@@ -28,7 +28,7 @@ control interface for strongSwan/Libreswan IPsec VPN implementations
 
 ```sudo ipsec up [connection]```
 
-**Stop specific connection**
+**أوقف اتصالاً محدداً**
 
 ```sudo ipsec down [connection]```
 
@@ -56,10 +56,10 @@ control interface for strongSwan/Libreswan IPsec VPN implementations
 > Restart daemon.
 
 **status**
-> Show active connections.
+> أظهر الاتصالات النشطة.
 
 **statusall**
-> Show detailed status.
+> أظهر الحالة التفصيلية.
 
 **reload**
 > يعيد تحميل الإعدادات.
@@ -92,7 +92,7 @@ control interface for strongSwan/Libreswan IPsec VPN implementations
 > List CA certificates.
 
 **listall**
-> List all information.
+> قائمة بجميع المعلومات.
 
 **rereadall**
 > Execute all reread operations.

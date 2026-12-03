@@ -52,7 +52,7 @@ Find and fix security vulnerabilities
 > Test container image.
 
 **container monitor** _IMAGE_
-> Monitor container image.
+> مراقبة صورة الحاوية.
 
 **iac test** _PATH_
 > Test Infrastructure as Code.

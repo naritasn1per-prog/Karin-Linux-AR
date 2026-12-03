@@ -8,7 +8,7 @@ infrastructure automation and configuration management platform
 
 ```chef generate cookbook [cookbook_name]```
 
-**Generate a new recipe**
+**توليد وصفة جديدة**
 
 ```chef generate recipe [cookbook_name] [recipe_name]```
 
@@ -20,7 +20,7 @@ infrastructure automation and configuration management platform
 
 ```chef-client --local-mode --runlist "[recipe[cookbook::recipe]]"```
 
-**Show installed version**
+**أظهر النسخة المثبتة**
 
 ```chef --version```
 

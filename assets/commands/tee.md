@@ -12,7 +12,7 @@ Read from stdin and write to stdout and files
 
 ```echo "text" | tee -a [file]```
 
-**Write to multiple files**
+**الكتابة إلى ملفات متعددة**
 
 ```echo "text" | tee [file1] [file2]```
 

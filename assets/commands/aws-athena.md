@@ -48,7 +48,7 @@ Run SQL queries on data stored in Amazon S3
 > Retrieve results of a completed query
 
 **stop-query-execution**
-> Cancel a running query
+> إلغاء استعلام قيد التشغيل
 
 **list-query-executions**
 > List query execution IDs

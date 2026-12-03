@@ -4,7 +4,7 @@ runs a command with modified scheduling priority
 
 # TLDR
 
-**Run with lower priority**
+**تشغيل مع أولوية أقل**
 
 ```nice [command]```
 
@@ -16,7 +16,7 @@ runs a command with modified scheduling priority
 
 ```nice -n [-20] [command]```
 
-**Run with lowest priority**
+**تشغيل مع أدنى أولوية**
 
 ```nice -n [19] [command]```
 

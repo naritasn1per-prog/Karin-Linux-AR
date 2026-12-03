@@ -54,7 +54,7 @@ The tool helps organize and enable/disable bash customizations modularly.
 > Show available or enabled items
 
 **search** _term_
-> Search for components
+> البحث عن المكونات
 
 **update**
 > Update Bash-it framework

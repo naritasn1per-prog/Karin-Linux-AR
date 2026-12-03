@@ -8,11 +8,11 @@ displays the state of files in the working directory
 
 ```hg status```
 
-**Show only modified files**
+**اعرض الملفات المعدلة فقط**
 
 ```hg status -m```
 
-**Show only added files**
+**اعرض الملفات المضافة فقط**
 
 ```hg status -a```
 

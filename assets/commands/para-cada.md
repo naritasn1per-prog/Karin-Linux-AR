@@ -51,7 +51,7 @@ Number files, **sorted** by creation time
 > Key expression used for sorting.
 
 **-r**, **--reverse**
-> Reverse execution order.
+> عكس أمر التنفيذ.
 
 **-i**, **--import** _symbol_
 > Import an extra symbol for use in eval expressions. Can be repeated.

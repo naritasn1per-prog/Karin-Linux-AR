@@ -49,7 +49,7 @@ Manage Slurm accounts, users, and clusters
 > Add new accounts, clusters, users, or QOS to the database.
 
 **modify**
-> Modify existing entries.
+> تعديل الإدخالات الموجودة.
 
 **delete** / **remove**
 > Remove entries from the database.
@@ -91,7 +91,7 @@ Manage Slurm accounts, users, and clusters
 > Display user associations when showing users.
 
 **-v**, **--verbose**
-> Enable detailed output.
+> تمكين الإخراج التفصيلي.
 
 **--json**
 > يعرض المخرجات بتنسيق JSON.

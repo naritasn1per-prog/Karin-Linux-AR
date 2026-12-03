@@ -28,7 +28,7 @@ Search for available Homebrew packages
 
 ```brew search --json [text]```
 
-**Search with descriptions**
+**البحث مع الأوصاف**
 
 ```brew search --desc [text]```
 

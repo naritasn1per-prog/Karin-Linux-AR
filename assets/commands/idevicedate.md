@@ -33,7 +33,7 @@ displays or sets the date and time on iOS devices
 > Show time in UTC.
 
 **-c**
-> Use current host time.
+> استخدم وقت المضيف الحالي.
 
 **-n**
 > Connect over network.

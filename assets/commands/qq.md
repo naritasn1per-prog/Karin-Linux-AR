@@ -16,7 +16,7 @@ Multi-format transcoder and query tool powered by jq syntax
 
 ```qq '.' [data.csv] -o parquet```
 
-**Interactive query mode**
+**وضع الاستعلام التفاعلي**
 
 ```qq . [file.json] --interactive```
 

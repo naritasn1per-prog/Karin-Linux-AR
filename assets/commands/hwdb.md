@@ -4,11 +4,11 @@ systemd component that maps hardware properties to udev device attributes
 
 # TLDR
 
-**Update hardware database**
+**تحديث قاعدة بيانات الأجهزة**
 
 ```sudo systemd-hwdb update```
 
-**Query device properties**
+**خصائص جهاز الاستعلام**
 
 ```systemd-hwdb query [modalias]```
 

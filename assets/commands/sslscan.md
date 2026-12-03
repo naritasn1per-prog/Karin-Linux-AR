@@ -32,7 +32,7 @@ Test SSL/TLS server configuration and ciphers
 
 ```sslscan --xml=[output.xml] [example.com]```
 
-**Check specific protocol**
+**تحقق من بروتوكول معين**
 
 ```sslscan --tlsall [example.com]```
 
@@ -67,7 +67,7 @@ Test SSL/TLS server configuration and ciphers
 > STARTTLS for FTP.
 
 **--ssl2**, **--ssl3**, **--tls10**, **--tls11**, **--tls12**, **--tls13**
-> Test specific versions.
+> اختبار إصدارات محددة.
 
 **--tlsall**
 > Test all TLS versions.

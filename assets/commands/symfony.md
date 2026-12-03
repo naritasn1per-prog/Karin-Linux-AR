@@ -28,7 +28,7 @@ Start the server **in the background** and open the browser
 
 ```symfony server:ca:install```
 
-**Follow the server logs**
+**اتبع سجلات الخادم**
 
 ```symfony server:log```
 

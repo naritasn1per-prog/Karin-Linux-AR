@@ -24,7 +24,7 @@ streams torrents directly
 
 ```peerflix "[magnet_link]" -l```
 
-**Stream with subtitles**
+**تيار مع ترجمات**
 
 ```peerflix "[magnet_link]" --vlc -t [subtitles.srt]```
 

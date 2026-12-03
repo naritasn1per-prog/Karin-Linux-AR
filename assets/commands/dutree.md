@@ -66,7 +66,7 @@ Written in Rust for performance, dutree handles large directory trees efficientl
 > Exclude files matching glob pattern.
 
 **-s**, **--summary**
-> Show only total size.
+> اعرض الحجم الكلي فقط.
 
 **-b**, **--bytes**
 > Print raw byte sizes instead of human-readable format.

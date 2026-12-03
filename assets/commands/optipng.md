@@ -63,7 +63,7 @@ The tool can also convert other formats (BMP, GIF, TIFF) to optimized PNG.
 > مجلد المخرجات.
 
 **-backup**
-> Keep backup of original.
+> الاحتفاظ بنسخة احتياطية من الأصل.
 
 **-quiet**
 > الوضع الصامت.

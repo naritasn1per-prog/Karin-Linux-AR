@@ -70,7 +70,7 @@ Add packet **loss**
 > Drop percentage of packets
 
 **rate** _bandwidth_
-> Maximum bandwidth rate
+> الحد الأقصى لمعدل عرض النطاق الترددي
 
 # CAVEATS
 

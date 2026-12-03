@@ -43,7 +43,7 @@ Securely erase disks with multi-pass methods
 # PARAMETERS
 
 **-V**, **--version**
-> Print the version number
+> طباعة رقم الإصدار
 
 **-h**, **--help**
 > طباعة ملخص مساعدة

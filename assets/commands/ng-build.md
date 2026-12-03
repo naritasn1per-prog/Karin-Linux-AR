@@ -8,7 +8,7 @@ Compile an Angular application
 
 ```ng build --configuration production```
 
-**Build with source maps**
+**بناء مع خرائط المصدر**
 
 ```ng build --source-map```
 

@@ -126,7 +126,7 @@ cowsay "Rainbow!" | lolcat
 > Thinking cow (thought bubble instead of speech)
 
 **fortune | cowsay**
-> Random quote from cow
+> اقتباس عشوائي من البقرة
 
 # CUSTOMIZATION
 

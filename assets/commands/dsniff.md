@@ -8,7 +8,7 @@ network password sniffer
 
 ```sudo dsniff -i [eth0]```
 
-**Read from capture file**
+**قراءة من ملف الالتقاط**
 
 ```dsniff -p [capture.pcap]```
 

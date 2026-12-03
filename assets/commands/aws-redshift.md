@@ -102,7 +102,7 @@ Redshift Serverless provides a pay-per-use option without managing clusters. Dat
 > Admin password.
 
 **--db-name** _name_
-> Default database name.
+> افتراضي قاعدة بيانات الاسم.
 
 # CAVEATS
 

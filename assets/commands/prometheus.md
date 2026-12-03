@@ -8,7 +8,7 @@ Metrics collection and monitoring toolkit
 
 ```prometheus --config.file=[prometheus.yml]```
 
-**Start with storage path**
+**ابدأ بمسار التخزين**
 
 ```prometheus --config.file=[prometheus.yml] --storage.tsdb.path=[/data]```
 
@@ -33,7 +33,7 @@ Metrics collection and monitoring toolkit
 > Data storage directory.
 
 **--storage.tsdb.retention.time** _duration_
-> Data retention period.
+> فترة الاحتفاظ بالبيانات.
 
 **--web.listen-address** _addr_
 > عنوان الاستماع.

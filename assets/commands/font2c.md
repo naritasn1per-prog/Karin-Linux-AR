@@ -39,7 +39,7 @@ _OUTPUT-FILE_
 > حجم الخط بالبكسل.
 
 **--header**
-> Generate header file.
+> توليد ترويسة ملفّ.
 
 **--format** _FORMAT_
 > تنسيق المخرجات.

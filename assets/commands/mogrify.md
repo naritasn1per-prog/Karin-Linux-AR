@@ -35,7 +35,7 @@ modifies images in place
 # PARAMETERS
 
 _FILES_
-> Image files to modify.
+> ملفات الصور لتعديلها.
 
 **-resize** _GEOM_
 > Resize geometry.

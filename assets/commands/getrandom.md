@@ -24,7 +24,7 @@ _buf_
 > Buffer to receive random bytes.
 
 _buflen_
-> Number of bytes to read.
+> عدد البايتات للقراءة.
 
 _flags_
 > GRND_RANDOM (use /dev/random) or GRND_NONBLOCK.

@@ -12,7 +12,7 @@ Compute and apply rsync-style file deltas
 
 ```rdiff delta [signature.sig] [new_file] [delta.delta]```
 
-**Apply delta to recreate**
+**تطبيق دلتا لإعادة إنشاء**
 
 ```rdiff patch [original] [delta.delta] [output]```
 

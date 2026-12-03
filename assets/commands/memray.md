@@ -8,7 +8,7 @@ Python memory profiler that tracks allocations
 
 ```memray run [script.py]```
 
-**Profile with output file**
+**الملف الشخصي مع ملف الإخراج**
 
 ```memray run -o [output.bin] [script.py]```
 
@@ -16,7 +16,7 @@ Python memory profiler that tracks allocations
 
 ```memray flamegraph [output.bin]```
 
-**Generate summary report**
+**توليد تقرير موجز**
 
 ```memray summary [output.bin]```
 
@@ -49,7 +49,7 @@ Python memory profiler that tracks allocations
 > Generate flame graph HTML.
 
 **summary** _FILE_
-> Show allocation summary.
+> أظهر ملخص التخصيص.
 
 **tree** _FILE_
 > Show tree view of allocations.

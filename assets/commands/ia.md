@@ -32,7 +32,7 @@ Internet Archive command-line tool
 
 ```ia metadata [item-name]```
 
-**Modify a metadata field**
+**عدّل حقل بيانات فوقية**
 
 ```ia metadata [item-name] --modify="[title:New Title]"```
 
@@ -79,7 +79,7 @@ _COMMAND_
 > Retrieve or modify item metadata.
 
 **list** (ls)
-> List files in an item.
+> قائمة الملفات في عنصر.
 
 **tasks** (ta)
 > Retrieve information about catalog tasks.
@@ -88,7 +88,7 @@ _COMMAND_
 > Submit and modify reviews for items.
 
 **flag** (fl)
-> Manage flags on items.
+> إدارة الأعلام على العناصر.
 
 **simplelists** (sl)
 > إدارة القوائم البسيطة.

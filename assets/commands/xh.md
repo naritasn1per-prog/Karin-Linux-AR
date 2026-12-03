@@ -58,7 +58,7 @@ Fast and friendly HTTP client
 > Resume download.
 
 **-o** _FILE_, **--output** _FILE_
-> Save response to file.
+> حفظ الرد على الملف.
 
 **-f**, **--form**
 > إرسال بيانات النموذج.

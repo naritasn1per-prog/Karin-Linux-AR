@@ -26,7 +26,7 @@ track data files with DVC
 > Specify .dvc filename.
 
 **--external**
-> Track external files.
+> تتبع الملفات الخارجية.
 
 **--no-commit**
 > Don't auto-commit to git.

@@ -24,7 +24,7 @@ manages compute instances in OpenStack clouds
 
 ```openstack server delete [server_name]```
 
-**Start a stopped server**
+**ابدأ خادم متوقف**
 
 ```openstack server start [server_name]```
 

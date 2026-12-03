@@ -12,7 +12,7 @@ Generate fake X11 input events
 
 ```xte 'str [Hello World]'```
 
-**Click left mouse button**
+**انقر فوق زر الماوس الأيسر**
 
 ```xte 'mouseclick 1'```
 
@@ -28,7 +28,7 @@ Generate fake X11 input events
 
 ```xte 'keydown Control_L' 'key c' 'keyup Control_L'```
 
-**Sleep between actions**
+**النوم بين الأفعال**
 
 ```xte 'mousemove 100 100' 'sleep 1' 'mouseclick 1'```
 

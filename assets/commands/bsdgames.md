@@ -75,7 +75,7 @@ Collection of classic BSD Unix text-based games
 > Multiplayer fantasy game.
 
 **quiz**
-> Educational trivia game.
+> لعبة التوافه التعليمية.
 
 **robots**
 > Strategy game escaping from robots.

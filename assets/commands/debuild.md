@@ -40,7 +40,7 @@ build Debian packages from source
 
 ```debuild -e [VARIABLE]```
 
-**Pass options to lintian**
+**خيارات تمرير إلى لينتيان**
 
 ```debuild --lintian-opts -i -I```
 

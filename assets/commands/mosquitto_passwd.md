@@ -16,7 +16,7 @@ manages password files for the Mosquitto MQTT broker
 
 ```mosquitto_passwd -D [passwordfile] [username]```
 
-**Batch mode with password**
+**وضع دفعة مع كلمة المرور**
 
 ```mosquitto_passwd -b [passwordfile] [username] [password]```
 

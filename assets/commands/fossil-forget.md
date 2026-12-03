@@ -8,7 +8,7 @@ untrack files without deleting them
 
 ```fossil forget [file]```
 
-**Forget multiple files**
+**نسيان ملفات متعددة**
 
 ```fossil forget [file1] [file2]```
 

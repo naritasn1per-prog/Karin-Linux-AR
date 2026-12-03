@@ -86,7 +86,7 @@ JDBC command-line client for Apache Hive
 > Display rows immediately as fetched.
 
 **--help**
-> Display usage message.
+> عرض رسالة الاستخدام.
 
 # DESCRIPTION
 

@@ -24,7 +24,7 @@ Search WhatsApp message history using full-text search
 
 ```wacli messages search "invoice" --has-media --type document --json```
 
-**Limit and filter by date**
+**حد وتصفية حسب التاريخ**
 
 ```wacli messages search "budget" --chat 491234567890@s.whatsapp.net --after 2026-01-01 --limit 5 --json```
 

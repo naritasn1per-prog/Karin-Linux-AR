@@ -4,7 +4,7 @@ Memory debugging and profiling framework
 
 # TLDR
 
-**Check for memory leaks**
+**تحقق من وجود تسرب للذاكرة**
 
 ```valgrind --leak-check=full [./program]```
 

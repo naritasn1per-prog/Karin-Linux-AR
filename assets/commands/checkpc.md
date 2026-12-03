@@ -47,7 +47,7 @@ The command is useful when installing a new printcap configuration or cleaning u
 > Fix mode: create missing files and fix permissions. May need multiple runs
 
 **-l**
-> Do not create log files
+> لا تنشئ ملفات سجل
 
 **-p**
 > Print verbose printcap information

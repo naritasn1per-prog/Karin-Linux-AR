@@ -43,7 +43,7 @@ distributes hardware interrupts across CPUs
 > Exclude IRQ from balancing.
 
 **--policyscript** _SCRIPT_
-> Custom placement policy.
+> سياسة التنسيب المخصصة.
 
 **--pid** _FILE_
 > موضع ملف PID.

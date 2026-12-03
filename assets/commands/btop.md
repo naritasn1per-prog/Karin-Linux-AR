@@ -115,7 +115,7 @@ The tool provides comprehensive system monitoring with GPU support, mouse intera
 > عرض النطاق الترددي بواسطة واجهة
 
 **Processes**
-> Detailed sortable list
+> قائمة مفصلة قابلة للفرز
 
 # CONFIGURATION
 

@@ -20,7 +20,7 @@ Terminal typing speed game
 
 ```typespeed -n c -o [hostname]```
 
-**Play in training mode**
+**اللعب في وضع التدريب**
 
 ```typespeed -r training```
 

@@ -16,7 +16,7 @@
 
 ```ssdeep -m [known_hashes.txt] [files_to_check]```
 
-**Compare two hash files**
+**مقارنة ملفين تجزئة**
 
 ```ssdeep -k [known.txt] [computed.txt]```
 

@@ -8,7 +8,7 @@ fixes truncated images
 
 ```pamfixtrunc [truncated.pam] > [fixed.pam]```
 
-**Fill with specific value**
+**ملء مع قيمة محددة**
 
 ```pamfixtrunc -fillvalue=[0] [truncated.pam] > [fixed.pam]```
 

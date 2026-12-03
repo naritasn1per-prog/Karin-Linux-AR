@@ -24,7 +24,7 @@ sends and reads email
 
 ```mail```
 
-**Check specific mailbox**
+**تحقق من صندوق بريد معين**
 
 ```mail -f [/var/mail/user]```
 

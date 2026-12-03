@@ -119,7 +119,7 @@ List **everything installed**
 > Print more verbose information (repeat for more detail)
 
 **-q, --quiet**
-> Print less information
+> طباعة معلومات أقل
 
 **-d, --description**
 > Search in package descriptions

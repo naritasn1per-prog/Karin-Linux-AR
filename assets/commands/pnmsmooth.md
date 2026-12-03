@@ -8,7 +8,7 @@ Smooth and blur PNM images
 
 ```pnmsmooth [input.pnm] > [output.pnm]```
 
-**Smooth with custom size**
+**السلس مع حجم مخصص**
 
 ```pnmsmooth -size [5] [input.pnm] > [output.pnm]```
 

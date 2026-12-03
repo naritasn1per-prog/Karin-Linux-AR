@@ -51,7 +51,7 @@ List installed Python packages with versions
 > Show only virtualenv packages.
 
 **--user**
-> Show only user packages.
+> اعرض حزم المستخدم فقط.
 
 **--format** _format_
 > Output format (columns, freeze, json).

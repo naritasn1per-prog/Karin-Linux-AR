@@ -54,7 +54,7 @@ finds duplicate code in PHP projects
 > Fuzzy matching.
 
 **--suffix** _EXT_
-> File suffix to check.
+> لاحقة الملف للتحقق.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

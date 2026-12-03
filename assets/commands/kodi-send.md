@@ -8,7 +8,7 @@ sends commands to Kodi media center
 
 ```kodi-send --action="[PlayPause]"```
 
-**Send to a specific host**
+**إرسال إلى مضيف معين**
 
 ```kodi-send --host=[192.168.1.100] --action="[Stop]"```
 

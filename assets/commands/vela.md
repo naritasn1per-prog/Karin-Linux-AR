@@ -8,7 +8,7 @@ KubeVela application delivery CLI
 
 ```vela up -f [app.yaml]```
 
-**Show application status**
+**أظهر حالة التطبيق**
 
 ```vela status [appname]```
 
@@ -68,7 +68,7 @@ KubeVela application delivery CLI
 > قائمة بجميع التطبيقات.
 
 **delete**
-> Remove an application.
+> إزالة تطبيق.
 
 **logs**
 > عرض سجلات التطبيق.

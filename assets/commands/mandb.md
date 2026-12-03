@@ -39,7 +39,7 @@ Process **user databases** only
 # PARAMETERS
 
 **--filename FILE**
-> Update single file entry
+> تحديث إدخال ملف واحد
 
 **-c, --create**
 > Create database from scratch

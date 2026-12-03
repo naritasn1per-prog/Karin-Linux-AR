@@ -50,7 +50,7 @@ google's automated web auditing tool
 > Audit preset (desktop, perf).
 
 **--view**
-> Open report in browser.
+> افتح التقرير في المتصفح.
 
 **--quiet**
 > يحجب المخرجات.

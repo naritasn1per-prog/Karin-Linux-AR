@@ -8,7 +8,7 @@ JavaScript bundler used by React Native
 
 ```npx react-native start```
 
-**Start with cache reset**
+**ابدأ مع إعادة تعيين ذاكرة التخزين المؤقت**
 
 ```npx react-native start --reset-cache```
 

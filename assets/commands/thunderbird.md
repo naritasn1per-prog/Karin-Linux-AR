@@ -54,7 +54,7 @@ Mozilla email and calendar client
 > Open the mail client and check for new messages.
 
 **-addressbook**
-> Open the address book.
+> افتح دفتر العناوين.
 
 **-no-remote**
 > Do not accept or send remote commands; run a new instance.

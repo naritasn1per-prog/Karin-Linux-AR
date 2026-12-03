@@ -56,7 +56,7 @@ Fast disk-efficient Node.js package manager
 > Execute a command.
 
 **-r**, **--recursive**
-> Run in all workspaces.
+> تشغيل في جميع مساحات العمل.
 
 # DESCRIPTION
 

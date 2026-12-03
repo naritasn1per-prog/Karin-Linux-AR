@@ -52,7 +52,7 @@ Count lines, words, and bytes in files
 > Print byte count
 
 **-m**, **--chars**
-> Print character count
+> طباعة عدد الأحرف
 
 **-L**, **--max-line-length**
 > Print length of longest line

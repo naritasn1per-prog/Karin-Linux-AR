@@ -84,7 +84,7 @@ In-memory key-value data store server
 > Snapshot save rules.
 
 **--protected-mode** _yes|no_
-> Enable protected mode.
+> مكّن وضع محمي.
 
 **--dir** _directory_
 > Working directory for persistence.

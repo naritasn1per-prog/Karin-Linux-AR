@@ -8,7 +8,7 @@ Randomly shift image rows horizontally
 
 ```ppmshift [shift] [input.ppm] > [output.ppm]```
 
-**Random horizontal shift**
+**التحول الأفقي العشوائي**
 
 ```ppmshift 10 [input.ppm] > [output.ppm]```
 

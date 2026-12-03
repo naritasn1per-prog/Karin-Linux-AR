@@ -8,7 +8,7 @@ Display Terraform state or plan in human-readable form
 
 ```terraform show```
 
-**Show a saved plan file**
+**اعرض ملف خطة محفوظ**
 
 ```terraform show [plan.tfplan]```
 

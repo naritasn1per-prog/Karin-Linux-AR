@@ -39,7 +39,7 @@ Apply patches to files and the index
 # PARAMETERS
 
 _PATCHES_
-> Patch files to apply.
+> ملفات التصحيح لتطبيق.
 
 **--check**
 > Check if patch applies cleanly.

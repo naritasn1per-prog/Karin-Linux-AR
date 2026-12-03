@@ -76,7 +76,7 @@ X11 authorization credential management
 > Display information about the authority file.
 
 **exit**
-> Save changes and exit.
+> حفظ التغييرات والخروج.
 
 **quit**
 > Exit without saving changes.

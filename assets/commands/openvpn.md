@@ -53,10 +53,10 @@ open-source VPN solution using SSL/TLS for key exchange
 > Certificate authority file.
 
 **--cert** _file_
-> Local certificate file.
+> ملف الشهادة المحلية.
 
 **--key** _file_
-> Local private key file.
+> ملف المفتاح الخاص المحلي.
 
 **--auth-user-pass** [_file_]
 > Username/password authentication.

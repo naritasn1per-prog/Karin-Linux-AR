@@ -61,7 +61,7 @@ Use **filter**
 > Validate tmt files
 
 **try**
-> Try tests interactively
+> جرب الاختبارات بشكل تفاعلي
 
 # PARAMETERS
 

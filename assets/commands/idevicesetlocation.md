@@ -8,7 +8,7 @@ sets or resets simulated GPS location on iOS devices
 
 ```idevicesetlocation -- [latitude] [longitude]```
 
-**Reset to actual location**
+**إعادة تعيين إلى الموقع الفعلي**
 
 ```idevicesetlocation reset```
 

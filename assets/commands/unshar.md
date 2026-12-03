@@ -4,7 +4,7 @@ Extract files from shell archives
 
 # TLDR
 
-**Extract a shell archive**
+**استخراج أرشيف صدفة**
 
 ```unshar [archive.shar]```
 

@@ -4,7 +4,7 @@ Colorize text and print sharks with pride flag colors
 
 # TLDR
 
-**Display a colorful shark**
+**عرض سمكة قرش ملونة**
 
 ```blahaj --shark```
 

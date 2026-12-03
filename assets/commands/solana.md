@@ -117,7 +117,7 @@ Solana blockchain command-line interface
 > Get current block height.
 
 **logs**
-> Stream transaction logs.
+> دفق سجلات المعاملات.
 
 **confirm**
 > Confirm a transaction by signature.

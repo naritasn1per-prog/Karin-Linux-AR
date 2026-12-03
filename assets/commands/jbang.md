@@ -12,7 +12,7 @@ runs Java programs as scripts without build tools
 
 ```jbang init [script.java]```
 
-**Run with dependencies**
+**تشغيل مع التبعيات**
 
 ```jbang [script.java]```
 

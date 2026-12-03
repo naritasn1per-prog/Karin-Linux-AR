@@ -16,7 +16,7 @@ Build installable offline web applications
 
 ```pwa dev```
 
-**Generate service worker**
+**توليد عامل خدمة**
 
 ```pwa sw```
 

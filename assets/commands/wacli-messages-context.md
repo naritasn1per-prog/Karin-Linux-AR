@@ -12,7 +12,7 @@ Show messages surrounding a specific WhatsApp message (context)
 
 ```wacli messages context --chat 491234567890@s.whatsapp.net --id ABC123 --before 3 --after 3 --json```
 
-**Use a different store**
+**استخدم متجر مختلف**
 
 ```wacli messages context --chat 491234567890@s.whatsapp.net --id ABC123 --json --store ~/.wacli-work```
 

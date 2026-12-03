@@ -52,7 +52,7 @@ Trust flags follow the format "SSL,Email,Object Signing" where `C` marks a trust
 > List certificates
 
 **-G**
-> Generate new key pair
+> توليد زوج مفاتيح جديد
 
 **-S**
 > Create and add self-signed certificate

@@ -60,7 +60,7 @@ Operation is similar to ftp(1) and smbclient(1).
 > Change to collection
 
 **pwd**
-> Show current collection
+> اعرض المجموعة الحالية
 
 **get** _file_
 > Download file

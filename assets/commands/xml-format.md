@@ -24,7 +24,7 @@ Pretty-print XML documents
 
 ```xml format --recover [input.xml]```
 
-**Format to output file**
+**تنسيق إلى ملف الإخراج**
 
 ```xml format [input.xml] > [output.xml]```
 

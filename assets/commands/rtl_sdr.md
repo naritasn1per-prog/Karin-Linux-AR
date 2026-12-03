@@ -57,7 +57,7 @@ Capture raw radio samples with RTL-SDR dongle
 > Device index.
 
 **-D** _MODE_
-> Direct sampling mode.
+> وضع أخذ العينات المباشر.
 
 **-S**
 > Enable synchronous mode.

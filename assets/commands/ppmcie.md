@@ -23,7 +23,7 @@ Generate CIE chromaticity diagram images
 # PARAMETERS
 
 **-size** _N_
-> Output size in pixels.
+> حجم الإخراج في بكسل.
 
 **-illuminant** _NAME_
 > White point illuminant.

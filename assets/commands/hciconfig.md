@@ -20,7 +20,7 @@ configures Bluetooth devices
 
 ```sudo hciconfig [hci0] down```
 
-**Enable device scanning**
+**تمكين مسح الجهاز**
 
 ```sudo hciconfig [hci0] piscan```
 
@@ -66,7 +66,7 @@ The tool manages Bluetooth adapter state, visibility, and various parameters lik
 > Enable inquiry scan only.
 
 **pscan**
-> Enable page scan only.
+> تمكين مسح الصفحة فقط.
 
 **name** _name_
 > Set local name.

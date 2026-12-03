@@ -32,7 +32,7 @@ Aptos blockchain CLI for accounts and smart contracts
 
 ```aptos account transfer --account [recipient] --amount [amount]```
 
-**Get transaction details**
+**الحصول على تفاصيل المعاملات**
 
 ```aptos transaction show --hash [transaction_hash]```
 

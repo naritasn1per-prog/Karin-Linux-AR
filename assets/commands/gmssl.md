@@ -56,7 +56,7 @@ Chinese national cryptographic algorithms toolkit
 > SM4 encryption/decryption.
 
 **rand**
-> Generate random data.
+> توليد بيانات عشوائية.
 
 **version**
 > يعرض الإصدار.
@@ -82,7 +82,7 @@ Chinese national cryptographic algorithms toolkit
 > Decrypt mode.
 
 **-hex**
-> Output in hexadecimal.
+> الناتج في سداسي عشري.
 
 # DESCRIPTION
 

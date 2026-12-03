@@ -39,7 +39,7 @@ Compare content of tree objects
 > Show file names only.
 
 **--name-status**
-> Show status and names.
+> إظهار الحالة والأسماء.
 
 **-s**
 > Suppress diff output.

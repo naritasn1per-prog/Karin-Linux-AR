@@ -28,7 +28,7 @@ builds static JupyterLab sites that run entirely in the browser using
 
 ```jupyter lite status```
 
-**Build with custom output**
+**بناء مع الإخراج المخصص**
 
 ```jupyter lite build --output-dir [dist/]```
 

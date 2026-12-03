@@ -4,7 +4,7 @@ environment renaming utility
 
 # TLDR
 
-**Rename an environment**
+**إعادة تسمية بيئة**
 
 ```conda rename -n [old_name] [new_name]```
 

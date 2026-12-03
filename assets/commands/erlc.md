@@ -24,7 +24,7 @@ Erlang compiler for BEAM bytecode
 
 ```erlc [*.erl]```
 
-**Show warnings as errors**
+**أظهر التحذيرات كأخطاء**
 
 ```erlc -Werror [module.erl]```
 

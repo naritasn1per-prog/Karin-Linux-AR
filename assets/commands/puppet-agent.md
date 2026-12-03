@@ -16,7 +16,7 @@ Apply configuration from Puppet server
 
 ```puppet agent --test --noop```
 
-**Run with specific server**
+**تشغيل مع خادم معين**
 
 ```puppet agent --test --server [puppet.example.com]```
 
@@ -50,7 +50,7 @@ Apply configuration from Puppet server
 > Enable agent runs.
 
 **--disable** _MSG_
-> Disable with message.
+> عطّل مع الرسالة.
 
 **--verbose**
 > يعرض مخرجات مفصّلة.

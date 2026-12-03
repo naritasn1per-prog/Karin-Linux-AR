@@ -4,7 +4,7 @@ Randomly displace pixels for noise effect
 
 # TLDR
 
-**Spread pixels randomly**
+**انشر البكسلات عشوائيا**
 
 ```ppmspread [amount] [input.ppm] > [output.ppm]```
 

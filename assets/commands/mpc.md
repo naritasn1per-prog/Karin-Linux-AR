@@ -86,7 +86,7 @@ command-line client for MPD
 > Skip to next track.
 
 **prev**
-> Go to previous track.
+> اذهب إلى المسار السابق.
 
 **seek** _value_
 > Seek within current song (e.g., +10, -5, 50%).

@@ -12,7 +12,7 @@ Re-queue failed or completed pueue tasks
 
 ```pueue restart --edit [task_id]```
 
-**Restart all failed tasks**
+**إعادة تشغيل جميع المهام الفاشلة**
 
 ```pueue restart --all-failed```
 

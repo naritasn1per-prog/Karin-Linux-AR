@@ -8,7 +8,7 @@ Professional digital audio workstation for recording and mixing
 
 ```ardour```
 
-**Open a specific session**
+**افتح جلسة محددة**
 
 ```ardour [path/to/session]```
 

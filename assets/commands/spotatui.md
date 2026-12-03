@@ -334,7 +334,7 @@ Defaults. Rebind them under `keybindings` in the config file. Press **?** for th
 
 **F**
 
-> Like or save the track.
+> مثل أو حفظ المسار.
 
 **v**
 

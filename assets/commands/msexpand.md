@@ -16,7 +16,7 @@ expand Microsoft COMPRESS.EXE compressed files
 
 ```cat [file.ex_] | msexpand > [file.exe]```
 
-**Expand multiple files**
+**توسيع ملفات متعددة**
 
 ```msexpand [file1.dl_] [file2.ex_]```
 

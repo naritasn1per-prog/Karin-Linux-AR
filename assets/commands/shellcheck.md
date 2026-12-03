@@ -8,7 +8,7 @@ Static analysis tool for shell scripts
 
 ```shellcheck [script.sh]```
 
-**Check multiple scripts**
+**تحقق من النصوص البرمجية المتعددة**
 
 ```shellcheck [script1.sh] [script2.sh]```
 
@@ -28,7 +28,7 @@ Static analysis tool for shell scripts
 
 ```cat [script.sh] | shellcheck -```
 
-**Enable optional checks**
+**تمكين الشيكات الاختيارية**
 
 ```shellcheck --enable=all [script.sh]```
 

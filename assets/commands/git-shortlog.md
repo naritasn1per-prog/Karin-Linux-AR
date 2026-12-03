@@ -40,7 +40,7 @@ _REVISION-RANGE_
 > فرز حسب العد.
 
 **-e**, **--email**
-> Show email addresses.
+> إظهار عناوين البريد الإلكتروني.
 
 **-c**, **--committer**
 > Group by committer.

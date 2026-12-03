@@ -36,7 +36,7 @@ _COMMAND_
 > Sign existing image.
 
 **getinfo**
-> Show image information.
+> اعرض صورة معلومات.
 
 **keygen**
 > Generate signing keys.

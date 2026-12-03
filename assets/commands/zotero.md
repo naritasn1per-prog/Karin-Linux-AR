@@ -8,7 +8,7 @@ Open-source reference management software
 
 ```zotero```
 
-**Open specific profile**
+**افتح ملف تعريف محدد**
 
 ```zotero -P [profile_name]```
 

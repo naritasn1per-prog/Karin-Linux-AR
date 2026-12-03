@@ -47,7 +47,7 @@ data templating language that generates JSON
 > External string variable.
 
 **--ext-code** _name=code_
-> External code variable.
+> متغير الشفرة الخارجية.
 
 **-J** _dir_
 > إضافة مسار بحث المكتبة.

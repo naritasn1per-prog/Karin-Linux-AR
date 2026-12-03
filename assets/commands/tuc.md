@@ -46,7 +46,7 @@ Enhanced text field cutting and splitting
 > Fields to select (default: 1:)
 
 **-b**, **--bytes** _bounds_
-> Select specific bytes
+> اختر بايتات محددة
 
 **-c**, **--characters** _bounds_
 > Select characters (UTF-8 aware)
@@ -91,7 +91,7 @@ Enhanced text field cutting and splitting
 > Output fields as JSON array
 
 **--no-mmap**
-> Disable memory mapping
+> عطّل تعيين الذاكرة
 
 # DESCRIPTION
 

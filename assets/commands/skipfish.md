@@ -66,7 +66,7 @@ Web application security scanner
 > Maximum children per node (default: 512)
 
 **-r** _NUM_
-> Maximum total requests
+> الحد الأقصى لمجموع الطلبات
 
 **-l** _NUM_
 > Maximum requests per second

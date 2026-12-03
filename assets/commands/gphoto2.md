@@ -79,7 +79,7 @@ Command-line client for digital cameras via libgphoto2
 > Upload a file to the camera.
 
 **-d** _RANGE_, **--delete-file** _RANGE_
-> Delete files by number.
+> حذف الملفات حسب الرقم.
 
 **-D**, **--delete-all-files**
 > Delete every file in the current folder.

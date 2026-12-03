@@ -33,7 +33,7 @@ manages Linode support tickets
 > عرض تفاصيل التذكرة.
 
 **create**
-> Create support ticket.
+> إنشاء تذكرة دعم.
 
 **reply** _id_
 > الرد على التذكرة.

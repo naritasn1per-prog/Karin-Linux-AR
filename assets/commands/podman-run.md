@@ -36,7 +36,7 @@ Create and start containers from images
 
 ```podman run --rm -it [image] [command]```
 
-**Run with custom network**
+**تشغيل مع شبكة مخصصة**
 
 ```podman run --network [network_name] [image]```
 

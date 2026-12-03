@@ -56,7 +56,7 @@ Manage SELinux file context labeling rules
 > Delete a file context rule.
 
 **-m**, **--modify**
-> Modify an existing rule.
+> تعديل قاعدة موجودة.
 
 **-D**, **--deleteall**
 > إزالة جميع التخصيصات المحلية.

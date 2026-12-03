@@ -16,7 +16,7 @@ terminal calendar application
 
 ```khal new [2024-01-15] [10:00] [11:00] [Meeting]```
 
-**Add event interactively**
+**أضف الحدث بشكل تفاعلي**
 
 ```khal new -i```
 

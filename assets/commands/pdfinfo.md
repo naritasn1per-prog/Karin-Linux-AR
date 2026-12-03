@@ -8,7 +8,7 @@ displays metadata and properties of PDF files
 
 ```pdfinfo [document.pdf]```
 
-**Show detailed metadata**
+**اعرض بيانات وصفية مفصلة**
 
 ```pdfinfo -meta [document.pdf]```
 

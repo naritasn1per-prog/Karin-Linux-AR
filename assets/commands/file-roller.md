@@ -8,7 +8,7 @@ GNOME graphical archive manager
 
 ```file-roller```
 
-**Open specific archive**
+**افتح أرشيفاً محدداً**
 
 ```file-roller [archive.zip]```
 
@@ -31,7 +31,7 @@ GNOME graphical archive manager
 # PARAMETERS
 
 _ARCHIVES_
-> Archive files to open.
+> ملفات الأرشيف لفتحها.
 
 **--extract-here**
 > استخراج إلى المجلد الحالي.

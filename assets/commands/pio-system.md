@@ -23,7 +23,7 @@ Manage PlatformIO system information and maintenance
 # PARAMETERS
 
 **info**
-> Show system information.
+> اعرض معلومات النظام.
 
 **prune**
 > Remove unused data.

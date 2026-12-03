@@ -12,7 +12,7 @@ Private certificate authority server
 
 ```step-ca [$(step path)/config/ca.json]```
 
-**Request a certificate**
+**طلب شهادة**
 
 ```step ca certificate [hostname] [host.crt] [host.key]```
 

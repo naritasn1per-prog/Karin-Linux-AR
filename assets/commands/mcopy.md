@@ -20,7 +20,7 @@ copies files to/from MS-DOS filesystems
 
 ```mcopy -m [file] [a:]```
 
-**Overwrite without prompt**
+**الكتابة فوق دون موجه**
 
 ```mcopy -o [file] [a:]```
 

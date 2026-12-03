@@ -38,7 +38,7 @@ command-line interface for batch RAW photo processing
 > أقصى عرض الإخراج.
 
 **--height** _pixels_
-> Maximum output height.
+> أقصى ارتفاع الإخراج.
 
 **--bpp** _bits_
 > Bits per pixel (8, 16, 32).

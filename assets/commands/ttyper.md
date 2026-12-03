@@ -24,7 +24,7 @@ Terminal typing test with language modes
 
 ```ttyper -l [python] -w [50]```
 
-**Show available languages**
+**اعرض اللغات المتاحة**
 
 ```ttyper --list-languages```
 

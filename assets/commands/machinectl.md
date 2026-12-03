@@ -49,7 +49,7 @@ Show machine **status**
 > Show machine runtime status
 
 **show NAME**
-> Show machine properties
+> اعرض خصائص الآلة
 
 **start NAME**
 > Start a machine as systemd service
@@ -91,13 +91,13 @@ Show machine **status**
 > Show image status
 
 **pull-raw URL [NAME]**
-> Download raw disk image
+> تحميل صورة القرص الخام
 
 **pull-tar URL [NAME]**
 > Download tar image
 
 **import-raw FILE [NAME]**
-> Import raw disk image
+> استيراد صورة القرص الخام
 
 **import-tar FILE [NAME]**
 > Import tar archive

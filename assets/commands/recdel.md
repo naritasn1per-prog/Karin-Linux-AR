@@ -4,7 +4,7 @@ Delete records from GNU recutils databases
 
 # TLDR
 
-**Delete matching records**
+**احذف مطابقة السجلات**
 
 ```recdel -e "[Name = 'John']" [file.rec]```
 
@@ -12,7 +12,7 @@ Delete records from GNU recutils databases
 
 ```recdel -t [Type] -e "[condition]" [file.rec]```
 
-**Delete with confirmation**
+**احذف مع التأكيد**
 
 ```recdel -c -e "[Status = 'obsolete']" [file.rec]```
 

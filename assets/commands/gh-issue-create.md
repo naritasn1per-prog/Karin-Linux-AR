@@ -20,7 +20,7 @@ create new GitHub issues with metadata
 
 ```gh issue create -e```
 
-**Add labels and assignees**
+**إضافة تسميات والمحال إليهم**
 
 ```gh issue create -t "[title]" -l [bug] -l [urgent] -a [@me]```
 

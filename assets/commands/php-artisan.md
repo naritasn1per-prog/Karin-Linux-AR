@@ -70,7 +70,7 @@ laravel framework's command line interface
 > Generate migration.
 
 **cache:clear**
-> Clear application cache.
+> مسح ذاكرة التخزين المؤقت للتطبيق.
 
 **config:cache**
 > Cache configuration.

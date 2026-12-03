@@ -33,7 +33,7 @@ _FILE_
 > ملف PNM للإدخال.
 
 **-ungamma**
-> Remove gamma correction.
+> إزالة تصحيح غاما.
 
 **-cieramp**
 > Use CIE luminance ramp.

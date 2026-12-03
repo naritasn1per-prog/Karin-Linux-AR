@@ -37,13 +37,13 @@ _command_
 > Domain (virtual machine) management commands.
 
 **interface**
-> Host interface commands.
+> أوامر واجهة المضيف.
 
 **network**
 > Virtual network commands.
 
 **nodedev**
-> Host device commands.
+> أوامر جهاز المضيف.
 
 **pool**
 > Storage pool commands.

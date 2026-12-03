@@ -41,7 +41,7 @@ Developed by Mozilla, it ensures generated headers match Rust's type layout and 
 # PARAMETERS
 
 **-o**, **--output** _file_
-> Output header file path
+> مسار ملف رأس الإخراج
 
 **--lang** _language_
 > Output language: c or c++ (default: c++)

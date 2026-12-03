@@ -28,7 +28,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 
 ```opencode --session [session_id]```
 
-**Start the web interface**
+**ابدأ واجهة الويب**
 
 ```opencode web```
 
@@ -46,7 +46,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 > Specify the AI model to use (e.g., anthropic/claude-sonnet-4, openai/gpt-4o)
 
 **--continue**, **-c**
-> Resume the last session
+> استئناف الجلسة الأخيرة
 
 **--session**, **-s** _ID_
 > Continue a specific session by ID
@@ -87,7 +87,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 > Display all available models across configured providers
 
 **session list**
-> Show all saved sessions
+> اعرض كل الجلسات المحفوظة
 
 **stats**
 > View token usage and cost analytics

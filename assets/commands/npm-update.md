@@ -12,7 +12,7 @@ updates packages to latest versions within semver range specified in package
 
 ```npm update [package-name]```
 
-**Update global packages**
+**تحديث الحزم العالمية**
 
 ```npm update -g```
 
@@ -31,7 +31,7 @@ updates packages to latest versions within semver range specified in package
 # PARAMETERS
 
 **-g**, **--global**
-> Update global packages.
+> تحديث الحزم العالمية.
 
 **--save**
 > Update package.json.

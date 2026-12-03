@@ -49,7 +49,7 @@ _COMMAND_
 > Start project containers.
 
 **stop**
-> Stop project containers.
+> وقف حاويات المشروع.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -105,7 +105,7 @@ manages launchd services on macOS
 > Legacy: remove a job by label.
 
 **help**
-> Print a usage statement.
+> طباعة بيان الاستخدام.
 
 # DESCRIPTION
 

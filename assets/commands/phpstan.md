@@ -57,7 +57,7 @@ performs static analysis on PHP code, finding bugs without running the code
 > وضع تصحيح الأخطاء.
 
 **--generate-baseline**
-> Generate error baseline.
+> توليد خطّ أساس خطأ.
 
 **-b** _FILE_
 > Baseline file.

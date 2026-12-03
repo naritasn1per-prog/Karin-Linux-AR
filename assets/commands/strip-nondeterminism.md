@@ -37,7 +37,7 @@ Remove non-deterministic data for reproducible builds
 > Replace embedded timestamps with the given Unix epoch value. If unset, **strip-nondeterminism** falls back to the **SOURCE_DATE_EPOCH** environment variable.
 
 **-v**, **--verbose**
-> Print each modification.
+> طباعة كل تعديل.
 
 **-n**, **--dry-run**
 > Show what would change without writing to disk.

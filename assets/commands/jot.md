@@ -35,7 +35,7 @@ generates sequential or random data
 # PARAMETERS
 
 _REPS_
-> Number of repetitions.
+> عدد التكرار.
 
 _BEGIN_
 > Starting value.

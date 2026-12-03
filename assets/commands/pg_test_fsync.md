@@ -8,7 +8,7 @@ benchmarks various fsync methods
 
 ```pg_test_fsync```
 
-**Test with specific file**
+**اختبار مع ملف معين**
 
 ```pg_test_fsync -f [testfile]```
 

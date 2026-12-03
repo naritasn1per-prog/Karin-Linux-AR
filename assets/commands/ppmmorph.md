@@ -8,7 +8,7 @@ Not a Netpbm program: use ppmfade for image transitions
 
 ```ppmfade -f [first.ppm] -l [last.ppm] -mix -base [frame]```
 
-**Fade an image to black**
+**تتلاشى صورة إلى الأسود**
 
 ```ppmfade -f [first.ppm] -mix -base [frame]```
 

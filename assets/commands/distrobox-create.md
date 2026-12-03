@@ -16,7 +16,7 @@ Create non-interactively, **pulling the image** and installing extra packages
 
 ```distrobox-create -Y -n [dev] -i [fedora:latest] -ap "[git vim]"```
 
-**Show compatible images**
+**اعرض الصور المتوافقة**
 
 ```distrobox-create --compatibility```
 

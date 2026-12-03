@@ -12,7 +12,7 @@ Type-aware CSV file sorter
 
 ```csvsort -r -c [column] [data.csv]```
 
-**Sort by multiple columns**
+**رتّب حسب أعمدة متعددة**
 
 ```csvsort -c [col1,col2] [data.csv]```
 

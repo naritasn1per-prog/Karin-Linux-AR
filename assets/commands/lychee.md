@@ -8,7 +8,7 @@ fast link checker
 
 ```lychee [README.md]```
 
-**Check entire directory**
+**تحقق من الدليل بأكمله**
 
 ```lychee [docs/]```
 
@@ -47,7 +47,7 @@ _INPUTS_
 > تخطي الشيكات الشبكة.
 
 **--cache**
-> Use cache for results.
+> استخدم ذاكرة التخزين المؤقت للنتائج.
 
 **--help**
 > يعرض معلومات المساعدة.

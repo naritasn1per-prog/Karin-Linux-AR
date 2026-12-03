@@ -59,7 +59,7 @@ Common use cases include examining unfamiliar packages for security auditing, ex
 > Extract files to directory
 
 **-X, --vextract** _archive_ _dir_
-> Extract and list files
+> استخراج وقائمة الملفات
 
 **-e, --control** _archive_ [_dir_]
 > Extract control information files

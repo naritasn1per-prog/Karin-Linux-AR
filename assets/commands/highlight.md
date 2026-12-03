@@ -54,7 +54,7 @@ The tool is useful for documentation, presentations, and generating printable so
 > Color theme (add a "base16/" prefix to use a Base16 theme).
 
 **-l**, **--line-numbers**
-> Include line numbers.
+> تضمين أرقام الأسطر.
 
 **-i**, **--input** _file_
 > ملف الإدخال.

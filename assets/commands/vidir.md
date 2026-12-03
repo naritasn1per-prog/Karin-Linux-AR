@@ -12,7 +12,7 @@ Edit filenames in a text editor
 
 ```vidir [*.txt]```
 
-**Edit directory contents**
+**تحرير محتويات الدليل**
 
 ```vidir [path/to/directory/]```
 

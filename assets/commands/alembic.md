@@ -64,7 +64,7 @@ Manage SQLAlchemy database migrations
 > Show all current head revisions.
 
 **branches**
-> Show all branch points.
+> اعرض كل نقاط الفرع.
 
 **stamp** _revision_
 > Set the revision table to a specific version without running migrations.

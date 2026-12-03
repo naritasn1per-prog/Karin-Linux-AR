@@ -41,7 +41,7 @@ fast HTTP toolkit for probing web servers
 > Probe a specific target host directly instead of reading a list.
 
 **-title**
-> Display the page title.
+> عرض عنوان الصفحة.
 
 **-sc**, **-status-code**
 > Display the response status code.

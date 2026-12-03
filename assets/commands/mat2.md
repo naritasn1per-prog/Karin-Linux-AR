@@ -12,7 +12,7 @@ removes metadata from files to protect privacy
 
 ```mat2 --show [file.pdf]```
 
-**Remove metadata in place**
+**إزالة البيانات الوصفية في المكان**
 
 ```mat2 --inplace [file.docx]```
 

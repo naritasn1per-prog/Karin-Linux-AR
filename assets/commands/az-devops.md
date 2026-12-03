@@ -56,10 +56,10 @@ Manage Azure DevOps organizations and projects
 > Show project details.
 
 **project create**
-> Create a team project.
+> إنشاء مشروع فريق.
 
 **project delete**
-> Delete a team project.
+> حذف مشروع فريق.
 
 **admin**
 > Manage administration operations.

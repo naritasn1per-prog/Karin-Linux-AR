@@ -32,7 +32,7 @@ command-line work hours tracker
 
 ```moro config --break [45]```
 
-**Clear all recorded data**
+**مسح جميع البيانات المسجلة**
 
 ```moro clear```
 
@@ -58,7 +58,7 @@ command-line work hours tracker
 > Set default break time.
 
 **clear**
-> Clear all recorded data.
+> مسح جميع البيانات المسجلة.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -4,7 +4,7 @@ Wallet server and CLI for managing Cardano wallets
 
 # TLDR
 
-**Start the wallet server**
+**ابدأ تشغيل خادم المحفظة**
 
 ```cardano-wallet serve --port [8090] --node-socket [/path/to/node.socket] --database [/path/to/wallet-db] --mainnet```
 

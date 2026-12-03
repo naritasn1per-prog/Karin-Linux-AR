@@ -4,11 +4,11 @@ Run commands when files change
 
 # TLDR
 
-**Watch and run command**
+**مشاهدة وتشغيل الأمر**
 
 ```reflex [command]```
 
-**Watch specific pattern**
+**مشاهدة نمط معين**
 
 ```reflex -r '\.go$' [go build]```
 

@@ -70,7 +70,7 @@ Optimize WebAssembly binary modules
 > Preserve debug info in output.
 
 **-ism** _FILE_
-> Read input source map.
+> قراءة خريطة مصدر الإدخال.
 
 **-osm** _FILE_
 > Write output source map.

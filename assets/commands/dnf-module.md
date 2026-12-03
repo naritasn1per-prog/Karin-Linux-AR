@@ -45,7 +45,7 @@ Modularity is used in RHEL 8+ and Fedora for software like Python, Node.js, and 
 > Install module packages
 
 **remove** _module_
-> Remove module packages
+> إزالة حزم وحدة نمطية
 
 **reset** _module_
 > Reset module state

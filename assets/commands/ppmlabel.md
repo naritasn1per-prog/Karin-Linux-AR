@@ -4,7 +4,7 @@ Add text labels to PPM images
 
 # TLDR
 
-**Add text label to image**
+**إضافة نص تسمية إلى صورة**
 
 ```ppmlabel -text "[Hello World]" [input.ppm] > [output.ppm]```
 

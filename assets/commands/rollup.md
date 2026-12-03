@@ -71,7 +71,7 @@ The tool produces efficient bundles for libraries and applications, supporting m
 > Comma-separated global:module pairs for UMD/IIFE.
 
 **--no-treeshake**
-> Disable tree shaking.
+> تعطيل شجرة تهز.
 
 # CONFIGURATION
 

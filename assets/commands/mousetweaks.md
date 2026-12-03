@@ -12,7 +12,7 @@ provides mouse accessibility features for GNOME
 
 ```mousetweaks --dwell```
 
-**Enable secondary click**
+**تمكين النقر الثانوي**
 
 ```mousetweaks --ssc```
 

@@ -20,7 +20,7 @@ configure cupsd.conf options for the CUPS scheduler
 
 ```cupsctl --debug-logging```
 
-**Disable printer sharing**
+**عطّل مشاركة الطابعة**
 
 ```cupsctl --no-share-printers```
 

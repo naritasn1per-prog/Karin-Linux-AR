@@ -32,7 +32,7 @@ AI-powered autonomous development companion
 
 ```ra-aid --msg-file [task.txt]```
 
-**Launch the web interface**
+**إطلاق واجهة الويب**
 
 ```ra-aid --server --server-port [1818]```
 

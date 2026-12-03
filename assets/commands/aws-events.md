@@ -57,7 +57,7 @@ Event buses act as routers: the default bus receives AWS service events, while c
 > Get details about a specific rule.
 
 **put-rule**
-> Create or update a rule.
+> إنشاء أو تحديث قاعدة.
 
 **delete-rule**
 > Remove a rule.

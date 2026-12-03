@@ -12,7 +12,7 @@ sends a signal to all processes running the specified command
 
 ```killall -9 [process_name]```
 
-**Send a specific signal**
+**إرسال إشارة محددة**
 
 ```killall -s [SIGTERM] [process_name]```
 

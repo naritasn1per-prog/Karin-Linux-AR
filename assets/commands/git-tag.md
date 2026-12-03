@@ -8,7 +8,7 @@ Create, list, and manage tags
 
 ```git tag```
 
-**Create lightweight tag**
+**إنشاء علامة خفيفة الوزن**
 
 ```git tag [name]```
 

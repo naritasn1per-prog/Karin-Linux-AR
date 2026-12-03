@@ -44,7 +44,7 @@ displays information about object files
 > Show source with disassembly.
 
 **-h**, **--headers**
-> Show section headers.
+> أظهر ترويسات القسم.
 
 **-x**, **--all-headers**
 > Show all headers.

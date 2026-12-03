@@ -8,7 +8,7 @@ Identity and Access Management for Google Cloud
 
 ```gcloud iam service-accounts list```
 
-**Create a service account**
+**إنشاء حساب خدمة**
 
 ```gcloud iam service-accounts create [name] --display-name="[description]"```
 

@@ -4,7 +4,7 @@ terminal-based expense tracker with budgeting and insights
 
 # TLDR
 
-**Start the application**
+**ابدأ التطبيق**
 
 ```bagels```
 

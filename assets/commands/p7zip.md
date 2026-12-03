@@ -28,7 +28,7 @@ unix port of 7-Zip, providing high-ratio compression
 
 ```7z t [archive.7z]```
 
-**Add password encryption**
+**إضافة كلمة المرور التشفير**
 
 ```7z a -p[password] [archive.7z] [files]```
 
@@ -61,7 +61,7 @@ unix port of 7-Zip, providing high-ratio compression
 > Delete from archive.
 
 **u**
-> Update files in archive.
+> تحديث الملفات في الأرشيف.
 
 **-mx=** _LEVEL_
 > Compression level (0=store, 1=fastest, 5=normal, 7=maximum, 9=ultra).

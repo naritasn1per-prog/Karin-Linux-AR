@@ -67,7 +67,7 @@ Show **differences** between snapshots
 > Show changes between snapshots
 
 **diff** _num1..num2_
-> Show file differences
+> اعرض ملفّ الاختلافات
 
 **undochange** _num1..num2_ _files_
 > Undo changes between snapshots
@@ -88,7 +88,7 @@ Show **differences** between snapshots
 > Snapshot type (single, pre, post)
 
 **-u, --userdata** _key=value_
-> Set snapshot metadata
+> تعيين البيانات الوصفية لقطة
 
 **-s, --sync**
 > Sync filesystem after delete

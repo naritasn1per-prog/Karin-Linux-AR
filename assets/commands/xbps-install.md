@@ -37,7 +37,7 @@ Install and update Void Linux packages
 > Add repository to search
 
 **-D, --download-only**
-> Download packages only
+> تنزيل الحزم فقط
 
 **-v, --verbose**
 > يعرض مخرجات مفصّلة

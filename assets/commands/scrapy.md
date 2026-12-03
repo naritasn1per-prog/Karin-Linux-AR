@@ -70,7 +70,7 @@ Python web scraping and crawling framework
 > Parse URL with spider.
 
 **runspider** _FILE_
-> Run spider from file.
+> تشغيل العنكبوت من الملف.
 
 **-o** _FILE_, **--output** _FILE_
 > Append crawled items to a file. Format is inferred from the extension (json, jsonl, csv, xml).

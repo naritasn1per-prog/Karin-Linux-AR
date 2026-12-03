@@ -12,7 +12,7 @@ Convert HTML pages to images
 
 ```wkhtmltoimage [https://example.com] [output.png]```
 
-**Set output dimensions**
+**تعيين أبعاد الإخراج**
 
 ```wkhtmltoimage --width [1024] --height [768] [input.html] [output.png]```
 

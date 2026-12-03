@@ -28,7 +28,7 @@ Generate documentation for a Rust package
 
 ```cargo doc --release```
 
-**Build with all features**
+**بناء مع جميع الميزات**
 
 ```cargo doc --all-features```
 

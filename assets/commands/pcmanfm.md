@@ -12,7 +12,7 @@ lightweight file manager
 
 ```pcmanfm [/path/to/directory]```
 
-**Open as desktop manager**
+**افتح كمدير سطح مكتب**
 
 ```pcmanfm --desktop```
 
@@ -34,7 +34,7 @@ _PATH_
 > Directory to open.
 
 **--desktop**
-> Desktop management mode.
+> وضع إدارة سطح المكتب.
 
 **-n**
 > New window.

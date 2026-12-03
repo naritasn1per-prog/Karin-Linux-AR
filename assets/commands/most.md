@@ -71,7 +71,7 @@ paging program for viewing text files, designed as an alternative
 > Page up.
 
 **Enter / Down**
-> Scroll one line down.
+> تمرير سطر واحد لأسفل.
 
 **Up**
 > Scroll one line up.

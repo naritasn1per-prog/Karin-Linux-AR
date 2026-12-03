@@ -24,7 +24,7 @@ Steel Bank Common Lisp compiler and runtime
 
 ```sbcl --eval "(load \"app.lisp\")" --eval "(sb-ext:save-lisp-and-die \"app\" :executable t)"```
 
-**Run with specific core**
+**تشغيل مع جوهر محددة**
 
 ```sbcl --core [custom.core]```
 

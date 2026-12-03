@@ -34,7 +34,7 @@ View and modify kernel parameters
 > Display all available variables
 
 **-w, --write**
-> Write value to variable
+> اكتب قيمة إلى متغير
 
 **-p, --load [_file_]**
 > Load settings from file (default: /etc/sysctl.conf)
@@ -43,7 +43,7 @@ View and modify kernel parameters
 > Print only values, not variable names
 
 **-e, --ignore**
-> Ignore unknown variables
+> تجاهل المتغيرات المجهولة
 
 **-q, --quiet**
 > Suppress error messages

@@ -55,7 +55,7 @@ Run **interactively**
 > Increase verbosity (can be repeated)
 
 **-c, --context** _KEY=VALUE_
-> Set context variables
+> تعيين متغيرات السياق
 
 **discover**
 > Show what tests would be run
@@ -70,7 +70,7 @@ Run **interactively**
 > تشغيل الاختبارات
 
 **report**
-> Generate test reports
+> توليد تقارير الاختبار
 
 **finish**
 > Clean up after testing

@@ -16,7 +16,7 @@ manages JavaScript monorepos
 
 ```lerna run [build]```
 
-**Run in specific package**
+**تشغيل في حزمة محددة**
 
 ```lerna run [build] --scope=[package-name]```
 

@@ -44,7 +44,7 @@ Quit when the timer **reaches zero**
 > Blink the colon.
 
 **-b**, **--bold**
-> Draw the clock in bold.
+> رسم الساعة في جريئة.
 
 **-x**, **--x-pos** **start** | **center** | **end**
 > Horizontal position. Default **center**.
@@ -65,10 +65,10 @@ Quit when the timer **reaches zero**
 > Omit seconds.
 
 **-S**, **--seconds** _n_
-> Add seconds to a timer.
+> أضف ثواني إلى مؤقت.
 
 **-M**, **--minutes** _n_
-> Add minutes to a timer.
+> إضافة دقائق إلى جهاز ضبط الوقت.
 
 **-H**, **--hours** _n_
 > إضافة ساعات إلى جهاز توقيت.

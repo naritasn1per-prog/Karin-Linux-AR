@@ -12,7 +12,7 @@ Create a commit object from a tree
 
 ```echo "[message]" | git commit-tree [tree] -p [parent]```
 
-**Create with message file**
+**إنشاء مع ملف رسالة**
 
 ```git commit-tree [tree] -F [message.txt]```
 

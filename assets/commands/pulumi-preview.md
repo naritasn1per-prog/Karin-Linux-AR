@@ -20,7 +20,7 @@ Preview infrastructure changes before deployment
 
 ```pulumi preview --json```
 
-**Preview specific targets**
+**معاينة أهداف محددة**
 
 ```pulumi preview --target [urn]```
 

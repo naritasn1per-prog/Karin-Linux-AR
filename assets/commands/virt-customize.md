@@ -61,7 +61,7 @@ Customize VM disk images offline
 > تحديث جميع الحزم.
 
 **--upload** _local:remote_
-> Upload file to image.
+> رفع الملف إلى الصورة.
 
 **--copy-in** _local:remotedir_
 > Copy files/dirs into image.

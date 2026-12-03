@@ -8,7 +8,7 @@ runs source code generation plugins
 
 ```mvn generate-sources```
 
-**Generate with profile**
+**توليد مع ملف التعريف**
 
 ```mvn generate-sources -P [profile]```
 

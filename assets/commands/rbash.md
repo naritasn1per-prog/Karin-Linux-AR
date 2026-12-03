@@ -4,7 +4,7 @@ Restricted mode of the Bash shell
 
 # TLDR
 
-**Start restricted shell**
+**ابدأ صدفة مقيدة**
 
 ```rbash```
 

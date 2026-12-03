@@ -31,7 +31,7 @@ mail delivery agent with filtering
 # PARAMETERS
 
 _FILTERFILE_
-> Mail filter rules file.
+> ملف قواعد فلتر البريد.
 
 **-d** _USER_
 > Deliver as user.

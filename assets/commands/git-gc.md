@@ -4,7 +4,7 @@ Cleanup unnecessary files and optimize the local repository
 
 # TLDR
 
-**Run garbage collection**
+**تشغيل جمع القمامة**
 
 ```git gc```
 

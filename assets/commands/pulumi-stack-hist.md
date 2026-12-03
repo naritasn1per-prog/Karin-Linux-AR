@@ -12,7 +12,7 @@ Alias for stack deployment history
 
 ```pulumi stack history --json```
 
-**Show specific entries**
+**اعرض إدخالات محددة**
 
 ```pulumi stack history --page-size [n]```
 

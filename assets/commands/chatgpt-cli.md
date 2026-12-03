@@ -4,7 +4,7 @@ command-line interface for ChatGPT
 
 # TLDR
 
-**Start interactive chat**
+**ابدأ الدردشة التفاعلية**
 
 ```chatgpt```
 
@@ -12,7 +12,7 @@ command-line interface for ChatGPT
 
 ```chatgpt "[Your question here]"```
 
-**Chat with specific model**
+**الدردشة مع نموذج معين**
 
 ```chatgpt -m [gpt-4] "[prompt]"```
 
@@ -63,7 +63,7 @@ command-line interface for ChatGPT
 > Disable markdown rendering.
 
 **-o**, **--output** _file_
-> Write response to file.
+> اكتب ردًا على الملف.
 
 **-i**, **--interactive**
 > ابدأ الوضع التفاعلي.

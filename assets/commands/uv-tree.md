@@ -33,7 +33,7 @@ Display project dependency tree
 > إظهار التبعيات العكسية.
 
 **--package** _name_
-> Show specific package.
+> أظهر حزمة محددة.
 
 **--no-dev**
 > Exclude dev dependencies.

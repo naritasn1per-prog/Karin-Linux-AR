@@ -49,7 +49,7 @@ manages multiple Erlang/OTP installations
 > Show completed builds.
 
 **list installations**
-> Show installed versions.
+> أظهر الإصدارات المثبتة.
 
 **build** _VSN_ _NAME_
 > Build Erlang version.

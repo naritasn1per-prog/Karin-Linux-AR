@@ -4,7 +4,7 @@ checks network link status
 
 # TLDR
 
-**Show interface status**
+**اعرض الواجهة الحالة**
 
 ```mii-tool [eth0]```
 

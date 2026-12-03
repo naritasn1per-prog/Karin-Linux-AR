@@ -50,7 +50,7 @@ sets the X11 root window background
 > Cover screen, preserve aspect.
 
 **-add** _color_
-> Add color to gradient.
+> إضافة اللون إلى التدرج.
 
 **-gradient** _angle_
 > Create gradient at angle.

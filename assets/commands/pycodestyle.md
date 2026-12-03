@@ -46,7 +46,7 @@ Check Python code against PEP 8 style
 > رموز خطأ تخطي.
 
 **--select** _CODES_
-> Show only error codes.
+> اعرض رموز الخطأ فقط.
 
 **--max-line-length** _N_
 > Line length limit (default 79).
@@ -58,7 +58,7 @@ Check Python code against PEP 8 style
 > Show PEP8 documentation.
 
 **--statistics**
-> Show error statistics.
+> اعرض خطأ إحصائيات.
 
 **--count**
 > طباعة مجموع الأخطاء.

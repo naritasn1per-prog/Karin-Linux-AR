@@ -35,7 +35,7 @@ Search **PeerTube**
 # PARAMETERS
 
 **-t, --show-thumbnails**
-> Show thumbnail previews
+> اعرض صورة مصغرة معاينات
 
 **-m, --audio-only**
 > Play only audio

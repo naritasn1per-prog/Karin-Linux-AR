@@ -42,7 +42,7 @@ ASCII art fire animation
 > Use dim characters for darker appearance
 
 **-reverse**
-> Use reverse video mode
+> استخدم وضع الفيديو العكسي
 
 **-normal**
 > Use normal rendering mode

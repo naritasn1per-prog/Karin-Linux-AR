@@ -83,7 +83,7 @@ Show connection **status**
 > Add a new network (returns network ID)
 
 **set_network ID PARAM VALUE**
-> Set network parameter
+> تعيين معلمة الشبكة
 
 **enable_network ID**
 > تمكين شبكة

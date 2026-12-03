@@ -12,7 +12,7 @@ displays an income statement showing revenues and expenses for the report
 
 ```hledger incomestatement -f [journal.ledger]```
 
-**Show for specific period**
+**اعرض لفترة محددة**
 
 ```hledger incomestatement -p "[this month]"```
 
@@ -37,10 +37,10 @@ displays an income statement showing revenues and expenses for the report
 > Report period (e.g., "this month", "2024").
 
 **--monthly**
-> Show monthly columns.
+> اعرض الأعمدة الشهرية.
 
 **--quarterly**
-> Show quarterly columns.
+> اعرض الأعمدة الفصلية.
 
 **--yearly**
 > Show yearly columns.
@@ -49,7 +49,7 @@ displays an income statement showing revenues and expenses for the report
 > Limit account depth.
 
 **--tree**
-> Show accounts as tree.
+> إظهار الحسابات كشجرة.
 
 **--flat**
 > Show accounts as flat list (default).

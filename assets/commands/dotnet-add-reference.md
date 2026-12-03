@@ -8,7 +8,7 @@ project-to-project reference adder
 
 ```dotnet add reference [../Other/Other.csproj]```
 
-**Add multiple references**
+**إضافة مراجع متعددة**
 
 ```dotnet add reference [../Lib1/Lib1.csproj] [../Lib2/Lib2.csproj]```
 

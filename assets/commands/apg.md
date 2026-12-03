@@ -44,10 +44,10 @@ Pronounceable passwords are easier to remember but potentially less secure. Rand
 > Algorithm: 0=pronounceable, 1=random
 
 **-m** _length_
-> Minimum password length
+> الحد الأدنى لطول كلمة المرور
 
 **-x** _length_
-> Maximum password length
+> الحد الأقصى لطول كلمة المرور
 
 **-n** _count_
 > Number of passwords to generate

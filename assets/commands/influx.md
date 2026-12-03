@@ -51,7 +51,7 @@ command-line interface for InfluxDB time-series database
 > تنفيذ الاستعلام والخروج.
 
 **-import**
-> Import data from file.
+> استيراد البيانات من الملف.
 
 **-path** _FILE_
 > File path for import.

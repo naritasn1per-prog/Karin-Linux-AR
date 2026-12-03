@@ -30,7 +30,7 @@ Compare two commit ranges
 > Commit matching threshold.
 
 **--no-dual-color**
-> Disable dual color mode.
+> تعطيل وضع اللون المزدوج.
 
 **--notes** _ref_
 > Show notes.

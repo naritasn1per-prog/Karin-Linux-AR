@@ -50,7 +50,7 @@ TypeORM database migration and entity CLI
 > Create a new project (**--name**, **--database**, **--module esm**, **--express**, **--docker**).
 
 **entity:create** _PATH_
-> Create an entity file.
+> إنشاء ملف كيان.
 
 **subscriber:create** _PATH_
 > Create a subscriber file.

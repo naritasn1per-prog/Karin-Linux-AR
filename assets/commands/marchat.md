@@ -28,7 +28,7 @@ Lightweight real-time terminal chat with E2E encryption
 
 ```marchat-client --quick-start```
 
-**Show server diagnostics**
+**أظهر تشخيصات الخادم**
 
 ```marchat-server --doctor```
 

@@ -20,7 +20,7 @@ Garbage-collect and analyze a PostgreSQL database
 
 ```vacuumdb --full [database]```
 
-**Vacuum a specific table**
+**فراغ جدول معين**
 
 ```vacuumdb -t [table_name] [database]```
 

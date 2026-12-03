@@ -45,7 +45,7 @@ Control Omnibus GitLab services
 > أوقفوا جميع الخدمات.
 
 **restart**
-> Restart all services.
+> إعادة تشغيل جميع الخدمات.
 
 **status**
 > إظهار حالة الخدمة.

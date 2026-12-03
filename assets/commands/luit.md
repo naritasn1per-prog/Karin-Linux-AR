@@ -20,7 +20,7 @@ converts between terminal encoding and application encoding
 
 ```luit -list```
 
-**Run shell with encoding**
+**تشغيل صدفة مع الترميز**
 
 ```luit -encoding [KOI8-R]```
 

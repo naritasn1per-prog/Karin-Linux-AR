@@ -98,7 +98,7 @@ scalable overlay networking tool for connecting hosts across networks
 > CA key path.
 
 **-out-crt** _path_
-> Host certificate output.
+> مخرجات شهادة المضيف.
 
 **-out-key** _path_
 > Host key output.

@@ -8,7 +8,7 @@ Search for crates on a registry
 
 ```cargo search [serde]```
 
-**Search with more results**
+**البحث مع المزيد من النتائج**
 
 ```cargo search [async] --limit [50]```
 

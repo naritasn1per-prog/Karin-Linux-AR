@@ -12,7 +12,7 @@ merges vector datasets
 
 ```ogrmerge.py -f GPKG -o [output.gpkg] [*.shp]```
 
-**Merge with single layer**
+**دمج مع طبقة واحدة**
 
 ```ogrmerge.py -single -o [output.shp] [*.shp]```
 

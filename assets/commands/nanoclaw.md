@@ -28,7 +28,7 @@ Self-hosted AI assistant that runs each agent in its own container
 
 ```ncl tasks create --group [agent_group_id] --prompt "[Send me a news briefing]" --process-after "[2026-01-15T09:00:00]" --recurrence "[0 9 * * 1-5]"```
 
-**Cancel a scheduled task**
+**إلغاء مهمة مجدولة**
 
 ```ncl tasks cancel --id [series_id]```
 

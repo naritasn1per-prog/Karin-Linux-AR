@@ -63,7 +63,7 @@ Work with a **specific adapter** when more than one is present
 > List local Bluetooth adapters
 
 **name** _bdaddr_
-> Get remote device name
+> الحصول على اسم الجهاز البعيد
 
 **info** _bdaddr_
 > Get remote device information

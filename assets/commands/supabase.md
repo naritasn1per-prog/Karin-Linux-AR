@@ -52,7 +52,7 @@ Supabase local development and deployment CLI
 > أوقفوا المكدس المحلي.
 
 **link**
-> Link to remote project.
+> رابط لمشروع عن بعد.
 
 **db push**
 > Push migrations.

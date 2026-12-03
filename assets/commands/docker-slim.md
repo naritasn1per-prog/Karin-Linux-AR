@@ -61,7 +61,7 @@ optimize and reduce Docker image sizes
 > Target output image name.
 
 **--expose** _port_
-> Expose additional ports.
+> فضح الموانئ الإضافية.
 
 # DESCRIPTION
 

@@ -35,10 +35,10 @@ find best matching font
 # PARAMETERS
 
 **-a**, **--all**
-> Show all matching fonts.
+> اعرض كل الخطوط المطابقة.
 
 **-s**, **--sort**
-> Sort output by priority.
+> فرز المخرجات حسب الأولوية.
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة.

@@ -40,7 +40,7 @@ Rust toolchain installer and manager
 
 ```rustup install nightly```
 
-**Uninstall a toolchain**
+**إلغاء تثبيت سلسلة أدوات**
 
 ```rustup uninstall [nightly]```
 
@@ -68,7 +68,7 @@ rustup also handles updating Rust, ensuring all installed toolchains stay curren
 > Update installed toolchains.
 
 **default** _toolchain_
-> Set default toolchain.
+> ضبط افتراضي سلسلة الأدوات.
 
 **show**
 > Show installed toolchains.

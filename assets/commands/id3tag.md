@@ -69,7 +69,7 @@ command-line tool for writing ID3 tags to MP3 files
 > Set comment.
 
 **-C**, **--desc** _DESCRIPTION_
-> Set comment description.
+> ضبط تعليق وصف.
 
 **-v**, **--version**
 > يعرض معلومات الإصدار.

@@ -38,7 +38,7 @@ The generated metadata includes package names, versions, dependencies, file list
 > Checksum algorithm (sha1, sha256, etc.)
 
 **-S, --skip-symlinks**
-> Ignore symbolic links
+> تجاهل الروابط الرمزية
 
 **-u, --baseurl** _url_
 > Base URL for the repository

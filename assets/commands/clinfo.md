@@ -43,7 +43,7 @@ OpenCL platform and device information tool
 > Like -a, but also shows errors for unsupported properties.
 
 **--offline**
-> Show offline devices.
+> اعرض الأجهزة غير المتصلة.
 
 **--json**
 > Output raw data in JSON format (experimental).

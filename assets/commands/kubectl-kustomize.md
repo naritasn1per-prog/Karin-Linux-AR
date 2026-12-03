@@ -12,7 +12,7 @@ Build a kustomization target from a directory or URL
 
 ```kubectl kustomize [directory]```
 
-**Build and output to file**
+**بناء والإخراج إلى ملف**
 
 ```kubectl kustomize [directory] -o [output.yaml]```
 

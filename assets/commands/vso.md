@@ -62,7 +62,7 @@ List scheduled **tasks**
 > Prepare the available system image update in the background
 
 **upgrade check** [**--json**]
-> Check for system updates
+> تحقق من تحديثات النظام
 
 **native init** [**-f**]
 > Initialize the VSO subsystem used for package management
@@ -104,7 +104,7 @@ List scheduled **tasks**
 > Change a configuration value (requires administrative privileges)
 
 **tasks list** [**-j**]
-> List all scheduled tasks
+> قائمة بجميع المهام المجدولة
 
 **tasks new**
 > أنشئ مهمة جديدة

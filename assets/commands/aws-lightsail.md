@@ -79,7 +79,7 @@ Lightsail offers instances, containers, managed databases, object storage, load 
 > Create object storage bucket
 
 **create-load-balancer**
-> Create a load balancer
+> إنشاء موازن تحميل
 
 **open-instance-public-ports**
 > Open firewall ports on an instance

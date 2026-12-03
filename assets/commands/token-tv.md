@@ -24,7 +24,7 @@ Ask each provider **now**
 
 ```token-tv doctor --live```
 
-**Start with the computer**
+**ابدأ مع الكمبيوتر**
 
 ```token-tv autostart on```
 

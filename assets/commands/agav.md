@@ -132,7 +132,7 @@ The project is experimental. The license is Apache 2.0.
 > Skip ordinary tool confirmations.
 
 **--deny-writes**
-> Block write operations.
+> عمليات الكتابة كتلة.
 
 **--search**
 > Enable the web search tool for this session.

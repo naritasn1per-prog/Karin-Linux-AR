@@ -53,7 +53,7 @@ mail header extraction and manipulation tool
 > Make header unique.
 
 **-r**
-> Generate reply headers.
+> توليد ترويسات الرد.
 
 **-s** _command_
 > Split and process with command.

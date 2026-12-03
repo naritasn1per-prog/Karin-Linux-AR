@@ -37,10 +37,10 @@ _netmask_
 > Subnet mask (if not CIDR).
 
 **-b**, **--broadcast**
-> Show broadcast address.
+> اعرض عنوان البث.
 
 **-n**, **--network**
-> Show network address.
+> إظهار عنوان الشبكة.
 
 **-h**, **--hostname**
 > Show hostname.

@@ -51,7 +51,7 @@ Display **all alerts** in the database
 > Log on as the specified user.
 
 **-p**, **--password** _password_
-> Set the user password.
+> تعيين كلمة مرور المستخدم.
 
 # DESCRIPTION
 

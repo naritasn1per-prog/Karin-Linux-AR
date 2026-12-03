@@ -8,7 +8,7 @@ Fast new version checker for software releases
 
 ```nvrs```
 
-**Check a specific package**
+**تحقق من حزمة محددة**
 
 ```nvrs check [package_name]```
 

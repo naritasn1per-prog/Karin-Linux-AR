@@ -16,7 +16,7 @@ Terminal multiplexer with persistent sessions
 
 ```screen -ls```
 
-**Reattach to a session**
+**إعادة إرفاق إلى جلسة**
 
 ```screen -r [session_name]```
 

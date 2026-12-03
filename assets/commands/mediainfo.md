@@ -44,7 +44,7 @@ _FILE_
 > Output format (XML, JSON, CSV).
 
 **--Inform** _TEMPLATE_
-> Custom output template.
+> قالب إخراج مخصص.
 
 **--Version**
 > يعرض الإصدار.

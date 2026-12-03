@@ -46,10 +46,10 @@ Manage virtual machines for Podman
 > Initialize a new virtual machine.
 
 **start**
-> Start a virtual machine.
+> ابدأ تشغيل جهاز ظاهري.
 
 **stop**
-> Stop a virtual machine.
+> أوقفوا آلة افتراضية.
 
 **list**
 > List virtual machines.

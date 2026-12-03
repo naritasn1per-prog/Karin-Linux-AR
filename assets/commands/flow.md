@@ -37,7 +37,7 @@ _COMMAND_
 > Type check all files.
 
 **server**
-> Start background server.
+> ابدأ خادم الخلفية.
 
 **status**
 > Show server status and errors.
@@ -46,7 +46,7 @@ _COMMAND_
 > Create .flowconfig file.
 
 **stop**
-> Stop background server.
+> أوقف خادم الخلفية.
 
 **type-at-pos** _FILE_ _LINE_ _COL_
 > Get type at position.

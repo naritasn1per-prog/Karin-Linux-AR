@@ -28,7 +28,7 @@ Command-line task and todo manager
 
 ```task add [description] +[work] +[urgent]```
 
-**Start working on a task**
+**ابدأ العمل على مهمة**
 
 ```task [1] start```
 

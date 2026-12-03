@@ -73,7 +73,7 @@ The tool uses shims to intercept Ruby commands and route them to the appropriate
 > Rebuild shims.
 
 **which** _name_
-> Show executable path.
+> اعرض المسار القابل للتنفيذ.
 
 **init**
 > Set up rbenv shims in the current shell.

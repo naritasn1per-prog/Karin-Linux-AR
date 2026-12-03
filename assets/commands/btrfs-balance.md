@@ -50,7 +50,7 @@ Common use cases include rebalancing after adding or removing devices, convertin
 > Cancel a running balance
 
 **pause**
-> Pause a running balance
+> أوقف مؤقتًا توازنًا جاريًا
 
 **resume**
 > Resume a paused balance

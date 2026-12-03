@@ -8,7 +8,7 @@ advanced DNS lookup utility from the Knot DNS project
 
 ```kdig [example.com] A```
 
-**Query specific server**
+**استعلام خادم معين**
 
 ```kdig [example.com] @[8.8.8.8]```
 

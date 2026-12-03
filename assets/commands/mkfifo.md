@@ -8,7 +8,7 @@ creates named pipes
 
 ```mkfifo [pipe_name]```
 
-**Create with permissions**
+**إنشاء مع الأذونات**
 
 ```mkfifo -m [600] [pipe_name]```
 

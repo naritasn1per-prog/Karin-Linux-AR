@@ -12,7 +12,7 @@ Send patches as emails via SMTP
 
 ```git send-email --to=[maintainer@project.org] [patch]```
 
-**Send with cover letter**
+**إرسال مع غطاء الرسالة**
 
 ```git send-email --cover-letter [*.patch]```
 

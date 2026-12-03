@@ -16,7 +16,7 @@ allows viewing multiple log files in a single terminal window
 
 ```multitail -I [file1.log] -I [file2.log]```
 
-**Follow with color scheme**
+**اتبع مع نظام الألوان**
 
 ```multitail -cS [apache] [access.log]```
 
@@ -62,7 +62,7 @@ The tool provides filtering, searching, and highlighting capabilities for effect
 > Follow mode.
 
 **-i** _file_
-> Add file in new window.
+> إضافة ملف في نافذة جديدة.
 
 **-n** _lines_
 > Number of lines per window.

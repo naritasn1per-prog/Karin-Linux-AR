@@ -12,7 +12,7 @@ capture images from network traffic
 
 ```driftnet -i [eth0] -d [/tmp/images]```
 
-**Capture without display**
+**التقاط بدون عرض**
 
 ```driftnet -i [eth0] -a -d [/tmp/images]```
 

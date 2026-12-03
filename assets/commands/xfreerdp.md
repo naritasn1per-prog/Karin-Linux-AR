@@ -56,7 +56,7 @@ Connect with **shared** directory
 > Ignore certificate warnings
 
 **/drive:** _PATH_,_NAME_
-> Share local directory
+> شارك الدليل المحلي
 
 **/f**
 > Fullscreen mode

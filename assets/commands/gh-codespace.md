@@ -12,7 +12,7 @@ manage cloud-hosted development environments
 
 ```gh codespace create```
 
-**Create for specific repo**
+**إنشاء لريبو محددة**
 
 ```gh codespace create -r [owner/repo]```
 

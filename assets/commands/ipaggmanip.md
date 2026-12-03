@@ -41,7 +41,7 @@ Manipulate IP address aggregate files created by ipaggcreate
 > Write results to FILE (default: stdout).
 
 **-b**, **--binary**
-> Output in binary format.
+> الإخراج في شكل ثنائي.
 
 **-A**, **--text**
 > Output in ASCII text format.

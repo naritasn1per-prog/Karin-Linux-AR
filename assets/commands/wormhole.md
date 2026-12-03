@@ -16,7 +16,7 @@ Secure file transfer with human-readable codes
 
 ```wormhole send --text "[message]"```
 
-**Send with a custom code**
+**إرسال مع رمز مخصص**
 
 ```wormhole send --code [custom-code] [file]```
 

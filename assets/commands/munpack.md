@@ -40,7 +40,7 @@ extracts files from MIME-encoded messages
 > Text mode (convert newlines).
 
 **-C** _dir_
-> Extract to directory.
+> استخراج إلى الدليل.
 
 # DESCRIPTION
 

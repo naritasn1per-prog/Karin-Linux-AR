@@ -12,7 +12,7 @@ starts a local development server with live reload
 
 ```hugo server -D```
 
-**Start on a custom port**
+**ابدأ على منفذ مخصص**
 
 ```hugo server -p [8080]```
 
@@ -39,7 +39,7 @@ starts a local development server with live reload
 # PARAMETERS
 
 **-D**, **--buildDrafts**
-> Include draft content.
+> تضمين محتوى مسودة.
 
 **-E**, **--buildExpired**
 > تضمين محتوى منتهي الصلاحية.

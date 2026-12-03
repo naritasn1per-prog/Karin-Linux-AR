@@ -8,7 +8,7 @@ searches PO files for messages
 
 ```msggrep -K -e "[pattern]" [input.po] -o [output.po]```
 
-**Search in translations**
+**البحث في الترجمات**
 
 ```msggrep -T -e "[pattern]" [input.po]```
 

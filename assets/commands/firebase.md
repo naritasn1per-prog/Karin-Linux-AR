@@ -36,7 +36,7 @@ Firebase platform management CLI
 
 ```firebase hosting:channel:deploy [channel_name]```
 
-**Start local emulators**
+**ابدأ المحاكيات المحلية**
 
 ```firebase emulators:start```
 
@@ -95,7 +95,7 @@ Firebase platform management CLI
 > List available projects.
 
 **use** _project_
-> Switch active project.
+> بدّل المشروع النشط.
 
 **functions:log**
 > View Cloud Functions logs.

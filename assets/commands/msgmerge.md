@@ -42,7 +42,7 @@ _DEF.PO_
 > Existing translations file.
 
 _REF.POT_
-> Reference template file.
+> ملف قالب المرجع.
 
 **-o** _FILE_
 > ملف المخرجات.

@@ -43,7 +43,7 @@ Chromium can be configured to use specific user profiles, proxy servers, and exp
 # PARAMETERS
 
 **--incognito**
-> Start in incognito mode
+> ابدأ في وضع التصفح المتخفي
 
 **--headless**
 > Run without UI
@@ -52,7 +52,7 @@ Chromium can be configured to use specific user profiles, proxy servers, and exp
 > Disable GPU hardware acceleration
 
 **--remote-debugging-port** _port_
-> Enable remote debugging
+> تمكين التصحيح عن بعد
 
 **--user-data-dir** _dir_
 > Custom profile directory

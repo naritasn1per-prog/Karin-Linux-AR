@@ -12,7 +12,7 @@ JSON pretty printer from Perl
 
 ```json_pp < [input.json] > [output.json]```
 
-**Sort keys alphabetically**
+**فرز المفاتيح أبجديا**
 
 ```json_pp -json_opt canonical < [data.json]```
 

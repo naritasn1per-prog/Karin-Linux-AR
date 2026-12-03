@@ -43,13 +43,13 @@ Installing a group installs all its mandatory and default packages.
 > Show group details including packages
 
 **install** _group_
-> Install group packages
+> تثبيت حزم المجموعة
 
 **remove** _group_
 > Remove group packages
 
 **upgrade** _group_
-> Upgrade group packages
+> ترقية حزم المجموعات
 
 # CAVEATS
 

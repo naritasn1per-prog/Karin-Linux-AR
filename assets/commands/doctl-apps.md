@@ -48,7 +48,7 @@ _COMMAND_
 > Create app from specification.
 
 **get** _APP_ID_
-> Get application details.
+> الحصول على تفاصيل التطبيق.
 
 **delete** _APP_ID_
 > Delete application.

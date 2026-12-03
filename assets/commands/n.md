@@ -46,7 +46,7 @@ _VERSION_
 > Node.js version number.
 
 **latest**
-> Install latest version.
+> تثبيت أحدث إصدار.
 
 **lts**
 > Install LTS version.

@@ -24,7 +24,7 @@ Advanced system stress testing framework
 
 ```stress-ng --matrix [4] --timeout [60s]```
 
-**Show available stressors**
+**إظهار الضغوطات المتاحة**
 
 ```stress-ng --stressors```
 
@@ -49,7 +49,7 @@ Advanced system stress testing framework
 > Target CPU load.
 
 **--vm** _N_
-> Memory stress workers.
+> عاملات إجهاد الذاكرة.
 
 **--vm-bytes** _SIZE_
 > Memory per worker.

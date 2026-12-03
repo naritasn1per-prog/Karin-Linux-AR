@@ -49,7 +49,7 @@ Manage GitHub Actions workflow runs
 > Cancel a running workflow.
 
 **--workflow** _NAME_
-> Filter by workflow name.
+> تصفية حسب اسم سير العمل.
 
 **--branch** _BRANCH_
 > تصفية حسب الفرع.

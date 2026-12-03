@@ -34,7 +34,7 @@ restores PostgreSQL databases from archives created by pg_dump
 > Database to restore to.
 
 **-t**, **--table** _name_
-> Restore specific table.
+> استعادة جدول معين.
 
 **-n**, **--schema** _name_
 > Restore specific schema.

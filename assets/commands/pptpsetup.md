@@ -12,7 +12,7 @@ Configure and manage PPTP VPN tunnels
 
 ```pptpsetup --delete [tunnel]```
 
-**Create with encryption**
+**إنشاء مع التشفير**
 
 ```pptpsetup --create [tunnel] --server [host] --username [user] --password [pass] --encrypt```
 

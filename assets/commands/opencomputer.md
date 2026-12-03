@@ -51,7 +51,7 @@ Follow **logs** for one agent
 > Stable retry key for commands that change cloud state.
 
 **--verbose**
-> Print session events.
+> طباعة أحداث الجلسة.
 
 **--version**
 > Print the CLI version and exit.

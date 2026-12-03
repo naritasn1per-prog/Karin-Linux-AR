@@ -8,7 +8,7 @@ not a Netpbm program; gamma correction is done with pnmgamma
 
 ```pnmgamma [2.2] [input.ppm] > [output.ppm]```
 
-**Reverse gamma correction**
+**عكس تصحيح غاما**
 
 ```pnmgamma -ungamma [2.2] [input.ppm] > [linear.ppm]```
 

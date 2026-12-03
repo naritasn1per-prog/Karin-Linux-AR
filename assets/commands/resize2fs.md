@@ -43,7 +43,7 @@ Resize to **specific size** with progress
 > Flush buffer cache before resize
 
 **-M**
-> Shrink to minimum size
+> يتقلص إلى الحد الأدنى لحجم
 
 **-p**
 > أظهر شريط التقدم

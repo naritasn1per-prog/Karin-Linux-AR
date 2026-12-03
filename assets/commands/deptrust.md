@@ -8,7 +8,7 @@ Multi-ecosystem package vulnerability checker
 
 ```deptrust check npm lodash 4.17.20```
 
-**Check the latest version**
+**تحقق من أحدث إصدار**
 
 ```deptrust check pypi requests latest```
 

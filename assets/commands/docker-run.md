@@ -32,7 +32,7 @@ create and start containers from images
 
 ```docker run --name [container_name] [image]```
 
-**Run with memory limit**
+**تشغيل مع حد الذاكرة**
 
 ```docker run -m [512m] [image]```
 

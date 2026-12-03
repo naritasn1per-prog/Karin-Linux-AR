@@ -43,7 +43,7 @@ provides a shebang-capable scripting interface for R
 > الوضع التفاعلي.
 
 **-n**
-> No implicit printing.
+> لا الطباعة الضمنية.
 
 **-t**
 > استخدم دليل مؤقت.

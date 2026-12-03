@@ -52,7 +52,7 @@ Restore working tree files or unstage changes
 > Restore index (unstage).
 
 **--worktree**
-> Restore working tree.
+> استعادة شجرة العمل.
 
 **-S**
 > Short for --staged.

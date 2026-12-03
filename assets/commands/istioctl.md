@@ -12,7 +12,7 @@ CLI for Istio, a service mesh that provides traffic management
 
 ```istioctl install --set profile=[demo]```
 
-**Check proxy sync status**
+**تحقق من حالة مزامنة الوكيل**
 
 ```istioctl proxy-status```
 

@@ -4,7 +4,7 @@ create GRUB keyboard layout files
 
 # TLDR
 
-**Create keyboard layout**
+**إنشاء تخطيط لوحة المفاتيح**
 
 ```grub-mklayout -o [layout.gkb] < [layout.ckb]```
 

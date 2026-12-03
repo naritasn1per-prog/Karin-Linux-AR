@@ -4,7 +4,7 @@ Create fade transition between images
 
 # TLDR
 
-**Create fade transition**
+**إنشاء تتلاشى الانتقال**
 
 ```ppmfade -f [first.ppm] -l [last.ppm]```
 

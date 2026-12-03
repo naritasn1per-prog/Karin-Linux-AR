@@ -78,7 +78,7 @@ Basher supports packages from GitHub, GitLab, Bitbucket, or any git URL. A packa
 > List commands provided by a package.
 
 **package-path** _package_
-> Show installation path.
+> أظهر مسار التثبيت.
 
 **outdated**
 > List packages with available updates.

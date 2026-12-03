@@ -20,11 +20,11 @@ Send and manage email through AWS
 
 ```aws ses get-send-quota```
 
-**Get sending statistics**
+**جلب إحصاءات الإرسال**
 
 ```aws ses get-send-statistics```
 
-**Create an email template**
+**إنشاء قالب بريد إلكتروني**
 
 ```aws ses create-template --template file://[template.json]```
 

@@ -12,7 +12,7 @@ FAT filesystem bootloader installer
 
 ```syslinux -i -m -a [/dev/sdb1]```
 
-**Install in subdirectory**
+**تثبيت في الدليل الفرعي**
 
 ```syslinux -i -d [/boot/syslinux] [/dev/sdb1]```
 

@@ -41,7 +41,7 @@ creates composite images from multiple images arranged in a grid
 > Thumbnail size and spacing.
 
 **-label** _string_
-> Add label to thumbnails.
+> أضف الملصق إلى الصور المصغرة.
 
 **-background** _color_
 > لون الخلفية.
@@ -50,7 +50,7 @@ creates composite images from multiple images arranged in a grid
 > Border around thumbnails.
 
 **-frame** _geometry_
-> Frame around thumbnails.
+> إطار حول الصور المصغرة.
 
 **-shadow**
 > Add soft shadow beneath each thumbnail.

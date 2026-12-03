@@ -38,7 +38,7 @@ authenticated HTTP requests to GitHub REST and GraphQL APIs
 > HTTP method.
 
 **-f**, **--raw-field** _key=value_
-> Add a string parameter.
+> أضف معلمة سلسلة.
 
 **-F**, **--field** _key=value_
 > Add a typed parameter (non-string values, file references with @, booleans, null).

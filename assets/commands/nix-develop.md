@@ -38,7 +38,7 @@ _INSTALLABLE_
 > Flake reference or path.
 
 **--command** _CMD_
-> Run command in shell.
+> تشغيل الأمر في صدفة.
 
 **--impure**
 > Allow impure evaluation.

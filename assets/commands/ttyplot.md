@@ -48,7 +48,7 @@ Plot with **two values** (dual plot)
 > Set the vertical scale (max value)
 
 **-m MIN**
-> Set the minimum value
+> اضبط القيمة الدنيا
 
 **-2**
 > Enable dual/two value plotting mode

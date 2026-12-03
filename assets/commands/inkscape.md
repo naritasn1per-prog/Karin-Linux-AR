@@ -62,7 +62,7 @@ professional vector graphics editor
 > Export format (png, pdf, eps, ps, svg, emf, wmf). Comma-separated for multiple.
 
 **-C**, **--export-area-page**
-> Export entire page area.
+> تصدير كامل مساحة الصفحة.
 
 **-D**, **--export-area-drawing**
 > Export drawing bounding box only (crop to content).

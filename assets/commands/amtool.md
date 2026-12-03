@@ -4,7 +4,7 @@ Manage Prometheus Alertmanager from the command line
 
 # TLDR
 
-**List all current alerts**
+**قائمة بجميع التنبيهات الحالية**
 
 ```amtool alert```
 
@@ -16,7 +16,7 @@ Manage Prometheus Alertmanager from the command line
 
 ```amtool silence add [alertname="HighMemory"] --comment="[Maintenance]" --duration=[2h]```
 
-**List all active silences**
+**قائمة بجميع الصمت النشط**
 
 ```amtool silence query```
 

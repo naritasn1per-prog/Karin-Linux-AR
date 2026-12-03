@@ -60,7 +60,7 @@ Common high-level commands (exact set grows over time):
 
 **issues**
 
-> List or manage issues.
+> قائمة أو إدارة القضايا.
 
 **send-event**
 

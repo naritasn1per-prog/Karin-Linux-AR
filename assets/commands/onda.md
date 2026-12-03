@@ -4,7 +4,7 @@ Privacy-minded internet radio terminal UI
 
 # TLDR
 
-**Launch the radio browser**
+**إطلاق متصفح الراديو**
 
 ```onda```
 

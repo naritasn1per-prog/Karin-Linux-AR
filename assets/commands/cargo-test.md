@@ -64,7 +64,7 @@ Arguments after `--` are passed directly to the test harness rather than to Carg
 > Test all binaries
 
 **--tests**
-> Test all test targets
+> اختبار جميع أهداف الاختبار
 
 **--benches**
 > Test all benchmarks

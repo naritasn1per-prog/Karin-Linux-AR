@@ -16,7 +16,7 @@ Install Python packages from PyPI and other sources
 
 ```pip install -r requirements.txt```
 
-**Install in editable mode**
+**تثبيت في وضع قابل للتحرير**
 
 ```pip install -e [path]```
 

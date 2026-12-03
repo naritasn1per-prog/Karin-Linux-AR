@@ -4,7 +4,7 @@ Auto-hide idle mouse cursor on X11
 
 # TLDR
 
-**Hide cursor after idle**
+**إخفاء المؤشر بعد الخمول**
 
 ```unclutter```
 

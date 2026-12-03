@@ -8,7 +8,7 @@ AI-powered terminal assistant from AWS
 
 ```q chat```
 
-**Ask a question directly**
+**طرح سؤال مباشرة**
 
 ```q chat "[How do I list EC2 instances?]"```
 

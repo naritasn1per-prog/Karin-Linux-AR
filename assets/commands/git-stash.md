@@ -56,7 +56,7 @@ Temporarily save uncommitted changes for later
 > Show stash contents.
 
 **apply**
-> Apply without removing.
+> تطبيق دون إزالة.
 
 **pop**
 > تطبيق وإزالة.
@@ -79,7 +79,7 @@ Temporarily save uncommitted changes for later
 > Include untracked files.
 
 **-a**, **--all**
-> Include ignored files.
+> تضمين الملفات المتجاهلة.
 
 **-p**, **--patch**
 > Interactive stashing.

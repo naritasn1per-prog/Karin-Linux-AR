@@ -48,7 +48,7 @@ lightweight system monitor
 > Run as daemon in background
 
 **-o, --own-window**
-> Create a separate window
+> أنشئ نافذة منفصلة
 
 **-p, --pause SECONDS**
 > Pause before startup

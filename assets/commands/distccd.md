@@ -8,7 +8,7 @@ distcc server daemon for distributed compilation
 
 ```distccd --daemon```
 
-**Start with allowed hosts**
+**ابدأ مع المضيفين المسموح لهم**
 
 ```distccd --daemon --allow [192.168.1.0/24]```
 

@@ -54,7 +54,7 @@ Run a recipe from the **global justfile**
 > List available recipes with their doc comments.
 
 **-s**, **--show** _recipe_
-> Show recipe source code.
+> أظهر شفرة مصدر الوصفة.
 
 **--summary**
 > List recipe names on one line.

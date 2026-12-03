@@ -62,7 +62,7 @@ Add dependencies to a Rust project
 > Mark dependency as optional
 
 **--rename** _name_
-> Rename the dependency
+> إعادة تسمية التبعية
 
 **--features** _features_
 > Enable specific features

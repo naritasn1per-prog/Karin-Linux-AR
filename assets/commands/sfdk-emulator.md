@@ -57,7 +57,7 @@ Manage Sailfish OS emulator instances
 > Start or stop the emulator virtual machine, or print its status.
 
 **set** [_name_] [**--**] _property=value_...
-> Set emulator properties.
+> تعيين خصائص المحاكي.
 
 **show** [_name_]
 > Display emulator properties.

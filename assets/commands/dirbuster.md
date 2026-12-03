@@ -43,13 +43,13 @@ Commonly used in penetration testing to find administrative interfaces, backup f
 > Headless mode (no GUI)
 
 **-e** _extensions_
-> File extensions to scan
+> امتدادات الملفات المراد مسحها ضوئياً
 
 **-v**
 > يعرض مخرجات مفصّلة
 
 **-r** _file_
-> Report output location
+> موقع مخرجات التقرير
 
 **-l** _wordlist_
 > Wordlist file path

@@ -4,7 +4,7 @@ GNU execution profiler
 
 # TLDR
 
-**Generate profile report**
+**توليد تقرير الملف الشخصي**
 
 ```gprof [program] [gmon.out]```
 
@@ -31,7 +31,7 @@ GNU execution profiler
 # PARAMETERS
 
 **-p**, **--flat-profile**
-> Print flat profile only.
+> طباعة ملف التعريف المسطح فقط.
 
 **-q**, **--graph**
 > Print call graph only.
@@ -49,7 +49,7 @@ GNU execution profiler
 > Discover child functions by scanning the machine code, even if never called at runtime.
 
 **-A**, **--annotated-source**
-> Print annotated source.
+> طباعة المصدر المشروح.
 
 **-l**, **--line**
 > Line-by-line profiling.

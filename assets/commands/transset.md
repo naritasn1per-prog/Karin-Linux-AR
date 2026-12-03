@@ -38,7 +38,7 @@ Set X11 window transparency
 > Select window by X window ID.
 
 **-n**, **--name** _name_
-> Select window by name.
+> اختر نافذة بالاسم.
 
 **-t**, **--toggle**
 > Toggle between current opacity and fully opaque.

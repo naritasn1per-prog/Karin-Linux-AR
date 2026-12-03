@@ -28,7 +28,7 @@ Query and filter GNU recutils database records
 
 ```recsel -c -e "[condition]" [file.rec]```
 
-**Sort records by a field**
+**فرز السجلات حسب الحقل**
 
 ```recsel -S [field] [file.rec]```
 

@@ -34,7 +34,7 @@ _REPOSITORY_
 > Repository URL or path.
 
 _DIRECTORY_
-> Target directory name.
+> اسم الدليل الهدف.
 
 **--depth** _N_
 > Create shallow clone with N commits.

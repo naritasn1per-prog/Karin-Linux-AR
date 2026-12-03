@@ -16,7 +16,7 @@ Manage content delivery network distributions and caching.
 
 ```aws cloudfront list-distributions```
 
-**Get distribution details**
+**الحصول على تفاصيل التوزيع**
 
 ```aws cloudfront get-distribution --id [EDFDVBD6EXAMPLE]```
 

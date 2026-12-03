@@ -16,7 +16,7 @@ interactive JSON query tool
 
 ```jid -q ".[0].name" < [file.json]```
 
-**Output with monochrome**
+**الإخراج مع أحادية اللون**
 
 ```jid -M < [file.json]```
 
@@ -54,7 +54,7 @@ interactive JSON query tool
 > Delete word backward.
 
 **Ctrl+u**
-> Clear entire query line.
+> امسح كامل سطر الاستعلام.
 
 **Ctrl+f** / **Right**
 > حرّك المؤشر للأمام.

@@ -97,7 +97,7 @@ Deploy and manage applications on CapRover
 > App-level authentication token
 
 **-V**, **--version**
-> Output version number
+> رقم إصدار الإخراج
 
 **-h**, **--help**
 > يعرض معلومات المساعدة

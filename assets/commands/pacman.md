@@ -100,7 +100,7 @@ List **orphan** packages
 > Skip reinstalling up-to-date packages
 
 **-d, --nodeps**
-> Skip dependency checks
+> تخطي الشيكات التبعية
 
 **-q, --quiet**
 > Produce less output

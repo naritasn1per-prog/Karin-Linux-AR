@@ -103,7 +103,7 @@ Cross-platform utility to prevent system from sleeping
 > Inspect or control the running instance.
 
 **service install**, **service status**, **service uninstall**
-> Manage a login service.
+> إدارة خدمة تسجيل الدخول.
 
 **doctor**
 > Diagnose input, monitoring and idle counters.

@@ -8,7 +8,7 @@ Connect device to Tailscale network
 
 ```tailscale up```
 
-**Connect with exit node**
+**الاتصال مع عقدة الخروج**
 
 ```tailscale up --exit-node=[node]```
 

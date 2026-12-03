@@ -55,7 +55,7 @@ Transparent file-level encryption for Git, powered by age
 > Revoke a recipient, optionally limited to specific paths.
 
 **config remove -i** _identity_
-> Forget a local identity.
+> انسوا الهوية المحلية.
 
 **config list**
 > Print the configured recipients (per-path) and registered local identities.

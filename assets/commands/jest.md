@@ -63,7 +63,7 @@ The tool features snapshot testing, parallel execution in worker processes, and 
 > Watch files and rerun all tests when something changes.
 
 **--coverage**
-> Collect code coverage.
+> جمع تغطية الرمز.
 
 **-t**, **--testNamePattern** _regex_
 > Run only tests whose name matches.

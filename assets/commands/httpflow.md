@@ -36,7 +36,7 @@ _FILTER_
 > Read from pcap file.
 
 **-w** _DIR_
-> Write output directory.
+> اكتب دليل الإخراج.
 
 **-u** _URL_
 > Filter by URL pattern.

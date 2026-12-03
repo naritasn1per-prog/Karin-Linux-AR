@@ -20,7 +20,7 @@ Braille display daemon for console access
 
 ```brltty -n```
 
-**Use specific text table**
+**استخدم جدول نص محدد**
 
 ```brltty -t [en-us-g2]```
 
@@ -55,7 +55,7 @@ The daemon supports connections via serial port, USB, or Bluetooth and works wit
 > Device specification (usb:, bluetooth:, serial port)
 
 **-t** _table_
-> Text translation table
+> جدول ترجمة النص
 
 **-c** _table_
 > Contraction table

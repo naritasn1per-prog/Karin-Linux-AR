@@ -37,13 +37,13 @@ Filter PO files for translation errors
 > Target language.
 
 **--excludefilter** _filter_
-> Exclude specific test.
+> استبعاد اختبار معين.
 
 **--list**
 > List available tests.
 
 **-i**, **--input** _path_
-> Input file or directory.
+> ملف الإدخال أو الدليل.
 
 **-o**, **--output** _path_
 > ملف الإخراج أو الدليل.

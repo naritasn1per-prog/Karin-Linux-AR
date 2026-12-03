@@ -4,7 +4,7 @@ Display storage pool details
 
 # TLDR
 
-**Show pool information**
+**اعرض معلومات المسبح**
 
 ```virsh pool-info [pool]```
 

@@ -67,7 +67,7 @@ provides fast file synchronization and network forwarding for development
 > Create port forwarding.
 
 **--ignore** _PATTERN_
-> Ignore matching files.
+> تجاهل الملفات المطابقة.
 
 **--sync-mode** _MODE_
 > Sync mode (two-way-safe, one-way-safe, etc.).

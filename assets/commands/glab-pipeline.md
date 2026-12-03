@@ -44,7 +44,7 @@ Manage GitLab CI/CD pipelines
 > Trigger pipeline.
 
 **status**
-> Show pipeline status.
+> أظهر حالة خط الأنابيب.
 
 **delete**
 > Delete pipeline.

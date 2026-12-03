@@ -55,7 +55,7 @@ _DOMAINS_
 > ملف إخراج المفتاح.
 
 **-cert-file** _FILE_
-> Certificate output file.
+> ملف إخراج الشهادة.
 
 **-p12-file** _FILE_
 > PKCS#12 output file (used with **-pkcs12**).

@@ -24,7 +24,7 @@ mySQL server daemon
 
 ```mysqld --initialize```
 
-**Run with specific user**
+**تشغيل مع مستخدم معين**
 
 ```mysqld --user=[mysql]```
 

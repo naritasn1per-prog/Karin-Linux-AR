@@ -40,7 +40,7 @@ Create credential with **expiry**
 > List available credentials
 
 **cat** _CREDENTIAL_
-> Show credential content
+> اعرض محتوى الاعتماد
 
 # PARAMETERS
 

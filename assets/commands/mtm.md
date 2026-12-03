@@ -52,7 +52,7 @@ minimal terminal multiplexer
 > Focus terminal in direction.
 
 **Ctrl-G w**
-> Delete current terminal.
+> احذف الحالي محطة.
 
 **Ctrl-G Ctrl-G**
 > Send Ctrl-G to terminal.

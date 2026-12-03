@@ -12,7 +12,7 @@ Cross-platform Lua-based build system
 
 ```xmake```
 
-**Build with specific mode**
+**بناء مع وضع محدد**
 
 ```xmake -m [release]```
 
@@ -61,7 +61,7 @@ Cross-platform Lua-based build system
 > Create project.
 
 **project** **-k** _KIND_
-> Generate project files.
+> توليد ملفات المشروع.
 
 **-m** _MODE_
 > Build mode (debug, release).

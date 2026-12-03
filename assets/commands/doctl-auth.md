@@ -40,7 +40,7 @@ _COMMAND_
 > List authentication contexts.
 
 **switch** **--context** _NAME_
-> Switch active context.
+> تبديل السياق النشط.
 
 **remove** **--context** _NAME_
 > Remove context.

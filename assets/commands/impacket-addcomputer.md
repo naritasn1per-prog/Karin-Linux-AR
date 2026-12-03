@@ -83,7 +83,7 @@ Add or remove computer accounts in Active Directory via Impacket
 > Domain NetBIOS name (required if the DC has multiple domains)
 
 **-ts**
-> Add timestamps to output
+> أضف الطوابع الزمنية إلى الإخراج
 
 **-debug**
 > يفعّل مخرجات تصحيح الأخطاء

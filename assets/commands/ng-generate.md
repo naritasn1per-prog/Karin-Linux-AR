@@ -20,7 +20,7 @@ creates Angular artifacts using schematics
 
 ```ng generate component [name] --skip-tests --style scss```
 
-**Generate with shorthand**
+**توليد مع الاختزال**
 
 ```ng g c [name]```
 

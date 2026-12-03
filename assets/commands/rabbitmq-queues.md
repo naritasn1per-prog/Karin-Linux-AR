@@ -30,7 +30,7 @@ Inspect and manage RabbitMQ queues
 > قائمة بجميع الطوابير.
 
 **info** _queue_
-> Show queue information.
+> اعرض معلومات قائمة الانتظار.
 
 **rebalance** _type_
 > Rebalance queue leaders (all, quorum, classic).

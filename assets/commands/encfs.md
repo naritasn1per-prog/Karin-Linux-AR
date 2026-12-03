@@ -59,7 +59,7 @@ The tool is useful for encrypting cloud-synced folders or sensitive directories.
 > Use standard (safer) settings.
 
 **--paranoid**
-> Use paranoid settings.
+> استخدمي إعدادات جنون العظمة.
 
 **--reverse**
 > Reverse mode for backups.

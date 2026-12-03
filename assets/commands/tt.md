@@ -28,7 +28,7 @@ Terminal-based typing speed test
 
 ```tt -theme [gruvbox]```
 
-**Use a custom word list**
+**استخدم قائمة كلمات مخصصة**
 
 ```tt -words [english1000]```
 

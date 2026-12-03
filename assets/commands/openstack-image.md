@@ -48,7 +48,7 @@ manages virtual machine images in OpenStack Glance
 > Create or upload an image.
 
 **set** _image_
-> Change image properties.
+> تغيير خصائص الصورة.
 
 **save** _image_
 > Download an image.

@@ -31,7 +31,7 @@ tezos blockchain client
 # PARAMETERS
 
 **get balance for** _ADDRESS_
-> Show account balance.
+> أظهر رصيد الحساب.
 
 **transfer** _AMOUNT_ **from** _SRC_ **to** _DST_
 > Send tokens.

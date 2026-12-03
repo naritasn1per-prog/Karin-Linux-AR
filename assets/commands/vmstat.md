@@ -55,7 +55,7 @@ Display with **timestamp**
 > Display event counters and memory statistics
 
 **-d, --disk**
-> Report disk statistics
+> إحصاءات قرص التقرير
 
 **-D, --disk-sum**
 > Report summary disk statistics

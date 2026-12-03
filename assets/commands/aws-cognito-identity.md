@@ -59,7 +59,7 @@ The service issues unique identity IDs and vends temporary AWS credentials throu
 > Modify identity pool configuration.
 
 **delete-identity-pool**
-> Remove an identity pool.
+> إزالة تجمع الهوية.
 
 **delete-identities**
 > Delete previously merged or associated identities.
@@ -107,7 +107,7 @@ The service issues unique identity IDs and vends temporary AWS credentials throu
 > Enable guest access without authentication.
 
 **--no-allow-unauthenticated-identities**
-> Disable guest access.
+> عطّل دخول الضيوف.
 
 **--logins** _map_
 > Map of provider names to tokens for authentication.

@@ -8,7 +8,7 @@ Show installed Rust toolchains and active version
 
 ```rustup show```
 
-**Show active toolchain**
+**اعرض سلسلة الأدوات النشطة**
 
 ```rustup show active-toolchain```
 

@@ -85,7 +85,7 @@ It is organized in three tiers feeding the belief graph: deterministic logic for
 > Show decayed beliefs below the confidence threshold.
 
 **contradictions**
-> Show conflicting claims.
+> اظهار ادعاءات متضاربة.
 
 **relationships** [**--top** _N_]
 > Show trust level and activity per relationship.

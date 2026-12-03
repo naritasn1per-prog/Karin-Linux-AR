@@ -20,7 +20,7 @@ localized fake data generation library CLI
 
 ```faker -r [10] name```
 
-**Generate specific type**
+**توليد نوع محدد**
 
 ```faker phone_number```
 

@@ -8,7 +8,7 @@ puts an iOS device into recovery mode
 
 ```ideviceenterrecovery [udid]```
 
-**Enter recovery by name**
+**أدخل الاسترداد بالاسم**
 
 ```ideviceenterrecovery -n [device-name]```
 
@@ -26,7 +26,7 @@ _UDID_
 > Device UDID.
 
 **-n** _NAME_
-> Target by device name.
+> الهدف حسب اسم الجهاز.
 
 **-d**, **--debug**
 > مخرجات تصحيح الأخطاء.

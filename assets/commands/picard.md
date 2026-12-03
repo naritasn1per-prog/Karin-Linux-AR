@@ -40,7 +40,7 @@ musicBrainz's music tagger application
 > Don't restore saved window state.
 
 **-M**, **--no-player**
-> Disable internal player.
+> تعطيل لاعب الداخلية.
 
 **-P**, **--no-plugins**
 > Disable plugins.

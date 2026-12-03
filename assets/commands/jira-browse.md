@@ -16,7 +16,7 @@ opens a Jira issue or project in your default web browser
 
 ```jira browse```
 
-**Open a specific project**
+**فتح مشروع محدد**
 
 ```jira browse -p [PROJECT]```
 

@@ -12,7 +12,7 @@ age-of-sail naval warfare simulation game
 
 ```sail -l```
 
-**Play a specific scenario**
+**لعب سيناريو محدد**
 
 ```sail -s [1]```
 

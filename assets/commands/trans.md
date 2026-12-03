@@ -64,7 +64,7 @@ Command-line language translator
 > Specify target language.
 
 **-i**, **-input** _file_
-> Read text from a file.
+> قراءة النص من ملف.
 
 **-o**, **-output** _file_
 > Write translation to a file.

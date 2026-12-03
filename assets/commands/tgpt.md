@@ -20,7 +20,7 @@ Terminal AI chatbot client
 
 ```tgpt -m```
 
-**With specific provider**
+**مع مزود معين**
 
 ```tgpt --provider [openai] "[question]"```
 

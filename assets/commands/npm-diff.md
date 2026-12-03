@@ -12,7 +12,7 @@ shows differences between package versions or between local package and registry
 
 ```npm diff --diff=[package-name]```
 
-**Compare specific files**
+**قارن ملفات محددة**
 
 ```npm diff --diff=[pkg]@[1.0.0] --diff=[pkg]@[2.0.0] [./file.js]```
 

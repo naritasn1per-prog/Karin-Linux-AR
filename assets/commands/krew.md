@@ -4,7 +4,7 @@ plugin manager for kubectl, the Kubernetes command-line tool
 
 # TLDR
 
-**Update the plugin index**
+**تحديث فهرس البرنامج المساعد**
 
 ```kubectl krew update```
 
@@ -20,7 +20,7 @@ plugin manager for kubectl, the Kubernetes command-line tool
 
 ```kubectl krew list```
 
-**Show plugin information**
+**اعرض معلومات الملحق**
 
 ```kubectl krew info [plugin-name]```
 

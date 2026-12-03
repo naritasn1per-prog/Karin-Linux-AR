@@ -12,7 +12,7 @@ Pure Go implementation of jq JSON processor
 
 ```cat [file.json] | gojq '.[field]'```
 
-**Filter array elements**
+**تصفية عناصر المصفوفة**
 
 ```cat [file.json] | gojq '.[] | select(.active == true)'```
 
@@ -20,7 +20,7 @@ Pure Go implementation of jq JSON processor
 
 ```cat [file.json] | gojq '[.[] | {name: .title, id: .uuid}]'```
 
-**Read from file directly**
+**قراءة من الملف مباشرة**
 
 ```gojq '.users[]' [file.json]```
 
@@ -91,7 +91,7 @@ Pure Go implementation of jq JSON processor
 > Set variable to raw file contents.
 
 **-f**, **--from-file** _file_
-> Read filter from file.
+> قراءة الفلتر من الملف.
 
 **-L** _path_
 > Add directory to module search path.

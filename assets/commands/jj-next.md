@@ -12,7 +12,7 @@ moves the working copy to a child change
 
 ```jj next [2]```
 
-**Edit the target change**
+**تحرير الهدف تغيير**
 
 ```jj next --edit```
 
@@ -33,7 +33,7 @@ _COUNT_
 > Edit target change instead of creating new.
 
 **--branch** _NAME_
-> Follow specific branch.
+> اتبع فرع معين.
 
 **--help**
 > يعرض معلومات المساعدة.

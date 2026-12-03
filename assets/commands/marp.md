@@ -16,7 +16,7 @@ creates presentations from Markdown
 
 ```marp [slides.md] --pptx -o [slides.pptx]```
 
-**Convert slides to images**
+**تحويل الشرائح إلى صور**
 
 ```marp [slides.md] --images [png] -o [slides/]```
 
@@ -24,7 +24,7 @@ creates presentations from Markdown
 
 ```marp [slides.md] --image [png] --image-scale [2] -o [title.png]```
 
-**Preview with live reload**
+**معاينة مع إعادة تحميل الحية**
 
 ```marp -p [slides.md]```
 

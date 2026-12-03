@@ -70,7 +70,7 @@ creates binary exports of MongoDB databases
 > Filter documents.
 
 **--queryFile** _FILE_
-> Query filter from file.
+> استعلام عن الفلتر من الملف.
 
 **--username**, **-u** _USER_
 > اسم المستخدم للمصادقة.

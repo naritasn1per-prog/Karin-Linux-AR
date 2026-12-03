@@ -8,7 +8,7 @@ Animated terminal screen clearing
 
 ```wipeclean```
 
-**With specific animation**
+**مع الرسوم المتحركة محددة**
 
 ```wipeclean -a [1]```
 

@@ -24,11 +24,11 @@ Generate memorable XKCD-style passphrases
 
 ```xkcdpass -w [/path/to/wordlist]```
 
-**Filter by word length**
+**تصفية حسب طول الكلمة**
 
 ```xkcdpass --min [4] --max [8]```
 
-**Generate with numbers**
+**توليد مع الأرقام**
 
 ```xkcdpass --valid-chars "[a-z0-9]"```
 

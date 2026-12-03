@@ -57,7 +57,7 @@ _COMMAND_
 > SSH into workspace.
 
 **stop** _WORKSPACE_
-> Stop running workspace.
+> توقف عن تشغيل مساحة العمل.
 
 **delete** _WORKSPACE_
 > Delete workspace.

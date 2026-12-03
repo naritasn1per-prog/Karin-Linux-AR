@@ -20,7 +20,7 @@ Perl module dependency manager
 
 ```carton exec plackup [app.psgi]```
 
-**Show installed modules**
+**اعرض الوحدات المثبّتة**
 
 ```carton list```
 

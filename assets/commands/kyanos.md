@@ -32,7 +32,7 @@ eBPF-based network analysis and tracing tool
 
 ```kyanos watch redis --keys [my-key1,my-key2]```
 
-**Show network statistics**
+**اعرض إحصائيات الشبكة**
 
 ```kyanos stat```
 
@@ -67,7 +67,7 @@ eBPF-based network analysis and tracing tool
 > Filter by comma-separated process IDs.
 
 **--comm** _NAME_
-> Filter by process name.
+> تصفية حسب اسم العملية.
 
 **--remote-ports** _PORTS_, **--local-ports** _PORTS_
 > Filter by comma-separated remote or local ports.

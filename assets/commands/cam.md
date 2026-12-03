@@ -36,7 +36,7 @@ libcamera provides a modern camera stack for Linux, replacing older V4L2-only ap
 > List available cameras
 
 **-c, --camera** _index_
-> Select camera by index
+> اختر الكاميرا حسب الفهرس
 
 **--list-controls**
 > اعرض عناصر تحكم الكاميرا
@@ -51,7 +51,7 @@ libcamera provides a modern camera stack for Linux, replacing older V4L2-only ap
 > Display video in SDL window
 
 **--list-properties**
-> Show camera properties
+> اعرض خصائص الكاميرا
 
 **--stream** _config_
 > Configure stream parameters (e.g. width, height, pixelformat, role)

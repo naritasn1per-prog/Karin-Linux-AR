@@ -26,7 +26,7 @@ Export container filesystem as tar archive
 > Write to a file instead of stdout.
 
 **-h**, **--help**
-> Print usage statement.
+> طباعة بيان الاستخدام.
 
 # DESCRIPTION
 

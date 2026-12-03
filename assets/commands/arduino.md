@@ -55,10 +55,10 @@ The command-line interface enables headless compilation and upload, useful for C
 > Save preferences and exit
 
 **--get-pref** _name_
-> Print preference value
+> قيمة تفضيل الطباعة
 
 **--install-boards** _package:platform_
-> Install board package
+> تثبيت حزمة المجلس
 
 **--install-library** _name_
 > Install library

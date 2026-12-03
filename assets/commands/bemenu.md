@@ -85,7 +85,7 @@ Unlike dmenu which only works on X11, bemenu provides native Wayland support, ma
 > Title bar foreground color.
 
 **--fb** _color_
-> Filter background color.
+> تصفية الخلفية اللون.
 
 **--ff** _color_
 > Filter foreground color.

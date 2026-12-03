@@ -16,7 +16,7 @@ open-source autonomous AI agent that runs locally or on private servers
 
 ```openclaw gateway install```
 
-**Send a task to the agent**
+**إرسال مهمة إلى الوكيل**
 
 ```openclaw agent --message "[task]"```
 

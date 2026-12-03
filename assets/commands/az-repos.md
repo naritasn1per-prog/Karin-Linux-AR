@@ -65,7 +65,7 @@ Manage Azure DevOps Git repositories and pull requests
 > List pull requests.
 
 **pr create**
-> Create a pull request.
+> إنشاء طلب سحب.
 
 **pr show**
 > Get the details of a pull request.

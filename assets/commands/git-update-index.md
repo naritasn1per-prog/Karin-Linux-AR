@@ -39,7 +39,7 @@ Modify index entries for tracked files
 # PARAMETERS
 
 **--assume-unchanged**
-> Ignore changes to file.
+> تجاهل التغييرات إلى ملف.
 
 **--no-assume-unchanged**
 > Track changes again.
@@ -54,7 +54,7 @@ Modify index entries for tracked files
 > أضف ملف إلى الفهرس.
 
 **--remove**
-> Remove file from index.
+> إزالة الملف من الفهرس.
 
 **--refresh**
 > Refresh stat info; errors on paths that need updating unless **-q** is given.

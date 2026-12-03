@@ -12,7 +12,7 @@ Format Haskell source code
 
 ```cat [source.hs] | brittany```
 
-**Format files in place**
+**تنسيق الملفات في المكان**
 
 ```brittany --write-mode=inplace [*.hs]```
 

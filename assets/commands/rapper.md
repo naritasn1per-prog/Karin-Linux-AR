@@ -57,7 +57,7 @@ Parse and convert RDF data between formats
 > Continue parsing despite errors
 
 **-w**, **--ignore-warnings**
-> Ignore warning messages
+> تجاهل رسائل التحذير
 
 **-f**, **--feature** _FEATURE_
 > Set parser/serializer feature

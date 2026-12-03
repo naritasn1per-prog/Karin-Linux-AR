@@ -96,7 +96,7 @@ Inspect the **neighbour (ARP) cache**
 > IPv6 only
 
 **-s, -stats**
-> Output more statistics
+> الناتج المزيد من الإحصاءات
 
 **-o, -oneline**
 > Output each record on a single line

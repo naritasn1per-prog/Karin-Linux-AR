@@ -40,7 +40,7 @@ COPR build system client
 
 ```copr-cli cancel [build_id]```
 
-**Download built packages**
+**تحميل حزم بنيت**
 
 ```copr-cli download-build [build_id]```
 

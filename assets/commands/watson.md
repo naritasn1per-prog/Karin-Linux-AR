@@ -32,7 +32,7 @@ Command-line time tracking tool
 
 ```watson edit```
 
-**Cancel current tracking**
+**إلغاء التتبع الحالي**
 
 ```watson cancel```
 

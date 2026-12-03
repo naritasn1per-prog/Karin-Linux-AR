@@ -58,7 +58,7 @@ The tool shows network names, encryption types, signal strength, channel, MAC ad
 > Filter access points by ESSID
 
 **--write-interval** _seconds_
-> Time between file writes
+> الوقت بين ملف يكتب
 
 **--manufacturer**
 > Show manufacturer from OUI

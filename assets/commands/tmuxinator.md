@@ -43,7 +43,7 @@ Automate tmux session configuration
 # PARAMETERS
 
 **start** _PROJECT_
-> Start project session.
+> ابدأ جلسة المشروع.
 
 **new** _PROJECT_
 > ينشئ مشروعًا جديدًا.

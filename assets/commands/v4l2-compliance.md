@@ -16,7 +16,7 @@ Test Video4Linux2 driver API compliance
 
 ```v4l2-compliance -s```
 
-**Test all video formats**
+**اختبار جميع صيغ الفيديو**
 
 ```v4l2-compliance -f```
 
@@ -48,7 +48,7 @@ Test Video4Linux2 driver API compliance
 > Test all supported video formats.
 
 **-c**, **--stream-all-colors**
-> Test all color formats.
+> اختبار جميع تنسيقات الألوان.
 
 **-v**, **--verbose**
 > يفعّل المخرجات المفصّلة.

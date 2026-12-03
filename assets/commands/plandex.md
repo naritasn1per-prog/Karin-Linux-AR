@@ -62,7 +62,7 @@ AI coding agent for complex multi-file tasks
 # TELL OPTIONS
 
 **-f** _FILE_
-> Read prompt from a file
+> قراءة موجه من ملف
 
 **-a**, **--apply**
 > Automatically apply changes after generation

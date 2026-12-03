@@ -31,7 +31,7 @@ Pull container images from registries
 # PARAMETERS
 
 **--all-tags**
-> Pull all tagged images.
+> سحب جميع الصور الموسومة.
 
 **--tls-verify** _bool_
 > Verify TLS certificates.

@@ -4,7 +4,7 @@ Find public proxies that pass a live check
 
 # TLDR
 
-**Open the setup wizard**
+**افتح معالج الإعداد**
 
 ```proxy-scraper```
 

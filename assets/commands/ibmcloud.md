@@ -58,7 +58,7 @@ CLI for managing resources on IBM Cloud
 > Authenticate against IBM Cloud. `--sso` logs in with a federated ID via a one-time passcode, `--apikey` uses a platform API key (or a key file prefixed with `@`), `--cr-token` with `--profile` logs in as a compute resource with a trusted profile.
 
 **logout**
-> End the current session.
+> أنهي الجلسة الحالية.
 
 **target** [**-r** _REGION_] [**-g** _GROUP_] [**-o** _ORG_] [**-s** _SPACE_]
 > Set or show the current target region, resource group, or (legacy) Cloud Foundry org and space.

@@ -8,7 +8,7 @@ display DigitalOcean account information
 
 ```doctl account get```
 
-**Show rate limit status**
+**اعرض حالة حد المعدل**
 
 ```doctl account ratelimit```
 

@@ -8,7 +8,7 @@ synchronizes IMAP mailboxes with local Maildir folders
 
 ```mbsync -a```
 
-**Sync specific channel**
+**مزامنة قناة محددة**
 
 ```mbsync [channel]```
 

@@ -61,7 +61,7 @@ Use **shared** (read) lock
 > Close the file descriptor before executing the command
 
 **-u, --unlock**
-> Manually drop the lock
+> إسقاط القفل يدويا
 
 **-E, --conflict-exit-code NUM**
 > Exit code when lock fails with -n or timeout (default: 1)

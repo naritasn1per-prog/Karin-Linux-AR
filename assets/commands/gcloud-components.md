@@ -12,7 +12,7 @@ Google Cloud SDK component manager
 
 ```gcloud components install [kubectl]```
 
-**Update all components**
+**تحديث جميع المكونات**
 
 ```gcloud components update```
 

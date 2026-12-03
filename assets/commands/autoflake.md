@@ -43,7 +43,7 @@ The tool uses static analysis to identify unused elements and can modify files i
 > Write the result to standard output
 
 **--remove-unused-variables**
-> Remove unused variables
+> إزالة المتغيرات غير المستخدمة
 
 **--remove-all-unused-imports**
 > Remove all unused imports, not just standard-library ones

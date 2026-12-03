@@ -12,7 +12,7 @@ Manage OpenSearch Service domains for search and analytics.
 
 ```aws opensearch describe-domain --domain-name [domain_name]```
 
-**Get domain configuration**
+**الحصول على تكوين المجال**
 
 ```aws opensearch describe-domain-config --domain-name [domain_name]```
 
@@ -63,7 +63,7 @@ The service supports use cases including log analytics, full-text search, applic
 > Create a new OpenSearch domain.
 
 **update-domain-config**
-> Modify domain settings.
+> تعديل إعدادات المجال.
 
 **delete-domain**
 > Remove a domain.

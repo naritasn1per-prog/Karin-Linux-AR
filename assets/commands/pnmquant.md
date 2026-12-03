@@ -27,7 +27,7 @@ Reduce color count in PNM images
 # PARAMETERS
 
 _ncolors_
-> Target number of colors.
+> الهدف رقم من الألوان.
 
 **-floyd**, **-fs**
 > Enable Floyd-Steinberg dithering to improve visual quality.

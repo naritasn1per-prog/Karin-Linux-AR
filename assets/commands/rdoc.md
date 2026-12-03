@@ -8,7 +8,7 @@ Generate Ruby documentation from source code
 
 ```rdoc [file.rb]```
 
-**Generate for directory**
+**توليد لدليل**
 
 ```rdoc [lib/]```
 

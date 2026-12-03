@@ -8,7 +8,7 @@ lightweight, highly configurable window manager
 
 ```openbox```
 
-**Start as session manager**
+**ابدأ كمدير الجلسة**
 
 ```openbox-session```
 

@@ -45,7 +45,7 @@ Manage GitLab project releases
 > Create a new release.
 
 **view**
-> View release details.
+> عرض تفاصيل الإصدار.
 
 **delete**
 > حذف الإفراج.
@@ -54,7 +54,7 @@ Manage GitLab project releases
 > Upload assets to an existing release.
 
 **download**
-> Download release assets.
+> تحميل أصول الإفراج.
 
 # PARAMETERS (create)
 

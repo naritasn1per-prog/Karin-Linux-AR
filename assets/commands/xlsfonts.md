@@ -57,7 +57,7 @@ List available X11 fonts
 > Use maximum output width (usually 79 columns).
 
 **-C**
-> Use multiple columns.
+> استخدم أعمدة متعددة.
 
 **-1**
 > Force single column output.

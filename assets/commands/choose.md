@@ -20,7 +20,7 @@ human-friendly alternative to cut and awk
 
 ```echo "a b c d e" | choose -1```
 
-**Select last three fields**
+**اختر آخر ثلاثة حقول**
 
 ```echo "a b c d e" | choose -3:```
 

@@ -82,7 +82,7 @@ Zsh plugin manager with parallel loading
 > List installed plugins
 
 **clean**
-> Remove unused plugins
+> إزالة الإضافات غير المستخدمة
 
 **status**
 > Check plugin update status

@@ -20,7 +20,7 @@ legacy dependency management for Go
 
 ```dep ensure -update [github.com/pkg/errors]```
 
-**Check dependency status**
+**تحقق من حالة التبعية**
 
 ```dep status```
 

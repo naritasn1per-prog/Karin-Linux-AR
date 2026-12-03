@@ -12,7 +12,7 @@ PHP build tool based on Apache Ant
 
 ```phing [target]```
 
-**Use custom build file**
+**استخدم ملف بناء مخصص**
 
 ```phing -f [build.xml] [target]```
 

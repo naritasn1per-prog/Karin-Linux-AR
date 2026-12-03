@@ -16,7 +16,7 @@ Command-line Google Drive client
 
 ```skicka ls [drive-path]```
 
-**Upload with encryption**
+**رفع مع التشفير**
 
 ```skicka upload -encrypt [local-file] [drive-path]```
 

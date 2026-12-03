@@ -37,7 +37,7 @@ _COMMAND_
 > Show all managed workloads.
 
 **list-images** _WORKLOAD_
-> Show available images.
+> اعرض الصور المتاحة.
 
 **release**
 > Update workload to new image.

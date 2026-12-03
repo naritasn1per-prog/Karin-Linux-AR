@@ -46,7 +46,7 @@ Quagga routing manager daemon
 > Run as specified user.
 
 **-g**, **--group** _group_
-> Run as specified group.
+> تشغيل ك مجموعة مُحدّدة.
 
 **-v**, **--version**
 > يعرض الإصدار.

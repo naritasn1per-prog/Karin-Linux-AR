@@ -31,7 +31,7 @@ Retrieve next SNMP OID value sequentially
 > Security level (noAuthNoPriv, authNoPriv, authPriv).
 
 **-O** _opts_
-> Output format options.
+> خيارات تنسيق المخرجات.
 
 # DESCRIPTION
 

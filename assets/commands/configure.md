@@ -4,11 +4,11 @@ autotools build configuration script
 
 # TLDR
 
-**Run with default options**
+**تشغيل مع الخيارات الافتراضية**
 
 ```./configure```
 
-**Set installation prefix**
+**تعيين بادئة التثبيت**
 
 ```./configure --prefix=[/usr/local]```
 
@@ -60,13 +60,13 @@ The script probes for compilers, libraries, headers, and system features, storin
 > Header files directory.
 
 **--enable-** _feature_
-> Enable optional feature.
+> مكّن اختياري ميزة.
 
 **--disable-** _feature_
 > Disable feature.
 
 **--with-** _package_
-> Use external package.
+> استخدام حزمة خارجية.
 
 **--without-** _package_
 > Don't use package.
@@ -78,7 +78,7 @@ The script probes for compilers, libraries, headers, and system features, storin
 > بناء نوع النظام.
 
 **--help**
-> Show available options.
+> اعرض الخيارات المتاحة.
 
 # ENVIRONMENT VARIABLES
 

@@ -16,7 +16,7 @@ start compose services
 
 ```docker compose up --build```
 
-**Start specific services**
+**ابدأ خدمات محددة**
 
 ```docker compose up [service1] [service2]```
 

@@ -40,7 +40,7 @@ displays memory statistics for NUMA systems
 > Compact output.
 
 **-n**
-> Show original format.
+> اعرض تنسيق أصلي.
 
 **-s** _node_
 > ترتيب حسب العقدة.

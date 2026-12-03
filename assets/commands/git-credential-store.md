@@ -8,7 +8,7 @@ Store credentials in plain-text file
 
 ```git config credential.helper store```
 
-**Store in specific file**
+**تخزين في ملف محدد**
 
 ```git config credential.helper 'store --file ~/.git-credentials'```
 

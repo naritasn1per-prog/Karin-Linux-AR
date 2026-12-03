@@ -47,7 +47,7 @@ The tool is useful for creating contact sheets, thumbnails galleries, and image 
 > Thumbnail size and spacing.
 
 **-label** _string_
-> Label for each image.
+> تسمية لكل صورة.
 
 **-title** _string_
 > Title for montage.

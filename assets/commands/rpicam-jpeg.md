@@ -45,7 +45,7 @@ Capture with **long exposure** and gain
 > Fixed exposure time (plain numbers are microseconds)
 
 **--gain** _value_
-> Sensor gain multiplier
+> مضاعف كسب الاستشعار
 
 # DESCRIPTION
 

@@ -48,7 +48,7 @@ _COMMAND_
 > Create new Django app.
 
 **runserver** [_PORT_]
-> Run development server.
+> تشغيل خادم التطوير.
 
 **makemigrations** [_APP_]
 > Create migration files.

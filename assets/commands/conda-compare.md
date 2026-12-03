@@ -4,7 +4,7 @@ compare environments against specification files
 
 # TLDR
 
-**Compare two environments**
+**قارن بين بيئتين**
 
 ```conda compare [env_name] [environment.yml]```
 

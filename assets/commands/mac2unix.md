@@ -46,7 +46,7 @@ Handle **BOM** (Byte Order Mark)
 > Remove Byte Order Mark
 
 **-k, --keepdate**
-> Keep original file date
+> أبقِ تاريخ الملف الأصلي
 
 **-q, --quiet**
 > الوضع الصامت

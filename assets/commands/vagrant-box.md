@@ -43,7 +43,7 @@ Manage Vagrant base box images
 > Update boxes.
 
 **prune**
-> Remove old box versions.
+> إزالة إصدارات الصندوق القديم.
 
 **outdated**
 > تحقق من التحديثات.

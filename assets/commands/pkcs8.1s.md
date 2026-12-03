@@ -8,11 +8,11 @@ Convert private keys to PKCS#8 format
 
 ```openssl pkcs8 -topk8 -in [key.pem] -out [key-pkcs8.pem]```
 
-**Convert with encryption**
+**تحويل مع التشفير**
 
 ```openssl pkcs8 -topk8 -in [key.pem] -out [key.p8] -v2 aes256```
 
-**Convert to unencrypted**
+**تحويل إلى غير مشفرة**
 
 ```openssl pkcs8 -topk8 -in [key.pem] -out [key.p8] -nocrypt```
 

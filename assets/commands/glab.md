@@ -73,7 +73,7 @@ Official GitLab CLI tool
 > Manage CI/CD variables.
 
 **label** _subcommand_
-> Manage project labels.
+> إدارة تسميات المشروع.
 
 **-R** _repo_, **--repo** _repo_
 > Target repository (owner/repo format).

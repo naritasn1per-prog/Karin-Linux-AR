@@ -72,7 +72,7 @@ Pure Rust Git implementation CLI
 > Print all changes between two objects.
 
 **blame** _path_
-> Blame lines in a file.
+> إلقاء اللوم على خطوط في ملف.
 
 **worktree** _subcommand_
 > Handle worktrees.

@@ -43,7 +43,7 @@ Download music with automatic metadata tagging
 > يحجب المخرجات
 
 **--proxy** _URL_
-> Use proxy for downloads
+> استخدم الوكيل للتنزيلات
 
 **--level** _LEVEL_
 > Log level (DEBUG, INFO, WARNING, ERROR)

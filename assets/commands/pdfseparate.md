@@ -23,10 +23,10 @@ splits a PDF into individual pages
 # PARAMETERS
 
 **-f** _PAGE_
-> First page to extract.
+> الصفحة الأولى لاستخراج.
 
 **-l** _PAGE_
-> Last page to extract.
+> الصفحة الأخيرة لاستخراج.
 
 **-v**
 > يطبع الإصدار.

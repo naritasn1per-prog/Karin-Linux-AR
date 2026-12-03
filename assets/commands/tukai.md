@@ -30,7 +30,7 @@ Terminal-based touch typing practice application
 > Toggle transparent background.
 
 **Ctrl+H** / **Left arrow**
-> Switch screen forward.
+> تبديل الشاشة إلى الأمام.
 
 **Ctrl+L** / **Right arrow**
 > Switch screen backward.

@@ -12,7 +12,7 @@ AI-powered Unix pipe text processor
 
 ```cat [file.txt] | sc "[translate to French]"```
 
-**Use with command output**
+**استخدم مع إخراج الأوامر**
 
 ```git diff | sc "[write a commit message for these changes]"```
 

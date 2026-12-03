@@ -12,7 +12,7 @@ Automatically scale EC2 instance groups based on demand
 
 ```aws autoscaling describe-auto-scaling-groups```
 
-**Update group capacity**
+**تحديث قدرة المجموعة**
 
 ```aws autoscaling update-auto-scaling-group --auto-scaling-group-name [my-asg] --desired-capacity [3]```
 

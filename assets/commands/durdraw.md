@@ -52,7 +52,7 @@ _FILENAME_
 > Play _N_ times (requires **-p**).
 
 **--startup**
-> Show the startup screen.
+> اعرض شاشة بدء التشغيل.
 
 **-w**, **--wait**
 > Pause on the startup screen.
@@ -82,7 +82,7 @@ _FILENAME_
 > Cursor style: block, underscore, or pipe.
 
 **--notheme**
-> Disable theme support.
+> تعطيل دعم الموضوع.
 
 **--theme** _FILE_
 > Load a custom theme file.
@@ -114,7 +114,7 @@ Files are saved in durdraw's native JSON-based `.dur` format, which preserves an
 > Move cursor
 
 **Space**
-> Draw with selected brush
+> ارسم مع فرشاة مختارة
 
 **Tab**
 > Switch between foreground/background color

@@ -12,7 +12,7 @@ Start the React Native Metro bundler server
 
 ```npx react-native start --port [8082]```
 
-**Start and reset cache**
+**ابدأ وإعادة تعيين ذاكرة التخزين المؤقت**
 
 ```npx react-native start --reset-cache```
 

@@ -16,7 +16,7 @@ list Go packages and module information
 
 ```go list -json [package]```
 
-**List with dependencies**
+**قائمة مع التبعيات**
 
 ```go list -deps [package]```
 

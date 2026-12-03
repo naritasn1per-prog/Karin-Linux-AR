@@ -4,7 +4,7 @@ graphical editor for NetworkManager connections
 
 # TLDR
 
-**Open connection editor**
+**افتح محرر الاتصال**
 
 ```nm-connection-editor```
 
@@ -30,10 +30,10 @@ graphical editor for NetworkManager connections
 > Edit connection by UUID.
 
 **-c**, **--create**
-> Create new connection.
+> أنشئ اتصالاً جديداً.
 
 **-t**, **--type** _type_
-> Connection type for new.
+> نوع الاتصال لجديد.
 
 **-s**, **--show**
 > Show editor window.

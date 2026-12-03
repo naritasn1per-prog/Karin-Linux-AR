@@ -44,7 +44,7 @@ Polkadot blockchain node
 > Specify the chain: polkadot, kusama, westend, paseo, or path to chain spec JSON.
 
 **--base-path** _DIR_
-> Custom data directory.
+> دليل بيانات مخصص.
 
 **--sync** _MODE_
 > Sync mode: Full (default), Fast, or Warp.

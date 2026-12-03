@@ -32,7 +32,7 @@ Low-level Bluetooth adapter management tool
 
 ```btmgmt -m```
 
-**Run command with timeout**
+**تشغيل الأمر مع مهلة**
 
 ```btmgmt -t [10] find```
 
@@ -75,7 +75,7 @@ The tool is part of the BlueZ Bluetooth stack and uses the management interface 
 > Control adapter power state
 
 **find**
-> Start device discovery
+> ابدأ اكتشاف الجهاز
 
 **pair** _address_
 > Pair with device

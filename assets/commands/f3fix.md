@@ -8,7 +8,7 @@ partition table fix for counterfeit flash drives
 
 ```f3fix --last-sec [size] [/dev/sdb]```
 
-**Calculate correct size**
+**احسب الحجم الصحيح**
 
 ```f3fix --last-sec $(f3probe --destructive [/dev/sdb] | grep 'last usable sector')```
 

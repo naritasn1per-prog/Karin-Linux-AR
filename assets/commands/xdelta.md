@@ -12,7 +12,7 @@ Binary delta compression and patching
 
 ```xdelta patch [patch.xdelta] [old_file] [new_file]```
 
-**Create with compression**
+**إنشاء مع ضغط**
 
 ```xdelta -9 delta [old_file] [new_file] [patch.xdelta]```
 

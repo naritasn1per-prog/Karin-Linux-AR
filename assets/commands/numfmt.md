@@ -54,7 +54,7 @@ converts numbers to and from human-readable representations
 > Pad output to N characters.
 
 **--suffix=** _STR_
-> Append suffix to output.
+> إلحاق لاحقة إلى مخرجات.
 
 **--format=** _FMT_
 > Printf-style format.
