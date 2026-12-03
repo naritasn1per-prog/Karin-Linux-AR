@@ -50,7 +50,7 @@ _PATH_
 > A .class file, a directory of classes, or a JAR file.
 
 **-s**, **-summary**
-> Print dependency summary only.
+> طباعة ملخص التبعية فقط.
 
 **-v**, **-verbose**
 > Print all class-level dependencies (same as **-verbose:class -filter:none**).

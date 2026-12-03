@@ -56,7 +56,7 @@ lightweight, highly configurable window manager
 > Run the specified command after startup.
 
 **--debug**
-> Display debugging output.
+> عرض إخراج تصحيح الأخطاء.
 
 **--debug-focus**
 > Display debugging output for focus handling.

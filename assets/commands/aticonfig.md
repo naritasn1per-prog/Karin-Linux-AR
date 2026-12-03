@@ -16,7 +16,7 @@ Configure AMD/ATI proprietary graphics drivers
 
 ```sudo aticonfig --initial=dual-head --screen-layout=right```
 
-**Set resolution for display**
+**ضبط القرار للعرض**
 
 ```aticonfig --resolution=0,1920x1080```
 

@@ -63,7 +63,7 @@ Generate ZFS snapshot replication streams
 > Generate more compact stream.
 
 **-c**
-> Generate compressed stream.
+> توليد تيار مضغوط.
 
 **-w**
 > Send raw encrypted data (for encrypted datasets).

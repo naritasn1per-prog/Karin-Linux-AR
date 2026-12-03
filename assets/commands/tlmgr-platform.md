@@ -24,7 +24,7 @@ Manage TeX Live platform binaries
 
 ```tlmgr platform set auto```
 
-**Show the detected platform**
+**أظهر المنصة المكتشفة**
 
 ```tlmgr print-platform```
 

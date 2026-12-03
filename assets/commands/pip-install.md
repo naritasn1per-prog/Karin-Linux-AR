@@ -53,13 +53,13 @@ Install Python packages from PyPI and other sources
 > Include pre-release versions.
 
 **-i**, **--index-url** _url_
-> Use custom package index.
+> استخدم فهرس الحزمة المخصصة.
 
 **--extra-index-url** _url_
 > Additional package index.
 
 **-t**, **--target** _dir_
-> Install to specific directory.
+> تثبيت في دليل محدد.
 
 **--force-reinstall**
 > Reinstall even if up-to-date.

@@ -64,7 +64,7 @@ Zero-configuration CPAN installer
 > Uninstall module.
 
 **--installdeps**
-> Install dependencies only.
+> تثبيت التبعيات فقط.
 
 **--info**
 > Show module information without installing.

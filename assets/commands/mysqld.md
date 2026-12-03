@@ -12,7 +12,7 @@ mySQL server daemon
 
 ```mysqld --defaults-file=[/etc/mysql/my.cnf]```
 
-**Start with data directory**
+**ابدأ مع دليل البيانات**
 
 ```mysqld --datadir=[/var/lib/mysql]```
 

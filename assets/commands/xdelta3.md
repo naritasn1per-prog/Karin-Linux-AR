@@ -64,7 +64,7 @@ VCDIFF binary delta encoding
 > Decode (decompress/apply delta).
 
 **-s** _FILE_
-> Source file to copy from.
+> مصدر الملف إلى نسخ من.
 
 **-0** to **-9**
 > مستوى الضغط.

@@ -41,7 +41,7 @@ The tool is particularly effective for large files on servers that don't rate-li
 # PARAMETERS
 
 **--num-connections=**_num_, **-n** _num_
-> Number of connections to open.
+> عدد الاتصالات لفتح.
 
 **--output=**_file_, **-o** _file_
 > Local filename to save to.
@@ -65,7 +65,7 @@ The tool is particularly effective for large files on servers that don't rate-li
 > Set the HTTP user agent.
 
 **--no-proxy**, **-N**
-> Do not use any proxy server.
+> لا تستخدم أي خادم وكيل.
 
 **--no-clobber**, **-c**
 > Skip the download if a file with the same name already exists.

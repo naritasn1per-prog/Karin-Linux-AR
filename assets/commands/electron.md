@@ -12,7 +12,7 @@ Cross-platform desktop apps with web technologies
 
 ```electron [path/to/app]```
 
-**Run with remote debugging**
+**تشغيل مع التصحيح عن بعد**
 
 ```electron --remote-debugging-port=[9222] [.]```
 

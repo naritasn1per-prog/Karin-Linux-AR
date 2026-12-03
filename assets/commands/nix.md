@@ -36,7 +36,7 @@ package manager CLI
 
 ```nix store gc```
 
-**Install a package to profile**
+**تثبيت حزمة إلى ملف التعريف**
 
 ```nix profile install nixpkgs#[package]```
 

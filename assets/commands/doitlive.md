@@ -32,7 +32,7 @@ Replay shell commands live for terminal demos
 
 **record**
 
-> Capture a session to a file.
+> التقاط جلسة إلى ملف.
 
 **-p**, **--prompt** *theme*
 

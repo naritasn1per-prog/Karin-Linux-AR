@@ -18,7 +18,7 @@ Terminal-based touch typing practice application
 > الخروج من التطبيق.
 
 **Ctrl+R**
-> Restart and generate new text.
+> أعد تشغيل النص الجديد وتوليده.
 
 **Ctrl+S**
 > Switch templates.

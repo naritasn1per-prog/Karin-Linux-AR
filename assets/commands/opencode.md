@@ -20,7 +20,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 
 ```opencode --model [anthropic/claude-sonnet-4]```
 
-**Continue the last session**
+**تابع الجلسة الأخيرة**
 
 ```opencode --continue```
 

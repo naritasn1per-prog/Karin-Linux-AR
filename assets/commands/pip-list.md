@@ -28,7 +28,7 @@ List installed Python packages with versions
 
 ```pip list --not-required```
 
-**Exclude a package from output**
+**استبعاد حزمة من الإخراج**
 
 ```pip list --exclude [pip] --exclude [setuptools]```
 
@@ -45,7 +45,7 @@ List installed Python packages with versions
 > Show only up-to-date packages.
 
 **-e**, **--editable**
-> Show only editable packages.
+> اعرض الحزم القابلة للتحرير فقط.
 
 **-l**, **--local**
 > Show only virtualenv packages.

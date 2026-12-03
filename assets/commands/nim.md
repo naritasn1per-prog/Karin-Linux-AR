@@ -28,7 +28,7 @@ programming language compiler
 
 ```nim cpp [program.nim]```
 
-**Check syntax and semantics**
+**تحقق بناء الجملة و الدلالات**
 
 ```nim check [program.nim]```
 

@@ -98,7 +98,7 @@ _FILE_...
 > Save the inputs and the command line in a tar next to the output (**path/to/output.tar**) so the link can be repeated. **MOLD_REPRO** does the same thing.
 
 **--perf**
-> Print performance statistics.
+> إحصاءات أداء الطباعة.
 
 **--stats**
 > إحصاءات مدخلات الطباعة.

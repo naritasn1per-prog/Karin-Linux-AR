@@ -20,7 +20,7 @@ attaches to a running container in a pod
 
 ```kubectl attach rs/[nginx]```
 
-**Attach within a namespace**
+**إرفاق ضمن مساحة اسم**
 
 ```kubectl attach [pod-name] -n [namespace]```
 

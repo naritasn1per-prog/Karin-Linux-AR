@@ -32,7 +32,7 @@ Sequelize ORM migration and model CLI
 
 ```npx sequelize-cli migration:generate --name [add-column]```
 
-**Create the configured database**
+**إنشاء قاعدة البيانات التي تم تكوينها**
 
 ```npx sequelize-cli db:create```
 

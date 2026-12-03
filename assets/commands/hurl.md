@@ -20,7 +20,7 @@ Run and test HTTP requests with plain text
 
 ```hurl --variable [name]=[value] [path/to/file.hurl]```
 
-**Run multiple files in parallel**
+**تشغيل ملفات متعددة بالتوازي**
 
 ```hurl --parallel [path/to/file1.hurl] [path/to/file2.hurl]```
 
@@ -28,7 +28,7 @@ Run and test HTTP requests with plain text
 
 ```hurl --json [path/to/file.hurl]```
 
-**Run with retry on failure**
+**تشغيل مع إعادة المحاولة على الفشل**
 
 ```hurl --retry [3] [path/to/file.hurl]```
 
@@ -66,7 +66,7 @@ Run and test HTTP requests with plain text
 > Define a template variable
 
 **--variables-file** _file_
-> Load variables from a file
+> تحميل المتغيرات من ملف
 
 **--secret** _name=value_
 > Define a redacted variable (hidden from logs)

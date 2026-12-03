@@ -98,7 +98,7 @@ Show connection **status**
 > Save current configuration to file
 
 **reconfigure**
-> Reload configuration file
+> أعد تحميل ملف التكوين
 
 **disconnect**
 > افصل من الشبكة الحالية

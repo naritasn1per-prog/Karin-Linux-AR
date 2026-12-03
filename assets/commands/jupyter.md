@@ -35,7 +35,7 @@ provides interactive computing environments
 # PARAMETERS
 
 **notebook**
-> Classic notebook interface.
+> واجهة دفتر ملاحظات كلاسيكية.
 
 **lab**
 > JupyterLab interface.

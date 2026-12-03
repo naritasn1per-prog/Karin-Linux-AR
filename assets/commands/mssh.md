@@ -40,7 +40,7 @@ Connect to hosts on **specific ports**
 > Toggle terminal maximization
 
 **Ctrl + Shift + n**
-> Open dialog to add new hosts
+> افتح حوارًا لإضافة مضيفين جدد
 
 # CONFIGURATION
 

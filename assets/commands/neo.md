@@ -8,7 +8,7 @@ Simulate the digital rain from "The Matrix"
 
 ```neo```
 
-**Run with a specific color**
+**تشغيل مع لون معين**
 
 ```neo -c [green|red|blue|cyan|gold|rainbow|purple|pink|vaporwave]```
 

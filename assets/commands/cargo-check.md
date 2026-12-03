@@ -28,7 +28,7 @@ Check a Rust package for errors without compiling
 
 ```cargo check --profile test```
 
-**Check with specific features**
+**تحقق مع ميزات محددة**
 
 ```cargo check --features [feature1,feature2]```
 
@@ -46,7 +46,7 @@ Check a Rust package for errors without compiling
 > Check with release profile optimizations
 
 **--profile** _name_
-> Check with specific profile
+> تحقق مع ملف تعريف محدد
 
 **-p**, **--package** _spec_
 > Check only specified packages
@@ -67,7 +67,7 @@ Check a Rust package for errors without compiling
 > Check test targets
 
 **--target** _triple_
-> Check for target platform
+> تحقق من وجود منصة مستهدفة
 
 **-j**, **--jobs** _n_
 > Parallel jobs

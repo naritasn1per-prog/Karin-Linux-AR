@@ -58,7 +58,7 @@ _tool_ [_options_] [_file_]
 > Select and reorder columns.
 
 **csvgrep**
-> Filter rows by column values.
+> تصفية الصفوف حسب قيم العمود.
 
 **csvsort**
 > فرز الصفوف حسب الأعمدة.

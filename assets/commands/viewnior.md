@@ -34,7 +34,7 @@ Simple and fast image viewer
 > Start the viewer in fullscreen mode.
 
 **--slideshow**
-> Launch in slideshow mode.
+> إطلاق في وضع عرض الشرائح.
 
 **--version**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.

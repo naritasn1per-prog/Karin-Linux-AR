@@ -24,7 +24,7 @@ Integrated development environment for Qt
 
 ```qtcreator [file.cpp:42]```
 
-**Start with clean settings**
+**ابدأ بإعدادات نظيفة**
 
 ```qtcreator -noload all```
 

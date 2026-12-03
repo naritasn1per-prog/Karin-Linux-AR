@@ -32,7 +32,7 @@ handles NFS requests from clients
 
 ```sudo rpc.nfsd 0```
 
-**Show the running thread count**
+**اعرض جاري التشغيل موضوع عدّ**
 
 ```cat /proc/fs/nfsd/threads```
 

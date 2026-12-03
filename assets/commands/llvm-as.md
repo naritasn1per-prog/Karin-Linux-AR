@@ -30,7 +30,7 @@ assembler that reads LLVM assembly language and outputs LLVM bitcode
 > اسم ملف المخرجات.
 
 **-f**
-> Enable binary on terminal.
+> تمكين ثنائي على المحطة الطرفية.
 
 **-disable-output**
 > Don't write output (syntax check).

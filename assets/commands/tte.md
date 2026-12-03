@@ -66,7 +66,7 @@ _effect_
 
 **--no-color**
 
-> Draw the effect without color.
+> ارسم التأثير بدون لون.
 
 **--xterm-colors**
 

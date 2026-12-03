@@ -8,7 +8,7 @@ creates a new change in the repository
 
 ```jj new```
 
-**New change with description**
+**تغيير جديد مع الوصف**
 
 ```jj new -m "[message]"```
 
@@ -40,7 +40,7 @@ _REVISIONS_
 > Parent revision.
 
 **--insert-before**
-> Insert before current change.
+> تدرج قبل التغيير الحالي.
 
 **--insert-after**
 > Insert after specified.

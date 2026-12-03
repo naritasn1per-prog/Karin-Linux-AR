@@ -49,7 +49,7 @@ _PR-NUMBER_
 > Enable auto-merge when requirements met.
 
 **--admin**
-> Merge with admin privileges.
+> دمج مع امتيازات المشرف.
 
 **--body** _TEXT_
 > Custom merge commit message.

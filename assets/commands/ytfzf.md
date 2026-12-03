@@ -59,7 +59,7 @@ Search **PeerTube**
 > Search PeerTube instead of YouTube
 
 **--ext-menu**
-> Use external menu program
+> استخدم برنامج القائمة الخارجية
 
 # DESCRIPTION
 

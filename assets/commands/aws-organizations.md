@@ -66,7 +66,7 @@ The management account (formerly master) creates and controls the organization. 
 > List accounts directly in an OU.
 
 **create-account**
-> Create a new member account.
+> إنشاء حساب عضو جديد.
 
 **create-organizational-unit**
 > Create a new OU.

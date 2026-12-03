@@ -28,7 +28,7 @@ Simplified CLI for HashiCorp Vault
 
 ```safe auth [ldap|token|github]```
 
-**Copy a secret to a new path**
+**انسخ سرًا إلى مسار جديد**
 
 ```safe cp [secret/old/path] [secret/new/path]```
 
@@ -76,7 +76,7 @@ Simplified CLI for HashiCorp Vault
 > Move a secret from one path to another.
 
 **gen**
-> Generate a random secret.
+> توليد سر عشوائي.
 
 **ssh**
 > Generate a new SSH RSA keypair.

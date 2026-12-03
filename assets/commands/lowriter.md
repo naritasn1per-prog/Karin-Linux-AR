@@ -44,7 +44,7 @@ word processor component of LibreOffice
 > Print document.
 
 **--pt** _printer_
-> Print to specific printer.
+> طباعة إلى طابعة محددة.
 
 **--headless**
 > Run without GUI.

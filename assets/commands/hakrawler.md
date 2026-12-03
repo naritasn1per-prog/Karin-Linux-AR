@@ -12,7 +12,7 @@ fast web crawler for gathering URLs and JavaScript file references
 
 ```echo "[https://example.com]" | hakrawler -d [3]```
 
-**Include subdomains in scope**
+**تضمين النطاقات الفرعية في النطاق**
 
 ```echo "[https://example.com]" | hakrawler -s subs```
 

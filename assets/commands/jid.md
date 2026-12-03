@@ -12,7 +12,7 @@ interactive JSON query tool
 
 ```curl -s [https://api.example.com/data] | jid```
 
-**Explore with initial query**
+**استكشاف مع الاستعلام الأولي**
 
 ```jid -q ".[0].name" < [file.json]```
 

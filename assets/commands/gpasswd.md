@@ -42,7 +42,7 @@ Name the group's **administrators**
 > إضافة مستخدم إلى المجموعة
 
 **-d**, **--delete** _USER_
-> Remove user from the group
+> إزالة المستخدم من المجموعة
 
 **-A**, **--administrators** _USER,..._
 > Set list of group administrators

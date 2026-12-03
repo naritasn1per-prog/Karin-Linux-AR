@@ -101,7 +101,7 @@ Cloudflare API v4 command-line client
 > Add an HTTP header to the request.
 
 **-w**, **--warnings** _True|False_
-> Enable or disable warnings.
+> تمكين أو تعطيل التحذيرات.
 
 **-V**, **--version**
 > يعرض معلومات الإصدار.

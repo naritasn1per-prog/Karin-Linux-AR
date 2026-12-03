@@ -16,7 +16,7 @@ Runs unit tests for an Angular project
 
 ```ng test --no-watch```
 
-**Run tests with code coverage**
+**تشغيل الاختبارات مع تغطية التعليمات البرمجية**
 
 ```ng test --code-coverage```
 

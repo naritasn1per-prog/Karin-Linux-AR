@@ -8,7 +8,7 @@ searches Tor hidden service search engines for content
 
 ```onionsearch "[query]"```
 
-**Search only specific engines**
+**البحث فقط محركات محددة**
 
 ```onionsearch "[query]" --engines [tor66] [deeplink] [phobos]```
 
@@ -39,7 +39,7 @@ searches Tor hidden service search engines for content
 # PARAMETERS
 
 _search_
-> The search string or phrase.
+> سلسلة البحث أو العبارة.
 
 **--proxy** _HOST:PORT_
 > Tor SOCKS proxy (default: localhost:9050). Connections always use socks5h.

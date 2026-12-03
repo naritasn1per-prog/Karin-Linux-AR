@@ -46,7 +46,7 @@ The tool intercepts or parses make command output, extracting compiler invocatio
 > Output file (default: compile_commands.json).
 
 **--exclude** _path_
-> Exclude paths from database.
+> استبعاد المسارات من قاعدة البيانات.
 
 **-f**, **--full-path**
 > Use full paths for source files.

@@ -8,7 +8,7 @@ Data Matrix barcode decoder
 
 ```dmtxread [image.png]```
 
-**Read from multiple images**
+**قراءة من صور متعددة**
 
 ```dmtxread [image1.png] [image2.png]```
 

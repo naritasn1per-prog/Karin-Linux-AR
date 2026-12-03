@@ -8,7 +8,7 @@ Filter or count adjacent duplicate lines
 
 ```sort [file] | uniq```
 
-**Show only duplicate lines**
+**أظهر الخطوط المكررة فقط**
 
 ```sort [file] | uniq -d```
 

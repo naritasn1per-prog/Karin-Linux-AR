@@ -60,7 +60,7 @@ List **installed modules**
 > Show status of DKMS-managed modules
 
 **mkdriverdisk**
-> Create a driver disk image
+> إنشاء صورة قرص برنامج التشغيل
 
 **mktarball**
 > Create a tarball of module source

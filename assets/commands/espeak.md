@@ -48,7 +48,7 @@ _WORDS_
 > Voice name or language.
 
 **-s** _SPEED_
-> Speed in words per minute.
+> السرعة في الكلمات في الدقيقة.
 
 **-p** _PITCH_
 > Pitch (0-99).

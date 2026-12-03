@@ -28,7 +28,7 @@ Nested X server in a window
 
 ```Xephyr -ac -noreset -screen [1280x720] :1```
 
-**Run an application inside it**
+**تشغيل تطبيق داخله**
 
 ```DISPLAY=:1 [xterm]```
 

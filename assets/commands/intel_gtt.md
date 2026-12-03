@@ -26,7 +26,7 @@ displays the Graphics Translation Table for Intel GPUs
 > Dump GTT entries.
 
 **-r** _RANGE_
-> Show specific address range.
+> أظهر نطاق عنوان محدد.
 
 **--help**
 > يعرض معلومات المساعدة.

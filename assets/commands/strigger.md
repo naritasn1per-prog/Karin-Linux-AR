@@ -61,7 +61,7 @@ Register **permanent** trigger
 > Trigger flags (PERM = permanent)
 
 **-u, --user** _name_
-> Filter by trigger creator
+> تصفية بواسطة الخالق الزناد
 
 **-v, --verbose**
 > Detailed output

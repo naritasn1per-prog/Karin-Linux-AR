@@ -63,7 +63,7 @@ _INSTALLABLES_
 # REPL COMMANDS
 
 **:?**
-> Show all special commands.
+> اعرض كل الأوامر الخاصة.
 
 **:l** _file_, **:lf** _flake_
 > Load a Nix file or a flake into scope.

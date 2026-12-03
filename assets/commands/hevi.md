@@ -28,7 +28,7 @@ Hex viewer with syntax highlighting
 
 ```hevi --raw [path/to/file]```
 
-**Show the active color palette**
+**اعرض لوحة الألوان النشطة**
 
 ```hevi --show-palette```
 
@@ -60,7 +60,7 @@ Custom color palettes can be specified using standard ANSI colors or truecolor. 
 > Show or hide the size column
 
 **--offset**, **--no-offset**
-> Show or hide the offset column
+> اعرض أو أخفِ عمود الإزاحة
 
 **--ascii**, **--no-ascii**
 > Show or hide the ASCII representation

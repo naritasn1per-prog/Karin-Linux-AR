@@ -16,11 +16,11 @@ deploys a Helm chart to a Kubernetes cluster, creating a new release
 
 ```helm install [release] [chart] -f [values.yaml]```
 
-**Install with inline value**
+**تثبيت مع قيمة مضمنة**
 
 ```helm install [release] [chart] --set [key]=[value]```
 
-**Install in specific namespace**
+**تثبيت في مساحة اسم محددة**
 
 ```helm install [release] [chart] -n [namespace]```
 
@@ -57,7 +57,7 @@ deploys a Helm chart to a Kubernetes cluster, creating a new release
 > Simulate without installing.
 
 **--create-namespace**
-> Create namespace if missing.
+> إنشاء مساحة اسم إذا مفقود.
 
 # DESCRIPTION
 

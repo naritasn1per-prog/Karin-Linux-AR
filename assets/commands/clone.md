@@ -31,7 +31,7 @@ int clone(int (*fn)(void *), void *stack, int flags, void *arg, ...);
 # PARAMETERS
 
 **CLONE_NEWNS**
-> Create new mount namespace.
+> إنشاء جديد جبل مساحة الاسم.
 
 **CLONE_NEWUTS**
 > Create new UTS namespace (hostname/domainname).

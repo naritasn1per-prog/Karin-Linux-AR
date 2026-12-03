@@ -16,7 +16,7 @@ removes metadata from files to protect privacy
 
 ```mat2 --inplace [file.docx]```
 
-**Process all files in directory**
+**معالجة جميع الملفات في الدليل**
 
 ```mat2 [*.jpg]```
 

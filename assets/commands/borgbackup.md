@@ -50,13 +50,13 @@ Deduplicating backup with compression and encryption
 > Initialize a new backup repository.
 
 **create**
-> Create a new backup archive.
+> إنشاء أرشيف نسخ احتياطي جديد.
 
 **list**
 > List repository contents or archive files.
 
 **extract**
-> Extract files from an archive.
+> استخراج الملفات من أرشيف.
 
 **delete**
 > Delete archives.

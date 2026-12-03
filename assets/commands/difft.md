@@ -49,7 +49,7 @@ syntax-aware structural diff tool
 > Force a specific language parser (auto-detected by default).
 
 **--list-languages**
-> Show all supported languages.
+> إظهار جميع اللغات المدعومة.
 
 **--skip-unchanged**
 > Don't show unchanged parts of the file.

@@ -39,7 +39,7 @@ The tool handles various compression methods used in historical ARC files, inclu
 > Extract files
 
 **e**
-> Extract to current directory
+> مقتطف إلى المجلد الحالي
 
 **l**
 > List contents

@@ -32,7 +32,7 @@ upgrade everything on a system with a single command
 
 ```topgrade --check```
 
-**Edit the configuration file**
+**تحرير ملف التكوين**
 
 ```topgrade --edit-config```
 

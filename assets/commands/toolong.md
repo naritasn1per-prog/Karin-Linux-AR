@@ -30,7 +30,7 @@ View, tail, merge, and search log files
 > Merge multiple log files by timestamp.
 
 **--tail**
-> Start at the end of the file.
+> ابدأ في نهاية الملف.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

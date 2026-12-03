@@ -8,7 +8,7 @@ Create a PBM mask from one or more colors in a PPM image
 
 ```ppmcolormask -color=[red] [input.ppm] > [mask.pbm]```
 
-**Mask several colors at once**
+**قناع عدة ألوان في وقت واحد**
 
 ```ppmcolormask -color=[red,pink,salmon] [input.ppm] > [mask.pbm]```
 

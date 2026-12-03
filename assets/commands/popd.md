@@ -12,7 +12,7 @@ Pop directory from shell directory stack
 
 ```popd +[N]```
 
-**Pop without changing directory**
+**البوب دون تغيير الدليل**
 
 ```popd -n```
 

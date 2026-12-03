@@ -41,7 +41,7 @@ filesystem backup and restore tool
 > Restore filesystem from archive.
 
 **archinfo**
-> Show archive information.
+> اعرض معلومات الأرشيف.
 
 **probe**
 > Show detected filesystems.

@@ -4,7 +4,7 @@ Configure TeX Live installation options
 
 # TLDR
 
-**Show options that are set**
+**اعرض الخيارات التي تم تعيينها**
 
 ```tlmgr option```
 

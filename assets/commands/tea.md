@@ -79,7 +79,7 @@ Gitea command-line client
 > Track time on issues
 
 **notifications**
-> View and manage notifications
+> عرض وإدارة الإشعارات
 
 **comment**
 > Add comments to issues or pull requests

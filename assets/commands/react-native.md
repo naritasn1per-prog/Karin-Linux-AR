@@ -59,7 +59,7 @@ Build native mobile apps using React
 > Build and run on iOS.
 
 **doctor**
-> Check development environment.
+> تحقق من بيئة التطوير.
 
 **info**
 > Show environment and project information.

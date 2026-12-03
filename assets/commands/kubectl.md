@@ -75,7 +75,7 @@ kubernetes command-line tool
 > Output format: json, yaml, wide, name.
 
 **-l**, **--selector** _LABEL_
-> Filter by label selector.
+> تصفية بواسطة محدد التسمية.
 
 **--context** _CONTEXT_
 > السياق المطلوب استخدامه من ملف kubeconfig.

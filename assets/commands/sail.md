@@ -29,7 +29,7 @@ age-of-sail naval warfare simulation game
 > Select scenario number.
 
 **-x**
-> Play previously saved game.
+> لعب اللعبة المحفوظة سابقا.
 
 # PREVIEW
 

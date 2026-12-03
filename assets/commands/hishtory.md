@@ -61,7 +61,7 @@ History is **end-to-end encrypted** with AES-GCM and can be synced across all yo
 > اعرض حالة المزامنة والتكوين
 
 **config-set** _key_ _value_
-> Set a configuration option
+> ضبط خيار تشكيل
 
 **config-get** _key_
 > Get a configuration value

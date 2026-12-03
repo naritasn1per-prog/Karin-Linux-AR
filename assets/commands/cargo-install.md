@@ -64,7 +64,7 @@ Build and install Rust binary crates
 > Installation directory
 
 **-f**, **--force**
-> Overwrite existing binaries
+> الكتابة فوق الثنائيات الموجودة
 
 **--list**
 > يسرد الحزم المثبّتة

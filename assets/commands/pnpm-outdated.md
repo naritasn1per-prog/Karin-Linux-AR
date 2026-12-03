@@ -47,10 +47,10 @@ List outdated pnpm packages
 > Show extended info.
 
 **-r**, **--recursive**
-> Check all workspace packages.
+> تحقق من جميع حزم مساحة العمل.
 
 **--filter** _PATTERN_
-> Filter packages in workspace.
+> تصفية الحزم في مساحة العمل.
 
 **--no-table**
 > Print outdated dependencies as a list.

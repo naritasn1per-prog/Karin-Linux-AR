@@ -46,7 +46,7 @@ utility for importing data into Berkeley DB databases
 > Don't overwrite existing database.
 
 **-r** _lsn_
-> Reset log sequence numbers.
+> إعادة تعيين أرقام تسلسل السجل.
 
 **-V**
 > يعرض الإصدار.

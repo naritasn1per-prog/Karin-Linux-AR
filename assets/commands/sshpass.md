@@ -27,7 +27,7 @@
 # PARAMETERS
 
 **-p** _PASSWORD_
-> Password on command line.
+> كلمة المرور على سطر الأوامر.
 
 **-f** _FILE_
 > قراءة كلمة المرور من الملف.

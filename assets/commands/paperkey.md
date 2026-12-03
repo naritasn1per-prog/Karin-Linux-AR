@@ -8,7 +8,7 @@ extracts printable GPG key data
 
 ```paperkey --secret-key [secret.gpg] --output [paperkey.txt]```
 
-**Restore from paper backup**
+**استعادة من النسخ الاحتياطي للورق**
 
 ```paperkey --pubring [public.gpg] --secrets [paperkey.txt] --output [restored.gpg]```
 

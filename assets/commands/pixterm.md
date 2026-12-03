@@ -16,7 +16,7 @@ Render images in terminal using ANSI colors
 
 ```pixterm -tc [2] -tr [6] [image.png]```
 
-**Use specific color depth**
+**استخدم عمق لون معين**
 
 ```pixterm -d [24] [image.png]```
 

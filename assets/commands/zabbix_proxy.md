@@ -20,7 +20,7 @@ Distributed Zabbix monitoring data proxy
 
 ```zabbix_proxy -R diaginfo```
 
-**Reload configuration cache**
+**أعد تحميل ذاكرة التخزين المؤقت للتكوين**
 
 ```zabbix_proxy -R config_cache_reload```
 

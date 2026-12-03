@@ -32,7 +32,7 @@ lightweight VM manager for Ubuntu instances
 
 ```multipass stop [instance_name]```
 
-**Delete and purge instance**
+**حذف وتطهير مثيل**
 
 ```multipass delete [instance_name] && multipass purge```
 
@@ -70,7 +70,7 @@ lightweight VM manager for Ubuntu instances
 > Permanently remove deleted instances.
 
 **recover** _instance_
-> Restore deleted instance.
+> استعادة مثيل المحذوف.
 
 **info** _instance_
 > Show instance details.

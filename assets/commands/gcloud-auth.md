@@ -68,7 +68,7 @@ _COMMAND_
 > Revoke credentials. **--all** revokes every credentialed account.
 
 **--key-file** _FILE_
-> Service account key file.
+> ملف مفتاح حساب الخدمة.
 
 **application-default**
 > Manage Application Default Credentials for local development and client libraries.

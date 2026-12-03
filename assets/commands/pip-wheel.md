@@ -12,7 +12,7 @@ Build wheel archives from Python packages
 
 ```pip wheel -w [wheeldir] [package]```
 
-**Build from requirements file**
+**بناء من ملف المتطلبات**
 
 ```pip wheel -r requirements.txt```
 
@@ -30,7 +30,7 @@ Build wheel archives from Python packages
 > Build wheels to directory.
 
 **-r**, **--requirement** _file_
-> Build from requirements file.
+> بناء من ملف المتطلبات.
 
 **--no-deps**
 > Don't build dependencies.

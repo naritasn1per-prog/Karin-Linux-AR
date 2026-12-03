@@ -37,7 +37,7 @@ LLVM bitcode disassembler
 > Enable binary output on terminals and overwrite existing output files.
 
 **--show-annotations**
-> Show annotations in output.
+> أظهر الشروح في الإخراج.
 
 **--disable-output**
 > Discard output (useful with --time-passes for benchmarking).

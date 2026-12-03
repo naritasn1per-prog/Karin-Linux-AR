@@ -101,7 +101,7 @@ _COMMAND_
 > Check for outdated packages.
 
 **publish**
-> Publish package to registry.
+> انشر الحزمة إلى التسجيل.
 
 **-g**
 > Global installation.

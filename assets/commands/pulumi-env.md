@@ -55,7 +55,7 @@ Manage Pulumi ESC environments and secrets
 > Set a value in an environment.
 
 **init** _name_
-> Create a new environment.
+> خلق بيئة جديدة.
 
 **edit** _name_
 > Edit an environment definition in an editor.

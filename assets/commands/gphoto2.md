@@ -76,7 +76,7 @@ Command-line client for digital cameras via libgphoto2
 > Download raw sensor data.
 
 **-u** _FILE_, **--upload-file** _FILE_
-> Upload a file to the camera.
+> قم بتحميل ملف إلى الكاميرا.
 
 **-d** _RANGE_, **--delete-file** _RANGE_
 > حذف الملفات حسب الرقم.

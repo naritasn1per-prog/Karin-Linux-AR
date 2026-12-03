@@ -12,7 +12,7 @@ Manage DNS resolver configuration dynamically
 
 ```echo "nameserver 8.8.8.8" | resolvconf -a [eth0]```
 
-**Delete interface configuration**
+**احذف تكوين الواجهة**
 
 ```resolvconf -d [eth0]```
 

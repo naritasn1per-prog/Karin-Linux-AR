@@ -96,7 +96,7 @@ terminal-based SQL IDE supporting multiple database backends
 > احفظ الاستعلام إلى ملف.
 
 **F1-F10**
-> Switch between query tabs.
+> التبديل بين علامات التبويب الاستعلام.
 
 **Ctrl+n**
 > علامة تبويب للاستعلام جديد.

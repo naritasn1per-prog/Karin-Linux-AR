@@ -73,7 +73,7 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 > Seconds between periodic reports.
 
 **-n**, **--bytes** _n[KMG]_
-> Number of bytes to transmit.
+> عدد وحدات البايت للإرسال.
 
 **-J**, **--json**
 > يعرض المخرجات بتنسيق JSON.

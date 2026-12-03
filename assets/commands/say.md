@@ -8,7 +8,7 @@ Convert text to audible speech
 
 ```say "[Hello, world]"```
 
-**Speak with a specific voice**
+**التحدث بصوت محدد**
 
 ```say -v [Alex] "[Hello]"```
 
@@ -20,7 +20,7 @@ Convert text to audible speech
 
 ```say -f [input.txt]```
 
-**Save speech to an audio file**
+**حفظ الكلام إلى ملف صوتي**
 
 ```say -o [output.aiff] "[Hello, world]"```
 

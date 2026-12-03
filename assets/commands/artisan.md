@@ -76,13 +76,13 @@ Laravel's command-line interface for PHP development tasks.
 > Create a new database seeder class
 
 **make:factory** _name_
-> Create a new model factory
+> إنشاء مصنع نموذج جديد
 
 **cache:clear**
 > Clear the application cache
 
 **config:cache**
-> Cache the configuration files
+> ذاكرة التخزين المؤقت ملفات التكوين
 
 **route:list**
 > List all registered routes

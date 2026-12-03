@@ -60,7 +60,7 @@ Yazi file manager CLI companion
 > تحديث كل الحزم المثبتة.
 
 **pkg delete** _package_ [_package_...]
-> Remove installed packages.
+> إزالة الحزم المثبتة.
 
 **pkg list**
 > يسرد الحزم المثبّتة.

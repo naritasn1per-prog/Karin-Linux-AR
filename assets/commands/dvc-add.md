@@ -12,7 +12,7 @@ track data files with DVC
 
 ```dvc add [data/]```
 
-**Track with external storage**
+**المسار مع التخزين الخارجي**
 
 ```dvc add --external [/external/data]```
 

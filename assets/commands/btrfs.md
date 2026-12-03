@@ -46,7 +46,7 @@ Most subcommands operate on a mounted Btrfs path. The kernel does the heavy lift
 > Manage devices in the filesystem
 
 **balance** (bal)
-> Balance data across devices
+> بيانات التوازن عبر الأجهزة
 
 **scrub** (sc)
 > Verify data integrity

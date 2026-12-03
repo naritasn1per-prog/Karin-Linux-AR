@@ -71,7 +71,7 @@ display real-time celestial maps in the terminal
 > Use Unicode characters for rendering.
 
 **-m**, **--metadata**
-> Display metadata information.
+> عرض معلومات البيانات الوصفية.
 
 **-r**, **--aspect-ratio** _float_
 > Override the calculated terminal cell aspect ratio.

@@ -12,7 +12,7 @@ Manage Azure subscriptions and access tokens
 
 ```az account show```
 
-**Set the active subscription**
+**ضبط الاشتراك النشط**
 
 ```az account set --subscription [subscription-id-or-name]```
 

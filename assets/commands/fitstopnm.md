@@ -8,7 +8,7 @@ convert astronomical FITS images to PNM
 
 ```fitstopnm [input.fits] > [output.pnm]```
 
-**Convert specific image in file**
+**تحويل صورة محددة في ملف**
 
 ```fitstopnm -image [2] [input.fits] > [output.pnm]```
 

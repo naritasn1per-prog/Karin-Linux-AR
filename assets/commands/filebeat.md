@@ -52,7 +52,7 @@ lightweight log shipper for Elastic Stack
 > Test connectivity to configured outputs.
 
 **modules enable** _MODULE_...
-> Enable one or more modules.
+> تمكين وحدة واحدة أو أكثر.
 
 **modules disable** _MODULE_...
 > Disable one or more modules.
@@ -87,7 +87,7 @@ lightweight log shipper for Elastic Stack
 > Run harvesters once and exit when done.
 
 **--path.config** _PATH_
-> Path to configuration files.
+> المسار إلى ملفات التهيئة.
 
 **--path.data** _PATH_
 > المسار إلى دليل البيانات.

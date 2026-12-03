@@ -4,7 +4,7 @@ provides fuzzy-finding commands for Kubernetes
 
 # TLDR
 
-**Interactive pod selection**
+**اختيار جراب التفاعلية**
 
 ```findpod```
 
@@ -43,7 +43,7 @@ Commands: **findpod**, **tailpod**, **execpod**, **describepod**, **pfpod**
 > Describe selected pod.
 
 **pfpod**
-> Port forward to selected pod.
+> ميناء إلى الأمام إلى جراب المحدد.
 
 # DESCRIPTION
 

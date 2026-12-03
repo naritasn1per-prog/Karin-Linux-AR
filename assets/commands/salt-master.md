@@ -20,7 +20,7 @@ Salt central management daemon
 
 ```salt-master -l debug```
 
-**Start with a specific log file**
+**ابدأ بملف سجل معين**
 
 ```salt-master --log-file=[/var/log/salt/master]```
 

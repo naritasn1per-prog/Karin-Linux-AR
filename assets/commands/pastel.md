@@ -52,7 +52,7 @@ command-line tool for working with colors
 > تحويل اللون إلى تنسيق.
 
 **pick**
-> Interactive color picker.
+> منتقي الألوان التفاعلي.
 
 **gradient** _COLOR1_ _COLOR2_
 > Generate gradient between colors.
@@ -79,7 +79,7 @@ command-line tool for working with colors
 > الحصول على لون مكمل.
 
 **distinct** _NUM_ [_COLORS_]
-> Generate distinct colors.
+> توليد ألوان متميزة.
 
 **random**
 > توليد لون عشوائي.
@@ -91,7 +91,7 @@ command-line tool for working with colors
 > Number of colors to generate.
 
 **--colorspace** _SPACE_
-> Color space for operations.
+> مساحة اللون للعمليات.
 
 # DESCRIPTION
 

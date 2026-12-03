@@ -55,10 +55,10 @@ Unlike dmenu which only works on X11, bemenu provides native Wayland support, ma
 > المطابقة دون تمييز حالة الأحرف.
 
 **-l**, **--list** _lines_
-> Show items in a vertical list.
+> اعرض العناصر في قائمة عمودية.
 
 **-b**, **--bottom**
-> Display at bottom of screen.
+> عرض في الجزء السفلي من الشاشة.
 
 **-m**, **--monitor** _index_
 > Show on specific monitor.

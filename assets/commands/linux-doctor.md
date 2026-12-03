@@ -247,7 +247,7 @@ Drop any trusted `.js` file that exports `{ id, run }` into **~/.config/linux-do
 > مسار ملف الإعدادات.
 
 **LINUX_DOCTOR_HISTORY**
-> Path to the history file.
+> الطريق إلى ملف التاريخ.
 
 **LINUX_DOCTOR_PLUGINS**
 > Directory of plugin checks.

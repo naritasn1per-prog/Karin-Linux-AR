@@ -16,7 +16,7 @@ Network security monitoring and analysis framework
 
 ```sudo zeek -i [eth0]```
 
-**Run with local site policy**
+**تشغيل مع سياسة الموقع المحلي**
 
 ```zeek -r [capture.pcap] local```
 
@@ -34,7 +34,7 @@ Network security monitoring and analysis framework
 > Read packets from pcap file
 
 **-i** _interface_
-> Capture from network interface
+> التقاط من واجهة الشبكة
 
 **-C**
 > تجاهل أخطاء مجموع الشيكات
@@ -49,7 +49,7 @@ Network security monitoring and analysis framework
 > List all available plug-ins and exit.
 
 **-w** _file_
-> Write raw packets to file.
+> اكتب الحزم الخام إلى ملف.
 
 **-b**, **--bare-mode**
 > Don't load scripts from the base/ directory.

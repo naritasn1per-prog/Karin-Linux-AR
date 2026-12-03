@@ -8,11 +8,11 @@ Upgrade the runtime itself
 
 ```bun upgrade```
 
-**Upgrade to a specific version**
+**الترقية إلى إصدار معين**
 
 ```bun upgrade --version [1.0.0]```
 
-**Upgrade to the canary channel**
+**الترقية إلى قناة الكناري**
 
 ```bun upgrade --canary```
 

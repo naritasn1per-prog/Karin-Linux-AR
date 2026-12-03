@@ -19,7 +19,7 @@ replace base layers of an image
 # PARAMETERS
 
 **--old_base** _image_
-> Old base image to remove.
+> صورة قاعدة قديمة لإزالتها.
 
 **--new_base** _image_
 > New base image to insert.

@@ -16,7 +16,7 @@ Create Python virtual environments
 
 ```uv venv [path]```
 
-**Create with seed packages**
+**إنشاء مع حزم البذور**
 
 ```uv venv --seed```
 

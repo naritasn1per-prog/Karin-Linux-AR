@@ -20,7 +20,7 @@ Export Poetry dependencies to other formats
 
 ```poetry export --only [main,docs] -f requirements.txt```
 
-**Export to standard output**
+**تصدير إلى الإخراج القياسي**
 
 ```poetry export -f requirements.txt```
 

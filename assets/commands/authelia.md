@@ -80,7 +80,7 @@ Authentication and authorization server with multi-factor support
 > Path to configuration file(s).
 
 **--password**
-> Read password interactively.
+> قراءة كلمة المرور بشكل تفاعلي.
 
 **--length** _n_
 > Length for random generation.

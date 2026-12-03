@@ -16,7 +16,7 @@ show largest installed packages
 
 ```dpigs -H```
 
-**Show largest source packages**
+**اعرض أكبر الحزم المصدرية**
 
 ```dpigs -S```
 
@@ -41,7 +41,7 @@ dpigs is part of the debian-goodies package, a collection of useful utilities fo
 > Use alternate dpkg status file
 
 **-S, --source**
-> Show source packages instead
+> اعرض المصدر الحزم بدلاً من ذلك
 
 **-H, --human-readable**
 > Human-readable sizes

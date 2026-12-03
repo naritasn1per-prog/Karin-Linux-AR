@@ -44,7 +44,7 @@ _VALUE_
 > استخدم التهيئة العالمية.
 
 **--system**
-> Use system configuration.
+> استخدم تهيئة النظام.
 
 **--local**
 > Use project-level configuration (.dvc/config.local, Git-ignored).
@@ -56,7 +56,7 @@ _VALUE_
 > List all configuration entries.
 
 **--unset**
-> Remove a configuration entry.
+> أزل إدخال التكوين.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

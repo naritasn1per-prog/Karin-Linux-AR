@@ -26,7 +26,7 @@ Create **booklet** (foldable book format)
 > Output PDF file path
 
 **-x, --columns _num_**
-> Number of columns per page
+> عدد الأعمدة في كل صفحة
 
 **-y, --rows _num_**
 > عدد الصفوف في كل صفحة

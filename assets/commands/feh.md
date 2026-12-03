@@ -55,7 +55,7 @@ _FILES_
 > صورة مركز دون تحجيم.
 
 **--bg-tile** _IMAGE_
-> Tile image across screen.
+> صورة البلاط عبر الشاشة.
 
 **-g** _WxH_, **--geometry** _WxH_
 > Limit window size.

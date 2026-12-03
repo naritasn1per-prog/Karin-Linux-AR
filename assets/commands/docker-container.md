@@ -83,7 +83,7 @@ Docker container management commands
 > إعادة تسمية حاوية.
 
 **prune**
-> Remove all stopped containers.
+> إزالة جميع الحاويات المتوقفة.
 
 **top**
 > Display running processes of a container.

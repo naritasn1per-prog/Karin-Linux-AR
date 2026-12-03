@@ -45,7 +45,7 @@ Manage Poetry virtual environments
 # PARAMETERS
 
 **--path**
-> Show only environment path.
+> إظهار مسار البيئة فقط.
 
 **--executable**
 > Show only Python executable.

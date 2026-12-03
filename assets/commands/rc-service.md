@@ -38,7 +38,7 @@ Show service **status**
 > Simulate command without executing
 
 **-r, --resolve**
-> Show service script location
+> أظهر موقع النص البرمجي للخدمة
 
 **-l, --list**
 > List all services

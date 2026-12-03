@@ -42,7 +42,7 @@ OpenPGP and PIV smartcard management
 > List available cards and readers.
 
 **info**
-> Display card information.
+> عرض معلومات البطاقة.
 
 **name**
 > Set cardholder name.

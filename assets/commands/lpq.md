@@ -20,7 +20,7 @@ displays the print queue status
 
 ```lpq -l```
 
-**Show queue for a specific user**
+**اعرض قائمة انتظار لمستخدم معين**
 
 ```lpq -U [username]```
 
@@ -38,7 +38,7 @@ displays the print queue status
 > Force encryption when connecting to the server.
 
 **-U** _USERNAME_
-> Use an alternate username.
+> استخدم اسم مستخدم بديل.
 
 **-h** _SERVER[:PORT]_
 > Use an alternate server.

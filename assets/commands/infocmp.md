@@ -8,7 +8,7 @@ Compare or print out terminfo descriptions
 
 ```infocmp```
 
-**Show a specific terminal type**
+**اعرض نوع طرفي محدد**
 
 ```infocmp [xterm-256color]```
 

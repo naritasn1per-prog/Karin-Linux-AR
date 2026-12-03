@@ -72,7 +72,7 @@ Analyze genomic variant call format files
 > Minimum variant quality score.
 
 **--freq**
-> Calculate allele frequencies.
+> حساب ترددات الأليل.
 
 **--depth**
 > Calculate mean depth per individual.

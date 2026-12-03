@@ -16,7 +16,7 @@ View gzip-compressed file contents
 
 ```zcat [file.gz] | grep "[pattern]"```
 
-**Display with line numbers**
+**عرض مع أرقام الأسطر**
 
 ```zcat [file.gz] | nl```
 

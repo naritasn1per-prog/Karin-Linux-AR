@@ -20,7 +20,7 @@ Run commands in virtual X server
 
 ```xvfb-run -e [/tmp/xvfb.log] [command]```
 
-**Use a specific server number**
+**استخدم رقم خادم معين**
 
 ```xvfb-run -n [44] [command]```
 

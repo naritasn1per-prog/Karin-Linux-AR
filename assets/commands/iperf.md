@@ -70,7 +70,7 @@ measures network bandwidth between two endpoints
 > Transmit specified number of bytes instead of using a time duration (e.g., 100M, 1G).
 
 **-i** _INTERVAL_
-> Report interval in seconds.
+> تقرير الفاصل الزمني في ثوان.
 
 **-P** _STREAMS_
 > Number of parallel client streams.

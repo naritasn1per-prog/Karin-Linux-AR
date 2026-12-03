@@ -54,7 +54,7 @@ Terminal email client based on Mutt
 > Execute a configuration command after reading config files.
 
 **-f** _MAILBOX_
-> Open the specified mailbox.
+> افتح صندوق البريد المحدد.
 
 **-F** _FILE_
 > Use the specified file as the configuration file instead of the default.

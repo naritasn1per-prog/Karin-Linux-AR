@@ -12,7 +12,7 @@ Expressive CSS preprocessor compiler
 
 ```stylus [style.styl] -o [style.css]```
 
-**Watch for changes and compile**
+**مشاهدة للتغييرات وتجميع**
 
 ```stylus -w [style.styl] -o [style.css]```
 
@@ -20,7 +20,7 @@ Expressive CSS preprocessor compiler
 
 ```stylus -c [style.styl]```
 
-**Compile all files in directory**
+**تجميع جميع الملفات في الدليل**
 
 ```stylus [src/] -o [dist/]```
 

@@ -8,7 +8,7 @@ build Debian packages from source
 
 ```debuild```
 
-**Build binary package only**
+**بناء حزمة ثنائية فقط**
 
 ```debuild -b```
 
@@ -109,10 +109,10 @@ debuild climbs the directory tree until it finds _debian/changelog_, so it can b
 The following are passed through to **dpkg-buildpackage**:
 
 **-b**
-> Build binary package only.
+> بناء حزمة ثنائية فقط.
 
 **-S**
-> Build source package only.
+> بناء حزمة المصدر فقط.
 
 **-sa**
 > Always include the upstream tarball in the upload.

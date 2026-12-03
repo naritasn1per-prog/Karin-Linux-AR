@@ -66,7 +66,7 @@ View **real-time log**
 > Update the gravity database (block lists)
 
 **allow DOMAIN**
-> Add domain to the allow list
+> إضافة نطاق إلى قائمة السماح
 
 **deny DOMAIN**
 > Add domain to the deny list

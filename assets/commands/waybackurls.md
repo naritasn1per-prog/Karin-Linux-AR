@@ -8,7 +8,7 @@ Fetch archived URLs from the Wayback Machine
 
 ```echo "[example.com]" | waybackurls```
 
-**Fetch from multiple domains**
+**جلب من نطاقات متعددة**
 
 ```cat [domains.txt] | waybackurls```
 

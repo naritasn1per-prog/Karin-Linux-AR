@@ -67,7 +67,7 @@ cryptocurrency trading bot framework
 > Path to historical data directory
 
 **--userdir**, **--user-data-dir** _PATH_
-> Path to user data directory
+> المسار إلى دليل بيانات المستخدم
 
 **-v**, **--verbose**
 > Verbose mode (-vv for more, -vvv for all)
@@ -152,7 +152,7 @@ cryptocurrency trading bot framework
 > Show the pairs the configured pairlist would produce
 
 **list-strategies**
-> Print available strategies
+> طباعة الاستراتيجيات المتاحة
 
 **list-timeframes**
 > Print available timeframes

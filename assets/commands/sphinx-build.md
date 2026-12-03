@@ -20,7 +20,7 @@ Generate documentation from reStructuredText
 
 ```sphinx-build -v -b html [source/] [build/html]```
 
-**Build with warnings as errors**
+**بناء مع التحذيرات كأخطاء**
 
 ```sphinx-build -W -b html [source/] [build/html]```
 

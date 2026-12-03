@@ -34,7 +34,7 @@ Set with **fade** effect
 > Print current brightness percentage (default when no action given).
 
 **-set** _PERCENT_
-> Set brightness to percentage.
+> ضبط سطوع إلى نسبة مئوية.
 
 **-inc** _PERCENT_
 > Increase brightness by percentage.

@@ -69,13 +69,13 @@ pass provides a simple, Unix-philosophy approach to password management, using e
 > List passwords.
 
 **show** _name_
-> Decrypt and show password.
+> فك تشفير وإظهار كلمة المرور.
 
 **insert** _name_
 > Insert new password.
 
 **edit** _name_
-> Edit password with editor.
+> تحرير كلمة المرور مع محرر.
 
 **generate** _name_ [_length_]
 > توليد كلمة مرور جديدة.

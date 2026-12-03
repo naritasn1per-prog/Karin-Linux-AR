@@ -36,7 +36,7 @@ compiler cache for faster recompilation
 
 ```ccache -o [max_size=10G]```
 
-**Show the cache directory path**
+**اعرض مسار دليل ذاكرة التخزين المؤقت**
 
 ```ccache -k cache_dir```
 

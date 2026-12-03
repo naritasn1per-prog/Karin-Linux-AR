@@ -8,7 +8,7 @@ behavior-driven development test runner
 
 ```cucumber```
 
-**Run specific feature file**
+**تشغيل ملف ميزة محددة**
 
 ```cucumber [features/login.feature]```
 
@@ -57,7 +57,7 @@ Features describe behavior in Given/When/Then format that both developers and st
 > Require files before execution.
 
 **-d**, **--dry-run**
-> Check syntax without running.
+> تحقق من بناء الجملة دون تشغيل.
 
 **-s**, **--strict**
 > Fail on undefined or pending steps.

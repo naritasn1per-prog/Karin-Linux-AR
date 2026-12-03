@@ -39,7 +39,7 @@ Display installed package information
 # PARAMETERS
 
 _PACKAGE_
-> Package to show details for.
+> حزمة لإظهار التفاصيل ل.
 
 **--tree**
 > Show dependency tree.

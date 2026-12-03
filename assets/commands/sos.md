@@ -48,7 +48,7 @@ Keep **full** logs and journals
 > Obfuscate secrets in an archive before you share it. Aliases **cleaner** and **mask**. **sos report** and **sos collect** accept **--clean**, **--cleaner**, and **--mask** for the same pass.
 
 **upload**
-> Upload an existing archive.
+> تحميل أرشيف موجود.
 
 **help**
 > مساعدة لمكون.
@@ -91,7 +91,7 @@ Keep **full** logs and journals
 # REPORT OPTIONS
 
 **-l**, **--list-plugins**
-> Print the plugins and exit.
+> اطبع الإضافات و اخرج.
 
 **-n**, **--skip-plugins** _PLUGINS_
 > Skip these plugins (comma-separated).

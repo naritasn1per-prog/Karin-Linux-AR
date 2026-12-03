@@ -88,7 +88,7 @@ List **devices**
 > Disconnect from device
 
 **remove** _address_
-> Remove device from known list
+> إزالة الجهاز من القائمة المعروفة
 
 **trust** _address_
 > Mark device as trusted
@@ -100,7 +100,7 @@ List **devices**
 > اعرض معلومات الجهاز
 
 **block** _address_
-> Block a device from connecting
+> احجب جهازاً من الاتصال
 
 **unblock** _address_
 > Unblock a previously blocked device

@@ -12,7 +12,7 @@ updates the description of a change
 
 ```jj describe -r [rev] -m "[message]"```
 
-**Open editor for description**
+**افتح محرراً للوصف**
 
 ```jj describe```
 

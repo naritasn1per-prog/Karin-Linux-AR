@@ -20,7 +20,7 @@ command-line tool for inspecting and converting Apache Parquet files
 
 ```parquet cat -c [col1,col2] [file.parquet]```
 
-**Show the size of each column**
+**أظهر حجم كل عمود**
 
 ```parquet column-size [file.parquet]```
 

@@ -40,7 +40,7 @@ The tool enables test-driven development and continuous integration for shell sc
 > Count tests without running
 
 **-f**, **--filter** _pattern_
-> Filter tests by name pattern
+> اختبارات التصفية حسب نمط الاسم
 
 **-t**, **--tap**
 > Output in TAP format

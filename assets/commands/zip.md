@@ -12,7 +12,7 @@ Create and modify ZIP archives
 
 ```zip -r [archive.zip] [directory/]```
 
-**Add files to existing archive**
+**إضافة ملفات إلى الأرشيف الموجود**
 
 ```zip [archive.zip] [newfile.txt]```
 
@@ -24,7 +24,7 @@ Create and modify ZIP archives
 
 ```zip -e [archive.zip] [files]```
 
-**Exclude files from archive**
+**استبعاد الملفات من الأرشيف**
 
 ```zip -r [archive.zip] [directory/] -x "*.log"```
 

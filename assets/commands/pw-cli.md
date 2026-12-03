@@ -43,7 +43,7 @@ Display **help**
 > تدمير كائن
 
 **enum-params _id_ _param_**
-> Enumerate object parameters
+> عدّد معلمات الكائن
 
 **set-param _id_ _param_ _value_**
 > ضبط كائن معلمة
@@ -51,7 +51,7 @@ Display **help**
 # PARAMETERS
 
 **-m, --monitor**
-> Monitor for object changes
+> مراقب لتغييرات الكائن
 
 **-r, --remote _name_**
 > Connect to remote PipeWire instance

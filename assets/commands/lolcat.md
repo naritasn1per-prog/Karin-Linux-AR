@@ -4,7 +4,7 @@ Rainbow coloring for text console display
 
 # TLDR
 
-**Print text in rainbow colors**
+**طباعة النص بألوان قوس قزح**
 
 ```echo "Hello World" | lolcat```
 

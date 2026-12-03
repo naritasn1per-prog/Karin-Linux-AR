@@ -79,7 +79,7 @@ Report the host's **firmware security attributes**
 > Download and install firmware updates
 
 **get-history**
-> Show firmware update history
+> أظهر تأريخ تحديث البرامج الثابتة
 
 **downgrade**
 > Downgrade firmware to older version

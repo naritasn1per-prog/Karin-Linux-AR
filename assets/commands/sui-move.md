@@ -42,7 +42,7 @@ Sui Move smart contract development tools
 > Run Move Prover.
 
 **--gas-budget** _amount_
-> Gas budget for transactions.
+> ميزانية الغاز للمعاملات.
 
 **--path** _path_
 > Package path.

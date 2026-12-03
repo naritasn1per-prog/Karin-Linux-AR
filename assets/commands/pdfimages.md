@@ -35,10 +35,10 @@ extracts images embedded in PDF files
 # PARAMETERS
 
 **-f** _PAGE_
-> First page to extract from.
+> الصفحة الأولى لاستخراج من.
 
 **-l** _PAGE_
-> Last page to extract from.
+> الصفحة الأخيرة لاستخراج من.
 
 **-png**
 > Output as PNG.

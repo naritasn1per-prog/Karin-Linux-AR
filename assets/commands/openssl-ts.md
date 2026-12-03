@@ -30,7 +30,7 @@ handles RFC 3161 Time Stamping Authority operations
 > Create timestamp request.
 
 **-reply**
-> Create timestamp response.
+> إنشاء استجابة الطابع الزمني.
 
 **-verify**
 > Verify timestamp response.

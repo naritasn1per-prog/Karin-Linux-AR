@@ -20,7 +20,7 @@ CLI tool for log stream splitting and visualization
 
 ```logss -f [config.yaml]```
 
-**Start in vertical view mode**
+**ابدأ في وضع العرض الرأسي**
 
 ```tail -f [logfile] | logss -c "[pattern]" -V```
 

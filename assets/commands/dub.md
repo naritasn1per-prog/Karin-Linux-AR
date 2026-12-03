@@ -70,7 +70,7 @@ D language package manager and build tool
 > Clean build artifacts.
 
 **describe**
-> Show project description.
+> اعرض وصف المشروع.
 
 **search**
 > Search the package registry.

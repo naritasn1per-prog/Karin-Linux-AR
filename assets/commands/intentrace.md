@@ -12,7 +12,7 @@ Strace with intent for meaningful syscall tracing
 
 ```intentrace -p [pid]```
 
-**Show only a summary table**
+**اعرض فقط جدول ملخص**
 
 ```intentrace -c [command]```
 
@@ -24,7 +24,7 @@ Strace with intent for meaningful syscall tracing
 
 ```intentrace -Z [command]```
 
-**Redirect output to a file**
+**إعادة توجيه الإخراج إلى ملف**
 
 ```intentrace -o [file] [command]```
 
@@ -50,7 +50,7 @@ Strace with intent for meaningful syscall tracing
 > Only show failed syscalls.
 
 **-o** _file_, **--output** _file_
-> Redirect output to a file.
+> إعادة توجيه الإخراج إلى ملف.
 
 **-q**, **--mute-stdout**
 > Suppress traced program's standard output.

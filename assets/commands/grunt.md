@@ -12,7 +12,7 @@ JavaScript task runner for automation
 
 ```grunt [task-name]```
 
-**Run multiple tasks in sequence**
+**تشغيل مهام متعددة في تسلسل**
 
 ```grunt [task-one] [task-two]```
 

@@ -28,7 +28,7 @@ Configurable multi-language source code formatter
 
 ```uncrustify --show-config > [uncrustify.cfg]```
 
-**Process files from a list**
+**ملفات العملية من قائمة**
 
 ```uncrustify -c [config.cfg] -F [filelist.txt]```
 
@@ -57,7 +57,7 @@ Configurable multi-language source code formatter
 > Replace source files in place (creates backup).
 
 **--no-backup**
-> Replace files without backup.
+> استبدال الملفات دون النسخ الاحتياطي.
 
 **--mtime**
 > Preserve modification time on replaced files.

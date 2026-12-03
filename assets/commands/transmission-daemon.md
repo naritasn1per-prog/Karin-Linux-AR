@@ -8,11 +8,11 @@ Headless BitTorrent client daemon
 
 ```transmission-daemon```
 
-**Start with authentication**
+**ابدأ مع المصادقة**
 
 ```transmission-daemon --auth --username [user] --password [pass]```
 
-**Start with web interface port**
+**ابدأ مع منفذ واجهة الويب**
 
 ```transmission-daemon --port [9091]```
 

@@ -58,7 +58,7 @@ Show differences between commits and files
 > Show only changed file names.
 
 **--name-status**
-> Show names and change status.
+> إظهار الأسماء وتغيير الحالة.
 
 **-U** _n_, **--unified** _n_
 > Lines of context.

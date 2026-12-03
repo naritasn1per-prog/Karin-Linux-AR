@@ -8,7 +8,7 @@ roguelike dungeon exploration game
 
 ```crawl```
 
-**Start with specific character**
+**ابدأ بشخصية محددة**
 
 ```crawl -name [CharacterName]```
 

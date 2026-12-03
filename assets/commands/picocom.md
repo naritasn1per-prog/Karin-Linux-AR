@@ -12,7 +12,7 @@ minimal serial port terminal emulator
 
 ```picocom -b [115200] [/dev/ttyUSB0]```
 
-**Connect with flow control**
+**تواصل مع التحكم في التدفق**
 
 ```picocom -f h [/dev/ttyUSB0]```
 

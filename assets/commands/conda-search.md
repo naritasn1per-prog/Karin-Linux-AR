@@ -20,7 +20,7 @@ package repository searcher
 
 ```conda search --info [package_name]```
 
-**Search for a specific platform**
+**البحث عن منصة محددة**
 
 ```conda search --platform [linux-64] [package_name]```
 

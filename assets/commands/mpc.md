@@ -107,13 +107,13 @@ command-line client for MPD
 > Get or set crossfade between songs (0 disables).
 
 **add** _URI_
-> Add a song to the playlist.
+> أضف أغنية إلى قائمة التشغيل.
 
 **clear**
 > امسح قائمة التشغيل.
 
 **playlist**
-> Print the current playlist.
+> اطبع قائمة التشغيل الحالية.
 
 **search** _type_ _query_
 > Search for songs in the database.

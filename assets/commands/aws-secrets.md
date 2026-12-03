@@ -58,7 +58,7 @@ Store and manage secrets securely
 > Update secret metadata or value.
 
 **delete-secret**
-> Mark a secret for deletion.
+> ضع علامة على سر للحذف.
 
 **restore-secret**
 > Restore a previously deleted secret.

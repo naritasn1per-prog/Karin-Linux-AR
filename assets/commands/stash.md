@@ -53,7 +53,7 @@ Self-hosted media organizer and metadata server
 > Print Stash version information and exit.
 
 **-h**, **--help**
-> Show available flags and exit.
+> إظهار الأعلام المتاحة والخروج.
 
 # DESCRIPTION
 

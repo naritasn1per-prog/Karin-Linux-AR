@@ -16,7 +16,7 @@ Fast and secure deduplicated backup tool
 
 ```restic -r [/path/to/repo] snapshots```
 
-**Restore from latest snapshot**
+**استعادة من أحدث لقطة**
 
 ```restic -r [/path/to/repo] restore latest --target [/path/to/restore]```
 
@@ -70,7 +70,7 @@ Restore operations can target the entire snapshot or specific files. The mount c
 > أنشئ لقطة جديدة.
 
 **restore**
-> Extract files from a snapshot.
+> استخراج الملفات من لقطة.
 
 **snapshots**
 > List all snapshots.

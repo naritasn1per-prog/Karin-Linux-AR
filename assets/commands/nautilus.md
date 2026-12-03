@@ -61,7 +61,7 @@ Open in a **new window**
 > عرض محتويات سلة المهملات
 
 **recent://**
-> View recently accessed files
+> عرض الملفات التي تم الوصول إليها مؤخرا
 
 **sftp://**
 > Browse remote SSH/SFTP servers

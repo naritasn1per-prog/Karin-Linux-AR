@@ -27,7 +27,7 @@ DVD and Blu-ray disc burning tool
 # PARAMETERS
 
 **-Z** _DEVICE_
-> Create new session on device.
+> إنشاء جلسة جديدة على الجهاز.
 
 **-M** _DEVICE_
 > Append to existing multisession.

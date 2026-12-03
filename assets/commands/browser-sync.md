@@ -24,7 +24,7 @@ Live-reloading development server with browser synchronization
 
 ```browser-sync start --proxy "[localhost:8080]"```
 
-**Create configuration file**
+**أنشئ ملف التكوين**
 
 ```browser-sync init```
 
@@ -52,7 +52,7 @@ The tool works by injecting an asynchronous script tag after the body tag during
 > Start Browsersync server
 
 **init**
-> Create a configuration file
+> أنشئ ملف تكوين
 
 **reload**
 > Send a reload event over HTTP protocol

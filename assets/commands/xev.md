@@ -8,7 +8,7 @@ X11 event monitoring tool
 
 ```xev```
 
-**Show only keyboard events**
+**اعرض فقط أحداث لوحة المفاتيح**
 
 ```xev -event keyboard```
 

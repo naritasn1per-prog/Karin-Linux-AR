@@ -86,7 +86,7 @@ Free the **download cache**
 > تثبيت حزمة واحدة أو أكثر
 
 **remove** _package_
-> Remove one or more packages
+> إزالة حزمة واحدة أو أكثر
 
 **upgrade**
 > Upgrade all installed packages to newest versions
@@ -107,7 +107,7 @@ Free the **download cache**
 > أظهر تبعيات الحزمة
 
 **rdepends** _package_
-> Show reverse dependencies
+> أظهر التبعيات العكسية
 
 **files** _package_
 > List files in the specified package
@@ -131,7 +131,7 @@ Free the **download cache**
 > Show package operation history
 
 **clean**
-> Clean downloaded package cache
+> تنظيف مخبأ حزمة تحميلها
 
 **help**
 > يعرض معلومات المساعدة

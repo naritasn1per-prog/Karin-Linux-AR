@@ -16,7 +16,7 @@ general-purpose speech synthesis system
 
 ```festival```
 
-**Speak with specific voice**
+**التحدث بصوت محدد**
 
 ```echo "[text]" | festival --tts --voice [voice_name]```
 

@@ -45,10 +45,10 @@ Display **help**
 > List contents of archive
 
 **delete**
-> Remove files from archive
+> إزالة الملفات من الأرشيف
 
 **compress**
-> Compress archive contents
+> ضغط محتويات الأرشيف
 
 **info**
 > Display archive information

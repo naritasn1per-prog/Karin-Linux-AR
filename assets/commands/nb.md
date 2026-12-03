@@ -66,7 +66,7 @@ Command-line note-taking, bookmarking, and knowledge base
 > Remove a note. **--force** skips the confirmation.
 
 **show** _id_
-> Print the contents of a note.
+> طباعة محتويات مذكرة.
 
 **bookmark** _url_
 > Save a bookmark, fetching title and content automatically.
@@ -81,7 +81,7 @@ Command-line note-taking, bookmarking, and knowledge base
 > Pull and push changes to the configured remote git repository.
 
 **use** _notebook_
-> Switch the active notebook.
+> تبديل دفتر الملاحظات النشط.
 
 **--help**
 > Display help for nb or a subcommand.

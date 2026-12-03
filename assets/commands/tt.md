@@ -64,7 +64,7 @@ Terminal-based typing speed test
 > Output results in CSV format
 
 **-raw**
-> Raw output mode for scripting
+> وضع الإخراج الخام للبرمجة النصية
 
 **-showwpm**
 > Display live WPM while typing

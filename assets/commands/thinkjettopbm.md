@@ -8,7 +8,7 @@ Convert HP ThinkJet to PBM format
 
 ```thinkjettopbm [input.thinkjet] > [output.pbm]```
 
-**Convert with debug output**
+**تحويل مع إخراج التصحيح**
 
 ```thinkjettopbm -debug [input.thinkjet] > [output.pbm]```
 

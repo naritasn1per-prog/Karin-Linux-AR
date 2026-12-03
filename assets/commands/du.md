@@ -4,7 +4,7 @@ disk usage analyzer
 
 # TLDR
 
-**Show total size of a directory**
+**اعرض الحجم الكلي لدليل**
 
 ```du -sh [directory]```
 

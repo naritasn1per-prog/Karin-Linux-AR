@@ -4,7 +4,7 @@ command-line client for Alibaba Cloud MaxCompute (ODPS)
 
 # TLDR
 
-**Start the interactive client**
+**ابدأ العميل التفاعلي**
 
 ```odps```
 

@@ -63,7 +63,7 @@ saves complete webpages as single HTML files
 > Exclude audio.
 
 **-I**, **--isolate**
-> Disable network requests.
+> تعطيل طلبات الشبكة.
 
 **-e**, **--ignore-errors**
 > Continue on resource errors.

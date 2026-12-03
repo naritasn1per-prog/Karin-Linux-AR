@@ -49,7 +49,7 @@ package manager for OCaml libraries
 > Run native compiler.
 
 **query** _PKG_
-> Query package information.
+> استعلام عن معلومات الحزمة.
 
 **list**
 > يسرد الحزم المثبّتة.

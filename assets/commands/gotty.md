@@ -34,7 +34,7 @@ _COMMAND_
 > Command to share.
 
 **-w**, **--permit-write**
-> Allow input from browser.
+> اسمح بإدخال من المتصفح.
 
 **-p** _PORT_, **--port** _PORT_
 > منفذ الخادم.

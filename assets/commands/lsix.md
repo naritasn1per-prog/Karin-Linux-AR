@@ -37,7 +37,7 @@ _FILES_
 > Show border around images.
 
 **LSIX_SIZE**
-> Environment variable for size.
+> متغير البيئة للحجم.
 
 # DESCRIPTION
 

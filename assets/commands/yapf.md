@@ -28,7 +28,7 @@ Google Python code formatter
 
 ```yapf -p -r -i [directory/]```
 
-**Show available style options**
+**اعرض خيارات النمط المتاحة**
 
 ```yapf --style-help```
 

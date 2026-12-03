@@ -46,7 +46,7 @@ _COMMAND_
 > Deploy to Azure.
 
 **templates list**
-> Show available templates.
+> اعرض القوالب المتاحة.
 
 **--help**
 > يعرض معلومات المساعدة.

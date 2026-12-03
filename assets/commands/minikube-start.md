@@ -8,7 +8,7 @@ starts a local Kubernetes cluster
 
 ```minikube start```
 
-**Start with specific driver**
+**ابدأ مع سائق محدد**
 
 ```minikube start --driver=[docker]```
 
@@ -16,7 +16,7 @@ starts a local Kubernetes cluster
 
 ```minikube start --kubernetes-version=[v1.28.0]```
 
-**Start with more resources**
+**ابدأ بموارد أكثر**
 
 ```minikube start --cpus=[4] --memory=[8192]```
 

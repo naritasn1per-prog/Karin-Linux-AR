@@ -42,7 +42,7 @@ Terminal dashboard for Docker container monitoring
 > Show only memory metrics
 
 **--network-only**
-> Show only network metrics
+> اعرض مقاييس الشبكة فقط
 
 **-c, --config** _FILE_
 > مسار ملف الإعدادات
@@ -74,7 +74,7 @@ The tool displays container metrics in a sortable table format with color-coded 
 > Pause/unpause selected container
 
 **r**
-> Restart selected container
+> أعد تشغيل الحاوية المختارة
 
 **k**
 > قتل حاوية مختارة

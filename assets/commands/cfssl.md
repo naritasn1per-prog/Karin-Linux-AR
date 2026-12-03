@@ -28,7 +28,7 @@ PKI/TLS certificate authority toolkit
 
 ```cfssl bundle -cert [cert.pem]```
 
-**Print default configuration**
+**اطبع التكوين الافتراضي**
 
 ```cfssl print-defaults config```
 
@@ -68,7 +68,7 @@ The companion tool cfssljson extracts certificates and keys from cfssl's JSON ou
 > Get info about remote signer
 
 **print-defaults**
-> Print default configurations
+> اطبع التكوينات الافتراضية
 
 **version**
 > يطبع الإصدار

@@ -8,7 +8,7 @@ Standalone WebAssembly runtime
 
 ```wasmtime [program.wasm]```
 
-**Run with directory access**
+**تشغيل مع الوصول إلى الدليل**
 
 ```wasmtime --dir [/path/to/dir] [program.wasm]```
 
@@ -63,7 +63,7 @@ Standalone WebAssembly runtime
 > Optimization settings.
 
 **-C**, **--codegen** _options_
-> Code generation settings.
+> إعدادات توليد الشفرة.
 
 **-D**, **--debug** _options_
 > Debug settings.

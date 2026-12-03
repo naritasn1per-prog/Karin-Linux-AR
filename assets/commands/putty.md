@@ -40,7 +40,7 @@ _HOST_
 > Use the Telnet protocol.
 
 **-serial**
-> Open a serial connection.
+> افتح اتصال تسلسلي.
 
 **-raw**
 > Use raw TCP (no protocol-level processing).

@@ -86,7 +86,7 @@ Follow the **logs**
 > Close all open widget windows.
 
 **reload**
-> Reload configuration files.
+> أعد تحميل ملفات التكوين.
 
 **kill**
 > Stop the daemon.

@@ -56,7 +56,7 @@ Open local Rust documentation in browser
 > The Clippy documentation.
 
 **--path**
-> Print path instead of opening.
+> اطبع المسار بدلاً من الفتح.
 
 **--serve**
 > Serve the docs over a local HTTP server, for sandboxed browsers that cannot open file:// URLs (recent versions).

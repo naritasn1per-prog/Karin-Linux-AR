@@ -20,7 +20,7 @@ Create files and update timestamps
 
 ```touch -t [[CC]YY]MMDDhhmm[.ss] [file]```
 
-**Set time from another file**
+**ضبط الوقت من ملف آخر**
 
 ```touch -r [reference_file] [file]```
 

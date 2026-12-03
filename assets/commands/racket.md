@@ -16,7 +16,7 @@ General-purpose multi-paradigm programming language
 
 ```racket -e "(+ 1 2 3)"```
 
-**Run with specific language**
+**تشغيل مع لغة محددة**
 
 ```racket -l [typed/racket] [script.rkt]```
 

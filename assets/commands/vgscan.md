@@ -4,7 +4,7 @@ Scan for LVM volume groups
 
 # TLDR
 
-**Scan for all volume groups**
+**مسح لجميع مجموعات وحدة التخزين**
 
 ```sudo vgscan```
 

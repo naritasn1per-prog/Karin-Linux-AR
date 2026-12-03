@@ -51,7 +51,7 @@ _HOST_
 > Search for subdomains.
 
 **-e**
-> Search for email addresses.
+> البحث عن عناوين البريد الإلكتروني.
 
 **-p**
 > Perform TCP port scan.

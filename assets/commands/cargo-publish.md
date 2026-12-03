@@ -62,7 +62,7 @@ Publishes are permanent and cannot be deleted or overwritten. Once a version is 
 > Package to publish
 
 **--target** _triple_
-> Build target for verification
+> بناء الهدف للتحقق
 
 **-j**, **--jobs** _n_
 > Parallel jobs

@@ -60,7 +60,7 @@ bkill is part of IBM Spectrum LSF workload management system used in HPC environ
 > Kill jobs matching name or name pattern. Without a job ID or **0**, only the most recent matching job is killed.
 
 **-q** _queue_
-> Kill jobs in specific queue.
+> قتل الوظائف في طابور محدد.
 
 **-m** _host_
 > Kill jobs on specific host or host group.

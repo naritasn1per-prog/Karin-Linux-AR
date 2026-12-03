@@ -39,7 +39,7 @@ Google Chrome stable release browser
 # PARAMETERS
 
 **--incognito**
-> Open in private browsing mode.
+> افتح في وضع التصفح الخاص.
 
 **--headless**
 > Run without a visible UI (for automation and testing).

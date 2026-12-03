@@ -44,7 +44,7 @@ build and execute .NET projects
 > Target framework.
 
 **--no-build**
-> Run without building first.
+> تشغيل دون بناء أولا.
 
 **--no-restore**
 > Skip package restore.
@@ -53,7 +53,7 @@ build and execute .NET projects
 > Launch profile to use from launchSettings.json.
 
 **--no-launch-profile**
-> Do not use any launch profile.
+> لا تستخدم أي ملف تعريف إطلاق.
 
 **--arch** _ARCH_
 > Target architecture (e.g., x86, x64, arm64).

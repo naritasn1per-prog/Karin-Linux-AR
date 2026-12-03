@@ -12,7 +12,7 @@ Detect code smells in Ruby source files
 
 ```reek```
 
-**Check with specific format**
+**تحقق مع تنسيق محدد**
 
 ```reek --format [yaml] [file.rb]```
 

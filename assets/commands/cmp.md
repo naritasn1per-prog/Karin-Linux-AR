@@ -46,7 +46,7 @@ The **-l** option lists all byte positions where the files differ, along with th
 > Print differing bytes
 
 **-i** _skip_, **--ignore-initial** _skip_
-> Skip first bytes of both files
+> تخطي البايتات الأولى من كلا الملفين
 
 **-i** _skip1:skip2_
 > Skip different amounts per file

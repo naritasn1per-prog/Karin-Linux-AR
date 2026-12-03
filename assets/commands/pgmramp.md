@@ -4,7 +4,7 @@ generates grayscale gradient images
 
 # TLDR
 
-**Create horizontal gradient**
+**إنشاء تدرج أفقي**
 
 ```pgmramp -lr [256] [256] > [gradient.pgm]```
 

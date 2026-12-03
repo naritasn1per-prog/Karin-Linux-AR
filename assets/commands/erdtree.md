@@ -64,7 +64,7 @@ Modern filesystem tree utility with git integration
 > Sort by: name, size, time, git
 
 **--dirs-first**
-> Show directories before files
+> اعرض الدلائل قبل الملفات
 
 **-o, --output** _FILE_
 > Output to file instead of stdout

@@ -45,7 +45,7 @@ Create **binary** keymap
 > Target specific console device
 
 **-m, --mktable**
-> Output kernel source table
+> جدول مصدر نواة الإخراج
 
 **-b, --bkeymap**
 > Output binary keymap
@@ -54,7 +54,7 @@ Create **binary** keymap
 > Parse keymap without loading
 
 **-q, --quiet**
-> Suppress all normal output
+> قمع كل الإخراج العادي
 
 **-u, --unicode**
 > Force Unicode mode

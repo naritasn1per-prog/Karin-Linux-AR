@@ -43,7 +43,7 @@ When given both a user and group name, it removes the user from that group witho
 > Remove all files owned by user
 
 **--backup**
-> Backup files before removal
+> ملفات النسخ الاحتياطي قبل الإزالة
 
 **--backup-to** _dir_
 > Backup destination directory

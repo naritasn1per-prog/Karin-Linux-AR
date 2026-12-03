@@ -30,13 +30,13 @@ _KEYS_
 > Search keywords.
 
 **-p** _DATABASE_
-> Bibliographic database file.
+> ملف قاعدة بيانات ببليوغرافية.
 
 **-i**
 > Case insensitive search.
 
 **-n** _NUM_
-> Maximum number of results.
+> الحد الأقصى لعدد النتائج.
 
 **--help**
 > يعرض معلومات المساعدة.

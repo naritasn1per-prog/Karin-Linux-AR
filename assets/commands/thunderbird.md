@@ -60,7 +60,7 @@ Mozilla email and calendar client
 > Do not accept or send remote commands; run a new instance.
 
 **-search**
-> Open the global search tab.
+> افتح علامة التبويب البحث العالمية.
 
 # DESCRIPTION
 

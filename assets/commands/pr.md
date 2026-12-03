@@ -52,7 +52,7 @@ _FILES_
 > Page width.
 
 **-m**
-> Merge files side by side.
+> دمج الملفات جنبا إلى جنب.
 
 **-t**
 > Omit headers and footers.

@@ -12,7 +12,7 @@ Python SSH automation and deployment tool
 
 ```fab [taskname]```
 
-**Run a task on a specific host**
+**تشغيل مهمة على مضيف معين**
 
 ```fab -H [user@host] [taskname]```
 

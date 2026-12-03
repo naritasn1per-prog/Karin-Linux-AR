@@ -32,7 +32,7 @@ renames files using Perl regular expressions
 
 ```perl-rename 's/ /_/g' [*]```
 
-**Remove numbers from names**
+**حذف الأرقام من الأسماء**
 
 ```perl-rename 's/\d//g' [*]```
 

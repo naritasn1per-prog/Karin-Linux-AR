@@ -8,7 +8,7 @@ Self-hosted file sharing via command-line uploads
 
 ```curl --upload-file [file.txt] https://[transfer.example.com]/[file.txt]```
 
-**Limit the number of downloads**
+**الحد من عدد التنزيلات**
 
 ```curl --upload-file [file.txt] -H "Max-Downloads: [1]" https://[transfer.example.com]/[file.txt]```
 

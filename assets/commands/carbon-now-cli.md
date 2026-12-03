@@ -8,7 +8,7 @@ Generate beautiful images of source code
 
 ```carbon-now [file.js]```
 
-**Create image from clipboard**
+**إنشاء صورة من الحافظة**
 
 ```carbon-now --from-clipboard```
 

@@ -40,7 +40,7 @@ Display **help**
 > Reset file group GID
 
 **--mtime**
-> Reset file modification time
+> إعادة تعيين وقت تعديل الملف
 
 **--package=**_pkgname_
 > Search pkgname for file properties. May be repeated. Without it, all installed packages are searched.

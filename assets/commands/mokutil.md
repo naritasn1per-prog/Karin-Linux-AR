@@ -79,7 +79,7 @@ Show if **Secure Boot is enabled**
 > Set MokManager password
 
 **-c, --clear-password**
-> Remove password protection
+> إزالة حماية كلمة المرور
 
 **-P, --root-pw**
 > Use root password hash from /etc/shadow

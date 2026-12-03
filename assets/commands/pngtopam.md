@@ -8,7 +8,7 @@ Convert PNG images to PAM format
 
 ```pngtopam [input.png] > [output.pam]```
 
-**Convert with alpha channel**
+**تحويل مع قناة ألفا**
 
 ```pngtopam -alpha [input.png] > [output.pam]```
 

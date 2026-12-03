@@ -4,7 +4,7 @@ open repository pages in web browser
 
 # TLDR
 
-**Open repository in browser**
+**افتح المستودع في المتصفح**
 
 ```gh browse```
 
@@ -64,7 +64,7 @@ open repository pages in web browser
 > Select another repository.
 
 **-s**, **--settings**
-> Open repository settings.
+> افتح إعدادات المستودع.
 
 **-w**, **--wiki**
 > Open repository wiki.

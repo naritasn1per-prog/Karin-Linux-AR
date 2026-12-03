@@ -39,7 +39,7 @@ localhost tunneling service for public URL access
 # PARAMETERS
 
 **share** _URL_
-> Create tunnel to local server.
+> إنشاء نفق إلى خادم محلي.
 
 **share-port** _PORT_
 > Share a local port.

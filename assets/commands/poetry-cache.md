@@ -29,7 +29,7 @@ Manage Poetry's package download cache
 > Clear a specific cache.
 
 **--all**
-> Clear all entries in cache.
+> مسح جميع الإدخالات في ذاكرة التخزين المؤقت.
 
 # DESCRIPTION
 

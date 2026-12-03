@@ -39,7 +39,7 @@ Agent of Empires - session manager for parallel AI coding agents
 # PARAMETERS
 
 **add**
-> Create a new agent session.
+> إنشاء جلسة وكيل جديد.
 > **--cmd** _name_: agent CLI to launch (claude, opencode, gemini, codex, copilot, cursor, ...).
 > **--branch** _name_: create or attach to a git worktree on that branch.
 > **--sandbox**: run the session inside a Docker container with shared auth volumes.

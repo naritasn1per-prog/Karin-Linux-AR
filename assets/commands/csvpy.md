@@ -20,11 +20,11 @@ Interactive Python shell for CSV files
 
 ```csvpy --dict [data.csv]```
 
-**Open with custom encoding**
+**افتح مع ترميز مخصص**
 
 ```csvpy -e [latin1] [data.csv]```
 
-**Open file without headers**
+**افتح الملف بدون ترويسات**
 
 ```csvpy -H [data.csv]```
 

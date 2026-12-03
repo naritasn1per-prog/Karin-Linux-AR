@@ -53,7 +53,7 @@ Process and convert public and private keys with OpenSSL
 > Output passphrase source for encryption.
 
 **-pubin**
-> Input file is a public key.
+> ملف الإدخال هو مفتاح عام.
 
 **-pubout**
 > Output a public key only.

@@ -44,7 +44,7 @@ _INPUT_
 > Display stream information.
 
 **-show_frames**
-> Display frame information.
+> عرض معلومات الإطار.
 
 **-print_format** _FORMAT_
 > Output format: json, xml, csv, flat.

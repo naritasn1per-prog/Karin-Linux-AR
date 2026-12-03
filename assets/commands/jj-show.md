@@ -24,7 +24,7 @@ Display details of a change
 
 ```jj show --git```
 
-**Use a custom output template**
+**استخدم قالب إخراج مخصص**
 
 ```jj show -T "[template]"```
 

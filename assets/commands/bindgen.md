@@ -59,7 +59,7 @@ Typically used in build.rs scripts to generate bindings at compile time, ensurin
 > Exclude matching types from bindings.
 
 **--blocklist-function** _regex_
-> Exclude matching functions.
+> استبعاد وظائف مطابقة.
 
 **--enable-cxx-namespaces**
 > Enable C++ namespace support.

@@ -53,7 +53,7 @@ Add a user to a **group**
 > إضافة مستخدم جديد.
 
 **user** **modify** _user_
-> Update user configuration.
+> تحديث تكوين المستخدم.
 
 **user** **delete** _user_
 > Delete user.

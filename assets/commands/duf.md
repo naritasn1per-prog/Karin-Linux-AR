@@ -12,7 +12,7 @@ modern disk usage and free space utility
 
 ```duf --only local```
 
-**Show specific mount points**
+**اعرض نقاط جبل محددة**
 
 ```duf [/] [/home]```
 

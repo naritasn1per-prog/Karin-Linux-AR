@@ -8,7 +8,7 @@ Create a new Hakyll static site project with a basic structure
 
 ```hakyll-init [my-site]```
 
-**Create in current directory**
+**أنشئ في المجلد الحالي**
 
 ```hakyll-init .```
 

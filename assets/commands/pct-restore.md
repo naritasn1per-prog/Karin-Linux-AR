@@ -4,11 +4,11 @@ restores an LXC container from a Proxmox backup file
 
 # TLDR
 
-**Restore container from backup**
+**استعادة الحاوية من النسخ الاحتياطي**
 
 ```pct restore [VMID] [/path/to/backup.tar.zst]```
 
-**Restore with specific storage**
+**استعادة مع تخزين محددة**
 
 ```pct restore [VMID] [backup.tar.zst] --storage [local-lvm]```
 

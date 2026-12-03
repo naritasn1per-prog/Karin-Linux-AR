@@ -28,7 +28,7 @@ Open-source Geographic Information System
 
 ```qgis --dxf-export [output.dxf] --project [project.qgs]```
 
-**Use a specific user profile**
+**استخدم ملف تعريف مستخدم معين**
 
 ```qgis --profile [profilename]```
 

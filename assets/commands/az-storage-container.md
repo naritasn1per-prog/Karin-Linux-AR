@@ -20,7 +20,7 @@ Manage Azure Blob Storage containers
 
 ```az storage container exists -n [container-name] --account-name [account]```
 
-**Show container properties**
+**اعرض خصائص الحاوية**
 
 ```az storage container show -n [container-name] --account-name [account]```
 

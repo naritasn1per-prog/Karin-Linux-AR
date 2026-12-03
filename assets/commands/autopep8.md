@@ -20,7 +20,7 @@ Automatically format Python code to PEP 8 style
 
 ```autopep8 --in-place --recursive [directory/]```
 
-**Fix only specific error codes**
+**إصلاح رموز خطأ محددة فقط**
 
 ```autopep8 --select E501,W293 --in-place [file.py]```
 

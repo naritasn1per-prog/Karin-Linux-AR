@@ -8,7 +8,7 @@ Upgrade installed Homebrew packages to newer versions
 
 ```brew upgrade```
 
-**Upgrade a specific formula**
+**ترقية صيغة محددة**
 
 ```brew upgrade [formula]```
 

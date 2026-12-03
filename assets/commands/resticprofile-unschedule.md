@@ -22,7 +22,7 @@ _profile_
 > Profile name to unschedule.
 
 **--all**
-> Remove all scheduled profiles.
+> أزل كل الملفات الشخصية المجدولة.
 
 # DESCRIPTION
 

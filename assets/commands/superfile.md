@@ -8,7 +8,7 @@ Pretty fancy and modern terminal file manager
 
 ```spf```
 
-**Open in a specific directory**
+**افتح في دليل محدد**
 
 ```spf [/path/to/dir]```
 

@@ -28,7 +28,7 @@ Enhanced text field cutting and splitting
 
 ```echo "[a:b:c]" | tuc -d ':' -r '-' -f 1:```
 
-**Select specific characters**
+**اختر أحرفاً محددة**
 
 ```echo "[hello]" | tuc -c 1:3```
 

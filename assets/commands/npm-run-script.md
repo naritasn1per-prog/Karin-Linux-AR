@@ -20,7 +20,7 @@ runs scripts defined in package
 
 ```npm run [script] --workspaces```
 
-**Run a script in one workspace**
+**تشغيل برنامج نصي في مساحة عمل واحدة**
 
 ```npm run [script] -w [package-name]```
 

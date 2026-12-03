@@ -20,7 +20,7 @@ Varnish HTTP reverse proxy cache daemon
 
 ```varnishd -a :80 -b localhost:8080 -s malloc,[256m]```
 
-**Enable management interface**
+**تمكين واجهة الإدارة**
 
 ```varnishd -a :80 -b localhost:8080 -T localhost:6082```
 

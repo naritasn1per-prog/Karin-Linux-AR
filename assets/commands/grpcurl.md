@@ -73,7 +73,7 @@ command-line gRPC client like curl
 > المهلة الزمنية للاتصال.
 
 **-max-time** _seconds_
-> Maximum time for the call.
+> أقصى وقت للمكالمة.
 
 **-format** _fmt_
 > Output format: json (default) or text.

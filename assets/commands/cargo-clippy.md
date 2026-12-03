@@ -50,7 +50,7 @@ Rust linter for catching common mistakes
 > Lint all targets (lib, bin, tests, examples, benches)
 
 **--all-features**
-> Enable all available features
+> تمكين جميع الميزات المتاحة
 
 **--features** _features_
 > يفعّل الميزات المحدّدة

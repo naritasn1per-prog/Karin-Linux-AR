@@ -45,7 +45,7 @@ GRand Unified Bootloader for Linux systems
 > Probe devices again.
 
 **--removable**
-> Install for removable media.
+> تثبيت للوسائط القابلة للإزالة.
 
 **--help**
 > يعرض معلومات المساعدة.

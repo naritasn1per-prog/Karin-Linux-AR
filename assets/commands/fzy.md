@@ -56,7 +56,7 @@ Simple, fast fuzzy text selector for the terminal
 
 **-j** *workers*
 
-> Parallel scoring workers.
+> عمال التهديف المتوازي.
 
 # CAVEATS
 

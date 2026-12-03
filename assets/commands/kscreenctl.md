@@ -58,7 +58,7 @@ _OUTPUT_ **set-scale** _percent_
 > Set scale (for example `200%`).
 
 _OUTPUT_ **set-enabled** _true|false_
-> Enable or disable the output.
+> تمكين أو تعطيل الإخراج.
 
 _OUTPUT_ **right-of**|_left-of_|_above_|_below_ _OTHER_
 > Position relative to another output.

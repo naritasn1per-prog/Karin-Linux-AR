@@ -56,7 +56,7 @@ console font and character map loader
 > Save the current SFM to a file.
 
 **-F**, **--old-font** _file_
-> Save the old font to a file.
+> احفظ الخط القديم في ملف.
 
 **-k**, **--sfm-fallback** _file_
 > Use a file as SFM fallback table. Can be repeated.

@@ -4,7 +4,7 @@ next-generation Android resource compiler and packager
 
 # TLDR
 
-**Compile a single resource file**
+**تجميع ملف مورد واحد**
 
 ```aapt2 compile [path/to/resource.xml] -o [output_directory]```
 

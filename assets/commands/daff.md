@@ -95,7 +95,7 @@ _parent.csv a.csv b.csv_
 > Ensure terminal colors are not used.
 
 **--www**
-> Send output to a browser.
+> إرسال الإخراج إلى متصفح.
 
 **--act** _ACT_
 > Show only a certain kind of change: update, insert, delete, or column.
@@ -146,7 +146,7 @@ _parent.csv a.csv b.csv_
 > Ignore changes in leading or trailing whitespace.
 
 **-i**, **--ignore-case**
-> Ignore differences in case.
+> تجاهل الاختلافات في حالة.
 
 **--css** _CSS.css_
 > With **render**: generate a css file to go with the html.

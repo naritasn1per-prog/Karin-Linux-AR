@@ -63,7 +63,7 @@ Visualize and analyze profiling data
 > Focus on matching functions.
 
 **-ignore** _REGEX_
-> Ignore matching functions.
+> تجاهل دالات المطابقة.
 
 **-base** _PROFILE_
 > Compare against baseline.

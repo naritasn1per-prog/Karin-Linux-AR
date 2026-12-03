@@ -48,7 +48,7 @@ etckeeper is valuable for system administrators managing multiple servers, troub
 > Run VCS command on repo
 
 **unclean**
-> Check for uncommitted changes
+> تحقق من التغييرات غير الملتزم بها
 
 **uninit**
 > Remove repository

@@ -12,7 +12,7 @@ Display YubiKey device information
 
 ```ykinfo -s```
 
-**Show serial number in hex**
+**إظهار الرقم التسلسلي بالهكس**
 
 ```ykinfo -H```
 
@@ -38,7 +38,7 @@ Display YubiKey device information
 > Show all available information.
 
 **-s**
-> Serial number in decimal.
+> الرقم التسلسلي في عشري.
 
 **-m**
 > Serial number in modhex.

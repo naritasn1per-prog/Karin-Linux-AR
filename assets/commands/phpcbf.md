@@ -8,7 +8,7 @@ PHP Code Beautifier and Fixer
 
 ```phpcbf [path/to/file.php]```
 
-**Fix all files in a directory**
+**إصلاح جميع الملفات في الدليل**
 
 ```phpcbf [path/to/src/]```
 
@@ -47,7 +47,7 @@ PHP Code Beautifier and Fixer
 # PARAMETERS
 
 _FILES_
-> Files or directories to fix.
+> الملفات أو الدلائل لإصلاحها.
 
 **--standard=**_NAME_
 > Name of or path to the coding standard (e.g., PSR1, PSR2, PSR12, Squiz, PEAR). Can be a comma-separated list. Without it, a [.]phpcs.xml[.dist] ruleset is searched for in the current directory and those above it.

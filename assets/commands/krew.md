@@ -28,7 +28,7 @@ plugin manager for kubectl, the Kubernetes command-line tool
 
 ```kubectl krew upgrade```
 
-**Upgrade a specific plugin**
+**ترقية ملحق معين**
 
 ```kubectl krew upgrade [plugin-name]```
 
@@ -68,7 +68,7 @@ plugin manager for kubectl, the Kubernetes command-line tool
 > Show detailed information about a plugin.
 
 **index** _subcommand_
-> Manage custom plugin indexes.
+> أدِر فهارس ملحقات مخصصة.
 
 **version**
 > Show krew version and diagnostics.

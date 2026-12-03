@@ -45,7 +45,7 @@ Encrypted files can be edited, viewed, and used in playbooks without manual decr
 # PARAMETERS
 
 **create** _file_
-> Create new encrypted file
+> إنشاء ملف مشفر جديد
 
 **encrypt** _files_
 > تشفير الملفات الموجودة

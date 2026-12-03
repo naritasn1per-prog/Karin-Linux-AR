@@ -32,7 +32,7 @@ Replace only the first occurrence per filename
 > Only replace the first occurrence of _from_ in each filename
 
 **-i**, **--interactive**  
-> Prompt before each rename
+> موجه قبل كل إعادة تسمية
 
 **-f**, **--force**  
 > Overwrite existing files if necessary

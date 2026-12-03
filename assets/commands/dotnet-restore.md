@@ -8,7 +8,7 @@ Restore NuGet package dependencies for a .NET project
 
 ```dotnet restore```
 
-**Restore a specific project**
+**استعادة مشروع معين**
 
 ```dotnet restore [project.csproj]```
 
@@ -66,7 +66,7 @@ Restore NuGet package dependencies for a .NET project
 > NuGet config file to use instead of the default chain.
 
 **--disable-parallel**
-> Disable parallel downloads.
+> عطّل التنزيلات المتوازية.
 
 **-v**, **--verbosity** _LEVEL_
 > Verbosity: q[uiet], m[inimal], n[ormal], d[etailed], diag[nostic].

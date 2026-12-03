@@ -79,7 +79,7 @@ TUI for reviewing diffs with inline annotations
 > Start with diffs collapsed
 
 **--line-numbers**
-> Show line numbers in gutter
+> أظهر أرقام الأسطر في المزراب
 
 **--blame**
 > Show blame gutter on startup

@@ -4,7 +4,7 @@ Terminal network scanner and diagnostic tool with modern TUI
 
 # TLDR
 
-**Launch the network scanner**
+**إطلاق الماسح الضوئي الشبكة**
 
 ```netscanner```
 

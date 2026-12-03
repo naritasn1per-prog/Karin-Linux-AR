@@ -58,10 +58,10 @@ Generate beautiful source code images
 > اعرض الخطوط المتاحة.
 
 **--from-clipboard**
-> Read code from clipboard.
+> قراءة التعليمات البرمجية من الحافظة.
 
 **--to-clipboard**
-> Write image to clipboard.
+> اكتب الصورة إلى الحافظة.
 
 **-f** _FONT_, **--font** _FONT_
 > Font name.
@@ -73,7 +73,7 @@ Generate beautiful source code images
 > رقم خط البداية.
 
 **--highlight-lines** _RANGE_
-> Highlight specific lines.
+> تسليط الضوء على خطوط محددة.
 
 **--background** _COLOR_
 > لون الخلفية.

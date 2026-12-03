@@ -100,7 +100,7 @@ open-source load testing tool written in Python
 > Log level: DEBUG, INFO, WARNING, ERROR.
 
 **--exit-code-on-error** _CODE_
-> Exit code when errors occur.
+> رمز الخروج عند حدوث أخطاء.
 
 **-L**, **--list**
 > List available user classes.

@@ -89,7 +89,7 @@ By default it prints a table with one row per user. Output columns and format ca
 > Comma-separated list of columns to display. Use `--help` for the full column list.
 
 **--output-all**
-> Print all available columns.
+> طباعة جميع الأعمدة المتاحة.
 
 **-p**, **--pwd**
 > اعرض كلمة مرور حالة معلومات.

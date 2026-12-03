@@ -34,7 +34,7 @@ Manage XDG default application settings
 > Get the current value of a property
 
 **set _property_ _value_**
-> Set the value of a property
+> تعيين قيمة العقار
 
 **check _property_ _value_**
 > Check if a property has a specific value

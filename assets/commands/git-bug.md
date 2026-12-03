@@ -51,7 +51,7 @@ Distributed bug tracker embedded in git
 > Add comment to bug.
 
 **label** _ID_ _label_
-> Add or remove labels on a bug.
+> إضافة أو إزالة التسميات على علة.
 
 **status** _ID_
 > Display or change the status (open/close) of a bug.

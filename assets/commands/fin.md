@@ -46,7 +46,7 @@ _COMMAND_
 > Execute command in container.
 
 **up**
-> Start project containers.
+> بدء حاويات المشروع.
 
 **stop**
 > وقف حاويات المشروع.

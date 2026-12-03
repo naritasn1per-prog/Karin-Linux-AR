@@ -20,7 +20,7 @@ Alias for pulumi destroy
 
 ```pulumi down --skip-preview --yes```
 
-**Destroy and remove the stack**
+**تدمير وإزالة المكدس**
 
 ```pulumi down --remove --yes```
 

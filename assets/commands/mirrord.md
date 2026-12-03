@@ -12,7 +12,7 @@ Run local code in the context of a Kubernetes cluster
 
 ```mirrord exec --target deployment/[deployment_name] --target-namespace [namespace] -- [command]```
 
-**Run with a configuration file**
+**تشغيل مع ملف التكوين**
 
 ```mirrord exec --config-file [path/to/mirrord.json] -- [command]```
 

@@ -24,7 +24,7 @@ Terminal viewer for tabular data
 
 ```tv --no-header [data.csv]```
 
-**Use a specific color palette**
+**استخدم لوحة ألوان محددة**
 
 ```tv -c [1] [data.csv]```
 

@@ -8,11 +8,11 @@ Evaluate conditional expressions
 
 ```test -e [path/to/file] && echo "exists"```
 
-**Check if file is a directory**
+**تحقق مما إذا كان الملف دليل**
 
 ```test -d [path/to/dir] && echo "is directory"```
 
-**Check if file is readable**
+**تحقق مما إذا كان الملف قابل للقراءة**
 
 ```test -r [path/to/file] && echo "readable"```
 
@@ -54,13 +54,13 @@ Evaluate conditional expressions
 > True if file exists and is a directory.
 
 **-r** _FILE_
-> True if file is readable.
+> صحيح إذا كان الملف قابل للقراءة.
 
 **-w** _FILE_
-> True if file is writable.
+> صحيح إذا كان الملف قابل للكتابة.
 
 **-x** _FILE_
-> True if file is executable.
+> صحيح إذا كان الملف قابل للتنفيذ.
 
 **-s** _FILE_
 > True if file exists and has size greater than zero.
@@ -78,7 +78,7 @@ Evaluate conditional expressions
 > True if file is a named pipe (FIFO).
 
 **-S** _FILE_
-> True if file is a socket.
+> صحيح إذا كان الملف هو مقبس.
 
 **-g** _FILE_
 > True if file has set-group-ID bit set.
@@ -107,7 +107,7 @@ _FILE1_ **-ef** _FILE2_
 > True if string length is zero.
 
 _STRING1_ **=** _STRING2_
-> True if strings are equal.
+> صحيح إذا كانت السلاسل متساوية.
 
 _STRING1_ **!=** _STRING2_
 > True if strings are not equal.

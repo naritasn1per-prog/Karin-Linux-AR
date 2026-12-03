@@ -20,11 +20,11 @@ CLI for Drupal code generation and site management
 
 ```drupal cache:rebuild```
 
-**Install and enable a module**
+**تثبيت وتمكين وحدة نمطية**
 
 ```drupal module:install [module_name]```
 
-**Run pending database updates**
+**تشغيل تحديثات قاعدة البيانات المعلقة**
 
 ```drupal update:execute```
 
@@ -51,7 +51,7 @@ _COMMAND_
 > Clear all caches.
 
 **module:install** _NAME_
-> Install and enable module.
+> تثبيت وتمكين وحدة.
 
 **site:status**
 > Show site information.

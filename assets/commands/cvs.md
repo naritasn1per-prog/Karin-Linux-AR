@@ -48,7 +48,7 @@ Concurrent Versions System for version control
 > Commit changes to the repository.
 
 **add**
-> Add files to version control.
+> إضافة ملفات إلى التحكم في الإصدار.
 
 **remove** (rm)
 > Remove files from version control.

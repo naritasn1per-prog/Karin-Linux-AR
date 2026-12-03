@@ -112,7 +112,7 @@ GNU Privacy Guard encryption and signing tool
 > Assume yes on most questions
 
 **--passphrase** _string_
-> Use specified passphrase
+> استخدم عبارة المرور المحددة
 
 # DESCRIPTION
 

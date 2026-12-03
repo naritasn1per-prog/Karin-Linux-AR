@@ -24,7 +24,7 @@ fast and user-friendly file finder
 
 ```fdfind -H [pattern]```
 
-**Search specific directory**
+**بحث دليل محدد**
 
 ```fdfind [pattern] [/path/to/search]```
 

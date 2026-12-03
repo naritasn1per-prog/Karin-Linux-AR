@@ -53,7 +53,7 @@ Everything runs on the local machine: by default the dashboard serves on **127.0
 > Run Pulse detached in the background.
 
 **stop**
-> Stop the background service.
+> أوقف خدمة الخلفية.
 
 **status**
 > Report whether the service is running.
@@ -71,7 +71,7 @@ Everything runs on the local machine: by default the dashboard serves on **127.0
 > (macOS) Start Pulse at login with automatic restart.
 
 **uninstall-service**
-> Remove the system service.
+> قم بإزالة خدمة النظام.
 
 **--port** _PORT_
 > Serve the dashboard on _PORT_ instead of the default 4317.

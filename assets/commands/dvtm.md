@@ -12,7 +12,7 @@ dynamic virtual terminal manager
 
 ```dvtm -m ^a```
 
-**Toggle default mouse support**
+**تبديل افتراضي الماوس دعم**
 
 ```dvtm -M```
 
@@ -49,7 +49,7 @@ The tool provides dynamic layouts, tagging, and keyboard-driven window managemen
 > يطبع الإصدار ثم ينهي التنفيذ.
 
 **-M**
-> Toggle default mouse support.
+> تبديل افتراضي الماوس دعم.
 
 **-m** _mod_
 > Modifier key (default: Ctrl+g).

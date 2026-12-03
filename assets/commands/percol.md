@@ -12,7 +12,7 @@ adds interactive filtering to any text stream
 
 ```history | percol```
 
-**Search files interactively**
+**البحث في الملفات بشكل تفاعلي**
 
 ```find . | percol```
 

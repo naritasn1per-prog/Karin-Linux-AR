@@ -8,7 +8,7 @@ TeX Live package manager
 
 ```tlmgr update --self --all```
 
-**Preview available updates**
+**معاينة التحديثات المتاحة**
 
 ```tlmgr update --list```
 
@@ -108,7 +108,7 @@ TeX Live package manager
 > Manage a per-user tree instead of the main installation.
 
 **--usertree** _DIR_
-> Tree to use in user mode.
+> شجرة لاستخدامها في وضع المستخدم.
 
 **--verify-repo**=none|main|all
 > Set the level of cryptographic repository verification.

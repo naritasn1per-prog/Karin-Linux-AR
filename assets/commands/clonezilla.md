@@ -35,13 +35,13 @@ disk cloning and imaging solution
 # PARAMETERS
 
 **savedisk** _name_ _disk_
-> Save entire disk to image.
+> حفظ القرص بأكمله إلى صورة.
 
 **restoredisk** _name_ _disk_
 > استعادة الصورة إلى القرص.
 
 **saveparts** _name_ _parts_
-> Save partitions to image.
+> احفظ الأقسام إلى صورة.
 
 **restoreparts** _name_ _parts_
 > Restore partitions from image.

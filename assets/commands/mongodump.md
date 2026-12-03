@@ -88,7 +88,7 @@ creates binary exports of MongoDB databases
 > Include users and roles.
 
 **--numParallelCollections** _N_
-> Parallel collection dumps.
+> مكبات جمع موازية.
 
 **-j** _N_
 > Parallel document dumps.

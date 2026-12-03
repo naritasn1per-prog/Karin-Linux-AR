@@ -43,7 +43,7 @@ Go programming language toolchain
 > Module maintenance.
 
 **get**
-> Download and install packages.
+> تنزيل الحزم وتثبيتها.
 
 **fmt**
 > Format source code.

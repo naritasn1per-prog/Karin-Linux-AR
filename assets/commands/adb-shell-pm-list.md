@@ -51,13 +51,13 @@ The filter argument performs a substring match on package names, useful for find
 > Show all known packages (excluding APEXes).
 
 **-d**
-> Show only disabled packages.
+> اعرض الحزم المعطّلة فقط.
 
 **-e**
 > Show only enabled packages.
 
 **-s**
-> Show only system packages.
+> اعرض حزم النظام فقط.
 
 **-3**
 > Show only third-party packages.
@@ -69,7 +69,7 @@ The filter argument performs a substring match on package names, useful for find
 > Show the package UID.
 
 **-u**
-> Include uninstalled packages.
+> تضمين الحزم غير المثبتة.
 
 **--show-versioncode**
 > Show the version code of each package.

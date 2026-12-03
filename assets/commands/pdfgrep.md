@@ -28,7 +28,7 @@ searches for text patterns in PDF files, similar to grep but for PDFs
 
 ```pdfgrep -e "[pattern1]" -e "[pattern2]" [file.pdf]```
 
-**Limit search to a page range**
+**حد البحث إلى نطاق صفحة**
 
 ```pdfgrep --page-range=[1-10] "[pattern]" [file.pdf]```
 

@@ -24,7 +24,7 @@ Optimize and clean SVG files
 
 ```cat [input.svg] | scour > [output.svg]```
 
-**Show optimization statistics**
+**اعرض إحصائيات التحسين**
 
 ```scour -i [input.svg] -o [output.svg] -v```
 

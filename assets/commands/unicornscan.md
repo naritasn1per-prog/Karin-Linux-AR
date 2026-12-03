@@ -73,7 +73,7 @@ Asynchronous stateless network port scanner
 > Global ports to scan.
 
 **-B** _port_
-> Source port for scanning.
+> منفذ المصدر للمسح الضوئي.
 
 **-b** _layer_
 > Send broken CRC: T (transport), N (network), TN (both).

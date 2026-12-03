@@ -20,7 +20,7 @@ Alias of tldr-lint, a linter for tldr pages
 
 ```tldrl -i [path/to/page.md]```
 
-**Ignore specific error codes**
+**تجاهل رموز خطأ محددة**
 
 ```tldrl -I [TLDR001,TLDR014] [path/to/page.md]```
 

@@ -8,7 +8,7 @@ Assemble a local package into a distributable archive
 
 ```cargo package```
 
-**Package without verification**
+**حزمة دون التحقق**
 
 ```cargo package --no-verify```
 

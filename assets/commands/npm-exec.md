@@ -8,7 +8,7 @@ Run a command from a local or remote npm package
 
 ```npm exec [command]```
 
-**Run a command with arguments**
+**تشغيل أمر مع الحجج**
 
 ```npm exec -- [command] [args]```
 

@@ -63,7 +63,7 @@ Query and set terminal capabilities
 > Start/end underline mode
 
 **rev**
-> Enable reverse video mode
+> مكّن وضع الفيديو العكسي
 
 **blink**
 > Enable blinking text

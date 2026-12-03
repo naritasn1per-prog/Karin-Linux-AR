@@ -20,7 +20,7 @@ Wallet server and CLI for managing Cardano wallets
 
 ```cardano-wallet wallet get --id [wallet_id]```
 
-**Generate a receiving address**
+**توليد عنوان استقبال**
 
 ```cardano-wallet address list --id [wallet_id]```
 
@@ -68,7 +68,7 @@ Wallets are restored from 15 or 24-word recovery phrases following BIP39/CIP11 s
 > Build a transaction.
 
 **transaction submit**
-> Submit a signed transaction.
+> تقديم معاملة موقعة.
 
 **transaction list**
 > List wallet transactions.

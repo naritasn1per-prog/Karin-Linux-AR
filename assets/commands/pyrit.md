@@ -58,7 +58,7 @@ Generate **PMKs** for passwords
 > Import wordlist to database
 
 **export_passwords**
-> Export passwords from database
+> تصدير كلمات السر من قاعدة البيانات
 
 **batch**
 > Compute PMKs for all passwords
@@ -67,7 +67,7 @@ Generate **PMKs** for passwords
 > Crack password using precomputed PMKs
 
 **attack_passthrough**
-> Crack using passwords directly
+> الكراك باستخدام كلمات المرور مباشرة
 
 # DESCRIPTION
 

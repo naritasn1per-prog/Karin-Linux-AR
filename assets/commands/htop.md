@@ -69,7 +69,7 @@ Users can filter the process list in real time (F4), search for processes by nam
 > Highlight new/changed processes.
 
 **--readonly**
-> Disable process manipulation.
+> تعطيل التلاعب عملية.
 
 # KEYBOARD CONTROLS
 

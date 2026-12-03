@@ -12,7 +12,7 @@ Compile Swift source code to executables
 
 ```swiftc -o [program] [file.swift]```
 
-**Compile multiple source files**
+**تجميع ملفات متعددة المصدر**
 
 ```swiftc [main.swift] [utils.swift] -o [program]```
 

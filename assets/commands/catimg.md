@@ -59,7 +59,7 @@ sudo make install
 # SIMILAR TOOLS
 
 **chafa**
-> Advanced terminal graphics
+> الرسومات الطرفية المتقدمة
 
 **timg**
 > Terminal image/video viewer

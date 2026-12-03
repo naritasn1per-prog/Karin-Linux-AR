@@ -101,7 +101,7 @@ Remote Windows registry manipulation tool
 > Delete all values under the key.
 
 **-ve**
-> Delete the default value.
+> احذف القيمة الافتراضية.
 
 # DESCRIPTION
 

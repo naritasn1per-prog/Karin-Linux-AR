@@ -16,11 +16,11 @@ Python web scraping and crawling framework
 
 ```scrapy crawl [spider_name]```
 
-**Run spider and save to file**
+**تشغيل العنكبوت وحفظ إلى ملف**
 
 ```scrapy crawl [spider_name] -o [output.json]```
 
-**Interactive shell for testing**
+**صدفة تفاعلية للاختبار**
 
 ```scrapy shell "[https://example.com]"```
 
@@ -52,7 +52,7 @@ Python web scraping and crawling framework
 > Run a spider.
 
 **shell** [_URL_]
-> Interactive shell for testing.
+> صدفة تفاعلية للاختبار.
 
 **list**
 > List available spiders.

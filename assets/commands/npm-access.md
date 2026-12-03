@@ -8,7 +8,7 @@ manages access levels for published packages on the npm registry
 
 ```npm access public [package]```
 
-**Set package to restricted**
+**تعيين حزمة إلى مقيد**
 
 ```npm access restricted [package]```
 

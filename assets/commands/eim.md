@@ -24,7 +24,7 @@ ESP-IDF Installation Manager
 
 ```eim select [version]```
 
-**Rename an installed version**
+**إعادة تسمية إصدار مثبت**
 
 ```eim rename [old_name] [new_name]```
 

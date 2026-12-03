@@ -104,7 +104,7 @@ Display directory contents in tree format
 > Turn off colorization
 
 **-r**
-> Sort output in reverse order
+> فرز الإخراج بترتيب عكسي
 
 **-t**
 > Sort by last modification time

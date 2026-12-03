@@ -16,7 +16,7 @@ PostgreSQL embedded SQL preprocessor
 
 ```ecpg -I [/include/path] [file.pgc]```
 
-**Enable compatibility mode**
+**مكّن وضع التوافق**
 
 ```ecpg -C [INFORMIX] [file.pgc]```
 

@@ -34,7 +34,7 @@ Fast async terminal file manager
 > Write CWD to file on exit.
 
 **--chooser-file** _FILE_
-> Write selected files to file.
+> اكتب الملفات المحددة إلى ملف.
 
 **--config-dir** _DIR_
 > Custom config directory.

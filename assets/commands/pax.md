@@ -20,7 +20,7 @@ POSIX archiver
 
 ```pax -rw [source] [destination]```
 
-**Create compressed archive**
+**إنشاء أرشيف مضغوط**
 
 ```pax -wf - [directory] | gzip > [archive.pax.gz]```
 

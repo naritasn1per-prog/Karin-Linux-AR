@@ -61,7 +61,7 @@ _INPUTS_
 > Select subtitle tracks to include.
 
 **--no-audio**
-> Exclude all audio tracks.
+> استبعاد جميع المسارات الصوتية.
 
 **--no-subtitles**
 > Exclude all subtitle tracks.

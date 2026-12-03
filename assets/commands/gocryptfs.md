@@ -4,7 +4,7 @@ Encrypted overlay filesystem using FUSE
 
 # TLDR
 
-**Create encrypted directory**
+**إنشاء دليل مشفر**
 
 ```gocryptfs -init [cipher-dir]```
 

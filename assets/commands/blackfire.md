@@ -54,7 +54,7 @@ The tool integrates with Blackfire.io cloud services to provide detailed flame g
 > Upload a profile to Blackfire.io
 
 **client:config**
-> Configure client credentials
+> اضبط بيانات اعتماد العميل
 
 **agent:config**
 > Configure agent settings

@@ -26,7 +26,7 @@ Manage GitHub organization information from the command line
 > List organizations you belong to.
 
 **view** _ORGNAME_
-> View organization details.
+> عرض تفاصيل المنظمة.
 
 **--help**
 > يعرض معلومات المساعدة.

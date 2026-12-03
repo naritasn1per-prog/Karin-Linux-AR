@@ -8,7 +8,7 @@ Terminal-based graphical activity monitor
 
 ```gotop```
 
-**Use specific color scheme**
+**استخدم نظام ألوان محدد**
 
 ```gotop -c [monokai]```
 
@@ -61,7 +61,7 @@ Terminal-based graphical activity monitor
 > Update interval. Default: 1s.
 
 **-i**, **--interface** _name_
-> Network interface filter.
+> مرشح واجهة الشبكة.
 
 **-l**, **--layout** _name_
 > Named or custom layout (e.g. minimal, battery, kitchensink).

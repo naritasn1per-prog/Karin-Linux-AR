@@ -16,7 +16,7 @@ Emacs tag file generator
 
 ```etags -o [MYTAGS] [*.c]```
 
-**Include files from file list**
+**تضمين ملفات من قائمة الملفات**
 
 ```etags - < [filelist.txt]```
 

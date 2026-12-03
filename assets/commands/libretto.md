@@ -24,7 +24,7 @@ AI toolkit for building and maintaining browser automations
 
 ```npx libretto exec "[await page.click('button.submit')]"```
 
-**Run a saved workflow file**
+**تشغيل ملف سير عمل محفوظ**
 
 ```npx libretto run [./integration.ts] --headless```
 
@@ -36,7 +36,7 @@ AI toolkit for building and maintaining browser automations
 
 ```npx libretto close --session [name]```
 
-**Check workspace readiness**
+**تحقق من جاهزية مساحة العمل**
 
 ```npx libretto status```
 

@@ -36,7 +36,7 @@ user-friendly HTTP client for the command line
 
 ```http --verbose [url]```
 
-**Show only response headers**
+**أظهر ترويسات الاستجابة فقط**
 
 ```http --headers [url]```
 
@@ -92,7 +92,7 @@ _method_
 > Exit with error on HTTP 3xx/4xx/5xx status codes.
 
 **--output**, **-o** _file_
-> Save response body to file.
+> حفظ هيئة الاستجابة إلى ملف.
 
 **--session** _name_
 > Named session for persisting cookies/auth/headers.

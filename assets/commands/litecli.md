@@ -16,7 +16,7 @@ SQLite CLI with auto-completion
 
 ```litecli [database.db] -e "[SELECT * FROM table]"```
 
-**Use specific output format**
+**استخدم تنسيق إخراج محدد**
 
 ```litecli [database.db] --table```
 

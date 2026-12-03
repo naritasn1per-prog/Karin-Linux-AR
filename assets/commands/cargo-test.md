@@ -76,7 +76,7 @@ Arguments after `--` are passed directly to the test harness rather than to Carg
 > Test specified packages
 
 **--workspace**
-> Test all workspace members
+> اختبار جميع أعضاء مساحة العمل
 
 **-j**, **--jobs** _n_
 > Parallel build jobs

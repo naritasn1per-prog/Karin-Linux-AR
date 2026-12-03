@@ -50,7 +50,7 @@ The minimalist approach makes dtach lighter than alternatives when only session 
 > Attach to existing session.
 
 **-A** _socket_
-> Attach or create if missing.
+> إرفاق أو إنشاء إذا مفقود.
 
 **-r** _method_
 > Redraw method (none, ctrl_l, winch).

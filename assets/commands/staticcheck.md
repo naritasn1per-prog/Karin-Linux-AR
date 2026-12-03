@@ -24,7 +24,7 @@ Advanced Go static analysis linter
 
 ```staticcheck -f [stylish] ./...```
 
-**Show explanation for a check**
+**اعرض تفسيراً للشيك**
 
 ```staticcheck -explain [SA1019]```
 
@@ -60,7 +60,7 @@ Advanced Go static analysis linter
 > Write CPU profile to file.
 
 **-debug.memprofile** _file_
-> Write memory profile to file.
+> اكتب ملف تعريف الذاكرة إلى ملف.
 
 **-debug.version**
 > Print detailed version information.

@@ -12,7 +12,7 @@ open an installed package's directory in the default editor
 
 ```npm edit [package]/[subpackage]```
 
-**Edit with a specific editor**
+**تحرير مع محرر معين**
 
 ```EDITOR=[vim] npm edit [package]```
 

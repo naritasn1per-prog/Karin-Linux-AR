@@ -24,7 +24,7 @@ Fast source code line counter
 
 ```tokei --files```
 
-**Sort by a specific column**
+**رتّب بعمود معيّن**
 
 ```tokei -s [code]```
 

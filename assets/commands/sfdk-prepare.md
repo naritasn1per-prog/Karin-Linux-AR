@@ -8,7 +8,7 @@ Prepare sources for Sailfish OS builds
 
 ```sfdk prepare```
 
-**Prepare for a specific target**
+**استعد لهدف محدد**
 
 ```sfdk config target=[target_name] && sfdk prepare```
 

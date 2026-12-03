@@ -51,7 +51,7 @@ Offline documentation search engine
 > HTML viewer for wiki pages (default: w3m).
 
 **-q**
-> Enable quick search mode.
+> تمكين وضع البحث السريع.
 
 **-a**
 > Enable AND operator mode (all keywords must match).
@@ -63,7 +63,7 @@ Offline documentation search engine
 > Keep wikiman open after viewing a result.
 
 **-c**
-> Show source column in results.
+> اعرض عمود المصدر في النتائج.
 
 **-R**
 > Print raw output without interactive selection.

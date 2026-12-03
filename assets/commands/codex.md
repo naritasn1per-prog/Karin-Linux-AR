@@ -95,7 +95,7 @@ OpenAI terminal-based coding agent
 > Authenticate via ChatGPT OAuth or API key
 
 **logout**
-> Remove stored credentials
+> إزالة بيانات الاعتماد المخزنة
 
 **mcp**
 > Manage Model Context Protocol servers (add, list, remove)

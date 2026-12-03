@@ -8,7 +8,7 @@ Unified CLI for multiple Linux package managers
 
 ```pkgz install [package]```
 
-**Install from a specific source**
+**تثبيت من مصدر معين**
 
 ```pkgz install [package] --source [flatpak]```
 
@@ -28,7 +28,7 @@ Unified CLI for multiple Linux package managers
 
 ```pkgz refresh```
 
-**Apply all available updates**
+**تطبيق جميع التحديثات المتاحة**
 
 ```pkgz update```
 
@@ -64,7 +64,7 @@ Unified CLI for multiple Linux package managers
 > Check for available updates without installing them.
 
 **update**
-> Apply all available updates.
+> تطبيق جميع التحديثات المتاحة.
 
 **clean**
 > Clean up across enabled sources.

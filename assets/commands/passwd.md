@@ -51,7 +51,7 @@ passwd also manages password aging, allowing administrators to force periodic pa
 # PARAMETERS
 
 **-l**, **--lock**
-> Lock the account password.
+> قفل كلمة مرور الحساب.
 
 **-u**, **--unlock**
 > Unlock the account password.

@@ -31,7 +31,7 @@ instantiates Nix expressions, producing store derivations
 # PARAMETERS
 
 **--eval**
-> Evaluate and print result.
+> تقييم وطباعة النتيجة.
 
 **--json**
 > يعرض المخرجات بتنسيق JSON.

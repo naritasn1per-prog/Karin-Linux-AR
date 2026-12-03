@@ -12,7 +12,7 @@ console keyboard translation table dumper
 
 ```dumpkeys --full-table```
 
-**Show only key definitions**
+**اعرض فقط تعريفات المفتاح**
 
 ```dumpkeys --keys-only```
 

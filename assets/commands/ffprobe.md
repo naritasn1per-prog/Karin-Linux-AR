@@ -28,7 +28,7 @@ multimedia stream analyzer
 
 ```ffprobe -v error -select_streams a:0 -show_entries stream=sample_rate -of default=noprint_wrappers=1:nokey=1 [file.mp4]```
 
-**Show all stream information**
+**اعرض كل معلومات الدفق**
 
 ```ffprobe -v error -show_streams [file.mp4]```
 
@@ -64,13 +64,13 @@ multimedia stream analyzer
 > Count and report total frames (slow for large files).
 
 **-count_packets**
-> Count packets in each stream.
+> عد الحزم في كل تيار.
 
 **-show_chapters**
 > Show chapter information.
 
 **-show_programs**
-> Show program information.
+> إظهار معلومات البرنامج.
 
 **-show_error**
 > Show information about any errors.

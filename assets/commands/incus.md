@@ -54,7 +54,7 @@ system container and virtual machine manager
 > Initialize Incus.
 
 **launch** _image_ _name_
-> Create and start instance.
+> إنشاء وبدء مثيل.
 
 **start** _name_
 > Start instance.

@@ -16,7 +16,7 @@ displayed to users upon login
 
 ```sudo nano /etc/update-motd.d/[99-custom]```
 
-**Make dynamic script executable**
+**جعل البرنامج النصي الديناميكي قابل للتنفيذ**
 
 ```sudo chmod +x /etc/update-motd.d/[99-custom]```
 

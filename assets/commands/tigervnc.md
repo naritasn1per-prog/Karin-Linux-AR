@@ -24,7 +24,7 @@ TigerVNC remote desktop viewer
 
 ```vncviewer -via [gateway] [hostname:1]```
 
-**Connect with password file**
+**الاتصال مع ملف كلمة المرور**
 
 ```vncviewer -passwd [~/.vnc/passwd] [hostname:1]```
 
@@ -89,10 +89,10 @@ TigerVNC remote desktop viewer
 > Auto-select encoding and format.
 
 **-AcceptClipboard**
-> Accept clipboard from server.
+> قبول الحافظة من الخادم.
 
 **-SendClipboard**
-> Send clipboard to server.
+> إرسال الحافظة إلى الخادم.
 
 **-X509CA** _file_
 > CA certificate for TLS.

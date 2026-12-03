@@ -28,7 +28,7 @@ encrypted environment variable manager
 
 ```dotenvx get [KEY]```
 
-**Convert to encrypted format**
+**تحويل إلى تنسيق مشفر**
 
 ```dotenvx convert```
 
@@ -42,7 +42,7 @@ encrypted environment variable manager
 > Load env and run command.
 
 **get**
-> Get environment variable.
+> الحصول على متغير البيئة.
 
 **set**
 > تعيين متغير البيئة.
@@ -54,7 +54,7 @@ encrypted environment variable manager
 > Decrypt .env file.
 
 **convert**
-> Convert to encrypted format.
+> تحويل إلى تنسيق مشفر.
 
 **genexample**
 > Generate .env.example.

@@ -44,7 +44,7 @@ _PACKAGES_
 > Display info tags.
 
 **-i**
-> Display tag descriptions.
+> عرض أوصاف العلامة.
 
 **--tags** _TAG_
 > Check specific tags only.

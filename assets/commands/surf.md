@@ -24,7 +24,7 @@ Minimalist suckless WebKit web browser
 
 ```surf -s [https://example.com]```
 
-**Disable images and cookies**
+**عطّل الصور وملفات تعريف الارتباط**
 
 ```surf -i -k [https://example.com]```
 

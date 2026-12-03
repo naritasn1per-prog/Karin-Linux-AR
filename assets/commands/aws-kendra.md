@@ -57,10 +57,10 @@ Kendra indexes documents from various data sources including S3, SharePoint, Sal
 > Submit a search query
 
 **batch-put-document**
-> Add documents to an index
+> إضافة مستندات إلى فهرس
 
 **batch-delete-document**
-> Remove documents from an index
+> إزالة المستندات من فهرس
 
 **create-data-source**
 > Create a connector to external content

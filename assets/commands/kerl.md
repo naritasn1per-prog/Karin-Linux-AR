@@ -58,7 +58,7 @@ manages multiple Erlang/OTP installations
 > Install build to path.
 
 **delete** _TYPE_ _NAME_
-> Delete build or installation.
+> حذف بناء أو التثبيت.
 
 **update releases**
 > Fetch up-to-date list of available releases.

@@ -41,7 +41,7 @@ The tool handles the full compilation pipeline: generating C code, compiling wit
 # PARAMETERS
 
 **-i**, **--inplace**
-> Build extensions in place.
+> بناء ملحقات في المكان.
 
 **-b**, **--build**
 > Build using temporary build directory.

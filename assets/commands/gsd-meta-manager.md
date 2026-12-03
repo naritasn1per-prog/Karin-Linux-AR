@@ -16,7 +16,7 @@ Terminal dashboard for multiple GSD workflow projects
 
 ```gsd-meta-manager [alias]```
 
-**Register with a custom alias**
+**سجل باسم مستعار مخصص**
 
 ```gsd-meta-manager add [path/to/project] [alias]```
 
@@ -71,7 +71,7 @@ _TARGET_
 > Remove a project from the registry; project files are not deleted.
 
 **list**
-> Print all registered projects.
+> طباعة جميع المشاريع المسجلة.
 
 **help** [_SUBCOMMAND_]
 > Show help for a specific subcommand.

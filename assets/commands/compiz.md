@@ -12,7 +12,7 @@ compositing window manager with 3D effects
 
 ```compiz --replace [cube] [rotate] [wobbly]```
 
-**Replace current window manager**
+**استبدال مدير النوافذ الحالي**
 
 ```compiz --replace```
 

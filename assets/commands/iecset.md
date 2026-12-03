@@ -24,7 +24,7 @@ Set or dump IEC958 (S/PDIF) status bits on ALSA devices
 
 ```iecset rate [48000]```
 
-**Use a specific sound card**
+**استخدم بطاقة صوت محددة**
 
 ```iecset -c [1]```
 

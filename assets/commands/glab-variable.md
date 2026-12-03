@@ -55,7 +55,7 @@ Store the value as a **file** variable
 > Print variables as assignments. **-F env** writes them in a form a shell can source.
 
 **delete** _key_
-> Delete a project variable.
+> حذف متغير مشروع.
 
 **-h**, **--help**
 > يعرض المساعدة ثم ينهي التنفيذ.

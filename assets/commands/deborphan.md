@@ -67,7 +67,7 @@ By default, it checks only packages in the "libs", "oldlibs" and "introspection"
 > Show all installed packages and the packages that depend on them
 
 **-P**, **--show-priority**
-> Show priority of each package
+> إظهار أولوية كل حزمة
 
 **--no-show-section**
 > Don't show sections when they are shown by default (see **-a**)
@@ -82,7 +82,7 @@ By default, it checks only packages in the "libs", "oldlibs" and "introspection"
 > Comma-separated packages to ignore as if they were not in the status file
 
 **-H**, **--force-hold**
-> Also display packages on hold
+> أيضا عرض الحزم في الانتظار
 
 **--find-config**
 > Search for uninstalled packages that still have configuration files. Implies **-a**

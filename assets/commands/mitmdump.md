@@ -4,7 +4,7 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 
 # TLDR
 
-**Start proxy on default port**
+**ابدأ الوكيل على المنفذ الافتراضي**
 
 ```mitmdump```
 

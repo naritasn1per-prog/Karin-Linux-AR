@@ -4,7 +4,7 @@ Generate a pull request summary for email submission
 
 # TLDR
 
-**Generate pull request summary**
+**توليد سحب طلب ملخص**
 
 ```git request-pull [start] [url]```
 

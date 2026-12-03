@@ -16,7 +16,7 @@ runs linting on Angular project source code
 
 ```ng lint [project-name]```
 
-**Fix lint issues automatically**
+**إصلاح قضايا الوبر تلقائيا**
 
 ```ng lint --fix```
 

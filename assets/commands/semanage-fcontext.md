@@ -47,10 +47,10 @@ Manage SELinux file context labeling rules
 # PARAMETERS
 
 **-l**, **--list**
-> List all file context rules.
+> قائمة بجميع قواعد سياق الملف.
 
 **-a**, **--add**
-> Add a new file context rule.
+> إضافة قاعدة سياق ملف جديد.
 
 **-d**, **--delete**
 > Delete a file context rule.

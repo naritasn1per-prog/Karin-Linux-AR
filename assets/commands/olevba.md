@@ -20,7 +20,7 @@ extracts and analyzes VBA macros
 
 ```olevba --json [document.docm]```
 
-**Analyze all files in directory**
+**تحليل جميع الملفات في الدليل**
 
 ```olevba [directory/]```
 

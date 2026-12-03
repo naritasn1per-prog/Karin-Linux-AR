@@ -40,7 +40,7 @@ manages user package profiles in Nix
 > يزيل الحزمة.
 
 **upgrade** _regex_
-> Upgrade matching packages.
+> ترقية حزم مطابقة.
 
 **rollback**
 > Rollback to previous generation.

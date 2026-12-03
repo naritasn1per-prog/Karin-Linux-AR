@@ -20,7 +20,7 @@ DOS emulator for classic games and applications
 
 ```dosbox -fullscreen```
 
-**Exit after running a program**
+**الخروج بعد تشغيل برنامج**
 
 ```dosbox [program.exe] -exit```
 

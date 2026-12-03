@@ -48,7 +48,7 @@ Open with a **specific profile**
 > Disable sandbox mode (not recommended)
 
 **--user-data-dir=**_path_
-> Set custom user data directory
+> تعيين دليل بيانات المستخدم المخصصة
 
 **--proxy-server=**_proxy_
 > Use specified proxy server

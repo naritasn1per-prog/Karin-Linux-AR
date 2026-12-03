@@ -12,7 +12,7 @@ Terminal system monitor with historical data
 
 ```zenith --refresh-rate [500]```
 
-**Start with specific database**
+**ابدأ بقاعدة بيانات محددة**
 
 ```zenith --db [/path/to/zenith.db]```
 
@@ -20,7 +20,7 @@ Terminal system monitor with historical data
 
 ```zenith --disable-gpu```
 
-**Use specific graphics mode**
+**استخدم وضع رسومات محددة**
 
 ```zenith --graphics-mode [plain]```
 

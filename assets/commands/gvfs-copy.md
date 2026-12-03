@@ -16,7 +16,7 @@ Copy files using the GVFS virtual file system (removed, use gio copy)
 
 ```gvfs-copy ftp://server/path/file.txt [local-file]```
 
-**Copy with progress indicator**
+**نسخ مع مؤشر التقدم**
 
 ```gvfs-copy -p [source] [destination]```
 
@@ -60,7 +60,7 @@ _DESTINATION_
 > Create a backup of the destination file if it already exists.
 
 **-P**, **--no-dereference**
-> Never follow symbolic links.
+> لا تتبع الروابط الرمزية أبداً.
 
 **--version**
 > يعرض إصدار البرنامج.

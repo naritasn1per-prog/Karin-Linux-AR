@@ -47,7 +47,7 @@ _COMMAND_
 > اعرض حالة الجهاز.
 
 **set** _CHANNEL_ _MODE_ _VALUE_
-> Configure device settings.
+> اضبط إعدادات الجهاز.
 
 **--match** _PATTERN_
 > تطابق جهاز معين.

@@ -12,7 +12,7 @@ Open-source message broker server
 
 ```rabbitmq-server -detached```
 
-**Start with specific node name**
+**ابدأ باسم عقدة محددة**
 
 ```RABBITMQ_NODENAME=[rabbit@hostname] rabbitmq-server```
 

@@ -20,7 +20,7 @@ Installs HPLIP-supported HP printers and faxes into the CUPS spooler
 
 ```hp-setup -i -a -x [192.168.1.100]```
 
-**Remove an installed printer**
+**إزالة طابعة مثبتة**
 
 ```hp-setup -r -p [printer-name]```
 

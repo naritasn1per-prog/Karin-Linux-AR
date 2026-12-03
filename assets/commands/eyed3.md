@@ -66,7 +66,7 @@ Useful for organizing music libraries and batch tagging MP3 collections.
 > Add an image (APIC frame); TYPE from `--list-image-types` (e.g. FRONT_COVER).
 
 **--remove-all-images**
-> Remove all embedded images.
+> إزالة جميع الصور المضمنة.
 
 **--write-images** _dir_
 > Extract images to a directory.

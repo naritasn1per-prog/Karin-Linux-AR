@@ -27,7 +27,7 @@ Display **inverted wireframe** with line width and threads
 # PARAMETERS
 
 **-sleep** _SECONDS_
-> Delay between position updates
+> التأخير بين تحديثات الموقف
 
 **-obj** _OBJECT_
 > Polyhedron to display (icosahedron, cube, octahedron, etc.)

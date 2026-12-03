@@ -48,7 +48,7 @@ Boolean options take **on** or **off**; the default is **on**. Write optional ar
 > Set the foreground text color. An 8-color is **black**, **red**, **green**, **yellow**, **blue**, **magenta**, **cyan**, or **white**.
 
 **--background** _8-color_|**default**
-> Set the background text color.
+> اضبط لون نص الخلفية.
 
 **--ulcolor** _16-color_
 > Color for underlined characters. A 16-color is an 8-color, **grey**, or **bright** followed by an 8-color (except black). Virtual consoles only.

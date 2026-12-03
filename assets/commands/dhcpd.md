@@ -8,7 +8,7 @@ ISC DHCP server daemon for IP address assignment
 
 ```sudo dhcpd```
 
-**Start on specific interface**
+**ابدأ على واجهة محددة**
 
 ```sudo dhcpd [eth0]```
 

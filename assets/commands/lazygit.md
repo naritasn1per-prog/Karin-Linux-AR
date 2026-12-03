@@ -8,7 +8,7 @@ terminal user interface for git commands that simplifies common git workflows
 
 ```lazygit```
 
-**Open in specific repository**
+**افتح في مستودع محدد**
 
 ```lazygit -p [/path/to/repo]```
 

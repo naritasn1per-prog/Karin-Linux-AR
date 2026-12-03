@@ -34,7 +34,7 @@ _COMMAND_
 > Operation: list-workloads, list-images, release, sync, etc.
 
 **list-workloads**
-> Show all managed workloads.
+> إظهار جميع أعباء العمل المدارة.
 
 **list-images** _WORKLOAD_
 > اعرض الصور المتاحة.

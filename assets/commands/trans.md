@@ -55,7 +55,7 @@ Command-line language translator
 > Listen to translation via text-to-speech.
 
 **-speak**
-> Listen to the original text.
+> استمع إلى النص الأصلي.
 
 **-s**, **-source** _lang_
 > Specify source language.
@@ -67,7 +67,7 @@ Command-line language translator
 > قراءة النص من ملف.
 
 **-o**, **-output** _file_
-> Write translation to a file.
+> اكتب ترجمة إلى ملف.
 
 **-shell**, **-interactive**
 > Start an interactive translation shell.

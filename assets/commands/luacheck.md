@@ -16,7 +16,7 @@ static analyzer and linter for Lua
 
 ```luacheck --std [lua53] [file.lua]```
 
-**Ignore specific warning codes**
+**تجاهل رموز تحذير محددة**
 
 ```luacheck --ignore [211] [file.lua]```
 
@@ -24,7 +24,7 @@ static analyzer and linter for Lua
 
 ```luacheck --codes [file.lua]```
 
-**Output in a specific format**
+**الإخراج في شكل محدد**
 
 ```luacheck --formatter [TAP|JUnit|plain|visual_studio] [file.lua]```
 
@@ -91,7 +91,7 @@ static analyzer and linter for Lua
 > Output format (default, TAP, JUnit, visual_studio, plain).
 
 **--codes**
-> Show warning codes in output.
+> أظهر رموز التحذير في المخرجات.
 
 **--ranges**
 > Show column ranges for warnings.

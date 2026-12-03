@@ -16,7 +16,7 @@ Generate memorable XKCD-style passphrases
 
 ```xkcdpass -d "-"```
 
-**Generate multiple passphrases**
+**توليد عبارات مرور متعددة**
 
 ```xkcdpass -c [5]```
 

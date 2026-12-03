@@ -24,7 +24,7 @@ retrieves network interface information in a script-friendly format
 
 ```ifdata -pm [eth0]```
 
-**Check if interface exists**
+**تحقق مما إذا كانت الواجهة موجودة**
 
 ```ifdata -e [eth0]```
 

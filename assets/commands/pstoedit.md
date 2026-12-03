@@ -28,7 +28,7 @@ Convert **multiple pages** to numbered images
 > ارسم نصاً كمضلعات
 
 **-adt**
-> Approximate curves with lines
+> منحنيات تقريبية مع خطوط
 
 **-flat _value_**
 > Flatness for curve approximation

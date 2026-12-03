@@ -8,7 +8,7 @@ Alias for crane copy
 
 ```crane cp [source_image] [destination_image]```
 
-**Copy with platform selection**
+**نسخ مع اختيار منصة**
 
 ```crane cp --platform linux/amd64 [source_image] [destination_image]```
 

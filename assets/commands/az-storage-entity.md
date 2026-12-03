@@ -46,7 +46,7 @@ Manage entities in Azure Table Storage
 > Insert an entity into a table.
 
 **delete**
-> Delete an entity from a table.
+> حذف كيان من جدول.
 
 **merge**
 > Update an entity by merging properties.

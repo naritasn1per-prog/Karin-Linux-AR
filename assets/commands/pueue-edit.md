@@ -20,7 +20,7 @@ Edit queued pueue task properties
 
 ```pueue edit --priority [task_id]```
 
-**Edit multiple tasks at once**
+**تحرير مهام متعددة في وقت واحد**
 
 ```pueue edit [task_id1] [task_id2]```
 

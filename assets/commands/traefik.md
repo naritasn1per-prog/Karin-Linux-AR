@@ -58,7 +58,7 @@ Cloud-native HTTP reverse proxy
 > Define entrypoint address (e.g., :80, :443).
 
 **--api.dashboard**
-> Enable the web dashboard.
+> تمكين لوحة معلومات الويب.
 
 **--api.insecure**
 > Allow insecure access to API (for development).

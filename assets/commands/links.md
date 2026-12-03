@@ -59,7 +59,7 @@ View page **source** code
 > Number links in text mode for quick selection
 
 **-html-margin** _spaces_
-> Set margin width in text mode
+> اضبط عرض الهامش في وضع النص
 
 **-no-connect**
 > Run as a separate instance instead of connecting to an existing one

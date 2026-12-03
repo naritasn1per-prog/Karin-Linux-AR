@@ -8,7 +8,7 @@ Compute and apply rsync-style file deltas
 
 ```rdiff signature [original] [signature.sig]```
 
-**Create delta from signature**
+**إنشاء دلتا من التوقيع**
 
 ```rdiff delta [signature.sig] [new_file] [delta.delta]```
 

@@ -20,7 +20,7 @@ scalable overlay networking tool for connecting hosts across networks
 
 ```nebula -config [/etc/nebula/config.yaml]```
 
-**Print certificate details**
+**طباعة تفاصيل الشهادة**
 
 ```nebula-cert print -path [host.crt]```
 
@@ -61,7 +61,7 @@ scalable overlay networking tool for connecting hosts across networks
 > Sign a host certificate.
 
 **print**
-> Print certificate details.
+> طباعة تفاصيل الشهادة.
 
 **verify**
 > Verify certificate against CA.

@@ -56,7 +56,7 @@ Validate WebAssembly binary files
 > Enable code metadata.
 
 **--enable-gc**
-> Enable garbage collection.
+> تمكين جمع القمامة.
 
 **--enable-memory64**
 > Enable 64-bit memory support.

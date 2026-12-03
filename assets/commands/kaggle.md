@@ -46,7 +46,7 @@ CLI for Kaggle, a data science competition platform
 > Manage competition data and submissions.
 
 **datasets** list|files|download|create|version|init|metadata|status
-> Browse and manage datasets.
+> تصفح وإدارة مجموعات البيانات.
 
 **kernels** list|init|push|pull|output|status
 > Manage notebooks (kernels).
@@ -75,7 +75,7 @@ CLI for Kaggle, a data science competition platform
 > Local directory path.
 
 **-o**, **--output** _directory_
-> Download output directory.
+> تنزيل دليل الإخراج.
 
 **--unzip**
 > Unzip downloaded files.

@@ -16,7 +16,7 @@ hands-on software engineering challenges platform CLI
 
 ```codecrafters submit```
 
-**Show current challenge status**
+**اعرض حالة التحدي الحالية**
 
 ```codecrafters status```
 

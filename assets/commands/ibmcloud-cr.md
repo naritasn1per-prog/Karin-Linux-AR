@@ -74,7 +74,7 @@ manages IBM Cloud Container Registry
 > Add a tag to an existing image.
 
 **image-untag** _IMAGE_
-> Remove a tag from an image.
+> إزالة علامة من صورة.
 
 **image-rm** _IMAGE_...
 > Delete images; they move to the trash for 30 days.

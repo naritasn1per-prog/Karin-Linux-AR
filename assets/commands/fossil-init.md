@@ -8,7 +8,7 @@ create new Fossil repository
 
 ```fossil init [repo.fossil]```
 
-**Create with admin password**
+**إنشاء مع كلمة مرور المشرف**
 
 ```fossil init --admin-user [admin] [repo.fossil]```
 
@@ -32,7 +32,7 @@ create new Fossil repository
 > تعيين وصف المشروع.
 
 **--template** _repo_
-> Use template repository.
+> استخدم مستودع القالب.
 
 **--date-override** _datetime_
 > Override initial check-in date.

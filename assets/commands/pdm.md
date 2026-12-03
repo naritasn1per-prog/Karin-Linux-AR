@@ -70,7 +70,7 @@ python package manager following PEP standards
 > يسرد الحزم المثبّتة.
 
 **build**
-> Build distribution packages.
+> بناء حزم التوزيع.
 
 **publish**
 > Publish to PyPI.

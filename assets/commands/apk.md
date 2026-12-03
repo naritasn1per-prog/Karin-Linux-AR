@@ -86,7 +86,7 @@ List **everything installed**
 > Install upgrades available from repositories
 
 **cache**
-> Manage the local package cache
+> إدارة ذاكرة التخزين المؤقت للحزمة المحلية
 
 **search**
 > Search for packages by name or description

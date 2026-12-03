@@ -8,7 +8,7 @@ Display project dependency tree
 
 ```uv tree```
 
-**Show tree with depth limit**
+**اعرض شجرة مع عمق حد**
 
 ```uv tree --depth [n]```
 

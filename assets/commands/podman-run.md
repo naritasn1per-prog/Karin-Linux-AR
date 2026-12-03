@@ -68,7 +68,7 @@ _IMAGE_
 > Environment variable.
 
 **--rm**
-> Remove container after exit.
+> إزالة الحاوية بعد الخروج.
 
 **--network** _MODE_
 > Set network mode (bridge, host, none, or custom network name).

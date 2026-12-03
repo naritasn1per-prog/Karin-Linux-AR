@@ -8,7 +8,7 @@ Encrypted secret management service CLI
 
 ```echo "[value]" | secrethub write [org/repo/secret]```
 
-**Write secret from a file**
+**كتابة سر من ملف**
 
 ```secrethub write -i [path/to/file] [org/repo/secret]```
 

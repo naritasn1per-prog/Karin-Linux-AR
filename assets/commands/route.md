@@ -83,7 +83,7 @@ Display and manage IP routing table
 > Delete a route
 
 **-net**
-> Target is a network address
+> الهدف هو عنوان الشبكة
 
 **-host**
 > Target is a single host address

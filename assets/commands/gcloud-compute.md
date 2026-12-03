@@ -73,7 +73,7 @@ Google Compute Engine resource management
 > Output format (json, yaml, table, value).
 
 **--filter** _EXPR_
-> Filter results by expression.
+> تصفية النتائج حسب التعبير.
 
 **--help**
 > يعرض معلومات المساعدة.

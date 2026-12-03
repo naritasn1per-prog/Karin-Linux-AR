@@ -34,7 +34,7 @@ _INSTALLABLE_
 > Flake reference to run.
 
 _ARGS_
-> Arguments to pass to program.
+> الحجج لتمرير إلى البرنامج.
 
 **--impure**
 > Allow impure evaluation.

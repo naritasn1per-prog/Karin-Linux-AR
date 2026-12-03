@@ -8,7 +8,7 @@ graphical disk management utility
 
 ```gnome-disks```
 
-**Open a specific block device**
+**افتح جهاز كتلة معين**
 
 ```gnome-disks --block-device [/dev/sda]```
 

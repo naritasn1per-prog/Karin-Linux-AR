@@ -16,7 +16,7 @@ Configurable and extensible terminal email client
 
 ```meli compose < [draft.txt]```
 
-**Print a sample configuration**
+**طباعة عينة التكوين**
 
 ```meli --print-default-config```
 

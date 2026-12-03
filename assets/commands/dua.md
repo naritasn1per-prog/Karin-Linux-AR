@@ -16,7 +16,7 @@ fast parallel disk usage analyzer
 
 ```dua i```
 
-**Interactive with specific path**
+**التفاعلية مع مسار معين**
 
 ```dua i [/path/to/directory]```
 

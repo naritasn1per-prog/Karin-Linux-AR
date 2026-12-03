@@ -105,10 +105,10 @@ Fast Zsh plugin manager with Turbo mode
 > Shallow clone with depth 1.
 
 **atload"command"**
-> Run command after loading.
+> تشغيل الأمر بعد التحميل.
 
 **atinit"command"**
-> Run command before loading.
+> تشغيل الأمر قبل التحميل.
 
 # DESCRIPTION
 

@@ -62,7 +62,7 @@
 > Use bare filenames (no path) in output.
 
 **-l**
-> Use relative paths in output.
+> استخدم المسارات النسبية في الإخراج.
 
 **-c**
 > Output in CSV format.

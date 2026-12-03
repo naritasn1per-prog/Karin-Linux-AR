@@ -40,7 +40,7 @@ Download GitHub release assets from the command line
 
 **-s**, **--select**
 
-> Interactive asset selection.
+> اختيار الأصول التفاعلية.
 
 **-a**, **--asset** *pattern*
 

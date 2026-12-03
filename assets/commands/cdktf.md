@@ -85,7 +85,7 @@ CDK for Terraform CLI
 > Use local Terraform state.
 
 **--auto-approve**
-> Skip interactive approval.
+> تخطي الموافقة التفاعلية.
 
 **-o**, **--output** _directory_
 > Output directory for synthesized files.

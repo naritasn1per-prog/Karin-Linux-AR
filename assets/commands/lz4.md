@@ -76,7 +76,7 @@ extremely fast lossless compression algorithm
 > Block size (4-7, default 7=4MB).
 
 **--content-size**
-> Store original size in header.
+> تخزين الحجم الأصلي في رأس.
 
 **-v**, **--verbose**
 > وضع المخرجات المفصّلة.

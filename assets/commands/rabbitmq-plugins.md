@@ -34,7 +34,7 @@ Manage RabbitMQ broker plugins
 > Target node.
 
 **--offline**
-> Modify without running node.
+> تعديل دون تشغيل عقدة.
 
 **--online**
 > Require running node.

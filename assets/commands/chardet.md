@@ -37,7 +37,7 @@ chardet is part of the Python chardet package and is commonly used in text proce
 # PARAMETERS
 
 **file**
-> One or more files to analyze.
+> ملف واحد أو أكثر لتحليلها.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -8,7 +8,7 @@ Compile XKB keyboard descriptions
 
 ```xkbcomp [keymap.xkb] $DISPLAY```
 
-**Extract current keymap to file**
+**استخراج خريطة المفاتيح الحالية إلى ملف**
 
 ```xkbcomp $DISPLAY [output.xkb]```
 

@@ -51,10 +51,10 @@ Docker-based local development environment manager
 # SUBCOMMANDS
 
 **start**
-> Start the project containers.
+> ابدأ حاويات المشروع.
 
 **stop**
-> Stop the project containers.
+> وقف حاويات المشروع.
 
 **config**
 > Create or modify project configuration.
@@ -93,7 +93,7 @@ Docker-based local development environment manager
 > Remove project information (does not delete code).
 
 **snapshot**
-> Create a database snapshot.
+> إنشاء لقطة قاعدة بيانات.
 
 # CONFIGURATION
 

@@ -54,7 +54,7 @@ _COMMAND_
 > Publish to Expo.
 
 **install** _PACKAGE_
-> Install compatible package.
+> تثبيت حزمة متوافقة.
 
 **login**
 > Authenticate with Expo.

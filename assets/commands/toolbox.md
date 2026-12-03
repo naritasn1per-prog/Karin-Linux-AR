@@ -36,10 +36,10 @@ Containerized environments for immutable Linux
 > List existing containers and images
 
 **rm**
-> Remove one or more containers
+> إزالة حاوية واحدة أو أكثر
 
 **rmi**
-> Remove one or more images
+> إزالة صورة واحدة أو أكثر
 
 **run**
 > Run a command in a container

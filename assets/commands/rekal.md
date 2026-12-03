@@ -86,13 +86,13 @@ Git-backed memory for AI coding agents
 > Print CLI version.
 
 **-p**, **--file** _REGEX_
-> Filter search by file path.
+> تصفية البحث عن طريق مسار الملف.
 
 **-c**, **--commit** _SHA_
 > Filter search by git commit.
 
 **-a**, **--author** _EMAIL_
-> Filter search by author email.
+> تصفية البحث عن طريق البريد الإلكتروني للمؤلف.
 
 **-A**, **--actor** _human|agent_
 > Filter search by actor type.

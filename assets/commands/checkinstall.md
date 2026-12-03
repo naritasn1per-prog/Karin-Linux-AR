@@ -67,7 +67,7 @@ Instead of running `make install` directly, running `checkinstall` monitors whic
 > Set the package version
 
 **--pkgrelease** _RELEASE_
-> Set the package release number
+> تعيين رقم الإفراج عن الحزمة
 
 **--requires** _DEPS_
 > Specify dependencies required by the package

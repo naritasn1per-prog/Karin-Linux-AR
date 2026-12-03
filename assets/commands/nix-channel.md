@@ -16,7 +16,7 @@ manages Nix channel subscriptions
 
 ```nix-channel --update```
 
-**Update a specific channel**
+**تحديث قناة معينة**
 
 ```nix-channel --update [nixpkgs]```
 
@@ -48,7 +48,7 @@ manages Nix channel subscriptions
 > Download Nix expressions of subscribed channels and make them the default for nix-env operations. Optionally update only the named channels.
 
 **--remove** _NAME_
-> Unsubscribe from a channel.
+> إلغاء الاشتراك من قناة.
 
 **--rollback** [_GENERATION_]
 > Revert the previous call to `--update`. Optionally specify a generation number.

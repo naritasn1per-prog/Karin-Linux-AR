@@ -51,7 +51,7 @@ Open the selected hosts in the **multi-pane mux UI**
 # PARAMETERS
 
 **-H** _NAME_, **--host** _NAME_
-> Connect to the named server.
+> الاتصال بالخادم المسمى.
 
 **-F** _FILE_, **--file** _FILE_
 > Configuration file to use.

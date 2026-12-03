@@ -8,7 +8,7 @@ enhanced PostgreSQL client with auto-completion and syntax highlighting
 
 ```pgcli [database]```
 
-**Connect with user and host**
+**تواصل مع المستخدم والمضيف**
 
 ```pgcli -h [hostname] -u [user] [database]```
 

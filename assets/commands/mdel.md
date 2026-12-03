@@ -16,7 +16,7 @@ deletes files from MS-DOS filesystems
 
 ```mdel -v [a:file.txt]```
 
-**Delete directory contents**
+**احذف محتويات الدليل**
 
 ```mdel [a:dirname/*]```
 

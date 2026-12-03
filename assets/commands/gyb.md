@@ -16,7 +16,7 @@ command-line tool for backing up and restoring Gmail
 
 ```gyb --email [user@gmail.com] --action estimate```
 
-**Backup only recent messages**
+**النسخ الاحتياطي فقط الرسائل الأخيرة**
 
 ```gyb --email [user@gmail.com] --action backup --search "newer_than:[7d]"```
 

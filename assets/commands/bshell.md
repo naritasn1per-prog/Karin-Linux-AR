@@ -20,7 +20,7 @@ Bourne Shell interpreter
 
 ```bshell -x [path/to/script.sh]```
 
-**Run as a restricted shell**
+**تشغيل كصدفة مقيدة**
 
 ```bshell -r```
 

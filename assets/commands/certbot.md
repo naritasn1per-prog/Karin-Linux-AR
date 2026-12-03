@@ -86,10 +86,10 @@ Certificates are valid for 90 days. The renew command should be run regularly (t
 > Use staging server (untrusted certificates)
 
 **--non-interactive**
-> Run without user interaction
+> تشغيل دون تفاعل المستخدم
 
 **--agree-tos**
-> Agree to terms of service
+> الموافقة على شروط الخدمة
 
 **-m**, **--email** _email_
 > Email for account registration

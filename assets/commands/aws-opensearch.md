@@ -20,7 +20,7 @@ Manage OpenSearch Service domains for search and analytics.
 
 ```aws opensearch create-domain --domain-name [domain_name] --engine-version OpenSearch_2.11 --cluster-config InstanceType=t3.small.search,InstanceCount=1```
 
-**Update domain configuration**
+**تحديث تكوين المجال**
 
 ```aws opensearch update-domain-config --domain-name [domain_name] --cluster-config InstanceType=r6g.large.search```
 

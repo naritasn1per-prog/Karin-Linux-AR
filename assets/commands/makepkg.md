@@ -56,7 +56,7 @@ Download source and **deps only**
 > Clean up work files after build
 
 **-f, --force**
-> Overwrite existing package
+> الكتابة فوق الحزمة الموجودة
 
 **--skipchecksums**
 > Skip source checksum verification

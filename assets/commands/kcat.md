@@ -16,7 +16,7 @@ generic non-JVM producer and consumer for Apache Kafka
 
 ```kcat -b [localhost:9092] -L```
 
-**Consume with custom format**
+**تستهلك مع تنسيق مخصص**
 
 ```kcat -b [localhost:9092] -t [topic] -C -f '%k: %s\n'```
 

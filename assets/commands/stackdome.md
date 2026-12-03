@@ -93,7 +93,7 @@ Deploy and operate applications on Stackdome
 > Read runtime logs. **--follow** (**-f**) streams new lines. **--tail** defaults to 100. **--since** takes a duration such as **5m** or **1h**. **logs build** _ID_ reads logs for one build.
 
 **restart** _RESOURCE_ [**-s** _STACK_]
-> Restart one runtime resource.
+> أعد تشغيل مورد وقت تشغيل واحد.
 
 **open** [_RESOURCE_] [**-s** _STACK_]
 > Open the first public URL for the stack or one resource. Structured output prints the URL and does not launch a browser.
@@ -102,7 +102,7 @@ Deploy and operate applications on Stackdome
 > Create a new release from a historical release. **--wait** follows that release. **--timeout** defaults to 10 minutes.
 
 **cancel release** _ID_ [**-s** _STACK_]
-> Cancel a pending release.
+> إلغاء إصدار معلق.
 
 **doctor**
 > Check local configuration, server connectivity, authentication, project scope, the selected stack, and Stackfile readiness. Remote state is left unchanged.

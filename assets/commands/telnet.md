@@ -24,7 +24,7 @@ TELNET protocol client
 
 ```telnet -l [username] [host]```
 
-**Set a custom escape character**
+**تعيين حرف الهروب مخصص**
 
 ```telnet -e [^X] [host]```
 

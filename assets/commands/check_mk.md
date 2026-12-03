@@ -8,7 +8,7 @@ IT infrastructure monitoring tool
 
 ```cmk -nv [hostname]```
 
-**Discover services on a host**
+**اكتشاف الخدمات على مضيف**
 
 ```cmk -I [hostname]```
 
@@ -77,7 +77,7 @@ IT infrastructure monitoring tool
 > Show the host's configuration.
 
 **-l**, **--list-hosts**
-> List all configured hosts.
+> قائمة كل المضيفين المهيأين.
 
 **-L**, **--list-checks**
 > List all available check plugins.

@@ -28,7 +28,7 @@ Execute files and package scripts
 
 ```bun run --print "[1 + 2]"```
 
-**Run with environment file**
+**تشغيل مع ملف البيئة**
 
 ```bun run --env-file [.env] [script.ts]```
 
@@ -53,7 +53,7 @@ The command can be shortened to just **bun** followed by the file or script name
 > Enable hot reloading instead of full restart on file changes.
 
 **--eval, -e** _code_
-> Evaluate argument as script
+> تقييم الوسيطة كبرنامج نصي
 
 **--print, -p** _code_
 > Evaluate and print result

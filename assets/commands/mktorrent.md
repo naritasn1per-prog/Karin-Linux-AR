@@ -8,7 +8,7 @@ creates BitTorrent metainfo files
 
 ```mktorrent -a [http://tracker.example.com/announce] [file]```
 
-**Create torrent from directory**
+**إنشاء سيل من الدليل**
 
 ```mktorrent -a [http://tracker.example.com/announce] [directory/]```
 

@@ -54,7 +54,7 @@ Stream records can include the old item image, new item image, or both, dependin
 > The Amazon Resource Name of the stream.
 
 **--table-name** _name_
-> Filter streams by table name.
+> تصفية تيارات حسب اسم الجدول.
 
 **--shard-id** _id_
 > The identifier of the shard to read.

@@ -12,7 +12,7 @@ queries package metadata
 
 ```mamba repoquery depends [package]```
 
-**Show what depends on package**
+**إظهار ما يعتمد على الحزمة**
 
 ```mamba repoquery whoneeds [package]```
 

@@ -96,7 +96,7 @@ List VirtualBox objects and information
 > Host USB devices and global USB filters.
 
 **systemproperties**
-> Global settings and limits.
+> الإعدادات العالمية وحدود.
 
 **cpu-profiles**
 > Known CPU profiles.

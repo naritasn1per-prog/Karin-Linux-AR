@@ -52,7 +52,7 @@ advanced clipboard manager
 > Toggle the main window visibility.
 
 **copy** _TEXT_
-> Copy text to the clipboard.
+> انسخ النص إلى الحافظة.
 
 **paste**
 > Paste current clipboard content.

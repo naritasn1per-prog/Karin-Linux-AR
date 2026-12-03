@@ -24,7 +24,7 @@ PostgreSQL table reclustering utility
 
 ```clusterdb --verbose [database_name]```
 
-**Cluster using a specific index**
+**عنقود باستخدام فهرس محدد**
 
 ```clusterdb --table [table_name] --index [index_name] [database_name]```
 

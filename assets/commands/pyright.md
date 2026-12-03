@@ -8,7 +8,7 @@ Static type checker for Python
 
 ```pyright```
 
-**Type check specific files**
+**نوع تحقق ملفات محددة**
 
 ```pyright [file.py]```
 
@@ -59,7 +59,7 @@ The tool implements the Python type system from PEP 484 and subsequent typing PE
 > Diagnostic level (basic, standard, strict).
 
 **--stats**
-> Show performance statistics.
+> إظهار إحصائيات الأداء.
 
 **--verifytypes** _package_
 > Verify package types.

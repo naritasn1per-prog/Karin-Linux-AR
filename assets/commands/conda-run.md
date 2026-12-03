@@ -23,7 +23,7 @@ environment command executor
 # PARAMETERS
 
 **-n**, **--name** _name_
-> Run in named environment.
+> تشغيل في بيئة اسمه.
 
 **-p**, **--prefix** _path_
 > Run in environment at path.

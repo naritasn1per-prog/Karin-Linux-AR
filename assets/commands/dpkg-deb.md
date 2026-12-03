@@ -50,13 +50,13 @@ Common use cases include examining unfamiliar packages for security auditing, ex
 > اعرض معلومات الحزمة
 
 **-W, --show** _archive_
-> Show package name and version
+> اعرض اسم الحزمة والإصدار
 
 **-c, --contents** _archive_
 > يسرد محتويات الأرشيف
 
 **-x, --extract** _archive_ _dir_
-> Extract files to directory
+> استخراج الملفات إلى الدليل
 
 **-X, --vextract** _archive_ _dir_
 > استخراج وقائمة الملفات
@@ -68,7 +68,7 @@ Common use cases include examining unfamiliar packages for security auditing, ex
 > Extract everything (data and control info)
 
 **-f, --field** _archive_ [_field_]
-> Show control file field values
+> اعرض ملف التحكم قيم الحقل
 
 **-b, --build** _dir_ [_archive_]
 > Build package from directory

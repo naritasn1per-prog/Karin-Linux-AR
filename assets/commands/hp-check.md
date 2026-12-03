@@ -16,7 +16,7 @@ verifies HPLIP installation and dependencies
 
 ```hp-check -r```
 
-**Check specific dependency**
+**تحقق من التبعية المحددة**
 
 ```hp-check -t```
 

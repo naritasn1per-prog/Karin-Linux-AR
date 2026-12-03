@@ -55,10 +55,10 @@ Open the **launcher dialog** for advanced options
 > Open dialog for advanced screenshot options
 
 **config**
-> Configure application settings
+> اضبط إعدادات التطبيق
 
 **-c, --clipboard**
-> Copy capture to clipboard
+> انسخ الالتقاط إلى الحافظة
 
 **-d, --delay** _ms_
 > Wait specified milliseconds before capture

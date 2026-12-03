@@ -8,7 +8,7 @@ nagios plugin for MQTT monitoring
 
 ```mqtt_check.py -H [broker.example.com]```
 
-**Check with authentication**
+**تحقق مع المصادقة**
 
 ```mqtt_check.py -H [host] -u [user] -p [password]```
 

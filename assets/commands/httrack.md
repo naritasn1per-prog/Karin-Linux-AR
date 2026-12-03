@@ -68,10 +68,10 @@ website copier that downloads websites to a local directory for offline browsing
 > Maximum number of files to download
 
 **-M** _N_, **--max-size** _N_
-> Maximum total size in bytes
+> الحد الأقصى لإجمالي الحجم بالبايت
 
 **-E** _N_, **--max-time** _N_
-> Maximum mirror time in seconds
+> الحد الأقصى لوقت المرآة بالثواني
 
 **-A** _N_, **--max-rate** _N_
 > Maximum transfer rate (bytes/second)

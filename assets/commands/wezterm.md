@@ -43,7 +43,7 @@ GPU-accelerated terminal emulator
 # PARAMETERS
 
 **start** [_--_] _CMD_
-> Start terminal with command.
+> بدء المحطة الطرفية مع الأمر.
 
 **cli spawn**
 > افتح لسان جديد.

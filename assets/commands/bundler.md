@@ -102,7 +102,7 @@ Since Ruby 2.6, Bundler is part of Ruby's standard library.
 > Exclude gem groups from installation
 
 **--deployment**
-> Install in deployment mode
+> تثبيت في وضع النشر
 
 # CONFIGURATION
 

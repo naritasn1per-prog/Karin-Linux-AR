@@ -12,7 +12,7 @@ Preview available FIGlet fonts
 
 ```showfigfonts "[Hello]"```
 
-**Show fonts from directory**
+**اعرض الخطوط من الدليل**
 
 ```showfigfonts -d [/usr/share/figlet]```
 

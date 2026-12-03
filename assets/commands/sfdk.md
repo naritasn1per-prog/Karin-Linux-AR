@@ -32,7 +32,7 @@ Sailfish OS application development toolkit
 
 ```sfdk config device=[device-name] && sfdk deploy --sdk```
 
-**Run a command on the device**
+**تشغيل أمر على الجهاز**
 
 ```sfdk device exec [command]```
 

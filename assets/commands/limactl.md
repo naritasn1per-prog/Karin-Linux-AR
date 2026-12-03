@@ -96,13 +96,13 @@ manages Lima Linux virtual machines
 > Remove protection from an instance.
 
 **factory-reset** _name_
-> Factory reset an instance.
+> مصنع إعادة تعيين مثيل.
 
 **template** _subcommand_
 > Manage templates (experimental).
 
 **info**
-> Show diagnostic information.
+> اعرض معلومات تشخيصية.
 
 **prune**
 > Prune garbage objects.

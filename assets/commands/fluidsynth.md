@@ -54,7 +54,7 @@ A real-time software MIDI synthesizer using SoundFont 2
 > Disable MIDI input.
 
 **-i**, **--no-shell**
-> Disable interactive shell.
+> عطّل القشرة التفاعلية.
 
 **-s**, **--server**
 > Run as background server process.

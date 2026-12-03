@@ -16,7 +16,7 @@ Command-line BitTorrent metainfo utility
 
 ```imdl torrent verify --input [path/to/content] [path/to/file.torrent]```
 
-**Create with a specific tracker**
+**إنشاء مع تعقب معين**
 
 ```imdl torrent create --input [path/to/content] --announce [udp://tracker.example.com:6969]```
 

@@ -62,7 +62,7 @@ Private certificate authority server
 > Initialize a new PKI and CA configuration.
 
 **certificate** _name_ _crt_ _key_
-> Request a new certificate.
+> اطلب شهادة جديدة.
 
 **renew** _crt_ _key_
 > تجديد شهادة.

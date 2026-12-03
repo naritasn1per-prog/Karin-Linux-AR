@@ -75,7 +75,7 @@ Layer 2 network protocol attack framework
 > Write packets to pcap file.
 
 **-attack** _NUM_
-> Attack number to execute.
+> رقم الهجوم لتنفيذه.
 
 # PROTOCOLS
 

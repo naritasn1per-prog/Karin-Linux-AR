@@ -55,7 +55,7 @@ Zsh enhanced text output built-in
 > Sort arguments in ascending or descending order.
 
 **-c**, **-C** _cols_
-> Print arguments in columns.
+> طباعة الوسيطات في الأعمدة.
 
 **-s**
 > Place the results in the history list.

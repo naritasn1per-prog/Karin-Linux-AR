@@ -50,7 +50,7 @@ Activate **Serial-over-LAN** console
 > Interactive IPMI shell
 
 **sensor**
-> Display sensor information
+> عرض معلومات الاستشعار
 
 **chassis**
 > Chassis commands (power, status, identify)
@@ -59,7 +59,7 @@ Activate **Serial-over-LAN** console
 > Configure LAN settings
 
 **user**
-> User management commands
+> أوامر إدارة المستخدم
 
 **sol**
 > Serial-over-LAN commands

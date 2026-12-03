@@ -76,7 +76,7 @@ This command exists only on Omarchy. Other Arch systems do not ship it.
 > Open the Omarchy menu, optionally jumping to a node such as **style.theme**.
 
 **debug**
-> Print diagnostics for support.
+> طباعة التشخيص للدعم.
 
 **pkg add** / **pkg drop**
 > Install or remove packages through Omarchy's package helpers.

@@ -62,7 +62,7 @@ CI/CD job execution agent for GitLab
 > Restart the runner service.
 
 **status**
-> Show runner service status.
+> إظهار حالة خدمة عداء.
 
 **run**
 > Run the runner in foreground.
@@ -80,7 +80,7 @@ CI/CD job execution agent for GitLab
 > Reset a runner's authentication token.
 
 **install**
-> Install as system service.
+> تثبيت كخدمة النظام.
 
 **uninstall**
 > إزالة خدمة النظام.

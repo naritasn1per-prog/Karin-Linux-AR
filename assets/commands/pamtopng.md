@@ -16,7 +16,7 @@ Convert PAM images to PNG format
 
 ```pamtopng -interlace [input.pam] > [output.png]```
 
-**Convert with transparency**
+**تحويل مع الشفافية**
 
 ```pamtopng -transparent [white] [input.pam] > [output.png]```
 

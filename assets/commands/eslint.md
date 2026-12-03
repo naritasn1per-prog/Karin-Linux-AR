@@ -39,7 +39,7 @@ pluggable JavaScript and TypeScript linter
 # PARAMETERS
 
 _FILES_
-> Files or directories to lint.
+> الملفات أو الدلائل إلى الوبر.
 
 **--fix**
 > إصلاح المشاكل تلقائيا.

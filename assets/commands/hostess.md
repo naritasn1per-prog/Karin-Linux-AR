@@ -35,7 +35,7 @@ idempotent command-line tool for managing /etc/hosts
 # SUBCOMMANDS
 
 **add** _hostname_ _ip_
-> Add or update host entry.
+> إضافة أو تحديث إدخال المضيف.
 
 **rm** _hostname_
 > أزل إدخال المضيف.

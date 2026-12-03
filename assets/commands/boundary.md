@@ -79,7 +79,7 @@ Secure identity-based remote access to infrastructure.
 > View users.
 
 **logout**
-> Clear stored credentials.
+> امسح بيانات الاعتماد المخزنة.
 
 **version**
 > يعرض معلومات الإصدار.

@@ -43,7 +43,7 @@ The resulting system is minimal but functional, suitable for further customizati
 > Target architecture (amd64, i386, arm64, etc.)
 
 **--include** _packages_
-> Additional packages to install
+> حزم إضافية لتثبيت
 
 **--exclude** _packages_
 > Packages to exclude

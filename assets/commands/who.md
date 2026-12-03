@@ -16,7 +16,7 @@ Show logged-in users
 
 ```who -H```
 
-**Show login time and idle time**
+**أظهر وقت تسجيل الدخول ووقت الخمول**
 
 ```who -u```
 

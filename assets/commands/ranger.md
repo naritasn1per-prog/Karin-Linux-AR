@@ -40,7 +40,7 @@ Terminal file manager with vim keybindings
 > Write last visited directory to target file on exit
 
 **--show-hidden**
-> Show hidden files by default
+> اعرض الملفات المخفية افتراضياً
 
 **--cmd**=_command_
 > Execute ranger command after startup

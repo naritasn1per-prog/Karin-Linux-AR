@@ -61,7 +61,7 @@ command-line client for IVPN service
 > Country code for server.
 
 **-fastest**
-> Connect to fastest server.
+> الاتصال بأسرع خادم.
 
 **login** _ACCOUNT_ID_
 > Authenticate with IVPN account.

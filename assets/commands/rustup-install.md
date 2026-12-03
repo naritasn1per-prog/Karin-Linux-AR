@@ -24,7 +24,7 @@ install a Rust toolchain
 
 ```rustup install stable --profile minimal```
 
-**Install and add components**
+**تثبيت وإضافة مكونات**
 
 ```rustup install nightly --component rust-src --component rust-analyzer```
 

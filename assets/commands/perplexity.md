@@ -8,7 +8,7 @@ command-line interface for Perplexity AI, enabling terminal-based
 
 ```perplexity "What is quantum computing?"```
 
-**Ask with a specific model**
+**اسأل مع نموذج معين**
 
 ```perplexity -m [sonar-pro] "[question]"```
 

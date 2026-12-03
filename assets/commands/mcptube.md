@@ -91,7 +91,7 @@ YouTube video knowledge engine with transcripts and vision
 > بحث محتوى ويكي
 
 **wiki toc**
-> Show wiki table of contents
+> اعرض جدول محتويات الويكي
 
 **wiki history** _slug_
 > Show the version history of a wiki page

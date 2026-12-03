@@ -16,7 +16,7 @@ Query SCSI device inquiry data
 
 ```sudo sg_inq --vpd --page=[0x83] [/dev/sda]```
 
-**Output response in hexadecimal**
+**استجابة الإخراج في سداسي عشري**
 
 ```sudo sg_inq --hex [/dev/sda]```
 

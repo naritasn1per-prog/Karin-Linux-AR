@@ -20,7 +20,7 @@ creates virtual raster mosaics
 
 ```gdalbuildvrt -overwrite [output.vrt] [*.tif]```
 
-**Create with band selection**
+**إنشاء مع اختيار الفرقة**
 
 ```gdalbuildvrt -b [1] -b [2] -b [3] [output.vrt] [input.tif]```
 

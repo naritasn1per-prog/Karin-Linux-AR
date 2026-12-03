@@ -8,7 +8,7 @@ allows viewing multiple log files in a single terminal window
 
 ```multitail [file1.log] [file2.log]```
 
-**Split screen horizontally**
+**تقسيم الشاشة أفقيا**
 
 ```multitail -s 2 [file1.log] [file2.log]```
 
@@ -65,7 +65,7 @@ The tool provides filtering, searching, and highlighting capabilities for effect
 > إضافة ملف في نافذة جديدة.
 
 **-n** _lines_
-> Number of lines per window.
+> عدد الخطوط لكل نافذة.
 
 **-m** _lines_
 > Scrollback buffer size.

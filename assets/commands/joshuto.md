@@ -8,7 +8,7 @@ Ranger-like terminal file manager written in Rust
 
 ```joshuto```
 
-**Launch in a specific directory**
+**إطلاق في دليل محدد**
 
 ```joshuto [path/to/directory]```
 

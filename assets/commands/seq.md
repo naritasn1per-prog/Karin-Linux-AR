@@ -24,7 +24,7 @@ Print a sequence of numbers
 
 ```seq -w 1 100```
 
-**Generate with custom separator**
+**توليد مع فاصل مخصص**
 
 ```seq -s ", " 1 5```
 
@@ -42,7 +42,7 @@ _last_
 > Generate from 1 to last
 
 _first_ _last_
-> Generate from first to last
+> توليد من الأول إلى الأخير
 
 _first_ _increment_ _last_
 > Generate from first to last with specified increment

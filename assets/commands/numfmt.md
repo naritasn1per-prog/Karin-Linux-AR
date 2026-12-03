@@ -75,7 +75,7 @@ converts numbers to and from human-readable representations
 > Short for --delimiter.
 
 **--debug**
-> Print conversion warnings.
+> طباعة تحذيرات التحويل.
 
 # DESCRIPTION
 

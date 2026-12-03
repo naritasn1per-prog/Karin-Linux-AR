@@ -32,7 +32,7 @@ Automated PHP code refactoring and upgrades
 
 ```vendor/bin/rector validate-config```
 
-**Clear cache before processing**
+**مسح ذاكرة التخزين المؤقت قبل المعالجة**
 
 ```vendor/bin/rector process --clear-cache```
 

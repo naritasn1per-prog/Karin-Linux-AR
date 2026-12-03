@@ -47,7 +47,7 @@ Web browser with both text and graphics mode support
 > Graphics mode resolution and color depth (e.g., 1024x768x24).
 
 **-depth** _N_
-> Color depth in graphics mode.
+> عمق اللون في وضع الرسومات.
 
 **-anonymous**
 > Anonymous browsing mode (disables local file access and bookmarks).

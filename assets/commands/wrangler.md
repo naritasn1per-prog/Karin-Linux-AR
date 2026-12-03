@@ -8,7 +8,7 @@ Cloudflare Workers CLI tool
 
 ```wrangler init [project-name]```
 
-**Start local development server**
+**بدء خادم التنمية المحلية**
 
 ```wrangler dev```
 

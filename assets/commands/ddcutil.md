@@ -50,7 +50,7 @@ Common use cases include scripting brightness adjustments based on time of day, 
 > Show VCP feature information
 
 **capabilities**
-> Query display capabilities
+> قدرات عرض الاستعلام
 
 # VCP FEATURES
 

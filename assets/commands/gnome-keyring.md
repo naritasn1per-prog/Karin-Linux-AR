@@ -8,7 +8,7 @@ secure password and key storage daemon
 
 ```gnome-keyring-daemon --start```
 
-**Start with specific components**
+**ابدأ بمكونات محددة**
 
 ```gnome-keyring-daemon --start --components=secrets,ssh```
 

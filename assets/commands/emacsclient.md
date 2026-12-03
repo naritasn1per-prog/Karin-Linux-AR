@@ -32,7 +32,7 @@ connect to running Emacs server for fast editing
 
 ```emacsclient -cn [file.txt]```
 
-**Connect to specific socket**
+**الاتصال بمقبس معين**
 
 ```emacsclient -s [server_name] [file.txt]```
 

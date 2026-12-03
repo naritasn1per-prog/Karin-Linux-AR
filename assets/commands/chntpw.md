@@ -35,7 +35,7 @@ The tool works by modifying the Windows SAM (Security Account Manager) database 
 > اختر مستخدما لتحرير
 
 **-i**
-> Interactive mode with menu
+> الوضع التفاعلي مع القائمة
 
 **-e**
 > وضع محرر التسجيل

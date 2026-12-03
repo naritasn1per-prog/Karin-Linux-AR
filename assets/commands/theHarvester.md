@@ -12,7 +12,7 @@ OSINT email and subdomain gatherer
 
 ```theHarvester -d [example.com] -b [crtsh,certspotter]```
 
-**Limit the number of results**
+**الحد من عدد النتائج**
 
 ```theHarvester -d [example.com] -b [crtsh] -l [100]```
 

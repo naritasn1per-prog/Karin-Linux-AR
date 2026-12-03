@@ -72,7 +72,7 @@ Display a **countdown** of 10 seconds before taking screenshot
 > Include mouse pointer in screenshot
 
 **-o**, **--overwrite**
-> Overwrite file if it exists
+> الكتابة فوق الملف إذا كان موجودا
 
 # DESCRIPTION
 

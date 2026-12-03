@@ -16,7 +16,7 @@ Trash CLI tool written in Go
 
 ```gomi -l```
 
-**Empty the trash permanently**
+**قم بإفراغ القمامة بشكل دائم**
 
 ```gomi --empty```
 

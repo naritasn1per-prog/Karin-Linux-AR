@@ -66,7 +66,7 @@ interactive toplevel for OCaml, a statically-typed functional programming
 > يطبع الإصدار.
 
 **-vnum**
-> Print version number only.
+> طباعة رقم الإصدار فقط.
 
 **-help**
 > يعرض المساعدة.

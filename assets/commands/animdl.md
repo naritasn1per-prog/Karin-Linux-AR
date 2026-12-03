@@ -62,7 +62,7 @@ The tool emphasizes speed and reliability, with parallel downloading capabilitie
 > Specific provider to use
 
 **--index** _n_
-> Select search result by index
+> حدد نتيجة البحث حسب الفهرس
 
 **-a**, **--auto**
 > Auto-select first result

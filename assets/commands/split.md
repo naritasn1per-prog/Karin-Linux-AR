@@ -63,7 +63,7 @@ Divide files into smaller pieces
 > Append additional suffix to file names
 
 **-x**, **--hex-suffixes**
-> Use hexadecimal suffixes
+> استخدم اللواحق السداسية العشرية
 
 # DESCRIPTION
 

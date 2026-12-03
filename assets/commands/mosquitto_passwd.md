@@ -4,11 +4,11 @@ manages password files for the Mosquitto MQTT broker
 
 # TLDR
 
-**Create password file with user**
+**إنشاء ملف كلمة المرور مع المستخدم**
 
 ```mosquitto_passwd -c [passwordfile] [username]```
 
-**Add user to existing file**
+**إضافة مستخدم إلى ملف موجود**
 
 ```mosquitto_passwd [passwordfile] [username]```
 
@@ -27,7 +27,7 @@ manages password files for the Mosquitto MQTT broker
 # PARAMETERS
 
 **-c**
-> Create new password file.
+> إنشاء جديد كلمة مرور ملفّ.
 
 **-D**
 > Delete user from file.

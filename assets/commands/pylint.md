@@ -12,7 +12,7 @@ Analyze Python code for errors and style
 
 ```pylint --rcfile=[.pylintrc] [file.py]```
 
-**Disable specific warnings**
+**تعطيل التحذيرات المحددة**
 
 ```pylint --disable=[C0114] [file.py]```
 

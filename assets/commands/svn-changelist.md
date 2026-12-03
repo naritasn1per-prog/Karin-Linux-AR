@@ -8,7 +8,7 @@ Group Subversion working copy files
 
 ```svn changelist [mychangelist] [file1] [file2]```
 
-**Remove files from changelist**
+**إزالة الملفات من قائمة التغيير**
 
 ```svn changelist --remove [file1]```
 

@@ -32,7 +32,7 @@ terminal calendar application
 
 ```khal import [event.ics]```
 
-**Show events for a date range**
+**اعرض الأحداث لنطاق التاريخ**
 
 ```khal list [2024-01-15] [7d]```
 

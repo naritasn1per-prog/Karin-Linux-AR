@@ -60,10 +60,10 @@ nftables uses a hierarchy of tables, chains, and rules. Address families include
 > Delete a rule by its handle
 
 **flush ruleset**
-> Remove all rules and tables
+> إزالة جميع القواعد والجداول
 
 **--handle**
-> Show rule handles for deletion
+> اعرض قاعدة مقابض للحذف
 
 **--numeric**
 > Show numeric output (no name resolution)

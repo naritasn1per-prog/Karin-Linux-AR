@@ -8,7 +8,7 @@ embedded analytical database engine
 
 ```duckdb```
 
-**Open or create a database file**
+**افتح أو أنشئ ملف قاعدة بيانات**
 
 ```duckdb [path/to/database.db]```
 
@@ -95,7 +95,7 @@ embedded analytical database engine
 > Output results in HTML format.
 
 **-list**
-> Output results in list format.
+> نتائج الإخراج في شكل قائمة.
 
 **-separator** _SEP_
 > Set column separator (default: |).

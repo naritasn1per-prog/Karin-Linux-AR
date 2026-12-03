@@ -73,7 +73,7 @@ windows password cracker that uses rainbow tables to recover passwords from LM
 > Specify configuration file
 
 **-e**
-> Do not display empty passwords
+> لا تعرض كلمات مرور فارغة
 
 **-i**
 > Hide usernames in output
@@ -100,7 +100,7 @@ windows password cracker that uses rainbow tables to recover passwords from LM
 > Display statistics
 
 **-D**
-> Display debugging information
+> عرض معلومات تصحيح الأخطاء
 
 **-h**
 > يعرض المساعدة

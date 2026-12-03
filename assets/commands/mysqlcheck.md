@@ -4,7 +4,7 @@ checks, repairs, and optimizes MySQL tables
 
 # TLDR
 
-**Check all tables in database**
+**تحقق من جميع الجداول في قاعدة البيانات**
 
 ```mysqlcheck -u [user] -p [database]```
 

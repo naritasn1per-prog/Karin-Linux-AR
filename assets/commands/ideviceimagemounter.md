@@ -4,7 +4,7 @@ mounts disk images on iOS devices
 
 # TLDR
 
-**Mount developer disk image**
+**جبل المطور صورة القرص**
 
 ```ideviceimagemounter [DeveloperDiskImage.dmg]```
 

@@ -12,7 +12,7 @@ Syntax-aware grep and code editing tool
 
 ```echo 'hello' | srgn --upper '.*'```
 
-**Delete matching characters**
+**احذف الأحرف المطابقة**
 
 ```echo 'Hello World!' | srgn --delete '[!]'```
 

@@ -63,7 +63,7 @@ Packages are installed in isolated subsystems based on Podman containers. Applic
 > Remove packages from a subsystem
 
 **run**
-> Run a command in a subsystem
+> تشغيل أمر في نظام فرعي
 
 **search**
 > Search for packages in a subsystem

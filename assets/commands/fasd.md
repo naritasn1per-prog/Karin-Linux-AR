@@ -57,7 +57,7 @@ The tool integrates with the shell to track cd and file access, enabling fast na
 > Execute command on result.
 
 **-a**
-> Match files and directories.
+> ملفات المباراة والدلائل.
 
 **-d**
 > Match directories only.
@@ -75,7 +75,7 @@ The tool integrates with the shell to track cd and file access, enabling fast na
 > إضافة مسار إلى قاعدة البيانات.
 
 **-D**
-> Remove path from database.
+> إزالة المسار من قاعدة البيانات.
 
 # ALIASES (shell init)
 

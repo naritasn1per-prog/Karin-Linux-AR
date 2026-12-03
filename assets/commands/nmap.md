@@ -40,7 +40,7 @@ Network exploration and security auditing tool
 
 ```nmap -p- [host]```
 
-**Save output in all formats**
+**احفظ الإخراج بجميع التنسيقات**
 
 ```nmap -oA [output_basename] [host]```
 

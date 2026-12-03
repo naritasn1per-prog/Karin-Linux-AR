@@ -72,7 +72,7 @@ pwgen is commonly used for creating initial passwords, generating secrets for sc
 > Avoid ambiguous characters (0O1lI).
 
 **-1**
-> Print one password per line.
+> طباعة كلمة مرور واحدة لكل سطر.
 
 **-v**, **--no-vowels**
 > No vowels (avoid offensive words).

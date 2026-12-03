@@ -12,7 +12,7 @@ MySQL client with autocompletion and syntax highlighting
 
 ```mycli -h [hostname] -u [username] [database]```
 
-**Connect with password prompt**
+**الاتصال مع موجه كلمة المرور**
 
 ```mycli -u [username] -p [database]```
 
@@ -43,7 +43,7 @@ MySQL client with autocompletion and syntax highlighting
 # PARAMETERS
 
 _DATABASE_
-> Database name to connect.
+> اسم قاعدة البيانات للاتصال.
 
 **-h** _HOST_
 > MySQL server hostname.

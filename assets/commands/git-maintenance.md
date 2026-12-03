@@ -20,7 +20,7 @@ Automated repository optimization
 
 ```git maintenance run --schedule```
 
-**Stop background maintenance**
+**إيقاف صيانة الخلفية**
 
 ```git maintenance stop```
 

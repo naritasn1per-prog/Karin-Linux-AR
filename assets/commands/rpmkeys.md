@@ -35,7 +35,7 @@ Manage RPM package signing keys
 > Verify package signatures
 
 **-v, --verbose**
-> Provide more detailed output
+> توفير إخراج أكثر تفصيلا
 
 # DESCRIPTION
 

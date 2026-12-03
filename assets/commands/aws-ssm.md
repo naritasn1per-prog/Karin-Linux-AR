@@ -68,10 +68,10 @@ The SSM Agent must be installed on instances for most operations. It comes pre-i
 > Get command execution results.
 
 **get-parameter**
-> Retrieve a parameter value.
+> استرجع قيمة المعلمة.
 
 **put-parameter**
-> Create or update a parameter.
+> إنشاء معلمة أو تحديثها.
 
 **get-parameters-by-path**
 > List parameters under a path.

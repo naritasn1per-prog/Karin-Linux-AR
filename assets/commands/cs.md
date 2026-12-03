@@ -20,7 +20,7 @@ Scala artifact fetcher and application launcher
 
 ```cs fetch [com.lihaoyi::ammonite:2.5.9]```
 
-**Update installed applications**
+**تحديث التطبيقات المثبتة**
 
 ```cs update```
 

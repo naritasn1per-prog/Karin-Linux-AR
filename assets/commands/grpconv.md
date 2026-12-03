@@ -8,7 +8,7 @@ convert to shadow group format
 
 ```sudo grpconv```
 
-**Check current status first**
+**تحقق من الحالة الحالية أولاً**
 
 ```ls -la /etc/gshadow```
 

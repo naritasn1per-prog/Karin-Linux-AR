@@ -82,7 +82,7 @@ command-line HTTP client from the LWP suite
 > Timeout.
 
 **-a**
-> Use text mode for content.
+> استخدم وضع النص للمحتوى.
 
 # DESCRIPTION
 

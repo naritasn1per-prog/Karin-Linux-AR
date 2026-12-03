@@ -20,7 +20,7 @@ Fast terminal Excel viewer with interactive TUI
 
 ```xleak [data.xlsx] --export json > [output.json]```
 
-**List all tables in a workbook**
+**قائمة بجميع الجداول في مصنف**
 
 ```xleak [workbook.xlsx] --list-tables```
 
@@ -79,7 +79,7 @@ Fast terminal Excel viewer with interactive TUI
 > Copy cell value to clipboard.
 
 **C**
-> Copy entire row to clipboard.
+> انسخ الصف بأكمله إلى الحافظة.
 
 **Tab** / **Shift+Tab**
 > Switch between sheets.

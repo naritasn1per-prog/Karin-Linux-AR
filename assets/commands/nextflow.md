@@ -66,7 +66,7 @@ Data-driven workflow orchestration for scalable scientific pipelines
 > Clean up work directories from past executions.
 
 **drop** _PROJECT_
-> Delete a local project cache.
+> احذف مخبأ مشروع محلي.
 
 **list**
 > List downloaded pipeline projects.

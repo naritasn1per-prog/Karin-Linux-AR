@@ -12,7 +12,7 @@ Toolkit for collecting code coverage and metrics
 
 ```octocov badge coverage --out [coverage.svg]```
 
-**Compare two coverage reports**
+**قارن بين تقريرين للتغطية**
 
 ```octocov diff [report_a] [report_b]```
 

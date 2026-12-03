@@ -24,7 +24,7 @@ provides fast file synchronization and network forwarding for development
 
 ```mutagen sync terminate [session_name]```
 
-**Create with ignore patterns**
+**إنشاء مع أنماط تجاهل**
 
 ```mutagen sync create --ignore "*.log" [/local] [remote:/path]```
 

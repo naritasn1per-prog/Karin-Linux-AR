@@ -28,7 +28,7 @@ Compiler for the Haskell functional programming language
 
 ```ghc -j [file.hs]```
 
-**Enable a language extension**
+**مكّن امتداد لغة**
 
 ```ghc -XOverloadedStrings [file.hs]```
 
@@ -48,7 +48,7 @@ _FILES_
 > Compile to object file only.
 
 **-O**, **-O1**
-> Enable standard optimization.
+> تمكين التحسين القياسي.
 
 **-O2**
 > Enable aggressive optimization with additional passes.

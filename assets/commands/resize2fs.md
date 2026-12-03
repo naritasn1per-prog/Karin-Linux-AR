@@ -49,7 +49,7 @@ Resize to **specific size** with progress
 > أظهر شريط التقدم
 
 **-P**
-> Print minimum size and exit
+> طباعة الحد الأدنى لحجم والخروج
 
 **-s**
 > Disable 64-bit block numbers

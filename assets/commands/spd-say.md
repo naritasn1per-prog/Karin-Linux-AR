@@ -82,7 +82,7 @@ Text-to-speech via Speech Dispatcher
 > Wait until speech is finished
 
 **-S**, **--stop**
-> Stop any speech in progress
+> أوقف أي خطاب قيد التقدم
 
 **-C**, **--cancel**
 > Cancel current speech

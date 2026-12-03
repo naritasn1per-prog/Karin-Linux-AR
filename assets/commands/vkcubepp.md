@@ -8,7 +8,7 @@ Vulkan cube demo in C++
 
 ```vkcubepp```
 
-**Run with validation layers**
+**تشغيل مع طبقات التحقق من الصحة**
 
 ```vkcubepp --validate```
 

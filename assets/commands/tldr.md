@@ -31,7 +31,7 @@ Simplified community-maintained man pages
 # PARAMETERS
 
 **-u**, **--update**
-> Update the local page cache
+> تحديث ذاكرة التخزين المؤقت للصفحة المحلية
 
 **-l**, **--list**
 > List all available commands

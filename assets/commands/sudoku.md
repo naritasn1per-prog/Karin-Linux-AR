@@ -73,7 +73,7 @@ Terminal-based ncurses Sudoku game (nudoku)
 > Move cursor
 
 **1-9**
-> Enter a number in current cell
+> أدخل رقماً في الخلية الحالية
 
 **x**, **Delete** or **Backspace**
 > امسح الخلية الحالية

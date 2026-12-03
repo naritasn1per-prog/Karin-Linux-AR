@@ -12,7 +12,7 @@ Gradle project properties viewer
 
 ```./gradlew properties```
 
-**Set property via command line**
+**تعيين الخاصية عبر سطر الأوامر**
 
 ```gradle build -PmyProp=value```
 

@@ -127,7 +127,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **config set** \<key\> \<value\>
 
-> Change a configuration value.
+> غيّر قيمة التهيئة.
 
 # PARAMETERS
 
@@ -153,7 +153,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **--runtime none**
 
-> Skip local model inference.
+> تخطي الاستدلال نموذج المحلية.
 
 # CONFIGURATION
 

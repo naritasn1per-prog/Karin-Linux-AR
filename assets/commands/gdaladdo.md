@@ -12,7 +12,7 @@ builds raster overview pyramids
 
 ```gdaladdo [image.tif] [2] [4] [8] [16]```
 
-**Build using average resampling**
+**بناء باستخدام متوسط إعادة أخذ العينات**
 
 ```gdaladdo -r average [image.tif]```
 
@@ -34,7 +34,7 @@ builds raster overview pyramids
 > Resampling method (nearest, average, gauss, cubic).
 
 **-ro**
-> Create external overview file.
+> إنشاء ملف نظرة عامة خارجي.
 
 **--config** _key_ _value_
 > Set configuration option.

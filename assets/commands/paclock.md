@@ -59,7 +59,7 @@ Display **help**
 > Do not treat a missing lock file as an error when unlocking
 
 **--lockfile** _path_
-> Use alternate lock file path
+> استخدم مسار ملف القفل البديل
 
 **--config** _file_
 > Use alternate pacman configuration file

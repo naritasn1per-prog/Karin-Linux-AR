@@ -16,7 +16,7 @@ modify completion options dynamically in Bash
 
 ```compopt +o default```
 
-**Add space after completion**
+**إضافة مساحة بعد الانتهاء**
 
 ```compopt -o nospace```
 

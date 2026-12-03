@@ -4,7 +4,7 @@ verifies Perl installation
 
 # TLDR
 
-**Run installation verification**
+**تشغيل التحقق من التثبيت**
 
 ```perlivp```
 

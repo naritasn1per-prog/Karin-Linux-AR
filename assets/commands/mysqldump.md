@@ -58,7 +58,7 @@ creates logical backups of MySQL databases
 > Dump all databases.
 
 **--databases**, **-B**
-> Dump multiple named databases.
+> تفريغ قواعد بيانات متعددة مسمى.
 
 **--no-data**, **-d**
 > Don't dump table data.

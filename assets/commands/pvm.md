@@ -63,7 +63,7 @@ PVM provides a single logical parallel computer from networked workstations, mak
 > Remove hosts from the virtual machine.
 
 **echo** _args_
-> Echo arguments to the console.
+> حجج صدى إلى وحدة التحكم.
 
 **export** _VAR_
 > Add environment variables to the spawn export list.

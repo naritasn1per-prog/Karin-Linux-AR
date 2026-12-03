@@ -8,7 +8,7 @@ ImageMagick 6 version of the import screen capture tool
 
 ```import.im6 screenshot.png```
 
-**Capture by clicking window**
+**التقاط بالنقر فوق نافذة**
 
 ```import.im6 window.png```
 

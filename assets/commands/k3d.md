@@ -8,7 +8,7 @@ runs K3s Kubernetes clusters in Docker
 
 ```k3d cluster create [name]```
 
-**Create with multiple nodes**
+**إنشاء مع عقد متعددة**
 
 ```k3d cluster create [name] --agents [3]```
 

@@ -24,7 +24,7 @@ Execute a command within an Apptainer container.
 
 ```apptainer exec docker://[image:tag] [command]```
 
-**Run with isolated network**
+**تشغيل مع شبكة معزولة**
 
 ```apptainer exec --net --network none [container.sif] [command]```
 

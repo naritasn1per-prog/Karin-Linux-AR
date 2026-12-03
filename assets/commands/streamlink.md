@@ -4,11 +4,11 @@ Pipe live streams to media players
 
 # TLDR
 
-**Open stream in default player**
+**افتح دفق في المشغل الافتراضي**
 
 ```streamlink [URL] [best]```
 
-**Open stream in specific player**
+**فتح تيار في لاعب معين**
 
 ```streamlink --player [mpv] [URL] [best]```
 
@@ -20,7 +20,7 @@ Pipe live streams to media players
 
 ```streamlink -o [output.ts] [URL] [best]```
 
-**Open with specific quality**
+**فتح مع نوعية محددة**
 
 ```streamlink [URL] [720p]```
 

@@ -75,7 +75,7 @@ Self-hosted Git service with web interface
 > Gitea's base working directory.
 
 **-C**, **--custom-path** _PATH_
-> Path to the custom folder.
+> المسار إلى المجلد المخصص.
 
 **--port** _PORT_
 > Server port (web command).

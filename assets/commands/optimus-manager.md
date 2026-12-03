@@ -41,7 +41,7 @@ manages GPU switching on laptops with Nvidia Optimus technology
 > Skip the confirmation before logging out.
 
 **--status**
-> Print the current status.
+> اطبع الحالة الحالية.
 
 **--print-mode**, **--current-mode**
 > Print the current GPU mode.

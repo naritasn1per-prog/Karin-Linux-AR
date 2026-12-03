@@ -56,7 +56,7 @@ Pronounceable passwords are easier to remember but potentially less secure. Rand
 > Character classes: S=special, N=numeric, C=capital, L=lowercase. Prefix with uppercase to require the class.
 
 **-E** _chars_
-> Exclude specific characters
+> استبعاد أحرف محددة
 
 **-r** _file_
 > Check against dictionary file for password filtering

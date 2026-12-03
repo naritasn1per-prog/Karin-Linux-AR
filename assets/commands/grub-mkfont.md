@@ -12,7 +12,7 @@ convert fonts to GRUB PF2 format
 
 ```grub-mkfont -s [16] -o [font16.pf2] [input.ttf]```
 
-**Include specific characters**
+**تضمين أحرف محددة**
 
 ```grub-mkfont --range=[0x0-0xff] -o [font.pf2] [input.ttf]```
 

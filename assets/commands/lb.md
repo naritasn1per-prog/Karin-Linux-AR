@@ -28,7 +28,7 @@ creates Debian live system images
 
 ```lb config --distribution [trixie] --archive-areas "[main contrib non-free-firmware]"```
 
-**Build a specific image type**
+**بناء نوع صورة محدد**
 
 ```lb config --binary-image [iso-hybrid]```
 

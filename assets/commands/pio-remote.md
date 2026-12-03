@@ -30,7 +30,7 @@ enables remote development with PlatformIO
 > Manage remote agent (start, list).
 
 **device** _action_
-> Remote device operations.
+> عمليات الجهاز عن بعد.
 
 **run**
 > Run remote build/upload.

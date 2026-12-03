@@ -43,7 +43,7 @@ general-purpose command-line fuzzy finder
 # PARAMETERS
 
 **-m**, **--multi**
-> Enable multiple selection.
+> مكّن تحديد متعدد.
 
 **--preview** _CMD_
 > Preview command.

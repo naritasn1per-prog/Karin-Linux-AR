@@ -28,7 +28,7 @@ CLI for the Cradle PHP framework
 
 ```cradle sql build```
 
-**Connect to a configured server**
+**اتصل بخادم مهيأ**
 
 ```cradle connect [app-1]```
 

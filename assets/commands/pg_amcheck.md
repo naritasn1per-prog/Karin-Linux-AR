@@ -8,7 +8,7 @@ checks PostgreSQL database corruption using Access Method verification
 
 ```pg_amcheck --all```
 
-**Check a specific database**
+**تحقق من قاعدة بيانات محددة**
 
 ```pg_amcheck -d [database]```
 

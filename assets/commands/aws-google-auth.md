@@ -41,7 +41,7 @@ The tool authenticates against Google, retrieves a SAML assertion, and exchanges
 # PARAMETERS
 
 **-u, --username**
-> Google account email address
+> عنوان بريد حساب جوجل الإلكتروني
 
 **-I, --idp-id**
 > Google Identity Provider ID

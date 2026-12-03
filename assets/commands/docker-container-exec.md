@@ -57,7 +57,7 @@ execute a command in a running container
 > قراءة متغيرات البيئة من ملف.
 
 **-d**, **--detach**
-> Run command in the background.
+> تشغيل الأمر في الخلفية.
 
 **--detach-keys** _string_
 > Override the key sequence for detaching a container.

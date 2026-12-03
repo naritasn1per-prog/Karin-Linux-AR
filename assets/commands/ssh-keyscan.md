@@ -12,7 +12,7 @@ Gather SSH public host keys from servers
 
 ```ssh-keyscan -p [port] [hostname]```
 
-**Scan for specific key type**
+**مسح لنوع مفتاح معين**
 
 ```ssh-keyscan -t ed25519 [hostname]```
 

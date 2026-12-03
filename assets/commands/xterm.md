@@ -64,7 +64,7 @@ Open using a **specific font** and size
 > Number of lines to save in scrollback
 
 **-e** _program_ [_args_]
-> Run program instead of shell
+> تشغيل البرنامج بدلا من شل
 
 **-hold**
 > Keep window open after command exits

@@ -38,7 +38,7 @@ Prune unreachable objects from the object database
 > Do not remove anything, just report what would be removed.
 
 **-v**, **--verbose**
-> Report all removed objects.
+> الإبلاغ عن جميع الكائنات التي تمت إزالتها.
 
 **--progress**
 > Show progress while pruning.

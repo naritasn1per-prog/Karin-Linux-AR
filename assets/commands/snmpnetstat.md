@@ -12,7 +12,7 @@ Display remote network status via SNMP
 
 ```snmpnetstat -v [2c] -c [public] -Cr [host]```
 
-**Show interface statistics**
+**اعرض احصائيات الواجهة**
 
 ```snmpnetstat -v [2c] -c [public] -Ci [host]```
 

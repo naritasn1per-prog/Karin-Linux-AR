@@ -44,7 +44,7 @@ Set **block size**
 > Do not compress inode table
 
 **-noD**
-> Do not compress data blocks
+> لا تضغط كتل البيانات
 
 **-noF**
 > Do not compress fragment blocks
@@ -83,7 +83,7 @@ Set **block size**
 > أظهر شريط التقدم
 
 **-info**
-> Print files as they are added
+> طباعة الملفات كما يتم إضافتها
 
 # DESCRIPTION
 

@@ -40,7 +40,7 @@ manages Proxmox VE High Availability services
 > Remove service from HA.
 
 **set** _sid_ [_options_]
-> Configure service options.
+> اضبط خيارات الخدمة.
 
 **migrate** _sid_ _node_
 > Migrate service to node.
@@ -55,7 +55,7 @@ manages Proxmox VE High Availability services
 > Desired state (started, stopped, disabled).
 
 **--max_restart** _n_
-> Maximum restart attempts.
+> أقصى محاولات إعادة التشغيل.
 
 **--max_relocate** _n_
 > Maximum relocate attempts.

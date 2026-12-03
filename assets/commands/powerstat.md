@@ -46,7 +46,7 @@ Enable **all** statistics
 > Use Intel RAPL interface instead of battery
 
 **-d**
-> Show distribution statistics
+> اعرض إحصائيات التوزيع
 
 **-z**
 > Show zero/idle power estimate

@@ -34,7 +34,7 @@ Set **working directory**
 > افتح في نافذة جديدة
 
 **--tab**
-> Open new tab in last window
+> افتح لسان جديد في النافذة الأخيرة
 
 **-x, --execute _command_**
 > Execute command in new terminal

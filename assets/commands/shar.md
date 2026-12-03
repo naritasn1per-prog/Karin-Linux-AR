@@ -41,7 +41,7 @@ Include **archive name** and cut mark
 > Force uuencoding of all files (treat as binary)
 
 **-T, --text-files**
-> Treat all input files as text
+> تعامل مع جميع ملفات الإدخال كنص
 
 **-M, --mixed-uuencode**
 > Auto-detect binary vs text files (default)

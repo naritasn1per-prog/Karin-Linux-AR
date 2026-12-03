@@ -8,7 +8,7 @@ Web reconnaissance and OSINT framework
 
 ```recon-ng```
 
-**Create or load a workspace**
+**إنشاء أو تحميل مساحة عمل**
 
 ```recon-ng -w [workspace_name]```
 

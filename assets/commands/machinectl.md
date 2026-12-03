@@ -46,7 +46,7 @@ Show machine **status**
 > List running machines
 
 **status NAME**
-> Show machine runtime status
+> اعرض حالة وقت تشغيل الآلة
 
 **show NAME**
 > اعرض خصائص الآلة

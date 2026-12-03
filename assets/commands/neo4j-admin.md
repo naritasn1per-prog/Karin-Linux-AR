@@ -12,7 +12,7 @@ administers Neo4j databases
 
 ```neo4j-admin database load --from-path=[/backups] [neo4j]```
 
-**Set the initial admin password**
+**تعيين كلمة مرور المشرف الأولية**
 
 ```neo4j-admin dbms set-initial-password [password]```
 

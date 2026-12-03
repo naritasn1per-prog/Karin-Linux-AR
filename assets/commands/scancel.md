@@ -56,7 +56,7 @@ Cancel a specific **array task**
 > Cancel jobs with specified QOS
 
 **-i**, **--interactive**
-> Confirm each cancellation
+> تأكيد كل إلغاء
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة

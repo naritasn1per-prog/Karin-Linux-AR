@@ -12,11 +12,11 @@ Print files in reverse line order
 
 ```tac [file1.txt] [file2.txt]```
 
-**Reverse with custom separator**
+**عكس مع فاصل مخصص**
 
 ```tac -s "[separator]" [file.txt]```
 
-**Reverse with regex separator**
+**عكس مع فاصل ريجكس**
 
 ```tac -r -s "[pattern]" [file.txt]```
 

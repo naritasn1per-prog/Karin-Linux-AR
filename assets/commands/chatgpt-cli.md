@@ -24,7 +24,7 @@ command-line interface for ChatGPT
 
 ```cat [file.txt] | chatgpt "[Summarize this]"```
 
-**Use with specific temperature**
+**استخدم مع درجة حرارة محددة**
 
 ```chatgpt -t [0.7] "[prompt]"```
 

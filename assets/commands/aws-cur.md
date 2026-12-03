@@ -49,7 +49,7 @@ Reports can be configured with different time granularities (hourly, daily, mont
 > Delete a report definition
 
 **tag-resource**
-> Add tags to a report resource
+> إضافة علامات إلى مورد تقرير
 
 **untag-resource**
 > Remove tags from a report resource

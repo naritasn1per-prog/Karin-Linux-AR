@@ -24,7 +24,7 @@ Batch rename utility for developers
 
 ```nomino -m [map.json]```
 
-**Rename in a specific directory**
+**إعادة تسمية في دليل معين**
 
 ```nomino -d [/path/to/dir] -r "[regex]" "[output_pattern]"```
 

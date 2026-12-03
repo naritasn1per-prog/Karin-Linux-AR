@@ -63,7 +63,7 @@ Check **globally installed** packages
 > Only include package names matching a string, glob, list or /regex/.
 
 **-x**, **--reject** _PATTERN_
-> Exclude matching packages.
+> استبعاد حزم مطابقة.
 
 **--dep** _SECTIONS_
 > Check only these dependency sections: dev, optional, peer, prod, packageManager.

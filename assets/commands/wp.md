@@ -24,7 +24,7 @@ WordPress command-line management tool
 
 ```wp plugin install [plugin-name]```
 
-**Install and activate plugin**
+**تثبيت وتفعيل البرنامج المساعد**
 
 ```wp plugin install [plugin-name] --activate```
 

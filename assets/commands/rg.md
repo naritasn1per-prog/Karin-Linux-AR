@@ -75,7 +75,7 @@ Fast recursive text search with smart defaults
 > Show line numbers (default when terminal)
 
 **-H**, **--with-filename**
-> Show filename with matches
+> اعرض اسم الملف مع التطابقات
 
 **-A** _num_, **--after-context**
 > Show num lines after match
@@ -108,7 +108,7 @@ Fast recursive text search with smart defaults
 > Specify pattern (allows multiple)
 
 **-r** _replacement_, **--replace**
-> Replace matches with text
+> استبدال مباريات مع النص
 
 **-o**, **--only-matching**
 > Show only matched parts

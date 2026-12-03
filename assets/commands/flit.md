@@ -12,7 +12,7 @@ simple Python packaging and publishing
 
 ```flit build```
 
-**Install in development mode**
+**تثبيت في وضع التطوير**
 
 ```flit install --symlink```
 
@@ -28,7 +28,7 @@ simple Python packaging and publishing
 
 ```flit install --only-deps```
 
-**Check project configuration**
+**تحقق من تكوين المشروع**
 
 ```flit check```
 

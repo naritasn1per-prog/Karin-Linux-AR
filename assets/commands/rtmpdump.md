@@ -74,7 +74,7 @@ Download RTMP streaming media
 > Display a hash mark for each 1% of progress.
 
 **-q**, **--quiet**
-> Suppress all command output.
+> قمع كل إخراج الأوامر.
 
 **-V**, **--verbose**
 > يعرض مخرجات مفصّلة.

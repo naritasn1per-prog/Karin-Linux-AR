@@ -12,7 +12,7 @@ free, open-source office productivity suite including word processor
 
 ```libreoffice --headless --convert-to pdf [document.docx]```
 
-**Convert to another format**
+**تحويل إلى تنسيق آخر**
 
 ```libreoffice --headless --convert-to [xlsx] [spreadsheet.ods]```
 

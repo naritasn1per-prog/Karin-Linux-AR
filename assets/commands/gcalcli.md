@@ -12,11 +12,11 @@ command-line interface for Google Calendar
 
 ```gcalcli list```
 
-**Show weekly calendar view**
+**اعرض عرض التقويم الأسبوعي**
 
 ```gcalcli calw```
 
-**Show monthly calendar view**
+**اعرض عرض التقويم الشهري**
 
 ```gcalcli calm```
 

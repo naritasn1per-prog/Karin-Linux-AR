@@ -67,7 +67,7 @@ Matches are peer-to-peer over the iroh networking library, with no central game 
 # PARAMETERS
 
 **--bots** _N_
-> Number of bot players to add.
+> عدد اللاعبين بوت لإضافة.
 
 **--http-port** _PORT_
 > Serve the web interface on the given port.

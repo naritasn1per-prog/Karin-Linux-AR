@@ -34,13 +34,13 @@ Start with **black background**
 > Select soundcard (numbered from 0)
 
 **-D, --device id**
-> Select mixer device to control
+> حدد جهاز خلاط للتحكم
 
 **-V, --view mode**
 > Set starting view (playback, capture, or all)
 
 **-B, --black-background**
-> Use black background color
+> استخدم لون الخلفية السوداء
 
 **-g, --no-color**
 > Disable colors

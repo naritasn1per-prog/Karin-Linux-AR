@@ -57,7 +57,7 @@ _EXPRESSION_
 > Use colors to highlight expressions and results.
 
 **-i**, **--interactive**
-> Start in interactive mode.
+> ابدأ في الوضع التفاعلي.
 
 **-l** [_TERM_], **--list** [_TERM_]
 > List matching variables, functions, units, and prefixes.

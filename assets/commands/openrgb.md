@@ -32,7 +32,7 @@ Open source RGB lighting control
 
 ```openrgb --server```
 
-**Start server on custom port**
+**بدء الخادم على منفذ مخصص**
 
 ```openrgb --server --server-port [1234]```
 

@@ -69,7 +69,7 @@ _CONFIG-FILE_
 > Ignore parse errors and exit with code 0.
 
 **--output-format** _FORMAT_
-> Format used to display errors.
+> تنسيق يستخدم لعرض الأخطاء.
 
 **--print-frozen-errors**
 > Print errors for frozen versions.

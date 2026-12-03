@@ -39,7 +39,7 @@ Extract to **specific file**
 # COMMANDS
 
 **embed**
-> Hide data in a cover file
+> إخفاء البيانات في ملف الغلاف
 
 **extract**
 > Retrieve hidden data from stego file

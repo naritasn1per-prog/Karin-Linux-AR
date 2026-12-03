@@ -8,7 +8,7 @@ searches the npm registry for packages matching the given terms
 
 ```npm search [query]```
 
-**Search with multiple terms**
+**البحث مع مصطلحات متعددة**
 
 ```npm search [react] [router]```
 

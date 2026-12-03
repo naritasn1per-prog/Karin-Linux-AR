@@ -4,7 +4,7 @@ Minimal and customizable weather CLI
 
 # TLDR
 
-**Create the configuration file**
+**أنشئ ملف التكوين**
 
 ```starlit --setup```
 
@@ -20,11 +20,11 @@ Minimal and customizable weather CLI
 
 ```starlit [seattle]```
 
-**Start interactive weather mode**
+**ابدأ وضع الطقس التفاعلي**
 
 ```starlit --interactive```
 
-**Show the current configuration**
+**اعرض التشكيل الحالي**
 
 ```starlit --config```
 

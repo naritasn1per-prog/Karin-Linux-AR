@@ -56,7 +56,7 @@ Capture when **Enter is pressed**, with autofocus just before capture
 > Also save raw Bayer sensor data as a DNG file.
 
 **-n**, **--nopreview**
-> Disable the preview window.
+> عطّل نافذة المعاينة.
 
 **-t**, **--timeout** _time_
 > Duration of preview before capture, in milliseconds unless a unit suffix (min, s, ms, us, ns) is given (default: 5000). 0 runs indefinitely.
@@ -113,7 +113,7 @@ Capture when **Enter is pressed**, with autofocus just before capture
 > Fixed focus position; 0.0 is infinity.
 
 **--hflip**, **--vflip**, **--rotation** _0|180_
-> Flip or rotate the image.
+> قلب أو تدوير الصورة.
 
 **--hdr** _mode_
 > HDR mode (off by default; supported cameras only).

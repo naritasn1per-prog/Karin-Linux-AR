@@ -12,7 +12,7 @@ Merge a GitLab merge request
 
 ```glab mr merge [number] --squash```
 
-**Merge without deleting branch**
+**دمج دون حذف فرع**
 
 ```glab mr merge [number] --remove-source-branch=false```
 

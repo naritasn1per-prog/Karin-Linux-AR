@@ -28,7 +28,7 @@ Extract tables from PDF files
 
 ```camelot read -p [1] -plot text [document.pdf]```
 
-**Export to multiple formats**
+**تصدير إلى تنسيقات متعددة**
 
 ```camelot read -p [1] -f [json] [document.pdf]```
 

@@ -36,7 +36,7 @@ AI-powered terminal assistant from AWS
 
 ```q integrations install```
 
-**Check the current version**
+**تحقق من الإصدار الحالي**
 
 ```q version```
 
@@ -81,7 +81,7 @@ AI-powered terminal assistant from AWS
 # IN-SESSION COMMANDS
 
 **/save**
-> Save the current chat session
+> احفظ جلسة الدردشة الحالية
 
 **/load**
 > Recover a previous chat history

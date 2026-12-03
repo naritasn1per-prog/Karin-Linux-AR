@@ -16,7 +16,7 @@ terminal image viewer using character art
 
 ```chafa --format sixels [image.png]```
 
-**Use kitty graphics protocol**
+**استخدام بروتوكول الرسومات كيتي**
 
 ```chafa --format kitty [image.gif]```
 

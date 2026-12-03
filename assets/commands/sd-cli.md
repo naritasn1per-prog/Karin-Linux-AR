@@ -20,7 +20,7 @@ Stable Diffusion image generation CLI
 
 ```sd-cli -m [model.safetensors] -p "[prompt]" --sampling-method [euler_a] -o [output.png]```
 
-**Generate with negative prompt**
+**توليد مع موجه سلبي**
 
 ```sd-cli -m [model.safetensors] -p "[prompt]" -n "[blurry, low quality]" -o [output.png]```
 

@@ -8,7 +8,7 @@ re-enable frozen pipeline stages
 
 ```dvc unfreeze [stage_name]```
 
-**Unfreeze all stages in file**
+**فك تجميد جميع المراحل في الملف**
 
 ```dvc unfreeze [dvc.yaml]```
 

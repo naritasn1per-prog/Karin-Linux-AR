@@ -59,7 +59,7 @@ _source_
 > List all available versions
 
 **-p**, **--pick**
-> Interactive version selector
+> محدد النسخة التفاعلية
 
 **--version** _ver_
 > After a source: fetch a specific version. Without a source: show the aic version

@@ -84,7 +84,7 @@ Professional digital audio workstation for recording and mixing
 > Draw GUI synchronously.
 
 **-T**, **--template** _NAME_
-> Apply template to new session.
+> تطبيق قالب إلى جلسة جديدة.
 
 **-v**, **--version**
 > يعرض معلومات الإصدار ثم ينهي التنفيذ.

@@ -103,7 +103,7 @@ Set **default boot entry**
 > Do not touch EFI variables
 
 **--graceful**
-> Ignore errors for operations
+> تجاهل الأخطاء للعمليات
 
 **--make-entry-directory**
 > Create entry directory during install

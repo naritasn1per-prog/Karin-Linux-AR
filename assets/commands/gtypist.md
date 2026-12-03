@@ -8,7 +8,7 @@ Typing tutor program
 
 ```gtypist```
 
-**Start a specific lesson file**
+**ابدأ ملف درس محدد**
 
 ```gtypist [path/to/lesson.typ]```
 

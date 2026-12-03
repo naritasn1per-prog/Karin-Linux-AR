@@ -94,7 +94,7 @@ Oh My Zsh management CLI
 > Fetch and test a pull request.
 
 **version**
-> Show the installed version.
+> أظهر النسخة المثبتة.
 
 **shop**
 > Open the Oh My Zsh shop.

@@ -8,7 +8,7 @@ removes directories from MS-DOS filesystems
 
 ```mrd [a:/dirname]```
 
-**Remove from specific drive**
+**إزالة من محرك أقراص معين**
 
 ```mrd [b:/path/to/dir]```
 

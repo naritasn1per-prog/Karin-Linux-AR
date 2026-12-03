@@ -12,7 +12,7 @@ package uninstaller
 
 ```conda remove -n [env_name] [package_name]```
 
-**Remove an entire environment**
+**إزالة بيئة بأكملها**
 
 ```conda remove -n [env_name] --all```
 
@@ -20,7 +20,7 @@ package uninstaller
 
 ```conda remove [package1] [package2]```
 
-**Remove without confirmation**
+**إزالة دون تأكيد**
 
 ```conda remove -y [package_name]```
 
@@ -31,10 +31,10 @@ package uninstaller
 # PARAMETERS
 
 **-n**, **--name** _name_
-> Remove from named environment.
+> إزالة من البيئة المسماة.
 
 **--all**
-> Remove entire environment.
+> إزالة البيئة بأكملها.
 
 **-y**, **--yes**
 > Don't ask for confirmation.

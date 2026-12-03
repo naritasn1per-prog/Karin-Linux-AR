@@ -32,7 +32,7 @@ Python dependency management with virtual environments
 
 ```pipenv graph```
 
-**Remove virtual environment**
+**إزالة البيئة الافتراضية**
 
 ```pipenv --rm```
 
@@ -85,7 +85,7 @@ Python dependency management with virtual environments
 > Show virtual environment path.
 
 **--rm**
-> Remove virtual environment.
+> إزالة البيئة الافتراضية.
 
 **--where**
 > Show project home.

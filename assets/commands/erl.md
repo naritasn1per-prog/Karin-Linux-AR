@@ -42,7 +42,7 @@ Erlang runtime system and interactive shell
 > Start module function.
 
 **-noshell**
-> Run without interactive shell.
+> تشغيل دون صدفة تفاعلية.
 
 **-name** _NAME_
 > Long node name.

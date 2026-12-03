@@ -36,7 +36,7 @@ concatenates and merges gettext PO files
 > Sort messages alphabetically.
 
 **--unique**
-> Remove duplicate messages.
+> إزالة الرسائل المكررة.
 
 **-t** _encoding_
 > Output encoding.

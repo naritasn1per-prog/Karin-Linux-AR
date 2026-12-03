@@ -32,7 +32,7 @@ cryptocurrency trading engine with CLI client
 
 ```gctcli getportfoliosummary```
 
-**Enable or disable an exchange**
+**تمكين أو تعطيل تبادل**
 
 ```gctcli enableexchange --exchange [binance]```
 

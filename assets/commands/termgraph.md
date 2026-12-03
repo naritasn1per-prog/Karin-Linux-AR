@@ -16,7 +16,7 @@ Draw graphs in the terminal
 
 ```termgraph --color [red] [data.txt]```
 
-**Create vertical bar chart**
+**إنشاء شريط عمودي الرسم البياني**
 
 ```termgraph --vertical [data.txt]```
 

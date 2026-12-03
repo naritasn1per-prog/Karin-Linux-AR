@@ -4,7 +4,7 @@ Dependency manager for Chef cookbooks
 
 # TLDR
 
-**Install cookbook dependencies**
+**تثبيت تبعيات كتاب الطبخ**
 
 ```berks install```
 

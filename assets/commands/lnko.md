@@ -20,7 +20,7 @@ Simple stow-like dotfile linker
 
 ```lnko link -n [package_name]```
 
-**Show status of all packages**
+**أظهر حالة كل الحزم**
 
 ```lnko status```
 

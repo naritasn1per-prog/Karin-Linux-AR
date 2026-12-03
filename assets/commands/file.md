@@ -46,7 +46,7 @@ _FILES_
 > Follow symlinks.
 
 **-z**, **--uncompress**
-> Look inside compressed files.
+> انظر داخل الملفات المضغوطة.
 
 **-f** _FILE_
 > Read filenames from file.

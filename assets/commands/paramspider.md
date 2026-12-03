@@ -4,7 +4,7 @@ discovers URL parameters by mining web archives
 
 # TLDR
 
-**Find parameters for domain**
+**ابحث عن معلمات للمجال**
 
 ```paramspider -d [example.com]```
 

@@ -4,7 +4,7 @@ maxCompute Console
 
 # TLDR
 
-**Start interactive console**
+**ابدأ وحدة التحكم التفاعلية**
 
 ```odpscmd```
 

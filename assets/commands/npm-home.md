@@ -8,7 +8,7 @@ opens package homepage in browser
 
 ```npm home [package-name]```
 
-**Open current project homepage**
+**افتح الصفحة الرئيسية الحالية للمشروع**
 
 ```npm home```
 

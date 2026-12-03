@@ -57,7 +57,7 @@ Take **snapshot**
 > List available images
 
 **init**
-> Create container from image
+> إنشاء حاوية من صورة
 
 **start**
 > Start container

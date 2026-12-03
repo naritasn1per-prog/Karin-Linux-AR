@@ -28,7 +28,7 @@ Convert documents between formats via LibreOffice
 
 ```unoconv --show```
 
-**Convert with export options**
+**تحويل مع خيارات التصدير**
 
 ```unoconv -f pdf -e PageRange=[1-5] [document.docx]```
 
@@ -66,7 +66,7 @@ Convert documents between formats via LibreOffice
 > Port for listener (default: 2002).
 
 **--server** _address_
-> Server address for listener.
+> عنوان الخادم للمستمع.
 
 **-n**, **--no-launch**
 > Don't start own listener if none found.

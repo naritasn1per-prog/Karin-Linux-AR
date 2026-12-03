@@ -12,7 +12,7 @@ Share terminal sessions over the web
 
 ```ttyd -p [8080] bash```
 
-**Share with authentication**
+**شارك مع المصادقة**
 
 ```ttyd -c [username]:[password] bash```
 

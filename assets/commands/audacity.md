@@ -12,7 +12,7 @@ Open-source graphical audio editor for recording and editing sounds.
 
 ```audacity [path/to/audio.wav]```
 
-**Open multiple audio files**
+**افتح ملفات صوتية متعددة**
 
 ```audacity [file1.wav] [file2.mp3] [file3.ogg]```
 

@@ -66,7 +66,7 @@ GnuPG component configuration utility
 > Launch a component.
 
 **--check-programs**
-> Check installed programs.
+> تحقق من البرامج المثبتة.
 
 # DESCRIPTION
 

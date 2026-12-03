@@ -27,7 +27,7 @@ initializes the MariaDB data directory and system tables
 # PARAMETERS
 
 **--user** _user_
-> User for database files.
+> مستخدم لملفات قاعدة البيانات.
 
 **--datadir** _dir_
 > مسار مجلد البيانات.

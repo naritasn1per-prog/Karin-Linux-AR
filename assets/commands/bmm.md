@@ -47,10 +47,10 @@ Fast local bookmark manager with CLI and TUI
 > Delete a bookmark by its ID.
 
 **import** _FILE_
-> Import bookmarks from a file.
+> استيراد الإشارات المرجعية من ملف.
 
 **export** _FILE_
-> Export bookmarks to a file.
+> صدِّر الإشارات المرجعية إلى ملف.
 
 **--title** _TEXT_
 > Set the title for a bookmark.

@@ -4,7 +4,7 @@ drug trading strategy game set in New York City
 
 # TLDR
 
-**Start a game in text mode**
+**ابدأ لعبة في وضع النص**
 
 ```dopewars -t```
 

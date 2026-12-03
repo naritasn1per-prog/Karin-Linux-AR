@@ -4,7 +4,7 @@ stop and remove compose resources
 
 # TLDR
 
-**Stop and remove containers**
+**إيقاف وإزالة الحاويات**
 
 ```docker compose down```
 

@@ -16,7 +16,7 @@ Run Ruff linter on Python code
 
 ```ruff check --fix```
 
-**Check with specific rules**
+**تحقق مع قواعد محددة**
 
 ```ruff check --select [E,F]```
 

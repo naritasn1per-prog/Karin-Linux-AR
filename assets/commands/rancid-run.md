@@ -12,7 +12,7 @@ Collect and version-control network device configurations
 
 ```rancid-run [group_name]```
 
-**Run with email notification**
+**تشغيل مع إشعار البريد الإلكتروني**
 
 ```rancid-run -m [email@example.com]```
 

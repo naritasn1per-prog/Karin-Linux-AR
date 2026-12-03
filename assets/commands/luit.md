@@ -31,7 +31,7 @@ converts between terminal encoding and application encoding
 # PARAMETERS
 
 _COMMAND_
-> Command to run with encoding.
+> الأمر لتشغيل مع الترميز.
 
 **-encoding** _ENC_
 > Character encoding.

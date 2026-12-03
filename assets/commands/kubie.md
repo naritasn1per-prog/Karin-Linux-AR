@@ -46,7 +46,7 @@ manages Kubernetes contexts with isolated shells
 > تبديل أو قائمة السياقات.
 
 **ns** [_NAMESPACE_]
-> Switch or list namespaces.
+> تبديل أو قائمة مساحات الأسماء.
 
 **-n** _NAMESPACE_
 > Specify namespace.

@@ -86,7 +86,7 @@ Add a **NAT port forward** on adapter 1
 > Ask the guest OS to reboot. Requires Guest Additions.
 
 **keyboardputstring** _string_ [_string..._]
-> Send text as keyboard input.
+> إرسال النص كمدخل لوحة المفاتيح.
 
 **keyboardputscancode** _hex_ [_hex..._]
 > Send raw keyboard scancodes.
@@ -101,7 +101,7 @@ Add a **NAT port forward** on adapter 1
 > Ask the guest to use a video mode.
 
 **clipboard mode** _disabled|hosttoguest|guesttohost|bidirectional_
-> Set shared clipboard mode.
+> ضبط نمط الحافظة المشتركة.
 
 **setlinkstate**_N_ _on|off_
 > Connect or disconnect virtual network cable N.

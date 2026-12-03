@@ -102,7 +102,7 @@ Run API requests from Bruno collections
 > Path to a client certificate configuration file.
 
 **--noproxy**
-> Disable all proxy settings.
+> عطّل كل إعدادات الوكيل.
 
 **--insecure**
 > Skip SSL certificate verification.

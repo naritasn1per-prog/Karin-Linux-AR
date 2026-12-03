@@ -60,7 +60,7 @@ Package manager for the Haxe programming language
 > Update every installed library to the latest version.
 
 **remove** _name_ [_version_]
-> Remove an installed library.
+> إزالة مكتبة مثبتة.
 
 **list**
 > List installed libraries and their versions.

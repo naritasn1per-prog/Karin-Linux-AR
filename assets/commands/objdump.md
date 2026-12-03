@@ -67,7 +67,7 @@ The tool works with ELF, PE/COFF, Mach-O, and other object file formats supporte
 > Disassemble all sections.
 
 **-S**, **--source**
-> Mix source with disassembly.
+> خلط المصدر مع التفكيك.
 
 **-t**, **--syms**
 > Symbol table.

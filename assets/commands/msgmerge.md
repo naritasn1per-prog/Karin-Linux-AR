@@ -78,7 +78,7 @@ _REF.POT_
 > توليد الناتج فرزها.
 
 **-F**, **--sort-by-file**
-> Sort output by file location.
+> فرز الإخراج حسب موقع الملف.
 
 # DESCRIPTION
 

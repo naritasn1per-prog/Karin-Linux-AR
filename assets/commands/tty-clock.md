@@ -41,7 +41,7 @@ Terminal digital clock
 > Screensaver mode; exit on first keypress.
 
 **-x**
-> Show a box around the clock.
+> اعرض صندوقًا على مدار الساعة.
 
 **-c**
 > Center the clock on the terminal.

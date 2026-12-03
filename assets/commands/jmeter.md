@@ -44,7 +44,7 @@ load testing tool for web applications
 > Log results file (.jtl).
 
 **-e**
-> Generate report after test.
+> توليد تقرير بعد الاختبار.
 
 **-o** _DIR_
 > Report output directory.

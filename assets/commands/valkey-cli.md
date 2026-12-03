@@ -32,11 +32,11 @@ Command-line client for Valkey data store
 
 ```valkey-cli --latency```
 
-**Scan keys matching a pattern**
+**مفاتيح المسح الضوئي مطابقة نمط**
 
 ```valkey-cli --scan --pattern '[user:*]'```
 
-**Find large keys in the dataset**
+**ابحث عن مفاتيح كبيرة في مجموعة البيانات**
 
 ```valkey-cli --bigkeys```
 

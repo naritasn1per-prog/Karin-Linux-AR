@@ -71,7 +71,7 @@ Allow **routed** traffic between interfaces
 > Reset to installation defaults
 
 **status**
-> Show firewall status and rules
+> أظهر حالة جدار الحماية والقواعد
 
 **status verbose**
 > Show detailed status with logging and default policies
@@ -131,7 +131,7 @@ Allow **routed** traffic between interfaces
 > Show information about an application profile
 
 **app default allow|deny|reject|skip**
-> Set default application policy
+> تعيين سياسة التطبيق الافتراضية
 
 # REPORTS
 

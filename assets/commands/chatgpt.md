@@ -28,7 +28,7 @@ command-line interface for OpenAI language models
 
 ```chatgpt --system "[You are a helpful coding assistant]" "[prompt]"```
 
-**Output response to a file**
+**استجابة الإخراج إلى ملف**
 
 ```chatgpt "[prompt]" > [response.txt]```
 
@@ -58,7 +58,7 @@ command-line interface for OpenAI language models
 > Maximum tokens in the response.
 
 **--top-p** _value_
-> Nucleus sampling parameter.
+> معلمة أخذ العينات من النواة.
 
 **--stream**
 > Stream the response as it's generated.

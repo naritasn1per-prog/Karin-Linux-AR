@@ -8,7 +8,7 @@ Configure PPPoE on Debian systems
 
 ```pppoeconf```
 
-**Run with specific interface**
+**تشغيل مع واجهة محددة**
 
 ```pppoeconf [eth0]```
 

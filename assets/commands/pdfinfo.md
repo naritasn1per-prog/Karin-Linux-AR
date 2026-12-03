@@ -38,13 +38,13 @@ displays metadata and properties of PDF files
 > Show document metadata (XMP).
 
 **-box**
-> Show page box dimensions.
+> اعرض أبعاد مربع الصفحة.
 
 **-js**
 > Show JavaScript.
 
 **-struct**
-> Show structure information.
+> اعرض معلومات البنية.
 
 **-f** _PAGE_
 > First page for info.

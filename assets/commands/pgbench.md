@@ -45,7 +45,7 @@ runs TPC-B-like benchmarks on PostgreSQL databases
 > Scale factor for initialization.
 
 **-c** _CLIENTS_
-> Number of concurrent clients.
+> عدد العملاء المتزامنين.
 
 **-t** _TRANSACTIONS_
 > Transactions per client (default: 10).

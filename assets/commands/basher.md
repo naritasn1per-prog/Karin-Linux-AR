@@ -60,7 +60,7 @@ Basher supports packages from GitHub, GitLab, Bitbucket, or any git URL. A packa
 > Show all installed packages.
 
 **upgrade** _package_
-> Update a specific package.
+> تحديث حزمة محددة.
 
 **upgrade --all**
 > تحديث كل الحزم المثبتة.

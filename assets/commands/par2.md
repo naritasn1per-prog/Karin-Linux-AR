@@ -57,7 +57,7 @@ creates and uses PAR2 files for data recovery
 > حجم كتلة في بايت.
 
 **-n** _COUNT_
-> Number of recovery files.
+> عدد ملفات الاسترداد.
 
 **-u**
 > Uniform recovery file sizes.

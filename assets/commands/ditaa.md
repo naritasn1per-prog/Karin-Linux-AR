@@ -16,7 +16,7 @@ convert ASCII art diagrams to graphics
 
 ```ditaa -S [input.txt] [output.png]```
 
-**Convert with rounded corners**
+**تحويل مع زوايا مدورة**
 
 ```ditaa -r [input.txt] [output.png]```
 
@@ -51,7 +51,7 @@ convert ASCII art diagrams to graphics
 > Scale output by factor.
 
 **-T**, **--transparent**
-> Use transparent background.
+> استخدم خلفية شفافة.
 
 **-E**, **--no-separation**
 > Disable shape edge separation.

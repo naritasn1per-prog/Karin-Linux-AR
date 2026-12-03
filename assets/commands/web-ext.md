@@ -24,7 +24,7 @@ Firefox WebExtension development tool
 
 ```web-ext sign --api-key=[key] --api-secret=[secret]```
 
-**Run from specific directory**
+**تشغيل من دليل محدد**
 
 ```web-ext run -s [extension/]```
 

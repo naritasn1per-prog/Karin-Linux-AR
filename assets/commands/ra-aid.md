@@ -4,7 +4,7 @@ AI-powered autonomous development companion
 
 # TLDR
 
-**Run with a task description**
+**تشغيل مع وصف المهمة**
 
 ```ra-aid -m "[add unit tests for auth module]"```
 

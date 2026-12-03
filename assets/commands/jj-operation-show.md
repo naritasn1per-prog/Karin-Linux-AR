@@ -8,7 +8,7 @@ show repository changes made by a Jujutsu operation
 
 ```jj operation show```
 
-**Show a specific operation**
+**أظهر عملية محددة**
 
 ```jj op show [operation-id]```
 

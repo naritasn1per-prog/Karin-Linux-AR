@@ -56,7 +56,7 @@ This tool is more powerful than the standard adb install/uninstall commands, off
 > Delete all data associated with package
 
 **enable** _package_
-> Enable a disabled package
+> تمكين حزمة معطّلة
 
 **disable** _package_
 > عطّل حزمة
@@ -68,7 +68,7 @@ This tool is more powerful than the standard adb install/uninstall commands, off
 > Revoke a permission from a package
 
 **dump** _package_
-> Print package information
+> طباعة معلومات الحزمة
 
 # CAVEATS
 

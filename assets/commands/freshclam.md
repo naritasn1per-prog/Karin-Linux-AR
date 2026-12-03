@@ -4,7 +4,7 @@ ClamAV virus database updater
 
 # TLDR
 
-**Update virus definitions**
+**تحديث تعريفات الفيروسات**
 
 ```freshclam```
 

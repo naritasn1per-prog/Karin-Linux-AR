@@ -31,7 +31,7 @@ Interactive X11 font selector
 # PARAMETERS
 
 **-pattern** _fontname_
-> Filter fonts matching pattern.
+> تصفية الخطوط مطابقة نمط.
 
 **-print**
 > Print selected font name to stdout on quit.

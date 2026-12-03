@@ -40,7 +40,7 @@ _FILE_
 > Syntax check only.
 
 **--no-config**
-> Skip configuration files.
+> تخطي ملفات التكوين.
 
 **-i**, **--interactive**
 > Force interactive mode.

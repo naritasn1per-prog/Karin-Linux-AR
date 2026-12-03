@@ -40,7 +40,7 @@ _COMMAND_
 > Update to latest compatible versions.
 
 **add** _PACKAGE_
-> Add package to dependencies.
+> إضافة حزمة إلى التبعيات.
 
 **remove** _PACKAGE_
 > Remove package from dependencies.
@@ -52,7 +52,7 @@ _COMMAND_
 > Show outdated packages.
 
 **deps**
-> Show the dependency tree.
+> اعرض شجرة التبعية.
 
 **publish**
 > Publish the package to **pub.dev**.

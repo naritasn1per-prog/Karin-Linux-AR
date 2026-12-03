@@ -37,7 +37,7 @@ Sui blockchain wallet and transaction client
 > List owned objects.
 
 **switch**
-> Switch environment or address.
+> تبديل البيئة أو العنوان.
 
 **faucet**
 > Request tokens from faucet.

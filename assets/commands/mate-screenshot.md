@@ -58,7 +58,7 @@ Capture a region **straight to the clipboard**
 > Capture only the active window
 
 **--area, -a**
-> Select a region to capture
+> اختر منطقة لالتقاط
 
 **--interactive, -i**
 > Open a dialog for capture options before taking screenshot

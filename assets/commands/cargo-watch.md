@@ -57,7 +57,7 @@ It watches all files that Cargo considers part of the project, including src/, t
 > Shell command to run.
 
 **-c**, **--clear**
-> Clear screen before each run.
+> شاشة واضحة قبل كل تشغيل.
 
 **-w** _path_
 > Watch specific path (can repeat).

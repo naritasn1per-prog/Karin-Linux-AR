@@ -12,7 +12,7 @@
 
 ```ss-server -c [config.json] -v```
 
-**Start with a specific user**
+**ابدأ مع مستخدم معين**
 
 ```ss-server -c [config.json] -a [nobody]```
 
@@ -42,7 +42,7 @@
 > Encryption method (aes-256-gcm, chacha20-ietf-poly1305, etc.).
 
 **-t**, **--timeout** _seconds_
-> Socket timeout in seconds.
+> مهلة المقبس في ثوان.
 
 **-a**, **--user** _user_
 > Run as specified user.

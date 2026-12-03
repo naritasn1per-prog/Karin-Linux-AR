@@ -46,7 +46,7 @@ Build for **specific architecture**
 > Build binary and source packages
 
 **-bb**
-> Build binary packages only
+> بناء حزم ثنائية فقط
 
 **-bp**
 > Unpack sources and apply patches only (%prep stage)
@@ -73,7 +73,7 @@ Build for **specific architecture**
 > Check dynamic build dependencies and generate build requirements
 
 **-D**, **--define** _'MACRO EXPR'_
-> Define a macro with value
+> تعريف الماكرو مع القيمة
 
 **--target** _PLATFORM_
 > Set build target architecture (e.g. `x86_64`, `aarch64`)

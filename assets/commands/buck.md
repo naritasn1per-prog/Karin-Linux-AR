@@ -56,7 +56,7 @@ Buck supports many languages including C++, Java, Python, Go, Rust, and others t
 > Build specified targets.
 
 **run** _target_
-> Build and run a binary target.
+> بناء وتشغيل هدف ثنائي.
 
 **test** _targets_
 > بناء وتشغيل الاختبارات.

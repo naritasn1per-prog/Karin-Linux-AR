@@ -67,7 +67,7 @@ Create a **system user** without home directory
 > Create the user's home directory
 
 **-M, --no-create-home**
-> Do not create home directory
+> لا تقم بإنشاء دليل المنزل
 
 **-p, --password PASSWORD**
 > تعيين كلمة مرور مشفرة
@@ -85,7 +85,7 @@ Create a **system user** without home directory
 > Create a group with same name as user
 
 **-N, --no-user-group**
-> Do not create a matching group
+> لا تنشئ مجموعة مطابقة
 
 **-D**
 > Display or modify default values

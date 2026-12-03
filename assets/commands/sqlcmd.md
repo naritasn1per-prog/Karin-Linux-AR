@@ -72,7 +72,7 @@ SQL Server command-line query tool
 > Encryption optional (shorthand).
 
 **-C**
-> Trust server certificate.
+> شهادة خادم الثقة.
 
 **-t** _timeout_
 > Query timeout in seconds.
@@ -84,7 +84,7 @@ SQL Server command-line query tool
 > Rows between column headers (-1 to disable).
 
 **-s** _separator_
-> Column separator character.
+> حرف فاصل العمود.
 
 **-w** _width_
 > Screen width for output.

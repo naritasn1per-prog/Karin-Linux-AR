@@ -42,7 +42,7 @@ Extract translatable strings from Python code
 > Additional keyword to look for. Repeatable.
 
 **-K**, **--no-default-keywords**
-> Disable the default keywords.
+> تعطيل الكلمات الرئيسية الافتراضية.
 
 **-c**_TAG_, **--add-comments**=_TAG_
 > Extract translator comments starting with TAG.

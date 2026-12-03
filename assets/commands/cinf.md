@@ -42,7 +42,7 @@ Typically run as root (**sudo**) so all namespaces are visible. Install from Git
 
 **--namespace** *id*
 
-> Detail a specific namespace.
+> قم بتفاصيل مساحة اسم محددة.
 
 **--pid** *pid*
 

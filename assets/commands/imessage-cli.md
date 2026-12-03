@@ -16,7 +16,7 @@ Provider-neutral CLI for sending and managing iMessage via third-party APIs
 
 ```imessage-cli connection add support --provider blooio```
 
-**Send using a saved connection**
+**أرسل باستخدام اتصال محفوظ**
 
 ```imessage-cli send --connection support --to +15551234567 --text 'Hello'```
 

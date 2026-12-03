@@ -35,7 +35,7 @@ Sign RPM packages with GPG keys
 # PARAMETERS
 
 **--addsign**
-> Add signature to package.
+> إضافة توقيع إلى الحزمة.
 
 **--resign**
 > Replace existing signature.

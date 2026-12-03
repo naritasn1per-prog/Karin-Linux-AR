@@ -68,7 +68,7 @@ read, write, and edit meta information in files
 > Set date/time output format (strftime syntax).
 
 **-FileName<** _tag_
-> Rename file based on tag.
+> أعد تسمية الملف بناءً على العلامة.
 
 **-json**
 > يعرض المخرجات بتنسيق JSON.
@@ -83,13 +83,13 @@ read, write, and edit meta information in files
 > يعرض مخرجات مفصّلة.
 
 **-n**
-> Disable print conversion.
+> عطّل تحويل الطباعة.
 
 **-s**
 > تنسيق المخرجات القصير.
 
 **-G**
-> Show group name for each tag.
+> اعرض اسم المجموعة لكل علامة.
 
 **-ext** _EXT_
 > Process only files with specified extension.

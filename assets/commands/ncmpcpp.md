@@ -12,7 +12,7 @@ ncurses-based MPD client
 
 ```ncmpcpp -h [localhost] -p [6600]```
 
-**Start with specific screen**
+**ابدأ بشاشة محددة**
 
 ```ncmpcpp -s [playlist]```
 

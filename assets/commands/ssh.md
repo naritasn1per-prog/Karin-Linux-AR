@@ -12,7 +12,7 @@
 
 ```ssh -i [~/.ssh/id_rsa] [user]@[hostname]```
 
-**Run a command on remote server**
+**تشغيل أمر على خادم بعيد**
 
 ```ssh [user]@[hostname] "[command]"```
 

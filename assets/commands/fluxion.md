@@ -33,7 +33,7 @@ WiFi security auditing tool using social engineering
 > Attack type to launch.
 
 **--restore**
-> Restore previous session.
+> استعادة الجلسة السابقة.
 
 **-d**, **--debug**
 > يفعّل وضع تصحيح الأخطاء.

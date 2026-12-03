@@ -66,7 +66,7 @@ Capture video from V4L devices
 > TV norm: ntsc, pal, or secam.
 
 **-i** _input_
-> Video input source number.
+> رقم مصدر إدخال الفيديو.
 
 **-q**
 > Quiet mode, suppress output messages.

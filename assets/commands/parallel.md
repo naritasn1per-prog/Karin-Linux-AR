@@ -4,7 +4,7 @@ runs jobs in parallel, utilizing multiple CPU cores
 
 # TLDR
 
-**Run command on multiple inputs**
+**تشغيل الأمر على مدخلات متعددة**
 
 ```parallel [gzip] ::: [*.txt]```
 

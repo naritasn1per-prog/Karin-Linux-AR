@@ -46,7 +46,7 @@ lock-free cloud backup with deduplication
 > Initialize a new repository with the specified snapshot ID and storage location.
 
 **backup** [_-stats_] [_-threads n_] [_-hash_] [_-t tag_]
-> Create a new backup snapshot.
+> إنشاء لقطة احتياطية جديدة.
 
 **restore** [_-r revision_] [_-overwrite_] [_-delete_]
 > Restore files from a snapshot.
@@ -73,7 +73,7 @@ lock-free cloud backup with deduplication
 > Number of concurrent threads.
 
 **-stats**
-> Show detailed statistics.
+> إظهار إحصائيات مفصلة.
 
 **-verbose**
 > يفعّل المخرجات المفصّلة.

@@ -31,7 +31,7 @@ Show **unit types**
 # PARAMETERS
 
 **-a, --all**
-> Include inactive path units
+> تضمين وحدات المسار غير النشطة
 
 **--state=** _STATE_
 > Filter by state

@@ -40,7 +40,7 @@ Manage SELinux port type labels
 > Delete a port rule
 
 **-m, --modify**
-> Modify an existing port rule
+> تعديل قاعدة منفذ موجودة
 
 **-t, --type _type_**
 > SELinux type to assign to the port

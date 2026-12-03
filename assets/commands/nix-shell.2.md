@@ -8,7 +8,7 @@ provides ad-hoc development environments
 
 ```nix-shell -p [package]```
 
-**Shell with multiple packages**
+**شل مع حزم متعددة**
 
 ```nix-shell -p [git] [curl] [jq]```
 

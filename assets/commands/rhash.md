@@ -115,7 +115,7 @@ Calculate and verify file checksums
 > Show progress percentage during processing.
 
 **--speed**
-> Display processing speed.
+> سرعة معالجة العرض.
 
 **-p** _FMT_, **--printf** _FMT_
 > Custom output format using format directives.

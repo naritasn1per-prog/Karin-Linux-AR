@@ -34,7 +34,7 @@ Inspect and manage pip's wheel cache
 > Print the cache directory path.
 
 **info**
-> Show cache size and location.
+> أظهر حجم ذاكرة التخزين المؤقت والموقع.
 
 **list** [_pattern_]
 > List wheels currently in the cache, optionally filtered by glob _pattern_ or package name.

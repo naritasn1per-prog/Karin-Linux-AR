@@ -64,7 +64,7 @@ Import a **VPN** connection from file
 > Duplicate an existing profile under a new name
 
 **delete id|uuid**
-> Remove a connection profile
+> إزالة ملف تعريف الاتصال
 
 **monitor [id|uuid]**
 > Watch activity changes for all or a specific profile in real time
@@ -82,7 +82,7 @@ Import a **VPN** connection from file
 > Import an external connection (e.g., VPN)
 
 **export id**
-> Export a connection profile
+> صدّر ملف تعريف اتصال
 
 # COMMON ADD OPTIONS
 

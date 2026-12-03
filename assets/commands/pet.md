@@ -8,7 +8,7 @@ Simple command-line snippet manager
 
 ```pet new```
 
-**Add a new snippet with tags**
+**إضافة مقتطف جديد مع العلامات**
 
 ```pet new -t```
 
@@ -61,7 +61,7 @@ Simple command-line snippet manager
 > Open the snippet file in your editor.
 
 **configure**
-> Edit the configuration file.
+> تحرير ملف التكوين.
 
 **sync**
 > Sync snippets via Gist, GitLab Snippets, or GitHub Enterprise.

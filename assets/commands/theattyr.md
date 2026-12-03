@@ -4,7 +4,7 @@ Terminal theater for playing VT100 art and animations
 
 # TLDR
 
-**Launch with the file browser**
+**إطلاق مع متصفح الملف**
 
 ```theattyr```
 

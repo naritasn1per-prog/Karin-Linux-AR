@@ -24,7 +24,7 @@ creates Angular artifacts using schematics
 
 ```ng g c [name]```
 
-**Generate in specific path**
+**توليد في مسار محدد**
 
 ```ng generate component [path/name]```
 

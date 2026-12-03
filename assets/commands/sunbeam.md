@@ -71,7 +71,7 @@ _alias_ [_command_]
 > Rename an installed extension.
 
 **extension configure** _alias_
-> Set extension preferences.
+> ضبط تفضيلات الامتداد.
 
 **extension create** _name_ [**-l** _language_]
 > Scaffold a new extension.

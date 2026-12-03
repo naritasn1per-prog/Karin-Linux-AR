@@ -64,7 +64,7 @@ Manage virtual machines for Podman
 > Modify settings on a stopped machine (CPUs, memory, disk, rootful).
 
 **rm**
-> Remove a virtual machine.
+> إزالة جهاز ظاهري.
 
 **info**
 > Display machine host info (architecture, OS, VM provider).

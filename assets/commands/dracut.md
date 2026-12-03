@@ -51,7 +51,7 @@ The most consequential choice is **host-only** mode. With **-H** the image conta
 # PARAMETERS
 
 **-f**, **--force**
-> Overwrite an existing image.
+> الكتابة فوق صورة موجودة.
 
 **--kver** _VERSION_
 > Build for a specific kernel version rather than the running one.

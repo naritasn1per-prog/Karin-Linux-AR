@@ -20,7 +20,7 @@ Multiplayer space combat game
 
 ```xpilot -join [server] -team [team_number]```
 
-**Use a specific ship shape**
+**استخدم شكل سفينة محدد**
 
 ```xpilot -shipShape "[shape_string]"```
 
@@ -63,7 +63,7 @@ Multiplayer space combat game
 > ضبط هندسة النافذة.
 
 **-fps** _n_
-> Target frames per second.
+> إطارات الهدف في الثانية الواحدة.
 
 **-keyTurnLeft** _key_
 > Bind key for turning left.

@@ -20,7 +20,7 @@ show the status of modules currently loaded in the Linux kernel
 
 ```lsmod | tail -n +2 | wc -l```
 
-**Find who is using a module**
+**البحث عن من يستخدم وحدة نمطية**
 
 ```lsmod | awk '$1 == "[btusb]" { print $4 }'```
 

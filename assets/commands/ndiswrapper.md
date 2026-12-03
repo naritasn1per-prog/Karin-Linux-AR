@@ -41,7 +41,7 @@ allows Windows WiFi drivers on Linux
 > List installed drivers and the matching hardware/PCI ID.
 
 **-r** _NAME_
-> Remove an installed driver.
+> إزالة برنامج تشغيل مثبت.
 
 **-m**
 > Write a modprobe alias for the wireless interface (writes to /etc/modprobe.d).

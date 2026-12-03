@@ -47,7 +47,7 @@ GNU C compiler for AVR microcontrollers
 > Include debugging information
 
 **-Wall**
-> Enable all common warnings
+> تمكين جميع التحذيرات الشائعة
 
 **-ffreestanding**
 > Assume freestanding environment (no standard library assumptions)

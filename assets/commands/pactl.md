@@ -67,7 +67,7 @@ controls a running PulseAudio sound server from the command line
 # COMMANDS
 
 **stat**
-> Show memory usage statistics
+> اعرض استخدام الذاكرة إحصائيات
 
 **info**
 > Display server information

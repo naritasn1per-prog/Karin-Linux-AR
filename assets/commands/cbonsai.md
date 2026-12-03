@@ -4,7 +4,7 @@ animated ASCII art bonsai tree generator
 
 # TLDR
 
-**Generate random bonsai tree**
+**توليد شجرة بونساي عشوائية**
 
 ```cbonsai```
 

@@ -49,7 +49,7 @@ Needleman-Wunsch global pairwise sequence alignment (EMBOSS)
 > Apply end-gap penalties (default: false; end gaps are free).
 
 **-outfile** _file_
-> Path to the alignment report.
+> الطريق إلى تقرير المحاذاة.
 
 **-aformat3** _format_
 > Output alignment format (_pair_, _markx0_..._markx10_, _msf_, _fasta_, ...).

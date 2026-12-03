@@ -68,7 +68,7 @@ Install specific **version**
 > Skip confirmation prompts
 
 **--overwrite** _glob_
-> Overwrite conflicting files
+> الكتابة فوق الملفات المتضاربة
 
 **--downloadonly**
 > Download packages without installing

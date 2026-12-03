@@ -92,7 +92,7 @@ Server performance depends on player count, tick rate, and available system reso
 > Shut down the server
 
 **changelevel** _map_
-> Change to a different map
+> تغيير إلى خريطة مختلفة
 
 **status**
 > اعرض حالة الخادوم

@@ -84,7 +84,7 @@ dynamic firewall management interface
 > Specify the zone to operate on.
 
 **--get-services**
-> List all predefined services.
+> قائمة بجميع الخدمات المحددة مسبقا.
 
 **--add-service** _service_
 > Add a service to the zone.

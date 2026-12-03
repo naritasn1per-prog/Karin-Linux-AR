@@ -50,7 +50,7 @@ Cryptographic Message Syntax operations via OpenSSL
 > ملف الإدخال إلى معالجة.
 
 **-out** _FILE_
-> Output file for the result.
+> ملف الإخراج للنتيجة.
 
 **-signer** _FILE_
 > Certificate file to use for signing.

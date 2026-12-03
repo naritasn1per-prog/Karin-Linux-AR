@@ -36,7 +36,7 @@ Minimal terminal AI coding agent with pluggable LLM providers
 
 ```keen --model-config [model-config.json] --mcp-config [mcp-config.json]```
 
-**Check the installed version**
+**تحقق من النسخة المثبتة**
 
 ```keen --version```
 

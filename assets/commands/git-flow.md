@@ -65,7 +65,7 @@ High-level branching model workflow commands
 > Begin a new branch.
 
 **finish**
-> Complete and merge branch.
+> أكمل و اندمج الفرع.
 
 **publish**
 > Push branch to the remote repository.

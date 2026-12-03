@@ -87,7 +87,7 @@ DuckDuckGo search from the command line
 > Navigate to next, previous, or first page.
 
 _index_
-> Open result number in browser.
+> افتح رقم النتيجة في المتصفح.
 
 **o** [_index_|_range_|**a**]
 > Open result(s) in browser.

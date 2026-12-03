@@ -12,7 +12,7 @@ fine-grained file permission management
 
 ```setfacl -m u:[username]:rw [path/to/file]```
 
-**Set permissions for a group**
+**تعيين أذونات لمجموعة**
 
 ```setfacl -m g:[groupname]:rx [path/to/directory]```
 

@@ -47,7 +47,7 @@ Set in the server launch line inside **start_server.sh**.
 > List the server in the browser (1, default) or hide it for joining by IP (0).
 
 **-logFile** _PATH_
-> Location of the log file.
+> موقع ملف السجل.
 
 **-saveinterval** _SECONDS_
 > Seconds between world saves. Default 1800.

@@ -78,7 +78,7 @@ The tool handles bounding box calculations, font embedding, and produces PDF out
 > Toggle output compression.
 
 **--gray**, **--nogray**
-> Convert output to grayscale.
+> تحويل الإخراج إلى تدرج الرمادي.
 
 **--autorotate=** _MODE_
 > Set page rotation behavior (None, All, or PageByPage).

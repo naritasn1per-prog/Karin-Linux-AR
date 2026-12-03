@@ -34,7 +34,7 @@ Classic dungeon crawling adventure game
 > Display help and list of commands
 
 **/**
-> Identify symbols on screen
+> تحديد الرموز على الشاشة
 
 **h j k l**
 > Move left, down, up, right

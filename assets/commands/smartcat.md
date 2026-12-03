@@ -44,7 +44,7 @@ _PROMPT_
 > Model or API to use.
 
 **-i**, **--interactive**
-> Interactive conversation mode.
+> وضع المحادثة التفاعلية.
 
 **-r**, **--repeat**
 > Repeat last command.

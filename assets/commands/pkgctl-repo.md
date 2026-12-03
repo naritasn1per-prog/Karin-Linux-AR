@@ -31,7 +31,7 @@ Clone a package repository over **HTTPS**
 # PARAMETERS
 
 **clone**
-> Clone a package repository
+> استنسخ مستودع الحزم
 
 **create**
 > Create a new GitLab repository

@@ -12,7 +12,7 @@ command runner that reads recipes from a justfile
 
 ```just [recipe]```
 
-**Run recipe with arguments**
+**تشغيل وصفة مع الحجج**
 
 ```just [recipe] [arg1] [arg2]```
 
@@ -81,7 +81,7 @@ Run a recipe from the **global justfile**
 > Edit the justfile with $VISUAL or $EDITOR.
 
 **--evaluate** [_variable_]
-> Evaluate and print variables.
+> تقييم وطباعة المتغيرات.
 
 **--variables**
 > List variable names.

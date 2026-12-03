@@ -31,7 +31,7 @@ GNOME image viewer and browser
 # PARAMETERS
 
 _FILES_
-> Files or folders to open.
+> الملفات أو المجلدات لفتحها.
 
 **--slideshow**
 > Start slideshow.

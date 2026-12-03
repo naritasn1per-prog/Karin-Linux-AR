@@ -20,7 +20,7 @@ ASCII art text banner generator
 
 ```figlet -w [80] "[text]"```
 
-**Preview all available fonts**
+**معاينة جميع الخطوط المتاحة**
 
 ```showfigfonts```
 

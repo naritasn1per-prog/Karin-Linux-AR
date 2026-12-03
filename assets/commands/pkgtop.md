@@ -4,7 +4,7 @@ Interactive package manager and resource monitor for GNU/Linux
 
 # TLDR
 
-**Launch the package dashboard**
+**إطلاق لوحة معلومات الحزمة**
 
 ```pkgtop```
 

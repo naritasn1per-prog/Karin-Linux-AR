@@ -61,7 +61,7 @@ captures screenshots from X11 displays
 > Operate silently without audio notification.
 
 **-resize** _geometry_
-> Resize the captured image.
+> تغيير حجم الصورة الملتقطة.
 
 # DESCRIPTION
 

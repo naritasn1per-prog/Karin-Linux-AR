@@ -12,7 +12,7 @@ copies files and directories between local filesystem and containers in pods
 
 ```kubectl cp [pod-name]:[/path/in/container] [localfile]```
 
-**Copy to specific container**
+**نسخ إلى حاوية محددة**
 
 ```kubectl cp [localfile] [pod-name]:[path] -c [container]```
 

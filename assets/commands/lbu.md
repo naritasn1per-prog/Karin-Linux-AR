@@ -49,7 +49,7 @@ List **backups** (previous overlays)
 > List files that would be committed
 
 **diff**
-> Show changes in tracked files
+> أظهر التغييرات في الملفات المتعقبة
 
 **inc**, **include** _PATH_
 > Add file/directory to overlay

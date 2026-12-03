@@ -44,7 +44,7 @@ Add vendor prefixes to CSS automatically
 > Generate source maps.
 
 **--no-map**
-> Disable source map generation.
+> عطّل توليد خريطة المصدر.
 
 **-b**, **--browsers** _list_
 > Browser targets (Browserslist query).

@@ -59,7 +59,7 @@ Fast minimalist directory tree viewer
 > Render paths as clickable hyperlinks in supported terminals.
 
 **-L**, **--level** _DEPTH_
-> Limit the depth of the tree.
+> الحد من عمق الشجرة.
 
 **-p**, **--permissions**
 > Show file permissions (Unix-like systems).

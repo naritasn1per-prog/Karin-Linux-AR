@@ -43,7 +43,7 @@ archiver for creating and manipulating static library archives
 > يسرد محتويات الأرشيف.
 
 **x**
-> Extract files from archive.
+> استخراج الملفات من الأرشيف.
 
 **d**
 > Delete files from archive.

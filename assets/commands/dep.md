@@ -53,7 +53,7 @@ _COMMAND_
 > Show status of dependencies.
 
 **prune**
-> Remove unused dependencies.
+> إزالة التبعيات غير المستخدمة.
 
 **-v**
 > يعرض مخرجات مفصّلة.

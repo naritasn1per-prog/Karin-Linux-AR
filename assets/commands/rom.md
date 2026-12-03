@@ -47,7 +47,7 @@ Play game ROMs in the terminal via libretro
 > Use a specific libretro core (.so on Linux, .dylib on macOS).
 
 **--fullscreen**
-> Fill the terminal window.
+> املأ نافذة المحطة الطرفية.
 
 **--scale** _n_
 > Integer zoom in inline mode, 1–8 (default 2); change live with **[** / **]**.

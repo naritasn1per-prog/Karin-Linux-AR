@@ -20,7 +20,7 @@ SFTP connection handler of FileZilla
 
 ```fzsftp -i [key.ppk] [user@host]```
 
-**Run commands from a batch file**
+**تشغيل الأوامر من ملف دفعة**
 
 ```fzsftp -b [commands.txt] [user@host]```
 
@@ -53,7 +53,7 @@ SFTP connection handler of FileZilla
 > Use specified batch file.
 
 **-bc**
-> Output batch file commands.
+> إخراج أوامر ملف دفعة.
 
 **-be**
 > Don't stop batch file processing on errors.

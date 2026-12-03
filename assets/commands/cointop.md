@@ -48,7 +48,7 @@ Terminal-based cryptocurrency tracker
 > Check price of specific coins.
 
 **reset**
-> Reset configuration or cache.
+> إعادة تعيين التكوين أو ذاكرة التخزين المؤقت.
 
 **version**
 > يعرض معلومات الإصدار.

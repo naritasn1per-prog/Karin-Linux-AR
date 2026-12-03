@@ -63,7 +63,7 @@ Lightweight X11 PDF viewer
 > Paper background color.
 
 **-mattecolor** _COLOR_
-> Matte color around page area.
+> لون ماتي حول منطقة الصفحة.
 
 **-cfg** _FILE_
 > ملف الإعدادات.

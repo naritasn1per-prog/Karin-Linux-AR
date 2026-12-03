@@ -16,7 +16,7 @@ command-line bibliography manager
 
 ```papis add --from doi [10.1007/s00214-007-0422-6]```
 
-**Search and open a document**
+**ابحث وافتح مستند**
 
 ```papis open "[query]"```
 

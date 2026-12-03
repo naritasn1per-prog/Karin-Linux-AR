@@ -51,7 +51,7 @@ _DIRECTORY_
 > No color.
 
 **-e**
-> Open text files in editor.
+> افتح ملفات نصية في المحرر.
 
 **-b** _FILE_
 > Bookmark file.

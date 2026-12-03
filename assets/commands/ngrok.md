@@ -8,7 +8,7 @@ creates secure tunnels to localhost
 
 ```ngrok http [8080]```
 
-**Expose with custom domain**
+**فضح مع نطاق مخصص**
 
 ```ngrok http --domain=[myapp.ngrok-free.app] [8080]```
 

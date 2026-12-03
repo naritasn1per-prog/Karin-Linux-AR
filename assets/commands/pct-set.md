@@ -42,7 +42,7 @@ Set **tags**
 > المعرّف الرقمي للحاوية
 
 **--onboot** _boolean_
-> Start container on host boot
+> ابدأ الحاوية على التمهيد المضيف
 
 **--memory** _megabytes_
 > Memory limit in MB

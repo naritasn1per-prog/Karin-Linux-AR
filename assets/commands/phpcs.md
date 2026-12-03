@@ -52,7 +52,7 @@ _FILES_
 > Show progress.
 
 **--extensions** _LIST_
-> File extensions to check.
+> امتدادات الملفات للتحقق.
 
 **--ignore** _PATTERNS_
 > مسارات للتخطي.

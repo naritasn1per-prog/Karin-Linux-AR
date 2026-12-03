@@ -4,7 +4,7 @@ Set X root window appearance
 
 # TLDR
 
-**Set solid background color**
+**ضبط لون الخلفية الصلبة**
 
 ```xsetroot -solid [blue]```
 
@@ -39,7 +39,7 @@ Set X root window appearance
 # PARAMETERS
 
 **-solid** _color_
-> Set background to solid color.
+> تعيين خلفية إلى لون صلب.
 
 **-gray**, **-grey**
 > Set background to gray mesh pattern.
@@ -54,7 +54,7 @@ Set X root window appearance
 > Foreground color for patterns.
 
 **-bg**, **-background** _color_
-> Background color for patterns.
+> لون الخلفية لأنماط.
 
 **-rv**, **-reverse**
 > Swap foreground and background colors.

@@ -37,7 +37,7 @@ Terminal user interface for Bluetooth management
 > Switch to next section.
 
 **Shift+Tab** or **h**
-> Switch to previous section.
+> التبديل إلى القسم السابق.
 
 **j**/**k** or **Down**/**Up**
 > Navigate device list.

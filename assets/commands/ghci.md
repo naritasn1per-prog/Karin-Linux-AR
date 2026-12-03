@@ -4,7 +4,7 @@ Interactive REPL environment for Haskell
 
 # TLDR
 
-**Start interactive session**
+**بدء جلسة تفاعلية**
 
 ```ghci```
 

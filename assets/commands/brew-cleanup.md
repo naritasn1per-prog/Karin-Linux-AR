@@ -20,7 +20,7 @@ Remove outdated downloads and old package versions
 
 ```brew cleanup --prune=[30]```
 
-**Remove all cached downloads**
+**إزالة جميع التنزيلات المخزنة مؤقتا**
 
 ```brew cleanup --prune=all```
 

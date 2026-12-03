@@ -42,7 +42,7 @@ Tcl/Tk graphical interpreter
 > Execute X server requests synchronously.
 
 **-visual** _visual_
-> Visual type for main window.
+> نوع مرئي للنافذة الرئيسية.
 
 **-use** _id_
 > Embed in window with given id.

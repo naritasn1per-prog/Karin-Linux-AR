@@ -70,7 +70,7 @@ SWI-Prolog logic programming interpreter
 > Print version and architecture.
 
 **--help**
-> Print brief help summary.
+> طباعة ملخص مساعدة مختصر.
 
 # DESCRIPTION
 

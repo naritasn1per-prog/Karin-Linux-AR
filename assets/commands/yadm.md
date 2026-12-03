@@ -65,7 +65,7 @@ Git-based dotfiles manager
 > Clone a remote dotfiles repository
 
 **add** _file_...
-> Add files to the repository
+> إضافة ملفات إلى المستودع
 
 **commit**
 > Record changes to the repository

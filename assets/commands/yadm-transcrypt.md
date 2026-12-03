@@ -46,7 +46,7 @@ Transparent encryption for yadm files
 > Re-encrypt all files with a new password.
 
 **-f**, **--flush-credentials**
-> Remove the stored credentials.
+> إزالة بيانات الاعتماد المخزنة.
 
 **-y**, **--yes**
 > Assume yes for all prompts.

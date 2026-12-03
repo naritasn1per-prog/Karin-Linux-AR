@@ -28,7 +28,7 @@ SQL query executor and database importer for CSV
 
 ```csvsql -i [postgresql] [data.csv]```
 
-**Replace an existing table**
+**استبدل جدول موجود**
 
 ```csvsql --db [sqlite:///data.db] --insert --overwrite [data.csv]```
 

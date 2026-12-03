@@ -20,7 +20,7 @@ extends git with GitHub integration
 
 ```hub issue create -m "[title]"```
 
-**Browse repository in browser**
+**تصفح مستودع في المتصفح**
 
 ```hub browse```
 

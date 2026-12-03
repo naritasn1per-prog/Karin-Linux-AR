@@ -16,7 +16,7 @@ TLS/SSL connection testing and debugging client
 
 ```gnutls-cli --print-cert [example.com]```
 
-**Test with specific protocol**
+**اختبار مع بروتوكول محدد**
 
 ```gnutls-cli --priority="NORMAL:-VERS-TLS-ALL:+VERS-TLS1.3" [example.com]```
 
@@ -41,7 +41,7 @@ TLS/SSL connection testing and debugging client
 > Establish a plain-text session first and switch to TLS on EOF or SIGALRM (generic STARTTLS).
 
 **--print-cert**
-> Print server certificate.
+> اطبع شهادة الخادوم.
 
 **--starttls-proto** _proto_
 > Use STARTTLS (smtp, pop3, imap, ftp, xmpp, ldap).

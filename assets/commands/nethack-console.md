@@ -73,7 +73,7 @@ classic roguelike dungeon exploration game where you descend through the Mazes
 # ENVIRONMENT
 
 **NETHACKOPTIONS**
-> Game options and settings
+> خيارات اللعبة وإعداداتها
 
 **NETHACKDIR**, **HACKDIR**
 > Game directory location
@@ -82,7 +82,7 @@ classic roguelike dungeon exploration game where you descend through the Mazes
 > User home directory for config files
 
 **TERM**
-> Terminal type for display
+> نوع المحطة الطرفية للعرض
 
 # PREVIEW
 

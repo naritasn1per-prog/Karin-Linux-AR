@@ -73,7 +73,7 @@ Chromium can be configured to use specific user profiles, proxy servers, and exp
 > استخدم خادم الوكيل
 
 **--enable-features** _features_
-> Enable experimental features
+> تمكين الميزات التجريبية
 
 **--disable-features** _features_
 > Disable features

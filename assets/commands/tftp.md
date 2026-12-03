@@ -62,7 +62,7 @@ Set transfer **mode** (interactive)
 # INTERACTIVE COMMANDS
 
 **get** _file_
-> Download file from server
+> تحميل الملف من الخادم
 
 **put** _file_
 > Upload file to server

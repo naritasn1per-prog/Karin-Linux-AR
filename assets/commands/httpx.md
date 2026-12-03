@@ -89,7 +89,7 @@ fast HTTP toolkit for probing web servers
 > Store output in JSONL(ines) format.
 
 **-o**, **-output** _FILE_
-> File to write results to.
+> ملف لكتابة النتائج إلى.
 
 **-help**
 > يعرض معلومات المساعدة.

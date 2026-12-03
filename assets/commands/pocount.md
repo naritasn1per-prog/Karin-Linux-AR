@@ -36,7 +36,7 @@ _FILES_
 > CSV output format.
 
 **--incomplete**
-> Only show incomplete files.
+> إظهار الملفات غير المكتملة فقط.
 
 **--full**
 > Full detailed output.
@@ -48,7 +48,7 @@ _FILES_
 > Short summary counting words only.
 
 **--no-color**
-> Show output without color.
+> أظهر الإخراج بدون لون.
 
 # DESCRIPTION
 

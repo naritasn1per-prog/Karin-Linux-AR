@@ -78,7 +78,7 @@ SQLite database manipulation CLI and library
 > Full-text search.
 
 **create-table** _DB_ _TABLE_ _COLUMNS_
-> Create table with columns.
+> إنشاء جدول مع الأعمدة.
 
 **drop-table** _DB_ _TABLE_
 > Drop table.

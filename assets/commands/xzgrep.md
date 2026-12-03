@@ -16,7 +16,7 @@ Search xz compressed files with grep
 
 ```xzgrep -c "[pattern]" [file.xz]```
 
-**Show line numbers with matches**
+**اعرض أرقام الأسطر مع المباريات**
 
 ```xzgrep -n "[pattern]" [file.xz]```
 

@@ -43,7 +43,7 @@ manages PlatformIO development platforms
 > Remove platform.
 
 **update**
-> Update installed platforms.
+> تحديث المنصات المثبتة.
 
 **show** _platform_
 > Show platform details.

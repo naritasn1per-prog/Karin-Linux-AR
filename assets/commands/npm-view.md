@@ -12,7 +12,7 @@ View npm registry information for a package
 
 ```npm view [package] version```
 
-**View all published versions**
+**عرض جميع الإصدارات المنشورة**
 
 ```npm view [package] versions```
 
@@ -59,7 +59,7 @@ _FIELD.SUBFIELD_
 > List all published versions.
 
 **dependencies**
-> Show production dependencies.
+> إظهار تبعيات الإنتاج.
 
 **dist-tags**
 > Show distribution tags.

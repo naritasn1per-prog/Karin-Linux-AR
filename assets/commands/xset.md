@@ -95,7 +95,7 @@ Set **LED** state
 > Set font path
 
 **fp default**
-> Reset font path to default
+> إعادة تعيين مسار الخط إلى افتراضي
 
 **q**
 > استعلام عن الإعدادات الحالية

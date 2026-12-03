@@ -28,7 +28,7 @@ Flatten LaTeX source by expanding \input and \include directives
 
 ```latexpand --expand-usepackage [input.tex]```
 
-**Also expand biber bibliography**
+**أيضا توسيع ثبت المراجع بيبر**
 
 ```latexpand --biber [input.bcf] [input.tex]```
 

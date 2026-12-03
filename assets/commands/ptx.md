@@ -43,7 +43,7 @@ Use **SYSV** traditional mode
 > Read list of words to index
 
 **-i, --ignore-file _file_**
-> Read list of words to ignore
+> قراءة قائمة الكلمات التي يجب تجاهلها
 
 **-G, --traditional**
 > SYSV-compatible behavior

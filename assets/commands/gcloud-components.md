@@ -20,7 +20,7 @@ Google Cloud SDK component manager
 
 ```gcloud components remove [component-id]```
 
-**Install multiple components**
+**تثبيت مكونات متعددة**
 
 ```gcloud components install [kubectl] [gke-gcloud-auth-plugin]```
 

@@ -65,7 +65,7 @@ clamscan supports recursive directory scanning, pattern-based file inclusion and
 > نسخ الملفات المصابة إلى الدليل
 
 **-l** _file_, **--log**=_file_
-> Write scan report to file
+> اكتب تقرير المسح الضوئي إلى ملف
 
 **-d** _path_, **--database**=_path_
 > Load virus signatures from file or directory
@@ -83,7 +83,7 @@ clamscan supports recursive directory scanning, pattern-based file inclusion and
 > Only enter directories matching the regex
 
 **--max-filesize**=_size_
-> Skip files larger than size
+> تخطي الملفات أكبر من الحجم
 
 **--max-scansize**=_size_
 > Maximum data scanned per container

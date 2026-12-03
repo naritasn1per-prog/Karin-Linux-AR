@@ -43,7 +43,7 @@ fast and powerful Git hooks manager written in Go
 > Run a hook manually.
 
 **dump**
-> Print merged configuration.
+> اطبع التشكيل المدمج.
 
 **version**
 > يعرض معلومات الإصدار.

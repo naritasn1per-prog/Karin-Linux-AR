@@ -55,7 +55,7 @@ _COMMAND_
 > Remove a pipeline (**-p** _pipeline_).
 
 **unpause-pipeline**, **pause-pipeline**
-> Enable or disable a pipeline.
+> تمكين أو تعطيل خط أنابيب.
 
 **trigger-job**
 > Start job execution (**-j** _pipeline/job_).

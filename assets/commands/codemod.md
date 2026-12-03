@@ -8,7 +8,7 @@ interactive regex-based codebase refactoring tool
 
 ```codemod -m -d [directory] '[old_pattern]' '[new_pattern]'```
 
-**Replace in specific file types**
+**استبدل في أنواع ملفات محددة**
 
 ```codemod --extensions [php,html] '[pattern]' '[replacement]'```
 

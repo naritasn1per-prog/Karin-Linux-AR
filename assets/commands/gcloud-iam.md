@@ -20,7 +20,7 @@ Identity and Access Management for Google Cloud
 
 ```gcloud iam service-accounts keys list --iam-account=[email]```
 
-**List all predefined roles**
+**قائمة بجميع الأدوار المحددة مسبقا**
 
 ```gcloud iam roles list```
 

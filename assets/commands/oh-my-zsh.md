@@ -70,7 +70,7 @@ framework for managing Zsh configuration
 > Show the changelog.
 
 **version**
-> Show the current version.
+> اعرض النسخة الحالية.
 
 **doctor**
 > Diagnose common issues.

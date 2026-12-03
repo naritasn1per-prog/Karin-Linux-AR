@@ -4,7 +4,7 @@ Command-line task queue manager
 
 # TLDR
 
-**Add a command to the queue**
+**إضافة أمر إلى قائمة الانتظار**
 
 ```pueue add -- [command]```
 

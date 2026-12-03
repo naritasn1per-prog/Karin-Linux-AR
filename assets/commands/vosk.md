@@ -51,7 +51,7 @@ Offline speech recognition toolkit
 > Select model by language. Default en-us.
 
 **-m**, **--model** _path_
-> Use a local model directory.
+> استخدم دليل نموذج محلي.
 
 **-n**, **--model-name** _name_
 > اختر النموذج بالاسم.

@@ -58,7 +58,7 @@ adds an OCR text layer to scanned PDFs, making them searchable and selectable
 > Rotate pages to correct orientation.
 
 **--remove-background**
-> Remove background from pages.
+> إزالة الخلفية من الصفحات.
 
 **--force-ocr**
 > OCR all pages, replacing existing text.

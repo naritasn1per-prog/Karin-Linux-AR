@@ -61,7 +61,7 @@ Useful for understanding memory usage and cache behavior.
 > Specify output columns (use _+list_ to extend defaults).
 
 **--output-all**
-> Show all available columns.
+> اعرض كل الأعمدة المتاحة.
 
 **-r**, **--raw**
 > Produce output in raw format.

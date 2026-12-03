@@ -8,7 +8,7 @@ Lazygit-style TUI for SQL databases
 
 ```sqlit```
 
-**Connect to a saved connection**
+**الاتصال باتصال محفوظ**
 
 ```sqlit -c "[MyConnection]"```
 

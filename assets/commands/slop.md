@@ -59,7 +59,7 @@ Set **border size**
 > Window decoration removal aggressiveness (0-2)
 
 **-k, --nokeyboard**
-> Disable keyboard cancellation
+> عطّل إلغاء لوحة المفاتيح
 
 **-q, --quiet**
 > Suppress warning messages

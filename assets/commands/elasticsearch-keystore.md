@@ -63,7 +63,7 @@ Manage encrypted Elasticsearch secure settings
 > Add one or more settings from files.
 
 **remove** _settings_...
-> Remove one or more settings.
+> إزالة واحد أو أكثر من الإعدادات.
 
 **show** [**-o** _file_] _setting_
 > Display the value of a single setting.

@@ -40,7 +40,7 @@ Install and manage macOS GUI applications via Homebrew
 
 ```brew install --cask --adopt [firefox]```
 
-**Install to custom directory**
+**تثبيت في دليل مخصص**
 
 ```brew install --cask --appdir=[~/Applications] [firefox]```
 

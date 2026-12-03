@@ -24,7 +24,7 @@ parallel ping utility for multiple hosts
 
 ```fping -a [host1] [host2]```
 
-**Show only unreachable hosts**
+**اعرض فقط المضيفين غير القابلين للوصول**
 
 ```fping -u [host1] [host2]```
 

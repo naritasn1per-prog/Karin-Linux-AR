@@ -8,7 +8,7 @@ Aptos blockchain CLI for accounts and smart contracts
 
 ```aptos init```
 
-**Create a new account on chain**
+**إنشاء حساب جديد على السلسلة**
 
 ```aptos account create --account [address]```
 

@@ -16,7 +16,7 @@ source code browsing tool for C, C++, and Java
 
 ```cscope -bR```
 
-**Build with specific files**
+**بناء مع ملفات محددة**
 
 ```cscope -b -i [cscope.files]```
 

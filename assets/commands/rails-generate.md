@@ -51,7 +51,7 @@ Scaffold Rails application components from templates
 > Generate migration.
 
 **-p**, **--pretend**
-> Preview without creating.
+> معاينة دون إنشاء.
 
 **-f**, **--force**
 > Overwrite files that already exist.

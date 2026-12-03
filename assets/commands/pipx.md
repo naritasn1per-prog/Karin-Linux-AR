@@ -20,7 +20,7 @@ Install Python CLI apps in isolated environments
 
 ```pipx upgrade [youtube-dl]```
 
-**Upgrade all applications**
+**ترقية جميع التطبيقات**
 
 ```pipx upgrade-all```
 
@@ -32,7 +32,7 @@ Install Python CLI apps in isolated environments
 
 ```pipx inject [ipython] [matplotlib]```
 
-**Reinstall all applications**
+**إعادة تثبيت جميع التطبيقات**
 
 ```pipx reinstall-all```
 
@@ -64,7 +64,7 @@ Install Python CLI apps in isolated environments
 > Add packages to app's environment.
 
 **uninject** _APP_ _PACKAGES_
-> Remove injected packages.
+> إزالة الحزم المحقونة.
 
 **reinstall** _PACKAGE_
 > Reinstall package.

@@ -35,7 +35,7 @@ Journaling archiver with high compression
 # COMMANDS
 
 **add**
-> Add or update files in archive
+> إضافة أو تحديث الملفات في الأرشيف
 
 **extract**
 > استخراج الملفات من الأرشيف

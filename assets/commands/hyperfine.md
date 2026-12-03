@@ -16,7 +16,7 @@ command-line benchmarking tool that measures command execution time
 
 ```hyperfine --warmup [3] '[command]'```
 
-**Set minimum number of runs**
+**تعيين الحد الأدنى لعدد أشواط**
 
 ```hyperfine --min-runs [20] '[command]'```
 

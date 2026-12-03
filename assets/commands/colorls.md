@@ -16,7 +16,7 @@ enhanced ls with colors and icons
 
 ```colorls -l```
 
-**List with directory tree view**
+**قائمة مع عرض شجرة الدليل**
 
 ```colorls --tree```
 

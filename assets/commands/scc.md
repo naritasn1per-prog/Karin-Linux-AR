@@ -28,7 +28,7 @@ Fast source code line counter
 
 ```scc --format json```
 
-**Show complexity estimates**
+**اعرض تقديرات التعقيد**
 
 ```scc -w```
 

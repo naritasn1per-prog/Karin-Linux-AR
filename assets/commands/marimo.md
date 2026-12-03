@@ -28,7 +28,7 @@ reactive Python notebook that stores notebooks as pure Python files
 
 ```marimo export html [notebook.py] > [output.html]```
 
-**New notebook with template**
+**دفتر ملاحظات جديد مع قالب**
 
 ```marimo new```
 
@@ -43,7 +43,7 @@ reactive Python notebook that stores notebooks as pure Python files
 # PARAMETERS
 
 **edit** _FILE_
-> Edit notebook in browser.
+> تحرير دفتر الملاحظات في المتصفح.
 
 **run** _FILE_
 > Run notebook as interactive app.

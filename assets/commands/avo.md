@@ -16,7 +16,7 @@ CLI for the Avo analytics tracking plan platform
 
 ```avo pull [source_name]```
 
-**Check implementation status**
+**تحقق من حالة التنفيذ**
 
 ```avo status```
 

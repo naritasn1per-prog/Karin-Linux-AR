@@ -95,7 +95,7 @@ Identify technologies used on websites
 > Follow HTTP redirects.
 
 **-silent**
-> Avoid printing the header.
+> تجنب طباعة الترويسة.
 
 **-worker** _num_
 > Number of workers (default: 4).

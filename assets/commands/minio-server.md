@@ -70,7 +70,7 @@ _DIR_ | _URL_
 > Write the server log to a directory.
 
 **--quiet**
-> Disable the startup banner.
+> عطّل لافتة بدء التشغيل.
 
 **--json**
 > Output server logs in JSON format.

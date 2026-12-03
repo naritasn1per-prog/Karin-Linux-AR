@@ -60,7 +60,7 @@ Shadowsocks local SOCKS5 proxy client
 > Local bind address.
 
 **-i** _INTERFACE_
-> Outgoing network interface.
+> واجهة الشبكة الصادرة.
 
 **-t** _SECONDS_
 > Socket timeout (default: 60).

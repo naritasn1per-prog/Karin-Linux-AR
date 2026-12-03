@@ -91,7 +91,7 @@ Import VMs from OVF/OVA files or the cloud
 > Controller port for the selected disk.
 
 **--cloud**
-> Import from a cloud service.
+> استيراد من خدمة سحابة.
 
 **--cloudprofile**=_profile_
 > Cloud profile to connect with.

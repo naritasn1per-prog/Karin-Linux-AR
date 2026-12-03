@@ -78,10 +78,10 @@ testing framework for Ansible roles
 > Driver: docker, podman, delegated, vagrant.
 
 **--all**
-> Run against all scenarios.
+> تشغيل ضد جميع السيناريوهات.
 
 **--parallel**
-> Run scenarios in parallel.
+> تشغيل السيناريوهات بالتوازي.
 
 **--destroy** _WHEN_
 > When to destroy: always, never, passing.

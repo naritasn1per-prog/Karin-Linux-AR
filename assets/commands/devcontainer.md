@@ -55,7 +55,7 @@ _COMMAND_
 > Create and start the container.
 
 **exec** _COMMAND_
-> Run command in container.
+> تشغيل الأمر في الحاوية.
 
 **read-configuration**
 > Output resolved configuration.

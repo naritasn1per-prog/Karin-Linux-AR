@@ -8,7 +8,7 @@ Auto-install and run package executables
 
 ```bunx [prisma] migrate```
 
-**Run specific package version**
+**تشغيل إصدار حزمة محددة**
 
 ```bunx [uglify-js@3.14.0] [app.js]```
 

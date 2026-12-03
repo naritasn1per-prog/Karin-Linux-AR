@@ -37,7 +37,7 @@ _FILES_
 > Check only specific error codes.
 
 **--ignore** _ERRORS_
-> Ignore specific error codes.
+> تجاهل رموز خطأ محددة.
 
 **--max-line-length** _N_
 > Maximum line length (default 79).

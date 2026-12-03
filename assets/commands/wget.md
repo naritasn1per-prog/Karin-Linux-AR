@@ -28,7 +28,7 @@ Non-interactive network file downloader
 
 ```wget -r [url]```
 
-**Download with authentication**
+**تحميل مع المصادقة**
 
 ```wget --user=[username] --password=[password] [url]```
 

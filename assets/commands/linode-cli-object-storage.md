@@ -45,7 +45,7 @@ manages Linode Object Storage
 # PARAMETERS
 
 **keys-list**, **keys-view** _keyId_
-> List access keys or show one.
+> قائمة مفاتيح الوصول أو إظهار واحد.
 
 **keys-create**
 > Create access key. Takes **--label**, and optionally **--regions** or bucket-limited access.

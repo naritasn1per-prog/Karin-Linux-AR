@@ -12,7 +12,7 @@ package installation manager
 
 ```conda install [package_name]=[version]```
 
-**Install from specific channel**
+**تثبيت من قناة محددة**
 
 ```conda install -c [conda-forge] [package_name]```
 

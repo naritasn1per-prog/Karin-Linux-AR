@@ -137,7 +137,7 @@ graphical and command-line package manager for Arch-based
 > List groups.
 
 **-r**, **--repos**
-> Search or list by repository.
+> البحث أو القائمة حسب المستودع.
 
 **-f**, **--files**
 > Search by file, or list a package's files.

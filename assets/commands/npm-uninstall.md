@@ -27,7 +27,7 @@ removes packages from node_modules and optionally from package
 # PARAMETERS
 
 **-g**, **--global**
-> Uninstall global package.
+> إلغاء تثبيت الحزمة العالمية.
 
 **--save**
 > Remove from dependencies.

@@ -55,7 +55,7 @@ Manage GitHub project boards and work items
 > Link or unlink a repository or team to a project.
 
 **mark-template**
-> Mark a project as a template.
+> ضع علامة على مشروع كقالب.
 
 **item-add**
 > Add an existing issue or PR to a project.

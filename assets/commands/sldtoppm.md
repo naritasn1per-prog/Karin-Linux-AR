@@ -12,7 +12,7 @@ Convert AutoCAD slide files to PPM
 
 ```sldtoppm -xsize [640] -ysize [480] [input.sld] > [output.ppm]```
 
-**Extract a slide from a library**
+**استخراج شريحة من مكتبة**
 
 ```sldtoppm -lib [slide_name] [library.slb] > [output.ppm]```
 

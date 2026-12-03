@@ -69,7 +69,7 @@ Note that MD5 is cryptographically broken and should not be used for security pu
 > Create BSD-style checksum output.
 
 **-b**, **--binary**
-> Read files in binary mode.
+> قراءة الملفات في الوضع الثنائي.
 
 **-t**, **--text**
 > Read files in text mode (default).

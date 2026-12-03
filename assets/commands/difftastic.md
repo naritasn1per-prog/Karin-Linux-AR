@@ -51,7 +51,7 @@ Structural diff tool with syntax awareness
 > Maximum width of output display
 
 **--list-languages**
-> Print all supported languages
+> طباعة جميع اللغات المدعومة
 
 **-h, --help**
 > يعرض المساعدة ثم ينهي التنفيذ

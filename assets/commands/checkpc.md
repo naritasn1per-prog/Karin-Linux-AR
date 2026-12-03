@@ -41,7 +41,7 @@ The command is useful when installing a new printcap configuration or cleaning u
 # PARAMETERS
 
 **-a**
-> Do not create accounting files
+> لا تقم بإنشاء ملفات محاسبية
 
 **-f**
 > Fix mode: create missing files and fix permissions. May need multiple runs

@@ -32,7 +32,7 @@ automatic source code formatter for C-family languages
 
 ```clang-format --lines=[10:20] [file.cpp]```
 
-**Check if file is formatted**
+**تحقق مما إذا كان الملف مهيأ**
 
 ```clang-format --dry-run --Werror [file.cpp]```
 

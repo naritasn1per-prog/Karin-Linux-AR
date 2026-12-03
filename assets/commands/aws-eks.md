@@ -51,7 +51,7 @@ EKS integrates with AWS services for networking (VPC), security (IAM), load bala
 > Delete an EKS cluster
 
 **describe-cluster**
-> Get cluster details and status
+> الحصول على تفاصيل العنقودية والحالة
 
 **list-clusters**
 > List all clusters in the account

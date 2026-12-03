@@ -56,7 +56,7 @@ Sourcegraph Cody AI coding assistant CLI
 > Disable streaming of the reply.
 
 **-C**, **--dir** _dir_
-> Run in the given directory.
+> تشغيل في الدليل المعطى.
 
 **--endpoint** _url_
 > URL of the Sourcegraph instance. Also set by **SRC_ENDPOINT**.

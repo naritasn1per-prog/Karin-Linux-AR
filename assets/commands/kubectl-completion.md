@@ -12,7 +12,7 @@ generates shell autocompletion scripts
 
 ```kubectl completion zsh```
 
-**Enable for current session**
+**مكّن لـ الحالي جلسة**
 
 ```source <(kubectl completion bash)```
 

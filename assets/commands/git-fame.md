@@ -20,7 +20,7 @@ Generate contribution statistics by author
 
 ```git fame [src/]```
 
-**Show emails instead of names**
+**إظهار رسائل البريد الإلكتروني بدلاً من الأسماء**
 
 ```git fame --show-email```
 

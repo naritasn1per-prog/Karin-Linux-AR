@@ -4,11 +4,11 @@ runtime control interface for dunst
 
 # TLDR
 
-**Show notification history**
+**أظهر تاريخ الإشعارات**
 
 ```dunstctl history-pop```
 
-**Close current notification**
+**أغلق الحالي إشعار**
 
 ```dunstctl close```
 
@@ -47,7 +47,7 @@ runtime control interface for dunst
 # SUBCOMMANDS
 
 **close**
-> Close current notification.
+> أغلق الإشعار الحالي.
 
 **close-all**
 > أغلق جميع الإشعارات.

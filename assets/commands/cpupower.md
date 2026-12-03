@@ -39,7 +39,7 @@ Subcommands include frequency-info, frequency-set, idle-info, idle-set, and moni
 > Show current frequency settings.
 
 **frequency-set**
-> Modify frequency settings.
+> تعديل إعدادات التردد.
 
 **idle-info**
 > Show idle state information.

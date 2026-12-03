@@ -106,7 +106,7 @@ Show **disk usage** of a bucket
 > Path to the configuration folder (default ~/.mc).
 
 **-q**, **--quiet**
-> Disable progress bar display.
+> عطّل عرض شريط التقدّم.
 
 **--debug**
 > يفعّل مخرجات تصحيح الأخطاء.

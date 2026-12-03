@@ -54,7 +54,7 @@ Show **deployment status**
 > Remove layered package
 
 **rebase**
-> Switch to different base image
+> التبديل إلى صورة قاعدة مختلفة
 
 **override** _subcommand_
 > Override base packages: `replace`, `remove`, `reset`
@@ -63,7 +63,7 @@ Show **deployment status**
 > Create new deployment from a specific version/branch/commit
 
 **kargs**
-> Manage kernel boot arguments
+> إدارة الوسيطات التمهيد نواة
 
 **initramfs**
 > Handle client-side initramfs regeneration
@@ -75,7 +75,7 @@ Show **deployment status**
 > RPM database operations (diff, list, version)
 
 **cancel**
-> Stop a pending transaction
+> إيقاف معاملة معلقة
 
 **apply-live**
 > Apply changes to the booted deployment without reboot

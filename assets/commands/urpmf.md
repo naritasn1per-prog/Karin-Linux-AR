@@ -100,7 +100,7 @@ Show **media** names along with matching files
 > Only search, or skip, the given comma-separated media.
 
 **--update**
-> Search only update media.
+> البحث فقط تحديث الوسائط.
 
 # DESCRIPTION
 

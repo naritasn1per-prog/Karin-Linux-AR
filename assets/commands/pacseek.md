@@ -4,7 +4,7 @@ TUI for browsing and searching Arch Linux packages
 
 # TLDR
 
-**Launch the package browser**
+**إطلاق متصفح الحزمة**
 
 ```pacseek```
 

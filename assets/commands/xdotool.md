@@ -77,7 +77,7 @@ Get **mouse location**
 > Press/release a key
 
 **type [options] text**
-> Type a string of characters
+> اكتب سلسلة من الأحرف
 
 **click [options] button**
 > Click mouse button (1=left, 2=middle, 3=right)
@@ -89,7 +89,7 @@ Get **mouse location**
 > حرّك مؤشر الماوس
 
 **getmouselocation**
-> Get current mouse position
+> احصل على موضع الماوس الحالي
 
 # PARAMETERS
 
@@ -103,7 +103,7 @@ Get **mouse location**
 > Wait for window to be visible
 
 **--onlyvisible**
-> Search only visible windows
+> البحث فقط النوافذ المرئية
 
 **--name**
 > البحث عن طريق اسم النافذة

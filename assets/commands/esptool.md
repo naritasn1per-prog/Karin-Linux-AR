@@ -20,7 +20,7 @@ Espressif chip firmware flashing utility
 
 ```esptool --port [/dev/ttyUSB0] read-flash 0 0x400000 [backup.bin]```
 
-**Flash at specific baud rate**
+**فلاش في معدل الباود محددة**
 
 ```esptool --port [/dev/ttyUSB0] --baud [921600] write-flash 0x0 [firmware.bin]```
 

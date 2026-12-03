@@ -24,7 +24,7 @@ convert CoffeeScript to modern JavaScript
 
 ```decaffeinate < [file.coffee]```
 
-**Convert multiple files at once**
+**تحويل ملفات متعددة في وقت واحد**
 
 ```decaffeinate [file1.coffee] [file2.coffee]```
 

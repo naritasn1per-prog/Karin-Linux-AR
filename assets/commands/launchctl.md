@@ -40,7 +40,7 @@ manages launchd services on macOS
 
 ```launchctl print-disabled gui/[uid]```
 
-**Send a signal to a service**
+**إرسال إشارة إلى خدمة**
 
 ```launchctl kill SIGTERM gui/[uid]/[com.example.service]```
 

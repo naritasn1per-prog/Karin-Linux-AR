@@ -4,7 +4,7 @@ Side-by-side file comparison and merge
 
 # TLDR
 
-**Compare files side by side**
+**قارن الملفات جنبا إلى جنب**
 
 ```sdiff [file1] [file2]```
 

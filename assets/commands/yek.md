@@ -71,7 +71,7 @@ Serialize code repositories for LLM consumption
 > Override built-in ignore rules
 
 **--line-numbers**
-> Include line numbers in output
+> تضمين أرقام الأسطر في الإخراج
 
 **-t**, **--tree-header**
 > Include directory tree at the start of output

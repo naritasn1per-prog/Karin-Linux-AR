@@ -87,7 +87,7 @@ generates API documentation from Java source code
 > Browser window title.
 
 **-doctitle** _TITLE_
-> Title on the overview page.
+> العنوان في صفحة النظرة العامة.
 
 **--help**
 > يعرض معلومات المساعدة.

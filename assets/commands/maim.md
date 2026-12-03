@@ -48,7 +48,7 @@ Capture as **JPEG** with quality setting
 > تأخير قبل الالتقاط
 
 **-u, --hidecursor**
-> Hide cursor in screenshot
+> إخفاء المؤشر في لقطة الشاشة
 
 **-g, --geometry WxH+X+Y**
 > Set capture geometry

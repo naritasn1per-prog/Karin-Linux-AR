@@ -50,7 +50,7 @@ cpio is the preferred format for Linux initial ramdisk images because of its sim
 > وضع المخرجات المفصّلة
 
 **-d**, **--make-directories**
-> Create directories as needed
+> إنشاء الدلائل حسب الحاجة
 
 **-u**, **--unconditional**
 > Overwrite files unconditionally
@@ -61,13 +61,13 @@ cpio is the preferred format for Linux initial ramdisk images because of its sim
 # MODES
 
 **Copy-out (-o):**
-> Create archive from file list
+> إنشاء أرشيف من قائمة الملفات
 
 **Copy-in (-i):**
 > مقتطف من الأرشيف
 
 **Pass-through (-p):**
-> Copy files without archiving
+> نسخ الملفات دون أرشفة
 
 # WORKFLOW
 

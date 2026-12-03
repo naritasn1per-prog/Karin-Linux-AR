@@ -4,7 +4,7 @@ GStreamer media file metadata analyzer
 
 # TLDR
 
-**Show media file information**
+**إظهار معلومات ملف الوسائط**
 
 ```gst-discoverer-1.0 [video.mp4]```
 
@@ -38,7 +38,7 @@ GStreamer media file metadata analyzer
 > Output all available information.
 
 **-a**, **--async**
-> Use asynchronous code path.
+> استخدم مسار كود غير متزامن.
 
 **-t**, **--timeout** _seconds_
 > Timeout in seconds (default 10).

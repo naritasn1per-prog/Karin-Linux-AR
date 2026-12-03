@@ -8,7 +8,7 @@ Create new GitHub repositories
 
 ```gh repo create```
 
-**Create from current directory**
+**إنشاء من المجلد الحالي**
 
 ```gh repo create [name] --source=.```
 
@@ -48,7 +48,7 @@ Create new GitHub repositories
 > Make internal.
 
 **--source** _dir_
-> Create from local directory.
+> إنشاء من الدليل المحلي.
 
 **--template** _repo_
 > إنشاء من قالب.

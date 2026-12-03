@@ -35,7 +35,7 @@ displays the state of files in the working directory
 # PARAMETERS
 
 **-m**, **--modified**
-> Show only modified files.
+> اعرض الملفات المعدلة فقط.
 
 **-a**, **--added**
 > Show only added files.

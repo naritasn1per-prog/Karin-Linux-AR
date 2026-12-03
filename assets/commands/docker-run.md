@@ -43,7 +43,7 @@ create and start containers from images
 # PARAMETERS
 
 **-d**, **--detach**
-> Run container in background.
+> تشغيل الحاوية في الخلفية.
 
 **-it**
 > Interactive with pseudo-TTY.

@@ -40,10 +40,10 @@ Distributed version control system for tracking code changes
 > Stage files for commit.
 
 **commit**
-> Record changes to repository.
+> سجل التغييرات إلى مستودع.
 
 **status**
-> Show working tree status.
+> إظهار حالة شجرة العمل.
 
 **diff**
 > Show changes between commits, the working tree, and the index.

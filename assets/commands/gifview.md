@@ -20,7 +20,7 @@ Display GIF images and animations in an X11 window
 
 ```gifview -U [image.gif]```
 
-**Disable interactive controls**
+**عطّل عناصر التحكم التفاعلية**
 
 ```gifview +e [image.gif]```
 

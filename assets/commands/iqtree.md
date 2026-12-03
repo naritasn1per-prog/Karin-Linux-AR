@@ -12,7 +12,7 @@ phylogenetic analysis tool for maximum likelihood tree inference
 
 ```iqtree -s [alignment.fasta] -m [GTR+G]```
 
-**Automatic model selection**
+**اختيار نموذج التلقائي**
 
 ```iqtree -s [alignment.fasta] -m MFP```
 

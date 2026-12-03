@@ -35,7 +35,7 @@ native graph database platform for connected data
 # PARAMETERS
 
 **start**
-> Start server in background.
+> ابدأ الخادم في الخلفية.
 
 **stop**
 > Stop server.

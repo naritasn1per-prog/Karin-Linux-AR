@@ -95,7 +95,7 @@ Set **read-ahead** in 512-byte sectors
 > Get current read-ahead value
 
 **--rereadpt**
-> Reread the partition table
+> أعد قراءة جدول التقسيم
 
 **-q**
 > Be quiet

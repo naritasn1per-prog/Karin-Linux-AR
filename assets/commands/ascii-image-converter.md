@@ -8,11 +8,11 @@ Transform images into ASCII art for terminal display
 
 ```ascii-image-converter [image.png]```
 
-**Convert with color output**
+**تحويل مع إخراج اللون**
 
 ```ascii-image-converter -C [image.png]```
 
-**Convert with specific width**
+**تحويل مع عرض محدد**
 
 ```ascii-image-converter -W [80] [image.png]```
 

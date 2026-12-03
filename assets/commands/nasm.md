@@ -32,7 +32,7 @@ portable x86 and x86-64 assembler using Intel syntax
 
 ```nasm -E [source.asm]```
 
-**Show available output formats**
+**اعرض تنسيقات الإخراج المتاحة**
 
 ```nasm -hf```
 

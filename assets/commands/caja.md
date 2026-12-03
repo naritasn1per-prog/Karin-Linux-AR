@@ -40,7 +40,7 @@ Caja is a fork of GNOME's Nautilus file manager, maintaining a traditional deskt
 > افتح الدلائل في علامات التبويب بدلاً من النوافذ
 
 **-g, --geometry** _WxH_
-> Set window size in pixels
+> ضبط حجم النافذة بالبكسل
 
 **-q, --quit**
 > Close all Caja windows

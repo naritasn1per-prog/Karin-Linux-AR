@@ -101,7 +101,7 @@ The service issues unique identity IDs and vends temporary AWS credentials throu
 > The identity pool ID (format: region:uuid).
 
 **--identity-pool-name** _name_
-> Name for the identity pool.
+> اسم لتجمع الهوية.
 
 **--allow-unauthenticated-identities**
 > Enable guest access without authentication.

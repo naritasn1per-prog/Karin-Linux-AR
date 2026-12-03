@@ -67,7 +67,7 @@ Static module bundler for JavaScript
 > Name of the configuration to use.
 
 **-m**, **--merge**
-> Merge multiple configurations.
+> دمج تكوينات متعددة.
 
 **--mode** _mode_
 > Set mode: **production**, **development**, or **none**.

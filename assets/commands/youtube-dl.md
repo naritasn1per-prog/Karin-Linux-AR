@@ -16,7 +16,7 @@ Download videos from YouTube and other sites
 
 ```youtube-dl -F "[url]"```
 
-**Download a specific format**
+**نزّل تنسيقاً محدداً**
 
 ```youtube-dl -f [format_code] "[url]"```
 
@@ -52,7 +52,7 @@ Download videos from YouTube and other sites
 > Output filename template with variables like %(title)s, %(ext)s.
 
 **-x**, **--extract-audio**
-> Extract audio track only.
+> استخراج المسار الصوتي فقط.
 
 **--audio-format** _format_
 > Audio format for extraction: mp3, aac, flac, wav, etc.

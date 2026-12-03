@@ -54,7 +54,7 @@ ethereum development environment
 > Open interactive console.
 
 **clean**
-> Clear cache and artifacts.
+> مسح مخبأ والتحف.
 
 **--network** _name_
 > Target network.

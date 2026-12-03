@@ -24,7 +24,7 @@ GCP cloud security assessment
 
 ```prowler gcp --compliance [cis_2.0_gcp]```
 
-**Impersonate a service account**
+**انتحال شخصية حساب خدمة**
 
 ```prowler gcp --impersonate-service-account [name@project.iam.gserviceaccount.com]```
 

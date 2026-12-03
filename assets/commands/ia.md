@@ -58,19 +58,19 @@ _COMMAND_
 > Subcommand to execute. Each has a two-letter alias shown in parentheses below.
 
 **download** (do)
-> Download files from an item.
+> تنزيل الملفات من عنصر.
 
 **upload** (up)
-> Upload files to an item.
+> تحميل الملفات إلى عنصر.
 
 **delete** (rm)
-> Delete files from an item.
+> حذف الملفات من عنصر.
 
 **copy** (cp)
 > Copy files between items.
 
 **move** (mv)
-> Move or rename files in items.
+> نقل أو إعادة تسمية الملفات في العناصر.
 
 **search** (se)
 > Search items on archive.org.

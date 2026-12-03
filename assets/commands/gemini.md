@@ -28,7 +28,7 @@ AI-powered agentic coding assistant from Google
 
 ```gemini -r latest```
 
-**Run with sandbox mode enabled**
+**تشغيل مع تمكين وضع صندوق الرمل**
 
 ```gemini --sandbox```
 
@@ -104,7 +104,7 @@ _PROMPT_
 > Trust the current workspace for this session, skipping the folder trust check.
 
 **--screen-reader**
-> Enable screen reader mode.
+> تمكين وضع قارئ الشاشة.
 
 **-d**, **--debug**
 > Enable debug mode with verbose logging.
@@ -127,7 +127,7 @@ _PROMPT_
 > Browse and resume previous conversations
 
 **/stats**
-> Show session usage statistics
+> اعرض إحصائيات استخدام الجلسة
 
 **/compress**
 > Summarize chat context to save tokens

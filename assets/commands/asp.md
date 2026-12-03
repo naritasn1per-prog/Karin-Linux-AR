@@ -66,7 +66,7 @@ Retrieve Arch Linux package build files
 > List architectures available for the given package.
 
 **list-all**
-> List all available packages.
+> قائمة بجميع الحزم المتاحة.
 
 **list-local**
 > List all locally tracked packages.

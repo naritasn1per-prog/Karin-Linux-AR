@@ -28,7 +28,7 @@ Install and run Python CLI tools
 
 ```uv tool upgrade [tool]```
 
-**Upgrade all installed tools**
+**ترقية جميع الأدوات المثبتة**
 
 ```uv tool upgrade --all```
 
@@ -55,10 +55,10 @@ Install and run Python CLI tools
 > List installed tools and their executables.
 
 **upgrade** _tool_
-> Upgrade an installed tool.
+> ترقية أداة مثبتة.
 
 **upgrade** **--all**
-> Upgrade all installed tools.
+> ترقية جميع الأدوات المثبتة.
 
 **dir**
 > Show the tools installation directory.

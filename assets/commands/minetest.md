@@ -66,7 +66,7 @@ open-source voxel game engine and sandbox game similar to Minecraft
 > Run built-in unit tests and exit.
 
 **--videomodes**
-> Show available video modes.
+> إظهار أوضاع الفيديو المتاحة.
 
 **--speedtests**
 > Run speed tests and exit.

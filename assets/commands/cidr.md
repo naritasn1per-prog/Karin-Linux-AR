@@ -73,7 +73,7 @@ Available on most Linux distributions via package managers. For visual CIDR nota
 > Usable address range
 
 **Hosts/Net**
-> Number of usable addresses
+> عدد العناوين القابلة للاستخدام
 
 **Wildcard**
 > Cisco wildcard mask

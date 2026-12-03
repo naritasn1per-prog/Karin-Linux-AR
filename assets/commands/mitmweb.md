@@ -20,15 +20,15 @@ Man-in-the-middle proxy with a web interface
 
 ```mitmweb -r [flows.mitm]```
 
-**Run in upstream proxy mode**
+**تشغيل في وضع الوكيل المنبع**
 
 ```mitmweb --mode upstream:[http://proxy:8080]```
 
-**Run in transparent proxy mode**
+**تشغيل في وضع وكيل شفاف**
 
 ```mitmweb --mode transparent```
 
-**Run in reverse proxy mode**
+**تشغيل في وضع الوكيل العكسي**
 
 ```mitmweb --mode reverse:[https://target.example.com]```
 

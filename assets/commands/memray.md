@@ -64,7 +64,7 @@ Python memory profiler that tracks allocations
 > Attach to running process.
 
 **-o** _FILE_, **--output** _FILE_
-> Output file for profile data.
+> ملف الإخراج لبيانات الملف الشخصي.
 
 **--live**
 > Show live memory view.

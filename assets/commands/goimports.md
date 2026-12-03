@@ -24,7 +24,7 @@ Go import line management and formatting
 
 ```goimports -local [github.com/myorg] [file.go]```
 
-**Format all files in directory**
+**تنسيق جميع الملفات في الدليل**
 
 ```goimports -w .```
 
@@ -41,7 +41,7 @@ Go import line management and formatting
 > List files whose imports differ.
 
 **-w**
-> Write result to source file.
+> اكتب النتيجة إلى ملف المصدر.
 
 **-local** _prefix_
 > Comma-separated prefixes for local packages.

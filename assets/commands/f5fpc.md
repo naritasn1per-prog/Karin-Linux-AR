@@ -37,7 +37,7 @@ F5 BIG-IP SSL VPN client
 > Stop VPN connection
 
 **-i**, **--info**
-> Display connection status
+> حالة اتصال العرض
 
 **-t**, **--host** _url_
 > VPN server URL [https://]hostname[:port] (required for --start)
@@ -52,7 +52,7 @@ F5 BIG-IP SSL VPN client
 > ملف شهادة العميل
 
 **-k**, **--key** _file_
-> Client certificate key file
+> ملف مفتاح شهادة العميل
 
 **-a**, **--cacert** _file_
 > Trusted CA certificate

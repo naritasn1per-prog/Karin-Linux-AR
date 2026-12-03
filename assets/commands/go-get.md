@@ -16,7 +16,7 @@ download and manage Go package dependencies
 
 ```go get -u [package]```
 
-**Download all dependencies**
+**تنزيل جميع التبعيات**
 
 ```go get ./...```
 

@@ -20,7 +20,7 @@ amateur radio programming tool
 
 ```chirpw --action download```
 
-**Restore previous session tabs**
+**استعد ألسنة الجلسة السابقة**
 
 ```chirpw --restore```
 
@@ -51,7 +51,7 @@ _file_
 > Start UI action immediately: upload, download, query_rr, query_mg, query_rb, query_dm, new.
 
 **--restore**
-> Restore previous session tabs.
+> استعد ألسنة الجلسة السابقة.
 
 **--profile**
 > Enable profiling.

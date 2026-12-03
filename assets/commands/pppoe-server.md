@@ -12,7 +12,7 @@ Run PPPoE access concentrator server
 
 ```pppoe-server -I [eth0] -L [10.0.0.1] -R [10.0.0.100] -N [100]```
 
-**Run with specific service name**
+**تشغيل مع اسم خدمة محددة**
 
 ```pppoe-server -I [eth0] -S [myservice]```
 

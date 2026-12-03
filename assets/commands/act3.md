@@ -12,7 +12,7 @@ Glance at the last 3 runs of your GitHub Actions
 
 ```act3 -r [owner/repo]```
 
-**Output results in table format**
+**نتائج الإخراج في شكل جدول**
 
 ```act3 --format table```
 

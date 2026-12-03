@@ -66,7 +66,7 @@ The same package also exports a Node.js API (**AllYourAgents**) for event-driven
 > Show usage and key bindings.
 
 **-v**, **--version**
-> Print the package version.
+> طباعة النسخة الحزمة.
 
 # KEYBOARD CONTROLS
 

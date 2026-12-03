@@ -55,7 +55,7 @@ GitHub official command line interface
 > Authenticate with GitHub.
 
 **browse**
-> Open repository in browser.
+> افتح المستودع في المتصفح.
 
 **gist**
 > Manage gists.

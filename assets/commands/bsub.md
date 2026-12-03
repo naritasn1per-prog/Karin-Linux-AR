@@ -41,7 +41,7 @@ Jobs can be commands, scripts, or interactive sessions. The scheduler matches jo
 # PARAMETERS
 
 **-q** _queue_
-> Submit to a specific queue
+> تقديم إلى قائمة انتظار محددة
 
 **-J** _name_
 > Assign a name to the job

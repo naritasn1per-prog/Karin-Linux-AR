@@ -49,7 +49,7 @@ development and testing tool that implements an IPP Everywhere compliant
 > Manufacturer name for the printer
 
 **-m** _model_
-> Model name for the printer
+> اسم الطراز للطابعة
 
 **-i** _iconfile_
 > Icon file for the printer

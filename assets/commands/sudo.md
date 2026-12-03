@@ -57,7 +57,7 @@ Execute commands with elevated privileges
 > Run command with specified primary group
 
 **-i**, **--login**
-> Run login shell as target user
+> تشغيل صدفة تسجيل الدخول كمستخدم مستهدف
 
 **-s**, **--shell**
 > Run shell (from $SHELL or user's default)

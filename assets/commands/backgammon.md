@@ -69,7 +69,7 @@ The companion program **teachgammon** teaches the rules and strategy of backgamm
 > Specify terminal type
 
 **-s** _file_
-> Restore a saved game from file
+> استعادة لعبة محفوظة من الملف
 
 # CONTROLS
 

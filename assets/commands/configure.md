@@ -12,7 +12,7 @@ autotools build configuration script
 
 ```./configure --prefix=[/usr/local]```
 
-**Enable or disable feature**
+**تمكين أو تعطيل الميزة**
 
 ```./configure --enable-[feature] --disable-[other]```
 

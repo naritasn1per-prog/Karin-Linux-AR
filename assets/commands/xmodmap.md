@@ -33,7 +33,7 @@ Modify X11 key and pointer mappings
 > Print current modifier map
 
 **-pk**
-> Print current keymap table
+> اطبع جدول خريطة المفاتيح الحالي
 
 **-pp**
 > Print current pointer map

@@ -37,7 +37,7 @@ _SUBCOMMAND_
 > Subcommand to get help for.
 
 **environment**
-> Show environment variables.
+> إظهار متغيرات البيئة.
 
 **formatting**
 > Show output formatting options.

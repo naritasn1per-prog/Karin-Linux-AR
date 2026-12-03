@@ -42,7 +42,7 @@ List libvirt storage pools
 > List both active and inactive pools.
 
 **--inactive**
-> List only inactive pools.
+> قائمة فقط برك غير نشطة.
 
 **--persistent**
 > List only persistent pools.

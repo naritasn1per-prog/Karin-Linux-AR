@@ -60,7 +60,7 @@ Services configured with this command start automatically on user login.
 > Run service in foreground (no login startup)
 
 **cleanup**
-> Remove unused service files
+> إزالة ملفات الخدمة غير المستخدمة
 
 **info** _formula_
 > إظهار معلومات الخدمة

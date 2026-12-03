@@ -4,7 +4,7 @@ Run commands on multiple hosts in parallel
 
 # TLDR
 
-**Run command on multiple hosts**
+**تشغيل الأمر على مضيفين متعددين**
 
 ```pssh -h [hosts.txt] -i "[uptime]"```
 
@@ -48,7 +48,7 @@ Run commands on multiple hosts in parallel
 > Default username.
 
 **-p** _NUM_
-> Max parallel connections.
+> ماكس اتصالات موازية.
 
 **-t** _SECONDS_
 > Timeout per host.

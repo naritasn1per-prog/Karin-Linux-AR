@@ -77,7 +77,7 @@ Use schemas from a **directory that is not installed system-wide**
 > List all settings (optionally filtered by schema)
 
 **range** _SCHEMA_ _KEY_
-> Show valid values for a key
+> اعرض قيم صالحة لمفتاح
 
 **describe** _SCHEMA_ _KEY_
 > Show human-readable description

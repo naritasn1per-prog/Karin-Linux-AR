@@ -8,7 +8,7 @@ This command is an alias of **pacman --upgrade**. See the full documentation:
 
 ```tldr pacman upgrade```
 
-**Install a local package file**
+**تثبيت ملف حزمة محلي**
 
 ```sudo pacman -U [package.pkg.tar.zst]```
 

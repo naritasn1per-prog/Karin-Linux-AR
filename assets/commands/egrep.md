@@ -39,7 +39,7 @@ extended regex pattern searcher
 # PARAMETERS
 
 _PATTERN_
-> Extended regular expression.
+> التعبير العادي الموسع.
 
 _FILE_
 > File(s) to search.

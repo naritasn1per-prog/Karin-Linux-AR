@@ -41,7 +41,7 @@ The tool provides full access to Bitwarden vaults for automation and integration
 # PARAMETERS
 
 **--session** _key_
-> Session key for authentication
+> مفتاح الجلسة للمصادقة
 
 **--organizationid** _id_
 > Organization ID filter

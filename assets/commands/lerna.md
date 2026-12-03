@@ -12,7 +12,7 @@ manages JavaScript monorepos
 
 ```lerna bootstrap```
 
-**Run script in all packages**
+**تشغيل البرنامج النصي في جميع الحزم**
 
 ```lerna run [build]```
 

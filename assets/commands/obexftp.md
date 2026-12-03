@@ -31,7 +31,7 @@ transfers files via OBEX protocol
 # PARAMETERS
 
 **-b** _ADDRESS_
-> Bluetooth device address.
+> عنوان جهاز بلوتوث.
 
 **-u** _DEVICE_
 > USB device.

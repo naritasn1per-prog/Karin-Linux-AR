@@ -4,7 +4,7 @@ Automatic subtitle downloader for videos
 
 # TLDR
 
-**Download subtitles for video**
+**تحميل ترجمات للفيديو**
 
 ```subliminal download -l [en] [video.mkv]```
 

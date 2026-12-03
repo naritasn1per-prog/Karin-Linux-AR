@@ -24,7 +24,7 @@ terminal-based Matrix digital rain effect
 
 ```cmatrix -s -u [2]```
 
-**Display using rainbow colors**
+**عرض باستخدام ألوان قوس قزح**
 
 ```cmatrix -r```
 

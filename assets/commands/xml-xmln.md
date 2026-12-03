@@ -4,7 +4,7 @@ Display XML namespace information
 
 # TLDR
 
-**Show namespace information**
+**اعرض معلومات مساحة الاسم**
 
 ```xml xmln [file.xml]```
 

@@ -92,7 +92,7 @@ Configuration is defined in **/etc/btrbk/btrbk.conf**, specifying source subvolu
 > Preserve all snapshots and backups (no cleanup)
 
 **-t**, **--table**
-> Print output in table format
+> إخراج الطباعة في شكل جدول
 
 **-l**, **--loglevel** _level_
 > Set log verbosity level

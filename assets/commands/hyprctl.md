@@ -66,7 +66,7 @@ Dump the **system information** used in bug reports
 > Reload Hyprland configuration
 
 **activewindow**
-> Show active window information
+> اعرض معلومات النافذة النشطة
 
 **devices**
 > List input devices

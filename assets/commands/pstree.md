@@ -43,7 +43,7 @@ Display **parents** of a specific process
 # PARAMETERS
 
 **-a, --arguments**
-> Display command line arguments
+> عرض وسيطات سطر الأوامر
 
 **-c, --compact-not**
 > Disable compaction of identical subtrees

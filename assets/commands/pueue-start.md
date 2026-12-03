@@ -16,7 +16,7 @@ Resume paused pueue tasks or groups
 
 ```pueue start --group [group_name]```
 
-**Start multiple specific tasks**
+**ابدأ مهام محددة متعددة**
 
 ```pueue start [task_id_1] [task_id_2] [task_id_3]```
 

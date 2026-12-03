@@ -4,7 +4,7 @@ flexible Mail Transfer Agent
 
 # TLDR
 
-**Start mail queue processing**
+**بدء معالجة قائمة انتظار البريد**
 
 ```exim -q```
 
@@ -24,7 +24,7 @@ flexible Mail Transfer Agent
 
 ```exim -M [message_id]```
 
-**Remove message from queue**
+**احذف الرسالة من قائمة الانتظار**
 
 ```exim -Mrm [message_id]```
 
@@ -61,7 +61,7 @@ flexible Mail Transfer Agent
 > Force delivery of message.
 
 **-Mrm** _id_
-> Remove message from queue.
+> أزل الرسالة من قائمة الانتظار.
 
 **-Mvh** _id_
 > View message headers.

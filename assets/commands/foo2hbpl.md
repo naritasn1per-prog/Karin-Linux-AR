@@ -39,7 +39,7 @@ pbmraw to HBPL2 converter for Dell and Xerox printers
 > Set device resolution in pixels per inch (default: 1200x600).
 
 **-p** _WIDTHxHEIGHT_
-> Set page dimensions in pixels.
+> اضبط أبعاد الصفحة بالبكسل.
 
 **-n** _COPIES_
 > Number of copies to print (default: 1).

@@ -20,7 +20,7 @@ submits print jobs
 
 ```cat [file] | lpr```
 
-**Remove file after printing**
+**إزالة الملف بعد الطباعة**
 
 ```lpr -r [file]```
 
@@ -44,7 +44,7 @@ _FILES_
 > عدد النسخ.
 
 **-r**
-> Remove file after printing.
+> إزالة الملف بعد الطباعة.
 
 **-T** _TITLE_
 > Job title.

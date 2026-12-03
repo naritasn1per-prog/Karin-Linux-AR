@@ -4,7 +4,7 @@ Add progress bars to command pipelines
 
 # TLDR
 
-**Add progress bar to pipeline**
+**إضافة شريط التقدم إلى خط الأنابيب**
 
 ```cat [file] | tqdm --bytes | wc -l```
 

@@ -69,7 +69,7 @@ _PATH_
 > Host to bind to (default: localhost).
 
 **--open, -o**
-> Open browser automatically.
+> افتح المتصفح تلقائيا.
 
 **--livereload-port, -P** _N_
 > LiveReload listen port (default: 35729).

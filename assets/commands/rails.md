@@ -79,7 +79,7 @@ Ruby on Rails web application framework CLI
 > Revert the most recent migration
 
 **credentials:edit**
-> Edit encrypted credentials
+> حرّر بيانات الاعتماد المشفرة
 
 **routes**
 > Display all defined routes

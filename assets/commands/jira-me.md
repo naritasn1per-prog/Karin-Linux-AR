@@ -4,7 +4,7 @@ prints the configured Jira user
 
 # TLDR
 
-**Show the configured login**
+**اعرض الولوج المُهيّأ**
 
 ```jira me```
 

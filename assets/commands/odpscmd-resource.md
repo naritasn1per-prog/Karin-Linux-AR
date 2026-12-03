@@ -45,7 +45,7 @@ manages MaxCompute (ODPS) project resources
 > Upload a resource. TYPE is one of: jar, py, file, archive, table.
 
 **drop** _NAME_
-> Delete a resource by name.
+> حذف مورد بالاسم.
 
 **desc** _NAME_
 > Show metadata and details of a resource.

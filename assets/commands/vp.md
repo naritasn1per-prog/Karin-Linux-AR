@@ -66,7 +66,7 @@ Show the **active toolchain** versions
 > Install all dependencies, or add packages when names are given. Detects npm, pnpm, Yarn, or Bun from `packageManager`, lockfiles, and related config.
 
 **add**
-> Add packages to dependencies.
+> إضافة حزم إلى التبعيات.
 
 **remove**, **rm**, **un**, **uninstall**
 > Remove packages from dependencies.

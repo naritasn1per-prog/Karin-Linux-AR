@@ -40,7 +40,7 @@ compiles message catalog files from human-readable PO format to binary MO
 > يعرض مخرجات مفصّلة.
 
 **--statistics**
-> Show translation statistics.
+> اعرض إحصائيات الترجمة.
 
 **-f**, **--use-fuzzy**
 > Include fuzzy translations.

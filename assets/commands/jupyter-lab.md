@@ -24,7 +24,7 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 
 ```jupyter lab --ip [0.0.0.0]```
 
-**Generate configuration file**
+**توليد ملفّ تشكيل**
 
 ```jupyter lab --generate-config```
 
@@ -89,7 +89,7 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 > مسار ملف الإعدادات.
 
 **--ContentsManager.allow_hidden** _bool_
-> Allow access to hidden files.
+> السماح بالوصول إلى الملفات المخفية.
 
 **--ServerApp.token** _token_
 > Authentication token.

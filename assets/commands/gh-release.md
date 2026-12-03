@@ -12,7 +12,7 @@ Manage GitHub releases and distribution assets
 
 ```gh release create [tag]```
 
-**Create with title and notes**
+**إنشاء مع العنوان والملاحظات**
 
 ```gh release create [tag] -t "[title]" -n "[notes]"```
 

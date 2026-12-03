@@ -83,7 +83,7 @@ List scheduled **tasks**
 > Upgrade the packages inside the subsystem
 
 **native shell**
-> Enter the subsystem shell
+> أدخل صدفة النظام الفرعي
 
 **native run** [**--no-reset**]
 > Run an application from the subsystem

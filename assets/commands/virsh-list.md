@@ -12,7 +12,7 @@ List libvirt virtual machines
 
 ```virsh list --all```
 
-**List all with title column**
+**قائمة بجميع مع عمود العنوان**
 
 ```virsh list --all --title```
 

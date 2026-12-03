@@ -4,7 +4,7 @@ Configure xscreensaver preferences
 
 # TLDR
 
-**Open screensaver settings**
+**افتح إعدادات شاشة التوقف**
 
 ```xscreensaver-settings```
 

@@ -16,7 +16,7 @@ Graphical interface for Bitcoin Core
 
 ```bitcoin-qt -datadir=[/path/to/data]```
 
-**Start with limited connections**
+**ابدأ مع اتصالات محدودة**
 
 ```bitcoin-qt -maxconnections=[8]```
 
@@ -57,7 +57,7 @@ The wallet features include address generation, transaction history, coin contro
 > Use the test network.
 
 **-regtest**
-> Enter regression test mode.
+> أدخل وضع اختبار الانحدار.
 
 **-prune=** _n_
 > Reduce storage by deleting old blocks (MB).

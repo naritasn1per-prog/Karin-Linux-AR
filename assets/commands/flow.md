@@ -40,7 +40,7 @@ _COMMAND_
 > ابدأ خادم الخلفية.
 
 **status**
-> Show server status and errors.
+> أظهر حالة الخادم والأخطاء.
 
 **init**
 > Create .flowconfig file.

@@ -12,7 +12,7 @@ Preview GitHub-flavored Markdown in a browser
 
 ```gh markdown-preview --dark-mode [file.md]```
 
-**Preview on a specific port**
+**معاينة على منفذ معين**
 
 ```gh markdown-preview --port [8080] [file.md]```
 

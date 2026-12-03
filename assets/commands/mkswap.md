@@ -44,7 +44,7 @@ Create a **swap file** of specific size
 > Specify a label for the swap area (for use with swapon -L)
 
 **-p, --pagesize SIZE**
-> Specify page size in bytes
+> حدد حجم الصفحة بالبايت
 
 **-U, --uuid UUID**
 > Specify UUID (clear, random, time, or specific UUID value)

@@ -20,7 +20,7 @@ Text-to-speech server daemon
 
 ```speech-dispatcher -C [path/to/speechd.conf]```
 
-**Start with a specific port**
+**ابدأ بمنفذ محدد**
 
 ```speech-dispatcher -p [6560]```
 

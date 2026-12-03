@@ -69,10 +69,10 @@ SELinux persistent policy management tool
 > Toggle dontaudit rules in the policy.
 
 **export**
-> Export local customizations.
+> تصدير التخصيصات المحلية.
 
 **import**
-> Import local customizations.
+> استيراد التخصيصات المحلية.
 
 **ibpkey**
 > Manage InfiniBand pkey type definitions.
@@ -84,7 +84,7 @@ SELinux persistent policy management tool
 > أضف رقماً قياسياً جديداً.
 
 **-m**, **--modify**
-> Modify an existing record.
+> تعديل سجل موجود.
 
 **-d**, **--delete**
 > احذف سجلا.

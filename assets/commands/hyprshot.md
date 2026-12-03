@@ -51,7 +51,7 @@ Screenshot to **clipboard only**
 > Copy to clipboard only (don't save to file)
 
 **-z**, **--freeze**
-> Freeze screen while selecting
+> تجميد الشاشة أثناء اختيار
 
 **-s**, **--silent**
 > Don't send notification after screenshot
@@ -60,7 +60,7 @@ Screenshot to **clipboard only**
 > Output raw image data to stdout
 
 **-d**, **--delay** _SECONDS_
-> Wait before taking screenshot
+> انتظر قبل التقاط لقطة الشاشة
 
 # DESCRIPTION
 

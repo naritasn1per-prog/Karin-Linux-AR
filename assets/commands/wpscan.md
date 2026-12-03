@@ -49,7 +49,7 @@ WordPress security vulnerability scanner
 > Enumeration options.
 
 **-U** _USER_
-> Username for brute force.
+> اسم المستخدم للقوة الغاشمة.
 
 **-P** _FILE_
 > Password wordlist.

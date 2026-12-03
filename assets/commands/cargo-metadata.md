@@ -8,7 +8,7 @@ Output workspace and dependency metadata as JSON
 
 ```cargo metadata```
 
-**Output with format version**
+**الإخراج مع إصدار تنسيق**
 
 ```cargo metadata --format-version 1```
 
@@ -73,7 +73,7 @@ Output workspace and dependency metadata as JSON
 > Absolute path to workspace root
 
 **target_directory**
-> Path to build output directory
+> مسار إلى بناء مخرجات دليل
 
 **resolve**
 > Dependency resolution graph

@@ -12,7 +12,7 @@ Unicode character map browser
 
 ```charmap --search "[heart]"```
 
-**Copy character to clipboard**
+**انسخ الحرف إلى الحافظة**
 
 ```charmap --copy "[character]"```
 
@@ -29,10 +29,10 @@ The application displays characters organized by Unicode block, with options to 
 # PARAMETERS
 
 **--search** _text_
-> Search for characters by name.
+> البحث عن الشخصيات حسب الاسم.
 
 **--copy** _char_
-> Copy character to clipboard.
+> انسخ الحرف إلى الحافظة.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -24,7 +24,7 @@ Align sequencing reads to reference genomes.
 
 ```bowtie2 --local -x [genome_index] -U [reads.fq] -S [output.sam]```
 
-**Very sensitive alignment**
+**محاذاة حساسة جدا**
 
 ```bowtie2 --very-sensitive -x [genome_index] -1 [r1.fq] -2 [r2.fq] -S [out.sam]```
 

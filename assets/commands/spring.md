@@ -8,7 +8,7 @@ Spring Boot application framework CLI
 
 ```spring init --dependencies=[web,data-jpa,postgresql] [myapp]```
 
-**Create with specific options**
+**إنشاء مع خيارات محددة**
 
 ```spring init --build=[gradle] --java-version=[17] --packaging=[war] [myapp.zip]```
 
@@ -94,7 +94,7 @@ Spring Boot application framework CLI
 > Spring Boot version.
 
 **-x**, **--extract**
-> Extract the project archive.
+> استخراج أرشيف المشروع.
 
 **-f**, **--force**
 > Force overwrite of existing files.
@@ -117,7 +117,7 @@ Spring Boot application framework CLI
 > Start application in background.
 
 **spring-boot:stop** / **bootStop**
-> Stop background application.
+> أوقف تطبيق الخلفية.
 
 # DESCRIPTION
 

@@ -42,7 +42,7 @@ Generate Go structs from XML documents
 > Use a different name for the top-level struct.
 
 **-e**
-> Add comments with examples.
+> إضافة تعليقات مع أمثلة.
 
 **-max-examples** _n_
 > Limit the number of examples (default 10).

@@ -16,7 +16,7 @@ input method framework
 
 ```fcitx -r```
 
-**Replace existing instance**
+**استبدال مثيل موجود**
 
 ```fcitx --replace```
 

@@ -24,7 +24,7 @@ control interface for strongSwan/Libreswan IPsec VPN implementations
 
 ```sudo ipsec reload```
 
-**Start specific connection**
+**ابدأ اتصال محدد**
 
 ```sudo ipsec up [connection]```
 

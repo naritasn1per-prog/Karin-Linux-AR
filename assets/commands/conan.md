@@ -12,7 +12,7 @@ C/C++ package manager for all platforms
 
 ```conan install [.] --profile=[release]```
 
-**Create package from recipe**
+**إنشاء حزمة من وصفة**
 
 ```conan create [.]```
 
@@ -84,7 +84,7 @@ Conan uses a decentralized repository model similar to Git, where teams can host
 > Manage Conan configuration
 
 **new**
-> Create new package template
+> إنشاء قالب حزمة جديد
 
 # PARAMETERS
 

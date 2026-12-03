@@ -58,7 +58,7 @@ Trust flags follow the format "SSL,Email,Object Signing" where `C` marks a trust
 > Create and add self-signed certificate
 
 **-R**
-> Generate certificate request
+> توليد طلب شهادة
 
 **-C**
 > Create certificate from request
@@ -88,7 +88,7 @@ Trust flags follow the format "SSL,Email,Object Signing" where `C` marks a trust
 > Subject DN string
 
 **-v** _months_
-> Validity period in months
+> فترة الصلاحية بالأشهر
 
 # DATABASE TYPES
 

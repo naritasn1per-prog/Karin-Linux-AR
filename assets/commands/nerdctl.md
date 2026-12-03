@@ -109,7 +109,7 @@ docker-compatible CLI for containerd, the industry-standard container runtime
 > اتبع إخراج السجل
 
 **--rm**
-> Remove container after exit
+> إزالة الحاوية بعد الخروج
 
 **-e**, **--env** _VAR=VALUE_
 > تعيين متغير البيئة

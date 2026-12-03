@@ -28,7 +28,7 @@ disassemble Java class files
 
 ```javap -l [ClassName]```
 
-**Show internal type signatures**
+**أظهر توقيعات النوع الداخلية**
 
 ```javap -s [ClassName]```
 

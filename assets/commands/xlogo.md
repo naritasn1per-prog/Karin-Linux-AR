@@ -16,11 +16,11 @@ Display X Window System logo
 
 ```xlogo -shape```
 
-**Display with custom colors**
+**عرض مع الألوان المخصصة**
 
 ```xlogo -fg [blue] -bg [white]```
 
-**Display with specific geometry**
+**عرض مع هندسة محددة**
 
 ```xlogo -geometry [200x200+100+100]```
 

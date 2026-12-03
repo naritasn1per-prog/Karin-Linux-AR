@@ -41,7 +41,7 @@ validates and formats JSON files
 > Compact output.
 
 **-i**, **--in-place**
-> Format and overwrite file.
+> تنسيق و الكتابة فوق الملف.
 
 **-s**, **--sort-keys**
 > Sort object keys.

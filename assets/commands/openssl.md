@@ -86,7 +86,7 @@ OpenSSL is essential for system administrators managing certificates, developers
 > Certificate verification.
 
 **rand**
-> Random number generation.
+> جيل الأرقام العشوائية.
 
 **pkcs12**
 > PKCS#12 operations.
@@ -112,7 +112,7 @@ OpenSSL is essential for system administrators managing certificates, developers
 > No DES encryption of private key.
 
 **-days** _n_
-> Certificate validity period.
+> فترة صلاحية الشهادة.
 
 **-subj** _subject_
 > Certificate subject DN.

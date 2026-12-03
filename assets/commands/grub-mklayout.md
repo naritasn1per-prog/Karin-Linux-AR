@@ -8,7 +8,7 @@ create GRUB keyboard layout files
 
 ```grub-mklayout -o [layout.gkb] < [layout.ckb]```
 
-**Convert from console layout**
+**تحويل من وحدة التحكم تخطيط**
 
 ```ckbcomp [us] | grub-mklayout -o [us.gkb]```
 

@@ -61,7 +61,7 @@ Display GTK dialogs from shell scripts
 > Add a password field (forms)
 
 **--directory**
-> Allow only directory selection
+> اسمح باختيار الدليل فقط
 
 **--separator _char_**
 > تعيين فاصل الإخراج

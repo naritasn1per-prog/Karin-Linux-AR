@@ -4,7 +4,7 @@ creates Kubernetes resources from files or command-line input
 
 # TLDR
 
-**Create resource from file**
+**إنشاء مورد من ملف**
 
 ```kubectl create -f [manifest.yaml]```
 

@@ -44,7 +44,7 @@ Get and set values in INI-style config files
 
 **--del** *file* *section* [*param*]
 
-> Remove a parameter or section.
+> إزالة معلمة أو قسم.
 
 **--merge** *file* [*section*]
 

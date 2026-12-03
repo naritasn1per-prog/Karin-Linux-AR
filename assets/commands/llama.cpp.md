@@ -8,7 +8,7 @@ port of Meta's LLaMA model to C/C++ for efficient CPU and GPU inference
 
 ```./main -m [model.gguf] -i```
 
-**Generate text with prompt**
+**توليد نص مع موجه**
 
 ```./main -m [model.gguf] -p "[Your prompt here]"```
 
@@ -53,7 +53,7 @@ port of Meta's LLaMA model to C/C++ for efficient CPU and GPU inference
 > Number of tokens to generate.
 
 **--temp** _temp_
-> Temperature for sampling.
+> درجة الحرارة لأخذ العينات.
 
 **-ngl** _layers_
 > GPU layers to offload.

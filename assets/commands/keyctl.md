@@ -53,7 +53,7 @@ Set **timeout** on a key
 > Add a key with payload from stdin
 
 **request TYPE NAME [DEST_KEYRING]**
-> Request a key from the kernel
+> طلب مفتاح من النواة
 
 **update KEY DATA**
 > Update a key's payload

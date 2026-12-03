@@ -16,7 +16,7 @@ Next-generation Zabbix monitoring agent
 
 ```zabbix_agent2 -t [system.cpu.load]```
 
-**Print all supported items**
+**طباعة جميع العناصر المدعومة**
 
 ```zabbix_agent2 -p```
 
@@ -24,7 +24,7 @@ Next-generation Zabbix monitoring agent
 
 ```zabbix_agent2 -T```
 
-**Change log level at runtime**
+**تغيير مستوى السجل في وقت التشغيل**
 
 ```zabbix_agent2 -R [log_level_increase]```
 

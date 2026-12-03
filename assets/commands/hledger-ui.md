@@ -28,7 +28,7 @@ terminal interface for hledger
 
 ```hledger-ui --bs```
 
-**Use a specific display theme**
+**استخدم سمة عرض محددة**
 
 ```hledger-ui --theme [dark]```
 

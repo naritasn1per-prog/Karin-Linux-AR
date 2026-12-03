@@ -4,7 +4,7 @@ generates printer calibration and test pages as PBM images
 
 # TLDR
 
-**Generate printer test page**
+**توليد صفحة اختبار الطابعة**
 
 ```pbmpage [1] > [output.pbm]```
 

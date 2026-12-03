@@ -82,7 +82,7 @@ terminal-based IRC client known for its scriptability, themability
 > إرسال رسالة خاصة.
 
 **/query** _nick_
-> Open private query window.
+> افتح نافذة الاستعلام الخاصة.
 
 **/quit** [_message_]
 > Quit irssi.

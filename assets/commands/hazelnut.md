@@ -44,7 +44,7 @@ Terminal-based automated file organizer
 > Initialize a new configuration file.
 
 **list**
-> List all configured rules.
+> قائمة كل القواعد المهيأة.
 
 **run**
 > Dry-run or apply rules on a directory.

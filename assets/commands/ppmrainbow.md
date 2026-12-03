@@ -4,11 +4,11 @@ Generate multi-color gradient images
 
 # TLDR
 
-**Generate rainbow gradient**
+**توليد قوس قزح التدرج**
 
 ```ppmrainbow -width [100] -height [50] [color1] [color2] > [output.ppm]```
 
-**Create red to blue gradient**
+**إنشاء تدرج أحمر إلى أزرق**
 
 ```ppmrainbow -width 200 -height 100 red blue > [gradient.ppm]```
 

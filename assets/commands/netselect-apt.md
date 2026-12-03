@@ -24,7 +24,7 @@ Automatically find the fastest Debian mirror and create sources.list
 
 ```sudo netselect-apt -s```
 
-**Write output to a custom file**
+**اكتب الإخراج إلى ملف مخصص**
 
 ```sudo netselect-apt -o [/etc/apt/sources.list]```
 

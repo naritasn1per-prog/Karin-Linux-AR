@@ -72,16 +72,16 @@ Show the installed **version** of a package
 > إعادة تشغيل خدمة حزمة
 
 **status** _package_
-> Show package running status
+> اعرض حالة تشغيل الحزمة
 
 **is_onoff** _package_
-> Check if package is enabled
+> تحقق مما إذا كانت الحزمة مُمكّنة
 
 **version** _package_
-> Show installed package version
+> أظهر إصدار الحزمة المثبت
 
 **checkupdate** _package_
-> Check for package updates
+> تحقق من تحديثات الحزمة
 
 **upgradeall**
 > Upgrade all packages to latest versions

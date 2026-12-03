@@ -52,7 +52,7 @@ lightweight Dropbox client for Linux and macOS
 > Restart the sync daemon.
 
 **status**
-> Show current sync status.
+> اعرض حالة المزامنة الحالية.
 
 **pause**
 > Pause syncing.
@@ -67,7 +67,7 @@ lightweight Dropbox client for Linux and macOS
 > Unlink Dropbox account.
 
 **activity**
-> Show recent sync activity.
+> أظهر نشاط المزامنة الأخير.
 
 **excluded add** _PATH_
 > Exclude folder from sync.

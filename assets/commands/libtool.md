@@ -58,10 +58,10 @@ generic library support script that hides the complexity of using shared
 > Complete installation of libtool libraries
 
 **uninstall, u**
-> Delete installed libraries
+> احذف المكتبات المثبتة
 
 **clean, cl**
-> Delete uninstalled libraries
+> حذف المكتبات غير المثبتة
 
 # CAVEATS
 

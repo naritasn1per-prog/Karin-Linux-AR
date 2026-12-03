@@ -42,7 +42,7 @@ Linux disk encryption subsystem
 > Initialize LUKS partition.
 
 **open** _device_ _name_
-> Open and map encrypted device.
+> فتح وخريطة الجهاز المشفر.
 
 **close** _name_
 > Close mapped device.

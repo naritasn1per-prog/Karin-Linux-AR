@@ -12,7 +12,7 @@ TUI client for the Bluesky social network
 
 ```tuisky -c [path/to/config.toml]```
 
-**Set maximum number of columns**
+**اضبط الحد الأقصى لعدد الأعمدة**
 
 ```tuisky -n [3]```
 

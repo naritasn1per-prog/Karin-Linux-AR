@@ -49,7 +49,7 @@ Display **help**
 > عدد القنوات
 
 **--target _target_**
-> Target node to connect to
+> الهدف عقدة إلى اتصال إلى
 
 # DESCRIPTION
 

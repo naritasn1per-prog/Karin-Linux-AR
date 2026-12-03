@@ -55,7 +55,7 @@ _COMMAND_
 > Copy files (: prefix for device).
 
 **run** _FILE_
-> Run local script on device.
+> تشغيل البرنامج النصي المحلي على الجهاز.
 
 **repl**
 > Enter interactive REPL.

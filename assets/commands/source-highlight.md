@@ -16,7 +16,7 @@ Convert source code to syntax-highlighted output
 
 ```source-highlight -s [cpp] -i [file.cc]```
 
-**Output to a different format**
+**الإخراج إلى تنسيق مختلف**
 
 ```source-highlight -f [latex] -i [file.c] -o [file.tex]```
 

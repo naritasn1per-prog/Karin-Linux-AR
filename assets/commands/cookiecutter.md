@@ -16,7 +16,7 @@ project template generator
 
 ```cookiecutter --no-input [template]```
 
-**Override template variables**
+**تجاوز متغيرات القالب**
 
 ```cookiecutter [template] [project_name]="[MyProject]"```
 

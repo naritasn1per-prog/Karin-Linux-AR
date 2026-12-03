@@ -31,7 +31,7 @@ Handle **BOM** (Byte Order Mark)
 # PARAMETERS
 
 **-n, --newfile SRC DST**
-> Write output to new file
+> اكتب الإخراج إلى ملف جديد
 
 **-i, --info**
 > Display file information

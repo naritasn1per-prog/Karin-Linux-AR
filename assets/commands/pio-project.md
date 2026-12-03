@@ -4,7 +4,7 @@ inspects PlatformIO project configuration and metadata
 
 # TLDR
 
-**Show project configuration**
+**اعرض مشروع تشكيل**
 
 ```pio project config```
 

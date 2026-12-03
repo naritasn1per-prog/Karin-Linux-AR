@@ -16,7 +16,7 @@ Show pyATS framework version information
 
 ```pyats version update --yes```
 
-**Update to a specific version**
+**تحديث إلى إصدار معين**
 
 ```pyats version update [version]```
 

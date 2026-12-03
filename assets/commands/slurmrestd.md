@@ -57,7 +57,7 @@ Change **user ID** before processing
 > Change user ID before processing requests
 
 **-t** _count_
-> Number of processing threads
+> عدد خيوط المعالجة
 
 **--max-connections** _count_
 > Maximum concurrent connections (default: 124)

@@ -12,7 +12,7 @@ Unprivileged sandboxing using Linux namespaces
 
 ```bwrap --ro-bind / / --bind [/tmp/fakehome] /home/user --unshare-all [command]```
 
-**Run with network isolation**
+**تشغيل مع عزل الشبكة**
 
 ```bwrap --ro-bind /usr /usr --unshare-net [command]```
 

@@ -8,7 +8,7 @@ encrypts Kubernetes secrets for safe storage
 
 ```kubeseal < [secret.yaml] > [sealed-secret.yaml]```
 
-**Seal with controller name**
+**ختم مع اسم وحدة تحكم**
 
 ```kubeseal --controller-name=[sealed-secrets] < [secret.yaml]```
 

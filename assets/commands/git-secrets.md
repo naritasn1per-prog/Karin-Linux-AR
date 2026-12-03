@@ -35,7 +35,7 @@ Prevent committing secrets and credentials to Git
 # PARAMETERS
 
 **--install**
-> Install hooks in current repo.
+> تثبيت السنانير في الريبو الحالي.
 
 **--register-aws**
 > Add AWS secret patterns.
@@ -56,7 +56,7 @@ Prevent committing secrets and credentials to Git
 > List registered patterns.
 
 **--add-provider** _cmd_
-> Add secret provider command.
+> إضافة أمر مزود سري.
 
 # DESCRIPTION
 

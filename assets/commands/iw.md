@@ -43,7 +43,7 @@ Show **regulatory** domain
 # PARAMETERS
 
 **dev** _interface_
-> Operate on specific interface
+> تعمل على واجهة محددة
 
 **phy** _phyN_
 > Operate on specific physical device
@@ -52,7 +52,7 @@ Show **regulatory** domain
 > Scan for wireless networks
 
 **connect** _SSID_
-> Connect to an open network
+> الاتصال بشبكة مفتوحة
 
 **disconnect**
 > افصل من الشبكة الحالية

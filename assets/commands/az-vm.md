@@ -45,7 +45,7 @@ The command group enables full lifecycle management of Azure compute resources.
 # PARAMETERS
 
 **create**
-> Create new virtual machine
+> إنشاء آلة افتراضية جديدة
 
 **list**
 > List virtual machines

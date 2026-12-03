@@ -8,7 +8,7 @@ sends desktop notifications when commands complete
 
 ```ntfyme [command]```
 
-**Run command with notification**
+**تشغيل الأمر مع الإخطار**
 
 ```ntfyme -c "[command]"```
 

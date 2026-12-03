@@ -4,7 +4,7 @@ manages home-manager configurations
 
 # TLDR
 
-**Switch home configuration**
+**التبديل الرئيسية التكوين**
 
 ```nh home switch```
 

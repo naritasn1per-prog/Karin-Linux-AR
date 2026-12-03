@@ -8,7 +8,7 @@ minimal terminal multiplexer
 
 ```mtm```
 
-**Start with specific shell**
+**ابدأ مع صدفة محددة**
 
 ```mtm -s [/bin/zsh]```
 

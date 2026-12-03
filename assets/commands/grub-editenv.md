@@ -26,7 +26,7 @@ Display all GRUB **environment variables**
 > List all variables in the environment file
 
 **set** _NAME=VALUE_
-> Set a variable to a value
+> اضبط متغيراً على قيمة
 
 **unset** _NAME_
 > إزالة متغير

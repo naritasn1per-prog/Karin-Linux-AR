@@ -4,7 +4,7 @@ display Unicode character information
 
 # TLDR
 
-**Display character information**
+**عرض معلومات المحارف**
 
 ```chars [character]```
 

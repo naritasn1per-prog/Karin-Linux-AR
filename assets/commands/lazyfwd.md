@@ -37,7 +37,7 @@ Hold forwards **without the UI**
 > List hosts, including which ones are pinned and where they came from.
 
 **host add** _host_
-> Add a host by hand and pin it.
+> إضافة مضيف باليد ودبوس ذلك.
 
 **host remove** _host_
 > Remove a host that was added by hand.

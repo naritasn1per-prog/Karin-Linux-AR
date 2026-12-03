@@ -16,7 +16,7 @@ Build Python packages from source
 
 ```uv build --sdist```
 
-**Build to specific directory**
+**بناء إلى دليل محدد**
 
 ```uv build --out-dir [dist]```
 

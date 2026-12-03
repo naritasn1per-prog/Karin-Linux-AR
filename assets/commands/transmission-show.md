@@ -41,7 +41,7 @@ Display torrent file metadata
 > Print only the info hash.
 
 **-s**, **--size**
-> Print total size of all files.
+> طباعة الحجم الكلي لجميع الملفات.
 
 **-f**, **--files**
 > Print detailed list of files with paths and sizes.

@@ -28,7 +28,7 @@ Filter records from scamper warts files
 > Filter by measurement type.
 
 **-d** _prefix_
-> Filter by destination prefix.
+> تصفية حسب الوجهة البادئة.
 
 # DESCRIPTION
 

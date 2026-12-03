@@ -4,7 +4,7 @@ TUI audio analyzer with real-time visualization
 
 # TLDR
 
-**Launch with microphone input**
+**إطلاق مع إدخال الميكروفون**
 
 ```soundscope```
 

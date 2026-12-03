@@ -48,7 +48,7 @@ JavaScript-based Solidity compiler
 > Turn on Standard JSON input and output mode.
 
 **--optimize**
-> Enable the bytecode optimizer.
+> مكّن محسن كود البايت.
 
 **--optimize-runs** _N_
 > Roughly how often each opcode will run over the contract's lifetime; lower favors deployment cost, higher favors frequent use.

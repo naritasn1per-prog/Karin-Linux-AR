@@ -48,7 +48,7 @@ The daemon maintains a drift file to track the system clock's frequency error, a
 > Don't fork into background.
 
 **-p**
-> Print configuration and exit.
+> اطبع التكوين و الخروج.
 
 **-q**
 > Set time once and exit.

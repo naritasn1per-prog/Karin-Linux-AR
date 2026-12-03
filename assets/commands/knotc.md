@@ -35,7 +35,7 @@ control utility for Knot DNS server
 # PARAMETERS
 
 **status**
-> Check if server is running.
+> تحقق مما إذا كان الخادم قيد التشغيل.
 
 **reload**
 > Reload configuration and zones.

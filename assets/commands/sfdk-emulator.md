@@ -60,7 +60,7 @@ Manage Sailfish OS emulator instances
 > تعيين خصائص المحاكي.
 
 **show** [_name_]
-> Display emulator properties.
+> عرض خصائص المحاكي.
 
 **exec** [_name_] [**-t**] [**--**] [_command_ [_arg_...]]
 > Execute a command inside the emulator, or an interactive shell if no command is given.
@@ -69,7 +69,7 @@ Manage Sailfish OS emulator instances
 > Install an emulator from the SDK repositories.
 
 **remove** _name_
-> Remove an installed emulator.
+> إزالة محاكي مثبت.
 
 **device-model-list**
 > List the available device models.

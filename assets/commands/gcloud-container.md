@@ -40,7 +40,7 @@ _RESOURCE_
 > Node pool operations.
 
 **images** _CMD_
-> Container image operations.
+> عمليات صورة الحاوية.
 
 **get-credentials** _CLUSTER_
 > Configure kubectl for cluster.

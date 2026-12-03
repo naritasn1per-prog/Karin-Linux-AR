@@ -20,7 +20,7 @@ verifies certificate chains against trusted CAs
 
 ```openssl verify -CAfile [ca.crt] -untrusted [intermediate.crt] [leaf.crt]```
 
-**Show verification details**
+**أظهر تفاصيل التحقق**
 
 ```openssl verify -verbose [certificate.crt]```
 

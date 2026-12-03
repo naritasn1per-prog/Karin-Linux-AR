@@ -12,11 +12,11 @@ Convert spaces to tabs in text files
 
 ```unexpand -a [file]```
 
-**Use a specific tab width**
+**استخدم عرض لسان معين**
 
 ```unexpand -t [4] [file]```
 
-**Convert and save to a new file**
+**تحويل وحفظ إلى ملف جديد**
 
 ```unexpand [input.txt] > [output.txt]```
 

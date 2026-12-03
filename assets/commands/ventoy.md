@@ -62,7 +62,7 @@ Install **without reformatting**, where the existing layout allows it
 > Use GPT partition style instead of MBR
 
 **-S**
-> Disable secure boot support
+> عطّل دعم التمهيد الآمن
 
 **-L** _LABEL_
 > Set custom partition label

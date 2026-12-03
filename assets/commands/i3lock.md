@@ -12,7 +12,7 @@ Improved screen locker
 
 ```i3lock -c [000000]```
 
-**Lock with a background image**
+**قفل مع صورة خلفية**
 
 ```i3lock -i [path/to/image.png]```
 

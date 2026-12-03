@@ -49,7 +49,7 @@ command-line work hours tracker
 > Clock out. Optionally specify a past end time.
 
 **break** _MINUTES_
-> Set break time in minutes.
+> حدد وقت الاستراحة في دقائق.
 
 **report** [**--all**]
 > Display work report. Use --all to show all days.

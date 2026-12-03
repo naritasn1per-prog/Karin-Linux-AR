@@ -16,7 +16,7 @@ Lightweight static analysis for code security and quality
 
 ```semgrep scan --config p/[security-audit]```
 
-**Scan with a local rules file**
+**مسح مع ملف القواعد المحلية**
 
 ```semgrep scan --config [path/to/rules.yaml] [path/to/src/]```
 

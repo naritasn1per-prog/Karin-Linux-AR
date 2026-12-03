@@ -8,7 +8,7 @@ Open-source STM32 programming toolset
 
 ```st-flash write [firmware.bin] 0x08000000```
 
-**Read flash memory to file**
+**قراءة ذاكرة فلاش إلى ملف**
 
 ```st-flash read [output.bin] 0x08000000 [size]```
 

@@ -62,7 +62,7 @@ Rules in boxxy.yaml include:
 > User-friendly rule identifier
 
 **target**
-> File or directory to shadow
+> ملف أو دليل إلى ظل
 
 **rewrite**
 > Replacement file or directory

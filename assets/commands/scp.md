@@ -24,7 +24,7 @@ Secure copy files over SSH
 
 ```scp -i [~/.ssh/id_rsa] [path/to/file] [user]@[host]:[path/to/destination]```
 
-**Copy with compression enabled**
+**نسخ مع تمكين الضغط**
 
 ```scp -C [path/to/file] [user]@[host]:[path/to/destination]```
 

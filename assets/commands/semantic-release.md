@@ -8,7 +8,7 @@ Automate versioning and package publishing
 
 ```npx semantic-release```
 
-**Run with a specific version**
+**تشغيل مع إصدار معين**
 
 ```npx semantic-release@[25]```
 

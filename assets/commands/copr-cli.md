@@ -4,7 +4,7 @@ COPR build system client
 
 # TLDR
 
-**Show the authenticated user**
+**اعرض المستخدم المصادق عليه**
 
 ```copr-cli whoami```
 

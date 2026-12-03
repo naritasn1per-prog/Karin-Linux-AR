@@ -8,7 +8,7 @@ graphical audio file metadata editor
 
 ```easytag```
 
-**Open with specific directory**
+**افتح مع دليل محدد**
 
 ```easytag [/path/to/music]```
 

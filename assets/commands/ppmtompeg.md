@@ -27,7 +27,7 @@ Encode PPM image sequences to MPEG video
 # PARAMETERS
 
 _parameter_file_
-> File with encoding parameters.
+> ملف مع معلمات الترميز.
 
 **-stat** _file_
 > Append encoding statistics to a file.

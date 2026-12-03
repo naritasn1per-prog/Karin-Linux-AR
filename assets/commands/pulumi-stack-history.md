@@ -4,7 +4,7 @@ View stack deployment history
 
 # TLDR
 
-**Show stack deployment history**
+**أظهر سجل نشر المكدس**
 
 ```pulumi stack history```
 

@@ -4,7 +4,7 @@ Automate Python testing across versions
 
 # TLDR
 
-**Run all test environments**
+**تشغيل جميع بيئات الاختبار**
 
 ```tox```
 
@@ -49,7 +49,7 @@ Automate Python testing across versions
 > Recreate virtual environments.
 
 **-p**, **--parallel**
-> Run environments in parallel.
+> تشغيل البيئات بالتوازي.
 
 **-l**, **--list**
 > List environments.

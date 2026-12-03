@@ -45,7 +45,7 @@ manage Docker images
 > Download image from registry.
 
 **push**
-> Upload image to registry.
+> تحميل الصورة إلى التسجيل.
 
 **rm**
 > Remove images.

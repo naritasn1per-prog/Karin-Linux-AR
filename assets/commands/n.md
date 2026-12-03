@@ -20,7 +20,7 @@ node
 
 ```n ls```
 
-**Switch to installed version**
+**التبديل إلى الإصدار المثبت**
 
 ```n```
 
@@ -58,7 +58,7 @@ _VERSION_
 > Remove version.
 
 **run** _VERSION_
-> Run with specific version.
+> تشغيل مع نسخة محددة.
 
 **prune**
 > إزالة الإصدارات القديمة.

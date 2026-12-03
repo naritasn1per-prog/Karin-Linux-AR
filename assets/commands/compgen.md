@@ -56,7 +56,7 @@ generate completion matches in bash
 > Generate command names (aliases, reserved words, functions, builtins, and executables on PATH).
 
 **-d**
-> Generate directory names.
+> توليد أسماء الدليل.
 
 **-e**
 > Generate names of exported shell variables.

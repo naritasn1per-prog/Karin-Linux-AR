@@ -72,7 +72,7 @@ manage issue and PR labels
 > Overwrite existing labels when cloning.
 
 **--search** _query_
-> Filter labels by search query.
+> تصفية التسميات حسب استعلام البحث.
 
 **-L**, **--limit** _int_
 > Maximum number of labels to list (default 30).

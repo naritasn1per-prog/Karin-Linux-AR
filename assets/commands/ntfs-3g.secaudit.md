@@ -24,7 +24,7 @@ NTFS security data auditing tool
 
 ```sudo ntfs-3g.secaudit -s [/dev/sda1] < [backup.txt]```
 
-**Get a user mapping proposal**
+**احصل على اقتراح رسم خرائط المستخدم**
 
 ```ntfs-3g.secaudit -u [/mnt/windows/path/to/file]```
 

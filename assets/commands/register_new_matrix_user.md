@@ -30,10 +30,10 @@ Create user on a **remote** homeserver
 > Path to Synapse homeserver.yaml configuration
 
 **--user** _name_
-> Username for the new account
+> اسم المستخدم للحساب الجديد
 
 **--password** _password_
-> Password for the new account
+> كلمة المرور للحساب الجديد
 
 **--admin**
 > Create an administrator account

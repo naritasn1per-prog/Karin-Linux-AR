@@ -52,7 +52,7 @@ fast, secure backup tool with encryption, deduplication, and compression
 > Show repository connection status.
 
 **snapshot create** _path_
-> Create a backup snapshot.
+> إنشاء لقطة احتياطية.
 
 **snapshot list** [_path_]
 > List snapshots, optionally filtered by source.

@@ -80,7 +80,7 @@ command-line tool for reconfiguring PulseAudio at runtime
 > Unload a module by index or name.
 
 **help**
-> Show all supported commands.
+> أظهر كل الأوامر المدعومة.
 
 **exit**
 > Terminate the PulseAudio daemon (in interactive mode, use Ctrl+D to quit).

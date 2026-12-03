@@ -8,7 +8,7 @@ queries LDAP directories
 
 ```ldapsearch -x -H ldap://[server] -b "[dc=example,dc=com]" "(uid=[username])"```
 
-**Search with authentication**
+**البحث مع المصادقة**
 
 ```ldapsearch -x -D "[cn=admin,dc=example,dc=com]" -W -b "[dc=example,dc=com]" "(objectClass=*)"```
 

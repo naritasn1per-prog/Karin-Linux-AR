@@ -8,7 +8,7 @@ Restricted mode of the Bash shell
 
 ```rbash```
 
-**Run command in restricted mode**
+**تشغيل الأمر في الوضع المقيد**
 
 ```rbash -c "[command]"```
 

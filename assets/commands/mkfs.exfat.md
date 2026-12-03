@@ -62,7 +62,7 @@ Create in **quiet mode** (errors only)
 > Relocate the allocation bitmap so it ends at the alignment boundary following the FAT
 
 **-q, --quiet**
-> Print only error messages
+> اطبع رسائل الخطأ فقط
 
 **-v, --verbose**
 > Print verbose debugging information

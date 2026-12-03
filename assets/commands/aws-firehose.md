@@ -53,10 +53,10 @@ Data can be sent directly via put-record APIs or ingested from Kinesis Data Stre
 > Get detailed configuration of a stream.
 
 **create-delivery-stream**
-> Create a new delivery stream.
+> إنشاء تيار تسليم جديد.
 
 **delete-delivery-stream**
-> Remove a delivery stream.
+> إزالة تيار التسليم.
 
 **put-record**
 > Send a single data record.

@@ -94,7 +94,7 @@ FAROL_CACHE_DIR=/var/tmp/farol farol analyze --base main --head HEAD
 ```
 
 **--no-cache**
-> Ignore the analysis cache.
+> تجاهل مخبأ التحليل.
 
 # DESCRIPTION
 

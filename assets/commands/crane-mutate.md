@@ -12,7 +12,7 @@ modify image metadata without rebuilding
 
 ```crane mutate [image] --entrypoint [/app/start] -t [new:tag]```
 
-**Add environment variables**
+**إضافة متغيرات البيئة**
 
 ```crane mutate [image] --env [KEY=value] -t [new:tag]```
 
@@ -35,7 +35,7 @@ modify image metadata without rebuilding
 > Set the command.
 
 **--env** _key=value_
-> Add environment variable.
+> إضافة متغير البيئة.
 
 **--user** _user_
 > Set the user.

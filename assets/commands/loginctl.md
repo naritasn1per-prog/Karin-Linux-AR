@@ -46,7 +46,7 @@ Execute on a **remote host**
 > List current sessions
 
 **session-status [ID]**
-> Show runtime session status
+> اعرض وقت التشغيل حالة الجلسة
 
 **show-session [ID]**
 > Show properties of sessions

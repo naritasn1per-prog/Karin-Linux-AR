@@ -20,7 +20,7 @@ Display CI check status on pull requests
 
 ```gh pr checks --watch --fail-fast```
 
-**Show only required checks**
+**اعرض الشيكات المطلوبة فقط**
 
 ```gh pr checks --required```
 

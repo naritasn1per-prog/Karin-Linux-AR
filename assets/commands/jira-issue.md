@@ -85,7 +85,7 @@ manages Jira issues from the command line
 > Filter issues with a raw JQL query in the project context.
 
 **--plain**, **--no-headers**, **--columns** _list_, **--csv**, **--raw**
-> Output modes for scripting.
+> أوضاع الإخراج للبرمجة النصية.
 
 **-p**, **--project** _key_
 > Override the configured project.

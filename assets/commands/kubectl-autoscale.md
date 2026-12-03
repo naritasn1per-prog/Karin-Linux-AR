@@ -23,10 +23,10 @@ creates a Horizontal Pod Autoscaler for a deployment, replica set
 # PARAMETERS
 
 **--min** _count_
-> Minimum number of replicas.
+> الحد الأدنى لعدد النسخ المتماثلة.
 
 **--max** _count_
-> Maximum number of replicas.
+> الحد الأقصى لعدد النسخ المتماثلة.
 
 **--cpu-percent** _percent_
 > Target CPU utilization percentage.

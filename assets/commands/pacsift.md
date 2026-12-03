@@ -58,7 +58,7 @@ Combine filters with **exact** matching
 > تصفية حسب اسم الحزمة
 
 **--group _name_**
-> Filter by group membership
+> تصفية حسب عضوية المجموعة
 
 **--provides _pkg_**
 > Filter packages that provide something

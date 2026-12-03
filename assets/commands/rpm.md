@@ -49,7 +49,7 @@ Show **changelog**
 > Install package
 
 **-U, --upgrade**
-> Upgrade or install package
+> ترقية أو تثبيت الحزمة
 
 **-e, --erase**
 > يزيل الحزمة

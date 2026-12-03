@@ -49,7 +49,7 @@ BitKeeper provides a simple command-line interface for managing source code hist
 # SUBCOMMANDS
 
 **clone**
-> Create a copy of a repository
+> إنشاء نسخة من مستودع
 
 **new**
 > Add new files to version control

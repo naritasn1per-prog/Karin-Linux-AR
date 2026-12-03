@@ -16,7 +16,7 @@ Manage Pulumi provider plugins
 
 ```pulumi plugin rm resource [name]```
 
-**Remove all unused plugins**
+**إزالة جميع الإضافات غير المستخدمة**
 
 ```pulumi plugin rm --all```
 

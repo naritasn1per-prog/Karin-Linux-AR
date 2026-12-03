@@ -8,7 +8,7 @@ text-based email client
 
 ```mutt```
 
-**Send email from command line**
+**إرسال بريد إلكتروني من سطر الأوامر**
 
 ```echo "[body]" | mutt -s "[subject]" [recipient@example.com]```
 

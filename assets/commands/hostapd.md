@@ -57,7 +57,7 @@ The tool transforms a wireless interface into an access point, handling client c
 > PID file path.
 
 **-f** _logfile_
-> Redirect output to log file.
+> إعادة توجيه الإخراج إلى ملف السجل.
 
 **-e** _entropy_file_
 > File for storing entropy (to speed up restart).

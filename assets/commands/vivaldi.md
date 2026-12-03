@@ -31,7 +31,7 @@ Customizable Chromium-based web browser
 # PARAMETERS
 
 **--new-window**
-> Open a new browser window.
+> افتح نافذة متصفح جديدة.
 
 **--incognito**
 > Open a new window in private browsing mode.

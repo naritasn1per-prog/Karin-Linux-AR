@@ -12,7 +12,7 @@ Braille display daemon for console access
 
 ```brltty -b [driver]```
 
-**Start with specific device**
+**ابدأ مع جهاز معين**
 
 ```brltty -d [usb:]```
 

@@ -51,7 +51,7 @@ Useful for window managers that don't have built-in autostart support.
 > Colon-separated search paths
 
 **-e, --environment** _env_
-> Filter by desktop environment
+> تصفية حسب بيئة سطح المكتب
 
 **-d, --dry-run**
 > Preview without executing

@@ -8,7 +8,7 @@ converts PO files between character encodings
 
 ```msgconv -t [UTF-8] [input.po] -o [output.po]```
 
-**Convert to specific encoding**
+**تحويل إلى ترميز محدد**
 
 ```msgconv --to-code=[ISO-8859-1] [file.po]```
 

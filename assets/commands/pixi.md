@@ -50,7 +50,7 @@ Fast cross-platform conda package manager
 > Initialize new project with pixi.toml.
 
 **add** _packages_
-> Add dependencies to project.
+> إضافة تبعيات إلى المشروع.
 
 **remove** _packages_
 > Remove dependencies.
@@ -83,7 +83,7 @@ Fast cross-platform conda package manager
 > Show dependency tree.
 
 **info**
-> Show project information.
+> اعرض معلومات المشروع.
 
 **search** _query_
 > Search for packages in configured channels.

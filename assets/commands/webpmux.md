@@ -60,7 +60,7 @@ Manipulate WebP metadata and animation
 > Background color for animation canvas (values 0-255).
 
 **-info**
-> Display file information.
+> عرض معلومات الملف.
 
 **-o** _FILE_
 > ملف المخرجات.

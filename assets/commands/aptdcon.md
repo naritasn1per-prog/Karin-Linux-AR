@@ -85,7 +85,7 @@ Operations are queued on the daemon; multiple `aptdcon` invocations simply hand 
 > Upgrade the system, possibly installing and removing packages.
 
 **-c**, **--refresh**
-> Update the package lists.
+> تحديث قوائم الحزم.
 
 **--fix-install**
 > Complete a previously interrupted installation (like `dpkg --configure -a`).

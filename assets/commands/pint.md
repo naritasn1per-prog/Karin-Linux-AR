@@ -35,7 +35,7 @@ validates Prometheus alerting and recording rules
 # PARAMETERS
 
 **lint**
-> Check rules for problems.
+> تحقق من القواعد للمشاكل.
 
 **watch**
 > Watch and lint continuously.

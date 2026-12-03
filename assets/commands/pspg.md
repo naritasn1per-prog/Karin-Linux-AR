@@ -94,7 +94,7 @@ Unix pager designed for tables and PostgreSQL output
 > Show line number column.
 
 **--no-mouse**
-> Disable custom mouse handling.
+> تعطيل التعامل مع الماوس مخصص.
 
 **--no-bars**
 > Hide bottom and top bars.

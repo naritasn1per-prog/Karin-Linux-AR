@@ -83,7 +83,7 @@ The tool can list services, monitor message traffic, inspect object hierarchies,
 > Emit a signal
 
 **wait-signal**
-> Wait for a specific signal
+> انتظر إشارة محددة
 
 # PARAMETERS
 
@@ -91,7 +91,7 @@ The tool can list services, monitor message traffic, inspect object hierarchies,
 > Connect to system bus (default).
 
 **--user**
-> Connect to user session bus.
+> الاتصال بحافلة جلسة المستخدم.
 
 **--address** _ADDRESS_
 > Connect to the bus specified by ADDRESS.

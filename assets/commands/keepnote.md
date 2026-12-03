@@ -23,7 +23,7 @@ note-taking application
 # PARAMETERS
 
 _NOTEBOOK_
-> Path to notebook directory.
+> المسار إلى دليل دفتر الملاحظات.
 
 **--page** _ID_
 > افتح صفحة محددة.

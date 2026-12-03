@@ -46,7 +46,7 @@ fast, parallel, modular login brute-forcer for network services
 > Target hostname or IP address
 
 **-H** _FILE_
-> File containing target hosts
+> ملف يحتوي على المضيفين المستهدفين
 
 **-u** _USER_
 > Username to test
@@ -58,7 +58,7 @@ fast, parallel, modular login brute-forcer for network services
 > Password to test
 
 **-P** _FILE_
-> File containing passwords
+> ملف يحتوي على كلمات السر
 
 **-C** _FILE_
 > Combo file (host:user:password format)

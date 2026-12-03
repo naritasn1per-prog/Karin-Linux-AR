@@ -61,7 +61,7 @@ Lightweight Spotify Connect daemon
 > Initial volume (0-100).
 
 **--volume-normalisation**
-> Enable volume normalization.
+> تمكين تطبيع حجم.
 
 **--cache-path** _path_
 > المسار إلى دليل ذاكرة التخزين المؤقت.

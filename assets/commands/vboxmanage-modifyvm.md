@@ -72,7 +72,7 @@ Configure VirtualBox VM settings
 > Video memory.
 
 **--graphicscontroller**=**none**|**vboxvga**|**vmsvga**|**vboxsvga**|**qemuramfb**
-> Virtual graphics controller.
+> تحكم الرسومات الظاهري.
 
 **--accelerate-3d**=**on**|**off**
 > 3D acceleration. Requires Guest Additions.

@@ -84,7 +84,7 @@ The state is encoded once. Each question restores that snapshot and scores only 
 
 **--quiet**
 
-> Reduce server log output.
+> تقليل إخراج سجل الخادم.
 
 **decide** _request.json_
 

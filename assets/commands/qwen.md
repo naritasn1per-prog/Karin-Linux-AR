@@ -60,7 +60,7 @@ Open-source AI coding agent for the terminal
 > Continue the most recent session.
 
 **--resume** _ID_
-> Resume a specific session.
+> استئناف جلسة محددة.
 
 **--approval-mode** _MODE_
 > Set the approval mode for tool calls.

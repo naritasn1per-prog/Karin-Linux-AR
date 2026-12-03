@@ -8,7 +8,7 @@ creates geographical-style maps from graphs
 
 ```gvmap [input.gv] > map.gv```
 
-**Include edges in the output**
+**تضمين حواف في الإخراج**
 
 ```gvmap -e [input.gv] > map.gv```
 

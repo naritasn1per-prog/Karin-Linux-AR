@@ -4,7 +4,7 @@ searches for extended regular expression patterns in lzip-compressed files
 
 # TLDR
 
-**Search with extended regex**
+**البحث مع ريجيكس الموسعة**
 
 ```lzegrep [pattern] [file.lz]```
 

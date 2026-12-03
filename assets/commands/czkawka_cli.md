@@ -53,7 +53,7 @@ fast multi-function file cleaner written in Rust
 > Find similar images.
 
 **music**
-> Find similar music by tags.
+> البحث عن موسيقى مماثلة بواسطة العلامات.
 
 **symlinks**
 > Find invalid symlinks.

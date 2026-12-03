@@ -35,7 +35,7 @@ KDE drop-down terminal emulator
 > يعرض معلومات الإصدار.
 
 **--author**
-> Show authors and credits.
+> إظهار المؤلفين والائتمانات.
 
 **--license**
 > Display licensing information.
@@ -49,7 +49,7 @@ KDE drop-down terminal emulator
 > Open a new session (tab).
 
 **Ctrl+Shift+W**
-> Close the current session.
+> أغلق الجلسة الحالية.
 
 **Ctrl+(**
 > Split the current session left/right.
@@ -64,10 +64,10 @@ KDE drop-down terminal emulator
 > Switch to the previous/next session tab.
 
 **Ctrl+Alt+S**
-> Rename the current session.
+> إعادة تسمية الدورة الحالية.
 
 **Ctrl+Shift+,**
-> Open the configuration dialog.
+> افتح مربع حوار التكوين.
 
 # DESCRIPTION
 

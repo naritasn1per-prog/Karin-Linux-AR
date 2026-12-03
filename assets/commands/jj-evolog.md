@@ -28,7 +28,7 @@ shows the evolution history of a change
 
 ```jj evolog -r [change_id] -p```
 
-**Show oldest entries first**
+**أظهر أقدم الإدخالات أولاً**
 
 ```jj evolog --reversed```
 

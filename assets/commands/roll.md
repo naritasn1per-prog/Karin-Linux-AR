@@ -32,7 +32,7 @@ Simulate dice rolls with RPG notation
 
 ```roll [1d20-2]```
 
-**Multiple dice expressions**
+**تعبيرات النرد المتعددة**
 
 ```roll [1d20] [2d6+3]```
 

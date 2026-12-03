@@ -32,10 +32,10 @@ Move or rename tracked files
 # PARAMETERS
 
 _SOURCE_
-> File or directory to move.
+> الملف أو الدليل للتحرك.
 
 _DESTINATION_
-> Target path or directory.
+> المسار المستهدف أو الدليل.
 
 **-f**, **--force**
 > Force move/rename even if the destination exists.

@@ -46,7 +46,7 @@ Install TeX Live packages
 > Reinstall even if the package already seems to be installed.
 
 **--no-depends**
-> Do not install dependencies.
+> لا تقم بتثبيت التبعيات.
 
 **--no-depends-at-all**
 > Also skip the platform-specific binary package. Implies **--no-depends**.

@@ -12,7 +12,7 @@ Inspect and manage RabbitMQ queues
 
 ```rabbitmq-queues info [queue_name]```
 
-**Check if queues are quorum**
+**تحقق مما إذا كانت الطوابير النصاب القانوني**
 
 ```rabbitmq-queues check_if_node_is_quorum_critical```
 

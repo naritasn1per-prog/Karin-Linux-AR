@@ -73,7 +73,7 @@ Optimize WebAssembly binary modules
 > قراءة خريطة مصدر الإدخال.
 
 **-osm** _FILE_
-> Write output source map.
+> اكتب خريطة مصدر الإخراج.
 
 # DESCRIPTION
 

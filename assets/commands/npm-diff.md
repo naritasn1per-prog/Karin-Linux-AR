@@ -4,7 +4,7 @@ shows differences between package versions or between local package and registry
 
 # TLDR
 
-**Compare versions of package**
+**قارن إصدارات الحزمة**
 
 ```npm diff --diff=[package]@[1.0.0] --diff=[package]@[2.0.0]```
 

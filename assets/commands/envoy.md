@@ -66,7 +66,7 @@ high-performance L4/L7 proxy and service mesh data plane
 > مسار إلى سجل ملف.
 
 **--log-format** _format_
-> Log message format string.
+> سلسلة تنسيق رسالة السجل.
 
 **--component-log-level** _config_
 > Per-component log levels.

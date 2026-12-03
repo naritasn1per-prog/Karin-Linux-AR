@@ -16,7 +16,7 @@ GNU Prolog compiler and interpreter
 
 ```gplc [program.pl] -o [program]```
 
-**Run query from command line**
+**تشغيل الاستعلام من سطر الأوامر**
 
 ```gprolog --query-goal "[goal]"```
 

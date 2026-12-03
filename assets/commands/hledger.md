@@ -24,7 +24,7 @@ plain text accounting tool
 
 ```hledger add```
 
-**Use a specific journal file**
+**استخدم ملف دفتر يوميات محدد**
 
 ```hledger -f [ledger.journal] balance```
 
@@ -65,7 +65,7 @@ plain text accounting tool
 > Show balance sheet (assets, liabilities, equity).
 
 **cashflow**, **cf**
-> Show cash flow statement.
+> اعرض بيان التدفق النقدي.
 
 **accounts**
 > List account names.

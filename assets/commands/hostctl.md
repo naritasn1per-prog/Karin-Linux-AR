@@ -24,7 +24,7 @@ Manage /etc/hosts with profiles
 
 ```hostctl remove [profile_name]```
 
-**Import a profile from a file**
+**استيراد ملف تعريف من ملف**
 
 ```hostctl set [profile_name] -from [path/to/file]```
 
@@ -52,7 +52,7 @@ Profiles allow grouping host entries for different environments (development, st
 > Show a detailed list of profiles and entries
 
 **add** _profile_ _ip_ _hostname_
-> Add an entry to a profile
+> إضافة إدخال إلى ملف تعريف
 
 **enable** _profile_
 > مكّن ملف تعريف
@@ -64,7 +64,7 @@ Profiles allow grouping host entries for different environments (development, st
 > Remove a profile entirely
 
 **set** _profile_
-> Replace content of a profile
+> استبدل محتوى ملف تعريف
 
 **backup**
 > Create a backup of the hosts file

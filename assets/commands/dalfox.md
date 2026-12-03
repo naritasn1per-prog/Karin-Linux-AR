@@ -62,7 +62,7 @@ _TARGET_
 > HTTP proxy to use.
 
 **-w**, **--worker** _N_
-> Number of concurrent workers.
+> عدد العمال المتزامنين.
 
 **--silence**
 > Suppress all output except results.

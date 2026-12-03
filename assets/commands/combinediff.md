@@ -8,7 +8,7 @@ merge two incremental patches into one
 
 ```combinediff [patch1.diff] [patch2.diff]```
 
-**Combine with custom context**
+**الجمع مع سياق مخصص**
 
 ```combinediff -U [5] [patch1.diff] [patch2.diff]```
 

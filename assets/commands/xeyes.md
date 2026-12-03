@@ -22,7 +22,7 @@ Launch on **remote** display
 > X display to connect to
 
 **-geometry** _WxH+X+Y_
-> Window size and position
+> حجم النافذة والموقف
 
 **-fg** _COLOR_
 > Foreground color

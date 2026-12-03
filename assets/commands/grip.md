@@ -8,7 +8,7 @@ GitHub-flavored Markdown preview server
 
 ```grip```
 
-**Preview and open in browser**
+**معاينة وفتح في المتصفح**
 
 ```grip -b```
 

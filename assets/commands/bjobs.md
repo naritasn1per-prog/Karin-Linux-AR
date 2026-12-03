@@ -16,7 +16,7 @@ Display information about LSF batch jobs
 
 ```bjobs -l [job_id]```
 
-**Show jobs in a specific queue**
+**اعرض الوظائف في قائمة انتظار محددة**
 
 ```bjobs -q [queue_name]```
 
@@ -28,7 +28,7 @@ Display information about LSF batch jobs
 
 ```bjobs -p```
 
-**Show jobs with wide output**
+**اعرض الوظائف ذات المخرجات الواسعة**
 
 ```bjobs -w```
 

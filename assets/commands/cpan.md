@@ -24,11 +24,11 @@ Perl module installer from CPAN
 
 ```cpan -M [http://cpan.org] [Module::Name]```
 
-**Upgrade all installed modules**
+**ترقية جميع الوحدات المثبتة**
 
 ```cpan -u```
 
-**Get information about a module**
+**الحصول على معلومات حول وحدة نمطية**
 
 ```cpan -D [Module::Name]```
 

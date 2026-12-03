@@ -20,7 +20,7 @@ creates a new GitHub repository and adds it as a remote
 
 ```hub create [org/repo]```
 
-**Create and open in browser**
+**إنشاء وفتح في المتصفح**
 
 ```hub create --browse```
 

@@ -41,7 +41,7 @@ TUI for LDAP directory browsing
 > Use StartTLS
 
 **-x, --simple-auth**
-> Use simple authentication
+> استخدم مصادقة بسيطة
 
 **-v, --version**
 > يعرض الإصدار ثم ينهي التنفيذ

@@ -16,7 +16,7 @@ Fish shell function that opens files with the default application
 
 ```open [directory]```
 
-**Open the current directory**
+**افتح المجلد الحالي**
 
 ```open .```
 

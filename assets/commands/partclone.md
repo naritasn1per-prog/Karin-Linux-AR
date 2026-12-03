@@ -67,7 +67,7 @@ Clone with **ncurses** interface
 > Source device or image file.
 
 **-o** _output_, **--output** _output_
-> Output device or image file.
+> جهاز الإخراج أو ملف الصورة.
 
 **-L** _file_, **--logfile** _file_
 > Write log to file.

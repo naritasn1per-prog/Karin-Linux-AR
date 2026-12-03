@@ -4,7 +4,7 @@ High-performance digital forensics data extraction tool
 
 # TLDR
 
-**Extract data from disk image**
+**استخراج البيانات من صورة القرص**
 
 ```bulk_extractor -o [output_dir] [image.dd]```
 

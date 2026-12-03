@@ -104,7 +104,7 @@ Intercepts and records dynamic library calls made by a process
 > Prefix each line with the time of day.
 
 **-tt**
-> Time of day with microseconds.
+> الوقت من اليوم مع ميكروثانية.
 
 **-ttt**
 > Microseconds since the epoch.

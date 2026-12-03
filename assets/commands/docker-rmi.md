@@ -16,7 +16,7 @@ remove Docker images from local storage
 
 ```docker rmi -f [image]```
 
-**Remove all dangling images**
+**إزالة جميع الصور المتدلية**
 
 ```docker rmi $(docker images -f dangling=true -q)```
 

@@ -47,7 +47,7 @@ legacy command-line client for the OpenStack Image service (Glance)
 > Update an image's metadata.
 
 **image-download** _image-id_
-> Download image data to a file.
+> تنزيل بيانات الصورة إلى ملف.
 
 **image-upload** _image-id_
 > Upload data for an existing image.

@@ -64,7 +64,7 @@ A **complete private server** in one line
 > Port for web admin interface
 
 **-config _file_**
-> Custom configuration file
+> ملف التكوين المخصص
 
 # DESCRIPTION
 

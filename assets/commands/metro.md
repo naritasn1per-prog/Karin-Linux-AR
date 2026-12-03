@@ -86,7 +86,7 @@ JavaScript bundler used by React Native
 > مسار ملف الإعدادات.
 
 **-j**, **--max-workers** _N_
-> Number of transformer workers.
+> عدد عمال المحولات.
 
 **--reset-cache**
 > Clear bundler cache. Deprecated on the **metro** CLI in favor of the **resetCache** config option.

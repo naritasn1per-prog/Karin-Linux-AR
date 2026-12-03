@@ -55,7 +55,7 @@ The client is designed for users who prefer terminal-based workflows and need Ma
 > Switch between rooms
 
 **Ctrl+N**
-> Next room with unread messages
+> الغرفة التالية مع رسائل غير مقروءة
 
 **Ctrl+P**
 > Previous room

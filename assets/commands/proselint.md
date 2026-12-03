@@ -59,7 +59,7 @@ The tool draws on advice from style guides and editorial best practices, providi
 > Run over built-in demo file.
 
 **--dump-config**
-> Print current configuration.
+> اطبع الحالي تشكيل.
 
 **--dump-default-config**
 > اطبع التكوين الافتراضي.

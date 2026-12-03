@@ -4,7 +4,7 @@ POSIX-compliant command interpreter
 
 # TLDR
 
-**Start an interactive shell**
+**ابدأ صدفة تفاعلية**
 
 ```sh```
 

@@ -4,7 +4,7 @@ TUI expense and budget tracker
 
 # TLDR
 
-**Launch the budget tracker**
+**إطلاق تعقب الميزانية**
 
 ```moneyterm```
 

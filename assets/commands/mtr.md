@@ -61,7 +61,7 @@ Network diagnostic tool combining traceroute and ping
 > Target port for TCP/UDP.
 
 **-n**, **--no-dns**
-> Do not resolve hostnames.
+> لا تقم بحل أسماء المضيفين.
 
 **-b**, **--show-ips**
 > Show both hostname and IP.

@@ -69,7 +69,7 @@ TUI to explore Crossplane traces like k9s
 # KEY BINDINGS
 
 **j/k**, arrow keys
-> Move the cursor up or down.
+> حرك المؤشر لأعلى أو لأسفل.
 
 **enter**, **d**
 > Run kubectl describe on the resource.

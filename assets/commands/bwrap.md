@@ -81,7 +81,7 @@ The tool is commonly used by Flatpak and other sandboxing systems to isolate app
 > تعيين متغير البيئة
 
 **--unsetenv** _VAR_
-> Remove environment variable
+> إزالة متغير البيئة
 
 **--chdir** _DIR_
 > Change working directory

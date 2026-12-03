@@ -16,7 +16,7 @@ launches MATLAB, a computing environment for numerical computation
 
 ```matlab -batch "[script_name]"```
 
-**Run with specific startup file**
+**تشغيل مع ملف بدء التشغيل محددة**
 
 ```matlab -r "[startup_commands]"```
 

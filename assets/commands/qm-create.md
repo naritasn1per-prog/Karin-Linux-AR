@@ -54,13 +54,13 @@ Create with **network bridge**
 > ISO image for installation
 
 **--net0** _config_
-> Network adapter configuration
+> تكوين محول الشبكة
 
 **--start**
 > Start VM after creation
 
 **--archive** _file_
-> Restore from backup archive
+> استعادة من أرشيف النسخ الاحتياطي
 
 **--force** _1|0_
 > Force overwrite existing VM

@@ -39,7 +39,7 @@ Opinionated Lua code formatter
 # PARAMETERS
 
 **--check**
-> Check without formatting.
+> تحقق من دون تنسيق.
 
 **--diff**
 > Show diff without formatting.

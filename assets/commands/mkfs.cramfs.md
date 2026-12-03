@@ -35,7 +35,7 @@ Create with **volume name**
 > Block size (default: PAGE_SIZE)
 
 **-s, --sortbyname**
-> Sort directory entries by name
+> فرز دليل إدخالات حسب الاسم
 
 # CAVEATS
 

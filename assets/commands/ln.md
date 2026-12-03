@@ -20,7 +20,7 @@ creates links between files
 
 ```ln -s [target] [directory/]```
 
-**Create relative symbolic link**
+**إنشاء ارتباط رمزي نسبي**
 
 ```ln -sr [target] [linkname]```
 
@@ -47,7 +47,7 @@ _LINKNAME_
 > Force, overwrite existing.
 
 **-r**
-> Create relative symbolic link.
+> إنشاء ارتباط رمزي نسبي.
 
 **-v**
 > يعرض مخرجات مفصّلة.

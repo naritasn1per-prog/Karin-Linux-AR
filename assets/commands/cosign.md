@@ -65,10 +65,10 @@ cosign also handles SBOMs (Software Bill of Materials), attestations, and other 
 > Find signature location for image
 
 **copy**
-> Copy signatures between images
+> نسخ التوقيعات بين الصور
 
 **clean**
-> Remove signatures from image
+> إزالة التوقيعات من الصورة
 
 # PARAMETERS
 

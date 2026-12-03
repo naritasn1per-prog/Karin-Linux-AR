@@ -78,7 +78,7 @@ Download **PKGBUILD** from AUR
 > Remove unneeded dependencies
 
 **--devel**
-> Update development packages
+> تحديث حزم التطوير
 
 **--print**
 > Print PKGBUILD instead of saving

@@ -76,7 +76,7 @@ CloudWatch Logs Insights enables SQL-like queries across log data. Metric filter
 > Stream logs in real-time (like tail -f).
 
 **put-log-events**
-> Send log events to a stream.
+> إرسال أحداث السجل إلى تيار.
 
 **put-retention-policy**
 > Set log expiration period.

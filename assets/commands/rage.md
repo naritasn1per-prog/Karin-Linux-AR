@@ -4,7 +4,7 @@ Simple modern file encryption tool
 
 # TLDR
 
-**Encrypt file with passphrase**
+**تشفير الملف مع عبارة المرور**
 
 ```rage -p -o [encrypted.age] [file.txt]```
 
@@ -28,7 +28,7 @@ Simple modern file encryption tool
 
 ```rage -a -r [age1...] [file.txt]```
 
-**Encrypt to multiple recipients**
+**تشفير إلى مستلمين متعددين**
 
 ```rage -r [age1...] -r [age1...] -o [encrypted.age] [file.txt]```
 

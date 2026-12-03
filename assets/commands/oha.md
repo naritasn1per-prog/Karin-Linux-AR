@@ -24,7 +24,7 @@ HTTP load generator written in Rust, inspired by hey and rakyll/hey
 
 ```oha -H "Authorization: Bearer [token]" [https://example.com]```
 
-**Set queries per second limit**
+**تعيين الاستعلامات لكل حد الثانية**
 
 ```oha -q [100] -z [30s] [https://example.com]```
 

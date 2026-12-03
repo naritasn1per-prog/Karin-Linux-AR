@@ -55,7 +55,7 @@ Shared compilation cache for C/C++ and Rust
 > Reset statistics.
 
 **--show-adv-stats**
-> Show advanced statistics.
+> إظهار الإحصاءات المتقدمة.
 
 **--dist-auth** _TOKEN_
 > Authenticate to dist server.

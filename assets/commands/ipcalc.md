@@ -46,7 +46,7 @@ _netmask_
 > Show hostname.
 
 **-s** _size_...
-> Split into subnets of size.
+> تقسيم إلى شبكات فرعية من الحجم.
 
 **-c**, **--check**
 > Validate address.
@@ -55,7 +55,7 @@ _netmask_
 > Show address class (A, B, C, D, or E).
 
 **--minaddr**
-> Show minimum host address.
+> أظهر الحد الأدنى لعنوان المضيف.
 
 **--maxaddr**
 > Show maximum host address.

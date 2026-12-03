@@ -16,11 +16,11 @@ package updater
 
 ```conda update conda```
 
-**Update in specific environment**
+**التحديث في بيئة محددة**
 
 ```conda update -n [env_name] [package_name]```
 
-**Update without confirmation**
+**تحديث بدون تأكيد**
 
 ```conda update -y [package_name]```
 
@@ -34,7 +34,7 @@ package updater
 > تحديث كل الحزم المثبتة.
 
 **-n**, **--name** _name_
-> Update in named environment.
+> تحديث في بيئة مسمى.
 
 **-c**, **--channel** _channel_
 > Additional channel to search.

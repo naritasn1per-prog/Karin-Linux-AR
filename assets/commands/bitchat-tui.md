@@ -32,7 +32,7 @@ Peer-to-peer encrypted chat over Bluetooth LE in the terminal
 
 ```/public```
 
-**Leave the current channel**
+**اترك القناة الحالية**
 
 ```/leave```
 
@@ -40,7 +40,7 @@ Peer-to-peer encrypted chat over Bluetooth LE in the terminal
 
 ```/block @[username]```
 
-**Show all available commands**
+**اعرض كل الأوامر المتاحة**
 
 ```/help```
 

@@ -8,7 +8,7 @@ distributed C/C++ compilation across network hosts
 
 ```distcc [gcc] -c [file.c] -o [file.o]```
 
-**Set hosts for distribution**
+**تعيين المضيفين للتوزيع**
 
 ```export DISTCC_HOSTS="[host1] [host2] [localhost]"```
 

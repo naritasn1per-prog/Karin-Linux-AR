@@ -25,7 +25,7 @@ _PATCH_
 > ملف الإخراج للرقعة.
 
 **-k**
-> Keep subject line intact.
+> حافظ على سطر الموضوع سليماً.
 
 **-b**
 > Strip bracketed strings from subject.

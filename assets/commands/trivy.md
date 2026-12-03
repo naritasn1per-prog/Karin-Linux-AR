@@ -28,7 +28,7 @@ Comprehensive security vulnerability scanner
 
 ```trivy image --severity CRITICAL,HIGH [image_name]```
 
-**Ignore unfixed vulnerabilities**
+**تجاهل نقاط الضعف غير الثابتة**
 
 ```trivy image --ignore-unfixed [image_name]```
 

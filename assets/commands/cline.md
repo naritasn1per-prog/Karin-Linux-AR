@@ -61,7 +61,7 @@ Model-agnostic AI coding agent for the terminal
 > Stream structured JSON output for programmatic consumption.
 
 **--thinking**
-> Enable extended thinking mode.
+> تمكين وضع التفكير الموسع.
 
 **--timeout** _SECONDS_
 > Set a timeout for the task.

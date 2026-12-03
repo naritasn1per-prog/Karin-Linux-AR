@@ -37,7 +37,7 @@ cgset is part of libcgroup-tools for managing cgroups v1. For cgroups v2, system
 # PARAMETERS
 
 **-r** _name=value_
-> Set a parameter to a value.
+> اضبط معلمة على قيمة.
 
 **--copy-from** _cgroup_
 > Copy parameters from another cgroup.

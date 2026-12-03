@@ -46,7 +46,7 @@ copier stores metadata about template answers in the generated project, enabling
 > إنشاء مشروع جديد من قالب
 
 **update**
-> Update project from template
+> تحديث المشروع من القالب
 
 **recopy**
 > Regenerate with new answers
@@ -63,7 +63,7 @@ copier stores metadata about template answers in the generated project, enabling
 > Trust template (run tasks)
 
 **--pretend**
-> Preview without creating files
+> معاينة دون إنشاء ملفات
 
 **--skip** _path_
 > تخطي مسارات محددة

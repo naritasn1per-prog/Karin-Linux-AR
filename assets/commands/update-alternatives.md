@@ -37,7 +37,7 @@ Manage default command symlinks for alternatives
 > Interactively configure alternatives for name
 
 **--remove _name_ _path_**
-> Remove a specific alternative
+> إزالة بديل معين
 
 **--display _name_**
 > Display information about alternatives for name

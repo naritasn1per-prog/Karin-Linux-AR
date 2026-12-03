@@ -8,7 +8,7 @@ Embedding-based code duplication detector
 
 ```slopo init```
 
-**Index source code for analysis**
+**شفرة مصدر الفهرس للتحليل**
 
 ```slopo index```
 

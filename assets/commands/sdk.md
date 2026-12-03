@@ -28,7 +28,7 @@ Manage parallel SDK versions for JVM languages
 
 ```sdk default java [21.0.4-tem]```
 
-**Show currently active versions**
+**أظهر الإصدارات النشطة حالياً**
 
 ```sdk current```
 

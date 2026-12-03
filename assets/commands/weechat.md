@@ -46,7 +46,7 @@ Extensible terminal-based chat client
 > Disable auto-connect to servers.
 
 **-c**, **--colors**
-> Display colors in terminal.
+> عرض الألوان في المحطة الطرفية.
 
 **-d**, **--dir** _DIR_
 > Set configuration directory.
@@ -58,7 +58,7 @@ Extensible terminal-based chat client
 > Load only specified plugins.
 
 **-r**, **--run-command** _CMD_
-> Run commands after startup.
+> تشغيل الأوامر بعد بدء التشغيل.
 
 **-s**, **--no-script**
 > Don't load scripts.

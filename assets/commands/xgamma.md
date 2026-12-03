@@ -4,11 +4,11 @@ Adjust X11 display gamma correction
 
 # TLDR
 
-**Display current gamma values**
+**عرض قيم جاما الحالية**
 
 ```xgamma```
 
-**Set gamma for all channels**
+**تعيين غاما لجميع القنوات**
 
 ```xgamma -gamma [1.2]```
 
@@ -20,7 +20,7 @@ Adjust X11 display gamma correction
 
 ```xgamma -display [:0] -gamma [1.2]```
 
-**Set gamma on specific screen**
+**تعيين غاما على شاشة محددة**
 
 ```xgamma -screen [0] -gamma [1.1]```
 

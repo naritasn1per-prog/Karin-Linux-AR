@@ -43,7 +43,7 @@ Customize VM disk images offline
 # PARAMETERS
 
 **-a**, **--add** _file_
-> Disk image file to customize.
+> ملف صورة القرص لتخصيص.
 
 **--root-password** _method:arg_
 > Set root password.

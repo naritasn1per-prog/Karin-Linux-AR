@@ -85,7 +85,7 @@ Dynamic function call tracer using Frida
 > Add module name to generated onEnter log statement
 
 **-q**, **--quiet**
-> Do not format output messages
+> لا تقم بتنسيق رسائل الإخراج
 
 **-o** _FILE_, **--output** _FILE_
 > Dump messages to file

@@ -20,7 +20,7 @@ OpenGL and GLX capability display tool
 
 ```glxinfo | grep "GL_"```
 
-**Display on specific screen**
+**عرض على شاشة محددة**
 
 ```DISPLAY=:0 glxinfo```
 

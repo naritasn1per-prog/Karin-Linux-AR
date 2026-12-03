@@ -8,7 +8,7 @@ shows why a package is installed
 
 ```npm why [package-name]```
 
-**Explain a specific version**
+**شرح نسخة محددة**
 
 ```npm why [package-name]@[version]```
 
@@ -20,7 +20,7 @@ shows why a package is installed
 
 ```npm why [package-name] --long```
 
-**Target a specific workspace**
+**استهدف مساحة عمل محددة**
 
 ```npm why [package-name] --workspace=[workspace-name]```
 
@@ -37,7 +37,7 @@ _PACKAGE-SPEC_
 > يعرض النتائج بتنسيق JSON.
 
 **--long**
-> Show extended information.
+> اعرض معلومات موسعة.
 
 **--workspace** _NAME_
 > Limit to a named workspace or path.

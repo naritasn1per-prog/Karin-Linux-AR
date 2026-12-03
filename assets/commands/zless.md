@@ -33,7 +33,7 @@ then press **G**
 All parameters and commands available in **less** are also available in zless, including:
 
 **Space**
-> Scroll forward one screen.
+> التمرير إلى الأمام شاشة واحدة.
 
 **b**
 > Scroll backward one screen.

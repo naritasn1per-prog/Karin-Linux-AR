@@ -101,7 +101,7 @@ Animated Wayland wallpaper manager
 > Target a specific Wayland namespace.
 
 **-a, --all**
-> Target all active namespaces.
+> استهدف جميع مساحات الأسماء النشطة.
 
 # DESCRIPTION
 

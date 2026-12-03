@@ -46,7 +46,7 @@ List containers matching a **regex filter**
 > Show running and frozen containers
 
 **--frozen**
-> Show only frozen containers
+> إظهار الحاويات المجمدة فقط
 
 **--running**
 > Show only running containers

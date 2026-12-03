@@ -8,7 +8,7 @@ Rotate PNM images by an arbitrary angle
 
 ```pnmrotate [45] [input.pnm] > [output.pnm]```
 
-**Rotate with background color**
+**تدوير مع لون الخلفية**
 
 ```pnmrotate -background [white] [30] [input.pnm] > [output.pnm]```
 

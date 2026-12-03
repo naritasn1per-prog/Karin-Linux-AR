@@ -70,7 +70,7 @@ Attach a **device** to a profile
 > إزالة ملف تعريف
 
 **copy _source_ _dest_**
-> Copy a profile to a new name
+> انسخ ملفًا شخصيًا إلى اسم جديد
 
 **rename _old_ _new_**
 > إعادة تسمية ملف تعريف
@@ -91,10 +91,10 @@ Attach a **device** to a profile
 > Get a profile configuration value
 
 **device add _profile_ _device_ _type_ [_options_]**
-> Add a device to a profile
+> إضافة جهاز إلى ملف شخصي
 
 **device remove _profile_ _device_**
-> Remove a device from a profile
+> إزالة جهاز من ملف تعريف
 
 # DESCRIPTION
 

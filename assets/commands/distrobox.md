@@ -46,7 +46,7 @@ Run Linux distributions in containers with host integration
 > إنشاء حاوية جديدة.
 
 **enter**
-> Enter an existing container.
+> أدخل حاوية موجودة.
 
 **list**
 > List containers created with distrobox.

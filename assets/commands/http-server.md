@@ -62,7 +62,7 @@ _PATH_
 > SSL key file (default: key.pem).
 
 **-o**
-> Open browser after starting.
+> افتح المتصفح بعد البدء.
 
 **-P**, **--proxy** _URL_
 > Proxy unresolvable requests to this URL.

@@ -78,7 +78,7 @@ Peer-to-peer continuous file synchronization
 > Log flags.
 
 **--paused**
-> Start with all devices paused.
+> ابدأ مع إيقاف جميع الأجهزة مؤقتًا.
 
 **--verbose**
 > يعرض مخرجات مفصّلة.

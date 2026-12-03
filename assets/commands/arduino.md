@@ -52,7 +52,7 @@ The command-line interface enables headless compilation and upload, useful for C
 > Set preference
 
 **--save-prefs**
-> Save preferences and exit
+> احفظ التفضيلات واخرج
 
 **--get-pref** _name_
 > قيمة تفضيل الطباعة

@@ -16,7 +16,7 @@ Copy files from index to working directory
 
 ```git checkout-index -f [file]```
 
-**Copy to different directory**
+**نسخ إلى دليل مختلف**
 
 ```git checkout-index --prefix=[dir/] -a```
 

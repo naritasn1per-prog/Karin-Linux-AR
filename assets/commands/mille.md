@@ -19,7 +19,7 @@ card game Mille Bornes
 # PARAMETERS
 
 _file_
-> Saved game file to resume.
+> ملف اللعبة المحفوظة لاستئناف.
 
 # PREVIEW
 

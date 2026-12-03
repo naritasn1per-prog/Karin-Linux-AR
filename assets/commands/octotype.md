@@ -24,7 +24,7 @@ Terminal typing trainer inspired by Monkeytype
 
 ```octotype --config [path]```
 
-**Print the loaded settings**
+**اطبع الإعدادات المحمّلة**
 
 ```octotype --print-settings```
 
@@ -47,7 +47,7 @@ Terminal typing trainer inspired by Monkeytype
 > Override the default config location.
 
 **-p**, **--print-settings**
-> Print the loaded settings.
+> اطبع الإعدادات المحملة.
 
 **--print-config**
 > Print the loaded config: settings, modes and sources.

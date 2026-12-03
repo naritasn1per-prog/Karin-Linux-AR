@@ -12,7 +12,7 @@ find best matching font
 
 ```fc-match monospace```
 
-**Match with specific family**
+**مباراة مع عائلة محددة**
 
 ```fc-match "DejaVu Sans"```
 

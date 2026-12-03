@@ -52,7 +52,7 @@ The tool supports various predefined styles (Google, Mozilla, GNU, etc.) and ext
 > Indent switch blocks
 
 **--pad-oper**
-> Pad operators with spaces
+> مشغلي الوسادة مع المساحات
 
 **--pad-header**
 > Pad headers (if, for, while)

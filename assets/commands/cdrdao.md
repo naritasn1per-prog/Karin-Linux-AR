@@ -75,7 +75,7 @@ A typical workflow involves reading a disc with `read-cd` to create a TOC file a
 > Read in raw mode (preserves all data)
 
 **--driver** _name_
-> Use specific device driver
+> استخدم برنامج تشغيل جهاز محدد
 
 **--speed** _n_
 > ضبط سرعة الكتابة

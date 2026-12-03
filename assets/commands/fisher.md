@@ -43,7 +43,7 @@ _PLUGINS_
 > Uninstall plugins.
 
 **update**
-> Update installed plugins.
+> تحديث الإضافات المثبتة.
 
 **list**
 > List installed plugins.

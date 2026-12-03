@@ -84,7 +84,7 @@ Slack app development command-line interface
 > Deploy the app to Slack infrastructure.
 
 **trigger** **create**|**list**|**delete**
-> Manage workflow triggers.
+> إدارة مشغلات سير العمل.
 
 **datastore** **query**|**put**|**delete**
 > Interact with app datastores.

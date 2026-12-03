@@ -76,7 +76,7 @@ Fast JavaScript dependency manager
 > Add package as a dev dependency.
 
 **--global**, **-g**
-> Install package globally.
+> تثبيت حزمة على الصعيد العالمي.
 
 **--verbose**
 > Print verbose output for the command.

@@ -59,7 +59,7 @@ Cross-platform tabular data pretty-printer
 > Significant digits for numbers (default 3, max 7).
 
 **-C**, **--config-details**
-> Show the active configuration.
+> أظهر التهيئة النشطة.
 
 **-h**, **--help**
 > Show help and example configuration.

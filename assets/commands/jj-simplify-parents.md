@@ -8,7 +8,7 @@ removes redundant parent edges from merge commits
 
 ```jj simplify-parents```
 
-**Simplify a specific revision**
+**تبسيط تنقيح محدد**
 
 ```jj simplify-parents -r [revision]```
 

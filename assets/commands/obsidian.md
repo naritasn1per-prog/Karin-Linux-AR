@@ -20,7 +20,7 @@ Markdown-based knowledge base and note-taking app
 
 ```obsidian "obsidian://new?vault=[vault_name]&name=[note_name]"```
 
-**Create a new note with content**
+**إنشاء ملاحظة جديدة مع المحتوى**
 
 ```obsidian "obsidian://new?vault=[vault_name]&name=[note_name]&content=[Hello world]"```
 

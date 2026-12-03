@@ -42,7 +42,7 @@ Process **user databases** only
 > تحديث إدخال ملف واحد
 
 **-c, --create**
-> Create database from scratch
+> إنشاء قاعدة بيانات من الصفر
 
 **-u, --user-db**
 > Process only user databases

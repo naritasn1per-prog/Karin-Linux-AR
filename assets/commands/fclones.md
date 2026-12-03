@@ -20,7 +20,7 @@ high-performance duplicate file finder
 
 ```fclones group [directory] | fclones link```
 
-**Show duplicate statistics**
+**إظهار الإحصائيات المكررة**
 
 ```fclones group [directory] --format fdupes```
 

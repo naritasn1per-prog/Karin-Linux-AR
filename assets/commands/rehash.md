@@ -4,7 +4,7 @@ Rebuild the command hash table
 
 # TLDR
 
-**Rebuild the command hash table**
+**إعادة بناء جدول تجزئة الأوامر**
 
 ```rehash```
 

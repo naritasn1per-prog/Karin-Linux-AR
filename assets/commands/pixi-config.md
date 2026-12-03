@@ -42,7 +42,7 @@ Manage Pixi package manager configuration
 > استخدم التهيئة العالمية.
 
 **--local**
-> Use project configuration.
+> استخدم تهيئة المشروع.
 
 # DESCRIPTION
 

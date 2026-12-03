@@ -56,7 +56,7 @@ Load an **additional module path**
 > Execute the specified console commands (use ; for multiples).
 
 **-n**, **--no-database**
-> Disable database support.
+> عطّل دعم قاعدة البيانات.
 
 **-y**, **--yaml** _PATH_
 > YAML file containing database settings.

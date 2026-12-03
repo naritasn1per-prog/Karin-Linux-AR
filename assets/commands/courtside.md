@@ -37,7 +37,7 @@ Navigation is entirely from the keyboard. Many tables are sortable: press **s** 
 > Switch between the Eastern and Western columns
 
 **PgUp**/**PgDn**
-> Turn the page on busy days
+> اقلب الصفحة في الأيام المزدحمة
 
 **Enter**
 > افتح اللعبة المحددة

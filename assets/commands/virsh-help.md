@@ -40,7 +40,7 @@ _command_
 > أوامر واجهة المضيف.
 
 **network**
-> Virtual network commands.
+> أوامر الشبكة الافتراضية.
 
 **nodedev**
 > أوامر جهاز المضيف.
@@ -52,7 +52,7 @@ _command_
 > Storage volume commands.
 
 **snapshot**
-> Domain snapshot commands.
+> أوامر لقطة المجال.
 
 **monitor**
 > Connection and event monitoring commands.

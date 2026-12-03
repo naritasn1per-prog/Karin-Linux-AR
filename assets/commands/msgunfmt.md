@@ -35,7 +35,7 @@ converts compiled gettext MO files back to human-readable PO format
 > Locale for Java mode.
 
 **--output-encoding** _enc_
-> Output character encoding.
+> إخراج حرف ترميز.
 
 **--no-wrap**
 > Do not break long message lines.

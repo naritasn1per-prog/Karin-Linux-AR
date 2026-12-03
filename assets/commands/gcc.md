@@ -67,7 +67,7 @@ GCC is the standard compiler on most Unix-like systems and supports extensive op
 > تمكين التحذيرات الشائعة.
 
 **-Wextra**
-> Enable additional warnings.
+> تمكين تحذيرات إضافية.
 
 **-Werror**
 > يعامل التحذيرات كأخطاء.
@@ -79,7 +79,7 @@ GCC is the standard compiler on most Unix-like systems and supports extensive op
 > Add include directory.
 
 **-L** _dir_
-> Add library search directory.
+> إضافة مكتبة البحث الدليل.
 
 **-l** _lib_
 > Link with library.

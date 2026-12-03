@@ -72,7 +72,7 @@ bgpctl is part of the OpenBGPD project, which originated in OpenBSD and has been
 > Bring down a neighbor session.
 
 **neighbor** _peer_ **clear**
-> Clear and reset a session.
+> مسح وإعادة تعيين جلسة.
 
 **neighbor** _peer_ **refresh**
 > Request route refresh.

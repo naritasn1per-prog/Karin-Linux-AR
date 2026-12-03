@@ -24,7 +24,7 @@ high-level, high-performance programming language for technical computing
 
 ```julia -q```
 
-**Start with a specific project**
+**ابدأ بمشروع محدد**
 
 ```julia --project=[path/to/project]```
 
@@ -67,7 +67,7 @@ high-level, high-performance programming language for technical computing
 > Load file at startup.
 
 **-J**, **--sysimage** _file_
-> Use custom system image.
+> استخدم صورة نظام مخصصة.
 
 **--startup-file** _yes|no_
 > Load ~/.julia/config/startup.jl.

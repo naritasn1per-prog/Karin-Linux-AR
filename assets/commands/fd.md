@@ -37,7 +37,7 @@ _PATH_
 > Directory to search (default: current).
 
 **-e** _EXT_, **--extension** _EXT_
-> Filter by file extension.
+> تصفية حسب امتداد الملف.
 
 **-t** _TYPE_, **--type** _TYPE_
 > Filter by type: f (file), d (directory), l (symlink).

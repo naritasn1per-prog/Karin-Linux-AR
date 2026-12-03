@@ -8,7 +8,7 @@ micronaut CLI for scaffolding applications and generating code
 
 ```mn create-app [com.example.myapp]```
 
-**Create with specific features**
+**إنشاء مع ميزات محددة**
 
 ```mn create-app [com.example.myapp] --features [postgres,hibernate-jpa]```
 

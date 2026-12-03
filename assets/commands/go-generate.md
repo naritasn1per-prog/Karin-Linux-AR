@@ -8,7 +8,7 @@ run code generation directives in Go source files
 
 ```go generate```
 
-**Run generators in all packages**
+**تشغيل المولدات في جميع الحزم**
 
 ```go generate ./...```
 

@@ -118,7 +118,7 @@ Probe Linux hardware and upload reports to the Linux hardware database
 > Enable debug output and keep temporary files.
 
 **-help**
-> Print full usage information.
+> طباعة معلومات الاستخدام الكامل.
 
 # DESCRIPTION
 

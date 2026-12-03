@@ -49,7 +49,7 @@ Manage GitHub repositories from the command line
 > Delete a repository.
 
 **rename** _NEW-NAME_
-> Rename current repository.
+> إعادة تسمية مستودع الحالي.
 
 **sync**
 > Sync fork with upstream.

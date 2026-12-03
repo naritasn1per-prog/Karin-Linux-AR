@@ -79,7 +79,7 @@ Use a custom **config** file
 > Exit after mode completion instead of dropping into normal mode.
 
 **--click** _button_
-> Send a mouse click and exit.
+> إرسال الماوس انقر فوق والخروج.
 
 **--move** _'x y'_
 > Position pointer at the specified coordinates.

@@ -24,11 +24,11 @@ simple command-line journal application for recording daily thoughts
 
 ```jrnl -contains "[search term]"```
 
-**Show entries with specific tag**
+**اعرض الإدخالات مع وسم محدد**
 
 ```jrnl @[tag]```
 
-**Show entries from a date range**
+**اعرض الإدخالات من نطاق التاريخ**
 
 ```jrnl -from "[2024-01-01]" -to "[2024-01-31]"```
 
@@ -52,7 +52,7 @@ simple command-line journal application for recording daily thoughts
 > Show entries up to this date.
 
 **-on** _date_
-> Show entries on specific date.
+> اعرض الإدخالات في تاريخ محدد.
 
 **-contains** _text_
 > Show entries containing text.
@@ -73,10 +73,10 @@ simple command-line journal application for recording daily thoughts
 > Export entries (json, markdown, text, xml, yaml, tags).
 
 **--import** _file_
-> Import entries from file.
+> استيراد الإدخالات من الملف.
 
 **--format** _format_
-> Output format for display.
+> تنسيق المخرجات للعرض.
 
 **--tags**
 > List all tags.

@@ -40,7 +40,7 @@ _TYPE_
 > يعرض مخرجات مفصّلة.
 
 **--data-version** _VERSION_
-> Output data format version.
+> إصدار تنسيق بيانات الإخراج.
 
 **--format** _FORMAT_
 > Output format (human, data, etc.).

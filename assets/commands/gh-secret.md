@@ -46,7 +46,7 @@ Manage GitHub secrets
 > List secrets.
 
 **set** _NAME_
-> Create or update a secret.
+> إنشاء أو تحديث سر.
 
 **delete** _NAME_
 > حذف سر.

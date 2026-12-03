@@ -12,7 +12,7 @@ lightweight SMTP client for sending email from the command line
 
 ```echo -e "Subject: [Hello]\n\n[Body]" | msmtp [recipient@example.com]```
 
-**Send from specific account**
+**إرسال من حساب محدد**
 
 ```msmtp -a [account_name] [recipient@example.com]```
 
@@ -20,7 +20,7 @@ lightweight SMTP client for sending email from the command line
 
 ```msmtp --serverinfo```
 
-**Check account configuration**
+**تحقق من تكوين الحساب**
 
 ```msmtp --configure [account_name]```
 
@@ -48,13 +48,13 @@ lightweight SMTP client for sending email from the command line
 > استخدم ملف التكوين.
 
 **--serverinfo**
-> Print server information.
+> اطبع معلومات الخادم.
 
 **-P**, **--pretend**
 > Print configuration, don't send.
 
 **--configure** _ACCOUNT_
-> Show account configuration.
+> اعرض الحساب تشكيل.
 
 **-d**, **--debug**
 > وضع تصحيح الأخطاء.
@@ -81,7 +81,7 @@ lightweight SMTP client for sending email from the command line
 > اسم المستخدم للمصادقة.
 
 **--passwordeval** _CMD_
-> Get password from command.
+> احصل على كلمة المرور من الأمر.
 
 # DESCRIPTION
 

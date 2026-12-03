@@ -53,7 +53,7 @@ The tool evolved from the PiSi package manager originally developed for Pardus L
 > Refresh the local copy of the repository index (short alias: **ur**)
 
 **history**
-> Show the transaction history
+> أظهر سجل المعاملات
 
 **history -t** _number_
 > Roll the system back to a previous transaction

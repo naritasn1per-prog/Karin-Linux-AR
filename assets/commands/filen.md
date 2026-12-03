@@ -74,10 +74,10 @@ end-to-end encrypted cloud storage CLI
 > Move a file or directory to the trash. Use **-p** to delete permanently.
 
 **mv** _FROM_ _TO_
-> Move a file or directory.
+> انقل ملفًا أو دليلًا.
 
 **cp** _FROM_ _TO_
-> Copy a file or directory.
+> نسخ ملف أو دليل.
 
 **stat** _PATH_
 > Display information about a file or directory.
@@ -86,7 +86,7 @@ end-to-end encrypted cloud storage CLI
 > Further file operations.
 
 **public-link** _PATH_
-> Create or edit a public link.
+> إنشاء أو تحرير رابط عام.
 
 **whoami**
 > Print the email of the logged-in account.

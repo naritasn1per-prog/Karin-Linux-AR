@@ -8,7 +8,7 @@ microsoft Build Engine
 
 ```msbuild [solution.sln]```
 
-**Build specific configuration**
+**بناء تكوين محدد**
 
 ```msbuild [project.csproj] /p:Configuration=[Release]```
 

@@ -8,7 +8,7 @@ Kubernetes cluster security assessment
 
 ```prowler kubernetes```
 
-**Run with specific context**
+**تشغيل مع سياق محدد**
 
 ```prowler kubernetes --context [my-cluster]```
 

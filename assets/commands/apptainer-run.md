@@ -24,7 +24,7 @@ Execute the default runscript of a container.
 
 ```apptainer run --containall [container.sif]```
 
-**Run with writable overlay**
+**تشغيل مع تراكب قابل للكتابة**
 
 ```apptainer run --overlay [overlay.img] [container.sif]```
 

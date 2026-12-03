@@ -46,7 +46,7 @@ _FILES_
 > Output best guess only.
 
 **-i**, **--info**
-> Show available encodings.
+> اعرض الترميزات المتاحة.
 
 **--help**
 > يعرض معلومات المساعدة.

@@ -134,7 +134,7 @@ The host directory is mounted at the same absolute path inside the sandbox. That
 > Manage Docker Sandboxes settings.
 
 **diagnose**
-> Check the local installation.
+> تحقق من التركيب المحلي.
 
 **version**
 > يطبع الإصدار.

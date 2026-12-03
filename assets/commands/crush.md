@@ -20,7 +20,7 @@ Glamorous AI coding agent for the terminal
 
 ```crush --debug```
 
-**Use a custom data directory**
+**استخدم دليل بيانات مخصص**
 
 ```crush --data-dir [path/to/data]```
 

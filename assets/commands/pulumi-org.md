@@ -26,7 +26,7 @@ Manage Pulumi Cloud organizations
 > Set default organization.
 
 **get-default**
-> Show default organization.
+> اعرض افتراضي تنظيم.
 
 **search**
 > List available organizations.

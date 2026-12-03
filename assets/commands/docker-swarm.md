@@ -28,7 +28,7 @@ native Docker clustering and orchestration
 
 ```docker swarm leave --force```
 
-**Update swarm configuration**
+**تحديث تكوين سرب**
 
 ```docker swarm update --autolock=[true]```
 
@@ -51,7 +51,7 @@ native Docker clustering and orchestration
 > Leave the swarm.
 
 **update**
-> Update swarm configuration.
+> تحديث تكوين سرب.
 
 **ca**
 > Manage swarm CA.

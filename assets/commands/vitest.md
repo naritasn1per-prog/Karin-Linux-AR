@@ -127,7 +127,7 @@ Vite-native JavaScript testing framework
 > Retry failing tests (default: 0).
 
 **--browser**
-> Run tests in browser mode.
+> تشغيل الاختبارات في وضع المتصفح.
 
 **--passWithNoTests**
 > Exit successfully even if no tests are found.

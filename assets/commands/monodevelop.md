@@ -20,7 +20,7 @@ Cross-platform IDE for .NET, Mono, C#, and F#
 
 ```monodevelop --new-window [solution.sln]```
 
-**Start without the start window**
+**ابدأ بدون نافذة البداية**
 
 ```monodevelop --no-start-window```
 

@@ -52,7 +52,7 @@ AI-powered code review tool for the terminal
 > Additional instruction files for the AI.
 
 **--base** _branch_
-> Base branch for comparison.
+> فرع قاعدة للمقارنة.
 
 **--base-commit** _commit_
 > Base commit hash on the current branch for comparison.

@@ -61,7 +61,7 @@ Manage content delivery network distributions and caching.
 > List all distributions in the account
 
 **update-distribution**
-> Modify distribution settings
+> تعديل إعدادات التوزيع
 
 **delete-distribution**
 > Remove a distribution (must be disabled first)

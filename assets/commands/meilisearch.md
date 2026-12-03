@@ -43,7 +43,7 @@ fast, typo-tolerant search engine
 > Environment (development/production).
 
 **--max-indexing-memory** _size_
-> Memory limit for indexing.
+> حد الذاكرة للفهرسة.
 
 **--log-level** _level_
 > Logging level.

@@ -85,7 +85,7 @@ build system for monorepos
 > Check for unformatted files.
 
 **format:write**
-> Overwrite unformatted files.
+> الكتابة فوق الملفات غير المنسقة.
 
 **release**
 > Orchestrate versioning and publishing.

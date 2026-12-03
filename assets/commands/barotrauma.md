@@ -42,7 +42,7 @@ Start a **public, password-protected** server
 > Require a password to join.
 
 **-nopassword**
-> Start without a password.
+> ابدأ بدون كلمة مرور.
 
 **-maxplayers** _n_
 > الحد الأقصى لعدد اللاعبين.

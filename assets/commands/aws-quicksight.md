@@ -77,7 +77,7 @@ QuickSight supports connections to various data sources including S3, Athena, Re
 > احذف لوحة معلومات
 
 **update-dashboard**
-> Update an existing dashboard
+> تحديث لوحة معلومات موجودة
 
 **describe-data-source**
 > الحصول على تفاصيل مصدر البيانات

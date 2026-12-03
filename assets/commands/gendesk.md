@@ -43,7 +43,7 @@
 > Semicolon-separated application categories (e.g., Development;IDE).
 
 **--comment** _TEXT_
-> Short description comment.
+> وصف قصير تعليق.
 
 **--genericname** _NAME_
 > Generic name for the application (e.g., "Text Editor").

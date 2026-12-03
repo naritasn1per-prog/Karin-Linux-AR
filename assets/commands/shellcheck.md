@@ -20,7 +20,7 @@ Static analysis tool for shell scripts
 
 ```shellcheck --format=[json|gcc|checkstyle] [script.sh]```
 
-**Exclude specific warnings**
+**استبعاد التحذيرات المحددة**
 
 ```shellcheck --exclude=[SC2034,SC2086] [script.sh]```
 

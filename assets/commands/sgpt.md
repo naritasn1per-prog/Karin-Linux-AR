@@ -53,7 +53,7 @@ AI-powered shell assistant using large language models
 > With **--shell**, print the command to stdout without prompting.
 
 **-d**, **--describe-shell**
-> Describe a shell command.
+> صف أمر صدفة.
 
 **-c**, **--code**
 > Generate only code.

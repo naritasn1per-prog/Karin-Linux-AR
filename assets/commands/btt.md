@@ -61,7 +61,7 @@ Output includes overall statistics, per-device breakdowns, and optional detailed
 > Write D2D seek distance data.
 
 **-B** _file_
-> Write block number data.
+> اكتب بيانات رقم الكتلة.
 
 **-v**
 > يعرض مخرجات مفصّلة.

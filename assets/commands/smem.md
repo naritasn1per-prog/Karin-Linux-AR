@@ -35,7 +35,7 @@ Show as **percentages**
 # PARAMETERS
 
 **--users**
-> Show memory usage per user
+> إظهار استخدام الذاكرة لكل مستخدم
 
 **--userfilter _user_**
 > تصفية حسب اسم المستخدم

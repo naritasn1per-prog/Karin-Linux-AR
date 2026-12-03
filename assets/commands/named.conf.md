@@ -16,7 +16,7 @@ main configuration file for BIND, the most widely used DNS server software
 
 ```options { forwarders { 8.8.8.8; }; forward only; };```
 
-**Allow queries from network**
+**السماح بالاستعلامات من الشبكة**
 
 ```options { allow-query { 192.168.1.0/24; }; };```
 

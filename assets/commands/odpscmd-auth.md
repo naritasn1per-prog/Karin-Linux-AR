@@ -36,7 +36,7 @@ manages MaxCompute authentication for the odpscmd console
 > Display the current authenticated user.
 
 **clear**
-> Remove stored credentials.
+> إزالة بيانات الاعتماد المخزنة.
 
 **--access-id** _ID_
 > Alibaba Cloud access key ID.

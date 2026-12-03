@@ -50,7 +50,7 @@ List only **customized** definitions
 > SELinux type for interface
 
 **-C**, **--locallist**
-> Show only local customizations
+> اعرض التخصيصات المحلية فقط
 
 **-D**, **--deleteall**
 > إزالة جميع التخصيصات المحلية

@@ -58,13 +58,13 @@ Show **details**
 > Examine RAID superblock on a component device
 
 **--fail** _device_ _component_
-> Mark a component as failed
+> علّم المكون على أنه فشل
 
 **--remove** _device_ _component_
 > Remove a component from an array
 
 **--add** _device_ _component_
-> Add a component to an array
+> إضافة مكون إلى صفيف
 
 **--level** _level_
 > RAID level (0, 1, 5, 6, 10, linear)

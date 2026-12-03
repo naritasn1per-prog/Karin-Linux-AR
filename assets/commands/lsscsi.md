@@ -60,7 +60,7 @@ lists SCSI devices and their attributes
 > Show device major and minor numbers
 
 **-t, --transport**
-> Show transport information
+> اعرض معلومات النقل
 
 # CAVEATS
 

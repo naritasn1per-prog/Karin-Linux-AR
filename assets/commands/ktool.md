@@ -20,7 +20,7 @@ Mach-O and Objective-C analysis toolkit for the terminal
 
 ```ktool json [path/to/binary]```
 
-**Show file type information**
+**اعرض ملف نوع معلومات**
 
 ```ktool file [path/to/binary]```
 

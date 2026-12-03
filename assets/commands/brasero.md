@@ -16,7 +16,7 @@ GNOME disc burning application
 
 ```brasero --data```
 
-**Open specific project file**
+**افتح ملف مشروع محدد**
 
 ```brasero --project [project.brasero]```
 
@@ -52,7 +52,7 @@ The application features on-the-fly burning, multisession support, and automatic
 > Open the specified project
 
 **-a, --audio**
-> Open an empty audio project
+> افتح مشروع صوتي فارغ
 
 **-d, --data**
 > Open an empty data project

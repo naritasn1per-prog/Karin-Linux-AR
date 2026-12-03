@@ -90,7 +90,7 @@ Create an **admin user**
 > Enable maintenance mode, optionally exempting IP addresses.
 
 **maintenance:disable**
-> Disable maintenance mode.
+> تعطيل وضع الصيانة.
 
 **setup:upgrade** [_--keep-generated_]
 > Upgrade database schema and data after module changes.

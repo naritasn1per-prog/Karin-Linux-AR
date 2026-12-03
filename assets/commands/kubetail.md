@@ -12,7 +12,7 @@ tails logs from multiple pods simultaneously
 
 ```kubetail -l [app=myapp]```
 
-**Tail in a specific namespace**
+**الذيل في مساحة اسم محددة**
 
 ```kubetail [pattern] -n [namespace]```
 

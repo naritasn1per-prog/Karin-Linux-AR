@@ -85,7 +85,7 @@ _PATH_
 > عكس ترتيب الفرز.
 
 **--dirs-first**
-> Sort directories before files.
+> فرز الدلائل قبل الملفات.
 
 **--natural-sort**
 > Natural/version sorting (file2 before file10).

@@ -12,7 +12,7 @@ Run commands on file system changes
 
 ```watchexec -w [src] -w [tests] [command]```
 
-**Filter by file extensions**
+**تصفية حسب ملحقات الملف**
 
 ```watchexec -e rs,toml [cargo build]```
 

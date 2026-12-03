@@ -66,7 +66,7 @@ Review the changes that are **staged but not yet written**
 > Fetch a value
 
 **show** [_CONFIG_]
-> List all options and values
+> قائمة بجميع الخيارات والقيم
 
 **set** _CONFIG.SECTION.OPTION=VALUE_
 > Set a configuration value
@@ -78,7 +78,7 @@ Review the changes that are **staged but not yet written**
 > حذف القسم أو الخيار
 
 **rename** _CONFIG.SECTION[.OPTION]=NAME_
-> Rename a section or option
+> إعادة تسمية قسم أو خيار
 
 **add_list** _CONFIG.SECTION.OPTION=VALUE_
 > Add a value to a list option

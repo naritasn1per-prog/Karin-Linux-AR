@@ -28,7 +28,7 @@ fast duplicate file finder and remover
 
 ```jdupes -r -L [path/to/directory]```
 
-**Summarize duplicate statistics**
+**تلخيص الإحصاءات المكررة**
 
 ```jdupes -r -m [path/to/directory]```
 

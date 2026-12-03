@@ -52,7 +52,7 @@ Pure Go implementation of jq JSON processor
 > Don't read input; useful with --argjson.
 
 **-e**, **--exit-status**
-> Set exit code based on output.
+> اضبط رمز الخروج بناءً على الإخراج.
 
 **-s**, **--slurp**
 > Read all inputs into array.
@@ -67,7 +67,7 @@ Pure Go implementation of jq JSON processor
 > يعطّل تلوين المخرجات.
 
 **--tab**
-> Use tabs for indentation.
+> استخدم الألسنة للمسافة البادئة.
 
 **--indent** _n_
 > Set indentation level.
@@ -79,7 +79,7 @@ Pure Go implementation of jq JSON processor
 > Output as YAML instead of JSON.
 
 **--arg** _name_ _value_
-> Set variable to string value.
+> اضبط المتغير إلى قيمة السلسلة.
 
 **--argjson** _name_ _json_
 > Set variable to JSON value.

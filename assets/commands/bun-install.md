@@ -28,7 +28,7 @@ Install project dependencies
 
 ```bun install --ignore-scripts```
 
-**Install for production only**
+**تثبيت للإنتاج فقط**
 
 ```bun install --production```
 

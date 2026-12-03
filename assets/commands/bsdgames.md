@@ -60,7 +60,7 @@ Collection of classic BSD Unix text-based games
 > Space-themed text adventure.
 
 **boggle**
-> Word search puzzle game.
+> كلمة البحث لغز لعبة.
 
 **canfield** / **cribbage**
 > Card games.
@@ -72,7 +72,7 @@ Collection of classic BSD Unix text-based games
 > Card-based racing game.
 
 **phantasia**
-> Multiplayer fantasy game.
+> لعبة الخيال متعددة اللاعبين.
 
 **quiz**
 > لعبة التوافه التعليمية.

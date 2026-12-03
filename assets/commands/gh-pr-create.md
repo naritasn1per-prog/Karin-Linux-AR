@@ -28,7 +28,7 @@ Create new pull requests on GitHub
 
 ```gh pr create --fill```
 
-**Open in browser to create**
+**افتح في المتصفح لإنشاء**
 
 ```gh pr create -w```
 

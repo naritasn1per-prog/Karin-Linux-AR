@@ -4,7 +4,7 @@ Interactive SQLite database shell
 
 # TLDR
 
-**Open or create a database**
+**فتح أو إنشاء قاعدة بيانات**
 
 ```sqlite3 [database.db]```
 

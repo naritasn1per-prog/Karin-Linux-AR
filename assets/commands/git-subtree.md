@@ -31,7 +31,7 @@ Merge and split repositories using subdirectories
 # SUBCOMMANDS
 
 **add**
-> Add repository as subtree.
+> إضافة مستودع كشجرة فرعية.
 
 **pull**
 > Pull subtree changes.
@@ -48,7 +48,7 @@ Merge and split repositories using subdirectories
 # PARAMETERS
 
 **--prefix** _dir_
-> Subdirectory for subtree.
+> دليل فرعي لـ شجرة فرعية.
 
 **--squash**
 > Squash history.

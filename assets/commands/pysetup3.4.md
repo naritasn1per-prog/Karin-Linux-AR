@@ -23,7 +23,7 @@ Deprecated Python 3.4 package installer
 # PARAMETERS
 
 **run**
-> Run one or several commands.
+> تشغيل واحد أو عدة أوامر.
 
 **metadata**
 > Display the metadata of a project.

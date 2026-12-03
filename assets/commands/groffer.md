@@ -16,7 +16,7 @@ Universal groff document viewer
 
 ```groffer --pdf [file.roff]```
 
-**View as text in terminal**
+**عرض كنص في المحطة الطرفية**
 
 ```groffer --tty [file.roff]```
 
@@ -31,7 +31,7 @@ Universal groff document viewer
 # PARAMETERS
 
 _FILES_
-> Files or man pages to display.
+> الملفات أو صفحات الرجل لعرضها.
 
 **--pdf**
 > Output as PDF.

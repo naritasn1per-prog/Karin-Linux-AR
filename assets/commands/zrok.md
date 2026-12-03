@@ -8,7 +8,7 @@ Secure tunneling and sharing platform
 
 ```zrok share public localhost:[port]```
 
-**Share with reserved subdomain**
+**حصة مع نطاق فرعي محجوز**
 
 ```zrok reserve public localhost:[port] --unique-name [subdomain]```
 

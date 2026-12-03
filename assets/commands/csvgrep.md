@@ -20,7 +20,7 @@ CSV row filter by column values
 
 ```csvgrep -c [column] -m "[value]" -i [data.csv]```
 
-**Match against multiple columns**
+**مباراة ضد أعمدة متعددة**
 
 ```csvgrep -c "[col1,col2]" -m "[value]" [data.csv]```
 

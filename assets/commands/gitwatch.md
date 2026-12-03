@@ -8,7 +8,7 @@ Automatically commit changes when files are modified
 
 ```gitwatch [path]```
 
-**Watch with custom message**
+**مشاهدة مع رسالة مخصصة**
 
 ```gitwatch -m "[Auto commit]" [path]```
 

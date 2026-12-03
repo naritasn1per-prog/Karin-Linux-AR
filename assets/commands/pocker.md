@@ -8,7 +8,7 @@ TUI tool for Docker container management
 
 ```pocker```
 
-**Install the latest version**
+**تثبيت أحدث إصدار**
 
 ```pocker update```
 

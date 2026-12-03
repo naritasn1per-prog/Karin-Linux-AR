@@ -43,7 +43,7 @@ The editor emphasized community packages and Git integration.
 > اضف الى النافذة الحالية
 
 **-w**, **--wait**
-> Wait for window to close
+> انتظر النافذة لتغلق
 
 **--dev**
 > تشغيل في وضع التطوير

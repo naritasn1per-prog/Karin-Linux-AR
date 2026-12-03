@@ -67,7 +67,7 @@ The daemon handles database connections, manages accounting data storage, and pr
 > Graceful shutdown with rollup completion
 
 **SIGHUP**
-> Reload configuration files
+> أعد تحميل ملفات التكوين
 
 **SIGUSR2**
 > Reread log level and reopen log file (useful for logrotate)

@@ -30,10 +30,10 @@ Initialize a new Python project with uv
 > اسم المشروع.
 
 **--lib**
-> Create library structure.
+> إنشاء هيكل المكتبة.
 
 **--app**
-> Create application structure.
+> إنشاء هيكل التطبيق.
 
 **--no-workspace**
 > Don't add to workspace.

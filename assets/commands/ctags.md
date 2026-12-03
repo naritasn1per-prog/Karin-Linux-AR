@@ -56,7 +56,7 @@ Modern editors like Vim, Emacs, and many IDEs use ctags files for features like 
 > Append to existing tags file
 
 **-L** _file_, **--file-list** _file_
-> Read file names from file
+> قراءة أسماء الملفات من الملف
 
 **--languages** _list_
 > Restrict to languages

@@ -67,7 +67,7 @@ The tool supports Arduino, ESP32, STM32, and hundreds of other boards with integ
 > Install packages (libraries, platforms, tools).
 
 **pkg install --library** _NAME_
-> Install a library dependency.
+> تثبيت تبعية المكتبة.
 
 **pkg search**
 > Search the PlatformIO Registry.
@@ -76,7 +76,7 @@ The tool supports Arduino, ESP32, STM32, and hundreds of other boards with integ
 > List supported boards.
 
 **check**
-> Run static code analysis.
+> تشغيل تحليل رمز ثابت.
 
 **debug**
 > Start debugger.

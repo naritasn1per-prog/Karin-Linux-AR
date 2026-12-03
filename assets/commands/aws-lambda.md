@@ -79,7 +79,7 @@ Lambda supports multiple runtimes including Python, Node.js, Java, Go, Ruby, .NE
 > Connect function to event source
 
 **publish-layer-version**
-> Create a reusable code layer
+> إنشاء طبقة رمز قابلة لإعادة الاستخدام
 
 **add-permission**
 > Grant invoke access to other services

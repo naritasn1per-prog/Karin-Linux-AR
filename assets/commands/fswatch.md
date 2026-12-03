@@ -57,7 +57,7 @@ fswatch is useful for development workflows, build automation, backup triggers, 
 > Recurse into subdirectories.
 
 **-t**, **--timestamp**
-> Print timestamps with events.
+> طباعة الطوابع الزمنية مع الأحداث.
 
 **-l** _seconds_, **--latency=** _seconds_
 > Set latency (debounce period).

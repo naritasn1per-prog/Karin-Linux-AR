@@ -28,7 +28,7 @@ Generate Tarsnap encryption keys
 > معرّف اسم الآلة.
 
 **--passphrased**
-> Encrypt key with passphrase.
+> تشفير المفتاح مع عبارة المرور.
 
 # DESCRIPTION
 

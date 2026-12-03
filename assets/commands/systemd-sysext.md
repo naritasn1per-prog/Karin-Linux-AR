@@ -4,7 +4,7 @@ Manage system extension images
 
 # TLDR
 
-**Show current merge status**
+**اعرض حالة الدمج الحالية**
 
 ```systemd-sysext status```
 
@@ -44,7 +44,7 @@ Manage system extension images
 > Overlay extension images onto /usr and /opt using overlayfs.
 
 **unmerge**
-> Remove extension overlays.
+> إزالة تراكبات التمديد.
 
 **refresh**
 > Unmerge then merge (reload extensions after installing or removing images).

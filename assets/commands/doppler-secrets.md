@@ -52,7 +52,7 @@ manage and export secret values
 > Set the value of one or more secrets. Called with only a name, it prompts for the value interactively.
 
 **delete** [_secrets_...]
-> Delete one or more secrets.
+> حذف واحد أو أكثر من الأسرار.
 
 **download** [_filepath_]
 > Download a config's secrets for later use. Without **--no-file** it writes an *encrypted* fallback file.

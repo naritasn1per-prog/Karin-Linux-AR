@@ -53,7 +53,7 @@ _volume_
 > Show the current directory on the volume
 
 **cat** _file_
-> Print the contents of a file
+> طباعة محتويات ملف
 
 **hexdump** _file_
 > Hexdump the contents of a file
@@ -62,10 +62,10 @@ _volume_
 > Copy a file from the volume to the local directory
 
 **lcd** _path_
-> Change the local directory
+> تغيير الدليل المحلي
 
 **!** _command_
-> Run a local shell command
+> تشغيل أمر صدفة محلي
 
 **exit**
 > Leave the shell

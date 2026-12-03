@@ -48,7 +48,7 @@ ECR provides private repositories with IAM-based access control, automatic image
 > Get authentication token for Docker login
 
 **create-repository**
-> Create a new image repository
+> أنشئ مستودع صور جديد
 
 **describe-repositories**
 > List repository details
@@ -60,7 +60,7 @@ ECR provides private repositories with IAM-based access control, automatic image
 > Get detailed image information
 
 **batch-delete-image**
-> Delete one or more images
+> حذف صورة واحدة أو أكثر
 
 **put-lifecycle-policy**
 > Set image retention rules

@@ -35,7 +35,7 @@ streams torrents directly
 # PARAMETERS
 
 _TORRENT_
-> Torrent file or magnet link.
+> ملف التورنت أو رابط المغناطيس.
 
 **--vlc**
 > Open stream in VLC.

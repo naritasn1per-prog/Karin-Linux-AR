@@ -93,7 +93,7 @@ The tool modifies system files to integrate centralized identity providers with 
 > Enable Winbind (Active Directory) authentication
 
 **--enablelocauthorize**
-> Enable local authorization
+> مكّن محليّ تفويض
 
 **--enablemkhomedir**
 > Create a user home directory automatically on first login

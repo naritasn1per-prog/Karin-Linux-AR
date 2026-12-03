@@ -45,7 +45,7 @@ Download container images from registries
 > Override the architecture of the image to pull
 
 **--authfile** _path_
-> Path to authentication file
+> المسار إلى ملف المصادقة
 
 **--creds** _[username[:password]]_
 > Credentials for registry authentication

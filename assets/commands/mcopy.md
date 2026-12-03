@@ -35,7 +35,7 @@ copies files to/from MS-DOS filesystems
 # PARAMETERS
 
 _SOURCE_
-> Source file or directory.
+> ملف المصدر أو الدليل.
 
 _TARGET_
 > Target location.

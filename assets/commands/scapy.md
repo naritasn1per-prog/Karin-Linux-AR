@@ -60,7 +60,7 @@ Interactive packet manipulation and network tool
 > Use specified file instead of ~/.config/scapy/startup.py as startup file
 
 **-C**
-> Do not run the startup file
+> لا تقم بتشغيل ملف بدء التشغيل
 
 # DESCRIPTION
 

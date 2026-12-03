@@ -12,7 +12,7 @@ List terminfo terminal type entries
 
 ```toe -a```
 
-**List with directory headers**
+**قائمة مع رؤوس الدليل**
 
 ```toe -h```
 

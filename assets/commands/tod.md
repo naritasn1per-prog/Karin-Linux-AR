@@ -62,7 +62,7 @@ List tasks by **filter**
 > Create a new task without natural language processing
 
 **task next**
-> Get the next task by priority
+> الحصول على المهمة التالية حسب الأولوية
 
 **task complete**
 > Complete the last task fetched with next

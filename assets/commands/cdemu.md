@@ -72,10 +72,10 @@ Connect over the **system** D-Bus instead of the session bus
 > Print whether each drive is loaded and which image it holds.
 
 **add-device**
-> Create another virtual drive.
+> إنشاء محرك أقراص ظاهري آخر.
 
 **remove-device**
-> Remove the last virtual drive.
+> إزالة محرك الأقراص الظاهري الماضي.
 
 **device-mapping**
 > Print the kernel `sr` / `sg` mapping for each drive.

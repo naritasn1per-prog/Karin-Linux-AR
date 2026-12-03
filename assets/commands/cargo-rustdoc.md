@@ -58,7 +58,7 @@ This command is similar to `cargo doc` but provides fine-grained control over ru
 > Package to document
 
 **--target** _triple_
-> Document for target platform
+> وثيقة للمنصة المستهدفة
 
 **-j**, **--jobs** _n_
 > Parallel jobs

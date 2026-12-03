@@ -99,7 +99,7 @@ Set or display shell resource limits
 > Maximum amount of virtual memory (kbytes).
 
 **-x**
-> Maximum number of file locks.
+> الحد الأقصى لعدد أقفال الملفات.
 
 **-P**
 > Maximum number of pseudoterminals.
@@ -108,7 +108,7 @@ Set or display shell resource limits
 > Maximum time a real-time process can run before blocking (microseconds).
 
 **-T**
-> Maximum number of threads.
+> الحد الأقصى لعدد الخيوط.
 
 **-H**
 > Set or display hard limit.

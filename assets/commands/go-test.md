@@ -4,7 +4,7 @@ Go package testing framework
 
 # TLDR
 
-**Run tests in current package**
+**تشغيل الاختبارات في الحزمة الحالية**
 
 ```go test```
 
@@ -28,11 +28,11 @@ Go package testing framework
 
 ```go test -cover```
 
-**Generate coverage profile**
+**توليد ملف تعريف التغطية**
 
 ```go test -coverprofile=[coverage.out]```
 
-**Run tests in all packages**
+**تشغيل الاختبارات في جميع الحزم**
 
 ```go test ./...```
 
@@ -52,7 +52,7 @@ Go package testing framework
 > Run benchmarks matching pattern.
 
 **-cover**
-> Enable coverage analysis.
+> تمكين تحليل التغطية.
 
 **-coverprofile** _file_
 > اكتب التغطية إلى ملف.
@@ -70,7 +70,7 @@ Go package testing framework
 > Tell tests to shorten long operations.
 
 **-parallel** _n_
-> Max parallel test execution.
+> ماكس موازية اختبار التنفيذ.
 
 **-json**
 > يطبع النتائج بتنسيق JSON.

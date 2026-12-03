@@ -51,7 +51,7 @@ Manage TigerGraph Cloud instances
 > Create a new solution (configure region, tier, version, etc.).
 
 **solution start** _id_ / **solution stop** _id_
-> Start or stop a solution.
+> ابدأ أو أوقف الحل.
 
 **solution terminate** _id_
 > Permanently delete a solution and its data.

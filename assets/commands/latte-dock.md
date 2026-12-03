@@ -33,7 +33,7 @@ Load a **specific layout**
 > Import and load the default layout
 
 **--layout** _NAME_
-> Load a specific layout by name
+> تحميل تخطيط معين بالاسم
 
 **--import-layout** _FILE_
 > Import and load a layout from file

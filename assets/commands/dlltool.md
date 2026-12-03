@@ -67,7 +67,7 @@ Windows DLL import library creator
 > Report DLL name associated with an import library.
 
 **-v**, **--verbose**
-> Describe what is being done.
+> وصف ما يجري القيام به.
 
 **--help**
 > يعرض معلومات المساعدة.

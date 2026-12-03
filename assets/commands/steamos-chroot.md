@@ -30,7 +30,7 @@ Display **help**
 > Select partition set (A, B, or the other inactive one)
 
 **-d**, **--disk** _DEVICE_
-> Target a specific disk device
+> استهدف جهاز قرص معين
 
 **--no-overlay**
 > Do not use an overlay. Required on recent recovery images, not supported on older ones.

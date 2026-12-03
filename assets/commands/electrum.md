@@ -109,7 +109,7 @@ Lightweight Bitcoin wallet with SPV verification
 > Show wallet transaction history
 
 **payto** _ADDRESS_ _AMOUNT_
-> Create and send a transaction
+> إنشاء وإرسال معاملة
 
 **broadcast** _TX_
 > Broadcast a signed transaction

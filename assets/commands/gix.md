@@ -112,7 +112,7 @@ This is a subset; run **gix --help** for the full, self-documenting list of subc
 > عدد الخيوط التي يجب استخدامها.
 
 **--progress**
-> Show progress information.
+> اعرض معلومات التقدم.
 
 **--verbose**
 > يفعّل المخرجات المفصّلة.

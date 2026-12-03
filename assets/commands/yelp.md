@@ -8,7 +8,7 @@ GNOME desktop help browser
 
 ```yelp```
 
-**Open specific help document**
+**افتح مستند مساعدة محدد**
 
 ```yelp [help:gnome-terminal]```
 

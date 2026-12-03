@@ -12,7 +12,7 @@ ASCII Boulder Dash clone
 
 ```phear [path/to/map]```
 
-**Open a map in the level editor**
+**افتح خريطة في محرر المستوى**
 
 ```phear -e [path/to/map]```
 

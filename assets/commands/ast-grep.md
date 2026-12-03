@@ -28,7 +28,7 @@ Structural code search and rewrite using AST patterns
 
 ```ast-grep scan```
 
-**Search with context lines**
+**البحث مع خطوط السياق**
 
 ```ast-grep run --pattern '$FUNC()' --context 3```
 
@@ -87,7 +87,7 @@ Structural code search and rewrite using AST patterns
 > Include or exclude files matching the given glob. May be specified multiple times.
 
 **--stdin**
-> Read code from standard input.
+> قراءة التعليمات البرمجية من الإدخال القياسي.
 
 **--threads** _num_
 > Number of threads (0 for auto-detection).

@@ -62,7 +62,7 @@ Customizable status bar for X11 window managers
 # MODULES
 
 **internal/battery**
-> Battery status and capacity.
+> حالة البطارية والقدرة.
 
 **internal/network**
 > Network connection info.

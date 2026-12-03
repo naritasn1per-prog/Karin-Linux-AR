@@ -8,7 +8,7 @@ Task runner for local and remote hosts via SSH
 
 ```sake init```
 
-**Run a task on all servers**
+**تشغيل مهمة على جميع الخوادم**
 
 ```sake run [ping] --all```
 

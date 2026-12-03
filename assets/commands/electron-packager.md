@@ -4,7 +4,7 @@ Package Electron apps for distribution
 
 # TLDR
 
-**Package for current platform**
+**حزمة للمنصة الحالية**
 
 ```electron-packager [.] [app_name]```
 
@@ -12,7 +12,7 @@ Package Electron apps for distribution
 
 ```electron-packager [.] [app_name] --platform=[darwin] --arch=[x64]```
 
-**Package for all platforms**
+**حزمة لجميع المنصات**
 
 ```electron-packager [.] [app_name] --all```
 

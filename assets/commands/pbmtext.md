@@ -29,7 +29,7 @@ renders text as a PBM bitmap image
 > Built-in font (fixed, bdf).
 
 **-space** _pixels_
-> Space between characters.
+> الفضاء بين الشخصيات.
 
 **-lspace** _pixels_
 > Line spacing.

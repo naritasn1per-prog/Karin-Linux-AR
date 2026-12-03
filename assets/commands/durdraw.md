@@ -55,7 +55,7 @@ _FILENAME_
 > اعرض شاشة بدء التشغيل.
 
 **-w**, **--wait**
-> Pause on the startup screen.
+> توقف مؤقتًا على شاشة بدء التشغيل.
 
 **--256color**
 > Force 256-color mode.
@@ -85,7 +85,7 @@ _FILENAME_
 > تعطيل دعم الموضوع.
 
 **--theme** _FILE_
-> Load a custom theme file.
+> حمّل ملف سمة مخصص.
 
 **--cp437**
 > Use Code Page 437 encoding (beta).

@@ -49,7 +49,7 @@ _DATASETNAME_
 > Suppress GCP output.
 
 **-nomd**
-> Suppress metadata output.
+> قمع إخراج البيانات الوصفية.
 
 **--help**
 > يعرض معلومات المساعدة.

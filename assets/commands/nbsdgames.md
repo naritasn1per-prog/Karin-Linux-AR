@@ -4,7 +4,7 @@ Interactive menu for the New BSD Games collection
 
 # TLDR
 
-**Open the game selection menu**
+**افتح قائمة اختيار اللعبة**
 
 ```nbsdgames```
 

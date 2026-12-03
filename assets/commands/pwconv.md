@@ -4,7 +4,7 @@ Enable shadow password storage
 
 # TLDR
 
-**Convert to shadow passwords**
+**تحويل إلى كلمات مرور الظل**
 
 ```pwconv```
 

@@ -4,7 +4,7 @@ Create a new Cargo package
 
 # TLDR
 
-**Create new binary project**
+**إنشاء مشروع ثنائي جديد**
 
 ```cargo new [project_name]```
 
@@ -16,7 +16,7 @@ Create a new Cargo package
 
 ```cargo new [project_name] --vcs none```
 
-**Create with specific edition**
+**إنشاء مع طبعة محددة**
 
 ```cargo new [project_name] --edition [2021]```
 

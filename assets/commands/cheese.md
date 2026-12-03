@@ -16,7 +16,7 @@ GNOME webcam photo and video application
 
 ```cheese --wide```
 
-**Use a specific video device**
+**استخدم جهاز فيديو محدد**
 
 ```cheese --device=[/dev/video0]```
 

@@ -8,7 +8,7 @@ version control system for machine learning projects
 
 ```dvc init```
 
-**Track a data file or directory**
+**تتبع ملف بيانات أو دليل**
 
 ```dvc add [data/dataset.csv]```
 

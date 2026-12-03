@@ -8,7 +8,7 @@ generates password hashes suitable for /etc/shadow or similar uses
 
 ```mkpasswd [password]```
 
-**Generate with specific method**
+**توليد مع طريقة محددة**
 
 ```mkpasswd -m sha-512 [password]```
 

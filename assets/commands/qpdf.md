@@ -97,7 +97,7 @@ Transform and manipulate PDF file structure
 > Stream decoding: none, generalized, specialized, all.
 
 **--normalize-content**[=_y|n_]
-> Normalize content streams.
+> تطبيع تيارات المحتوى.
 
 **--split-pages**[=_n_]
 > Split into n-page files.

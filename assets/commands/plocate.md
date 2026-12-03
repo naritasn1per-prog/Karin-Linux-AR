@@ -73,7 +73,7 @@ Find files quickly using indexed database
 > Null-terminate output.
 
 **-S**, **--statistics**
-> Show database statistics.
+> اعرض إحصائيات قاعدة البيانات.
 
 **-q**, **--quiet**
 > Quiet mode, exit status only.

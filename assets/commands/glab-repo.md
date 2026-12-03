@@ -55,7 +55,7 @@ Manage GitLab repositories from the command line
 > View repository details.
 
 **archive**
-> Download repository archive.
+> تحميل أرشيف المستودع.
 
 **search**
 > Search for repositories.
@@ -69,7 +69,7 @@ Manage GitLab repositories from the command line
 # PARAMETERS
 
 **--public**
-> Create as public repository.
+> إنشاء كمستودع عام.
 
 **--private**
 > Create as private repository.

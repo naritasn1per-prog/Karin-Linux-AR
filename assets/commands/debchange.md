@@ -41,7 +41,7 @@ Essential for Debian package maintainers to track changes between package versio
 > Increment version and add new entry
 
 **-v** _version_
-> Set specific version number
+> تعيين رقم إصدار محدد
 
 **-D** _distribution_
 > Set distribution (stable, unstable, etc.)

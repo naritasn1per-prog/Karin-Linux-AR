@@ -8,7 +8,7 @@ builds static JupyterLab sites that run entirely in the browser using
 
 ```jupyter lite build```
 
-**Build with specific content**
+**بناء مع محتوى معين**
 
 ```jupyter lite build --contents [notebooks/]```
 
@@ -16,7 +16,7 @@ builds static JupyterLab sites that run entirely in the browser using
 
 ```jupyter lite serve```
 
-**Build with additional packages**
+**بناء مع حزم إضافية**
 
 ```jupyter lite build --piplite-wheels [package.whl]```
 

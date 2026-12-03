@@ -12,7 +12,7 @@ simplifies payload generation
 
 ```msfpc linux [192.168.1.10]```
 
-**Generate with specific port**
+**توليد مع منفذ معين**
 
 ```msfpc windows [192.168.1.10] [4444]```
 

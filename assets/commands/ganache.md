@@ -28,7 +28,7 @@ personal Ethereum blockchain for development
 
 ```ganache -d```
 
-**Mine a block every few seconds**
+**الألغام كتلة كل بضع ثوان**
 
 ```ganache -b [10]```
 

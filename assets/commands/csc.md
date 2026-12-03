@@ -60,7 +60,7 @@ C# compiler from .NET SDK
 > Warning level (0-4).
 
 **-nowarn:**_WARNINGS_
-> Disable specific warnings.
+> تعطيل التحذيرات المحددة.
 
 **-define:**_SYMBOLS_
 > Define conditional compilation symbols.

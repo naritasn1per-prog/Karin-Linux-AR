@@ -4,7 +4,7 @@ run a program with a changed process state
 
 # TLDR
 
-**Run command as different user**
+**تشغيل الأمر كمستخدم مختلف**
 
 ```chpst -u [user] [command]```
 

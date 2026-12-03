@@ -16,7 +16,7 @@ command-line interface for Hugging Face Hub
 
 ```huggingface-cli download [model-name] [config.json] [model.safetensors]```
 
-**Download to a local directory**
+**تحميل إلى دليل محلي**
 
 ```huggingface-cli download [model-name] --local-dir [path]```
 

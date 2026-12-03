@@ -60,7 +60,7 @@ Useful for debugging UEFI boot issues and inspecting firmware configuration.
 > تصدير متغير إلى ملف
 
 **-i, --import** _file_
-> Import variable from file
+> استيراد متغير من ملف
 
 **-L, --list-guids**
 > Show internal GUID list

@@ -38,7 +38,7 @@ APT-like package manager for Slackware
 > Update package list from sources
 
 **--install**, **-i _package_**
-> Install or upgrade a package
+> تثبيت أو ترقية حزمة
 
 **--remove _package_**
 > إزالة حزمة مثبتة
@@ -107,7 +107,7 @@ APT-like package manager for Slackware
 > Install a package without upgrading a previous version, e.g. for kernels
 
 **--allow-unauthenticated**
-> Allow unauthenticated packages
+> اسمح بحزم غير مصادقة
 
 **--print-uris**
 > Print URIs of packages to stdout without downloading

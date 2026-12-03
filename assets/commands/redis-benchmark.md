@@ -24,7 +24,7 @@ Benchmark Redis server performance
 
 ```redis-benchmark -t [get,set]```
 
-**Test with specific data size**
+**اختبار مع حجم بيانات محددة**
 
 ```redis-benchmark -d [256]```
 

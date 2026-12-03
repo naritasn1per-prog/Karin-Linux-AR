@@ -28,7 +28,7 @@ Next.js command-line interface
 
 ```next info```
 
-**Enable or disable telemetry**
+**تمكين أو تعطيل القياس عن بعد**
 
 ```next telemetry --disable```
 

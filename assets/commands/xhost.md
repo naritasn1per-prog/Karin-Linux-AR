@@ -38,7 +38,7 @@ Manage X server access control
 > Add host to access list
 
 **-_hostname_**
-> Remove host from access list
+> إزالة المضيف من قائمة الوصول
 
 **+**
 > Disable access control (allow all)

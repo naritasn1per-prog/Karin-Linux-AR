@@ -12,7 +12,7 @@ Install project dependencies from lock file
 
 ```poetry install --without dev```
 
-**Install only specific groups**
+**تثبيت مجموعات محددة فقط**
 
 ```poetry install --only main,test```
 

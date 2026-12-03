@@ -68,7 +68,7 @@ converts between image formats and applies transformations
 > Set placement gravity (Center, NorthWest, etc.).
 
 **-compose** _operator_
-> Set image composite operator.
+> ضبط صورة مركب عامل.
 
 **-extent** _geometry_
 > Set image size, padding with background color if needed.

@@ -8,7 +8,7 @@ Remote desktop client application
 
 ```remmina```
 
-**Connect to saved connection**
+**الاتصال باتصال محفوظ**
 
 ```remmina -c [connection_name]```
 
@@ -46,7 +46,7 @@ Remote desktop client application
 > Use default server name for new connections (used with --new).
 
 **-p**, **--pref** _tabindex_
-> Show preferences dialog page.
+> أظهر صفحة حوار التفضيلات.
 
 **-i**, **--icon**
 > Start as tray icon.

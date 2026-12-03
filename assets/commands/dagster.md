@@ -73,7 +73,7 @@ data orchestration platform for software-defined assets
 > Create new projects (**scaffold** is deprecated in favor of **create-dagster project**).
 
 **definitions** validate
-> Validate code definitions.
+> التحقق من صحة تعريفات الرمز.
 
 **instance** info|migrate|reindex|concurrency
 > Manage Dagster instance.

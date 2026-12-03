@@ -12,7 +12,7 @@ imports data into MongoDB
 
 ```mongoimport --db [dbname] --collection [coll] --type csv --headerline --file [data.csv]```
 
-**Import with authentication**
+**استيراد مع مصادقة**
 
 ```mongoimport -u [user] -p [pass] --db [dbname] --collection [coll] --file [data.json]```
 
@@ -50,7 +50,7 @@ imports data into MongoDB
 > Use first line as field names.
 
 **--drop**
-> Drop collection before import.
+> إسقاط جمع قبل الاستيراد.
 
 **--help**
 > يعرض معلومات المساعدة.

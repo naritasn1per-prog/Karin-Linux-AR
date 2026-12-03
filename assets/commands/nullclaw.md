@@ -32,7 +32,7 @@ Autonomous AI assistant infrastructure written in Zig
 
 ```nullclaw doctor```
 
-**Install as a system service**
+**تثبيت كخدمة نظام**
 
 ```nullclaw service install```
 

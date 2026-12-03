@@ -4,7 +4,7 @@ Verify installed package dependency compatibility
 
 # TLDR
 
-**Check for broken dependencies**
+**تحقق من وجود تبعيات مكسورة**
 
 ```pip check```
 

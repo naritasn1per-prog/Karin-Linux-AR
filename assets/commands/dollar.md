@@ -58,10 +58,10 @@ shell expansion operator for variables and commands
 > Remove longest suffix match.
 
 **${var#pattern}**
-> Remove shortest prefix match.
+> إزالة أقصر مباراة البادئة.
 
 **${var##pattern}**
-> Remove longest prefix match.
+> إزالة أطول مباراة البادئة.
 
 **${var/old/new}**
 > Replace first occurrence of old with new.

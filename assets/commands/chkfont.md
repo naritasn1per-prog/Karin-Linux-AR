@@ -8,7 +8,7 @@ FIGlet font file validator
 
 ```chkfont [path/to/font.flf]```
 
-**Check multiple font files**
+**تحقق من ملفات الخطوط المتعددة**
 
 ```chkfont [font1.flf] [font2.flf]```
 

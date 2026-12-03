@@ -16,7 +16,7 @@ Create and restore GitLab instance backups
 
 ```sudo gitlab-backup create INCREMENTAL=yes PREVIOUS_BACKUP=[backup_id]```
 
-**Restore from a backup file**
+**استعادة من ملف النسخ الاحتياطي**
 
 ```sudo gitlab-backup restore BACKUP=[timestamp_version]```
 

@@ -50,7 +50,7 @@ Run a command for one protocol when **both** are installed
 > Create new client configuration. **-n** sets the client name; run without options for interactive mode.
 
 **list, -l**
-> List all client configurations
+> قائمة بجميع تكوينات العميل
 
 **clients, -c**
 > Show connected clients with statistics
@@ -80,7 +80,7 @@ Run a command for one protocol when **both** are installed
 > Remove PiVPN installation
 
 **help, -h**
-> Show the available commands.
+> اعرض الأوامر المتاحة.
 
 # DESCRIPTION
 

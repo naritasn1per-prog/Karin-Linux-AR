@@ -4,7 +4,7 @@ Shell-level integration testing library
 
 # TLDR
 
-**Create a basic test script**
+**إنشاء برنامج نصي اختبار أساسي**
 
 ```rlJournalStart && rlPhaseStart FAIL "Setup" && rlRun "command" && rlPhaseEnd && rlJournalEnd```
 
@@ -28,7 +28,7 @@ Shell-level integration testing library
 
 ```rlLog "Informational message"```
 
-**Backup and restore a file**
+**النسخ الاحتياطي واستعادة ملف**
 
 ```rlFileBackup [path/to/file] && rlRun "[modify file]" && rlFileRestore```
 

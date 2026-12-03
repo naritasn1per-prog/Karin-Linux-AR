@@ -45,7 +45,7 @@ Lightweight X11 wallpaper setter
 > Zoom to fill, cropping if needed.
 
 **--maximize** _file_
-> Scale to fit without cropping.
+> مقياس لتناسب دون الاقتصاص.
 
 **--stretch** _file_
 > Stretch to fill, ignoring aspect ratio.

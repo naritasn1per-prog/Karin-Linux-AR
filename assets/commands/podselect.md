@@ -8,7 +8,7 @@ Extract sections from Perl POD files
 
 ```podselect -section [NAME] [file.pod]```
 
-**Extract multiple sections**
+**استخراج أقسام متعددة**
 
 ```podselect -section [NAME] -section [SYNOPSIS] [file.pod]```
 

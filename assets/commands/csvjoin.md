@@ -56,7 +56,7 @@ SQL-style joins for CSV files
 > Disable type inference.
 
 **--no-header-row**
-> Files have no header row.
+> الملفات ليس لها صف ترويسي.
 
 # DESCRIPTION
 

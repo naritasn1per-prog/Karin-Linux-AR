@@ -20,7 +20,7 @@ high-performance JDK with ahead-of-time native compilation and polyglot support
 
 ```graalpy [script.py]```
 
-**Install additional language**
+**تثبيت لغة إضافية**
 
 ```gu install [python]```
 
@@ -96,7 +96,7 @@ high-performance JDK with ahead-of-time native compilation and polyglot support
 > List available components.
 
 **update**
-> Update installed components.
+> تحديث المكونات المثبتة.
 
 **rebuild-images**
 > Rebuild native launchers.

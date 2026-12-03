@@ -79,7 +79,7 @@ VirtualBox command-line management interface
 > Clone an existing VM.
 
 **storagectl**
-> Manage storage controllers.
+> إدارة وحدات تحكم التخزين.
 
 **storageattach**
 > Attach storage media to a VM.

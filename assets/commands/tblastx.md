@@ -4,7 +4,7 @@ Translated nucleotide to nucleotide search
 
 # TLDR
 
-**Search query against database**
+**استعلام البحث ضد قاعدة البيانات**
 
 ```tblastx -query [sequence.fasta] -db [database] -out [results.txt]```
 

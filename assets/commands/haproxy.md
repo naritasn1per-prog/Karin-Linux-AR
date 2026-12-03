@@ -38,7 +38,7 @@ high-performance TCP/HTTP load balancer and proxy
 > ملف الإعدادات.
 
 **-c**
-> Check configuration and exit.
+> تحقق من التكوين والخروج.
 
 **-D**
 > Daemon mode.

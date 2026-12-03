@@ -43,7 +43,7 @@ Output in **JSON** format
 > Don't update history (show stats without resetting)
 
 **-z, --zeros**
-> Show entries with zero values
+> أظهر الإدخالات ذات القيم الصفرية
 
 **-j, --json**
 > يعرض المخرجات بتنسيق JSON

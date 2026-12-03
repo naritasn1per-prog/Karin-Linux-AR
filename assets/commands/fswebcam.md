@@ -8,7 +8,7 @@ command-line webcam image capture
 
 ```fswebcam [image.jpg]```
 
-**Capture from specific device**
+**التقاط من جهاز معين**
 
 ```fswebcam -d [/dev/video0] [image.jpg]```
 

@@ -69,7 +69,7 @@ Unlike Docker, buildah does not require a background daemon process, making it w
 > List working containers
 
 **copy** _container_ _src_ _dest_
-> Copy files into container
+> نسخ الملفات في حاوية
 
 **config** [_options_] _container_
 > Set image configuration (cmd, entrypoint, env, labels, etc.)

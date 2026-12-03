@@ -20,7 +20,7 @@ Parse and display block I/O trace data
 
 ```blkparse [sda] -o [output.txt]```
 
-**Show specific output fields**
+**اعرض حقول مخرجات محددة**
 
 ```blkparse -f "%D %a %S %n\n" [sda]```
 

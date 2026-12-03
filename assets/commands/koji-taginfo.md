@@ -4,7 +4,7 @@ print tag information from a Koji build system
 
 # TLDR
 
-**Print information about a tag**
+**طباعة معلومات حول علامة**
 
 ```koji taginfo [tag]```
 

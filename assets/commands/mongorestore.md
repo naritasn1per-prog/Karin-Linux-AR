@@ -8,7 +8,7 @@ restores MongoDB data from mongodump output
 
 ```mongorestore [dump/]```
 
-**Restore specific database**
+**استعادة قاعدة بيانات محددة**
 
 ```mongorestore --db=[database] [dump/database/]```
 

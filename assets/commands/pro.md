@@ -47,7 +47,7 @@ List **third-party** packages
 > Apply fixes for specific CVEs or USNs
 
 **security-status**
-> Show security support status
+> أظهر حالة دعم الأمان
 
 **enable**
 > Enable specific Pro services

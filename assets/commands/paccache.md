@@ -76,7 +76,7 @@ cache cleaning utility for pacman, the Arch Linux package manager
 > Specify packages to ignore, comma-separated. Use "-" to read from stdin.
 
 **--nocolor**
-> Remove color from the output.
+> إزالة اللون من الإخراج.
 
 **--min-atime** _time_, **--min-mtime** _time_
 > Keep packages with an atime/mtime not older than _time_, even if exceeding **--keep**. Accepts date strings such as "30 days ago".

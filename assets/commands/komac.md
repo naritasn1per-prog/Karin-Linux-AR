@@ -12,7 +12,7 @@ community Manifest Creator for WinGet
 
 ```komac update [package-id]```
 
-**Update with specific version**
+**تحديث مع إصدار محدد**
 
 ```komac update [package-id] --version [1.0.0] --urls [url1] [url2]```
 
@@ -31,7 +31,7 @@ community Manifest Creator for WinGet
 # PARAMETERS
 
 **new**
-> Create package from scratch.
+> إنشاء حزمة من الصفر.
 
 **update** _package-id_
 > Update existing package manifest.

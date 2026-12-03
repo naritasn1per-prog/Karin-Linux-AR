@@ -29,7 +29,7 @@ Social engineering penetration testing framework
 > تحديث إلى أحدث إصدار
 
 **5) Update SET configuration**
-> Modify configuration settings
+> عدّل إعدادات التهيئة
 
 **6) Help, Credits, and About**
 > Documentation and credits

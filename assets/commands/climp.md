@@ -89,7 +89,7 @@ Command-line interface music player
 > Toggle mute or set on/off.
 
 **--clear**
-> Clear the current playlist.
+> امسح قائمة التشغيل الحالية.
 
 **--remove** [_indices_]
 > Remove tracks from the playlist by index.

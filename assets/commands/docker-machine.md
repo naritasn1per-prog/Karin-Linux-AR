@@ -60,7 +60,7 @@ provision and manage Docker hosts on virtual machines
 > Get machine IP address.
 
 **env**
-> Display environment variables.
+> عرض متغيرات البيئة.
 
 **status**
 > Get machine status.

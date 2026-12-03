@@ -16,7 +16,7 @@ lightweight SSH server
 
 ```dropbear -F```
 
-**Start with specific host key**
+**ابدأ بمفتاح مضيف محدد**
 
 ```dropbear -r [/etc/dropbear/dropbear_ed25519_host_key]```
 

@@ -8,7 +8,7 @@ Search for packages on PyPI
 
 ```poetry search [query]```
 
-**Search with specific term**
+**البحث مع مصطلح محدد**
 
 ```poetry search requests```
 

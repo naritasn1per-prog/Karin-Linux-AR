@@ -33,7 +33,7 @@ The command is useful for setting variables temporarily or debugging environment
 # PARAMETERS
 
 **-i**, **--ignore-environment**
-> Start with empty environment
+> ابدأ ببيئة فارغة
 
 **-u** _var_, **--unset=**_var_
 > Remove variable from environment

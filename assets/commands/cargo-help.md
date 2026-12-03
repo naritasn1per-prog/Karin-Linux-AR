@@ -12,7 +12,7 @@ Display help for Cargo commands
 
 ```cargo help [build]```
 
-**List all installed commands**
+**قائمة بجميع الأوامر المثبتة**
 
 ```cargo --list```
 

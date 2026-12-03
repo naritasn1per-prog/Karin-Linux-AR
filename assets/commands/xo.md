@@ -84,7 +84,7 @@ Opinionated JavaScript and TypeScript linter
 > Path to a custom ESLint suppressions file.
 
 **--cwd**=_dir_
-> Working directory for files.
+> دليل العمل للملفات.
 
 **--version**
 > Print XO version.

@@ -20,7 +20,7 @@ Compile a Rust package and its dependencies
 
 ```cargo build --workspace```
 
-**Build with specific features**
+**بناء مع ميزات محددة**
 
 ```cargo build --features [feature1,feature2]```
 

@@ -46,7 +46,7 @@ simple, user-friendly text editor originally developed as the composer
 > Rebind delete key to delete character under cursor
 
 **-e**
-> Enable filename completion
+> مكّن إكمال اسم الملف
 
 **-f**
 > Use function keys for commands

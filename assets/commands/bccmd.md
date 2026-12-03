@@ -12,7 +12,7 @@ Issue BlueCore commands to CSR Bluetooth chips
 
 ```bccmd clock```
 
-**Get random number from device**
+**الحصول على رقم عشوائي من الجهاز**
 
 ```bccmd rand```
 

@@ -63,7 +63,7 @@ name  device  keyfile  options
 > Password attempts before failing.
 
 **timeout=N**
-> Seconds to wait for device.
+> ثواني لانتظار الجهاز.
 
 **cipher=**_cipher_
 > Encryption cipher (for plain mode).

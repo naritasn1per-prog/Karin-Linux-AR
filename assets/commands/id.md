@@ -24,7 +24,7 @@ displays user and group identity information
 
 ```id -G```
 
-**Show names instead of numbers**
+**إظهار الأسماء بدلاً من الأرقام**
 
 ```id -n -u```
 

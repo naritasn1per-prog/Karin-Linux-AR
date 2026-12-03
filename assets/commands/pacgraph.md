@@ -73,7 +73,7 @@ Change the **background**
 > Include only explicitly installed packages
 
 **-o**, **--optdeps**
-> Include optional dependencies
+> تضمين تبعيات اختيارية
 
 **--show-req-by**
 > Show packages that require the listed package (reverse dependencies)

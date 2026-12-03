@@ -20,7 +20,7 @@ displays information about previously executed commands from process
 
 ```lastcomm -f [/var/account/pacct]```
 
-**Show commands by terminal**
+**أظهر الأوامر بواسطة الطرفية**
 
 ```lastcomm --tty [pts/0]```
 
@@ -40,7 +40,7 @@ displays information about previously executed commands from process
 > تصفية حسب المحطة الطرفية.
 
 **-f** _file_
-> Use specific accounting file.
+> استخدم ملف محاسبة محدد.
 
 **--forwards**
 > Show oldest first.

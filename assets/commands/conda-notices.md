@@ -26,7 +26,7 @@ Retrieve and display channel notices
 > Include the given channel. Can be specified multiple times.
 
 **--use-local**
-> Use locally built packages.
+> استخدم الحزم المبنية محليًا.
 
 **-O**, **--override-channels**
 > Do not search default or .condarc channels. Requires **--channel**.

@@ -59,7 +59,7 @@ creates composite images from multiple images arranged in a grid
 > Title for the montage image.
 
 **-font** _name_
-> Font for labels and title.
+> الخط للتسميات والعنوان.
 
 **-pointsize** _value_
 > Font size for labels and title.

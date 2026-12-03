@@ -111,7 +111,7 @@ Keep **login and OAuth pages** inside the app
 > URLs to open internally.
 
 **--file-download-options** _JSON_
-> Download behavior settings.
+> نزّل إعدادات السلوك.
 
 **--disable-context-menu**
 > Disable right-click menu.

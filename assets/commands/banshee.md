@@ -29,7 +29,7 @@ The application uses Mono and GTK+ to provide a feature-rich media experience.
 # PARAMETERS
 
 **--import** _path_
-> Import media from directory
+> استيراد الوسائط من الدليل
 
 **--play**
 > Start playback

@@ -8,7 +8,7 @@ Privacy-focused anonymous web browser
 
 ```tor-browser```
 
-**Launch with a specific profile**
+**إطلاق مع ملف تعريف محدد**
 
 ```tor-browser --profile [path/to/profile]```
 

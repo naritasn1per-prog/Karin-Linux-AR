@@ -12,7 +12,7 @@ TUI for subscribing to and publishing MQTT messages
 
 ```mqttui mqtt://[host]:[port]```
 
-**Subscribe to a specific topic**
+**اشترك في موضوع محدد**
 
 ```mqttui "[topic]"```
 

@@ -40,7 +40,7 @@ lists Kubernetes resources
 
 ```kubectl get pods -o custom-columns=NAME:.metadata.name,STATUS:.status.phase```
 
-**Get resources from a file**
+**الحصول على الموارد من ملف**
 
 ```kubectl get -f [path/to/manifest.yaml]```
 

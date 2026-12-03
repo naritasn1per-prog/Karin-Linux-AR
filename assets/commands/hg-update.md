@@ -8,7 +8,7 @@ updates the working directory to a specific revision
 
 ```hg update```
 
-**Update to specific revision**
+**تحديث لتنقيح محدد**
 
 ```hg update -r [revision]```
 

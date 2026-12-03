@@ -41,7 +41,7 @@ displays information about object files
 > Disassemble all sections.
 
 **-S**, **--source**
-> Show source with disassembly.
+> اعرض المصدر مع التفكيك.
 
 **-h**, **--headers**
 > أظهر ترويسات القسم.

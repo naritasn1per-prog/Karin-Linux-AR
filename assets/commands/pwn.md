@@ -58,7 +58,7 @@ Display **version**
 > Generate shellcode
 
 **checksec** _file_
-> Check binary security settings
+> تحقق من إعدادات الأمان الثنائية
 
 **update**
 > تحقق من التحديثات

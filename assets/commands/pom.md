@@ -8,7 +8,7 @@ Display the phase of the moon
 
 ```pom```
 
-**Show moon for specific date**
+**اعرض القمر لتاريخ محدد**
 
 ```pom [YYYYMMDD]```
 

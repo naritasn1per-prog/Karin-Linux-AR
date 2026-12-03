@@ -63,7 +63,7 @@ Event buses act as routers: the default bus receives AWS service events, while c
 > Remove a rule.
 
 **enable-rule**
-> Activate a disabled rule.
+> تفعيل قاعدة معطّلة.
 
 **disable-rule**
 > Deactivate a rule without deleting it.

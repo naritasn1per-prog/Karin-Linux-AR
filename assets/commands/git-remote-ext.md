@@ -8,7 +8,7 @@ External command transport helper
 
 ```git clone "ext::[command] [args]"```
 
-**Use with custom transport**
+**استخدام مع النقل المخصص**
 
 ```git remote add myremote "ext::[transport-cmd] %S [host]"```
 

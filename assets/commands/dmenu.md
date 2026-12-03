@@ -58,7 +58,7 @@ Commonly used as an application launcher, file picker, or general selection inte
 > Normal foreground color
 
 **-sb** _color_
-> Selected background color
+> لون الخلفية المحدد
 
 **-sf** _color_
 > Selected foreground color

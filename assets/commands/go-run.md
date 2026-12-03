@@ -27,7 +27,7 @@ Compile and run Go programs
 # PARAMETERS
 
 _PACKAGE_
-> Go files or package to run.
+> انتقل الملفات أو حزمة لتشغيل.
 
 _ARGUMENTS_
 > Arguments passed to program.

@@ -24,7 +24,7 @@ Install prebuilt Rust binaries from crates.io
 
 ```cargo binstall cargo-binstall```
 
-**Install from specific target**
+**تثبيت من هدف محدد**
 
 ```cargo binstall --targets [x86_64-unknown-linux-gnu] [package]```
 

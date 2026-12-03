@@ -46,7 +46,7 @@ _COMMAND_
 > Operation: new, build, run, test, publish, add, restore, etc.
 
 **new** _TEMPLATE_
-> Create project from template.
+> إنشاء مشروع من قالب.
 
 **build**
 > Build the project.

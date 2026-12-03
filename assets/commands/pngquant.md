@@ -24,11 +24,11 @@ Lossy PNG compression via color quantization
 
 ```pngquant [*.png]```
 
-**Compress with maximum quality**
+**ضغط مع أقصى قدر من الجودة**
 
 ```pngquant --quality=[90-100] [image.png]```
 
-**Skip if quality cannot be met**
+**تخطي إذا لم يمكن الوفاء بالجودة**
 
 ```pngquant --skip-if-larger [image.png]```
 

@@ -44,7 +44,7 @@ Lock X display with screensaver
 > Demo mode; no password required.
 
 **-timeout** _seconds_
-> Password timeout in seconds.
+> مهلة كلمة المرور في ثوان.
 
 **-echokeys**
 > Echo characters when typing password.

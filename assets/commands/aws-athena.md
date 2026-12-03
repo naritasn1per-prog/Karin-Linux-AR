@@ -12,7 +12,7 @@ Run SQL queries on data stored in Amazon S3
 
 ```aws athena start-query-execution --query-string "[SELECT * FROM logs]" --result-configuration OutputLocation=s3://[bucket/results/]```
 
-**Get query execution status**
+**الحصول على حالة تنفيذ الاستعلام**
 
 ```aws athena get-query-execution --query-execution-id [query-id]```
 

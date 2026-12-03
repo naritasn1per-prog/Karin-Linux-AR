@@ -28,7 +28,7 @@ Zabbix monitoring agent daemon
 
 ```zabbix_agentd -T```
 
-**Increase log level at runtime**
+**زيادة مستوى السجل في وقت التشغيل**
 
 ```zabbix_agentd -R log_level_increase```
 

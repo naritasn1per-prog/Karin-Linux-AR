@@ -43,7 +43,7 @@ modern ls replacement written in Rust
 # PARAMETERS
 
 _FILES_
-> Files or directories to list.
+> الملفات أو الدلائل إلى قائمة.
 
 **-l**, **--long**
 > Long format.

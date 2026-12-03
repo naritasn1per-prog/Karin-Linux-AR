@@ -67,7 +67,7 @@ Python workflow orchestration platform
 > Prefect Cloud authentication.
 
 **profile** ls|create|use
-> Manage configuration profiles.
+> إدارة التشكيلات الجانبية للتكوين.
 
 **config** set|unset|view
 > Configuration management.

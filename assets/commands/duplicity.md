@@ -63,7 +63,7 @@ A full backup is periodically created, with subsequent incremental backups stori
 > Verify backup integrity.
 
 **list-current-files**
-> List files in current backup.
+> قائمة الملفات في النسخ الاحتياطي الحالي.
 
 **remove-older-than** _time_
 > Delete old backup sets.
@@ -93,7 +93,7 @@ A full backup is periodically created, with subsequent incremental backups stori
 > استعادة ملف معين.
 
 **-t** _time_, **--restore-time** _time_
-> Restore from specific time.
+> استعادة من وقت محدد.
 
 **--tempdir** _path_
 > Use specific directory for temporary files.

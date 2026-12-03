@@ -60,7 +60,7 @@ command-line client for Google Drive
 > Restore files from trash.
 
 **delete** [_path_]
-> Permanently delete files.
+> حذف الملفات بشكل دائم.
 
 **-all**
 > Apply operation to all files.

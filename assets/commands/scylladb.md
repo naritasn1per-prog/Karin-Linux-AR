@@ -87,7 +87,7 @@ High-performance Cassandra-compatible NoSQL database
 > Show cluster node status.
 
 **info**
-> Node information and metrics.
+> معلومات العقدة والمقاييس.
 
 **ring**
 > Token ring information.

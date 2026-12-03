@@ -24,7 +24,7 @@ open-source web browser
 
 ```chromium --user-data-dir=[path/to/directory]```
 
-**Use a specific proxy server**
+**استخدم خادم وكيل محدد**
 
 ```chromium --proxy-server=[host:port]```
 

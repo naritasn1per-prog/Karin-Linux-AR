@@ -54,7 +54,7 @@ Display **current status**
 > Set configuration values
 
 **status**
-> Display current network status
+> عرض حالة الشبكة الحالية
 
 **info**
 > Show available features

@@ -16,7 +16,7 @@ View and configure Zapier CLI analytics collection
 
 ```zapier-platform analytics -m anonymous```
 
-**Disable analytics collection**
+**تعطيل جمع التحليلات**
 
 ```zapier-platform analytics -m disabled```
 

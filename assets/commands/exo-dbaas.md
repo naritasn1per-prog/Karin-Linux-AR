@@ -42,7 +42,7 @@ Exoscale managed database service operations
 > List database services.
 
 **create**
-> Create a database service.
+> إنشاء خدمة قاعدة بيانات.
 
 **show**
 > اعرض تفاصيل قاعدة البيانات.

@@ -52,7 +52,7 @@ Emulate x86_64 systems with QEMU
 > Network configuration.
 
 **-nographic**
-> Disable graphical output.
+> عطّل مخرجات الرسوم البيانية.
 
 **-vnc** _display_
 > Enable VNC server.

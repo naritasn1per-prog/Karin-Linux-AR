@@ -72,7 +72,7 @@ The tool uses a headless browser (Playwright) to render images through the Carbo
 > Image filename without extension
 
 **--from-clipboard**
-> Read input from clipboard
+> قراءة المدخلات من الحافظة
 
 **--to-clipboard**
 > نسخ الصورة إلى الحافظة

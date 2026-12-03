@@ -85,7 +85,7 @@ laravel framework's command line interface
 > Start processing jobs on the queue.
 
 **schedule:run**
-> Run the scheduled commands.
+> تشغيل الأوامر المجدولة.
 
 **migrate:rollback**
 > Rollback the last database migration.

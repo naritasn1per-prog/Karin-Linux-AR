@@ -49,7 +49,7 @@ Display descriptions in a **specific language**
 > Search man pages from other systems
 
 **-M** _path_, **--manpath=**_path_
-> Set manual page search path
+> ضبط مسار البحث اليدوي للصفحة
 
 **-L** _locale_, **--locale=**_locale_
 > Set locale for searching

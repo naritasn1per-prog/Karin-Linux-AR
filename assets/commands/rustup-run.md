@@ -4,7 +4,7 @@ Run commands with a specific Rust toolchain
 
 # TLDR
 
-**Run command with toolchain**
+**تشغيل الأمر مع سلسلة الأدوات**
 
 ```rustup run stable cargo build```
 

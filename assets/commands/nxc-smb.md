@@ -50,7 +50,7 @@ performs SMB protocol operations for security testing
 > Username or username file (prefix with **@** to read from file).
 
 **-p** _PASS_
-> Password or password file.
+> كلمة المرور أو ملف كلمة المرور.
 
 **-H** _HASH_
 > NTLM hash (LM:NT or just NT).

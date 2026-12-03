@@ -8,7 +8,7 @@ GUI version of Vim
 
 ```gvim [file]```
 
-**Open multiple files in tabs**
+**افتح ملفات متعددة في الألسنة**
 
 ```gvim -p [file1] [file2]```
 

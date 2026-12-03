@@ -12,7 +12,7 @@ distributed version control with integrated project management
 
 ```fossil clone [url] [repo.fossil]```
 
-**Open repository in directory**
+**افتح المستودع في الدليل**
 
 ```fossil open [repo.fossil]```
 

@@ -110,7 +110,7 @@ command-line client for the Pangolin tunneled reverse proxy and VPN platform
 > Name of the tunnel interface (default: pangolin).
 
 **--disable-relay**
-> Disable relay connections.
+> عطّل اتصالات التتابع.
 
 **--exit-node** _NICE-ID_
 > Route all traffic through this exit node for the connection. Requires being logged in.

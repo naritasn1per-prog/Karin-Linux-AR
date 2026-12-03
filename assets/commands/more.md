@@ -108,7 +108,7 @@ Set **lines per screen**
 > Display help summary.
 
 **=**
-> Display current line number.
+> عرض رقم السطر الحالي.
 
 **v**
 > Open editor at current line.

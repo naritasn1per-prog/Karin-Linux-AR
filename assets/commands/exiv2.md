@@ -57,7 +57,7 @@ _FILES_
 > احذف جميع البيانات الوصفية.
 
 **-r** _FORMAT_
-> Rename files by timestamp.
+> إعادة تسمية الملفات حسب الطابع الزمني.
 
 **-e** _FORMAT_
 > Extract thumbnail.

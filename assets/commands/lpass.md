@@ -55,7 +55,7 @@ command-line interface for LastPass password manager
 > List entries, optionally filtered by group.
 
 **add** _NAME_
-> Add new entry interactively.
+> إضافة إدخال جديد بشكل تفاعلي.
 
 **edit** _NAME_
 > Modify existing entry.
@@ -76,10 +76,10 @@ command-line interface for LastPass password manager
 > Import entries from CSV.
 
 **--password**
-> Show only password field.
+> اعرض حقل كلمة المرور فقط.
 
 **--username**
-> Show only username field.
+> اعرض حقل اسم المستخدم فقط.
 
 **--url**
 > Show only URL field.

@@ -12,7 +12,7 @@ Terminal eBook reader with text-to-speech
 
 ```lue```
 
-**Start the navigation guide**
+**ابدأ دليل الملاحة**
 
 ```lue --guide```
 

@@ -37,7 +37,7 @@ _SPECIFICATION_
 > Output directory for generated code.
 
 **--lang** _LANGUAGE_
-> Target programming language.
+> لغة برمجة الهدف.
 
 **--template** _DIR_
 > Directory containing custom templates.

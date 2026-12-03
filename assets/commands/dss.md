@@ -66,7 +66,7 @@ Canonical Data Science Stack CLI for Kubernetes notebooks
 > Print logs for the named notebook, for **--mlflow** (the MLflow pod), or for everything with **--all**.
 
 **start** _name_
-> Start a stopped notebook.
+> ابدأ تشغيل دفتر ملاحظات متوقف.
 
 **stop** _name_
 > Stop a running notebook.

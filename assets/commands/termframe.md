@@ -12,7 +12,7 @@ Terminal output SVG screenshot tool
 
 ```termframe --width auto --height auto -o [out.svg] -- [command]```
 
-**Use a specific color theme**
+**استخدم سمة لون محددة**
 
 ```termframe --theme "[Solarized Dark]" -o [out.svg] -- [command]```
 

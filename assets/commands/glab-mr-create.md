@@ -20,7 +20,7 @@ Create a new GitLab merge request
 
 ```glab mr create -t "[title]" --reviewer [user1],[user2]```
 
-**Create to specific branch**
+**إنشاء إلى فرع محدد**
 
 ```glab mr create --target-branch [main]```
 

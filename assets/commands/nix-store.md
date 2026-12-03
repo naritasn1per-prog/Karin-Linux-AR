@@ -4,7 +4,7 @@ manages the Nix store
 
 # TLDR
 
-**Query package dependencies**
+**اعتماديات حزمة الاستعلام**
 
 ```nix-store -q --references [/nix/store/...path]```
 

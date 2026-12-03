@@ -40,7 +40,7 @@ _CORE_
 > Attach to running process.
 
 **--args**
-> Pass arguments to program.
+> تمرير الحجج إلى البرنامج.
 
 **-x** _FILE_
 > Execute GDB commands from file.
@@ -49,7 +49,7 @@ _CORE_
 > Suppress startup messages.
 
 **--tui**
-> Enable text user interface.
+> تمكين واجهة مستخدم النص.
 
 **--help**
 > يعرض معلومات المساعدة.

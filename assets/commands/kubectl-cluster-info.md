@@ -33,7 +33,7 @@ displays the addresses of the control plane and cluster services
 > Directory to dump files.
 
 **--namespaces** _list_
-> Namespaces to include in dump.
+> مساحات الأسماء لتضمينها في تفريغ.
 
 **--all-namespaces**
 > تضمين جميع مساحات الأسماء.

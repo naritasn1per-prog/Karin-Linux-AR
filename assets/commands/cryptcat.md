@@ -39,7 +39,7 @@ Connect with **timeout**
 # PARAMETERS
 
 **-k PASSWORD**
-> Specify encryption password
+> حدّد كلمة سر التشفير
 
 **-l**
 > Listen mode (act as server)

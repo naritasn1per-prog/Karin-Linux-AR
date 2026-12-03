@@ -8,7 +8,7 @@ Multiplayer terminal Tetris game
 
 ```tetrinet [nickname] [server.example.com]```
 
-**Connect with fancy graphics**
+**تواصل مع الرسومات الهوى**
 
 ```tetrinet -fancy [nickname] [server]```
 

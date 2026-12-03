@@ -57,7 +57,7 @@ Configure YubiKey authentication slots
 > Use HMAC-SHA1 for challenge-response.
 
 **-ostatic-ticket**
-> Enable static password mode.
+> مكّن ساكن كلمة مرور نمط.
 
 **-m** _mode_
 > Set USB mode (OTP, CCID, etc.).

@@ -24,7 +24,7 @@ ANSI Common Lisp implementation
 
 ```clisp -c [source.lisp]```
 
-**Run without startup messages**
+**تشغيل بدون رسائل بدء التشغيل**
 
 ```clisp -q```
 
@@ -42,7 +42,7 @@ ANSI Common Lisp implementation
 > Compile file to bytecode (.fas).
 
 **-x** _expression_
-> Execute expression and exit.
+> تنفيذ التعبير والخروج.
 
 **-i** _file_
 > Load file before entering REPL.

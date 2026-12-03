@@ -65,7 +65,7 @@ Vim-like terminal spreadsheet calculator
 > Cursor movement after entry (j for down, l for right).
 
 **--external_functions**
-> Enable external functions.
+> تمكين الوظائف الخارجية.
 
 **--xlsx_readformulas**
 > Import formulas from XLSX rather than final cell values.

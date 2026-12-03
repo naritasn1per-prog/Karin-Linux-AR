@@ -105,7 +105,7 @@ The message broker uses MQTT, HTTPS, and WebSocket protocols. Rules engine proce
 > File to write certificate PEM.
 
 **--private-key-outfile** _file_
-> File to write private key.
+> ملف لكتابة المفتاح الخاص.
 
 **--policy-name** _name_
 > Name of the IoT policy.

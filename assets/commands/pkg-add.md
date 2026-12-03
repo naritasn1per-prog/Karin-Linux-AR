@@ -8,7 +8,7 @@ Install packages on OpenBSD and NetBSD
 
 ```pkg_add [package]```
 
-**Install specific package file**
+**تثبيت ملف حزمة محددة**
 
 ```pkg_add [/path/to/package.tgz]```
 

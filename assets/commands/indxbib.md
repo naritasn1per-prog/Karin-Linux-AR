@@ -30,10 +30,10 @@ creates inverted indexes for bibliographic databases
 > Output index base name.
 
 **-c** _FILE_
-> Common words file to ignore.
+> الكلمات الشائعة ملف لتجاهل.
 
 **-h** _N_
-> Minimum word length to index.
+> الحد الأدنى لطول الكلمة إلى فهرس.
 
 **-i** _STRING_
 > Characters to ignore in index keys.

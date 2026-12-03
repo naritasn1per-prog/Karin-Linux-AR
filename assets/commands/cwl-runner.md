@@ -8,7 +8,7 @@ Common Workflow Language executor
 
 ```cwl-runner [workflow.cwl] [inputs.yml]```
 
-**Run with specific input values**
+**تشغيل مع قيم إدخال محددة**
 
 ```cwl-runner [workflow.cwl] --[input_name] [value]```
 

@@ -40,7 +40,7 @@ Terminal-based spreadsheet calculator
 > No prompting for commands
 
 **-C**
-> Start with color disabled
+> ابدأ مع تعطيل اللون
 
 **-q**
 > الوضع الصامت

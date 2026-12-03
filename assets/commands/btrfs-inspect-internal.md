@@ -68,7 +68,7 @@ The command can dump superblock data, metadata trees, and resolve inodes to file
 > Print superblock information
 
 **dump-tree**
-> Print metadata tree structure
+> طباعة بنية شجرة البيانات الوصفية
 
 **inode-resolve**
 > Find file paths from inode number

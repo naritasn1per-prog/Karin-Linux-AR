@@ -24,7 +24,7 @@ Uptime record tracking daemon
 
 ```uprecords -d```
 
-**Show records in short format**
+**اعرض السجلات بتنسيق قصير**
 
 ```uprecords -s```
 
@@ -46,7 +46,7 @@ Uptime record tracking daemon
 > Send email at milestones and new records.
 
 **-i** _interval_
-> Set loop interval in seconds.
+> تعيين الفاصل الزمني حلقة في ثوان.
 
 **-m** _count_
 > Log a maximum of count entries.

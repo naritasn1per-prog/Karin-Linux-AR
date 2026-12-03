@@ -4,7 +4,7 @@ command-line interface for Google Cloud Bigtable
 
 # TLDR
 
-**List all tables in an instance**
+**قائمة بجميع الجداول في مثيل**
 
 ```cbt -project [project_id] -instance [instance_id] ls```
 

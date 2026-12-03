@@ -12,7 +12,7 @@ Enhanced interactive OCaml toplevel REPL
 
 ```utop -init [file.ml]```
 
-**Start with specific library**
+**ابدأ بمكتبة محددة**
 
 ```utop -require [lwt]```
 

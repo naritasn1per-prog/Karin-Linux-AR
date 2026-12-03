@@ -57,7 +57,7 @@ Run in **strict sandbox mode** (strip extra permissions)
 > Use a different runtime
 
 **--runtime-version** _version_
-> Use specific runtime version
+> استخدم إصدار وقت تشغيل محدد
 
 **--sandbox**
 > Run with minimal permissions (strip extras)

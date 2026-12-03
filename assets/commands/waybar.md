@@ -12,7 +12,7 @@ Customizable status bar for Wayland
 
 ```waybar -c [~/.config/waybar/config]```
 
-**Start with specific style**
+**ابدأ بأسلوب محدد**
 
 ```waybar -s [~/.config/waybar/style.css]```
 

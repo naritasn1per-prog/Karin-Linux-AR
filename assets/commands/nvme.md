@@ -28,7 +28,7 @@ NVMe storage command line interface utility
 
 ```sudo nvme format [/dev/nvme0n1]```
 
-**Download firmware to a device**
+**تنزيل البرامج الثابتة إلى جهاز**
 
 ```sudo nvme fw-download [/dev/nvme0] --fw=[firmware.bin]```
 

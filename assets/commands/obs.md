@@ -8,7 +8,7 @@ OBS Studio, an open-source streaming and recording program
 
 ```obs```
 
-**Start with specific scene**
+**ابدأ بمشهد محدد**
 
 ```obs --scene "[scene_name]"```
 

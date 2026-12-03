@@ -31,7 +31,7 @@ View compressed files with more pager
 # PARAMETERS
 
 **-_number_**
-> Number of lines per screen
+> عدد الأسطر لكل شاشة
 
 **-d**
 > Display helpful messages instead of ringing bell on errors

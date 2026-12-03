@@ -8,7 +8,7 @@ high-performance, distributed memory caching system
 
 ```memcached```
 
-**Start with specific memory**
+**ابدأ بذاكرة محددة**
 
 ```memcached -m [256]```
 
@@ -38,7 +38,7 @@ high-performance, distributed memory caching system
 > TCP port (default 11211).
 
 **-m** _MB_
-> Memory limit in megabytes.
+> حد الذاكرة بالميغابايت.
 
 **-c** _connections_
 > Max simultaneous connections.

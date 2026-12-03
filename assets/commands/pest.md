@@ -49,7 +49,7 @@ elegant PHP testing framework
 > تشغيل بالتوازي.
 
 **--coverage**
-> Generate coverage report.
+> توليد تقرير التغطية.
 
 **--bail**
 > Stop on first failure.

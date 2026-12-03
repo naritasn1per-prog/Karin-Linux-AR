@@ -30,7 +30,7 @@ Paste one PNM image onto another
 > الصورة للصق.
 
 **x**, **y**
-> Position in target image.
+> الموضع في الصورة المستهدفة.
 
 **to**
 > Background image.

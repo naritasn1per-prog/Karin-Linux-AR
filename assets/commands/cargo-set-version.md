@@ -74,7 +74,7 @@ Install with **cargo install cargo-edit**.
 
 **--offline**
 
-> Run without network access.
+> تشغيل بدون الوصول إلى الشبكة.
 
 **--locked**
 

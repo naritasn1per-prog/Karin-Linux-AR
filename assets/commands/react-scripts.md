@@ -36,7 +36,7 @@ Create React App build and development scripts
 > تشغيل جناح الاختبار.
 
 **eject**
-> Expose configuration files.
+> فضح ملفات التكوين.
 
 # DESCRIPTION
 

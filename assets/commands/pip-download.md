@@ -16,7 +16,7 @@ Download packages without installing them
 
 ```pip download [package]==[version]```
 
-**Download for specific platform**
+**تحميل لمنصة محددة**
 
 ```pip download --platform [linux_x86_64] --only-binary=:all: [package]```
 

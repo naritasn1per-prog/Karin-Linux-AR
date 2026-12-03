@@ -16,7 +16,7 @@ Convenience wrappers for virtualenv
 
 ```mkvirtualenv -i [package] [envname]```
 
-**Create from requirements file**
+**إنشاء من ملف المتطلبات**
 
 ```mkvirtualenv -r [requirements.txt] [envname]```
 
@@ -40,7 +40,7 @@ Convenience wrappers for virtualenv
 
 ```cpvirtualenv [source] [dest]```
 
-**Change directory to project**
+**تغيير الدليل إلى مشروع**
 
 ```cdproject```
 

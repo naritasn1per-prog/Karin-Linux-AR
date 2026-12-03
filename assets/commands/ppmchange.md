@@ -32,7 +32,7 @@ _FILE_
 > ملف PPM للإدخال.
 
 **-closeness** _N_
-> Color matching tolerance.
+> اللون مطابقة التسامح.
 
 # DESCRIPTION
 

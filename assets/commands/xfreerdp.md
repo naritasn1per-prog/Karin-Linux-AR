@@ -50,7 +50,7 @@ Connect with **shared** directory
 > Enable dynamic resolution updates
 
 **+clipboard**
-> Enable clipboard redirection
+> مكّن إعادة توجيه الحافظة
 
 **/cert:ignore**
 > Ignore certificate warnings

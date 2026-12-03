@@ -4,7 +4,7 @@ Display commit activity and development effort per file
 
 # TLDR
 
-**Show effort for all files**
+**اعرض جهد لكل الملفات**
 
 ```git effort```
 

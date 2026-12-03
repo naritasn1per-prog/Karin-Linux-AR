@@ -8,7 +8,7 @@ Modern Rust-based process viewer
 
 ```procs```
 
-**Search for process by name**
+**البحث عن عملية بالاسم**
 
 ```procs [nginx]```
 
@@ -52,7 +52,7 @@ Modern Rust-based process viewer
 > Refresh interval in seconds.
 
 **--sortd** _COLUMN_
-> Sort descending by column.
+> فرز تنازلي حسب العمود.
 
 **--sorta** _COLUMN_
 > Sort ascending by column.

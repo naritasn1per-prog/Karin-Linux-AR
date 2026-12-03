@@ -55,7 +55,7 @@ _FILES_
 > Display extended file metadata in long format.
 
 **-1**, **--oneline**
-> Display one entry per line.
+> عرض إدخال واحد لكل سطر.
 
 **-R**, **--recursive**
 > يعالج المجلدات الفرعية تكراريًا.

@@ -4,7 +4,7 @@ decentralized dependency manager for Cocoa projects
 
 # TLDR
 
-**Update and build dependencies**
+**تحديث وبناء التبعيات**
 
 ```carthage update```
 

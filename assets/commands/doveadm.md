@@ -45,7 +45,7 @@ The tool handles tasks like mailbox maintenance, message search and manipulation
 # PARAMETERS
 
 **-u** _user_
-> Target user for operation.
+> المستخدم المستهدف للتشغيل.
 
 **-A**
 > تنطبق على جميع المستخدمين.

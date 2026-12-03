@@ -12,7 +12,7 @@ TiDB component and cluster manager
 
 ```tiup playground v[7.1.0]```
 
-**Start with multiple components**
+**ابدأ بمكونات متعددة**
 
 ```tiup playground --db [3] --pd [3] --kv [3]```
 

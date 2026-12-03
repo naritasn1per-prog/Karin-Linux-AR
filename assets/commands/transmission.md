@@ -60,7 +60,7 @@ Lightweight BitTorrent client suite
 > Show torrent info.
 
 **transmission-edit**
-> Modify existing torrent files.
+> تعديل ملفات التورنت الموجودة.
 
 # DESCRIPTION
 

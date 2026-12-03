@@ -32,7 +32,7 @@ command-line tool for working with OpenStreetMap data
 
 ```osmium sort [input.osm] -o [sorted.osm]```
 
-**Get difference between files**
+**الحصول على الفرق بين الملفات**
 
 ```osmium diff [old.osm.pbf] [new.osm.pbf]```
 

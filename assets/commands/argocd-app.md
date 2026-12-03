@@ -65,7 +65,7 @@ Applications can be synced manually or automatically, with Argo CD monitoring fo
 > Rollback to previous revision
 
 **set** _name_
-> Modify application settings
+> تعديل إعدادات التطبيق
 
 **wait** _name_
 > Block until the application reaches a Healthy/Synced state

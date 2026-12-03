@@ -78,7 +78,7 @@ _"prompt"_
 > Run the local server in the foreground on 127.0.0.1:8642
 
 **serve --stop**
-> Stop the background server
+> أوقف خادم الخلفية
 
 # CAVEATS
 

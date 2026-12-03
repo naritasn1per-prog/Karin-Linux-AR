@@ -95,7 +95,7 @@ Report packages that are **broken or half-installed**
 > Display package status details
 
 **--configure package**
-> Configure an unpacked package
+> اضبط حزمة غير معبأة
 
 **--unpack file.deb**
 > Unpack but don't configure a package

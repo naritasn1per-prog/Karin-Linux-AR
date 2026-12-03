@@ -84,7 +84,7 @@ The tool is written in Rust for performance and handles large directory trees ef
 > Only show files, not directories.
 
 **-e** _regex_, **--filter** _regex_
-> Filter by regular expression.
+> تصفية بواسطة التعبير العادي.
 
 **-v** _regex_, **--invert-filter** _regex_
 > Exclude items matching regex.

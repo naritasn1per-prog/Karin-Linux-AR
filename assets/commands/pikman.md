@@ -100,7 +100,7 @@ pikman handles privilege escalation internally and must **not** be run with sudo
 > Upgrade the system by installing/upgrading available packages
 
 **autoremove**
-> Remove all unused packages
+> إزالة جميع الحزم غير المستخدمة
 
 **clean**, **cl**
 > Clean the package manager cache
@@ -118,7 +118,7 @@ pikman handles privilege escalation internally and must **not** be run with sudo
 > Remove a program's desktop entry
 
 **log**
-> Show package manager logs
+> اعرض سجلات مدير الحزم
 
 **run**
 > Run a command inside a managed container

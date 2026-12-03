@@ -52,7 +52,7 @@ manages extra working copies attached to a Jujutsu repository
 > Print every workspace and its available root path.
 
 **rename** _NEW_NAME_
-> Rename the current workspace.
+> إعادة تسمية مساحة العمل الحالية.
 
 **root**
 > Print the workspace root directory (`jj root` is a shortcut).

@@ -12,7 +12,7 @@ collection of programs automating Debian package building
 
 ```dh_install```
 
-**Generate package dependencies**
+**توليد تبعيات الحزمة**
 
 ```dh_shlibdeps```
 
@@ -65,7 +65,7 @@ collection of programs automating Debian package building
 > Install man pages.
 
 **dh_compress**
-> Compress files in packages.
+> ضغط الملفات في الحزم.
 
 **dh_fixperms**
 > Fix file permissions.

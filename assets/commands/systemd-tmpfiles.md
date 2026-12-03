@@ -45,7 +45,7 @@ Manage temporary files and directories
 > Clean up files older than configured age
 
 **--remove**
-> Remove files and directories
+> إزالة الملفات والدلائل
 
 **--user**
 > Apply user configuration

@@ -79,7 +79,7 @@ As of version 3 (released 2024), binwalk was completely rewritten in Rust for gr
 > List supported signatures and extractors
 
 **-s**, **--stdin**
-> Read data from standard input
+> قراءة البيانات من المدخلات القياسية
 
 **-q**, **--quiet**
 > Suppress normal stdout output

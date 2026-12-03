@@ -73,7 +73,7 @@ HTTP load testing and benchmarking tool
 > Override the User-Agent header
 
 **-H**, **--header** _"header: value"_
-> Add custom request header
+> إضافة مخصص طلب ترويسة
 
 **-T**, **--content-type** _type_
 > Override Content-Type header

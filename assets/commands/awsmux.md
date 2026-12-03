@@ -72,7 +72,7 @@ Run one AWS CLI command across many accounts in parallel
 
 **history**
 
-> Show past runs and results.
+> إظهار الماضي أشواط والنتائج.
 
 **mcp**
 

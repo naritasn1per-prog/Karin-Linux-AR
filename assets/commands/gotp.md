@@ -45,7 +45,7 @@ TOTP/MFA authenticator for command line
 > Export accounts (encrypted)
 
 **import** _FILE_
-> Import accounts from file
+> استيراد الحسابات من ملف
 
 **-c, --config** _FILE_
 > مسار ملف الإعدادات

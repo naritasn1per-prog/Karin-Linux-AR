@@ -89,7 +89,7 @@ Angular CLI
 > Configure the persistent disk cache and show statistics.
 
 **analytics**
-> Configure usage analytics.
+> اضبط تحليلات الاستخدام.
 
 **completion**
 > Set up shell autocompletion.

@@ -134,7 +134,7 @@ Show **info** about a package
 > Prevent packages from being updated by sysup
 
 **unlock**
-> Remove a lock from packages
+> إزالة قفل من الحزم
 
 **listlocked**
 > List locked packages
@@ -152,7 +152,7 @@ Show **info** about a package
 > Create the cache file used with --cache
 
 **dumpconfig**
-> Print the active configuration
+> اطبع التكوين النشط
 
 # PARAMETERS
 

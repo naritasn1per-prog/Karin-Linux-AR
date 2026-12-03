@@ -20,7 +20,7 @@ fast static site generator written in Go
 
 ```hugo server```
 
-**Build with drafts included**
+**البناء مع المسودات المدرجة**
 
 ```hugo --buildDrafts```
 
@@ -28,7 +28,7 @@ fast static site generator written in Go
 
 ```hugo --minify```
 
-**Build to a specific directory**
+**بناء إلى دليل محدد**
 
 ```hugo -d [/path/to/output]```
 

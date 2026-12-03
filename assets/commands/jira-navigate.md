@@ -4,7 +4,7 @@ Open a Jira issue or project in your web browser
 
 # TLDR
 
-**Open the current project page**
+**افتح صفحة المشروع الحالية**
 
 ```jira navigate```
 

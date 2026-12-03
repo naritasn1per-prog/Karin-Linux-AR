@@ -16,7 +16,7 @@ autojump shell function for quick directory navigation
 
 ```jo [pattern]```
 
-**Show matching directories**
+**اعرض مطابقة الدلائل**
 
 ```j -s [pattern]```
 

@@ -61,13 +61,13 @@ official Clojure language launcher
 > Print the classpath and exit.
 
 **-Stree**
-> Print the dependency tree.
+> طباعة شجرة التبعية.
 
 **-Sdescribe**
 > Print environment and command info.
 
 **-e**, **--eval** _STRING_
-> Evaluate the given expression.
+> تقييم التعبير المعطى.
 
 **-r**, **--repl**
 > Run a REPL.

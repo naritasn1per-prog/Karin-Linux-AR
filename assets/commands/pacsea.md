@@ -12,7 +12,7 @@ TUI package searcher for Arch Linux repositories and AUR
 
 ```pacsea -s [query]```
 
-**Install packages directly**
+**تثبيت الحزم مباشرة**
 
 ```pacsea -i [package1] [package2]```
 

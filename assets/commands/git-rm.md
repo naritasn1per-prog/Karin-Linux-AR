@@ -4,7 +4,7 @@ Remove files from the working tree and index
 
 # TLDR
 
-**Remove file from tracking**
+**إزالة الملف من التتبع**
 
 ```git rm [file.txt]```
 

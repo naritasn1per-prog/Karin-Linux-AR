@@ -43,13 +43,13 @@ Open QR code in **browser**
 # PARAMETERS
 
 **-p**, **--port** _port_
-> Use specific port number
+> استخدم رقم منفذ محدد
 
 **-i**, **--interface** _iface_
 > استخدم واجهة شبكة محددة
 
 **-z**, **--zip**
-> Compress files before transfer
+> ضغط الملفات قبل النقل
 
 **-k**, **--keep-alive**
 > Keep server running after transfer

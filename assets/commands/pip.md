@@ -32,11 +32,11 @@ Python package installer and manager
 
 ```pip show [package]```
 
-**Generate requirements file**
+**توليد ملف المتطلبات**
 
 ```pip freeze > [requirements.txt]```
 
-**Install for current user only**
+**تثبيت للمستخدم الحالي فقط**
 
 ```pip install --user [package]```
 
@@ -107,7 +107,7 @@ Python package installer and manager
 > Reinstall even if up-to-date
 
 **-I**, **--ignore-installed**
-> Ignore installed packages
+> تجاهل الحزم المثبتة
 
 **--pre**
 > Include pre-release versions

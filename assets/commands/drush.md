@@ -57,7 +57,7 @@ _COMMAND_
 > Clear all caches.
 
 **pm:install** _NAME_, **en**
-> Enable and install a module.
+> تمكين وتثبيت وحدة نمطية.
 
 **pm:uninstall** _NAME_, **pmu**
 > Uninstall a module.

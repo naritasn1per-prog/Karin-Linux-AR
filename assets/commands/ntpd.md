@@ -23,7 +23,7 @@ Synchronize a single time allowing **big adjustments**
 # PARAMETERS
 
 **-q, --quit**
-> Set the time once and exit
+> حدد الوقت مرة واحدة والخروج
 
 **-g, --panicgate**
 > Allow large time corrections (normally refused if >1000 seconds off)

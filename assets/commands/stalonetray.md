@@ -12,7 +12,7 @@ Stand-alone X11 system tray
 
 ```stalonetray --background "[#2e3440]"```
 
-**Start with custom icon size**
+**ابدأ بحجم الأيقونة المخصص**
 
 ```stalonetray --icon-size [32]```
 

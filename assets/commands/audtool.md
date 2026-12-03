@@ -75,7 +75,7 @@ The tool is useful for scripts, keybindings, and automation.
 > Get current volume
 
 **playlist-length**
-> Number of tracks in playlist
+> عدد المسارات في قائمة التشغيل
 
 **playlist-song** _n_
 > Get song at position n

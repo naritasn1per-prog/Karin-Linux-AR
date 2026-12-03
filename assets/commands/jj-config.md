@@ -39,7 +39,7 @@ manages Jujutsu configuration
 > Remove a configuration value.
 
 **edit**
-> Edit configuration in editor.
+> تحرير التكوين في المحرر.
 
 **path**
 > Show configuration file path.

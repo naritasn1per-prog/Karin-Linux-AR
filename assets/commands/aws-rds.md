@@ -49,7 +49,7 @@ RDS provides automated backups, point-in-time recovery, read replicas for scalin
 # COMMANDS
 
 **create-db-instance**
-> Create a new database instance
+> إنشاء مثيل قاعدة بيانات جديد
 
 **delete-db-instance**
 > Terminate a database instance
@@ -61,7 +61,7 @@ RDS provides automated backups, point-in-time recovery, read replicas for scalin
 > Change instance configuration
 
 **reboot-db-instance**
-> Restart a database instance
+> أعد تشغيل مثيل قاعدة بيانات
 
 **start-db-instance**
 > Start a stopped instance

@@ -22,10 +22,10 @@ Convert PNG images to PNM format
 > Extract alpha channel as PGM.
 
 **-mix**
-> Mix with background color.
+> مزيج مع لون الخلفية.
 
 **-background** _color_
-> Background color for mixing.
+> لون الخلفية للخلط.
 
 **-verbose**
 > يعرض مخرجات مفصّلة.

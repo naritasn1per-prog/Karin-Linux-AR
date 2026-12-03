@@ -56,7 +56,7 @@ You maintain a character profile (values, strengths, purpose), quests with a sin
 > Manage quests; only one quest is current
 
 **loop** **add**|**list**|**close**
-> Capture and resolve open loops
+> التقاط وحل الحلقات المفتوحة
 
 **today**
 > Summary of current quest, next action, and review status

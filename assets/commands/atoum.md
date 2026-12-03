@@ -40,7 +40,7 @@ The framework uses a natural, fluent assertion syntax and includes tools for tes
 > تشغيل ملف اختبار محدد
 
 **-d** _directory_
-> Run all tests in directory
+> تشغيل جميع الاختبارات في الدليل
 
 **-c**, **--coverage**
 > توليد تغطية رمز

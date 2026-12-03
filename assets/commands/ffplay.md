@@ -31,7 +31,7 @@ simple media player using ffmpeg libraries
 # PARAMETERS
 
 _INPUT_
-> Media file or stream to play.
+> ملف الوسائط أو تيار للعب.
 
 **-x** _WIDTH_
 > Display width.

@@ -16,7 +16,7 @@ Universal TLS/SSL tunneling proxy
 
 ```stunnel -version```
 
-**Show available socket options**
+**اعرض خيارات المقبس المتاحة**
 
 ```stunnel -sockets```
 
@@ -47,7 +47,7 @@ Universal TLS/SSL tunneling proxy
 > Display version information and compile-time defaults
 
 **-sockets**
-> Show default socket options
+> اعرض خيارات المقبس المبدئية
 
 **-options**
 > Show supported TLS/SSL options compiled into OpenSSL

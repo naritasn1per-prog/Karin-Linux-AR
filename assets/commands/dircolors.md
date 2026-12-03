@@ -37,7 +37,7 @@ color scheme configurator for ls
 > Output C shell commands.
 
 **-p**, **--print-database**
-> Print the default database.
+> اطبع قاعدة البيانات الافتراضية.
 
 # CONFIGURATION
 

@@ -8,7 +8,7 @@ Terminal UI for chatting with large language models
 
 ```oatmeal```
 
-**Chat with a specific model**
+**الدردشة مع نموذج معين**
 
 ```oatmeal --model [model_name]```
 
@@ -74,13 +74,13 @@ Terminal UI for chatting with large language models
 # COMMANDS
 
 **chat**
-> Start a new chat session.
+> ابدأ جلسة دردشة جديدة.
 
 **sessions** **list** | **open** [**-i** _ID_] | **delete** (**-i** _ID_ | **--all**) | **dir**
 > Manage past chat sessions.
 
 **config** **create** | **default** | **path**
-> Manage the configuration file.
+> أدِر ملف التكوين.
 
 **completions** **-s** _SHELL_
 > Generate shell completions.

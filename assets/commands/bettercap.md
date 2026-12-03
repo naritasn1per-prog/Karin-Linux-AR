@@ -60,7 +60,7 @@ The tool is designed for security research, penetration testing, and network ana
 > Disable the interactive session history file
 
 **-no-colors**
-> Disable output color effects
+> تعطيل تأثيرات لون الإخراج
 
 **-debug**
 > Print debug messages

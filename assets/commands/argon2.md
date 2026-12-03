@@ -67,7 +67,7 @@ The tool supports Argon2d (data-dependent), Argon2i (data-independent), and Argo
 > Argon2 algorithm version. Default: _13_.
 
 **-h**
-> Display tool usage and exit.
+> عرض استخدام أداة والخروج.
 
 # CAVEATS
 

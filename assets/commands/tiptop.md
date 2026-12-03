@@ -65,7 +65,7 @@ Top-like display backed by hardware performance counters
 > Highlight/follow a single task.
 
 **-S** _COL_
-> Sort by the named column.
+> ترتيب حسب العمود المسمى.
 
 **--sticky**
 > Keep finished tasks in the table.

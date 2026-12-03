@@ -38,7 +38,7 @@ List **lookup table** types
 > Alternate configuration directory
 
 **-d**
-> Show default parameter values
+> اعرض قيم المعامل الافتراضية
 
 **-e**
 > Edit main.cf with name=value pairs

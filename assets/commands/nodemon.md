@@ -42,7 +42,7 @@ _SCRIPT_
 > Script to run.
 
 **-e** _EXT_
-> File extensions to watch.
+> امتدادات الملفات لمشاهدة.
 
 **--watch** _DIR_
 > Directories to watch.

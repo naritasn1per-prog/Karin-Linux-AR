@@ -44,7 +44,7 @@ Mistral AI command-line coding assistant
 
 ```vibe --worktree [feature-name]```
 
-**Reference a file in prompt**
+**مرجع ملف في موجه**
 
 ```vibe``` then ```@[path/to/file.py] [explain this code]```
 

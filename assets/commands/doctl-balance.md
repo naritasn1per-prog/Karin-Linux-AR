@@ -4,7 +4,7 @@ retrieve DigitalOcean account billing balance
 
 # TLDR
 
-**Get current account balance**
+**احصل على رصيد الحساب الجاري**
 
 ```doctl balance get```
 

@@ -69,7 +69,7 @@ Command-line client for Atlassian Jira
 > Issue management: create, view, list, edit, assign, move, comment, link, watch, etc.
 
 **project**
-> List and inspect projects.
+> قائمة وتفتيش المشاريع.
 
 **sprint**
 > Manage sprints (Jira Cloud / Software).

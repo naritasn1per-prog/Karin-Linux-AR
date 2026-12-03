@@ -109,7 +109,7 @@ AI-powered agentic coding CLI from Augment Code
 > Improve prompts automatically before sending to the agent (non-interactive mode).
 
 **--image** _PATH_
-> Attach an image to the prompt.
+> إرفاق صورة إلى موجه.
 
 **--shell** _SHELL_
 > Set the shell to use for command execution.

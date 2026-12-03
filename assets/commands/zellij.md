@@ -50,7 +50,7 @@ Modern terminal workspace multiplexer
 > Path to config directory
 
 **-n**, **--new-session-with-layout** _layout_
-> Create new session with layout
+> إنشاء جديد جلسة مع تخطيط
 
 # SUBCOMMANDS
 

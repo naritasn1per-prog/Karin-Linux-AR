@@ -65,7 +65,7 @@ Directory and DNS brute-forcing tool
 > عدد خيوط التنفيذ.
 
 **-x** _extensions_
-> File extensions to search.
+> امتدادات الملفات للبحث.
 
 **-r**
 > Follow redirects.
@@ -80,7 +80,7 @@ Directory and DNS brute-forcing tool
 > Status codes to consider valid.
 
 **-b** _codes_
-> Status codes to blacklist.
+> رموز الحالة إلى القائمة السوداء.
 
 # DESCRIPTION
 

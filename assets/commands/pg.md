@@ -34,7 +34,7 @@ Display **help**
 > Accept commands without newline
 
 **-p _string_**
-> Use string as the prompt
+> استخدم السلسلة كموجه
 
 **-r**
 > Disallow the shell escape

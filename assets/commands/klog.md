@@ -64,7 +64,7 @@ Install from https://klog.jotaen.net (prebuilt binaries and packages). The CLI i
 
 **track** [*duration*]
 
-> Add a completed time entry.
+> إضافة إدخال وقت مكتمل.
 
 **print** / **report** / **total**
 

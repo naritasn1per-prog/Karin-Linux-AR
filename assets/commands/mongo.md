@@ -8,7 +8,7 @@ legacy MongoDB shell
 
 ```mongo```
 
-**Connect to remote database**
+**الاتصال بقاعدة بيانات عن بعد**
 
 ```mongo [mongodb://host:27017/dbname]```
 

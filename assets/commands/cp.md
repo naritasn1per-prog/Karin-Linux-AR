@@ -61,16 +61,16 @@ The command is a fundamental tool for file management on Unix systems.
 > Archive mode (same as -dR --preserve=all)
 
 **-u**, **--update**
-> Copy only when source is newer
+> نسخ فقط عندما يكون المصدر أحدث
 
 **-v**, **--verbose**
 > يعرض مخرجات مفصّلة
 
 **-l**, **--link**
-> Hard link instead of copy
+> رابط صلب بدلا من نسخ
 
 **-s**, **--symbolic-link**
-> Symbolic link instead of copy
+> رابط رمزي بدلا من نسخ
 
 **-t**, **--target-directory** _DIR_
 > Copy all sources into DIR

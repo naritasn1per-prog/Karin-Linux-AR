@@ -46,7 +46,7 @@ Embedded Ruby template processor
 > Print Ruby script instead of executing.
 
 **-n**
-> Print line numbers in output.
+> طباعة أرقام الأسطر في الإخراج.
 
 **-v**
 > وضع المخرجات المفصّلة.

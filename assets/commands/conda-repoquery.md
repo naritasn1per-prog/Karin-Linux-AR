@@ -12,7 +12,7 @@ advanced package query tool
 
 ```conda repoquery depends [package_name]```
 
-**Show what depends on a package**
+**إظهار ما يعتمد على حزمة**
 
 ```conda repoquery whoneeds [package_name]```
 

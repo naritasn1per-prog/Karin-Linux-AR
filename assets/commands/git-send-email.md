@@ -77,7 +77,7 @@ The command handles SMTP configuration, threading, and patch formatting. It inte
 > SMTP username for authentication.
 
 **sendemail.to**
-> Default recipient address.
+> عنوان المستلم الافتراضي.
 
 # CAVEATS
 

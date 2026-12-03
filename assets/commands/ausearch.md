@@ -61,7 +61,7 @@ Output **raw** format
 > End time for search
 
 **-sv, --success** _yes|no_
-> Filter by success or failure
+> تصفية حسب النجاح أو الفشل
 
 **--raw**
 > Output in raw format for further processing

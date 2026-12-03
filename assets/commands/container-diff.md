@@ -20,7 +20,7 @@ container image analysis and comparison
 
 ```container-diff diff [image1] [image2] --type=file```
 
-**Compare multiple analyzers**
+**مقارنة محللات متعددة**
 
 ```container-diff diff [image1] [image2] --type=apt --type=pip --type=node```
 

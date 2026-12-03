@@ -34,7 +34,7 @@ _SCRIPT_
 > Script name from package.json.
 
 _ARGS_
-> Arguments to pass to script.
+> الحجج لتمرير إلى السيناريو.
 
 **--silent**
 > يحجب المخرجات.

@@ -81,7 +81,7 @@ Static analysis tool for PHP type safety
 > Issues to fix with --alter.
 
 **--threads** _N_
-> Parallel analysis threads.
+> خيوط التحليل المتوازي.
 
 **--memory-limit** _SIZE_
 > Memory limit.

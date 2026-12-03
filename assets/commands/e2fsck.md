@@ -74,7 +74,7 @@ Interactively repair, answering **yes to all** questions
 > Flush buffer cache before checking
 
 **-k**
-> Keep existing bad block list
+> احتفظ بقائمة الحظر السيئة الموجودة
 
 **-n**
 > Open read-only, answer "no" to all questions

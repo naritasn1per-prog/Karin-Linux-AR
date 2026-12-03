@@ -50,7 +50,7 @@ Display the **neighbor/ARP table**
 > Add or change entry
 
 **flush** **dev** _DEVICE_
-> Clear entries for a device
+> امسح الإدخالات لجهاز
 
 **get** _IP_ **dev** _DEVICE_
 > Lookup single entry

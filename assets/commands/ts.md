@@ -82,7 +82,7 @@ tail -f /var/log/syslog | ts
 make 2>&1 | ts -i '[%H:%M:%S]'
 ```
 
-**Track total script runtime**
+**تتبع مجموع وقت تشغيل البرنامج النصي**
 ```
 ./long_script.sh | ts -s '%.T'
 ```

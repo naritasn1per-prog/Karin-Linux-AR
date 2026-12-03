@@ -8,7 +8,7 @@ Generate documentation for a Rust package
 
 ```cargo doc```
 
-**Build and open in browser**
+**بناء وفتح في المتصفح**
 
 ```cargo doc --open```
 
@@ -55,13 +55,13 @@ Generate documentation for a Rust package
 > Build with release profile
 
 **--workspace**
-> Document all workspace members
+> توثيق جميع أعضاء مساحة العمل
 
 **--exclude** _spec_
 > Exclude packages (with --workspace)
 
 **-p**, **--package** _spec_
-> Document specific packages
+> حزم محددة وثيقة
 
 **--lib**
 > Document library only

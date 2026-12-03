@@ -76,7 +76,7 @@ Command-line XSLT processor
 > Maximum template stack depth (default: 3000).
 
 **--nowrite**
-> Refuse to write to any file.
+> رفض الكتابة إلى أي ملف.
 
 **--nomkdir**
 > Refuse to create directories.

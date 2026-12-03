@@ -32,11 +32,11 @@ Apache Maven build automation and dependency management tool
 
 ```mvn dependency:tree```
 
-**Check for dependency updates**
+**تحقق من تحديثات التبعية**
 
 ```mvn versions:display-dependency-updates```
 
-**Run with a specific profile**
+**تشغيل مع ملف تعريف محدد**
 
 ```mvn clean install -P [profile-name]```
 

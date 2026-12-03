@@ -39,7 +39,7 @@ Read from **stdin**
 # PARAMETERS
 
 **-k** _KEY_
-> Type specific key by name
+> اكتب مفتاحًا محددًا بالاسم
 
 **-M** _MOD_
 > Press modifier key

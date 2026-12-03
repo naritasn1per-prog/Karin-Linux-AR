@@ -28,7 +28,7 @@ move crash reports from a device to a local directory
 
 ```idevicecrashreport -u [device-udid] [output-dir]```
 
-**Connect to a network device**
+**الاتصال بجهاز شبكة**
 
 ```idevicecrashreport -n [output-dir]```
 

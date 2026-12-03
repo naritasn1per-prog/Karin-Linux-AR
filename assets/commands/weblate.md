@@ -24,7 +24,7 @@ Weblate translation management client
 
 ```wlc lock [project/component]```
 
-**Push changes to repository**
+**دفع التغييرات إلى مستودع**
 
 ```wlc push [project/component]```
 

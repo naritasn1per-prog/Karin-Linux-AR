@@ -57,7 +57,7 @@ authentication key generation, management and conversion for OpenSSH
 > Comment to embed in key (typically user@host)
 
 **-N** _PASSPHRASE_
-> New passphrase for the key
+> عبارة مرور جديدة للمفتاح
 
 **-P** _PASSPHRASE_
 > Old passphrase when changing
@@ -66,7 +66,7 @@ authentication key generation, management and conversion for OpenSSH
 > Change passphrase of existing key
 
 **-l**
-> Show fingerprint of key file
+> اعرض بصمة من مفتاح ملفّ
 
 **-E** _HASH_
 > Hash algorithm for fingerprint (md5, sha256)
@@ -75,10 +75,10 @@ authentication key generation, management and conversion for OpenSSH
 > Output public key from private key
 
 **-e**
-> Export key to other formats
+> تصدير مفتاح إلى تنسيقات أخرى
 
 **-i**
-> Import key from other formats
+> استيراد المفتاح من تنسيقات أخرى
 
 **-m** _FORMAT_
 > Key format (RFC4716, PKCS8, PEM)

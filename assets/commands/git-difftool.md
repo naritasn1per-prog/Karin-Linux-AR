@@ -4,7 +4,7 @@ Compare changes using external visual diff tools
 
 # TLDR
 
-**Compare using external tool**
+**مقارنة استخدام أداة خارجية**
 
 ```git difftool [file]```
 

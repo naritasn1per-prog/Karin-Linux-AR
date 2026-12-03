@@ -31,7 +31,7 @@ Set **port** and **player** limit
 # PARAMETERS
 
 **-config** _FILE_
-> Configuration file to use
+> ملف التكوين لاستخدامه
 
 **-port** _PORT_
 > Port to listen on (default: 7777)

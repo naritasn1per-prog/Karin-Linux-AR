@@ -79,7 +79,7 @@ legacy PAM module that counts failed logins and locks accounts
 > Counter file used by the pam_tally program.
 
 **--user** _NAME_
-> User to display or change.
+> المستخدم لعرض أو تغيير.
 
 **--reset**[=_N_]
 > Clear the counter, or set it to N.

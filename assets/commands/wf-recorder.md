@@ -46,7 +46,7 @@ Record and **overwrite** existing file
 > مسار ملف المخرجات
 
 **-a, --audio**
-> Include audio in recording
+> تضمين الصوت في التسجيل
 
 **-g, --geometry** _WxH+X+Y_
 > Record specified region

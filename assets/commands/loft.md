@@ -68,7 +68,7 @@ Put a space to **sleep** or wake it up
 > Put a resource to sleep (scale workloads to zero) or wake it up.
 
 **share vcluster** | **space** _NAME_
-> Give a user or team access.
+> إعطاء المستخدم أو فريق الوصول.
 
 **connect cluster** _NAME_
 > Connect a host Kubernetes cluster to Loft.

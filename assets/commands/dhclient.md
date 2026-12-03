@@ -38,7 +38,7 @@ _INTERFACE_
 > Network interface(s) to configure.
 
 **-r**
-> Release the current lease.
+> الافراج عن الإيجار الحالي.
 
 **-d**
 > Run in foreground (debug mode).

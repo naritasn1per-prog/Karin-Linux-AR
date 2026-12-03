@@ -65,7 +65,7 @@ cmctl is particularly useful for debugging certificate issues, as the **status**
 > Show certificate details
 
 **create** certificaterequest
-> Create certificate request
+> إنشاء طلب شهادة
 
 **convert**
 > Convert between API versions

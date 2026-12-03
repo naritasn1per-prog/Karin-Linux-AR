@@ -4,7 +4,7 @@ Integrated shell for FRRouting daemons
 
 # TLDR
 
-**Start the interactive shell**
+**ابدأ القشرة التفاعلية**
 
 ```sudo vtysh```
 

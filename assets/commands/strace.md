@@ -82,7 +82,7 @@ Trace **network** operations with child processes
 > Show only successful system calls
 
 **-Z, --failed-only**
-> Show only failed system calls
+> أظهر مكالمات النظام الفاشلة فقط
 
 **-P, --trace-path path**
 > Trace only syscalls accessing given path

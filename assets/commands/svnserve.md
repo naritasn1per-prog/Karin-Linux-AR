@@ -16,7 +16,7 @@ Lightweight Subversion repository server
 
 ```svnserve -d -r [/path/to/repos] --listen-port [3690]```
 
-**Listen on specific interface**
+**الاستماع على واجهة محددة**
 
 ```svnserve -d -r [/path/to/repos] --listen-host [192.168.1.1]```
 

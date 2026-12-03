@@ -16,7 +16,7 @@ small, fast build system
 
 ```ninja -j [8]```
 
-**Build in a different directory**
+**بناء في دليل مختلف**
 
 ```ninja -C [build_dir]```
 

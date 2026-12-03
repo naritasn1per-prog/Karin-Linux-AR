@@ -38,7 +38,7 @@ Manage GitLab merge requests from the command line
 > List merge requests.
 
 **create**
-> Open a new merge request.
+> افتح طلب دمج جديد.
 
 **view**
 > Display a merge request.
@@ -68,7 +68,7 @@ Manage GitLab merge requests from the command line
 > أغلق طلب الدمج.
 
 **reopen**
-> Reopen a closed merge request.
+> أعد فتح طلب الدمج المغلق.
 
 **delete**
 > Delete a merge request.

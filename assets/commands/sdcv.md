@@ -54,7 +54,7 @@ Console dictionary using StarDict format
 > Only use dictionaries in data-dir, do not search in user and system directories.
 
 **--data-dir** _DIR_
-> Dictionary data directory.
+> دليل بيانات القاموس.
 
 **-j**, **--json**
 > مخرجات بتنسيق JSON.

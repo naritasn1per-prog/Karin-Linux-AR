@@ -4,7 +4,7 @@ Validate and manipulate semantic version strings
 
 # TLDR
 
-**Check if version is valid**
+**تحقق مما إذا كان الإصدار صالحًا**
 
 ```semver [1.2.3]```
 

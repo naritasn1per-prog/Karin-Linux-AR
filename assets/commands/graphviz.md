@@ -12,7 +12,7 @@ Graph visualization toolkit
 
 ```dot -Tsvg [graph.dot] -o [graph.svg]```
 
-**Use different layout engine**
+**استخدم محرك تخطيط مختلف**
 
 ```neato -Tpng [graph.dot] -o [graph.png]```
 

@@ -38,7 +38,7 @@ Visual arts programming language and IDE
 > التصدير كتطبيق.
 
 **--present**
-> Run in presentation mode.
+> تشغيل في وضع العرض التقديمي.
 
 **--platform** _os_
 > المنصة المستهدفة.

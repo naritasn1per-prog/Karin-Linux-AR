@@ -8,7 +8,7 @@ Add dependencies to a Rust project
 
 ```cargo add [serde]```
 
-**Add with specific version**
+**إضافة مع إصدار محدد**
 
 ```cargo add [serde@1.0]```
 

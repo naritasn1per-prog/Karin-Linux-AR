@@ -39,7 +39,7 @@ displays all Jujutsu configuration values
 # PARAMETERS
 
 **--user**
-> Show user configuration only.
+> اعرض مستخدم تشكيل فقط.
 
 **--repo**
 > Show repository configuration only.

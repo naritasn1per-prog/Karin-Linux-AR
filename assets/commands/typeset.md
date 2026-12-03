@@ -4,7 +4,7 @@ Declare shell variables with attributes
 
 # TLDR
 
-**Declare an integer variable**
+**أعلن عن متغير عدد صحيح**
 
 ```typeset -i [count]=0```
 

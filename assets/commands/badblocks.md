@@ -45,7 +45,7 @@ The tool is particularly useful for testing new drives or diagnosing failing sto
 > Show progress
 
 **-o** _file_
-> Output bad blocks to file
+> إخراج كتل سيئة إلى ملف
 
 **-b** _size_
 > Block size in bytes (default: 1024)

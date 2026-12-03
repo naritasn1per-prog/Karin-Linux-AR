@@ -4,7 +4,7 @@ displays PostgreSQL cluster control information
 
 # TLDR
 
-**Show cluster control data**
+**اعرض بيانات التحكم العنقودية**
 
 ```pg_controldata [data_dir]```
 

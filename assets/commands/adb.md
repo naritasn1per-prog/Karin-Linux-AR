@@ -87,7 +87,7 @@ The tool operates through a client-server architecture where the adb server runs
 > Set up port forwarding
 
 **reverse** _remote_ _local_
-> Set up reverse port forwarding
+> إعداد إعادة توجيه المنفذ العكسي
 
 **reboot**
 > Reboot the device (bootloader, recovery options available)

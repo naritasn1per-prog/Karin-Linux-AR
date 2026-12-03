@@ -23,7 +23,7 @@ Exit **container** service manager
 # PARAMETERS
 
 **--user**
-> Exit the user service manager
+> الخروج من مدير خدمة المستخدم
 
 _EXIT_CODE_
 > Optional exit code to return (integer)

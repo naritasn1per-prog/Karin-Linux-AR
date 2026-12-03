@@ -47,7 +47,7 @@ The Docker ecosystem includes Docker Engine (the runtime), Docker Hub (image reg
 # PARAMETERS
 
 **run** [_options_] _image_
-> Create and start container
+> إنشاء وبدء الحاوية
 
 **ps** [**-a**]
 > List containers

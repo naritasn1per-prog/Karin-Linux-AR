@@ -8,11 +8,11 @@ interactively searches bibliographic databases for groff/troff refer
 
 ```lookbib [database]```
 
-**Search with specific query**
+**البحث مع استعلام محدد**
 
 ```lookbib [database] <<< "[search terms]"```
 
-**Search multiple databases**
+**ابحث في قواعد بيانات متعددة**
 
 ```lookbib [database1] [database2]```
 

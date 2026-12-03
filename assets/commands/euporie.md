@@ -63,7 +63,7 @@ Jupyter notebooks, consoles, and previews in the terminal
 > Pygments theme for code cells.
 
 **--tab-size** _N_
-> Number of spaces per tab.
+> عدد المسافات لكل لسان.
 
 **--terminal-graphics** _MODE_
 > Image protocol: `sixel`, `iterm`, `kitty`, or `none`.

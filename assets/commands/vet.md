@@ -24,7 +24,7 @@ Go static analysis tool
 
 ```go vet -n ./...```
 
-**Use a custom analysis tool**
+**استخدم أداة تحليل مخصصة**
 
 ```go vet -vettool=[path/to/analyzer] ./...```
 

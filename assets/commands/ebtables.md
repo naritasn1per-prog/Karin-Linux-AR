@@ -8,7 +8,7 @@ Ethernet bridge frame filtering firewall
 
 ```sudo ebtables -L```
 
-**List rules with line numbers**
+**قواعد قائمة مع أرقام الأسطر**
 
 ```sudo ebtables -L --Ln```
 

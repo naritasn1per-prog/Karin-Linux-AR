@@ -16,11 +16,11 @@ creates IP address aggregates from network traffic dumps or pcap files
 
 ```ipaggcreate --flows -r [capture.pcap]```
 
-**Count bytes instead of packets**
+**عد البايتات بدلاً من الحزم**
 
 ```ipaggcreate --bytes [capture.pcap]```
 
-**Read from a live interface**
+**قراءة من واجهة حية**
 
 ```ipaggcreate -i [eth0] -o [output.agg]```
 

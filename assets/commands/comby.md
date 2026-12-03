@@ -71,7 +71,7 @@ structural code search and replace tool
 > تطابق أي تعبير
 
 **:[name:e]**
-> Match balanced expression
+> تطابق التعبير المتوازن
 
 **:[[name]]**
 > مباراة عبر خطوط

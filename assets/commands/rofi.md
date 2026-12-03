@@ -35,7 +35,7 @@ Application launcher and window switcher
 # MODES
 
 **drun**
-> Desktop application launcher
+> قاذفة تطبيقات سطح المكتب
 
 **run**
 > Command launcher

@@ -39,7 +39,7 @@ _DEVICE_
 > Unregister device from monitoring.
 
 **-s**, **--status**
-> Show device monitoring status.
+> أظهر حالة مراقبة الجهاز.
 
 **-h**, **--help**
 > يعرض معلومات المساعدة.

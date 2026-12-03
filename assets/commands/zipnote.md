@@ -12,7 +12,7 @@ Manage ZIP file comments
 
 ```zipnote [archive.zip] > [notes.txt] && vim [notes.txt] && zipnote -w [archive.zip] < [notes.txt]```
 
-**Write comments from file**
+**كتابة التعليقات من الملف**
 
 ```zipnote -w [archive.zip] < [notes.txt]```
 

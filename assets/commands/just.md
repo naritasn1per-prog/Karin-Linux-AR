@@ -55,7 +55,7 @@ command runner similar to make but focused on running project-specific
 > Use specified justfile.
 
 **-d**, **--working-directory** _path_
-> Run from specified directory.
+> تشغيل من الدليل المحدد.
 
 **--set** _var value_
 > Override variable value.

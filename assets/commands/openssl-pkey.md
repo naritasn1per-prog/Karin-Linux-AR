@@ -4,7 +4,7 @@ general-purpose key processing tool
 
 # TLDR
 
-**View private key details**
+**عرض تفاصيل المفتاح الخاص**
 
 ```openssl pkey -in [private.key] -text -noout```
 

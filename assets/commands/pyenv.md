@@ -32,7 +32,7 @@ Manage multiple Python versions
 
 ```pyenv shell --unset```
 
-**Show current active version**
+**اعرض النسخة النشطة الحالية**
 
 ```pyenv version```
 

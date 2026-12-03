@@ -55,7 +55,7 @@ Show overall **network status**
 > Show numerical address labels for address selection
 
 **delete LINK**
-> Remove virtual network devices
+> إزالة أجهزة الشبكة الظاهرية
 
 **up LINK**
 > Activate network devices
@@ -84,7 +84,7 @@ Show overall **network status**
 # PARAMETERS
 
 **-a, --all**
-> Show all links with status
+> اعرض كل الروابط مع الحالة
 
 **-s, --stats**
 > تضمين إحصاءات الارتباط

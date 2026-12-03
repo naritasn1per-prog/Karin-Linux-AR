@@ -12,7 +12,7 @@ Open-source reference management software
 
 ```zotero -P [profile_name]```
 
-**Open with profile manager**
+**افتح مع مدير الملف الشخصي**
 
 ```zotero -ProfileManager```
 
@@ -46,7 +46,7 @@ Open-source reference management software
 > Open JavaScript console
 
 **-purgecaches**
-> Clear all caches on startup
+> امسح كل المخابئ عند بدء التشغيل
 
 **-ZoteroDebugText**
 > Enable debug output to terminal

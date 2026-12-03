@@ -44,13 +44,13 @@ _COMMAND_
 > Synchronize packages with config.
 
 **upgrade**
-> Update packages to latest.
+> تحديث الحزم إلى الأحدث.
 
 **doctor**
 > Diagnose common issues.
 
 **build**
-> Rebuild installed packages.
+> إعادة بناء الحزم المثبتة.
 
 **purge**
 > Remove orphaned packages.

@@ -8,7 +8,7 @@ Remove shell function definitions
 
 ```unfunction [function_name]```
 
-**Remove multiple functions**
+**إزالة وظائف متعددة**
 
 ```unfunction [function1] [function2]```
 

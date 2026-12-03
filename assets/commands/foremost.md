@@ -4,7 +4,7 @@ file carving and data recovery tool
 
 # TLDR
 
-**Recover files from disk image**
+**استعادة الملفات من صورة القرص**
 
 ```foremost -i [disk.img] -o [output_dir]```
 

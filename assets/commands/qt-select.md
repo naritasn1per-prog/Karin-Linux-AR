@@ -30,7 +30,7 @@ Switch between Qt installation versions
 > List available Qt versions.
 
 **-print-env**
-> Print environment settings.
+> إعدادات بيئة الطباعة.
 
 **-run-tool=**_tool_
 > تشغيل أداة محددة.

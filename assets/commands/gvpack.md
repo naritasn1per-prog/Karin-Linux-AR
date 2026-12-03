@@ -24,7 +24,7 @@ Merge and pack disjoint graphs
 
 ```gvpack -array -m [20] [graph1.dot] [graph2.dot] > [merged.dot]```
 
-**Set graph attributes on output**
+**تعيين سمات الرسم البياني على الإخراج**
 
 ```gvpack -G "label=[My Graph]" [graph1.dot] [graph2.dot] > [merged.dot]```
 

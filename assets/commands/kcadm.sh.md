@@ -56,7 +56,7 @@ Log in with a **service account** client secret
 > Create a resource (realms, users, clients, groups, roles, ...).
 
 **get** _ENDPOINT_
-> Get one or more resources.
+> احصل على واحد أو أكثر من الموارد.
 
 **update** _ENDPOINT_
 > تحديث مورد.

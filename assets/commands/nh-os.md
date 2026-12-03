@@ -4,7 +4,7 @@ manages NixOS system configurations
 
 # TLDR
 
-**Switch to new configuration**
+**التبديل إلى التكوين الجديد**
 
 ```nh os switch```
 

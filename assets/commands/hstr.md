@@ -43,7 +43,7 @@ The tool integrates with bash and zsh, replacing or augmenting Ctrl+R with a mor
 > الوضع غير التفاعلي.
 
 **-s**, **--show-configuration**
-> Show shell configuration.
+> اعرض تشكيل الصدفة.
 
 **-b**, **--show-blacklist**
 > Show blacklisted commands.

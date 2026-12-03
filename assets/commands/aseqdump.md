@@ -40,7 +40,7 @@ The output shows event type, channel, note numbers, velocity, control changes, a
 > طباعة قائمة من الخيارات
 
 **-V**, **--version**
-> Print the current version
+> طباعة النسخة الحالية
 
 **-l**, **--list**
 > Print a list of possible input ports

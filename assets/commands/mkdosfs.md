@@ -39,7 +39,7 @@ creates MS-DOS FAT filesystems
 # PARAMETERS
 
 _DEVICE_
-> Block device or image file.
+> جهاز كتلة أو ملف صورة.
 
 **-F** _SIZE_
 > FAT size (12, 16, or 32).

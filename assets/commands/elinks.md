@@ -20,7 +20,7 @@ Feature-rich text-mode web browser
 
 ```elinks -dump -dump-width [120] [https://example.com]```
 
-**Open from a bookmarks file**
+**افتح من ملف العلامات**
 
 ```elinks [path/to/bookmarks.html]```
 

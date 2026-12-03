@@ -16,7 +16,7 @@ ebook format converter
 
 ```ebook-convert [input.epub] [output.azw3] --output-profile [kindle_pw3]```
 
-**Convert with custom cover**
+**تحويل مع غطاء مخصص**
 
 ```ebook-convert [book.epub] [book.azw3] --cover [cover.jpg]```
 
@@ -61,7 +61,7 @@ The tool handles format-specific optimizations and allows customization of outpu
 > Profile used to interpret the input, e.g. pixel-based lengths.
 
 **--cover** _file_|_url_
-> Use a custom cover image.
+> استخدم صورة غلاف مخصصة.
 
 **--authors** _names_
 > Set authors; separate multiple authors with **&**.

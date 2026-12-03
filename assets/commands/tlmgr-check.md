@@ -12,7 +12,7 @@ Verify TeX Live installation integrity
 
 ```tlmgr check files```
 
-**Check for missing dependencies**
+**تحقق من وجود تبعيات مفقودة**
 
 ```tlmgr check depends```
 

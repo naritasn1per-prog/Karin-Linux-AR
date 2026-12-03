@@ -63,7 +63,7 @@ A distinguishing feature is IPython's system of magic commands -- special direct
 > Enable calling magic commands without the % prefix.
 
 **--pdb**
-> Start debugger on exception.
+> ابدأ مصحح الأخطاء على الاستثناء.
 
 **--pylab** [_backend_]
 > Load numpy and matplotlib.

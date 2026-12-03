@@ -30,7 +30,7 @@ fast-paced terminal real-time strategy game
 > Difficulty level (1-9).
 
 **-q** _NUM_
-> Number of computer opponents.
+> عدد من المعارضين الكمبيوتر.
 
 **-r** _NUM_
 > Random seed for map generation.

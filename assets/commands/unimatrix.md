@@ -53,7 +53,7 @@ Terminal Matrix falling code animation
 > عطّل الشخصيات الجريئة.
 
 **-u** _CHARS_
-> Use a custom character set.
+> استخدم مجموعة أحرف مخصصة.
 
 **-l** _PRESETS_
 > Use preset character groups (e.g. S=symbols, k=katakana, l=letters, n=numbers, c=Cyrillic).

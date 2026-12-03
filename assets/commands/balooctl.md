@@ -64,7 +64,7 @@ The tool is useful for troubleshooting search issues, reclaiming disk space used
 > عطّل مفهرس الملفات
 
 **purge**
-> Delete the index database
+> احذف قاعدة بيانات الفهرس
 
 **suspend**
 > Temporarily suspend indexing
@@ -73,7 +73,7 @@ The tool is useful for troubleshooting search issues, reclaiming disk space used
 > Resume suspended indexing
 
 **indexSize**
-> Show disk space used by index
+> اعرض مساحة القرص المستخدمة بواسطة الفهرس
 
 **check**
 > Find and index unindexed files

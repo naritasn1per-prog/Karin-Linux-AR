@@ -31,7 +31,7 @@ Console-based network traffic monitor
 # PARAMETERS
 
 **-i, --iface _interface_**
-> Select specific interface
+> اختر واجهة محددة
 
 **-l, --live**
 > Display live traffic statistics

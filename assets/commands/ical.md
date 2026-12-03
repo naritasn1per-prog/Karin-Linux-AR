@@ -16,7 +16,7 @@ command-line tool for working with iCalendar files
 
 ```ical -t [calendar.ics]```
 
-**Export to different format**
+**تصدير إلى تنسيق مختلف**
 
 ```ical -o [output.txt] [calendar.ics]```
 

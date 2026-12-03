@@ -67,7 +67,7 @@ _TARGET_
 > Specify a custom logger class.
 
 **-logfile** _FILE_
-> Write output to a log file.
+> اكتب الإخراج إلى ملف سجل.
 
 **-find** _FILE_
 > Search parent directories for the build file.

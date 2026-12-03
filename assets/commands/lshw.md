@@ -12,7 +12,7 @@ extracts detailed information about the hardware configuration of the machine
 
 ```sudo lshw -class processor```
 
-**Show disk and storage devices**
+**اعرض القرص و أجهزة التخزين**
 
 ```sudo lshw -class disk -class storage -short```
 

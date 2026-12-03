@@ -57,7 +57,7 @@ User-created stack configurations are stored in **~/.local/share/apx/stacks**. S
 > Show information about a specific stack
 
 **rm**
-> Remove a stack configuration
+> إزالة تكوين كومة
 
 **import**
 > Import a stack from a YAML file

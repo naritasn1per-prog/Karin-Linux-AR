@@ -57,7 +57,7 @@ List available **devices**
 > Do not pause between pages
 
 **-dBATCH**
-> Exit after processing files
+> الخروج بعد معالجة الملفات
 
 **-dQUIET or -q**
 > Suppress normal output messages

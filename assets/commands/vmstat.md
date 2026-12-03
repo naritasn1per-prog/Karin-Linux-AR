@@ -61,13 +61,13 @@ Display with **timestamp**
 > Report summary disk statistics
 
 **-p, --partition DEVICE**
-> Detailed partition statistics
+> إحصاءات مفصلة التقسيم
 
 **-n, --one-header**
 > Print header only once
 
 **-t, --timestamp**
-> Append timestamp to each line
+> إلحاق الطابع الزمني لكل سطر
 
 **-w, --wide**
 > Wide output mode

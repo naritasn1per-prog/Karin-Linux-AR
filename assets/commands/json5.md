@@ -24,7 +24,7 @@ parses JSON5 format and outputs standard JSON
 
 ```json5 --space t [file.json5]```
 
-**Convert and write to file**
+**تحويل وكتابة إلى ملف**
 
 ```json5 --out-file [output.json] [file.json5]```
 

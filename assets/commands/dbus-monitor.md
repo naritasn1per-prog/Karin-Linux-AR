@@ -50,7 +50,7 @@ The tool connects to the bus and becomes an eavesdropper, showing all messages m
 > Connect to specific bus address.
 
 **--profile**
-> Output in profile format.
+> الإخراج في شكل ملف تعريف.
 
 **--monitor**
 > Output in monitor format (default).
@@ -59,7 +59,7 @@ The tool connects to the bus and becomes an eavesdropper, showing all messages m
 > Output in pcap format (loadable in Wireshark).
 
 **--binary**
-> Output raw binary messages.
+> إخراج الرسائل الثنائية الخام.
 
 # FILTER EXPRESSIONS
 

@@ -43,10 +43,10 @@ The tool automatically handles certificate renewal through cron jobs and support
 > Install issued certificate to specified locations
 
 **--renew**
-> Renew a specific certificate
+> تجديد شهادة محددة
 
 **--renew-all**
-> Renew all issued certificates
+> تجديد جميع الشهادات الصادرة
 
 **--list**
 > List all issued certificates
@@ -70,7 +70,7 @@ The tool automatically handles certificate renewal through cron jobs and support
 > Use Apache mode for validation
 
 **--key-file** _path_
-> Path to install private key
+> مسار لتثبيت المفتاح الخاص
 
 **--fullchain-file** _path_
 > Path to install full certificate chain

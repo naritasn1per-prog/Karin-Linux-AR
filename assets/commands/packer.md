@@ -43,7 +43,7 @@ HashiCorp's tool for creating machine images across multiple platforms
 # PARAMETERS
 
 **build**
-> Build image from template.
+> بناء صورة من قالب.
 
 **validate**
 > Check template syntax.

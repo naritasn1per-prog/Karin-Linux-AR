@@ -104,10 +104,10 @@ Command-line tool for Amazon S3 management
 > Show what would be done
 
 **--acl-public**
-> Make uploaded files public
+> جعل الملفات التي تم تحميلها عامة
 
 **--acl-private**
-> Make uploaded files private
+> جعل الملفات التي تم تحميلها خاصة
 
 **--exclude** _pattern_
 > يستبعد الملفات المطابقة للنمط

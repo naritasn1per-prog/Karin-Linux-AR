@@ -16,7 +16,7 @@ arithmetic evaluation and expansion
 
 ```(( x > 10 )) && echo "big"```
 
-**Capture arithmetic result**
+**التقاط النتيجة الحسابية**
 
 ```result=$(( a * b ))```
 

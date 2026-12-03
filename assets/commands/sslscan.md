@@ -12,7 +12,7 @@ Test SSL/TLS server configuration and ciphers
 
 ```sslscan [example.com:8443]```
 
-**Show only supported ciphers**
+**أظهر الشفرات المدعومة فقط**
 
 ```sslscan --no-ciphersuites [example.com]```
 
@@ -43,7 +43,7 @@ Test SSL/TLS server configuration and ciphers
 # PARAMETERS
 
 **--show-certificate**
-> Show certificate details.
+> اعرض تفاصيل الشهادة.
 
 **--no-ciphersuites**
 > Skip cipher listing.

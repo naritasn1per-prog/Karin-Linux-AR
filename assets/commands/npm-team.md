@@ -40,7 +40,7 @@ manages organization teams
 > Delete an existing team (the developers team cannot be removed).
 
 **add** _@org:team_ _user_
-> Add a user to the given team.
+> إضافة مستخدم إلى الفريق المعطى.
 
 **rm** _@org:team_ _user_
 > Remove a user from the given team.

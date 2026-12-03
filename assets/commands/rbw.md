@@ -88,7 +88,7 @@ Unofficial Bitwarden CLI password manager
 > إضافة إدخال جديد.
 
 **edit** _NAME_
-> Modify an existing entry.
+> تعديل إدخال موجود.
 
 **remove** _NAME_
 > حذف إدخال.
@@ -109,7 +109,7 @@ Unofficial Bitwarden CLI password manager
 > إخراج حقل معين.
 
 **--folder** _FOLDER_
-> Restrict to a specific folder.
+> تقييد إلى مجلد معين.
 
 # DESCRIPTION
 

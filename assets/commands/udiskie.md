@@ -50,7 +50,7 @@ Enable **verbose** output
 > يستخدم ملف الإعدادات المحدّد
 
 **-C**, **--no-config**
-> Ignore all configuration files
+> تجاهل كل ملفات التهيئة
 
 **-a**, **--automount**
 > Enable automatic mounting of new devices (default)

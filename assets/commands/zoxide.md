@@ -50,7 +50,7 @@ Smarter cd command that learns directory habits
 > إضافة دليل إلى قاعدة البيانات
 
 **edit**
-> Edit database interactively
+> تحرير قاعدة البيانات بشكل تفاعلي
 
 **import** _file_
 > Import from autojump/z database
@@ -62,7 +62,7 @@ Smarter cd command that learns directory habits
 > Search database
 
 **remove** _path_
-> Remove directory from database
+> إزالة الدليل من قاعدة البيانات
 
 # PARAMETERS (query)
 

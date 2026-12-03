@@ -8,11 +8,11 @@ Display the dependency graph as a tree
 
 ```cargo tree```
 
-**Show inverted tree for package**
+**اعرض شجرة مقلوب لحزمة**
 
 ```cargo tree --invert [package]```
 
-**Show duplicate dependencies**
+**أظهر التبعيات المكررة**
 
 ```cargo tree --duplicates```
 

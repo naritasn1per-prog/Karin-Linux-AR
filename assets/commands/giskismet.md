@@ -16,7 +16,7 @@ wireless recon visualization tool for Kismet data
 
 ```giskismet -q "select * from wireless" -o [output.kml]```
 
-**Filter by encryption type**
+**تصفية حسب نوع التشفير**
 
 ```giskismet -x [data.netxml] --encryption [WPA]```
 

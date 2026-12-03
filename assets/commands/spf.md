@@ -8,7 +8,7 @@ Modern terminal file manager
 
 ```spf```
 
-**Open a specific directory**
+**افتح دليلًا محددًا**
 
 ```spf [/path/to/directory]```
 

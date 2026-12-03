@@ -24,7 +24,7 @@ GNU roff typesetting processor
 
 ```troff -w all [file]```
 
-**Format with compatibility mode**
+**تنسيق مع وضع التوافق**
 
 ```troff -C [file]```
 

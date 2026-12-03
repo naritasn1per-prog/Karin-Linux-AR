@@ -93,7 +93,7 @@ _PROMPT_
 > Bypass approvals and sandboxing. Dangerous.
 
 **resume**
-> Resume an interactive session.
+> استئناف جلسة تفاعلية.
 
 **fork**
 > Fork an interactive session.

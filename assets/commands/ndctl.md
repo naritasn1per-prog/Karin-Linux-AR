@@ -57,7 +57,7 @@ List namespace with **verbose information**
 > Enable a disabled namespace
 
 **disable-namespace**
-> Disable an active namespace
+> عطّل مساحة اسم نشطة
 
 **enable-region**
 > Enable a region

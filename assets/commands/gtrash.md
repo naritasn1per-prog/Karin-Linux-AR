@@ -53,7 +53,7 @@ Key features include directory size caching for fast browsing, restoration of co
 > أظهر ملخص حجم سلة المهملات
 
 **prune**
-> Remove old files from trash
+> إزالة الملفات القديمة من سلة المهملات
 
 **--day** _N_
 > Used with prune to specify age threshold in days

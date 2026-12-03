@@ -20,7 +20,7 @@ simulator for Cloudflare Workers
 
 ```miniflare [worker.js] --d1 [DB]```
 
-**With environment variables**
+**مع متغيرات البيئة**
 
 ```miniflare [worker.js] --env [.env]```
 

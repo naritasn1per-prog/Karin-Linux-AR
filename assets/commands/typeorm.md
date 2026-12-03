@@ -12,7 +12,7 @@ TypeORM database migration and entity CLI
 
 ```typeorm entity:create [path/to/entity/Name]```
 
-**Create an empty migration**
+**إنشاء هجرة فارغة**
 
 ```typeorm migration:create [path/to/migrations/Name]```
 
@@ -56,7 +56,7 @@ TypeORM database migration and entity CLI
 > Create a subscriber file.
 
 **migration:create** _PATH_
-> Create an empty migration.
+> خلق هجرة فارغة.
 
 **migration:generate** _PATH_
 > Generate a migration by comparing entities with the database schema (**-o** JavaScript output, **-p** pretty-print queries).
@@ -77,7 +77,7 @@ TypeORM database migration and entity CLI
 > Show the queries schema:sync would run.
 
 **schema:drop**
-> Drop the database schema.
+> إسقاط مخطط قاعدة البيانات.
 
 **query** _SQL_
 > Run an SQL query.

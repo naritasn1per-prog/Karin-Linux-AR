@@ -42,10 +42,10 @@ Rust ORM command-line interface
 > Create database and run migrations.
 
 **migration generate** _name_
-> Create new migration files.
+> إنشاء ملفات هجرة جديدة.
 
 **migration run**
-> Run all pending migrations.
+> تشغيل جميع الهجرات المعلقة.
 
 **migration revert**
 > Revert the latest migration.

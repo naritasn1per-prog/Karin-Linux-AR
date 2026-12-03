@@ -67,7 +67,7 @@ Lightweight YAML and JSON processor
 > Set exit status based on expression result.
 
 **--from-file** _file_
-> Load expression from a file.
+> تحميل التعبير من ملف.
 
 **-n**, **--null-input**
 > Don't read input; useful for creating new documents.

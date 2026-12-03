@@ -58,7 +58,7 @@ manage MaxCompute (ODPS) resources
 > Resource name to use instead of the file or table name. Not supported for jar and py.
 
 **comment** '_TEXT_'
-> Add a comment to the resource.
+> إضافة تعليق إلى المورد.
 
 **partition** (_SPEC_)
 > Add only the given partition of a table.

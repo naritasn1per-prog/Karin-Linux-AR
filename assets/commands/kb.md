@@ -32,7 +32,7 @@ Minimalist command line knowledge base manager
 
 ```kb delete "[title]"```
 
-**Export the knowledge base**
+**تصدير قاعدة المعرفة**
 
 ```kb export```
 

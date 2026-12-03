@@ -12,7 +12,7 @@ terminal UI for Kubernetes
 
 ```k9s -n [namespace]```
 
-**Start with specific context**
+**ابدأ بسياق محدد**
 
 ```k9s --context [context-name]```
 

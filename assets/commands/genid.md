@@ -33,7 +33,7 @@ random identifier and UUID generator
 > Generate UUID format.
 
 **--alphanumeric**
-> Use only letters and numbers.
+> استخدم الحروف والأرقام فقط.
 
 **--hex**
 > Hexadecimal output.

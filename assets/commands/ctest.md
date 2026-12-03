@@ -68,7 +68,7 @@ CMake test driver program
 > Only run previously failed tests.
 
 **-L** _label_
-> Run tests with specific label.
+> تشغيل الاختبارات مع تسمية محددة.
 
 **--output-on-failure**
 > Show output only for failed tests.

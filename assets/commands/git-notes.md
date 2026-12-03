@@ -78,7 +78,7 @@ Add metadata to commits
 > Merge notes from another notes ref.
 
 **get-ref**
-> Print the current notes ref.
+> طباعة الملاحظات الحالية المرجع.
 
 **-m** _MSG_
 > Use given message as the note text.

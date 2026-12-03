@@ -20,7 +20,7 @@ execute commands in a running container
 
 ```docker exec -e [VAR=value] [container] [command]```
 
-**Run in specific directory**
+**تشغيل في دليل محدد**
 
 ```docker exec -w [/path] [container] [command]```
 
@@ -31,7 +31,7 @@ execute commands in a running container
 # PARAMETERS
 
 **-d**, **--detach**
-> Run command in background.
+> تشغيل الأمر في الخلفية.
 
 **-i**, **--interactive**
 > Keep STDIN open.

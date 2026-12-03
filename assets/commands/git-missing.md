@@ -8,7 +8,7 @@ Show commits missing between branches
 
 ```git missing [branch]```
 
-**Compare two specific branches**
+**قارن بين فرعين محددين**
 
 ```git missing [branch1] [branch2]```
 

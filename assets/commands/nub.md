@@ -79,7 +79,7 @@ The companion **nubx** command runs package binaries from the registry or from l
 > إزالة حزمة من المشروع.
 
 **nub update**
-> Update project dependencies.
+> تحديث تبعيات المشروع.
 
 **nub node install** _version_
 > Download and provision a specific Node.js version.

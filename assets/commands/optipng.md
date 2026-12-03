@@ -57,7 +57,7 @@ The tool can also convert other formats (BMP, GIF, TIFF) to optimized PNG.
 > Dry run, don't modify.
 
 **-out** _file_
-> Output to different file.
+> إخراج إلى ملفّ مختلف.
 
 **-dir** _directory_
 > مجلد المخرجات.

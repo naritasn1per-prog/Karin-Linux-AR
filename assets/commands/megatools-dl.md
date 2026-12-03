@@ -36,7 +36,7 @@ Download files into a **specific directory**
 > Limit download bandwidth
 
 **--no-progress**
-> Disable progress indicator
+> عطّل مؤشر التقدّم
 
 **--print-names**
 > Print downloaded file names to stdout

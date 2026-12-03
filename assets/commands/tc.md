@@ -49,7 +49,7 @@ Add packet **loss**
 > Add a new traffic control policy
 
 **delete**
-> Remove traffic control policy
+> إزالة سياسة مراقبة حركة المرور
 
 **change**
 > Modify existing policy

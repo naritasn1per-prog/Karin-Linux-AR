@@ -63,7 +63,7 @@ lists available printers and printer drivers known to CUPS
 > Connect to CUPS server.
 
 **--timeout** _SECONDS_
-> Timeout for device discovery.
+> مهلة لاكتشاف الجهاز.
 
 # DESCRIPTION
 

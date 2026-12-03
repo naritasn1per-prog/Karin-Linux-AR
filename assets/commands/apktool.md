@@ -59,7 +59,7 @@ After modifications, apktool can rebuild the APK, which then needs to be signed 
 > Force overwrite existing files
 
 **--frame-path** _dir_
-> Framework files directory
+> دليل ملفات إطار العمل
 
 **-p** _dir_, **--frame-path** _dir_
 > Store/load framework files

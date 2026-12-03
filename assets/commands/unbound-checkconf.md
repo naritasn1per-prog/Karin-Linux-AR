@@ -12,7 +12,7 @@ Validate Unbound DNS configuration files
 
 ```unbound-checkconf [/etc/unbound/unbound.conf]```
 
-**Print specific option value**
+**طباعة قيمة خيار محددة**
 
 ```unbound-checkconf -o [verbosity]```
 

@@ -8,7 +8,7 @@ Handle alert deduplication, grouping, and routing for Prometheus
 
 ```alertmanager --config.file=[alertmanager.yml]```
 
-**Start with custom storage path**
+**ابدأ بمسار تخزين مخصص**
 
 ```alertmanager --config.file=[alertmanager.yml] --storage.path=[/var/lib/alertmanager]```
 

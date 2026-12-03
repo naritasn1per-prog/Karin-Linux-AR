@@ -8,7 +8,7 @@ converts and transforms raster data
 
 ```gdal_translate [input.tif] [output.png]```
 
-**Convert with specific format**
+**تحويل مع تنسيق معين**
 
 ```gdal_translate -of GTiff [input.png] [output.tif]```
 

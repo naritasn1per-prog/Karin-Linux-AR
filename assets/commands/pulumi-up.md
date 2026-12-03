@@ -40,7 +40,7 @@ Deploy infrastructure changes
 > Show detailed diff.
 
 **--target** _urn_
-> Update specific resources.
+> تحديث موارد محددة.
 
 **--refresh**
 > Refresh before update.

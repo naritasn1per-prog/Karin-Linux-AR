@@ -8,7 +8,7 @@ command-line interface for automatic bug reporting
 
 ```abrt-cli list```
 
-**List only unreported problems**
+**قائمة فقط المشاكل غير المبلغ عنها**
 
 ```abrt-cli list -n```
 

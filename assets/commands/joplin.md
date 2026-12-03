@@ -83,7 +83,7 @@ open-source note-taking application supporting Markdown
 > Export data (supports jex, md, raw, md_frontmatter formats).
 
 **ren** _item_ _name_
-> Rename a note or notebook.
+> إعادة تسمية ملاحظة أو دفتر ملاحظات.
 
 **cp** _note_ [_notebook_]
 > Duplicate a note to a notebook.

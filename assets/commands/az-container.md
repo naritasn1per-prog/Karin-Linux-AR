@@ -4,7 +4,7 @@ Manage Azure Container Instances
 
 # TLDR
 
-**Create a container instance**
+**إنشاء مثيل حاوية**
 
 ```az container create -g [resource-group] --name [container-name] --image [image:tag] --cpu [1] --memory [1]```
 

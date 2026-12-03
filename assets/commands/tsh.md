@@ -53,7 +53,7 @@ Teleport unified infrastructure access client
 > End session and remove credentials.
 
 **status**
-> Show current login status.
+> اعرض حالة الولوج الحالية.
 
 **ls**
 > List available SSH servers.

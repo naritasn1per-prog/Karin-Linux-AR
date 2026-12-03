@@ -71,7 +71,7 @@ interact with container registries without Docker
 > List repositories in registry
 
 **auth**
-> Manage registry authentication
+> إدارة مصادقة السجل
 
 **append**
 > Append layers to image

@@ -47,7 +47,7 @@ modern Python project manager
 > Run command in environment.
 
 **shell**
-> Enter project environment.
+> أدخل بيئة المشروع.
 
 **env** _subcommand_
 > Manage environments.

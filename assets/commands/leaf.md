@@ -55,7 +55,7 @@ Command-line tool for scaffolding and managing Leaf PHP projects
 > Open an interactive REPL bound to the current Leaf application context.
 
 **test**
-> Run the project test suite.
+> تشغيل جناح اختبار المشروع.
 
 **deploy**
 > Trigger a deployment for the current project (depends on configured driver).

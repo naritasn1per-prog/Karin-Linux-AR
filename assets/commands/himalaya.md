@@ -49,7 +49,7 @@ It supports multiple backends including **IMAP**, **SMTP**, **Maildir**, and **N
 # PARAMETERS
 
 **-a**, **--account** _name_
-> Use a specific email account.
+> استخدم حساب بريد إلكتروني محدد.
 
 **envelope list**
 > List email envelopes in the current folder.
@@ -76,7 +76,7 @@ It supports multiple backends including **IMAP**, **SMTP**, **Maildir**, and **N
 > List mail folders.
 
 **folder create** _name_
-> Create a new mail folder.
+> أنشئ مجلد بريد جديد.
 
 **attachment download** _id_
 > Download attachments from a message.

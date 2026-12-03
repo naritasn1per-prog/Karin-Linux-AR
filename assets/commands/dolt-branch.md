@@ -68,7 +68,7 @@ List, create, or delete database branches
 > إعادة تسمية فرع.
 
 **-c**, **--copy**
-> Copy a branch to a new name.
+> انسخ فرعاً إلى اسم جديد.
 
 **-f**, **--force**
 > Reset a branch to a start point even if it already exists, force rename/copy even if the target name exists, or allow deleting an unmerged branch.

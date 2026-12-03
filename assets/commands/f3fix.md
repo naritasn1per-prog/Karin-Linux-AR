@@ -26,7 +26,7 @@ _DEVICE_
 > Block device to fix (e.g., /dev/sdb).
 
 **--last-sec** _SECTOR_
-> Set last usable sector number.
+> تعيين آخر رقم قطاع قابل للاستخدام.
 
 **--help**
 > يعرض معلومات المساعدة.

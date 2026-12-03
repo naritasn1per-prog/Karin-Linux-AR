@@ -114,7 +114,7 @@ React-based static site generator
 > Turn on verbose output.
 
 **--no-color**
-> Turn off the color in output.
+> إيقاف تشغيل اللون في الإخراج.
 
 **--json**
 > Turn on the JSON logger.
