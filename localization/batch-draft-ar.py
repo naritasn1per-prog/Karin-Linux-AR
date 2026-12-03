@@ -121,11 +121,16 @@ def engine(model, workers, token_budget, beam):
         if marian_eos:
             for tokens in encoded:
                 tokens.append(config.get("eos_token", "</s>"))
+        # Avoid letting a short fragment generate a very long repetition. A result
+        # at the decoding ceiling is treated as incomplete and sent to fallback.
+        maximum = min(512, max(24, max(map(len, encoded)) * 3 + 8))
         output = translator.translate_batch(
             encoded, max_batch_size=token_budget, batch_type="tokens", beam_size=beam,
-            max_input_length=0, max_decoding_length=512, asynchronous=True,
+            max_input_length=0, max_decoding_length=maximum, asynchronous=True,
         )
-        return [decoder.decode(result.result().hypotheses[0]).strip() for result in output]
+        results = [entry.result().hypotheses[0] for entry in output]
+        return [decoder.decode(tokens).strip() if len(tokens) < maximum else "" for tokens in results]
+
 
     return translate
 
