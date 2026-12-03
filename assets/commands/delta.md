@@ -101,7 +101,7 @@ _FILE1_ _FILE2_
 > Number of spaces to replace tab characters with (default: 4).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

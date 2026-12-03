@@ -64,7 +64,7 @@ _FILES_
 > Add directories to the source file search path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -84,7 +84,7 @@ Modernized self-contained LaTeX engine
 > Config file.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-X** _SUBCOMMAND_
 > Activate V2 CLI (build, compile, new, init, dump, show, watch).

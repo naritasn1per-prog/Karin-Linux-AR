@@ -45,7 +45,7 @@ Clang static analyzer build integration tool
 > Open results in browser.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-enable-checker** _CHECKER_
 > Enable checker.

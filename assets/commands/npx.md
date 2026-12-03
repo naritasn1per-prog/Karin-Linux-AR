@@ -57,7 +57,7 @@ _ARGS_
 > Automatically confirm prompts.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

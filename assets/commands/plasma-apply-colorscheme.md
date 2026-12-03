@@ -37,7 +37,7 @@ Display **help**
 > Name of the color scheme to apply
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

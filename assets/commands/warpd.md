@@ -52,7 +52,7 @@ Use a custom **config** file
 > Print all configurable options.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-c**, **--config** _file_
 > Use the provided config file (use - for stdin).

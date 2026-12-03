@@ -39,7 +39,7 @@ Print **partition information**
 # PARAMETERS
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-l**, **--list**
 > List partition layout on all block devices.
@@ -57,7 +57,7 @@ Print **partition information**
 > Auto-answer "fix" to exceptions in script mode.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-a**, **--align** _TYPE_
 > Set alignment for new partitions (none, cylinder, minimal, optimal).

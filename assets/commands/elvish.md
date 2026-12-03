@@ -51,7 +51,7 @@ _SCRIPT_
 > Print the Elvish version and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -72,10 +72,10 @@ command-line tool for writing ID3 tags to MP3 files
 > Set comment description.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

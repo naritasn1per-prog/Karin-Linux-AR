@@ -69,7 +69,7 @@ compiles Node
 > Quiet mode.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

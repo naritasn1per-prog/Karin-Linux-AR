@@ -27,7 +27,7 @@ generates shell completion scripts
 # PARAMETERS
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -44,10 +44,10 @@ Display images inline in the terminal
 > Do not stretch the image to fill the available space.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

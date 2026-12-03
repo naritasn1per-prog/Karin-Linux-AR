@@ -42,7 +42,7 @@ installs the HP proprietary plugin
 > Force reinstall.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

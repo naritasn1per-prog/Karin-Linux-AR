@@ -23,7 +23,7 @@ displays the current host's unique identifier as a 32-bit hexadecimal value
 # PARAMETERS
 
 **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > Display version and exit.

@@ -42,7 +42,7 @@ Changelogs are maintained by package maintainers and provide insight into what h
 > Show only new entries for available upgrades
 
 **--help-cmd**
-> Display help
+> يعرض المساعدة
 
 # CAVEATS
 

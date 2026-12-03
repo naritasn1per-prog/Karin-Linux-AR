@@ -76,7 +76,7 @@ _wpid_
 > With **--gdb**, run the gdb front end in a new **xterm** window. Ignored if **--no-start** is set.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

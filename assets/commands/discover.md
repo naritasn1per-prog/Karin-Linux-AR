@@ -37,7 +37,7 @@ _TYPE_
 > List available device types.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--data-version** _VERSION_
 > Output data format version.
@@ -46,7 +46,7 @@ _TYPE_
 > Output format (human, data, etc.).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

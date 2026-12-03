@@ -103,7 +103,7 @@ windows password cracker that uses rainbow tables to recover passwords from LM
 > Display debugging information
 
 **-h**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 

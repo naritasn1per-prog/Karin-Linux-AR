@@ -62,7 +62,7 @@ The system supports multiple languages and voices, and can be extended with new 
 > Heap size in bytes.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # RELATED COMMANDS
 

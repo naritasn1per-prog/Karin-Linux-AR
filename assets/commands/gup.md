@@ -67,7 +67,7 @@ Update binaries installed by "go install" in parallel
 > Generate shell completion scripts.
 
 **version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-e**, **--exclude** _list_
 > Comma-separated list of binaries to skip during update.

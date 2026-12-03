@@ -73,7 +73,7 @@ Generate a default **configuration file**
 > Print debug traces.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
 > Print the help message.

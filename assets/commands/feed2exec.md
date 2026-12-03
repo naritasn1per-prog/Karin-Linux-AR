@@ -49,7 +49,7 @@ RSS/Atom feed automation tool
 > Configuration file path.
 
 **--verbose**, **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--debug**
 > Debug output.

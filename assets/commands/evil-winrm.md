@@ -89,7 +89,7 @@ penetration testing shell for WinRM
 > Log the WinRM session.
 
 **-n**, **--no-colors**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-N**, **--no-rpath-completion**
 > Disable remote path completion.
@@ -98,10 +98,10 @@ penetration testing shell for WinRM
 > Specify connection user-agent (default Microsoft WinRM Client).
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

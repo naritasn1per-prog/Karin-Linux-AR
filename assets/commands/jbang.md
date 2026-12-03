@@ -53,7 +53,7 @@ runs Java programs as scripts without build tools
 > Use specific Java version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

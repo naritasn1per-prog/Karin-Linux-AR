@@ -49,10 +49,10 @@ graphical client for the Soulseek peer-to-peer file sharing network
 > Rescan shared files.
 
 **--version**, **-v**
-> Show version.
+> يعرض الإصدار.
 
 **--help**, **-h**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

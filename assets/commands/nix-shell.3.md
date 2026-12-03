@@ -65,7 +65,7 @@ _PATH_
 > Add a path to the Nix expression search path.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

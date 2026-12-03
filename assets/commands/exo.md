@@ -72,7 +72,7 @@ _COMMAND_
 > Print CLI version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -49,7 +49,7 @@ The tool queries the local network using multicast DNS rather than traditional u
 > Resolve to IPv6 addresses only
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # CAVEATS
 

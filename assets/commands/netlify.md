@@ -64,7 +64,7 @@ _COMMAND_
 > Link to site.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

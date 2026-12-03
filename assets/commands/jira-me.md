@@ -34,7 +34,7 @@ prints the configured Jira user
 > Read the login from an alternative config file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -61,7 +61,7 @@ command-line work hours tracker
 > Clear all recorded data.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -44,7 +44,7 @@ Analytics and monitoring visualization platform
 > PID file path.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

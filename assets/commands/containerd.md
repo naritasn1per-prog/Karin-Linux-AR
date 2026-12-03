@@ -56,10 +56,10 @@ industry-standard container runtime daemon
 > Output the current configuration.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -91,10 +91,10 @@ Server-side data processing pipeline for ingesting, transforming, and shipping d
 > Directory containing logstash.yml.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

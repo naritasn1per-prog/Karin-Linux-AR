@@ -59,7 +59,7 @@ Configure using a **console dialog** instead of a GUI
 > Print the localized description of an input method.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

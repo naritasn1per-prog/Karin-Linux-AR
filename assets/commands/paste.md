@@ -46,10 +46,10 @@ The tool is useful for combining data from different sources into columnar forma
 > Use NUL as line delimiter.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # CAVEATS
 

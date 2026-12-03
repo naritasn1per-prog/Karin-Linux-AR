@@ -51,7 +51,7 @@ minecraft server management CLI
 > Read or modify mcli/server configuration.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

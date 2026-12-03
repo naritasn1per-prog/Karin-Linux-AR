@@ -43,7 +43,7 @@ provides mouse accessibility features for GNOME
 > Enable/disable animations.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

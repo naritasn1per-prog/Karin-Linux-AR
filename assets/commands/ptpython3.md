@@ -47,7 +47,7 @@ _FILE_
 > Use the specified file for input history.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

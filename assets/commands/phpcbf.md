@@ -86,7 +86,7 @@ _FILES_
 > List installed coding standards.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

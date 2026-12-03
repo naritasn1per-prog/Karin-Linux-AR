@@ -39,7 +39,7 @@ _TARGET_
 > VNC port (default: 5900).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

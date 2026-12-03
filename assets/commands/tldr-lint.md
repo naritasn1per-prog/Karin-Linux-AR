@@ -31,7 +31,7 @@ Validate TLDR page formatting
 # PARAMETERS
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-f** _FORMAT_
 > Output format.
@@ -40,10 +40,10 @@ Validate TLDR page formatting
 > Ignore rules.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

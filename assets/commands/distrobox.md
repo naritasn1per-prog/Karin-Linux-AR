@@ -61,7 +61,7 @@ Run Linux distributions in containers with host integration
 > Upgrade one or more containers.
 
 **--help**, **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--root**
 > Run distrobox as root (using sudo/doas).

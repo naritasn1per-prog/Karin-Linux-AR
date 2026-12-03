@@ -49,7 +49,7 @@ Undo files are created when these tools are run with the -z option. The undo fil
 > Byte offset of the filesystem within the device or image file
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-z** _file_
 > Write a new undo file recording the blocks this undo operation overwrites

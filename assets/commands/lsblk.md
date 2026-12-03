@@ -108,7 +108,7 @@ Show a partition's **parents** instead of its children
 > Don't print holder devices or slaves (show only top-level devices)
 
 **-J, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-S, --scsi**
 > Output SCSI device information

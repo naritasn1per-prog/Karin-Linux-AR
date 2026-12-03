@@ -53,7 +53,7 @@ runs K3s Kubernetes clusters in Docker
 > Port mapping.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

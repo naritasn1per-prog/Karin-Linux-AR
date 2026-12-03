@@ -39,7 +39,7 @@ _NAME_
 > Set the SELinux or SMACK security context to the specified value.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Output version information.

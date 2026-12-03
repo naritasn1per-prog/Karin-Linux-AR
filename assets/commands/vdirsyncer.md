@@ -47,10 +47,10 @@ Synchronize calendars and contacts
 > Use alternative config file.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

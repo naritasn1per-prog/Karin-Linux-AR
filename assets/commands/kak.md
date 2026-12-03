@@ -53,7 +53,7 @@ _FILE_
 > Session name.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

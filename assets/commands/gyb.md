@@ -62,7 +62,7 @@ command-line tool for backing up and restoring Gmail
 > Use Google Service Account authentication.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

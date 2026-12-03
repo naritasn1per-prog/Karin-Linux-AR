@@ -26,7 +26,7 @@ Connect to hosts on **specific ports**
 > Open hosts associated with named alias from configuration
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-V, --version**
 > Output version information and exit

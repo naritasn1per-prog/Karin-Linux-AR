@@ -137,7 +137,7 @@ The host directory is mounted at the same absolute path inside the sandbox. That
 > Check the local installation.
 
 **version**
-> Print the version.
+> يطبع الإصدار.
 
 **completion** _shell_
 > Print a shell completion script.

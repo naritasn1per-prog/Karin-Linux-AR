@@ -39,7 +39,7 @@ Modify torrent file metadata
 > Show current trackers.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

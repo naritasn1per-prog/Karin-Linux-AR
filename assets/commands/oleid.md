@@ -39,7 +39,7 @@ analyze Microsoft Office documents to detect potential security issues
 > Set log level (DEBUG, INFO, WARNING, ERROR, CRITICAL).
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

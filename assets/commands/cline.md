@@ -82,7 +82,7 @@ Model-agnostic AI coding agent for the terminal
 > Show detailed output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # SUBCOMMANDS
 

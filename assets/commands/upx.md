@@ -80,7 +80,7 @@ Ultimate Packer for eXecutables
 > Quiet mode.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--no-backup**
 > Don't create backup.

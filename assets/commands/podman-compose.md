@@ -98,7 +98,7 @@ Run multi-container applications with Podman
 > Print the Podman commands that would be executed without running them.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

@@ -67,7 +67,7 @@ Generate graph and **render to PNG** image
 > Use 90-degree angles for edges
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

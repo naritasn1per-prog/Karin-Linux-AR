@@ -56,7 +56,7 @@ java HotSpot Serviceability Agent debugger
 > Core dump file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

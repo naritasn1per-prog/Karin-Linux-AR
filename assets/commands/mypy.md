@@ -72,7 +72,7 @@ _FILES_
 > Use specific mypy configuration file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

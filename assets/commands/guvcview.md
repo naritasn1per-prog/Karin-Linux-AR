@@ -89,10 +89,10 @@ GTK+ webcam viewer and capture application
 > Set verbosity level (default: 0).
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 # DESCRIPTION
 

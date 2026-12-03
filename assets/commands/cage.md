@@ -44,10 +44,10 @@ Display **help**
 > Rotate the output (0, 90, 180, 270 degrees)
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--**
 > Separator for application arguments

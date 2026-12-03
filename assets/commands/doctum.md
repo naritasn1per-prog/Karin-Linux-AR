@@ -75,10 +75,10 @@ _CONFIG-FILE_
 > Print errors for frozen versions.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

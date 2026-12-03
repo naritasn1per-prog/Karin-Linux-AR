@@ -94,10 +94,10 @@ GNU Windows resource compiler
 > Enable verbose mode.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

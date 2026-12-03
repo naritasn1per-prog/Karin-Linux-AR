@@ -38,7 +38,7 @@ Import quilt patches to commits
 > Pass -b flag to git mailinfo to keep non-patch content in the commit message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

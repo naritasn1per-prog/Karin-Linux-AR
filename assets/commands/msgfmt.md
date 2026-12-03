@@ -37,7 +37,7 @@ compiles message catalog files from human-readable PO format to binary MO
 > Check for errors.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--statistics**
 > Show translation statistics.

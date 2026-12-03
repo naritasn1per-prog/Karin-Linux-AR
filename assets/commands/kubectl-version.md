@@ -40,7 +40,7 @@ shows client and server versions
 > Short output format.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

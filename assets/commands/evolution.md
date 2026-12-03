@@ -49,7 +49,7 @@ GNOME personal information management application
 > Start in express mode.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

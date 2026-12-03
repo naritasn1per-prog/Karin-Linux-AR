@@ -49,7 +49,7 @@ _RESOURCE_
 > Cluster zone.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

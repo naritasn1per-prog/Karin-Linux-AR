@@ -70,10 +70,10 @@ _COMMAND_
 > Run user commands (postCreateCommand, etc.) in the container.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

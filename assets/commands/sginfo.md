@@ -90,7 +90,7 @@ Access SCSI device mode page information
 > Replace mode page values from input file.
 
 **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

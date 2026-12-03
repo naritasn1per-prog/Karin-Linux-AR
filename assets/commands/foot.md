@@ -58,10 +58,10 @@ Display **version**
 > Override font from config
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-v**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

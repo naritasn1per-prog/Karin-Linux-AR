@@ -39,10 +39,10 @@ Layer 2 network protocol attack framework
 # PARAMETERS
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 **-V**, **--Version**
-> Show version
+> يعرض الإصدار
 
 **-G**
 > Start GTK graphical interface

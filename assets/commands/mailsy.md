@@ -56,7 +56,7 @@ _COMMAND_
 > Show current address.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

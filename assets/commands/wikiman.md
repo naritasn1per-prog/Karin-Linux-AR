@@ -75,10 +75,10 @@ Offline documentation search engine
 > Print widget code for the specified shell (bash, zsh, fish) and exit.
 
 **-v**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # SOURCES
 

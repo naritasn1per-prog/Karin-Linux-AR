@@ -104,10 +104,10 @@ standalone X11 compositor for shadows, transparency, blur, and fades
 > Write logs to _FILE_ instead of stderr.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

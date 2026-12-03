@@ -54,7 +54,7 @@ Open Text Summarizer for automatic text condensation
 > Specify a custom dictionary/language file for stop-word filtering
 
 **-v**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-?**, **--help**
 > Display help/usage information

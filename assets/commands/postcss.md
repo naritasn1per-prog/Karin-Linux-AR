@@ -63,7 +63,7 @@ Transform CSS with JavaScript plugins
 > Disable source maps.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

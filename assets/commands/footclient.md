@@ -63,10 +63,10 @@ client for foot terminal server
 > Detach from server immediately (don't wait for window close).
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

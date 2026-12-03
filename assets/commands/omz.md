@@ -103,7 +103,7 @@ Oh My Zsh management CLI
 > Launch a terminal screensaver (aquarium by default).
 
 **help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

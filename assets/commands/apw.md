@@ -53,7 +53,7 @@ CLI for Apple Passwords on macOS
 > List OTP secrets in JSON format, optionally filtered by domain
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V**, **--version**
 > Show version number

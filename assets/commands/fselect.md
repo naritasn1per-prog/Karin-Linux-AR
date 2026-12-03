@@ -49,7 +49,7 @@ _CONDITIONS_
 > Limit output count.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

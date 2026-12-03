@@ -46,7 +46,7 @@ _SERVER_
 > Run in background.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

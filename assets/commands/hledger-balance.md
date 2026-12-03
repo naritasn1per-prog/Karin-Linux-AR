@@ -59,7 +59,7 @@ _PATTERNS_
 > Limit account depth.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

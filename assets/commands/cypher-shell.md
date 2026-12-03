@@ -75,10 +75,10 @@ Neo4j Cypher query language shell
 > Change the user password and exit.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

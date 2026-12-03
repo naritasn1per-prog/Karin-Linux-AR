@@ -60,7 +60,7 @@ open-source crypto trading bot framework
 > Run without the CLI interface.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

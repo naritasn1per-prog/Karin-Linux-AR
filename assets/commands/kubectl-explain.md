@@ -40,7 +40,7 @@ _RESOURCE_
 > Explain specific API version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -51,7 +51,7 @@ _OUTPUT_
 > Video bitrate in bits per second.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

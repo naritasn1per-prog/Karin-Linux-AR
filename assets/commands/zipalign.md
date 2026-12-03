@@ -49,7 +49,7 @@ Optimize Android APK file alignment
 > Recompress using Zopfli for smaller file size (slower).
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 _alignment_
 > Byte alignment boundary. Always use **4** for APK files.

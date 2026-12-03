@@ -52,7 +52,7 @@ PBM to ZjStream converter for HP and Minolta printers
 > Page dimensions in pixels (default 10200x6600).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

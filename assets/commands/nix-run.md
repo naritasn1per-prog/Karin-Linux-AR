@@ -40,7 +40,7 @@ _ARGS_
 > Allow impure evaluation.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

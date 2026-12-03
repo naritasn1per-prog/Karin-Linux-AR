@@ -44,7 +44,7 @@ Leave the **running policy untouched**, so the change applies on the next reload
 > Automatically overwrites the profile without prompting the user
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

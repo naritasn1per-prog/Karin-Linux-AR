@@ -22,10 +22,10 @@ _URL_
 > Website URL or domain to check. A missing http:// scheme is added automatically.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

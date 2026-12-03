@@ -56,7 +56,7 @@ ImageMagick utility for capturing X Window screenshots
 > Suppress progress monitor.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -97,7 +97,7 @@ transport simulation
 > Do not automatically save the configuration on exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

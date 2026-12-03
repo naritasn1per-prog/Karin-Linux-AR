@@ -28,7 +28,7 @@ Attach by **process name**
 > List PIDs that can be attached
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **pid**
 > Process ID to attach

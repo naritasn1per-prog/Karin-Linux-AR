@@ -102,7 +102,7 @@ pass provides a simple, Unix-philosophy approach to password management, using e
 > Show usage information.
 
 **version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-c**, **--clip**
 > Copy to clipboard instead of displaying.

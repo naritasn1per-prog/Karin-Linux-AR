@@ -67,10 +67,10 @@ Retrieve data from Zabbix agents
 > Full path to file containing the private key.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

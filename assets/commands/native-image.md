@@ -79,7 +79,7 @@ high-performance JDK with ahead-of-time native compilation and polyglot support
 > Generate diagnostic information.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # GU COMMANDS
 

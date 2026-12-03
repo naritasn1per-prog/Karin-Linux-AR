@@ -80,7 +80,7 @@ command-line interface for the Dart programming language
 # PARAMETERS
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Display the Dart SDK version.

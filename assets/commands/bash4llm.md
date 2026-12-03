@@ -86,10 +86,10 @@ Bash-first CLI wrapper for OpenAI-compatible LLM APIs
 > Print active configuration or run system checks.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

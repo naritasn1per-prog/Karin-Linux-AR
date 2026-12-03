@@ -40,7 +40,7 @@ TUI goroutine monitor for Go applications
 > Enable debug logging and write diagnostics to the given file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

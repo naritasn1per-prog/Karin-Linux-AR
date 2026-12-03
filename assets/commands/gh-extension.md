@@ -52,7 +52,7 @@ extend CLI functionality with community plugins
 > Apply to all extensions (upgrade).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -38,7 +38,7 @@ _UCM-FILES_
 > Perl interpreter path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

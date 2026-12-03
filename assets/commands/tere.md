@@ -31,10 +31,10 @@ Terminal file explorer for fast directory navigation
 # PARAMETERS
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 **-f**, **--filter-search**
 > Show only items matching current search query.

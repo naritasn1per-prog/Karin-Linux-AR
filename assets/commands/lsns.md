@@ -51,7 +51,7 @@ List **persistent** namespaces only
 > Use list output format
 
 **-J, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-r, --raw**
 > Use raw output format

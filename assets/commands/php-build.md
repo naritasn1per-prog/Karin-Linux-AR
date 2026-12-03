@@ -30,7 +30,7 @@ builds PHP versions from source for use with phpenv or standalone
 > List available versions.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-i** _file_
 > Read custom definitions.

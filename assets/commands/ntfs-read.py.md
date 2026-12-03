@@ -39,7 +39,7 @@ _PATH_
 > Write output to the specified file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -46,7 +46,7 @@ fast and powerful Git hooks manager written in Go
 > Print merged configuration.
 
 **version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -56,7 +56,7 @@ waits for filesystem events using Linux's inotify interface
 > Suppress non-essential output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

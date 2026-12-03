@@ -50,7 +50,7 @@ _COMMAND_
 > Set up authentication.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

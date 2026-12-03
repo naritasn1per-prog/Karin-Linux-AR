@@ -43,7 +43,7 @@ Bulk rename specific **files**
 > X display to use.
 
 **-V, --version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h, --help**
 > Display help information and exit.

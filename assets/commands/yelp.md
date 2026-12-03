@@ -38,7 +38,7 @@ GNOME desktop help browser
 > Display help options.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # URI SCHEMES
 

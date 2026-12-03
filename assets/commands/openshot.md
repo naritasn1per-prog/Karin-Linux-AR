@@ -30,10 +30,10 @@ _FILE_
 > One or more project (.osp) or media files to open at startup.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **--debug**
 > Enable verbose debug logging to stdout.

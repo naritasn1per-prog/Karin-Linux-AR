@@ -31,7 +31,7 @@ combine 32-bit and 64-bit EFI binaries
 > Print verbose messages.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -83,7 +83,7 @@ Put a space to **sleep** or wake it up
 > Reset a user's password.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

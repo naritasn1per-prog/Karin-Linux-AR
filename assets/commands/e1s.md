@@ -63,7 +63,7 @@ AWS ECS terminal dashboard (like k9s for ECS)
 > Display version and exit.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

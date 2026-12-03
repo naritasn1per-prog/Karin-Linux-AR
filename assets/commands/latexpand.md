@@ -87,7 +87,7 @@ Flatten LaTeX source by expanding \input and \include directives
 > Specify output file encoding using PerlIO syntax.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

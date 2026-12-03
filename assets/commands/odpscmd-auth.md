@@ -45,7 +45,7 @@ manages MaxCompute authentication for the odpscmd console
 > Alibaba Cloud access key secret.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -72,7 +72,7 @@ Restore NuGet package dependencies for a .NET project
 > Verbosity: q[uiet], m[inimal], n[ormal], d[etailed], diag[nostic].
 
 **-?**, **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

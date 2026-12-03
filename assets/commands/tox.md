@@ -67,7 +67,7 @@ Automate Python testing across versions
 > Skip environments without interpreter.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
 > Quiet output.

@@ -82,7 +82,7 @@ backs up and restores video game save data
 > Use custom config file.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

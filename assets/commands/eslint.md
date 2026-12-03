@@ -69,7 +69,7 @@ _FILES_
 > Lint source read from standard input.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

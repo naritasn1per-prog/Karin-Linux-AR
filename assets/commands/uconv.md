@@ -80,10 +80,10 @@ ICU character encoding converter and transliterator
 > Display extra informative messages during execution.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

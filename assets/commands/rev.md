@@ -30,10 +30,10 @@ Reverse characters in each line
 > Use NUL character as line terminator instead of newline
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

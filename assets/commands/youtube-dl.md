@@ -103,7 +103,7 @@ Download videos from YouTube and other sites
 > Print debug information.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

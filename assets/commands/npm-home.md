@@ -26,7 +26,7 @@ _PACKAGES_
 > Package names.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

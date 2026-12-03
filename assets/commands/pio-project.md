@@ -38,7 +38,7 @@ inspects PlatformIO project configuration and metadata
 > Project directory.
 
 **--json-output**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

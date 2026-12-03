@@ -48,10 +48,10 @@ Terminal dashboard for Docker container monitoring
 > Configuration file path
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

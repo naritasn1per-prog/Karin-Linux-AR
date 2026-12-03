@@ -34,10 +34,10 @@ Grow filesystem to fill partition
 > Just print what would be done.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

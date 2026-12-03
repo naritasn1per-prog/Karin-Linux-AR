@@ -76,7 +76,7 @@ _RECIPIENTS_
 > Print header summary and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -54,10 +54,10 @@ _PATH_
 > Output symlink name.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

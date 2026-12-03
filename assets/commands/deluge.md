@@ -56,7 +56,7 @@ _UI_
 > Quieten logging output (same as loglevel none).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

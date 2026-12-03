@@ -89,7 +89,7 @@ CPU-only OCR for screenshots, images, and webpages
 > Download the pinned model files, write a fresh checksum manifest, and exit.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

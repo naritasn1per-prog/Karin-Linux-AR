@@ -88,7 +88,7 @@ _MBOX_
 > Run interactively.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -154,7 +154,7 @@ Node.js process daemon and monitor
 > Print the current version.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

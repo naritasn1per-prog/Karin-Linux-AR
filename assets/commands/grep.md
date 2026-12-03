@@ -111,7 +111,7 @@ _FILES_
 > Highlight matches.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

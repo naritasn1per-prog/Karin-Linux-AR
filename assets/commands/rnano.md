@@ -39,7 +39,7 @@ View files in read-only nano editor
 > View mode (default).
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

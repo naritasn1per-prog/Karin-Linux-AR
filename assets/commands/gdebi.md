@@ -54,10 +54,10 @@ Display **version**
 > Simulate only and print the packages to install and remove in apt-get compatible form
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

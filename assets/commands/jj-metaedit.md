@@ -71,7 +71,7 @@ _REVSETS_
 > Rewrite the commit even if no other metadata changed. Always refreshes committer name, email, and timestamp.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 # DESCRIPTION
 

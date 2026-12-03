@@ -102,7 +102,7 @@ high-performance L4/L7 proxy and service mesh data plane
 > Write the admin address and port to the given path after binding.
 
 **--version**, **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**, **-h**
 > Show help message.

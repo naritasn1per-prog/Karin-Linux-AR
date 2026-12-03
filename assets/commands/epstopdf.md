@@ -96,13 +96,13 @@ The tool handles bounding box calculations, font embedding, and produces PDF out
 > Suppress or show output messages.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # CAVEATS
 

@@ -45,7 +45,7 @@ classic static analysis tool for C programs
 > Portable C checking.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

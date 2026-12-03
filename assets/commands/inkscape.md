@@ -89,7 +89,7 @@ professional vector graphics editor
 > Page number to import from multi-page PDF (starting from 1).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

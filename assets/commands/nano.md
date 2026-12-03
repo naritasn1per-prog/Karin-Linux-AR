@@ -60,7 +60,7 @@ _FILE_
 > Tab size.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

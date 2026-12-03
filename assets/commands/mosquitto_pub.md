@@ -56,7 +56,7 @@ publishes messages to an MQTT broker
 > Retain message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

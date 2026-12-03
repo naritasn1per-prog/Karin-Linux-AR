@@ -40,10 +40,10 @@ _MAPFILE_
 > Apply the change to the named console device (default: current TTY).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > Print usage and exit.

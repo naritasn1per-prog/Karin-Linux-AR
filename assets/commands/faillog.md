@@ -49,7 +49,7 @@ login failure tracking and management
 > Show failures within N days.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

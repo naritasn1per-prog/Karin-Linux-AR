@@ -71,10 +71,10 @@ Convert **DocBook XML** with the XSL stylesheets instead
 > Disable an error type.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -103,10 +103,10 @@ Install a package without prompts, keeping build files
 > Test a package from a pull request prior to merging.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-x**, **--debug**
 > Enable debug output. Must be the first argument.

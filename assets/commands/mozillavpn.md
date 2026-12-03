@@ -53,7 +53,7 @@ _COMMAND_
 > List available servers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

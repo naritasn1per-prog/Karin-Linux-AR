@@ -39,7 +39,7 @@ Dead simple secure password generator
 > Score entropy and flag weak password choices.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

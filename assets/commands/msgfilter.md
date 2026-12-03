@@ -42,7 +42,7 @@ _FILTER-COMMAND_
 > Filter msgid instead of msgstr.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

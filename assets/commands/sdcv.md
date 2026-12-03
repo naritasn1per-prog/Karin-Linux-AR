@@ -72,7 +72,7 @@ Console dictionary using StarDict format
 > Display version and exit.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

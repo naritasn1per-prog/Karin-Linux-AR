@@ -35,7 +35,7 @@ _ARGUMENTS_
 > Command arguments.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Output version information.

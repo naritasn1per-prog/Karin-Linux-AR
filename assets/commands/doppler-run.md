@@ -72,7 +72,7 @@ execute commands with injected secrets
 > Exit with a 0 status code when the command is interrupted (SIGINT).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -42,7 +42,7 @@ OAuth2 CLI client
 > Requested scopes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

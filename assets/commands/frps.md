@@ -45,7 +45,7 @@ _COMMAND_
 > Verify configuration file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

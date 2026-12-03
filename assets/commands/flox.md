@@ -55,7 +55,7 @@ _COMMAND_
 > Publish environment.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

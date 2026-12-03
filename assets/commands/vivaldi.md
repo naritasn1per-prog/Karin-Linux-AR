@@ -49,7 +49,7 @@ Customizable Chromium-based web browser
 > Use a custom user data directory.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

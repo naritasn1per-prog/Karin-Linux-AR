@@ -47,7 +47,7 @@ _PACKAGES_
 > Check existence.
 
 **--modversion**
-> Show version.
+> يعرض الإصدار.
 
 **--list-all**
 > List packages.

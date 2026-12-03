@@ -22,13 +22,13 @@ Upload patches to IMAP drafts folder
 > Use libcurl for IMAP.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
 > Quiet mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

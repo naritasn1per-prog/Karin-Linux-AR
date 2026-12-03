@@ -53,7 +53,7 @@ _KEY:=VALUE_
 > Read value from stdin.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

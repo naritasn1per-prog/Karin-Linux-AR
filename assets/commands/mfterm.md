@@ -43,7 +43,7 @@ interactive MIFARE terminal
 > Write dump to card.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

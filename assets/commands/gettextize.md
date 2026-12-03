@@ -52,10 +52,10 @@ _DIRECTORY_
 > Specify directory containing PO files. Can be given multiple times.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -66,7 +66,7 @@ modern Python web framework CLI
 > Trust X-Forwarded headers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

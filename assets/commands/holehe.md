@@ -40,13 +40,13 @@ _EMAIL_
 > Show only positive results.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-t**, **--timeout** _SEC_
 > Request timeout.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -30,7 +30,7 @@ lists supported development boards in PlatformIO
 > Show only installed boards.
 
 **--json-output**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 _filter_
 > Search filter string.

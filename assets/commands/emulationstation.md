@@ -70,7 +70,7 @@ graphical front-end for retro gaming emulators
 > Enable debug output and extra logging.
 
 **--help**, **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

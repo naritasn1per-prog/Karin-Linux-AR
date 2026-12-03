@@ -68,7 +68,7 @@ _FILES_
 > Produce a relocatable object (partial link).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

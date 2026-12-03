@@ -46,10 +46,10 @@ Email filtering with Sieve language
 > Execute the script (disable compile-only mode).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

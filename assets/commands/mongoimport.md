@@ -53,7 +53,7 @@ imports data into MongoDB
 > Drop collection before import.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

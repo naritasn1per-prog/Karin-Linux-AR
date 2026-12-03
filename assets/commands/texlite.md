@@ -87,10 +87,10 @@ Self-hosted collaborative LaTeX workspace CLI
 > With **status**, print machine-readable JSON instead of the terminal view.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

@@ -109,10 +109,10 @@ Show **disk usage** of a bucket
 > Disable progress bar display.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

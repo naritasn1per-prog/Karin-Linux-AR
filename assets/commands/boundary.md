@@ -82,7 +82,7 @@ Secure identity-based remote access to infrastructure.
 > Clear stored credentials.
 
 **version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # PARAMETERS
 

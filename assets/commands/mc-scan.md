@@ -100,7 +100,7 @@ It is part of the larger MakerChecker security gateway project but the scanner c
 > Show usage.
 
 **--version**, **-v**  
-> Print version.
+> يطبع الإصدار.
 
 # CAVEATS
 

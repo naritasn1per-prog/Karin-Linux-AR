@@ -58,7 +58,7 @@ Network security monitoring and analysis framework
 > Parse scripts and exit.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

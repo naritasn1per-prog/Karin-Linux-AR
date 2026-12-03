@@ -43,7 +43,7 @@ _URL_
 > Profile directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

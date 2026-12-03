@@ -49,7 +49,7 @@ _INPUTFILE_
 > Invert match.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

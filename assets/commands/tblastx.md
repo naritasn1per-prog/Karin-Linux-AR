@@ -84,7 +84,7 @@ Translated nucleotide to nucleotide search
 > Word size for initial match.
 
 **-h**, **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

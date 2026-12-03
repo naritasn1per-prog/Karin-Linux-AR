@@ -56,7 +56,7 @@ Display ZFS pool health status
 > Timestamp format: d (date) or u (unix).
 
 **-j**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 # POOL STATES
 

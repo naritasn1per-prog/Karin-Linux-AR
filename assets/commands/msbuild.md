@@ -57,7 +57,7 @@ _PROJECT_FILE_
 > Run restore before build.
 
 **/?**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

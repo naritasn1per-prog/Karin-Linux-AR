@@ -44,10 +44,10 @@ Open in a **new window**
 > Close all Nautilus instances
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help, -h**
-> Display help information
+> يعرض معلومات المساعدة
 
 # URI SCHEMES
 

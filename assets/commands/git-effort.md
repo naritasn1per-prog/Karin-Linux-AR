@@ -33,7 +33,7 @@ _PATH_
 > Only show files with more than N commits. Useful for filtering out low-activity files.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

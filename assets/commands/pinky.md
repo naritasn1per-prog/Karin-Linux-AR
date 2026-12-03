@@ -56,7 +56,7 @@ displays information about logged-in users
 > Omit project in long format.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

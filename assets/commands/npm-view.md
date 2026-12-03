@@ -65,7 +65,7 @@ _FIELD.SUBFIELD_
 > Show distribution tags.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--registry** _url_
 > Query a custom registry URL.

@@ -81,7 +81,7 @@ fswatch is useful for development workflows, build automation, backup triggers, 
 > Use specific monitor backend.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-n**, **--numeric**
 > Print numeric event codes.

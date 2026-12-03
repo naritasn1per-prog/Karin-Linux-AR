@@ -79,7 +79,7 @@ extremely fast lossless compression algorithm
 > Store original size in header.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-q**, **--quiet**
 > Suppress warnings.

@@ -42,7 +42,7 @@ Edit the group or shadow-group file with locking
 > Apply changes in a chroot environment.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # CAVEATS
 

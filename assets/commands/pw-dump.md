@@ -46,10 +46,10 @@ _id_
 > Color mode: never, always, or auto.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

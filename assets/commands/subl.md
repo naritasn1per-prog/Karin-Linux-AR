@@ -71,7 +71,7 @@ Sublime Text command-line launcher
 > Only open a new window if the application is already running.
 
 **-v**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > Display help message and exit.

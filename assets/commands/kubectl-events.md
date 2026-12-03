@@ -67,7 +67,7 @@ lists cluster events
 > Suppress the column header line.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

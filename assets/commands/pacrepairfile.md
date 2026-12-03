@@ -61,10 +61,10 @@ Display **help**
 > Set an alternate system root.
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

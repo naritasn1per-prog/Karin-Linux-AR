@@ -114,7 +114,7 @@ Shadowsocks local SOCKS5 proxy client
 > Pre-shared key as Base64 (alternative to -k).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

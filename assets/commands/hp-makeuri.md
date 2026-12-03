@@ -42,7 +42,7 @@ _IP-ADDRESS_
 > Serial number filter.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

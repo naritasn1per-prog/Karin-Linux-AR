@@ -92,7 +92,7 @@ _FILES_
 > Specify C# language version (e.g., default, latest, ISO-1, ISO-2, 3-7).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

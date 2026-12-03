@@ -45,13 +45,13 @@ Git-powered terminal todo manager
 > Set due date (YYYY-MM-DD)
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

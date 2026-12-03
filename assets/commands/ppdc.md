@@ -29,7 +29,7 @@ _SOURCE_
 > Output directory.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-I** _DIR_
 > Include directory.

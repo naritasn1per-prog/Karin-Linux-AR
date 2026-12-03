@@ -91,7 +91,7 @@ Repair and **test** clusters for read errors
 > Same as **-a**.
 
 **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

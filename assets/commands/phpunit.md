@@ -50,7 +50,7 @@ _FILES_
 > TestDox output.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

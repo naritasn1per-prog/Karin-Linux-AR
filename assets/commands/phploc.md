@@ -59,10 +59,10 @@ _DIRECTORIES_
 > Comma-separated list of file names to exclude.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

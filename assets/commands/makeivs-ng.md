@@ -44,7 +44,7 @@ generates IVs files for testing WEP cracking
 > Output file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

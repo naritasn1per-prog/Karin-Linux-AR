@@ -46,7 +46,7 @@ TUI for tracking GitHub pull requests from the terminal
 > Path to the YAML configuration file (default `~/.config/prs/prs.yml`).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # CONFIGURATION
 

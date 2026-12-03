@@ -71,7 +71,7 @@ Bidirectional Git-Perforce integration
 > Provide more detailed output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

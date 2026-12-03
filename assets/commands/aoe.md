@@ -69,7 +69,7 @@ Agent of Empires - session manager for parallel AI coding agents
 > Print help and exit.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

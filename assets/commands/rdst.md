@@ -168,7 +168,7 @@ With no command, **rdst** opens a numbered menu of these commands. **rdst** _COM
 
 **-v**, **--verbose**
 
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--version**
 

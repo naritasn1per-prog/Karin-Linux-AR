@@ -70,10 +70,10 @@ _ID_
 > Override the epoch for time-based IDs, in seconds since 1970-01-01 UTC.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

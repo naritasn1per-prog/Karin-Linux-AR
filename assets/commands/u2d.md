@@ -49,10 +49,10 @@ Convert Unix line endings to DOS format
 > Quiet mode. Suppress informational messages.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

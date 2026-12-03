@@ -65,7 +65,7 @@ Upload Python packages to PyPI
 > Skip already-uploaded files.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

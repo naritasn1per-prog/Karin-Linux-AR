@@ -70,7 +70,7 @@ command-line client for IVPN service
 > Log out from IVPN account.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

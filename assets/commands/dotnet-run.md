@@ -62,7 +62,7 @@ build and execute .NET projects
 > Arguments to pass to application.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

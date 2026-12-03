@@ -86,7 +86,7 @@ _SUBSYSTEM_
 > Connect to a remote DCGM host daemon (default: localhost:5555).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

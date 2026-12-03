@@ -42,7 +42,7 @@ _RULESETS_
 > Exclude pattern.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

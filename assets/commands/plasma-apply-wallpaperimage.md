@@ -29,7 +29,7 @@ Display **help**
 > Path to wallpaper image file
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

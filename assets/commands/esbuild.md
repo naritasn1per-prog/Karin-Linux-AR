@@ -87,7 +87,7 @@ _ENTRY_POINTS_
 > Write a JSON file describing the build, for bundle analysis.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

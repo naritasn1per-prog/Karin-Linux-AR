@@ -59,7 +59,7 @@ _TEMPLATES_
 > Update the cached type list.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

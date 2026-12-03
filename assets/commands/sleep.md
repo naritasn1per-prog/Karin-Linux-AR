@@ -55,7 +55,7 @@ Display **help**
 > Sleep forever (until interrupted)
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
 > Output version information and exit

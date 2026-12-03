@@ -85,7 +85,7 @@ _DATABASE_
 > Log every query and its results to a file.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--myclirc** _FILE_
 > Path to configuration file (default: ~/.myclirc).
@@ -118,10 +118,10 @@ _DATABASE_
 > X509 key in PEM format.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

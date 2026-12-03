@@ -36,10 +36,10 @@ Terminal spreadsheet with vim keybindings
 > No ncurses mode.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

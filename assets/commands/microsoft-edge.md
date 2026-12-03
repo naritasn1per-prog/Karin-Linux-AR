@@ -62,7 +62,7 @@ _URL_
 > Display browser version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

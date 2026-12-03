@@ -33,7 +33,7 @@ Terminal typing speed test
 > Word count.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

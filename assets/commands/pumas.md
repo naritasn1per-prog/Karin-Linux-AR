@@ -51,10 +51,10 @@ Generate **shell completions**
 > Print metrics to stdout as newline-delimited JSON instead of running the UI.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

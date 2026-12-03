@@ -36,7 +36,7 @@ _FILE_
 > Create system accounts.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

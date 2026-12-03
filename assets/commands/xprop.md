@@ -76,7 +76,7 @@ Display X11 window properties
 > Specify format for interpreting a property.
 
 **-version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

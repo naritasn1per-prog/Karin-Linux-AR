@@ -26,7 +26,7 @@ Discover PPPoE access concentrators
 > Network interface.
 
 **-V**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-S** _NAME_
 > Service name filter.

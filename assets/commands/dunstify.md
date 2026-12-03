@@ -86,7 +86,7 @@ desktop notification sender for dunst
 > Print notification server information and exit.
 
 **-v**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

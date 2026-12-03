@@ -49,7 +49,7 @@ _SCENE_
 > Run script.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

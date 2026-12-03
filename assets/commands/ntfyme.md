@@ -39,7 +39,7 @@ sends desktop notifications when commands complete
 > Play notification sound.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

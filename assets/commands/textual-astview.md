@@ -36,7 +36,7 @@ Python AST viewer for the terminal
 > List the available theme names.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
 > Show the help message.

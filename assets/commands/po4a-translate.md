@@ -69,10 +69,10 @@ Generate translated documents from PO files
 > Output debugging information.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

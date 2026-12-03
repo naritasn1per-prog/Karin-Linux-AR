@@ -52,10 +52,10 @@ _PROGRAM_
 > Disable /dev/dsp device emulation.
 
 **-d**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

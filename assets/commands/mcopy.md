@@ -53,7 +53,7 @@ _TARGET_
 > No confirmation.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

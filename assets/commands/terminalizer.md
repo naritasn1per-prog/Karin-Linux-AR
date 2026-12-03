@@ -96,7 +96,7 @@ Record terminal sessions as GIF
 > Multiply the frame delays by this factor (play, default: 1).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

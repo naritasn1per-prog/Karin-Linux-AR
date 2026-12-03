@@ -30,7 +30,7 @@ Print terminal device file name
 > Print nothing; only return exit status
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
 > Output version information and exit

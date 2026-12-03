@@ -36,7 +36,7 @@ _NODE_
 > Simulate operation.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

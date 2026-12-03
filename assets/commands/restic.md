@@ -61,7 +61,7 @@ Restore operations can target the entire snapshot or specific files. The mount c
 > File containing repository password.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **init**
 > Initialize a new repository.

@@ -38,7 +38,7 @@ Jump to frequently used directories
 > Restrict matches to subdirectories of current directory
 
 **-h**
-> Show help
+> يعرض المساعدة
 
 **-l**
 > List matches instead of jumping

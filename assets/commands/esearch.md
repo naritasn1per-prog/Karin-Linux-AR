@@ -39,7 +39,7 @@ The tool is part of the NCBI EDirect (Entrez Direct) utilities suite, designed f
 > Search query with optional field qualifiers
 
 **-h, -help**
-> Display help
+> يعرض المساعدة
 
 # CAVEATS
 

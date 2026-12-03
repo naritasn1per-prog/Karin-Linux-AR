@@ -25,10 +25,10 @@ Show what modifications would be made (**dry run**)
 > Update type: auto, growfs, off
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

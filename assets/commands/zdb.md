@@ -71,7 +71,7 @@ ZFS pool debugging and diagnostics tool
 > Display space map histograms
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # DESCRIPTION
 

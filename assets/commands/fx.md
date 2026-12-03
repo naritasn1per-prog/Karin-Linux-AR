@@ -43,7 +43,7 @@ _EXPRESSIONS_
 > Read multiple JSON objects.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

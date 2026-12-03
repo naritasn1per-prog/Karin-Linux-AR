@@ -78,7 +78,7 @@ Distributed bug tracker embedded in git
 > Launch the terminal user interface.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

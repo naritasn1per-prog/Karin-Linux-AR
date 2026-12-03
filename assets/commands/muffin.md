@@ -42,10 +42,10 @@ Cinnamon desktop window manager and compositor
 > Load a previously saved session from file.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-?**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -32,7 +32,7 @@ Alongside your stored commands, cheatshh can display **tldr** and **man** pages 
 > Create a new command group
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # INSTALL
 

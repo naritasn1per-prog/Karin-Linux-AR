@@ -71,7 +71,7 @@ find processes using outdated shared libraries
 > Ignore deleted files matching patterns in FILE.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

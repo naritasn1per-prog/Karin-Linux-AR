@@ -41,7 +41,7 @@ Show only **IPv6** configuration
 > Show configuration for specific interface
 
 **help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # OUTPUT FIELDS
 

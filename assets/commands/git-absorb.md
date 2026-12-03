@@ -62,7 +62,7 @@ Automatically create fixup commits for staged changes
 > Print help information.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

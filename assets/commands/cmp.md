@@ -61,10 +61,10 @@ The **-l** option lists all byte positions where the files differ, along with th
 > Suppress output, exit code only
 
 **--help**
-> Display help
+> يعرض المساعدة
 
 **-v**, **--version**
-> Show version
+> يعرض الإصدار
 
 # EXIT STATUS
 

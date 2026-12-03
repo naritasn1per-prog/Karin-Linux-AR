@@ -134,10 +134,10 @@ snappy, configuration-free terminal text editor and mini-IDE (orbiton)
 > List all supported digraphs and exit.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

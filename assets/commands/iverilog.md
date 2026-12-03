@@ -53,7 +53,7 @@ icarus Verilog compiler
 > Target format (vvp, null).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -91,7 +91,7 @@ manages Jira sprints from the command line
 > Show all fields in plain mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

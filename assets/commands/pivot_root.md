@@ -25,7 +25,7 @@ Display **help**
 > Directory under new_root where old root will be mounted
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

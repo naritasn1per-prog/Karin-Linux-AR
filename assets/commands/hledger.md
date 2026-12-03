@@ -104,7 +104,7 @@ plain text accounting tool
 > Output format: txt, csv, json, html.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

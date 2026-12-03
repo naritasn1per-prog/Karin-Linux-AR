@@ -81,7 +81,7 @@ gcloud CLI configuration management
 > Rename a named configuration.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

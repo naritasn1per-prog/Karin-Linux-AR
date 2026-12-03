@@ -53,7 +53,7 @@ displays a notification bar for the i3 window manager
 > Show on primary monitor.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

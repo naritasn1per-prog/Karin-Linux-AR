@@ -39,7 +39,7 @@ _ARGUMENTS_
 > Execution wrapper.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

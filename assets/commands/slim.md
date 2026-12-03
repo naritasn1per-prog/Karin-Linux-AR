@@ -70,7 +70,7 @@ Lightweight Ruby HTML template compiler
 > Show full traceback on errors
 
 **-v**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
 > Show help message

@@ -32,7 +32,7 @@ _FILES_
 > Show the program version and exit.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

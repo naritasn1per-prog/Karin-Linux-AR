@@ -43,7 +43,7 @@ merges incremental backups with a full backup
 > Print debug output.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

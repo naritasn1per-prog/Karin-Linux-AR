@@ -82,7 +82,7 @@ _COMMAND_
 > Output version information.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

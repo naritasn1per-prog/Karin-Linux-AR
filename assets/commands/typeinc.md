@@ -36,7 +36,7 @@ Terminal typing speed trainer
 > Language.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

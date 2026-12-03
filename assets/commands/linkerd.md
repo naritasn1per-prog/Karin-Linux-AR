@@ -123,7 +123,7 @@ CLI for Linkerd, a lightweight service mesh for Kubernetes
 > Path to values file for configuration.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--as** _user_
 > Impersonate a Kubernetes user.

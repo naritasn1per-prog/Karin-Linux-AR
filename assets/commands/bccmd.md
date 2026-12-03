@@ -55,7 +55,7 @@ The tool is part of the BlueZ Bluetooth stack and provides low-level access to C
 > Device to use (default: first HCI device or /dev/ttyS0 for serial)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # COMMANDS
 

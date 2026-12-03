@@ -46,7 +46,7 @@ Unicast DNS server configuration daemon using mDNS
 > Check if daemon is running
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-v**, **--version**
 > Show version information

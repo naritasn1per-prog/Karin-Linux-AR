@@ -82,7 +82,7 @@ cross-platform music player and library organizer
 > Equivalent to --volume 0.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

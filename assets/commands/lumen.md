@@ -41,7 +41,7 @@ _COMMAND_
 > Create new project.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

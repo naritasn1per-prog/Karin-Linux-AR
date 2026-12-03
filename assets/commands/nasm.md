@@ -94,13 +94,13 @@ portable x86 and x86-64 assembler using Intel syntax
 > Output errors to stdout.
 
 **-v**
-> Display version.
+> يعرض الإصدار.
 
 **-y**
 > List available debug info formats for a given output format.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-hf**
 > List available output formats.

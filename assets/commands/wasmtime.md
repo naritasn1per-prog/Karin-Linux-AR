@@ -78,10 +78,10 @@ Standalone WebAssembly runtime
 > Load settings from TOML file.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

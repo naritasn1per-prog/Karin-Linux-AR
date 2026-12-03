@@ -45,7 +45,7 @@ CLI tool for real-time log aggregation and analysis
 > Print help information.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

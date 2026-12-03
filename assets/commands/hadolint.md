@@ -57,7 +57,7 @@ _DOCKERFILE_
 > Exit with failure code only for rules at or above this severity (error, warning, info, style, ignore, none).
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--no-fail**
 > Don't exit with a failure status code.
@@ -66,7 +66,7 @@ _DOCKERFILE_
 > Check that labels conform to defined format.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

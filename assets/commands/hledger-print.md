@@ -49,7 +49,7 @@ _PATTERNS_
 > Output format (txt, csv).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

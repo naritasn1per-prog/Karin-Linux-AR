@@ -47,7 +47,7 @@ JSON pretty printer from Perl
 > Verbose mode (currently no action).
 
 **-V**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

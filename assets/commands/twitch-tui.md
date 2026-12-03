@@ -40,10 +40,10 @@ Twitch chat client in the terminal
 > Twitch OAuth token (overrides config token).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

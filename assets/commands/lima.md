@@ -56,7 +56,7 @@ _COMMAND_
 > Delete instance.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

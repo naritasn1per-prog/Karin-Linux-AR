@@ -36,7 +36,7 @@ Free computer algebra system
 > Scripts directory.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

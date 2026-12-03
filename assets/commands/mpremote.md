@@ -61,7 +61,7 @@ _COMMAND_
 > Enter interactive REPL.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

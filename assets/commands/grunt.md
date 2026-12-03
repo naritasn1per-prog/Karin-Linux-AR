@@ -55,7 +55,7 @@ _TASKS_
 > Alternate base path; file paths are relative to the Gruntfile by default.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--gruntfile** _FILE_
 > Specify an alternate Gruntfile.
@@ -73,7 +73,7 @@ _TASKS_
 > Print the Grunt version; combine with --verbose for plugin versions too.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

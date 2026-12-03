@@ -87,7 +87,7 @@ Use **HTTP/2** if the server supports it (needs the **http2** extra)
 > Print the request (and TLS details) as well as the response.
 
 **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -62,7 +62,7 @@ Rainbow coloring for text console display
 > Force color output even when stdout is not a terminal
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-v**, **--version**
 > Print version and exit

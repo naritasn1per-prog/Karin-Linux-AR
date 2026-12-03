@@ -55,7 +55,7 @@ manage GitHub CLI authentication and credentials
 > Read token from stdin.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

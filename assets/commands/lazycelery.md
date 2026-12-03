@@ -89,7 +89,7 @@ Features include real-time worker monitoring, queue management with message coun
 > Purge queue
 
 **?**
-> Show help
+> يعرض المساعدة
 
 **q**
 > Quit

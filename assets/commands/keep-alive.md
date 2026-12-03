@@ -109,7 +109,7 @@ Cross-platform utility to prevent system from sleeping
 > Diagnose input, monitoring and idle counters.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
 > Show help message.

@@ -118,7 +118,7 @@ network security tool for Windows/Active Directory environments
 > Random delay between connections.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--debug**
 > Enable debug level information.

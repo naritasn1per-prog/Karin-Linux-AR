@@ -66,10 +66,10 @@ Cookbooks contain recipes written in Ruby DSL that describe desired system state
 > Push policy to Chef Server.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

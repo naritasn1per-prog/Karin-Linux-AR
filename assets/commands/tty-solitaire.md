@@ -29,10 +29,10 @@ terminal-based Klondike solitaire card game
 > Card back color: red, green, blue, cyan, magenta, yellow, white, black.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-v**
-> Display version.
+> يعرض الإصدار.
 
 # PREVIEW
 

@@ -56,7 +56,7 @@ filesystem backup and restore tool
 > Encrypt archive.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-A**
 > Allow restoring to smaller filesystem.

@@ -87,7 +87,7 @@ Interactive menus are available when _fzf_ is on the PATH: **nr** without argume
 > Print the **ni** version.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # CONFIGURATION
 

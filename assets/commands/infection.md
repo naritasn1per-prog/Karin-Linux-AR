@@ -97,7 +97,7 @@ Reuse **existing coverage** and skip the initial test run
 > Deprecated since 0.34.0; pass paths as arguments instead.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

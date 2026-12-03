@@ -94,7 +94,7 @@ Display X11 window information
 > Specify the X server to connect to.
 
 **-version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

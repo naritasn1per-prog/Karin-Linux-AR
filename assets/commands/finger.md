@@ -49,7 +49,7 @@ _USER@HOST_
 > Omit .plan and .project files.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

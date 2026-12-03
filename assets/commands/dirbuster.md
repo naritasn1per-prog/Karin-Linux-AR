@@ -46,7 +46,7 @@ Commonly used in penetration testing to find administrative interfaces, backup f
 > File extensions to scan
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-r** _file_
 > Report output location

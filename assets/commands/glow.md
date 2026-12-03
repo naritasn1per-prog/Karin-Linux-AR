@@ -66,7 +66,7 @@ _SOURCE_
 > Use an alternate configuration file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

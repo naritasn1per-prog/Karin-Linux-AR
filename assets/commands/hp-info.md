@@ -52,7 +52,7 @@ Query static model info, dynamic status, and CUPS settings for HP printers
 > Run with debug-level logging (equivalent to **-l debug**).
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

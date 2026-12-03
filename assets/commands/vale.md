@@ -79,10 +79,10 @@ Syntax-aware prose linter
 > Treat all input as plain text (skip syntax-aware parsing).
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # SUBCOMMANDS
 

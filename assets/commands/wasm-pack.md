@@ -81,16 +81,16 @@ Build Rust projects for WebAssembly
 > Build mode: normal, no-install, force.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--quiet**
 > Suppress output.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

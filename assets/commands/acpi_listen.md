@@ -21,7 +21,7 @@ The tool connects to the **acpid** daemon socket to receive events. Each event i
 # PARAMETERS
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

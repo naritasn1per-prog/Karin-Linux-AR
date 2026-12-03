@@ -31,10 +31,10 @@ graphical login manager for GNOME
 # PARAMETERS
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

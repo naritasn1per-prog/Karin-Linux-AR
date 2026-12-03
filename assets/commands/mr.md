@@ -87,10 +87,10 @@ myrepos — run version-control commands across many repositories at once
 > Commit message (for `commit`).
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # COMMON COMMANDS
 

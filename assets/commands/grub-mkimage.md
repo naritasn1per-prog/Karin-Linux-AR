@@ -61,7 +61,7 @@ Print the **version**
 > Show the full option list and exit.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 _MODULES_
 > GRUB module names to build into the image, such as **part_gpt** and **ext2**. Names are separated by spaces.

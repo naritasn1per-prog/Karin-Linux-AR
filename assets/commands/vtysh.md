@@ -56,7 +56,7 @@ Integrated shell for FRRouting daemons
 > Restrict to unprivileged mode, disallowing configuration commands.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

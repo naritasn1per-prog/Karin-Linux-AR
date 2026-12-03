@@ -61,7 +61,7 @@ Generate highly customizable changelogs from commits
 > Generate a default configuration file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

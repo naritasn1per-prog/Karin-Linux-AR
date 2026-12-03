@@ -30,7 +30,7 @@ open-source text editor inspired by Sublime Text
 > Show help message.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--debug**
 > Enable debug mode.

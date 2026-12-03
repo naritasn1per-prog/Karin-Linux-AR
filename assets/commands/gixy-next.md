@@ -46,7 +46,7 @@ _CONFIG_
 > Filter by severity level. Use -l for LOW+, -ll for MEDIUM+, -lll for HIGH only.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

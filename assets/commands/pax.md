@@ -40,7 +40,7 @@ POSIX archiver
 > Archive file.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-d**
 > Match directories only.

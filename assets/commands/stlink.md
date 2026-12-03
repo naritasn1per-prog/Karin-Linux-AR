@@ -65,10 +65,10 @@ Open-source STM32 programming toolset
 > Enable ignore ending empty bytes optimization.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--probe** (st-info)
 > Display information about connected programmer and target.

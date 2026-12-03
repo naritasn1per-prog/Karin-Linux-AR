@@ -36,7 +36,7 @@ Python-powered cross-platform shell
 > Login shell.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

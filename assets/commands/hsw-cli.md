@@ -55,7 +55,7 @@ _COMMAND_
 > API key.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -72,7 +72,7 @@ Animated pipes terminal screensaver
 > Print version number.
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

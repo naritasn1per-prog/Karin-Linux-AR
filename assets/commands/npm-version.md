@@ -50,7 +50,7 @@ _VERSION_
 > Don't create git tag.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

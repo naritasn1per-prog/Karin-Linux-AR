@@ -38,7 +38,7 @@ Display **help**
 > Reboot instead of stop
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

@@ -79,7 +79,7 @@ Show **held** packages
 > Read/write package stats from the specified filename instead of default location
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-c, --config-file**
 > Specify a configuration file to use

@@ -102,7 +102,7 @@ The tool integrates with editors and CI pipelines to enforce consistent Python s
 > Show version number and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # ERROR CODES
 

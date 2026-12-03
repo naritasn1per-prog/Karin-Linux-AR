@@ -85,7 +85,7 @@ _COMMAND_
 > Shut down the connected daemon.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

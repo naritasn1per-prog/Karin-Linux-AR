@@ -49,7 +49,7 @@ _FILE_
 > Use `merge.guitool` instead of `merge.tool`.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

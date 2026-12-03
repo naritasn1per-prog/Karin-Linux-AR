@@ -58,7 +58,7 @@ _BRANCH_
 > Create orphan branch.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

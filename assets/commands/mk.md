@@ -50,7 +50,7 @@ _TARGET_
 > Force rebuild all.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -40,7 +40,7 @@ Show **summary** of changes
 > Show help message
 
 **-v, --version**
-> Show version
+> يعرض الإصدار
 
 # CAVEATS
 

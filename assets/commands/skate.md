@@ -64,7 +64,7 @@ Personal command-line key-value store
 > Database name.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

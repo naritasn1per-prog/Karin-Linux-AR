@@ -59,10 +59,10 @@ Change **file extensions**
 > Copy files instead of renaming them (recent versions)
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

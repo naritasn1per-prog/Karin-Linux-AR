@@ -85,7 +85,7 @@ Manage remote repository clones in a structured directory hierarchy
 > Specify VCS backend: git, svn, hg, darcs, fossil, bzr.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

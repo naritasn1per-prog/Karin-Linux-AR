@@ -56,7 +56,7 @@ Archive and compress files
 > List archive contents
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-f** _file_, **--file**=_file_
 > Use specified archive file

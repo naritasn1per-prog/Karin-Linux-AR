@@ -89,7 +89,7 @@ The tool provides access to Apple's audio codecs and can perform sample rate con
 > Display progress information.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-hf**, **--help-formats**
 > List all supported file and data formats.

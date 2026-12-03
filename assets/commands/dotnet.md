@@ -70,7 +70,7 @@ _COMMAND_
 > Build configuration (Debug, Release).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

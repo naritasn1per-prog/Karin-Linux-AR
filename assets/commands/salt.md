@@ -67,7 +67,7 @@ _FUNCTION_
 > Command timeout.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

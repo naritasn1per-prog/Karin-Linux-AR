@@ -73,7 +73,7 @@ _RESOURCE_
 > Output format (json, yaml, name, go-template, jsonpath, ...).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -82,10 +82,10 @@ Modern typesetting system and compiler
 > Open output after compile.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

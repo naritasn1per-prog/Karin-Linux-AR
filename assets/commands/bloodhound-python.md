@@ -96,7 +96,7 @@ The tool uses graph theory to identify attack paths in Active Directory environm
 > Use LDAP over TLS (port 636) for the connection
 
 **-v**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # CAVEATS
 

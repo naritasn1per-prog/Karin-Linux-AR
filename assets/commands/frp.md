@@ -57,10 +57,10 @@ Fast reverse proxy for NAT traversal
 > frps server address (frpc only).
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

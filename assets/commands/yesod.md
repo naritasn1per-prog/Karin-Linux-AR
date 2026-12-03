@@ -45,7 +45,7 @@ Haskell type-safe web framework CLI
 > Display yesod-bin version information.
 
 **-v, --verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--help**
 > Show usage information.

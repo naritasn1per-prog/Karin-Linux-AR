@@ -87,7 +87,7 @@ creates secure tunnels to localhost
 > Access the ngrok API (e.g., list tunnels, manage reserved domains).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

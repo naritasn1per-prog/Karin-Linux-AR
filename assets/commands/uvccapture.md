@@ -76,7 +76,7 @@ Capture still images from UVC webcams
 > Toggle to YUYV capture mode
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-B** _VALUE_
 > Set brightness

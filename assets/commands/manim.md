@@ -53,7 +53,7 @@ _SCENE_
 > Output format (mp4, gif, webm).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

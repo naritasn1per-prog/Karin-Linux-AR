@@ -62,7 +62,7 @@ _WORD_
 > Show database information.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

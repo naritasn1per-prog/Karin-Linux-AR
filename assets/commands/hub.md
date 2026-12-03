@@ -69,7 +69,7 @@ _COMMAND_
 > Make GitHub API requests directly.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

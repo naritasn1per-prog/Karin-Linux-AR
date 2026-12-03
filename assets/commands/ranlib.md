@@ -45,10 +45,10 @@ While modern versions of **ar** automatically create this index when building ar
 > Update the timestamp of the symbol map of an archive.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # CAVEATS
 

@@ -73,7 +73,7 @@ _REPOSITORY_
 > Only download if newer version is available.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

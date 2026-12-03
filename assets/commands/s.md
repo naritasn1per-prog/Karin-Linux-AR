@@ -73,13 +73,13 @@ Web search from the terminal
 > Path to TLS key file for server mode
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--completion** _shell_
 > Generate shell completion scripts (bash, zsh, fish)
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

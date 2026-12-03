@@ -57,7 +57,7 @@ Display **help**
 > Connect to remote PipeWire instance
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

@@ -119,7 +119,7 @@ By default, **pdu** measures block size, sorts entries by size (largest first), 
 > Print help information.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # HISTORY
 

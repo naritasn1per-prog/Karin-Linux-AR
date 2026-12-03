@@ -47,7 +47,7 @@ Report missing objects and perform **function relocations**
 > Perform data and function relocations and report missing objects (ELF only)
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
 > Display usage information

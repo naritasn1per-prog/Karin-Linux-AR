@@ -58,7 +58,7 @@ _COMMAND_
 > Validate/extend credentials without running a command.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

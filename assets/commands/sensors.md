@@ -36,7 +36,7 @@ Display hardware sensor readings
 > Do not show chip adapters
 
 **-j**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--no-adapter**
 > Do not show adapter information

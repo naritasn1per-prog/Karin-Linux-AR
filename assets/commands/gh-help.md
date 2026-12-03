@@ -46,7 +46,7 @@ _SUBCOMMAND_
 > Show MinTTY configuration help.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -49,7 +49,7 @@ Go toolchain telemetry management
 > Remove all local telemetry data.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

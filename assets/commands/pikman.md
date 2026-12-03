@@ -62,7 +62,7 @@ PikaOS unified package manager
 > Specify a managed container name
 
 **--help**, **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**, **-v**
 > Show version number

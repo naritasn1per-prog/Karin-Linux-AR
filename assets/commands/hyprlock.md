@@ -52,10 +52,10 @@ Unlock from another TTY (**SIGUSR1**)
 > Disable logging.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

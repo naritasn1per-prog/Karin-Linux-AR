@@ -50,7 +50,7 @@ terminal UI for Kubernetes
 > All namespaces.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

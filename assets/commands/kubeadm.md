@@ -53,7 +53,7 @@ bootstraps Kubernetes clusters
 > Manage configuration.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

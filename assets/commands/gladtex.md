@@ -42,7 +42,7 @@ _FILE_
 > Background color.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

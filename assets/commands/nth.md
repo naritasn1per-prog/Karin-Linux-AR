@@ -36,7 +36,7 @@ _FIELDS_
 > Use null as output separator.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

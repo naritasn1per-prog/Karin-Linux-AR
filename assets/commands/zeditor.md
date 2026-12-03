@@ -79,7 +79,7 @@ Launch Zed code editor from terminal
 > Print the version and the app path.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

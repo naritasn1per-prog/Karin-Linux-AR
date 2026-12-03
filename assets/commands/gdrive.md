@@ -44,7 +44,7 @@ command-line client for Google Drive
 > Show Drive account information.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

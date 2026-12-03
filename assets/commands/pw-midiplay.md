@@ -57,10 +57,10 @@ Play MIDI files through PipeWire
 > Extra stream properties as a JSON object.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Show version details.

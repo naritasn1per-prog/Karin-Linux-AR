@@ -58,7 +58,7 @@ _URLS_
 > Capture page to file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

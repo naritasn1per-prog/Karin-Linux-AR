@@ -58,7 +58,7 @@ _SYMBOL_
 > Serve HTML documentation over HTTP instead of printing to stdout.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

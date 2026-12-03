@@ -59,7 +59,7 @@ _PATHS_
 > Number of threads.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

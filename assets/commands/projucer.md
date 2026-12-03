@@ -59,7 +59,7 @@ JUCE audio framework project manager
 > Set module path.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

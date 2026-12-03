@@ -40,7 +40,7 @@ Enable disk quota enforcement on filesystems
 > Enable group quotas.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-p**
 > Print status only.

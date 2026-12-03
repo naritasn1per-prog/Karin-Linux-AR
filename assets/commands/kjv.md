@@ -77,7 +77,7 @@ Show a fixed number of verses **before and after** each match
 > Pipe output through **less** with grouping, indentation and line wrapping (default when output is a TTY)
 
 **-h**
-> Show help
+> يعرض المساعدة
 
 _BOOK_
 > Display an entire book

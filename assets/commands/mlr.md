@@ -56,7 +56,7 @@ _VERBS_
 > Sort records.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -45,10 +45,10 @@ Multi-format transcoder and query tool powered by jq syntax
 > Exit-status mode: use the last value for the exit code.
 
 **--monochrome-output**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

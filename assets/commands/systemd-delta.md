@@ -36,7 +36,7 @@ Show overrides for specific **category**
 > Suppress pagination of output
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

@@ -47,10 +47,10 @@ Keep Claude Code prompt cache warm during long subagent waits
 > How long a subagent still counts as active after its last traffic. Default: **540**. Environment: **CLAUDE_WARMER_SUBAGENT_ACTIVE_WINDOW_SEC**.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 _claude_args_ ...
 > Remaining arguments are passed through unchanged to the **claude** CLI.

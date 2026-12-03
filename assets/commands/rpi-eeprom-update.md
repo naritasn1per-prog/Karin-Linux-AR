@@ -75,7 +75,7 @@ Display **help**
 > Install an older bootloader without confirmation.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

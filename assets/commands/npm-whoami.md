@@ -22,7 +22,7 @@ displays the logged-in username
 > Registry to check.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -90,7 +90,7 @@ gNMI network management CLI client
 > Enable logging to stderr.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

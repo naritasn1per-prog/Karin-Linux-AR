@@ -47,7 +47,7 @@ CMake test driver program
 # PARAMETERS
 
 **-V**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-R** _regex_
 > Run tests matching regex.

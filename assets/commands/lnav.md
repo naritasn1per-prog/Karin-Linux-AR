@@ -39,7 +39,7 @@ Run **headless** with command
 # PARAMETERS
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-H**
 > Show internal help text

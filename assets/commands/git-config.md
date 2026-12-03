@@ -76,7 +76,7 @@ _VALUE_
 > Show the file where each config value comes from.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

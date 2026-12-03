@@ -53,7 +53,7 @@ dynamic firewall daemon for Linux
 > Path to default configuration directory.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # CONFIGURATION
 

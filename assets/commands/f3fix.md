@@ -29,7 +29,7 @@ _DEVICE_
 > Set last usable sector number.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

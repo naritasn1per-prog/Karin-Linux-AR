@@ -48,7 +48,7 @@ GRand Unified Bootloader for Linux systems
 > Install for removable media.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

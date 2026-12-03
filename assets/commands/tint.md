@@ -39,10 +39,10 @@ Terminal-based Tetris clone
 > Draw dots inside blocks.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-v**
-> Display version.
+> يعرض الإصدار.
 
 # CONTROLS
 

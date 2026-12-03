@@ -102,7 +102,7 @@ _URI_
 > Ensure the connection target is part of an InnoDB Cluster or ReplicaSet.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

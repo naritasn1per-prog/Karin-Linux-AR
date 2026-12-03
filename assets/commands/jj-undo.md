@@ -45,7 +45,7 @@ reverses the last repository operation
 > Path to the repository to operate on.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

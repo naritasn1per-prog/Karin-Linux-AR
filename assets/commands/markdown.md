@@ -26,10 +26,10 @@ converts Markdown-formatted text to HTML
 > Use XHTML-style empty tags.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

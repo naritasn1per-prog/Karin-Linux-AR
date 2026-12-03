@@ -76,7 +76,7 @@ Use a different **reporter** and also write TAP output to a file
 > Fast fail after N failures; 0 means unlimited (default: 0).
 
 **--no-colors**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--no-header**
 > Do not print the header.
@@ -91,7 +91,7 @@ Use a different **reporter** and also write TAP output to a file
 > Clear the cache before running specs.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Print the Kahlan version.

@@ -56,7 +56,7 @@ load testing tool for web applications
 > Remote servers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -94,10 +94,10 @@ _DIRECTORY_
 > Verbose logging.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

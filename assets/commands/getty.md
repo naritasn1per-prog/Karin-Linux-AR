@@ -45,7 +45,7 @@ _BAUD_
 > Wait for carrier/carriage return.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -82,10 +82,10 @@ Execute command periodically and display output
 > Pass command to exec instead of sh -c
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 **-v**, **--version**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

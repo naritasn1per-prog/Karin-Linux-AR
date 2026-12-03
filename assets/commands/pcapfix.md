@@ -33,7 +33,7 @@ _FILE_
 > Output file.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-d**
 > Deep scan.

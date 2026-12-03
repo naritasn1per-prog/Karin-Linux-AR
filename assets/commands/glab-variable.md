@@ -58,7 +58,7 @@ Store the value as a **file** variable
 > Delete a project variable.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

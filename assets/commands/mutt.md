@@ -53,7 +53,7 @@ _ADDRESS_
 > Config file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

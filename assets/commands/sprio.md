@@ -71,7 +71,7 @@ Show **normalized** priority factors
 > Show only local cluster jobs
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-V, --version**
 > Display version

@@ -79,7 +79,7 @@ The tool operates in interactive or non-interactive mode, with interactive mode 
 > Do not request recursive resolution from the server.
 
 **-version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # INTERACTIVE COMMANDS
 

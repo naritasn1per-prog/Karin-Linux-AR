@@ -53,7 +53,7 @@ orchestrates application deployment and management
 > SSH to unit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

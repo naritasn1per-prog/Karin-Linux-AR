@@ -87,7 +87,7 @@ Quick terminal client for browsing the Gopher protocol
 > Show help screen.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

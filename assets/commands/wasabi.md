@@ -47,10 +47,10 @@ privacy-focused Bitcoin wallet with CoinJoin
 > JSON-RPC server URL prefix.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

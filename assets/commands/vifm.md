@@ -84,10 +84,10 @@ Vim-like dual-pane file manager
 > Enable logging to $VIFM/log or specified path.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # KEY BINDINGS
 

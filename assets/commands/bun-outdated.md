@@ -19,7 +19,7 @@ Check for outdated dependencies
 # PARAMETERS
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

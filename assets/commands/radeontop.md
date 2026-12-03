@@ -58,7 +58,7 @@ Set **sample rate** (samples per second)
 > Display program version.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

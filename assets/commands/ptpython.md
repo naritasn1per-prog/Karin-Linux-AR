@@ -48,7 +48,7 @@ _FILE_
 > Use a custom history file location.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

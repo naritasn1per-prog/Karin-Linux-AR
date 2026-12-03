@@ -65,7 +65,7 @@ Route requests through a list of **proxies**
 > Show version and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -41,7 +41,7 @@ Display **help**
 > Show usage statistics
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # OUTPUT
 

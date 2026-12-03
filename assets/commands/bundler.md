@@ -93,7 +93,7 @@ Since Ruby 2.6, Bundler is part of Ruby's standard library.
 > Disable colored output
 
 **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--path** _directory_
 > Install gems to specified directory

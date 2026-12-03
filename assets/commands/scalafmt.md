@@ -60,7 +60,7 @@ Opinionated Scala code formatter
 > Exclude files.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

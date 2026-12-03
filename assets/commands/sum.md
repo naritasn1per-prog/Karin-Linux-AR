@@ -33,7 +33,7 @@ Compute legacy file checksums and block counts
 > Use System V algorithm, use 512-byte blocks
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
 > Output version information and exit

@@ -63,13 +63,13 @@ interactive toplevel for OCaml, a statically-typed functional programming
 > Treat warnings as errors.
 
 **-version**
-> Print version.
+> يطبع الإصدار.
 
 **-vnum**
 > Print version number only.
 
 **-help**
-> Show help.
+> يعرض المساعدة.
 
 # TOPLEVEL COMMANDS
 

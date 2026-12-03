@@ -93,7 +93,7 @@ sends a signal to all processes running the specified command
 > Match against the PID namespace of the given PID.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-Z**, **--context** _pattern_
 > Kill only processes with matching SELinux context (SELinux only).

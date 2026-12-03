@@ -42,7 +42,7 @@ Part of the elfutils package, it enables on-demand downloading of debug symbols 
 > Fetch source file
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CONFIGURATION
 

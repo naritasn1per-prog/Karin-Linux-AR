@@ -45,7 +45,7 @@ The tool is part of the Avahi Zeroconf suite for service discovery.
 > Browse in specified domain (default: .local)
 
 **-h, --help**
-> Show help
+> يعرض المساعدة
 
 # RELATED BINARIES
 

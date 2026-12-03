@@ -41,7 +41,7 @@ open source MQTT message broker
 > Listening port.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-d**
 > Run as daemon.
@@ -50,7 +50,7 @@ open source MQTT message broker
 > Log destination.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

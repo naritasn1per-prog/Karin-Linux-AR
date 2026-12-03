@@ -61,7 +61,7 @@ This is a data recovery tool for when other methods fail. It does not repair the
 > Overwrite existing files in target
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CAVEATS
 

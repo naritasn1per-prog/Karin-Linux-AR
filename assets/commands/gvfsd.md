@@ -33,10 +33,10 @@ GVFS daemon that handles virtual filesystem operations
 > Do not start the FUSE filesystem. The **GVFS_DISABLE_FUSE** environment variable has the same effect.
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Show version number and exit.

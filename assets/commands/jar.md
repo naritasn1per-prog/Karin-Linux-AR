@@ -82,7 +82,7 @@ Java Archive tool
 > Set entry point (main class).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-0**, **--no-compress**
 > Store only (no compression).

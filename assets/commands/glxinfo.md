@@ -59,7 +59,7 @@ OpenGL and GLX capability display tool
 > Specify X display.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

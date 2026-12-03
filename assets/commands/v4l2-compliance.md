@@ -51,7 +51,7 @@ Test Video4Linux2 driver API compliance
 > Test all color formats.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-w**, **--wrapper**
 > Use libv4l2 wrapper.
@@ -63,7 +63,7 @@ Test Video4Linux2 driver API compliance
 > Suppress warnings.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

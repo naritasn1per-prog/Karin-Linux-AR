@@ -129,7 +129,7 @@ _NAME_
 > Schematics collection to use for generating the initial application.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

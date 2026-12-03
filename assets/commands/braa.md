@@ -41,7 +41,7 @@ Mass SNMP scanner for querying multiple hosts
 > Load queries from file.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

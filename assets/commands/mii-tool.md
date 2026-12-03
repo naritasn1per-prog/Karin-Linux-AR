@@ -38,7 +38,7 @@ _INTERFACE_
 > Network interface.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-w**
 > Watch for changes.
@@ -53,10 +53,10 @@ _INTERFACE_
 > Advertise only specified media types for autonegotiation.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

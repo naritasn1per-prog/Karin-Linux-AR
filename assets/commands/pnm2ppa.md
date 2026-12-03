@@ -54,7 +54,7 @@ Convert PNM images to HP PPA printer format
 > Read configuration from file.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

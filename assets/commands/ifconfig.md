@@ -74,7 +74,7 @@ _INTERFACE_
 > Remove an IPv6 address from the interface.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

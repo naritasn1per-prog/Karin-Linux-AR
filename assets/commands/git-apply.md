@@ -78,7 +78,7 @@ _PATCHES_
 > Report progress.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

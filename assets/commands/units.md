@@ -91,7 +91,7 @@ Convert between measurement units
 > Print version and data file location.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

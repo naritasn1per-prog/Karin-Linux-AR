@@ -41,7 +41,7 @@ find best matching font
 > Sort output by priority.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--format** _format_
 > Format output string.

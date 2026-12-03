@@ -51,7 +51,7 @@ Terminal-based cryptocurrency tracker
 > Reset configuration or cache.
 
 **version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--portfolio**
 > Start in portfolio view.

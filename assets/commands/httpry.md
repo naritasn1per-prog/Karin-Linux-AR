@@ -67,7 +67,7 @@ _FILTER_
 > Drop privileges to the given user after opening the capture device.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

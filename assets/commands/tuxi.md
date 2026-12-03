@@ -80,10 +80,10 @@ Quick Google answers from the terminal
 > Disable pipe support.
 
 **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **TUXI_LANG**=_lang_
 > Environment variable: default search language.

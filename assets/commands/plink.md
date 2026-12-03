@@ -82,10 +82,10 @@ _HOST_
 > Disable all interactive prompts.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

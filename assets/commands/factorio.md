@@ -53,7 +53,7 @@ Used for dedicated Factorio servers and automated testing.
 > Map settings JSON
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 **--port** _number_
 > Server port number (default: 34197).

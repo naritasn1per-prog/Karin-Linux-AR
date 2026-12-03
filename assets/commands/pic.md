@@ -52,7 +52,7 @@ troff preprocessor for drawing diagrams
 > Display usage information.
 
 **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

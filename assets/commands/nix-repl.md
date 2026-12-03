@@ -49,7 +49,7 @@ _INSTALLABLES_
 > Read installables from standard input.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # REPL COMMANDS
 

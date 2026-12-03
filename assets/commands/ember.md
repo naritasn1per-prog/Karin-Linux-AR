@@ -56,7 +56,7 @@ _COMMAND_
 > Install Ember addon.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

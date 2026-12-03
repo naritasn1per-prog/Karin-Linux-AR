@@ -59,7 +59,7 @@ Spring Boot application framework CLI
 > Show CLI version.
 
 **help** [_command_]
-> Display help.
+> يعرض المساعدة.
 
 # INIT OPTIONS
 

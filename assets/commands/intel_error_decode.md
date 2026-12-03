@@ -29,7 +29,7 @@ decodes Intel GPU error states from kernel logs
 > Color output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

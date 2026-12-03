@@ -68,7 +68,7 @@ Multicast DNS/DNS-SD service discovery daemon
 > Return 0 if daemon is running, non-zero otherwise
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v, --version**
 > Show version information

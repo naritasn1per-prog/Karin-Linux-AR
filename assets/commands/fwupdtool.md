@@ -77,10 +77,10 @@ Run with **full debug output**
 > Convert firmware to different format
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # DESCRIPTION
 

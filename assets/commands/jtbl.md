@@ -59,10 +59,10 @@ converts JSON to ASCII tables for terminal display
 > Suppress warning messages.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

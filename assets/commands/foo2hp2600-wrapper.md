@@ -84,10 +84,10 @@ _PS-FILE_
 > Set debug level.
 
 **-V**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -85,7 +85,7 @@ Standard shell commands work. Built-in commands:
 - **bulk**: Bulk rename
 
 **help** or **?**
-> Show help
+> يعرض المساعدة
 
 # CONFIGURATION
 

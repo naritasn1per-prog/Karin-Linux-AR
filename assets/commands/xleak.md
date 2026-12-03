@@ -91,7 +91,7 @@ Fast terminal Excel viewer with interactive TUI
 > Cycle through colour themes.
 
 **?**
-> Display help.
+> يعرض المساعدة.
 
 **q**
 > Quit.

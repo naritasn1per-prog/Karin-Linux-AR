@@ -67,7 +67,7 @@ List containers matching a **regex filter**
 > Filter container names by regular expression
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # FANCY OUTPUT COLUMNS
 

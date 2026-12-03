@@ -79,7 +79,7 @@ End-to-end encrypted secret manager for developers
 > Project ID. Defaults to relic.toml or **RELIC_PROJECT_ID** env var.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
 > Show available commands and options.

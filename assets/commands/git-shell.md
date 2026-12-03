@@ -22,7 +22,7 @@ Restricted login shell for Git-only SSH access
 > Execute git command.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -79,7 +79,7 @@ DOS emulator for classic games and applications
 > Load user configuration file.
 
 **-version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-lang** _file_
 > Use the specified language file.

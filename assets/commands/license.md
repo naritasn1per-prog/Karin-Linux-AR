@@ -54,7 +54,7 @@ _LICENSE_
 > Save the license to the specified file instead of stdout.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

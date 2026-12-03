@@ -75,7 +75,7 @@ reformats C source code according to specified style guidelines
 > Do not force newlines after commas in declarations.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

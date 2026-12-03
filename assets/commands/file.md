@@ -52,7 +52,7 @@ _FILES_
 > Read filenames from file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

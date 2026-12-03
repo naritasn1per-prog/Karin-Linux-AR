@@ -64,7 +64,7 @@ _DIRECTORY_
 > Partial clone: fetch objects on demand, e.g. **--filter=blob:none**.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

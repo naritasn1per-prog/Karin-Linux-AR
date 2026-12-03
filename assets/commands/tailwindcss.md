@@ -53,7 +53,7 @@ Utility-first CSS framework CLI
 > Content files to scan for class usage
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # SUBCOMMANDS
 

@@ -55,7 +55,7 @@ Modern Mastodon TUI client for the terminal
 > Do not automatically open a web browser.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

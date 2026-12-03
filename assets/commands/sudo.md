@@ -102,7 +102,7 @@ Execute commands with elevated privileges
 > Command timeout in seconds
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

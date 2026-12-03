@@ -79,7 +79,7 @@ List only **customized** mappings
 > Extract customizable commands, for use within a transaction.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

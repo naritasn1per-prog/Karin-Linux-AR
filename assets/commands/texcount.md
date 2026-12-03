@@ -47,7 +47,7 @@ Count words in LaTeX documents
 > Merge file counts.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-inc**
 > Include input files.

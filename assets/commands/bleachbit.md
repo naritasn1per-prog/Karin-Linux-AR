@@ -84,7 +84,7 @@ The tool can also securely shred individual files to prevent recovery. It provid
 > Exit after performing the operation
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

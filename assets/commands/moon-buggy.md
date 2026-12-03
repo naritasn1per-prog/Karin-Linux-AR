@@ -33,10 +33,10 @@ terminal-based game
 > Disable sound effects.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

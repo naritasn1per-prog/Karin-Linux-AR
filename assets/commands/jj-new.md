@@ -46,7 +46,7 @@ _REVISIONS_
 > Insert after specified.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

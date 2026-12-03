@@ -56,7 +56,7 @@ _PROJECT_
 > Verbosity: quiet, minimal, normal, detailed.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

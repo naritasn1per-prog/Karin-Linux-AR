@@ -57,10 +57,10 @@ Scheme programming language interpreter
 > MIT: ignore ~/.scheme.init.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

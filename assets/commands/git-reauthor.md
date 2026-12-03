@@ -49,7 +49,7 @@ Rewrite commit authorship history
 > Which identity to rewrite: **author**, **committer**, or **both** (default).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

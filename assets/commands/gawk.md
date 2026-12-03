@@ -79,10 +79,10 @@ GNU implementation of AWK text processor
 > Disable system commands and file access.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

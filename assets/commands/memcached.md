@@ -53,7 +53,7 @@ high-performance, distributed memory caching system
 > Listen address.
 
 **-v**, **-vv**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-t** _threads_
 > Number of threads.

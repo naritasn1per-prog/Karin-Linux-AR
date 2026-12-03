@@ -59,7 +59,7 @@ The application integrates with GNOME desktop services and file managers, suppor
 > X display to use.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-?**, **--help**
 > Show help message.

@@ -42,7 +42,7 @@ Presentation application from Calligra suite
 > Show author information.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--license**
 > Show license information.

@@ -39,7 +39,7 @@ lists connected iOS device identifiers
 > Target device.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

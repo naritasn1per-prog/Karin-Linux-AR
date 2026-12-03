@@ -56,7 +56,7 @@ validates Prometheus alerting and recording rules
 > Disable colors.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # CHECKS
 

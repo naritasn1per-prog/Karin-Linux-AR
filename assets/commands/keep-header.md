@@ -35,10 +35,10 @@ Run a **pipeline** on the data rows only
 # PARAMETERS
 
 **--h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **--V**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

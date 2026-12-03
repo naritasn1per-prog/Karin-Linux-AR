@@ -49,7 +49,7 @@ _RESOURCE_
 > Share process namespace.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

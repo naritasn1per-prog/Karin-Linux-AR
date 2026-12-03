@@ -58,7 +58,7 @@ manages organization teams
 > Output results as JSON.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

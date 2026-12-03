@@ -69,10 +69,10 @@ Check a Samba smb.conf configuration file for correctness
 > Set a specific smb.conf option on the command line.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-?**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

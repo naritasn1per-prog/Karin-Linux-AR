@@ -103,7 +103,7 @@ zip can create new archives, add files to existing ones, update changed files, o
 > Quiet mode.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-m**
 > Move files into archive (delete originals after successful archiving).

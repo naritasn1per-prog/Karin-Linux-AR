@@ -79,7 +79,7 @@ Transparent file-level encryption for Git, powered by age
 > Print help for the chosen subcommand.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

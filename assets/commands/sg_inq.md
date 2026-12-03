@@ -72,7 +72,7 @@ Query SCSI device inquiry data
 > Decode INQUIRY response from file instead of querying device.
 
 **-j**, **--json**[=_JO_]
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-l**, **--len=**_LEN_
 > Set allocation length for response buffer.
@@ -96,7 +96,7 @@ Query SCSI device inquiry data
 > Increase verbosity level.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

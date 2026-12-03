@@ -25,7 +25,7 @@ traditional GNOME desktop panel and taskbar
 > Print version information and exit
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

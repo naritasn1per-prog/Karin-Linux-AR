@@ -46,10 +46,10 @@ Rather than acting as a thin API client, braindrop downloads your bookmark data 
 > Show license information.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # CONFIGURATION
 

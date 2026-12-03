@@ -78,7 +78,7 @@ command-line system information tool with ASCII art
 > Print current config to stdout
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **--version**
 > Display version

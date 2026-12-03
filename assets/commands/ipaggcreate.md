@@ -130,10 +130,10 @@ creates IP address aggregates from network traffic dumps or pcap files
 > Produce more verbose error messages
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

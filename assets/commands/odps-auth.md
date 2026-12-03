@@ -45,7 +45,7 @@ manages MaxCompute authentication
 > Access key secret.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -98,7 +98,7 @@ Use **-i** to inspect available qualities and stream ids, then **-f** to pick on
 
 **-v**
 
-> Show version.
+> يعرض الإصدار.
 
 # CAVEATS
 

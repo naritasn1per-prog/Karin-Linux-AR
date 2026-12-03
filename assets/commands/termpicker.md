@@ -48,10 +48,10 @@ Use custom **preview text**
 > Log level: debug, info, warn, or error. Also read from **TERMPICKER_LOG_LEVEL**.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

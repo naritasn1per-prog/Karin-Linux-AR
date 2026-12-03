@@ -85,10 +85,10 @@ Convert source code to syntax-highlighted output
 > Create a standalone document.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -40,7 +40,7 @@ Network traffic statistics collection daemon
 > Sync cached data to database and exit.
 
 **-D**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--config** _file_
 > Use specified config file.
@@ -52,7 +52,7 @@ Network traffic statistics collection daemon
 > Don't add new interfaces automatically.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

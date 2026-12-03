@@ -69,7 +69,7 @@ _package-spec_
 > Also include the workspace root when `--workspaces` is used.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

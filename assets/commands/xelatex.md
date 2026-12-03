@@ -72,10 +72,10 @@ Unicode-aware LaTeX to PDF compiler
 > Make all characters printable by default.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

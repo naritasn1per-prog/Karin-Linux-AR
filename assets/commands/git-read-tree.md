@@ -78,7 +78,7 @@ _TREE-ISH_
 > Disable sparse checkout support even if core.sparseCheckout is true.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

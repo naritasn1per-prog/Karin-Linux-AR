@@ -45,7 +45,7 @@ Users can change their own information; root can change any user's information.
 > Set home phone number
 
 **-u, --help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # CAVEATS
 

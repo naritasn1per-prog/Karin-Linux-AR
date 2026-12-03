@@ -22,10 +22,10 @@ _file_
 > Session file to open.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

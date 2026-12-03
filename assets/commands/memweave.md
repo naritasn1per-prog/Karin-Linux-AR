@@ -109,7 +109,7 @@ Persistent agent memory stored as Markdown files indexed in SQLite
 > Emit JSON output (**search**, **files**, **stats**).
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

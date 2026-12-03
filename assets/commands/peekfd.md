@@ -53,10 +53,10 @@ _FD_
 > Remove duplicate read/writes from the output. Useful when watching a terminal with local echo enabled.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

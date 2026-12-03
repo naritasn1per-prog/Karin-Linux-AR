@@ -67,7 +67,7 @@ Go programming language toolchain
 > Print Go environment variables.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

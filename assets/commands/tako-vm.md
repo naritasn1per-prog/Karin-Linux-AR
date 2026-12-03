@@ -77,7 +77,7 @@ Each job runs in its own container with **network isolation by default** and an 
 > Check server health.
 
 **version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEAT
 

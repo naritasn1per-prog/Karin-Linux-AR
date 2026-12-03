@@ -63,7 +63,7 @@ Display **help**
 > Append extra config file (overrides values in main config)
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

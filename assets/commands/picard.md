@@ -49,10 +49,10 @@ musicBrainz's music tagger application
 > Run plugin standalone.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

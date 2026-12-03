@@ -34,7 +34,7 @@ The daemon handles authentication through PolicyKit and queues package operation
 > Run in simulation mode
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # CONFIGURATION
 

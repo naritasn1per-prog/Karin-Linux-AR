@@ -60,7 +60,7 @@ TUI workspace for AI coding agents
 > Disable feature flags (comma-separated).
 
 **-v**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # COMMANDS
 

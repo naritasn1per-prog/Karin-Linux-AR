@@ -126,7 +126,7 @@ The tool provides terminal and graphical interfaces for playing these games, wit
 > Number of undo slots.
 
 **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-w** _columns_
 > Screen width.

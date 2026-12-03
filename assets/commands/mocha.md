@@ -53,7 +53,7 @@ _FILES_
 > Test timeout.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

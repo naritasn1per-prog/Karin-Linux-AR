@@ -31,7 +31,7 @@ drug trading strategy game set in New York City
 > Connect to a multiplayer server.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # PREVIEW
 

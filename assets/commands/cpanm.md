@@ -55,7 +55,7 @@ Zero-configuration CPAN installer
 > Quiet output.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-f**, **--force**
 > Force install even if tests fail.

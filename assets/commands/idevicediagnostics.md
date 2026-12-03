@@ -71,7 +71,7 @@ Interact with the diagnostics interface of an iOS device
 > Print usage information.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

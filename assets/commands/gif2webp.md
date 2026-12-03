@@ -42,7 +42,7 @@ Encode a GIF as WebP and **write the output file**
 > Comma-separated metadata to copy (all, none, icc, xmp)
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # DESCRIPTION
 

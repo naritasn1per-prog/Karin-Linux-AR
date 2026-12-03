@@ -82,10 +82,10 @@ streams the system log from iOS devices
 > Suppress banner / status output.
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

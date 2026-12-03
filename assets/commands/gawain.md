@@ -46,7 +46,7 @@ _PATHS_
 > Type checker for the types phase. Overrides **checker** in **[tool.gawain]**. **ty** is the default. **pyrefly** is the other built-in choice.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

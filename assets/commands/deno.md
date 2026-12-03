@@ -82,7 +82,7 @@ _SCRIPT_
 > Watch for changes and restart.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -59,7 +59,7 @@ Beyond everyday staging and committing, lazygit makes Git's more advanced operat
 > Run with debug logging.
 
 **-v**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # KEYBOARD SHORTCUTS
 

@@ -69,7 +69,7 @@ Adjust screen color temperature for eye comfort
 > Disable temperature transitions
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-c** _file_
 > Load configuration from file

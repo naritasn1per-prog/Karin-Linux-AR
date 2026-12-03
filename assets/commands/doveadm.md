@@ -51,10 +51,10 @@ The tool handles tasks like mailbox maintenance, message search and manipulation
 > Apply to all users.
 
 **-D**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-f** _format_
 > Output format (flow, pager, tab, table).

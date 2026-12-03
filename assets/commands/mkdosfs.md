@@ -63,10 +63,10 @@ _DEVICE_
 > Number of bytes per logical sector (512, 1024, 2048, etc.).
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

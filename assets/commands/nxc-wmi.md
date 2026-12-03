@@ -45,7 +45,7 @@ _TARGET_
 > NT hash for pass-the-hash.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

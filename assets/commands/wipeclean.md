@@ -29,7 +29,7 @@ Animated terminal screen clearing
 > Animation speed.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -98,10 +98,10 @@ Simple stow-like dotfile linker
 > Use a specific config file instead of .lnkorc in the source directory (also settable via LNKO_CONFIG).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

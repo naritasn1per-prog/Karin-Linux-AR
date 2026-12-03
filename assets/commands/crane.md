@@ -97,7 +97,7 @@ interact with container registries without Docker
 > Allow insecure registry connections
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CONFIGURATION
 

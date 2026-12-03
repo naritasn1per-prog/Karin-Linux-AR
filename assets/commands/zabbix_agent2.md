@@ -57,10 +57,10 @@ Next-generation Zabbix monitoring agent
 > Perform administrative functions. Options: log_level_increase, log_level_decrease, userparameter_reload, metrics, version, help.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

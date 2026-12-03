@@ -87,7 +87,7 @@ _PATH_...
 > Select the given commit after loading the graph (default `HEAD`).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

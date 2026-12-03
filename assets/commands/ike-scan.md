@@ -49,7 +49,7 @@ _TARGETS_
 > Destination port.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

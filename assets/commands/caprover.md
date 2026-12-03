@@ -100,7 +100,7 @@ Deploy and manage applications on CapRover
 > Output version number
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CI/CD INTEGRATION
 

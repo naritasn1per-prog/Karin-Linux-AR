@@ -67,7 +67,7 @@ versatile networking utility for reading and writing data across TCP and UDP
 > Use UDP instead of TCP
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-w** _SECS_
 > Timeout for connections and idle time

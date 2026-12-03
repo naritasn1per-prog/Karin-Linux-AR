@@ -101,7 +101,7 @@ zstd supports dictionary compression for small files, parallel compression, and 
 > Suppress output.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # CAVEATS
 

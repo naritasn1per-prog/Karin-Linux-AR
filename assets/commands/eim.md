@@ -105,7 +105,7 @@ _COMMAND_
 > Non-interactive mode (default: true). Set to false to run interactively.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

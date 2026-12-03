@@ -39,7 +39,7 @@ _INPUTFILE_
 > Set language code.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

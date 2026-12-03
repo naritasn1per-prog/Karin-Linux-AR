@@ -52,7 +52,7 @@ _COMMAND_
 > Expiry time (e.g., 1h, 7d).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

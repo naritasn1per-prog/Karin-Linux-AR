@@ -43,7 +43,7 @@ Assemble WebAssembly text to binary
 > Include debug names.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

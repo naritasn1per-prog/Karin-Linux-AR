@@ -45,10 +45,10 @@ _days_
 > Show what would be deleted without actually removing anything.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -42,7 +42,7 @@ _FILES_
 > Media type.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

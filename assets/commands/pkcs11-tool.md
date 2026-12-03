@@ -90,7 +90,7 @@ Manage PKCS#11 cryptographic tokens and smart cards
 > PKCS#11 library to load.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

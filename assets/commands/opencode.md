@@ -61,7 +61,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 > Server port for web or serve commands
 
 **--help**, **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**, **-v**
 > Show version number

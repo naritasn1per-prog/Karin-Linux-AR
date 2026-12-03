@@ -56,7 +56,7 @@ Conceal with **compression and password**
 > Conceal specified text string
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h, --help**
 > Display usage information

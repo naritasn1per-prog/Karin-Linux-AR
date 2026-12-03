@@ -72,7 +72,7 @@ Automatically commit changes when files are modified
 > Verbose/debug output.
 
 **-h**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

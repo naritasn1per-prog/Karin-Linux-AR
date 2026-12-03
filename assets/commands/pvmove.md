@@ -33,7 +33,7 @@ _DEST_
 > Destination physical volume.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--abort**
 > Abort in-progress move.

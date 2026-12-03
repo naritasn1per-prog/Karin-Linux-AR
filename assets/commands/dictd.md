@@ -85,7 +85,7 @@ dictd databases are typically in the dictd format created by dictfmt, which conv
 > Show license.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

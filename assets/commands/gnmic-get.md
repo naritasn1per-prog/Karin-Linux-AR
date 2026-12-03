@@ -62,7 +62,7 @@ retrieve configuration or state from gNMI devices
 > gNMI extension depth value, limiting how deep results are returned.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

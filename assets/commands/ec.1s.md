@@ -41,7 +41,7 @@ Elliptic Curve key operations
 > Parameter encoding type.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

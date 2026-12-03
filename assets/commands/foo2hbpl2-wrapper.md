@@ -45,7 +45,7 @@ _FILES_
 > Duplex printing mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

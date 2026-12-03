@@ -32,7 +32,7 @@ _DIRECTORY_
 > Create colocated jj/Git repo.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

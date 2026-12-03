@@ -42,7 +42,7 @@ Modify X11 key and pointer mappings
 > Print expression grammar
 
 **-verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-n**
 > Show what would be done without applying

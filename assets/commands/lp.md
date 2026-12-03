@@ -53,7 +53,7 @@ _FILES_
 > Job priority (1-100).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

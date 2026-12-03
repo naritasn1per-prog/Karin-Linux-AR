@@ -66,7 +66,7 @@
 > Enable verbose logging.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

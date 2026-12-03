@@ -80,10 +80,10 @@ displays or sets the system's host name
 > Be verbose about actions taken
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

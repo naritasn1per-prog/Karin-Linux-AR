@@ -65,7 +65,7 @@ The tool supports transformation pipelines from XML through XSLT to XSL-FO to fi
 > Configuration file.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-d**
 > Debug mode.

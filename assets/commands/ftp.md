@@ -40,7 +40,7 @@ _HOST_
 > No interactive prompts for multiple transfers.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-p**
 > Passive mode.
@@ -55,7 +55,7 @@ _HOST_
 > Download multiple files.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

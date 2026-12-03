@@ -38,7 +38,7 @@ Show **version**
 > Display help for a command.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--long**
 > List commands with their suggested installation paths.

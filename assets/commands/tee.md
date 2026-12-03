@@ -51,10 +51,10 @@ Read from stdin and write to stdout and files
 > Set behavior on write error (warn, warn-nopipe, exit, exit-nopipe)
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

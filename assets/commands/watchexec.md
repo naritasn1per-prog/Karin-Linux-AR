@@ -85,7 +85,7 @@ Run commands on file system changes
 > Print debugging information.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
 > Print help message.

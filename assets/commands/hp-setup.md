@@ -67,7 +67,7 @@ Installs HPLIP-supported HP printers and faxes into the CUPS spooler
 > Run with debug-level logging (equivalent to **-l debug**).
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

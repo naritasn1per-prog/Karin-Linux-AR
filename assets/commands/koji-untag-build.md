@@ -58,7 +58,7 @@ Untag with **verbose** output
 > Force the operation. With **--non-latest**, allows omitting the package names to act on the whole tag.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

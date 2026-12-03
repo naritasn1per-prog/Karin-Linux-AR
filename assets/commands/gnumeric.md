@@ -45,7 +45,7 @@ _FILES_
 > Display the version of Gnumeric.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

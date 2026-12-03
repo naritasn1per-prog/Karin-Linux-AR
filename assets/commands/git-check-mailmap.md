@@ -35,7 +35,7 @@ _CONTACT_
 > Like **--mailmap-file**, but read the mailmap from a blob in the repository.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

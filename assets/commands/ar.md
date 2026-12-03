@@ -65,7 +65,7 @@ Archives contain multiple files with a table of contents for quick access. Unlik
 > Quick append (no checking)
 
 **v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **u**
 > Update only newer files

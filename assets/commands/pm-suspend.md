@@ -64,7 +64,7 @@ Suspend system to RAM
 > If the invocation succeeds, write the quirks used to `/var/cache/pm-utils/last_known_working.quirkdb` so they are applied automatically next time.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

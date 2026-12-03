@@ -66,10 +66,10 @@ _EXPRESSION_
 > Logical AND: ARG1 & ARG2 returns ARG1 if both are non-null and non-zero, else 0.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

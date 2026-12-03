@@ -104,7 +104,7 @@ Cloudflare API v4 command-line client
 > Enable or disable warnings.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
 > Show usage.

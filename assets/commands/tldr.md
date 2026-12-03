@@ -46,7 +46,7 @@ Simplified community-maintained man pages
 > Display version
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

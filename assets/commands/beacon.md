@@ -60,7 +60,7 @@ Transmit periodic messages on an AX.25 port
 > Time interval between transmissions, in minutes. Default is **30**.
 
 **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 _port_
 > Name of the AX.25 port as defined in **/etc/ax25/axports**.

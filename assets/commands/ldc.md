@@ -53,7 +53,7 @@ _FILES_
 > Compile only, no link.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

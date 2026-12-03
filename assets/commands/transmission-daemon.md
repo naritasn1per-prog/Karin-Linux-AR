@@ -85,7 +85,7 @@ Headless BitTorrent client daemon
 > Dump current settings to stderr.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

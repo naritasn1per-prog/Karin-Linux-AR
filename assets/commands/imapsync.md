@@ -52,7 +52,7 @@ synchronizes IMAP mailboxes between servers
 > Use SSL.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

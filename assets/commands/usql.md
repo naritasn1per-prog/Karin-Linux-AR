@@ -66,10 +66,10 @@ Universal command-line database client
 > Set variable.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

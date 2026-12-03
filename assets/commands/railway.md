@@ -88,7 +88,7 @@ Deploy and manage apps on Railway platform
 > Open an SSH session to a deployed service
 
 **--help**, **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**, **-v**
 > Display version number

@@ -49,10 +49,10 @@ infrastructure monitoring system that tracks hosts, services, and network
 > Dump objects to file.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

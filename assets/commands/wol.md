@@ -47,7 +47,7 @@ Read from **file**
 > Read addresses from file
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # DESCRIPTION
 

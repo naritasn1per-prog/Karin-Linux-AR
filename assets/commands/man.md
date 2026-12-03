@@ -59,7 +59,7 @@ _SECTION_
 > Format the man page using groff to PostScript for printing or PDF conversion.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -91,10 +91,10 @@ high-level, high-performance programming language for technical computing
 > Deprecation warnings.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

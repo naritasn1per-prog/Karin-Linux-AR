@@ -42,13 +42,13 @@
 > Set password prompt pattern.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 **-V**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

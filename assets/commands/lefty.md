@@ -62,7 +62,7 @@ Show the **version**
 > Default PostScript output name. The default is **out.ps**.
 
 **-V**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-?**
 > Print usage and exit.

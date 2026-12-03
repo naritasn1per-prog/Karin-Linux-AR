@@ -43,7 +43,7 @@ Programmable configuration language from Apple
 > Output format.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

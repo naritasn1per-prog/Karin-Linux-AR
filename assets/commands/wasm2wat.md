@@ -39,7 +39,7 @@ Disassemble WebAssembly binary to text
 > Inline exports.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

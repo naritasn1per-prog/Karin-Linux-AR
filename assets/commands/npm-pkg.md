@@ -43,7 +43,7 @@ _COMMAND_
 > Remove field.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

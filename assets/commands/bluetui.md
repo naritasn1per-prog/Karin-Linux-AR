@@ -26,10 +26,10 @@ Terminal user interface for Bluetooth management
 > Use custom configuration file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBOARD COMMANDS
 

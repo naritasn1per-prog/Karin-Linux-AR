@@ -32,7 +32,7 @@ Terminal-based presentations using Pandoc Markdown
 > Output all slides to stdout for debugging.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -32,7 +32,7 @@ _file_
 > MLT debug output.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -22,7 +22,7 @@ _AUTHOR_
 > Author name or email to search for.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

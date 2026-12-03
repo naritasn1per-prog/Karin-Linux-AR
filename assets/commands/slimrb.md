@@ -70,10 +70,10 @@ Compile Slim templates to HTML
 > Show a full traceback on error.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

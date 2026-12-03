@@ -90,7 +90,7 @@ Commands use the active gateway. **-g** or **OPENSHELL_GATEWAY** selects another
 
 **-V**, **--version**
 
-> Print the version.
+> يطبع الإصدار.
 
 **sandbox** (alias **sb**)
 

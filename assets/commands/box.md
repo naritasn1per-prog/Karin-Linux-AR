@@ -115,7 +115,7 @@ Commands are grouped by topic, e.g. `files:upload`, `folders:items`, `users:list
 > Read a CSV or JSON file of input rows and run the command once per row.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 # CONFIGURATION
 

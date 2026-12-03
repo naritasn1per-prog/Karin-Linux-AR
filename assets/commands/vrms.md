@@ -42,7 +42,7 @@ Hide the **explanations** of why packages are non-free
 > Print debug output; repeat for more detail.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

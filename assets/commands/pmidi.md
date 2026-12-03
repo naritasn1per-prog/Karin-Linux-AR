@@ -35,7 +35,7 @@ _FILE_
 > Delay before playing.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

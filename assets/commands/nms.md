@@ -47,7 +47,7 @@ Recreate the on-screen decryption effect from the movie Sneakers
 > Clear the screen before running and restore the terminal state after completion.
 
 **-v**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -39,7 +39,7 @@ _project_
 > Allow the command to wait for input.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

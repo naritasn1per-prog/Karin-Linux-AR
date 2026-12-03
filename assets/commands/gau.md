@@ -49,7 +49,7 @@ _DOMAINS_
 > End date (YYYYMM).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

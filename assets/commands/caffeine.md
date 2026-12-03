@@ -29,10 +29,10 @@ Unlike manual inhibition, caffeine works automatically based on window state.
 # PARAMETERS
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # INSTALL
 

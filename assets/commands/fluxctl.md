@@ -52,7 +52,7 @@ _COMMAND_
 > Allow automated updates.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -45,7 +45,7 @@ terminal SOS game
 > Disable replay prompts at game end.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

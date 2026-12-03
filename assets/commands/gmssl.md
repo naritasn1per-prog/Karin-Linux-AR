@@ -59,7 +59,7 @@ Chinese national cryptographic algorithms toolkit
 > Generate random data.
 
 **version**
-> Display version.
+> يعرض الإصدار.
 
 # PARAMETERS
 

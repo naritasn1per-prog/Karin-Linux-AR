@@ -46,7 +46,7 @@ The tool provides dynamic layouts, tagging, and keyboard-driven window managemen
 # PARAMETERS
 
 **-v**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-M**
 > Toggle default mouse support.

@@ -56,7 +56,7 @@ controls a running PulseAudio sound server from the command line
 > Output format (text or json)
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--version**
 > Show version information

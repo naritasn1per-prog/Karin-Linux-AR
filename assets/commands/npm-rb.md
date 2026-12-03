@@ -33,7 +33,7 @@ _PACKAGES_
 > Rebuild global packages.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -72,7 +72,7 @@ Images may contain an early CPIO archive (microcode, early firmware) followed by
 
 **-V**, **--version**
 
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-v**, **--verbose**
 

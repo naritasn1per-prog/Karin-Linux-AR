@@ -69,7 +69,7 @@ Translate between SNMP OID formats
 > Use random access lookup for better performance.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

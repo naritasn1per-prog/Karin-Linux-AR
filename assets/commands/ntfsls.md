@@ -42,7 +42,7 @@ _DEVICE_
 > Append file type indicator.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

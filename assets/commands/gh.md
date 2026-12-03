@@ -100,10 +100,10 @@ GitHub official command line interface
 > Display status of relevant issues, pull requests, and notifications.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -94,7 +94,7 @@ Fast pre-commit hook manager written in Rust
 > _auto_, _always_, or _never_.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

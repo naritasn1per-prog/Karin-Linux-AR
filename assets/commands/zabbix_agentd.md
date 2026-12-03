@@ -57,7 +57,7 @@ Zabbix monitoring agent daemon
 > Validate configuration file and exit.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > Output version information and exit.

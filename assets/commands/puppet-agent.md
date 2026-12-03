@@ -53,7 +53,7 @@ Apply configuration from Puppet server
 > Disable with message.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--debug**
 > Debug output.

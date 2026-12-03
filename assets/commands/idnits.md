@@ -42,7 +42,7 @@ _FILE_
 > Disable specific warning.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

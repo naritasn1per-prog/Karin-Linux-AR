@@ -63,7 +63,7 @@ Run Salt modules locally on a minion
 > Exit with the Salt command return code, useful for scripting.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 # DESCRIPTION
 

@@ -69,7 +69,7 @@ Change reported architecture for program execution
 > Be verbose.
 
 **-h, --help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

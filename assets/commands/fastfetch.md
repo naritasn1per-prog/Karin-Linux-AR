@@ -81,10 +81,10 @@ fastfetch detects and displays OS, kernel, DE/WM, terminal, shell, CPU, GPU, mem
 > List available modules.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CONFIGURATION
 

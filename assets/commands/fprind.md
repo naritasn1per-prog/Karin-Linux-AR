@@ -30,13 +30,13 @@ fingerprint reader daemon
 > Run in foreground.
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--device** _PATH_
 > Fingerprint reader device.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

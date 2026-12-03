@@ -51,7 +51,7 @@ Build data web apps from Python scripts
 > Clear cache.
 
 **version**
-> Show version.
+> يعرض الإصدار.
 
 **--server.port** _PORT_
 > Server port.

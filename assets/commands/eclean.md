@@ -84,10 +84,10 @@ eclean provides both conservative and aggressive cleaning modes. Normal mode kee
 > Display more verbose messages.
 
 **-h, --help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V, --version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DISTFILES OPTIONS
 

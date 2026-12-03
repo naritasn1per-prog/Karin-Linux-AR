@@ -100,7 +100,7 @@ Command-line task management system
 > Enable debugging output.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

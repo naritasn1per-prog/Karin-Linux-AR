@@ -40,7 +40,7 @@ Terminal UI for home management and maintenance tracking
 > Show version and exit.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **_db-path_**
 > Optional positional argument specifying the SQLite database file location.

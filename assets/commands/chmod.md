@@ -40,7 +40,7 @@ Permissions can be specified in two ways: numeric (octal) mode using digits 0-7,
 > Change files and directories recursively
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-c**, **--changes**
 > Report only changes

@@ -31,7 +31,7 @@ Lightweight secure FTP server daemon
 # PARAMETERS
 
 **-v**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-ooption=value**
 > Set a single configuration option as per the config file format.

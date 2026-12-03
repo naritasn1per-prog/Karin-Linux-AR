@@ -99,7 +99,7 @@ character-based email and news client
 > Display help listing valid command-line options.
 
 **-v**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

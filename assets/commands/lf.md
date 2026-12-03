@@ -43,7 +43,7 @@ _PATH_
 > Print selection on exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

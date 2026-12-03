@@ -72,7 +72,7 @@ open-source antivirus toolkit
 > Skip files larger than the specified size (default 100M).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

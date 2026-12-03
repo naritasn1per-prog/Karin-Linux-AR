@@ -26,7 +26,7 @@ Use the path as **GIT_DIR** for other Git-aware tools
 > Operate on the repository at _PATH_ instead of searching upward from the current directory.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

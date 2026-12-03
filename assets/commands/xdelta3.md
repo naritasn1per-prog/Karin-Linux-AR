@@ -94,7 +94,7 @@ VCDIFF binary delta encoding
 > Disable checksum.
 
 **-V**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

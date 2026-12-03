@@ -52,7 +52,7 @@ _COMMAND_
 > Get type at position.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -91,7 +91,7 @@ manage kubeconfig files: clusters, users, and contexts
 > Operate on a specific kubeconfig file instead of the default chain.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

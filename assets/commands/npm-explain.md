@@ -29,7 +29,7 @@ _PACKAGE_
 > JSON output format.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

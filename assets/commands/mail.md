@@ -53,7 +53,7 @@ _RECIPIENTS_
 > Read from mailbox.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

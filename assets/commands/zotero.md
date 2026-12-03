@@ -52,7 +52,7 @@ Open-source reference management software
 > Enable debug output to terminal
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

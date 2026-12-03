@@ -41,7 +41,7 @@ Common use cases include switching between bash, zsh, fish, or other shells. Par
 > List shells from /etc/shells
 
 **-h, --help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # CONFIGURATION
 

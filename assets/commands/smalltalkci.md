@@ -68,7 +68,7 @@ Continuous integration for Smalltalk projects
 > Print all environment variables used by smalltalkCI.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--no-tracking**
 > Disable collection of anonymous build metrics (Travis CI and AppVeyor only).
@@ -77,7 +77,7 @@ Continuous integration for Smalltalk projects
 > Enable **set -x**.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

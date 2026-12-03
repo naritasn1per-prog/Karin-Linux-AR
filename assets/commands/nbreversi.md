@@ -43,7 +43,7 @@ terminal reversi (othello) game
 > Don't ask for replay after the game ends.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

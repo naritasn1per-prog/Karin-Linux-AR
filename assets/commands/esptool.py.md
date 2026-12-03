@@ -125,7 +125,7 @@ _COMMAND_
 > Display security information such as secure boot and flash encryption state.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

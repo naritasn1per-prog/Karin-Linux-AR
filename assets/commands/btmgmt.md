@@ -64,7 +64,7 @@ The tool is part of the BlueZ Bluetooth stack and uses the management interface 
 > Run commands from init script
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # COMMANDS
 

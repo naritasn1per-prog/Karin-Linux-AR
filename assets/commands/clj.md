@@ -88,7 +88,7 @@ For non-interactive use cases such as shell scripts and CI pipelines, use the **
 > Prepare deps only, don't exec
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # BUILT-IN TOOLS
 

@@ -64,7 +64,7 @@ The generated aclocal.m4 file contains all the M4 macros needed by autoconf to p
 > Print version information
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

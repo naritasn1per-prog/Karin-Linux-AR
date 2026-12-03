@@ -36,7 +36,7 @@ ZFS event monitoring daemon
 > Run in foreground, don't daemonize
 
 **-h**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-I** _idle_
 > Idle timeout in seconds for script execution

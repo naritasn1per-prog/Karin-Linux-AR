@@ -63,7 +63,7 @@ pushes changes to Git remotes
 > Show what would be pushed without actually pushing.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

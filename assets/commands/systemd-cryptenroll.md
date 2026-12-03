@@ -107,7 +107,7 @@ Enroll **TPM2** bound to specific PCR registers
 > Show help text and exit.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--no-pager**
 > Do not pipe output into a pager.

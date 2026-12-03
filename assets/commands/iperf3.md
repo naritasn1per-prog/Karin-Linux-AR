@@ -76,7 +76,7 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 > Number of bytes to transmit.
 
 **-J**, **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-l**, **--length** _n[KMG]_
 > Buffer/packet size.

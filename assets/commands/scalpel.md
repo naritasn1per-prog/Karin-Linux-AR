@@ -48,7 +48,7 @@ The tool extracts files from disk images or devices regardless of filesystem sta
 > Skip block alignment.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-r**
 > Find only matching files.

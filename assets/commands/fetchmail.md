@@ -72,7 +72,7 @@ The tool is configured through ~/.fetchmailrc or command-line options. It can ru
 > SSL/TLS protocol version and STARTTLS control. Recommended: tls1.2+.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-s**, **--silent**
 > Suppress progress messages.

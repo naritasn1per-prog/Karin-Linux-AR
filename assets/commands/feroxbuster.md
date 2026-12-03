@@ -91,7 +91,7 @@ fast recursive web content discovery tool
 > Minimal output.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

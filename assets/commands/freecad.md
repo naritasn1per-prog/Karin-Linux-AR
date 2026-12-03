@@ -56,7 +56,7 @@ _file_
 > Use the specified user configuration file.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # CONFIGURATION
 

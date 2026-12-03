@@ -60,7 +60,7 @@ _ARGS_
 > Allow impure evaluation, e.g. to read NIXPKGS_ALLOW_UNFREE.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

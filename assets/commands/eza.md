@@ -64,7 +64,7 @@ _FILES_
 > List directories before files.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

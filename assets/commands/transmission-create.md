@@ -53,7 +53,7 @@ Create BitTorrent torrent files
 > Override default torrent name derived from source.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > Display version and exit.

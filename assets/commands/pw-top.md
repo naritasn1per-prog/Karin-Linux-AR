@@ -36,10 +36,10 @@ Batch mode with **iteration** limit
 > Exit after specified number of batch iterations. Only used in batch mode
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

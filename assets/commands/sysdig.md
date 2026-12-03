@@ -59,7 +59,7 @@ System-level event capture and analysis
 > Custom output format
 
 **-j, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-A, --print-ascii**
 > Print event buffers as ASCII (skip non-printable bytes).

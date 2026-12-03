@@ -52,7 +52,7 @@ _DOMAIN_
 > Turn on all warning flags.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

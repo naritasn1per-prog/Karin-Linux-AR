@@ -47,7 +47,7 @@ _COMMAND_
 > Quiet mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

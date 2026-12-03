@@ -46,7 +46,7 @@ _FILE_
 > Show all information.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

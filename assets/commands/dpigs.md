@@ -47,7 +47,7 @@ dpigs is part of the debian-goodies package, a collection of useful utilities fo
 > Human-readable sizes
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # CAVEATS
 

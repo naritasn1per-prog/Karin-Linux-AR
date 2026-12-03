@@ -59,7 +59,7 @@ parallel bzip2 compressor and decompressor
 > Force overwrite.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

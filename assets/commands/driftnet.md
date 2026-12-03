@@ -46,13 +46,13 @@ capture images from network traffic
 > Don't put interface in promiscuous mode.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-b**
 > Beep when image captured.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

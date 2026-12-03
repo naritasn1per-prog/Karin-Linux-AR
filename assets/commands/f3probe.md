@@ -46,7 +46,7 @@ fast counterfeit flash memory detector
 > Time reads, writes, and resets for diagnostic output.
 
 **-?**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-V**, **--version**
 > Print program version.

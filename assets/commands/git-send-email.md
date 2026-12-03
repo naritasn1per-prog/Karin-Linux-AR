@@ -60,7 +60,7 @@ _PATCHES_
 > Thread the patches as replies to a given message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

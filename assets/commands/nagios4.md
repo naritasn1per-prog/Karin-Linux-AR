@@ -39,7 +39,7 @@ current stable IT infrastructure monitoring system
 > Show pending events.
 
 **-V**
-> Show version.
+> يعرض الإصدار.
 
 **-W**
 > Pre-cache objects.

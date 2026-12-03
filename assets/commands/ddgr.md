@@ -76,10 +76,10 @@ DuckDuckGo search from the command line
 > Set custom output color scheme.
 
 **-C**, **--nocolor**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # OMNIPROMPT
 

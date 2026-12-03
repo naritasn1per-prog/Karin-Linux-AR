@@ -88,7 +88,7 @@ compresses files using multiple processors
 > Quiet mode.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

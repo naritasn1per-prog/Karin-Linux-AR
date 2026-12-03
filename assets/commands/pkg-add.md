@@ -27,7 +27,7 @@ Install packages on OpenBSD and NetBSD
 # PARAMETERS
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-D**
 > Force installation.

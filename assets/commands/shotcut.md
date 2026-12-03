@@ -49,10 +49,10 @@ Free cross-platform video editor
 > Specify directory for app configuration and data.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

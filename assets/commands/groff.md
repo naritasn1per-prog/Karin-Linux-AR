@@ -90,7 +90,7 @@ _FILES_
 > Shorthand for -m ms. Use ms macros.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

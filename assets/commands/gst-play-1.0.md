@@ -76,7 +76,7 @@ Simple command line media playback tool using GStreamer
 > Control playback behavior via the playbin **flags** property.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > Show available options and exit.

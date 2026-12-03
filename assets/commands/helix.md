@@ -71,10 +71,10 @@ _FILES_
 > Increase logging verbosity (repeatable, up to 3 times).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

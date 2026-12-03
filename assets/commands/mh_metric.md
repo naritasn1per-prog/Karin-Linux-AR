@@ -80,7 +80,7 @@ _FILES_
 > Show the MISS_HIT version and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

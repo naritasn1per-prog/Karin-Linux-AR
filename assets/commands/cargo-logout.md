@@ -26,7 +26,7 @@ Remove a saved registry API token
 > Registry to logout from (default: crates-io)
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress output

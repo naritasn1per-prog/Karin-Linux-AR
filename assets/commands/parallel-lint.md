@@ -70,7 +70,7 @@ checks PHP files for syntax errors in parallel
 > Show PHP deprecation warnings.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
 > Display the application version.

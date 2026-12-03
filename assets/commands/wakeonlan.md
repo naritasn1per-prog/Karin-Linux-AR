@@ -40,7 +40,7 @@ Send Wake-on-LAN magic packets
 > Read MACs from file.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

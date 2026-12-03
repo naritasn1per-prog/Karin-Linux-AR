@@ -34,7 +34,7 @@ Before using bully, network information must be gathered using tools like **airm
 > Enable brute-force mode
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

@@ -54,10 +54,10 @@ TOTP/MFA authenticator for command line
 > Copy code to clipboard
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

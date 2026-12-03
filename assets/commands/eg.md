@@ -52,7 +52,7 @@ Command-line tool for useful command examples
 > Display version and exit.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

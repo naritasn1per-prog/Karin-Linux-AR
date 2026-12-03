@@ -75,7 +75,7 @@ converts Docker Compose files to Kubernetes resources
 > Target provider (kubernetes, openshift). Default kubernetes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

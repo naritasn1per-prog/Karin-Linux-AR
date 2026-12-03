@@ -53,7 +53,7 @@ Minimal and customizable weather CLI
 > Show the version.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

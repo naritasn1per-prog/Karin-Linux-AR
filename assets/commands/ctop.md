@@ -44,7 +44,7 @@ ctop is particularly useful for DevOps workflows, debugging performance issues, 
 > Invert default colors
 
 **-h**
-> Display help
+> يعرض المساعدة
 
 **-s** _field_
 > Select initial sort field

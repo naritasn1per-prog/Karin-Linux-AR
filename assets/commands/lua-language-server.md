@@ -92,7 +92,7 @@ Print the **version** and exit
 
 **--version**
 
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--help**
 

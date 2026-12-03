@@ -41,7 +41,7 @@ Convert documents of many formats into Markdown
 > Show usage information.
 
 **-v**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

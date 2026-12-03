@@ -121,10 +121,10 @@ AI-powered autonomous development companion
 > Logging level (default: debug).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **last-cost**, **all-costs**
 > Display cost and token usage for the latest session or for all sessions.

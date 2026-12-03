@@ -64,10 +64,10 @@ Start in **TTY mode** (16 colors, ANSI graph symbols)
 > Start in debug mode with additional logs
 
 **-V**, **--version**
-> Show version
+> يعرض الإصدار
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 

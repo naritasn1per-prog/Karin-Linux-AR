@@ -51,7 +51,7 @@ Show the **available options**
 > Force the CLI to use local Ollama models instead of the cloud API.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

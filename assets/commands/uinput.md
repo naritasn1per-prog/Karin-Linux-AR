@@ -32,7 +32,7 @@ Merge from **device** nodes
 > Merge capabilities cloned from existing `/dev/input/event*` device nodes.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

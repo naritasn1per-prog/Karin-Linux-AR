@@ -49,7 +49,7 @@ _OUTPUT_DIRECTORY_
 > Tile format: png, jpeg, webp.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -69,7 +69,7 @@ Crash information includes identifiers, timestamps, package names, crash reasons
 > Increase verbosity.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

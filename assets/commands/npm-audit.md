@@ -63,7 +63,7 @@ scans for security vulnerabilities
 > Display vulnerabilities in parseable output format.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

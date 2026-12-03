@@ -76,10 +76,10 @@ Cloud-native HTTP reverse proxy
 > Check Traefik health via /ping endpoint.
 
 **version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

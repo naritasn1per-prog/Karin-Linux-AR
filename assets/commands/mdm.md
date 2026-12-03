@@ -46,10 +46,10 @@ MDM Display Manager, Linux Mint's former login screen
 > Preserve LD_* environment variables.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

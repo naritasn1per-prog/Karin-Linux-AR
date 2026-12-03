@@ -106,7 +106,7 @@ Open-source Geographic Information System
 > Symbology mode for DXF export: none, symbollayer, or feature.
 
 **-v**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > Display help text.

@@ -76,10 +76,10 @@ _DESTINATION_
 > Use **lstat** instead of **stat** while partitioning.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

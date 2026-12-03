@@ -26,7 +26,7 @@ _NAMES_
 > Package names to check.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

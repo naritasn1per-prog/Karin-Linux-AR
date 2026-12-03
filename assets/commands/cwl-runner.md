@@ -60,7 +60,7 @@ Common Workflow Language executor
 > Prefix for temporary directories.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--quiet**
 > Only print warnings and errors.
@@ -69,7 +69,7 @@ Common Workflow Language executor
 > Don't delete temporary directories.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--make-template**
 > Generate template input object.

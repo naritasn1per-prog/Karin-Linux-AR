@@ -51,7 +51,7 @@ Scriptable partition table manipulator
 > Check partition table consistency
 
 **-J, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 # DESCRIPTION
 

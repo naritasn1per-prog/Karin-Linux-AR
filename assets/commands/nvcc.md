@@ -135,10 +135,10 @@ NVIDIA's CUDA compiler driver
 > Maximum number of threads for parallel compilation steps, useful with multiple architectures. 0 uses the number of CPUs.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

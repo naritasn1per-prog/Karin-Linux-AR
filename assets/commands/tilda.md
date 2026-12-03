@@ -54,10 +54,10 @@ Drop-down terminal emulator
 > Open configuration wizard (deprecated, use right-click menu).
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # KEYBOARD SHORTCUTS
 

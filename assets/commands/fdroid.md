@@ -110,7 +110,7 @@ _COMMAND_
 > More verbose output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -43,7 +43,7 @@ Go package testing framework
 # PARAMETERS
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-run** _regexp_
 > Run only tests matching pattern.

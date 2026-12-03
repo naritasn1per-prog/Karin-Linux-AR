@@ -44,10 +44,10 @@ Distributed Zabbix monitoring data proxy
 > Runtime control command.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # RUNTIME CONTROL
 

@@ -43,7 +43,7 @@ _FILES_
 > Auto-fix issues.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

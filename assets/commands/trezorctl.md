@@ -88,7 +88,7 @@ Trezor hardware wallet command-line interface
 > Get Ethereum address at the specified derivation path.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--help**
 > Show help for a command.

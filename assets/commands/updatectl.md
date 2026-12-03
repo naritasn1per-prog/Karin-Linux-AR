@@ -92,7 +92,7 @@ List optional **features**
 > Do not print column headers and footer hints
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
 > Print version string

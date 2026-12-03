@@ -58,7 +58,7 @@ _FORTRAN-FILES_
 > List available Fortran compilers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -62,7 +62,7 @@ allows any application to be docked to the system tray
 > Dock the window with the specified X11 window ID.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

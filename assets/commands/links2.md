@@ -62,7 +62,7 @@ Web browser with both text and graphics mode support
 > Dump raw HTML page source to stdout and exit.
 
 **-version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

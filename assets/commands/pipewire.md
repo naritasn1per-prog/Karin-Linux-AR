@@ -33,10 +33,10 @@ Display **help**
 > Increase verbosity (use multiple times for more)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

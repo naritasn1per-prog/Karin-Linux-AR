@@ -48,7 +48,7 @@ CLI for Ktor, a Kotlin framework for building asynchronous servers
 > Display CLI version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # NEW OPTIONS
 

@@ -107,7 +107,7 @@ Install the **Plasma login session** files
 > Update kde-builder itself via git pull.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

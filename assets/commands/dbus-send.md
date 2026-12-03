@@ -61,7 +61,7 @@ _MESSAGE_
 > Typed arguments appended to the message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

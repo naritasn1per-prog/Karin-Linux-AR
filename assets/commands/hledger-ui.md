@@ -72,7 +72,7 @@ _PATTERNS_
 > Show period balance changes at startup instead of historical (ending) balances.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

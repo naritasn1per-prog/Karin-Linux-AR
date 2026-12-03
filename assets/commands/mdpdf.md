@@ -59,7 +59,7 @@ Markdown to PDF converter
 > Paper size (default: letter)
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
 > Show help message

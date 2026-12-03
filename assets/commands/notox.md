@@ -50,7 +50,7 @@ Output **only errors** as JSON
 > Output only the errors as JSON.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
 > Show the version.

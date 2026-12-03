@@ -53,7 +53,7 @@ static site generator
 > Destination directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

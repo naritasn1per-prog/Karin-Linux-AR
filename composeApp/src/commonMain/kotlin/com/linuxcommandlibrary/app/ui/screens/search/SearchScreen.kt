@@ -29,6 +29,7 @@ import androidx.compose.ui.unit.dp
 import com.linuxcommandlibrary.app.NavEvent
 import com.linuxcommandlibrary.app.data.BasicGroup
 import com.linuxcommandlibrary.app.data.BasicGroupMatch
+import com.linuxcommandlibrary.app.ui.arabicCategoryTitle
 import com.linuxcommandlibrary.app.ui.composables.HighlightedText
 import com.linuxcommandlibrary.app.ui.composables.WithScrollbar
 import com.linuxcommandlibrary.app.ui.composables.debouncedClickable
@@ -175,7 +176,7 @@ private fun BasicGroupSearchItem(
         },
         supportingContent = {
             Text(
-                text = match.categoryTitle,
+                text = arabicCategoryTitle(match.categoryTitle),
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         },

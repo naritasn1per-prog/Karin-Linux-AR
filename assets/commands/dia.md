@@ -53,7 +53,7 @@ _FILE_
 > Start without splash screen.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

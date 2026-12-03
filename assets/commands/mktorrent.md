@@ -71,7 +71,7 @@ creates BitTorrent metainfo files
 > Source tag for private trackers.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-t** _THREADS_
 > Number of threads for hashing.

@@ -53,7 +53,7 @@ checks authorization permissions
 > Target namespace.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

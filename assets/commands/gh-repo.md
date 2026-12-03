@@ -61,7 +61,7 @@ Manage GitHub repositories from the command line
 > Make repository private.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

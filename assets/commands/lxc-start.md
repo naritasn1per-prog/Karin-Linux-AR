@@ -53,7 +53,7 @@ Display **help**
 > PID file for daemon mode
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

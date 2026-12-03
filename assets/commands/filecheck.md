@@ -57,7 +57,7 @@ _CHECK-FILE_
 > Allow the check file to be empty.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

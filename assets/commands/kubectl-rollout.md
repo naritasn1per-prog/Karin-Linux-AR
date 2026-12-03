@@ -90,7 +90,7 @@ manage the rollout of deployments, daemonsets, and statefulsets
 > Process the directory used in -f recursively.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

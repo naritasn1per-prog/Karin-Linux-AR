@@ -46,7 +46,7 @@ _COMMAND_
 > GL character set.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

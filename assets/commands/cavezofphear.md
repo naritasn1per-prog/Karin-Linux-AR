@@ -46,7 +46,7 @@ ASCII Boulder Dash clone
 > Display program version.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # CONTROLS
 

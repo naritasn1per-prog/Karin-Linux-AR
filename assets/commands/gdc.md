@@ -52,7 +52,7 @@ _FILES_
 > Linker flag.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -66,7 +66,7 @@ Advanced Go static analysis linter
 > Print detailed version information.
 
 **-version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

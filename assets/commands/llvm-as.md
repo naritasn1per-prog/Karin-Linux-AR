@@ -39,10 +39,10 @@ assembler that reads LLVM assembly language and outputs LLVM bitcode
 > Override data layout string.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

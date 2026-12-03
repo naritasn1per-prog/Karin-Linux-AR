@@ -38,7 +38,7 @@ PBM to XQX converter for HP LaserJet printers
 > Duplex mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

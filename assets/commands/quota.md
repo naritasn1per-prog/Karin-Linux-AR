@@ -40,7 +40,7 @@ _USER_
 > Group quota.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-s**
 > Human-readable sizes.

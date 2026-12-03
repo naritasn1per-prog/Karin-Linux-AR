@@ -66,7 +66,7 @@ rename files by editing their names in a text editor
 > Show option summary.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # FORMATS
 

@@ -49,7 +49,7 @@ The connection is maintained as long as the command runs, and traffic is forward
 > Authentication secret for the server
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

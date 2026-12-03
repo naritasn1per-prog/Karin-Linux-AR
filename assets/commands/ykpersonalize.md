@@ -63,7 +63,7 @@ Configure YubiKey authentication slots
 > Set USB mode (OTP, CCID, etc.).
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-y**
 > Auto-confirm operations.

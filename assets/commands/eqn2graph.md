@@ -32,7 +32,7 @@ Equation description to graphic image converter
 > Allow unsafe operations.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

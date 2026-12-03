@@ -73,10 +73,10 @@ Graphical ping with live terminal graph
 > Execute command and graph output as float.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # COLORS
 

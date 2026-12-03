@@ -66,7 +66,7 @@ _TYPE_
 > Trust anchor file for DNSSEC.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

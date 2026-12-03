@@ -50,7 +50,7 @@ Discover NAT type using STUN protocol
 > Enable debug logging.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > Show program version.

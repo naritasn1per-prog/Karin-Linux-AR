@@ -53,7 +53,7 @@ _LOCKFILE_
 > Check if lock is stale.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

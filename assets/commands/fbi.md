@@ -43,7 +43,7 @@ Useful for viewing images on headless servers or minimal systems.
 > Scale to fit screen
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 **-1**, **--once**
 > Don't loop slideshow

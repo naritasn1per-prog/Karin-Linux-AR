@@ -67,7 +67,7 @@ network-capable Tetris game
 > Two-player local mode on the same terminal.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

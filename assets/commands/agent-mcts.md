@@ -44,7 +44,7 @@ Print the **version**
 
 **--version**
 
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **run** _task_
 

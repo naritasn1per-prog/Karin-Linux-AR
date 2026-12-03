@@ -66,10 +66,10 @@ Command-line interface for Plesk hosting panel
 > Run an internal utility.
 
 **version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

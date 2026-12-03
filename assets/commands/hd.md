@@ -49,7 +49,7 @@ _FILE_
 > Display all data (no suppression).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

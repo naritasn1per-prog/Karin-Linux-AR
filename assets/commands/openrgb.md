@@ -79,7 +79,7 @@ Open source RGB lighting control
 > Start the GUI minimized to system tray.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -49,7 +49,7 @@ _COMMAND_
 > Simulate upload.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

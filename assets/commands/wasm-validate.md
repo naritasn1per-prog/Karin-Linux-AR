@@ -98,10 +98,10 @@ Validate WebAssembly binary files
 > Ignore errors in custom sections.
 
 **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -40,7 +40,7 @@ Graphical representation of system load average
 > Display help text and exit.
 
 **-V**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

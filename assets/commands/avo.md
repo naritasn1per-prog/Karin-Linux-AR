@@ -81,7 +81,7 @@ CLI for the Avo analytics tracking plan platform
 > Show version number.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

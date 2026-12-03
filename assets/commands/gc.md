@@ -70,7 +70,7 @@ Clusters are subgraphs whose name begins with **cluster**, the same convention *
 > Only process undirected graphs.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-?**
 > Print usage information.

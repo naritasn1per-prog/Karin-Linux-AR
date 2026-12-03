@@ -39,7 +39,7 @@ random identifier and UUID generator
 > Hexadecimal output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -91,7 +91,7 @@ enhanced ls with colors and icons
 > Use dark color scheme (default).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -86,7 +86,7 @@ parses JSON in shell scripts
 > Insert a sub-element from the stack into the array/object underneath.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

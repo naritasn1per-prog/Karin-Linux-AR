@@ -124,7 +124,7 @@ fast, parallel, modular login brute-forcer for network services
 > Suppress startup banner.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 **-Z** _MAP_
 > Resume previous scan using provided map.

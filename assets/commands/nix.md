@@ -85,10 +85,10 @@ package manager CLI
 > Evaluate a Nix expression.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

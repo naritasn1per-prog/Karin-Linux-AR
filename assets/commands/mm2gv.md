@@ -35,7 +35,7 @@ _FILE_
 > Undirected graph.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

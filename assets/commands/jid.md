@@ -40,10 +40,10 @@ interactive JSON query tool
 > Pretty print the output JSON.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBOARD COMMANDS
 

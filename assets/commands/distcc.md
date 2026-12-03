@@ -49,7 +49,7 @@ The tool acts as a compiler wrapper, deciding whether to compile locally or remo
 > Print the concurrency level (number of servers times per-host limit).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # ENVIRONMENT
 

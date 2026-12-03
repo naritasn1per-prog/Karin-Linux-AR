@@ -41,7 +41,7 @@ Bootstrap installer script for rustup
 > Disable progress output.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--default-toolchain** _name_
 > Install specific toolchain (stable, beta, nightly, or a version like 1.78.0).

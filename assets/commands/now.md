@@ -53,7 +53,7 @@ _COMMAND_
 > View logs.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -56,7 +56,7 @@ Show **all information** (long, modes, owners)
 > Show security context of each file
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 **-V, --version**
 > Display version

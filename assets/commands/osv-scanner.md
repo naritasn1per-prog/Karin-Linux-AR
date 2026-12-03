@@ -68,7 +68,7 @@ Scan dependencies for known vulnerabilities using the OSV database
 > Set verbosity level: error, warn, info, verbose.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

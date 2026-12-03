@@ -80,7 +80,7 @@ _INSTALLABLE_
 > Start an interactive debugger if evaluation fails.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

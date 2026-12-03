@@ -65,7 +65,7 @@ go-based alternative CLI for Immich
 > Upload only photos within a date range.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

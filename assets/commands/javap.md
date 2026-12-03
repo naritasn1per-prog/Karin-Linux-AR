@@ -115,7 +115,7 @@ _CLASS_
 > Print release information.
 
 **--help**, **-help**, **-h**, **-?**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

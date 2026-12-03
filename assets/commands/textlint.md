@@ -76,7 +76,7 @@ Pluggable natural language linter
 > Write report to file.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--quiet**
 > Report errors only.
@@ -97,10 +97,10 @@ Pluggable natural language linter
 > Only check changed files.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

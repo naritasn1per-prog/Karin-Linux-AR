@@ -74,10 +74,10 @@ CLI for the nf-core community collection of Nextflow pipelines
 # PARAMETERS
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-v**, **--verbose**
 > Print verbose output to the console.

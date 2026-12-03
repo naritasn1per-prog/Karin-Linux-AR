@@ -37,7 +37,7 @@ distributes hardware interrupts across CPUs
 > Balance once and exit.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--banirq** _IRQ_
 > Exclude IRQ from balancing.
@@ -49,7 +49,7 @@ distributes hardware interrupts across CPUs
 > PID file location.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

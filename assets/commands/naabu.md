@@ -85,7 +85,7 @@ fast port scanner written in Go
 > Silent mode.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

@@ -46,7 +46,7 @@ _FILE_
 > Enable word wrap.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

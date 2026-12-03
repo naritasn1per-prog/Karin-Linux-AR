@@ -50,7 +50,7 @@ Show origin, size, and other **details**
 > Add columns such as origin and size.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -51,7 +51,7 @@ The tool processes four-way handshake captures and tests passphrases against the
 > Check for valid handshake only.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-2**
 > Use frames 1 and 2 or 2 and 3.

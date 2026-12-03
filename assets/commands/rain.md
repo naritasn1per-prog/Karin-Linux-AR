@@ -85,7 +85,7 @@ Interactive AWS CloudFormation deployment tool
 > Enable experimental commands
 
 **--help**, **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

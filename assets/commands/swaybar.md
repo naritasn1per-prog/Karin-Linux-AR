@@ -36,10 +36,10 @@ Default status bar for Sway compositor
 > Enable debug logging.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

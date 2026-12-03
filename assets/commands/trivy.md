@@ -97,10 +97,10 @@ Comprehensive security vulnerability scanner
 > Enable debug mode.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

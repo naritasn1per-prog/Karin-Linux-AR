@@ -63,7 +63,7 @@ _COMMAND_
 > App specification file (YAML).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

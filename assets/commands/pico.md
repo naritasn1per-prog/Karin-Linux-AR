@@ -55,7 +55,7 @@ simple, user-friendly text editor originally developed as the composer
 > Show cursor position in file browser
 
 **-h**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-j**
 > Enable Goto command in file browser
@@ -93,7 +93,7 @@ simple, user-friendly text editor originally developed as the composer
 # KEYBOARD COMMANDS
 
 **Ctrl+G**
-> Display help
+> يعرض المساعدة
 
 **Ctrl+X**
 > Exit (prompts to save)

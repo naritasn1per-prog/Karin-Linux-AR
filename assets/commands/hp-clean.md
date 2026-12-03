@@ -46,7 +46,7 @@ Printhead cleaning utility for HPLIP-supported HP inkjet printers
 > Run with debug-level logging (equivalent to **-l debug**).
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

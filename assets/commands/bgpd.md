@@ -54,7 +54,7 @@ The daemon reads its configuration from /etc/bgpd.conf, which defines neighbors,
 > Produce verbose output.
 
 **-V**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

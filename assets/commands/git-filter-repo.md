@@ -73,7 +73,7 @@ Fast, safe tool for rewriting Git repository history
 > Skip the fresh-clone safety check.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

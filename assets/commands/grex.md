@@ -81,7 +81,7 @@ _TEST-STRINGS_
 > Read test strings from a file (one per line).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

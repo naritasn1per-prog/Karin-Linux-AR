@@ -33,7 +33,7 @@ Get **debug information** about decoding
 > Output directory for extracted attachments
 
 **-v**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--debug**
 > Show detailed decoding information

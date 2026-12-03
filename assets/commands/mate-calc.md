@@ -22,10 +22,10 @@ Calculate a **specific expression**
 > Calculate the given expression and display the result.
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

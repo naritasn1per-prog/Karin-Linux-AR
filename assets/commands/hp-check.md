@@ -39,7 +39,7 @@ verifies HPLIP installation and dependencies
 > Force all checks.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

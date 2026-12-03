@@ -125,7 +125,7 @@ Command-line tool for Amazon S3 management
 > Skip files that already exist at destination
 
 **--verbose**, **-v**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--limit-rate** _RATE_
 > Throttle upload/download speed

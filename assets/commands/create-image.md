@@ -28,7 +28,7 @@ The tool packages directory contents into the CPIO archive format commonly used 
 > Output file path
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

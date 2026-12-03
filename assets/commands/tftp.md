@@ -51,7 +51,7 @@ Set transfer **mode** (interactive)
 > Use IPv4 only
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-V**
 > Print version and configuration, then exit

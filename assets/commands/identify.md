@@ -52,7 +52,7 @@ _FILES_
 > List supported values for the specified option (e.g. format, color).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

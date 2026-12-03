@@ -40,10 +40,10 @@ _SELECTORS_
 > Read a stream of JSON lines (one JSON object per line).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

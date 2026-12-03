@@ -49,7 +49,7 @@ _NAME_
 > Service name.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

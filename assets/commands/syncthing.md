@@ -81,7 +81,7 @@ Peer-to-peer continuous file synchronization
 > Start with all devices paused.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

@@ -93,7 +93,7 @@ Retrieve Arch Linux package build files
 > Display help text.
 
 **-V**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

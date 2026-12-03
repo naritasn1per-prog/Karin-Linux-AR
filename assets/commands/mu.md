@@ -97,7 +97,7 @@ _COMMAND_
 > Disable ANSI color output.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

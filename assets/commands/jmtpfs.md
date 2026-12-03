@@ -53,10 +53,10 @@ FUSE filesystem for accessing MTP devices like Android phones
 > Disable multi-threaded operation.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -71,10 +71,10 @@ FreeDesktop.org trash command-line tools
 > Use specified directory as trash folder instead of the default.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

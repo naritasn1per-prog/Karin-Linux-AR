@@ -35,7 +35,7 @@ deprecated HTTP/RTSP streaming server
 > Log verbosity: quiet, error, warning, info, verbose.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

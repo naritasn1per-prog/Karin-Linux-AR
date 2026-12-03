@@ -93,7 +93,7 @@ Google App Engine management commands
 > Global flag selecting the Google Cloud project.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

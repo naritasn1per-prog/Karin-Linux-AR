@@ -36,7 +36,7 @@ manages kiterunner knowledge bases
 > Show knowledge base details.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

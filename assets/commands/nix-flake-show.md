@@ -36,7 +36,7 @@ _FLAKE-URL_
 > Show all system outputs.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

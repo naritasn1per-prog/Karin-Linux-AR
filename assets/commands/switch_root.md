@@ -21,10 +21,10 @@ Switch to new root filesystem during boot
 > Path to the init program to execute (relative to new root)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

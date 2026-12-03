@@ -61,10 +61,10 @@ High-performance hex dumper
 > Convert a hex dump back to binary.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

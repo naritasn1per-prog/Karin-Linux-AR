@@ -94,7 +94,7 @@ _text_
 > Always print the return message.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

@@ -126,7 +126,7 @@ Unlike docker or podman which are designed for general container management, cri
 > Location of the client config file (default: /etc/crictl.yaml).
 
 **-D**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # CONFIGURATION
 

@@ -51,7 +51,7 @@ Format Rust source code with rustfmt
 > Path to Cargo.toml
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress output

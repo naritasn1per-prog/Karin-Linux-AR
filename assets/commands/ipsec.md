@@ -98,7 +98,7 @@ control interface for strongSwan/Libreswan IPsec VPN implementations
 > Execute all reread operations.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

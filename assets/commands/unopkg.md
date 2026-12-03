@@ -48,7 +48,7 @@ Open **GUI** dialog
 # PARAMETERS
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

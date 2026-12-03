@@ -46,7 +46,7 @@ Print the **target** the backend would use
 > On standard error, print what each Type-C input counts against Type-C's translation limits.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 _cc options_
 > Every other option is a cc option. Inputs that are not Type-C files, and their options, are passed to the backend unchanged.

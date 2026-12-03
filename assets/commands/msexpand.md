@@ -41,7 +41,7 @@ _name_
 > Display a short usage message.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

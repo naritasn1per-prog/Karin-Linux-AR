@@ -56,7 +56,7 @@ daemon component for Deluge BitTorrent client
 > PID file location.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -117,7 +117,7 @@ Dump the **system information** used in bug reports
 > Execute multiple commands in one request, separated by semicolons - cuts down IPC round-trips versus many separate calls
 
 **-j**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-r**
 > Force a state refresh after issuing the command (e.g. after a layout or rule change)

@@ -55,7 +55,7 @@ _input_
 > Edges that share a node and are nearly anti-parallel (~180 degrees apart) are not treated as conflicting.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-?**
 > Print usage and exit.

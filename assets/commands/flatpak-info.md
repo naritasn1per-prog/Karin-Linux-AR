@@ -40,7 +40,7 @@ Show the **installed size**
 > Print the installed size.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

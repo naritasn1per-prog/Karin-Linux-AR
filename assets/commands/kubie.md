@@ -58,7 +58,7 @@ manages Kubernetes contexts with isolated shells
 > Show current context (ctx) or namespace (ns).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

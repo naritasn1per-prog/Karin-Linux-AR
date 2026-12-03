@@ -25,7 +25,7 @@ Manage kubectl plugins
 > Show only the binary name of each plugin, rather than its full path.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

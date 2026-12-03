@@ -60,7 +60,7 @@ Display Vulkan GPU and driver information
 > Display all available information.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

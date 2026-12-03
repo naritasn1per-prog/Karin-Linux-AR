@@ -53,7 +53,7 @@ _PID_
 > Disable boolean flag.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

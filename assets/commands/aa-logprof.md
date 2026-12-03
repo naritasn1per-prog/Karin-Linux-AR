@@ -42,7 +42,7 @@ Upon exit, updated profiles are saved and reloaded if AppArmor is active. Intera
 > Filters out log entries preceding a specified mark; use quotes if mark contains spaces
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CONFIGURATION
 

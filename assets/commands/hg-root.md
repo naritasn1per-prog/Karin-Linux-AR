@@ -25,7 +25,7 @@ prints the root directory of the Mercurial repository
 > Display output with the given template.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

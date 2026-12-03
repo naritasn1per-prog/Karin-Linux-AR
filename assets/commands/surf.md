@@ -106,7 +106,7 @@ Minimalist suckless WebKit web browser
 > Specify style file.
 
 **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-x**
 > Print X window ID to stdout.

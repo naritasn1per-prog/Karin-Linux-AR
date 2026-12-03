@@ -92,10 +92,10 @@ Authentication and authorization server with multi-factor support
 > Hashing or encryption algorithm.
 
 **--help**, **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

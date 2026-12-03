@@ -79,7 +79,7 @@ _TARGET_
 > Log all traffic to this file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -57,10 +57,10 @@ _first_ _increment_ _last_
 > Pad with leading zeros for equal width
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

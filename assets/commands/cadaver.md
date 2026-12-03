@@ -46,10 +46,10 @@ Operation is similar to ftp(1) and smbclient(1).
 > Connect through proxy server
 
 **-V**, **--version**
-> Show version
+> يعرض الإصدار
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # INTERACTIVE COMMANDS
 

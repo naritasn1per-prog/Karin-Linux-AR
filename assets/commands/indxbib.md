@@ -42,7 +42,7 @@ creates inverted indexes for bibliographic databases
 > Maximum keys per record.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

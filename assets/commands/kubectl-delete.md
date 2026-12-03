@@ -56,7 +56,7 @@ _NAME_
 > Grace period seconds.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

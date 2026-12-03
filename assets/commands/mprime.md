@@ -46,7 +46,7 @@ great Internet Mersenne Prime Search client
 > Menu mode.
 
 **-v**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

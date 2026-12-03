@@ -97,7 +97,7 @@ The tool is useful for troubleshooting search issues, reclaiming disk space used
 > Output format for **status** with file arguments: multiline (default), json, or simple
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 **-v**, **--version**
 > Display version

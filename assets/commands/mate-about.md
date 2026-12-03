@@ -28,7 +28,7 @@ Display information about the MATE desktop environment
 > X display to use.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

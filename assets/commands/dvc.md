@@ -97,7 +97,7 @@ _COMMAND_
 > Show DVC version.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

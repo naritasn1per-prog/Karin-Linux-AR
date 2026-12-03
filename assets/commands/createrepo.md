@@ -29,7 +29,7 @@ The generated metadata includes package names, versions, dependencies, file list
 # PARAMETERS
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-x, --excludes** _pattern_
 > Exclude packages matching pattern

@@ -55,7 +55,7 @@ _COMMAND_
 > List connected devices.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

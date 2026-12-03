@@ -59,7 +59,7 @@ The command modifies Cargo.toml directly but does not update Cargo.lock until th
 > Path to Cargo.toml
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress output

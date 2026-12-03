@@ -46,7 +46,7 @@ Part of the pacman-contrib package, it provides a safe way to check updates that
 > Download packages to pacman cache while checking
 
 **-h, --help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # ENVIRONMENT
 

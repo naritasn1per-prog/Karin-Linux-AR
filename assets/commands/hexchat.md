@@ -48,7 +48,7 @@ _url_
 > Connect to IRC URL.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

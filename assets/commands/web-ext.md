@@ -57,7 +57,7 @@ Firefox WebExtension development tool
 > Firefox binary.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--api-key** _KEY_
 > AMO API key.

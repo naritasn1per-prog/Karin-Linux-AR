@@ -52,7 +52,7 @@ Go module dependency management
 > Explain why needed.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

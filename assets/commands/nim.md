@@ -91,7 +91,7 @@ _COMMAND_
 > Force full rebuild of all modules.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

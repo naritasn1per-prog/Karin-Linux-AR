@@ -91,7 +91,7 @@ _SERVICE_
 > Verbose mode / show the login+pass combination being tried for every attempt.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

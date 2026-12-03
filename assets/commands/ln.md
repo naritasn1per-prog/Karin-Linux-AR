@@ -50,13 +50,13 @@ _LINKNAME_
 > Create relative symbolic link.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-n**
 > Don't dereference symlinks.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -32,7 +32,7 @@ Create tree object from ls-tree format
 > Process multiple trees.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

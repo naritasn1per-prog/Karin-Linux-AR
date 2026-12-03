@@ -52,7 +52,7 @@ _MOUNTPOINT_
 > Allow other users.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

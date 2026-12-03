@@ -70,7 +70,7 @@ Windows DLL import library creator
 > Describe what is being done.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

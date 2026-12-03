@@ -77,7 +77,7 @@ Download RTMP streaming media
 > Suppress all command output.
 
 **-V**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-z**, **--debug**
 > Debug level output with hex dumps of all packet data.

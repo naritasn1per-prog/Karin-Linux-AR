@@ -32,10 +32,10 @@ GUI for SCAP security compliance scanning
 > Skip content validation
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

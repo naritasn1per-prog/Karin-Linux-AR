@@ -26,7 +26,7 @@ _FILE_
 > Input file containing whitespace-separated dependency pairs. With no file (or `-`), reads from standard input.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Output version information and exit.

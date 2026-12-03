@@ -36,7 +36,7 @@ Log file syntax highlighter and viewer
 > Config file.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

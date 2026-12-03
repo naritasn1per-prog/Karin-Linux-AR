@@ -99,7 +99,7 @@ Open-source VHDL simulator and synthesizer
 > Analyze and elaborate in a single command.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

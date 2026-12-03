@@ -54,7 +54,7 @@ Display **help**
 > Write password for specified entry
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

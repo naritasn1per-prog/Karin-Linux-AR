@@ -43,7 +43,7 @@ _URL_
 > Disable text-to-speech.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

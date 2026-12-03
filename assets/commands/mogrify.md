@@ -71,7 +71,7 @@ _FILES_
 > Rotate by EXIF orientation so the image displays correctly.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

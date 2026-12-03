@@ -55,7 +55,7 @@ _REFS_
 > Show underlying ref for symbolic refs (e.g. what HEAD points to).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

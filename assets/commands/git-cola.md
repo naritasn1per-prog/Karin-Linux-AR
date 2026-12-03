@@ -30,7 +30,7 @@ Graphical Git client GUI
 > Start in amend mode.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--prompt**
 > Prompt for repository.

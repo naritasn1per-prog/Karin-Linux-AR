@@ -76,7 +76,7 @@ Google Compute Engine resource management
 > Filter results by expression.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

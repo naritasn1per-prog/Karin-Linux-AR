@@ -50,10 +50,10 @@ Extract files from shell archives
 > Force overwrite without prompting.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

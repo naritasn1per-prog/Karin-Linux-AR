@@ -39,7 +39,7 @@ manages Git remotes for Jujutsu repositories
 > Rename remote.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

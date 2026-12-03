@@ -30,7 +30,7 @@ This process is typically started automatically by cockpit-ws and is not intende
 > List all available Cockpit packages
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CONFIGURATION
 

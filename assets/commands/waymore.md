@@ -72,7 +72,7 @@ Find archived URLs from multiple sources
 > Filter URLs with keyword regex.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

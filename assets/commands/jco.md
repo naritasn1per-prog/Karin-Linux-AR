@@ -49,7 +49,7 @@ JavaScript tooling for WebAssembly Components
 > Output directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

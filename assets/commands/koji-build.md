@@ -60,7 +60,7 @@ Display **help**
 > Run build at a lower priority
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

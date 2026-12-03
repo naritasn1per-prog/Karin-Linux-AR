@@ -72,7 +72,7 @@ _FILES_
 > Process multiple input files in parallel.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

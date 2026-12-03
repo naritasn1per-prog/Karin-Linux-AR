@@ -64,7 +64,7 @@ _PACKAGES_
 > Comma-separated build tags to consider.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-n**
 > Print the commands that would be executed but do not run them.

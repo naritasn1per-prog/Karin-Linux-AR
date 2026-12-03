@@ -110,7 +110,7 @@ create and manage GitHub Gists from the command line
 > Show the help message.
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

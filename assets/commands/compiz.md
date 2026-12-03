@@ -49,7 +49,7 @@ compositing window manager with 3D effects
 > X display to use.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # CONFIGURATION
 

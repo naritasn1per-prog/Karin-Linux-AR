@@ -39,7 +39,7 @@ Audit PHP dependencies for known vulnerabilities
 > Request timeout.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

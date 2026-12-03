@@ -53,7 +53,7 @@ monitoring system that checks availability of hosts and services
 > Open debug console.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

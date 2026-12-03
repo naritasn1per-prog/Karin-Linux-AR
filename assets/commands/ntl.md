@@ -49,7 +49,7 @@ netlify CLI shorthand
 > Authenticate with Netlify.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

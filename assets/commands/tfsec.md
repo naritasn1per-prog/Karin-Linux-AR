@@ -76,7 +76,7 @@ Terraform static security scanner
 > Include checks that passed in the output.
 
 **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > Display help message and exit.

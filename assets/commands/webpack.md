@@ -85,10 +85,10 @@ Static module bundler for JavaScript
 > Stats output level: errors-only, minimal, normal, verbose.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

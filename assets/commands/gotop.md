@@ -88,10 +88,10 @@ Terminal-based graphical activity monitor
 > Disable network widget.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # KEYBOARD COMMANDS
 

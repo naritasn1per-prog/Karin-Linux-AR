@@ -72,7 +72,7 @@ Run commands on multiple hosts in parallel
 > Extra SSH arguments.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

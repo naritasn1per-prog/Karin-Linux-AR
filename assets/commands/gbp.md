@@ -88,7 +88,7 @@ Git integration for Debian package building
 > Print the program version.
 
 **--help**
-> Print help.
+> يطبع المساعدة.
 
 # CONFIGURATION
 

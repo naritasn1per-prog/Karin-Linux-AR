@@ -84,7 +84,7 @@ converts Jupyter notebooks to text formats
 > Like `--test`, but performs a strict byte-for-byte comparison of the two notebooks.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -89,7 +89,7 @@ Teleport unified infrastructure access client
 > Generate SSH config for native SSH client.
 
 **version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # PARAMETERS
 

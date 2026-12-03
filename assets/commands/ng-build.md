@@ -118,7 +118,7 @@ _PROJECT_
 > Customize the base path for URLs of resources in index.html and component stylesheets.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

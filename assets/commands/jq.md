@@ -60,7 +60,7 @@ _FILE_
 > Set variable.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

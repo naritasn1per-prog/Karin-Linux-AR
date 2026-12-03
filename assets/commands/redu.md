@@ -39,10 +39,10 @@ TUI for analyzing restic backup repository disk usage
 > Do not use or write to the redu cache.
 
 **-h, --help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V, --version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

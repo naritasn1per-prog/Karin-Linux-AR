@@ -39,7 +39,7 @@ Because it relied only on DNS, it needed no local GeoIP database and was limited
 > Print more verbose information
 
 **-h**, **-?**
-> Display help
+> يعرض المساعدة
 
 # CAVEATS
 

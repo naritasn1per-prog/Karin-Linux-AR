@@ -52,7 +52,7 @@ _COMMAND_
 > Context name.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

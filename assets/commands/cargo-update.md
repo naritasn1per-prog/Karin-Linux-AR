@@ -65,7 +65,7 @@ When used with `-p`, only the specified package is updated conservatively. The `
 > Equivalent to --locked --offline
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress output

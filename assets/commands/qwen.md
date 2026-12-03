@@ -75,13 +75,13 @@ Open-source AI coding agent for the terminal
 > Add directories to the workspace.
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--version**
 > Show the version.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

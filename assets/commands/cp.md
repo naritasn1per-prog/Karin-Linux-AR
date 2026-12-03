@@ -64,7 +64,7 @@ The command is a fundamental tool for file management on Unix systems.
 > Copy only when source is newer
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-l**, **--link**
 > Hard link instead of copy

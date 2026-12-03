@@ -36,7 +36,7 @@ _FILE_
 > List MIDI devices.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

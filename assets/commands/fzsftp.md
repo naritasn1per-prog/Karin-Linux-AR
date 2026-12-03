@@ -35,7 +35,7 @@ SFTP connection handler of FileZilla
 # PARAMETERS
 
 **-V**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-P** _port_
 > Connect to specified port.

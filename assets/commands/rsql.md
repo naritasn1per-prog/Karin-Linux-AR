@@ -64,10 +64,10 @@ Interactive SQL client for multiple databases
 > Enable command history.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

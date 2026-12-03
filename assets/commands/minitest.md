@@ -31,7 +31,7 @@ testing framework for Ruby that provides a complete suite of testing facilities
 # PARAMETERS
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--name** _pattern_
 > Run matching tests.

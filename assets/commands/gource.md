@@ -75,7 +75,7 @@ _PATH_
 > Save current options to a configuration file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

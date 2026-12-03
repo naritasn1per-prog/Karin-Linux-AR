@@ -70,7 +70,7 @@ Create **missing lock entries** without updating existing ones
 > Download a flake source tree, or the inputs of a flake, into the Nix store.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

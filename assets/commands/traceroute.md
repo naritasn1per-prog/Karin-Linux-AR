@@ -94,7 +94,7 @@ Trace packet route to network host
 > Discover MTU along the path
 
 **-V**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

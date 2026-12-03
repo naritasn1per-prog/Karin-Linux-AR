@@ -40,7 +40,7 @@ _CONTROLLER_
 > Show specific group.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

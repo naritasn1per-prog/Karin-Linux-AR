@@ -61,7 +61,7 @@ _KEY=VALUE:EFFECT_
 > Print what would change without modifying the cluster.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

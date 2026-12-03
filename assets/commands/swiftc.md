@@ -94,7 +94,7 @@ Compile Swift source code to executables
 > Link with specified library
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

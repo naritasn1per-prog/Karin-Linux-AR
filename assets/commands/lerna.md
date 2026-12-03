@@ -60,7 +60,7 @@ manages JavaScript monorepos
 > Target specific package.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

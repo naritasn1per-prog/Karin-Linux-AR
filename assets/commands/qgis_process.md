@@ -65,7 +65,7 @@ Run QGIS Processing algorithms from the command line
 > Skip loading plugins for faster startup.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
 > Show version details.

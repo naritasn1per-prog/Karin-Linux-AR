@@ -53,7 +53,7 @@ _USER_
 > Print real ID.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

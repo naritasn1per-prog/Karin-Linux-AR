@@ -52,10 +52,10 @@ _FILE_
 > Quoting character in the CSV input (default: double quote).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

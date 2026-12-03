@@ -71,7 +71,7 @@ If no controller or variable is specified, values for all available parameters a
 > Display controllers and their versions (can combine with -m)
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # CAVEATS
 

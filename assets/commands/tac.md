@@ -52,10 +52,10 @@ The tool is handy for viewing log files (newest first), reversing sorted output,
 > Use string as separator instead of newline.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

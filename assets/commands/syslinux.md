@@ -72,10 +72,10 @@ FAT filesystem bootloader installer
 > Assume ZIP drive geometry.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

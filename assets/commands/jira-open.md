@@ -39,7 +39,7 @@ _ISSUE_
 > Use an alternative config file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

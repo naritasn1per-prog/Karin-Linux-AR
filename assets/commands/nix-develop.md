@@ -47,7 +47,7 @@ _INSTALLABLE_
 > Build before entering.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

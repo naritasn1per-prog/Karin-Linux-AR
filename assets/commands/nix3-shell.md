@@ -66,7 +66,7 @@ _INSTALLABLES_
 > Override a specific flake input. Implies --no-write-lock-file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

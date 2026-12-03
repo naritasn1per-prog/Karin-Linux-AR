@@ -57,10 +57,10 @@ finds duplicate code in PHP projects
 > File suffix to check.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

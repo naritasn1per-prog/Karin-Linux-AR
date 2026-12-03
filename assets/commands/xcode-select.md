@@ -50,7 +50,7 @@ Manage macOS developer tool directories
 > Print xcode-select version
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

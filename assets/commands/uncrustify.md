@@ -81,10 +81,10 @@ Configurable multi-language source code formatter
 > Quiet mode, no stderr output.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -79,7 +79,7 @@ _FILE_
 > Print the installed version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -91,7 +91,7 @@ The tool supports Arduino, ESP32, STM32, and hundreds of other boards with integ
 > Specific environment.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # CONFIGURATION
 

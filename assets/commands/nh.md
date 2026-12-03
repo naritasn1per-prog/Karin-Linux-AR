@@ -53,7 +53,7 @@ _COMMAND_
 > Use flake at path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

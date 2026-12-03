@@ -49,7 +49,7 @@ _PATHSPEC_
 > Exit with status only.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

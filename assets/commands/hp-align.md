@@ -46,7 +46,7 @@ aligns print cartridges on HP printers
 > Debug mode (equivalent to `-l debug`).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

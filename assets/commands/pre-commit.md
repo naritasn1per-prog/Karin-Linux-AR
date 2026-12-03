@@ -82,7 +82,7 @@ Manage multi-language git hook scripts
 > Color output: auto, always, never.
 
 **--verbose**, **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

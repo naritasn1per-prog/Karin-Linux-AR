@@ -85,7 +85,7 @@ command-line interface for Mullvad VPN, a privacy-focused VPN service
 > Configure bridge mode for censored networks.
 
 **version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

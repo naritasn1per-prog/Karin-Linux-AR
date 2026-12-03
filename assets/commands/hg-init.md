@@ -31,7 +31,7 @@ _DEST_
 > Do not verify the server certificate.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

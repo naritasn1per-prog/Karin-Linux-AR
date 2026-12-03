@@ -39,7 +39,7 @@ Central Zabbix monitoring server daemon
 > Validate the configuration file and exit.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > Show version information and exit.

@@ -78,10 +78,10 @@ command-line tool for detecting secrets and sensitive information in textual
 > Include blob metadata in findings.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

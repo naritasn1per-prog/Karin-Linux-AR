@@ -34,7 +34,7 @@ _FILE_
 > File, directory, or URI to open.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Show version number and exit.

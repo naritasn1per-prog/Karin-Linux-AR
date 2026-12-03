@@ -101,7 +101,7 @@ clamscan supports recursive directory scanning, pattern-based file inclusion and
 > Suppress the final scan summary
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **--version**
 > Print version information

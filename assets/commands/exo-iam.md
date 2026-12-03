@@ -66,7 +66,7 @@ Exoscale identity and access management
 > Manage organization IAM policy (show, reset).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

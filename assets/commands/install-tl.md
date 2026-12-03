@@ -106,7 +106,7 @@ Start the **graphical installer**
 > Do not clear the screen in text mode.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

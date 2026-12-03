@@ -55,10 +55,10 @@ List **devices**
 > Timeout for non-interactive mode.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **list**
 > List available controllers

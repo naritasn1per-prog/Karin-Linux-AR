@@ -81,7 +81,7 @@ Manage Linode (Akamai) account information and billing
 # PARAMETERS
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--text**
 > Output in plain text format.

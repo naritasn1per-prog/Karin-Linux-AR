@@ -70,10 +70,10 @@ Data Matrix barcode encoder
 > Create non-standard Data Mosaic barcode.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

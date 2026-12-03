@@ -33,7 +33,7 @@ _files_
 > YAML configuration file. Without it, the default configuration is used.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # VULNERABILITIES DETECTED
 

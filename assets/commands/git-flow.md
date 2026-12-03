@@ -86,7 +86,7 @@ High-level branching model workflow commands
 > Use default branch naming conventions during init.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

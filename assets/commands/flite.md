@@ -75,13 +75,13 @@ _TEXT_
 > Set feature to value (guesses type).
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--version**
 > Display version number.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

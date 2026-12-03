@@ -53,7 +53,7 @@ command-line tool for Chef infrastructure automation
 > SSH username.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

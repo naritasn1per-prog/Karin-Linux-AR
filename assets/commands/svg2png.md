@@ -39,7 +39,7 @@ Rasterize SVG vector graphics to PNG
 > Background color.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

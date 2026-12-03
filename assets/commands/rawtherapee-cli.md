@@ -72,7 +72,7 @@ Batch process RAW photos from the command line
 > Overwrite existing output files.
 
 **-h**, **-?**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

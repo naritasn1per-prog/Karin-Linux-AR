@@ -61,7 +61,7 @@ starts a built-in HTTP server for the repository
 > Start the server and print only its URL.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

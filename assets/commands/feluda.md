@@ -32,7 +32,7 @@ License usage detector for Rust dependencies
 > Include build dependencies
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-V, --version**> Display version and exit
 

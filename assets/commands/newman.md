@@ -81,7 +81,7 @@ _COLLECTION_
 > Control color output: on, off, or auto (default).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

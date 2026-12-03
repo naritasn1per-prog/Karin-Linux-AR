@@ -40,10 +40,10 @@ GNOME window manager
 > Run nested in another session.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

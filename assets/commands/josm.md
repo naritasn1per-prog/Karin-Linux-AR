@@ -49,7 +49,7 @@ java OpenStreetMap Editor, a feature-rich desktop application for editing
 > Select objects matching search.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

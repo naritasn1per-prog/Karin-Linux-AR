@@ -53,7 +53,7 @@ _FILE_
 > Target triple.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

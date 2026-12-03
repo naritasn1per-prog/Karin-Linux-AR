@@ -46,7 +46,7 @@ _COUNT_
 > Generate paragraphs (default).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

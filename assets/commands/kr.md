@@ -46,7 +46,7 @@ krypton CLI for SSH key management
 > Remove device pairing.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

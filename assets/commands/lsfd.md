@@ -64,7 +64,7 @@ List with **specific columns**
 > Use raw output format.
 
 **-J, --json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-n, --noheadings**
 > Suppress column headers.

@@ -43,7 +43,7 @@ List available **devices**
 # PARAMETERS
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v, --verbose**
 > Increase output verbosity

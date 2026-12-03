@@ -80,10 +80,10 @@ Display **help**
 > Show additional progress information
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

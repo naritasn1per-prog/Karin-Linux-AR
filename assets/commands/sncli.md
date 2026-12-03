@@ -58,7 +58,7 @@ Terminal client for Simplenote
 > Specify configuration file.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

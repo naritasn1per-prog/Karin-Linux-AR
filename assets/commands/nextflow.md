@@ -117,7 +117,7 @@ Data-driven workflow orchestration for scalable scientific pipelines
 > Use a specific Git revision/branch/tag.
 
 **-h**, **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

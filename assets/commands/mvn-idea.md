@@ -53,7 +53,7 @@ _GOAL_
 > Include source JARs.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

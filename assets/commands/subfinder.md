@@ -62,7 +62,7 @@ The tool is designed for authorized security assessments and bug bounty hunting.
 > Output subdomains only.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-t** _n_
 > Threads.

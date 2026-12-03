@@ -50,7 +50,7 @@ _FILES_
 > Style file to use.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

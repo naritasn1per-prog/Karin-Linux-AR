@@ -110,7 +110,7 @@ _PROMPT_
 > Enable debug mode with verbose logging.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
 > Show version number.

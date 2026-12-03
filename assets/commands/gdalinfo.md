@@ -52,7 +52,7 @@ _DATASETNAME_
 > Suppress metadata output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

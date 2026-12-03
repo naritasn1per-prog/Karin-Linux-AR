@@ -97,10 +97,10 @@ The tool supports various scan types: standard enumeration, zone transfers to ex
 > SQLite 3 file to save found records.
 
 **-v**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

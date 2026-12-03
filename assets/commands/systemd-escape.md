@@ -60,7 +60,7 @@ Escape strings for systemd unit names
 > Show help text.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

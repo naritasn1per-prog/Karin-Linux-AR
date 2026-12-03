@@ -37,7 +37,7 @@ _PATCH_
 > Remove text before scissors line.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

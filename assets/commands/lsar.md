@@ -66,7 +66,7 @@ lists the contents of archive files
 > Don't recurse into nested archives.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -42,7 +42,7 @@ _IMAGE_
 > Input format.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

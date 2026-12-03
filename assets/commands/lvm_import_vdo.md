@@ -44,7 +44,7 @@ Read the settings from a **VDO manager configuration file**
 > Skip creating a temporary snapshot during conversion (faster but riskier)
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-y, --yes**
 > Automatically answer yes to all prompts

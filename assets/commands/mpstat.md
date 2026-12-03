@@ -44,7 +44,7 @@ Display with **interrupts** per processor
 > Report NUMA node placement statistics
 
 **-o JSON**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-P {processor|ALL}**
 > Indicate processor number or ALL

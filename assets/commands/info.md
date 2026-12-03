@@ -62,7 +62,7 @@ _MENU-ITEM_
 > Look up STRING in all indices of all manuals.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

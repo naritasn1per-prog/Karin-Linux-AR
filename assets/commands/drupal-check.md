@@ -64,7 +64,7 @@ _PATH_...
 > Increase output verbosity.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

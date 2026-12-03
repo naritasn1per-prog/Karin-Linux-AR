@@ -63,7 +63,7 @@ _COMMAND_
 > Listen address for headless mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

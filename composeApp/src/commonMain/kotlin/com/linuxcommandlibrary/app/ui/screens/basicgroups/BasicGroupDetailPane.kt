@@ -14,6 +14,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import com.linuxcommandlibrary.app.NavEvent
 import com.linuxcommandlibrary.app.data.BasicsRepository
+import com.linuxcommandlibrary.app.ui.arabicCategoryTitle
 import com.linuxcommandlibrary.app.ui.composables.PaneTopBar
 import com.linuxcommandlibrary.app.ui.screens.basiccategories.BasicCategoriesViewModel
 import org.koin.compose.currentKoinScope
@@ -33,7 +34,7 @@ fun BasicGroupDetailPane(
 
     BasicCategoryDetail(
         categoryId = categoryId,
-        title = categories.firstOrNull { it.id == categoryId }?.title.orEmpty(),
+        title = arabicCategoryTitle(categories.firstOrNull { it.id == categoryId }?.title.orEmpty()),
         onBack = onBack,
         onNavigate = onNavigate,
         focusGroupId = focusedGroupId,

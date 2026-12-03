@@ -64,7 +64,7 @@ _SERVER_
 > Connect to a random available server.
 
 **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

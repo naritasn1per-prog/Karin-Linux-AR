@@ -100,7 +100,7 @@ build system for monorepos
 > Print version information for debugging.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

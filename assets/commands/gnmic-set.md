@@ -71,7 +71,7 @@ modify configuration on gNMI devices
 > Build and print the SetRequest without sending it to the target.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -61,7 +61,7 @@
 > Don't include Name field if same as pkgname.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

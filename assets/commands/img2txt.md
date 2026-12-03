@@ -58,10 +58,10 @@ Convert image to **HTML** format
 > Output format: ansi, utf8, html, html3, irc, bbfr, ps, svg, tga, caca (default ansi).
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -56,10 +56,10 @@ Dotfile manager with a TUI and Git sync
 > With **--skill**: install the skill to ~/.claude/skills/dotstate/SKILL.md
 
 **-h**, **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-V**, **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # COMMANDS
 

@@ -29,7 +29,7 @@ OSINT and graphical link analysis tool
 > Import configuration.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

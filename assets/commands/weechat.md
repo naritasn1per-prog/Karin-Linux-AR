@@ -70,10 +70,10 @@ Extensible terminal-based chat client
 > Upgrade from previous session.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # COMMANDS
 
@@ -108,7 +108,7 @@ Extensible terminal-based chat client
 > Exit WeeChat.
 
 **/help** [_COMMAND_]
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -29,10 +29,10 @@ Show system uptime and load averages
 > Show date and time when system started (yyyy-mm-dd HH:MM:SS)
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # OUTPUT FORMAT
 

@@ -49,7 +49,7 @@ _FILE_
 > Output as JSON.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

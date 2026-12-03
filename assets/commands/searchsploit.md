@@ -87,7 +87,7 @@ search Exploit Database archive locally
 > Open the exploit using **$PAGER**
 
 **-j**, **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-w**, **--www**
 > Show Exploit-DB.com URLs instead of local paths
@@ -114,7 +114,7 @@ search Exploit Database archive locally
 > Check for and install exploitdb package updates (apt, brew, or git)
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

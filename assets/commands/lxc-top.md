@@ -36,7 +36,7 @@ Set update **interval**
 > Reverse sort order
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DISPLAY COLUMNS
 

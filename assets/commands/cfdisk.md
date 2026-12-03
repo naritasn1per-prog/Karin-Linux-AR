@@ -33,7 +33,7 @@ The `-z` flag starts with a zeroed partition table, which is useful when setting
 > Colorize output
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # INTERACTIVE COMMANDS
 

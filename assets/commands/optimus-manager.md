@@ -62,7 +62,7 @@ manages GPU switching on laptops with Nvidia Optimus technology
 > Remove auto-generated configuration files left over by the daemon.
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

@@ -33,13 +33,13 @@ terminal UI for managing Docker containers, images, volumes, and networks
 > Disable live update of container stats.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-d**, **--debug**
 > Enable debug logging.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # KEYBOARD SHORTCUTS
 
@@ -89,7 +89,7 @@ terminal UI for managing Docker containers, images, volumes, and networks
 > Quit.
 
 **?**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -43,7 +43,7 @@ Wake-on-LAN magic packet sender
 > SecureOn password (6 bytes).
 
 **-V**
-> Show version.
+> يعرض الإصدار.
 
 _mac-address_
 > Target MAC address (XX:XX:XX:XX:XX:XX).

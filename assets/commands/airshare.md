@@ -69,7 +69,7 @@ _FILES_
 > Send files whose paths have been copied to the clipboard.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

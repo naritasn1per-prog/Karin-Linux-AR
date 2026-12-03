@@ -61,7 +61,7 @@ open-source speech-to-text engine
 > Hot-words and their probability boosts.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

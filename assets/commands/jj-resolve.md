@@ -39,7 +39,7 @@ _PATH_
 > Revision whose conflicts should be resolved (default `@`).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

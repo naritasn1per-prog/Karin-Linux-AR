@@ -71,10 +71,10 @@ Retro terminal music player inspired by Winamp 2.x
 > Visualizer mode: **Bars**, **Bricks**, **Columns**, **Wave**, **Scatter**, **Flame**, **Retro**, **None**.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--upgrade**
 > Update to the latest release.

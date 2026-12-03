@@ -73,7 +73,7 @@ SlackBuilds.org package management tool
 > Set the repository and branch to use
 
 **-v**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h**
 > Display help and all command-line options

@@ -43,7 +43,7 @@ Remove and log to **syslog**
 > Display version
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # CAVEATS
 

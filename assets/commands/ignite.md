@@ -57,7 +57,7 @@ CLI for React Native project scaffolding and code generation
 > Accept all default options when creating a new app (non-interactive).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Display the CLI version.

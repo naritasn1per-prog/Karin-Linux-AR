@@ -53,10 +53,10 @@ Live Varnish request latency histogram
 > Transaction timeout (default: 120).
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 # DISPLAY
 

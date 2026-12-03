@@ -70,7 +70,7 @@ elegant PHP testing framework
 > Exclude test group.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

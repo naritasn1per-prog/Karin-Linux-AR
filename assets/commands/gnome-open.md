@@ -26,7 +26,7 @@ _LOCATION_
 > File, URL, or directory to open.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

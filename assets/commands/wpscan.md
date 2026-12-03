@@ -76,7 +76,7 @@ WordPress security vulnerability scanner
 > Don't check if target is WordPress.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # ENUMERATION OPTIONS
 

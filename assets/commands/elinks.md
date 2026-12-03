@@ -76,10 +76,10 @@ Feature-rich text-mode web browser
 > Restrict to local addresses only (no remote connections).
 
 **-version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

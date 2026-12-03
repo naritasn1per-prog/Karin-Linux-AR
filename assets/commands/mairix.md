@@ -44,7 +44,7 @@ fast mail indexing and searching tool for Maildir and MH mailboxes
 > Force full re-index.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-Q**
 > Quick (stop at 100 matches).

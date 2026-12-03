@@ -47,10 +47,10 @@ _FILE_
 > Custom output template.
 
 **--Version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -101,7 +101,7 @@ TigerVNC remote desktop viewer
 > Debug logging configuration.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

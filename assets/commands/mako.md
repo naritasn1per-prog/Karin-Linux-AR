@@ -44,7 +44,7 @@ Any option accepted in the configuration file can also be provided on the comman
 > Use the specified configuration file instead of the default
 
 **-h**, **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--key=value**
 > Any config-file style option (for example **--max-visible=5**, **--default-timeout=2000**, **--group-by=app-name**, **--sort=-time**, **--anchor=top-right**). See **mako(5)** for the full list.

@@ -76,7 +76,7 @@ _DOMAINS_
 > Print the CA certificate and key storage location.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

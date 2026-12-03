@@ -58,7 +58,7 @@ The tool integrates with editors and CI pipelines to ensure consistent Python co
 > Minimal output
 
 **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **--color**/**--no-color**
 > Colored output

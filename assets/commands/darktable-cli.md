@@ -62,7 +62,7 @@ command-line interface for batch RAW photo processing
 > Pass options to darktable core.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

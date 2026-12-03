@@ -93,7 +93,7 @@ Clone files are compressed tar archives containing package lists and APT source 
 > Show help message and exit.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # CAVEATS
 

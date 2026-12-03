@@ -84,7 +84,7 @@ Print full **Apache configuration**
 > List statically compiled modules
 
 **-h**
-> Display help
+> يعرض المساعدة
 
 # CONFIGURATION
 

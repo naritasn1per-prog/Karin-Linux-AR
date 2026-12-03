@@ -40,13 +40,13 @@ _FILTERFILE_
 > Verbose level.
 
 **-v**
-> Show version.
+> يعرض الإصدار.
 
 **-f** _ADDRESS_
 > From address.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

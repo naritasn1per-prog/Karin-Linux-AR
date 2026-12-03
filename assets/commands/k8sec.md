@@ -69,7 +69,7 @@ Work in a specific **namespace and context**
 > Path to kubeconfig (default: ~/.kube/config).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

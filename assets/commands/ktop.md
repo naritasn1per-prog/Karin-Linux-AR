@@ -43,7 +43,7 @@ Top-like monitoring tool for Kubernetes clusters
 > Kubernetes context to use.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

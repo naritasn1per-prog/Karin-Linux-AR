@@ -91,7 +91,7 @@ Extract only **specific tracks** from a CUE sheet
 > Print debugging information
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

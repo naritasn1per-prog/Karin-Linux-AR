@@ -104,7 +104,7 @@ multi-threaded cryptocurrency miner for ASIC devices
 > Print help message and exit
 
 **-V**, **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

@@ -55,7 +55,7 @@ secure password and key storage daemon
 > Directory for creating communication sockets.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

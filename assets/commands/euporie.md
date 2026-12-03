@@ -90,7 +90,7 @@ Jupyter notebooks, consoles, and previews in the terminal
 > Show version and exit.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

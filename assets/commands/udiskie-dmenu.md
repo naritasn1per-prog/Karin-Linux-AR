@@ -40,7 +40,7 @@ Display **help**
 > Use rofi instead of dmenu.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

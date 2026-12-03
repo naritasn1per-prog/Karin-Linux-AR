@@ -60,10 +60,10 @@ Counting semaphore for parallel job control
 > Pass standard input to the command.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

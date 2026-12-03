@@ -60,7 +60,7 @@ clojure build tool
 > Download dependencies.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

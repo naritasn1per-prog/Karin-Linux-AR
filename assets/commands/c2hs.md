@@ -55,10 +55,10 @@ The tool processes .chs files containing Haskell code with embedded hooks that r
 > Keep intermediate files
 
 **--help**
-> Show help
+> يعرض المساعدة
 
 **--version**
-> Show version
+> يعرض الإصدار
 
 # WORKFLOW
 

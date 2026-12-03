@@ -117,7 +117,7 @@ Delete the **downloaded archives**
 > Also install suggested packages
 
 **--verbose, -v**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--debug**
 > Enable debug output

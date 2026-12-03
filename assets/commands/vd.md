@@ -104,10 +104,10 @@ Terminal-based data exploration spreadsheet
 > Start with the given subsheet on top and the cursor at the given column and row. All parts are optional.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBOARD COMMANDS
 

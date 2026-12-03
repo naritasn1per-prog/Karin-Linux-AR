@@ -84,7 +84,7 @@ Hold forwards **without the UI**
 > Print JSON instead of text. This flag is accepted on every command.
 
 **-v**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

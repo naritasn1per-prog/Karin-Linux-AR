@@ -31,7 +31,7 @@ show changes in tracked data files
 # PARAMETERS
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--show-hash**
 > Show file hashes.

@@ -87,7 +87,7 @@ _PATH_
 > Allow overwriting existing files.
 
 **--help, -h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version, -v**
 > Display the version number.

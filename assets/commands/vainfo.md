@@ -36,7 +36,7 @@ Display VA-API video acceleration info
 > Show all supported attributes for each profile/entrypoint pair.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

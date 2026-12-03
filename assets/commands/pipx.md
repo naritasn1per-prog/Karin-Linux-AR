@@ -91,7 +91,7 @@ Install Python CLI apps in isolated environments
 > Force installation.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

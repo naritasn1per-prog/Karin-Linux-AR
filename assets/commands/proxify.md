@@ -63,7 +63,7 @@ HTTP/HTTPS proxy for traffic capture
 > Silent mode.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

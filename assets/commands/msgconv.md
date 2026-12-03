@@ -42,7 +42,7 @@ _INPUTFILE_
 > Force conversion.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

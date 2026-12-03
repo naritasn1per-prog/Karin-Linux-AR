@@ -78,7 +78,7 @@ Show **progress**
 > Specify filesystem type
 
 **-V**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-y**
 > Answer "yes" to all questions

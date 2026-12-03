@@ -46,7 +46,7 @@ _FILES_
 > Create new image.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

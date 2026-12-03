@@ -44,7 +44,7 @@ Print the path to a project's Cargo.toml
 > Path to Cargo.toml
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress log messages

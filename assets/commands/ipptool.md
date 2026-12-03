@@ -76,7 +76,7 @@ versatile testing tool for IPP printers and servers
 > Use HTTP/1.1 chunked transfer encoding for requests.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

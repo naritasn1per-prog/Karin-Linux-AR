@@ -47,7 +47,7 @@ _FILE_
 > Show version information and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

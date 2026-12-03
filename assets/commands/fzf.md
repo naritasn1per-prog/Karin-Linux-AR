@@ -106,7 +106,7 @@ general-purpose command-line fuzzy finder
 > Print the query as the first output line.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

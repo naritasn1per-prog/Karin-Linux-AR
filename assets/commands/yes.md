@@ -30,7 +30,7 @@ _string..._
 > One or more strings to output repeatedly, joined by spaces (default: "y").
 
 **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > Display version and exit.

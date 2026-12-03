@@ -113,7 +113,7 @@ KubeVela application delivery CLI
 > Operate application delivery workflows (suspend, resume, terminate, restart, rollback, logs, debug).
 
 **version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-n**, **--namespace** _NAMESPACE_
 > Specify the namespace scope for the request.

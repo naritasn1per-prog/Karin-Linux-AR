@@ -99,7 +99,7 @@ high-performance password recovery tool that uses CPU, GPU, and other hardware
 > Show help message
 
 **-V**, **--version**
-> Show version
+> يعرض الإصدار
 
 # MASK CHARSETS
 

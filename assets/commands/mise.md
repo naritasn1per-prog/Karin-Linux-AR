@@ -53,7 +53,7 @@ _COMMAND_
 > Shell activation.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

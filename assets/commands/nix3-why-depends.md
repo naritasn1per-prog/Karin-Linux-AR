@@ -42,7 +42,7 @@ _DEPENDENCY_
 > Work on store derivations to explain build-time dependencies.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

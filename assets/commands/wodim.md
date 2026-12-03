@@ -51,7 +51,7 @@ Record data to CDs and DVDs
 > Set recording speed
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-dummy**
 > Simulate recording (dry run)

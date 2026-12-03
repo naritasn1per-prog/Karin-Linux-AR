@@ -38,7 +38,7 @@ _PACKAGE_
 > Run the command across all configured workspaces.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

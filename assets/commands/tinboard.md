@@ -29,7 +29,7 @@ Terminal-based client for Pinboard bookmarks
 > Default filter on startup: all, unread, read, public, private, tagged, or untagged.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
 > Show the help message.

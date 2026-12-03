@@ -101,7 +101,7 @@ CLI for Keycloak, an open-source identity and access management
 > Log level: fatal, error, warn, info, debug, trace.
 
 **--help**, **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

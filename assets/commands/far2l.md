@@ -48,7 +48,7 @@ Print **version**
 > Short help and exit.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-cd** _path_
 > Set a panel directory (folder, file, archive, or prefixed command). First **-cd** is the active panel, second is the passive panel.

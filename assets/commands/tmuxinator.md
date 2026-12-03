@@ -73,7 +73,7 @@ Automate tmux session configuration
 > Check configuration.
 
 **version**
-> Show version.
+> يعرض الإصدار.
 
 **-p** _FILE_
 > Use project file.

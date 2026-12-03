@@ -57,7 +57,7 @@ _SCRIPT_
 > Restart delay.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

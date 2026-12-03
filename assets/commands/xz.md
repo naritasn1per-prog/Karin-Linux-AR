@@ -73,7 +73,7 @@ LZMA2 compression utility
 > Use N threads (0 = auto-detect cores)
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress warnings

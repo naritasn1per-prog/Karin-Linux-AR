@@ -104,7 +104,7 @@ website copier that downloads websites to a local directory for offline browsing
 > Quiet mode, no output
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-s0**, **--robots=0**
 > Ignore robots.txt
@@ -119,7 +119,7 @@ website copier that downloads websites to a local directory for offline browsing
 > Maximum number of connections per second
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # FILTERS
 

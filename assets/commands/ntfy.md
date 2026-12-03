@@ -65,7 +65,7 @@ simple pub-sub push notification service
 > Receive messages since time or message ID (with subscribe).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

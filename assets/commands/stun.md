@@ -33,13 +33,13 @@ Test NAT traversal and external addressing
 > Local port.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-t**
 > TCP mode.
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

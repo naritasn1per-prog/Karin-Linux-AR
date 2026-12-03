@@ -55,7 +55,7 @@ adds entries to an LDAP directory
 > Dry run, show what would be done without modifying entries.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-d** _debuglevel_
 > Set LDAP debugging level.

@@ -49,10 +49,10 @@ The tool is designed to manage applications that create dotfiles or directories 
 > Scan home directory and suggest rules
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # CONFIGURATION
 

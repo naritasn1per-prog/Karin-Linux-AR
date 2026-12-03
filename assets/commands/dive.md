@@ -52,7 +52,7 @@ _IMAGE_
 > Output results as JSON.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -59,7 +59,7 @@ _VALUE_
 > Remove a configuration entry.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

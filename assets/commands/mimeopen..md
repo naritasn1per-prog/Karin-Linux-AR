@@ -53,7 +53,7 @@ open files by mimetype
 > Print debug information about how the mimetype was determined.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-u**, **--usage**
 > Display usage information.

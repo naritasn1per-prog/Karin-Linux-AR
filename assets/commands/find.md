@@ -65,7 +65,7 @@ _PATH_
 > Print a custom format for each match (e.g. %p path, %f filename, %s size, %t time). No newline unless \n is included.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

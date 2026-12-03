@@ -43,7 +43,7 @@ _FILES_
 > Call script with args.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

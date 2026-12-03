@@ -50,7 +50,7 @@ Set **working directory**
 > Window geometry
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

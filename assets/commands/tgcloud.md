@@ -68,7 +68,7 @@ Manage TigerGraph Cloud instances
 > Show command help.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

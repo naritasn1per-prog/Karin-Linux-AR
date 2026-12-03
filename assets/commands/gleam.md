@@ -85,7 +85,7 @@ Gleam programming language compiler and build tool
 > Compile target: erlang or javascript.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -2,6 +2,7 @@
 """Apply reviewed Arabic prose by original line number and verify the asset inventory."""
 
 import argparse
+import io
 import json
 import re
 import subprocess
@@ -11,7 +12,9 @@ BASE = "fc6d15547f56abea6004e1f4b5488e968f2cd01f"
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ("assets/commands", "assets/basics", "assets/tips.md")
 ARABIC = re.compile(r"[\u0621-\u064A]")
-TOKENS = re.compile(r"`+[^`]*`+|\]\([^)]*\)|(?:https?://|/)[\w./%#?&=~+-]+|(?<!\w)--?[\w][\w-]*|\$\{?\w+\}?")
+TOKENS = re.compile(r"`+[^`]*`+|\]\([^)]*\)|(?:https?://|(?<![\w/])/)[\w./%#?&=~+-]+|(?<!\w)--?[\w][\w-]*|\$\{?\w+\}?")
+REVIEW = ROOT / 'localization/ar/reviewed.json'
+MEMORY = ROOT / 'localization/ar/memory.json'
 LOCKED = re.compile(r"^\s*(?:`{3,}|<!--|# |\|)|^\s*$")
 
 
@@ -19,36 +22,110 @@ def git(*args):
     return subprocess.check_output(["git", "-C", str(ROOT), *args])
 
 
+def originals(paths):
+    requests = "".join(f"{BASE}:{path}\n" for path in paths)
+    output = io.BytesIO(subprocess.check_output(
+        ["git", "-C", str(ROOT), "cat-file", "--batch"], input=requests.encode(),
+    ))
+    for path in paths:
+        _, kind, size = output.readline().split()
+        if kind != b"blob":
+            raise ValueError(f"{path}: expected a source asset")
+        yield path, output.read(int(size)).decode("utf-8")
+        if output.read(1) != b"\n":
+            raise ValueError(f"{path}: incomplete Git response")
+
+
+def segments(path, original):
+    fence = None
+    in_comment = False
+    section = ""
+    for index, line in enumerate(original.splitlines(), 1):
+        marker = re.match(r"^\s*(`{3,}|~{3,})", line)
+        if marker:
+            delimiter = marker[1]
+            if fence and delimiter[0] == fence[0] and len(delimiter) >= len(fence):
+                fence = None
+            elif not fence and delimiter not in line[marker.end():]:
+                fence = delimiter
+            continue
+        if "<!--" in line:
+            in_comment = True
+        if in_comment:
+            if "-->" in line:
+                in_comment = False
+            continue
+        if fence:
+            continue
+        if line.startswith("# "):
+            section = line[2:].strip().upper()
+        if path.startswith("assets/commands/") and section in {
+            "SYNOPSIS", "INSTALL", "SEE ALSO", "RESOURCES",
+        }:
+            continue
+        tip_table = path == "assets/tips.md" and line.startswith("|")
+        if (tip_table or not LOCKED.match(line)) and re.search(r"[A-Za-z]{2,}", TOKENS.sub("", line)):
+            yield str(index), line
+
+
 def render(path, original, changes):
     lines = original.splitlines(keepends=True)
-    in_fence = False
-    for index, line in enumerate(lines, 1):
-        replacement = changes.pop(str(index), None)
-        fence = line.lstrip().startswith("```")
-        if replacement is not None:
-            prefix = re.match(r"^\s*(?:#{2,}\s+|>\s+|[-*]\s+|\*\*)?", line)[0]
-            if (
-                in_fence or LOCKED.match(line)
-                or "\n" in replacement or "\r" in replacement
-                or not ARABIC.search(replacement)
-                or not replacement.startswith(prefix)
-                or line.count("**") != replacement.count("**")
-                or TOKENS.findall(line) != TOKENS.findall(replacement)
-            ):
-                raise ValueError(f"{path}:{index}: protected content or Markdown changed")
-            lines[index - 1] = replacement + ("\n" if line.endswith("\n") else "")
-        if fence and line.count("```") == 1:
-            in_fence = not in_fence
-    if changes:
-        raise ValueError(f"{path}: invalid line numbers {', '.join(changes)}")
+    eligible = dict(segments(path, original))
+    for index, replacement in changes.items():
+        line = eligible.get(index)
+        if line is None:
+            raise ValueError(f"{path}:{index}: protected or missing source line")
+        prefix = re.match(r"^\s*(?:#{2,}\s+|>\s+|[-*]\s+|\*\*)?", line)[0]
+        if (
+            "\n" in replacement or "\r" in replacement
+            or not ARABIC.search(replacement)
+            or not replacement.startswith(prefix)
+            or line.count("**") != replacement.count("**")
+            or (line.startswith("|") and (
+                not replacement.endswith("|")
+                or line.count("|") != replacement.count("|")
+                or (re.findall(r"\*\*.*?\*\*", line) != re.findall(r"\*\*.*?\*\*", replacement))
+            ))
+            or TOKENS.findall(line) != TOKENS.findall(replacement)
+        ):
+            raise ValueError(f"{path}:{index}: protected content or Markdown changed")
+        position = int(index) - 1
+        ending = lines[position][len(line):]
+        lines[position] = replacement + ending
     return "".join(lines)
+
+
+def save_review(data):
+    temporary = REVIEW.with_suffix(".tmp")
+    temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
+    temporary.replace(REVIEW)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--apply", action="store_true", help="write the reviewed prose to its original files")
+    batch = parser.add_mutually_exclusive_group()
+    batch.add_argument("--export", type=Path, help="write the next untranslated batch as JSON")
+    batch.add_argument("--import-reviewed", type=Path, help="validate and checkpoint a translated batch")
+    parser.add_argument("--limit", type=int, default=250, help="maximum exported source lines")
+    parser.add_argument("--scope", choices=("all", "commands", "basics", "tips"), default="all")
     args = parser.parse_args()
-    reviewed = json.loads((ROOT / "localization/ar/reviewed.json").read_text())
+    if args.limit < 1:
+        parser.error("--limit must be positive")
+    reviewed = json.loads(REVIEW.read_text())
+    memory = json.loads(MEMORY.read_text())
+    incoming = {}
+    if args.import_reviewed:
+        payload = json.loads(args.import_reviewed.read_text())
+        if payload["base"] != BASE:
+            parser.error("batch source revision changed")
+        for item in payload["items"]:
+            if not item.get("arabic"):
+                continue
+            key = item["path"], item["line"]
+            if key in incoming:
+                parser.error(f"duplicate batch entry: {key}")
+            incoming[key] = item
     baseline = set(git("ls-tree", "-r", "--name-only", BASE, "--", *ASSETS).decode().splitlines())
     current = {
         str(path.relative_to(ROOT))
@@ -59,35 +136,82 @@ def main():
     if current != baseline or not reviewed.keys() <= baseline:
         raise SystemExit(f"Asset inventory mismatch. Missing: {sorted(baseline-current)}. Added: {sorted(current-baseline)}.")
     touched = set(git("diff", "--name-only", BASE, "--", *ASSETS).decode().splitlines())
-    if touched - reviewed.keys():
-        raise SystemExit(f"Changes lack review records: {sorted(touched-reviewed.keys())}")
+    markdown = {path for path in baseline if path.endswith(".md")}
+    commands = {path for path in markdown if path.startswith("assets/commands/")}
+    pending = []
+    incomplete = {}
     index = []
-    for path, changes in sorted(reviewed.items()):
-        original = git("show", f"{BASE}:{path}").decode("utf-8")
-        expected = render(path, original, dict(changes))
+    rendered = {}
+    reviewed_pages = set()
+    changed = set()
+    manual_lines = memory_lines = 0
+    for path, original in originals(sorted(markdown)):
+        manual = reviewed.get(path, {})
+        changes = {}
+        missing = 0
+        for line, source in segments(path, original):
+            if (path, line) in incoming:
+                item = incoming.pop((path, line))
+                if item["source"] != source or (line in manual and item["arabic"] != manual[line]):
+                    raise ValueError(f"{path}:{line}: stale batch or conflicting review")
+                manual[line] = item["arabic"]
+                reviewed[path] = manual
+            if line in manual:
+                changes[line] = manual[line]
+                manual_lines += 1
+            elif source in memory and path in commands and source.startswith("> "):
+                changes[line] = memory[source]
+                memory_lines += 1
+            else:
+                missing += 1
+                scope = "commands" if path in commands else "tips" if path == "assets/tips.md" else "basics"
+                if args.export and len(pending) < args.limit and args.scope in {"all", scope}:
+                    pending.append({"path": path, "line": line, "source": source, "arabic": ""})
+        if missing:
+            incomplete[path] = missing
+        if manual.keys() - changes.keys():
+            raise ValueError(f"{path}: review flags a protected or missing line")
+        if changes:
+            reviewed_pages.add(path)
+            changed.add(path)
+            expected = render(path, original, changes)
+            rendered[path] = expected
+            if path in commands and expected.startswith("# TAGLINE\n"):
+                tagline = next((line for line in expected.splitlines()[1:] if line.strip()), "")
+                if ARABIC.search(tagline):
+                    index.append(f"{Path(path).stem}\t{tagline}\n")
+    if incoming:
+        raise ValueError(f"Unknown or protected batch lines: {list(incoming)[:5]}")
+    if touched - changed:
+        raise SystemExit(f"Changes lack review records: {sorted(touched-changed)}")
+    if args.export:
+        args.export.write_text(json.dumps({"base": BASE, "items": pending}, ensure_ascii=False, indent=2) + "\n")
+        return
+    if args.import_reviewed:
+        save_review(reviewed)
+    for path, expected in rendered.items():
         target = ROOT / path
-        if args.apply:
-            target.write_bytes(expected.encode("utf-8"))
-        elif target.read_bytes() != expected.encode("utf-8"):
+        content = expected.encode("utf-8")
+        if args.apply or args.import_reviewed:
+            if target.read_bytes() != content:
+                target.write_bytes(content)
+        elif target.read_bytes() != content:
             raise SystemExit(f"{path}: content differs from the reviewed translation")
-        if path.startswith("assets/commands/") and expected.startswith("# TAGLINE\n"):
-            tagline = next((line for line in expected.splitlines()[1:] if line.strip()), "")
-            if ARABIC.search(tagline):
-                index.append(f"{target.stem}\t{tagline}\n")
     index_path = ROOT / "assets/arabic-command-search.tsv"
     index_contents = "".join(index).encode("utf-8")
-    if args.apply:
+    if args.apply or args.import_reviewed:
         index_path.write_bytes(index_contents)
     elif index_path.read_bytes() != index_contents:
         raise SystemExit("Arabic search index differs from the reviewed taglines")
-    markdown = {path for path in baseline if path.endswith(".md")}
-    commands = {path for path in markdown if path.startswith("assets/commands/")}
     print(json.dumps({
         "command_pages": len(commands),
         "content_pages": len(markdown),
-        "pages_with_reviewed_prose": len(reviewed),
-        "reviewed_lines": sum(map(len, reviewed.values())),
-        "unreviewed_pages": sorted(markdown - reviewed.keys()),
+        "pages_with_reviewed_prose": len(reviewed_pages),
+        "reviewed_lines": manual_lines + memory_lines,
+        "manual_lines": manual_lines,
+        "exact_memory_lines": memory_lines,
+        "unreviewed_pages": sorted(markdown - reviewed_pages),
+        "remaining_candidate_lines_by_page": incomplete,
     }, ensure_ascii=False, indent=2))
 
 

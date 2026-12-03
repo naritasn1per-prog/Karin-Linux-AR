@@ -61,7 +61,7 @@ Evaluate against **another Debian release**
 > Show the version number and exit.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

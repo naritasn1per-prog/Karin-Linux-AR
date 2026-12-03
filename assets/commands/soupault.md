@@ -41,7 +41,7 @@ HTML-native static site generator
 > Force rebuild all.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--init**
 > Initialize project.

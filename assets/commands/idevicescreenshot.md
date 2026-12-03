@@ -43,7 +43,7 @@ _OUTPUT_
 > Enable communication debugging.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
 > Display usage information.

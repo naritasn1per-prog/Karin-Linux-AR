@@ -39,7 +39,7 @@ Show what a workspace **changed**
 > Stop the mount. Run it from outside the mount.
 
 **version** [_mountpoint_]
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **branch** _name_
 > Create a branch that can be opened as a workspace. **--from** names the starting revision and may be repeated to merge several revisions. **--parent** builds the branch on another branch. **--no-follow** stops it from taking that parent's new commits. **-w** keeps a workspace's uncommitted changes.

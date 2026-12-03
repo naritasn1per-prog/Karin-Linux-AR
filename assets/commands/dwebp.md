@@ -93,7 +93,7 @@ _INPUT_
 > Print the library version and exit.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

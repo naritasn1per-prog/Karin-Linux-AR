@@ -74,7 +74,7 @@ It targets Open Source Distribution-style registries. **reg ls** does not work a
 
 **version**
 
-> Show version.
+> يعرض الإصدار.
 
 **-u**, **--username** *user*
 

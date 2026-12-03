@@ -76,10 +76,10 @@ terminal-based SQL IDE supporting multiple database backends
 > Skip downloading timezone data for DuckDB.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBOARD COMMANDS
 

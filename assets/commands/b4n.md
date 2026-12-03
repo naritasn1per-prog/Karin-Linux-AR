@@ -54,7 +54,7 @@ Terminal user interface (TUI) for Kubernetes API inspired by k9s
 > Skip TLS certificate verification when connecting to the cluster.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
 > Print help information.

@@ -73,7 +73,7 @@ Man-in-the-middle proxy with a web interface
 > Do not verify upstream server SSL/TLS certificates.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

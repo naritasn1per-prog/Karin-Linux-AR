@@ -49,7 +49,7 @@ scans documents from HP all-in-one devices
 > Device URI.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

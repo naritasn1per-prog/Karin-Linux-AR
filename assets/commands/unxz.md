@@ -40,7 +40,7 @@ Decompress XZ compressed files
 > Force overwrite.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-q**
 > Quiet mode.

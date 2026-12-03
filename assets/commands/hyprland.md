@@ -58,7 +58,7 @@ dynamic tiling Wayland compositor with smooth animations, eye-candy
 > List workspaces.
 
 **hyprctl version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

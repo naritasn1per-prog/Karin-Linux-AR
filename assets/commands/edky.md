@@ -64,7 +64,7 @@ Install the CLI via Cargo with the **cli** feature (**cargo install edky --locke
 > Increase verbosity (repeatable).
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **--license**
 > Show license information.
@@ -73,7 +73,7 @@ Install the CLI via Cargo with the **cli** feature (**cargo install edky --locke
 > Control color output (default **auto**).
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 # CAVEATS
 

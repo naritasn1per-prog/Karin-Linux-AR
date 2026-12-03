@@ -78,13 +78,13 @@ Configurable TUI clipboard manager for Unix
 > Pause clipboard monitoring for a specified duration (e.g., 5m, 1h).
 
 **-v**
-> Print the version.
+> يطبع الإصدار.
 
 **keep**
 > Keep the TUI open after selecting an item to copy.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

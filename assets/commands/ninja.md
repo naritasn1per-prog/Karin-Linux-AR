@@ -87,7 +87,7 @@ _TARGETS_
 > Print ninja version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

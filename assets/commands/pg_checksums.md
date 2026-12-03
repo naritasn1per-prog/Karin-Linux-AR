@@ -35,7 +35,7 @@ enables, disables, or verifies data checksums
 > Disable checksums.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-P**, **--progress**
 > Show progress.

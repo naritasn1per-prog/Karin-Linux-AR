@@ -42,7 +42,7 @@ compresses and decompresses archives
 > Yes to all prompts.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

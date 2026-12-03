@@ -36,7 +36,7 @@ launcher for Pharo Smalltalk, a modern, open-source Smalltalk environment
 > Evaluate Smalltalk expression.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **image**
 > Pharo image file.

@@ -156,10 +156,10 @@ The project is experimental. The license is Apache 2.0.
 > Tool policy for **agav run**.
 
 **--version**, **-v**
-> Print the version.
+> يطبع الإصدار.
 
 **--help**, **-h**
-> Print help.
+> يطبع المساعدة.
 
 # CONFIGURATION
 

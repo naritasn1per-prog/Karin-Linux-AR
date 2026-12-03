@@ -31,10 +31,10 @@ wireless recon visualization tool for Kismet data
 # PARAMETERS
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-x** _FILE_, **--xml** _FILE_
 > Parse Kismet NETXML file.

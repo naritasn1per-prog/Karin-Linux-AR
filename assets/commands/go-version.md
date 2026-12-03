@@ -32,7 +32,7 @@ _FILES_
 > Report unrecognized files (otherwise non-Go files are silently skipped when scanning a directory).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -49,10 +49,10 @@ The tool enables non-root users to mount and unmount filesystems, subject to pro
 > Mount options.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # CONFIGURATION
 

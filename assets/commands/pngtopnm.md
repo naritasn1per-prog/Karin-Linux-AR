@@ -28,7 +28,7 @@ Convert PNG images to PNM format
 > Background color for mixing.
 
 **-verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

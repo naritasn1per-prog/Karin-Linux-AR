@@ -92,7 +92,7 @@ modular multi-threaded Bitcoin miner
 > Quit after mining specified number of shares
 
 **-V**, **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h**, **--help**
 > Display help message and exit

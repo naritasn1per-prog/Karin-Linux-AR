@@ -68,10 +68,10 @@ console keyboard translation table dumper
 > Display long-form info: short-info plus a list of action symbols and values.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-V**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

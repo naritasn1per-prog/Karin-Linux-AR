@@ -61,7 +61,7 @@ _INPUT_
 > Start fullscreen.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

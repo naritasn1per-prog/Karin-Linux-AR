@@ -40,7 +40,7 @@ Create a device file with **default SELinux context**
 > Like -Z, or if CTX is specified set the SELinux or SMACK security context to CTX.
 
 **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > Output version information and exit.

@@ -49,7 +49,7 @@ _TARGET_
 > Status codes to ignore.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

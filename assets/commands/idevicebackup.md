@@ -37,7 +37,7 @@ creates and restores backups of iOS devices
 > Connect over network.
 
 **-d**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

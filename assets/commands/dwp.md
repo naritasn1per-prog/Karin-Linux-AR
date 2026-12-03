@@ -42,7 +42,7 @@ package DWARF debugging information
 > Display usage information.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

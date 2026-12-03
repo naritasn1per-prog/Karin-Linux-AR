@@ -59,7 +59,7 @@ _STEP_
 > Separator.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -50,7 +50,7 @@ _INPUTS_
 > Use cache for results.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

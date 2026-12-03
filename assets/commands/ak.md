@@ -67,7 +67,7 @@ Manage the authentik identity provider
 > Import configuration from blueprint file.
 
 **version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **repair**
 > Run diagnostic and repair routines.
@@ -84,7 +84,7 @@ Manage the authentik identity provider
 > Address for server to listen on.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

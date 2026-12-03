@@ -42,7 +42,7 @@ highly configurable X11 window manager
 > Single screen mode.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

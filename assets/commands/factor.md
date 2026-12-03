@@ -41,7 +41,7 @@ prime factorization utility
 > Display help information and exit.
 
 **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 _NUMBER_
 > One or more integers to factorize. If no numbers are given, reads from stdin.

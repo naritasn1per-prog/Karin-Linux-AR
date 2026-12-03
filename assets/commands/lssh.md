@@ -105,10 +105,10 @@ Open the selected hosts in the **multi-pane mux UI**
 > Use the local bashrc at the destination. **--not-localrc** disables it.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

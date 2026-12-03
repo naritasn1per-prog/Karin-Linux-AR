@@ -118,7 +118,7 @@ _COMMAND_
 > Display help information. Use **ia** _command_ **--help** for subcommands.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

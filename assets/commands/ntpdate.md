@@ -39,7 +39,7 @@ Use an **unprivileged** source port (firewalls)
 > Log to syslog instead of stdout
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-d**
 > Debug mode; don't change time, show what would happen

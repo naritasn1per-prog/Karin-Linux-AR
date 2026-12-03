@@ -80,7 +80,7 @@ _OLD_FILE_ _NEW_FILE_
 > Do not open a browser tab in web mode.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--show-noise**
 > Show mechanical hunks (formatting, renames, moves) in full in the terminal.
@@ -119,10 +119,10 @@ _OLD_FILE_ _NEW_FILE_
 > Run the LLM analysis again even if a saved one matches this diff.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # CAVEATS
 

@@ -70,7 +70,7 @@ The tool is useful for verifying layer 2 connectivity, finding MAC addresses, an
 > Quit after the first reply confirming target is alive.
 
 **-V**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

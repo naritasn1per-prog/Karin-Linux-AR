@@ -87,7 +87,7 @@ Display **help**
 > Output type: directory, tar, disk, uki, etc.
 
 **--debug**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # DESCRIPTION
 

@@ -99,7 +99,7 @@ _before_ _after_
 > Print usage and exit.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

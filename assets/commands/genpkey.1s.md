@@ -74,7 +74,7 @@ OpenSSL private key generation utility
 > Do not print progress output during key generation.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

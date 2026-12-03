@@ -36,7 +36,7 @@ _FILES_
 > Tab width.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

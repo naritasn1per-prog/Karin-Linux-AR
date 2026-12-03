@@ -66,7 +66,7 @@ Display images in terminal using ANSI
 > Use new Unicode Teletext/legacy characters (experimental).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

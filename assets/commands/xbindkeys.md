@@ -57,10 +57,10 @@ Bind keys to commands in X11
 > Don't run as daemon.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-X**, **--display** _display_
 > Set X display to use.
@@ -75,7 +75,7 @@ Bind keys to commands in X11
 > Use an alternative Guile configuration file.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

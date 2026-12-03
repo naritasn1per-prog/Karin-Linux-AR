@@ -59,7 +59,7 @@ Apache XSLT processor for XML transformation
 > Use XSLTC compiled transformation.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 **-EDUMP** _file_
 > Dump stack trace on error.

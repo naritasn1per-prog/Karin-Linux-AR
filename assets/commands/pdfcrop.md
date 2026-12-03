@@ -68,10 +68,10 @@ Use **lower resolution** for faster margin detection
 > Specify pdftex command to use
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

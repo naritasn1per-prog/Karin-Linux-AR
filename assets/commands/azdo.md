@@ -44,7 +44,7 @@ Authentication uses an Azure DevOps **Personal Access Token (PAT)**, stored in t
 
 **--version**
 
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
 

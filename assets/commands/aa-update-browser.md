@@ -48,7 +48,7 @@ Browser abstractions provide pre-defined access rules for common browser operati
 > Update the given profile with the comma-separated list of ABSTRACTIONS. Specifying '' removes all abstractions.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

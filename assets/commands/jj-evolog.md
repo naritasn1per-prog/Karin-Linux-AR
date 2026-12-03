@@ -69,7 +69,7 @@ shows the evolution history of a change
 > Show only path names of changed files.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

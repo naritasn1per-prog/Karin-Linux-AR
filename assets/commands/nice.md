@@ -37,7 +37,7 @@ _COMMAND_
 > Add integer _N_ to the niceness (default **10**). Negative values raise priority.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Output version information.

@@ -49,7 +49,7 @@ encodes and decodes JSON Web Tokens
 > Skip signature verification.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

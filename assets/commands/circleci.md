@@ -78,7 +78,7 @@ Local execution requires Docker and runs individual jobs in containers that mirr
 > Manage pipelines
 
 **version**
-> Show version
+> يعرض الإصدار
 
 # PARAMETERS
 

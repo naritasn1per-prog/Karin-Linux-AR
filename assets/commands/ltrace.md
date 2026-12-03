@@ -125,7 +125,7 @@ Intercepts and records dynamic library calls made by a process
 > Show version number and exit.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

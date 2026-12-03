@@ -29,7 +29,7 @@ Manage GitHub organization information from the command line
 > View organization details.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

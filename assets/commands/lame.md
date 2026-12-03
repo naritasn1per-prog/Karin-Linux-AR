@@ -59,7 +59,7 @@ _OUTPUT_
 > Decode MP3 to WAV.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

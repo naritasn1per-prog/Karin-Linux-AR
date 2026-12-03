@@ -52,7 +52,7 @@ _QUERY_
 > Query installed only.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

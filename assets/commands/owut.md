@@ -123,10 +123,10 @@ The tool communicates with the ASU server to request a build matching the device
 > Reduce verbosity. Repeat for total silence.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

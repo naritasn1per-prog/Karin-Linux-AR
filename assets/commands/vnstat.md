@@ -55,7 +55,7 @@ Console-based network traffic monitor
 > Use short output format
 
 **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--xml**
 > Output in XML format

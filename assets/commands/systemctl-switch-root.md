@@ -23,7 +23,7 @@ Switch with **verbose** output
 # PARAMETERS
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 _ROOT_
 > Path to the new root filesystem

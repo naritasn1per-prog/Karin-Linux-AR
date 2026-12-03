@@ -46,7 +46,7 @@ _INPUT_
 > Video filters.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

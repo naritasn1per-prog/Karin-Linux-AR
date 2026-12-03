@@ -59,7 +59,7 @@ provides a web interface for hledger
 > Base URL for links (useful behind a reverse proxy).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

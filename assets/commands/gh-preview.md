@@ -48,7 +48,7 @@ Preview GitHub-flavored Markdown in a browser
 > Show verbose output.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

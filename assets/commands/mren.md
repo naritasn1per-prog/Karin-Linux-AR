@@ -29,7 +29,7 @@ _TARGET_
 > New MS-DOS file/directory name.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-D** _conflictoption_
 > Specify what to do when a name collision occurs (autorename, overwrite, skip).

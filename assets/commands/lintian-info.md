@@ -46,7 +46,7 @@ _TAG_
 > Show check information.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

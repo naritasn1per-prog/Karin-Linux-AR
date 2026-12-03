@@ -86,7 +86,7 @@ _TARGET_
 > PoC output format (plain, curl, httpie, http-request).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

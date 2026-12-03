@@ -100,10 +100,10 @@ TUI package searcher for Arch Linux repositories and AUR
 > Set the log level: trace, debug, info (default), warn, error.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
 > Show the help message.

@@ -49,7 +49,7 @@ _PID_
 > Trigger garbage collection.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -81,10 +81,10 @@ Self-hosted Git service with web interface
 > Server port (web command).
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

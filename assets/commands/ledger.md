@@ -53,7 +53,7 @@ plain text accounting tool
 > Time period filter.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

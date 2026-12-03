@@ -55,7 +55,7 @@ _MESSAGE_
 > Full width (no smushing).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

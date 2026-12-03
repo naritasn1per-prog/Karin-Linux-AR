@@ -35,10 +35,10 @@ _partition_
 > The partition number to remove from the kernel's view.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

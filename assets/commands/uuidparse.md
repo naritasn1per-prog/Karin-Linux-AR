@@ -47,10 +47,10 @@ Select output **columns**
 > Select output columns (supported: UUID, VARIANT, TYPE, TIME).
 
 **-V, --version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

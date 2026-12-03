@@ -50,7 +50,7 @@ Convert spaces to tabs in text files
 > Display help message and exit.
 
 **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

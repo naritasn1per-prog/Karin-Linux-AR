@@ -46,10 +46,10 @@ Fast async terminal file manager
 > Print debug information for bug reports.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # KEYBOARD SHORTCUTS
 
@@ -99,7 +99,7 @@ Fast async terminal file manager
 > Go to home directory.
 
 **?**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

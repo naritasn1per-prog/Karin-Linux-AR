@@ -91,10 +91,10 @@ GNU Ubiquitous Intelligent Language for Extensions
 > Suppress loading the user's initialization file in interactive mode.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

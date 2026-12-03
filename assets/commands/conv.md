@@ -38,7 +38,7 @@ unit conversion terminal utility
 > Display help information and list all supported unit abbreviations.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

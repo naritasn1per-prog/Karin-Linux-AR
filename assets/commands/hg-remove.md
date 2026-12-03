@@ -49,7 +49,7 @@ _FILES_
 > Show what would be done.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

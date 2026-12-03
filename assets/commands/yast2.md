@@ -60,7 +60,7 @@ SUSE system configuration tool
 > Update package.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # COMMON MODULES
 

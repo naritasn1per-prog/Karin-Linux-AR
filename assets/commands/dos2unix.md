@@ -103,7 +103,7 @@ The tool operates in-place by default, modifying the original file, but can crea
 > Permit a change of file ownership in old file mode.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

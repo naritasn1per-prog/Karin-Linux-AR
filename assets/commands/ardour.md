@@ -60,7 +60,7 @@ Professional digital audio workstation for recording and mixing
 > Set debug flags. Use -D list for available options.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-k**, **--keybindings** _FILE_
 > Load key bindings from specified file.
@@ -87,7 +87,7 @@ Professional digital audio workstation for recording and mixing
 > Apply template to new session.
 
 **-v**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

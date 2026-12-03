@@ -62,7 +62,7 @@ The tool maps PostScript glyph names to groff character names using a user-suppl
 > Mark the font as special.
 
 **-v**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-x**
 > Do not use the built-in Adobe Glyph List.

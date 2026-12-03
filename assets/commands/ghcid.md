@@ -127,7 +127,7 @@ auto-reloading GHCi daemon for rapid Haskell development
 > Enable the local ghcid socket server.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

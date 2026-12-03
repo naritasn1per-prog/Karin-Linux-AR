@@ -43,7 +43,7 @@ Fold **stdin** input
 > Count characters rather than columns
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
 > Output version information and exit

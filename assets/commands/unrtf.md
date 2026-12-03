@@ -71,7 +71,7 @@ Convert from **stdin**
 > Print program version
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

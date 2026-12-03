@@ -33,10 +33,10 @@ _FILE_
 > Write the compiled key file to _FILE_ (default $HOME/.info).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

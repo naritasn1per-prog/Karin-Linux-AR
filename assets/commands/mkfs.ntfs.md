@@ -78,7 +78,7 @@ Create an NTFS filesystem with a specific **cluster size**
 > Suppress non-error output
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # DESCRIPTION
 

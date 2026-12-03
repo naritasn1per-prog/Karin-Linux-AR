@@ -45,7 +45,7 @@ PBM to SLX converter for Lexmark printers
 > Duplex mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

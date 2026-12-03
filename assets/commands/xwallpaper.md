@@ -78,10 +78,10 @@ Lightweight X11 wallpaper setter
 > Don't set wallpaper atoms.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

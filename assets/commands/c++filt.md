@@ -59,7 +59,7 @@ Without arguments, reads symbols from stdin. Can process entire assembler source
 > Disable recursion limit (default: 2048 levels)
 
 **--help**
-> Display help
+> يعرض المساعدة
 
 **--version**
 > Display version

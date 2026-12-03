@@ -39,10 +39,10 @@ Display **version**
 > Quiet mode.
 
 **-h, --help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V, --version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

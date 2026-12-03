@@ -47,7 +47,7 @@ Common use cases include performance profiling, debugging production issues, mon
 > BTrace script file (.java).
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-u**
 > Unsafe mode (enables more operations).

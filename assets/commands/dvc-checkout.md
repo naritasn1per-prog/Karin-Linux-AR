@@ -39,7 +39,7 @@ _TARGETS_
 > Include dependencies.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

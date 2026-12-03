@@ -74,7 +74,7 @@ _COMMAND_
 > List clusters.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

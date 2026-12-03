@@ -50,7 +50,7 @@ _PID_
 > Send the given signal (name or number) to the process before connecting.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

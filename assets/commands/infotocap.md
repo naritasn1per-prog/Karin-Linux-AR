@@ -33,10 +33,10 @@ _FILE_
 > One entry per line.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 **-w** _N_
 > Set output width.

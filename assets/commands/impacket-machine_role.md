@@ -55,7 +55,7 @@ _target_
 > AES-128 or AES-256 key for Kerberos (implies **-k**).
 
 **-debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-ts**
 > Prefix log lines with a timestamp.

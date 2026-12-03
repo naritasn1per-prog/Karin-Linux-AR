@@ -69,10 +69,10 @@ Lightweight X11 PDF viewer
 > Config file.
 
 **-v**
-> Show version.
+> يعرض الإصدار.
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 # KEY BINDINGS
 

@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""Generate draft translations locally using an already installed Argos English–Arabic model."""
+
+import argparse
+import importlib.util
+import json
+import re
+from pathlib import Path
+
+LOCALIZER = Path(__file__).with_name("localize-ar.py")
+spec = importlib.util.spec_from_file_location("karin_localizer", LOCALIZER)
+localizer = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(localizer)
+PROTECTED = re.compile(
+    localizer.TOKENS.pattern
+    + r"|\*\*|^\s*(?:#{2,}\s+|>\s+|[-*]\s+)|[|$]|(?<!\w)[A-Z][A-Z0-9]{1,}(?!\w)"
+)
+
+
+def draft_line(source, translate):
+    protected = []
+
+    def mask(match):
+        protected.append(match[0])
+        return f" KARINKEEP{len(protected):04d} "
+
+    masked = PROTECTED.sub(mask, source)
+    translated = translate(masked)
+    references = re.findall(r"KARINKEEP\d+", translated)
+    labels = [f"KARINKEEP{number:04d}" for number in range(1, len(protected) + 1)]
+    if references != labels:
+        raise ValueError("the model changed a protected token")
+    for label, token in zip(labels, protected):
+        translated = translated.replace(label, token, 1)
+    return translated.strip()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("batch", type=Path)
+    parser.add_argument("drafts", type=Path, help="separate JSON file for review")
+    args = parser.parse_args()
+    if args.batch.resolve() == args.drafts.resolve():
+        parser.error("drafts must be saved separately from the source batch")
+
+    batch = json.loads(args.batch.read_text())
+    if batch["base"] != localizer.BASE:
+        parser.error("the source revision differs from this checkout")
+    if args.drafts.exists():
+        drafts = json.loads(args.drafts.read_text())
+        def identity(item):
+            return item["path"], item["line"], item["source"]
+
+        if drafts["base"] != batch["base"] or list(map(identity, drafts["items"])) != list(map(identity, batch["items"])):
+            parser.error("existing drafts refer to a different batch")
+    else:
+        drafts = batch
+
+    try:
+        from argostranslate import translate
+    except ImportError:
+        parser.error("install argostranslate and an English–Arabic model in a local virtual environment")
+
+    languages = {language.code: language for language in translate.get_installed_languages()}
+    if not {"en", "ar"} <= languages.keys():
+        parser.error("install an English–Arabic Argos model first")
+    engine = languages["en"].get_translation(languages["ar"])
+    temporary = args.drafts.with_suffix(".tmp")
+    for item in drafts["items"]:
+        if item.get("draft") or item.get("arabic"):
+            continue
+        try:
+            item["draft"] = draft_line(item["source"], engine.translate)
+            item.pop("error", None)
+        except ValueError as error:
+            item["error"] = str(error)
+        temporary.write_text(json.dumps(drafts, ensure_ascii=False, indent=2) + "\n")
+        temporary.replace(args.drafts)
+
+
+if __name__ == "__main__":
+    main()

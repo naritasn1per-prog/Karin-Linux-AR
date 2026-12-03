@@ -123,7 +123,7 @@ _GROUP_
 > Flatten nested list or map output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

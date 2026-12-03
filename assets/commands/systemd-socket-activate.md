@@ -59,10 +59,10 @@ Test socket activation of daemons
 > Start the command immediately instead of waiting for a connection. Cannot be combined with --accept.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

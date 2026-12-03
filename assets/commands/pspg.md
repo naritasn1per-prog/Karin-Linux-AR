@@ -148,7 +148,7 @@ Unix pager designed for tables and PostgreSQL output
 > Database user name.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
 > Show help message.

@@ -63,7 +63,7 @@ adds cryptographic signatures to in-toto metadata files
 > Verify signatures instead of signing
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Quiet output
@@ -72,7 +72,7 @@ adds cryptographic signatures to in-toto metadata files
 > Show version information
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

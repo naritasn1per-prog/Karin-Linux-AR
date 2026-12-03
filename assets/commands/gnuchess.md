@@ -42,7 +42,7 @@ GNU Chess engine
 > Display usage help.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-u**
 > Two-player mode (user vs user).

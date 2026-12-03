@@ -70,7 +70,7 @@ _COMMAND_
 > Update local fly binary to match server version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -40,7 +40,7 @@ Decompress LZMA compressed files
 > Force overwrite.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-q**
 > Quiet mode. Specify twice to suppress errors.

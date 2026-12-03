@@ -97,7 +97,7 @@ Solidity smart contract compiler
 > Run as Language Server Protocol backend.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

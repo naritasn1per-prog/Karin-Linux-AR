@@ -49,7 +49,7 @@ data warehouse system for Hadoop
 > Initialization file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

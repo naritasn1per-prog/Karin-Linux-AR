@@ -37,7 +37,7 @@ System health monitoring and reset daemon
 > Force test mode.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-c** _file_
 > Use specified configuration file.
@@ -46,7 +46,7 @@ System health monitoring and reset daemon
 > Sync before reboot.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # CONFIGURATION
 

@@ -65,7 +65,7 @@ a safe and ergonomic alternative to rm
 > Print help information.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

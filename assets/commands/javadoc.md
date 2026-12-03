@@ -90,7 +90,7 @@ generates API documentation from Java source code
 > Title on the overview page.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

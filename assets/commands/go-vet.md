@@ -40,7 +40,7 @@ _PACKAGES_
 > Display offending line with N lines of context.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-n**
 > Print commands but do not run them.

@@ -38,7 +38,7 @@ Detect steganography in PNG and BMP images
 > Check all methods.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-E** _SPEC_
 > Extract data.

@@ -75,7 +75,7 @@ Upload images to various image hosting services
 > Set a proxy for uploading.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # UPLOADERS
 

@@ -51,10 +51,10 @@ The tool works between the browser and the internet, inspecting and modifying HT
 > Test configuration.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # CONFIGURATION
 

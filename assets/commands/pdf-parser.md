@@ -66,7 +66,7 @@ analyzes PDF file structure
 > Content stream.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

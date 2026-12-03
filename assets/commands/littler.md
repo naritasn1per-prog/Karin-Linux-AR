@@ -49,7 +49,7 @@ provides a shebang-capable scripting interface for R
 > Use temporary directory.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

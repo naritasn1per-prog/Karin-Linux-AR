@@ -50,7 +50,7 @@ TLS/SSL connection testing and debugging client
 > Priority string for cipher selection.
 
 **-V**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--tofu**
 > Trust on first use.

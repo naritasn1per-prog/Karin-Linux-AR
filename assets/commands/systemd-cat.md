@@ -43,7 +43,7 @@ Connect command output to the systemd journal
 > Interpret sd-daemon(3) style priority prefixes in log output (default: true)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

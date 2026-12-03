@@ -78,7 +78,7 @@ PostgreSQL table reclustering utility
 > Database to connect to when using `-a`/`--all` (defaults to `postgres` or `template1`).
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-?**, **--help**
 > Show help about command-line arguments.

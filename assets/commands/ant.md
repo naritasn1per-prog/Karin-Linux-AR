@@ -53,7 +53,7 @@ Build files (typically build.xml) define targets containing tasks. Ant executes 
 > Minimal output
 
 **-v**, **-verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-d**, **-debug**
 > Debug output
@@ -92,7 +92,7 @@ Build files (typically build.xml) define targets containing tasks. Ant executes 
 > Print information helpful for diagnosing problems and exit
 
 **-version**
-> Show version
+> يعرض الإصدار
 
 # CAVEATS
 

@@ -53,10 +53,10 @@ ncurses based sudoku game
 > Output a single puzzle to a PNG image file.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # PREVIEW
 

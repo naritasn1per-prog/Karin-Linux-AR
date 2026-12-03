@@ -43,7 +43,7 @@ _PATTERNS_
 > Add to private exclude file (.git/info/exclude).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -46,7 +46,7 @@ _PROVIDER_
 > Output format: csv, json, tab.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

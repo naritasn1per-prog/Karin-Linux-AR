@@ -51,7 +51,7 @@ compiles Lua source code into bytecode
 > Strip debug information.
 
 **-v**
-> Print version.
+> يطبع الإصدار.
 
 **--**
 > Stop handling options.

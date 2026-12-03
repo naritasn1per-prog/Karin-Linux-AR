@@ -91,7 +91,7 @@ Add a **NAT masquerade** rule
 > Target for rule (ACCEPT, DROP, REJECT, MASQUERADE, etc.)
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-n, --numeric**
 > Numeric output (don't resolve names)

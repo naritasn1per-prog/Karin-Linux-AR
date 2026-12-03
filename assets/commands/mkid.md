@@ -68,10 +68,10 @@ Display **statistics** after building the database
 > Report statistics at end of run
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

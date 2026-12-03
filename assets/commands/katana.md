@@ -53,7 +53,7 @@ next-generation web crawling and spidering framework by ProjectDiscovery
 > Output file for results.
 
 **-json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-silent**
 > Silent mode, minimal output.

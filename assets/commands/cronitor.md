@@ -106,7 +106,7 @@ cron job monitoring service CLI
 > Cronitor API version.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-l**, **--log** _file_
 > Debug log file.

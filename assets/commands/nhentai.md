@@ -46,7 +46,7 @@ downloads galleries from nhentai
 > Download favorites.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

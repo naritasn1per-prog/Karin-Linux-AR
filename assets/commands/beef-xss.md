@@ -39,10 +39,10 @@ The framework provides a web-based control panel for managing hooked browsers, e
 > Reset the BeEF database
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-h, --help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # COMPONENTS
 

@@ -90,7 +90,7 @@ Query Void Linux package information
 > Show specific property (e.g., version, description).
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

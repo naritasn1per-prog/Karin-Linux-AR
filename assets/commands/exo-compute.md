@@ -54,7 +54,7 @@ _ACTION_
 > Instance type.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

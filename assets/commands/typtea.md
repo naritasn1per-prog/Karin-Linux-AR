@@ -49,10 +49,10 @@ minimal terminal typing speed test with programming-language word lists
 > Print every available word list.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

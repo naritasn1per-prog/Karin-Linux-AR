@@ -38,10 +38,10 @@ printenv is part of GNU coreutils and provides a straightforward way to inspect 
 > End each line with NUL instead of newline.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

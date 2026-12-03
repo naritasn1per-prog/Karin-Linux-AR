@@ -76,7 +76,7 @@ _CONNECTION_STRING_
 > Force interactive shell after running files/eval.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

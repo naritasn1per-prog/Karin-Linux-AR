@@ -35,7 +35,7 @@ Wireless card server for remote access over TCP/IP
 > Debug level. Level 1 shows client connect/disconnect (default), higher levels show more detail.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

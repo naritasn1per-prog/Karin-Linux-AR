@@ -46,7 +46,7 @@ _INPUT_
 > Print help information.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

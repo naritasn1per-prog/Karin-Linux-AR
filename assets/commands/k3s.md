@@ -53,7 +53,7 @@ lightweight Kubernetes distribution
 > Disable component.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -39,7 +39,7 @@ _ERROR_
 > Search descriptions across all available locales.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

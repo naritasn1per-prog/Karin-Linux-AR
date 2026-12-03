@@ -66,7 +66,7 @@ _COMMAND_
 > Settings module to use.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

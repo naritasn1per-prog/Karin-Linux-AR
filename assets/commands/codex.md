@@ -72,7 +72,7 @@ OpenAI terminal-based coding agent
 > Load configuration profile from config.toml
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # COMMANDS
 

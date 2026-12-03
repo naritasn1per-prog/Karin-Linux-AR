@@ -47,10 +47,10 @@ GNOME remote desktop viewer
 > Set initial window geometry.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # URI FORMAT
 

@@ -94,7 +94,7 @@ Reproducible workflow management system
 > Suppress output except warnings and errors.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

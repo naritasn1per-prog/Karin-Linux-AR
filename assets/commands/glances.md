@@ -72,7 +72,7 @@ cross-platform system monitoring tool
 > Display stats to stdout (comma-separated list).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

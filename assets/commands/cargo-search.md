@@ -38,7 +38,7 @@ By default, up to 10 results are returned, sorted by relevance. The `--limit` fl
 > Registry index URL
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress output

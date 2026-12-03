@@ -57,7 +57,7 @@ The tool creates virtual interfaces (at0) that can be used to route traffic, ena
 > Enable beaconing of probed ESSID values (used with **-P**), at this interval
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-F** _prefix_
 > Write all sent and received frames to a pcap file with this prefix

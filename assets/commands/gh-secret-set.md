@@ -49,7 +49,7 @@ _NAME_
 > Secret visibility scope.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

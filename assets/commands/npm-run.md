@@ -43,7 +43,7 @@ _ARGS_
 > Don't fail if missing.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

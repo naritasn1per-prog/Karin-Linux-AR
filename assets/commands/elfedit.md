@@ -81,7 +81,7 @@ Show **help**
 > Turn off one x86 feature. Same tokens as **--enable-x86-feature**. Disabling a feature clears it from the enable mask.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
 > Show the version and exit.

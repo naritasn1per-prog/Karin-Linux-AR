@@ -55,7 +55,7 @@ Asynchronous stateless network port scanner
 > Immediate mode: display results as found.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-H**
 > Resolve hostnames in output.
@@ -88,7 +88,7 @@ Asynchronous stateless network port scanner
 > Quiet mode.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # SCAN MODES
 

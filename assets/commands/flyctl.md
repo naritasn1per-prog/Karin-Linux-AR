@@ -66,13 +66,13 @@ _COMMAND_
 > Show app deployment status.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-t**, **--access-token** _TOKEN_
 > Fly API access token.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--debug**
 > Print additional logs and traces.

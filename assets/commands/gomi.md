@@ -39,10 +39,10 @@ _FILES_
 > Permanently delete all files in the trash.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -80,10 +80,10 @@ Generate software bill of materials from images
 > Path to configuration file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # SOURCE TYPES
 

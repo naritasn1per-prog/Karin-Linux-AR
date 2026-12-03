@@ -101,7 +101,7 @@ manages IBM Cloud Container Registry
 > Show the registry domain and account.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

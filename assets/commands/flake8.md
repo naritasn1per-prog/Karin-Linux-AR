@@ -52,7 +52,7 @@ _FILES_
 > Output format.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

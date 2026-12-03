@@ -128,10 +128,10 @@ Connect to a **Hyper-V console** (port 2179)
 > Read credentials from stdin.
 
 **/version**
-> Print version.
+> يطبع الإصدار.
 
 **/help**, **/?**
-> Print help.
+> يطبع المساعدة.
 
 # DESCRIPTION
 

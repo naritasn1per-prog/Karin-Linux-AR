@@ -46,7 +46,7 @@ continuous integration and delivery server
 > Run as daemon.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

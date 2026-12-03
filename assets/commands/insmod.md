@@ -47,7 +47,7 @@ _module options_
 > Show program version and exit.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

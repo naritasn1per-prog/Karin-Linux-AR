@@ -64,7 +64,7 @@ _COMMAND_
 > Run tests.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

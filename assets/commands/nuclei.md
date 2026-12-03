@@ -75,7 +75,7 @@ fast vulnerability scanner
 > Display scan statistics.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

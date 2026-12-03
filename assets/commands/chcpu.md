@@ -62,7 +62,7 @@ CPUs are specified by their logical IDs using a comma-separated cpu-list that ca
 > Display help text and exit.
 
 **-V**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

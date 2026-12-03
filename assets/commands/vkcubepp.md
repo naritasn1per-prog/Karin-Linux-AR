@@ -56,7 +56,7 @@ Vulkan cube demo in C++
 > Window height in pixels.
 
 **--help**, **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

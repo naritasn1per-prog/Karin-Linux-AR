@@ -103,7 +103,7 @@ terminal pager program used to view the contents of text files one
 > Quit
 
 **h**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

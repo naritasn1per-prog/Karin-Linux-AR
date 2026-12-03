@@ -79,10 +79,10 @@ Reconstruct the **installed package list** from the log
 > Use alternate log file
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

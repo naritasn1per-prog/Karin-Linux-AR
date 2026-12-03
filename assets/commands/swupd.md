@@ -94,7 +94,7 @@ Free the space used by **cached update data**
 > Skip post-update scripts
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

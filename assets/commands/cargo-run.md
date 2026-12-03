@@ -75,7 +75,7 @@ If the package contains multiple binary targets, a specific one must be selected
 > Disable default features
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # WORKING DIRECTORY
 

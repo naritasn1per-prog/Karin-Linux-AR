@@ -49,7 +49,7 @@ Resize VM disk partitions
 > Force NTFS resize (for Windows guests).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-d**, **--debug**
 > Debug output.

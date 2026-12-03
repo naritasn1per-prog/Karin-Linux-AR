@@ -85,10 +85,10 @@ Next-generation frontend build tool
 > Enable debug mode with optional filter.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -47,10 +47,10 @@ Neofetch-like country information fetcher
 > Select which fields to show: area, flag, emoji, continent, population, tlds, languages, currencies, neighbours, establishment-date, iso-code, driving-side, capital, dialing-code, palette, color.
 
 **--version**
-> Print version.
+> يطبع الإصدار.
 
 **--help**
-> Print help.
+> يطبع المساعدة.
 
 # DESCRIPTION
 

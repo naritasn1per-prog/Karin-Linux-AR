@@ -59,7 +59,7 @@ iOS and Android app automation tool
 # PARAMETERS
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--env** _environment_
 > Load environment-specific config.

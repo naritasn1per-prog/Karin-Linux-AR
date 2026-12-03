@@ -97,7 +97,7 @@ GCC is the standard compiler on most Unix-like systems and supports extensive op
 > Compile to assembly, don't assemble.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-static**
 > Prevent linking with shared libraries.

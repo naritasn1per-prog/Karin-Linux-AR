@@ -98,7 +98,7 @@ The server communicates over stdin/stdout using JSON-RPC, making it compatible w
 > Parse a single file in isolation instead of running as a server; useful for reproducing crashes or diagnosing setup.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
 > Display available options (use `--help-hidden` to include experimental flags).

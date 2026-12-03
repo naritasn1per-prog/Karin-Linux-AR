@@ -37,7 +37,7 @@ Convert compress (.Z) files to gzip format
 > Test new file integrity before deleting original
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-9**
 > Use best compression level

@@ -55,7 +55,7 @@ Manage remote repository connections
 > Show URLs.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

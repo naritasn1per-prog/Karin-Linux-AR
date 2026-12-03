@@ -52,7 +52,7 @@ Minimal serial monitor for the terminal
 > Generate a default configuration file at ~/.config/comchan/comchan.toml.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

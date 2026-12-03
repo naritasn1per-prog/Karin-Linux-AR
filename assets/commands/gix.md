@@ -115,13 +115,13 @@ This is a subset; run **gix --help** for the full, self-documenting list of subc
 > Show progress information.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-h**, **--help**
 > Show help for command or subcommand.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

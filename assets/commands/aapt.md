@@ -57,7 +57,7 @@ The tool handles resource compilation, XML processing, asset packaging, and APK 
 > Specify output APK file
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CAVEATS
 

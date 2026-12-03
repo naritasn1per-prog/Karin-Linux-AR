@@ -105,7 +105,7 @@ Gitea command-line client
 > Show help for command
 
 **--version**, **-v**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

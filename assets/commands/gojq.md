@@ -64,7 +64,7 @@ Pure Go implementation of jq JSON processor
 > Force colored output.
 
 **-M**, **--monochrome-output**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--tab**
 > Use tabs for indentation.

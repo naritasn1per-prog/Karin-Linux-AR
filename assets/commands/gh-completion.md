@@ -30,7 +30,7 @@ generate shell completion scripts
 > Shell type: bash, zsh, fish, powershell.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

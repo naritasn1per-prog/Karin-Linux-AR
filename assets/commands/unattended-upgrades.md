@@ -60,7 +60,7 @@ Automatic security update installer
 > Perform upgrade without minimal steps (all packages at once).
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

@@ -57,10 +57,10 @@ Scala programming language interpreter and REPL
 > Show feature warnings for advanced language features.
 
 **-help**
-> Show help.
+> يعرض المساعدة.
 
 **-version**
-> Show version.
+> يعرض الإصدار.
 
 **-X**
 > Show advanced compiler options.

@@ -45,7 +45,7 @@ manages user-defined functions
 > Resource dependency.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

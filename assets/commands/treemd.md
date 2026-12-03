@@ -40,7 +40,7 @@ Generate directory trees in markdown format
 > Include files.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

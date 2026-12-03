@@ -50,7 +50,7 @@ _USER@HOST_
 > Use specific UDP port.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

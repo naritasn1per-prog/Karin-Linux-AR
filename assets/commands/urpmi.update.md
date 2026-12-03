@@ -70,7 +70,7 @@ Mark a medium as **ignored** without updating it
 > Quiet mode.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--limit-rate** _rate_
 > Limit download speed in bytes/sec (suffixes k, m accepted).

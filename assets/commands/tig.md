@@ -120,7 +120,7 @@ Configuration is read from **~/.config/tig/config** or **~/.tigrc**. Colors, key
 > Stage/unstage file or hunk (in status view)
 
 **h**
-> Show help
+> يعرض المساعدة
 
 # CAVEATS
 

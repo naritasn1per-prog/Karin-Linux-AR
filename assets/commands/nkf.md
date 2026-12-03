@@ -53,7 +53,7 @@ _FILES_
 > Modify file in place.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

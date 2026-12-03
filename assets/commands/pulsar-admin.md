@@ -98,7 +98,7 @@ Apache Pulsar cluster administration tool
 > Enable TLS hostname verification.
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

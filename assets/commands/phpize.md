@@ -33,7 +33,7 @@ prepares PHP extensions for compilation
 > Show phpize version.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

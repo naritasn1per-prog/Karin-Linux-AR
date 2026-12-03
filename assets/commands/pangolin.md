@@ -116,7 +116,7 @@ command-line client for the Pangolin tunneled reverse proxy and VPN platform
 > Route all traffic through this exit node for the connection. Requires being logged in.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

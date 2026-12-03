@@ -75,7 +75,7 @@ _COMMAND_
 > Print the resolved config, packages and runtime directories.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

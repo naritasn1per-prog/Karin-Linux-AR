@@ -29,10 +29,10 @@ splits a PDF into individual pages
 > Last page to extract.
 
 **-v**
-> Print version.
+> يطبع الإصدار.
 
 **-h**
-> Print help.
+> يطبع المساعدة.
 
 # OUTPUT PATTERN
 

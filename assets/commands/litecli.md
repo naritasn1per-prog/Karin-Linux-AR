@@ -56,7 +56,7 @@ _DATABASE_
 > API key for AI-assisted SQL features.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

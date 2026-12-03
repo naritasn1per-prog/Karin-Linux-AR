@@ -75,10 +75,10 @@ This workflow is common for using Emacs as an external editor for other programs
 > Don't display messages.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

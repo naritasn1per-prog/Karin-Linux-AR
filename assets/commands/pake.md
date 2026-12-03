@@ -45,7 +45,7 @@ _URL_
 > Window height.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

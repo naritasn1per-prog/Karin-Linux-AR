@@ -56,7 +56,7 @@ Developed by Mozilla, it ensures generated headers match Rust's type layout and 
 > Cargo profile to use
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-q**, **--quiet**
 > Suppress output
@@ -65,7 +65,7 @@ Developed by Mozilla, it ensures generated headers match Rust's type layout and 
 > Verify existing header matches generated
 
 **--help**
-> Show help
+> يعرض المساعدة
 
 # CONFIGURATION
 

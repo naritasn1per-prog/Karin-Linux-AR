@@ -61,7 +61,7 @@ List files in index and working tree
 > Show paths relative to the repository root, not the current directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

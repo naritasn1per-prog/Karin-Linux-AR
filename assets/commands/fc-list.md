@@ -48,7 +48,7 @@ list available fonts
 > Suppress normal output.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 _pattern_
 > Font matching pattern.

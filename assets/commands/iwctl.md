@@ -53,7 +53,7 @@ Display **help**
 > List saved network profiles
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

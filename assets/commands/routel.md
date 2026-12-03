@@ -44,7 +44,7 @@ list the IP routing tables in a column-formatted view
 > Restrict to the given address family.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 _tablenr_
 > Routing table name (e.g. `main`, `local`, `default`) or numeric id.

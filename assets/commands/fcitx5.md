@@ -40,10 +40,10 @@ modern input method framework
 > Enable verbose output for debugging.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

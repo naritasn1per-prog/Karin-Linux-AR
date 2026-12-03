@@ -50,7 +50,7 @@ Roguelike dungeon crawler in Middle Earth
 > Request wizard mode.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **--**
 > Pass the remaining options to the display front end.

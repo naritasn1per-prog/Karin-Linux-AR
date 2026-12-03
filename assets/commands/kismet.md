@@ -92,10 +92,10 @@ Wireless network detector, sniffer, and intrusion detection system
 > Fork to the background and run as a daemon.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

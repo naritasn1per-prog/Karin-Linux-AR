@@ -86,7 +86,7 @@ Terminal digital clock
 > Display clock information (version, compiled options).
 
 **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**
 > Display help text.

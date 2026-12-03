@@ -34,13 +34,13 @@ Create bootable **partition** (no format)
 > Toggle the partition boot flag for BIOSes that require it
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--no-color**
 > Disable colored output
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-V**, **--version**
 > Print version information

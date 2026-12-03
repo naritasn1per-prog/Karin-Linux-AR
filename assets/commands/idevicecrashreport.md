@@ -63,7 +63,7 @@ move crash reports from a device to a local directory
 > Print usage information.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

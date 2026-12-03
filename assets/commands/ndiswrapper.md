@@ -62,7 +62,7 @@ allows Windows WiFi drivers on Linux
 > Remove a driver from the system.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

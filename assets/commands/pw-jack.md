@@ -33,7 +33,7 @@ Display **help**
 > Connect to specific remote PipeWire instance
 
 **-h**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

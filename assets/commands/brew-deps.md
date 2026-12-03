@@ -57,7 +57,7 @@ Show dependencies of **every installed** formula
 > List dependencies of all installed formulae.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

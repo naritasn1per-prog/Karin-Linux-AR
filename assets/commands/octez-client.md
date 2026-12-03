@@ -52,7 +52,7 @@ tezos blockchain client
 > Full node RPC endpoint URI (replaces -A/-P).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

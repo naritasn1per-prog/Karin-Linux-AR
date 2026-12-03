@@ -35,7 +35,7 @@ graphical disk management utility
 > Parent window XID for the dialog.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

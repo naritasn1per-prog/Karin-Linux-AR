@@ -51,7 +51,7 @@ There are two types of owners: named users and teams. Named users have full righ
 > API token for authentication
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress output

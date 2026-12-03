@@ -50,7 +50,7 @@ Filter by **vendor:product** ID
 > Display USB device hierarchy as tree
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

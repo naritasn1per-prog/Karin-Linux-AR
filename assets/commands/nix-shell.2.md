@@ -36,7 +36,7 @@ provides ad-hoc development environments
 > Evaluate expression.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

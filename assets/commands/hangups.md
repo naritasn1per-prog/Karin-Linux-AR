@@ -68,7 +68,7 @@ terminal-based Google Hangouts client (defunct: Hangouts was shut down in 2022)
 > Print the installed hangups version.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

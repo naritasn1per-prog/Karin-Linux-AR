@@ -77,7 +77,7 @@ Interactive command-line benchmarking tool
 > Display available color schemes.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--cpu-profile=**_FILE_, **--mem-profile=**_FILE_, **--block-profile=**_FILE_
 > Write a CPU, memory or goroutine blocking profile to a file.

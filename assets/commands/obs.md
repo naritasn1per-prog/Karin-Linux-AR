@@ -78,10 +78,10 @@ OBS Studio, an open-source streaming and recording program
 > Make log output more verbose.
 
 **--version**, **-V**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

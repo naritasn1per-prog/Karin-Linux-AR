@@ -40,7 +40,7 @@ Install and update Void Linux packages
 > Download packages only
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # DESCRIPTION
 

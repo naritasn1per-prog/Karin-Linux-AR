@@ -42,7 +42,7 @@ multiplayer terminal game where players hunt each other in a maze
 > Auto-connect.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

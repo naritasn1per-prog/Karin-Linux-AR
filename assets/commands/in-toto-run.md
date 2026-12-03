@@ -45,7 +45,7 @@ executes a command while recording supply chain metadata
 > Command to run (alternative to --).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

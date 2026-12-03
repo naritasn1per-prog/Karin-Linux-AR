@@ -72,7 +72,7 @@ universal RAW camera image decoder
 > Output colorspace (0=raw, 1=sRGB, 2=AdobeRGB, etc.).
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-i**
 > Identify file, don't decode.

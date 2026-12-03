@@ -39,7 +39,7 @@ _FILE_
 > Do not load the default macro startup file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

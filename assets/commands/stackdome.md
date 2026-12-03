@@ -57,7 +57,7 @@ Deploy and operate applications on Stackdome
 > Log level: **debug**, **info**, **warn** (default), or **error**.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **login** **--url** _URL_ **--token** _TOKEN_
 > Store a full-access API token for a Stackdome server. **--insecure** allows HTTP or skips HTTPS certificate checks. Without **--token**, the command prints that server's token setup steps and exits with a validation error.

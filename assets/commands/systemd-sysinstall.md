@@ -88,10 +88,10 @@ Install a root **SSH authorized key**
 > Hide kernel and service-manager logs on this console while the installer runs. The default is no.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

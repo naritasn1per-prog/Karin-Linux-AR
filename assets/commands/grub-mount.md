@@ -43,10 +43,10 @@ Enable **verbose** output
 > Show debugging output for matching category
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

@@ -25,7 +25,7 @@ runs npm install followed by npm test
 # PARAMETERS
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 Any flag accepted by **npm install** may be passed and will be forwarded to the install step.
 

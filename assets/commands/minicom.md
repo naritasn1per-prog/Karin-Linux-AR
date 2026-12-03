@@ -65,7 +65,7 @@ Display **help**
 > Force 8bit mode
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # KEYBOARD SHORTCUTS
 

@@ -39,7 +39,7 @@ system fact gathering tool for Puppet
 # PARAMETERS
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--yaml**
 > Output in YAML format.

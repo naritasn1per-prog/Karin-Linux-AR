@@ -22,7 +22,7 @@ creates npm-shrinkwrap
 > Include devDependencies.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

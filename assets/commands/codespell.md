@@ -57,7 +57,7 @@ spelling checker for source code and text files
 > Only check files matching these glob patterns.
 
 **-d**, **--disable-colors**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--builtin** _DICT_
 > Specify which built-in dictionaries to use.
@@ -69,7 +69,7 @@ spelling checker for source code and text files
 > Print only the count of misspellings.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

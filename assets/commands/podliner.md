@@ -71,7 +71,7 @@ Start with a **search filter**
 > Disable logging to files.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-V**, **--version**
 > Show the version.

@@ -75,7 +75,7 @@ _WORDS_
 > Write WAV audio to standard output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

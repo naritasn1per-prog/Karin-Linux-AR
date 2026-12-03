@@ -71,10 +71,10 @@ Display **help**
 > Use alternate system root (see pacutils-sysroot(7))
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

@@ -27,7 +27,7 @@ Validate Unbound DNS configuration files
 # PARAMETERS
 
 **-h**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-f**
 > Print full pathname with chroot applied. Use with the -o option.

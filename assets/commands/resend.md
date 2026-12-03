@@ -116,7 +116,7 @@ Email API CLI for sending emails and managing webhooks
 > Suppress spinners and status output; implies **--json** (global option).
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
 > Show available commands and options.

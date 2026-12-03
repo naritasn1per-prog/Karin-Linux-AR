@@ -64,7 +64,7 @@ _FILES_
 > Link library.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

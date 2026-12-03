@@ -57,7 +57,7 @@ _OTHER_
 > Provide a label for a file (pass up to three times for current/base/other).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

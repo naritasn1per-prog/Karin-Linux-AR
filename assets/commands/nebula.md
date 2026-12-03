@@ -50,7 +50,7 @@ scalable overlay networking tool for connecting hosts across networks
 > Print default configuration.
 
 **-version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # NEBULA-CERT COMMANDS
 

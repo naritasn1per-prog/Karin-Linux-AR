@@ -76,7 +76,7 @@ terminal calendar application
 > Include (**-a**) or exclude (**-d**) a calendar.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

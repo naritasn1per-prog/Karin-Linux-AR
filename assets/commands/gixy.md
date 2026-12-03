@@ -58,7 +58,7 @@ _CONFIG_
 > Disable processing of include directives.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

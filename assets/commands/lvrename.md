@@ -39,7 +39,7 @@ Rename with **auto-confirm**
 > Test mode (don't apply changes)
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CAVEATS
 

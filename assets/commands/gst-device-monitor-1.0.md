@@ -44,7 +44,7 @@ GStreamer multimedia device detection tool
 > Show help synopsis.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

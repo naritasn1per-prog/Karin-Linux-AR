@@ -29,7 +29,7 @@ _FILES_
 > Read-only mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

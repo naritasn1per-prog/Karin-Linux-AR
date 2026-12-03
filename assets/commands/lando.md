@@ -60,7 +60,7 @@ provides Docker-based development environments
 > Remove containers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

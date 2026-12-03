@@ -45,7 +45,7 @@ DVD and Blu-ray disc burning tool
 > Override safety checks.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

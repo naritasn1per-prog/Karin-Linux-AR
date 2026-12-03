@@ -37,7 +37,7 @@ Display **version**
 > Display usage information
 
 **-v**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

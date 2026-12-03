@@ -53,7 +53,7 @@ _ACTION_
 > Availability zone.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

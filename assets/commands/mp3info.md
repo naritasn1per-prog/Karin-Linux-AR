@@ -60,7 +60,7 @@ _FILES_
 > Delete all ID3 tags.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

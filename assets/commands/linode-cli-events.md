@@ -53,10 +53,10 @@ _SUBCOMMAND_
 > Filter by event action (e.g., linode_boot, linode_create, linode_reboot).
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

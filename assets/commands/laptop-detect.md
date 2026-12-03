@@ -26,10 +26,10 @@ Display **version**
 > Print the detected device type
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

@@ -44,10 +44,10 @@ Display **help**
 > Always show directive names even if only one directive is given
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

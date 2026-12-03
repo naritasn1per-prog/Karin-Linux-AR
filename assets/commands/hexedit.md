@@ -33,7 +33,7 @@ terminal-based hex editor for viewing and editing binary files at the byte level
 > Open file in read-only mode.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--nocolor**
 > Disable color output.

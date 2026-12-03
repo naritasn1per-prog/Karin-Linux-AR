@@ -70,7 +70,7 @@ Slack app development command-line interface
 > Use experiment(s) in the command.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # COMMANDS
 

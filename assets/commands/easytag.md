@@ -22,10 +22,10 @@ _directory_
 > Music directory to open.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

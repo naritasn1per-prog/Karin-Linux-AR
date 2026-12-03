@@ -56,10 +56,10 @@ hands-on software engineering challenges platform CLI
 > Log out from your CodeCrafters account.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

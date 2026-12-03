@@ -75,7 +75,7 @@ Build with a **different pacman configuration**
 > Delete the working directory at the end.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-w** _work_dir_
 > Working directory. Default: **./work**.

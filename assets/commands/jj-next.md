@@ -36,7 +36,7 @@ _COUNT_
 > Follow specific branch.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

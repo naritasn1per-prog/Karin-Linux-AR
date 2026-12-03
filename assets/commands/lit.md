@@ -38,7 +38,7 @@ _TESTS_
 > Test files or directories.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-a**
 > Show all output.
@@ -53,7 +53,7 @@ _TESTS_
 > Disable progress bar.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

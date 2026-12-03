@@ -45,7 +45,7 @@ Legacy Python 2.7 interpreter
 > Verbose imports.
 
 **-V**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

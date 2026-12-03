@@ -50,7 +50,7 @@ terminal minesweeper game
 > Save the current command-line preferences.
 
 **-H**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

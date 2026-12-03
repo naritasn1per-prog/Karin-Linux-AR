@@ -33,7 +33,7 @@ _INPUT-FILES_
 > Output file name.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-g** _N_
 > Gamma correction value.
@@ -42,7 +42,7 @@ _INPUT-FILES_
 > Merge glyphs into single font.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

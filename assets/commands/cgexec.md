@@ -44,7 +44,7 @@ cgexec is part of the libcgroup-tools package and works with cgroups v1. For cgr
 > Ignore the default systemd delegated hierarchy path and construct the cgroup path relative to the root hierarchy.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 Controllers include:
 > **cpu** - CPU time allocation

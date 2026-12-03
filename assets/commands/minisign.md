@@ -85,7 +85,7 @@ creates and verifies signatures
 > Show the minisign version and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

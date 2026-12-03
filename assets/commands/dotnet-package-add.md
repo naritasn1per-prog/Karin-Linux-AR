@@ -59,7 +59,7 @@ Skip the **restore**
 > Allow the command to wait for input, such as an authentication prompt.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -45,7 +45,7 @@ This tool is useful for identifying services that may benefit from AppArmor conf
 > Uses the netstat(8) command for network socket discovery instead of ss. Used as fallback when ss is not available.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

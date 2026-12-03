@@ -113,7 +113,7 @@ By default it prints a table with one row per user. Output columns and format ca
 > `short`, `full`, or `iso` formatting for date columns.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
 > Show help and the list of supported columns.

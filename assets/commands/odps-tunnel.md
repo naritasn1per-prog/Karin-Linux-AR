@@ -42,7 +42,7 @@ transfers data to/from MaxCompute
 > Record delimiter.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

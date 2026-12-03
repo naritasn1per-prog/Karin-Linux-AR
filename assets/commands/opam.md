@@ -53,7 +53,7 @@ OCaml Package Manager
 > Manage compiler switches.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

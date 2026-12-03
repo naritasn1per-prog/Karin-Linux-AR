@@ -70,13 +70,13 @@ displays hardware topology including CPUs, caches, memory, and I/O devices
 > Hide cache information.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--input** _FILE_
 > Read topology from XML file.
 
 **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

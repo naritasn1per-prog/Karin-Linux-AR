@@ -67,10 +67,10 @@ _SCRIPT_
 > IDE-friendly syntax check of the input.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

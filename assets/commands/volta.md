@@ -70,10 +70,10 @@ JavaScript toolchain version manager
 > Suppress output.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -71,10 +71,10 @@ synchronize a PostgreSQL data directory with another copy
 > Print verbose debugging output.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-?**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -50,7 +50,7 @@ Temporary disposable email from terminal
 > Force text mode rendering (do not open in a browser).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

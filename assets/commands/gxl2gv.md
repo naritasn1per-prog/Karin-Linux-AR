@@ -32,7 +32,7 @@ _FILES_
 > Output directed graph.
 
 **-?**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

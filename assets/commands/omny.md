@@ -56,7 +56,7 @@ Inside the TUI the number keys switch views (**1** dashboard, **2** file manager
 
 **-V**, **--version**
 
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # CONFIGURATION
 

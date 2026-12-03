@@ -82,7 +82,7 @@ development platform for embedded systems
 > Project directory.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

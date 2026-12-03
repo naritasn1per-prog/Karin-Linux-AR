@@ -35,10 +35,10 @@ The application displays characters organized by Unicode block, with options to 
 > Copy character to clipboard.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

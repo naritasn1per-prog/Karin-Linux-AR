@@ -56,7 +56,7 @@ _project_
 > Glob pattern of files to include in testing.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

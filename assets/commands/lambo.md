@@ -100,7 +100,7 @@ _NAME_
 > Options for the created GitHub repository.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

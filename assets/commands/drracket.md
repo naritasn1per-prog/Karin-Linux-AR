@@ -27,10 +27,10 @@ integrated development environment for Racket
 # PARAMETERS
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 _file_
 > Racket source file to open.

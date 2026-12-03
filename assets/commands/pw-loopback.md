@@ -40,7 +40,7 @@ Create a loopback that **swaps left and right channels** to speakers
 > Set properties for the playback side (source)
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

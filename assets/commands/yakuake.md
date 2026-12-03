@@ -23,7 +23,7 @@ KDE drop-down terminal emulator
 # PARAMETERS
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--help-qt**
 > Display Qt-specific options.
@@ -32,7 +32,7 @@ KDE drop-down terminal emulator
 > Display KDE-specific options.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--author**
 > Show authors and credits.

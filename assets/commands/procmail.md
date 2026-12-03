@@ -38,7 +38,7 @@ The tool can filter spam, sort mailing lists, forward mail, and execute scripts 
 > Fail if not run as daemon.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-f** _fromline_
 > Set From line.

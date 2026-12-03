@@ -83,7 +83,7 @@ display real-time celestial maps in the terminal
 > Print help message.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

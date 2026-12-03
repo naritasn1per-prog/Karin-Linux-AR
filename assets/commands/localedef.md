@@ -45,7 +45,7 @@ Display **help**
 > Add compiled locale to archive
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

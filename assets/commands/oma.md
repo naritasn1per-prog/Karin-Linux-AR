@@ -134,7 +134,7 @@ Free the **download cache**
 > Clean downloaded package cache
 
 **help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

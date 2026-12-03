@@ -150,7 +150,7 @@ Boolean options take **on** or **off**; the default is **on**. Write optional ar
 > Print help and exit.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

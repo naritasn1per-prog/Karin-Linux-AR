@@ -37,7 +37,7 @@ _MBOX_
 > Keep carriage returns.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

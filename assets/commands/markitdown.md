@@ -101,7 +101,7 @@ _FILENAME_
 > Show the version and exit.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

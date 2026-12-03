@@ -102,7 +102,7 @@ run a local single-node Kubernetes cluster
 > Comma-separated list of addons to enable at start.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

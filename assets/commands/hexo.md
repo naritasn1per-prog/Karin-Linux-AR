@@ -68,7 +68,7 @@ _COMMAND_
 > Watch for file changes (with `generate` or `server`).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

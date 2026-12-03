@@ -26,10 +26,10 @@ Process .so includes in roff source files
 > Accepted for compatibility with other soelim programs. Enabling .so requests followed by something other than whitespace is already the default, so this flag is ignored
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

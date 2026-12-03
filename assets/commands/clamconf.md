@@ -40,10 +40,10 @@ ClamAV configuration display and generation tool
 > Only display non-default settings.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

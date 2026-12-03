@@ -57,7 +57,7 @@ manages MaxCompute (ODPS) project resources
 > Force overwrite if a resource with the same name already exists.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

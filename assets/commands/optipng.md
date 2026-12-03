@@ -69,7 +69,7 @@ The tool can also convert other formats (BMP, GIF, TIFF) to optimized PNG.
 > Quiet mode.
 
 **-verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-fix**
 > Fix corrupt data.

@@ -72,7 +72,7 @@ Capture video from V4L devices
 > Quiet mode, suppress output messages.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

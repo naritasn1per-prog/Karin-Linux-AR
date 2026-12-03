@@ -45,7 +45,7 @@ _OUTPUT-FILE_
 > Output format.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

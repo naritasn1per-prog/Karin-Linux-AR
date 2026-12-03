@@ -111,7 +111,7 @@ MySQL/MariaDB/ProxySQL real-time monitoring TUI
 > Display version and exit.
 
 **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

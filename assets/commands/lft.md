@@ -56,7 +56,7 @@ _HOST_
 > No DNS resolution.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

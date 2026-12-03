@@ -45,7 +45,7 @@ Custom color palettes can be specified using standard ANSI colors or truecolor. 
 # PARAMETERS
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 **-v**, **--version**
 > Print version

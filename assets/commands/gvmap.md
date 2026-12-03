@@ -67,7 +67,7 @@ _FILES_
 > Make N attempts to improve cluster contiguity.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-z** _COLOR_
 > Set polygon line color. Default is black.

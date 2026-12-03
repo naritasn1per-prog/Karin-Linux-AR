@@ -50,7 +50,7 @@ DLNA/UPnP media server
 > Force rescan.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

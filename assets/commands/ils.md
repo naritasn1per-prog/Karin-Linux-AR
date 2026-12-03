@@ -49,7 +49,7 @@ _IMAGE_
 > Filesystem type.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

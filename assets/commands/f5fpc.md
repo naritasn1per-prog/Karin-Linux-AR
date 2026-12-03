@@ -64,7 +64,7 @@ F5 BIG-IP SSL VPN client
 > Non-blocking mode
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

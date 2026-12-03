@@ -43,7 +43,7 @@ _EFFECTS_
 > Sample rate.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

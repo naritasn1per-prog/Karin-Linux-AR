@@ -73,10 +73,10 @@ _URL_OR_ID_
 > Suppress progress and informational output.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

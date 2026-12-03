@@ -34,7 +34,7 @@ Display **specific LV**
 > Display in short columnar format (like lvs)
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-a**, **--all**
 > Show internal logical volumes

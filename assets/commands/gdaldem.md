@@ -62,7 +62,7 @@ _OUTPUT_
 > Compute values at raster edges and nodata boundaries.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

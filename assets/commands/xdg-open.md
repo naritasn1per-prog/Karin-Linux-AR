@@ -35,10 +35,10 @@ Open a **video** in default player
 # PARAMETERS
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # SUPPORTED DESKTOP ENVIRONMENTS
 

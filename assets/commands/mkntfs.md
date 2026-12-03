@@ -44,7 +44,7 @@ _DEVICE_
 > Volume label.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-F**
 > Force creation.
@@ -53,7 +53,7 @@ _DEVICE_
 > Cluster size.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

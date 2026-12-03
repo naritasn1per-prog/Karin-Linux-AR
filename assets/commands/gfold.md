@@ -33,16 +33,16 @@ Track multiple Git repositories status
 > Show only repositories with uncommitted changes
 
 **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-p, --path** _PATH_
 > Path to search for repositories (default: current directory)
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

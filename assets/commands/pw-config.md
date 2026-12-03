@@ -47,7 +47,7 @@ List the merged **context.modules** and reformat
 > Show merged configuration
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

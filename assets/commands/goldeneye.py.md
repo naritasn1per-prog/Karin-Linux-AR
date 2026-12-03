@@ -49,7 +49,7 @@ Display **help**
 > HTTP method: GET, POST, RANDOM
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

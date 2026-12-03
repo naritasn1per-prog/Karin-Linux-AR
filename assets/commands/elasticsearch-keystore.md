@@ -92,7 +92,7 @@ Manage encrypted Elasticsearch secure settings
 > Write the setting to a file (used with show).
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-s**, **--silent**
 > Show minimal output.

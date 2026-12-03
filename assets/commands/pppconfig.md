@@ -43,7 +43,7 @@ Configure PPP dial-up connections interactively
 > Change only the phone number, username, and password.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

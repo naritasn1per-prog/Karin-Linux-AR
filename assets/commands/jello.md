@@ -81,7 +81,7 @@ _EXPRESSION_
 > Load query from a file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

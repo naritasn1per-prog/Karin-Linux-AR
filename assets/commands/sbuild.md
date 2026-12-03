@@ -71,7 +71,7 @@ Build Debian packages in clean chroot environments
 > Purge build directory: always, never, or successful.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-n**, **--nolog**
 > Print output to stdout only, skip log files.

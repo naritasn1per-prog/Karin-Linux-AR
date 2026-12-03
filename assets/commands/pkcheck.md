@@ -44,7 +44,7 @@ Check PolicyKit authorization for actions
 > Pass extra detail key/value pairs to the polkit policy (used by some action rules).
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -49,7 +49,7 @@ Server-side Swift web framework toolbox
 > Initialize Git but skip the initial commit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

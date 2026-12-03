@@ -55,7 +55,7 @@ _PATH_
 > Abbreviate hashes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

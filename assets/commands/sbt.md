@@ -43,7 +43,7 @@ Scala build tool for JVM projects
 # PARAMETERS
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v**, **--verbose**
 > Enable verbose logging

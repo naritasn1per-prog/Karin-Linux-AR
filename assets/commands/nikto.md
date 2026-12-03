@@ -91,7 +91,7 @@ web server vulnerability scanner
 > Display nikto version, plugin, and database versions.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

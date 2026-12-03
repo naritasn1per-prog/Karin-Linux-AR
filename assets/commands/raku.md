@@ -67,7 +67,7 @@ The Raku programming language interpreter
 > Display help text.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-V**
 > Print configuration summary.

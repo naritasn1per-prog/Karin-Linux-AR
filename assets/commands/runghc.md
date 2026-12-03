@@ -33,10 +33,10 @@ Run Haskell programs without compilation
 > Use different GHC.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

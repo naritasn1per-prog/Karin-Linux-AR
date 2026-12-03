@@ -63,10 +63,10 @@ XML processor using jq syntax
 > Raw string output.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

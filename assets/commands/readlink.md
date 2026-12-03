@@ -55,7 +55,7 @@ Resolve symbolic links and canonical paths
 > End each output line with NUL, not newline
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
 > Output version information and exit

@@ -99,7 +99,7 @@ _FILES_
 > Set verbosity level (0-3).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

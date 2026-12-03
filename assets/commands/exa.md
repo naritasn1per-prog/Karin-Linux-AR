@@ -70,7 +70,7 @@ _FILES_
 > Color mode: always, auto, never.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

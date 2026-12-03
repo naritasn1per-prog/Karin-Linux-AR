@@ -70,7 +70,7 @@ parallel implementation of bzip2 compression
 > Quiet mode.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-m** _N_
 > Memory limit per thread (MB).

@@ -50,7 +50,7 @@ _source_
 > Tool to show: **claude**, **codex**, **opencode**, **gemini**, **copilot**, **openclaw**, **kimi**, **qwen** or **goose**
 
 **-j**, **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-m**, **--md**
 > Output in Markdown format

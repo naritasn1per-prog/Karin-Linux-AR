@@ -75,7 +75,7 @@ _PORT_
 > Generate one payload of every type.
 
 **verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

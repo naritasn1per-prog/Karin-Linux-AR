@@ -82,10 +82,10 @@ Cross-platform shell and scripting language
 > Run as login shell.
 
 **-Version**, **-v**
-> Show version.
+> يعرض الإصدار.
 
 **-Help**, **-?**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

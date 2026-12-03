@@ -28,10 +28,10 @@ PulseAudio Volume Control
 > Retry if the PulseAudio connection fails.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

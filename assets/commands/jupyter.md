@@ -53,7 +53,7 @@ provides interactive computing environments
 > Server IP address.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

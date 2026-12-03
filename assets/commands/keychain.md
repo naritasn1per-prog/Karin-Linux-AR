@@ -68,7 +68,7 @@ _KEYS_
 > Suppress warnings if specified keys cannot be found.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

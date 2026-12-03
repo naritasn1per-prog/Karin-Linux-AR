@@ -53,7 +53,7 @@ Create a **bootable ISO** with Rock Ridge and Joliet extensions
 > Set input character set
 
 **-v**, **-verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # DESCRIPTION
 

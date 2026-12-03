@@ -42,7 +42,7 @@ Display **help**
 > Hide bridge devices from the output
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

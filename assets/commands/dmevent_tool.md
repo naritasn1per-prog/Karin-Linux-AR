@@ -42,7 +42,7 @@ _DEVICE_
 > Show device monitoring status.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

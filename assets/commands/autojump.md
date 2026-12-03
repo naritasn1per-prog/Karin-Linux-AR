@@ -58,7 +58,7 @@ Instead of typing full paths, you can jump to frequently used directories with s
 > Show database entries and their key weights.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # ALIASES
 

@@ -96,7 +96,7 @@ Protein query to nucleotide database search
 > Print detailed help with all options.
 
 **-version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -27,7 +27,7 @@ Build shared MIME-Info database cache
 # PARAMETERS
 
 **-h**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-v**
 > Display version and exit.

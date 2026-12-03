@@ -65,7 +65,7 @@ Document-oriented NoSQL database server
 > Kill a background CouchDB process (will respawn if -r is set).
 
 **-V**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

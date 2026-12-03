@@ -53,7 +53,7 @@ processes gcov code coverage data
 > Add trace file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

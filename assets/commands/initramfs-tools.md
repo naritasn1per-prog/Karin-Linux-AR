@@ -43,7 +43,7 @@ manages the initial RAM filesystem on Debian-based systems
 > Kernel version (or "all").
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-b** _directory_
 > Set boot directory.

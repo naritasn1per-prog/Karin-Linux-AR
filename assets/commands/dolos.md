@@ -52,10 +52,10 @@ Write a **CSV** report
 > Template or boilerplate to exclude from matching.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

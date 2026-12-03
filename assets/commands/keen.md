@@ -55,7 +55,7 @@ Minimal terminal AI coding agent with pluggable LLM providers
 > Load MCP servers from _file_ instead of **~/.keen/mcp/configs.json**, without merging.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **run** _prompt_
 > Execute one non-interactive turn and exit. Piped stdin is appended to the prompt; progress streams to stderr.

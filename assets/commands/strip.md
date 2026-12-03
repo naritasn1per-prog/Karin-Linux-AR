@@ -102,7 +102,7 @@ Keep only **debug** information
 > List all processed files
 
 **--help**
-> Display help
+> يعرض المساعدة
 
 **--version**
 > Display version

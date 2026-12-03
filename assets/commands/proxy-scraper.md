@@ -64,7 +64,7 @@ The PyPI package is **proxy-scraper-cli**. The shell command is **proxy-scraper*
 
 **-V**, **--version**
 
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--types** _http_ _socks4_ _socks5_
 

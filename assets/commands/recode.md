@@ -66,7 +66,7 @@ _request_
 > Suppress warnings and progress messages
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

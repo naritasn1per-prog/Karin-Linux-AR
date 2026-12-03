@@ -59,7 +59,7 @@ _COMMAND_
 > Custom installation directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

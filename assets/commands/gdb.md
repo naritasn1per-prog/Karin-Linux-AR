@@ -52,7 +52,7 @@ _CORE_
 > Enable text user interface.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

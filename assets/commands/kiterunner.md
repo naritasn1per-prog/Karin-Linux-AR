@@ -58,7 +58,7 @@ discovers API endpoints through context-aware scanning
 > Skip host alive discovery before scanning.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

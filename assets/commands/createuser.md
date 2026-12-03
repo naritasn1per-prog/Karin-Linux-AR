@@ -99,7 +99,7 @@ The tool can create users with various privileges including superuser status, da
 > Maximum concurrent connections for the role (-1 for unlimited).
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

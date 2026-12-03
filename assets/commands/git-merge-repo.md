@@ -28,7 +28,7 @@ _DIRECTORY_
 > Target subdirectory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

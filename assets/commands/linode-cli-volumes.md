@@ -81,7 +81,7 @@ _SUBCOMMAND_
 > Output format: json or text.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

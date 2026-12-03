@@ -43,7 +43,7 @@ _path_
 > Convert a VSCode theme JSON file and write it to `~/.config/toast/themes/`. Set `"theme"` in the config to the imported name to use it.
 
 **-v**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > Print usage and exit.

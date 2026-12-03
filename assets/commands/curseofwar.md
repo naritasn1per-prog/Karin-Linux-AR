@@ -42,7 +42,7 @@ fast-paced terminal real-time strategy game
 > Enable inequality mode.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # PREVIEW
 

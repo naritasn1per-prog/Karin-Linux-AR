@@ -52,7 +52,7 @@ JACK audio server daemon
 > Capture only.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-T**, **--temporary**
 > Exit when all clients disconnect.

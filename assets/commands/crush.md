@@ -55,7 +55,7 @@ Glamorous AI coding agent for the terminal
 > Skip all permission prompts (dangerous, use with caution)
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
 > Show version number

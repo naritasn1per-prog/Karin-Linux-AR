@@ -56,7 +56,7 @@ manages production Kubernetes clusters
 > Confirm changes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

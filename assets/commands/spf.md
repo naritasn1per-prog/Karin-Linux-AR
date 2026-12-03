@@ -57,7 +57,7 @@ Modern terminal file manager
 > On opening a file, write its path to this file and exit
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
 > Show help message

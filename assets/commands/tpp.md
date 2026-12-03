@@ -22,7 +22,7 @@ Terminal-based text presentations
 > Convert presentation to LaTeX format and write to output file
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
 > Display version number
@@ -64,7 +64,7 @@ The tool supports animated text effects and real-time command execution, making 
 > Quit
 
 **?/h**
-> Show help
+> يعرض المساعدة
 
 # PRESENTATION FORMAT
 

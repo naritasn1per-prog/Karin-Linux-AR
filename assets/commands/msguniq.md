@@ -49,7 +49,7 @@ _INPUTFILE_
 > Use first of duplicates.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

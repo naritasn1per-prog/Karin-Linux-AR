@@ -36,7 +36,7 @@ Display **help**
 > Do not use an overlay. Required on recent recovery images, not supported on older ones.
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

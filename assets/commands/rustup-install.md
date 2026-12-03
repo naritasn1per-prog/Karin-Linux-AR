@@ -66,7 +66,7 @@ A toolchain is identified by a channel (**stable**, **beta**, **nightly**), an e
 > Allow choosing an older nightly if the most recent one is missing required components.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 # CAVEATS
 

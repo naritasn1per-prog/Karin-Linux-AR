@@ -91,7 +91,7 @@ Fast JavaScript dependency manager
 > Display help for a command.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

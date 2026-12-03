@@ -27,7 +27,7 @@ decompresses lzip files to standard output
 # PARAMETERS
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
 > Suppress warnings.
@@ -36,10 +36,10 @@ decompresses lzip files to standard output
 > Test integrity.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

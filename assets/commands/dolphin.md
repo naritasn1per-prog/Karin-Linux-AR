@@ -53,13 +53,13 @@ Part of the KDE Plasma desktop environment but can be used in other desktop envi
 > Start Dolphin as a D-Bus service in the background for faster subsequent launches.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--author**
 > Show author information.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

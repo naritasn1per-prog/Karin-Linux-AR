@@ -56,7 +56,7 @@ _QUERY_
 > Output format: table, json, csv.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

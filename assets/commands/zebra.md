@@ -49,10 +49,10 @@ Quagga routing manager daemon
 > Run as specified group.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -72,7 +72,7 @@ enhanced PostgreSQL client with auto-completion and syntax highlighting
 > Config file path.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

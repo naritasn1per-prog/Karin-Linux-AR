@@ -66,10 +66,10 @@ Use **meld** as viewer and **git merge-file** for 3-way merges
 > Do not colorize output
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

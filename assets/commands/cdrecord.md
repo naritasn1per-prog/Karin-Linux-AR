@@ -57,7 +57,7 @@ Note that on many Linux systems, cdrecord has been replaced or supplemented by w
 > Recording speed multiplier.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-audio**
 > Write audio CD from WAV files.

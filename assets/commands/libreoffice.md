@@ -115,10 +115,10 @@ free, open-source office productivity suite including word processor
 > Print to the named printer and exit.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # CONVERSION FORMATS
 

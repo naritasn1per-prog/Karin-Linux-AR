@@ -37,7 +37,7 @@ Keyboard-driven terminal UI wrapping ffmpeg
 > Override the UI theme for the current session. Accepts **dark** or **light**.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > Print usage information.

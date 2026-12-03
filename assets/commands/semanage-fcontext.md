@@ -62,7 +62,7 @@ Manage SELinux file context labeling rules
 > Remove all local customizations.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-t** _TYPE_, **--type** _TYPE_
 > SELinux type to assign to matching files.

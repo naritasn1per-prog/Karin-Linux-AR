@@ -52,7 +52,7 @@ Record and recover reference movements
 > Limit entries shown.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

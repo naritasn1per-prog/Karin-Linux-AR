@@ -84,10 +84,10 @@ fast Node.js version manager written in Rust
 > Control verbosity (quiet, error, info).
 
 **--version**, **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**, **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

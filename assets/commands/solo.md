@@ -48,7 +48,7 @@ Manage Solo FIDO2 security keys
 > Key operations.
 
 **version**
-> Show version.
+> يعرض الإصدار.
 
 **wink**
 > Flash LED.

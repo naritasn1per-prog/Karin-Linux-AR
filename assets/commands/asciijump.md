@@ -22,7 +22,7 @@ ASCII art ski jumping game
 > Use the specified hill from the hills directory.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # PREVIEW
 

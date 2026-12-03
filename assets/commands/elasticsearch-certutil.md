@@ -114,7 +114,7 @@ Elasticsearch TLS certificate generator
 > Minimal output.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-h**, **--help**
 > Show all command parameters.

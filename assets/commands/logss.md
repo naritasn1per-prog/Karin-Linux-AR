@@ -58,7 +58,7 @@ CLI tool for log stream splitting and visualization
 > Exit on empty input.
 
 **-h**
-> Print help.
+> يطبع المساعدة.
 
 # DESCRIPTION
 

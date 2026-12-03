@@ -53,7 +53,7 @@ _URL_
 > Output to file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -52,7 +52,7 @@ Switch between installed Java versions
 > Verbose output. With **--list**, shows each alternative provided by the packages.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

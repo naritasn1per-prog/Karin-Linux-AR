@@ -95,10 +95,10 @@ _PATH1_ _PATH2_
 > Print information about the directories mc uses.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

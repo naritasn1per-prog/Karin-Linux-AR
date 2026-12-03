@@ -60,10 +60,10 @@ _savefile_
 > Exit immediately after loading the trace (useful for scripted conversions).
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -50,7 +50,7 @@ Display **version**
 > How long the server stays up after all clients exit, in seconds (default **3**). If _n_ is omitted, the server stays until killed.
 
 **-v**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-w**, **--wait**
 > Wait until the currently running wineserver terminates.

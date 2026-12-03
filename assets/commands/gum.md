@@ -85,7 +85,7 @@ _COMMAND_
 > Show a spinner while running a command.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -63,10 +63,10 @@ Show progress of running coreutils commands
 > Quieter output.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

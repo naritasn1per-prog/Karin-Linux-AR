@@ -52,7 +52,7 @@ Set with **fade** effect
 > X display to use.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

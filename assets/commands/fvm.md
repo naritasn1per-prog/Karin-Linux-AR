@@ -52,7 +52,7 @@ _COMMAND_
 > Uninstall version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -55,7 +55,7 @@ _PR-NUMBER_
 > Custom merge commit message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

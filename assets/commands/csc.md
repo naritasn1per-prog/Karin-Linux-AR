@@ -69,7 +69,7 @@ C# compiler from .NET SDK
 > Generate XML documentation file.
 
 **-?**, **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

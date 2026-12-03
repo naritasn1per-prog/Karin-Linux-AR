@@ -82,7 +82,7 @@ Manage GitHub secrets
 > Output the encrypted, base64-encoded value without storing on GitHub.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

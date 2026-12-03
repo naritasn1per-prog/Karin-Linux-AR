@@ -37,7 +37,7 @@ _URL_
 > Literal percent sign.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -29,7 +29,7 @@ terminal Spotify client
 > Play Spotify URI.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

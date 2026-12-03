@@ -75,7 +75,7 @@ _FILES_
 > Resize and strip profiles, optimized for creating thumbnails.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

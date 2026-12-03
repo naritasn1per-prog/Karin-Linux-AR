@@ -45,7 +45,7 @@ _FILTER_
 > Print debug info.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -66,7 +66,7 @@ Parse and convert RDF data between formats
 > Print version and exit
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

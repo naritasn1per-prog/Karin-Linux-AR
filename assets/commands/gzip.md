@@ -91,7 +91,7 @@ gzip is widely supported and commonly used for compressing individual files, cre
 > Fastest compression (-1).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
 > Suppress warnings.

@@ -46,7 +46,7 @@ Remove physical volumes from volume groups
 > Test mode; don't make changes.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-y**, **--yes**
 > Answer yes to prompts.

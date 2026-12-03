@@ -76,7 +76,7 @@ oh My Fish, a Fish shell framework
 > Uninstall Oh My Fish.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

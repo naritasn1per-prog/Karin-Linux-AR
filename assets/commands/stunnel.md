@@ -41,7 +41,7 @@ Universal TLS/SSL tunneling proxy
 > Read configuration from file descriptor _n_ (Unix only)
 
 **-help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-version**
 > Display version information and compile-time defaults

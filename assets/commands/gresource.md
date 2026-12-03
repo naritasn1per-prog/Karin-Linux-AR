@@ -39,7 +39,7 @@ _PATH_
 > Specify resource section.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

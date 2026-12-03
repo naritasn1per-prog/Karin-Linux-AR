@@ -42,7 +42,7 @@ _COMMAND_
 > Wait timeout.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

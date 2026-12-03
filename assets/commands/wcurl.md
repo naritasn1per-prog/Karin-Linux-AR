@@ -33,7 +33,7 @@ Simplified curl wrapper for downloading
 > Output filename.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

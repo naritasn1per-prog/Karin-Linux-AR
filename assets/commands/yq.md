@@ -58,7 +58,7 @@ Lightweight YAML and JSON processor
 > Force colored output.
 
 **-M**, **--no-colors**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-N**, **--no-doc**
 > Don't print document separators.
@@ -76,13 +76,13 @@ Lightweight YAML and JSON processor
 > Split output into multiple files.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

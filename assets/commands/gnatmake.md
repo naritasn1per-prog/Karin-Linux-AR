@@ -56,7 +56,7 @@ Ada program build utility
 > Quiet mode, less output.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-I**_dir_
 > Add directory to source search path.

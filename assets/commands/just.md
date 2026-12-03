@@ -85,7 +85,7 @@ command runner similar to make but focused on running project-specific
 > Suppress echoing of recipe lines.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--color** _when_
 > Color output: auto, always, never.

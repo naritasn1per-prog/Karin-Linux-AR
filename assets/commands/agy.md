@@ -96,7 +96,7 @@ Google Antigravity CLI: AI coding agent in the terminal
 > Override the log file path.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > Print help and exit.

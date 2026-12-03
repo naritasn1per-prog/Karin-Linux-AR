@@ -52,7 +52,7 @@ updates the description of a change
 > Override the author (newer jj versions).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -59,7 +59,7 @@ Open-source Smalltalk virtual machine
 > Display VM version information.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # ENVIRONMENT
 

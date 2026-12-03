@@ -121,7 +121,7 @@ _COMMAND_
 > Activate a Visual Studio environment before building on Windows.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

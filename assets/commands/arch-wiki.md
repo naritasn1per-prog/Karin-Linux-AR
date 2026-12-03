@@ -43,10 +43,10 @@ Search the Arch Linux Wiki from the terminal
 > Output raw results without color formatting.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

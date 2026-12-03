@@ -58,7 +58,7 @@ portable archive file manager that provides a unified interface for numerous
 # PARAMETERS
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-n, --non-interactive**
 > Non-interactive mode

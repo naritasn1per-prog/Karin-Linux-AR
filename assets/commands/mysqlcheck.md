@@ -60,7 +60,7 @@ _TABLES_
 > Auto repair issues.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

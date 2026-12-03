@@ -59,7 +59,7 @@ _FILE_
 > Use specified configuration file instead of the defaults.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

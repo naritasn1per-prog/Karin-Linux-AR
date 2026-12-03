@@ -38,7 +38,7 @@ PHP task runner framework
 > RoboFile path.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--simulate**
 > Dry run mode.
@@ -50,7 +50,7 @@ PHP task runner framework
 > No interaction.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -51,7 +51,7 @@ Show the **Desktop** directory path
 > Public share directory
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
 > Show version information and exit

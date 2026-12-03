@@ -42,7 +42,7 @@ controls OpenNTPD
 > Display all information.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

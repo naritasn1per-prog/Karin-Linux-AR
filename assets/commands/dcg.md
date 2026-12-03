@@ -49,7 +49,7 @@ _SPECIFICATION_
 > Show available code generators.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -160,7 +160,7 @@ Cursor's AI-powered coding agent for the terminal
 > Add a custom header to agent requests (repeatable).
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 **-h**, **--help**
 > Show help for the command.

@@ -67,7 +67,7 @@ Receive ZFS snapshot replication streams
 > Dry run, don't actually receive.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-h**
 > Skip hold related errors (with -F).

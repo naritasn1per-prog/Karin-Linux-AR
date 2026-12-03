@@ -80,10 +80,10 @@ Core node software for the Cardano blockchain network
 > Shut down when the inherited file descriptor reaches EOF
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

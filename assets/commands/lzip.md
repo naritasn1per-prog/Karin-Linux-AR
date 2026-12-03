@@ -50,7 +50,7 @@ lossless data compressor using the LZMA algorithm
 > Compression level (default 6).
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

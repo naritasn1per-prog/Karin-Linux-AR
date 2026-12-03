@@ -53,7 +53,7 @@ _COMMAND_
 > Test speeds.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

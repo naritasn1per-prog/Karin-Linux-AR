@@ -93,7 +93,7 @@ Generate Go structs from XML documents
 > Debug output.
 
 **-version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

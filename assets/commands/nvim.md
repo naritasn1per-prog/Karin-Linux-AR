@@ -56,7 +56,7 @@ _FILE_
 > Run without UI.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

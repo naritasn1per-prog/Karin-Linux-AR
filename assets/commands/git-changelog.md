@@ -68,7 +68,7 @@ _FILE_
 > Write to standard output instead of a file.
 
 **-h**, **--help**, **?**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

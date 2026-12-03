@@ -67,7 +67,7 @@ performs passive OS fingerprinting
 > List available capture interfaces and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

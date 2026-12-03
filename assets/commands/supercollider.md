@@ -48,7 +48,7 @@ Audio synthesis programming language interpreter
 > Set heap growth size (default 256k). Suffix with k or m.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-l** _path_
 > Set library configuration file.

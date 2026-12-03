@@ -59,7 +59,7 @@ creates an initial ramdisk image for Linux
 > Override the ROOT setting in initramfs.conf.
 
 **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > Display usage information and exit.

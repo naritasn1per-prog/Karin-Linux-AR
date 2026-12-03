@@ -50,10 +50,10 @@ distributed search and analytics engine
 > Silent output.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

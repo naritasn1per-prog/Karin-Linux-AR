@@ -91,7 +91,7 @@ multithreaded PNG optimization tool written in Rust
 > Quiet mode.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

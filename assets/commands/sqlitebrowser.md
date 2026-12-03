@@ -34,7 +34,7 @@ GUI editor for SQLite databases
 > Show command-line options.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-q**, **--quit**
 > Exit after executing scripts.

@@ -48,7 +48,7 @@ Google Cloud Platform diagnostics tool
 > Output format (text, json).
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--auth-adc**
 > Use Application Default Credentials.

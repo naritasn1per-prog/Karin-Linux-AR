@@ -50,13 +50,13 @@ _ARGS_
 > Require module.
 
 **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-W**
 > Turn warnings on.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

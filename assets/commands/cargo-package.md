@@ -61,7 +61,7 @@ During packaging, the Cargo.toml manifest is normalized: workspace inheritance i
 > Package all workspace members
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # MANIFEST PROCESSING
 

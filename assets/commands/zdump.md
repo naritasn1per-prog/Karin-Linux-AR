@@ -24,7 +24,7 @@ Print **timezone** info
 > Limit transitions to specified year range
 
 **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

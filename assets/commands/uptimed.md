@@ -58,7 +58,7 @@ Uptime record tracking daemon
 > Create bootid and exit.
 
 **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # UPRECORDS PARAMETERS
 
@@ -81,7 +81,7 @@ Uptime record tracking daemon
 > Wide output format.
 
 **-v**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

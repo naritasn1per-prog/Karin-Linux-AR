@@ -35,7 +35,7 @@ For more detailed SMBIOS/DMI output, use **dmidecode** instead.
 > Display version information and exit
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # CAVEATS
 

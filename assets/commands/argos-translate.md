@@ -49,7 +49,7 @@ Languages are provided as downloadable packages named **translate-_from_\__to_**
 > ISO 639-1 target language code.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

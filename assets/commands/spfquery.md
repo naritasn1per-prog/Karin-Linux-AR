@@ -39,13 +39,13 @@ Validate SPF email authentication records
 > Debug output.
 
 **-version**
-> Show version.
+> يعرض الإصدار.
 
 **-rcpt-to** _EMAIL_
 > Envelope recipient address (for secondary MX checking).
 
 **-help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

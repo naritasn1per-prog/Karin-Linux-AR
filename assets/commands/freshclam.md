@@ -37,7 +37,7 @@ ClamAV virus database updater
 > Daily checks when running as daemon.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--check**
 > Check for updates without downloading.
@@ -79,10 +79,10 @@ ClamAV virus database updater
 > Run _CMD_ when an update fails.
 
 **-V**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -39,7 +39,7 @@ Remove LVM volume groups
 > Test mode, don't actually make changes
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-y, --yes**
 > Answer yes to all prompts

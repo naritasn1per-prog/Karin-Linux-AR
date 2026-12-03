@@ -43,10 +43,10 @@ Manage ZeroTier virtual network connections
 # PARAMETERS
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-v**
-> Show version.
+> يعرض الإصدار.
 
 **-j**
 > Display full raw JSON output.

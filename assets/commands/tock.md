@@ -50,7 +50,7 @@ Digital clock for the terminal
 > Custom date format string (default: "%F | %Z").
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # INTERACTIVE KEYS
 

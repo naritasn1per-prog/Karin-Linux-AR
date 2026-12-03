@@ -78,7 +78,7 @@ The command refuses to run by default if the repository has uncommitted changes;
 > Show additional execution details.
 
 **--help**
-> Print help.
+> يطبع المساعدة.
 
 # CAVEATS
 

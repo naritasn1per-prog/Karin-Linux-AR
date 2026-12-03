@@ -80,7 +80,7 @@ Set **deployment environment**
 > Execute operation on container
 
 **-j, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 # HOSTNAME TYPES
 

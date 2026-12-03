@@ -80,10 +80,10 @@ Open-source AI coding agent with iOS and Android device previews
 > Run without external plugins.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # COMMANDS
 

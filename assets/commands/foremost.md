@@ -53,10 +53,10 @@ The tool is useful for data recovery and forensic analysis, recovering files eve
 > Configuration file.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 **-q**
 > Quick mode.

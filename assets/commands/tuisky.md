@@ -33,10 +33,10 @@ TUI client for the Bluesky social network
 > Maximum number of columns to display (auto-determined by terminal width if not set).
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

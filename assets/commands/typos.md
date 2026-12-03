@@ -97,10 +97,10 @@ Low false-positive source code spell checker
 > Exclude files of the given type.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 # DESCRIPTION
 

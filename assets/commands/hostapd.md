@@ -45,7 +45,7 @@ The tool transforms a wireless interface into an access point, handling client c
 > Include timestamps in debug output.
 
 **-v**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-K**
 > Include key data in debug output.

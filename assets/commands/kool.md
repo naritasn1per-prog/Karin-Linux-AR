@@ -76,7 +76,7 @@ simplifies Docker-based development environments
 > Increase output verbosity.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

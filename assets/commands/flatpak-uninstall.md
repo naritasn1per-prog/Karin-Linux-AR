@@ -84,7 +84,7 @@ _REF_
 > Minimal output; avoid most questions (for scripts).
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--verbose**
 > Print debug information during command processing.

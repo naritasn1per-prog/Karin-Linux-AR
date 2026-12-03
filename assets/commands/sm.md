@@ -66,7 +66,7 @@ Display from **pipe** input
 > Read text from standard input
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 **-V, --version**
 > Display version

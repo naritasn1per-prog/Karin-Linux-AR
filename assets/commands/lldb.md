@@ -68,10 +68,10 @@ _PROGRAM_
 > Don't automatically parse .lldbinit files.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

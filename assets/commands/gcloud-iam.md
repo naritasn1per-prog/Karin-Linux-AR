@@ -76,7 +76,7 @@ Identity and Access Management for Google Cloud
 > Service account email (used with service-accounts keys subcommands).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

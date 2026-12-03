@@ -49,7 +49,7 @@ _KEYFILE_
 > Change passphrase.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

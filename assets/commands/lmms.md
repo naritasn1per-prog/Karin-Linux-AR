@@ -50,7 +50,7 @@ _FILE_
 > Import MIDI file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

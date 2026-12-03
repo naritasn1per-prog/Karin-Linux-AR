@@ -74,7 +74,7 @@ _NAME_
 > JSON merge patch applied to the generated PodSpec for fields not exposed as flags.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

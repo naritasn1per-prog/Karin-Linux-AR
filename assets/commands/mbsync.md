@@ -47,7 +47,7 @@ synchronizes IMAP mailboxes with local Maildir folders
 > Show what would happen.
 
 **-V**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-D**, **--debug**
 > Debug output.

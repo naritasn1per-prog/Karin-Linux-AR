@@ -29,10 +29,10 @@ Manage ZIP file comments
 > Temp file path.
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 **-v**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

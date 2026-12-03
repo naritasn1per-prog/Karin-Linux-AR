@@ -56,7 +56,7 @@ _FILE_OR_URL_
 > Show the Nokogiri version.
 
 **-?**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -49,7 +49,7 @@ _FILES_
 > Exit successfully even if no match.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

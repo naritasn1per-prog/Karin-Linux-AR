@@ -72,10 +72,10 @@ The tool uses low-level git plumbing (**hash-object**, **write-tree**, **commit-
 > Git remote to use (default: origin).
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # CAVEATS
 

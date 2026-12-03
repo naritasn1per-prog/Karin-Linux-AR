@@ -63,7 +63,7 @@ command-line client for MPD
 > Suppress current song status after commands.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--wait**
 > Wait for operation to finish (e.g., database update).

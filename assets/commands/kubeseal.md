@@ -46,7 +46,7 @@ encrypts Kubernetes secrets for safe storage
 > Output format (yaml, json).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

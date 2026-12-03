@@ -72,7 +72,7 @@ Output placed in target/debian/<name>_<version>-<revision>_<arch>.deb
 > Use variant-specific configuration
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CONFIGURATION
 

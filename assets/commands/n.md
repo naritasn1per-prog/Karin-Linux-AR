@@ -64,7 +64,7 @@ _VERSION_
 > Remove old versions.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -39,7 +39,7 @@ _KEYS_
 > Maximum number of results.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

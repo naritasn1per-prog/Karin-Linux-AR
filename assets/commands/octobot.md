@@ -104,7 +104,7 @@ open-source cryptocurrency trading bot
 > Set the OctoBot community identifier.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

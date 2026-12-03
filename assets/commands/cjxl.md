@@ -62,7 +62,7 @@ JPEG XL image encoder
 > Display help information and exit.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

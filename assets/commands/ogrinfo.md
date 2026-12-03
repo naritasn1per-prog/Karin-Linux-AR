@@ -96,7 +96,7 @@ _LAYER_
 > Report metadata for the specified domain.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

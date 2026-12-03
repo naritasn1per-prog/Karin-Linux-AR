@@ -70,10 +70,10 @@ official command-line client for the IPinfo API
 > Generate shell completions (bash, zsh, fish).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

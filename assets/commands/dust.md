@@ -72,7 +72,7 @@ The tool is written in Rust for performance and handles large directory trees ef
 > Hide percentage bars.
 
 **-c**, **--no-colors**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-b**, **--no-bars**
 > Hide bars entirely.

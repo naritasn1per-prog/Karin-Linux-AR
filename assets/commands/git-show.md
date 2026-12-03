@@ -49,7 +49,7 @@ _OBJECT_
 > Show diff (default for commits).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

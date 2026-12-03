@@ -46,7 +46,7 @@ Display **version**
 > Show information about specific device
 
 **-v, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

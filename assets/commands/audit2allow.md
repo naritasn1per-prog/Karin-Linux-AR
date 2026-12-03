@@ -105,7 +105,7 @@ The tool can produce simple allow rules for quick troubleshooting or generate co
 > Generate require statements for rules.
 
 **-v, --verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # CAVEATS
 

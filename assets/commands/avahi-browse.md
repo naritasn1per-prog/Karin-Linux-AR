@@ -71,7 +71,7 @@ By default, the tool runs continuously and displays services as they appear or d
 > Dump the service type database
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # CAVEATS
 

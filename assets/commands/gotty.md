@@ -64,7 +64,7 @@ _COMMAND_
 > Configuration file path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

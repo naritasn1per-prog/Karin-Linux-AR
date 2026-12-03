@@ -87,7 +87,7 @@ Lightweight Subversion repository server
 > Display usage information.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

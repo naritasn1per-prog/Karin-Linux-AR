@@ -80,7 +80,7 @@ _GITDIR_
 > Output format: pipe, md, yaml, json, csv, tsv, or tabulate.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

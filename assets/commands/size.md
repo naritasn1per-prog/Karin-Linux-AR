@@ -62,10 +62,10 @@ Use **System V** output format
 > Specify object code format for the file
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

@@ -59,7 +59,7 @@ The tool aggregates results from certificate transparency logs, search engines, 
 > Show IP addresses.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-q**, **--quiet**
 > Suppress informational output.

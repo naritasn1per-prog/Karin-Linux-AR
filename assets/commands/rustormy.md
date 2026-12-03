@@ -103,10 +103,10 @@ Neofetch-inspired weather CLI with ASCII art
 > Increase log verbosity on stderr. Repeat up to **-vvv**.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

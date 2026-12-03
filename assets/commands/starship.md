@@ -71,10 +71,10 @@ Cross-shell customizable prompt in Rust
 > Generate bug report.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

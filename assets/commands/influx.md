@@ -75,7 +75,7 @@ command-line interface for InfluxDB time-series database
 > Query type: influxql or flux.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

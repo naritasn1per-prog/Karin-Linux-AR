@@ -58,7 +58,7 @@ Remote desktop client application
 > Quit the application.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--update-profile**
 > Modify a connection profile non-interactively (requires --set-option).

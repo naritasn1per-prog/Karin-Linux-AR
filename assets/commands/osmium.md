@@ -102,7 +102,7 @@ command-line tool for working with OpenStreetMap data
 > Output format.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--progress**
 > Show progress bar.

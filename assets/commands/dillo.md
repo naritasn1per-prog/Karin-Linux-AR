@@ -50,10 +50,10 @@ _FILE_
 > Don't load remote images or stylesheets, or follow redirections.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -43,7 +43,7 @@ open-source search and analytics engine derived from Elasticsearch 7
 > Suppress normal output to stdout.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

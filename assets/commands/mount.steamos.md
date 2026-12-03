@@ -37,7 +37,7 @@ List the **options it accepts**
 > Unmount all partitions under the specified directory
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

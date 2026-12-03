@@ -43,10 +43,10 @@ Terminal typing speed game
 > Game rules: default, classic, or training.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-v**
-> Display version.
+> يعرض الإصدار.
 
 # GAMEPLAY
 

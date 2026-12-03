@@ -46,7 +46,7 @@ Data files are typically whitespace-separated columns. Options control axis scal
 > Data set type (for example **xy**, **xydy**)
 
 **-help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # HISTORY
 

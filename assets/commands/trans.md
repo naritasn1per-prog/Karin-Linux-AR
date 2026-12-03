@@ -79,7 +79,7 @@ Command-line language translator
 > Print reference table of all supported languages.
 
 **-V**, **-version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-H**, **-help**
 > Print help message and exit.

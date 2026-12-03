@@ -31,13 +31,13 @@ Play MIDI 2 (UMP) files through PipeWire
 # PARAMETERS
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-R**, **--remote** _NAME_
 > Connect to the named PipeWire daemon.

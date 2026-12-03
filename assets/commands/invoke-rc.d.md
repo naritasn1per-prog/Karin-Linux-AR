@@ -59,7 +59,7 @@ _ACTION_
 > Ignore any fallback action requests by the policy layer.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

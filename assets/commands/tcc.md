@@ -72,7 +72,7 @@ Tiny C Compiler
 > Enable warnings.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

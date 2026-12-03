@@ -74,7 +74,7 @@ _FILES_
 > Set debug level.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

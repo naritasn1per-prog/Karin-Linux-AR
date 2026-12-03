@@ -78,7 +78,7 @@ _WORDS_
 > List available voices, optionally filtered by language.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -95,7 +95,7 @@ _NAME_
 > Do not output to the console (except for user input).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

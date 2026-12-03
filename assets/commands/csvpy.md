@@ -108,7 +108,7 @@ _FILE_
 > Print detailed tracebacks when errors occur.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

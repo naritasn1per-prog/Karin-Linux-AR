@@ -37,7 +37,7 @@ Display **help**
 > Set context properties using JSON object
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

@@ -79,7 +79,7 @@ _FILE_
 > Show the line number in the originating commit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

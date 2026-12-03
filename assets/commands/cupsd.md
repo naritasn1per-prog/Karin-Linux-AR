@@ -39,7 +39,7 @@ CUPS print server daemon
 > Test configuration and exit.
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

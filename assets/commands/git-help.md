@@ -58,7 +58,7 @@ _GUIDE_
 > Print a one-line description of each command with **--all**.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

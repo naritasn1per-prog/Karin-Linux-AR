@@ -43,7 +43,7 @@ Offline-first command-line browser for Gemini, Gopher, and Web
 > Disable fetching of HTTP/HTTPS content.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

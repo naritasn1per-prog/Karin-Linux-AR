@@ -59,7 +59,7 @@ _COMMIT_
 > Find the tag that comes after (contains) the commit, instead of the closest preceding one. Implies **--tags**.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

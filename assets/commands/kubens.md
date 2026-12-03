@@ -36,7 +36,7 @@ _NAMESPACE_
 > Show current namespace.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

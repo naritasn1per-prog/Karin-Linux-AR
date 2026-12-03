@@ -53,7 +53,7 @@ _SCRIPT_
 > Display the Kotlin version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

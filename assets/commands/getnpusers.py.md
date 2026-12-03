@@ -57,7 +57,7 @@ AS-REP roasting tool for domain user enumeration
 > Use Kerberos authentication from ccache (set KRB5CCNAME).
 
 **-debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

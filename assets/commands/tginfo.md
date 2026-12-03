@@ -40,7 +40,7 @@ Fetch info about a Telegram username or URL
 > Print help message.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -43,7 +43,7 @@ _PATTERN_
 > Case-insensitive match.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

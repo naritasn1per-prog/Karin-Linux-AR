@@ -73,7 +73,7 @@ Apply rejected patches with conflict resolution
 > Increase verbosity.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > Display version and exit.

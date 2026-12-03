@@ -72,7 +72,7 @@ Filter by **protocol**
 > Filter by protocol (tcp, udp, raw, unix)
 
 **-h**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

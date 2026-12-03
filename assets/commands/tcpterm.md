@@ -35,7 +35,7 @@ TUI packet visualizer, tcpdump for humans
 > Show help information.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 _expression_
 > Optional BPF filter expression (positional), e.g. `port 80`.

@@ -101,10 +101,10 @@ Suspend to **disk** and wake in 15 minutes
 > Print modes the running kernel supports.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -42,7 +42,7 @@ The daemon ensures continuous metric collection by maintaining collectd uptime. 
 > Run in foreground (don't daemonize).
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

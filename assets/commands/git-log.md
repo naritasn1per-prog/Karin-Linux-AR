@@ -58,7 +58,7 @@ Display commit history
 > Custom format string.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -94,7 +94,7 @@ BriskDB is an **alpha**. There is no general atomic transaction across shard fil
 > Show usage and exit.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

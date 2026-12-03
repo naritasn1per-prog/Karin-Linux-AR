@@ -43,7 +43,7 @@ cgset is part of libcgroup-tools for managing cgroups v1. For cgroups v2, system
 > Copy parameters from another cgroup.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

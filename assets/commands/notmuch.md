@@ -57,7 +57,7 @@ _COMMAND_
 > Modify tags.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

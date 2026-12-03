@@ -47,7 +47,7 @@ Display **version** information
 > Generate hashed control port password
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--keygen**
 > Generate ed25519 master identity key for relays

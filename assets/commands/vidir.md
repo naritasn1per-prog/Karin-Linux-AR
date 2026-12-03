@@ -31,7 +31,7 @@ Edit filenames in a text editor
 # PARAMETERS
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 _files_
 > Files to edit.

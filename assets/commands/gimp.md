@@ -58,7 +58,7 @@ _FILES_
 > Show detailed startup messages.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

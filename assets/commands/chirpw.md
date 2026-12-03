@@ -87,7 +87,7 @@ _file_
 > Set log file verbosity (critical, error, warn, info, debug). Default: debug.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

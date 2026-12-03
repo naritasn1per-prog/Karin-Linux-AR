@@ -51,7 +51,7 @@ Terminal user interface for GnuPG key management
 > Show help information.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

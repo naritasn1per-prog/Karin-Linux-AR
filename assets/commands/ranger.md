@@ -46,10 +46,10 @@ Terminal file manager with vim keybindings
 > Execute ranger command after startup
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

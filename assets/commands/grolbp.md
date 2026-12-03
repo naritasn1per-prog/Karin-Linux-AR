@@ -44,10 +44,10 @@ _FILE_
 > Set default line thickness in thousandths of an em (default: 40).
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

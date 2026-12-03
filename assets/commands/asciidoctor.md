@@ -55,7 +55,7 @@ AsciiDoc is a lightweight markup language for writing documentation, articles, b
 > Safe mode (unsafe, safe, server, secure)
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **--trace**
 > Show backtrace on errors

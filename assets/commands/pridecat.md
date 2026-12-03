@@ -69,7 +69,7 @@ Pipe command output through **pridecat**
 > Force color output even when not a terminal
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

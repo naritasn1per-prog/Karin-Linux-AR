@@ -82,7 +82,7 @@ Monitor all your coding agent sessions from one terminal
 > Print the version and exit
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **sessions**, **history**
 > List and reopen sessions for the current directory; **--yolo** reopens in YOLO mode

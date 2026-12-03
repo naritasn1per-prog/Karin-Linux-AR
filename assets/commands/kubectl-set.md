@@ -46,7 +46,7 @@ updates resource fields
 > Set selector.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

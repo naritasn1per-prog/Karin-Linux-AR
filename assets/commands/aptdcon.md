@@ -121,7 +121,7 @@ Operations are queued on the daemon; multiple `aptdcon` invocations simply hand 
 > Manage trusted APT signing keys (aptdaemon 1.x only, removed in 2.0).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
 > Show aptdcon version.

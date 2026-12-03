@@ -60,7 +60,7 @@ _COMMAND_
 > Run database updates.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

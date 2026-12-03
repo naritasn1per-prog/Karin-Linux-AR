@@ -81,10 +81,10 @@ Shows warning or error messages with buttons on Sway
 > Load configuration from _file_.
 
 **-v**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # CONFIGURATION
 

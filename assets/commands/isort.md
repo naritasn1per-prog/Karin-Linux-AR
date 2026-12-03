@@ -68,7 +68,7 @@ sorts Python imports alphabetically and separates them into sections
 > Only show errors.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

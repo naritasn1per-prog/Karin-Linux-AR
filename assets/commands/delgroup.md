@@ -56,7 +56,7 @@ When called with just a group name, it deletes the group. With both user and gro
 > Print debugging output (same as **--stdoutmsglevel=debug**). Deprecated.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
 > Display version and copyright information.

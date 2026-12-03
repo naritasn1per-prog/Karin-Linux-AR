@@ -64,10 +64,10 @@ The terminal remains locked until the user authenticates. The away message is vi
 > Stop checking mail if any mailbox is found to have new mail
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

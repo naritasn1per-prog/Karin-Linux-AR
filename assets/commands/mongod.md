@@ -126,10 +126,10 @@ MongoDB database server daemon
 > Increase verbosity. Repeat for more, up to **-vvvvv**.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -60,10 +60,10 @@ Integrated development environment for Qt
 > Block until files closed.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

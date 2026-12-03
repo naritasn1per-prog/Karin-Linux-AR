@@ -47,7 +47,7 @@ Lightweight HTTP and HTTPS proxy daemon
 > Display the licensing agreement and exit.
 
 **-v**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

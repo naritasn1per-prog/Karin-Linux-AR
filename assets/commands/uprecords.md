@@ -78,7 +78,7 @@ Show next **milestone**
 > Do not truncate output.
 
 **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

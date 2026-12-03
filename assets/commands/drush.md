@@ -90,7 +90,7 @@ _COMMAND_
 > Drupal URI for multi-site setups.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -59,7 +59,7 @@ AI-powered terminal assistant from AWS
 > Manage shell integrations (autocomplete, inline suggestions)
 
 **version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CHAT OPTIONS
 
@@ -76,7 +76,7 @@ AI-powered terminal assistant from AWS
 > Use a specific agent configuration
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # IN-SESSION COMMANDS
 

@@ -85,10 +85,10 @@ upgrade everything on a system with a single command
 > Limit remote execution to hosts matching the regex (when using the remote-hosts feature).
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

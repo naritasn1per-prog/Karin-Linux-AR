@@ -51,7 +51,7 @@ _URL_
 > Create the config folder in the current directory instead of the user config directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

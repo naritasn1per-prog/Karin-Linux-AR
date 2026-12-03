@@ -72,7 +72,7 @@ _DB_ADDRESS_
 > Use a TLS connection (MongoDB 4.2+). **--ssl** is the older, deprecated alias.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

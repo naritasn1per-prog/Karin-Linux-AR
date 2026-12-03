@@ -73,7 +73,7 @@ Cross-platform Lua-based build system
 > Target architecture.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-j** _N_
 > Parallel jobs.

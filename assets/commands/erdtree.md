@@ -70,10 +70,10 @@ Modern filesystem tree utility with git integration
 > Output to file instead of stdout
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

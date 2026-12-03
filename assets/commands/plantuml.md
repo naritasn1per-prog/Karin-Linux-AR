@@ -62,7 +62,7 @@ The tool uses a simple text-based syntax that can be version-controlled and inte
 > Check for updates.
 
 **-verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DIAGRAM TYPES
 

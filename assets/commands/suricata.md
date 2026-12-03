@@ -73,7 +73,7 @@ Network intrusion detection and prevention engine
 > Increase verbosity (can be used multiple times).
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--user** _user_
 > Run as specified user after initialization.
@@ -106,7 +106,7 @@ Network intrusion detection and prevention engine
 > Override a configuration value (e.g., --set default-log-dir=/tmp).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

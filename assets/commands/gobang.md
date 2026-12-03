@@ -26,7 +26,7 @@ Cross-platform TUI database management tool
 > Set the config file path.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > Display version and exit.
@@ -86,7 +86,7 @@ path = "/path/to/baz.db"
 > Hide popup
 
 **?**
-> Show help
+> يعرض المساعدة
 
 **q**
 > Quit

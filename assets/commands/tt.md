@@ -70,7 +70,7 @@ Terminal-based typing speed test
 > Display live WPM while typing
 
 **-help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

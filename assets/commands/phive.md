@@ -90,7 +90,7 @@ PHAR Installation and Verification
 > Use cached metadata (useful with **update**).
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

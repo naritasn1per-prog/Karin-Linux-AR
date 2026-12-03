@@ -50,7 +50,7 @@ _FILE_
 > Display version number.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

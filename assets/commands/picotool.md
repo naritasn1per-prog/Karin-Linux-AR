@@ -54,7 +54,7 @@ manages Raspberry Pi Pico and RP2040 devices
 > Reboot device.
 
 **version**
-> Show version.
+> يعرض الإصدار.
 
 **-a**, **--all**
 > All flash contents.

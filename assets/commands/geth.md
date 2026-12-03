@@ -70,7 +70,7 @@ _COMMAND_
 > Connect to Sepolia test network.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

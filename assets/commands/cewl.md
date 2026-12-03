@@ -65,7 +65,7 @@ The tool follows links to a configurable depth and extracts unique words meeting
 > Set the user agent string
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--auth_type** _type_
 > Authentication type: basic or digest

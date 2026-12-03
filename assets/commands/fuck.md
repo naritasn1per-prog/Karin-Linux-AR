@@ -30,7 +30,7 @@ command correction suggester
 > Confirm fix immediately.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

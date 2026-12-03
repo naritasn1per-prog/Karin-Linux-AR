@@ -66,7 +66,7 @@ Generate PHP API documentation from source code
 > Display application version.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

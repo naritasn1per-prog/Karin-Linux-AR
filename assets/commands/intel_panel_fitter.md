@@ -36,7 +36,7 @@ controls the hardware scaler for Intel GPUs
 > Disable panel fitter.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

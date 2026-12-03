@@ -52,7 +52,7 @@ _FILES_
 > Display mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -62,7 +62,7 @@ show Jujutsu's operation log
 > Restrict operation diffs to matching revisions.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -79,7 +79,7 @@ edits ID3v2 tags in MP3 files
 > Convert ID3v1 to ID3v2.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

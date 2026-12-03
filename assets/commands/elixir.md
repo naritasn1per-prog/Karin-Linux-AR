@@ -68,7 +68,7 @@ _SCRIPT_
 > Print the Elixir and Erlang/OTP versions.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

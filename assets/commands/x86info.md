@@ -70,7 +70,7 @@ Detailed x86 CPU diagnostic information
 > Show verbose descriptions of CPU features.
 
 **-?**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

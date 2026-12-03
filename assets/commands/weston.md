@@ -88,10 +88,10 @@ Reference Wayland compositor
 > Output scale factor.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

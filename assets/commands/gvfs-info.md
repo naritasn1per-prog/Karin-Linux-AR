@@ -42,7 +42,7 @@ _LOCATION_
 > Show writable attributes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -59,7 +59,7 @@ Decompress xz files to stdout
 > Display help message and exit.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

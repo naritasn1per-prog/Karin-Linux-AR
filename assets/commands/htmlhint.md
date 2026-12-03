@@ -63,7 +63,7 @@ _FILES_
 > Create a new .htmlhintrc config file with default rules.
 
 **--nocolor**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--warn**
 > Warn only, exit with code 0.
@@ -72,7 +72,7 @@ _FILES_
 > Output the version number.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

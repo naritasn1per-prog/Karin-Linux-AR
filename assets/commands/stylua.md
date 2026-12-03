@@ -84,7 +84,7 @@ Opinionated Lua code formatter
 > Respect .styluaignore rules even for files passed directly on the command line.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

@@ -39,7 +39,7 @@ network monitoring application that monitors hosts and services and alerts
 > PID file location.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

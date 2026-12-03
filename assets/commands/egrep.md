@@ -66,7 +66,7 @@ _FILE_
 > Show only matched parts.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -22,7 +22,7 @@ _FILES_
 > Files to create and stage.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

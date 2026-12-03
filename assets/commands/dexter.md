@@ -49,13 +49,13 @@ Android DEX file manipulation and analysis tool
 > Print the .dex layout map.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--cfg** _compact_|_verbose_
 > Generate a control flow graph.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

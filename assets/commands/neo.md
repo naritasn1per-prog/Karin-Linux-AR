@@ -65,7 +65,7 @@ Simulate the digital rain from "The Matrix"
 > Disable glitch effects
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

@@ -75,7 +75,7 @@ starts a local development server with live reload
 > Serve static files from disk and dynamic files from memory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

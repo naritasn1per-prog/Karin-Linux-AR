@@ -44,10 +44,10 @@ Remove empty directories
 > Ignore failures caused solely by non-empty directories.
 
 **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

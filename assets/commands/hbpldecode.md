@@ -26,10 +26,10 @@ _FILE_
 > HBP file to decode.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

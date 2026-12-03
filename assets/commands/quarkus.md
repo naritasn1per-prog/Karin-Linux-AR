@@ -76,10 +76,10 @@ CLI for Kubernetes-native Java framework
 > Build container image.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

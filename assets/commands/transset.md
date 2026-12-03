@@ -59,7 +59,7 @@ Set X11 window transparency
 > Print verbose output.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -82,7 +82,7 @@ Ruby build automation and task runner
 > Show where tasks are defined
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

@@ -33,7 +33,7 @@ Enable the user **systemd** unit (when Hyprland is started via uwsm)
 > Verbose logging.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -35,10 +35,10 @@ Terminal Matrix client
 > Enable debug logging
 
 **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -70,7 +70,7 @@ The client is designed for users who prefer terminal-based workflows and need Ma
 > Quit
 
 **?**
-> Show help
+> يعرض المساعدة
 
 # COMMANDS
 

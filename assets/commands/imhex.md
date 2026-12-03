@@ -57,7 +57,7 @@ Display **version** information
 > Generate hexadecimal dump
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

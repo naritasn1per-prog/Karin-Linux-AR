@@ -60,7 +60,7 @@ _FILES_
 > Print symbol sizes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

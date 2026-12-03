@@ -46,10 +46,10 @@ _URL_
 > Logon type (ask or interactive) when connecting via an FTP URL.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

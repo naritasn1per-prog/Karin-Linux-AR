@@ -47,7 +47,7 @@ _FILES_
 > Only convert tabs before non-blank characters on each line.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Output version information and exit.

@@ -119,7 +119,7 @@ Build desktop apps with web technologies
 > JSON string or path to a JSON, JSON5 or TOML file to merge with the default configuration.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

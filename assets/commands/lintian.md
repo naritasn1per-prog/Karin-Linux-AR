@@ -38,7 +38,7 @@ _PACKAGES_
 > Debian packages, changes, or dsc files.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-I**
 > Display info tags.
@@ -53,7 +53,7 @@ _PACKAGES_
 > Suppress specific tags.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

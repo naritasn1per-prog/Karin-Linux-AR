@@ -51,7 +51,7 @@ Also make the drive **bootable as a floppy**
 > Do not add Reed-Solomon error-correcting codes (x86 BIOS targets only)
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # DESCRIPTION
 

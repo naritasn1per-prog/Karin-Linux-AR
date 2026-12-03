@@ -39,7 +39,7 @@ ImageMagick 6 version of the import screen capture tool
 > Crop captured image.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -49,7 +49,7 @@ IT infrastructure monitoring system
 > Run as a background daemon.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

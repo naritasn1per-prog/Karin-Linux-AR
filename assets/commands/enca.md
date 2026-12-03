@@ -49,7 +49,7 @@ _FILES_
 > Show available encodings.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -68,7 +68,7 @@ CPU architecture fetching tool
 > Print help and exit.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -35,7 +35,7 @@ Play with a specific **display driver**
 # PARAMETERS
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 **-c**_NAME_
 > Use a specific configuration.

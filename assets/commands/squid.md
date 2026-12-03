@@ -58,7 +58,7 @@ Caching HTTP proxy server
 > Create swap directories.
 
 **-v**
-> Show version.
+> يعرض الإصدار.
 
 # COMMANDS
 

@@ -47,7 +47,7 @@ List the column **names**
 > Print only the named columns. **help** lists the field names.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

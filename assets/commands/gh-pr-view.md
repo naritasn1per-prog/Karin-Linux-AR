@@ -49,7 +49,7 @@ _PR-NUMBER_
 > Format output using a Go template.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

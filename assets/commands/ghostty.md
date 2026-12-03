@@ -77,7 +77,7 @@ GPU-accelerated terminal emulator with modern features
 > Show help information.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **+list-actions**
 > List available actions for keybindings.

@@ -64,7 +64,7 @@ _COMMAND_
 > Inspect, repair, or clean the local pub package cache.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

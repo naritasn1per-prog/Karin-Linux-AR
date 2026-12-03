@@ -131,7 +131,7 @@ embedded analytical database engine
 > Refuse to open symbolic links to database files.
 
 **-version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-help**
 > Display available options.

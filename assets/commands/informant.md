@@ -56,7 +56,7 @@ Arch Linux news reader and pacman hook
 > Number of items to display.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

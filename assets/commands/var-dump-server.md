@@ -33,7 +33,7 @@ Send dumps from a **command** to the server
 > Output format: cli (default) or html.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

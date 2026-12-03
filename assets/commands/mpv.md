@@ -61,7 +61,7 @@ _FILE_
 > Set volume percentage.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

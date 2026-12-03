@@ -69,7 +69,7 @@ The ARP table is built dynamically as the system communicates, but entries can b
 > Load address entries from a file (default: /etc/ethers).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-H** _type_, **--hw-type** _type_
 > Hardware type (ether, arcnet, pronet, ax25, netrom).

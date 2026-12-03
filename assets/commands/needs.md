@@ -47,7 +47,7 @@ Check if required executables are installed on the system
 > Increase verbosity level. Can be repeated (-vvv for logs, -vvvv for per-binary timings).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
 > Show the version of needs itself.

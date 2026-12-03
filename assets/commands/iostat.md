@@ -97,7 +97,7 @@ Omit the **first boot report** and show only active devices
 > Display persistent device names
 
 **-o JSON**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--human**
 > Print sizes in human-readable format

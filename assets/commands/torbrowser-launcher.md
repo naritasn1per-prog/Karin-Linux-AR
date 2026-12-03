@@ -26,7 +26,7 @@ Download and launch Tor Browser
 > Open the Tor Browser Launcher Settings dialog.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

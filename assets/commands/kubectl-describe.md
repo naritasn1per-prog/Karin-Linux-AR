@@ -46,7 +46,7 @@ _NAME_
 > Search all namespaces.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -29,7 +29,7 @@ reference manager and academic social network
 > Start minimized to tray.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

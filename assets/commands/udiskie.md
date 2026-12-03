@@ -41,7 +41,7 @@ Enable **verbose** output
 > Show version information and exit
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-q**, **--quiet**
 > Suppress output messages

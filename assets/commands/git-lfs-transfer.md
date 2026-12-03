@@ -15,7 +15,7 @@ Low-level LFS transfer protocol
 # PARAMETERS
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -85,7 +85,7 @@ _TASKS_
 > Continuous build; re-execute on file changes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

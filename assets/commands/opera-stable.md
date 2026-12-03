@@ -54,7 +54,7 @@ Open with a **specific profile**
 > Use specified proxy server
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

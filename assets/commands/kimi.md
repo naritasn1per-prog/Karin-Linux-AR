@@ -78,10 +78,10 @@ Start in **Plan mode** for read-only exploration
 > Add an extra workspace directory (repeatable).
 
 **-V**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # COMMANDS
 

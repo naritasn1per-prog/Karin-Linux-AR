@@ -54,13 +54,13 @@ Display **help**
 > Generate output suitable for bug reports.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help-all**
 > Display help including Qt-specific options.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

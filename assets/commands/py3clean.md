@@ -30,7 +30,7 @@ Remove Python 3 compiled bytecode files
 > Clean specific Debian package.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-n**, **--dry-run**
 > Show what would be deleted.

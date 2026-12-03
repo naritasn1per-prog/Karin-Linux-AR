@@ -53,7 +53,7 @@ _COMMAND_
 > Remove objects.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

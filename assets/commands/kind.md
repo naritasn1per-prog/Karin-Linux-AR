@@ -89,7 +89,7 @@ runs Kubernetes clusters in Docker containers
 > Keep nodes when cluster creation fails (useful for debugging).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

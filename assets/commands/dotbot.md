@@ -44,7 +44,7 @@ dotfiles bootstrapping automation tool
 > Load plugin module.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-q**, **--quiet**
 > Suppress most output.
@@ -62,13 +62,13 @@ dotfiles bootstrapping automation tool
 > Run all directives except those specified.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--force-color**
 > Force colored output.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

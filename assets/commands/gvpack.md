@@ -63,7 +63,7 @@ Merge and pack disjoint graphs
 > Add attributes to the resulting union graph.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

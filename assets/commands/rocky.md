@@ -68,7 +68,7 @@ Programmatic HTTP and WebSocket reverse proxy CLI
 > Enable verbose debug output.
 
 **-v**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > Show usage help.

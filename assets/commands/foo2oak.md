@@ -45,7 +45,7 @@ PBM to OAKT converter for Oak Technology printers
 > Duplex mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

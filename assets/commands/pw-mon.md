@@ -33,7 +33,7 @@ Display **help**
 > Color output mode: never, always, or auto
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

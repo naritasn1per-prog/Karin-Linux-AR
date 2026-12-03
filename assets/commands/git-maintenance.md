@@ -75,7 +75,7 @@ Automated repository optimization
 > Used with unregister; suppress error if the repository is not registered.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -30,7 +30,7 @@ Classic X11 Tab Window Manager
 > X display to use.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-s**
 > Single screen.

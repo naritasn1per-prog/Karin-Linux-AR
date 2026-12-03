@@ -80,7 +80,7 @@ _KERNEL_VERSION_
 > Show version and exit.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -79,10 +79,10 @@ Extremely fast Python package and project manager
 > Run a tool without installing
 
 **--help**, **-h**
-> Show help
+> يعرض المساعدة
 
 **--version**, **-V**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

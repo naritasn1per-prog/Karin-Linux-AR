@@ -121,7 +121,7 @@ AI toolkit for building and maintaining browser automations
 > Run a workflow against an existing browser instead of launching one (**run**).
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

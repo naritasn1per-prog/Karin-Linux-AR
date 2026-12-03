@@ -94,7 +94,7 @@ Draw graphs in the terminal
 > Custom delimiter (default: comma or space).
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

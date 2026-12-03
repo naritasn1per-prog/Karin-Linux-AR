@@ -70,7 +70,7 @@ Advanced system stress testing framework
 > Show statistics.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--stressors**
 > List stressors.

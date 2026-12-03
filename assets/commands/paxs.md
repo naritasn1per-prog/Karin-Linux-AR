@@ -47,7 +47,7 @@ Display **help**
 > Check for updates across all managers
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

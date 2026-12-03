@@ -77,7 +77,7 @@ _COMMAND_
 > Register gcloud as a Docker credential helper for pushing/pulling to Artifact Registry and Container Registry.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

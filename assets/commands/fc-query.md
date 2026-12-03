@@ -39,7 +39,7 @@ _FONT-FILE_
 > Ignore blank glyphs when computing supported languages.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

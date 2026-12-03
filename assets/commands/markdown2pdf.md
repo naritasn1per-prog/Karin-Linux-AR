@@ -65,7 +65,7 @@ converts Markdown documents to PDF
 > Print the merged configuration and exit.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--quiet**
 > Suppress non-error output.

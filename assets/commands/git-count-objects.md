@@ -29,7 +29,7 @@ Report repository object counts and sizes
 > Human-readable sizes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

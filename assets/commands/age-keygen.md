@@ -42,7 +42,7 @@ Generate encryption key pairs for age
 > Generate hybrid post-quantum keys using ML-KEM-768 + X25519 (age v1.3.0+).
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # OUTPUT FORMAT
 

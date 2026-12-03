@@ -45,7 +45,7 @@ _MSGID_
 > Message context.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

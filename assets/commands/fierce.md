@@ -49,7 +49,7 @@ DNS reconnaissance and subdomain discovery tool
 > Delay between queries.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

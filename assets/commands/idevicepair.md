@@ -49,7 +49,7 @@ _COMMAND_
 > Target device.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

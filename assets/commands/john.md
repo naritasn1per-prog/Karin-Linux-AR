@@ -53,7 +53,7 @@ _PASSWORD_FILES_
 > Resume previous session.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

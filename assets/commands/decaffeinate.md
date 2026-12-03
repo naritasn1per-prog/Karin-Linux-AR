@@ -98,7 +98,7 @@ convert CoffeeScript to modern JavaScript
 > Give an error when constructors use `this` before `super` or omit the `super` call in a subclass.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-v**, **--version**
 > Display the version.

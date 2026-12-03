@@ -110,7 +110,7 @@ List the **collections saved**
 > Add directories to modulefile search path
 
 **--json, -j**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--long, -l**
 > Long format output

@@ -82,7 +82,7 @@ _DATA_
 > Build and print the request without sending it over the network.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

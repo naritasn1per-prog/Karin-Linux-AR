@@ -32,7 +32,7 @@ converts OpenLDAP schemas to LDIF
 > Base DN for schema.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

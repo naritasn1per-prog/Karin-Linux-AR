@@ -75,10 +75,10 @@ Enable a **specific monitor** by ID
 > Designate primary output monitor
 
 **-h**
-> Display help
+> يعرض المساعدة
 
 **-v**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

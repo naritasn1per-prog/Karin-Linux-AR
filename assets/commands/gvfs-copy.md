@@ -66,7 +66,7 @@ _DESTINATION_
 > Show program version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

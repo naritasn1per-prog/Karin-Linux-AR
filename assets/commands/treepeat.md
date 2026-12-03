@@ -129,7 +129,7 @@ The tool requires **Python 3.11** or newer. Install it with `pip install treepea
 > On **treesitter**: show rewritten source on the right instead of tokens.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

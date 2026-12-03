@@ -55,7 +55,7 @@ The generated Cargo.toml includes the package name, version, and Rust edition. T
 > Registry for publishing
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress output

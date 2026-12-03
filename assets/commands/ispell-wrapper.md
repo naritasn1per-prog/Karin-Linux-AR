@@ -39,7 +39,7 @@ provides a unified interface to various spell checkers
 > List mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

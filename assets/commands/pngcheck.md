@@ -69,7 +69,7 @@ _FILE_
 > Print tEXt chunks in 7-bit clean ASCII (escape high bytes).
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

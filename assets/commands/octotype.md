@@ -53,7 +53,7 @@ Terminal typing trainer inspired by Monkeytype
 > Print the loaded config: settings, modes and sources.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-V**, **--version**
 > Show the version.

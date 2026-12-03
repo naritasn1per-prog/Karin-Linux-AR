@@ -38,7 +38,7 @@ Display **help**
 > Command to run inside container
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

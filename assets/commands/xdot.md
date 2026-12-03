@@ -44,10 +44,10 @@ Interactive Graphviz graph viewer
 > Set the initial window geometry (width x height).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

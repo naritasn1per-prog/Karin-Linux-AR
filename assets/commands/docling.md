@@ -54,7 +54,7 @@ Show **help**
 > Select a vision-language model. One name the project documents is the token in the example above.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

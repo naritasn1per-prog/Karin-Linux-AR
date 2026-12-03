@@ -73,7 +73,7 @@ _REVISION_
 > Pattern argument; combine multiple **-e** with **--and**/**--or**/**--not**.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

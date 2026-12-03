@@ -83,7 +83,7 @@ _URL_
 > Crawl links starting from the URL.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

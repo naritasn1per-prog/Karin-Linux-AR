@@ -68,7 +68,7 @@ screen color temperature adjuster
 > Reset existing gamma ramps before applying.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**
 > Show program version.

@@ -31,7 +31,7 @@ Part of kbd package for console management utilities.
 > Print version number and exit
 
 **-h**, **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # CAVEATS
 

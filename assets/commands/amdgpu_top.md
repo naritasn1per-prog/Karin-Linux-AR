@@ -112,7 +112,7 @@ Monitor AMD GPU utilization in real time
 > Use Vulkan API for GUI backend.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
 > Print help information.

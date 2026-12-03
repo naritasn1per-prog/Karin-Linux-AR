@@ -77,7 +77,7 @@ X11 compatibility layer for Wayland
 > Set verbosity level.
 
 **-version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

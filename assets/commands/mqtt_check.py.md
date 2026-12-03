@@ -49,7 +49,7 @@ nagios plugin for MQTT monitoring
 > Connection timeout.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -43,7 +43,7 @@ Terminal user interface for Reddit
 > Config file.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

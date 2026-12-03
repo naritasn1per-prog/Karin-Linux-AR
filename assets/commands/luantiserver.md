@@ -79,7 +79,7 @@ runs a dedicated Luanti game server
 > Print allowed options and exit.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

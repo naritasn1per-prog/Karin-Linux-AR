@@ -60,10 +60,10 @@ command-line JSON viewer with vim-like navigation
 > Hide line numbers.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBOARD COMMANDS
 

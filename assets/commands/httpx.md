@@ -92,7 +92,7 @@ fast HTTP toolkit for probing web servers
 > File to write results to.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

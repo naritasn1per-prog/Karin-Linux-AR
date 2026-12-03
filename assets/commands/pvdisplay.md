@@ -77,7 +77,7 @@ _PhysicalVolume_
 > Disable locking (for debugging / read-only rescue).
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

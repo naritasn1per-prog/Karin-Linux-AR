@@ -78,7 +78,7 @@ Display images and videos in terminal
 > Show help message or detailed manpage.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

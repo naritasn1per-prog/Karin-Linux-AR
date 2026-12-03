@@ -48,7 +48,7 @@ _FILES_
 > Override layout engine.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

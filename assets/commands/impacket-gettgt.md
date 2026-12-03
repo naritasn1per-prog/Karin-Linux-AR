@@ -48,7 +48,7 @@ requests a Kerberos Ticket Granting Ticket from an Active Directory domain
 > Principal name type (default NT_PRINCIPAL).
 
 **-debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

@@ -44,16 +44,16 @@ Reconfigure Void Linux packages
 > Use alternate root directory.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-d**, **--debug**
 > Debug mode.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

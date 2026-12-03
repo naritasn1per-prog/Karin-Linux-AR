@@ -64,7 +64,7 @@ Manage large file storage
 > Show LFS-tracked file status.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

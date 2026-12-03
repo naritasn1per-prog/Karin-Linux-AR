@@ -76,7 +76,7 @@ runs large language models locally
 > Create a custom model from a Modelfile.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

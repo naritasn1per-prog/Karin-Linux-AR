@@ -66,7 +66,7 @@ _COMMAND_
 > Only run tasks belonging to the given testsuite.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

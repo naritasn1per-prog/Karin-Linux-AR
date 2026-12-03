@@ -67,10 +67,10 @@ Swift language compiler and package manager
 > Pass flag to compiler.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

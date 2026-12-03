@@ -63,10 +63,10 @@ Display WebAssembly binary file information
 > Show section offsets in disassembly.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

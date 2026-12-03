@@ -46,7 +46,7 @@ _COMMAND_
 > Global doctl flag: output format, text (default) or json.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

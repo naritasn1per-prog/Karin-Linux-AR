@@ -55,7 +55,7 @@ _FILES_
 > Show non-matching lines.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

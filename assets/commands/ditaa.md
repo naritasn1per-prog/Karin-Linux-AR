@@ -66,7 +66,7 @@ convert ASCII art diagrams to graphics
 > Tab size for input.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

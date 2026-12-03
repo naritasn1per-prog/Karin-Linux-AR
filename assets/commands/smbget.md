@@ -82,7 +82,7 @@ Write to **stdout**
 > Suppress output messages
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-D, --dots**
 > Show progress dots

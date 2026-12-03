@@ -99,7 +99,7 @@ _MESSAGE_
 > Create a new debian/changelog (or NEWS) file. Use **--package** and **-v** to set the name and version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

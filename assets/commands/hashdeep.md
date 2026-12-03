@@ -95,7 +95,7 @@ computes multiple cryptographic hashes simultaneously for files and directories
 > Show help message
 
 **-V**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

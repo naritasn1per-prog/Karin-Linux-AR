@@ -53,7 +53,7 @@ interactive Ruby shell
 > Add to load path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

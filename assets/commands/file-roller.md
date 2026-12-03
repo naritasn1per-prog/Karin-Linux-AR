@@ -46,7 +46,7 @@ _ARCHIVES_
 > Add files to existing archive.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

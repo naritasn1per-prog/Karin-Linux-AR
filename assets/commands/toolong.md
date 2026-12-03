@@ -33,10 +33,10 @@ View, tail, merge, and search log files
 > Start at the end of the file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

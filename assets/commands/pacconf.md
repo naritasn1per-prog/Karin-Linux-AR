@@ -72,10 +72,10 @@ Display **help**
 > Display unmodified values: Includes are processed, but defaults are not set and $arch/$repo are not substituted
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

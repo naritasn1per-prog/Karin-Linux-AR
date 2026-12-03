@@ -67,7 +67,7 @@ _FILE_
 > Print full error messages rather than a bare '?'.
 
 **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > Display version and exit.

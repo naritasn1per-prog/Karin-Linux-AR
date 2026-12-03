@@ -53,7 +53,7 @@ _FILE_
 > Open new instance.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

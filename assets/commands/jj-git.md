@@ -66,7 +66,7 @@ provides Git interoperability for Jujutsu
 > Specify branch (for push/fetch).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -80,7 +80,7 @@ read, write, and edit meta information in files
 > Output binary data.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-n**
 > Disable print conversion.

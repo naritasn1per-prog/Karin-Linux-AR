@@ -59,10 +59,10 @@ Create with specific **number of inodes**
 > Use exclusive BSD locking; mode can be yes, no, or nonblock
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

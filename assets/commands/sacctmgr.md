@@ -94,7 +94,7 @@ Manage Slurm accounts, users, and clusters
 > Enable detailed output.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--yaml**
 > Output in YAML format.

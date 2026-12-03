@@ -73,7 +73,7 @@ _COMMAND_
 > Disable interactive prompts.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

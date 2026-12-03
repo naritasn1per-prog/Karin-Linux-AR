@@ -22,10 +22,10 @@ Docker TUI inspired by k9s
 > Write default config to the default location, overwriting any existing config
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-V, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -69,7 +69,7 @@ The tool features a familiar UI pattern for those coming from k9s, with resource
 > Quit
 
 **?**
-> Show help
+> يعرض المساعدة
 
 # CAVEATS
 

@@ -88,7 +88,7 @@ Fast disk usage analyzer with interactive TUI
 > Use SI units (powers of 1000) instead of binary.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

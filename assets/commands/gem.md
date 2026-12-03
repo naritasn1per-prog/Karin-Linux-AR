@@ -52,7 +52,7 @@ _COMMAND_
 > Specify version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

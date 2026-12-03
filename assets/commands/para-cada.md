@@ -72,10 +72,10 @@ Number files, **sorted** by creation time
 > When to use terminal colors: always, auto (default) or never.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

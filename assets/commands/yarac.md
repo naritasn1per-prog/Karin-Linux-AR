@@ -29,7 +29,7 @@ Compile YARA rules to binary
 > Define variable.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

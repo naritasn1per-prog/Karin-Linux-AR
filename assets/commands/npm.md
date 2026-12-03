@@ -110,7 +110,7 @@ _COMMAND_
 > Save as development dependency.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

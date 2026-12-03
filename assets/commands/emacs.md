@@ -105,10 +105,10 @@ extensible, customizable text editor and computing environment
 > Use specified X display
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

@@ -52,7 +52,7 @@ _COMMAND_
 > Stop project containers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

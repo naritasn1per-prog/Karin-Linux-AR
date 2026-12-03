@@ -56,7 +56,7 @@ configures CUPS printers
 > Set option.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

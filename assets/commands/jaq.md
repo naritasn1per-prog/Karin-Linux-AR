@@ -55,7 +55,7 @@ Fast jq clone focused on correctness and speed
 > Force colored output even when stdout is not a TTY.
 
 **-M**, **--monochrome-output**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-i**, **--in-place**
 > Rewrite each input file with the result of the filter.

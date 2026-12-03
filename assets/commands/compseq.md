@@ -58,7 +58,7 @@ compseq can calculate both observed frequencies and expected frequencies based o
 > Calculate expected frequencies from input
 
 **-help**
-> Display help
+> يعرض المساعدة
 
 # CAVEATS
 

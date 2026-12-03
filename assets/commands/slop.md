@@ -77,7 +77,7 @@ Set **border size**
 > Display version
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

@@ -76,7 +76,7 @@ lock-free cloud backup with deduplication
 > Show detailed statistics.
 
 **-verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-d**
 > Enable debug logging.

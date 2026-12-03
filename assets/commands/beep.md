@@ -67,7 +67,7 @@ Multiple tones can be sequenced using the **-n** (new) option to separate distin
 > Display usage information
 
 **-v**, **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--verbose**, **--debug**
 > Enable debug output

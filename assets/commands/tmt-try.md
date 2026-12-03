@@ -67,7 +67,7 @@ Connect to a **running guest** by IP or FQDN
 > Specify the guest CPU architecture.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

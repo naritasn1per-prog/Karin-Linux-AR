@@ -38,7 +38,7 @@ Graphical interface for Nmap scanner
 > Increase verbosity
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

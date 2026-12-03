@@ -39,7 +39,7 @@ _project_
 > Dev server target to run tests against.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -26,7 +26,7 @@ Display **help**
 > Remove the enrolled configuration hash from the EFI executable
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **_EFI_FILE_**
 > Path to the Limine UEFI executable (e.g., BOOTX64.EFI)

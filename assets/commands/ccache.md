@@ -91,7 +91,7 @@ Supports GCC, Clang, MSVC and similar compilers for C, C++, Objective-C, CUDA, a
 > Remove files older than given age (e.g., 30d, 24h).
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # SETUP
 

@@ -61,7 +61,7 @@ Automated WEP key recovery tool
 > Ignore acknowledgments and transmit txnum times.
 
 **-h**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

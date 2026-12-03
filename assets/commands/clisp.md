@@ -81,10 +81,10 @@ ANSI Common Lisp implementation
 > Do not use GNU readline for input.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

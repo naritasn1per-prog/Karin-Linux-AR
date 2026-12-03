@@ -49,7 +49,7 @@ PuTTY secure file copy client
 > Quiet mode.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

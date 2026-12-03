@@ -29,7 +29,7 @@ TUI librarian for PDFs and EPUBs
 > Upgrade an existing config file and exit.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 
@@ -84,7 +84,7 @@ Documents stay as ordinary files in a watched folder, so there is no import step
 > Open the AI chat
 
 **:help**
-> Show help
+> يعرض المساعدة
 
 **q**
 > Quit

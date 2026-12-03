@@ -39,7 +39,7 @@ print tag information from a Koji build system
 > Show inherited information for the tag.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # INSTALL
 

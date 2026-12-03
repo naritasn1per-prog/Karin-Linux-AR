@@ -54,7 +54,7 @@ _FILES_
 > Suppress warning messages.
 
 **-V**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-?**
 > Display usage information and exit.

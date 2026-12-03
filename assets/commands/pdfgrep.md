@@ -137,7 +137,7 @@ searches for text patterns in PDF files, similar to grep but for PDFs
 > Suppress all output. Exit status indicates whether a match was found.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

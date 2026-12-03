@@ -72,7 +72,7 @@ _HOST_
 > Perform Internet number whois lookup.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

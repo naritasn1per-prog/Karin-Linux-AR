@@ -23,10 +23,10 @@ simple image editing program
 # PARAMETERS
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--display** _DISPLAY_
 > X11 display to open on.

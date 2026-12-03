@@ -49,7 +49,7 @@ _VALUE_
 > Active account.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

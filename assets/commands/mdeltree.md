@@ -26,10 +26,10 @@ _DIRECTORIES_
 > Directories to delete on MS-DOS disk.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

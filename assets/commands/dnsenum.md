@@ -71,7 +71,7 @@ _DOMAIN_
 > Perform whois queries on class C network ranges.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -93,7 +93,7 @@ TUI to explore Crossplane traces like k9s
 > Search and move between results.
 
 **h**, **?**
-> Show help.
+> يعرض المساعدة.
 
 **q**, **ctrl+c**
 > Quit.

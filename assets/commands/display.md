@@ -62,7 +62,7 @@ _FILE_
 > Print detailed information about the image.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

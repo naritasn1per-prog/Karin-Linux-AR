@@ -41,7 +41,7 @@ Use a **custom state** file
 > Debug mode; show what would happen without making changes
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-s**, **--state** _FILE_
 > Use alternate state file (default: /var/lib/logrotate/status)

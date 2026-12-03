@@ -65,10 +65,10 @@ _SELECTOR_
 > When printing text nodes, ignore whitespace-only nodes.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

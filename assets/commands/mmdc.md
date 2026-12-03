@@ -96,7 +96,7 @@ Mermaid CLI for generating diagrams from text
 > Display version number.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

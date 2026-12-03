@@ -43,7 +43,7 @@ manage GitHub CLI settings and preferences
 > Apply to specific GitHub host.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -30,7 +30,7 @@ _PACKAGE_
 > Package name or path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

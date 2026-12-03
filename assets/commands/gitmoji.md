@@ -63,7 +63,7 @@ Interactive emoji guide for commit messages
 > Print installed version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

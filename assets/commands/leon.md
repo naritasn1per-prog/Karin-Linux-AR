@@ -59,10 +59,10 @@ Open-source personal AI assistant that runs on your own server
 > Display available commands.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

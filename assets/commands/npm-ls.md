@@ -54,7 +54,7 @@ _PACKAGE_
 > Tree depth.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

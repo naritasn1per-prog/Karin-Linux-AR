@@ -49,7 +49,7 @@ Recursively show control group contents in a tree
 > Show control group contents in the specified container.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

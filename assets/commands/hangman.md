@@ -32,7 +32,7 @@ classic word-guessing game
 > Show keyboard.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

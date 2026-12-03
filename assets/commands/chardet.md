@@ -40,10 +40,10 @@ chardet is part of the Python chardet package and is commonly used in text proce
 > One or more files to analyze.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

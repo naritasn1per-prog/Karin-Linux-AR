@@ -56,7 +56,7 @@ displays the print queue status
 > Continuously report the queue every _interval_ seconds until empty.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

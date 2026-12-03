@@ -70,7 +70,7 @@ Extract Microsoft cabinet archives
 > Suppress normal output
 
 **-v**, **--version**
-> Show version
+> يعرض الإصدار
 
 # MULTI-PART CABINETS
 

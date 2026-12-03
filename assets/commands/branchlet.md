@@ -63,7 +63,7 @@ Interactive Git worktree manager
 > Output the selected path to stdout, for use by the shell wrapper
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 **-v**, **--version**
 > Show the version

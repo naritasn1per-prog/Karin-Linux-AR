@@ -42,7 +42,7 @@ List tags in a container image repository
 > Enable debug logging.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

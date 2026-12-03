@@ -75,7 +75,7 @@ _IMAGE_
 > Verbose debug output to stderr.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

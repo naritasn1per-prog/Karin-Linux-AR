@@ -66,7 +66,7 @@ _path_
 > Machine-readable output.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

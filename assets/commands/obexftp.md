@@ -49,7 +49,7 @@ transfers files via OBEX protocol
 > Search for devices.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

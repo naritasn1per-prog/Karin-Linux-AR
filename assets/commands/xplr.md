@@ -56,10 +56,10 @@ Hackable terminal file explorer
 > Send a message to xplr without quoting the value.
 
 **--version**, **-V**
-> Show version.
+> يعرض الإصدار.
 
 **--help**, **-h**
-> Show help.
+> يعرض المساعدة.
 
 # KEY BINDINGS
 

@@ -99,7 +99,7 @@ fast web fuzzer written in Go
 > Silent mode, show only results.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

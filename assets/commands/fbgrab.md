@@ -68,7 +68,7 @@ capture framebuffer screenshots to PNG
 > Seconds to wait before grabbing the screenshot.
 
 **-v**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-w** _width_
 > The width of the framebuffer in pixels. Optional when reading from device.

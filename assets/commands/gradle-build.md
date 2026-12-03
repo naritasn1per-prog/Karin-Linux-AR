@@ -68,7 +68,7 @@ Gradle full build lifecycle task
 > Set a project property.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

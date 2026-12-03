@@ -45,10 +45,10 @@ SonarQube static code analysis scanner
 > Debug output.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # PROPERTIES
 

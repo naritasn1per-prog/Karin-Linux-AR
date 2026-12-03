@@ -42,7 +42,7 @@ Remove a remote that **installed apps still use**
 > Print debug information.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

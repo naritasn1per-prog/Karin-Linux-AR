@@ -93,10 +93,10 @@ Expressive CSS preprocessor compiler
 > Prefix all CSS class names.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

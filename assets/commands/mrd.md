@@ -26,7 +26,7 @@ _MSDOSDIRECTORY_
 > MS-DOS directory to remove.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-V**
 > Display the version of mtools.

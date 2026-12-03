@@ -58,7 +58,7 @@ _FILES_
 > Paths to skip.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

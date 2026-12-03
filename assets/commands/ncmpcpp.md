@@ -57,7 +57,7 @@ The tool offers vim-like keybindings, a spectrum visualizer, and extensive custo
 > Suppress messages.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEY BINDINGS
 

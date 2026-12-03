@@ -53,7 +53,7 @@ _BODY_
 > Notification category.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

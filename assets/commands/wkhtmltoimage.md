@@ -169,10 +169,10 @@ Convert HTML pages to images
 > Display comprehensive help documentation.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

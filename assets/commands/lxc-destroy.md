@@ -49,7 +49,7 @@ Display **help**
 > Output to alternate log file.
 
 **-?**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

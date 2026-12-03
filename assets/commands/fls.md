@@ -55,7 +55,7 @@ _INODE_
 > Partition offset.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

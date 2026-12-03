@@ -84,7 +84,7 @@ _FILES_
 > End of options. Arguments after this are treated as file names.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

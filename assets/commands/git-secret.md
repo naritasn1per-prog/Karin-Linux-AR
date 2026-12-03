@@ -72,7 +72,7 @@ Encrypt and store secrets in a Git repository
 > Remove a person from the secret access list.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

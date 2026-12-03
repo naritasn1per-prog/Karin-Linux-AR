@@ -80,7 +80,7 @@ _PATH1_ _PATH2_
 > Do not use X11 to query modifier-key state.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # KEYBOARD COMMANDS
 

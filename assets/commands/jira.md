@@ -104,7 +104,7 @@ Command-line client for Atlassian Jira
 > Enable verbose debug logging.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -46,7 +46,7 @@ Terminal-based typing speed test
 > List available built-in wordlists and exit.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

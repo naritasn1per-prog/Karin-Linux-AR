@@ -65,10 +65,10 @@ merge two incremental patches into one
 > Run as interdiff instead
 
 **--help**
-> Display help
+> يعرض المساعدة
 
 **--version**
-> Show version
+> يعرض الإصدار
 
 # REQUIREMENTS
 

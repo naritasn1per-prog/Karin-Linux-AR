@@ -85,7 +85,7 @@ CLI for managing resources on IBM Cloud
 > Update the CLI to the latest version.
 
 **--help**, **-h**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
 > Print the CLI version.

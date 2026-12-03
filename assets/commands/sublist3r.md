@@ -57,7 +57,7 @@ Subdomain enumeration using search engines
 > Scan ports.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

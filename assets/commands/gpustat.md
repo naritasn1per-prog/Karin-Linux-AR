@@ -59,7 +59,7 @@ Concise NVIDIA GPU status monitor
 > Run in watch mode, refreshing every _seconds_.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--no-color**
 > Disable color output.
@@ -77,7 +77,7 @@ Concise NVIDIA GPU status monitor
 > Show specific GPU only.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

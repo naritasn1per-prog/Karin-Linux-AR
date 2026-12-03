@@ -49,7 +49,7 @@ Remove user from **chroot** environment
 > Remove the SELinux MLS range mapping for the user
 
 **-h, --help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # CAVEATS
 

@@ -58,10 +58,10 @@ Show **top** patterns with example lines
 > Suppress progress messages
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 **-V**, **--version**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

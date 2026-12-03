@@ -65,7 +65,7 @@ Interactive PHP shell and runtime debugger
 > Force colored output.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--warm-autoload**
 > Pre-load classes from Composer autoloader for better tab completion.
@@ -80,7 +80,7 @@ Interactive PHP shell and runtime debugger
 > Download the latest PHP manual for inline documentation.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

@@ -34,10 +34,10 @@ _CHARACTER_
 > Character literal, Unicode codepoint (e.g. U+1F63C), numeric code, or control character notation (e.g. ^C).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

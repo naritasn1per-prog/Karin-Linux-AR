@@ -82,7 +82,7 @@ _FILES_
 > Print version number and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

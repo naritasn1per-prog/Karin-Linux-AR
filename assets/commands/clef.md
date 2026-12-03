@@ -114,7 +114,7 @@ standalone Ethereum account manager and transaction signer
 > Suppress the boot warning display.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

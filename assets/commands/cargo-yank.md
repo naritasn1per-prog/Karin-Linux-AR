@@ -52,7 +52,7 @@ Requires authentication via cargo login.
 > Print help information
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress output

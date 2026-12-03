@@ -52,7 +52,7 @@ Alias of tldr-lint, a linter for tldr pages
 > Display the version.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

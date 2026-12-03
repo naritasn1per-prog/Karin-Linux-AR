@@ -56,7 +56,7 @@ Display torrent file metadata
 > Query trackers for peer and seeder counts.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > Display version and exit.

@@ -55,7 +55,7 @@ Decrypt data that was encrypted with **additional authenticated data**
 > Global flag selecting the project that owns the key.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -53,7 +53,7 @@ _DATABASE_
 > Execute SQL and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

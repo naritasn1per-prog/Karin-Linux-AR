@@ -55,7 +55,7 @@ _DATABASES_
 > Match pattern in fortunes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

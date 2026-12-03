@@ -46,7 +46,7 @@ _MOUNT_POINT_
 > Force mount.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

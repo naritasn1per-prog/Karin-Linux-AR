@@ -69,7 +69,7 @@ Universal multi-format archive extractor
 > Don't extract nested archives.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

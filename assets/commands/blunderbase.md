@@ -189,7 +189,7 @@ Print the **version**
 > Build an anonymized, separate database for a read-only public demo.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

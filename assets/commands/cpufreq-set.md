@@ -49,7 +49,7 @@ modify CPU frequency scaling settings
 > Also apply the change to every CPU hardware-related to the selected one.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -33,10 +33,10 @@ prints the number of processing units available to the current process
 > Exclude N processors from count.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

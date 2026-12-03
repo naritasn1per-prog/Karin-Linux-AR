@@ -45,7 +45,7 @@ _PACKAGES_
 > Output file name.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-race**
 > Enable race detector.

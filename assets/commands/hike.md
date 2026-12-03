@@ -53,7 +53,7 @@ _command_
 > Show version information
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 

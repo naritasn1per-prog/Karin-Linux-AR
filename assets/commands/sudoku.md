@@ -62,10 +62,10 @@ Terminal-based ncurses Sudoku game (nudoku)
 > PDF paper size, such as a4, letter, legal or WIDTHxHEIGHT[unit] (default: a4)
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v**
-> Display version information
+> يعرض معلومات الإصدار
 
 # IN-GAME CONTROLS
 

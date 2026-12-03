@@ -102,7 +102,7 @@ Modern Python package and project manager built in Rust
 > Increase verbosity.
 
 **-V**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

@@ -93,10 +93,10 @@ Arguments are order-independent: dog recognises a record type by its name, a nam
 > Print the time the response took to arrive.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

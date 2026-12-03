@@ -43,7 +43,7 @@ _JOB_
 > Specify username.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

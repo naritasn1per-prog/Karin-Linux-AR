@@ -106,10 +106,10 @@ TypeScript to JavaScript compiler
 > Print the final resolved configuration instead of compiling
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 **-v**, **--version**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

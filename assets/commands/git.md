@@ -97,7 +97,7 @@ Distributed version control system for tracking code changes
 > Set the path to the working tree.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

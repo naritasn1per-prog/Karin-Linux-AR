@@ -43,13 +43,13 @@ TUI tool for generating and monitoring network packets
 > Debugging mode intended for development.
 
 **version**, **v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--interface** _NAME_
 > Network interface to use (default: `eth0`).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

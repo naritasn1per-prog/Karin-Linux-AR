@@ -83,7 +83,7 @@ Show **hardware** information
 > Show help message
 
 **-v, --version**
-> Show version
+> يعرض الإصدار
 
 **--pmcachedir PATH**, **--pmconfig PATH**, **--pmroot PATH**
 > Set the package manager cache path, config, or root

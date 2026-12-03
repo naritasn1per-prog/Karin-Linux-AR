@@ -45,7 +45,7 @@ manage group membership
 > Apply changes in the specified chroot directory.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

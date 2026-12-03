@@ -84,10 +84,10 @@ system information fetcher written in Rust
 > Show the credits for the built-in ASCII art.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -49,7 +49,7 @@ utility for importing data into Berkeley DB databases
 > Reset log sequence numbers.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 # INPUT FORMAT
 

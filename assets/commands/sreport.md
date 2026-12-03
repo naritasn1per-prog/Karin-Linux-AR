@@ -65,7 +65,7 @@ Show for **specific cluster**
 > Show errors only
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-V, --version**
 > Print version

@@ -56,7 +56,7 @@ controls KDE Connect from the command line
 > Send SMS message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

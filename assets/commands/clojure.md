@@ -73,7 +73,7 @@ official Clojure language launcher
 > Run a REPL.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

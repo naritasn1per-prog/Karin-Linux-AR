@@ -81,7 +81,7 @@ Change **user ID** before processing
 > Print version information
 
 **-h**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

@@ -46,7 +46,7 @@ PHP static analyzer
 > Output format.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

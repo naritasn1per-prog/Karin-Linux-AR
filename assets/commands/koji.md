@@ -56,7 +56,7 @@ Display **version**
 > Execute an arbitrary XML-RPC call
 
 **version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

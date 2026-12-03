@@ -70,7 +70,7 @@ Network diagnostic tool combining traceroute and ping
 > Wide report format (no truncation).
 
 **-j**, **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-x**, **--xml**
 > Output in XML format.

@@ -47,7 +47,7 @@ python tool that identifies hash types by analyzing their length and character
 > Write output to file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Show program version.

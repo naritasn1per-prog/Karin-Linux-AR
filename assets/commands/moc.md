@@ -60,7 +60,7 @@ _FILES_
 > Stop server.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

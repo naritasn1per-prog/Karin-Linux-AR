@@ -49,7 +49,7 @@ _FILE_
 > Encode only (no display).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

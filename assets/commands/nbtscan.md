@@ -38,7 +38,7 @@ _TARGET_
 > IP address or network range.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-h**
 > Human readable output.
@@ -50,7 +50,7 @@ _TARGET_
 > Timeout in seconds.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -30,7 +30,7 @@ Gradle dependency tree viewer
 > Specific configuration to show.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -92,7 +92,7 @@ Execute SQL against CSV, TSV, JSON, Parquet, and Excel files
 > Print the option list and exit.
 
 **-v**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -101,7 +101,7 @@ generates various types of graphs in DOT format
 > Specify the seed for the random number generator.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-?**
 > Print usage information.

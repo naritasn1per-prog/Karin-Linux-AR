@@ -62,7 +62,7 @@ universal database tool and SQL client
 > Clear cached data and start fresh.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

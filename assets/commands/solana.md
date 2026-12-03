@@ -76,7 +76,7 @@ Solana blockchain command-line interface
 > Print help information.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # SUBCOMMANDS
 

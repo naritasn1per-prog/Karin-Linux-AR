@@ -84,7 +84,7 @@ Convert documents between formats via LibreOffice
 > Connection timeout.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

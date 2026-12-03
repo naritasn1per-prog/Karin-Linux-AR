@@ -1,261 +1,261 @@
 # Tips
 
-## Clear and reset the terminal
-To clear the terminal, use the command below or press Ctrl+L on your keyboard.
+## مسح الطرفية وإعادة ضبطها
+لمسح شاشة الطرفية، استخدم الأمر أدناه أو اضغط Ctrl+L على لوحة المفاتيح.
 
 ```[clear](/man/clear)```
 
-If you screw up the screen by e.g. accidentally reading a binary file with cat or less you might reinitialize the terminal with the reset command.
+إذا اضطرب عرض الطرفية، مثلًا بعد قراءة ملف ثنائي عن طريق الخطأ باستخدام cat أو less، فأعد تهيئتها بالأمر reset.
 
 ```[reset](/man/reset)```
 
-## List of recent commands
-Use the history command to list all recent commands.
+## عرض الأوامر الأخيرة
+استخدم الأمر history لعرض الأوامر الأخيرة.
 
 ```[history](/man/history)```
 
-Search command history for query.
+ابحث عن العبارة المطلوبة في سجل الأوامر.
 
 ```[history](/man/history) | [grep](/man/grep) [query]```
 
-Or press Ctrl+R to search and execute commands from the history.
+ويمكنك الضغط على Ctrl+R للبحث في السجل وتشغيل أحد أوامره.
 
-## Close a frozen window/application
-Execute the command and click on the frozen window.
+## إغلاق تطبيق أو نافذة متوقفة عن الاستجابة
+نفّذ الأمر ثم انقر على النافذة المتوقفة عن الاستجابة.
 
 ```[xkill](/man/xkill)```
 
-Or find the process id of an application and kill it.
+ويمكنك العثور على معرّف عملية التطبيق ثم إنهاء العملية.
 
 ```[ps](/man/ps) ax | [grep](/man/grep) firefox```
 ```[processID] ?? S 0:00.22 firefox```
 ```[kill](/man/kill) [processID]```
 
-## Tab Completion
-This might save you a lot of time. If you e.g. want to delete a file with a very long name you can type the first few characters of the name and press TAB to auto complete the name. If there is more than one possibility and you press TAB twice, you get a list of all possibilities.
+## الإكمال بمفتاح Tab
+هذا الاختصار يوفّر الوقت. إذا أردت مثلًا حذف ملف ذي اسم طويل جدًا، فاكتب الأحرف الأولى من اسمه واضغط TAB للإكمال التلقائي. إذا كانت هناك عدة مطابقات، فاضغط TAB مرتين لعرضها جميعًا.
 
-## Temporary aliases
-Save yourself time and create aliases for your most used commands. Aliases are like custom shortcuts.
+## الأسماء المستعارة المؤقتة
+وفّر الوقت بإنشاء أسماء مستعارة للأوامر. يعمل الاسم المستعار مثل اختصار مخصّص.
 
 ```alias [name]="[command]"```
 
-Example: Find out your external IP.
+مثال: معرفة عنوان IP الخارجي.
 
 ```alias publicip="[curl](/man/curl) ifconfig.me"```
 
-## Permanent aliases
-Use aliases between sessions or even distros.
+## الأسماء المستعارة الدائمة
+استخدم الأسماء المستعارة عبر جلسات متعددة أو حتى توزيعات مختلفة.
 
-Find out what shell you have: 
+اعرف الصدفة التي تستخدمها:
 ```[echo](/man/echo) $0```
 
-Bash
+صدفة Bash
 ```[vim](/man/vim) ~/.bashrc```
 
-ZSH
+صدفة ZSH
 ```[vim](/man/vim) ~/.zshrc```
 
-Fish
+صدفة Fish
 ```[vim](/man/vim) ~/.config/fish/config.fish```
 
-Find a place in the file, where you want to keep the aliases. Usually you find them at the end of the file.
+اختر موضعًا في الملف لحفظ الأسماء المستعارة. توجد عادةً في نهاية الملف.
 
 ```alias h="[history](/man/history)"```
 
-## Chain commands
-Automatically execute several commands in a row. Regardless of whether one of the commands fails:
+## تسلسل الأوامر
+نفّذ عدة أوامر تلقائيًا على التوالي، سواء أخفق أحدها أم نجح:
 
 ```command1 ; command2 ; command3```
 
-Separated by double ampersands, the next command is executed only if the previous one was executed successfully.
+عند الفصل بعلامتي العطف، لا يُنفَّذ الأمر التالي إلا إذا نجح الأمر السابق.
 
 ```command1 && command2```
 
-Separated by double pipes, the next command is executed only if the previous one failed.
+عند الفصل بعلامتي الأنبوب، لا يُنفَّذ الأمر التالي إلا إذا أخفق الأمر السابق.
 
 ```command1 || command2```
 
-## Command syntax
-To find out the syntax of a command, it is best to check the manual page:
+## صيغة الأوامر
+لمعرفة صيغة أمر ما، ارجع إلى صفحة الدليل:
 
 ```[man](/man/man) [command]```
 
-If there is no man page on your system, which hardly ever happens, you can check if the command has a help page in the most common way:
+إذا لم تجد صفحة دليل للأمر على نظامك، وهو أمر نادر، فتحقّق من توفر صفحة مساعدة له بالطريقة الشائعة التالية:
 
 ```[command] --help```
 
-A very useful tool that gives you general examples of how to use commands is TLDR.
+تعرض أداة TLDR أمثلة عامة مفيدة على استخدام الأوامر.
 
 ```[tldr](/man/tldr) [command]```
 
-## Cursor navigation
+## تحريك المؤشر
 
 |    |  |
 |------------|--------|
-| **ctrl + u** | Clear everything before the cursor |
-| **ctrl + a** | To beginning of line |
-| **ctrl + e** | To end of line |
-| **ctrl + f** | Forward one character |
-| **ctrl + b** | Back one character |
-| **ctrl + w** | Cut last word |
-| **ctrl + k** | Clear everything after cursor |
-| **ctrl + _** | Undo |
-| **meta + f** | Forward one word |
-| **meta + b** | Back one word |
+| **ctrl + u** | مسح كل ما قبل المؤشر |
+| **ctrl + a** | الانتقال إلى بداية السطر |
+| **ctrl + e** | الانتقال إلى نهاية السطر |
+| **ctrl + f** | التقدّم محرفًا واحدًا |
+| **ctrl + b** | الرجوع محرفًا واحدًا |
+| **ctrl + w** | قصّ الكلمة السابقة |
+| **ctrl + k** | مسح كل ما بعد المؤشر |
+| **ctrl + _** | التراجع |
+| **meta + f** | التقدّم كلمة واحدة |
+| **meta + b** | الرجوع كلمة واحدة |
 
-These are for the default emacs mode.
-There is also a [vim](/man/vim) mode:
+تعمل هذه الاختصارات في وضع emacs الافتراضي.
+ويتوفر أيضًا وضع [vim](/man/vim):
 
 ```bindkey -v```
 
-## Redirection
-You can redirect standard input, output and error by adding these sequences after a command.
+## إعادة التوجيه
+يمكنك إعادة توجيه الإدخال القياسي والإخراج القياسي والأخطاء القياسية بإضافة الرموز التالية بعد الأمر.
 
 |        |                                                                                                                    |
 |--------|--------------------------------------------------------------------------------------------------------------------|
-| **>**  | send output to file (overwriting and destroying whatever is in the file already)                                   |
+| **>**  | يرسل المخرجات إلى ملف ويستبدل محتواه السابق بالكامل                                   |
 | | `[echo](/man/echo) "Write output to file" > example.txt`                                                       |
-| **>>** | append output to file                                                                                              |
+| **>>** | يلحق المخرجات بنهاية الملف                                                                                              |
 | | `[echo](/man/echo) "Append this to file" >> example.txt`                                                       |
-| **<**  | take input from file                                                                                               |
+| **<**  | يأخذ الإدخال من ملف                                                                                               |
 | | `[cowsay](/man/cowsay) < example.txt`                                                                          |
-| **2>** | send error messages to file (overwriting). (This means that errors can be directed separately from normal output.) |
+| **2>** | يرسل رسائل الأخطاء إلى ملف ويستبدل محتواه السابق. ويمكن بذلك توجيه الأخطاء بمعزل عن المخرجات العادية. |
 | | `[rm](/man/rm) -vf folder1 file1 > out.txt 2> err.txt` |
 
-## Special characters in commands
-Shell special characters are interpreted by the shell as soon as it is given the command. For example, if you type ls *.bak, the shell translates *.bak to the list of all files in the current folder whose names end in .bak. The ls command never sees the asterisk. So if you want to search for files which actually have an asterisk in their names, you have to escape the asterisk to stop the shell from interpreting it.
+## المحارف الخاصة في الأوامر
+تفسّر الصدفة المحارف الخاصة فور تلقّي الأمر. إذا كتبت مثلًا ls *.bak فستوسّع الصدفة النمط *.bak إلى قائمة بكل الملفات المطابقة في المجلد الحالي. لا يتلقّى ls علامة النجمة. إذا أردت البحث عن ملفات تحتوي أسماؤها على نجمة فعلية، فعليك تهريبها كي لا تفسّرها الصدفة.
 
 |          |                                                                                                                             |
 |----------|----------------------------------------------------------------------------------------------------------------------------------------|
-| **\\**   | escapes itself and other specials                                                                                                      |
-| **\***   | stands for anything (including nothing)                                                                                                |
+| **\\**   | يمنع تفسير المحرف التالي، سواء كان شرطة مائلة عكسية أو محرفًا خاصًا آخر                                                                                                      |
+| **\***   | يطابق أي سلسلة محارف، بما فيها السلسلة الفارغة                                                                                                |
 |          | `[find](/man/find) ex*.txt`                                                                                                        |
-| **?**    | stands for any single character                                                                                                        |
+| **?**    | يطابق محرفًا واحدًا أيًّا كان                                                                                                        |
 |          | `[find](/man/find) ex?mple.txt`                                                                                                    |
-| **[]**   | encloses patterns for matching a single character                                                                                      |
+| **[]**   | تحيط بمجموعة محارف يمكن أن يطابق النمط أيًّا منها في موضع محرف واحد                                                                                      |
 |          | `[find](/man/find) ex[abc]mple.txt`                                                                                                |
-| **()**   | runs the contents of the parentheses in a sub-shell                                                                                    |
+| **()**   | ينفّذ ما بين القوسين في صدفة فرعية                                                                                    |
 |          | `[pwd](/man/pwd) && ([cd](/man/cd) /etc) && [pwd](/man/pwd)`                                                                       |
-| **;**    | terminates a command pipeline - use it to separate commands on a single line                                                           |
+| **;**    | ينهي سلسلة الأوامر ويُستخدم للفصل بين أوامر على سطر واحد                                                           |
 |          | `[echo](/man/echo) Hi ; [uname](/man/uname)`                                                                                       |
-| **''**   | The contents of the single quotes are passed to the command without any interpretation.                                                |
+| **''**   | يُمرَّر ما بين علامتي الاقتباس المفردتين إلى الأمر دون تفسير                                                |
 |          | `[find](/man/find) '(echo abc)'*`                                                                                                  |
-| **``**   | The contents of the backquotes are run as a command and its output is used as part of this command                                     |
+| **``**   | يُنفَّذ ما بين علامتي الاقتباس الخلفيتين بوصفه أمرًا، وتُدرَج مخرجاته في الأمر الحالي                                     |
 |          | `[echo](/man/echo) \`[uname](/man/uname)\``                                                                                       |
-| **""**   | The contents of the quotes are treated as one argument; any specials inside the quotes, except for $ and \`\`, are left uninterpreted. |
+| **""**   | يُعامل المحتوى بين علامتي الاقتباس المزدوجتين بوصفه معاملًا واحدًا. لا تُفسَّر المحارف الخاصة داخله باستثناء $ و\`\`. |
 |          | `[cd](/man/cd) "untitled folder"`                                                                                                  |
-| **\|**   | Pipes allow you to send the output of a command to another command.                                                                    |
+| **\|**   | يتيح أنبوب الربط تمرير مخرجات أمر إلى أمر آخر                                                                    |
 |          | `[fortune](/man/fortune) \| [cowsay](/man/cowsay)`                                                                                 |
-| **&**    | Run a command in the background.                                                                                                       |
+| **&**    | يشغّل أمرًا في الخلفية                                                                                                       |
 |          | `[cowsay](/man/cowsay) &`                                                                                                          |
-| **&&**   | Only execute the second command if the first one was successful.                                                                       |
+| **&&**   | لا يُنفَّذ الأمر الثاني إلا إذا نجح الأول                                                                       |
 |          | `[ping](/man/ping) localhost -c 1 && [cowsay](/man/cowsay) great`                                                                  |
-| **\|\|** | Only execute the second command if the first one was unsuccessful.                                                                     |
+| **\|\|** | لا يُنفَّذ الأمر الثاني إلا إذا أخفق الأول                                                                     |
 |          | `[ping](/man/ping) "not.reachable" -c 1 \|\| [cowsay](/man/cowsay) sorry`                                                          |
-| **>>**   | These symbols are used for redirection.                                                                                                |
-| **!!**   | Repeat the last command                                                                                                                |
+| **>>**   | يُستخدم هذا الرمز لإعادة التوجيه                                                                                                |
+| **!!**   | يكرّر الأمر الأخير                                                                                                                |
 |          | `[sudo](/man/sudo) !!`                                                                                                             |
-| **!***   | Change the command, keep all arguments                                                                                                 |
+| **!***   | يغيّر الأمر ويحتفظ بجميع المعاملات                                                                                                 |
 |          | `[tail](/man/tail) !*`                                                                                                             |
-| **^**    | Quick history substitution, changing one string to another.                                                                            |
+| **^**    | يستبدل سلسلة نصية بأخرى سريعًا في سجل الأوامر                                                                            |
 |          | `^png^xcf^`                                                                                                                        |
-| **#**    | Turns the line into a comment; the line is not processed in any way.                                                                   |
+| **#**    | يحوّل السطر إلى تعليق فلا تعالجه الصدفة                                                                   |
 |          | `# hint text`                                                                                                                      |
 
-Don't confuse shell special characters with special characters in regular expressions. Regular expressions must be protected from the shell by enclosing them in single quotes.
+تختلف المحارف الخاصة في الصدفة عن المحارف الخاصة في التعبيرات النمطية. احمِ التعبير النمطي من تفسير الصدفة بإحاطته بعلامتي اقتباس مفردتين.
 
-## View file permissions
+## عرض أذونات الملفات
 
 ```[ls](/man/ls) -l [file]```
 
-| Position | Meaning |
+| الموضع | المعنى |
 |----------|---------|
-| 1 | File type: '-' for a regular file, 'd' for a directory, 'l' for a symbolic link. |
-| 2-4 | Owner permissions (rwx) |
-| 5-7 | Group permissions (rwx) |
-| 8-10 | Other permissions (rwx) |
+| 1 | نوع الملف: '-' للملف العادي و'd' للمجلد و'l' للرابط الرمزي. |
+| 2-4 | أذونات المالك (rwx) |
+| 5-7 | أذونات المجموعة (rwx) |
+| 8-10 | أذونات الآخرين (rwx) |
 
-Example: `-rwxr--r--` means the owner has read, write and execute permissions, but the group and others have only read permissions.
+مثال: تعني الأذونات `-rwxr--r--` أن المالك يمكنه القراءة والكتابة والتنفيذ، بينما لا تملك المجموعة والآخرون سوى إذن القراءة.
 
-## Modify file permissions
+## تعديل أذونات الملفات
 
 ```[chmod](/man/chmod) [modification] [file]```
 
-Example: Give the group read and write access to the test.txt file.
+مثال: منح المجموعة إذني القراءة والكتابة على الملف test.txt.
 
 ```[chmod](/man/chmod) g+rw test.txt```
 
-Permission groups:
+فئات المستخدمين:
 
 |       |  |
 |-------|---------|
-| **u** | Owner |
-| **g** | Group |
-| **o** | Other |
+| **u** | المالك |
+| **g** | المجموعة |
+| **o** | الآخرون |
 
-Permission types:
+أنواع الأذونات:
 
 |       |  |
 |-------|---------|
-| **r** | Read |
-| **w** | Write |
-| **x** | Execute |
+| **r** | القراءة |
+| **w** | الكتابة |
+| **x** | التنفيذ |
 
-Operators for the modification command are **+** (plus) and **-** (minus).
+معاملا تعديل الأذونات هما **+** للإضافة و**-** للإزالة.
 
-## Set file permissions via octal notation
-Example: Give the owner read and write permission, the group read permission and no permission to other.
+## ضبط أذونات الملفات بالترقيم الثماني
+مثال: منح المالك إذني القراءة والكتابة، والمجموعة إذن القراءة، والآخرين دون أي أذونات.
 
 ```[chmod](/man/chmod) 640 test.txt```
 
-The first number represents the **owner** permissions, the second the **group** permissions, and the last number the permissions for all other users. Each octal digit is the sum of the enabled read (4), write (2), and execute (1) permission bits.
+يمثّل الرقم الأول أذونات **المالك**، والثاني أذونات **المجموعة**، والأخير أذونات جميع المستخدمين الآخرين. كل رقم ثماني هو مجموع قيم الأذونات المفعّلة: القراءة (4) والكتابة (2) والتنفيذ (1).
 
-| Permission | Value |
+| الإذن | القيمة |
 |------------|--------|
 | r | 4 |
 | w | 2 |
 | x | 1 |
 
-## Running commands in the background
-If a command is taking a long time, you can suspend it with **Ctrl+Z** and then resume it in the background.
+## تشغيل الأوامر في الخلفية
+إذا طال تنفيذ أمر ما، يمكنك تعليقه باستخدام **Ctrl+Z** ثم استئنافه في الخلفية.
 
 ```[bg](/man/bg)```
 
-To bring a background job back to the foreground:
+لإعادة مهمة تعمل في الخلفية إلى المقدّمة:
 
 ```[fg](/man/fg)```
 
-To list all background jobs in the current session:
+لسرد المهام التي تعمل في خلفية الجلسة الحالية:
 
 ```[jobs](/man/jobs)```
 
-If you want a command to keep running even after you log out, use nohup.
+استخدم nohup إذا أردت استمرار تشغيل أمر بعد تسجيل الخروج.
 
 ```[nohup](/man/nohup) [command] &```
 
-For long-running tasks or managing multiple terminal sessions, use tmux. It lets you detach and reattach sessions, so your work survives disconnects.
+استخدم tmux للمهام طويلة التنفيذ أو لإدارة عدة جلسات طرفية. تتيح لك الأداة الانفصال عن الجلسة والاتصال بها مجددًا، كي يستمر عملك حتى عند انقطاع الاتصال.
 
 ```[tmux](/man/tmux) new -s mysession```
 
-Detach from a session with **Ctrl+B** then **D**. Reattach later with:
+انفصل عن الجلسة باستخدام **Ctrl+B** ثم **D**. ويمكنك الاتصال بها مجددًا لاحقًا:
 
 ```[tmux](/man/tmux) attach -t mysession```
 
-## Scheduling tasks with cron
-Edit your user's crontab to schedule recurring tasks.
+## جدولة المهام باستخدام cron
+حرّر ملف crontab الخاص بمستخدمك لجدولة المهام المتكررة.
 
 ```[crontab](/man/crontab) -e```
 
-Each line in the crontab follows a five-field format:
+يتبع كل سطر في ملف crontab صيغة من خمسة حقول زمنية:
 
-| Field | Value |
+| الحقل | القيمة |
 |-------|-------|
-| Minute | 0 - 59 |
-| Hour | 0 - 23 |
-| Day of month | 1 - 31 |
-| Month | 1 - 12 |
-| Day of week | 0 - 7 (0 and 7 are Sunday) |
+| الدقيقة | 0 - 59 |
+| الساعة | 0 - 23 |
+| يوم الشهر | 1 - 31 |
+| الشهر | 1 - 12 |
+| يوم الأسبوع | 0 - 7 (0 و7 يمثّلان الأحد) |
 
-Example: Run a backup script every day at 2 AM.
+مثال: تشغيل سكربت النسخ الاحتياطي يوميًا الساعة 2 صباحًا.
 
 ```0 2 * * * /home/user/backup.sh```

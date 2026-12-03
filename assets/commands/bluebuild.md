@@ -85,10 +85,10 @@ Build custom immutable Linux images
 > Rechunk the image layers for more efficient updates (build command).
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

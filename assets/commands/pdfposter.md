@@ -52,7 +52,7 @@ creates posters from PDF
 > List recognized media and distance names.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

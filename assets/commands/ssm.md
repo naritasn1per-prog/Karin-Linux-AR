@@ -50,10 +50,10 @@ Simple SSH manager for organizing server connections
 > Show a list of commands or help for a command.
 
 **--help**, **-h**
-> Show help.
+> يعرض المساعدة.
 
 **--version**, **-v**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

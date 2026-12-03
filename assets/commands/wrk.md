@@ -56,7 +56,7 @@ Modern HTTP benchmarking tool
 > Socket/request timeout duration.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

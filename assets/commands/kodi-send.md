@@ -65,7 +65,7 @@ sends commands to Kodi media center
 > Specify a custom keymap.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -32,7 +32,7 @@ Generate diagnostic information for reporting Git bugs
 > Short for --suffix.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -49,10 +49,10 @@ Embedded Ruby template processor
 > Print line numbers in output.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

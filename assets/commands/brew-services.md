@@ -71,7 +71,7 @@ Services configured with this command start automatically on user login.
 > Apply to all services
 
 **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--file** _path_
 > Use custom service file

@@ -101,7 +101,7 @@ IT infrastructure monitoring tool
 > Use cached agent data, ignore it, or avoid TCP connections to agents.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

@@ -40,7 +40,7 @@ _destination_port_
 > Connect to the named JACK server.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

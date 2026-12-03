@@ -76,10 +76,10 @@ cryptocurrency trading engine with CLI client
 > Increase logging verbosity.
 
 **-version**
-> Display version.
+> يعرض الإصدار.
 
 **-help**
-> Display help.
+> يعرض المساعدة.
 
 **--rpchost** _HOST:PORT_
 > gRPC host and port (gctcli, default: localhost:9052).

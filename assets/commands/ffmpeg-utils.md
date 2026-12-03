@@ -71,7 +71,7 @@ _INPUT_
 > Count the number of frames per stream (requires decoding, slow).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

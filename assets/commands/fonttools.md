@@ -37,7 +37,7 @@ Subset a TTF to the **Basic Latin** Unicode range
 > Specify output file path
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

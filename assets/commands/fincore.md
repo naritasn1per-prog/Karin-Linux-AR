@@ -73,10 +73,10 @@ Useful for understanding memory usage and cache behavior.
 > Recurse into directories.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # CAVEATS
 

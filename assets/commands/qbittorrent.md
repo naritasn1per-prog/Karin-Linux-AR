@@ -41,7 +41,7 @@ Open-source BitTorrent client with web interface
 > Show version number.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

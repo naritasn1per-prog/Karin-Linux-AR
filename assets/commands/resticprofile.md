@@ -57,7 +57,7 @@ Manage restic backup profiles and schedules
 > Configuration file.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
 > Quiet mode.

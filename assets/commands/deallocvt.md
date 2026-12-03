@@ -37,7 +37,7 @@ _N_
 > Operate on the specified console device (e.g. `/dev/tty1`).
 
 **-V**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > Print usage information and exit.

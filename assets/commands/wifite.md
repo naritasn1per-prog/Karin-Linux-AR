@@ -103,7 +103,7 @@ Automated wireless network security auditing
 > Show more output and commands
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 

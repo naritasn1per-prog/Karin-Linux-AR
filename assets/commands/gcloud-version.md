@@ -30,7 +30,7 @@ displays SDK version information
 > Output format, such as json, yaml, text or value. Available on all gcloud commands.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

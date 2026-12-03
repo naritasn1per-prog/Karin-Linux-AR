@@ -47,7 +47,7 @@ _CONTEXT_
 > Delete context.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

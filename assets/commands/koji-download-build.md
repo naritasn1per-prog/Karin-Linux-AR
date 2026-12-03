@@ -90,7 +90,7 @@ Display **help**
 > Suppress output
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

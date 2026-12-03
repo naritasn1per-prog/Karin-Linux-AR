@@ -67,7 +67,7 @@ _FILES_
 > Recurse into directories.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

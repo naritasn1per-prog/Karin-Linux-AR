@@ -38,7 +38,7 @@ _FILE_
 > Paper size.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

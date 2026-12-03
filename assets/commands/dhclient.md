@@ -44,7 +44,7 @@ _INTERFACE_
 > Run in foreground (debug mode).
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-cf** _FILE_
 > Use specified configuration file.
@@ -62,7 +62,7 @@ _INTERFACE_
 > Use DHCPv6 only.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

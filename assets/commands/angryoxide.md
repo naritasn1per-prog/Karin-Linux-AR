@@ -80,7 +80,7 @@
 > Connect to GPS daemon for wardriving
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

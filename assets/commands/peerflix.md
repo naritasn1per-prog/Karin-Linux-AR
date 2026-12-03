@@ -68,7 +68,7 @@ _TORRENT_
 > Delete files after streaming.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

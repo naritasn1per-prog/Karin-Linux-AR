@@ -32,13 +32,13 @@ removes old WAL archive files no longer needed by standby servers
 > Print the names of files that would be removed (dry run).
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-x**, **--strip-extension** _extension_
 > Strip this extension from filenames before deciding if they should be deleted. Useful for compressed archives (e.g., .gz, .bz2).
 
 **-?**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

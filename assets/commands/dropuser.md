@@ -61,10 +61,10 @@ _USERNAME_
 > Database to connect to in order to issue the command. Defaults to `postgres`.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

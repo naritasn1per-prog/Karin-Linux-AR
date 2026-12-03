@@ -73,10 +73,10 @@ reactive Python notebook that stores notebooks as pure Python files
 > Run in sandbox environment.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

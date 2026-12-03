@@ -36,7 +36,7 @@ The command typically requires root privileges to change ownership to other user
 > Change files and directories recursively
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-c**, **--changes**
 > Report only changes

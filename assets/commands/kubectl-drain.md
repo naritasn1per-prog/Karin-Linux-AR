@@ -53,7 +53,7 @@ _NODE_
 > Pod termination grace.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -72,7 +72,7 @@ Next.js command-line interface
 > Serve **dev** over HTTPS using a self-signed certificate.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
 > Display Next.js version.

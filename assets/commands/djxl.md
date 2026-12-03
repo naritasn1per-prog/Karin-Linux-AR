@@ -56,7 +56,7 @@ _OUTPUT_
 > Output bit depth.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

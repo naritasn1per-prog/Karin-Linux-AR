@@ -45,7 +45,7 @@ PBM to HP ZjStream converter
 > Duplex mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

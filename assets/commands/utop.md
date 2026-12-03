@@ -49,7 +49,7 @@ Enhanced interactive OCaml toplevel REPL
 > Read input from standard input.
 
 **-help**
-> Display help.
+> يعرض المساعدة.
 
 # COMMANDS
 

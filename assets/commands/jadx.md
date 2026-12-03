@@ -53,7 +53,7 @@ _FILE_
 > Thread count.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -59,10 +59,10 @@ automated login to Cisco network devices
 > Set login timeout in seconds.
 
 **-d**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-v**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

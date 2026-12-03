@@ -39,7 +39,7 @@ _NAME_
 > Debug output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

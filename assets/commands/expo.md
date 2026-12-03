@@ -60,7 +60,7 @@ _COMMAND_
 > Authenticate with Expo.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

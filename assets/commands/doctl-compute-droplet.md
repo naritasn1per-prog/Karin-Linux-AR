@@ -130,7 +130,7 @@ manage DigitalOcean Droplet virtual machines
 > Omit the header row from the output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

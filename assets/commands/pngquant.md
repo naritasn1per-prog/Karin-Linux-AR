@@ -73,7 +73,7 @@ Lossy PNG compression via color quantization
 > Set dithering level (0.0-1.0).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-**
 > Read from stdin, write to stdout.

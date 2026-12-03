@@ -53,7 +53,7 @@ _INPUT_
 > Use template.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

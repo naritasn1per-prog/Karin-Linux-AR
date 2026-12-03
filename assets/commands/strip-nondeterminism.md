@@ -43,7 +43,7 @@ Remove non-deterministic data for reproducible builds
 > Show what would change without writing to disk.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

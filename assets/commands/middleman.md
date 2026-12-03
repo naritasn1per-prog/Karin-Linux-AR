@@ -105,7 +105,7 @@ Open an **interactive console** with the app loaded
 > Print instrumentation messages or generate a profiling report.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

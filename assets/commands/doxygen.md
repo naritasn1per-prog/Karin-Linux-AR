@@ -67,7 +67,7 @@ _CONFIGFILE_
 > Show the version and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

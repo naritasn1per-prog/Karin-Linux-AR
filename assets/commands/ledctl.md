@@ -73,10 +73,10 @@ Devices may be given either comma-separated (e.g. **locate=/dev/sda,/dev/sdb**) 
 > Set logging verbosity.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

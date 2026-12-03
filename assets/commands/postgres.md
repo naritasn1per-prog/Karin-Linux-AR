@@ -70,7 +70,7 @@ Run PostgreSQL database server process
 > Describe configuration parameters and exit.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

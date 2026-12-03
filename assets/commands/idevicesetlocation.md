@@ -32,7 +32,7 @@ sets or resets simulated GPS location on iOS devices
 > Enable verbose debug output.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--**
 > Separator before positional coordinates (required when longitude is negative so the leading minus is not parsed as an option).

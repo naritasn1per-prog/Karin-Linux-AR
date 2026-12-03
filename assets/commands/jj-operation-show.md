@@ -68,7 +68,7 @@ _OPERATION_
 > Generate the diff with an external command, or a builtin such as `:git`.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

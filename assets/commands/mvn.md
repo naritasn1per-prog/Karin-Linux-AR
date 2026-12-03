@@ -123,7 +123,7 @@ _PHASES_
 > Use alternate global settings file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -56,7 +56,7 @@ _FILE1_ _FILE2_
 > Print unpairable lines.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

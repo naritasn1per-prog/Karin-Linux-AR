@@ -42,7 +42,7 @@ maxCompute Console
 > User configuration file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

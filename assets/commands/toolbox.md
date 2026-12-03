@@ -45,10 +45,10 @@ Containerized environments for immutable Linux
 > Run a command in a container
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

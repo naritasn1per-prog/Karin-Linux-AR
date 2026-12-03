@@ -70,7 +70,7 @@ synchronizes IMAP mailboxes with local Maildir storage
 > Log file.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

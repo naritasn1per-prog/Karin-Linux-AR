@@ -46,10 +46,10 @@ _LOCATION_
 > Don't follow symlinks.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

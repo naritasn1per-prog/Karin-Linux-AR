@@ -84,7 +84,7 @@ Create new license **template**
 > Detect conflicting license files
 
 **-h, -help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

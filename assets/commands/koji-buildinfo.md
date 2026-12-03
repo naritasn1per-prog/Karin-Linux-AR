@@ -29,7 +29,7 @@ _BuildID_or_NVR_
 > Include changelog information in output
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

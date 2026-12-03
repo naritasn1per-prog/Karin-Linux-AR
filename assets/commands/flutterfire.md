@@ -45,7 +45,7 @@ _COMMAND_
 > Output configuration file path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

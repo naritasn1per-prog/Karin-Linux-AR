@@ -88,7 +88,7 @@ aha supports several output customizations such as forcing a black or pink backg
 > Print version number and exit.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # CAVEATS
 

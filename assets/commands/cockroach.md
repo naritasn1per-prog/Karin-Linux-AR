@@ -108,7 +108,7 @@ The tool supports both secure production deployments with TLS certificates and i
 > Manage web sessions and authentication tokens for the HTTP interface
 
 **version**
-> Show version
+> يعرض الإصدار
 
 **demo**
 > Start temporary demo cluster

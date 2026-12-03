@@ -59,7 +59,7 @@ Unlike `-S`, which resolves names against the sync databases, `-U` operates dire
 > Do not ask for any confirmation.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # CAVEATS
 

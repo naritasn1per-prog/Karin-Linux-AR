@@ -29,7 +29,7 @@ _FILE_
 > Delimited output for spreadsheets.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

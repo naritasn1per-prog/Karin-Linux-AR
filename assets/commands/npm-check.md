@@ -50,7 +50,7 @@ checks for outdated and unused packages
 > Production deps only.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

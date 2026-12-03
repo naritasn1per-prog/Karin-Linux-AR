@@ -53,7 +53,7 @@ _COMMAND_
 > Match specific device.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

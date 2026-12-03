@@ -82,7 +82,7 @@ Static Composer repository generator
 > No interaction.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
 > Quiet output.

@@ -58,10 +58,10 @@ The tool supports a wide range of accelerators: NVIDIA (Kepler and newer, propri
 > Hide header.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # KEYBOARD SHORTCUTS
 

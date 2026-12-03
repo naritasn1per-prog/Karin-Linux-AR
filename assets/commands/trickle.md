@@ -62,10 +62,10 @@ Userspace bandwidth shaper for applications
 > Increase verbosity level. Can be specified multiple times.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

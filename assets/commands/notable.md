@@ -29,10 +29,10 @@ markdown-based note-taking application
 > Import notes.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

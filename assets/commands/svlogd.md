@@ -44,7 +44,7 @@ Runit logging daemon with auto-rotation
 > Prefix lines with ISO 8601 UTC timestamp (YYYY-MM-DDTHH:MM:SS.xxxxx).
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-r** _c_
 > Replace unprintable characters with character c.

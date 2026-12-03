@@ -56,7 +56,7 @@ The stream format is forward-compatible and can be piped directly, saved to a fi
 > Clone source (additional reference for deduplication).
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-q**
 > Quiet mode (no progress).

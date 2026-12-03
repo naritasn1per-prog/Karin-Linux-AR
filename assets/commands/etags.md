@@ -59,7 +59,7 @@ The tool parses source files and creates a TAGS file containing symbol locations
 > Read file names from stdin.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # SUPPORTED LANGUAGES
 

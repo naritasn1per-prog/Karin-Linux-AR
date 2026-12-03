@@ -45,7 +45,7 @@ _ARGS_
 > Stop on failure (non-zero exit).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

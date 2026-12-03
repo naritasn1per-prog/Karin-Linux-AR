@@ -65,7 +65,7 @@ The tool is ubiquitous in scripts, CI/CD pipelines, and system administration.
 > Fetch headers only
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-s**, **--silent**
 > Silent mode

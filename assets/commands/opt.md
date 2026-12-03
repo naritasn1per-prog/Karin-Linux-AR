@@ -46,7 +46,7 @@ _INPUT_
 > Print statistics.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

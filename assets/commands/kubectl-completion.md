@@ -43,7 +43,7 @@ _SHELL_
 > Generate fish completion.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

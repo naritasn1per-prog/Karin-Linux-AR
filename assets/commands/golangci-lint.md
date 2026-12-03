@@ -52,7 +52,7 @@ Fast Go linter aggregator
 > Cache management commands (clean, status).
 
 **version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--enable** _LINTER_
 > Enable a specific linter. Can be specified multiple times.
@@ -88,7 +88,7 @@ Fast Go linter aggregator
 > Number of concurrent linter goroutines. Default: number of CPUs.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

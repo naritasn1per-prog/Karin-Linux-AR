@@ -60,7 +60,7 @@ _module_
 > Show command-line help (via KAboutData / QCommandLineParser).
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

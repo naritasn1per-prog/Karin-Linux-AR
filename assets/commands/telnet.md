@@ -100,7 +100,7 @@ When in telnet command mode (press escape character):
 > Toggle option on/off
 
 **?**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 

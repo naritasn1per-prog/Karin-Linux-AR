@@ -88,7 +88,7 @@ shows a standard balance sheet report
 > Force output format: `txt`, `csv`, `tsv`, `html`, `json`, `fods`, `sql`.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

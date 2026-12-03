@@ -138,7 +138,7 @@ Compute drivers compiled into a typical Linux build include Docker, Podman, Kube
 
 **-V**, **--version**
 
-> Print the version.
+> يطبع الإصدار.
 
 # CONFIGURATION
 

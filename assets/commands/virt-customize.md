@@ -91,7 +91,7 @@ Customize VM disk images offline
 > Read commands from file.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

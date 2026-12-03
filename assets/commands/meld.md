@@ -47,7 +47,7 @@ _FILES_
 > Start in diff mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

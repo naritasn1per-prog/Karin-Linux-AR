@@ -46,7 +46,7 @@ _FILE_
 > Resource path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

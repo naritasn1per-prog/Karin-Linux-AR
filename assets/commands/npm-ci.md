@@ -39,7 +39,7 @@ installs from package-lock
 > Suppress output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

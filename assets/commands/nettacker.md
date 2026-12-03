@@ -129,7 +129,7 @@ automated penetration testing framework
 > Interface language.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

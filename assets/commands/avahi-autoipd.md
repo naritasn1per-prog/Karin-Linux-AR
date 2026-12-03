@@ -71,7 +71,7 @@ Acquire IPv4 link-local addresses automatically
 > Don't modify process name during operation
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v, --version**
 > Show version details

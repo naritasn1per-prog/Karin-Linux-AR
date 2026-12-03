@@ -103,10 +103,10 @@ VirtualBox command-line management interface
 > Supply the settings password as a value or from a file.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

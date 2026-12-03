@@ -52,10 +52,10 @@ _NUMBER_
 > Require an exact name match instead of substring.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

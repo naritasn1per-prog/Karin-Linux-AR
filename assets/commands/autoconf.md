@@ -45,7 +45,7 @@ Autoconf is part of the GNU Build System (autotools), used by thousands of open 
 > Force regeneration
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **--trace=**_macro_
 > Trace macro calls in configure.ac

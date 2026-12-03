@@ -22,7 +22,7 @@ Capture PPPoE packets for debugging
 > Network interface.
 
 **-V**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

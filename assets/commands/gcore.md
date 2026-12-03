@@ -32,7 +32,7 @@ _PID_
 > Dump all threads.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

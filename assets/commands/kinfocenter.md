@@ -26,10 +26,10 @@ Display **version** information
 > List all available KCM (KDE Control Module) modules.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

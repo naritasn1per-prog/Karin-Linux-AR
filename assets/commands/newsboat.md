@@ -66,10 +66,10 @@ terminal RSS/Atom feed reader forked from Newsbeuter
 > Quiet startup.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # KEYBOARD SHORTCUTS
 
@@ -104,7 +104,7 @@ terminal RSS/Atom feed reader forked from Newsbeuter
 > Search.
 
 **?**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

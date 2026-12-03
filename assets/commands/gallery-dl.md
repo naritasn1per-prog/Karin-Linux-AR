@@ -52,7 +52,7 @@ _URLS_
 > Set config option.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

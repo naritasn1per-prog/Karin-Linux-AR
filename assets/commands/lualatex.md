@@ -69,10 +69,10 @@ teX engine that combines LaTeX with the Lua programming language
 > Use specified format file.
 
 **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

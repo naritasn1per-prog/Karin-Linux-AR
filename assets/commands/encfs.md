@@ -47,7 +47,7 @@ The tool is useful for encrypting cloud-synced folders or sensitive directories.
 > Run in foreground.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-i** _minutes_
 > Idle timeout before unmount.

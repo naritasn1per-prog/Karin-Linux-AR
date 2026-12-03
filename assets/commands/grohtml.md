@@ -38,7 +38,7 @@ _FILE_
 > Font directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

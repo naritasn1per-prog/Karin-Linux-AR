@@ -108,7 +108,7 @@ _NAME_
 > Process the directory used in -f recursively.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

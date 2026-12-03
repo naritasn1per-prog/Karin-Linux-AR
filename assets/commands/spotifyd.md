@@ -73,10 +73,10 @@ Lightweight Spotify Connect daemon
 > Spotify password (prefer config file for security).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -25,7 +25,7 @@ display version and build information
 > Show feature version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

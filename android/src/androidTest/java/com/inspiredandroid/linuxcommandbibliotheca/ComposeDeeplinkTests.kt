@@ -72,7 +72,7 @@ class ComposeDeeplinkTests {
         openUrl("https://linuxcommandlibrary.com/basic/usersgroups")
 
         composeTestRule.onNodeWithContentDescription("TopAppBarTitle")
-            .assertTextEquals("Users & Groups")
+            .assertTextEquals("المستخدمون والمجموعات")
     }
 
     @Test

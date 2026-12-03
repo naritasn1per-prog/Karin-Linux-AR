@@ -118,7 +118,7 @@ _effect_
 
 **-v**, **--version**
 
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--print-completion** _bash|zsh|powershell_
 

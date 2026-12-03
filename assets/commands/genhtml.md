@@ -45,7 +45,7 @@ _TRACEFILE_
 > Include coverage legend.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

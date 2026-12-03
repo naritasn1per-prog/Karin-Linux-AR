@@ -46,7 +46,7 @@ Display **help**
 > Disconnect ports instead of connecting
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

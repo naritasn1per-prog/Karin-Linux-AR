@@ -26,7 +26,7 @@ sets system paper size
 > Set paper size.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

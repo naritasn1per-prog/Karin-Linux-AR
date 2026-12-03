@@ -53,7 +53,7 @@ creates or updates Kubernetes resources
 > Target namespace.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

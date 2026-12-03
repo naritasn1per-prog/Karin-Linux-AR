@@ -85,7 +85,7 @@ command-line client for MariaDB database server
 > Prevent accidental large updates.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

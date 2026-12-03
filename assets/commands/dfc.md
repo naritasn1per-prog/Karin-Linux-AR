@@ -61,7 +61,7 @@ disk usage display with color-coded graphs
 > Override auto-adjust behavior by forcing information to be displayed.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-i**
 > Show information about inodes instead of disk space.

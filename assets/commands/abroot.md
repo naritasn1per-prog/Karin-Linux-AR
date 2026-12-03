@@ -72,7 +72,7 @@ This approach allows safe system updates where changes can be rolled back if iss
 > Display current system status
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

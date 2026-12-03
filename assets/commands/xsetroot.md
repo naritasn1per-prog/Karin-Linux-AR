@@ -78,10 +78,10 @@ Set X root window appearance
 > X server to connect to.
 
 **-help**
-> Display help.
+> يعرض المساعدة.
 
 **-version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

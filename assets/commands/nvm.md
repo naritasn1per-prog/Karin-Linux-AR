@@ -53,7 +53,7 @@ node Version Manager
 > Remove version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

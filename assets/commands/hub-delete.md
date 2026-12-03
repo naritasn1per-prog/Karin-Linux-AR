@@ -29,7 +29,7 @@ deletes a GitHub repository
 > Skip the confirmation prompt and immediately delete the repository.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

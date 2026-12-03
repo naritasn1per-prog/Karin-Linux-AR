@@ -69,7 +69,7 @@ Capture and **open** in program
 > Show the saved file in the file manager
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--supported-formats**
 > List supported image formats (depends on installed pixbuf loaders)

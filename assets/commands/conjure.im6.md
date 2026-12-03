@@ -55,7 +55,7 @@ ImageMagick MSL script interpreter
 > Enable verbose output during execution.
 
 **-version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

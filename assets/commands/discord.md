@@ -49,7 +49,7 @@ voice, video, and text communication platform
 > Use specified proxy server.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

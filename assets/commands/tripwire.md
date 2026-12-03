@@ -62,7 +62,7 @@ Host-based filesystem integrity monitoring
 > Specify configuration file location.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-s**, **--silent**
 > Suppress output except errors.

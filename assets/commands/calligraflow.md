@@ -28,7 +28,7 @@ Diagramming and flowcharting application
 > Show author information.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

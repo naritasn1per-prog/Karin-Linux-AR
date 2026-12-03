@@ -46,7 +46,7 @@ downloads course materials from TU Berlin's ISIS/Moodle platform
 > Show configuration.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

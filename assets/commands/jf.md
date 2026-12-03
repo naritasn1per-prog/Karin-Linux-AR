@@ -67,7 +67,7 @@ JFrog CLI for interacting with JFrog platform services
 > Server ID from configured servers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

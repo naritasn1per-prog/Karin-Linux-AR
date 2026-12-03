@@ -22,10 +22,10 @@ Strip custom sections from WebAssembly files
 > Output to specified file instead of modifying in place.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

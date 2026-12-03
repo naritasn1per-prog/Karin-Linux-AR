@@ -61,7 +61,7 @@ _DATA_
 > JSON data.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-o**, **--output** _FILE_
 > Output file.
@@ -91,7 +91,7 @@ _DATA_
 > Follow HTTP redirects.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

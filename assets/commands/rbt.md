@@ -75,7 +75,7 @@ Command-line client for Review Board code review
 > Enable debug output
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

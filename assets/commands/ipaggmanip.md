@@ -95,7 +95,7 @@ Manipulate IP address aggregate files created by ipaggcreate
 > Keep labels present in exactly one file.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
 > Print usage information.

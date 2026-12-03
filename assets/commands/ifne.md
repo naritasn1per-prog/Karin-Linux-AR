@@ -36,7 +36,7 @@ _ARGS_
 > Run if NO input.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

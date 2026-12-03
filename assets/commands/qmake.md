@@ -81,7 +81,7 @@ Generate build files for Qt projects
 > Enable debug output. Multiple -d flags increase verbosity.
 
 **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-Wall**, **-Wnone**, **-Wparser**, **-Wlogic**
 > Control qmake warning levels.

@@ -29,10 +29,10 @@ _NOTEBOOK_
 > Open specific page.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

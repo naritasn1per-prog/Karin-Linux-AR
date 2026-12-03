@@ -75,13 +75,13 @@ command-line interface for ModemManager, a DBus-powered daemon that provides
 > Scan for new modems
 
 **--output-json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--output-keyvalue**
 > Output as key-value pairs
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # DESCRIPTION
 

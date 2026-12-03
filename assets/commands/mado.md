@@ -58,7 +58,7 @@ Print violations like **mdl**
 > Help. **mado** with no subcommand does the same.
 
 **-V**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

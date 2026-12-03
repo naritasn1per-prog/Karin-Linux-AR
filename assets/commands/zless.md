@@ -60,7 +60,7 @@ All parameters and commands available in **less** are also available in zless, i
 > Quit.
 
 **h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -32,7 +32,7 @@ _FILES_
 > Don't allow newlines in delimiters.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

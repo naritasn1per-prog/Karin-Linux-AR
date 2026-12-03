@@ -50,7 +50,7 @@ View remote virtual machine displays
 > Use the SPICE controller to initialize the connection.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
 > Display version number.

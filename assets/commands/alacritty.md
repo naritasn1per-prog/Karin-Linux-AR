@@ -73,7 +73,7 @@ Configuration is done through a TOML or YAML file (depending on version), suppor
 > Path for the IPC socket creation.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-q**, **-v**
 > Decrease (**-q**, **-qq**) or increase (**-v**, **-vv**, **-vvv**) verbosity.

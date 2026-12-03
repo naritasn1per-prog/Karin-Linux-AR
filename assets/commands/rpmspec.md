@@ -63,7 +63,7 @@ Query with **macro definitions**
 > Set target platform for the query.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

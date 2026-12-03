@@ -76,7 +76,7 @@ Run **without saving** settings or chats for this session
 > Do not save chats for this session.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

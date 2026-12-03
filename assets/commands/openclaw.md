@@ -87,10 +87,10 @@ open-source autonomous AI agent that runs locally or on private servers
 > Enable verbose logging output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

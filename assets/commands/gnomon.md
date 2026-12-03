@@ -50,7 +50,7 @@ Prepend timestamps to command output
 > Threshold in seconds for medium (yellow) time coloring. Default: **0.5**.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

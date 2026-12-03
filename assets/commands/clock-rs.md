@@ -77,7 +77,7 @@ Quit when the timer **reaches zero**
 > Exit when the timer finishes.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

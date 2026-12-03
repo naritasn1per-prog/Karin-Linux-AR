@@ -39,10 +39,10 @@ Encrypt or decrypt ZIP archives
 > Temp file path.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -65,7 +65,7 @@ DocBook Authoring and Publishing Suite
 > Generate single-page HTML.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

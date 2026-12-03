@@ -35,7 +35,7 @@ Run a **specified command** inside the bottle
 > Run as specified user (default: current user)
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # CONFIGURATION
 

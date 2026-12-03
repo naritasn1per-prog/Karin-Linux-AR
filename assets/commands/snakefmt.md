@@ -48,7 +48,7 @@ Opinionated code formatter for Snakemake workflow files
 > Max line length.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--include** _PATTERN_
 > Regular expression for files to include when formatting directories.

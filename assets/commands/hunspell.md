@@ -85,7 +85,7 @@ _FILES_
 > Print version number.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -62,7 +62,7 @@ Pretty fancy and modern terminal file manager
 > Print debug information.
 
 **--version**, **-v**
-> Print version.
+> يطبع الإصدار.
 
 **path-list**, **pl**
 > Print paths to configuration, hotkeys, log, and data directories.

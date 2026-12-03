@@ -53,7 +53,7 @@ launches PhpStorm IDE
 > Run code inspection.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

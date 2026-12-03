@@ -53,7 +53,7 @@ _ARGS_
 > Optimize bytecode.
 
 **-V**
-> Show version.
+> يعرض الإصدار.
 
 **-u**
 > Unbuffered output.

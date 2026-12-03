@@ -61,10 +61,10 @@ CLI/TUI for launching VS Code dev containers
 > Decrease logging verbosity.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

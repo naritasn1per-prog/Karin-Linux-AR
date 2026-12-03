@@ -66,7 +66,7 @@ creates and uses PAR2 files for data recovery
 > Quiet mode.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--**
 > End of options.

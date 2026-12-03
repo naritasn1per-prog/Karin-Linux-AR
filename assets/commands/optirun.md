@@ -43,7 +43,7 @@ bumblebee project's tool for running applications on NVIDIA Optimus laptops
 > Check bumblebee status.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**
 > Quiet mode.

@@ -97,7 +97,7 @@ Servers can be stored in a global or repository-scoped configuration with authen
 > Output format (global option, default **text**)
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-d**, **--debug**
 > Enable debug logging

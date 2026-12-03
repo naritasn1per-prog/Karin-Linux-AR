@@ -98,7 +98,7 @@ privacy-focused VS Code without Microsoft telemetry
 > Print verbose output.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
 > Show help information.

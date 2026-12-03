@@ -40,7 +40,7 @@ Browser exploitation framework for penetration testing
 > Port number to listen on (default: 3000)
 
 **-v**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-h**, **--help**
 > Display help and available options. On first run, BeEF prompts to set a password if default credentials are detected.

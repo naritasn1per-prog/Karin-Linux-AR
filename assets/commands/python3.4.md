@@ -48,7 +48,7 @@ Python 3.4 interpreter with asyncio and pathlib
 > Verbose imports.
 
 **-V**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

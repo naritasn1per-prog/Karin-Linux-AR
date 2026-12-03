@@ -42,10 +42,10 @@ Lightweight terminal RSS feed reader
 > Always display the cursor on screen.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBINDINGS
 

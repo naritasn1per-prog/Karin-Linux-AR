@@ -53,7 +53,7 @@ _COMMAND_
 > Deploy application.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

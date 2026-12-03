@@ -50,7 +50,7 @@ Terminal weather forecast with ASCII art
 > Set location for forecast.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

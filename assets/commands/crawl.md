@@ -62,7 +62,7 @@ roguelike dungeon exploration game
 > Directory for morgue files.
 
 **-version**
-> Display version.
+> يعرض الإصدار.
 
 # PREVIEW
 

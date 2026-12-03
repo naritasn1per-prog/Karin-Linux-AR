@@ -49,10 +49,10 @@ Open with specific **window size**
 > Only create windows for explicitly specified URIs
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

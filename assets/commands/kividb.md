@@ -128,7 +128,7 @@ Redis-compatible in-memory store with built-in full-text and vector search
 > Print the full flag list.
 
 **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

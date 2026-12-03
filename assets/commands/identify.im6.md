@@ -39,7 +39,7 @@ _FILES_
 > Quick identification.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

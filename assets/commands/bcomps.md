@@ -56,7 +56,7 @@ The tool is part of the Graphviz graph visualization suite and works with DOT la
 > Write each root graph to different file derived from outfile
 
 **-?**
-> Display help information
+> يعرض معلومات المساعدة
 
 # OUTPUT FORMAT
 

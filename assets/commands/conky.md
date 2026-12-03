@@ -69,7 +69,7 @@ lightweight system monitor
 > Set Y position
 
 **-v, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CONFIGURATION
 

@@ -29,7 +29,7 @@ terminal 15-puzzle game
 > Don't ask for replay after solving the puzzle.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

@@ -86,13 +86,13 @@ Grafana plugin and administration manager
 > Skip TLS verification when downloading plugins.
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-v**, **--version**
 > Show the CLI version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

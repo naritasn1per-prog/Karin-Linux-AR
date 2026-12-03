@@ -46,7 +46,7 @@ Go documentation web server
 > Set the Go root directory (default: `$GOROOT`).
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-timestamps**
 > Show timestamps with directory listings (default: true).

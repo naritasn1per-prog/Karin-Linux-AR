@@ -36,10 +36,10 @@ Measure internet connection speed
 > Detailed output.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

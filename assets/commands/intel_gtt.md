@@ -29,7 +29,7 @@ displays the Graphics Translation Table for Intel GPUs
 > Show specific address range.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -51,7 +51,7 @@ Generate documentation from reStructuredText
 > Warnings as errors.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-D** _KEY=VALUE_
 > Override config.

@@ -51,7 +51,7 @@ Compute and report repository size metrics
 > List the references being processed
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

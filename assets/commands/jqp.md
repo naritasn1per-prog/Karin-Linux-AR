@@ -43,10 +43,10 @@ TUI playground to experiment with jq
 > Path to config file (default: **$HOME/.jqp.yaml**).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

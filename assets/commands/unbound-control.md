@@ -90,7 +90,7 @@ Remote control interface for Unbound DNS resolver
 > Quiet mode.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

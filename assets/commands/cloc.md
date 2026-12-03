@@ -67,7 +67,7 @@ Written in Perl with no external module dependencies, cloc is easy to install an
 > Output in CSV format
 
 **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--sql**=_file_
 > Output as SQL insert statements

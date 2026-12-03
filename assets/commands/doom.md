@@ -56,7 +56,7 @@ _COMMAND_
 > Remove orphaned packages.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

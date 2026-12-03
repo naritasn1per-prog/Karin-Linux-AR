@@ -65,7 +65,7 @@ next-generation Android resource compiler and packager
 > Specify the AndroidManifest.xml file during linking.
 
 **-v**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--help**
 > Display help for a specific command.

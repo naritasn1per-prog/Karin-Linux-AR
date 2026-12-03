@@ -91,7 +91,7 @@ displays network connections, routing tables, interface statistics, masquerade
 > Include networking timer information
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-W**, **--wide**
 > Don't truncate IP addresses

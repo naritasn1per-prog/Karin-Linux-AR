@@ -50,7 +50,7 @@ _PATH_
 > Interface to bind.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

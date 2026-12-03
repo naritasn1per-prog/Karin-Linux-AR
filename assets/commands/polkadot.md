@@ -77,10 +77,10 @@ Polkadot blockchain node
 > Export the chain specification.
 
 **--help**, **-h**
-> Display help.
+> يعرض المساعدة.
 
 **--version**, **-V**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

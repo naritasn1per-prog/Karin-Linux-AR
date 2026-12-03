@@ -49,7 +49,7 @@ _REVISION-RANGE_
 > Group by field.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

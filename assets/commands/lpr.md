@@ -53,7 +53,7 @@ _FILES_
 > Printer option.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -37,7 +37,7 @@ AI-powered terminal coding agent using xAI's API
 # PARAMETERS
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-d**, **--directory** _path_
 > Set working directory for the session.

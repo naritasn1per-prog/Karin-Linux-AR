@@ -36,7 +36,7 @@ _FILES_
 > Show version only.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

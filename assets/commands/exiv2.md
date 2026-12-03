@@ -63,7 +63,7 @@ _FILES_
 > Extract thumbnail.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

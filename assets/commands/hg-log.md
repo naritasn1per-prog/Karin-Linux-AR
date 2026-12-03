@@ -117,7 +117,7 @@ _FILE_
 > Show full descriptions and file lists.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

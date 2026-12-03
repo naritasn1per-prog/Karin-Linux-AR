@@ -67,7 +67,7 @@ List with specific **encoding**
 > User password for encrypted PDF
 
 **-v**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h, --help**
 > Display usage information

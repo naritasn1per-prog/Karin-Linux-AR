@@ -39,7 +39,7 @@ WiFi security auditing tool using social engineering
 > Enable debug mode.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

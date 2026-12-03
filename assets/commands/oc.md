@@ -53,7 +53,7 @@ openShift CLI
 > Execute in pod.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

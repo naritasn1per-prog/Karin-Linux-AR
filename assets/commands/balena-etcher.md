@@ -49,7 +49,7 @@ Etcher automatically detects removable drives and prevents accidental selection 
 > Unmount drives before flashing.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
 > Show version number.

@@ -43,10 +43,10 @@ Modern API client that lives in your terminal
 > Import a Postman v2.1 collection into a Posting collection.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

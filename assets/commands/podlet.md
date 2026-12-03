@@ -107,10 +107,10 @@ Target a **specific Podman Quadlet version**
 > Do not start container units automatically with their associated pod.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

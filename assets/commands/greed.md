@@ -22,7 +22,7 @@ Terminal number-eating puzzle game
 > Show high score list.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

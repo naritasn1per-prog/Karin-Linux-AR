@@ -46,7 +46,7 @@ Display **help**
 > Options passed to template (-d distro, -r release, -a arch)
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

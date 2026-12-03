@@ -84,10 +84,10 @@ A real-time software MIDI synthesizer using SoundFont 2
 > Size of each audio buffer in frames.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

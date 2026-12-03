@@ -40,10 +40,10 @@ Display **version**
 > Start in specific mode: basic, advanced, financial, programming.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

@@ -60,7 +60,7 @@ Web reconnaissance and OSINT framework
 > Use accessible output where available
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # CONSOLE COMMANDS
 

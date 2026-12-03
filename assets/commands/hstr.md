@@ -52,7 +52,7 @@ The tool integrates with bash and zsh, replacing or augmenting Ctrl+R with a mor
 > Show zsh configuration for integration.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # ENVIRONMENT
 

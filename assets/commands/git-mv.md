@@ -50,7 +50,7 @@ _DESTINATION_
 > Report moved files.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -59,7 +59,7 @@ Cancel a specific **array task**
 > Confirm each cancellation
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # DESCRIPTION
 

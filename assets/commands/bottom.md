@@ -75,7 +75,7 @@ Cross-platform graphical system and process monitor
 > Show help information.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

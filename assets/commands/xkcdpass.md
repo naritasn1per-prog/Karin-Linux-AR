@@ -69,7 +69,7 @@ Generate memorable XKCD-style passphrases
 > Interactive mode.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

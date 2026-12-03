@@ -40,7 +40,7 @@ installed packages viewer
 > List revision history.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 # CONFIGURATION
 

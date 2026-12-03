@@ -28,7 +28,7 @@ _FILES_
 > Name for the generated graph. Subsequent graphs get an appended integer.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-?**
 > Display usage information and exit.

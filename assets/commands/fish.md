@@ -52,7 +52,7 @@ _FILE_
 > Output profiling data.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

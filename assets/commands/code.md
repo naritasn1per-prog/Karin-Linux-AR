@@ -76,10 +76,10 @@ Visual Studio Code editor launcher
 > Specify the directory for user data.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

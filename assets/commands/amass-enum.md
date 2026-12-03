@@ -67,7 +67,7 @@ This is the primary command for subdomain discovery, offering extensive configur
 > Output file for discovered names
 
 **-json** _file_
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-config** _file_
 > Configuration file with API keys and settings

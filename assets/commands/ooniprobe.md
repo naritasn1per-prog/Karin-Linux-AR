@@ -44,7 +44,7 @@ detects internet censorship and network interference
 > Upload pending results.
 
 **version**
-> Show version.
+> يعرض الإصدار.
 
 **--config** _FILE_
 > Configuration file.
@@ -53,7 +53,7 @@ detects internet censorship and network interference
 > Non-interactive mode.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # TEST CATEGORIES
 

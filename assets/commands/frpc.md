@@ -46,10 +46,10 @@ _COMMAND_
 > Show proxy status.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

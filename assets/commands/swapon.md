@@ -69,7 +69,7 @@ Show swap **summary**
 > Use alternative fstab file
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # CAVEATS
 

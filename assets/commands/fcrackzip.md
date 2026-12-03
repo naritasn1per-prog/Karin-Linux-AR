@@ -59,7 +59,7 @@ Security research and recovery tool for forgotten passwords.
 > Use unzip to verify
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-B, --benchmark**
 > Performance benchmark

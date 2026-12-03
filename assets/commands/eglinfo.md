@@ -51,7 +51,7 @@ Useful for debugging graphics issues and verifying GPU driver configuration.
 > Display information for a specific platform (x11, wayland, gbm, surfaceless, android).
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

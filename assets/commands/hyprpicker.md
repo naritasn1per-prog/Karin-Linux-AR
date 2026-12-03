@@ -52,7 +52,7 @@ Store picked color in a **shell variable**
 > Disable fractional scaling support
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

@@ -34,7 +34,7 @@ The bundle includes package lists, aptitude settings, and resolver state.
 > Display the list of files and directories that would be included without creating the bundle.
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CAVEATS
 

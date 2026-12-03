@@ -84,7 +84,7 @@ shorthand for codespaces management
 > Repository for new codespace.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

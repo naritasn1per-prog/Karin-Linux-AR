@@ -23,7 +23,7 @@ debhelper addon for NumPy ABI dependencies
 # PARAMETERS
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-p** _PACKAGE_, **--package** _PACKAGE_
 > Process specified package only.

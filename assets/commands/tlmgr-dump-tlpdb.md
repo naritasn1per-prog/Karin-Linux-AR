@@ -33,7 +33,7 @@ Dump TeX Live package database
 > Dump remote repository database.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

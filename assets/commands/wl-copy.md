@@ -63,10 +63,10 @@ Set a specific **MIME type**
 > Hint that content is sensitive (e.g., passwords); clipboard managers may avoid persisting it in history
 
 **-v**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

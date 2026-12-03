@@ -40,7 +40,7 @@ FUSE filesystem driver for MTP devices
 > Print help and exit.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-o** _options_
 > Comma-separated mount options. SIMPLE-MTPFS-specific options include **enable-move** (allows move operations, which can be slow). Standard FUSE options such as **allow_other**, **allow_root**, **default_permissions**, **uid=**, **gid=**, and **umask=** are also supported.

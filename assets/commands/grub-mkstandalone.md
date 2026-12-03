@@ -63,7 +63,7 @@ Show **help**
 > Show the full option list and exit.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 _SOURCE_
 > A file to place in the memdisk, written as a graft point: the path inside the image, an equals sign, and the file to embed. Example: **boot/grub/grub.cfg=./grub.cfg**.

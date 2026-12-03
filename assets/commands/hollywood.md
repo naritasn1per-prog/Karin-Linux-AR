@@ -33,7 +33,7 @@ Display **help**
 > Disable the theme song.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

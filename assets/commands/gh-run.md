@@ -58,7 +58,7 @@ Manage GitHub Actions workflow runs
 > Only rerun failed jobs.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

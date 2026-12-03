@@ -65,7 +65,7 @@ Manage YugabyteDB distributed SQL clusters
 > Gather logs for troubleshooting.
 
 **version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # YUGABYTED OPTIONS
 

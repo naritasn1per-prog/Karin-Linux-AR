@@ -78,7 +78,7 @@ _COMMAND_
 > Pass variables as JSON.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

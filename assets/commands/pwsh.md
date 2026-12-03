@@ -91,7 +91,7 @@ Cross-platform PowerShell shell
 > Present an interactive prompt. Inverse of -NonInteractive.
 
 **-Version** | **-v**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

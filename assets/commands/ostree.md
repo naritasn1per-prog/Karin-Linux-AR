@@ -118,7 +118,7 @@ Show the **deployments** on an OSTree-based system
 > Path to the repository
 
 **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--version**
 > Print version and exit

@@ -75,7 +75,7 @@ The tool provides over 50 predefined box styles with customization options.
 > Print usage information.
 
 **-v**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # POPULAR DESIGNS
 

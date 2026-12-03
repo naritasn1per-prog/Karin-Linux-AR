@@ -22,7 +22,7 @@ displays the IBM Cloud CLI version
 > Show all version info.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

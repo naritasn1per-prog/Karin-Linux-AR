@@ -66,7 +66,7 @@ _TARGET_
 > Write a workflow that runs **gh-profiler --concise** on new pull requests and issues.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

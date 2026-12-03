@@ -70,7 +70,7 @@ _COMMAND_
 > Show server status variables.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -40,10 +40,10 @@ Show major/minor numbers for a **block device**
 > Output major/minor numbers for a block device
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-V, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

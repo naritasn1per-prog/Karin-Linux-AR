@@ -22,7 +22,7 @@ prints the local or global prefix path
 > Global prefix.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

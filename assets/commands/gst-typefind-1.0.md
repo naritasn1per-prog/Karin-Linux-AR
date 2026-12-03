@@ -41,7 +41,7 @@ Print media type of file
 > Set both GStreamer info and debugging flags simultaneously.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

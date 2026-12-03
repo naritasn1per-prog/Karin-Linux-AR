@@ -61,10 +61,10 @@ renames files using Perl regular expressions
 > Expression (can use multiple).
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

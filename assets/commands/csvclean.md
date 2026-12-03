@@ -121,7 +121,7 @@ _FILE_
 > Print detailed tracebacks when errors occur.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

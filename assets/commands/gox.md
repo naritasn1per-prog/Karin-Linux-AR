@@ -67,7 +67,7 @@ _PACKAGES_
 > Module download mode passed to `go build`.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

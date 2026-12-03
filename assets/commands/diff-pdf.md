@@ -55,7 +55,7 @@ visual PDF comparison tool
 > In the output PDF, skip pages that are identical.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

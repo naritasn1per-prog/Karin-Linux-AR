@@ -26,10 +26,10 @@ networkManager system tray applet
 > Use indicator (appindicator) style.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

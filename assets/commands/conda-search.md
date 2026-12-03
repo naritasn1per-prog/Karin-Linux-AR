@@ -43,7 +43,7 @@ package repository searcher
 > Do not search default or .condarc channels; only search specified channels.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-v**, **--verbose**
 > Use once for info, twice for debug, three times for trace.

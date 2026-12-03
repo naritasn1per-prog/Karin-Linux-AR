@@ -39,7 +39,7 @@ was an AI-powered code completion engine
 > Install editor plugin.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

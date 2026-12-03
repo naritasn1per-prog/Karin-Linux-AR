@@ -64,7 +64,7 @@ Output includes overall statistics, per-device breakdowns, and optional detailed
 > Write block number data.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**
 > Version information.

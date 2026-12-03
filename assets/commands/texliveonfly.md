@@ -39,7 +39,7 @@ Auto-install missing LaTeX packages
 > Console output only.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

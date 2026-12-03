@@ -49,7 +49,7 @@ _COMMAND_
 > Show available templates.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -59,7 +59,7 @@ merges vector datasets
 > Name for the merged output layer (used with -single).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

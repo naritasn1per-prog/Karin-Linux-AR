@@ -52,7 +52,7 @@ Remove untracked files from working tree
 > Exclude pattern.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

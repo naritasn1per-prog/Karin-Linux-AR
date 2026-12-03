@@ -59,7 +59,7 @@ Cross-platform audio recording/playback CLI tool with TUI
 > Display help information and exit.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

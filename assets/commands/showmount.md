@@ -43,7 +43,7 @@ Query NFS server export information
 > Suppress headers.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -106,7 +106,7 @@ automated CD ripper and encoder
 > Show version information
 
 **-h**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

@@ -48,7 +48,7 @@ _FILE_
 > Broken flag for compatibility.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

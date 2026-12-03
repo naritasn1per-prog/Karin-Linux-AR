@@ -66,7 +66,7 @@ _FILE_
 > Compile and run unit tests.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -76,10 +76,10 @@ command-line interface for OpenAI language models
 > List available models.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

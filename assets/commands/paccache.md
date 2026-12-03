@@ -85,10 +85,10 @@ cache cleaning utility for pacman, the Arch Linux package manager
 > Use null delimiters for candidate names (only with -v and -vv).
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

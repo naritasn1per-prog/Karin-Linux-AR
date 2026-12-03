@@ -82,10 +82,10 @@ voxel game engine and sandbox game
 > Migrate world to different backend.
 
 **--version**
-> Print version.
+> يطبع الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

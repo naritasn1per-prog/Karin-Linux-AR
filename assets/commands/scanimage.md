@@ -78,7 +78,7 @@ Scan a specific **area**
 > Show progress during scan
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-A, --all-options**
 > List all available options for the device

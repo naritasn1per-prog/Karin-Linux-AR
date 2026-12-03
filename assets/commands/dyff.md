@@ -51,10 +51,10 @@ YAML/JSON diff tool for configuration files
 > Disable table output styling
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -74,7 +74,7 @@ The tool is particularly useful for comparing Kubernetes manifests, configuratio
 > Parse and validate YAML file
 
 **version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

@@ -22,7 +22,7 @@ _query_
 > Search query.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--channel** _channel_
 > Nixpkgs channel.

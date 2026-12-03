@@ -35,7 +35,7 @@ _capability_
 > Display usage information and exit.
 
 **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

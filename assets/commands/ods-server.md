@@ -46,10 +46,10 @@ openDNSSEC signer engine daemon
 > Increase verbosity.
 
 **-V**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

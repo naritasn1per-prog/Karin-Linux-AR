@@ -55,7 +55,7 @@ Robust Auto-Update Controller for embedded Linux
 > Mount-point prefix for bundles (default _/mnt/rauc_).
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-h**, **--help**
 > Print usage information.

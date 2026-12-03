@@ -69,10 +69,10 @@ Secure file transfer with human-readable codes
 > Don't show progress bar during transfer.
 
 **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

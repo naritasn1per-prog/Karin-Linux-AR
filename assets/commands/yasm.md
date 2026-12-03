@@ -96,10 +96,10 @@ Modular x86 and AMD64 assembler
 > Treat all sized operands as strict.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

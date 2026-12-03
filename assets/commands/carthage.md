@@ -65,7 +65,7 @@ Since version 0.37.0, Carthage supports building XCFrameworks, which bundle bina
 > Copy frameworks to app bundle
 
 **version**
-> Show version
+> يعرض الإصدار
 
 # PARAMETERS
 

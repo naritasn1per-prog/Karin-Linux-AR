@@ -46,7 +46,7 @@ _PACKAGE-SPEC_
 > Include root project in addition to workspaces.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -97,7 +97,7 @@ The workflow typically involves initializing a project with `cdk init`, writing 
 > Output directory for synthesized templates
 
 **--verbose**, **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CONFIGURATION
 
