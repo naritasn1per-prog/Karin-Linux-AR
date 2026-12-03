@@ -1,0 +1,19 @@
+{
+  "absolute path": "مسار مطلق",
+  "background process": "عملية في الخلفية",
+  "command line": "سطر الأوامر",
+  "configuration file": "ملف الإعدادات",
+  "current directory": "المجلد الحالي",
+  "environment variable": "متغير البيئة",
+  "exit status": "حالة الخروج",
+  "file permissions": "أذونات الملفات",
+  "filesystem": "نظام الملفات",
+  "package manager": "مدير الحزم",
+  "relative path": "مسار نسبي",
+  "shell script": "سكربت صدفة",
+  "standard error": "الأخطاء القياسية",
+  "standard input": "الإدخال القياسي",
+  "standard output": "الإخراج القياسي",
+  "symbolic link": "رابط رمزي",
+  "working directory": "مجلد العمل"
+}

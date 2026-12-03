@@ -1,14 +1,14 @@
 # TAGLINE
 
-Remove jobs from the at queue
+يحذف المهام من طابور at
 
 # TLDR
 
-**Remove** scheduled job
+**حذف** مهمة مجدولة
 
 ```atrm [job_number]```
 
-Remove **multiple** jobs
+حذف **عدة** مهام
 
 ```atrm [1] [2] [3]```
 
@@ -18,22 +18,22 @@ Remove **multiple** jobs
 
 # DESCRIPTION
 
-**atrm** removes jobs from the at queue. Jobs are identified by their job numbers as shown by **atq**.
+**atrm** يحذف المهام من طابور at. تُحدّد المهام بأرقامها التي يعرضها **atq**.
 
-Users can only remove their own jobs; root can remove any job.
+يستطيع المستخدمون حذف مهامهم فقط، بينما يستطيع root حذف أي مهمة.
 
 # PARAMETERS
 
 **job**
-> Job number(s) to remove
+> رقم المهمة أو أرقام المهام المطلوب حذفها
 
 # CAVEATS
 
-Cannot remove already-running jobs. Job numbers can be found with atq. Removal is immediate and cannot be undone.
+يتعذّر حذف المهام التي بدأ تشغيلها بالفعل. يعرض atq أرقام المهام. يسري الحذف فورًا ولا يمكن التراجع عنه.
 
 # HISTORY
 
-**atrm** is part of the **at** command suite for one-time job scheduling, available in Unix systems since the early 1980s.
+**atrm** جزء من مجموعة أوامر **at** لجدولة المهام التي تُشغّل مرة واحدة. وهي متاحة في أنظمة Unix منذ أوائل ثمانينيات القرن العشرين.
 
 # INSTALL
 

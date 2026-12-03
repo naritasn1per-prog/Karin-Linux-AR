@@ -1,10 +1,10 @@
 # TAGLINE
 
-Convert Andrew Toolkit raster images to PBM format
+يحوّل الصور النقطية من Andrew Toolkit إلى صيغة PBM
 
 # TLDR
 
-**Convert** Andrew Toolkit raster to PBM
+**تحويل** صورة نقطية من Andrew Toolkit إلى PBM
 
 ```atktopbm [input.atk] > [output.pbm]```
 
@@ -14,22 +14,22 @@ Convert Andrew Toolkit raster images to PBM format
 
 # DESCRIPTION
 
-**atktopbm** converts Andrew Toolkit raster format files to PBM (Portable Bitmap) format. The Andrew Toolkit was a widget set and application framework from Carnegie Mellon University.
+**atktopbm** يحوّل ملفات الصور النقطية بتنسيق Andrew Toolkit إلى صيغة PBM (Portable Bitmap). كانت Andrew Toolkit مجموعة عناصر واجهة وإطارًا للتطبيقات من جامعة Carnegie Mellon.
 
-This converter handles legacy ATK format graphics.
+يدعم هذا المحوّل الرسوم القديمة بتنسيق ATK.
 
 # PARAMETERS
 
 **atkfile**
-> Input ATK raster file (or stdin)
+> ملف الصورة النقطية ATK للإدخال، أو الإدخال القياسي stdin
 
 # CAVEATS
 
-ATK format is obsolete. Primarily for converting legacy files. Few modern applications produce ATK rasters.
+تنسيق ATK قديم، ويُستخدم هذا الأمر أساسًا لتحويل ملفاته القديمة. قلّما تنتج التطبيقات الحديثة صورًا نقطية بتنسيق ATK.
 
 # HISTORY
 
-Part of Netpbm, supporting the Andrew Toolkit format which was developed at Carnegie Mellon in the **1980s**.
+هذه أداة من Netpbm لدعم تنسيق Andrew Toolkit الذي طُوّر في جامعة Carnegie Mellon في **ثمانينيات القرن العشرين**.
 
 # INSTALL
 

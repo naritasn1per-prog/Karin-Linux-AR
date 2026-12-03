@@ -53,3 +53,26 @@ python3 localization/localize-ar.py --export /tmp/karin-pages.json --whole-pages
 تُضاف الصفحة إلى `ar/complete-pages.json` بعد مراجعة شروحها وصفوفها وعناوينها الظاهرة في التطبيق كلها. إذا التبس على الفاحص سطر من صيغة تقنية أو مثال لا يُترجم فأضف رقم سطره الأصلي إلى `ar/preserved-lines.json` بعد التحقق منه. يرفض الفاحص اعتماد صفحة ما دامت لها أسطر مرشحة بلا ترجمة معتمدة.
 
 يعرض التقرير الصفحات المكتملة بعد مراجعة الصفحة كاملة، والصفحات الجزئية التي تتضمن نصًا معتمدًا، والصفحات التي لم تحصل على ترجمة معتمدة. تُحسب نسبة الأسطر بقسمة عدد الأسطر المعتمدة على مجموع الأسطر المعتمدة والمعلّقة التي يتعرف عليها الفاحص. تُستبعد المسودات والأمثلة والرموز المحمية من هذه النسبة.
+
+## الدفعات الكبيرة والتشغيل المحلي المتوازي
+
+يصدّر هذا المثال نحو 15 ألف سطر مع إبقاء الصفحة وحدةً واحدة. المعالجة الداخلية أصغر من ملف الدفعة وتقيّد المجموعات بعدد رموز النموذج. يحدد البرنامج عدد عمّال CTranslate2 بحسب حصة المعالج ما لم تحدّده صراحةً. احتفظ بملف SQLite نفسه في الدفعات التالية لإعادة استخدام المقاطع المطابقة.
+
+```sh
+python3 localization/localize-ar.py --export /work/batch.json --scope commands --whole-pages --limit 15000
+python3 localization/batch-draft-ar.py /work/batch.json /work/drafts.json \
+  --model /models/en_ar --cache /work/translation.sqlite3 --report /work/speed.json
+```
+
+تُحفظ المسودات وتقرير السرعة بعد كل مجموعة داخلية. يعيد التشغيل متابعة الملف نفسه، ويتجاوز المسودات المكتملة والأسطر المعتمدة. تُحفظ المسودات في حقل `draft` وتظل منفصلة عن حقل `arabic` المراجع الذي يستخدمه المستورد. يطبّق قاموس `localization/ar/glossary.json` مصطلحات تقنية موحدة، وتحمي الأداة البنية والرموز المعروفة وتبلّغ عن الشذوذ. تبقى مراجعة المصطلحات غير الموسومة، واتساق الجملة، والمعنى شرطًا للاعتماد.
+
+يمكن إعادة محاولة الحالات الفاشلة بمحرك ONNX محلي مستقل. يتطلب Node.js وحزمة `@huggingface/transformers` ونموذج Marian بصيغة ONNX محفوظًا محليًا، مثل نسخة Xenova من `opus-mt-en-ar` ذات أوزان q8. ينفّذ العامل المحلي الترجمة مع تعطيل الوصول إلى النماذج البعيدة. يدعم البرنامج أيضًا نموذج CTranslate2 محليًا ثانيًا عبر `--fallback-model`.
+
+```sh
+python3 localization/batch-draft-ar.py /work/batch.json /work/drafts.json \
+  --model /models/en_ar --onnx-model /models/opus-mt-en-ar \
+  --node-modules-root /work/onnx-runtime --retry-errors \
+  --cache /work/translation.sqlite3 --report /work/retries.json
+```
+
+يمكن التحقق من اتساق دفعات المحتوى وتوليد تقرير التغطية بتشغيل `python3 localization/localize-ar.py` بعد الاستيراد، دون بناء Android. شغّل بناء Android بعد تجميع مجموعة تغييرات تستحق اختبار التطبيق.

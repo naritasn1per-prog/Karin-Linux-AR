@@ -1,14 +1,14 @@
 # TAGLINE
 
-Display Alire version and build information.
+يعرض إصدار Alire ومعلومات البناء.
 
 # TLDR
 
-**Display alr version** and build information
+**عرض إصدار alr** ومعلومات البناء
 
 ```alr version```
 
-**Display version** with diagnostic information
+**عرض الإصدار** مع معلومات التشخيص
 
 ```alr --version```
 
@@ -18,9 +18,9 @@ Display Alire version and build information.
 
 # DESCRIPTION
 
-**alr version** displays the version number and build information for the Alire command-line tool. This is useful for troubleshooting, reporting issues, and verifying installation.
+**alr version** يعرض رقم الإصدار ومعلومات البناء لأداة سطر الأوامر Alire. يفيد في تشخيص المشكلات والإبلاغ عنها والتحقّق من التثبيت.
 
-Alire is a source package manager for Ada/SPARK projects, providing dependency management and build process automation.
+Alire مدير حزم مصدرية لمشاريع Ada/SPARK يتيح إدارة التبعيات وأتمتة عملية البناء.
 
 # INSTALL
 

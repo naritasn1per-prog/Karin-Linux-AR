@@ -1,14 +1,14 @@
 # TAGLINE
 
-Sort package index files
+يرتّب ملفات فهارس الحزم
 
 # TLDR
 
-**Sort** a Packages file
+**ترتيب** ملف Packages
 
 ```apt-sortpkgs [Packages] > [Packages.sorted]```
 
-Sort **Sources** file
+ترتيب ملف **Sources**
 
 ```apt-sortpkgs -s [Sources] > [Sources.sorted]```
 
@@ -18,28 +18,28 @@ Sort **Sources** file
 
 # DESCRIPTION
 
-**apt-sortpkgs** sorts Debian package index files (Packages or Sources files) into a consistent order. This is useful for comparing files or ensuring reproducible output.
+**apt-sortpkgs** يرتّب ملفات فهارس حزم Debian، وهما Packages وSources، وفق ترتيب ثابت. يفيد ذلك في مقارنة الملفات أو ضمان الحصول على المخرجات نفسها عند إعادة التشغيل.
 
-The tool reads the index file, sorts packages alphabetically by name, and outputs the sorted version.
+تقرأ الأداة ملف الفهرس وترتّب الحزم أبجديًا حسب الاسم ثم تطبع النسخة المرتّبة.
 
 # PARAMETERS
 
 **-s**, **--source**
-> Treat input as Sources file instead of Packages
+> يعامل المدخلات على أنها ملف Sources بدلًا من Packages
 
 **-o** _option_
-> Set configuration option
+> يضبط خيارًا من خيارات الإعدادات
 
 **-c** _file_
-> Read additional configuration
+> يقرأ إعدادات إضافية
 
 # CAVEATS
 
-Primarily used for repository maintenance and comparison. Not needed for normal APT operation. Large files may consume significant memory.
+يُستخدم أساسًا لصيانة المستودعات والمقارنة بينها. لا يلزم لتشغيل APT المعتاد. قد تتطلب الملفات الكبيرة قدرًا كبيرًا من الذاكرة.
 
 # HISTORY
 
-**apt-sortpkgs** is part of the APT suite, useful for repository maintainers who need deterministic index file ordering.
+**apt-sortpkgs** جزء من مجموعة أدوات APT ويفيد مشرفي المستودعات الذين يحتاجون إلى ترتيب ثابت لمحتوى ملفات الفهرس.
 
 # INSTALL
 
