@@ -8,7 +8,7 @@ runs K3s Kubernetes clusters in Docker
 
 ```k3d cluster create [name]```
 
-**Create with multiple nodes**
+**إنشاء مع عقد متعددة**
 
 ```k3d cluster create [name] --agents [3]```
 
@@ -16,7 +16,7 @@ runs K3s Kubernetes clusters in Docker
 
 ```k3d cluster list```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```k3d cluster delete [name]```
 
@@ -24,7 +24,7 @@ runs K3s Kubernetes clusters in Docker
 
 ```k3d cluster start [name]```
 
-**Create with port mapping**
+**إنشاء مع تعيين المنفذ**
 
 ```k3d cluster create [name] -p "[8080:80@loadbalancer]"```
 
@@ -53,7 +53,7 @@ runs K3s Kubernetes clusters in Docker
 > Port mapping.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

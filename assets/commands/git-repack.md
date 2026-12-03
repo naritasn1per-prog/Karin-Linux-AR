@@ -16,11 +16,11 @@ Pack loose objects into pack files
 
 ```git repack -a -d --depth=[250] --window=[250]```
 
-**Repack all objects**
+**أعد حزم كل الكائنات**
 
 ```git repack -A -d```
 
-**Repack with geometry**
+**أعد حزم مع الهندسة**
 
 ```git repack --geometric=[2]```
 

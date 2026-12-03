@@ -45,7 +45,7 @@ The command is a subcommand of **apt**. **apt-get update** does the same work. U
 > Set a configuration option for this run.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

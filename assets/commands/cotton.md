@@ -43,7 +43,7 @@ Write a **JSON report**
 # PARAMETERS
 
 **-d**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-q**
 > Silence execution, reporting only through the exit code.
@@ -64,7 +64,7 @@ Write a **JSON report**
 > Reserved for an HTML report; not yet implemented.
 
 **-v**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -50,13 +50,13 @@ Manage X11 input devices
 > List all input devices with their IDs
 
 **enable ID**
-> Enable the input device
+> مكّن جهاز الإدخال
 
 **disable ID**
-> Disable the input device
+> عطّل جهاز الإدخال
 
 **list-props ID**
-> List configurable properties of a device
+> قائمة خصائص شكلي من جهاز
 
 **set-prop ID PROPERTY VALUE**
 > Set property value (supports 8, 16, or 32-bit formats)

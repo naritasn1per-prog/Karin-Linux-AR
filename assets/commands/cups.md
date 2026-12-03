@@ -8,23 +8,23 @@ Common UNIX Printing System
 
 ```lpstat -p```
 
-**Print file to default printer**
+**اطبع الملف إلى طابعة افتراضية**
 
 ```lp [file.pdf]```
 
-**Print to specific printer**
+**طباعة إلى طابعة محددة**
 
 ```lp -d [printer-name] [file.pdf]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```lp -n [3] [file.pdf]```
 
-**Check print queue**
+**تحقق من قائمة انتظار الطباعة**
 
 ```lpq```
 
-**Cancel print job**
+**إلغاء مهمة الطباعة**
 
 ```cancel [job-id]```
 
@@ -50,10 +50,10 @@ Common UNIX Printing System
 > Print files
 
 **lpstat**
-> Show printer status
+> اعرض حالة الطابعة
 
 **lpq**
-> Show print queue
+> اعرض قائمة انتظار الطباعة
 
 **lprm**, **cancel**
 > Remove print jobs
@@ -73,7 +73,7 @@ Common UNIX Printing System
 > Destination printer
 
 **-n** _copies_
-> Number of copies
+> عدد النسخ
 
 **-o media=** _size_
 > Paper size (Letter, A4, etc.)

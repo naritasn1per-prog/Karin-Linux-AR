@@ -8,7 +8,7 @@ Extensible archive format tool
 
 ```xar -cf [archive.xar] [files]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```xar -xf [archive.xar]```
 
@@ -20,7 +20,7 @@ Extensible archive format tool
 
 ```xar -xvf [archive.xar]```
 
-**Extract to directory**
+**استخراج إلى الدليل**
 
 ```xar -xf [archive.xar] -C [directory]```
 
@@ -43,7 +43,7 @@ Extensible archive format tool
 > Archive file.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **-C** _DIR_
 > Target directory.

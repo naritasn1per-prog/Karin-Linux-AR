@@ -39,10 +39,10 @@ Display **help**
 # PARAMETERS
 
 **-f, --fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-c, --config _file_**
-> Use specific configuration file
+> استخدم ملف تكوين محدد
 
 **-L, --libretro _core_**
 > Load specific libretro core
@@ -63,7 +63,7 @@ Display **help**
 > Append extra config file (overrides values in main config)
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

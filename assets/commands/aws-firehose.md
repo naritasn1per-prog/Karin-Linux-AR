@@ -47,25 +47,25 @@ Data can be sent directly via put-record APIs or ingested from Kinesis Data Stre
 # PARAMETERS
 
 **list-delivery-streams**
-> List all delivery streams in the account.
+> قائمة بجميع تيارات التسليم في الحساب.
 
 **describe-delivery-stream**
 > Get detailed configuration of a stream.
 
 **create-delivery-stream**
-> Create a new delivery stream.
+> إنشاء تيار تسليم جديد.
 
 **delete-delivery-stream**
-> Remove a delivery stream.
+> إزالة تيار التسليم.
 
 **put-record**
 > Send a single data record.
 
 **put-record-batch**
-> Send multiple records in one request.
+> إرسال سجلات متعددة في طلب واحد.
 
 **update-destination**
-> Modify destination configuration.
+> تعديل الوجهة التكوين.
 
 **start-delivery-stream-encryption**
 > Enable server-side encryption.

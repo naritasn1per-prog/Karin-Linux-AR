@@ -8,7 +8,7 @@ displays help information for OpenStack CLI commands
 
 ```openstack help```
 
-**Show help for a command**
+**أظهر المساعدة لأمر**
 
 ```openstack help [server create]```
 

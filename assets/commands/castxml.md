@@ -60,7 +60,7 @@ CastXML was created as a replacement for the deprecated GCC-XML tool, providing 
 > Start AST traversal at named declaration
 
 **-o** _file_
-> Output file path
+> مسار ملف المخرجات
 
 **-I** _path_
 > Add include search path

@@ -53,7 +53,7 @@ _savefile_
 > Wizard (debug) mode; can resurrect a dead character. Games are not scored.
 
 **-v**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**
 > Display usage help.

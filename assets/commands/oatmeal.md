@@ -4,11 +4,11 @@ Terminal UI for chatting with large language models
 
 # TLDR
 
-**Start a chat session**
+**ابدأ جلسة دردشة**
 
 ```oatmeal```
 
-**Chat with a specific model**
+**الدردشة مع نموذج معين**
 
 ```oatmeal --model [model_name]```
 
@@ -48,7 +48,7 @@ Terminal UI for chatting with large language models
 > Editor to integrate with: clipboard (default), neovim or none.
 
 **-c**, **--config-file** _FILE_
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **-t**, **--theme** _THEME_
 > Code syntax highlighting theme.
@@ -74,13 +74,13 @@ Terminal UI for chatting with large language models
 # COMMANDS
 
 **chat**
-> Start a new chat session.
+> ابدأ جلسة دردشة جديدة.
 
 **sessions** **list** | **open** [**-i** _ID_] | **delete** (**-i** _ID_ | **--all**) | **dir**
 > Manage past chat sessions.
 
 **config** **create** | **default** | **path**
-> Manage the configuration file.
+> أدِر ملف التكوين.
 
 **completions** **-s** _SHELL_
 > Generate shell completions.

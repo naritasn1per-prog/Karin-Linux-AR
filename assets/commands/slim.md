@@ -43,7 +43,7 @@ Lightweight Ruby HTML template compiler
 # PARAMETERS
 
 **-s**, **--stdin**
-> Read input from standard input instead of a file
+> قراءة المدخلات من المدخلات القياسية بدلا من ملف
 
 **-c**, **--compile**
 > Compile template to Ruby code without executing
@@ -64,16 +64,16 @@ Lightweight Ruby HTML template compiler
 > Set Slim engine options
 
 **-l**, **--locals** _Hash|YAML|JSON_
-> Pass local variables to the template
+> مرر المتغيرات المحلية إلى القالب
 
 **--trace**
 > Show full traceback on errors
 
 **-v**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

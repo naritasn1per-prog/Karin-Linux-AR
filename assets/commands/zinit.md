@@ -28,11 +28,11 @@ Fast Zsh plugin manager with Turbo mode
 
 ```zinit update --all```
 
-**Update a specific plugin**
+**تحديث ملحقة معينة**
 
 ```zinit update [username/repository]```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```zinit list```
 
@@ -55,13 +55,13 @@ Fast Zsh plugin manager with Turbo mode
 > Set modifiers for the next zinit command (compile, wait, pick, etc.).
 
 **update** [_plugin_|_--all_]
-> Update specified plugin or all plugins.
+> حدّث المكوّن الإضافي المحدّد أو كل المكوّنات الإضافية.
 
 **delete** _plugin_
-> Remove a plugin.
+> أزل ملحق.
 
 **list**
-> List all loaded plugins.
+> قائمة كل الإضافات المحملة.
 
 **loaded**
 > Show currently loaded plugins.
@@ -96,7 +96,7 @@ Fast Zsh plugin manager with Turbo mode
 > Load as completion script.
 
 **pick"file"**
-> Select specific file to source.
+> اختر ملفاً محدداً إلى المصدر.
 
 **from"gitlab"**
 > Clone from GitLab instead of GitHub.
@@ -105,10 +105,10 @@ Fast Zsh plugin manager with Turbo mode
 > Shallow clone with depth 1.
 
 **atload"command"**
-> Run command after loading.
+> تشغيل الأمر بعد التحميل.
 
 **atinit"command"**
-> Run command before loading.
+> تشغيل الأمر قبل التحميل.
 
 # DESCRIPTION
 

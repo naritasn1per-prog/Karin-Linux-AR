@@ -4,7 +4,7 @@ Elixir build tool and task runner
 
 # TLDR
 
-**Create a new project**
+**إنشاء مشروع جديد**
 
 ```mix new [project_name]```
 
@@ -16,7 +16,7 @@ Elixir build tool and task runner
 
 ```mix compile```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```mix test```
 
@@ -73,7 +73,7 @@ Elixir build tool and task runner
 > Assemble a self-contained release for deployment.
 
 **do** _task1_, _task2_
-> Run multiple tasks sequentially in one command.
+> تشغيل مهام متعددة بالتتابع في أمر واحد.
 
 **help** [_TASK_]
 > List all available tasks, or show help for a specific task.

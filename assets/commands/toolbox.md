@@ -30,25 +30,25 @@ Containerized environments for immutable Linux
 > Create a new Toolbx container
 
 **enter**
-> Enter a container for interactive use
+> أدخل حاوية للاستخدام التفاعلي
 
 **list**
 > List existing containers and images
 
 **rm**
-> Remove one or more containers
+> إزالة حاوية واحدة أو أكثر
 
 **rmi**
-> Remove one or more images
+> إزالة صورة واحدة أو أكثر
 
 **run**
 > Run a command in a container
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Optimize and normalize PostScript files
 
 ```ps2ps [input.ps] [output.ps]```
 
-**Convert with specific options**
+**تحويل مع خيارات محددة**
 
 ```ps2ps -dSAFER [input.ps] [output.ps]```
 

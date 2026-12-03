@@ -28,7 +28,7 @@ Google Python code formatter
 
 ```yapf -p -r -i [directory/]```
 
-**Show available style options**
+**اعرض خيارات النمط المتاحة**
 
 ```yapf --style-help```
 
@@ -43,7 +43,7 @@ Google Python code formatter
 # PARAMETERS
 
 **-i**, **--in-place**
-> Modify files in place
+> تعديل الملفات في مكانها
 
 **-d**, **--diff**
 > Print diff of changes without modifying files
@@ -52,7 +52,7 @@ Google Python code formatter
 > Recursively format files in directories
 
 **-p**, **--parallel**
-> Run formatting in parallel for multiple files
+> تشغيل التنسيق بالتوازي لملفات متعددة
 
 **-s**, **--style** _style_
 > Style: pep8, google, chromium, facebook, or path to config file
@@ -64,7 +64,7 @@ Google Python code formatter
 > Format only specified lines (e.g., 1-10,15-20)
 
 **-e**, **--exclude** _pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **--version**
 > Show version and exit

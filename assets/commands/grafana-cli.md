@@ -8,7 +8,7 @@ Grafana plugin and administration manager
 
 ```grafana-cli plugins install [plugin-id]```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```grafana-cli plugins ls```
 
@@ -28,7 +28,7 @@ Grafana plugin and administration manager
 
 ```grafana-cli plugins list-remote```
 
-**Reset the admin password**
+**إعادة تعيين كلمة مرور المشرف**
 
 ```grafana-cli admin reset-admin-password [newpassword]```
 
@@ -80,19 +80,19 @@ Grafana plugin and administration manager
 > Install a plugin from a custom URL (zip) instead of the plugin repository.
 
 **--repo** _URL_
-> Use a different plugin repository.
+> استخدم مستودع ملحقات مختلف.
 
 **--insecure**
 > Skip TLS verification when downloading plugins.
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-v**, **--version**
 > Show the CLI version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

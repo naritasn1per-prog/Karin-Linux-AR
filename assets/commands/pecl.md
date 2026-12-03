@@ -41,7 +41,7 @@ PHP Extension Community Library manager
 > Remove extension.
 
 **search** _QUERY_
-> Search packages.
+> يبحث عن الحزم.
 
 **list**
 > List installed.

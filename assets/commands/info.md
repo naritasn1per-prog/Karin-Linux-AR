@@ -12,11 +12,11 @@ reads documentation in GNU's texinfo format
 
 ```info```
 
-**Go to specific node**
+**انتقل إلى عقدة محددة**
 
 ```info -n "[node_name]" [command]```
 
-**Search in manuals**
+**البحث في كتيبات**
 
 ```info --apropos=[keyword]```
 
@@ -24,7 +24,7 @@ reads documentation in GNU's texinfo format
 
 ```info -o - [command]```
 
-**Use specific file**
+**استخدم ملفاً محدداً**
 
 ```info -f [file.info]```
 
@@ -62,7 +62,7 @@ _MENU-ITEM_
 > Look up STRING in all indices of all manuals.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

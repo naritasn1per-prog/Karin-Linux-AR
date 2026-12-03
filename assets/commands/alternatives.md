@@ -1,12 +1,12 @@
 # TAGLINE
 
-Manage symbolic links for default commands
+يدير الروابط الرمزية للأوامر الافتراضية
 
 # TLDR
 
-This command is an **alias** of update-alternatives
+هذا الأمر **اسم مستعار** للأمر update-alternatives
 
-View documentation for the original command
+عرض توثيق الأمر الأصلي
 
 ```tldr update-alternatives```
 
@@ -16,9 +16,9 @@ View documentation for the original command
 
 # DESCRIPTION
 
-**alternatives** maintains symbolic links that determine the default command run for a given generic name (for example which **java** or **editor** is used). It lets several packages provide the same functionality and select between them.
+**alternatives** يدير الروابط الرمزية التي تحدّد الأمر الافتراضي عند تشغيل اسم عام معيّن. مثلًا، تحدّد هذه الروابط أي تطبيق للأمر **java** أو **editor** سيُستخدم. يتيح ذلك لعدة حزم توفير الوظيفة نفسها والاختيار بينها.
 
-On Debian and Ubuntu, **alternatives** is simply another name for **update-alternatives**, which ships as part of dpkg. On Fedora, RHEL, and related distributions it is a separate implementation provided by the chkconfig package, with similar but not identical behavior. See **update-alternatives** for the full Debian documentation.
+في Debian وUbuntu، **alternatives** اسم آخر للأمر **update-alternatives** المرفق مع dpkg. في Fedora وRHEL والتوزيعات القريبة منهما، يتوفر تطبيق مستقل ضمن حزمة chkconfig بسلوك مشابه مع وجود اختلافات. ارجع إلى **update-alternatives** للاطّلاع على توثيق Debian الكامل.
 
 # INSTALL
 

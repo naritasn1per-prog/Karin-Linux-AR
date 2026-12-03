@@ -39,7 +39,7 @@ Filter by **pattern**
 > Suppress header and footer
 
 **--no-pager**
-> Disable pager output
+> عطّل مخرجات جهاز النداء
 
 # DESCRIPTION
 

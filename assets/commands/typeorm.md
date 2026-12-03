@@ -8,11 +8,11 @@ TypeORM database migration and entity CLI
 
 ```typeorm init --name [my-project] --database [postgres]```
 
-**Create an entity file**
+**أنشئ ملف كيان**
 
 ```typeorm entity:create [path/to/entity/Name]```
 
-**Create an empty migration**
+**إنشاء هجرة فارغة**
 
 ```typeorm migration:create [path/to/migrations/Name]```
 
@@ -50,13 +50,13 @@ TypeORM database migration and entity CLI
 > Create a new project (**--name**, **--database**, **--module esm**, **--express**, **--docker**).
 
 **entity:create** _PATH_
-> Create an entity file.
+> إنشاء ملف كيان.
 
 **subscriber:create** _PATH_
 > Create a subscriber file.
 
 **migration:create** _PATH_
-> Create an empty migration.
+> خلق هجرة فارغة.
 
 **migration:generate** _PATH_
 > Generate a migration by comparing entities with the database schema (**-o** JavaScript output, **-p** pretty-print queries).
@@ -71,13 +71,13 @@ TypeORM database migration and entity CLI
 > List all migrations with their execution status.
 
 **schema:sync**
-> Synchronize the database schema with entities.
+> مزامنة مخطط قاعدة البيانات مع الكيانات.
 
 **schema:log**
 > Show the queries schema:sync would run.
 
 **schema:drop**
-> Drop the database schema.
+> إسقاط مخطط قاعدة البيانات.
 
 **query** _SQL_
 > Run an SQL query.
@@ -89,7 +89,7 @@ TypeORM database migration and entity CLI
 > Show local and global TypeORM versions.
 
 **-d** _PATH_
-> Path to the data source configuration.
+> المسار إلى تكوين مصدر البيانات.
 
 # DESCRIPTION
 

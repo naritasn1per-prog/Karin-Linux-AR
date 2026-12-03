@@ -24,7 +24,7 @@ Manage infrastructure policy packs
 
 ```pulumi policy disable [org/pack]```
 
-**Remove policy pack**
+**إزالة حزمة السياسة**
 
 ```pulumi policy rm [org/pack] [version]```
 

@@ -12,7 +12,7 @@ compiles message catalog files from human-readable PO format to binary MO
 
 ```msgfmt --check [messages.po]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```msgfmt -v -o [messages.mo] [messages.po]```
 
@@ -31,16 +31,16 @@ compiles message catalog files from human-readable PO format to binary MO
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-c**, **--check**
-> Check for errors.
+> تحقق من الأخطاء.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--statistics**
-> Show translation statistics.
+> اعرض إحصائيات الترجمة.
 
 **-f**, **--use-fuzzy**
 > Include fuzzy translations.

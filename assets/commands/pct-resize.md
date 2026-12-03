@@ -23,7 +23,7 @@ changes the size of a Proxmox LXC container's storage volume
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the container
+> المعرّف الرقمي للحاوية
 
 **disk**
 > The disk to resize (rootfs or mpN for mount points)

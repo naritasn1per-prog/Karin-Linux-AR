@@ -56,7 +56,7 @@ Evaluate a **policy set** against the resources the query finds
 
 **-no-color**
 
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 # DESCRIPTION
 

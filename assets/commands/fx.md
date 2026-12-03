@@ -12,11 +12,11 @@ interactive JSON viewer and processor
 
 ```cat [data.json] | fx '.items'```
 
-**Filter with expression**
+**التصفية باستخدام تعبير**
 
 ```cat [data.json] | fx '.[] | select(.active)'```
 
-**Select multiple fields**
+**انتقِ متعدد حقول**
 
 ```cat [data.json] | fx '.name' '.age'```
 
@@ -43,7 +43,7 @@ _EXPRESSIONS_
 > Read multiple JSON objects.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

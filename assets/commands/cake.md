@@ -64,10 +64,10 @@ Cross-platform build automation using C#
 > Execute only target task without dependencies
 
 **--version**
-> Show version
+> يعرض الإصدار
 
 **--help**
-> Show help
+> يعرض المساعدة
 
 # INSTALLATION
 

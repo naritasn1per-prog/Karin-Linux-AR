@@ -20,7 +20,7 @@ enhanced shell history browser
 
 ```hstr -n [pattern]```
 
-**Add current binding**
+**إضافة الحالي ملزم**
 
 ```hstr --show-configuration >> ~/.bashrc```
 
@@ -37,13 +37,13 @@ The tool integrates with bash and zsh, replacing or augmenting Ctrl+R with a mor
 # PARAMETERS
 
 **-f**, **--favorites**
-> Show favorite commands.
+> أظهر الأوامر المفضلة.
 
 **-n**, **--non-interactive**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 **-s**, **--show-configuration**
-> Show shell configuration.
+> اعرض تشكيل الصدفة.
 
 **-b**, **--show-blacklist**
 > Show blacklisted commands.
@@ -52,7 +52,7 @@ The tool integrates with bash and zsh, replacing or augmenting Ctrl+R with a mor
 > Show zsh configuration for integration.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # ENVIRONMENT
 

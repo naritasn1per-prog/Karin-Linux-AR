@@ -45,7 +45,7 @@ Display **metadata**
 > Start playback
 
 **pause**
-> Pause playback
+> يوقف التشغيل مؤقتًا
 
 **stop**
 > Stop playback
@@ -57,7 +57,7 @@ Display **metadata**
 > Previous track
 
 **position**
-> Get or set position
+> الحصول على أو تعيين الموقف
 
 **volume**
 > Get or set volume
@@ -74,7 +74,7 @@ Display **metadata**
 > Target specific player
 
 **-a, --all-players**
-> Control all players
+> السيطرة على جميع اللاعبين
 
 **-l, --list-all**
 > List available players

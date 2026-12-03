@@ -8,7 +8,7 @@ Generate Ruby documentation from source code
 
 ```rdoc [file.rb]```
 
-**Generate for directory**
+**توليد لدليل**
 
 ```rdoc [lib/]```
 
@@ -16,11 +16,11 @@ Generate Ruby documentation from source code
 
 ```rdoc --title "[Project Name]" [lib/]```
 
-**Output to directory**
+**إخراج إلى الدليل**
 
 ```rdoc -o [doc/] [lib/]```
 
-**Show help for class**
+**اعرض مساعدة لـ صنف**
 
 ```ri [Array]```
 
@@ -31,7 +31,7 @@ Generate Ruby documentation from source code
 # PARAMETERS
 
 **-o**, **--output** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--title** _text_
 > Documentation title.

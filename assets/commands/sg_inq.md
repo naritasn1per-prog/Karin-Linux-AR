@@ -16,7 +16,7 @@ Query SCSI device inquiry data
 
 ```sudo sg_inq --vpd --page=[0x83] [/dev/sda]```
 
-**Output response in hexadecimal**
+**استجابة الإخراج في سداسي عشري**
 
 ```sudo sg_inq --hex [/dev/sda]```
 
@@ -28,7 +28,7 @@ Query SCSI device inquiry data
 
 ```sudo sg_inq --ata [/dev/sda]```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```sudo sg_inq --json [/dev/sda]```
 
@@ -72,7 +72,7 @@ Query SCSI device inquiry data
 > Decode INQUIRY response from file instead of querying device.
 
 **-j**, **--json**[=_JO_]
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-l**, **--len=**_LEN_
 > Set allocation length for response buffer.
@@ -93,10 +93,10 @@ Query SCSI device inquiry data
 > Display vendor-specific fields as ASCII.
 
 **-v**, **--verbose**
-> Increase verbosity level.
+> يزيد مستوى تفصيل المخرجات.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

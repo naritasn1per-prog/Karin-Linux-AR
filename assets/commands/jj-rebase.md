@@ -16,7 +16,7 @@ moves commits to a new base in Jujutsu
 
 ```jj rebase -b @ -d main```
 
-**Insert revision after destination**
+**يدرج التنقيح بعد الوجهة**
 
 ```jj rebase -r [revision] -A [destination]```
 

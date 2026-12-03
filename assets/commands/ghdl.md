@@ -87,7 +87,7 @@ Open-source VHDL simulator and synthesizer
 > Select IEEE library flavor: none, standard, synopsys.
 
 **-P** _DIRECTORY_
-> Add a library search path.
+> إضافة مسار بحث المكتبة.
 
 **--elab-run**
 > Elaborate and run the design in a single step.
@@ -99,7 +99,7 @@ Open-source VHDL simulator and synthesizer
 > Analyze and elaborate in a single command.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

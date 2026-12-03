@@ -12,7 +12,7 @@ TELNET protocol client
 
 ```telnet [host] [port]```
 
-**Test if a port is open**
+**اختبار إذا كان المنفذ مفتوحًا**
 
 ```telnet [host] [80]```
 
@@ -24,7 +24,7 @@ TELNET protocol client
 
 ```telnet -l [username] [host]```
 
-**Set a custom escape character**
+**تعيين حرف الهروب مخصص**
 
 ```telnet -e [^X] [host]```
 
@@ -57,7 +57,7 @@ TELNET protocol client
 > Set escape character (default: ^])
 
 **-E**
-> Disable escape character
+> عطّل شخصية الهروب
 
 **-d**
 > Enable debug mode
@@ -82,13 +82,13 @@ When in telnet command mode (press escape character):
 > Connect to a host
 
 **close**
-> Close current connection
+> أغلق الاتصال الحالي
 
 **quit**
 > Exit telnet
 
 **status**
-> Show connection status
+> اعرض حالة الاتصال
 
 **send** _chars_
 > Send special characters
@@ -100,7 +100,7 @@ When in telnet command mode (press escape character):
 > Toggle option on/off
 
 **?**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 

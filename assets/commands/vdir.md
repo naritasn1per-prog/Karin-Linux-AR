@@ -8,11 +8,11 @@ List directory contents in long format
 
 ```vdir```
 
-**Include hidden files**
+**تضمين الملفات المخفية**
 
 ```vdir -a```
 
-**Human readable sizes**
+**أحجام قابلة للقراءة الإنسان**
 
 ```vdir -h```
 
@@ -37,13 +37,13 @@ List directory contents in long format
 > Human readable.
 
 **-t**
-> Sort by time.
+> فرز حسب الوقت.
 
 **-r**
 > Reverse order.
 
 **-S**
-> Sort by size.
+> فرز حسب الحجم.
 
 # DESCRIPTION
 

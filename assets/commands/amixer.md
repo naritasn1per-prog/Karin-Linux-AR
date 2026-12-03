@@ -57,7 +57,7 @@ The tool provides both simple and full mixer interfaces. The simple interface (c
 # COMMANDS
 
 **scontrols**
-> List all simple mixer controls
+> قائمة بجميع عناصر تحكم خلاط بسيطة
 
 **scontents**
 > List simple mixer controls with their contents
@@ -66,16 +66,16 @@ The tool provides both simple and full mixer interfaces. The simple interface (c
 > Configure mixer control contents (supports percentage, dB values, mute/unmute/toggle)
 
 **get/sget NAME**
-> Display simple mixer control contents
+> عرض محتويات التحكم خلاط بسيطة
 
 **controls**
-> List all card controls
+> قائمة بجميع عناصر التحكم في البطاقة
 
 **contents**
 > List card controls with their contents
 
 **info**
-> Show mixer device information
+> اعرض معلومات جهاز الخلاط
 
 # CAVEATS
 

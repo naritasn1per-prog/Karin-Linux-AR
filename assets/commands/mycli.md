@@ -4,7 +4,7 @@ MySQL client with autocompletion and syntax highlighting
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```mycli -u [username] [database]```
 
@@ -12,7 +12,7 @@ MySQL client with autocompletion and syntax highlighting
 
 ```mycli -h [hostname] -u [username] [database]```
 
-**Connect with password prompt**
+**الاتصال مع موجه كلمة المرور**
 
 ```mycli -u [username] -p [database]```
 
@@ -24,7 +24,7 @@ MySQL client with autocompletion and syntax highlighting
 
 ```mycli -S [/var/run/mysqld/mysqld.sock] -u [user]```
 
-**Use specific port**
+**استخدم منفذًا محددًا**
 
 ```mycli -h [host] -P [3306] -u [user] [database]```
 
@@ -43,19 +43,19 @@ MySQL client with autocompletion and syntax highlighting
 # PARAMETERS
 
 _DATABASE_
-> Database name to connect.
+> اسم قاعدة البيانات للاتصال.
 
 **-h** _HOST_
 > MySQL server hostname.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** [_PASSWORD_]
 > Password (prompt if no value).
 
 **-P** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-S** _SOCKET_
 > Unix socket path.
@@ -76,7 +76,7 @@ _DATABASE_
 > Output results in table format (batch mode).
 
 **--auto-vertical-output**
-> Automatically switch to vertical output when result is wider than terminal.
+> التبديل تلقائيا إلى الإخراج الرأسي عندما تكون النتيجة أوسع من المحطة.
 
 **-d** _DSN_
 > Use DSN configured in the [alias_dsn] section of myclirc file.
@@ -85,7 +85,7 @@ _DATABASE_
 > Log every query and its results to a file.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--myclirc** _FILE_
 > Path to configuration file (default: ~/.myclirc).
@@ -118,10 +118,10 @@ _DATABASE_
 > X509 key in PEM format.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

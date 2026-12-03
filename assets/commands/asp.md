@@ -66,7 +66,7 @@ Retrieve Arch Linux package build files
 > List architectures available for the given package.
 
 **list-all**
-> List all available packages.
+> قائمة بجميع الحزم المتاحة.
 
 **list-local**
 > List all locally tracked packages.
@@ -75,7 +75,7 @@ Retrieve Arch Linux package build files
 > List source files for the given package.
 
 **untrack** _package_
-> Remove remote tracking branch from local repository.
+> إزالة فرع التتبع عن بعد من المستودع المحلي.
 
 **disk-usage**
 > Report approximate disk usage for locally tracked packages.
@@ -90,10 +90,10 @@ Retrieve Arch Linux package build files
 > Use a non-default architecture.
 
 **-h**
-> Display help text.
+> يعرض نص المساعدة.
 
 **-V**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

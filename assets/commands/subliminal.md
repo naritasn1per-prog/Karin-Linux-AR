@@ -4,7 +4,7 @@ Automatic subtitle downloader for videos
 
 # TLDR
 
-**Download subtitles for video**
+**تحميل ترجمات للفيديو**
 
 ```subliminal download -l [en] [video.mkv]```
 
@@ -50,7 +50,7 @@ Automatic subtitle downloader for videos
 > File age filter.
 
 **-d**, **--directory** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-e**, **--encoding** _ENC_
 > Subtitle encoding.

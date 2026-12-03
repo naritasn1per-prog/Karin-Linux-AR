@@ -55,13 +55,13 @@ This is a data recovery tool for when other methods fail. It does not repair the
 > Restore extended attributes
 
 **-S, --symlinks**
-> Restore symbolic links
+> استعادة الروابط الرمزية
 
 **-o, --overwrite**
 > Overwrite existing files in target
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CAVEATS
 

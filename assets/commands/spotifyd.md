@@ -12,7 +12,7 @@ Lightweight Spotify Connect daemon
 
 ```spotifyd --no-daemon```
 
-**Start with a specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```spotifyd --config-path [~/.config/spotifyd/spotifyd.conf]```
 
@@ -34,7 +34,7 @@ Lightweight Spotify Connect daemon
 > Run in the foreground instead of daemonizing.
 
 **-c**, **--config-path** _path_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--verbose**
 > Enable verbose logging output.
@@ -52,7 +52,7 @@ Lightweight Spotify Connect daemon
 > Audio backend: pulseaudio, alsa, rodio, portaudio.
 
 **--device** _device_
-> Audio device name for playback.
+> اسم جهاز الصوت للتشغيل.
 
 **--mixer** _mixer_
 > Mixer to use for volume control.
@@ -61,10 +61,10 @@ Lightweight Spotify Connect daemon
 > Initial volume (0-100).
 
 **--volume-normalisation**
-> Enable volume normalization.
+> تمكين تطبيع حجم.
 
 **--cache-path** _path_
-> Path to cache directory.
+> المسار إلى دليل ذاكرة التخزين المؤقت.
 
 **--username** _username_
 > Spotify username.
@@ -73,10 +73,10 @@ Lightweight Spotify Connect daemon
 > Spotify password (prefer config file for security).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Colorful and customizable TUI clock
 
 ```tuime```
 
-**Custom time format**
+**تنسيق وقت مخصص**
 
 ```tuime --format "[%H:%M:%S]"```
 

@@ -8,7 +8,7 @@ Capture still images from UVC webcams
 
 ```uvccapture```
 
-**Capture to a specific file**
+**التقاط إلى ملف معين**
 
 ```uvccapture -o [image.jpg]```
 
@@ -16,7 +16,7 @@ Capture still images from UVC webcams
 
 ```uvccapture -x [1280] -y [720]```
 
-**Capture from a specific device**
+**التقاط من جهاز معين**
 
 ```uvccapture -d [/dev/video1]```
 
@@ -28,7 +28,7 @@ Capture still images from UVC webcams
 
 ```uvccapture -t [5] -o [image.jpg]```
 
-**Run command after each capture**
+**تشغيل الأمر بعد كل التقاط**
 
 ```uvccapture -t [10] -c "[scp image.jpg user@host:]"```
 
@@ -76,7 +76,7 @@ Capture still images from UVC webcams
 > Toggle to YUYV capture mode
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-B** _VALUE_
 > Set brightness

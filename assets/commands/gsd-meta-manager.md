@@ -16,7 +16,7 @@ Terminal dashboard for multiple GSD workflow projects
 
 ```gsd-meta-manager [alias]```
 
-**Register with a custom alias**
+**سجل باسم مستعار مخصص**
 
 ```gsd-meta-manager add [path/to/project] [alias]```
 
@@ -32,7 +32,7 @@ Terminal dashboard for multiple GSD workflow projects
 
 ```gsd-meta-manager --config [path/to/config.json]```
 
-**Show the version**
+**أظهر النسخة**
 
 ```gsd-meta-manager --version```
 
@@ -71,7 +71,7 @@ _TARGET_
 > Remove a project from the registry; project files are not deleted.
 
 **list**
-> Print all registered projects.
+> طباعة جميع المشاريع المسجلة.
 
 **help** [_SUBCOMMAND_]
 > Show help for a specific subcommand.
@@ -94,7 +94,7 @@ _TARGET_
 > Add an existing project (alias, then path).
 
 **c**
-> Create a new project.
+> إنشاء مشروع جديد.
 
 **d**
 > Remove the selected project from the registry after confirmation.

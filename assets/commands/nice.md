@@ -4,7 +4,7 @@ runs a command with modified scheduling priority
 
 # TLDR
 
-**Run with lower priority**
+**تشغيل مع أولوية أقل**
 
 ```nice [command]```
 
@@ -16,7 +16,7 @@ runs a command with modified scheduling priority
 
 ```nice -n [-20] [command]```
 
-**Run with lowest priority**
+**تشغيل مع أدنى أولوية**
 
 ```nice -n [19] [command]```
 
@@ -37,10 +37,10 @@ _COMMAND_
 > Add integer _N_ to the niceness (default **10**). Negative values raise priority.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Output version information.
+> معلومات إصدار الإخراج.
 
 # DESCRIPTION
 

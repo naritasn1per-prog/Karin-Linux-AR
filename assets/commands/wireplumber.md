@@ -43,10 +43,10 @@ Display **version**
 > Increase log verbosity (equivalent to `--debug=D`).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

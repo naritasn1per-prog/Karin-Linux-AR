@@ -47,7 +47,7 @@ Show only the **oldest** entry
 # PARAMETERS
 
 **-c**
-> Clear the directory stack.
+> مسح كومة الدليل.
 
 **-l**
 > Display full paths (no ~ abbreviation).

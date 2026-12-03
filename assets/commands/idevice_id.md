@@ -12,7 +12,7 @@ lists connected iOS device identifiers
 
 ```idevice_id```
 
-**List in simple mode**
+**قائمة في وضع بسيط**
 
 ```idevice_id -l -n```
 
@@ -33,13 +33,13 @@ lists connected iOS device identifiers
 > Include network devices.
 
 **-d**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-u** _UDID_
 > Target device.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

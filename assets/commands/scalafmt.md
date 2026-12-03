@@ -20,7 +20,7 @@ Opinionated Scala code formatter
 
 ```scalafmt [src/]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```scalafmt -c [.scalafmt.conf] [file.scala]```
 
@@ -39,13 +39,13 @@ Opinionated Scala code formatter
 # PARAMETERS
 
 **-i**, **--inplace**
-> Modify files in place.
+> تعديل الملفات في مكانها.
 
 **--check**
 > Check only, no changes.
 
 **-c**, **--config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--diff**
 > Show changes.
@@ -54,13 +54,13 @@ Opinionated Scala code formatter
 > Read from stdin.
 
 **--stdout**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **--exclude** _PATTERN_
 > Exclude files.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

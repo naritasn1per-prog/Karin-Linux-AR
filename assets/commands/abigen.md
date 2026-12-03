@@ -45,7 +45,7 @@ The generated code handles ABI encoding/decoding, transaction creation, and even
 > Package name for the generated Go code
 
 **--out** _file_
-> Output file path for generated code
+> مسار ملف الإخراج للكود الذي تم إنشاؤه
 
 **--type** _name_
 > Struct name for the contract binding (defaults to contract name)

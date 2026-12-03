@@ -34,10 +34,10 @@ extracts internationalization messages from Angular source code
 > Output format: xlf (default), xlf2, xmb, json, arb, legacy-migrate. Aliases xlif, xliff, xliff2 are accepted.
 
 **--output-path** _path_
-> Output directory.
+> مجلد المخرجات.
 
 **--out-file** _file_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-c**, **--configuration** _name_
 > Named builder configuration(s) from angular.json, comma-separated.

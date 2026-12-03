@@ -4,7 +4,7 @@ control utility for Knot DNS server
 
 # TLDR
 
-**Check server status**
+**تحقق من حالة الخادم**
 
 ```knotc status```
 
@@ -35,13 +35,13 @@ control utility for Knot DNS server
 # PARAMETERS
 
 **status**
-> Check if server is running.
+> تحقق مما إذا كان الخادم قيد التشغيل.
 
 **reload**
 > Reload configuration and zones.
 
 **stop**
-> Stop the server.
+> أوقف الخادم.
 
 **zone-retransfer** _zone_
 > Force zone transfer from master.
@@ -53,10 +53,10 @@ control utility for Knot DNS server
 > Flush zone journal to file.
 
 **-c** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-s** _path_
-> Control socket path.
+> مسار مقبس التحكم.
 
 **-t** _seconds_
 > Control timeout.

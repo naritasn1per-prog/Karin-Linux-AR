@@ -8,7 +8,7 @@ creates mathematical animations
 
 ```manim [script.py] [SceneName]```
 
-**Preview with low quality**
+**معاينة مع جودة منخفضة**
 
 ```manim -pql [script.py] [SceneName]```
 
@@ -20,7 +20,7 @@ creates mathematical animations
 
 ```manim --format gif [script.py] [SceneName]```
 
-**Save last frame**
+**احفظ الإطار الأخير**
 
 ```manim -s [script.py] [SceneName]```
 
@@ -47,13 +47,13 @@ _SCENE_
 > Quality (l, m, h, k).
 
 **-s**
-> Save last frame only.
+> احفظ الإطار الأخير فقط.
 
 **--format** _FMT_
 > Output format (mp4, gif, webm).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

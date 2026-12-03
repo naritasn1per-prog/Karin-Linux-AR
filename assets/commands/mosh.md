@@ -35,7 +35,7 @@ remote terminal application
 # PARAMETERS
 
 _USER@HOST_
-> Remote host connection.
+> اتصال المضيف البعيد.
 
 **--ssh** _CMD_
 > SSH command to use.
@@ -50,7 +50,7 @@ _USER@HOST_
 > Use specific UDP port.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

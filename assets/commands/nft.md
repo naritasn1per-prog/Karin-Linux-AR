@@ -8,7 +8,7 @@ command-line interface for nftables packet filtering
 
 ```sudo nft list ruleset```
 
-**Add a table**
+**إضافة جدول**
 
 ```sudo nft add table inet [filter]```
 
@@ -16,7 +16,7 @@ command-line interface for nftables packet filtering
 
 ```sudo nft add chain inet [filter] [input] \{ type filter hook input priority 0 \; policy accept \; \}```
 
-**Add a rule to accept specific ports**
+**إضافة قاعدة لقبول منافذ محددة**
 
 ```sudo nft add rule inet [filter] [input] tcp dport \{ ssh, http, https \} accept```
 
@@ -60,10 +60,10 @@ nftables uses a hierarchy of tables, chains, and rules. Address families include
 > Delete a rule by its handle
 
 **flush ruleset**
-> Remove all rules and tables
+> إزالة جميع القواعد والجداول
 
 **--handle**
-> Show rule handles for deletion
+> اعرض قاعدة مقابض للحذف
 
 **--numeric**
 > Show numeric output (no name resolution)

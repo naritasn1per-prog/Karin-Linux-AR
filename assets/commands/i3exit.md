@@ -42,7 +42,7 @@ Return to the display manager to **sign in as someone else**
 > Exit i3 and return to display manager
 
 **lock**
-> Lock the screen
+> قفل الشاشة
 
 **suspend**
 > Suspend the system to RAM

@@ -12,11 +12,11 @@ shows account balances from the journal
 
 ```hledger balance assets```
 
-**Show with hierarchy**
+**أظهر مع التسلسل الهرمي**
 
 ```hledger balance --tree```
 
-**Show flat list**
+**اعرض قائمة مسطحة**
 
 ```hledger balance --flat```
 
@@ -35,7 +35,7 @@ shows account balances from the journal
 # PARAMETERS
 
 _PATTERNS_
-> Account name patterns.
+> أنماط اسم الحساب.
 
 **--tree**
 > Hierarchical display.
@@ -59,7 +59,7 @@ _PATTERNS_
 > Limit account depth.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

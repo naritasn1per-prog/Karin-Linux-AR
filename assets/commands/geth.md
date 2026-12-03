@@ -12,7 +12,7 @@ official Go implementation of Ethereum protocol
 
 ```geth --syncmode [snap]```
 
-**Start with console**
+**ابدأ مع وحدة التحكم**
 
 ```geth console```
 
@@ -20,7 +20,7 @@ official Go implementation of Ethereum protocol
 
 ```geth attach```
 
-**Create new account**
+**إنشاء حساب جديد**
 
 ```geth account new```
 
@@ -37,7 +37,7 @@ _COMMAND_
 > Sync mode: full, snap (light mode is deprecated post-Merge).
 
 **--datadir** _PATH_
-> Data directory.
+> مجلد البيانات.
 
 **--http**
 > Enable HTTP RPC.
@@ -58,7 +58,7 @@ _COMMAND_
 > Network listening port (default: 30303).
 
 **--maxpeers** _N_
-> Maximum number of network peers.
+> الحد الأقصى لعدد أقران الشبكة.
 
 **--networkid** _ID_
 > Network identifier (1=mainnet, 5=goerli).
@@ -70,7 +70,7 @@ _COMMAND_
 > Connect to Sepolia test network.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

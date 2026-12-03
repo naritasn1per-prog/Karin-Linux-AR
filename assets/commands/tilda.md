@@ -24,11 +24,11 @@ Drop-down terminal emulator
 
 ```tilda -c [~/.config/tilda/config_0]```
 
-**Show version**
+**عرض الإصدار**
 
 ```tilda --version```
 
-**Display help**
+**عرض المساعدة**
 
 ```tilda --help```
 
@@ -48,16 +48,16 @@ Drop-down terminal emulator
 > Start with window hidden.
 
 **-c**, **--config** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-C**
 > Open configuration wizard (deprecated, use right-click menu).
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # KEYBOARD SHORTCUTS
 

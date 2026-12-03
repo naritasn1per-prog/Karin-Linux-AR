@@ -20,7 +20,7 @@ Application server for Python web frameworks
 
 ```uwsgi --http :8080 --module [myproject.wsgi]:application```
 
-**Run from a configuration file**
+**تشغيل من ملف التكوين**
 
 ```uwsgi --ini [uwsgi.ini]```
 
@@ -68,7 +68,7 @@ Application server for Python web frameworks
 > Enable stats server on specified address
 
 **--chmod-socket**
-> Set socket file permissions
+> تعيين أذونات ملف المقبس
 
 # DESCRIPTION
 

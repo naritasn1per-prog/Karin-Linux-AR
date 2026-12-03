@@ -19,7 +19,7 @@ Merge a branch and delete it immediately
 # PARAMETERS
 
 _src-branch_
-> The branch to merge and then delete
+> الفرع لدمج ثم حذف
 
 _dest-branch_
 > The branch to merge into (defaults to the current branch)

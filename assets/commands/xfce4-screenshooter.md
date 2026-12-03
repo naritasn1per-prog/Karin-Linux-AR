@@ -39,10 +39,10 @@ Capture and **open** in program
 # PARAMETERS
 
 **-f, --fullscreen**
-> Capture entire screen
+> التقاط الشاشة بأكملها
 
 **-w, --window**
-> Capture active window
+> التقاط نافذة نشطة
 
 **-r, --region**
 > Select region with mouse
@@ -60,7 +60,7 @@ Capture and **open** in program
 > Save to file path or directory
 
 **-c, --clipboard**
-> Copy to clipboard
+> نسخ إلى الحافظة
 
 **-o, --open** _APPLICATION_
 > Open with application
@@ -69,7 +69,7 @@ Capture and **open** in program
 > Show the saved file in the file manager
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--supported-formats**
 > List supported image formats (depends on installed pixbuf loaders)

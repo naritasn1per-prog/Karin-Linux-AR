@@ -117,7 +117,7 @@ The `bootstrap` command creates an initial single-node cluster with a monitor an
 > Force the use of Docker instead of Podman.
 
 **-v**, **--verbose**
-> Increase logging verbosity.
+> يزيد مستوى تفصيل السجل.
 
 # CAVEATS
 

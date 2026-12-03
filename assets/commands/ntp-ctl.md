@@ -30,19 +30,19 @@ controls OpenNTPD
 > Show information type.
 
 **status**
-> Display sync status.
+> عرض حالة المزامنة.
 
 **peers**
 > Display configured peers.
 
 **sensors**
-> Display time sensors.
+> عرض أجهزة استشعار الوقت.
 
 **all**
 > Display all information.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

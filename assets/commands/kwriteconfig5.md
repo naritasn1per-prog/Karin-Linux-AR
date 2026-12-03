@@ -31,7 +31,7 @@ Hide title bar when **window is maximized**
 # PARAMETERS
 
 **--file** _FILE_
-> Configuration file to write to
+> ملف التكوين للكتابة إلى
 
 **--group** _GROUP_
 > Configuration group (section)

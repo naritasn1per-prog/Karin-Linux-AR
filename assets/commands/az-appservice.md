@@ -50,7 +50,7 @@ App Service Environments (ASE) provide fully isolated, dedicated environments fo
 > List all App Service plans.
 
 **plan show**
-> Get details of a plan.
+> الحصول على تفاصيل خطة.
 
 **plan create**
 > Create a new App Service plan.

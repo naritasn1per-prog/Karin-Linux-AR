@@ -8,7 +8,7 @@ CLI to manage emails
 
 ```himalaya envelope list```
 
-**Read a specific email**
+**اقرأ بريد إلكتروني محدد**
 
 ```himalaya message read [id]```
 
@@ -16,7 +16,7 @@ CLI to manage emails
 
 ```himalaya message write```
 
-**Reply to an email**
+**الرد على رسالة بريد إلكتروني**
 
 ```himalaya message reply [id]```
 
@@ -32,7 +32,7 @@ CLI to manage emails
 
 ```himalaya attachment download [id]```
 
-**Use a specific account**
+**استخدم حسابًا محددًا**
 
 ```himalaya -a [account_name] envelope list```
 
@@ -49,7 +49,7 @@ It supports multiple backends including **IMAP**, **SMTP**, **Maildir**, and **N
 # PARAMETERS
 
 **-a**, **--account** _name_
-> Use a specific email account.
+> استخدم حساب بريد إلكتروني محدد.
 
 **envelope list**
 > List email envelopes in the current folder.
@@ -76,10 +76,10 @@ It supports multiple backends including **IMAP**, **SMTP**, **Maildir**, and **N
 > List mail folders.
 
 **folder create** _name_
-> Create a new mail folder.
+> أنشئ مجلد بريد جديد.
 
 **attachment download** _id_
-> Download attachments from a message.
+> تنزيل المرفقات من رسالة.
 
 # CONFIGURATION
 

@@ -67,7 +67,7 @@ Show **help**
 > Backup metadata inventory interval while watching. Default **00:05:00**. Requires **--watch**. Must parse as a positive **TimeSpan** (for example **00:02:00**).
 
 **-h**, **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

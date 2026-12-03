@@ -29,7 +29,7 @@ Concatenate LLVM bitcode files into a single bitcode file
 > Produce a binary bundle. Embeds each input module as a separate module inside the output, instead of linking them together.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

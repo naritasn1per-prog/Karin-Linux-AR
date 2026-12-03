@@ -4,7 +4,7 @@ Scheme programming language interpreter
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```scheme```
 
@@ -57,10 +57,10 @@ Scheme programming language interpreter
 > MIT: ignore ~/.scheme.init.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

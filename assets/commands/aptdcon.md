@@ -16,7 +16,7 @@ command-line client for the **aptdaemon** package management service
 
 ```aptdcon --purge "[package]"```
 
-**Upgrade named packages**
+**ترقية الحزم المسماة**
 
 ```aptdcon --upgrade "[package]"```
 
@@ -40,7 +40,7 @@ command-line client for the **aptdaemon** package management service
 
 ```aptdcon --fix-depends```
 
-**Add a repository**
+**إضافة مستودع**
 
 ```aptdcon --add-repository "[deb http://example.com/debian stable main]"```
 
@@ -85,7 +85,7 @@ Operations are queued on the daemon; multiple `aptdcon` invocations simply hand 
 > Upgrade the system, possibly installing and removing packages.
 
 **-c**, **--refresh**
-> Update the package lists.
+> تحديث قوائم الحزم.
 
 **--fix-install**
 > Complete a previously interrupted installation (like `dpkg --configure -a`).
@@ -94,7 +94,7 @@ Operations are queued on the daemon; multiple `aptdcon` invocations simply hand 
 > Try to resolve broken dependencies. Potentially dangerous, since it may remove many packages.
 
 **--clean**
-> Remove downloaded package files from the cache.
+> إزالة ملفات الحزمة التي تم تنزيلها من ذاكرة التخزين المؤقت.
 
 **--reconfigure** _PKGS_
 > Reconfigure installed packages via debconf.
@@ -121,7 +121,7 @@ Operations are queued on the daemon; multiple `aptdcon` invocations simply hand 
 > Manage trusted APT signing keys (aptdaemon 1.x only, removed in 2.0).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
 > Show aptdcon version.

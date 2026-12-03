@@ -41,7 +41,7 @@ Show mapping **status**
 > Open encrypted device and create mapping at /dev/mapper/name
 
 **close** _name_
-> Remove an existing mapping
+> إزالة رسم الخرائط الموجودة
 
 **status** _name_
 > Display information about an active mapping

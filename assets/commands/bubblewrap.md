@@ -12,7 +12,7 @@ Unprivileged sandboxing using Linux namespaces
 
 ```bwrap --ro-bind / / --bind [/tmp/fakehome] /home/user --unshare-all [command]```
 
-**Run with network isolation**
+**تشغيل مع عزل الشبكة**
 
 ```bwrap --ro-bind /usr /usr --unshare-net [command]```
 
@@ -61,10 +61,10 @@ Bubblewrap is used as the foundation for Flatpak's sandboxing and can be used di
 > Create new devtmpfs at destination.
 
 **--symlink** _src_ _dest_
-> Create symbolic link.
+> إنشاء رابط رمزي.
 
 **--unshare-all**
-> Unshare all possible namespaces.
+> إلغاء مشاركة جميع مساحات الأسماء الممكنة.
 
 **--unshare-user**
 > Create new user namespace.
@@ -73,7 +73,7 @@ Bubblewrap is used as the foundation for Flatpak's sandboxing and can be used di
 > Create new PID namespace.
 
 **--unshare-net**
-> Create new network namespace.
+> إنشاء مساحة اسم شبكة جديدة.
 
 **--unshare-ipc**
 > Create new IPC namespace.

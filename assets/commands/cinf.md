@@ -20,7 +20,7 @@ Inspect Linux namespaces and cgroups from the CLI
 
 ```sudo cinf --cgroup [27681:3]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```sudo DEBUG=true cinf```
 
@@ -42,7 +42,7 @@ Typically run as root (**sudo**) so all namespaces are visible. Install from Git
 
 **--namespace** *id*
 
-> Detail a specific namespace.
+> قم بتفاصيل مساحة اسم محددة.
 
 **--pid** *pid*
 

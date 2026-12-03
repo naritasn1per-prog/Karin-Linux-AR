@@ -8,7 +8,7 @@ creates presentations from Markdown
 
 ```marp [slides.md] -o [slides.html]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```marp [slides.md] --pdf -o [slides.pdf]```
 
@@ -16,7 +16,7 @@ creates presentations from Markdown
 
 ```marp [slides.md] --pptx -o [slides.pptx]```
 
-**Convert slides to images**
+**تحويل الشرائح إلى صور**
 
 ```marp [slides.md] --images [png] -o [slides/]```
 
@@ -24,15 +24,15 @@ creates presentations from Markdown
 
 ```marp [slides.md] --image [png] --image-scale [2] -o [title.png]```
 
-**Preview with live reload**
+**معاينة مع إعادة تحميل الحية**
 
 ```marp -p [slides.md]```
 
-**Use custom theme**
+**استخدم سمة مخصصة**
 
 ```marp --theme [theme.css] [slides.md] -o [output.html]```
 
-**Start server mode**
+**ابدأ الخادم نمط**
 
 ```marp -s [slides/]```
 
@@ -65,16 +65,16 @@ creates presentations from Markdown
 > Experimental: generate an editable PPTX (needs LibreOffice Impress).
 
 **--images** [png|jpeg]
-> Export slides as multiple image files.
+> تصدير الشرائح كملفات صور متعددة.
 
 **--image** [png|jpeg]
-> Export the first slide as a single image.
+> تصدير الشريحة الأولى كصورة واحدة.
 
 **--notes**
 > Export presenter notes as a text file.
 
 **-p**, **--preview**
-> Open preview window.
+> افتح نافذة المعاينة.
 
 **-s**, **--server** _dir_
 > Start server mode for on-demand conversion.
@@ -101,7 +101,7 @@ creates presentations from Markdown
 > Add bookmarks to PDF output.
 
 **--allow-local-files**
-> Allow access to local files during conversion.
+> السماح بالوصول إلى الملفات المحلية أثناء التحويل.
 
 **--image-scale** _factor_
 > Scale factor for rendered images (default: 1, or 2 for PPTX).
@@ -110,7 +110,7 @@ creates presentations from Markdown
 > Base directory for input with output directory preservation.
 
 **-c**, **--config-file** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--engine** _module_
 > Specify Marpit-based conversion engine.

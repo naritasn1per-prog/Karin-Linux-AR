@@ -16,7 +16,7 @@ command-line tool for working with iCalendar files
 
 ```ical -t [calendar.ics]```
 
-**Export to different format**
+**تصدير إلى تنسيق مختلف**
 
 ```ical -o [output.txt] [calendar.ics]```
 
@@ -33,7 +33,7 @@ command-line tool for working with iCalendar files
 > Show today's events.
 
 **-o** _file_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 # DESCRIPTION
 

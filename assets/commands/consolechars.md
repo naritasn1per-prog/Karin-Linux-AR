@@ -20,7 +20,7 @@ console font and character map loader
 
 ```consolechars -d -H [16]```
 
-**Save the current font to a file**
+**احفظ الخط الحالي إلى ملف**
 
 ```consolechars -F [path/to/old_font.psf]```
 
@@ -47,7 +47,7 @@ console font and character map loader
 > Select font height (1 to 31) when loading a codepage file or a default font.
 
 **-d**, **--default-font**
-> Load default font.
+> تحميل الخط الافتراضي.
 
 **-M**, **--old-acm** _file_
 > Save the previous ACM to a file.
@@ -56,7 +56,7 @@ console font and character map loader
 > Save the current SFM to a file.
 
 **-F**, **--old-font** _file_
-> Save the old font to a file.
+> احفظ الخط القديم في ملف.
 
 **-k**, **--sfm-fallback** _file_
 > Use a file as SFM fallback table. Can be repeated.
@@ -68,19 +68,19 @@ console font and character map loader
 > Activate the G1 charset instead of G0.
 
 **--tty** _device_
-> Use the given console device instead of guessing.
+> استخدم جهاز وحدة التحكم المعطى بدلاً من التخمين.
 
 **-n**, **--no-act**
 > Do not change the console state or write files. Implies **--verbose**.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

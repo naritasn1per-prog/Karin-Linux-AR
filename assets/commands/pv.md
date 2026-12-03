@@ -12,7 +12,7 @@ Monitor data transfer through pipes
 
 ```cat [file] | pv > [output]```
 
-**Limit transfer rate**
+**معدل نقل الحد**
 
 ```pv -L [1m] [file] > [output]```
 
@@ -46,7 +46,7 @@ _FILES_
 > Show percentage.
 
 **-t**
-> Show elapsed time.
+> اعرض الوقت المنقضي.
 
 **-r**
 > Show rate.

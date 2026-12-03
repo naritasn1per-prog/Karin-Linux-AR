@@ -12,7 +12,7 @@ Manage Salt minion authentication keys
 
 ```salt-key -a [minion_id]```
 
-**Accept all pending keys**
+**قبول جميع المفاتيح المعلقة**
 
 ```salt-key -A```
 
@@ -28,7 +28,7 @@ Manage Salt minion authentication keys
 
 ```salt-key -f [minion_id]```
 
-**Print fingerprints of all keys**
+**طباعة بصمات الأصابع لجميع المفاتيح**
 
 ```salt-key -F```
 
@@ -60,13 +60,13 @@ Manage Salt minion authentication keys
 > Delete the specified minion key
 
 **-D**, **--delete-all**
-> Delete all keys
+> احذف كل المفاتيح
 
 **-f** _KEY_ID_, **--finger**=_KEY_ID_
 > Print the fingerprint of the specified key
 
 **-F**, **--finger-all**
-> Print fingerprints of all keys
+> طباعة بصمات الأصابع لجميع المفاتيح
 
 **-y**, **--yes**
 > Answer yes to all questions (use with caution)

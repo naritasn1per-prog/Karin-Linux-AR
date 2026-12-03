@@ -29,7 +29,7 @@ Apply gamma correction to PPM images
 # PARAMETERS
 
 **gamma**
-> Gamma value for all channels.
+> قيمة غاما لجميع القنوات.
 
 **rgamma**, **ggamma**, **bgamma**
 > Per-channel gamma values.

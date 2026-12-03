@@ -8,23 +8,23 @@ TeX Live package manager
 
 ```tlmgr update --self --all```
 
-**Preview available updates**
+**معاينة التحديثات المتاحة**
 
 ```tlmgr update --list```
 
-**Install package**
+**تثبيت حزمة**
 
 ```tlmgr install [package-name]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```tlmgr remove [package-name]```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```tlmgr search [pattern]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```tlmgr list --only-installed```
 
@@ -66,7 +66,7 @@ TeX Live package manager
 > Show package details, or list all packages (**list** and **show** are synonyms).
 
 **backup**, **restore**
-> Save and restore package backups.
+> حفظ واستعادة النسخ الاحتياطية حزمة.
 
 **option**, **conf**, **paper**
 > Change TeX Live settings, configuration files and default paper size.
@@ -75,7 +75,7 @@ TeX Live package manager
 > Add or remove symlinks in system directories.
 
 **repository**, **pinning**, **candidates**
-> Manage multiple package repositories.
+> إدارة مستودعات حزمة متعددة.
 
 **platform**
 > Manage binaries for additional platforms (**arch** is a synonym).
@@ -84,7 +84,7 @@ TeX Live package manager
 > Manage the trusted GPG keys.
 
 **check**
-> Check the consistency of the installation.
+> تحقق من اتساق التثبيت.
 
 **bug** [_STRING_]
 > Show bug-reporting information for a package or file.
@@ -108,7 +108,7 @@ TeX Live package manager
 > Manage a per-user tree instead of the main installation.
 
 **--usertree** _DIR_
-> Tree to use in user mode.
+> شجرة لاستخدامها في وضع المستخدم.
 
 **--verify-repo**=none|main|all
 > Set the level of cryptographic repository verification.
@@ -120,7 +120,7 @@ TeX Live package manager
 > Skip post-install actions; formats and the filename database can go stale.
 
 **-q**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **-v**
 > Show debugging messages; can be repeated.

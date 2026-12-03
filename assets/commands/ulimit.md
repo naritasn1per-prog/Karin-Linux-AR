@@ -4,11 +4,11 @@ Set or display shell resource limits
 
 # TLDR
 
-**Show all limits**
+**اعرض كل الحدود**
 
 ```ulimit -a```
 
-**Show file size limit**
+**اعرض حجم الملف الحد**
 
 ```ulimit -f```
 
@@ -16,15 +16,15 @@ Set or display shell resource limits
 
 ```ulimit -n [4096]```
 
-**Show stack size**
+**أظهر حجم المكدس**
 
 ```ulimit -s```
 
-**Set unlimited stack**
+**تعيين كومة غير محدودة**
 
 ```ulimit -s unlimited```
 
-**Show hard limits**
+**اعرض حدود الثابت**
 
 ```ulimit -Ha```
 
@@ -32,7 +32,7 @@ Set or display shell resource limits
 
 ```ulimit -Sn [4096]```
 
-**Disable core dumps**
+**تعطيل مقالب الأساسية**
 
 ```ulimit -c 0```
 
@@ -99,7 +99,7 @@ Set or display shell resource limits
 > Maximum amount of virtual memory (kbytes).
 
 **-x**
-> Maximum number of file locks.
+> الحد الأقصى لعدد أقفال الملفات.
 
 **-P**
 > Maximum number of pseudoterminals.
@@ -108,7 +108,7 @@ Set or display shell resource limits
 > Maximum time a real-time process can run before blocking (microseconds).
 
 **-T**
-> Maximum number of threads.
+> الحد الأقصى لعدد الخيوط.
 
 **-H**
 > Set or display hard limit.

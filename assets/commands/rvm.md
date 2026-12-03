@@ -8,15 +8,15 @@ Ruby version manager for multiple installations
 
 ```rvm install [3.2.0]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```rvm list```
 
-**Use specific version**
+**استخدم إصدارًا محددًا**
 
 ```rvm use [3.2.0]```
 
-**Set default version**
+**عيّن الإصدار الافتراضي**
 
 ```rvm use [3.2.0] --default```
 
@@ -28,7 +28,7 @@ Ruby version manager for multiple installations
 
 ```rvm use [3.2.0]@[myproject]```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```rvm list known```
 
@@ -51,10 +51,10 @@ The tool modifies shell environment to switch between Ruby versions and provides
 > Switch to version.
 
 **list**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **list known**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **gemset create** _name_
 > Create gemset.

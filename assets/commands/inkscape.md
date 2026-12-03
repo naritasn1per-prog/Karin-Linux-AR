@@ -36,7 +36,7 @@ professional vector graphics editor
 
 ```inkscape --export-type=[png] [input.svg]```
 
-**Run batch actions from command line**
+**تشغيل إجراءات دفعة من سطر الأوامر**
 
 ```inkscape --actions="open:[input.svg];export-filename:[output.png];export-do" --batch-process```
 
@@ -47,7 +47,7 @@ professional vector graphics editor
 # PARAMETERS
 
 **-o** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-w** _WIDTH_
 > Export width in pixels.
@@ -62,7 +62,7 @@ professional vector graphics editor
 > Export format (png, pdf, eps, ps, svg, emf, wmf). Comma-separated for multiple.
 
 **-C**, **--export-area-page**
-> Export entire page area.
+> تصدير كامل مساحة الصفحة.
 
 **-D**, **--export-area-drawing**
 > Export drawing bounding box only (crop to content).
@@ -74,13 +74,13 @@ professional vector graphics editor
 > Export as plain SVG without Inkscape-specific namespaces.
 
 **-T**, **--export-text-to-path**
-> Convert text objects to paths on export.
+> تحويل كائنات النص إلى مسارات على التصدير.
 
 **--actions** _ACTIONS_
 > Execute semicolon-separated actions for batch processing.
 
 **--shell**
-> Enter interactive command line shell mode.
+> أدخل نمط صدفة سطر الأوامر التفاعلي.
 
 **--batch-process**
 > Process files and close without GUI.
@@ -89,7 +89,7 @@ professional vector graphics editor
 > Page number to import from multi-page PDF (starting from 1).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

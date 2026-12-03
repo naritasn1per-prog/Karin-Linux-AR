@@ -8,7 +8,7 @@ discovers API endpoints through context-aware scanning
 
 ```kr scan [url] -w [wordlist.txt]```
 
-**Brute force endpoints**
+**نقاط نهاية القوة الغاشمة**
 
 ```kr brute [url] -w [wordlist.txt]```
 
@@ -20,7 +20,7 @@ discovers API endpoints through context-aware scanning
 
 ```kr scan [url] -w [list] -H "Authorization: Bearer [token]"```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```kr scan [url] -w [list] -o [results.txt]```
 
@@ -49,7 +49,7 @@ discovers API endpoints through context-aware scanning
 > Add HTTP header.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-x**, **--max-connection-per-host** _N_
 > Maximum concurrent connections per host (recommend 5-10).
@@ -58,7 +58,7 @@ discovers API endpoints through context-aware scanning
 > Skip host alive discovery before scanning.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

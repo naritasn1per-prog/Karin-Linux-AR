@@ -8,23 +8,23 @@ Terminal typing test with language modes
 
 ```ttyper```
 
-**Limit to specific number of words**
+**الحد لعدد محدد من الكلمات**
 
 ```ttyper -w [25]```
 
-**Practice with programming language**
+**الممارسة مع لغة البرمجة**
 
 ```ttyper -l [rust]```
 
-**Use custom word file**
+**استخدم ملف كلمة مخصص**
 
 ```ttyper -c [/path/to/wordlist.txt]```
 
-**Practice with specific language file**
+**الممارسة مع ملف لغة محددة**
 
 ```ttyper -l [python] -w [50]```
 
-**Show available languages**
+**اعرض اللغات المتاحة**
 
 ```ttyper --list-languages```
 
@@ -35,7 +35,7 @@ Terminal typing test with language modes
 # PARAMETERS
 
 **-w**, **--words** _count_
-> Number of words to include in the test.
+> عدد الكلمات التي يجب تضمينها في الاختبار.
 
 **-l**, **--language** _lang_
 > Use words from specified programming language.
@@ -47,10 +47,10 @@ Terminal typing test with language modes
 > Display available built-in languages.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

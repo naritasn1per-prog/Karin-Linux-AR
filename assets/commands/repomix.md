@@ -12,11 +12,11 @@ Pack repository into AI-friendly format
 
 ```repomix [path/to/repo]```
 
-**Custom output file**
+**ملف الإخراج مخصص**
 
 ```repomix -o [output.txt]```
 
-**Include specific files**
+**تضمين ملفات محددة**
 
 ```repomix --include "[*.ts,*.js]"```
 
@@ -35,7 +35,7 @@ Pack repository into AI-friendly format
 # PARAMETERS
 
 **-o**, **--output** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **--include** _PATTERN_
 > Include patterns.
@@ -50,7 +50,7 @@ Pack repository into AI-friendly format
 > Summary file count.
 
 **-c**, **--config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 # DESCRIPTION
 

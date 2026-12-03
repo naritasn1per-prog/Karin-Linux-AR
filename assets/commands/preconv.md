@@ -12,7 +12,7 @@ Convert encoding for groff input processing
 
 ```preconv -e [utf-8] [file]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```preconv -d [file]```
 
@@ -29,7 +29,7 @@ _FILES_
 > Input encoding.
 
 **-d**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-r**
 > Do not add .lf lines.

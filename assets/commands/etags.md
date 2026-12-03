@@ -16,7 +16,7 @@ Emacs tag file generator
 
 ```etags -o [MYTAGS] [*.c]```
 
-**Include files from file list**
+**تضمين ملفات من قائمة الملفات**
 
 ```etags - < [filelist.txt]```
 
@@ -59,7 +59,7 @@ The tool parses source files and creates a TAGS file containing symbol locations
 > Read file names from stdin.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # SUPPORTED LANGUAGES
 

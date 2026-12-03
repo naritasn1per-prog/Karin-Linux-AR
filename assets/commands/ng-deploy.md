@@ -33,7 +33,7 @@ _project_
 > Comma-separated list of named builder configurations from **angular.json**.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ Build container images from Containerfiles
 
 ```podman build -f [Containerfile.dev] -t [image:tag] [path]```
 
-**Build without cache**
+**بناء بدون ذاكرة التخزين المؤقت**
 
 ```podman build --no-cache -t [image:tag] [path]```
 
@@ -24,7 +24,7 @@ Build container images from Containerfiles
 
 ```podman build --target [stage_name] -t [image:tag] [path]```
 
-**Build for a specific platform**
+**بناء لمنصة محددة**
 
 ```podman build --platform [linux/arm64] -t [image:tag] [path]```
 
@@ -83,7 +83,7 @@ _CONTEXT_
 > Attach a filesystem mount (e.g., **type=cache** or **type=secret**) to RUN commands.
 
 **--env** _KEY=VAL_
-> Set an environment variable on the resulting image.
+> تعيين متغير البيئة على الصورة الناتجة.
 
 **-m**, **--memory** _LIMIT_
 > Limit memory available to RUN containers during the build.

@@ -68,10 +68,10 @@ GCR-enhanced container image management tool
 > Specify platform for multi-arch images.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

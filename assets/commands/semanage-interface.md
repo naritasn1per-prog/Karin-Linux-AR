@@ -38,7 +38,7 @@ List only **customized** definitions
 > List interface type definitions
 
 **-a**, **--add**
-> Add new definition
+> إضافة تعريف جديد
 
 **-d**, **--delete**
 > Delete definition
@@ -50,10 +50,10 @@ List only **customized** definitions
 > SELinux type for interface
 
 **-C**, **--locallist**
-> Show only local customizations
+> اعرض التخصيصات المحلية فقط
 
 **-D**, **--deleteall**
-> Remove all local customizations
+> إزالة جميع التخصيصات المحلية
 
 **-E**, **--extract**
 > Extract customizable commands for use in a transaction
@@ -71,7 +71,7 @@ List only **customized** definitions
 > Select an alternate SELinux policy store to manage
 
 **-h**, **--help**
-> Show help and exit
+> اعرض المساعدة والخروج
 
 # DESCRIPTION
 

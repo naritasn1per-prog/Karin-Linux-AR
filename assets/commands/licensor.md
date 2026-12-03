@@ -43,7 +43,7 @@ _NAME_
 > Omit optional sections from the license text.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

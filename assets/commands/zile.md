@@ -32,7 +32,7 @@ Open at **line** number
 > Save file
 
 **Ctrl+x Ctrl+c**
-> Quit
+> إنهاء التنفيذ
 
 **Ctrl+k**
 > Kill (cut) to end of line
@@ -47,7 +47,7 @@ Open at **line** number
 > Incremental search forward
 
 **Ctrl+g**
-> Cancel current command
+> ألغِ الأمر الحالي
 
 # DESCRIPTION
 

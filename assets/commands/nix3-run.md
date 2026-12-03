@@ -51,7 +51,7 @@ _ARGS_
 > Keep the variable when using --ignore-env.
 
 **-s**, **--set-env-var** _NAME_ _VALUE_
-> Set an environment variable.
+> تعيين متغير البيئة.
 
 **-u**, **--unset-env-var** _NAME_
 > Unset an environment variable.
@@ -60,7 +60,7 @@ _ARGS_
 > Allow impure evaluation, e.g. to read NIXPKGS_ALLOW_UNFREE.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

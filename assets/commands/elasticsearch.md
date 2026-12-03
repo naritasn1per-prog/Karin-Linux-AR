@@ -8,7 +8,7 @@ distributed search and analytics engine
 
 ```elasticsearch```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```elasticsearch -Epath.conf=[/etc/elasticsearch]```
 
@@ -35,7 +35,7 @@ distributed search and analytics engine
 # PARAMETERS
 
 **-d**, **--daemonize**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-p** _pidfile_
 > Write PID to file.
@@ -44,16 +44,16 @@ distributed search and analytics engine
 > Configure setting.
 
 **-q**, **--quiet**
-> Quiet output.
+> مخرجات مقتضبة.
 
 **-s**, **--silent**
 > Silent output.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

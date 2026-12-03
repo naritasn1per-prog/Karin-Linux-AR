@@ -16,7 +16,7 @@ displays a notification bar for the i3 window manager
 
 ```i3-nagbar -m "[message]" -b "[button text]" "[command]"```
 
-**Add button with direct action**
+**زر إضافة مع إجراء مباشر**
 
 ```i3-nagbar -m "[message]" -B "[button text]" "[command]"```
 
@@ -53,7 +53,7 @@ displays a notification bar for the i3 window manager
 > Show on primary monitor.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

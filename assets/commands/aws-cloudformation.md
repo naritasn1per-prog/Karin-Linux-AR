@@ -53,13 +53,13 @@ CloudFormation manages resources as **stacks**, creating, updating, and deleting
 # COMMANDS
 
 **create-stack**
-> Create a new stack from a template
+> أنشئ كومة جديدة من قالب
 
 **update-stack**
-> Update an existing stack with changes
+> تحديث كومة موجودة مع التغييرات
 
 **delete-stack**
-> Delete a stack and its resources
+> حذف كومة ومواردها
 
 **describe-stacks**
 > Get stack information, status, and outputs
@@ -68,7 +68,7 @@ CloudFormation manages resources as **stacks**, creating, updating, and deleting
 > Check template syntax and structure
 
 **create-change-set**
-> Create a preview of stack changes
+> إنشاء معاينة من مكدس التغييرات
 
 **execute-change-set**
 > Apply a change set to the stack

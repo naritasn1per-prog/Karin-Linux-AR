@@ -4,7 +4,7 @@ Display torrent file metadata
 
 # TLDR
 
-**Show torrent information**
+**اعرض معلومات التورنت**
 
 ```transmission-show [file.torrent]```
 
@@ -12,7 +12,7 @@ Display torrent file metadata
 
 ```transmission-show -m [file.torrent]```
 
-**Show file list**
+**اعرض قائمة الملفات**
 
 ```transmission-show -f [file.torrent]```
 
@@ -41,13 +41,13 @@ Display torrent file metadata
 > Print only the info hash.
 
 **-s**, **--size**
-> Print total size of all files.
+> طباعة الحجم الكلي لجميع الملفات.
 
 **-f**, **--files**
 > Print detailed list of files with paths and sizes.
 
 **-c**, **--comment**
-> Print the comment field from metadata.
+> طباعة حقل التعليق من البيانات الوصفية.
 
 **-t**, **--tracker**
 > Print list of tracker URLs.
@@ -56,10 +56,10 @@ Display torrent file metadata
 > Query trackers for peer and seeder counts.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

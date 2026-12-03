@@ -64,7 +64,7 @@ Use specific **configuration file**
 > Restart mode: i (interactive), a (automatic), l (list only)
 
 **-c _config_**
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **-p**
 > Enable nagios plugin mode output

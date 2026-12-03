@@ -36,7 +36,7 @@ Network automation library with multivendor support
 > Device vendor (ios, junos, eos, nxos).
 
 **--optional_args** _args_
-> Optional connection arguments.
+> حجج اتصال اختياري.
 
 **call** _method_
 > Call NAPALM method.

@@ -67,7 +67,7 @@ _OUTPUT_
 > Treat input as headerless PCM with the given sample rate and channel count.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -54,10 +54,10 @@ If the specified package is already installed, the command will upgrade it to th
 > Reinstall packages even if they are already up-to-date
 
 **--no-install-recommends**
-> Do not install recommended packages
+> لا تقم بتثبيت الحزم الموصى بها
 
 **-d, --download-only**
-> Download packages but do not install them
+> تحميل حزم ولكن لا تثبيتها
 
 **-f, --fix-broken**
 > Attempt to correct a system with broken dependencies
@@ -71,7 +71,7 @@ If the specified package is already installed, the command will upgrade it to th
 # CONFIGURATION
 
 **/etc/apt/sources.list**
-> Package source repositories.
+> مستودعات مصدر الحزمة.
 
 **/etc/apt/apt.conf**
 > Main APT configuration file.

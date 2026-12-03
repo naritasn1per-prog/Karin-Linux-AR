@@ -57,7 +57,7 @@ Leave one interface **out** of the reload
 > Print each operation as it runs.
 
 **-d**, **--debug**
-> Print debug output.
+> طباعة مخرجات التصحيح.
 
 **-f**, **--force**
 > Force every operation, including ones ifupdown2 would otherwise skip.
@@ -72,7 +72,7 @@ Leave one interface **out** of the reload
 > Print the installed ifupdown2 version.
 
 **-h**, **--help**
-> Show the option summary.
+> إظهار ملخص الخيار.
 
 # DESCRIPTION
 

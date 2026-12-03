@@ -36,7 +36,7 @@ Initialize new Zapier integration project
 > Language: **javascript** (default) or **typescript**.
 
 **-d**, **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 # DESCRIPTION
 

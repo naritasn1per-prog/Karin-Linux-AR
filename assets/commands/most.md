@@ -4,15 +4,15 @@ paging program for viewing text files, designed as an alternative
 
 # TLDR
 
-**View a file**
+**عرض ملف**
 
 ```most [file]```
 
-**View multiple files**
+**عرض ملفات متعددة**
 
 ```most [file1] [file2]```
 
-**Open in binary mode**
+**افتح في الوضع الثنائي**
 
 ```most -b [file]```
 
@@ -71,7 +71,7 @@ paging program for viewing text files, designed as an alternative
 > Page up.
 
 **Enter / Down**
-> Scroll one line down.
+> تمرير سطر واحد لأسفل.
 
 **Up**
 > Scroll one line up.
@@ -95,7 +95,7 @@ paging program for viewing text files, designed as an alternative
 > Previous file.
 
 **q / Q**
-> Quit.
+> إنهاء التنفيذ.
 
 **h**
 > Help screen.

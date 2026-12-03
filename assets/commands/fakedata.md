@@ -8,7 +8,7 @@ test data generator for development
 
 ```fakedata --generators```
 
-**Generate fake names**
+**توليد أسماء وهمية**
 
 ```fakedata name```
 
@@ -16,11 +16,11 @@ test data generator for development
 
 ```fakedata name email```
 
-**Generate a specific number of rows**
+**توليد عدد محدد من الصفوف**
 
 ```fakedata -l [10] name email```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```fakedata -f csv name email```
 
@@ -45,7 +45,7 @@ test data generator for development
 > Output format: csv, tab, or sql.
 
 **--generators**
-> List all available generators and exit.
+> قائمة بجميع المولدات المتاحة والخروج.
 
 # DESCRIPTION
 

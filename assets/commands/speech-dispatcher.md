@@ -16,11 +16,11 @@ Text-to-speech server daemon
 
 ```speech-dispatcher -c [unix_socket|inet_socket]```
 
-**Start with a custom configuration file**
+**ابدأ بملف تكوين مخصص**
 
 ```speech-dispatcher -C [path/to/speechd.conf]```
 
-**Start with a specific port**
+**ابدأ بمنفذ محدد**
 
 ```speech-dispatcher -p [6560]```
 
@@ -52,19 +52,19 @@ Text-to-speech server daemon
 > Network address to listen on.
 
 **-C**, **--config-file** _path_
-> Use a custom configuration file.
+> استخدم ملف تكوين مخصص.
 
 **-P**, **--pid-file** _path_
-> PID file location.
+> موضع ملف PID.
 
 **-m**, **--module-dir** _path_
 > Directory for output modules.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

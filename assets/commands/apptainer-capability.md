@@ -47,7 +47,7 @@ Capabilities are stored in a **capability.json** file maintained by Apptainer. G
 > Revoke one or more Linux capabilities from a user or group. Requires root.
 
 **list**
-> Display capabilities currently assigned to a user or group.
+> قدرات العرض المخصصة حاليًا لمستخدم أو مجموعة.
 
 **avail**
 > Show all recognized Linux capabilities with brief descriptions.

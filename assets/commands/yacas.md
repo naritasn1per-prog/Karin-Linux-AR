@@ -8,15 +8,15 @@ Free computer algebra system
 
 ```yacas```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```yacas -c "[Solve(x^2-4==0,x)]"```
 
-**Run script**
+**تشغيل سكربت**
 
 ```yacas [script.ys]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```yacas -p```
 
@@ -27,7 +27,7 @@ Free computer algebra system
 # PARAMETERS
 
 **-c** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-p**
 > Plain output.
@@ -36,7 +36,7 @@ Free computer algebra system
 > Scripts directory.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

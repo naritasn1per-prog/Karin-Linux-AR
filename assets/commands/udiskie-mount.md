@@ -26,10 +26,10 @@ Mount with **verbose** output
 > Mount all handleable devices
 
 **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

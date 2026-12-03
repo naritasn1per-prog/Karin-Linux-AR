@@ -57,7 +57,7 @@ bash builtin that declares variables with local scope within a function
 > Make readonly.
 
 **-n**
-> Name reference to another variable.
+> اسم الإشارة إلى متغير آخر.
 
 **-x**
 > Mark for export to child processes.

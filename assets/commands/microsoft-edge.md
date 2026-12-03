@@ -8,15 +8,15 @@ edge browser for Linux
 
 ```microsoft-edge```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```microsoft-edge [https://example.com]```
 
-**Open in private mode**
+**افتح في الوضع الخاص**
 
 ```microsoft-edge --inprivate```
 
-**Open file**
+**فتح ملف**
 
 ```microsoft-edge [file.html]```
 
@@ -38,10 +38,10 @@ _URL_
 > URL to open.
 
 **--inprivate**
-> Private browsing mode.
+> وضع التصفح الخاص.
 
 **--new-window**
-> Open in new window.
+> افتح في نافذة جديدة.
 
 **--user-data-dir** _DIR_
 > Profile directory.
@@ -62,7 +62,7 @@ _URL_
 > Display browser version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

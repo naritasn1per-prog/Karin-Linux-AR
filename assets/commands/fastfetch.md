@@ -20,11 +20,11 @@ fast customizable system information display
 
 ```fastfetch --logo none```
 
-**Use specific logo**
+**استخدم شعارًا محددًا**
 
 ```fastfetch --logo [arch]```
 
-**Use small logo**
+**استخدم شعار صغير**
 
 ```fastfetch --logo-type small```
 
@@ -51,7 +51,7 @@ fastfetch detects and displays OS, kernel, DE/WM, terminal, shell, CPU, GPU, mem
 # PARAMETERS
 
 **--config** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **--structure** _modules_
 > Specify modules to display.
@@ -81,10 +81,10 @@ fastfetch detects and displays OS, kernel, DE/WM, terminal, shell, CPU, GPU, mem
 > List available modules.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CONFIGURATION
 

@@ -8,11 +8,11 @@ SSH and Telnet terminal emulator
 
 ```putty -ssh [user@host]```
 
-**Connect with specific port**
+**الاتصال مع منفذ معين**
 
 ```putty -ssh -P [2222] [user@host]```
 
-**Load saved session**
+**حمّل الجلسة المحفوظة**
 
 ```putty -load "[session_name]"```
 
@@ -20,7 +20,7 @@ SSH and Telnet terminal emulator
 
 ```putty -serial [/dev/ttyUSB0]```
 
-**Use private key**
+**استخدم المفتاح الخاص**
 
 ```putty -ssh -i [key.ppk] [user@host]```
 
@@ -40,7 +40,7 @@ _HOST_
 > Use the Telnet protocol.
 
 **-serial**
-> Open a serial connection.
+> افتح اتصال تسلسلي.
 
 **-raw**
 > Use raw TCP (no protocol-level processing).
@@ -58,7 +58,7 @@ _HOST_
 > Read password from the first line of _FILE_.
 
 **-P** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-i** _KEY_
 > Private key file (PPK format).

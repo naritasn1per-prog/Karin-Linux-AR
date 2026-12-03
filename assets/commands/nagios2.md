@@ -16,7 +16,7 @@ IT infrastructure monitoring system
 
 ```nagios2 -d [/etc/nagios2/nagios.cfg]```
 
-**Show scheduling information**
+**اعرض معلومات الجدولة**
 
 ```nagios2 -s [/etc/nagios2/nagios.cfg]```
 

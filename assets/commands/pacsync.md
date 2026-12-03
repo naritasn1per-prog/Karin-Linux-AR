@@ -61,10 +61,10 @@ Return true only if database **was updated**
 > Exit successfully only if a database was actually updated
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

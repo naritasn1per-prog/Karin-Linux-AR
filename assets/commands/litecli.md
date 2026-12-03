@@ -4,11 +4,11 @@ SQLite CLI with auto-completion
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```litecli [database.db]```
 
-**Create new database**
+**إنشاء قاعدة بيانات جديدة**
 
 ```litecli [new.db]```
 
@@ -16,7 +16,7 @@ SQLite CLI with auto-completion
 
 ```litecli [database.db] -e "[SELECT * FROM table]"```
 
-**Use specific output format**
+**استخدم تنسيق إخراج محدد**
 
 ```litecli [database.db] --table```
 
@@ -38,16 +38,16 @@ _DATABASE_
 > SQLite database file path.
 
 **-e**, **--execute** _QUERY_
-> Execute query and exit.
+> تنفيذ الاستعلام والخروج.
 
 **--table**
-> Output as table format.
+> الإخراج كتنسيق الجدول.
 
 **--csv**
 > Output as CSV.
 
 **--auto-vertical-output**
-> Automatically switch to vertical output for wide rows.
+> التبديل تلقائيا إلى الإخراج الرأسي لصفوف واسعة.
 
 **-l**, **--list-dsn**
 > List configured DSNs.
@@ -56,7 +56,7 @@ _DATABASE_
 > API key for AI-assisted SQL features.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

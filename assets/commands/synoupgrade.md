@@ -49,22 +49,22 @@ Display **help**
 # PARAMETERS
 
 **--check**
-> Check for available upgrades
+> تحقق من وجود ترقيات متوفرة
 
 **--check-smallupdate**
 > Check for patches without upgrading the DSM version
 
 **--download**
-> Download latest upgrade
+> تحميل أحدث ترقية
 
 **--download-smallupdate**
 > Download patches only
 
 **--start**
-> Start the upgrade process
+> ابدأ عملية الترقية
 
 **--auto**
-> Automatically upgrade to latest version
+> الترقية تلقائيا إلى أحدث إصدار
 
 **--auto-smallupdate**
 > Automatically apply patches without upgrading the DSM version

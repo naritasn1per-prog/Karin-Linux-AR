@@ -66,7 +66,7 @@ os: Linux [kernel 6.1.0]
 > Show Rust compiler version
 
 **rustup show**
-> Show installed toolchains
+> اعرض سلاسل الأدوات المثبتة
 
 # CAVEATS
 

@@ -61,10 +61,10 @@ List with **specific columns**
 > Specify output columns (use -H to list available columns).
 
 **-r, --raw**
-> Use raw output format.
+> استخدام تنسيق المخرجات الخام.
 
 **-J, --json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-n, --noheadings**
 > Suppress column headers.

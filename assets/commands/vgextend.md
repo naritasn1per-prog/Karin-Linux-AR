@@ -26,10 +26,10 @@ Add **multiple** devices
 > Force extension without confirmation
 
 **-y, --yes**
-> Answer yes to all prompts
+> يجيب بنعم عن جميع المطالبات
 
 **-A, --autobackup** _y|n_
-> Automatically backup metadata after changes
+> النسخ الاحتياطي تلقائيا البيانات الوصفية بعد التغييرات
 
 **--restoremissing**
 > Restore physical volumes that were removed

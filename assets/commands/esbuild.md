@@ -45,7 +45,7 @@ _ENTRY_POINTS_
 > Bundle dependencies.
 
 **--outfile** _FILE_
-> Output file path.
+> مسار ملف المخرجات.
 
 **--minify**
 > Minify output.
@@ -54,7 +54,7 @@ _ENTRY_POINTS_
 > Rebuild on changes.
 
 **--serve** [_PORT_]
-> Start development server.
+> يشغّل خادم التطوير.
 
 **--platform** _PLATFORM_
 > Target: browser, node, neutral.
@@ -87,7 +87,7 @@ _ENTRY_POINTS_
 > Write a JSON file describing the build, for bundle analysis.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

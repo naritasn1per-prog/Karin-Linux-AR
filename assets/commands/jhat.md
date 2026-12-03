@@ -57,13 +57,13 @@ Java Heap Analysis Tool: parses HPROF heap dumps and serves them over HTTP (remo
 > Debug level. `0` means no debug output; higher values are more verbose.
 
 **-version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-J**_flag_
 > Pass _flag_ straight to the JVM running jhat (e.g. `-J-Xmx8g`).
 
 **-h**, **-help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

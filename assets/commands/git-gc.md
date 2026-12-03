@@ -4,7 +4,7 @@ Cleanup unnecessary files and optimize the local repository
 
 # TLDR
 
-**Run garbage collection**
+**تشغيل جمع القمامة**
 
 ```git gc```
 
@@ -24,7 +24,7 @@ Cleanup unnecessary files and optimize the local repository
 
 ```git gc --force```
 
-**Run without progress output**
+**تشغيل بدون إخراج التقدم**
 
 ```git gc --quiet```
 

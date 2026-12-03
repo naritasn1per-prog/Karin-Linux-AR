@@ -20,7 +20,7 @@ DNS reconnaissance and subdomain discovery tool
 
 ```fierce --domain [example.com] --wide```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```fierce --domain [example.com] > [output.txt]```
 
@@ -49,7 +49,7 @@ DNS reconnaissance and subdomain discovery tool
 > Delay between queries.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

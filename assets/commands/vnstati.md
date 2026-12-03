@@ -57,10 +57,10 @@ Output **hourly** traffic statistics from the last 24 hours
 > Modify visual appearance (0-4)
 
 **-c**, **--cache** _time_
-> Update output only if database is newer than time
+> تحديث الإخراج فقط إذا كانت قاعدة البيانات أحدث من الوقت
 
 **--headertext** _text_
-> Custom header text
+> نص رأس مخصص
 
 **--transparent**
 > Toggle background transparency

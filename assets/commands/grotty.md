@@ -4,7 +4,7 @@ Groff terminal output driver
 
 # TLDR
 
-**Display in terminal**
+**العرض في المحطة الطرفية**
 
 ```groff -Tutf8 [file.roff]```
 
@@ -60,10 +60,10 @@ _FILE_
 > Prepend _DIR_/devname to the search path for font and device description files.
 
 **-v**, **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

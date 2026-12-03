@@ -12,7 +12,7 @@ Terminal user interface for Bluetooth management
 
 ```bluetui -c [/path/to/config.toml]```
 
-**Display help**
+**عرض المساعدة**
 
 ```bluetui -h```
 
@@ -23,13 +23,13 @@ Terminal user interface for Bluetooth management
 # PARAMETERS
 
 **-c** _path_
-> Use custom configuration file.
+> استخدم ملف التكوين المخصص.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBOARD COMMANDS
 
@@ -37,7 +37,7 @@ Terminal user interface for Bluetooth management
 > Switch to next section.
 
 **Shift+Tab** or **h**
-> Switch to previous section.
+> التبديل إلى القسم السابق.
 
 **j**/**k** or **Down**/**Up**
 > Navigate device list.
@@ -52,7 +52,7 @@ Terminal user interface for Bluetooth management
 > Toggle adapter power.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

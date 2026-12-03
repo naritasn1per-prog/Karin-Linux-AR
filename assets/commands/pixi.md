@@ -4,7 +4,7 @@ Fast cross-platform conda package manager
 
 # TLDR
 
-**Initialize new project**
+**تهيئة مشروع جديد**
 
 ```pixi init [project_name]```
 
@@ -36,7 +36,7 @@ Fast cross-platform conda package manager
 
 ```pixi info```
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```pixi search [numpy]```
 
@@ -50,16 +50,16 @@ Fast cross-platform conda package manager
 > Initialize new project with pixi.toml.
 
 **add** _packages_
-> Add dependencies to project.
+> إضافة تبعيات إلى المشروع.
 
 **remove** _packages_
 > Remove dependencies.
 
 **install**
-> Install all dependencies.
+> تثبيت جميع التبعيات.
 
 **run** _task_
-> Run a project task.
+> تشغيل مهمة المشروع.
 
 **shell**
 > Activate environment shell.
@@ -74,7 +74,7 @@ Fast cross-platform conda package manager
 > Manage global tool installations.
 
 **update**
-> Update dependencies.
+> يحدّث التبعيات.
 
 **list**
 > List project dependencies.
@@ -83,19 +83,19 @@ Fast cross-platform conda package manager
 > Show dependency tree.
 
 **info**
-> Show project information.
+> اعرض معلومات المشروع.
 
 **search** _query_
 > Search for packages in configured channels.
 
 **clean**
-> Remove the environment and cache.
+> إزالة البيئة وذاكرة التخزين المؤقت.
 
 **--dev**, **-d**
 > Operate on dev dependencies.
 
 **--platform** _PLATFORM_
-> Target platform.
+> المنصة المستهدفة.
 
 **--feature** _FEATURE_
 > Target feature.

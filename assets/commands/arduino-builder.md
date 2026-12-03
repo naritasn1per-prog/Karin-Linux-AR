@@ -40,7 +40,7 @@ The tool handles preprocessing, compilation, and linking of Arduino sketches wit
 > Build output directory
 
 **-verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-warnings** _level_
 > Warning level (none, default, more, all)

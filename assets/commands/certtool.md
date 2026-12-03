@@ -39,13 +39,13 @@ The tool supports the full PKI workflow: generating private keys, creating self-
 # PARAMETERS
 
 **-p, --generate-privkey**
-> Generate a private key
+> توليد مفتاح خاص
 
 **-s, --generate-self-signed**
 > Generate a self-signed certificate
 
 **-q, --generate-request**
-> Generate a certificate signing request
+> توليد طلب توقيع شهادة
 
 **--generate-certificate**
 > Generate a certificate from CSR
@@ -57,7 +57,7 @@ The tool supports the full PKI workflow: generating private keys, creating self-
 > Use template file for certificate info
 
 **--outfile** _file_
-> Output file path
+> مسار ملف المخرجات
 
 **--verify**
 > Verify certificate chain

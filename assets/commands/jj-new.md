@@ -4,11 +4,11 @@ creates a new change in the repository
 
 # TLDR
 
-**Create new change**
+**إنشاء تغيير جديد**
 
 ```jj new```
 
-**New change with description**
+**تغيير جديد مع الوصف**
 
 ```jj new -m "[message]"```
 
@@ -40,13 +40,13 @@ _REVISIONS_
 > Parent revision.
 
 **--insert-before**
-> Insert before current change.
+> تدرج قبل التغيير الحالي.
 
 **--insert-after**
 > Insert after specified.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

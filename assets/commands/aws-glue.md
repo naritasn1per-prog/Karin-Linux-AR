@@ -52,7 +52,7 @@ Key components include the **Data Catalog** (central metadata repository), **Cra
 > Create a database in the Data Catalog
 
 **create-table**
-> Register a table definition in the catalog
+> تسجيل تعريف الجدول في الكتالوج
 
 **create-crawler**
 > Create a crawler for schema discovery

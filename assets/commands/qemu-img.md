@@ -8,7 +8,7 @@ Create and manage QEMU disk images
 
 ```qemu-img create -f [qcow2] [disk.qcow2] [20G]```
 
-**Convert image format**
+**تحويل تنسيق الصورة**
 
 ```qemu-img convert -f [raw] -O [qcow2] [input.img] [output.qcow2]```
 
@@ -39,7 +39,7 @@ Create and manage QEMU disk images
 # PARAMETERS
 
 **create**
-> Create new image.
+> إنشاء صورة جديدة.
 
 **convert**
 > Convert format.

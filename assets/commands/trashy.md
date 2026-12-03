@@ -67,7 +67,7 @@ Empty the whole trash **without prompting**
 > Show verbose output
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

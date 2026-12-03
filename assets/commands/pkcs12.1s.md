@@ -12,7 +12,7 @@ Create and parse PKCS#12 certificate bundles
 
 ```openssl pkcs12 -in [cert.p12] -clcerts -nokeys -out [cert.pem]```
 
-**Extract private key**
+**استخراج المفتاح الخاص**
 
 ```openssl pkcs12 -in [cert.p12] -nocerts -out [key.pem]```
 
@@ -30,10 +30,10 @@ Create and parse PKCS#12 certificate bundles
 > Create PKCS#12 file.
 
 **-in** _FILE_
-> Input file.
+> ملف الإدخال.
 
 **-out** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-inkey** _FILE_
 > Private key.
@@ -45,7 +45,7 @@ Create and parse PKCS#12 certificate bundles
 > No certificates.
 
 **-nokeys**
-> No private keys.
+> لا مفاتيح خاصة.
 
 **-cacerts**
 > Output CA certificates only.
@@ -60,7 +60,7 @@ Create and parse PKCS#12 certificate bundles
 > Additional certificates to include when exporting.
 
 **-name** _NAME_
-> Friendly name for the certificate and key.
+> اسم ودية للشهادة والمفتاح.
 
 **-passin** _ARG_
 > Input password source.

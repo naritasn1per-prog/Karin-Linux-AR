@@ -8,7 +8,7 @@ Validate and reformat HTML markup
 
 ```tidy [input.html]```
 
-**Write to file**
+**اكتب إلى ملف**
 
 ```tidy -o [output.html] [input.html]```
 
@@ -20,7 +20,7 @@ Validate and reformat HTML markup
 
 ```tidy -asxhtml [input.html]```
 
-**Show only errors**
+**اعرض الأخطاء فقط**
 
 ```tidy -e [input.html]```
 
@@ -28,7 +28,7 @@ Validate and reformat HTML markup
 
 ```tidy -i [input.html]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```tidy -q [input.html]```
 
@@ -43,7 +43,7 @@ Validate and reformat HTML markup
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-m**, **--modify**
 > Modify in place.
@@ -55,7 +55,7 @@ Validate and reformat HTML markup
 > Show errors only.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-w** _N_, **--wrap** _N_
 > Wrap at column.

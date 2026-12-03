@@ -23,13 +23,13 @@ Discover PPPoE access concentrators
 # PARAMETERS
 
 **-I** _INTERFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-V**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-S** _NAME_
-> Service name filter.
+> فلتر اسم الخدمة.
 
 **-A** _NAME_
 > AC name filter.

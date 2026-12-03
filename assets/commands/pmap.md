@@ -45,7 +45,7 @@ Show **all kernel-provided** information
 > Show device format output
 
 **-q, --quiet**
-> Suppress header and footer lines
+> قمع رأس وتذييل تذييل الأسطر
 
 **-A, --range low,high**
 > Restrict results to specified address range
@@ -66,7 +66,7 @@ Show **all kernel-provided** information
 > Load configuration from specified file
 
 **-n, --create-rc**
-> Generate new default configuration
+> توليد افتراضي جديد تشكيل
 
 **-N, --create-rc-to file**
 > Generate configuration to specified file

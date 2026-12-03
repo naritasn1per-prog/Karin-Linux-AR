@@ -38,10 +38,10 @@ Output without **headers**
 > Filter by enablement state (enabled, disabled, static, masked, etc.)
 
 **-t, --type=** _TYPE_
-> Filter by unit type
+> تصفية حسب نوع الوحدة
 
 **--no-pager**
-> Disable pager output
+> عطّل مخرجات جهاز النداء
 
 **--legend=** _BOOL_
 > Show or hide the column headers and footer (default true); replaces the older `--no-legend`

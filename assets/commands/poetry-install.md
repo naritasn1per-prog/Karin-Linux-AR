@@ -4,7 +4,7 @@ Install project dependencies from lock file
 
 # TLDR
 
-**Install all dependencies**
+**تثبيت جميع التبعيات**
 
 ```poetry install```
 
@@ -12,7 +12,7 @@ Install project dependencies from lock file
 
 ```poetry install --without dev```
 
-**Install only specific groups**
+**تثبيت مجموعات محددة فقط**
 
 ```poetry install --only main,test```
 
@@ -31,7 +31,7 @@ Install project dependencies from lock file
 # PARAMETERS
 
 **--without** _groups_
-> Exclude dependency groups.
+> استبعاد مجموعات التبعية.
 
 **--only** _groups_
 > Install only these groups.

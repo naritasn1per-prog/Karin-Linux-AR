@@ -1,18 +1,18 @@
 # TAGLINE
 
-Translate awk scripts to Perl
+يحوّل سكربتات awk إلى Perl
 
 # TLDR
 
-**Convert** an awk script to Perl
+**تحويل** سكربت awk إلى Perl
 
 ```a2p [script.awk] > [script.pl]```
 
-Convert with a **specific field separator**
+التحويل مع **فاصل حقول محدّد**
 
 ```a2p -F: [script.awk] > [script.pl]```
 
-Convert and **disable split** on whitespace
+التحويل مع **تعطيل التقسيم** عند المسافات البيضاء
 
 ```a2p -n [script.awk] > [script.pl]```
 
@@ -22,33 +22,33 @@ Convert and **disable split** on whitespace
 
 # DESCRIPTION
 
-**a2p** (awk to perl) is a translator that converts awk scripts into Perl programs. It reads an awk script specified on the command line (or from stdin if no file is given) and outputs equivalent Perl code to stdout.
+**a2p** أداة لتحويل سكربتات awk إلى برامج Perl. تقرأ سكربت awk المحدّد في سطر الأوامر، أو تقرؤه من stdin عند غياب اسم الملف، وتطبع شيفرة Perl مكافئة إلى stdout.
 
-The generated Perl code attempts to mimic the behavior of awk as closely as possible, including handling of the implicit input loop, field splitting, pattern matching, and output formatting. While the output may not be the most elegant Perl, it provides a functional starting point for migration.
+تحاول شيفرة Perl الناتجة محاكاة سلوك awk قدر الإمكان، بما في ذلك حلقة الإدخال الضمنية وتقسيم الحقول ومطابقة الأنماط وتنسيق المخرجات. قد لا تكون الشيفرة الناتجة مثالية الأسلوب، لكنها نقطة بداية عملية للانتقال إلى Perl.
 
 # PARAMETERS
 
 **-D**_number_
-> Set debugging flags
+> يضبط أعلام تصحيح الأخطاء
 
 **-F**_character_
-> Specify the field separator character (corresponds to awk's -F option). By default, fields are split on whitespace
+> يحدّد محرف الفصل بين الحقول، وهو ما يقابل الخيار -F في awk. تُقسّم الحقول افتراضيًا عند المسافات البيضاء
 
 **-n**
-> Disable the automatic split() on input lines. Use this when you want to handle line splitting manually
+> يعطّل استدعاء split() التلقائي على أسطر الإدخال. استخدمه عندما تريد تقسيم الأسطر يدويًا
 
 **-o**
-> Print the old awk script as comments in the output Perl code. Useful for comparing the original and converted code
+> يطبع سكربت awk القديم في صورة تعليقات في شيفرة Perl الناتجة، مما يسهّل مقارنة الشيفرة الأصلية بالمحوّلة
 
 # CAVEATS
 
-The generated Perl code may require manual cleanup for optimal style and performance. Some complex awk constructs or GNU awk extensions may not translate perfectly. The translator assumes POSIX awk behavior.
+قد تتطلب شيفرة Perl الناتجة تنقيحًا يدويًا لتحسين الأسلوب والأداء. قد لا تتحوّل بعض تراكيب awk المعقّدة أو امتدادات GNU awk تمامًا. تفترض الأداة سلوك awk الذي يحدّده POSIX.
 
-**a2p** is deprecated and was removed from the core Perl distribution in Perl 5.22 (2015). It is no longer shipped with modern Perl. Use it only on older systems, or rewrite awk scripts in Perl directly.
+**a2p** أداة مهجورة أزيلت من توزيعة Perl الأساسية في Perl 5.22 عام 2015. لم تعد مرفقة بإصدارات Perl الحديثة. استخدمها على الأنظمة القديمة فقط، أو أعد كتابة سكربتات awk بلغة Perl مباشرةً.
 
 # HISTORY
 
-**a2p** was written by Larry Wall, the creator of Perl, and first appeared with Perl 1.0 in **1987**. It was one of the earliest tools designed to help users migrate from Unix scripting tools to Perl during a time when Perl was being positioned as a replacement for awk, sed, and shell scripting. It was removed from the Perl core distribution in Perl 5.22 (2015).
+**a2p** كتبها Larry Wall، مبتكر Perl، وظهرت أول مرة مع Perl 1.0 عام **1987**. كانت من أوائل الأدوات المصمّمة لمساعدة المستخدمين على الانتقال من أدوات السكربتات في Unix إلى Perl، عندما طُرحت Perl بديلًا لـawk وsed وسكربتات الصدفة. أُزيلت من توزيعة Perl الأساسية في Perl 5.22 عام 2015.
 
 # INSTALL
 

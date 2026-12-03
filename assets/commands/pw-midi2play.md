@@ -31,13 +31,13 @@ Play MIDI 2 (UMP) files through PipeWire
 # PARAMETERS
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-R**, **--remote** _NAME_
 > Connect to the named PipeWire daemon.
@@ -49,7 +49,7 @@ Play MIDI 2 (UMP) files through PipeWire
 > Set node latency, e.g. **100ms**, **2048** samples.
 
 **-P**, **--properties** _JSON_
-> Extra stream properties as a JSON object.
+> خصائص تدفّق إضافية في صيغة كائن JSON.
 
 **-M**, **--force-midi** _FORMAT_
 > Force MIDI format, **midi** (legacy bytes) or **ump** (Universal MIDI Packets, default).

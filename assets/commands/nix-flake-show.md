@@ -30,13 +30,13 @@ _FLAKE-URL_
 > Flake reference.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--all-systems**
-> Show all system outputs.
+> اعرض كل مخرجات النظام.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

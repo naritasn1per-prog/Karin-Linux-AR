@@ -16,7 +16,7 @@ universal RAW camera image decoder
 
 ```dcraw -e [image.raw]```
 
-**Convert with automatic white balance**
+**تحويل مع توازن اللون الأبيض التلقائي**
 
 ```dcraw -a [image.raw]```
 
@@ -39,7 +39,7 @@ universal RAW camera image decoder
 # PARAMETERS
 
 **-c**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **-e**
 > Extract embedded thumbnail.
@@ -72,7 +72,7 @@ universal RAW camera image decoder
 > Output colorspace (0=raw, 1=sRGB, 2=AdobeRGB, etc.).
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-i**
 > Identify file, don't decode.

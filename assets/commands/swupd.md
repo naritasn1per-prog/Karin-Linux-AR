@@ -50,7 +50,7 @@ Free the space used by **cached update data**
 > Update to latest or specified version
 
 **check-update**
-> Check for available updates
+> تحقق من وجود تحديثات متوفرة
 
 **bundle-list** [**--all**]
 > List installed (or all available) bundles
@@ -77,7 +77,7 @@ Free the space used by **cached update data**
 > Enable/disable automatic updates
 
 **clean**
-> Remove cached files
+> إزالة الملفات المخزنة مؤقتا
 
 # PARAMETERS
 
@@ -94,7 +94,7 @@ Free the space used by **cached update data**
 > Skip post-update scripts
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

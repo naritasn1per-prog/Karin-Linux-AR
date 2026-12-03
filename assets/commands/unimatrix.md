@@ -24,7 +24,7 @@ Terminal Matrix falling code animation
 
 ```unimatrix -b```
 
-**Specific character set**
+**مجموعة أحرف محددة**
 
 ```unimatrix -u "[abc123]"```
 
@@ -41,7 +41,7 @@ Terminal Matrix falling code animation
 > Foreground color (green, red, blue, white, yellow, cyan, magenta, black).
 
 **-a**
-> Asynchronous scrolling where each column moves independently.
+> التمرير غير المتزامن حيث يتحرك كل عمود بشكل مستقل.
 
 **-b**
 > Use only bold characters.
@@ -50,10 +50,10 @@ Terminal Matrix falling code animation
 > Enable flashing characters.
 
 **-n**
-> Disable bold characters.
+> عطّل الشخصيات الجريئة.
 
 **-u** _CHARS_
-> Use a custom character set.
+> استخدم مجموعة أحرف مخصصة.
 
 **-l** _PRESETS_
 > Use preset character groups (e.g. S=symbols, k=katakana, l=letters, n=numbers, c=Cyrillic).

@@ -30,19 +30,19 @@ Cross-platform CLI for environment variables
 > Search for variables matching pattern
 
 **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--export**
 > Output as shell export commands
 
 **--no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

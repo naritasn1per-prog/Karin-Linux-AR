@@ -16,7 +16,7 @@ Generate Go structs from XML documents
 
 ```zek -n [StructName] [file.xml]```
 
-**Add comments with example values**
+**إضافة تعليقات مع القيم المثال**
 
 ```zek -e [file.xml]```
 
@@ -42,7 +42,7 @@ Generate Go structs from XML documents
 > Use a different name for the top-level struct.
 
 **-e**
-> Add comments with examples.
+> إضافة تعليقات مع أمثلة.
 
 **-max-examples** _n_
 > Limit the number of examples (default 10).
@@ -90,10 +90,10 @@ Generate Go structs from XML documents
 > Use a fixed banner string, for example for CI.
 
 **-d**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

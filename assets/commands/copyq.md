@@ -43,19 +43,19 @@ advanced clipboard manager
 # PARAMETERS
 
 **show**
-> Show the main clipboard history window.
+> اعرض نافذة تاريخ الحافظة الرئيسية.
 
 **hide**
-> Hide the main window.
+> اخفِ النافذة الرئيسية.
 
 **toggle**
 > Toggle the main window visibility.
 
 **copy** _TEXT_
-> Copy text to the clipboard.
+> انسخ النص إلى الحافظة.
 
 **paste**
-> Paste current clipboard content.
+> لصق محتوى الحافظة الحالي.
 
 **clipboard**
 > Print current clipboard content.

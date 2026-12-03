@@ -8,11 +8,11 @@ GitHub CLI command alias management
 
 ```gh alias list```
 
-**Set an alias**
+**تعيين اسم مستعار**
 
 ```gh alias set [name] "[command]"```
 
-**Delete an alias**
+**حذف اسم مستعار**
 
 ```gh alias delete [name]```
 
@@ -30,7 +30,7 @@ GitHub CLI command alias management
 > List defined aliases.
 
 **set**
-> Create an alias.
+> إنشاء اسم مستعار.
 
 **delete**
 > Remove an alias (use **--all** to remove all).

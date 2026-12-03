@@ -4,11 +4,11 @@ behavior-driven development test runner
 
 # TLDR
 
-**Run all features**
+**تشغيل جميع الميزات**
 
 ```cucumber```
 
-**Run specific feature file**
+**تشغيل ملف ميزة محددة**
 
 ```cucumber [features/login.feature]```
 
@@ -16,7 +16,7 @@ behavior-driven development test runner
 
 ```cucumber [features/login.feature]:[10]```
 
-**Run with specific tag**
+**تشغيل مع علامة محددة**
 
 ```cucumber --tags @[smoke]```
 
@@ -45,19 +45,19 @@ Features describe behavior in Given/When/Then format that both developers and st
 # PARAMETERS
 
 **-t**, **--tags** _expr_
-> Run scenarios matching tag expression.
+> تشغيل سيناريوهات مطابقة تعبير العلامة.
 
 **-f**, **--format** _type_
 > Output format (pretty, progress, html, json).
 
 **-o**, **--out** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 **-r**, **--require** _path_
 > Require files before execution.
 
 **-d**, **--dry-run**
-> Check syntax without running.
+> تحقق من بناء الجملة دون تشغيل.
 
 **-s**, **--strict**
 > Fail on undefined or pending steps.

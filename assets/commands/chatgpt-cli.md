@@ -4,7 +4,7 @@ command-line interface for ChatGPT
 
 # TLDR
 
-**Start interactive chat**
+**ابدأ الدردشة التفاعلية**
 
 ```chatgpt```
 
@@ -12,11 +12,11 @@ command-line interface for ChatGPT
 
 ```chatgpt "[Your question here]"```
 
-**Chat with specific model**
+**الدردشة مع نموذج معين**
 
 ```chatgpt -m [gpt-4] "[prompt]"```
 
-**Set system prompt**
+**تعيين موجه النظام**
 
 ```chatgpt -s "[You are a helpful assistant]" "[prompt]"```
 
@@ -24,7 +24,7 @@ command-line interface for ChatGPT
 
 ```cat [file.txt] | chatgpt "[Summarize this]"```
 
-**Use with specific temperature**
+**استخدم مع درجة حرارة محددة**
 
 ```chatgpt -t [0.7] "[prompt]"```
 
@@ -54,7 +54,7 @@ command-line interface for ChatGPT
 > Stream response tokens as generated.
 
 **-c**, **--continue**
-> Continue previous conversation.
+> أكمل المحادثة السابقة.
 
 **--api-key** _key_
 > OpenAI API key (or set OPENAI_API_KEY).
@@ -63,10 +63,10 @@ command-line interface for ChatGPT
 > Disable markdown rendering.
 
 **-o**, **--output** _file_
-> Write response to file.
+> اكتب ردًا على الملف.
 
 **-i**, **--interactive**
-> Start interactive mode.
+> ابدأ الوضع التفاعلي.
 
 # DESCRIPTION
 

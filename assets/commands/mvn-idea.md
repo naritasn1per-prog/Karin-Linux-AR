@@ -8,7 +8,7 @@ generates IntelliJ IDEA project files
 
 ```mvn idea:idea```
 
-**Generate module files**
+**توليد ملفات وحدة نمطية**
 
 ```mvn idea:module```
 
@@ -38,10 +38,10 @@ _GOAL_
 > IDEA plugin goal.
 
 **idea**
-> Generate all files.
+> توليد كل الملفات.
 
 **module**
-> Generate module file.
+> توليد وحدة ملفّ.
 
 **workspace**
 > Generate workspace.
@@ -53,7 +53,7 @@ _GOAL_
 > Include source JARs.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

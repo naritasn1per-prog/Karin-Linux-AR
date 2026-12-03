@@ -20,11 +20,11 @@ Feature-rich text-mode web browser
 
 ```elinks -dump -dump-width [120] [https://example.com]```
 
-**Open from a bookmarks file**
+**افتح من ملف العلامات**
 
 ```elinks [path/to/bookmarks.html]```
 
-**Start with a specific configuration**
+**ابدأ بتكوين محدد**
 
 ```elinks -config-dir [/path/to/config]```
 
@@ -76,10 +76,10 @@ Feature-rich text-mode web browser
 > Restrict to local addresses only (no remote connections).
 
 **-version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 
@@ -94,7 +94,7 @@ The **-dump** mode is particularly useful for scripts, converting web pages to p
 # CONFIGURATION
 
 **~/.elinks/elinks.conf**
-> Main configuration file for browser settings and behavior.
+> ملف التكوين الرئيسي لإعدادات المتصفح والسلوك.
 
 **~/.elinks/bookmarks**
 > Stored bookmarks and favorites.

@@ -8,7 +8,7 @@ compiles MPI C++ programs
 
 ```mpicxx -o [program] [source.cpp]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```mpicxx -O3 -o [program] [source.cpp]```
 
@@ -35,7 +35,7 @@ compiles MPI C++ programs
 # PARAMETERS
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-O** _level_
 > Optimization level (0, 1, 2, 3).
@@ -68,7 +68,7 @@ compiles MPI C++ programs
 > Add directory to the include search path.
 
 **-L** _dir_
-> Add directory to the library search path.
+> إضافة دليل إلى مسار البحث في المكتبة.
 
 **-l** _library_
 > Link against the specified library.

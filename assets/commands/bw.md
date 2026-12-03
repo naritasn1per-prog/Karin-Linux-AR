@@ -41,7 +41,7 @@ The tool provides full access to Bitwarden vaults for automation and integration
 # PARAMETERS
 
 **--session** _key_
-> Session key for authentication
+> مفتاح الجلسة للمصادقة
 
 **--organizationid** _id_
 > Organization ID filter
@@ -70,13 +70,13 @@ The tool provides full access to Bitwarden vaults for automation and integration
 > List items, folders, collections
 
 **get** _object_ _id_
-> Get specific item
+> الحصول على بند محدد
 
 **create** _object_ _encodedJson_
-> Create new item
+> إنشاء عنصر جديد
 
 **edit** _object_ _id_ _encodedJson_
-> Edit existing item
+> تحرير موجود عنصر
 
 **delete** _object_ _id_
 > Delete item

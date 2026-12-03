@@ -51,7 +51,7 @@ programmable configuration language with guaranteed termination
 > Improve Dhall expressions.
 
 **diff**
-> Show differences between two expressions.
+> اظهر الاختلافات بين تعبيرين.
 
 **hash**
 > Compute semantic hash of expression.

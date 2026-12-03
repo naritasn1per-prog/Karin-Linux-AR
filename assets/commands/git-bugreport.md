@@ -4,11 +4,11 @@ Generate diagnostic information for reporting Git bugs
 
 # TLDR
 
-**Generate bug report**
+**توليد تقرير علة**
 
 ```git bugreport```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```git bugreport --output-directory [path]```
 
@@ -32,7 +32,7 @@ Generate diagnostic information for reporting Git bugs
 > Short for --suffix.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

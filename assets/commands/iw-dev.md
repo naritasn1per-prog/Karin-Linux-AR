@@ -42,16 +42,16 @@ Create **virtual interface** in monitor mode
 > Set interface mode: managed, monitor, ibss, mesh, etc.
 
 **set channel** _NUM_
-> Set wireless channel number
+> ضبط رقم القناة اللاسلكية
 
 **set freq** _MHZ_
 > Set wireless frequency in MHz
 
 **station dump**
-> Show connected station information
+> اعرض معلومات المحطة المتصلة
 
 **interface add** _NAME_ **type** _MODE_
-> Create virtual interface
+> إنشاء واجهة افتراضية
 
 **del**
 > Delete interface

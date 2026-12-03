@@ -12,15 +12,15 @@ fast reverse proxy client
 
 ```frpc verify -c [frpc.ini]```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```frpc reload -c [frpc.ini]```
 
-**Show status**
+**عرض الحالة**
 
 ```frpc status -c [frpc.ini]```
 
-**Show version**
+**عرض الإصدار**
 
 ```frpc -v```
 
@@ -34,7 +34,7 @@ _COMMAND_
 > Operation: verify, reload, status.
 
 **-c** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **verify**
 > Verify configuration file.
@@ -43,13 +43,13 @@ _COMMAND_
 > Reload configuration without restart.
 
 **status**
-> Show proxy status.
+> أظهر حالة الوكيل.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -38,7 +38,7 @@ Manage X server access control
 > Add host to access list
 
 **-_hostname_**
-> Remove host from access list
+> إزالة المضيف من قائمة الوصول
 
 **+**
 > Disable access control (allow all)
@@ -47,7 +47,7 @@ Manage X server access control
 > Enable access control (restrict to list)
 
 **+si:localuser:_user_**
-> Allow local user
+> اسمح للمستخدم المحلي
 
 **-si:localuser:_user_**
 > Deny local user

@@ -71,13 +71,13 @@ Run managed continuous integration builds.
 > Get details of one or more builds
 
 **batch-get-projects**
-> Get details of one or more projects
+> الحصول على تفاصيل مشروع واحد أو أكثر
 
 **list-builds**
 > List build IDs across the account, most recent first
 
 **list-builds-for-project**
-> List builds for a specific project
+> قائمة يبني لمشروع معين
 
 **--project-name** _name_
 > Name of the build project

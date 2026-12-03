@@ -72,7 +72,7 @@ By default each value is converted to an integer, float, **None**, **True** or *
 > Treat values that are not valid JSON/Python as plain strings
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

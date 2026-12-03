@@ -39,7 +39,7 @@ Open and navigate to specific **line and column**
 > Read document from stdin
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

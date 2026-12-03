@@ -26,7 +26,7 @@ _FILE_
 > Groff intermediate output file.
 
 **-d**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-F** _DIR_
 > Font directory.
@@ -38,7 +38,7 @@ _FILE_
 > Paper size.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -92,7 +92,7 @@ _COMMIT_
 > Include one-line descriptions of the merged commits in the merge commit message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

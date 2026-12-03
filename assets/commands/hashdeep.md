@@ -68,7 +68,7 @@ computes multiple cryptographic hashes simultaneously for files and directories
 > When auditing, display which known file matched
 
 **-e**
-> Display progress indicator and time estimate
+> عرض مؤشر التقدم وتقدير الوقت
 
 **-s**
 > Silent mode; suppress error messages
@@ -92,10 +92,10 @@ computes multiple cryptographic hashes simultaneously for files and directories
 > Output in DFXML format
 
 **-h**
-> Show help message
+> يعرض رسالة المساعدة
 
 **-V**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

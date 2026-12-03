@@ -40,7 +40,7 @@ Display **help**
 > Wait until N processes have exited
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

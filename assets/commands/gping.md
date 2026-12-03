@@ -8,7 +8,7 @@ Graphical ping with live terminal graph
 
 ```gping [example.com]```
 
-**Ping multiple hosts**
+**بينغ مضيفين متعددين**
 
 ```gping [example.com] [google.com] [cloudflare.com]```
 
@@ -20,7 +20,7 @@ Graphical ping with live terminal graph
 
 ```gping --cmd "[curl -so /dev/null -w '%{time_total}' example.com]"```
 
-**Ping with custom buffer size**
+**بينغ مع حجم المخزن المؤقت المخصص**
 
 ```gping -b [100] [example.com]```
 
@@ -73,10 +73,10 @@ Graphical ping with live terminal graph
 > Execute command and graph output as float.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # COLORS
 

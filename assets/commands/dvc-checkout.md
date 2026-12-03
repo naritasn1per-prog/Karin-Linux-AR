@@ -30,7 +30,7 @@ _TARGETS_
 > DVC files to checkout.
 
 **-f**, **--force**
-> Overwrite local changes.
+> الكتابة فوق التغييرات المحلية.
 
 **--summary**
 > Show summary of changes.
@@ -39,7 +39,7 @@ _TARGETS_
 > Include dependencies.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

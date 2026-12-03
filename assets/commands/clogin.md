@@ -24,7 +24,7 @@ automated login to Cisco network devices
 
 ```clogin [host1] [host2] [host3]```
 
-**Login with specific password file**
+**تسجيل الدخول باستخدام ملف كلمة مرور محدد**
 
 ```clogin -f [/path/to/.cloginrc] [hostname]```
 
@@ -53,16 +53,16 @@ automated login to Cisco network devices
 > Execute commands from file.
 
 **-f** _rcfile_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-t** _timeout_
 > Set login timeout in seconds.
 
 **-d**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-v**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

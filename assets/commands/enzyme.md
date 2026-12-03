@@ -72,7 +72,7 @@ Named workspaces live under `~/.enzyme/workspaces/` plus the workspace name (ove
 > Raise log verbosity. Repeatable. Default is warnings only; once is info, twice is debug, three times is trace. Global. **enzyme compile -v** prints the generated program
 
 **--version**
-> Print the package version and exit
+> طباعة إصدار الحزمة والخروج
 
 **--help**
 > Print clap help for the CLI or a subcommand
@@ -143,7 +143,7 @@ Named workspaces live under `~/.enzyme/workspaces/` plus the workspace name (ove
 > Verify an installed model's file and registry checksum (defaults to the selected model)
 
 **model rm** _NAME_
-> Remove an installed model
+> إزالة نموذج مثبت
 
 **workspace plan** _NAME_ **--desired** _FILE_
 > Plan replacing workspace _NAME_'s program with the text in _FILE_ (`-` is stdin). Never writes the program; may finish an interrupted apply first. **--json** prints the plan; **--out** also saves it

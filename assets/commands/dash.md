@@ -4,11 +4,11 @@ POSIX-compliant shell optimized for speed
 
 # TLDR
 
-**Run script**
+**تشغيل سكربت**
 
 ```dash [script.sh]```
 
-**Run command string**
+**تشغيل سلسلة الأوامر**
 
 ```dash -c '[command]'```
 

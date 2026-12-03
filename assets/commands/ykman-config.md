@@ -8,7 +8,7 @@ Configure YubiKey device settings
 
 ```ykman config info```
 
-**Set lock code**
+**ضبط رمز القفل**
 
 ```ykman config set-lock-code```
 
@@ -48,13 +48,13 @@ Configure YubiKey device settings
 > Enable all supported applications for the transport.
 
 **--disable-all**
-> Disable all applications for the transport.
+> تعطيل جميع التطبيقات للنقل.
 
 **--lock-code** _HEX_
-> Provide the current lock code when changing protected settings.
+> توفير رمز القفل الحالي عند تغيير الإعدادات المحمية.
 
 **-f**, **--force**
-> Apply changes without confirmation.
+> قم بتطبيق التغييرات دون تأكيد.
 
 # DESCRIPTION
 

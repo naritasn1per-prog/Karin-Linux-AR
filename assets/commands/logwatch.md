@@ -35,7 +35,7 @@ Report for **specific service**
 > Output format: stdout, file, mail
 
 **--mailto ADDRESS**
-> Email report to address
+> تقرير البريد الإلكتروني إلى العنوان
 
 **--filename FILE**
 > Output to specific file

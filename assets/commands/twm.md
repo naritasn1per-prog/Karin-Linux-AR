@@ -4,7 +4,7 @@ Classic X11 Tab Window Manager
 
 # TLDR
 
-**Start window manager**
+**ابدأ مدير النوافذ**
 
 ```twm```
 
@@ -27,16 +27,16 @@ Classic X11 Tab Window Manager
 # PARAMETERS
 
 **-display** _DPY_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-s**
 > Single screen.
 
 **-f** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

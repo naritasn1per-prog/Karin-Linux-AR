@@ -45,7 +45,7 @@ _TARGET_
 > One flag per category instead of the full breakdown.
 
 **-v**, **--verbose**
-> Include the explanation for each flag.
+> قم بتضمين شرح لكل علم.
 
 **-n**, **--num-targets** _N_
 > How many pull requests to preview for a repository URL. The default is 10. The limit is 100.
@@ -66,7 +66,7 @@ _TARGET_
 > Write a workflow that runs **gh-profiler --concise** on new pull requests and issues.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

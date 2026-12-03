@@ -12,11 +12,11 @@ Manage and switch between Neovim versions
 
 ```bob install nightly```
 
-**Switch to a version**
+**التبديل إلى إصدار**
 
 ```bob use [stable]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```bob list```
 
@@ -24,7 +24,7 @@ Manage and switch between Neovim versions
 
 ```bob list-remote```
 
-**Uninstall a version**
+**إلغاء تثبيت إصدار**
 
 ```bob uninstall [nightly]```
 
@@ -59,13 +59,13 @@ The tool manages multiple Neovim installations, automatically downloading and se
 > Switch to a version (auto-installs if needed)
 
 **run**
-> Run a specific version with arguments
+> تشغيل إصدار معين مع الحجج
 
 **uninstall**
-> Remove an installed version
+> إزالة إصدار مثبت
 
 **list**
-> Show installed and active versions
+> إظهار الإصدارات المثبتة والنشطة
 
 **list-remote**
 > Show available versions for download

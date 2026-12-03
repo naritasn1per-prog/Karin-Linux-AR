@@ -44,7 +44,7 @@ Install with **terse** one-line output
 > Install using _DIR_ instead of **/** as the root (same as the **ROOT** environment variable).
 
 **--infobox**
-> Show an informational dialog box during installation.
+> إظهار مربع حوار معلوماتي أثناء التثبيت.
 
 **--menu**
 > Ask via a dialog menu whether to install each package.

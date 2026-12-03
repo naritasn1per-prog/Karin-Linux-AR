@@ -38,7 +38,7 @@ Specify **root directory**
 > Print what would be done without making changes
 
 **--cat-config**
-> Show the contents of all configuration files
+> اعرض محتويات كل ملفات التهيئة
 
 **--root=PATH**
 > Operate on an alternative filesystem root
@@ -47,13 +47,13 @@ Specify **root directory**
 > Operate on a disk image
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 **-h, --help**
-> Show help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

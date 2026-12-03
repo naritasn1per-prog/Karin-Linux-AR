@@ -33,13 +33,13 @@ _FILES_
 > Output format: png, svg, pdf, ps, etc.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-G** _ATTR=VALUE_
 > Set graph attribute.
 
 **-N** _ATTR=VALUE_
-> Set node attribute.
+> تعيين سمة العقدة.
 
 **-E** _ATTR=VALUE_
 > Set edge attribute.
@@ -48,7 +48,7 @@ _FILES_
 > Override layout engine.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

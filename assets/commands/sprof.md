@@ -37,7 +37,7 @@ Read and display shared object profiling data
 > Generate a flat profile of all of the functions in the monitored object, with counts and ticks.
 
 **-q**, **--graph**
-> Generate a call graph.
+> توليد رسم بياني مكالمة.
 
 **-?**, **--help**
 > Display a summary of command-line options and arguments and exit.

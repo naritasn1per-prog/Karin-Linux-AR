@@ -4,7 +4,7 @@ Glamorous AI coding agent for the terminal
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```crush```
 
@@ -20,7 +20,7 @@ Glamorous AI coding agent for the terminal
 
 ```crush --debug```
 
-**Use a custom data directory**
+**استخدم دليل بيانات مخصص**
 
 ```crush --data-dir [path/to/data]```
 
@@ -43,7 +43,7 @@ Glamorous AI coding agent for the terminal
 # PARAMETERS
 
 **--cwd** _PATH_
-> Change to a specific directory before starting
+> تغيير إلى دليل محدد قبل البدء
 
 **--data-dir** _PATH_
 > Override the default data directory location
@@ -55,10 +55,10 @@ Glamorous AI coding agent for the terminal
 > Skip all permission prompts (dangerous, use with caution)
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Show version number
+> يعرض رقم الإصدار
 
 # COMMANDS
 

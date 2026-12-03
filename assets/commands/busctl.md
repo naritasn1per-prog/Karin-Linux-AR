@@ -71,10 +71,10 @@ The tool can list services, monitor message traffic, inspect object hierarchies,
 > Examine object interfaces
 
 **get-property**
-> Read a property value
+> اقرأ قيمة العقار
 
 **set-property**
-> Set a property value
+> تعيين قيمة خاصية
 
 **call**
 > Invoke a method
@@ -83,7 +83,7 @@ The tool can list services, monitor message traffic, inspect object hierarchies,
 > Emit a signal
 
 **wait-signal**
-> Wait for a specific signal
+> انتظر إشارة محددة
 
 # PARAMETERS
 
@@ -91,7 +91,7 @@ The tool can list services, monitor message traffic, inspect object hierarchies,
 > Connect to system bus (default).
 
 **--user**
-> Connect to user session bus.
+> الاتصال بحافلة جلسة المستخدم.
 
 **--address** _ADDRESS_
 > Connect to the bus specified by ADDRESS.
@@ -124,7 +124,7 @@ The tool can list services, monitor message traffic, inspect object hierarchies,
 > Disable pager.
 
 **--no-legend**
-> Do not print column headers and footers.
+> لا تطبع رؤوس الأعمدة والتذييلات.
 
 # INSTALL
 

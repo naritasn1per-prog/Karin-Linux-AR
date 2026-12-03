@@ -39,7 +39,7 @@ Enable **debug** logging
 # PARAMETERS
 
 **create**
-> Create a new container
+> أنشئ حاوية جديدة
 
 **start**
 > Start a created container
@@ -54,7 +54,7 @@ Enable **debug** logging
 > Delete container and release resources
 
 **--debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 # DESCRIPTION
 

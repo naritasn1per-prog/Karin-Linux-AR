@@ -12,7 +12,7 @@ Convert HTML pages to images
 
 ```wkhtmltoimage [https://example.com] [output.png]```
 
-**Set output dimensions**
+**تعيين أبعاد الإخراج**
 
 ```wkhtmltoimage --width [1024] --height [768] [input.html] [output.png]```
 
@@ -24,7 +24,7 @@ Convert HTML pages to images
 
 ```wkhtmltoimage --quality [85] [input.html] [output.jpg]```
 
-**Crop the output**
+**اقتصاص الإخراج**
 
 ```wkhtmltoimage --crop-x [10] --crop-y [10] --crop-w [800] --crop-h [600] [input.html] [output.png]```
 
@@ -118,7 +118,7 @@ Convert HTML pages to images
 > Use strict width instead of guideline.
 
 **--encoding** _encoding_
-> Set the default text encoding for input.
+> اضبط ترميز النص الافتراضي للإدخال.
 
 **-p**, **--proxy** _proxy_
 > Use a proxy.
@@ -139,7 +139,7 @@ Convert HTML pages to images
 > How to handle media files that fail to load: abort, ignore, or skip.
 
 **--enable-local-file-access**
-> Allow a local input file to read other local files.
+> اسمح لملف إدخال محلي بقراءة الملفات المحلية الأخرى.
 
 **--disable-local-file-access**
 > Block a local input file from reading other local files, unless allowed with **--allow**.
@@ -169,10 +169,10 @@ Convert HTML pages to images
 > Display comprehensive help documentation.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

@@ -8,15 +8,15 @@ manages MaxCompute authentication for the odpscmd console
 
 ```odpscmd auth config```
 
-**Set access credentials directly**
+**تعيين بيانات اعتماد الوصول مباشرة**
 
 ```odpscmd auth set --access-id [id] --access-key [key]```
 
-**Show the current authenticated user**
+**اعرض المستخدم الحالي المصادق عليه**
 
 ```odpscmd auth whoami```
 
-**Clear stored credentials**
+**امسح بيانات الاعتماد المخزنة**
 
 ```odpscmd auth clear```
 
@@ -36,7 +36,7 @@ manages MaxCompute authentication for the odpscmd console
 > Display the current authenticated user.
 
 **clear**
-> Remove stored credentials.
+> إزالة بيانات الاعتماد المخزنة.
 
 **--access-id** _ID_
 > Alibaba Cloud access key ID.
@@ -45,7 +45,7 @@ manages MaxCompute authentication for the odpscmd console
 > Alibaba Cloud access key secret.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

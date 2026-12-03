@@ -12,7 +12,7 @@ Expressive shell with modern programming features
 
 ```elvish [script.elv]```
 
-**Run command string**
+**تشغيل سلسلة الأوامر**
 
 ```elvish -c "[echo hello]"```
 
@@ -27,13 +27,13 @@ Expressive shell with modern programming features
 # PARAMETERS
 
 _SCRIPT_
-> Script file to execute.
+> ملف سكربت إلى نفّذ.
 
 **-c** _CODE_
 > Execute command string.
 
 **--rc** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--norc**
 > Don't load rc file.
@@ -51,7 +51,7 @@ _SCRIPT_
 > Print the Elvish version and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Terminal file explorer for fast directory navigation
 
 ```cd "$(tere)"```
 
-**Use filter mode to show only matching items**
+**استخدم وضع الفلتر لإظهار العناصر المطابقة فقط**
 
 ```cd "$(tere --filter-search)"```
 
@@ -16,7 +16,7 @@ Terminal file explorer for fast directory navigation
 
 ```cd "$(tere --autocd-timeout 500)"```
 
-**Enable mouse navigation**
+**مكّن الماوس الملاحة**
 
 ```cd "$(tere --mouse=on)"```
 
@@ -31,10 +31,10 @@ Terminal file explorer for fast directory navigation
 # PARAMETERS
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 **-f**, **--filter-search**
 > Show only items matching current search query.
@@ -61,7 +61,7 @@ Terminal file explorer for fast directory navigation
 > Match consecutive characters from start of name.
 
 **-N**, **--normal-search-anywhere**
-> Match consecutive characters anywhere in name.
+> تطابق الشخصيات المتتالية في أي مكان في الاسم.
 
 **--files** _MODE_
 > File display mode: ignore (default), hide, or match.
@@ -79,7 +79,7 @@ Terminal file explorer for fast directory navigation
 > Path to JSON history file.
 
 **--map** _KEY:ACTION_
-> Custom keyboard shortcut mapping.
+> رسم خرائط اختصار لوحة المفاتيح المخصصة.
 
 # DESCRIPTION
 

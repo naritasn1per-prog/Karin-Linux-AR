@@ -45,7 +45,7 @@ Dynamic instrumentation toolkit for developers and security researchers
 > Attach to the frontmost application
 
 **-n** _NAME_, **--attach-name** _NAME_
-> Attach to process by name
+> إرفاق إلى عملية بواسطة الاسم
 
 **-p** _PID_, **--attach-pid** _PID_
 > Attach to process by PID
@@ -90,7 +90,7 @@ Dynamic instrumentation toolkit for developers and security researchers
 > Seconds to wait before terminating in quiet mode
 
 **-o** _FILE_, **--output** _FILE_
-> Output to log file
+> إخراج إلى سجل ملف
 
 **--pause**
 > Leave main thread paused after spawning program

@@ -60,13 +60,13 @@ Written in Rust for performance, dutree handles large directory trees efficientl
 > Skip directories, show only files.
 
 **-H**, **--no-hidden**
-> Exclude hidden files and directories.
+> استبعاد الملفات المخفية والدلائل.
 
 **-x**, **--exclude** _pattern_
 > Exclude files matching glob pattern.
 
 **-s**, **--summary**
-> Show only total size.
+> اعرض الحجم الكلي فقط.
 
 **-b**, **--bytes**
 > Print raw byte sizes instead of human-readable format.

@@ -4,7 +4,7 @@ Manage Simple Queue Service queues and messages.
 
 # TLDR
 
-**Create a new queue**
+**أنشئ قائمة انتظار جديدة**
 
 ```aws sqs create-queue --queue-name [queue-name]```
 

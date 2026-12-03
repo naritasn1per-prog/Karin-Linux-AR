@@ -4,11 +4,11 @@ Display metadata for installed packages
 
 # TLDR
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```pip show [package]```
 
-**Show multiple packages**
+**اعرض الحزم المتعددة**
 
 ```pip show [package1] [package2]```
 
@@ -23,7 +23,7 @@ Display metadata for installed packages
 # PARAMETERS
 
 **-f**, **--files**
-> Show installed files.
+> أظهر الملفات المثبتة.
 
 # DESCRIPTION
 

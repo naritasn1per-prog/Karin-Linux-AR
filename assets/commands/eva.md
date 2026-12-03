@@ -12,7 +12,7 @@ calculator REPL with arbitrary precision
 
 ```eva "[sin(pi/2)]"```
 
-**Use radian mode for trigonometric functions**
+**استخدم وضع راديان للدوال المثلثية**
 
 ```eva --radian "[sin(pi/2)]"```
 
@@ -47,10 +47,10 @@ _INPUT_
 > Use radians for trigonometric functions.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

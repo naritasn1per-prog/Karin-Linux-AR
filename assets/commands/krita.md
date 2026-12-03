@@ -8,15 +8,15 @@ professional digital painting application
 
 ```krita```
 
-**Open file**
+**فتح ملف**
 
 ```krita [image.kra]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```krita [file1.png] [file2.kra]```
 
-**Export from command line**
+**تصدير من سطر الأوامر**
 
 ```krita --export --export-filename [output.png] [input.kra]```
 
@@ -31,22 +31,22 @@ professional digital painting application
 # PARAMETERS
 
 _FILES_
-> Image files to open.
+> ملفات الصور لفتحها.
 
 **--export**
 > Export mode.
 
 **--export-filename** _FILE_
-> Export output file.
+> ملف إخراج التصدير.
 
 **--nosplash**
 > Disable splash screen.
 
 **--new-image** _SPEC_
-> Create new image.
+> إنشاء صورة جديدة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

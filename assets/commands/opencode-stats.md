@@ -20,7 +20,7 @@ Show OpenCode usage statistics
 
 ```opencode stats --tools [10]```
 
-**Show only the current project**
+**اعرض المشروع الحالي فقط**
 
 ```opencode stats --project ""```
 

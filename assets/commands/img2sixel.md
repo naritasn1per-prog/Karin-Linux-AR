@@ -31,7 +31,7 @@ converts images to Sixel format for terminal display
 # PARAMETERS
 
 _FILE_
-> Image file to display.
+> ملف الصورة لعرضه.
 
 **-w** _WIDTH_
 > Output width in pixels.
@@ -40,7 +40,7 @@ _FILE_
 > Output height in pixels.
 
 **-p** _COLORS_
-> Number of colors.
+> عدد الألوان.
 
 **-d** _DIFFUSION_
 > Dithering method.
@@ -49,7 +49,7 @@ _FILE_
 > Encode only (no display).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

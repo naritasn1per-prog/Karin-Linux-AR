@@ -51,19 +51,19 @@ AWS ECS terminal dashboard (like k9s for ECS)
 > Shell for interactive exec (default: /bin/sh).
 
 **-d**, **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-l**, **--log-file** _FILE_
-> Custom log file path.
+> مسار ملف سجل مخصص.
 
 **-j**, **--json**
 > Output logs in JSON format.
 
 **-v**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 
@@ -77,7 +77,7 @@ The tool allows users to view resource status, view logs, execute commands in co
 > Vim-style navigation (left/down/up/right)
 
 **Enter**
-> View resource details
+> عرض تفاصيل الموارد
 
 **/**
 > Filter resources
@@ -89,7 +89,7 @@ The tool allows users to view resource status, view logs, execute commands in co
 > Exit interactive exec session
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 **?**
 > Show all keybindings

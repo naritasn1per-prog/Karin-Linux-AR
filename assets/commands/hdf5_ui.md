@@ -25,13 +25,13 @@ The tool comes with built-in plugins including a **HexViewer** that displays hex
 # KEYS
 
 **o**
-> Open a file.
+> افتح ملفاً.
 
 **n**, **p**
 > Load the next or previous HDF5 file in the same location.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # CAVEATS
 

@@ -16,7 +16,7 @@ Manage Azure Cloud Storage resources
 
 ```az storage copy -s [/path/to/dir] -d https://[account].blob.core.windows.net/[container]/[path/] --recursive```
 
-**Copy between storage accounts**
+**نسخ بين حسابات التخزين**
 
 ```az storage copy -s https://[src].blob.core.windows.net/[container]/[blob] -d https://[dest].blob.core.windows.net/[container]/[blob]```
 
@@ -68,7 +68,7 @@ Azure Storage offers multiple storage types: Blob storage for unstructured data,
 # PARAMETERS
 
 **--account-name** _value_
-> Storage account name
+> اسم حساب التخزين
 
 **--account-key** _value_
 > Storage account access key

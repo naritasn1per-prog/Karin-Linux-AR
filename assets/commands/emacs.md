@@ -87,7 +87,7 @@ extensible, customizable text editor and computing environment
 > Set window geometry (X11)
 
 **-fs**, **--fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-fw**, **--fullwidth**
 > Make window as wide as the screen
@@ -99,16 +99,16 @@ extensible, customizable text editor and computing environment
 > Set foreground color
 
 **-bg** _COLOR_
-> Set background color
+> ضبط لون الخلفية
 
 **-d** _DISPLAY_, **--display** _DISPLAY_
 > Use specified X display
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

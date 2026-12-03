@@ -95,7 +95,7 @@ Connect to a node on another **network** with an **API key**
 > Port of the node HTTP server. Defaults to the port of the selected network (12037 on main).
 
 **--timeout=**_MS_
-> Request timeout.
+> المهلة الزمنية للطلب.
 
 # DESCRIPTION
 

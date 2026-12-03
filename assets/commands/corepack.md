@@ -58,7 +58,7 @@ The tool maintains a local cache of package manager versions and can operate in 
 > Install package manager from archive
 
 **pack**
-> Create archive for offline installation
+> إنشاء أرشيف للتثبيت دون اتصال
 
 # PARAMETERS
 

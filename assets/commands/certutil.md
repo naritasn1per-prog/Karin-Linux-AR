@@ -8,11 +8,11 @@ NSS certificate database management
 
 ```certutil -L -d [~/.pki/nssdb]```
 
-**Add certificate to database**
+**إضافة شهادة إلى قاعدة البيانات**
 
 ```certutil -A -n "[alias]" -t "CT,," -d [~/.pki/nssdb] -i [cert.pem]```
 
-**Generate key pair**
+**توليد زوج المفاتيح**
 
 ```certutil -G -d [~/.pki/nssdb] -n "[keyname]"```
 
@@ -43,22 +43,22 @@ Trust flags follow the format "SSL,Email,Object Signing" where `C` marks a trust
 # PARAMETERS
 
 **-A**
-> Add certificate to database
+> إضافة شهادة إلى قاعدة البيانات
 
 **-D**
-> Delete certificate from database
+> احذف الشهادة من قاعدة البيانات
 
 **-L**
 > List certificates
 
 **-G**
-> Generate new key pair
+> توليد زوج مفاتيح جديد
 
 **-S**
 > Create and add self-signed certificate
 
 **-R**
-> Generate certificate request
+> توليد طلب شهادة
 
 **-C**
 > Create certificate from request
@@ -79,7 +79,7 @@ Trust flags follow the format "SSL,Email,Object Signing" where `C` marks a trust
 > Input file
 
 **-o** _file_
-> Output file
+> ملف المخرجات
 
 **-x**
 > Self-sign certificate
@@ -88,7 +88,7 @@ Trust flags follow the format "SSL,Email,Object Signing" where `C` marks a trust
 > Subject DN string
 
 **-v** _months_
-> Validity period in months
+> فترة الصلاحية بالأشهر
 
 # DATABASE TYPES
 

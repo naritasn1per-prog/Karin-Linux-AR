@@ -4,15 +4,15 @@ micronaut CLI for scaffolding applications and generating code
 
 # TLDR
 
-**Create a new application**
+**إنشاء تطبيق جديد**
 
 ```mn create-app [com.example.myapp]```
 
-**Create with specific features**
+**إنشاء مع ميزات محددة**
 
 ```mn create-app [com.example.myapp] --features [postgres,hibernate-jpa]```
 
-**Create a function**
+**أنشئ دالة**
 
 ```mn create-function [com.example.myfunction]```
 
@@ -20,7 +20,7 @@ micronaut CLI for scaffolding applications and generating code
 
 ```mn create-cli-app [com.example.mycli]```
 
-**Generate a controller**
+**توليد وحدة تحكم**
 
 ```mn create-controller [User]```
 
@@ -32,7 +32,7 @@ micronaut CLI for scaffolding applications and generating code
 
 ```mn feature-diff --features```
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```mn```
 
@@ -70,7 +70,7 @@ micronaut CLI for scaffolding applications and generating code
 > Generate scheduled job.
 
 **create-test** _name_
-> Generate test class.
+> توليد فئة الاختبار.
 
 **feature-diff**
 > Compare feature differences.
@@ -96,12 +96,12 @@ micronaut CLI for scaffolding applications and generating code
 > Create in current directory.
 
 **-i**, **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 # FEATURES
 
 **data-jdbc**, **data-jpa**, **hibernate-jpa**
-> Database access options.
+> خيارات الوصول إلى قاعدة البيانات.
 
 **postgres**, **mysql**, **h2**
 > Database drivers.

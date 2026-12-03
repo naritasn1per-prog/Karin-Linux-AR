@@ -61,7 +61,7 @@ Set **brightness** to 60% on a specific screen
 > Apply the given options to a specific screen (0-indexed) instead of all screens.
 
 **-h**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Node.js web application scaffolding tool
 
 ```npx express-generator [myapp]```
 
-**Create with view engine**
+**إنشاء مع محرك عرض**
 
 ```npx express-generator --view=[pug] [myapp]```
 

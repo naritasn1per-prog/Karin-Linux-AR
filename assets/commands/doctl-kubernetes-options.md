@@ -20,7 +20,7 @@ enumerate available Kubernetes configuration values
 
 ```doctl kubernetes options versions --output json```
 
-**Use the short aliases**
+**استخدم الأسماء المستعارة القصيرة**
 
 ```doctl k8s o v```
 
@@ -46,7 +46,7 @@ _COMMAND_
 > Global doctl flag: output format, text (default) or json.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

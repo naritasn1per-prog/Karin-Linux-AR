@@ -95,7 +95,7 @@ The service offers features including:
 > Create a deployment for manually deployed apps
 
 **start-deployment**
-> Start a manual deployment
+> ابدأ عملية نشر يدوي
 
 **create-domain-association**
 > Associate a custom domain with an Amplify app

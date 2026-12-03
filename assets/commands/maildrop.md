@@ -20,7 +20,7 @@ mail delivery agent with filtering
 
 ```maildrop -d [user] [filter.rc]```
 
-**Show version**
+**عرض الإصدار**
 
 ```maildrop -v```
 
@@ -31,7 +31,7 @@ mail delivery agent with filtering
 # PARAMETERS
 
 _FILTERFILE_
-> Mail filter rules file.
+> ملف قواعد فلتر البريد.
 
 **-d** _USER_
 > Deliver as user.
@@ -40,13 +40,13 @@ _FILTERFILE_
 > Verbose level.
 
 **-v**
-> Show version.
+> يعرض الإصدار.
 
 **-f** _ADDRESS_
 > From address.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

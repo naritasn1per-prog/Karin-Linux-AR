@@ -35,10 +35,10 @@ Static file server for local development
 # PARAMETERS
 
 **-p** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-l** _ADDRESS_
-> Listen address.
+> عنوان الاستماع.
 
 **-s**
 > Single page app mode.
@@ -47,10 +47,10 @@ Static file server for local development
 > Enable CORS.
 
 **-n**
-> Disable clipboard copy.
+> عطّل نسخة الحافظة.
 
 **-d**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **--ssl-cert** _FILE_
 > SSL certificate.

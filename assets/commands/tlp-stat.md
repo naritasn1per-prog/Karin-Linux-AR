@@ -74,7 +74,7 @@ Monitor power supply **udev events**
 > System information and TLP status
 
 **-t, --temp**
-> Temperatures and fan speed
+> درجات الحرارة وسرعة المروحة
 
 **-u, --usb**
 > USB device tunables

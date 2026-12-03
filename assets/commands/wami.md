@@ -41,7 +41,7 @@ Limit the **number of results**
 > Sort results (asc or desc). Default desc
 
 **-s, --search-all** _TERMS_
-> Search all fields
+> بحث في جميع الحقول
 
 **-n, --search-unique-name** _TERMS_
 > Search unique names

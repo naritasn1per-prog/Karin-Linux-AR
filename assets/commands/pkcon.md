@@ -38,10 +38,10 @@ List **all packages**
 > Install packages
 
 **remove**
-> Remove packages
+> يزيل الحزم
 
 **update**
-> Update all installed packages
+> تحديث جميع الحزم المثبتة
 
 **search**
 > Search for packages by name

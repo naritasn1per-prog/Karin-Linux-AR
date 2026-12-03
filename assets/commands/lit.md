@@ -4,19 +4,19 @@ LLVM's integrated tester
 
 # TLDR
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```lit [tests/]```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```lit [test.py]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```lit -v [tests/]```
 
-**Show all output**
+**أظهر كل المخرجات**
 
 ```lit -a [tests/]```
 
@@ -35,25 +35,25 @@ LLVM's integrated tester
 # PARAMETERS
 
 _TESTS_
-> Test files or directories.
+> ملفات الاختبار أو الدلائل.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-a**
-> Show all output.
+> أظهر كل المخرجات.
 
 **-j** _N_
-> Number of parallel jobs.
+> عدد الوظائف الموازية.
 
 **--filter** _PATTERN_
 > Run matching tests only.
 
 **--no-progress-bar**
-> Disable progress bar.
+> عطّل شريط التقدّم.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

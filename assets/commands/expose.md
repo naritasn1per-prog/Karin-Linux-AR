@@ -39,7 +39,7 @@ localhost tunneling service for public URL access
 # PARAMETERS
 
 **share** _URL_
-> Create tunnel to local server.
+> إنشاء نفق إلى خادم محلي.
 
 **share-port** _PORT_
 > Share a local port.
@@ -51,7 +51,7 @@ localhost tunneling service for public URL access
 > Set the authentication token manually.
 
 **--subdomain** _NAME_
-> Use a custom subdomain.
+> استخدم نطاق فرعي مخصص.
 
 **--basicAuth** _USER:PASS_
 > Add basic HTTP authentication to the tunnel.
@@ -60,7 +60,7 @@ localhost tunneling service for public URL access
 > Use this authentication token instead of the stored one.
 
 **--domain** _DOMAIN_
-> Use a custom domain.
+> استخدم نطاق مخصص.
 
 **--server** _SERVER_
 > Connect to a specific Expose server.

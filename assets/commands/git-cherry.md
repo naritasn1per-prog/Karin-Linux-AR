@@ -38,7 +38,7 @@ _LIMIT_
 > Abbreviate commit hashes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

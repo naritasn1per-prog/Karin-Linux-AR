@@ -48,10 +48,10 @@ This tool is essential for creating and maintaining local APT repositories or mi
 > Generate files per configuration
 
 **clean** _config_
-> Clean up database files
+> تنظيف ملفات قاعدة البيانات
 
 **-c** _file_
-> Configuration file
+> ملف الإعدادات
 
 **-d** _db_
 > Database directory

@@ -4,7 +4,7 @@ Pure Rust Git implementation CLI
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```gix clone [https://github.com/user/repo]```
 
@@ -24,7 +24,7 @@ Pure Rust Git implementation CLI
 
 ```gix log```
 
-**Blame a file**
+**إلقاء اللوم على ملف**
 
 ```gix blame [path/to/file]```
 
@@ -69,10 +69,10 @@ Pure Rust Git implementation CLI
 > List commits in the repository, optionally limited to those changing a path.
 
 **diff**
-> Print all changes between two objects.
+> طباعة كل التغييرات بين كائنين.
 
 **blame** _path_
-> Blame lines in a file.
+> إلقاء اللوم على خطوط في ملف.
 
 **worktree** _subcommand_
 > Handle worktrees.
@@ -109,19 +109,19 @@ This is a subset; run **gix --help** for the full, self-documenting list of subc
 > Use repository at specified path.
 
 **-t**, **--threads** _num_
-> Number of threads to use.
+> عدد الخيوط التي يجب استخدامها.
 
 **--progress**
-> Show progress information.
+> اعرض معلومات التقدم.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-h**, **--help**
 > Show help for command or subcommand.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

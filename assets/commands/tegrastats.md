@@ -8,7 +8,7 @@ Monitor memory and processor usage on NVIDIA Jetson devices
 
 ```sudo tegrastats```
 
-**Set a custom sampling interval in milliseconds**
+**تعيين فاصل أخذ العينات المخصصة في ميلي ثانية**
 
 ```sudo tegrastats --interval [1000]```
 

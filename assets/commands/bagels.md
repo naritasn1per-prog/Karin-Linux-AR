@@ -4,7 +4,7 @@ terminal-based expense tracker with budgeting and insights
 
 # TLDR
 
-**Start the application**
+**ابدأ التطبيق**
 
 ```bagels```
 
@@ -53,10 +53,10 @@ terminal-based expense tracker with budgeting and insights
 > Add a new record, account, or category (context-dependent)
 
 **e**
-> Edit selected item
+> حرر العنصر المحدد
 
 **d**
-> Delete selected item
+> احذف العنصر المحدد
 
 **v**
 > Toggle jump mode for quick navigation between UI panels
@@ -65,7 +65,7 @@ terminal-based expense tracker with budgeting and insights
 > Cycle between Home and Manager tabs
 
 **t**
-> Create a new transfer between accounts
+> إنشاء تحويل جديد بين الحسابات
 
 **b**
 > Open budgets view
@@ -77,7 +77,7 @@ terminal-based expense tracker with budgeting and insights
 > Display records by date / by person
 
 **f**
-> Open advanced filter
+> افتح مرشح متقدم
 
 **.**
 > Cycle time offset type (day, week, month, year)

@@ -39,7 +39,7 @@ Original TeX typesetting engine
 > Write output files in DIR instead of the current directory.
 
 **-halt-on-error**
-> Stop processing at the first error.
+> توقف عن المعالجة عند الخطأ الأول.
 
 **-file-line-error**
 > Print error messages in file:line:error format.

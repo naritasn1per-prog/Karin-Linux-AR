@@ -70,7 +70,7 @@ Set **lines per screen**
 > Display help text and exit.
 
 **-V**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # INTERACTIVE COMMANDS
 
@@ -96,7 +96,7 @@ Set **lines per screen**
 > Search forward for pattern.
 
 **n**
-> Repeat last search.
+> كرر البحث الأخير.
 
 **'**
 > Return to position of last search.
@@ -108,7 +108,7 @@ Set **lines per screen**
 > Display help summary.
 
 **=**
-> Display current line number.
+> عرض رقم السطر الحالي.
 
 **v**
 > Open editor at current line.
@@ -117,10 +117,10 @@ Set **lines per screen**
 > Display current filename and line number.
 
 **:n**
-> Go to next file.
+> انتقل إلى الملف التالي.
 
 **:p**
-> Go to previous file.
+> اذهب إلى الملف السابق.
 
 **!**_command_
 > Execute command in subshell.

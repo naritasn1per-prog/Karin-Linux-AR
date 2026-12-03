@@ -35,7 +35,7 @@ Search **PeerTube**
 # PARAMETERS
 
 **-t, --show-thumbnails**
-> Show thumbnail previews
+> اعرض صورة مصغرة معاينات
 
 **-m, --audio-only**
 > Play only audio
@@ -50,7 +50,7 @@ Search **PeerTube**
 > Download instead of play
 
 **-A, --select-all**
-> Select all results
+> حدد جميع النتائج
 
 **--trending**
 > Show trending videos
@@ -59,7 +59,7 @@ Search **PeerTube**
 > Search PeerTube instead of YouTube
 
 **--ext-menu**
-> Use external menu program
+> استخدم برنامج القائمة الخارجية
 
 # DESCRIPTION
 

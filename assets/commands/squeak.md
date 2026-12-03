@@ -47,7 +47,7 @@ Open-source Smalltalk virtual machine
 > Use null display driver.
 
 **-encoding** _enc_
-> Set character encoding for file operations.
+> تعيين ترميز الأحرف لعمليات الملفات.
 
 **-pathenc** _enc_
 > Set path encoding (utf8, latin1).
@@ -59,7 +59,7 @@ Open-source Smalltalk virtual machine
 > Display VM version information.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # ENVIRONMENT
 

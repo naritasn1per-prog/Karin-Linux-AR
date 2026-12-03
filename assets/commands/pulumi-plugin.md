@@ -4,7 +4,7 @@ Manage Pulumi provider plugins
 
 # TLDR
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```pulumi plugin ls```
 
@@ -16,7 +16,7 @@ Manage Pulumi provider plugins
 
 ```pulumi plugin rm resource [name]```
 
-**Remove all unused plugins**
+**إزالة جميع الإضافات غير المستخدمة**
 
 ```pulumi plugin rm --all```
 
@@ -39,7 +39,7 @@ Manage Pulumi provider plugins
 > Remove all plugins.
 
 **--yes**
-> Skip confirmation.
+> يتجاوز طلب التأكيد.
 
 # DESCRIPTION
 

@@ -44,7 +44,7 @@ _value_
 > Access the global configuration in the home directory (**~/.angular-config.json**) instead of the project-level angular.json.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

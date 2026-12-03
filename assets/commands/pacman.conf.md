@@ -8,11 +8,11 @@ configuration file for pacman, the Arch Linux package manager
 
 ```[multilib]\nInclude = /etc/pacman.d/mirrorlist```
 
-**Set parallel downloads**
+**تعيين التنزيلات المتوازية**
 
 ```ParallelDownloads = 5```
 
-**Enable color output**
+**تمكين إخراج اللون**
 
 ```Color```
 
@@ -20,7 +20,7 @@ configuration file for pacman, the Arch Linux package manager
 
 ```IgnorePkg = [package]```
 
-**Add custom repository**
+**إضافة مستودع مخصص**
 
 ```[custom]\nServer = https://example.com/$repo/$arch```
 
@@ -31,7 +31,7 @@ configuration file for pacman, the Arch Linux package manager
 # PARAMETERS
 
 **[options]**
-> General options section.
+> قسم الخيارات العامة.
 
 **RootDir**, **DBPath**, **CacheDir**, **HookDir**, **GPGDir**, **LogFile**
 > Paths used by pacman. Defaults include **/var/lib/pacman/** (DBPath), **/var/cache/pacman/pkg/** (CacheDir) and **/var/log/pacman.log** (LogFile).
@@ -52,7 +52,7 @@ configuration file for pacman, the Arch Linux package manager
 > What **pacman -Sc** removes: **KeepInstalled** (default) and/or **KeepCurrent**.
 
 **Color**
-> Enable color output when writing to a terminal.
+> تمكين إخراج اللون عند الكتابة إلى محطة طرفية.
 
 **ParallelDownloads**
 > Number of concurrent download streams. If unset, downloads are sequential.

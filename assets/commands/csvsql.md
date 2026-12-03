@@ -28,7 +28,7 @@ SQL query executor and database importer for CSV
 
 ```csvsql -i [postgresql] [data.csv]```
 
-**Replace an existing table**
+**استبدل جدول موجود**
 
 ```csvsql --db [sqlite:///data.db] --insert --overwrite [data.csv]```
 
@@ -88,7 +88,7 @@ SQL query executor and database importer for CSV
 > Delimiting character of the input CSV file.
 
 **-e** _ENCODING_, **--encoding** _ENCODING_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 **-I**, **--no-inference**
 > Disable type inference when parsing the input.

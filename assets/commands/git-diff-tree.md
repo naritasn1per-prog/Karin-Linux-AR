@@ -4,7 +4,7 @@ Compare content of tree objects
 
 # TLDR
 
-**Compare two trees**
+**قارن بين شجرتين**
 
 ```git diff-tree [tree1] [tree2]```
 
@@ -39,7 +39,7 @@ Compare content of tree objects
 > Show file names only.
 
 **--name-status**
-> Show status and names.
+> إظهار الحالة والأسماء.
 
 **-s**
 > Suppress diff output.

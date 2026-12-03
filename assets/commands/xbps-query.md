@@ -57,7 +57,7 @@ Query Void Linux package information
 > Show detailed package information.
 
 **-l**
-> List all installed packages.
+> قائمة كل الحزم المثبتة.
 
 **-m**
 > List explicitly installed packages (not dependencies).
@@ -69,10 +69,10 @@ Query Void Linux package information
 > List files installed by package.
 
 **-x** _package_
-> Show package dependencies.
+> أظهر تبعيات الحزمة.
 
 **-X** _package_
-> Show reverse dependencies.
+> إظهار التبعيات العكسية.
 
 **-R**, **--repository**
 > Query remote repositories instead of local.
@@ -90,7 +90,7 @@ Query Void Linux package information
 > Show specific property (e.g., version, description).
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

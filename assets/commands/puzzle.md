@@ -12,7 +12,7 @@ Collection of classic logic games
 
 ```puzzles-[fifteen]```
 
-**Start with specific game parameters**
+**ابدأ بمعلمات لعبة محددة**
 
 ```sgt-[net] [7x7w]```
 
@@ -48,7 +48,7 @@ Collection of classic logic games
 > Delete the stored user preferences file for this puzzle.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

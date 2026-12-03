@@ -12,11 +12,11 @@ convert font files to C source code arrays
 
 ```font2c --range [32-126] [font.ttf] [output.c]```
 
-**Set pixel size**
+**ضبط حجم بكسل**
 
 ```font2c --size [16] [font.ttf] [output.c]```
 
-**Generate header file**
+**توليد ترويسة ملفّ**
 
 ```font2c --header [font.ttf] [output.h]```
 
@@ -36,16 +36,16 @@ _OUTPUT-FILE_
 > Character range to include.
 
 **--size** _PIXELS_
-> Font size in pixels.
+> حجم الخط بالبكسل.
 
 **--header**
-> Generate header file.
+> توليد ترويسة ملفّ.
 
 **--format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Detect steganography in PNG and BMP images
 
 ```zsteg [image.png]```
 
-**Check all channels**
+**تحقق من جميع القنوات**
 
 ```zsteg -a [image.png]```
 
@@ -16,7 +16,7 @@ Detect steganography in PNG and BMP images
 
 ```zsteg -E "[b1,rgb,lsb]" [image.png]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```zsteg -v [image.png]```
 
@@ -35,10 +35,10 @@ Detect steganography in PNG and BMP images
 # PARAMETERS
 
 **-a**, **--all**
-> Check all methods.
+> تحقق من جميع الأساليب.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-E** _SPEC_
 > Extract data.
@@ -47,7 +47,7 @@ Detect steganography in PNG and BMP images
 > Output limit.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--bits** _BITS_
 > Bits to check.

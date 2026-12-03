@@ -4,7 +4,7 @@ Dependency manager for Chef cookbooks
 
 # TLDR
 
-**Install cookbook dependencies**
+**تثبيت تبعيات كتاب الطبخ**
 
 ```berks install```
 
@@ -52,7 +52,7 @@ Berkshelf ensures consistent cookbook versions across development, testing, and 
 > Install cookbooks into the local cache based on Berksfile.lock
 
 **update**
-> Update one or all cookbook dependencies
+> تحديث واحد أو كل تبعيات كتاب الطبخ
 
 **upload**
 > Upload resolved cookbooks to the Chef Infra Server
@@ -96,10 +96,10 @@ Berkshelf ensures consistent cookbook versions across development, testing, and 
 > Include only specified groups
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 **-d, --debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # CAVEATS
 

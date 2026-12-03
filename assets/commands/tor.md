@@ -35,7 +35,7 @@ Display **version** information
 # PARAMETERS
 
 **-h, --help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 **-f, --torrc-file FILE**
 > Specify configuration file location
@@ -47,13 +47,13 @@ Display **version** information
 > Generate hashed control port password
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--keygen**
 > Generate ed25519 master identity key for relays
 
 **--list-fingerprint**
-> Generate keys and output fingerprint
+> توليد مفاتيح وإخراج بصمة
 
 **--quiet**
 > Only log errors during startup
@@ -64,7 +64,7 @@ Display **version** information
 > Main configuration file specifying SOCKS port, relay settings, hidden services, bridge configuration, and logging options.
 
 **-f** _file_
-> Use an alternate configuration file at runtime.
+> استخدم ملف تكوين بديل في وقت التشغيل.
 
 # CAVEATS
 

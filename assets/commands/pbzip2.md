@@ -8,11 +8,11 @@ parallel implementation of bzip2 compression
 
 ```pbzip2 [file]```
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```pbzip2 -d [file.bz2]```
 
-**Keep original file**
+**حافظ على الملف الأصلي**
 
 ```pbzip2 -k [file]```
 
@@ -43,13 +43,13 @@ parallel implementation of bzip2 compression
 # PARAMETERS
 
 **-d**
-> Decompress.
+> يفك الضغط.
 
 **-z**
 > Compress (default).
 
 **-k**
-> Keep original files.
+> احتفظ بالملفات الأصلية.
 
 **-p** _N_
 > Number of processors to use.
@@ -61,16 +61,16 @@ parallel implementation of bzip2 compression
 > Output to stdout.
 
 **-f**
-> Force overwrite.
+> يفرض استبدال المحتوى الموجود.
 
 **-t**
-> Test integrity.
+> يتحقّق من سلامة البيانات.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-m** _N_
 > Memory limit per thread (MB).

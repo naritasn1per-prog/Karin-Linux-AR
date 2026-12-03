@@ -8,7 +8,7 @@ checks authorization permissions
 
 ```kubectl auth can-i [create] [pods]```
 
-**Check as user**
+**تحقق كمستخدم**
 
 ```kubectl auth can-i [delete] [deployments] --as [user@example.com]```
 
@@ -16,11 +16,11 @@ checks authorization permissions
 
 ```kubectl auth can-i [get] [secrets] -n [namespace]```
 
-**List all permissions**
+**قائمة كل الأذونات**
 
 ```kubectl auth can-i --list```
 
-**Check all namespaces**
+**تحقق من كل مساحات الأسماء**
 
 ```kubectl auth can-i [get] [pods] --all-namespaces```
 
@@ -47,13 +47,13 @@ checks authorization permissions
 > Impersonate group.
 
 **--list**
-> List all permissions.
+> قائمة كل الأذونات.
 
 **-n** _NAMESPACE_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

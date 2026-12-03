@@ -4,7 +4,7 @@ Manage PlatformIO system information and maintenance
 
 # TLDR
 
-**Show system information**
+**اعرض معلومات النظام**
 
 ```pio system info```
 
@@ -23,7 +23,7 @@ Manage PlatformIO system information and maintenance
 # PARAMETERS
 
 **info**
-> Show system information.
+> اعرض معلومات النظام.
 
 **prune**
 > Remove unused data.
@@ -32,7 +32,7 @@ Manage PlatformIO system information and maintenance
 > Show what would be removed.
 
 **--force**
-> Skip confirmation.
+> يتجاوز طلب التأكيد.
 
 # DESCRIPTION
 

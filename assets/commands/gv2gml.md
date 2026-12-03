@@ -12,7 +12,7 @@ converts Graphviz DOT format to GML
 
 ```gv2gml [input.dot]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```gv2gml [file1.gv] [file2.gv] -o [output.gml]```
 
@@ -32,7 +32,7 @@ _FILES_
 > Use yWorks.com GML attribute conventions instead of the plain GML specification.
 
 **-?**
-> Display usage information and exit.
+> يعرض معلومات الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

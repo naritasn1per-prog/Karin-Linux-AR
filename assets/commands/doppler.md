@@ -83,7 +83,7 @@ secrets management and injection platform
 > Let existing environment values win over Doppler's for the named secrets.
 
 **--mount** _PATH_
-> Write secrets to an ephemeral file instead of injecting them into the environment.
+> كتابة أسرار إلى ملف سريع الزوال بدلا من حقنها في البيئة.
 
 **--fallback** _PATH_, **--fallback-only**
 > Use an encrypted local fallback file so processes still start when Doppler is unreachable.

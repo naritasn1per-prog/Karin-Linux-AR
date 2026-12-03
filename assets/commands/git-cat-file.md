@@ -4,11 +4,11 @@ Display content or metadata of repository objects
 
 # TLDR
 
-**Show object type**
+**اعرض نوع الكائن**
 
 ```git cat-file -t [object]```
 
-**Show object size**
+**اعرض كائن حجم**
 
 ```git cat-file -s [object]```
 
@@ -24,7 +24,7 @@ Display content or metadata of repository objects
 
 ```git cat-file commit [hash]```
 
-**Show tree content**
+**اعرض محتوى الشجرة**
 
 ```git cat-file tree [hash]```
 
@@ -43,10 +43,10 @@ Display content or metadata of repository objects
 # PARAMETERS
 
 **-t**
-> Show object type.
+> اعرض كائن نوع.
 
 **-s**
-> Show object size.
+> اعرض كائن حجم.
 
 **-p**
 > Pretty-print content.

@@ -12,7 +12,7 @@ convert a PNM image to a DEC DDIF document
 
 ```pnmtoddif -resolution [300] [input.pnm] > [output.ddif]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [input.pnm] | pnmtoddif > [output.ddif]```
 

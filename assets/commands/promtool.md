@@ -60,7 +60,7 @@ Prometheus configuration and query utility
 > Query label values.
 
 **query series** _SERVER_ _MATCH_
-> Query time series.
+> سلسلة وقت الاستعلام.
 
 **debug pprof** _TYPE_
 > Get debug profiling data.
@@ -90,7 +90,7 @@ Prometheus configuration and query utility
 > Query end time.
 
 **--step** _DURATION_
-> Query step interval.
+> استعلام فاصل الخطوة.
 
 # DESCRIPTION
 

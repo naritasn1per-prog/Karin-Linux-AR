@@ -133,7 +133,7 @@ manages Linode NodeBalancers
 > Node weight (1-255).
 
 **--help**
-> Display help information for an action.
+> عرض معلومات المساعدة لإجراء.
 
 # DESCRIPTION
 

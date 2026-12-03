@@ -20,7 +20,7 @@ Reconfigure Void Linux packages
 
 ```sudo xbps-reconfigure -f linux[5.15]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sudo xbps-reconfigure -v [package_name]```
 
@@ -44,16 +44,16 @@ Reconfigure Void Linux packages
 > Use alternate root directory.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-d**, **--debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

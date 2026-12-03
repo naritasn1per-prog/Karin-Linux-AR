@@ -59,7 +59,7 @@ manage package groups in DNF5
 > Show only available (not installed) groups.
 
 **--installed**
-> Show only installed groups.
+> اعرض المجموعات المثبتة فقط.
 
 **--hidden**
 > Show also hidden groups.

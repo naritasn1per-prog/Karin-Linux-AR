@@ -23,10 +23,10 @@ Elliptic Curve key operations
 # PARAMETERS
 
 **-in** _FILE_
-> Input key file.
+> ملف مفتاح الإدخال.
 
 **-out** _FILE_
-> Output key file.
+> ملف مفتاح الإخراج.
 
 **-text**
 > Print key in text form.
@@ -38,10 +38,10 @@ Elliptic Curve key operations
 > Output format: PEM, DER.
 
 **-param_enc** _TYPE_
-> Parameter encoding type.
+> نوع ترميز المعلمة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

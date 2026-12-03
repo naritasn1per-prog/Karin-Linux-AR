@@ -16,7 +16,7 @@ terminal calendar application
 
 ```khal new [2024-01-15] [10:00] [11:00] [Meeting]```
 
-**Add event interactively**
+**أضف الحدث بشكل تفاعلي**
 
 ```khal new -i```
 
@@ -32,7 +32,7 @@ terminal calendar application
 
 ```khal import [event.ics]```
 
-**Show events for a date range**
+**اعرض الأحداث لنطاق التاريخ**
 
 ```khal list [2024-01-15] [7d]```
 
@@ -70,13 +70,13 @@ terminal calendar application
 > Display date/time format samples.
 
 **configure**
-> Run the initial configuration wizard.
+> تشغيل معالج التكوين الأولي.
 
 **-a** _CALENDAR_ / **-d** _CALENDAR_
 > Include (**-a**) or exclude (**-d**) a calendar.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

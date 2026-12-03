@@ -4,15 +4,15 @@ discovers URL parameters by mining web archives
 
 # TLDR
 
-**Find parameters for domain**
+**ابحث عن معلمات للمجال**
 
 ```paramspider -d [example.com]```
 
-**Exclude specific file extensions**
+**استبعاد ملحقات ملفات محددة**
 
 ```paramspider -d [example.com] --exclude [woff,css,js,png,jpg]```
 
-**Use custom placeholder for parameter values**
+**استخدم عنصر نائب مخصص لقيم المعلمة**
 
 ```paramspider -d [example.com] -p "[FUZZ]"```
 
@@ -20,7 +20,7 @@ discovers URL parameters by mining web archives
 
 ```paramspider -d [example.com] -o [results/]```
 
-**Spider a list of domains from a file**
+**العنكبوت قائمة من المجالات من ملف**
 
 ```paramspider -l [domains.txt]```
 

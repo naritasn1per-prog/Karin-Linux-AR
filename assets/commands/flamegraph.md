@@ -61,7 +61,7 @@ visualization for profiled stack traces
 > Generate icicle graph (top-down).
 
 **--reverse**
-> Reverse stack order.
+> عكس ترتيب كومة.
 
 **--colors** _palette_
 > Color palette: hot (default), mem, io, wakeup, chain, java, js, perl, red, green, blue, aqua, yellow, purple, orange.

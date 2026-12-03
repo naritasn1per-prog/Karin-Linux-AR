@@ -12,7 +12,7 @@ arranges multiple PDF pages onto single sheets
 
 ```pdfnup --nup 2x2 [input.pdf]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```pdfnup -o [output.pdf] [input.pdf]```
 
@@ -30,16 +30,16 @@ arranges multiple PDF pages onto single sheets
 > Pages per sheet layout.
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **--landscape**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **--paper** _size_
 > Paper size.
 
 **--frame** _true_|_false_
-> Draw frames around pages.
+> رسم إطارات حول الصفحات.
 
 **--delta** _x_ _y_
 > Space between pages.

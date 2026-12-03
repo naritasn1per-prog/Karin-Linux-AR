@@ -4,7 +4,7 @@ CI/CD job execution agent for GitLab
 
 # TLDR
 
-**Register a new runner**
+**تسجيل عداء جديد**
 
 ```sudo gitlab-runner register```
 
@@ -12,7 +12,7 @@ CI/CD job execution agent for GitLab
 
 ```gitlab-runner list```
 
-**Start the runner service**
+**ابدأ خدمة العدّاء**
 
 ```sudo gitlab-runner start```
 
@@ -62,7 +62,7 @@ CI/CD job execution agent for GitLab
 > Restart the runner service.
 
 **status**
-> Show runner service status.
+> إظهار حالة خدمة عداء.
 
 **run**
 > Run the runner in foreground.
@@ -80,13 +80,13 @@ CI/CD job execution agent for GitLab
 > Reset a runner's authentication token.
 
 **install**
-> Install as system service.
+> تثبيت كخدمة النظام.
 
 **uninstall**
-> Remove system service.
+> إزالة خدمة النظام.
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--log-level** _level_
 > Log level: debug, info, warn, error, fatal, panic.

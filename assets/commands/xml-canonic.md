@@ -16,7 +16,7 @@ Produce canonical XML form
 
 ```xml canonic --without-comments [file.xml]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat file.xml | xml canonic```
 

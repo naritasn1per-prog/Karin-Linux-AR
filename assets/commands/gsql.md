@@ -8,7 +8,7 @@ TigerGraph graph database query shell
 
 ```gsql```
 
-**Run query from file**
+**تشغيل استعلام من ملف**
 
 ```gsql [query.gsql]```
 
@@ -20,7 +20,7 @@ TigerGraph graph database query shell
 
 ```gsql -g [mygraph]```
 
-**Run as user**
+**تشغيل كمستخدم**
 
 ```gsql -u [username] -p [password]```
 
@@ -34,10 +34,10 @@ TigerGraph graph database query shell
 > Graph name to use.
 
 **-u** _user_
-> Username.
+> اسم المستخدم.
 
 **-p** _password_
-> Password.
+> كلمة المرور.
 
 **-ip** _host_
 > Server IP address.

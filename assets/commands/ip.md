@@ -66,7 +66,7 @@ Inspect the **neighbour (ARP) cache**
 > Display and manage IP addresses
 
 **link, l**
-> Display and manage network interfaces
+> عرض وإدارة واجهات الشبكة
 
 **route, r**
 > Display and manage routing table
@@ -87,7 +87,7 @@ Inspect the **neighbour (ARP) cache**
 > Print output in brief format
 
 **-c, -color**
-> Use color output
+> استخدام إخراج اللون
 
 **-4**
 > IPv4 only
@@ -96,7 +96,7 @@ Inspect the **neighbour (ARP) cache**
 > IPv6 only
 
 **-s, -stats**
-> Output more statistics
+> الناتج المزيد من الإحصاءات
 
 **-o, -oneline**
 > Output each record on a single line

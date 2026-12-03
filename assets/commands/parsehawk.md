@@ -63,7 +63,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **restart**
 
-> Restart the service.
+> إعادة تشغيل الخدمة.
 
 **status**
 
@@ -75,7 +75,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **dev**
 
-> Start in development mode with hot reload.
+> ابدأ في وضع التطوير مع إعادة التحميل الساخن.
 
 **extract** \<file\>
 
@@ -83,7 +83,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **files upload** \<file\>
 
-> Upload a document to the service.
+> تحميل وثيقة إلى الخدمة.
 
 **files list**
 
@@ -111,7 +111,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **extractors delete** \<extractor_id\>
 
-> Remove an extractor.
+> إزالة مستخرج.
 
 **jobs create**
 
@@ -127,7 +127,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **config set** \<key\> \<value\>
 
-> Change a configuration value.
+> غيّر قيمة التهيئة.
 
 # PARAMETERS
 
@@ -153,7 +153,7 @@ Most data operations require the backend stack to be running, so a typical sessi
 
 **--runtime none**
 
-> Skip local model inference.
+> تخطي الاستدلال نموذج المحلية.
 
 # CONFIGURATION
 
@@ -169,7 +169,7 @@ Behavior can be tuned through environment variables, which override defaults:
 
 **PARSEHAWK_VLLM_MAX_NUM_SEQS**
 
-> Maximum number of sequences processed in parallel.
+> الحد الأقصى لعدد المتواليات التي تتم معالجتها بالتوازي.
 
 **PARSEHAWK_TELEMETRY_DISABLED**
 

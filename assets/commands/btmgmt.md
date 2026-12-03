@@ -4,7 +4,7 @@ Low-level Bluetooth adapter management tool
 
 # TLDR
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```btmgmt```
 
@@ -12,11 +12,11 @@ Low-level Bluetooth adapter management tool
 
 ```btmgmt info```
 
-**Use specific adapter**
+**استخدم محول محدد**
 
 ```btmgmt -i [hci0] info```
 
-**Power on adapter**
+**السلطة على محول**
 
 ```btmgmt power on```
 
@@ -32,7 +32,7 @@ Low-level Bluetooth adapter management tool
 
 ```btmgmt -m```
 
-**Run command with timeout**
+**تشغيل الأمر مع مهلة**
 
 ```btmgmt -t [10] find```
 
@@ -58,13 +58,13 @@ The tool is part of the BlueZ Bluetooth stack and uses the management interface 
 > Timeout for non-interactive mode
 
 **-v, --version**
-> Display version
+> يعرض الإصدار
 
 **--init-script** _file_
 > Run commands from init script
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # COMMANDS
 
@@ -75,7 +75,7 @@ The tool is part of the BlueZ Bluetooth stack and uses the management interface 
 > Control adapter power state
 
 **find**
-> Start device discovery
+> ابدأ اكتشاف الجهاز
 
 **pair** _address_
 > Pair with device

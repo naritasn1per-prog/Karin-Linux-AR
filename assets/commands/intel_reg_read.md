@@ -69,7 +69,7 @@ _REGISTER_
 > Increase or decrease verbosity.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

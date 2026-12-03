@@ -8,7 +8,7 @@ TUI for browsing and applying patches from kernel mailing lists
 
 ```patch-hub```
 
-**Launch with a specific mailing list**
+**إطلاق مع قائمة بريدية محددة**
 
 ```patch-hub --mailing-list [linux-kernel]```
 

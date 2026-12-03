@@ -94,7 +94,7 @@ View **logs** for the integration
 > Invoke a trigger, action, or search locally. Use **--remote** to run on Zapier servers.
 
 **describe**
-> Describe the current integration.
+> وصف التكامل الحالي.
 
 **promote** _VERSION_
 > Mark a version as the official public version.
@@ -127,7 +127,7 @@ View **logs** for the integration
 > List the integrations you have access to.
 
 **-d**, **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 **-f**, **--format** _FORMAT_
 > Output format for listing commands: plain, json, raw, row or table.

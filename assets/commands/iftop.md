@@ -55,7 +55,7 @@ Run in **text mode** (no ncurses) for logging
 > Do not resolve host names (faster, more accurate for busy networks).
 
 **-N**
-> Do not convert port numbers to service names.
+> لا تقم بتحويل أرقام المنافذ إلى أسماء الخدمات.
 
 **-l**
 > Display and count link-local IPv6 addresses.

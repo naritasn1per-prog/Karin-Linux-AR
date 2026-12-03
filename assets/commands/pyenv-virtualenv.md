@@ -28,7 +28,7 @@ Manage Python virtual environments with pyenv
 
 ```pyenv local [myproject]```
 
-**Create with current version**
+**إنشاء مع الإصدار الحالي**
 
 ```pyenv virtualenv [myproject]```
 

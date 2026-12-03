@@ -32,7 +32,7 @@ _DIRECTORY_
 > Check out _BRANCH_ after cloning.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

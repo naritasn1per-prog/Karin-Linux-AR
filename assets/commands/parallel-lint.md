@@ -20,7 +20,7 @@ checks PHP files for syntax errors in parallel
 
 ```parallel-lint --blame [src/]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```parallel-lint --json [src/]```
 
@@ -58,7 +58,7 @@ checks PHP files for syntax errors in parallel
 > Disable colored console output.
 
 **--no-progress**
-> Disable progress output.
+> عطّل مخرجات التقدّم.
 
 **--checkstyle**
 > Output results as Checkstyle XML.
@@ -70,7 +70,7 @@ checks PHP files for syntax errors in parallel
 > Show PHP deprecation warnings.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
 > Display the application version.

@@ -8,15 +8,15 @@ Measure internet connection speed
 
 ```speed-test```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```speed-test --json```
 
-**Output in bytes**
+**الإخراج في بايت**
 
 ```speed-test --bytes```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```speed-test --verbose```
 
@@ -36,10 +36,10 @@ Measure internet connection speed
 > Detailed output.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -45,7 +45,7 @@ TUI Twitch chat client
 > Query current cache size. Use **cache clear --emotes**, **--database**, or **--badges** to clear specific caches.
 
 **version**, **v**
-> Print the version.
+> يطبع الإصدار.
 
 **contributors**
 > List contributors to the project.
@@ -75,7 +75,7 @@ TUI Twitch chat client
 > Run a profiling HTTP server (default host: 127.0.0.1:6060).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

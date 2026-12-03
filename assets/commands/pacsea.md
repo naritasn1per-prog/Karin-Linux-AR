@@ -12,7 +12,7 @@ TUI package searcher for Arch Linux repositories and AUR
 
 ```pacsea -s [query]```
 
-**Install packages directly**
+**تثبيت الحزم مباشرة**
 
 ```pacsea -i [package1] [package2]```
 
@@ -44,7 +44,7 @@ TUI package searcher for Arch Linux repositories and AUR
 
 ```pacsea -s [query] --json```
 
-**Preview operations without making changes**
+**معاينة العمليات دون إجراء تغييرات**
 
 ```pacsea --dry-run```
 
@@ -58,7 +58,7 @@ TUI package searcher for Arch Linux repositories and AUR
 > Search for packages in official repositories and the AUR.
 
 **-i**, **--install** _package_...
-> Install one or more packages.
+> تثبيت حزمة واحدة أو أكثر.
 
 **-I** _file_
 > Install packages listed in a file (supports `#` comments).
@@ -91,7 +91,7 @@ TUI package searcher for Arch Linux repositories and AUR
 > Remove all cache files (dependencies, files, services, sandbox) and exit.
 
 **--dry-run**
-> Preview operations without making actual changes.
+> معاينة العمليات دون إجراء تغييرات فعلية.
 
 **-v**, **--verbose**
 > Enable verbose output (equivalent to `--log-level debug`).
@@ -100,13 +100,13 @@ TUI package searcher for Arch Linux repositories and AUR
 > Set the log level: trace, debug, info (default), warn, error.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show the help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

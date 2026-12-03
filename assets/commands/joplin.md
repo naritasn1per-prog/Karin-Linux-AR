@@ -8,11 +8,11 @@ open-source note-taking application supporting Markdown
 
 ```joplin```
 
-**Create a new note**
+**أنشئ ملاحظة جديدة**
 
 ```joplin mknote "[Note Title]"```
 
-**Create a new notebook**
+**أنشئ دفتر ملاحظات جديد**
 
 ```joplin mkbook "[Notebook Name]"```
 
@@ -24,11 +24,11 @@ open-source note-taking application supporting Markdown
 
 ```joplin ls [notebook]```
 
-**Edit a note in your text editor**
+**تحرير ملاحظة في محرر النص الخاص بك**
 
 ```joplin edit "[note title]"```
 
-**Search for notes**
+**البحث عن الملاحظات**
 
 ```joplin search "[query]"```
 
@@ -36,7 +36,7 @@ open-source note-taking application supporting Markdown
 
 ```joplin sync```
 
-**Add a tag to a note**
+**إضافة علامة إلى ملاحظة**
 
 ```joplin tag add "[tag]" "[note title]"```
 
@@ -47,16 +47,16 @@ open-source note-taking application supporting Markdown
 # PARAMETERS
 
 **mknote** _title_
-> Create new note.
+> إنشاء ملاحظة جديدة.
 
 **mkbook** _name_
-> Create new notebook.
+> إنشاء دفتر ملاحظات جديد.
 
 **ls** [_path_]
 > List notebooks or notes.
 
 **edit** _note_
-> Edit note in editor.
+> تحرير ملاحظة في المحرر.
 
 **cat** _note_
 > Display note content.
@@ -68,7 +68,7 @@ open-source note-taking application supporting Markdown
 > Move note.
 
 **sync**
-> Synchronize with cloud.
+> مزامنة مع سحابة.
 
 **tag** _command_ [_tag_] [_note_]
 > Manage tags (add, remove, list, notetags).
@@ -83,7 +83,7 @@ open-source note-taking application supporting Markdown
 > Export data (supports jex, md, raw, md_frontmatter formats).
 
 **ren** _item_ _name_
-> Rename a note or notebook.
+> إعادة تسمية ملاحظة أو دفتر ملاحظات.
 
 **cp** _note_ [_notebook_]
 > Duplicate a note to a notebook.
@@ -104,7 +104,7 @@ open-source note-taking application supporting Markdown
 > Display summary of notes and notebooks.
 
 **use** _notebook_
-> Select default notebook.
+> انتقِ افتراضي دفتر ملاحظات.
 
 # DESCRIPTION
 

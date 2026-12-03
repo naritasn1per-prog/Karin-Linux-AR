@@ -16,7 +16,7 @@ Lock packages to specific versions
 
 ```sudo yum versionlock delete [package_name]```
 
-**Clear all version locks**
+**مسح جميع أقفال الإصدار**
 
 ```sudo yum versionlock clear```
 

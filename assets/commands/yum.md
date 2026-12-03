@@ -59,10 +59,10 @@ Find which package **provides** a file
 # PARAMETERS
 
 **install** _package_
-> Install one or more packages.
+> تثبيت حزمة واحدة أو أكثر.
 
 **remove**, **erase** _package_
-> Remove a package.
+> يزيل حزمة.
 
 **autoremove**
 > Remove packages that were installed as dependencies and are no longer needed.
@@ -77,7 +77,7 @@ Find which package **provides** a file
 > List available updates without installing them.
 
 **reinstall** _package_
-> Reinstall the current version of a package.
+> أعد تثبيت الإصدار الحالي من الحزمة.
 
 **downgrade** _package_
 > Downgrade a package to an earlier version.
@@ -116,7 +116,7 @@ Find which package **provides** a file
 > List configured repositories.
 
 **history** [_list_|_info_|_undo_|_redo_]
-> View or manage transaction history.
+> عرض أو إدارة سجل المعاملات.
 
 **-y**, **--assumeyes**
 > Assume yes to all prompts.
@@ -125,7 +125,7 @@ Find which package **provides** a file
 > Assume no to all prompts.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-C**, **--cacheonly**
 > Run entirely from the system cache.
@@ -134,10 +134,10 @@ Find which package **provides** a file
 > Exclude packages by name or glob.
 
 **--skip-broken**
-> Skip packages with dependency problems.
+> تخطي الحزم مع مشاكل التبعية.
 
 **--downloadonly**
-> Download packages without installing them.
+> تنزيل الحزم دون تثبيتها.
 
 **--downloaddir=**_directory_
 > Directory to store downloaded packages.
@@ -152,10 +152,10 @@ Find which package **provides** a file
 > Limit updates to packages with security advisories.
 
 **--showduplicates**
-> Show all versions in list and search output.
+> اعرض كل الإصدارات في القائمة ومخرجات البحث.
 
 **--enablerepo=**_repo_
-> Temporarily enable a specific repository.
+> تمكين مستودع معين مؤقتًا.
 
 **--disablerepo=**_repo_
 > Temporarily disable a specific repository.

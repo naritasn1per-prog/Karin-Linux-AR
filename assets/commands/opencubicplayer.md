@@ -4,11 +4,11 @@ Text-based audio player and music visualizer
 
 # TLDR
 
-**Open the file selector**
+**افتح محدد الملف**
 
 ```ocp```
 
-**Play a music file**
+**تشغيل ملف موسيقى**
 
 ```ocp [path/to/file]```
 
@@ -35,10 +35,10 @@ Play with a specific **display driver**
 # PARAMETERS
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 **-c**_NAME_
-> Use a specific configuration.
+> استخدم تكوينًا محددًا.
 
 **-f**_SETTINGS_
 > File selector settings, comma-separated: **r**0|1 remove played files from the list, **o**0|1 do not scramble list order, **l**0|1 loop modules.

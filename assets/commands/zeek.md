@@ -12,11 +12,11 @@ Network security monitoring and analysis framework
 
 ```zeek -r [capture.pcap] [script.zeek]```
 
-**Capture live traffic on interface**
+**التقاط حركة المرور الحية على واجهة**
 
 ```sudo zeek -i [eth0]```
 
-**Run with local site policy**
+**تشغيل مع سياسة الموقع المحلي**
 
 ```zeek -r [capture.pcap] local```
 
@@ -34,10 +34,10 @@ Network security monitoring and analysis framework
 > Read packets from pcap file
 
 **-i** _interface_
-> Capture from network interface
+> التقاط من واجهة الشبكة
 
 **-C**
-> Ignore checksum errors
+> تجاهل أخطاء مجموع الشيكات
 
 **-e** _code_
 > Execute Zeek script code
@@ -49,7 +49,7 @@ Network security monitoring and analysis framework
 > List all available plug-ins and exit.
 
 **-w** _file_
-> Write raw packets to file.
+> اكتب الحزم الخام إلى ملف.
 
 **-b**, **--bare-mode**
 > Don't load scripts from the base/ directory.
@@ -58,7 +58,7 @@ Network security monitoring and analysis framework
 > Parse scripts and exit.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

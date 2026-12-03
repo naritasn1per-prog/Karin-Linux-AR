@@ -8,11 +8,11 @@ create and start containers from images
 
 ```docker run -it [image] [bash]```
 
-**Run container in background**
+**تشغيل الحاوية في الخلفية**
 
 ```docker run -d [image]```
 
-**Run with port mapping**
+**تشغيل مع تعيين المنفذ**
 
 ```docker run -p [8080:80] [image]```
 
@@ -20,19 +20,19 @@ create and start containers from images
 
 ```docker run -v [/host/path:/container/path] [image]```
 
-**Run with environment variables**
+**تشغيل مع متغيرات البيئة**
 
 ```docker run -e [VAR=value] [image]```
 
-**Run with automatic removal on exit**
+**تشغيل مع إزالة التلقائي على الخروج**
 
 ```docker run --rm [image]```
 
-**Run with custom name**
+**تشغيل مع اسم مخصص**
 
 ```docker run --name [container_name] [image]```
 
-**Run with memory limit**
+**تشغيل مع حد الذاكرة**
 
 ```docker run -m [512m] [image]```
 
@@ -43,7 +43,7 @@ create and start containers from images
 # PARAMETERS
 
 **-d**, **--detach**
-> Run container in background.
+> تشغيل الحاوية في الخلفية.
 
 **-it**
 > Interactive with pseudo-TTY.
@@ -55,7 +55,7 @@ create and start containers from images
 > Bind mount a volume.
 
 **-e**, **--env** _VAR=value_
-> Set environment variable.
+> تعيين متغير البيئة.
 
 **--name** _name_
 > Assign container name.
@@ -67,10 +67,10 @@ create and start containers from images
 > Memory limit (e.g., 512m, 1g).
 
 **--cpus** _n_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--network** _network_
-> Connect to network.
+> الاتصال بالشبكة.
 
 **--restart** _policy_
 > Restart policy: no, always, unless-stopped, on-failure.

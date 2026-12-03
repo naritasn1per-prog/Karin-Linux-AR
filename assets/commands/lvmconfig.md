@@ -74,7 +74,7 @@ Show settings **absent from the config file**
 > Add extra spacing for readability
 
 **--validate**
-> Check configuration for errors and report problems
+> تحقق من التكوين بحثًا عن الأخطاء ومشاكل التقرير
 
 **-f, --file _path_**
 > Write output to a file instead of stdout

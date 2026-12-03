@@ -4,7 +4,7 @@ clojure build tool
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```lein new [template] [project-name]```
 
@@ -12,11 +12,11 @@ clojure build tool
 
 ```lein run```
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```lein repl```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```lein test```
 
@@ -48,7 +48,7 @@ clojure build tool
 > Start REPL.
 
 **test**
-> Run tests.
+> يشغّل الاختبارات.
 
 **jar**
 > Build JAR.
@@ -60,7 +60,7 @@ clojure build tool
 > Download dependencies.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

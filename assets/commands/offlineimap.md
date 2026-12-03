@@ -24,7 +24,7 @@ synchronizes IMAP mailboxes with local Maildir storage
 
 ```offlineimap -q```
 
-**Sync once and exit**
+**مزامنة مرة واحدة والخروج**
 
 ```offlineimap -o```
 
@@ -32,7 +32,7 @@ synchronizes IMAP mailboxes with local Maildir storage
 
 ```offlineimap -c [/path/to/config]```
 
-**Show folder list**
+**اعرض قائمة المجلدات**
 
 ```offlineimap --info```
 
@@ -55,7 +55,7 @@ synchronizes IMAP mailboxes with local Maildir storage
 > Quick sync, skip flags.
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-u** _UI_
 > User interface (quiet, basic, blinkenlights).
@@ -67,10 +67,10 @@ synchronizes IMAP mailboxes with local Maildir storage
 > Show account/folder info.
 
 **-l** _FILE_
-> Log file.
+> ملف السجل.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

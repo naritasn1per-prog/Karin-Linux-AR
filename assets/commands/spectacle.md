@@ -8,11 +8,11 @@ KDE Plasma screenshot capture tool
 
 ```spectacle```
 
-**Capture full screen**
+**التقاط ملء الشاشة**
 
 ```spectacle -f```
 
-**Capture active window**
+**التقاط نافذة نشطة**
 
 ```spectacle -a```
 
@@ -52,13 +52,13 @@ KDE Plasma screenshot capture tool
 > Rectangular region.
 
 **-d**, **--delay** _SECS_
-> Delay in seconds.
+> تأخير في ثوان.
 
 **-o**, **--output** _FILE_
-> Save to file.
+> احفظ إلى ملف.
 
 **-c**, **--clipboard**
-> Copy to clipboard.
+> نسخ إلى الحافظة.
 
 **-b**, **--background**
 > No GUI.
@@ -76,7 +76,7 @@ KDE Plasma screenshot capture tool
 > Include pointer in screenshot (background mode)
 
 **-w**, **--nowindow**
-> Launch without taking a screenshot
+> إطلاق دون أخذ لقطة شاشة
 
 **-n**, **--nonotify**
 > Suppress notification

@@ -12,7 +12,7 @@ GNOME GResource bundle inspector
 
 ```gresource extract [file.gresource] [/path/to/resource]```
 
-**Show resource sections**
+**أظهر أقسام الموارد**
 
 ```gresource sections [file.gresource]```
 
@@ -39,7 +39,7 @@ _PATH_
 > Specify resource section.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

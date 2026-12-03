@@ -93,7 +93,7 @@ Open-source cloud security posture management scanner
 > AWS only: skip pagination (for debugging).
 
 **-h**, **--help**
-> Show the help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

@@ -54,10 +54,10 @@ Show **PIDs** for each step
 > Keep original units (don't convert)
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-V, --version**
-> Print version
+> يطبع الإصدار
 
 # COMMON FIELDS
 

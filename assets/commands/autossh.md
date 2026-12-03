@@ -42,10 +42,10 @@ The tool is essential for maintaining long-running SSH tunnels, remote port forw
 > No command execution (forwarding only)
 
 **-L** _port_:_host_:_port_
-> Local port forward
+> ميناء محلي إلى الأمام
 
 **-R** _port_:_host_:_port_
-> Remote port forward
+> منفذ بعيد إلى الأمام
 
 **-D** _port_
 > SOCKS proxy
@@ -61,7 +61,7 @@ All other **ssh** options are supported.
 > Poll time in seconds (when monitoring disabled)
 
 **AUTOSSH_DEBUG**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 # CAVEATS
 

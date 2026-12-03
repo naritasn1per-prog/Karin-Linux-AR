@@ -4,19 +4,19 @@ creates BitTorrent metainfo files
 
 # TLDR
 
-**Create torrent from file**
+**إنشاء سيل من ملف**
 
 ```mktorrent -a [http://tracker.example.com/announce] [file]```
 
-**Create torrent from directory**
+**إنشاء سيل من الدليل**
 
 ```mktorrent -a [http://tracker.example.com/announce] [directory/]```
 
-**Create with multiple trackers**
+**إنشاء مع تعقب متعددة**
 
 ```mktorrent -a [tracker1] -a [tracker2] [file]```
 
-**Create private torrent**
+**إنشاء سيل خاص**
 
 ```mktorrent -p -a [http://tracker.example.com/announce] [file]```
 
@@ -24,11 +24,11 @@ creates BitTorrent metainfo files
 
 ```mktorrent -l [20] [file]```
 
-**Add web seed**
+**إضافة ويب البذور**
 
 ```mktorrent -w [http://example.com/file] -a [tracker] [file]```
 
-**Create with comment**
+**إنشاء مع تعليق**
 
 ```mktorrent -c "[My torrent]" -a [tracker] [file]```
 
@@ -36,7 +36,7 @@ creates BitTorrent metainfo files
 
 ```mktorrent -o [output.torrent] -a [tracker] [file]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mktorrent -v -a [tracker] [file]```
 
@@ -50,7 +50,7 @@ creates BitTorrent metainfo files
 > Tracker announce URL.
 
 **-o** _FILE_
-> Output torrent file.
+> ملف سيل الإخراج.
 
 **-p**
 > Private torrent (no DHT/PEX).
@@ -68,10 +68,10 @@ creates BitTorrent metainfo files
 > Web seed URL.
 
 **-s** _TEXT_
-> Source tag for private trackers.
+> علامة المصدر للمتعقبات الخاصة.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-t** _THREADS_
 > Number of threads for hashing.
@@ -80,7 +80,7 @@ creates BitTorrent metainfo files
 > Don't write creation date.
 
 **-h**
-> Show help screen.
+> اعرض شاشة المساعدة.
 
 # DESCRIPTION
 

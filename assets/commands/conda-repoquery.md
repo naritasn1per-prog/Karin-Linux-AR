@@ -4,15 +4,15 @@ advanced package query tool
 
 # TLDR
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```conda repoquery search [package_name]```
 
-**Show package dependencies**
+**أظهر تبعيات الحزمة**
 
 ```conda repoquery depends [package_name]```
 
-**Show what depends on a package**
+**إظهار ما يعتمد على حزمة**
 
 ```conda repoquery whoneeds [package_name]```
 
@@ -26,18 +26,18 @@ advanced package query tool
 > Search for packages.
 
 **depends**
-> Show package dependencies.
+> أظهر تبعيات الحزمة.
 
 **whoneeds**
-> Show reverse dependencies.
+> إظهار التبعيات العكسية.
 
 # CONFIGURATION
 
 **~/.condarc**
-> User-level conda configuration for channels, package settings, and solver options.
+> إعدادات conda على مستوى المستخدم للقنوات وإعدادات الحزم وخيارات محلّل التبعيات.
 
 **/opt/conda/.condarc**
-> System-wide conda configuration.
+> إعدادات conda على مستوى النظام.
 
 # DESCRIPTION
 

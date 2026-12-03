@@ -16,7 +16,7 @@ Command-line Google Drive client
 
 ```skicka ls [drive-path]```
 
-**Upload with encryption**
+**رفع مع التشفير**
 
 ```skicka upload -encrypt [local-file] [drive-path]```
 
@@ -70,7 +70,7 @@ Command-line Google Drive client
 > Run experimental consistency checks on Drive files, including metadata and duplicates
 
 **init**
-> Create an initial configuration file
+> أنشئ ملف تكوين أولي
 
 **genkey**
 > Generate encryption keys (used with -encrypt)

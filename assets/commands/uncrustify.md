@@ -8,7 +8,7 @@ Configurable multi-language source code formatter
 
 ```uncrustify -c [config.cfg] -f [source.c]```
 
-**Format and write to output file**
+**تنسيق والكتابة إلى ملف الإخراج**
 
 ```uncrustify -c [config.cfg] -f [source.c] -o [output.c]```
 
@@ -24,11 +24,11 @@ Configurable multi-language source code formatter
 
 ```uncrustify -c [config.cfg] -l [CPP] -f [source.cpp]```
 
-**Generate default configuration**
+**توليد التكوين الافتراضي**
 
 ```uncrustify --show-config > [uncrustify.cfg]```
 
-**Process files from a list**
+**ملفات العملية من قائمة**
 
 ```uncrustify -c [config.cfg] -F [filelist.txt]```
 
@@ -57,7 +57,7 @@ Configurable multi-language source code formatter
 > Replace source files in place (creates backup).
 
 **--no-backup**
-> Replace files without backup.
+> استبدال الملفات دون النسخ الاحتياطي.
 
 **--mtime**
 > Preserve modification time on replaced files.
@@ -81,10 +81,10 @@ Configurable multi-language source code formatter
 > Quiet mode, no stderr output.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

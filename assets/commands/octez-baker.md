@@ -36,7 +36,7 @@ tezos baking daemon
 > on, off, or pass.
 
 **with local node** _dir_
-> Node data directory.
+> دليل بيانات العقدة.
 
 # DESCRIPTION
 

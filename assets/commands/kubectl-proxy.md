@@ -12,7 +12,7 @@ runs a proxy to the Kubernetes API server
 
 ```kubectl proxy --port=[8001]```
 
-**Allow external access**
+**السماح بالوصول الخارجي**
 
 ```kubectl proxy --address=[0.0.0.0] --accept-hosts='.*'```
 

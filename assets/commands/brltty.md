@@ -8,11 +8,11 @@ Braille display daemon for console access
 
 ```brltty```
 
-**Start with specific braille driver**
+**ابدأ مع سائق برايل محدد**
 
 ```brltty -b [driver]```
 
-**Start with specific device**
+**ابدأ مع جهاز معين**
 
 ```brltty -d [usb:]```
 
@@ -20,11 +20,11 @@ Braille display daemon for console access
 
 ```brltty -n```
 
-**Use specific text table**
+**استخدم جدول نص محدد**
 
 ```brltty -t [en-us-g2]```
 
-**Enable speech support**
+**تمكين دعم الكلام**
 
 ```brltty -e```
 
@@ -32,7 +32,7 @@ Braille display daemon for console access
 
 ```brltty -v [5]```
 
-**Display help**
+**عرض المساعدة**
 
 ```brltty -h```
 
@@ -55,13 +55,13 @@ The daemon supports connections via serial port, USB, or Bluetooth and works wit
 > Device specification (usb:, bluetooth:, serial port)
 
 **-t** _table_
-> Text translation table
+> جدول ترجمة النص
 
 **-c** _table_
 > Contraction table
 
 **-e**
-> Enable speech support
+> تمكين دعم الكلام
 
 **-s** _driver_
 > Speech synthesizer driver
@@ -70,7 +70,7 @@ The daemon supports connections via serial port, USB, or Bluetooth and works wit
 > Run in foreground (no daemonize)
 
 **-f** _file_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **-v** _level_
 > Verbosity level (0-9)
@@ -79,7 +79,7 @@ The daemon supports connections via serial port, USB, or Bluetooth and works wit
 > Log level
 
 **-V**
-> Print version information
+> يطبع معلومات الإصدار
 
 **-h**
 > Display help summary

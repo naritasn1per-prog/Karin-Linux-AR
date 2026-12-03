@@ -4,11 +4,11 @@ Cross-platform multimedia player and streamer
 
 # TLDR
 
-**Play a media file**
+**تشغيل ملف الوسائط**
 
 ```vlc [file]```
 
-**Play multiple files**
+**تشغيل ملفات متعددة**
 
 ```vlc [file1] [file2] [file3]```
 
@@ -43,13 +43,13 @@ Cross-platform multimedia player and streamer
 # PARAMETERS
 
 **--fullscreen**, **-f**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **--loop**, **-L**
 > Loop playlist
 
 **--repeat**, **-R**
-> Repeat current item
+> كرر العنصر الحالي
 
 **--random**, **-Z**
 > Random playback
@@ -58,7 +58,7 @@ Cross-platform multimedia player and streamer
 > Set volume (0-1024, 256 = 100%)
 
 **--play-and-exit**
-> Exit after playing
+> الخروج بعد اللعب
 
 **--start-time** _N_
 > Start at N seconds

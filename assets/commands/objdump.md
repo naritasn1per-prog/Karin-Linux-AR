@@ -8,11 +8,11 @@ displays information about object files
 
 ```objdump -d [binary]```
 
-**Show all headers**
+**أظهر كل الترويسات**
 
 ```objdump -x [binary]```
 
-**Show section contents**
+**اعرض محتويات القسم**
 
 ```objdump -s [binary]```
 
@@ -67,7 +67,7 @@ The tool works with ELF, PE/COFF, Mach-O, and other object file formats supporte
 > Disassemble all sections.
 
 **-S**, **--source**
-> Mix source with disassembly.
+> خلط المصدر مع التفكيك.
 
 **-t**, **--syms**
 > Symbol table.
@@ -97,7 +97,7 @@ The tool works with ELF, PE/COFF, Mach-O, and other object file formats supporte
 > Display full contents of all sections.
 
 **-f**, **--file-headers**
-> Display file header information.
+> عرض معلومات رأس الملف.
 
 **-l**, **--line-numbers**
 > Include source file and line numbers in disassembly (requires debug info).

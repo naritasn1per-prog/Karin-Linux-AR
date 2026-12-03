@@ -16,7 +16,7 @@ Format Rust source code with rustfmt
 
 ```cargo fmt --check```
 
-**Format specific package**
+**تنسيق حزمة محددة**
 
 ```cargo fmt -p [package]```
 
@@ -45,16 +45,16 @@ Format Rust source code with rustfmt
 > Check formatting without modifying files (for CI)
 
 **-p**, **--package** _name_
-> Format specific package
+> تنسيق حزمة محددة
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **-- --emit** _mode_
 > Output mode: files, stdout, diff

@@ -4,11 +4,11 @@ self-hosted implementation of the Tailscale control server
 
 # TLDR
 
-**Start the server**
+**ابدأ الخادم**
 
 ```headscale serve```
 
-**Create a user**
+**إنشاء مستخدم**
 
 ```headscale users create [username]```
 

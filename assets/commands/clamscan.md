@@ -12,7 +12,7 @@ command-line virus scanner
 
 ```clamscan -r [/path/to/dir]```
 
-**Show only infected files**
+**اعرض الملفات المصابة فقط**
 
 ```clamscan -ri [/path/to/dir]```
 
@@ -20,7 +20,7 @@ command-line virus scanner
 
 ```clamscan -r --move=[/quarantine] [/path/to/scan]```
 
-**Remove infected files**
+**إزالة الملفات المصابة**
 
 ```clamscan -r --remove [/path/to/scan]```
 
@@ -62,10 +62,10 @@ clamscan supports recursive directory scanning, pattern-based file inclusion and
 > Move infected files to directory
 
 **--copy**=_dir_
-> Copy infected files to directory
+> نسخ الملفات المصابة إلى الدليل
 
 **-l** _file_, **--log**=_file_
-> Write scan report to file
+> اكتب تقرير المسح الضوئي إلى ملف
 
 **-d** _path_, **--database**=_path_
 > Load virus signatures from file or directory
@@ -83,7 +83,7 @@ clamscan supports recursive directory scanning, pattern-based file inclusion and
 > Only enter directories matching the regex
 
 **--max-filesize**=_size_
-> Skip files larger than size
+> تخطي الملفات أكبر من الحجم
 
 **--max-scansize**=_size_
 > Maximum data scanned per container
@@ -101,10 +101,10 @@ clamscan supports recursive directory scanning, pattern-based file inclusion and
 > Suppress the final scan summary
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DATABASE UPDATE
 

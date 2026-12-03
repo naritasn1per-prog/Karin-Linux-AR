@@ -20,11 +20,11 @@ Terminal-based Tetris game
 
 ```tetris listen [port]```
 
-**Connect to a network game**
+**الاتصال إلى لعبة شبكة**
 
 ```tetris connect [hostname]:[port]```
 
-**Set terminal width**
+**تعيين عرض المحطة الطرفية**
 
 ```tetris -w [80]```
 
@@ -57,7 +57,7 @@ Terminal-based Tetris game
 > Connect to a remote player for network play.
 
 **-help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 **-help game**
 > List game options and exit.

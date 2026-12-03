@@ -24,7 +24,7 @@ Manage Azure DevOps CI/CD pipelines
 
 ```az pipelines run --name [MyPipeline] --parameters [env=prod] --variables [tag=v1]```
 
-**Delete a pipeline**
+**احذف خط أنابيب**
 
 ```az pipelines delete --id [pipeline_id] --project [MyProject]```
 
@@ -52,13 +52,13 @@ Manage Azure DevOps CI/CD pipelines
 > Create a pipeline.
 
 **delete**
-> Delete a pipeline.
+> احذف خط أنابيب.
 
 **run**
 > Queue (run) a pipeline.
 
 **update**
-> Update a pipeline.
+> تحديث خط أنابيب.
 
 **runs**
 > Manage pipeline runs (list, show, artifact, tag).
@@ -82,7 +82,7 @@ Manage Azure DevOps CI/CD pipelines
 > Manage agents.
 
 **pool**
-> Manage agent pools.
+> إدارة تجمعات وكيل.
 
 **queue**
 > Manage agent queues.

@@ -44,7 +44,7 @@ Polkadot blockchain node
 > Specify the chain: polkadot, kusama, westend, paseo, or path to chain spec JSON.
 
 **--base-path** _DIR_
-> Custom data directory.
+> دليل بيانات مخصص.
 
 **--sync** _MODE_
 > Sync mode: Full (default), Fast, or Warp.
@@ -68,7 +68,7 @@ Polkadot blockchain node
 > Specify bootstrap nodes.
 
 **purge-chain**
-> Remove the entire local chain database.
+> إزالة قاعدة بيانات السلسلة المحلية بأكملها.
 
 **key**
 > Key management utilities (generate, insert, inspect).
@@ -77,10 +77,10 @@ Polkadot blockchain node
 > Export the chain specification.
 
 **--help**, **-h**
-> Display help.
+> يعرض المساعدة.
 
 **--version**, **-V**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

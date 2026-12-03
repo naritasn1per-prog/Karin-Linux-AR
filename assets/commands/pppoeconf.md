@@ -8,7 +8,7 @@ Configure PPPoE on Debian systems
 
 ```pppoeconf```
 
-**Run with specific interface**
+**تشغيل مع واجهة محددة**
 
 ```pppoeconf [eth0]```
 
@@ -19,7 +19,7 @@ Configure PPPoE on Debian systems
 # PARAMETERS
 
 _INTERFACE_
-> Force the use of this network interface.
+> فرض استخدام واجهة الشبكة هذه.
 
 **-nox**
 > Force ncurses use.
@@ -33,7 +33,7 @@ _INTERFACE_
 > Credentials added by pppoeconf.
 
 **/etc/network/interfaces**
-> Network interface configuration.
+> تكوين واجهة الشبكة.
 
 # DESCRIPTION
 

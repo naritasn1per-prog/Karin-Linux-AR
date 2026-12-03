@@ -12,7 +12,7 @@ print and manage Go environment variables
 
 ```go env GOPATH```
 
-**Print multiple variables**
+**طباعة متغيرات متعددة**
 
 ```go env GOROOT GOPATH GOBIN```
 
@@ -20,7 +20,7 @@ print and manage Go environment variables
 
 ```go env -w GOBIN=[/path/to/bin]```
 
-**Unset a variable**
+**ألغِ تعيين متغير**
 
 ```go env -u GOBIN```
 

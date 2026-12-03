@@ -28,7 +28,7 @@ Manage restic backup profiles and schedules
 
 ```resticprofile forget```
 
-**Unschedule all profiles**
+**ألغِ جدولة كل الملفات الشخصية**
 
 ```resticprofile unschedule --all```
 
@@ -54,19 +54,19 @@ Manage restic backup profiles and schedules
 > Profile to use.
 
 **-c**, **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **--dry-run**
 > Simulate only.
 
 **-l**, **--log** _FILE_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--no-ansi**
 > Disable ANSI color output.
@@ -101,7 +101,7 @@ Manage restic backup profiles and schedules
 > Display parsed configuration.
 
 **unschedule**
-> Remove scheduled tasks.
+> إزالة المهام المجدولة.
 
 **status**
 > Show scheduled job status.

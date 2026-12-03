@@ -4,7 +4,7 @@ displays the print queue status
 
 # TLDR
 
-**Show print queue**
+**اعرض قائمة انتظار الطباعة**
 
 ```lpq```
 
@@ -12,7 +12,7 @@ displays the print queue status
 
 ```lpq -P [printer]```
 
-**Show all printers**
+**اعرض كل الطابعات**
 
 ```lpq -a```
 
@@ -20,7 +20,7 @@ displays the print queue status
 
 ```lpq -l```
 
-**Show queue for a specific user**
+**اعرض قائمة انتظار لمستخدم معين**
 
 ```lpq -U [username]```
 
@@ -38,7 +38,7 @@ displays the print queue status
 > Force encryption when connecting to the server.
 
 **-U** _USERNAME_
-> Use an alternate username.
+> استخدم اسم مستخدم بديل.
 
 **-h** _SERVER[:PORT]_
 > Use an alternate server.
@@ -56,7 +56,7 @@ displays the print queue status
 > Continuously report the queue every _interval_ seconds until empty.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

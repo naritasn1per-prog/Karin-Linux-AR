@@ -24,7 +24,7 @@ Minimalist suckless WebKit web browser
 
 ```surf -s [https://example.com]```
 
-**Disable images and cookies**
+**عطّل الصور وملفات تعريف الارتباط**
 
 ```surf -i -k [https://example.com]```
 
@@ -49,7 +49,7 @@ Minimalist suckless WebKit web browser
 > Specify cookie file.
 
 **-d**
-> Disable disk cache.
+> تعطيل ذاكرة التخزين المؤقت القرص.
 
 **-e** _winid_
 > Embed into window with given ID.
@@ -58,7 +58,7 @@ Minimalist suckless WebKit web browser
 > Start in windowed mode (not fullscreen).
 
 **-F**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **-g** _geometry_
 > Set window geometry (WIDTHxHEIGHT).
@@ -106,7 +106,7 @@ Minimalist suckless WebKit web browser
 > Specify style file.
 
 **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-x**
 > Print X window ID to stdout.

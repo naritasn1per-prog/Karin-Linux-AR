@@ -8,7 +8,7 @@ Manage cost budgets and spending alerts.
 
 ```aws budgets create-budget --account-id [123456789012] --budget file://[budget.json]```
 
-**Create a budget with notifications**
+**إنشاء ميزانية مع الإخطارات**
 
 ```aws budgets create-budget --account-id [123456789012] --budget file://[budget.json] --notifications-with-subscribers file://[notifications.json]```
 
@@ -24,7 +24,7 @@ Manage cost budgets and spending alerts.
 
 ```aws budgets update-budget --account-id [123456789012] --new-budget file://[updated-budget.json]```
 
-**Delete a budget**
+**تحذف الميزانية**
 
 ```aws budgets delete-budget --account-id [123456789012] --budget-name "[MyBudget]"```
 
@@ -39,10 +39,10 @@ Manage cost budgets and spending alerts.
 # PARAMETERS
 
 **create-budget**
-> Create a new budget with optional notifications
+> إنشاء ميزانية جديدة مع إشعارات اختيارية
 
 **describe-budgets**
-> List all budgets for an account
+> قائمة بجميع الميزانيات لحساب
 
 **describe-budget**
 > Get details of a specific budget
@@ -51,7 +51,7 @@ Manage cost budgets and spending alerts.
 > Modify an existing budget
 
 **delete-budget**
-> Remove a budget
+> إزالة الميزانية
 
 **create-budget-action**
 > Create automated actions when thresholds are exceeded
@@ -69,7 +69,7 @@ Manage cost budgets and spending alerts.
 > Budget specification (inline JSON or file://path)
 
 **--budget-name** _name_
-> Name of the budget
+> اسم الميزانية
 
 **--notifications-with-subscribers** _json_
 > Notification thresholds and subscriber emails/SNS topics

@@ -8,11 +8,11 @@ Display SNMP MIB data in table format
 
 ```snmptable -v [2c] -c [public] [host] [TABLE_OID]```
 
-**Show with column headers**
+**أظهر مع رؤوس الأعمدة**
 
 ```snmptable -v [2c] -c [public] -Cb [host] [TABLE_OID]```
 
-**Show interface table**
+**اعرض الواجهة جدول**
 
 ```snmptable -v [2c] -c [public] [host] ifTable```
 
@@ -23,10 +23,10 @@ Display SNMP MIB data in table format
 # PARAMETERS
 
 **-v** _version_
-> SNMP version (1, 2c, 3).
+> إصدار SNMP ‏(1, 2c, 3).
 
 **-c** _community_
-> Community string.
+> سلسلة المجموعة.
 
 **-Cb**
 > Brief column names.

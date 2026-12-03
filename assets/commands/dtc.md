@@ -16,7 +16,7 @@ Device Tree Compiler
 
 ```dtc -I dts -O dts [input.dts]```
 
-**Include search path**
+**تضمين مسار البحث**
 
 ```dtc -I dts -O dtb -i [include_path] -o [output.dtb] [input.dts]```
 
@@ -37,10 +37,10 @@ Device Tree Compiler
 > Output format (dts, dtb, asm).
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-i** _path_
-> Include search path.
+> تضمين مسار البحث.
 
 **-W** _warning_
 > Enable warning.

@@ -51,13 +51,13 @@ Remove with **verbose** output
 > Launch podman/docker/lilipod with root privileges. Preferred over using sudo directly.
 
 **-v**, **--verbose**
-> Show additional output.
+> أظهر مخرجات إضافية.
 
 **-Y**, **--yes**
 > Assume yes to all prompts.
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # CAVEATS
 

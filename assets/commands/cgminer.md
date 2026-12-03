@@ -83,7 +83,7 @@ multi-threaded cryptocurrency miner for ASIC devices
 > Allow API access only to the given addresses
 
 **-D**, **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **-l**, **--log** _INTERVAL_
 > Interval in seconds between log output (default: 5)
@@ -104,7 +104,7 @@ multi-threaded cryptocurrency miner for ASIC devices
 > Print help message and exit
 
 **-V**, **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

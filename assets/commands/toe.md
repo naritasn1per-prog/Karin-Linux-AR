@@ -12,7 +12,7 @@ List terminfo terminal type entries
 
 ```toe -a```
 
-**List with directory headers**
+**قائمة مع رؤوس الدليل**
 
 ```toe -h```
 
@@ -47,7 +47,7 @@ List terminfo terminal type entries
 > Write report to file with sorted list of dependencies.
 
 **-v**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-V**
 > Display version and settings, then exit.

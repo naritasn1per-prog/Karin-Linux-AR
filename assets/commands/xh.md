@@ -16,11 +16,11 @@ Fast and friendly HTTP client
 
 ```xh POST [https://api.example.com/users] < [data.json]```
 
-**Set custom headers**
+**تعيين ترويسات مخصصة**
 
 ```xh [https://api.example.com] Authorization:"Bearer [token]"```
 
-**Download file**
+**تنزيل ملف**
 
 ```xh --download [https://example.com/file.zip]```
 
@@ -28,7 +28,7 @@ Fast and friendly HTTP client
 
 ```xh -b [https://api.example.com/users]```
 
-**Show only headers**
+**أظهر ترويسات فقط**
 
 ```xh -h [https://api.example.com/users]```
 
@@ -52,16 +52,16 @@ Fast and friendly HTTP client
 > Show only response headers.
 
 **-d**, **--download**
-> Download file.
+> ينزّل الملف.
 
 **-c**, **--continue**
 > Resume download.
 
 **-o** _FILE_, **--output** _FILE_
-> Save response to file.
+> حفظ الرد على الملف.
 
 **-f**, **--form**
-> Send form data.
+> إرسال بيانات النموذج.
 
 **-j**, **--json**
 > Send JSON data (default for POST).
@@ -79,7 +79,7 @@ Fast and friendly HTTP client
 > Show request and response.
 
 **--timeout** _SECS_
-> Request timeout.
+> المهلة الزمنية للطلب.
 
 **-A** _TYPE_, **--auth-type** _TYPE_
 > Auth type: basic, bearer, digest.

@@ -56,7 +56,7 @@ Open the **interactive editor** (type **describe ipv4.method** there for propert
 > Restrict the profile to one interface.
 
 **connection.autoconnect** (alias autoconnect)
-> Activate automatically when possible.
+> تفعيل تلقائيا عندما يكون ذلك ممكنا.
 
 **connection.autoconnect-priority**
 > Higher values are preferred when several profiles can autoconnect.
@@ -74,7 +74,7 @@ Open the **interactive editor** (type **describe ipv4.method** there for propert
 > DNS servers and search domains.
 
 **ipv4.never-default**
-> Never use this connection for the default route.
+> لا تستخدم هذا الاتصال مطلقًا للطريق الافتراضي.
 
 **802-11-wireless.ssid** (alias ssid, or wifi.ssid)
 > WiFi network name.

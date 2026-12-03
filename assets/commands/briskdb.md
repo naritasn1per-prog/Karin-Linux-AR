@@ -28,7 +28,7 @@ Sharded SQLite engine with HTTP and PostgreSQL listeners
 
 ```curl -X POST http://127.0.0.1:7654/v1/query -H 'content-type: application/json' -d '{"sql":"SELECT id, name FROM widgets WHERE id = ?1","params":["widget-1"]}'```
 
-**Show version**
+**عرض الإصدار**
 
 ```briskdb --version```
 
@@ -91,10 +91,10 @@ BriskDB is an **alpha**. There is no general atomic transaction across shard fil
 > Graceful-shutdown drain period in milliseconds (env **BRISKDB_SHUTDOWN_GRACE_MS**).
 
 **-h**, **--help**
-> Show usage and exit.
+> يعرض طريقة الاستخدام ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

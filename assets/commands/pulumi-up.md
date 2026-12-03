@@ -12,7 +12,7 @@ Deploy infrastructure changes
 
 ```pulumi up --yes```
 
-**Deploy specific stack**
+**نشر كومة محددة**
 
 ```pulumi up -s [stack]```
 
@@ -31,16 +31,16 @@ Deploy infrastructure changes
 # PARAMETERS
 
 **-s**, **--stack** _name_
-> Target stack.
+> المكدّس المستهدف.
 
 **-y**, **--yes**
-> Skip confirmation.
+> يتجاوز طلب التأكيد.
 
 **--diff**
 > Show detailed diff.
 
 **--target** _urn_
-> Update specific resources.
+> تحديث موارد محددة.
 
 **--refresh**
 > Refresh before update.

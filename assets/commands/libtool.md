@@ -46,7 +46,7 @@ generic library support script that hides the complexity of using shared
 > Compile source files into libtool objects (.lo)
 
 **link, l**
-> Create libraries or executables
+> إنشاء مكتبات أو ملفات تنفيذية
 
 **execute, e**
 > Execute program with correct library path
@@ -58,10 +58,10 @@ generic library support script that hides the complexity of using shared
 > Complete installation of libtool libraries
 
 **uninstall, u**
-> Delete installed libraries
+> احذف المكتبات المثبتة
 
 **clean, cl**
-> Delete uninstalled libraries
+> حذف المكتبات غير المثبتة
 
 # CAVEATS
 

@@ -36,11 +36,11 @@ SteamOS system and hardware management tool
 
 ```steamosctl get-available-performance-profiles```
 
-**Switch to desktop mode**
+**التبديل إلى وضع سطح المكتب**
 
 ```steamosctl switch-to-desktop-mode```
 
-**Get the device model**
+**الحصول على طراز الجهاز**
 
 ```steamosctl get-device-model```
 
@@ -114,7 +114,7 @@ The steamos-manager system consists of a user daemon on the session bus and a ro
 > Switch from the current session into desktop or game mode.
 
 **get-default-login-mode** / **set-default-login-mode** _\<game|desktop\>_
-> Get or set the default login mode.
+> احصل على أو اضبط وضع تسجيل الدخول الافتراضي.
 
 **get-valid-desktop-sessions** / **get-default-desktop-session** / **set-default-desktop-session** _\<session\>_
 > List desktop sessions, or get or set the default one.
@@ -132,7 +132,7 @@ The steamos-manager system consists of a user daemon on the session bus and a ro
 > Prepare a factory reset.
 
 **reload-config**
-> Reload configuration from disk.
+> أعد تحميل التكوين من القرص.
 
 **get-all-properties**
 > Get all properties from the manager.

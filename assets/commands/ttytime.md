@@ -12,7 +12,7 @@ Show duration of ttyrec recordings
 
 ```ttytime [file1.tty] [file2.tty] [file3.tty]```
 
-**Show duration of all recordings in directory**
+**اعرض مدة كل التسجيلات في الدليل**
 
 ```ttytime [*.tty]```
 

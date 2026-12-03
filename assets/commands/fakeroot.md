@@ -47,10 +47,10 @@ Display **help**
 > File descriptor for faked library to use.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

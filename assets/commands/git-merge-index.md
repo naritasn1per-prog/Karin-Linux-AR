@@ -8,7 +8,7 @@ Run merge program for unmerged files
 
 ```git merge-index [merge-program] -a```
 
-**Merge specific file**
+**دمج ملفّ معيّن**
 
 ```git merge-index [merge-program] [file]```
 
@@ -25,7 +25,7 @@ Run merge program for unmerged files
 > Don't stop on error.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 # DESCRIPTION
 

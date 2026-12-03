@@ -44,7 +44,7 @@ Show **usage** per device
 > Alias for remove
 
 **stats**
-> Show device error statistics
+> اعرض إحصائيات خطأ الجهاز
 
 **scan**
 > Scan devices for btrfs filesystems
@@ -53,7 +53,7 @@ Show **usage** per device
 > Show detailed per-device allocation statistics
 
 **ready**
-> Check if a device is ready
+> تحقق مما إذا كان الجهاز جاهزًا
 
 **-d, --all-devices**
 > Scan all devices for btrfs filesystems

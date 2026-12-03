@@ -4,7 +4,7 @@ runs the "test" script defined in package
 
 # TLDR
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```npm test```
 
@@ -12,7 +12,7 @@ runs the "test" script defined in package
 
 ```npm test -- --coverage```
 
-**Run tests silently**
+**تشغيل الاختبارات بصمت**
 
 ```npm test --silent```
 

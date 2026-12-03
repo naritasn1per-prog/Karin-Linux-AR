@@ -29,13 +29,13 @@ Show **both** panes
 > Show both directory and manual page panes simultaneously
 
 **-notopbox**
-> Start without the top menu box with the three buttons
+> ابدأ بدون مربع القائمة العلوي مع الأزرار الثلاثة
 
 **-geometry** _WxH+X+Y_
-> Set size and location of the top menu window
+> ضبط حجم وموقع نافذة القائمة العلوية
 
 **-pagesize** _WxH+X+Y_
-> Set size and location of manual page windows
+> تعيين حجم وموقع نوافذ الصفحة اليدوية
 
 # DESCRIPTION
 

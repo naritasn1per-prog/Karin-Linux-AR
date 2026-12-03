@@ -63,7 +63,7 @@ self-hostable PaaS platform
 > Restore Coolify from a backup.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -66,7 +66,7 @@ Global options control output format and interactivity. Subcommands cover **auth
 
 **--verbose**
 
-> Verbose logging.
+> التسجيل المفصّل.
 
 **-h**, **--help**
 

@@ -4,7 +4,7 @@ Run Ruff linter on Python code
 
 # TLDR
 
-**Check current directory**
+**تحقق من المجلد الحالي**
 
 ```ruff check```
 
@@ -16,11 +16,11 @@ Run Ruff linter on Python code
 
 ```ruff check --fix```
 
-**Check with specific rules**
+**تحقق مع قواعد محددة**
 
 ```ruff check --select [E,F]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```ruff check --watch```
 
@@ -34,16 +34,16 @@ Run Ruff linter on Python code
 > Auto-fix violations.
 
 **--select** _rules_
-> Enable specific rules.
+> تمكين قواعد محددة.
 
 **--ignore** _rules_
-> Ignore specific rules.
+> تجاهل القواعد المحددة.
 
 **--watch**
 > Watch for file changes.
 
 **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--output-format** _format_
 > Output format (text, json, github).

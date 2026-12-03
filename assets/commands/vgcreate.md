@@ -32,7 +32,7 @@ Create with **multiple** devices
 > Maximum number of logical volumes
 
 **-A, --autobackup** _y|n_
-> Automatically backup metadata
+> النسخ الاحتياطي تلقائيا البيانات الوصفية
 
 **--clustered** _y|n_
 > Create a clustered volume group

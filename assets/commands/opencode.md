@@ -8,7 +8,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 
 ```opencode```
 
-**Open a specific project directory**
+**افتح دليل مشروع محدد**
 
 ```opencode [path/to/project]```
 
@@ -16,19 +16,19 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 
 ```opencode run "[fix the bug in main.go]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```opencode --model [anthropic/claude-sonnet-4]```
 
-**Continue the last session**
+**تابع الجلسة الأخيرة**
 
 ```opencode --continue```
 
-**Resume a specific session**
+**استئناف جلسة محددة**
 
 ```opencode --session [session_id]```
 
-**Start the web interface**
+**ابدأ واجهة الويب**
 
 ```opencode web```
 
@@ -46,7 +46,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 > Specify the AI model to use (e.g., anthropic/claude-sonnet-4, openai/gpt-4o)
 
 **--continue**, **-c**
-> Resume the last session
+> استئناف الجلسة الأخيرة
 
 **--session**, **-s** _ID_
 > Continue a specific session by ID
@@ -61,10 +61,10 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 > Server port for web or serve commands
 
 **--help**, **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**, **-v**
-> Show version number
+> يعرض رقم الإصدار
 
 # COMMANDS
 
@@ -87,7 +87,7 @@ open-source AI coding agent that runs in your terminal, desktop, or IDE
 > Display all available models across configured providers
 
 **session list**
-> Show all saved sessions
+> اعرض كل الجلسات المحفوظة
 
 **stats**
 > View token usage and cost analytics

@@ -71,7 +71,7 @@ With no subcommand the tool prints **status**: controller kind, STATUS calibrati
 > With **selfcal**: load this image (`tools/litedram/selfcal_fw/fw.py` target, typically `selfcal.bin`) into the CPU's memory first. It lasts until the FPGA is configured again.
 
 **--dev** _path_
-> XDMA device prefix (default `/dev/xdma0`).
+> بادئة جهاز XDMA (القيمة الافتراضية `/dev/xdma0`).
 
 # CAVEATS
 

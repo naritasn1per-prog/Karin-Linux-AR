@@ -48,10 +48,10 @@ Text-based alternative to the Pidgin GUI client.
 > Use alternate configuration directory
 
 **-d, --debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **-v, --version**
-> Display version
+> يعرض الإصدار
 
 # CONFIGURATION
 
@@ -59,7 +59,7 @@ Text-based alternative to the Pidgin GUI client.
 > Libpurple preferences shared with Pidgin.
 
 **~/.purple/accounts.xml**
-> Account credentials and connection settings.
+> بيانات اعتماد الحساب وإعدادات الاتصال.
 
 **~/.gntrc**
 > GNT (finch) UI keybindings and window behavior.

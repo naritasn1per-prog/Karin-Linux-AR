@@ -8,7 +8,7 @@ Capture video from V4L devices
 
 ```streamer -o [image.jpeg]```
 
-**Capture from specific video device**
+**التقاط من جهاز فيديو معين**
 
 ```streamer -c /dev/video[0] -o [image.jpeg]```
 
@@ -24,11 +24,11 @@ Capture video from V4L devices
 
 ```streamer -o [frame000.jpeg] -t [00:10] -r [5]```
 
-**Record with audio**
+**سجل مع الصوت**
 
 ```streamer -o [video.avi] -f mjpeg -F stereo -t [01:00]```
 
-**Set color depth**
+**تعيين عمق اللون**
 
 ```streamer -b [24] -o [image.jpeg]```
 
@@ -66,13 +66,13 @@ Capture video from V4L devices
 > TV norm: ntsc, pal, or secam.
 
 **-i** _input_
-> Video input source number.
+> رقم مصدر إدخال الفيديو.
 
 **-q**
 > Quiet mode, suppress output messages.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

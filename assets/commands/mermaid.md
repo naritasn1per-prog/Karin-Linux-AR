@@ -16,15 +16,15 @@ renders Mermaid diagrams from text definitions to images
 
 ```mmdc -i [input.mmd] -o [output.pdf]```
 
-**Use specific theme**
+**استخدم سمة محددة**
 
 ```mmdc -i [input.mmd] -o [output.png] -t [dark]```
 
-**Set background color**
+**ضبط لون الخلفية**
 
 ```mmdc -i [input.mmd] -o [output.png] -b [white]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "graph LR; A-->B" | mmdc -i - -o [diagram.png]```
 
@@ -98,7 +98,7 @@ The tool enables automated diagram generation in documentation pipelines and scr
 > Use locally installed Iconify icon packs, e.g. _@iconify-json/logos_.
 
 **-q**, **--quiet**
-> Suppress log output.
+> قمع إخراج سجل.
 
 **-I**, **--svgId** _id_
 > Set the `id` attribute on the generated SVG element.

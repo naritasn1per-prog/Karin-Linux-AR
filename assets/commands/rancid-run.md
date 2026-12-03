@@ -12,7 +12,7 @@ Collect and version-control network device configurations
 
 ```rancid-run [group_name]```
 
-**Run with email notification**
+**تشغيل مع إشعار البريد الإلكتروني**
 
 ```rancid-run -m [email@example.com]```
 
@@ -23,7 +23,7 @@ Collect and version-control network device configurations
 # PARAMETERS
 
 **-m** _email_
-> Send results to email.
+> إرسال النتائج إلى البريد الإلكتروني.
 
 **-r** _device_
 > Process single device.

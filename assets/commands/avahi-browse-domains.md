@@ -65,10 +65,10 @@ Discover mDNS browsing domains on the network
 > Skip service type database lookups
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V, --version**
-> Show version details
+> إظهار تفاصيل الإصدار
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ remote debugging stub for GDB
 
 ```gdbserver :[port] [program]```
 
-**Attach to process**
+**إرفاق إلى عملية**
 
 ```gdbserver --attach :[port] [pid]```
 
@@ -42,10 +42,10 @@ _PROGRAM_
 > Exit after client disconnects.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

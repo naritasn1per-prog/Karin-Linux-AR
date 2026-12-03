@@ -28,7 +28,7 @@ displays vector data information
 
 ```ogrinfo [file.shp] -sql "[SELECT * FROM layer]"```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```ogrinfo -json [file.shp]```
 
@@ -66,7 +66,7 @@ _LAYER_
 > SQL dialect to use (e.g., OGRSQL, SQLITE).
 
 **-where** _QUERY_
-> Attribute filter applied to each layer.
+> عامل تصفية السمة المطبق على كل طبقة.
 
 **-spat** _xmin_ _ymin_ _xmax_ _ymax_
 > Spatial filter: only features intersecting this bounding box are reported.
@@ -75,7 +75,7 @@ _LAYER_
 > How geometry is reported (default: YES).
 
 **-limit** _N_
-> Limit the number of features per layer.
+> الحد من عدد الميزات لكل طبقة.
 
 **-if** _FORMAT_
 > Force a specific driver when opening the input.
@@ -96,7 +96,7 @@ _LAYER_
 > Report metadata for the specified domain.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

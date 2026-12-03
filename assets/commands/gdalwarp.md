@@ -51,7 +51,7 @@ image mosaicing, reprojection, and warping utility
 > Target resolution in georeferenced units.
 
 **-ts** _WIDTH_ _HEIGHT_
-> Target size in pixels.
+> حجم الهدف في بكسل.
 
 **-te** _XMIN_ _YMIN_ _XMAX_ _YMAX_
 > Target extent in georeferenced coordinates.
@@ -69,7 +69,7 @@ image mosaicing, reprojection, and warping utility
 > Crop output extent to cutline boundary.
 
 **-overwrite**
-> Overwrite existing output file.
+> الكتابة فوق ملف الإخراج الموجود.
 
 **-multi**
 > Use multithreaded warping.

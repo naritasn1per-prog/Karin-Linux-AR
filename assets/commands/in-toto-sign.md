@@ -4,7 +4,7 @@ adds cryptographic signatures to in-toto metadata files
 
 # TLDR
 
-**Sign a link file**
+**وقع على ملف رابط**
 
 ```in-toto-sign -k [key.pem] -f [link_file]```
 
@@ -63,16 +63,16 @@ adds cryptographic signatures to in-toto metadata files
 > Verify signatures instead of signing
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Quiet output
 
 **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

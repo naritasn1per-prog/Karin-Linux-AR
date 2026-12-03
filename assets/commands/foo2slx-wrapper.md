@@ -8,7 +8,7 @@ PostScript/PDF to SLX wrapper script
 
 ```foo2slx-wrapper [file.ps]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```foo2slx-wrapper -p [a4] [file.ps]```
 
@@ -16,7 +16,7 @@ PostScript/PDF to SLX wrapper script
 
 ```foo2slx-wrapper -c [file.ps]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2slx-wrapper -r [600] [file.ps]```
 
@@ -27,25 +27,25 @@ PostScript/PDF to SLX wrapper script
 # PARAMETERS
 
 _FILES_
-> PostScript or PDF files to print.
+> ملفات PostScript أو PDF المطلوب طباعتها.
 
 **-p** _PAPER_
-> Paper size (letter, a4, legal).
+> حجم الورق (letter, a4, legal).
 
 **-r** _DPI_
-> Resolution.
+> الدقة.
 
 **-c**
 > Color printing.
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-m** _MEDIA_
-> Media type.
+> نوع الوسائط.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

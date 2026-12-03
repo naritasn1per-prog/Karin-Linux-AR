@@ -4,7 +4,7 @@ CLI that explains your last terminal command output using an LLM
 
 # TLDR
 
-**Explain the output of the last command**
+**اشرح مخرجات الأمر الأخير**
 
 ```wut```
 

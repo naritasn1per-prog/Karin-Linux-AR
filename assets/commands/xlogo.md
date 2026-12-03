@@ -16,11 +16,11 @@ Display X Window System logo
 
 ```xlogo -shape```
 
-**Display with custom colors**
+**عرض مع الألوان المخصصة**
 
 ```xlogo -fg [blue] -bg [white]```
 
-**Display with specific geometry**
+**عرض مع هندسة محددة**
 
 ```xlogo -geometry [200x200+100+100]```
 
@@ -47,13 +47,13 @@ Display X Window System logo
 > Foreground color (logo color).
 
 **-bg** _color_
-> Background color.
+> لون الخلفية.
 
 **-geometry** _geom_
-> Window size and position.
+> حجم النافذة والموقف.
 
 **-display** _name_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 # DESCRIPTION
 

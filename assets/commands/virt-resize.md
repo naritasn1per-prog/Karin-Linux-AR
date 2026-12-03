@@ -34,7 +34,7 @@ Resize VM disk partitions
 > Expand partition to fill available space.
 
 **--shrink** _partition_
-> Shrink partition to make space.
+> تقليص التقسيم لجعل الفضاء.
 
 **--resize** _part=size_
 > Resize partition to exact size.
@@ -49,10 +49,10 @@ Resize VM disk partitions
 > Force NTFS resize (for Windows guests).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-d**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **--machine-readable**
 > Output for scripts.

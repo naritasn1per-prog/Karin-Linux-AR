@@ -42,13 +42,13 @@ The daemon maintains a drift file to track the system clock's frequency error, a
 > Don't detach from terminal (foreground).
 
 **-f** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-n**
 > Don't fork into background.
 
 **-p**
-> Print configuration and exit.
+> اطبع التكوين و الخروج.
 
 **-q**
 > Set time once and exit.

@@ -16,11 +16,11 @@ CLI for React Native project scaffolding and code generation
 
 ```npx ignite-cli generate component [Header]```
 
-**Generate a screen**
+**توليد شاشة**
 
 ```npx ignite-cli generate screen [Login]```
 
-**Generate a model**
+**توليد نموذج**
 
 ```npx ignite-cli generate model [User]```
 
@@ -45,7 +45,7 @@ CLI for React Native project scaffolding and code generation
 > Generate a component, screen, model, or navigator from templates.
 
 **doctor**
-> Check the local development environment for common issues.
+> تحقق من بيئة التنمية المحلية للقضايا المشتركة.
 
 **remove-demo**
 > Remove the demo/example code from a project generated with Ignite.
@@ -57,7 +57,7 @@ CLI for React Native project scaffolding and code generation
 > Accept all default options when creating a new app (non-interactive).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Display the CLI version.

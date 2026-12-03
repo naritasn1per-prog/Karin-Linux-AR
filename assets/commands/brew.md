@@ -48,7 +48,7 @@ The tool simplifies software installation and maintenance on Unix-like systems.
 > Install package
 
 **uninstall** _formula_
-> Remove package
+> يزيل الحزمة
 
 **update**
 > Update Homebrew itself
@@ -57,19 +57,19 @@ The tool simplifies software installation and maintenance on Unix-like systems.
 > Upgrade packages
 
 **search** _query_
-> Search for packages
+> يبحث عن الحزم
 
 **list**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **info** _formula_
-> Show package information
+> اعرض معلومات الحزمة
 
 **doctor**
 > Check system for problems
 
 **cleanup**
-> Remove old versions
+> إزالة الإصدارات القديمة
 
 # CONCEPTS
 

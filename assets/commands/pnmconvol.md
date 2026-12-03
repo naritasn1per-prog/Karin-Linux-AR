@@ -8,7 +8,7 @@ Apply convolution filters to PNM images
 
 ```pnmconvol [matrix.pgm] [input.pnm] > [output.pnm]```
 
-**Create blur effect**
+**إنشاء تأثير طمس**
 
 ```pnmconvol -matrix=[1,1,1;1,1,1;1,1,1] [input.pnm] > [output.pnm]```
 

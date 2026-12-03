@@ -8,7 +8,7 @@ view logs from a container
 
 ```docker container logs [container]```
 
-**Follow log output**
+**اتبع إخراج السجل**
 
 ```docker container logs -f [container]```
 
@@ -42,7 +42,7 @@ view logs from a container
 > Show extra attributes provided to `--log-opt` when creating the container.
 
 **-f**, **--follow**
-> Follow log output.
+> اتبع إخراج السجل.
 
 **-n**, **--tail** _n_
 > Number of lines to show from the end of the logs. Default is `all`.

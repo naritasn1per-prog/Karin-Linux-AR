@@ -8,11 +8,11 @@ Optical character recognition program
 
 ```gocr [image.pbm]```
 
-**Set recognition mode**
+**ضبط وضع التعرف**
 
 ```gocr -m [mode] [image.pbm]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```gocr -o [output.txt] [image.pbm]```
 
@@ -30,7 +30,7 @@ _IMAGE_
 > Image file to process.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-m** _MODE_
 > Recognition mode.
@@ -42,7 +42,7 @@ _IMAGE_
 > Input format.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

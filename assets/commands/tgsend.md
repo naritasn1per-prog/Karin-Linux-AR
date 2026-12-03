@@ -46,10 +46,10 @@ _text_
 > Message text or media caption. Use **-** to read from stdin.
 
 **-c, --config** _SECTION_
-> Bot configuration section to load.
+> قسم تكوين بوت لتحميل.
 
 **-l, --load** _FILE_
-> Use a different configuration file.
+> استخدم ملف تكوين مختلف.
 
 **--id** _CHAT_ID_
 > Override the chat ID from the loaded configuration.
@@ -70,31 +70,31 @@ _text_
 > Format message as fixed-width text.
 
 **--no-preview**
-> Disable link previews.
+> عطّل معاينات الارتباط.
 
 **--silent**
 > Send without a notification.
 
 **-p, --photo** _FILE_
-> Send a picture.
+> أرسل صورة.
 
 **-d, --doc** _FILE_
-> Send a document.
+> أرسل وثيقة.
 
 **--audio**, **--video**, **--anim**, **--voice**, **--sticker** _FILE_
 > Send that type of media file. Mutually exclusive with each other and with **--photo** and **--doc**.
 
 **--loc** _LAT,LON_
-> Send a location.
+> أرسل موقع.
 
 **--thumb** _FILE_
 > Thumbnail image for audio or video messages.
 
 **-v, --verbose**
-> Always print the return message.
+> دائما طباعة رسالة العودة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

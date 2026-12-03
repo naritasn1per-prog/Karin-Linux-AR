@@ -16,7 +16,7 @@ KDE Advanced Text Editor, a feature-rich text editor with syntax
 
 ```kate -l [25] -c [15] [file]```
 
-**Start with specific session**
+**ابدأ بجلسة محددة**
 
 ```kate -s [sessionname]```
 
@@ -24,7 +24,7 @@ KDE Advanced Text Editor, a feature-rich text editor with syntax
 
 ```cat [file] | kate -i```
 
-**Block until editor closes**
+**احجب حتى يغلق المحرر**
 
 ```kate -b [file]```
 
@@ -47,13 +47,13 @@ KDE Advanced Text Editor, a feature-rich text editor with syntax
 > Force new Kate instance.
 
 **-b**, **--block**
-> Block until editor exits.
+> احجب حتى يخرج المحرر.
 
 **-i**, **--stdin**
 > Read document from stdin.
 
 **-e**, **--encoding** _name_
-> Set file encoding.
+> ضبط ملف ترميز.
 
 **--tempfile**
 > Delete file after closing.

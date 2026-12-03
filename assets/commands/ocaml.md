@@ -12,7 +12,7 @@ interactive toplevel for OCaml, a statically-typed functional programming
 
 ```ocaml [script.ml]```
 
-**Run with library**
+**تشغيل مع المكتبة**
 
 ```ocaml -I +[str] str.cma [script.ml]```
 
@@ -24,11 +24,11 @@ interactive toplevel for OCaml, a statically-typed functional programming
 
 ```ocaml -init [.ocamlinit]```
 
-**Include library path**
+**تضمين مسار المكتبة**
 
 ```ocaml -I [/path/to/lib]```
 
-**Run with profiling**
+**تشغيل مع التنميط**
 
 ```ocaml -p [script.ml]```
 
@@ -39,7 +39,7 @@ interactive toplevel for OCaml, a statically-typed functional programming
 # PARAMETERS
 
 **-I** _DIR_
-> Add directory to library search path.
+> إضافة دليل إلى مسار البحث في المكتبة.
 
 **-init** _FILE_
 > Load initialization file.
@@ -60,16 +60,16 @@ interactive toplevel for OCaml, a statically-typed functional programming
 > Warning settings.
 
 **-warn-error** _FLAGS_
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-version**
-> Print version.
+> يطبع الإصدار.
 
 **-vnum**
-> Print version number only.
+> طباعة رقم الإصدار فقط.
 
 **-help**
-> Show help.
+> يعرض المساعدة.
 
 # TOPLEVEL COMMANDS
 
@@ -80,7 +80,7 @@ interactive toplevel for OCaml, a statically-typed functional programming
 > Load bytecode library.
 
 **#directory "path";;**
-> Add to search path.
+> أضف إلى مسار البحث.
 
 **#show identifier;;**
 > Show type/module info.

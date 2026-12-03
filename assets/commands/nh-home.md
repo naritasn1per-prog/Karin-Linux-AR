@@ -4,7 +4,7 @@ manages home-manager configurations
 
 # TLDR
 
-**Switch home configuration**
+**التبديل الرئيسية التكوين**
 
 ```nh home switch```
 
@@ -23,7 +23,7 @@ manages home-manager configurations
 # PARAMETERS
 
 **switch**
-> Build and activate home configuration.
+> بناء وتفعيل تكوين المنزل.
 
 **build**
 > Build configuration only.
@@ -35,7 +35,7 @@ manages home-manager configurations
 > Dry run.
 
 **--ask**
-> Ask before activation.
+> اسأل قبل التنشيط.
 
 # DESCRIPTION
 

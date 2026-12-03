@@ -57,7 +57,7 @@ Run in **strict sandbox mode** (strip extra permissions)
 > Use a different runtime
 
 **--runtime-version** _version_
-> Use specific runtime version
+> استخدم إصدار وقت تشغيل محدد
 
 **--sandbox**
 > Run with minimal permissions (strip extras)
@@ -81,7 +81,7 @@ Run in **strict sandbox mode** (strip extra permissions)
 > Revoke filesystem access
 
 **--env** _var=value_
-> Set environment variable
+> تعيين متغير البيئة
 
 **--device** _device_
 > Expose device to application (dri, input, usb, kvm, shm, all)

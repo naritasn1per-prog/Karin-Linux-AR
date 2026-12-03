@@ -8,15 +8,15 @@ Presentation application from Calligra suite
 
 ```calligrastage```
 
-**Open a presentation file**
+**افتح ملف عرض تقديمي**
 
 ```calligrastage [presentation.odp]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```calligrastage --version```
 
-**Show all available options**
+**اعرض كل الخيارات المتاحة**
 
 ```calligrastage --help-all```
 
@@ -39,13 +39,13 @@ Presentation application from Calligra suite
 > Show all options.
 
 **--author**
-> Show author information.
+> اعرض معلومات المؤلف.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--license**
-> Show license information.
+> اعرض معلومات الترخيص.
 
 # DESCRIPTION
 

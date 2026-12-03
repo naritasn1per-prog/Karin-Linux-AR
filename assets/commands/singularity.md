@@ -8,7 +8,7 @@ HPC container runtime without root privileges
 
 ```singularity run [container.sif]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```singularity exec [container.sif] [command]```
 
@@ -38,7 +38,7 @@ HPC container runtime without root privileges
 > Run container.
 
 **exec**
-> Execute command.
+> ينفّذ الأمر.
 
 **shell**
 > Interactive shell.

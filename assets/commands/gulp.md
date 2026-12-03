@@ -4,7 +4,7 @@ JavaScript task runner for automating development workflows
 
 # TLDR
 
-**Run default task**
+**تشغيل المهمة الافتراضية**
 
 ```gulp```
 
@@ -16,7 +16,7 @@ JavaScript task runner for automating development workflows
 
 ```gulp --tasks```
 
-**Run multiple tasks in series instead of parallel**
+**تشغيل مهام متعددة في سلسلة بدلا من موازية**
 
 ```gulp [task1] [task2] --series```
 
@@ -24,7 +24,7 @@ JavaScript task runner for automating development workflows
 
 ```gulp --gulpfile [path/gulpfile.js]```
 
-**Run in silent mode**
+**تشغيل في الوضع الصامت**
 
 ```gulp --silent```
 

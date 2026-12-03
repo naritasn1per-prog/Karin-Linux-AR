@@ -16,7 +16,7 @@ High-performance data transfer for Azure Storage
 
 ```azcopy sync [path/to/directory] "https://[account].blob.core.windows.net/[container]?[SAS_token]"```
 
-**Copy between storage accounts**
+**نسخ بين حسابات التخزين**
 
 ```azcopy copy "https://[source].blob.core.windows.net/[container]?[SAS]" "https://[dest].blob.core.windows.net/[container]?[SAS]" --recursive```
 
@@ -58,7 +58,7 @@ The sync command provides one-way synchronization, copying only new or modified 
 > Copy files or blobs between locations.
 
 **sync**
-> Synchronize source to destination.
+> مزامنة المصدر إلى الوجهة.
 
 **list**
 > List blobs or files.

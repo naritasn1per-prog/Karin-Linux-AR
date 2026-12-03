@@ -12,11 +12,11 @@ Overview of Linux kernel namespaces for resource isolation
 
 ```nsenter -t [PID] -a```
 
-**Create new mount namespace**
+**إنشاء جديد جبل مساحة الاسم**
 
 ```unshare --mount [command]```
 
-**Create new network namespace**
+**إنشاء مساحة اسم شبكة جديدة**
 
 ```ip netns add [name]```
 

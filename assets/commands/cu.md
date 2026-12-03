@@ -37,7 +37,7 @@ The escape sequence to disconnect is: press Enter, then ~ (tilde), then . (perio
 # PARAMETERS
 
 **-l, --line** _device_
-> Serial device to use
+> جهاز تسلسلي لاستخدام
 
 **-s, --speed** _baud_
 > Baud rate (e.g., 9600, 115200)

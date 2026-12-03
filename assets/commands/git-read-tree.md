@@ -12,7 +12,7 @@ Read tree information into index
 
 ```git read-tree -m [base] [ours] [theirs]```
 
-**Read with prefix**
+**قراءة مع البادئة**
 
 ```git read-tree --prefix=[dir/] [tree-ish]```
 
@@ -78,7 +78,7 @@ _TREE-ISH_
 > Disable sparse checkout support even if core.sparseCheckout is true.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

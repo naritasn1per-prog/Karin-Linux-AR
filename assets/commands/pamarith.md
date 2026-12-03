@@ -20,7 +20,7 @@ performs arithmetic operations on two PAM/PNM images
 
 ```pamarith -difference [image1.pam] [image2.pam] > [result.pam]```
 
-**Minimum of images**
+**الحد الأدنى من الصور**
 
 ```pamarith -minimum [image1.pam] [image2.pam] > [result.pam]```
 
@@ -31,13 +31,13 @@ performs arithmetic operations on two PAM/PNM images
 # PARAMETERS
 
 **-add**
-> Add pixel values.
+> أضف قيم بكسل.
 
 **-subtract**
-> Subtract pixel values.
+> اطرح قيم بكسل.
 
 **-multiply**
-> Multiply pixel values.
+> اضرب قيم البكسل.
 
 **-divide**
 > Divide pixel values.

@@ -54,10 +54,10 @@ After enabling a repository, run `emerge --sync repo_name` to download ebuilds.
 > Enable a repository
 
 **disable** _repo_
-> Disable without removing
+> تعطيل دون إزالة
 
 **remove** _repo_
-> Disable and remove contents
+> تعطيل وإزالة المحتويات
 
 **add** _name_ _type_ _uri_
 > Add unregistered repository

@@ -12,11 +12,11 @@ Visual arts programming language and IDE
 
 ```processing-java --sketch=[path/to/sketch] --run```
 
-**Export as application**
+**تصدير كتطبيق**
 
 ```processing-java --sketch=[path] --export```
 
-**Build without running**
+**بناء دون تشغيل**
 
 ```processing-java --sketch=[path] --build```
 
@@ -32,19 +32,19 @@ Visual arts programming language and IDE
 > Run the sketch.
 
 **--build**
-> Build without running.
+> بناء دون تشغيل.
 
 **--export**
-> Export as application.
+> التصدير كتطبيق.
 
 **--present**
-> Run in presentation mode.
+> تشغيل في وضع العرض التقديمي.
 
 **--platform** _os_
-> Target platform.
+> المنصة المستهدفة.
 
 **--output** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

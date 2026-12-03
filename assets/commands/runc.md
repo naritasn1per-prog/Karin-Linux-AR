@@ -57,7 +57,7 @@ The tool provides low-level container runtime functionality, used by Docker, con
 # PARAMETERS
 
 **run** _id_
-> Create and start container.
+> إنشاء وبدء الحاوية.
 
 **create** _id_
 > Create container.
@@ -72,7 +72,7 @@ The tool provides low-level container runtime functionality, used by Docker, con
 > Output container state.
 
 **kill** _id_ [_signal_]
-> Send signal to container.
+> إرسال إشارة إلى الحاوية.
 
 **delete** _id_
 > Delete container.
@@ -93,7 +93,7 @@ The tool provides low-level container runtime functionality, used by Docker, con
 > Display container events (OOM, CPU, memory, I/O stats).
 
 **update** _id_
-> Update container resource constraints.
+> تحديث قيود موارد الحاويات.
 
 **checkpoint** _id_
 > Checkpoint a running container.
@@ -108,7 +108,7 @@ The tool provides low-level container runtime functionality, used by Docker, con
 > Root directory for container state storage (should be on tmpfs).
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--log** _path_
 > Set log file path (default: stderr).

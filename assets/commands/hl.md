@@ -12,7 +12,7 @@ Fast log viewer and processor for JSON and logfmt
 
 ```hl -l [error] [path/to/logfile]```
 
-**Filter by field value**
+**تصفية حسب قيمة الحقل**
 
 ```hl -f [key]=[value] [path/to/logfile]```
 
@@ -20,7 +20,7 @@ Fast log viewer and processor for JSON and logfmt
 
 ```hl -P [path/to/logfile]```
 
-**Filter by time range**
+**تصفية حسب النطاق الزمني**
 
 ```hl --since "[2024-01-01]" --until "[2024-01-02]" [path/to/logfile]```
 
@@ -28,7 +28,7 @@ Fast log viewer and processor for JSON and logfmt
 
 ```hl -L [path/to/logfile]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [path/to/logfile] | hl```
 
@@ -42,7 +42,7 @@ Fast log viewer and processor for JSON and logfmt
 > Filter by log level (debug, info, warn, error)
 
 **-f** _KEY=VALUE_
-> Filter by field value
+> تصفية حسب قيمة الحقل
 
 **--since** _TIME_
 > Show logs after this timestamp

@@ -29,7 +29,7 @@ removes authentication token
 > Scoped registry.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

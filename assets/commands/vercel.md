@@ -24,7 +24,7 @@ Deploy to Vercel hosting platform
 
 ```vercel logs [deployment_url]```
 
-**Set environment variable**
+**تعيين متغير البيئة**
 
 ```vercel env add [VARIABLE_NAME]```
 
@@ -46,10 +46,10 @@ Deploy to Vercel hosting platform
 > Deploy project (default command).
 
 **dev**
-> Start local development server.
+> بدء خادم التنمية المحلية.
 
 **build**
-> Build project locally.
+> بناء المشروع محليا.
 
 **link**
 > Link to Vercel project.
@@ -91,7 +91,7 @@ Deploy to Vercel hosting platform
 > Local config file path.
 
 **--confirm**
-> Confirm default options.
+> أكّد الخيارات الافتراضية.
 
 **--scope** _TEAM_
 > Team or username scope.

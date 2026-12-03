@@ -49,7 +49,7 @@ As of version 3 (released 2024), binwalk was completely rewritten in Rust for gr
 > Recursively scan extracted files
 
 **-c**, **--carve**
-> Carve both known and unknown file contents to disk
+> نحت كل من محتويات الملفات المعروفة وغير المعروفة إلى القرص
 
 **-E**, **--entropy**
 > Generate an entropy graph (rendered with Plotly)
@@ -61,7 +61,7 @@ As of version 3 (released 2024), binwalk was completely rewritten in Rust for gr
 > Search for all signatures at all offsets
 
 **-d**, **--directory** _path_
-> Extract files and folders to a custom directory
+> استخراج الملفات والمجلدات إلى دليل مخصص
 
 **-t**, **--threads** _count_
 > Manually specify the number of threads to use
@@ -79,7 +79,7 @@ As of version 3 (released 2024), binwalk was completely rewritten in Rust for gr
 > List supported signatures and extractors
 
 **-s**, **--stdin**
-> Read data from standard input
+> قراءة البيانات من المدخلات القياسية
 
 **-q**, **--quiet**
 > Suppress normal stdout output

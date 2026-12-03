@@ -36,7 +36,7 @@ Display **help**
 > Display verbose startup information.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ GNU C++ compiler
 
 ```g++ -Wall -Wextra [source.cpp] -o [output]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```g++ -O2 [source.cpp] -o [output]```
 
@@ -31,16 +31,16 @@ GNU C++ compiler
 # PARAMETERS
 
 _FILES_
-> Source files to compile.
+> ملفات المصدر لتجميعها.
 
 **-o** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-c**
 > Compile only, no linking.
 
 **-Wall**
-> Enable common warnings.
+> تمكين التحذيرات الشائعة.
 
 **-Wextra**
 > Enable additional warnings beyond -Wall.
@@ -64,7 +64,7 @@ _FILES_
 > Link library.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

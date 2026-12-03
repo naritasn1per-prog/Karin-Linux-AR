@@ -64,13 +64,13 @@ manages IBM Cloud Identity and Access Management
 > List access groups, optionally only those a user, service ID, or trusted profile belongs to.
 
 **access-group-create** _GROUP_NAME_ [**-d** _DESCRIPTION_]
-> Create an access group.
+> إنشاء مجموعة وصول.
 
 **access-group-user-add**, **access-group-user-remove**, **access-group-service-id-add**
-> Manage access group membership.
+> إدارة عضوية مجموعة الوصول.
 
 **access-group-policy-create** _GROUP_NAME_
-> Attach an access policy to an access group.
+> إرفاق سياسة الوصول إلى مجموعة الوصول.
 
 **user-policies** _USER_NAME_
 > List all access policies of a user.

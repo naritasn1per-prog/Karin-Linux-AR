@@ -12,11 +12,11 @@ Build installable offline web applications
 
 ```pwa build```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```pwa dev```
 
-**Generate service worker**
+**توليد عامل خدمة**
 
 ```pwa sw```
 

@@ -12,7 +12,7 @@ Pull container images from registries
 
 ```podman pull [registry.example.com/image:tag]```
 
-**Pull all tags**
+**اسحب كل الوسوم**
 
 ```podman pull --all-tags [image]```
 
@@ -31,7 +31,7 @@ Pull container images from registries
 # PARAMETERS
 
 **--all-tags**
-> Pull all tagged images.
+> سحب جميع الصور الموسومة.
 
 **--tls-verify** _bool_
 > Verify TLS certificates.
@@ -40,7 +40,7 @@ Pull container images from registries
 > Registry credentials.
 
 **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--arch** _arch_
 > Override the architecture of the image to be pulled.
@@ -61,7 +61,7 @@ Pull container images from registries
 > Key for decryption of encrypted images.
 
 **--authfile** _path_
-> Path to the authentication file.
+> المسار إلى ملف المصادقة.
 
 # DESCRIPTION
 

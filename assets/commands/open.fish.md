@@ -4,7 +4,7 @@ Fish shell function that opens files with the default application
 
 # TLDR
 
-**Open a file with its default application**
+**افتح ملفًا بتطبيقه الافتراضي**
 
 ```open [file]```
 
@@ -12,15 +12,15 @@ Fish shell function that opens files with the default application
 
 ```open [https://example.com]```
 
-**Open a directory in the file manager**
+**افتح دليل في مدير الملفات**
 
 ```open [directory]```
 
-**Open the current directory**
+**افتح المجلد الحالي**
 
 ```open .```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```open [file1] [file2] [file3]```
 

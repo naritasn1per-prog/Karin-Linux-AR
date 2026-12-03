@@ -4,7 +4,7 @@ Run commands on multiple hosts in parallel
 
 # TLDR
 
-**Run command on multiple hosts**
+**تشغيل الأمر على مضيفين متعددين**
 
 ```pssh -h [hosts.txt] -i "[uptime]"```
 
@@ -12,7 +12,7 @@ Run commands on multiple hosts in parallel
 
 ```pssh -H "[user@host1] [user@host2]" -i "[command]"```
 
-**Run with parallel limit**
+**تشغيل مع حد مواز**
 
 ```pssh -h [hosts.txt] -p [10] -i "[command]"```
 
@@ -20,11 +20,11 @@ Run commands on multiple hosts in parallel
 
 ```pssh -h [hosts.txt] -t [30] -i "[command]"```
 
-**Copy file to hosts**
+**نسخ الملف إلى المضيفين**
 
 ```pscp -h [hosts.txt] [local_file] [/remote/path]```
 
-**Copy file from hosts**
+**نسخ الملف من المضيفين**
 
 ```pslurp -h [hosts.txt] [/remote/file] [local_dir]```
 
@@ -48,7 +48,7 @@ Run commands on multiple hosts in parallel
 > Default username.
 
 **-p** _NUM_
-> Max parallel connections.
+> ماكس اتصالات موازية.
 
 **-t** _SECONDS_
 > Timeout per host.
@@ -57,10 +57,10 @@ Run commands on multiple hosts in parallel
 > Display output inline.
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-e** _DIR_
-> Error output directory.
+> خطأ مخرجات دليل.
 
 **-A**
 > Prompt for password.
@@ -72,7 +72,7 @@ Run commands on multiple hosts in parallel
 > Extra SSH arguments.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

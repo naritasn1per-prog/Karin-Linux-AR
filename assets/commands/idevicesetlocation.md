@@ -4,11 +4,11 @@ sets or resets simulated GPS location on iOS devices
 
 # TLDR
 
-**Set device location**
+**تعيين موقع الجهاز**
 
 ```idevicesetlocation -- [latitude] [longitude]```
 
-**Reset to actual location**
+**إعادة تعيين إلى الموقع الفعلي**
 
 ```idevicesetlocation reset```
 
@@ -29,10 +29,10 @@ sets or resets simulated GPS location on iOS devices
 > Connect to the device over the network instead of USB.
 
 **-d**, **--debug**
-> Enable verbose debug output.
+> يفعّل مخرجات تصحيح الأخطاء المفصّلة.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--**
 > Separator before positional coordinates (required when longitude is negative so the leading minus is not parsed as an option).

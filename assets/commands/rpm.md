@@ -43,16 +43,16 @@ Show **changelog**
 # MODES
 
 **-q, --query**
-> Query installed packages
+> استعلام الحزم المثبتة
 
 **-i, --install**
 > Install package
 
 **-U, --upgrade**
-> Upgrade or install package
+> ترقية أو تثبيت الحزمة
 
 **-e, --erase**
-> Remove package
+> يزيل الحزمة
 
 **-V, --verify**
 > Verify package integrity
@@ -69,7 +69,7 @@ Show **changelog**
 > List files in package
 
 **-p, --package _file_**
-> Query package file
+> ملف حزمة الاستعلام
 
 **--force**
 > Force operation

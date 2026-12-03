@@ -4,11 +4,11 @@ displays or sets the date and time on iOS devices
 
 # TLDR
 
-**Show device date and time**
+**اعرض الجهاز التاريخ والوقت**
 
 ```idevicedate```
 
-**Set date and time**
+**ضبط التاريخ والوقت**
 
 ```idevicedate -s "[2024-01-15 10:30:00]"```
 
@@ -33,7 +33,7 @@ displays or sets the date and time on iOS devices
 > Show time in UTC.
 
 **-c**
-> Use current host time.
+> استخدم وقت المضيف الحالي.
 
 **-n**
 > Connect over network.

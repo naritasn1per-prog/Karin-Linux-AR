@@ -8,11 +8,11 @@ removes a package from registry
 
 ```npm unpublish [package]@[version]```
 
-**Unpublish entire package**
+**إلغاء نشر الحزمة بأكملها**
 
 ```npm unpublish [package] --force```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```npm unpublish [package]@[version] --dry-run```
 
@@ -23,7 +23,7 @@ removes a package from registry
 # PARAMETERS
 
 _PACKAGE_
-> Package name and optional version.
+> اسم الحزمة والإصدار الاختياري.
 
 **--force**
 > Required to unpublish an entire package (all versions) instead of a single version.
@@ -38,7 +38,7 @@ _PACKAGE_
 > Run the command across all configured workspaces.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

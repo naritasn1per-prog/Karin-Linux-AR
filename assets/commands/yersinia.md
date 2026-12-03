@@ -39,10 +39,10 @@ Layer 2 network protocol attack framework
 # PARAMETERS
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 **-V**, **--Version**
-> Show version
+> يعرض الإصدار
 
 **-G**
 > Start GTK graphical interface
@@ -54,7 +54,7 @@ Layer 2 network protocol attack framework
 > Start as network daemon (telnet server on port 12000)
 
 **-d**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-e**
 > Execute attack without interactive mode.
@@ -75,7 +75,7 @@ Layer 2 network protocol attack framework
 > Write packets to pcap file.
 
 **-attack** _NUM_
-> Attack number to execute.
+> رقم الهجوم لتنفيذه.
 
 # PROTOCOLS
 

@@ -8,7 +8,7 @@ checks if package names are available on npm
 
 ```npm-name [package-name]```
 
-**Check multiple names**
+**تحقق من أسماء متعددة**
 
 ```npm-name [name1] [name2] [name3]```
 
@@ -23,10 +23,10 @@ checks if package names are available on npm
 # PARAMETERS
 
 _NAMES_
-> Package names to check.
+> أسماء الحزم للتحقق.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

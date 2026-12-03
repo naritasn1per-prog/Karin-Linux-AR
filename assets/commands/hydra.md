@@ -20,7 +20,7 @@ fast network login cracker supporting many protocols
 
 ```hydra -t [4] -l [user] -P [pass.txt] [target] [service]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```hydra -v -l [user] -P [pass.txt] [target] ssh```
 
@@ -46,7 +46,7 @@ _SERVICE_
 > Single password.
 
 **-P** _FILE_
-> Load several passwords from a file.
+> تحميل عدة كلمات مرور من ملف.
 
 **-C** _FILE_
 > Colon-separated `login:pass` list, instead of **-L**/**-P**.
@@ -91,7 +91,7 @@ _SERVICE_
 > Verbose mode / show the login+pass combination being tried for every attempt.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

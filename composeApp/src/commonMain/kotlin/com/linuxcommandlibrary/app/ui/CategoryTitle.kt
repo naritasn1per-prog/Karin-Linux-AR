@@ -1,0 +1,31 @@
+package com.linuxcommandlibrary.app.ui
+
+internal fun arabicCategoryTitle(title: String): String = when (title) {
+    "AI tools" -> "أدوات الذكاء الاصطناعي"
+    "Backup & Imaging" -> "النسخ الاحتياطي وصور الأقراص"
+    "Compression & Archiving" -> "الضغط والأرشفة"
+    "Cryptocurrencies" -> "العملات المشفّرة"
+    "Emacs Text Editor" -> "محرّر النصوص Emacs"
+    "Files & Folders" -> "الملفات والمجلدات"
+    "Hacking tools" -> "أدوات اختبار الأمان"
+    "Input" -> "الإدخال"
+    "Micro Text Editor" -> "محرّر النصوص Micro"
+    "Nano Text Editor" -> "محرّر النصوص Nano"
+    "Network" -> "الشبكات"
+    "One-liners" -> "أوامر من سطر واحد"
+    "Package manager" -> "إدارة الحزم"
+    "Pico Text Editor" -> "محرّر النصوص Pico"
+    "Printing" -> "الطباعة"
+    "Regular Expressions" -> "التعبيرات النمطية"
+    "Search & Find" -> "البحث والعثور على الملفات"
+    "Shell Scripting" -> "برمجة الصدفة"
+    "System Recovery" -> "استعادة النظام"
+    "System control" -> "التحكم في النظام"
+    "System information" -> "معلومات النظام"
+    "Terminal games" -> "ألعاب الطرفية"
+    "Text Processing" -> "معالجة النصوص"
+    "Users & Groups" -> "المستخدمون والمجموعات"
+    "VIM Text Editor" -> "محرّر النصوص VIM"
+    "Video & Audio" -> "الفيديو والصوت"
+    else -> title
+}

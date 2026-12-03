@@ -46,7 +46,7 @@ Snowflake cloud data warehouse CLI client
 > Snowflake account.
 
 **-u**, **--username** _USER_
-> Username.
+> اسم المستخدم.
 
 **-d**, **--dbname** _DB_
 > Database.
@@ -64,7 +64,7 @@ Snowflake cloud data warehouse CLI client
 > Run SQL file.
 
 **-r**, **--rolename** _ROLE_
-> Default role to use.
+> الدور الافتراضي للاستخدام.
 
 **-c**, **--connection** _NAME_
 > Use a named connection from config file.
@@ -82,7 +82,7 @@ Snowflake cloud data warehouse CLI client
 > Force upgrade to latest SnowSQL version.
 
 **--config** _FILE_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 # DESCRIPTION
 

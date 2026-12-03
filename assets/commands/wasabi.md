@@ -32,7 +32,7 @@ privacy-focused Bitcoin wallet with CoinJoin
 > Bitcoin network to use (main, testnet, regtest).
 
 **--datadir** _DIR_
-> Custom data directory path.
+> مسار مجلد البيانات المخصص.
 
 **--usetor** _BOOL_
 > Enable or disable Tor routing (default: true).
@@ -47,10 +47,10 @@ privacy-focused Bitcoin wallet with CoinJoin
 > JSON-RPC server URL prefix.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

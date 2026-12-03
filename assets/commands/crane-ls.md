@@ -27,7 +27,7 @@ List tags in a container image repository
 # PARAMETERS
 
 **--full-ref**
-> Print full image references instead of just tag names.
+> طباعة مراجع الصور الكاملة بدلاً من مجرد أسماء العلامات.
 
 **-O**, **--omit-digest-tags**
 > Omit digest-based tags (e.g., sha256-...) from output.
@@ -39,10 +39,10 @@ List tags in a container image repository
 > Allow fetching image references without TLS (plain HTTP).
 
 **-v**, **--verbose**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

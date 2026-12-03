@@ -4,7 +4,7 @@ manages Nix user environments
 
 # TLDR
 
-**Install package**
+**تثبيت حزمة**
 
 ```nix-env -iA nixpkgs.[package]```
 
@@ -12,15 +12,15 @@ manages Nix user environments
 
 ```nix-env -e [package]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```nix-env -q```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```nix-env -qaP [pattern]```
 
-**Upgrade all packages**
+**ترقية جميع الحزم**
 
 ```nix-env -u```
 
@@ -39,10 +39,10 @@ manages Nix user environments
 # PARAMETERS
 
 **-i**, **--install**
-> Install packages.
+> يثبّت الحزم.
 
 **-e**, **--uninstall**
-> Remove packages.
+> يزيل الحزم.
 
 **-u**, **--upgrade**
 > Upgrade packages.

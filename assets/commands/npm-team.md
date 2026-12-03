@@ -16,11 +16,11 @@ manages organization teams
 
 ```npm team destroy [@org:team]```
 
-**Add user to team**
+**إضافة مستخدم إلى الفريق**
 
 ```npm team add [@org:team] [user]```
 
-**Remove user from team**
+**إزالة المستخدم من الفريق**
 
 ```npm team rm [@org:team] [user]```
 
@@ -40,10 +40,10 @@ manages organization teams
 > Delete an existing team (the developers team cannot be removed).
 
 **add** _@org:team_ _user_
-> Add a user to the given team.
+> إضافة مستخدم إلى الفريق المعطى.
 
 **rm** _@org:team_ _user_
-> Remove a user from the given team.
+> إزالة مستخدم من الفريق المعطى.
 
 **--otp** _code_
 > Provide a two-factor authentication one-time password.
@@ -55,10 +55,10 @@ manages organization teams
 > Output in tab-separated parseable format.
 
 **--json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -55,16 +55,16 @@ sends ICMPv6 echo requests to IPv6 hosts
 > Source interface.
 
 **-q**
-> Quiet output.
+> مخرجات مقتضبة.
 
 **-f**
 > Flood mode.
 
 **-t** _TTL_
-> Time to live.
+> حان وقت العيش.
 
 **-w** _DEADLINE_
-> Timeout in seconds.
+> مهلة في ثوان.
 
 # DESCRIPTION
 

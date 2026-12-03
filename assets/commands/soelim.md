@@ -20,7 +20,7 @@ Resolve file inclusions in roff documents
 
 ```soelim -t [path/to/file]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```soelim [file1] [file2] [file3]```
 
@@ -43,7 +43,7 @@ Resolve file inclusions in roff documents
 > Emit TeX-style comment lines (**%**) instead of **.lf** requests for file and line tracking.
 
 **-v**, **--version**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 **--help**
 > Display usage message and exit.

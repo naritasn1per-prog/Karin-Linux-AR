@@ -12,7 +12,7 @@ updates the description of a change
 
 ```jj describe -r [rev] -m "[message]"```
 
-**Open editor for description**
+**افتح محرراً للوصف**
 
 ```jj describe```
 
@@ -37,7 +37,7 @@ updates the description of a change
 > Revision(s) to describe. Defaults to `@` (the current change).
 
 **--stdin**
-> Read the description from standard input.
+> اقرأ الوصف من المدخلات القياسية.
 
 **--edit**
 > Force opening the editor even when a message is supplied.
@@ -52,7 +52,7 @@ updates the description of a change
 > Override the author (newer jj versions).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

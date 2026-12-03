@@ -34,7 +34,7 @@ _INPUT_
 > Input elevation raster (DEM).
 
 _OUTPUT_
-> Output vector file.
+> ملف متجه الإخراج.
 
 **-a** _NAME_
 > Attribute name for elevation.
@@ -46,7 +46,7 @@ _OUTPUT_
 > Fixed contour levels.
 
 **-f** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-b** _BAND_
 > Source band number (default: 1).

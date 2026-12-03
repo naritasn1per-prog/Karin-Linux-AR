@@ -16,7 +16,7 @@ command repetition utility
 
 ```do -i [2] [command]```
 
-**Execute until success**
+**نفذ حتى النجاح**
 
 ```do -s [command]```
 
@@ -27,7 +27,7 @@ command repetition utility
 # PARAMETERS
 
 _COMMAND_
-> Command to execute.
+> الأمر المطلوب تنفيذه.
 
 _ARGS_
 > Arguments to pass to command.
@@ -45,7 +45,7 @@ _ARGS_
 > Stop on failure (non-zero exit).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

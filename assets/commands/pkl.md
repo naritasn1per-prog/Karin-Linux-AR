@@ -8,7 +8,7 @@ Programmable configuration language from Apple
 
 ```pkl eval [config.pkl]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```pkl eval -f json [config.pkl]```
 
@@ -20,7 +20,7 @@ Programmable configuration language from Apple
 
 ```pkl check [config.pkl]```
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```pkl repl```
 
@@ -37,13 +37,13 @@ Programmable configuration language from Apple
 > Validate syntax.
 
 **repl**
-> Start interactive mode.
+> ابدأ الوضع التفاعلي.
 
 **-f** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

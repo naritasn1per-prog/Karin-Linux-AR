@@ -24,7 +24,7 @@ Data diff tool for comparing tables and CSV files
 
 ```daff patch [file.csv] [changes.csv]```
 
-**Apply a patch in place**
+**تطبيق التصحيح في المكان**
 
 ```daff patch --inplace [file.csv] [changes.csv]```
 
@@ -65,10 +65,10 @@ _parent.csv a.csv b.csv_
 > Render a diff as HTML.
 
 **trim** _source.csv_
-> Trim a table.
+> تقليم طاولة.
 
 **copy** _in.csv out.tsv_
-> Copy and convert between table formats.
+> نسخ وتحويل بين تنسيقات الجدول.
 
 **git** [_csv_]
 > Show instructions for git integration, or install daff as diff and merge handler with **daff git csv**.
@@ -77,7 +77,7 @@ _parent.csv a.csv b.csv_
 > Show daff version.
 
 **--output** _FILE_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **--output-format** _FORMAT_
 > Output format: csv, tsv, ssv, psv, json, copy, or html.
@@ -95,7 +95,7 @@ _parent.csv a.csv b.csv_
 > Ensure terminal colors are not used.
 
 **--www**
-> Send output to a browser.
+> إرسال الإخراج إلى متصفح.
 
 **--act** _ACT_
 > Show only a certain kind of change: update, insert, delete, or column.
@@ -146,7 +146,7 @@ _parent.csv a.csv b.csv_
 > Ignore changes in leading or trailing whitespace.
 
 **-i**, **--ignore-case**
-> Ignore differences in case.
+> تجاهل الاختلافات في حالة.
 
 **--css** _CSS.css_
 > With **render**: generate a css file to go with the html.

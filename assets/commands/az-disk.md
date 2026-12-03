@@ -36,7 +36,7 @@ Manage Azure managed disks
 
 ```az disk revoke-access --name [MyDisk] --resource-group [MyResourceGroup]```
 
-**Delete a managed disk**
+**احذف قرصاً مُداراً**
 
 ```az disk delete --name [MyDisk] --resource-group [MyResourceGroup] --yes```
 
@@ -47,19 +47,19 @@ Manage Azure managed disks
 # SUBCOMMANDS
 
 **create**
-> Create a managed disk.
+> إنشاء قرص مُدار.
 
 **delete**
-> Delete a managed disk.
+> حذف قرص مُدار.
 
 **list**
 > List managed disks.
 
 **show**
-> Get information about a managed disk.
+> الحصول على معلومات حول قرص مُدار.
 
 **update**
-> Update a managed disk.
+> تحديث القرص المدارة.
 
 **grant-access**
 > Grant read or read-write access to a disk.
@@ -76,7 +76,7 @@ Manage Azure managed disks
 > The name of the managed disk.
 
 **--resource-group** **-g**
-> Name of resource group.
+> اسم مجموعة الموارد.
 
 **--size-gb** **-z**
 > Size in GB of the managed disk.

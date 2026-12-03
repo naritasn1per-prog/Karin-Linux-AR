@@ -59,7 +59,7 @@ Print without **name title**
 > List the base names of all Pokémon (alternate forms are not listed).
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **completion** _bash_|_zsh_|_fish_|_powershell_
 > Generate a shell completion script.

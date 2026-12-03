@@ -16,7 +16,7 @@ Pattern matching for malware detection
 
 ```yara [rules.yar] [pid]```
 
-**Show matching strings**
+**اعرض الأوتار المطابقة**
 
 ```yara -s [rules.yar] [file]```
 
@@ -24,7 +24,7 @@ Pattern matching for malware detection
 
 ```yara -m [rules.yar] [file]```
 
-**Multiple rule files**
+**ملفات قواعد متعددة**
 
 ```yara [rules1.yar] [rules2.yar] [file]```
 
@@ -46,7 +46,7 @@ Pattern matching for malware detection
 > Recursive directory scan.
 
 **-s**
-> Show matching strings.
+> اعرض الأوتار المطابقة.
 
 **-m**
 > Show metadata.

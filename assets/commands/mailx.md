@@ -12,11 +12,11 @@ Enhanced mail command for sending and receiving Internet mail
 
 ```echo "[message]" | mailx -s "[Subject]" [recipient@example.com]```
 
-**Send from file**
+**إرسال من ملف**
 
 ```mailx -s "[Subject]" [recipient@example.com] < [message.txt]```
 
-**Send with attachment**
+**إرسال مع المرفق**
 
 ```mailx -s "[Subject]" -a [file.pdf] [recipient@example.com]```
 
@@ -67,7 +67,7 @@ _RECIPIENTS_
 > Read recipients from To/Cc/Bcc headers in the message.
 
 **-f** _FILE_
-> Read from mailbox file.
+> اقرأ من ملف صندوق البريد.
 
 **-N**
 > Inhibit reading system-wide startup file.
@@ -76,7 +76,7 @@ _RECIPIENTS_
 > Print header summary and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

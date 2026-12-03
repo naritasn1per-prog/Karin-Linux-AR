@@ -4,7 +4,7 @@ Python web microframework CLI
 
 # TLDR
 
-**Run the development server**
+**تشغيل خادم التطوير**
 
 ```flask run```
 
@@ -12,7 +12,7 @@ Python web microframework CLI
 
 ```flask run --debug```
 
-**Run on a specific host and port**
+**تشغيل على مضيف معين وميناء**
 
 ```flask run --host [0.0.0.0] --port [8080]```
 
@@ -28,7 +28,7 @@ Python web microframework CLI
 
 ```flask db init```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```flask db upgrade```
 
@@ -49,7 +49,7 @@ Python web microframework CLI
 > Enable/disable debug mode with auto-reloader and debugger.
 
 **run** [_--host host_] [_--port port_]
-> Run the development server.
+> تشغيل خادم التطوير.
 
 **shell**
 > Open an interactive Python shell with application context.

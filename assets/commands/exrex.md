@@ -41,7 +41,7 @@ _REGEX_
 > Return a single random string that matches the regex.
 
 **-c**, **--count**
-> Print the number of matching strings instead of the strings.
+> اطبع عدد السلاسل المطابقة بدلاً من السلاسل.
 
 **-l** _N_, **--limit** _N_
 > Maximum range size for unbounded quantifiers (+, *). Default is 20.
@@ -56,13 +56,13 @@ _REGEX_
 > Output delimiter (default newline).
 
 **-s**, **--simplify**
-> Simplify the regular expression.
+> تبسيط التعبير العادي.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -40,7 +40,7 @@ Display **version**
 > Use alternate pacman configuration file
 
 **--dbpath** _path_
-> Use alternate database path
+> استخدم مسار قاعدة بيانات بديل
 
 **--root** _path_
 > Use alternate installation root
@@ -49,10 +49,10 @@ Display **version**
 > Use alternate system root (see pacutils-sysroot(7))
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

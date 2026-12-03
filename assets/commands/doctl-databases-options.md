@@ -16,7 +16,7 @@ display available database configuration options
 
 ```doctl databases options slugs```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```doctl databases options versions [engine]```
 

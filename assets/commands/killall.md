@@ -12,7 +12,7 @@ sends a signal to all processes running the specified command
 
 ```killall -9 [process_name]```
 
-**Send a specific signal**
+**إرسال إشارة محددة**
 
 ```killall -s [SIGTERM] [process_name]```
 
@@ -54,7 +54,7 @@ sends a signal to all processes running the specified command
 > Require exact name match for very long names. By default, killall truncates names to 15 characters.
 
 **-I**, **--ignore-case**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-i**, **--interactive**
 > Ask for confirmation before killing.
@@ -66,7 +66,7 @@ sends a signal to all processes running the specified command
 > Don't complain if no processes were killed.
 
 **-r**, **--regexp**
-> Interpret names as extended regular expressions.
+> تفسير الأسماء كتعبيرات عادية ممتدة.
 
 **-s**, **--signal** _signal_
 > Send specified signal (name or number).
@@ -93,7 +93,7 @@ sends a signal to all processes running the specified command
 > Match against the PID namespace of the given PID.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-Z**, **--context** _pattern_
 > Kill only processes with matching SELinux context (SELinux only).

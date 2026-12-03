@@ -29,7 +29,7 @@ Unmount and **power down** USB
 > Eject optical media
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

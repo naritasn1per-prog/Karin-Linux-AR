@@ -65,7 +65,7 @@ Unlike AUR helpers that install packages directly, aurutils maintains a proper l
 > Download AUR package sources
 
 **build**
-> Build packages from downloaded sources
+> بناء حزم من مصادر تحميلها
 
 **depends**
 > Resolve package dependencies using aurweb and print them as pkgbase and dependency pairs

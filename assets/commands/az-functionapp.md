@@ -32,7 +32,7 @@ Manage Azure Functions serverless apps
 
 ```az functionapp restart --name [app_name] --resource-group [rg_name]```
 
-**View application settings**
+**عرض إعدادات التطبيق**
 
 ```az functionapp config appsettings list --name [app_name] --resource-group [rg_name]```
 

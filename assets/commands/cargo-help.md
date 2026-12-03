@@ -12,7 +12,7 @@ Display help for Cargo commands
 
 ```cargo help [build]```
 
-**List all installed commands**
+**قائمة بجميع الأوامر المثبتة**
 
 ```cargo --list```
 
@@ -20,7 +20,7 @@ Display help for Cargo commands
 
 ```cargo --list --verbose```
 
-**Explain error code**
+**شرح رمز الخطأ**
 
 ```cargo --explain [E0004]```
 
@@ -37,7 +37,7 @@ Display help for Cargo commands
 # PARAMETERS
 
 **--help**, **-h**
-> Show help message
+> يعرض رسالة المساعدة
 
 **--list**
 > List all installed Cargo subcommands

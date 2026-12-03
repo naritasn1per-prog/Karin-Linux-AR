@@ -24,7 +24,7 @@ Manage SELinux file context labeling rules
 
 ```sudo semanage fcontext -a -e /[path/to/ref] /[path/to/target]```
 
-**Modify an existing rule to change the type**
+**تعديل قاعدة موجودة لتغيير النوع**
 
 ```sudo semanage fcontext -m -t [httpd_sys_rw_content_t] '/srv/www(/.*)?'```
 
@@ -36,7 +36,7 @@ Manage SELinux file context labeling rules
 
 ```sudo semanage fcontext -d '/mnt/share(/.*)?'```
 
-**Delete all local customizations**
+**حذف جميع التخصيصات المحلية**
 
 ```sudo semanage fcontext -D```
 
@@ -47,22 +47,22 @@ Manage SELinux file context labeling rules
 # PARAMETERS
 
 **-l**, **--list**
-> List all file context rules.
+> قائمة بجميع قواعد سياق الملف.
 
 **-a**, **--add**
-> Add a new file context rule.
+> إضافة قاعدة سياق ملف جديد.
 
 **-d**, **--delete**
 > Delete a file context rule.
 
 **-m**, **--modify**
-> Modify an existing rule.
+> تعديل قاعدة موجودة.
 
 **-D**, **--deleteall**
-> Remove all local customizations.
+> إزالة جميع التخصيصات المحلية.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-t** _TYPE_, **--type** _TYPE_
 > SELinux type to assign to matching files.

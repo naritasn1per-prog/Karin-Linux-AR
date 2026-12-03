@@ -8,7 +8,7 @@ displays statistics about NFS activity
 
 ```nfsstat```
 
-**Show server statistics**
+**اعرض إحصائيات الخادوم**
 
 ```nfsstat -s```
 
@@ -39,7 +39,7 @@ displays statistics about NFS activity
 # PARAMETERS
 
 **-s**, **--server**
-> Server statistics only.
+> إحصائيات الخادم فقط.
 
 **-c**, **--client**
 > Client statistics only.
@@ -60,7 +60,7 @@ displays statistics about NFS activity
 > Zero statistics.
 
 **-l**, **--list**
-> Print statistics in list format.
+> طباعة الإحصاءات في شكل قائمة.
 
 **-o**, **--since**
 > Show statistics since last reset with nfsstat -z.

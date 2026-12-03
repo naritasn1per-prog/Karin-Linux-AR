@@ -4,11 +4,11 @@ Vue.js project management CLI
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```vue create [project-name]```
 
-**Create with preset**
+**إنشاء مع مسبقا**
 
 ```vue create -p [preset] [project-name]```
 
@@ -67,7 +67,7 @@ Vue.js project management CLI
 > Project preset.
 
 **-d**, **--default**
-> Use default preset.
+> إستعمل افتراضي مُسبقا.
 
 # DESCRIPTION
 

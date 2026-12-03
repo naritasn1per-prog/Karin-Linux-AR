@@ -16,11 +16,11 @@ Scan Kubernetes clusters for issues
 
 ```popeye --context [context]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```popeye -o json```
 
-**Save report to file**
+**احفظ التقرير إلى ملف**
 
 ```popeye --save --out [dir]```
 
@@ -40,7 +40,7 @@ Scan Kubernetes clusters for issues
 > Output format (json, yaml, html).
 
 **--save**
-> Save report to file.
+> حفظ التقرير إلى ملف.
 
 **-A**, **--all-namespaces**
 > Scan all namespaces.

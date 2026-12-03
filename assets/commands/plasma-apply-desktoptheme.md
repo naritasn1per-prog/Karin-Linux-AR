@@ -29,7 +29,7 @@ Show **help**
 > Name of desktop theme to apply
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

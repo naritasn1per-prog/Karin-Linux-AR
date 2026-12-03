@@ -8,7 +8,7 @@ exports Cloud SQL data to storage
 
 ```gcloud sql export sql [instance] [gs://bucket/file.sql] --database [db_name]```
 
-**Export all databases**
+**تصدير جميع قواعد البيانات**
 
 ```gcloud sql export sql [instance] [gs://bucket/file.sql]```
 

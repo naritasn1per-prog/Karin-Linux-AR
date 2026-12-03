@@ -88,11 +88,11 @@ Fast dependency-free document converter (Pandoc alternative)
 
 **-h**, **--help**
 
-> Print help.
+> يطبع المساعدة.
 
 **--version**
 
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

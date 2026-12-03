@@ -53,7 +53,7 @@ Screenshot and **copy to clipboard**
 > PNG compression level (0-9)
 
 **-c**
-> Include cursor in screenshot
+> تضمين المؤشر في لقطة الشاشة
 
 # DESCRIPTION
 

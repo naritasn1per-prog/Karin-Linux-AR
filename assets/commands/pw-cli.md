@@ -40,24 +40,24 @@ Display **help**
 > Create a new node
 
 **destroy _id_**
-> Destroy an object
+> تدمير كائن
 
 **enum-params _id_ _param_**
-> Enumerate object parameters
+> عدّد معلمات الكائن
 
 **set-param _id_ _param_ _value_**
-> Set object parameter
+> ضبط كائن معلمة
 
 # PARAMETERS
 
 **-m, --monitor**
-> Monitor for object changes
+> مراقب لتغييرات الكائن
 
 **-r, --remote _name_**
 > Connect to remote PipeWire instance
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

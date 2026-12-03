@@ -8,7 +8,7 @@ creates directories on MS-DOS filesystems
 
 ```mmd [a:dirname]```
 
-**Create multiple directories**
+**إنشاء أدلة متعددة**
 
 ```mmd [a:dir1] [a:dir2]```
 
@@ -16,7 +16,7 @@ creates directories on MS-DOS filesystems
 
 ```mmd [a:path/to/dir]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mmd -v [a:dirname]```
 
@@ -30,10 +30,10 @@ _DIRECTORIES_
 > Directories to create on MS-DOS disk.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

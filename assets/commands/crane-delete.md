@@ -23,13 +23,13 @@ remove container images from a registry
 # PARAMETERS
 
 **-v**, **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **--platform** _PLATFORM_
 > Specifies the platform in the form os/arch (e.g., linux/amd64).
 
 **--insecure**
-> Allow image references to be fetched without TLS.
+> يسمح بجلب مراجع الصور دون TLS.
 
 # DESCRIPTION
 

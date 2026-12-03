@@ -20,7 +20,7 @@ generates and validates one-time passwords for two-factor authentication
 
 ```oathtool --totp --base32 [SECRET_KEY] [123456]```
 
-**Generate code with time window**
+**توليد رمز مع نافذة الوقت**
 
 ```oathtool --totp --base32 --now "[2024-01-15 12:00:00 UTC]" [SECRET_KEY]```
 
@@ -28,7 +28,7 @@ generates and validates one-time passwords for two-factor authentication
 
 ```oathtool --totp=sha256 --base32 [SECRET_KEY]```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```oathtool --totp --base32 -v [SECRET_KEY]```
 
@@ -66,7 +66,7 @@ generates and validates one-time passwords for two-factor authentication
 > Window for validation.
 
 **-v**, **--verbose**
-> Show detailed output.
+> أظهر المخرجات التفصيلية.
 
 # DESCRIPTION
 

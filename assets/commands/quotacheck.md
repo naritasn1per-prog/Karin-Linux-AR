@@ -47,7 +47,7 @@ Check **group** quotas
 > Enable debug mode
 
 **-u, --user _user_**
-> Check user quotas only
+> تحقق من حصص المستخدم فقط
 
 **-g, --group _group_**
 > Check group quotas only

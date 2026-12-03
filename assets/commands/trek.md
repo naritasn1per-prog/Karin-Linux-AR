@@ -4,7 +4,7 @@ Star Trek tactical simulation game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```trek```
 

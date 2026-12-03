@@ -29,13 +29,13 @@ performs traditional wordlist-based bruteforce against API endpoints
 > HTTP methods to use.
 
 **-H** _header_
-> Add custom header.
+> أضف ترويسة مخصصة.
 
 **-t** _threads_
 > Number of concurrent threads.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 # DESCRIPTION
 

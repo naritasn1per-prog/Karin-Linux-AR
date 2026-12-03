@@ -47,7 +47,7 @@ List labels in a **group**
 > Delete the named label from the current repository.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

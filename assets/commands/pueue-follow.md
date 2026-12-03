@@ -12,7 +12,7 @@ Stream pueue task output in real-time
 
 ```pueue follow```
 
-**Follow with lines**
+**اتبع مع خطوط**
 
 ```pueue follow --lines [50] [task_id]```
 
@@ -26,7 +26,7 @@ _TASK_ID_
 > Task to follow.
 
 **--lines** _N_
-> Initial lines to show.
+> الخطوط الأولية لإظهار.
 
 # DESCRIPTION
 

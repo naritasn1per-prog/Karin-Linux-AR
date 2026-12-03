@@ -57,13 +57,13 @@ Create new license **template**
 > Interactive language selection via fzf
 
 **-P, -preview-license**
-> View a specific license template
+> عرض قالب ترخيص معين
 
 **-r, -remove-license**
 > Remove licenses from current project
 
 **-sl, -search-license**
-> Find licenses matching a query pattern
+> ابحث عن تراخيص مطابقة لنمط استعلام
 
 **-sL, -search-language**
 > Find languages matching a query pattern
@@ -72,19 +72,19 @@ Create new license **template**
 > Show template variable documentation
 
 **-t, -new-template**
-> Create a new license or language template
+> إنشاء ترخيص جديد أو قالب لغة
 
 **-R, -delete-license**
-> Remove one or more license templates from the system
+> إزالة واحد أو أكثر من قوالب الترخيص من النظام
 
 **-C, -new-config**
-> Generate default configuration file
+> توليد افتراضي تشكيل ملفّ
 
 **-k, -check-conflict**
 > Detect conflicting license files
 
 **-h, -help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

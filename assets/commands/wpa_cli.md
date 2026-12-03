@@ -68,7 +68,7 @@ Show connection **status**
 > Set ping interval in seconds
 
 **status**
-> Show current connection status
+> اعرض حالة الاتصال الحالية
 
 **scan**
 > Initiate a network scan
@@ -83,25 +83,25 @@ Show connection **status**
 > Add a new network (returns network ID)
 
 **set_network ID PARAM VALUE**
-> Set network parameter
+> تعيين معلمة الشبكة
 
 **enable_network ID**
-> Enable a network
+> تمكين شبكة
 
 **disable_network ID**
-> Disable a network
+> عطّل شبكة
 
 **select_network ID**
 > Select and enable a network, disabling others
 
 **save_config**
-> Save current configuration to file
+> احفظ التشكيل الحالي إلى ملف
 
 **reconfigure**
-> Reload configuration file
+> أعد تحميل ملف التكوين
 
 **disconnect**
-> Disconnect from current network
+> افصل من الشبكة الحالية
 
 **reassociate**
 > Force reconnection

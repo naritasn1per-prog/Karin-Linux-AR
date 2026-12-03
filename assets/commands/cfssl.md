@@ -28,7 +28,7 @@ PKI/TLS certificate authority toolkit
 
 ```cfssl bundle -cert [cert.pem]```
 
-**Print default configuration**
+**اطبع التكوين الافتراضي**
 
 ```cfssl print-defaults config```
 
@@ -47,7 +47,7 @@ The companion tool cfssljson extracts certificates and keys from cfssl's JSON ou
 # COMMANDS
 
 **gencert**
-> Generate new key and signed certificate
+> توليد مفتاح جديد وشهادة موقعة
 
 **sign**
 > Sign a certificate signing request
@@ -68,10 +68,10 @@ The companion tool cfssljson extracts certificates and keys from cfssl's JSON ou
 > Get info about remote signer
 
 **print-defaults**
-> Print default configurations
+> اطبع التكوينات الافتراضية
 
 **version**
-> Print version
+> يطبع الإصدار
 
 # PARAMETERS
 
@@ -82,7 +82,7 @@ The companion tool cfssljson extracts certificates and keys from cfssl's JSON ou
 > CA private key file (default: ca_key.pem)
 
 **-config** _file_
-> Path to configuration file
+> المسار إلى ملف التكوين
 
 **-hostname** _names_
 > Comma-separated hostnames for SAN

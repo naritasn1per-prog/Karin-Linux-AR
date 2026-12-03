@@ -4,7 +4,7 @@ development server with live reload
 
 # TLDR
 
-**Start server in current directory**
+**خادم ابدأ في المجلد الحالي**
 
 ```live-server```
 
@@ -16,7 +16,7 @@ development server with live reload
 
 ```live-server --port=[8080]```
 
-**Open specific file**
+**افتح ملفًا محددًا**
 
 ```live-server --open=[index.html]```
 
@@ -24,7 +24,7 @@ development server with live reload
 
 ```live-server --watch=[src/,public/]```
 
-**Disable browser open**
+**عطّل المتصفّح مفتوح**
 
 ```live-server --no-browser```
 
@@ -88,16 +88,16 @@ _DIRECTORY_
 > Delay (ms) before reloading (default: 100).
 
 **-q**, **--quiet**
-> Suppress log output.
+> قمع إخراج سجل.
 
 **-V**, **--verbose**
-> Verbose logging.
+> التسجيل المفصّل.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

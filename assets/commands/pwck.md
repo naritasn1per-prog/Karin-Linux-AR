@@ -16,7 +16,7 @@ Verify password file integrity and consistency
 
 ```pwck -r```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```pwck -q```
 
@@ -30,13 +30,13 @@ _PASSWD_
 > Password file path.
 
 _SHADOW_
-> Shadow file path.
+> مسار ملف الظل.
 
 **-r**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **-q**
-> Quiet output.
+> مخرجات مقتضبة.
 
 **-s**
 > Sort by UID.

@@ -12,7 +12,7 @@ General purpose command-line launcher
 
 ```sunbeam [alias]```
 
-**Run a specific extension command**
+**تشغيل أمر امتداد محدد**
 
 ```sunbeam [alias] [command]```
 
@@ -28,7 +28,7 @@ General purpose command-line launcher
 
 ```sunbeam extension list```
 
-**Upgrade all extensions**
+**ترقية جميع الامتدادات**
 
 ```sunbeam extension upgrade --all```
 
@@ -71,7 +71,7 @@ _alias_ [_command_]
 > Rename an installed extension.
 
 **extension configure** _alias_
-> Set extension preferences.
+> ضبط تفضيلات الامتداد.
 
 **extension create** _name_ [**-l** _language_]
 > Scaffold a new extension.

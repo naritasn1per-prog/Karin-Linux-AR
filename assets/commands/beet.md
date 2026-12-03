@@ -49,13 +49,13 @@ Beets can fix tags, rename files based on metadata, fetch album art, and integra
 > Update the library when files change
 
 **remove** (or **rm**)
-> Remove items from the library
+> إزالة العناصر من المكتبة
 
 **move** (or **mv**)
 > Move or rename files in the library
 
 **write**
-> Write metadata changes to files
+> اكتب تغييرات البيانات الوصفية إلى الملفات
 
 # PARAMETERS
 

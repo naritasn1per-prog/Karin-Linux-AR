@@ -20,7 +20,7 @@ provides Docker-based development environments
 
 ```lando rebuild```
 
-**Run command in container**
+**تشغيل الأمر في الحاوية**
 
 ```lando [npm|composer|php] [command]```
 
@@ -28,7 +28,7 @@ provides Docker-based development environments
 
 ```lando ssh```
 
-**View logs**
+**عرض السجلات**
 
 ```lando logs```
 
@@ -54,13 +54,13 @@ provides Docker-based development environments
 > SSH into service.
 
 **logs** [_SERVICE_]
-> View logs.
+> يعرض السجلات.
 
 **destroy**
 > Remove containers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

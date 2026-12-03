@@ -43,7 +43,7 @@ Apply patches from email messages in mbox format
 # PARAMETERS
 
 _MBOX_
-> Mailbox file with patches.
+> ملف صندوق البريد مع بقع.
 
 **--3way**, **-3**
 > Fall back to 3-way merge if the patch does not apply cleanly.
@@ -88,7 +88,7 @@ _MBOX_
 > Run interactively.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

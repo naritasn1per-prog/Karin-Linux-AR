@@ -4,7 +4,7 @@ Display and change terminal line settings
 
 # TLDR
 
-**Show all settings**
+**أظهر كل الإعدادات**
 
 ```stty -a```
 
@@ -28,7 +28,7 @@ Display and change terminal line settings
 
 ```stty sane```
 
-**Set terminal size**
+**تعيين حجم المحطة الطرفية**
 
 ```stty rows [24] cols [80]```
 
@@ -45,7 +45,7 @@ The tool is essential for configuring serial ports and customizing terminal beha
 # PARAMETERS
 
 **-a**, **--all**
-> Print all settings.
+> اطبع كل الإعدادات.
 
 **-g**, **--save**
 > Print in stty-readable form.

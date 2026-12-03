@@ -16,7 +16,7 @@ Gradle dependency tree viewer
 
 ```gradle :module:dependencies```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```gradle dependencies > deps.txt```
 
@@ -27,10 +27,10 @@ Gradle dependency tree viewer
 # PARAMETERS
 
 **--configuration** _NAME_
-> Specific configuration to show.
+> التكوين المحدد لإظهار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

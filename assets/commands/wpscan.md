@@ -24,7 +24,7 @@ WordPress security vulnerability scanner
 
 ```wpscan --url [https://example.com] -e ap,at,u```
 
-**Password brute force**
+**كلمة المرور القوة الغاشمة**
 
 ```wpscan --url [https://example.com] -U [admin] -P [passwords.txt]```
 
@@ -32,7 +32,7 @@ WordPress security vulnerability scanner
 
 ```wpscan --url [https://example.com] --api-token [TOKEN]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```wpscan --url [https://example.com] -o [output.txt]```
 
@@ -49,7 +49,7 @@ WordPress security vulnerability scanner
 > Enumeration options.
 
 **-U** _USER_
-> Username for brute force.
+> اسم المستخدم للقوة الغاشمة.
 
 **-P** _FILE_
 > Password wordlist.
@@ -58,7 +58,7 @@ WordPress security vulnerability scanner
 > WPScan API token.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-f** _FORMAT_
 > Output format (cli, json, etc.).
@@ -76,7 +76,7 @@ WordPress security vulnerability scanner
 > Don't check if target is WordPress.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # ENUMERATION OPTIONS
 

@@ -55,7 +55,7 @@ The actual command is **aria2c** (the "c" stands for command-line). The tool is 
 > Split download into n parts (default: 5)
 
 **-c**, **--continue**
-> Resume a partially downloaded file
+> استئناف ملف تم تنزيله جزئيًا
 
 **-d** _dir_, **--dir** _dir_
 > Download directory

@@ -29,7 +29,7 @@ Add kernel boot **arguments** to all kernel menu entries
 > Update specified kernel (ALL, DEFAULT, or path)
 
 **--args=**_ARGS_
-> Add kernel arguments
+> إضافة نواة الوسيطات
 
 **--remove-args=**_ARGS_
 > Remove kernel arguments

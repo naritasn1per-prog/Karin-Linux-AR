@@ -16,7 +16,7 @@ Hard-reset a branch to match its remote, cleaning untracked files
 
 ```git sync --soft```
 
-**Sync without a confirmation prompt**
+**مزامنة بدون تأكيد موجه**
 
 ```git sync --force```
 
@@ -33,10 +33,10 @@ _REMOTE_ _BRANCH_
 > Skip `git clean -d -f -x` after resetting, keeping untracked and ignored files.
 
 **-f**, **--force**
-> Skip the confirmation prompt.
+> تخطي تأكيد موجه.
 
 **-h**, **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

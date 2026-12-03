@@ -12,7 +12,7 @@ lossless image compression optimizer
 
 ```ect -9 [image.png]```
 
-**Optimize multiple files**
+**تحسين ملفات متعددة**
 
 ```ect [*.png]```
 
@@ -45,7 +45,7 @@ _FILES_
 > Compression level (1 = fast, 9 = slowest/strongest). Default is **-3**.
 
 **-recurse**
-> Process directories recursively.
+> يعالج المجلدات ومجلداتها الفرعية تكراريًا.
 
 **-keep**
 > Preserve file modification time.
@@ -69,10 +69,10 @@ _FILES_
 > Multithread the deflate stage; optionally pin to _N_ threads.
 
 **--mt-file**[=_N_]
-> Process multiple input files in parallel.
+> معالجة ملفات الإدخال المتعددة بالتوازي.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

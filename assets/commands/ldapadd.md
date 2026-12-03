@@ -16,11 +16,11 @@ adds entries to an LDAP directory
 
 ```ldapadd -Y EXTERNAL -H ldapi:/// -f [file.ldif]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```ldapadd -v -x -D "[binddn]" -W -f [file.ldif]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```ldapadd -n -x -D "[binddn]" -W -f [file.ldif]```
 
@@ -55,7 +55,7 @@ adds entries to an LDAP directory
 > Dry run, show what would be done without modifying entries.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-d** _debuglevel_
 > Set LDAP debugging level.

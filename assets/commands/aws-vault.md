@@ -53,16 +53,16 @@ The tool provides defense-in-depth security for AWS credentials and enables easy
 > List profiles and session status
 
 **remove** _profile_
-> Remove credentials from keychain
+> إزالة بيانات الاعتماد من سلسلة المفاتيح
 
 **rotate** _profile_
-> Rotate access keys
+> تدوير مفاتيح الوصول
 
 **export** _profile_
 > Export credentials as environment variables.
 
 **clear** _profile_
-> Clear temporary credentials from the session store.
+> امسح أوراق الاعتماد المؤقتة من مخزن الجلسات.
 
 **--duration=**_time_
 > Session duration (e.g., 12h, 1h30m).

@@ -39,7 +39,7 @@ _DIRECTORY_
 > Display progress during read.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

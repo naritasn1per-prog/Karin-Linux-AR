@@ -4,11 +4,11 @@ AI-powered terminal assistant from AWS
 
 # TLDR
 
-**Start an interactive chat session**
+**ابدأ جلسة دردشة تفاعلية**
 
 ```q chat```
 
-**Ask a question directly**
+**طرح سؤال مباشرة**
 
 ```q chat "[How do I list EC2 instances?]"```
 
@@ -20,11 +20,11 @@ AI-powered terminal assistant from AWS
 
 ```q chat --no-interactive --trust-all-tools "[create a hello world script]"```
 
-**Resume a previous chat session**
+**استئناف جلسة دردشة سابقة**
 
 ```q chat --resume```
 
-**Use a specific agent**
+**استخدم وكيل معين**
 
 ```q chat --agent [my-agent] "[help with AWS CLI]"```
 
@@ -32,11 +32,11 @@ AI-powered terminal assistant from AWS
 
 ```q doctor```
 
-**Enable or disable autocomplete integrations**
+**تمكين أو تعطيل تكاملات الإكمال التلقائي**
 
 ```q integrations install```
 
-**Check the current version**
+**تحقق من الإصدار الحالي**
 
 ```q version```
 
@@ -59,7 +59,7 @@ AI-powered terminal assistant from AWS
 > Manage shell integrations (autocomplete, inline suggestions)
 
 **version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CHAT OPTIONS
 
@@ -70,18 +70,18 @@ AI-powered terminal assistant from AWS
 > Trust all tools for execution without prompting
 
 **--resume**
-> Resume a previous chat session
+> استئناف جلسة دردشة سابقة
 
 **--agent** _NAME_
 > Use a specific agent configuration
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # IN-SESSION COMMANDS
 
 **/save**
-> Save the current chat session
+> احفظ جلسة الدردشة الحالية
 
 **/load**
 > Recover a previous chat history

@@ -44,10 +44,10 @@ The application integrates with GNOME desktop services and file managers, suppor
 > Open in fullscreen mode.
 
 **-s**, **--slide-show**
-> Open in slideshow mode.
+> افتح في وضع عرض الشرائح.
 
 **-g**, **--disable-gallery**
-> Disable the image gallery panel.
+> عطّل لوحة معرض الصور.
 
 **-n**, **--new-instance**
 > Open in a new instance rather than reusing an existing one.
@@ -56,13 +56,13 @@ The application integrates with GNOME desktop services and file managers, suppor
 > Force all images to be opened in a single window.
 
 **--display=**_DISPLAY_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-?**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # CONFIGURATION
 

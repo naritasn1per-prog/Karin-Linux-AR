@@ -8,7 +8,7 @@ Fast and user-friendly build system
 
 ```meson setup [builddir]```
 
-**Configure with options**
+**اضبط مع خيارات**
 
 ```meson setup [builddir] -D[option=value]```
 
@@ -16,7 +16,7 @@ Fast and user-friendly build system
 
 ```meson compile -C [builddir]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```meson test -C [builddir]```
 
@@ -121,7 +121,7 @@ _COMMAND_
 > Activate a Visual Studio environment before building on Windows.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

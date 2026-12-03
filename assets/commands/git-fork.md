@@ -26,7 +26,7 @@ _URL_
 > Repository URL to fork.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

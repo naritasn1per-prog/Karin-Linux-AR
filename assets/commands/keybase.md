@@ -8,11 +8,11 @@ command-line client for Keybase, providing end-to-end encrypted chat, file
 
 ```keybase login```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```keybase status```
 
-**Search for users**
+**البحث عن المستخدمين**
 
 ```keybase search [username]```
 
@@ -24,7 +24,7 @@ command-line client for Keybase, providing end-to-end encrypted chat, file
 
 ```keybase decrypt -i [file.enc] -o [file]```
 
-**Sign a message**
+**وقع رسالة**
 
 ```keybase sign -m "[message]"```
 
@@ -32,7 +32,7 @@ command-line client for Keybase, providing end-to-end encrypted chat, file
 
 ```keybase verify -i [file.sig]```
 
-**Start a chat**
+**ابدأ دردشة**
 
 ```keybase chat send [username] "[message]"```
 
@@ -46,10 +46,10 @@ command-line client for Keybase, providing end-to-end encrypted chat, file
 > Log in to Keybase.
 
 **signup**
-> Create new account.
+> إنشاء حساب جديد.
 
 **status**
-> Show account status.
+> أظهر حالة الحساب.
 
 **encrypt**
 > Encrypt data for users.

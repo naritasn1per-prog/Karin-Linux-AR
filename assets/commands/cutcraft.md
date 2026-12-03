@@ -86,7 +86,7 @@ Output extension selects the container: **.mp4** is H.264 and AAC, **.webm** is 
 > Where to write. The extension picks the container. For **look**, the contact sheet path (default **look.png**). For **fonts --sheet**, the font image.
 
 **--still** _SECONDS_
-> Write the frame at this time instead of a video.
+> اكتب الإطار في هذا الوقت بدلاً من الفيديو.
 
 **--from** _SECONDS_, **--to** _SECONDS_
 > Render only this part of the composition.

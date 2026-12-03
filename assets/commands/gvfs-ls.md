@@ -12,7 +12,7 @@ lists files and directory contents using GVFS
 
 ```gvfs-ls smb://server/share/```
 
-**Show hidden files**
+**اعرض الملفات المخفية**
 
 ```gvfs-ls -h [directory]```
 
@@ -20,7 +20,7 @@ lists files and directory contents using GVFS
 
 ```gvfs-ls -l [directory]```
 
-**Show specific attributes**
+**أظهر سمات محددة**
 
 ```gvfs-ls -a [standard::name,standard::size] [directory]```
 
@@ -34,7 +34,7 @@ _LOCATION_
 > File or directory path or URI (defaults to the current directory).
 
 **-h**, **--hidden**
-> Show hidden files.
+> يعرض الملفات المخفية.
 
 **-l**, **--long**
 > Long listing format.
@@ -46,10 +46,10 @@ _LOCATION_
 > Don't follow symlinks.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

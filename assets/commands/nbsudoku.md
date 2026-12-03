@@ -33,7 +33,7 @@ terminal sudoku puzzle game
 > Fast (flawed) puzzle generation. Builds the solution from a simple pattern and shuffles it, so it runs in reasonable time but gives lower-quality boards. Automatically enabled for sizes larger than 4, or when the **SUDOKU_FASTGEN** environment variable is set.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

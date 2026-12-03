@@ -4,7 +4,7 @@ PHP build tool based on Apache Ant
 
 # TLDR
 
-**Run default target**
+**تشغيل الهدف الافتراضي**
 
 ```phing```
 
@@ -12,7 +12,7 @@ PHP build tool based on Apache Ant
 
 ```phing [target]```
 
-**Use custom build file**
+**استخدم ملف بناء مخصص**
 
 ```phing -f [build.xml] [target]```
 
@@ -20,11 +20,11 @@ PHP build tool based on Apache Ant
 
 ```phing -l```
 
-**Set a property value**
+**تعيين قيمة خاصية**
 
 ```phing -D[name]=[value] [target]```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```phing -verbose [target]```
 
@@ -67,7 +67,7 @@ _TARGET_
 > Specify a custom logger class.
 
 **-logfile** _FILE_
-> Write output to a log file.
+> اكتب الإخراج إلى ملف سجل.
 
 **-find** _FILE_
 > Search parent directories for the build file.

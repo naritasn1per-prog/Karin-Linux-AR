@@ -8,7 +8,7 @@ builds Nix expressions
 
 ```nix-build```
 
-**Build specific file**
+**بناء ملف محدد**
 
 ```nix-build [path/to/file.nix]```
 
@@ -54,10 +54,10 @@ _PATH_
 > Output symlink name.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

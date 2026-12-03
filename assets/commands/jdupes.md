@@ -20,7 +20,7 @@ fast duplicate file finder and remover
 
 ```jdupes -r -dN [path/to/directory]```
 
-**Show duplicate sizes**
+**اعرض الأحجام المكررة**
 
 ```jdupes -r -S [path/to/directory]```
 
@@ -28,11 +28,11 @@ fast duplicate file finder and remover
 
 ```jdupes -r -L [path/to/directory]```
 
-**Summarize duplicate statistics**
+**تلخيص الإحصاءات المكررة**
 
 ```jdupes -r -m [path/to/directory]```
 
-**Compare across multiple directories**
+**قارن عبر أدلة متعددة**
 
 ```jdupes -r [dir1] [dir2] [dir3]```
 
@@ -58,25 +58,25 @@ fast duplicate file finder and remover
 > Show debug/diagnostic output.
 
 **-S**, **--size**
-> Show size of duplicate files.
+> إظهار حجم الملفات المكررة.
 
 **-m**, **--summarize**
-> Print summary of duplicate statistics.
+> طباعة ملخص للإحصاءات المكررة.
 
 **-L**, **--linkhard**
 > Replace duplicates with hard links.
 
 **-s**, **--symlinks**
-> Follow symbolic links.
+> اتبع الروابط الرمزية.
 
 **-H**, **--hardlinks**
-> Treat hard links as duplicates.
+> تعامل مع الروابط الصلبة كنسخ مكررة.
 
 **-n**, **--noempty**
 > Exclude zero-length files.
 
 **-A**, **--nohidden**
-> Exclude hidden files.
+> استبعاد الملفات المخفية.
 
 **-f**, **--omitfirst**
 > Omit the first file in each duplicate set.
@@ -88,7 +88,7 @@ fast duplicate file finder and remover
 > Use null character as line terminator.
 
 **-q**, **--quiet**
-> Hide progress indicator.
+> إخفاء مؤشر التقدم.
 
 **-T**, **--partial-only**
 > Match based on partial hash only, ignoring the rest.
@@ -97,7 +97,7 @@ fast duplicate file finder and remover
 > Skip byte-by-byte verification (use hashes only).
 
 **-X**, **--xsize** _[+-=]SIZE_
-> Exclude files by size criteria.
+> استبعاد الملفات حسب معايير الحجم.
 
 **-o**, **--order** _by_
 > Order files by: name, time, none.

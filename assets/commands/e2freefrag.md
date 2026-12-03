@@ -30,7 +30,7 @@ Useful for identifying fragmentation patterns that could impact sequential I/O p
 > Report the number of free chunks of the given size (in KB). Must be a power of two and larger than the filesystem block size.
 
 **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 _device_
 > Filesystem device (e.g. **/dev/sda1**) to analyze.

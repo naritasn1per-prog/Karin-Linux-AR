@@ -79,7 +79,7 @@ EC2 commands cover instance lifecycle management, Amazon Machine Images (AMIs), 
 > Add inbound rules to security group
 
 **create-key-pair**
-> Generate a new key pair
+> توليد زوج مفاتيح جديد
 
 **create-vpc**
 > Create a Virtual Private Cloud

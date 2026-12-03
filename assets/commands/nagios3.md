@@ -12,7 +12,7 @@ IT infrastructure monitoring system
 
 ```nagios3 [/etc/nagios3/nagios.cfg]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```nagios3 -d [/etc/nagios3/nagios.cfg]```
 
@@ -49,7 +49,7 @@ IT infrastructure monitoring system
 > Run as a background daemon.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

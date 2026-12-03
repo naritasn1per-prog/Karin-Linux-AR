@@ -12,7 +12,7 @@ web path brute-force scanner for content discovery
 
 ```dirsearch -u [https://example.com] -w [path/to/wordlist.txt]```
 
-**Scan with specific extensions**
+**مسح مع ملحقات محددة**
 
 ```dirsearch -u [https://example.com] -e [php,html,js]```
 
@@ -24,7 +24,7 @@ web path brute-force scanner for content discovery
 
 ```dirsearch -u [https://example.com] -t [50]```
 
-**Output results to a file**
+**نتائج الإخراج إلى ملف**
 
 ```dirsearch -u [https://example.com] -o [results.txt]```
 
@@ -64,13 +64,13 @@ web path brute-force scanner for content discovery
 > Maximum recursion depth.
 
 **-x**, **--exclude-status** _codes_
-> Exclude status codes from results.
+> استبعاد رموز الحالة من النتائج.
 
 **-i**, **--include-status** _codes_
 > Include only these status codes.
 
 **-o**, **--output** _file_
-> Save results to file.
+> حفظ النتائج إلى ملف.
 
 **--format** _type_
 > Output format: plain, simple, json, xml, md, csv, html.
@@ -79,7 +79,7 @@ web path brute-force scanner for content discovery
 > Custom header (can be used multiple times).
 
 **--cookie** _cookie_
-> Set cookies for requests.
+> تعيين الكوكيز للطلبات.
 
 **--user-agent** _ua_
 > Custom User-Agent string.
@@ -91,7 +91,7 @@ web path brute-force scanner for content discovery
 > Follow HTTP redirects.
 
 **--timeout** _seconds_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **--proxy** _url_
 > Use HTTP/SOCKS proxy.

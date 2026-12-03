@@ -86,16 +86,16 @@ The tool handles installation, updates, and removal of BetterDiscord across diff
 > Specify custom Discord app directory.
 
 **-v**, **--verbose**
-> Increase verbosity level.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
 > Decrease verbosity level.
 
 **-V**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

@@ -92,7 +92,7 @@ The desktop binary is **solidcraft** (AppImage, .deb, .rpm, Flatpak, Snap). This
 > Render PNG. **--out** is required. **--width** / **--height** default 1280×800. **--view** is `iso`, `front`, `back`, `top`, `bottom`, `left`, or `right`.
 
 **exec** _command_ [_json-params_]
-> Run one command on an empty design.
+> تشغيل أمر واحد على تصميم فارغ.
 
 **commands**
 > Pretty-print the command registry.
@@ -113,7 +113,7 @@ The desktop binary is **solidcraft** (AppImage, .deb, .rpm, Flatpak, Snap). This
 > Loading timings as JSON lines.
 
 **crashes** **list**|**show**|**replay**|**dir**|**clear**
-> Local crash records.
+> سجلات تحطم محلية.
 
 **licences**, **licenses**
 > SolidCraft's licence and third-party licences.

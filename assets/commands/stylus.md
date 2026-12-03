@@ -12,7 +12,7 @@ Expressive CSS preprocessor compiler
 
 ```stylus [style.styl] -o [style.css]```
 
-**Watch for changes and compile**
+**مشاهدة للتغييرات وتجميع**
 
 ```stylus -w [style.styl] -o [style.css]```
 
@@ -20,7 +20,7 @@ Expressive CSS preprocessor compiler
 
 ```stylus -c [style.styl]```
 
-**Compile all files in directory**
+**تجميع جميع الملفات في الدليل**
 
 ```stylus [src/] -o [dist/]```
 
@@ -39,7 +39,7 @@ Expressive CSS preprocessor compiler
 # PARAMETERS
 
 **-o**, **--out** _dir_
-> Output to specified directory or file.
+> الإخراج إلى دليل أو ملف محدد.
 
 **-w**, **--watch**
 > Watch files for changes and recompile.
@@ -57,7 +57,7 @@ Expressive CSS preprocessor compiler
 > Inline the source map as base64 in the output.
 
 **-l**, **--line-numbers**
-> Add line number comments to output.
+> إضافة تعليقات رقم السطر إلى الإخراج.
 
 **-i**, **--interactive**
 > Start interactive REPL.
@@ -93,10 +93,10 @@ Expressive CSS preprocessor compiler
 > Prefix all CSS class names.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

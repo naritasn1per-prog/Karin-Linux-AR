@@ -12,7 +12,7 @@ manage issue and PR labels
 
 ```gh label list --search "[bug]"```
 
-**Create a label with color and description**
+**إنشاء تسمية مع اللون والوصف**
 
 ```gh label create [name] -c [color] -d "[description]"```
 
@@ -72,7 +72,7 @@ manage issue and PR labels
 > Overwrite existing labels when cloning.
 
 **--search** _query_
-> Filter labels by search query.
+> تصفية التسميات حسب استعلام البحث.
 
 **-L**, **--limit** _int_
 > Maximum number of labels to list (default 30).
@@ -84,7 +84,7 @@ manage issue and PR labels
 > Order: asc, desc (default: asc).
 
 **-w**, **--web**
-> Open the labels page in the web browser.
+> افتح صفحة التسميات في متصفح الويب.
 
 **-R**, **--repo** _owner/repo_
 > Select a different repository.

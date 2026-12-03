@@ -16,7 +16,7 @@ Save container images to tar archives
 
 ```podman save [image:tag] | gzip > [image.tar.gz]```
 
-**Save multiple images**
+**حفظ صور متعددة**
 
 ```podman save -o [images.tar] [image1:tag] [image2:tag]```
 
@@ -27,7 +27,7 @@ Save container images to tar archives
 # PARAMETERS
 
 **-o**, **--output** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 **--compress**
 > Compress layers.
@@ -36,7 +36,7 @@ Save container images to tar archives
 > Output format (oci-archive, docker-archive).
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

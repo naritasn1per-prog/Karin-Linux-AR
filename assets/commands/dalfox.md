@@ -47,25 +47,25 @@ _TARGET_
 > Blind XSS callback URL.
 
 **-o**, **--output** _FILE_
-> Output file path.
+> مسار ملف المخرجات.
 
 **--format** _FORMAT_
 > Output format: plain, json, xml.
 
 **--cookie** _STRING_
-> Set cookies for requests.
+> تعيين الكوكيز للطلبات.
 
 **-H**, **--header** _STRING_
-> Add custom header.
+> أضف ترويسة مخصصة.
 
 **--proxy** _URL_
 > HTTP proxy to use.
 
 **-w**, **--worker** _N_
-> Number of concurrent workers.
+> عدد العمال المتزامنين.
 
 **--silence**
-> Suppress all output except results.
+> قمع جميع الإخراج باستثناء النتائج.
 
 **--mining-dict**
 > Enable dictionary-based parameter mining.
@@ -86,7 +86,7 @@ _TARGET_
 > PoC output format (plain, curl, httpie, http-request).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

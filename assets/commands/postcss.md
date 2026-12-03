@@ -8,11 +8,11 @@ Transform CSS with JavaScript plugins
 
 ```postcss [input.css] -o [output.css]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```postcss [input.css] -o [output.css] -c [postcss.config.js]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```postcss [input.css] -o [output.css] --watch```
 
@@ -28,7 +28,7 @@ Transform CSS with JavaScript plugins
 
 ```postcss [style.css] --replace```
 
-**With source maps**
+**مع خرائط المصدر**
 
 ```postcss [input.css] -o [output.css] --map```
 
@@ -39,13 +39,13 @@ Transform CSS with JavaScript plugins
 # PARAMETERS
 
 **-o**, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-d**, **--dir** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-c**, **--config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-u**, **--use** _PLUGINS_
 > Plugins to use.
@@ -57,13 +57,13 @@ Transform CSS with JavaScript plugins
 > Generate source maps.
 
 **--replace**
-> Replace input files.
+> استبدل ملفات الإدخال.
 
 **--no-map**
 > Disable source maps.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

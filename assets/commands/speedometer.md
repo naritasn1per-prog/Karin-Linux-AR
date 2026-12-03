@@ -53,7 +53,7 @@ Set **refresh interval**
 > Use blocky display instead of smooth characters
 
 **-l**
-> Use linear scale instead of logarithmic
+> استخدم المقياس الخطي بدلاً من اللوغاريتمي
 
 **-s**
 > Show speeds in bits/second instead of bytes/second
@@ -71,7 +71,7 @@ Set **refresh interval**
 > Plain text display mode
 
 **-x**
-> Exit when file reaches expected size
+> الخروج عندما يصل الملف إلى الحجم المتوقع
 
 **-z**
 > Report zero for non-existent files

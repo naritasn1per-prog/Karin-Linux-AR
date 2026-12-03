@@ -26,10 +26,10 @@ Connect to hosts on **specific ports**
 > Open hosts associated with named alias from configuration
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-V, --version**
-> Output version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # KEYBOARD SHORTCUTS
 
@@ -40,7 +40,7 @@ Connect to hosts on **specific ports**
 > Toggle terminal maximization
 
 **Ctrl + Shift + n**
-> Open dialog to add new hosts
+> افتح حوارًا لإضافة مضيفين جدد
 
 # CONFIGURATION
 

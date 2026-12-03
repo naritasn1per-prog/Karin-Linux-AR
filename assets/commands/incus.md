@@ -8,7 +8,7 @@ system container and virtual machine manager
 
 ```incus admin init```
 
-**Launch a container**
+**إطلاق حاوية**
 
 ```incus launch images:ubuntu/22.04 [container-name]```
 
@@ -54,7 +54,7 @@ system container and virtual machine manager
 > Initialize Incus.
 
 **launch** _image_ _name_
-> Create and start instance.
+> إنشاء وبدء مثيل.
 
 **start** _name_
 > Start instance.
@@ -69,7 +69,7 @@ system container and virtual machine manager
 > Run command in instance.
 
 **shell** _name_
-> Open an interactive shell in an instance.
+> افتح صدفة تفاعلية في مثيل.
 
 **info** _name_
 > Show detailed instance configuration and state.

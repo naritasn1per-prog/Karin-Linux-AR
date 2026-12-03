@@ -43,7 +43,7 @@ Switch the active **OpenGL implementation**
 > Set the path to the Xorg configuration file
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

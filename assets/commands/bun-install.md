@@ -4,7 +4,7 @@ Install project dependencies
 
 # TLDR
 
-**Install all dependencies**
+**تثبيت جميع التبعيات**
 
 ```bun install```
 
@@ -28,7 +28,7 @@ Install project dependencies
 
 ```bun install --ignore-scripts```
 
-**Install for production only**
+**تثبيت للإنتاج فقط**
 
 ```bun install --production```
 
@@ -67,7 +67,7 @@ The package manager uses a global cache to avoid re-downloading packages and emp
 > Force re-download of all packages
 
 **--global**
-> Install package globally
+> تثبيت حزمة على الصعيد العالمي
 
 # LOCKFILE
 

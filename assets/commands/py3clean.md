@@ -12,11 +12,11 @@ Remove Python 3 compiled bytecode files
 
 ```sudo py3clean -p [package]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```py3clean -n [directory]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```py3clean -v [directory]```
 
@@ -30,13 +30,13 @@ Remove Python 3 compiled bytecode files
 > Clean specific Debian package.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-n**, **--dry-run**
 > Show what would be deleted.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 # DESCRIPTION
 

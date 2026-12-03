@@ -24,11 +24,11 @@ Firefox WebExtension development tool
 
 ```web-ext sign --api-key=[key] --api-secret=[secret]```
 
-**Run from specific directory**
+**تشغيل من دليل محدد**
 
 ```web-ext run -s [extension/]```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```web-ext run -v```
 
@@ -39,7 +39,7 @@ Firefox WebExtension development tool
 # PARAMETERS
 
 **run**
-> Run in browser.
+> تشغيل في المتصفح.
 
 **build**
 > Package extension.
@@ -57,7 +57,7 @@ Firefox WebExtension development tool
 > Firefox binary.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--api-key** _KEY_
 > AMO API key.

@@ -8,7 +8,7 @@ GStreamer multimedia device detection tool
 
 ```gst-device-monitor-1.0```
 
-**Monitor for device changes**
+**مراقب لتغييرات الجهاز**
 
 ```gst-device-monitor-1.0 --follow```
 
@@ -44,7 +44,7 @@ GStreamer multimedia device detection tool
 > Show help synopsis.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

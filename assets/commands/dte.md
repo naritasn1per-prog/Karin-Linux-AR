@@ -33,13 +33,13 @@ Small configurable terminal text editor
 > Open in read-only mode
 
 **-c, --config** _FILE_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-V, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -53,13 +53,13 @@ The editor is written in C with minimal dependencies, making it suitable for res
 > Save file
 
 **Ctrl+Q**
-> Quit
+> إنهاء التنفيذ
 
 **Ctrl+F**
 > Search
 
 **Ctrl+G**
-> Go to line
+> إذهب إلى السطر
 
 **Ctrl+W**
 > Close buffer

@@ -8,7 +8,7 @@ Display color histogram of PPM images
 
 ```ppmhist [input.ppm]```
 
-**Show as map file**
+**اعرض كملف خريطة**
 
 ```ppmhist -map [input.ppm]```
 

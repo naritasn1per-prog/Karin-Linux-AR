@@ -24,7 +24,7 @@ Manage Talos Linux Kubernetes nodes
 
 ```talosctl --nodes [192.168.1.10] services```
 
-**View logs**
+**عرض السجلات**
 
 ```talosctl --nodes [192.168.1.10] logs [kubelet]```
 
@@ -48,7 +48,7 @@ Manage Talos Linux Kubernetes nodes
 > Single node.
 
 **--talosconfig** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 # COMMANDS
 

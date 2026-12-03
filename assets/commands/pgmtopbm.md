@@ -12,7 +12,7 @@ converts PGM grayscale images to PBM bitmap
 
 ```pgmtopbm -fs [input.pgm] > [output.pbm]```
 
-**Convert with simple threshold**
+**تحويل مع عتبة بسيطة**
 
 ```pgmtopbm -threshold -value [0.5] [input.pgm] > [output.pbm]```
 

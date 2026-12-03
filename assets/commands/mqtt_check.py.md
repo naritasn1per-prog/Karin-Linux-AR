@@ -8,11 +8,11 @@ nagios plugin for MQTT monitoring
 
 ```mqtt_check.py -H [broker.example.com]```
 
-**Check with authentication**
+**تحقق مع المصادقة**
 
 ```mqtt_check.py -H [host] -u [user] -p [password]```
 
-**Check specific port**
+**تحقق من منفذ معين**
 
 ```mqtt_check.py -H [host] -P [1883]```
 
@@ -20,7 +20,7 @@ nagios plugin for MQTT monitoring
 
 ```mqtt_check.py -H [host] --ssl```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```mqtt_check.py -H [host] -t [10]```
 
@@ -37,19 +37,19 @@ nagios plugin for MQTT monitoring
 > MQTT broker port.
 
 **-u** _USER_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p** _PASSWORD_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **--ssl**
 > Use SSL/TLS connection.
 
 **-t** _SECONDS_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

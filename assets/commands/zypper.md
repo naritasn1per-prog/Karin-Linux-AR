@@ -41,13 +41,13 @@ SUSE and openSUSE package manager
 > Install packages
 
 **rm, remove _package_**
-> Remove packages
+> يزيل الحزم
 
 **up, update**
-> Update installed packages
+> تحديث الحزم المثبتة
 
 **se, search _pattern_**
-> Search for packages
+> يبحث عن الحزم
 
 **lr, repos**
 > List all configured repositories

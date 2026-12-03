@@ -4,7 +4,7 @@ Start a debugging session for PlatformIO embedded projects
 
 # TLDR
 
-**Start debugging session**
+**ابدأ جلسة تصحيح الأخطاء**
 
 ```pio debug```
 

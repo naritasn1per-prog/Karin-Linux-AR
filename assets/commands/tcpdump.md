@@ -8,7 +8,7 @@ Capture and analyze network packets
 
 ```tcpdump```
 
-**Capture on specific interface**
+**التقاط على واجهة محددة**
 
 ```tcpdump -i [eth0]```
 

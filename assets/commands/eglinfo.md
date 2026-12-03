@@ -36,7 +36,7 @@ Useful for debugging graphics issues and verifying GPU driver configuration.
 > Brief output, showing only essential information.
 
 **-s**
-> Print one extension per line.
+> طباعة امتداد واحد لكل سطر.
 
 **-v**
 > Print configuration details in verbose form.
@@ -51,7 +51,7 @@ Useful for debugging graphics issues and verifying GPU driver configuration.
 > Display information for a specific platform (x11, wayland, gbm, surfaceless, android).
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

@@ -34,13 +34,13 @@ captures screenshots from X11 displays
 > Capture specific window by ID or name (use "root" for entire screen).
 
 **-pause** _seconds_
-> Delay in seconds before capture.
+> تأخير في ثوان قبل القبض.
 
 **-crop** _geometry_
 > Crop the captured image to specified size and offset.
 
 **-frame**
-> Include window manager frame in capture.
+> تضمين إطار مدير النافذة في الالتقاط.
 
 **-screen**
 > Capture the entire screen instead of a single window.
@@ -61,7 +61,7 @@ captures screenshots from X11 displays
 > Operate silently without audio notification.
 
 **-resize** _geometry_
-> Resize the captured image.
+> تغيير حجم الصورة الملتقطة.
 
 # DESCRIPTION
 

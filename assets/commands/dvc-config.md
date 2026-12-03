@@ -12,7 +12,7 @@ manage DVC configuration settings
 
 ```dvc config [core.remote]```
 
-**Set a global configuration value**
+**حدّد قيمة تكوين عالمية**
 
 ```dvc config --global [core.autostage] true```
 
@@ -41,10 +41,10 @@ _VALUE_
 > Configuration value.
 
 **--global**
-> Use global configuration.
+> استخدم التهيئة العالمية.
 
 **--system**
-> Use system configuration.
+> استخدم تهيئة النظام.
 
 **--local**
 > Use project-level configuration (.dvc/config.local, Git-ignored).
@@ -53,13 +53,13 @@ _VALUE_
 > Use project-level configuration (.dvc/config, tracked by Git).
 
 **--list**, **-l**
-> List all configuration entries.
+> قائمة كلّ تشكيل إدخالات.
 
 **--unset**
-> Remove a configuration entry.
+> أزل إدخال التكوين.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

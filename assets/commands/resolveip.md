@@ -26,10 +26,10 @@ Resolve with **less output**
 > Silent mode; print only IP addresses or hostnames
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-v**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

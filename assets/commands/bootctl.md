@@ -80,7 +80,7 @@ Set **default boot entry**
 > Set one-time boot entry
 
 **set-timeout SECS**
-> Set boot menu timeout
+> ضبط مهلة قائمة الإقلاع
 
 **set-timeout-oneshot SECS**
 > Set one-time boot menu timeout
@@ -103,7 +103,7 @@ Set **default boot entry**
 > Do not touch EFI variables
 
 **--graceful**
-> Ignore errors for operations
+> تجاهل الأخطاء للعمليات
 
 **--make-entry-directory**
 > Create entry directory during install

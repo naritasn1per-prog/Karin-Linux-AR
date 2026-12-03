@@ -34,7 +34,7 @@ Prepare a **specific mountpoint** for use with fscrypt
 > Initialize fscrypt on a filesystem or mountpoint
 
 **encrypt**
-> Enable encryption on a directory
+> تمكين التشفير على دليل
 
 **unlock**
 > Unlock an encrypted directory using the protector

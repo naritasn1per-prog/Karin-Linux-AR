@@ -33,7 +33,7 @@ Simple graph editor and viewer for Graphviz
 > Enable verbose mode for additional output.
 
 **-?**, **-h**, **--help**
-> Display usage information and exit.
+> يعرض معلومات الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

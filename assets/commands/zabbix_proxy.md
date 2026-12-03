@@ -8,7 +8,7 @@ Distributed Zabbix monitoring data proxy
 
 ```sudo systemctl start zabbix-proxy```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```zabbix_proxy -f```
 
@@ -20,7 +20,7 @@ Distributed Zabbix monitoring data proxy
 
 ```zabbix_proxy -R diaginfo```
 
-**Reload configuration cache**
+**أعد تحميل ذاكرة التخزين المؤقت للتكوين**
 
 ```zabbix_proxy -R config_cache_reload```
 
@@ -35,19 +35,19 @@ Distributed Zabbix monitoring data proxy
 # PARAMETERS
 
 **-c**, **--config** _file_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-f**, **--foreground**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-R**, **--runtime-control** _option_
 > Runtime control command.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # RUNTIME CONTROL
 

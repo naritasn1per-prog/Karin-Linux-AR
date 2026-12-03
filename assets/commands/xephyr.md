@@ -24,11 +24,11 @@ Nested X server in a window
 
 ```Xephyr -resizeable :1```
 
-**Allow any client and do not reset when the last one exits**
+**السماح لأي عميل وعدم إعادة تعيين عند خروج آخر واحد**
 
 ```Xephyr -ac -noreset -screen [1280x720] :1```
 
-**Run an application inside it**
+**تشغيل تطبيق داخله**
 
 ```DISPLAY=:1 [xterm]```
 
@@ -42,7 +42,7 @@ Nested X server in a window
 > Screen size.
 
 **-fullscreen**
-> Full screen mode.
+> وضع ملء الشاشة.
 
 **-output** _name_
 > Full screen restricted to the given output's geometry.

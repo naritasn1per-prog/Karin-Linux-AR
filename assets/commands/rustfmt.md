@@ -16,7 +16,7 @@ Format Rust source code automatically
 
 ```rustfmt --check [main.rs]```
 
-**Format with backup**
+**تنسيق مع النسخ الاحتياطي**
 
 ```rustfmt --backup [main.rs]```
 
@@ -32,7 +32,7 @@ Format Rust source code automatically
 
 ```rustfmt --emit diff [main.rs]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```rustfmt --config-path [rustfmt.toml] [main.rs]```
 
@@ -54,7 +54,7 @@ When used with Cargo (`cargo fmt`), it formats all files in the project automati
 > Check if formatting is correct, don't modify.
 
 **--backup**
-> Create backup of original files.
+> إنشاء نسخة احتياطية من الملفات الأصلية.
 
 **--edition** _year_
 > Rust edition (2015, 2018, 2021, 2024).
@@ -66,7 +66,7 @@ When used with Cargo (`cargo fmt`), it formats all files in the project automati
 > Set configuration option.
 
 **--config-path** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--print-config** _type_
 > Print configuration (default, current, minimal).

@@ -8,11 +8,11 @@ command-line Ethereum test blockchain
 
 ```ganache-cli```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```ganache-cli -p [8545]```
 
-**Start with specific accounts**
+**ابدأ بحسابات محددة**
 
 ```ganache-cli -a [10]```
 
@@ -39,10 +39,10 @@ command-line Ethereum test blockchain
 # PARAMETERS
 
 **-p**, **--port** _port_
-> Port number.
+> رقم المنفذ.
 
 **-a**, **--accounts** _num_
-> Number of accounts.
+> عدد الحسابات.
 
 **-m**, **--mnemonic** _phrase_
 > HD wallet mnemonic.
@@ -57,7 +57,7 @@ command-line Ethereum test blockchain
 > Block gas limit.
 
 **-e**, **--defaultBalanceEther** _amount_
-> Default account balance.
+> رصيد الحساب الافتراضي.
 
 **-i**, **--networkId** _id_
 > Network ID.

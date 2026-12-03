@@ -12,7 +12,7 @@ Static analysis tool for C/C++
 
 ```cppcheck [src/]```
 
-**Enable all checks**
+**مكّن كلّ الشيكات**
 
 ```cppcheck --enable=all [file.cpp]```
 
@@ -32,7 +32,7 @@ Static analysis tool for C/C++
 
 ```cppcheck --suppress=uninitvar [file.cpp]```
 
-**Use multiple cores**
+**استخدام النوى متعددة**
 
 ```cppcheck -j [4] [src/]```
 
@@ -75,7 +75,7 @@ Unlike compiler warnings, cppcheck performs deeper analysis including flow-sensi
 > Define preprocessor symbol
 
 **--force**
-> Check all configurations
+> تحقق من كل التكوينات
 
 **--inconclusive**
 > Report uncertain results

@@ -8,15 +8,15 @@ LaTeX package for including external PDF documents
 
 ```\includepdf{[document.pdf]}```
 
-**Include specific pages**
+**تضمين صفحات محددة**
 
 ```\includepdf[pages={1,3,5}]{[document.pdf]}```
 
-**Multiple pages per sheet**
+**صفحات متعددة لكل ورقة**
 
 ```\includepdf[nup=2x2]{[document.pdf]}```
 
-**Include all pages**
+**تضمين جميع الصفحات**
 
 ```\includepdf[pages=-]{[document.pdf]}```
 
@@ -35,10 +35,10 @@ LaTeX package for including external PDF documents
 > Pages per sheet layout (2x2, 3x2).
 
 **landscape**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **frame**
-> Draw frames around pages.
+> رسم إطارات حول الصفحات.
 
 **scale**
 > Scale factor.

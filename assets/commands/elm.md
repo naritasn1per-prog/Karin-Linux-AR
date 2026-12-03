@@ -24,7 +24,7 @@ Functional frontend language compiler and toolchain
 
 ```elm repl```
 
-**Install package**
+**تثبيت حزمة**
 
 ```elm install [elm/http]```
 
@@ -44,16 +44,16 @@ _COMMAND_
 > Compile Elm source file.
 
 **--output** _FILE_
-> Output file path.
+> مسار ملف المخرجات.
 
 **--optimize**
 > Enable optimizations.
 
 **reactor**
-> Start development server.
+> يشغّل خادم التطوير.
 
 **repl**
-> Start interactive shell.
+> ابدأ قذيفة التفاعلية.
 
 **install** _PACKAGE_
 > Install Elm package.

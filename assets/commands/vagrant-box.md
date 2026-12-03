@@ -43,10 +43,10 @@ Manage Vagrant base box images
 > Update boxes.
 
 **prune**
-> Remove old box versions.
+> إزالة إصدارات الصندوق القديم.
 
 **outdated**
-> Check for updates.
+> تحقق من التحديثات.
 
 **--provider** _name_
 > Specify provider.

@@ -4,7 +4,7 @@ Steel Bank Common Lisp compiler and runtime
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```sbcl```
 
@@ -24,7 +24,7 @@ Steel Bank Common Lisp compiler and runtime
 
 ```sbcl --eval "(load \"app.lisp\")" --eval "(sb-ext:save-lisp-and-die \"app\" :executable t)"```
 
-**Run with specific core**
+**تشغيل مع جوهر محددة**
 
 ```sbcl --core [custom.core]```
 
@@ -67,7 +67,7 @@ Steel Bank Common Lisp compiler and runtime
 > Disable REPL printing.
 
 **--non-interactive**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 **--userinit** _FILE_
 > User init file (default: ~/.sbclrc).

@@ -15,7 +15,7 @@ graphical configuration tool for GDM
 # PARAMETERS
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,15 +12,15 @@ extracts files from MIME-encoded messages
 
 ```cat [email.eml] | munpack```
 
-**Extract to specific directory**
+**مقتطف إلى دليل محدد**
 
 ```munpack -C [output_dir] [message.mime]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```munpack -q [message.mime]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```munpack -f [message.mime]```
 
@@ -34,13 +34,13 @@ extracts files from MIME-encoded messages
 > Force overwrite existing files.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-t**
 > Text mode (convert newlines).
 
 **-C** _dir_
-> Extract to directory.
+> استخراج إلى الدليل.
 
 # DESCRIPTION
 

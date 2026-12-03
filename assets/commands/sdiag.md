@@ -55,10 +55,10 @@ Display Slurm controller diagnostic information
 > Output information as YAML.
 
 **-V**, **--version**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 **--usage**
-> Print list of options and exit.
+> طباعة قائمة من الخيارات والخروج.
 
 # DESCRIPTION
 

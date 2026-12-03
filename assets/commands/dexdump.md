@@ -20,7 +20,7 @@ Android DEX file analysis and disassembly tool
 
 ```dexdump -e -d [classes.dex]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```dexdump [classes.dex] -o [output.txt]```
 
@@ -34,7 +34,7 @@ Android DEX file analysis and disassembly tool
 > Disassemble code sections.
 
 **-f**
-> Display summary information from file header.
+> عرض معلومات الملخص من رأس الملف.
 
 **-h**
 > Display file header details.

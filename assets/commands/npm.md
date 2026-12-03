@@ -8,7 +8,7 @@ node Package Manager
 
 ```npm install```
 
-**Install package**
+**تثبيت حزمة**
 
 ```npm install [package]```
 
@@ -20,7 +20,7 @@ node Package Manager
 
 ```npm install -D [package]```
 
-**Run script**
+**تشغيل سكربت**
 
 ```npm run [script-name]```
 
@@ -28,7 +28,7 @@ node Package Manager
 
 ```npm start```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```npm test```
 
@@ -44,7 +44,7 @@ node Package Manager
 
 ```npm ci```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```npm ls```
 
@@ -56,11 +56,11 @@ node Package Manager
 
 ```npm audit```
 
-**Uninstall a package**
+**إلغاء تثبيت حزمة**
 
 ```npm uninstall [package]```
 
-**Publish a package**
+**انشر حزمة**
 
 ```npm publish```
 
@@ -74,16 +74,16 @@ _COMMAND_
 > npm command.
 
 **install**
-> Install packages.
+> يثبّت الحزم.
 
 **uninstall**
-> Remove packages.
+> يزيل الحزم.
 
 **run** _SCRIPT_
 > Run package script.
 
 **update**
-> Update packages.
+> يحدّث الحزم.
 
 **init**
 > Create package.json.
@@ -95,13 +95,13 @@ _COMMAND_
 > Run security vulnerability audit.
 
 **ls**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **outdated**
 > Check for outdated packages.
 
 **publish**
-> Publish package to registry.
+> انشر الحزمة إلى التسجيل.
 
 **-g**
 > Global installation.
@@ -110,7 +110,7 @@ _COMMAND_
 > Save as development dependency.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

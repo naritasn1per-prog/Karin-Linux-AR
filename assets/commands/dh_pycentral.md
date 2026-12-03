@@ -23,7 +23,7 @@ obsolete debhelper for python-central registration
 # PARAMETERS
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-p** _PACKAGE_, **--package** _PACKAGE_
 > Process specified package only.

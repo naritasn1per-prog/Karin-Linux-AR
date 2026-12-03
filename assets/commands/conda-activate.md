@@ -4,7 +4,7 @@ activate a conda environment
 
 # TLDR
 
-**Activate an environment**
+**تفعيل بيئة**
 
 ```conda activate [env_name]```
 

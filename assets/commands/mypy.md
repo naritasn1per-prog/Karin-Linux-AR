@@ -20,7 +20,7 @@ static type checker for Python
 
 ```mypy --ignore-missing-imports [script.py]```
 
-**Show error codes**
+**اعرض رموز الخطأ**
 
 ```mypy --show-error-codes [script.py]```
 
@@ -72,7 +72,7 @@ _FILES_
 > Use specific mypy configuration file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

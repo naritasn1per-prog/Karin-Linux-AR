@@ -12,11 +12,11 @@ checks MATLAB code for issues
 
 ```mh_lint [src/]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```mh_lint [file.m] > [report.txt]```
 
-**Enable all checks**
+**مكّن كلّ الشيكات**
 
 ```mh_lint --all [file.m]```
 
@@ -34,7 +34,7 @@ _FILES_
 > MATLAB files to check.
 
 **--all**
-> Enable all checks.
+> تمكين جميع الشيكات.
 
 **--list**
 > List available checks.
@@ -43,7 +43,7 @@ _FILES_
 > Auto-fix issues.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

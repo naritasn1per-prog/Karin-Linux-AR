@@ -37,10 +37,10 @@ creates a TCP proxy that forwards connections from a local port to
 > Connect to network device instead of USB
 
 **-d**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-s** _SOURCE_
 > Source address to bind to

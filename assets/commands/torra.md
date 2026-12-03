@@ -8,7 +8,7 @@ Search and download torrents from your terminal
 
 ```torrra```
 
-**Search for torrents**
+**البحث عن السيول**
 
 ```torrra search "[arch linux iso]"```
 
@@ -20,7 +20,7 @@ Search and download torrents from your terminal
 
 ```torrra download "[path/to/file.torrent]" --save-path [path/to/directory]```
 
-**Open the downloads view**
+**افتح طريقة عرض التنزيلات**
 
 ```torrra downloads```
 
@@ -61,10 +61,10 @@ Search and download torrents from your terminal
 > Disable the search cache.
 
 **--version**
-> Show the version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Show the help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ creates a service for a resource
 
 ```kubectl expose deployment [name] --port=[80]```
 
-**Expose with type**
+**فضح مع نوع**
 
 ```kubectl expose deployment [name] --port=[80] --type=[LoadBalancer]```
 
@@ -16,7 +16,7 @@ creates a service for a resource
 
 ```kubectl expose pod [pod-name] --port=[8080] --target-port=[80]```
 
-**Expose with name**
+**فضح مع الاسم**
 
 ```kubectl expose deployment [name] --port=[80] --name=[service-name]```
 
@@ -49,7 +49,7 @@ _NAME_
 > Service name.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

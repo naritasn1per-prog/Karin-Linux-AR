@@ -61,7 +61,7 @@ uploads PHP code coverage reports to Coveralls
 > Show logs.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

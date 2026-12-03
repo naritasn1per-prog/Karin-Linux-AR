@@ -12,7 +12,7 @@ detect character encoding of text files
 
 ```chardet [file1.txt] [file2.txt] [file3.txt]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [file.txt] | chardet```
 
@@ -37,13 +37,13 @@ chardet is part of the Python chardet package and is commonly used in text proce
 # PARAMETERS
 
 **file**
-> One or more files to analyze.
+> ملف واحد أو أكثر لتحليلها.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

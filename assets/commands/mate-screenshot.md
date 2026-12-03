@@ -58,7 +58,7 @@ Capture a region **straight to the clipboard**
 > Capture only the active window
 
 **--area, -a**
-> Select a region to capture
+> اختر منطقة لالتقاط
 
 **--interactive, -i**
 > Open a dialog for capture options before taking screenshot
@@ -76,7 +76,7 @@ Capture a region **straight to the clipboard**
 > Include window border in capture (default)
 
 **--clipboard, -c**
-> Copy screenshot to clipboard instead of saving
+> انسخ لقطة الشاشة إلى الحافظة بدلاً من الحفظ
 
 # DESCRIPTION
 

@@ -33,10 +33,10 @@ Display **help**
 > Display recommended readings about Pi computation
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

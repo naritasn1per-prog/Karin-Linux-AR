@@ -4,7 +4,7 @@ Side-by-side file comparison and merge
 
 # TLDR
 
-**Compare files side by side**
+**قارن الملفات جنبا إلى جنب**
 
 ```sdiff [file1] [file2]```
 
@@ -52,7 +52,7 @@ Side-by-side file comparison and merge
 > Don't show identical lines.
 
 **-l**, **--left-column**
-> Show only left column for common lines.
+> اعرض العمود الأيسر فقط للخطوط المشتركة.
 
 **-b**, **--ignore-space-change**
 > Ignore changes in whitespace amount.
@@ -67,13 +67,13 @@ Side-by-side file comparison and merge
 > Ignore all whitespace.
 
 **-t**, **--expand-tabs**
-> Expand tabs to spaces.
+> وسّع الألسنة إلى فراغات.
 
 **--strip-trailing-cr**
 > Strip trailing carriage returns.
 
 **-a**, **--text**
-> Treat all files as text.
+> تعامل مع جميع الملفات كنص.
 
 **-d**, **--minimal**
 > Find minimal set of changes.

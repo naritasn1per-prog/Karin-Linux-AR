@@ -4,11 +4,11 @@ Azure Functions development CLI
 
 # TLDR
 
-**Create new function**
+**إنشاء جديد الدالة**
 
 ```func new```
 
-**Start local server**
+**بدء خادم محلي**
 
 ```func start```
 
@@ -34,7 +34,7 @@ _COMMAND_
 > Operation: new, start, deploy, init, etc.
 
 **new**
-> Create new function.
+> إنشاء جديد الدالة.
 
 **start**
 > Start local Functions host.
@@ -46,10 +46,10 @@ _COMMAND_
 > Deploy to Azure.
 
 **templates list**
-> Show available templates.
+> اعرض القوالب المتاحة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

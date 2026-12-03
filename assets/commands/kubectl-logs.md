@@ -24,7 +24,7 @@ prints container logs from a pod
 
 ```kubectl logs [pod-name] --tail=[100]```
 
-**View logs from last hour**
+**عرض سجلات من آخر ساعة**
 
 ```kubectl logs [pod-name] --since=[1h]```
 
@@ -44,7 +44,7 @@ prints container logs from a pod
 > Print previous container logs.
 
 **--tail** _lines_
-> Number of lines from end.
+> عدد الأسطر من النهاية.
 
 **--since** _duration_
 > Show logs newer than duration.

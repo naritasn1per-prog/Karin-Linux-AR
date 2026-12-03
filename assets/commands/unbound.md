@@ -24,7 +24,7 @@ Validating recursive caching DNS resolver
 
 ```unbound-checkconf [path/to/unbound.conf]```
 
-**Show version**
+**عرض الإصدار**
 
 ```unbound -V```
 
@@ -47,10 +47,10 @@ Validating recursive caching DNS resolver
 > Increase verbosity level. Can be specified multiple times for more output.
 
 **-V**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

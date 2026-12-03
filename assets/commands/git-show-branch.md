@@ -8,7 +8,7 @@ Show branches and their commits with relationship indicators
 
 ```git show-branch```
 
-**Show specific branches**
+**اعرض فروع محددة**
 
 ```git show-branch [branch1] [branch2]```
 
@@ -20,7 +20,7 @@ Show branches and their commits with relationship indicators
 
 ```git show-branch --more=[10]```
 
-**Show with color**
+**اعرض مع اللون**
 
 ```git show-branch --color```
 
@@ -34,7 +34,7 @@ Show branches and their commits with relationship indicators
 > Show all refs.
 
 **-r**, **--remotes**
-> Show remote branches.
+> اعرض الفروع البعيدة.
 
 **--more** _n_
 > Show more commits.

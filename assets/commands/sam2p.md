@@ -24,7 +24,7 @@ Convert raster images to EPS or PDF
 
 ```sam2p -e:scale [input.png] [output.pdf]```
 
-**Set page margins**
+**اضبط هوامش الصفحات**
 
 ```sam2p -m:1cm [input.png] [output.pdf]```
 

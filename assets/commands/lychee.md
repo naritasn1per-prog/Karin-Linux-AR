@@ -4,11 +4,11 @@ fast link checker
 
 # TLDR
 
-**Check links in file**
+**تحقق من الروابط في الملف**
 
 ```lychee [README.md]```
 
-**Check entire directory**
+**تحقق من الدليل بأكمله**
 
 ```lychee [docs/]```
 
@@ -44,13 +44,13 @@ _INPUTS_
 > Output format (plain, json, markdown).
 
 **--offline**
-> Skip network checks.
+> تخطي الشيكات الشبكة.
 
 **--cache**
-> Use cache for results.
+> استخدم ذاكرة التخزين المؤقت للنتائج.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

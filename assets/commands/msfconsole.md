@@ -36,7 +36,7 @@ Load an **additional module path**
 
 ```msfconsole -m [path/to/modules]```
 
-**Show version**
+**عرض الإصدار**
 
 ```msfconsole -v```
 
@@ -56,7 +56,7 @@ Load an **additional module path**
 > Execute the specified console commands (use ; for multiples).
 
 **-n**, **--no-database**
-> Disable database support.
+> عطّل دعم قاعدة البيانات.
 
 **-y**, **--yaml** _PATH_
 > YAML file containing database settings.
@@ -89,10 +89,10 @@ Load an **additional module path**
 > Defer module loading unless explicitly asked.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

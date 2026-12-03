@@ -24,7 +24,7 @@ cloud platform CLI for Kubernetes and infrastructure
 
 ```civo kubernetes config [cluster-name] --save```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```civo kubernetes delete [cluster-name]```
 
@@ -68,7 +68,7 @@ cloud platform CLI for Kubernetes and infrastructure
 > Manage databases
 
 **objectstore**
-> Manage object storage
+> إدارة تخزين الكائن
 
 **region**
 > Manage regions
@@ -91,7 +91,7 @@ cloud platform CLI for Kubernetes and infrastructure
 > Switch kubectl context to new cluster
 
 **-c**, **--create-firewall**
-> Create firewall with all ports open
+> إنشاء جدار حماية مع جميع المنافذ مفتوحة
 
 # GLOBAL OPTIONS
 

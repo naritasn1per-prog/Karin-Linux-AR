@@ -24,7 +24,7 @@ displays user and group identity information
 
 ```id -G```
 
-**Show names instead of numbers**
+**إظهار الأسماء بدلاً من الأرقام**
 
 ```id -n -u```
 
@@ -53,7 +53,7 @@ _USER_
 > Print real ID.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

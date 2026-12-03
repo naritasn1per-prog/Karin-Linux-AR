@@ -64,10 +64,10 @@ The Raku programming language interpreter
 > Specify the name of the output file for compilation.
 
 **-h**, **--help**
-> Display help text.
+> يعرض نص المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-V**
 > Print configuration summary.

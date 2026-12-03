@@ -4,11 +4,11 @@ Add progress bars to command pipelines
 
 # TLDR
 
-**Add progress bar to pipeline**
+**إضافة شريط التقدم إلى خط الأنابيب**
 
 ```cat [file] | tqdm --bytes | wc -l```
 
-**With estimated total**
+**مع المجموع المقدر**
 
 ```cat [file] | tqdm --total [1000] | process```
 
@@ -16,7 +16,7 @@ Add progress bars to command pipelines
 
 ```cat [files] | tqdm --unit files | process```
 
-**Write to file**
+**اكتب إلى ملف**
 
 ```cat [input] | tqdm > [output]```
 

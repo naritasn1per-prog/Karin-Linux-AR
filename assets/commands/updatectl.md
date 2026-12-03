@@ -66,7 +66,7 @@ List optional **features**
 > List optional features, or show details about one
 
 **enable** _FEATURE_..., **disable** _FEATURE_...
-> Enable or disable optional features on the host
+> تمكين أو تعطيل الميزات الاختيارية على المضيف
 
 # PARAMETERS
 
@@ -86,13 +86,13 @@ List optional **features**
 > Do not query the user for authentication for privileged operations
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 **--no-legend**
-> Do not print column headers and footer hints
+> لا تطبع رؤوس الأعمدة وتلميحات التذييل
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
 > Print version string

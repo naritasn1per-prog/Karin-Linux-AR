@@ -22,7 +22,7 @@ rebuilds the aliases database from /etc/aliases
 > Specify aliases file.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

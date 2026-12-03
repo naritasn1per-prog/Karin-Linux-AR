@@ -34,7 +34,7 @@ Use a kernel source **outside** the default directory
 > Build kernel, modules, and initramfs.
 
 **bzImage**
-> Build only the compressed kernel image.
+> بناء صورة النواة المضغوطة فقط.
 
 **initramfs**
 > Build only the ramdisk/initramfs.

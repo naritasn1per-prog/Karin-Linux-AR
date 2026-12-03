@@ -8,15 +8,15 @@ device-mapper low-level administration
 
 ```dmsetup ls```
 
-**Show device status**
+**اعرض حالة الجهاز**
 
 ```dmsetup status [device_name]```
 
-**Show detailed information**
+**اعرض معلومات مفصلة**
 
 ```dmsetup info```
 
-**Show device table**
+**اعرض جدول الجهاز**
 
 ```dmsetup table [device_name]```
 
@@ -24,7 +24,7 @@ device-mapper low-level administration
 
 ```dmsetup create [name] --table "[0 size linear /dev/sda 0]"```
 
-**Remove a device**
+**إزالة جهاز**
 
 ```dmsetup remove [device_name]```
 
@@ -45,16 +45,16 @@ _COMMAND_
 > List device mapper devices.
 
 **status** [_DEVICE_]
-> Show device status.
+> اعرض حالة الجهاز.
 
 **info** [_DEVICE_]
 > Show detailed information.
 
 **table** [_DEVICE_]
-> Show device table.
+> اعرض الجهاز جدول.
 
 **create** _NAME_
-> Create new device.
+> إنشاء جهاز جديد.
 
 **remove** _DEVICE_
 > Remove device.

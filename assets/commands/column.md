@@ -42,7 +42,7 @@ The table mode (-t) is particularly useful for aligning structured data into rea
 > Column delimiters for table mode (default: whitespace)
 
 **-x, --fillrows**
-> Fill rows before filling columns
+> املأ الصفوف قبل ملء الأعمدة
 
 **-o, --output-separator** _string_
 > Table output column separator

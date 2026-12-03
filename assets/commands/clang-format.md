@@ -32,7 +32,7 @@ automatic source code formatter for C-family languages
 
 ```clang-format --lines=[10:20] [file.cpp]```
 
-**Check if file is formatted**
+**تحقق مما إذا كان الملف مهيأ**
 
 ```clang-format --dry-run --Werror [file.cpp]```
 
@@ -51,7 +51,7 @@ clang-format integrates with most major editors and CI/CD pipelines. The **--dry
 # PARAMETERS
 
 **-i**
-> Edit files in place
+> تحرير الملفات في المكان
 
 **--style**=_style_
 > Coding style (LLVM, Google, Chromium, Mozilla, WebKit, Microsoft, file)

@@ -41,7 +41,7 @@ Terminal digital clock
 > Screensaver mode; exit on first keypress.
 
 **-x**
-> Show a box around the clock.
+> اعرض صندوقًا على مدار الساعة.
 
 **-c**
 > Center the clock on the terminal.
@@ -50,7 +50,7 @@ Terminal digital clock
 > Set clock color (0=black, 1=red, 2=green, 3=yellow, 4=blue, 5=magenta, 6=cyan, 7=white).
 
 **-b**
-> Enable bold font.
+> مكّن الخط الغامق.
 
 **-t**
 > Use 12-hour (AM/PM) time format.
@@ -80,16 +80,16 @@ Terminal digital clock
 > Set redraw delay in seconds (default: 1).
 
 **-a** _nsdelay_
-> Additional nanosecond delay between redraws.
+> تأخير نانو ثانية إضافية بين إعادة رسم.
 
 **-i**
 > Display clock information (version, compiled options).
 
 **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**
-> Display help text.
+> يعرض نص المساعدة.
 
 # DESCRIPTION
 

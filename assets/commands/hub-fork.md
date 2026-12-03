@@ -16,7 +16,7 @@ creates a fork of a GitHub repository
 
 ```hub fork [user/repo]```
 
-**Fork to organization**
+**شوكة إلى منظمة**
 
 ```hub fork --org [myorg]```
 

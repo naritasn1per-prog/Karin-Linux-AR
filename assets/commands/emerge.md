@@ -60,7 +60,7 @@ It is the main front-end of **Portage**, Gentoo's package management system, and
 > Synchronize the configured repositories (equivalent to **emaint sync --auto**).
 
 **-a**, **--ask**
-> Ask before proceeding.
+> اسأل قبل المتابعة.
 
 **-p**, **--pretend**
 > Show what would be done without doing it.
@@ -75,7 +75,7 @@ It is the main front-end of **Portage**, Gentoo's package management system, and
 > Verbose output, including USE flags.
 
 **-u**, **--update**
-> Update packages to the best available version.
+> تحديث الحزم إلى أفضل إصدار متاح.
 
 **-D**, **--deep**
 > Consider the entire dependency tree.
@@ -122,7 +122,7 @@ It is the main front-end of **Portage**, Gentoo's package management system, and
 > Per-package USE flag overrides.
 
 **/etc/portage/package.accept_keywords**
-> Accept unstable packages or specific versions.
+> قبول الحزم غير المستقرة أو إصدارات محددة.
 
 # CAVEATS
 

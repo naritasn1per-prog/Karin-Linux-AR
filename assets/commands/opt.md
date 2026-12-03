@@ -8,7 +8,7 @@ LLVM optimizer
 
 ```opt [input.bc] -o [output.bc]```
 
-**Run specific pass**
+**تشغيل تمريرة محددة**
 
 ```opt -mem2reg [input.bc] -o [output.bc]```
 
@@ -16,7 +16,7 @@ LLVM optimizer
 
 ```opt -O3 [input.bc] -o [output.bc]```
 
-**Print pass statistics**
+**إحصاءات تمرير الطباعة**
 
 ```opt -stats [input.bc] -o [output.bc]```
 
@@ -34,7 +34,7 @@ _INPUT_
 > LLVM bitcode file.
 
 **-o** _OUTPUT_
-> Output file.
+> ملف المخرجات.
 
 **-O**_LEVEL_
 > Optimization level (0-3).
@@ -46,7 +46,7 @@ _INPUT_
 > Print statistics.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

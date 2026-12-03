@@ -31,7 +31,7 @@ manages Kafka topics
 # PARAMETERS
 
 **--create**
-> Create new topic.
+> إنشاء موضوع جديد.
 
 **--list**
 > List all topics.
@@ -55,7 +55,7 @@ manages Kafka topics
 > Replication factor.
 
 **--bootstrap-server** _servers_
-> Kafka broker addresses.
+> عناوين سمسار كافكا.
 
 **--config** _key=value_
 > Topic configuration.

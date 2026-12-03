@@ -81,7 +81,7 @@ _AUDIO_
 > Number of candidates when sampling (default: 5).
 
 **--temperature** _T_...
-> Temperatures for sampling.
+> درجات الحرارة لأخذ العينات.
 
 **--initial_prompt** _TEXT_
 > Text to provide as a prompt for the first window.

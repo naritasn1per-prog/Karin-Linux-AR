@@ -8,7 +8,7 @@ encrypts Kubernetes secrets for safe storage
 
 ```kubeseal < [secret.yaml] > [sealed-secret.yaml]```
 
-**Seal with controller name**
+**ختم مع اسم وحدة تحكم**
 
 ```kubeseal --controller-name=[sealed-secrets] < [secret.yaml]```
 
@@ -37,7 +37,7 @@ encrypts Kubernetes secrets for safe storage
 > Controller namespace.
 
 **--namespace** _NS_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--fetch-cert**
 > Fetch public certificate.
@@ -46,7 +46,7 @@ encrypts Kubernetes secrets for safe storage
 > Output format (yaml, json).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

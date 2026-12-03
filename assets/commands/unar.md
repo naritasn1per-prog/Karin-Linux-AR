@@ -4,19 +4,19 @@ Universal multi-format archive extractor
 
 # TLDR
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```unar [archive.zip]```
 
-**Extract to directory**
+**استخراج إلى الدليل**
 
 ```unar -o [output_dir] [archive.rar]```
 
-**Extract with password**
+**استخراج مع كلمة المرور**
 
 ```unar -p [password] [encrypted.zip]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```unar -f [archive.zip]```
 
@@ -24,7 +24,7 @@ Universal multi-format archive extractor
 
 ```unar -D [archive.tar.gz]```
 
-**List contents only**
+**محتويات القائمة فقط**
 
 ```lsar [archive.7z]```
 
@@ -39,7 +39,7 @@ Universal multi-format archive extractor
 # PARAMETERS
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-p** _PASSWORD_
 > Archive password.
@@ -60,7 +60,7 @@ Universal multi-format archive extractor
 > How to handle existing files.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-t**, **--test**
 > Test archive.
@@ -69,7 +69,7 @@ Universal multi-format archive extractor
 > Don't extract nested archives.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

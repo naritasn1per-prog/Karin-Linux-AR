@@ -4,7 +4,7 @@ parallel ping utility for multiple hosts
 
 # TLDR
 
-**Ping multiple hosts**
+**بينغ مضيفين متعددين**
 
 ```fping [host1] [host2] [host3]```
 
@@ -24,7 +24,7 @@ parallel ping utility for multiple hosts
 
 ```fping -a [host1] [host2]```
 
-**Show only unreachable hosts**
+**اعرض فقط المضيفين غير القابلين للوصول**
 
 ```fping -u [host1] [host2]```
 
@@ -73,7 +73,7 @@ parallel ping utility for multiple hosts
 > Number of retries for unreachable hosts.
 
 **-s**
-> Print cumulative statistics at end.
+> اطبع الإحصاءات التراكمية في النهاية.
 
 **-q**
 > Quiet: only show summary.

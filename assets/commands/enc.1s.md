@@ -40,13 +40,13 @@ symmetric encryption and decryption utility
 > Encrypt the input data (default).
 
 **-d**
-> Decrypt the input data.
+> فك تشفير بيانات الإدخال.
 
 **-in** _FILE_
-> Input file.
+> ملف الإدخال.
 
 **-out** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-a**, **-base64**
 > Base64 encode/decode the data.
@@ -100,7 +100,7 @@ symmetric encryption and decryption utility
 > List all supported ciphers.
 
 **-nopad**
-> Disable standard block padding.
+> تعطيل الحشو كتلة القياسية.
 
 **-z**
 > Compress with zlib, if OpenSSL was built with it.

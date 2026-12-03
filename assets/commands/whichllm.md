@@ -76,10 +76,10 @@ Rank local LLMs that actually run well on your hardware
 > Bypass the local cache and refetch benchmark data.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

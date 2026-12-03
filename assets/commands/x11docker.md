@@ -67,7 +67,7 @@ Run GUI Docker containers securely
 > Share the host X socket (less secure, fallback).
 
 **--share** _PATH_
-> Share a host file or folder with the container.
+> مشاركة ملف مضيف أو مجلد مع الحاوية.
 
 **--network**, **-I**
 > Allow network access from the container.
@@ -79,13 +79,13 @@ Run GUI Docker containers securely
 > Choose container backend: docker, podman, or host.
 
 **--webcam**
-> Share webcams with the container.
+> مشاركة كاميرات الويب مع الحاوية.
 
 **--printer**
 > Share host CUPS printers.
 
 **--user** _USER_
-> Run the container as a specific user.
+> قم بتشغيل الحاوية كمستخدم محدد.
 
 # DESCRIPTION
 

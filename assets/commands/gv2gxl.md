@@ -12,7 +12,7 @@ converts Graphviz DOT format to GXL
 
 ```gv2gxl [input.dot]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```gv2gxl [file1.gv] [file2.gv] -o [output.gxl]```
 

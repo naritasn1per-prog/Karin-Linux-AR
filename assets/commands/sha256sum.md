@@ -65,10 +65,10 @@ Compute and verify SHA-256 checksums
 > Don't fail for missing files during verification
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

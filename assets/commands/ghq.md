@@ -4,7 +4,7 @@ Manage remote repository clones in a structured directory hierarchy
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```ghq get [https://github.com/owner/repo]```
 
@@ -85,7 +85,7 @@ Manage remote repository clones in a structured directory hierarchy
 > Specify VCS backend: git, svn, hg, darcs, fossil, bzr.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

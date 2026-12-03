@@ -20,7 +20,7 @@ fast edge bundling for graphs
 
 ```mingle -a [40] [input.gv]```
 
-**Output in simple schematic format**
+**الإخراج في شكل تخطيطي بسيط**
 
 ```mingle -T simple -o [output.gv] [input.gv]```
 
@@ -56,7 +56,7 @@ fast edge bundling for graphs
 > Verbose level for tracing (default 1 if no value given).
 
 **-?**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

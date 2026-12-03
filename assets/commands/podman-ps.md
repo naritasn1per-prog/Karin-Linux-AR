@@ -16,7 +16,7 @@ List containers and their status
 
 ```podman ps -q```
 
-**Custom format output**
+**إخراج تنسيق مخصص**
 
 ```podman ps --format "{{.Names}} {{.Status}}"```
 

@@ -8,7 +8,7 @@ Terminal typing speed test
 
 ```wpm```
 
-**Practice with text file**
+**الممارسة مع ملف نصي**
 
 ```wpm [text.txt]```
 
@@ -16,7 +16,7 @@ Terminal typing speed test
 
 ```wpm -d [60]```
 
-**Set word count**
+**ضبط كلمة عد**
 
 ```wpm -w [50]```
 
@@ -33,7 +33,7 @@ Terminal typing speed test
 > Word count.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

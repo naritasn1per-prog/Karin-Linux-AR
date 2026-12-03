@@ -28,7 +28,7 @@ interact with container registries without Docker
 
 ```crane manifest [registry/image:tag]```
 
-**Get image configuration**
+**الحصول على تكوين الصورة**
 
 ```crane config [registry/image:tag]```
 
@@ -71,7 +71,7 @@ interact with container registries without Docker
 > List repositories in registry
 
 **auth**
-> Manage registry authentication
+> إدارة مصادقة السجل
 
 **append**
 > Append layers to image
@@ -97,7 +97,7 @@ interact with container registries without Docker
 > Allow insecure registry connections
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CONFIGURATION
 

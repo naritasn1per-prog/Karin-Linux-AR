@@ -8,7 +8,7 @@ Enable zsh shell options
 
 ```setopt [autocd]```
 
-**Enable multiple options**
+**مكّن خيارات متعددة**
 
 ```setopt [autocd] [extendedglob] [noclobber]```
 
@@ -51,7 +51,7 @@ When called without arguments, setopt lists all options that are currently set. 
 > Change to a directory by typing its name without cd.
 
 **extendedglob**
-> Enable extended pattern matching operators.
+> تمكين مشغلي مطابقة الأنماط الموسعة.
 
 **noclobber**
 > Prevent overwriting existing files with > redirection.
@@ -63,7 +63,7 @@ When called without arguments, setopt lists all options that are currently set. 
 > Share command history between all running zsh sessions.
 
 **correct**
-> Try to correct spelling of commands.
+> حاول تصحيح تهجئة الأوامر.
 
 **autopushd**
 > Make cd push the old directory onto the directory stack.

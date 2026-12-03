@@ -39,7 +39,7 @@ Low-overhead sampling profiler for Python
 > Target process ID.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--rate** _N_
 > Sample rate.

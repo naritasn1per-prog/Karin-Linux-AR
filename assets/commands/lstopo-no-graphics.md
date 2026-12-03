@@ -30,7 +30,7 @@ Display **help**
 > Display only objects of the specified type (e.g., pu for processing units)
 
 **-p, --physical**
-> Display physical indexes instead of logical indexes
+> عرض الفهارس المادية بدلاً من الفهارس المنطقية
 
 **-l, --logical**
 > Display logical indexes (default)
@@ -39,10 +39,10 @@ Display **help**
 > Hide I/O devices from the output
 
 **--no-bridges**
-> Hide bridge devices from the output
+> إخفاء أجهزة الجسر من الإخراج
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

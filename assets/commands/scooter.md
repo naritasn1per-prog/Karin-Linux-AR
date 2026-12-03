@@ -20,7 +20,7 @@ Interactive find-and-replace in the terminal
 
 ```scooter --fixed-strings```
 
-**Include hidden files in the search**
+**تضمين الملفات المخفية في البحث**
 
 ```scooter --hidden```
 
@@ -41,7 +41,7 @@ Interactive find-and-replace in the terminal
 > Enable multiline search.
 
 **-N**, **--no-tui**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 **--search-text** _TEXT_
 > Pre-populate the search field.

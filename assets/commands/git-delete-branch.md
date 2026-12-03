@@ -4,7 +4,7 @@ Delete both local and remote branches
 
 # TLDR
 
-**Delete local and remote branch**
+**حذف الفرع المحلي والبعيد**
 
 ```git delete-branch [branch]```
 

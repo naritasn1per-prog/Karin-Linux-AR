@@ -4,11 +4,11 @@ Create files and update timestamps
 
 # TLDR
 
-**Create a new empty file**
+**أنشئ ملف فارغ جديد**
 
 ```touch [file]```
 
-**Create multiple files**
+**إنشاء ملفات متعددة**
 
 ```touch [file1] [file2] [file3]```
 
@@ -20,7 +20,7 @@ Create files and update timestamps
 
 ```touch -t [[CC]YY]MMDDhhmm[.ss] [file]```
 
-**Set time from another file**
+**ضبط الوقت من ملف آخر**
 
 ```touch -r [reference_file] [file]```
 

@@ -20,7 +20,7 @@ command-line client for Google Drive
 
 ```drive list```
 
-**Pull all changes**
+**اسحب كل التغييرات**
 
 ```drive pull -all```
 
@@ -51,7 +51,7 @@ command-line client for Google Drive
 > List files and directories.
 
 **diff** [_path_]
-> Show differences between local and remote.
+> إظهار الاختلافات بين المحلية والبعيدة.
 
 **trash** [_path_]
 > Move files to trash.
@@ -60,7 +60,7 @@ command-line client for Google Drive
 > Restore files from trash.
 
 **delete** [_path_]
-> Permanently delete files.
+> حذف الملفات بشكل دائم.
 
 **-all**
 > Apply operation to all files.

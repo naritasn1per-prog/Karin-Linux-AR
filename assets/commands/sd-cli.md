@@ -8,7 +8,7 @@ Stable Diffusion image generation CLI
 
 ```sd-cli -m [model.safetensors] -p "[a photo of a cat]" -o [output.png]```
 
-**Generate with specific dimensions**
+**توليد مع أبعاد محددة**
 
 ```sd-cli -m [model.safetensors] -p "[prompt]" --width [512] --height [512] -o [output.png]```
 
@@ -16,11 +16,11 @@ Stable Diffusion image generation CLI
 
 ```sd-cli -m [model.safetensors] -p "[prompt]" --steps [20] --cfg-scale [7.0] --seed [42] -o [output.png]```
 
-**Use a specific sampling method**
+**استخدام طريقة أخذ العينات محددة**
 
 ```sd-cli -m [model.safetensors] -p "[prompt]" --sampling-method [euler_a] -o [output.png]```
 
-**Generate with negative prompt**
+**توليد مع موجه سلبي**
 
 ```sd-cli -m [model.safetensors] -p "[prompt]" -n "[blurry, low quality]" -o [output.png]```
 
@@ -38,13 +38,13 @@ Stable Diffusion image generation CLI
 > Path to model weights (.safetensors or .gguf).
 
 **-p**, **--prompt** _TEXT_
-> Text prompt for image generation.
+> نص موجه لتوليد الصور.
 
 **-n**, **--negative-prompt** _TEXT_
 > Negative prompt to guide away from.
 
 **-o**, **--output** _FILE_
-> Output image path.
+> إخراج صورة المسار.
 
 **--steps** _N_
 > Number of sampling steps (default: 20).
@@ -56,10 +56,10 @@ Stable Diffusion image generation CLI
 > RNG seed (-1 for random).
 
 **--width** _PX_
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 **--height** _PX_
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **--sampling-method** _METHOD_
 > Sampling method: euler, euler_a, heun, dpm2, dpm++2s_a, dpm++2m, dpm++2mv2, lcm.

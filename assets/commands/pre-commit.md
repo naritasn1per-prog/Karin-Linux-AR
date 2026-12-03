@@ -16,7 +16,7 @@ Manage multi-language git hook scripts
 
 ```pre-commit run [hook_id]```
 
-**Update hook versions**
+**تحديث إصدارات هوك**
 
 ```pre-commit autoupdate```
 
@@ -52,7 +52,7 @@ Manage multi-language git hook scripts
 > Run hooks manually.
 
 **autoupdate**
-> Update hooks to latest versions.
+> تحديث الخطافات إلى أحدث الإصدارات.
 
 **sample-config**
 > Generate sample configuration.
@@ -70,19 +70,19 @@ Manage multi-language git hook scripts
 > Run on all files, not just staged.
 
 **--files** _FILES_
-> Run on specific files.
+> تشغيل على ملفات محددة.
 
 **--hook-stage** _STAGE_
 > Run hooks for stage: pre-commit, pre-push, commit-msg, post-commit, etc.
 
 **--hook-type** _TYPE_
-> Install hooks for type.
+> تثبيت السنانير لنوع.
 
 **--color** _WHEN_
 > Color output: auto, always, never.
 
 **--verbose**, **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

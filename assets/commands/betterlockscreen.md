@@ -39,7 +39,7 @@ Before locking, the background image must be cached using the **-u** flag, which
 > Cache the lock screen background image, pre-generating all effect variants
 
 **-t**, **--text** _text_
-> Display custom text on the lock screen
+> عرض نص مخصص على شاشة القفل
 
 **--off** _seconds_
 > Turn off monitor after specified seconds when locked

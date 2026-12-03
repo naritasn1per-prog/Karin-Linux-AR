@@ -24,7 +24,7 @@ image difference detection and comparison
 
 ```compare -compose src [image1.png] [image2.png] [diff.png]```
 
-**Use specific channel**
+**استخدم قناة محددة**
 
 ```compare -channel red [image1.png] [image2.png] [diff.png]```
 
@@ -44,7 +44,7 @@ The tool is useful for visual regression testing, detecting changes in rendered 
 > Output difference metric (AE, RMSE, MAE, PSNR, etc.).
 
 **-fuzz** _percent_
-> Allow color tolerance for comparison.
+> السماح التسامح اللون للمقارنة.
 
 **-highlight-color** _color_
 > Color to use for highlighting differences.

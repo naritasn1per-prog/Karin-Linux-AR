@@ -8,7 +8,7 @@ GTK dialog tool for shell scripts
 
 ```yad --info --text="[Message text]"```
 
-**Show a file selection dialog**
+**اعرض حوار تحديد ملف**
 
 ```yad --file --title="[Select a file]"```
 
@@ -46,7 +46,7 @@ GTK dialog tool for shell scripts
 > Display an information dialog.
 
 **--warning**
-> Display a warning dialog.
+> عرض حوار تحذير.
 
 **--error**
 > Display an error dialog.
@@ -106,7 +106,7 @@ GTK dialog tool for shell scripts
 > Close dialog when progress reaches 100%.
 
 **--button** _label:action_
-> Add custom button.
+> إضافة زر مخصص.
 
 **--separator** _char_
 > Set output field separator.

@@ -8,7 +8,7 @@ Compiler for the Haskell functional programming language
 
 ```ghc [file.hs]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```ghc -O2 [file.hs]```
 
@@ -20,7 +20,7 @@ Compiler for the Haskell functional programming language
 
 ```ghc -o [program] [file.hs]```
 
-**Enable all warnings**
+**تمكين جميع التحذيرات**
 
 ```ghc -Wall [file.hs]```
 
@@ -28,7 +28,7 @@ Compiler for the Haskell functional programming language
 
 ```ghc -j [file.hs]```
 
-**Enable a language extension**
+**مكّن امتداد لغة**
 
 ```ghc -XOverloadedStrings [file.hs]```
 
@@ -42,31 +42,31 @@ _FILES_
 > Haskell source files (.hs, .lhs).
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-c**
 > Compile to object file only.
 
 **-O**, **-O1**
-> Enable standard optimization.
+> تمكين التحسين القياسي.
 
 **-O2**
-> Enable aggressive optimization with additional passes.
+> تمكين التحسين العدواني مع تمريرات إضافية.
 
 **-O0**
 > Disable optimization (default).
 
 **-Wall**
-> Enable most warnings.
+> تمكين معظم التحذيرات.
 
 **-w**
-> Suppress all warnings.
+> قمع جميع التحذيرات.
 
 **-Werror**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-i**_DIR_
-> Add directory to import search path.
+> إضافة دليل لاستيراد مسار البحث.
 
 **-package** _PKG_
 > Expose the specified package.
@@ -81,7 +81,7 @@ _FILES_
 > Compile N modules in parallel.
 
 **-threaded**
-> Use the threaded runtime system.
+> استخدم نظام وقت التشغيل الخيوط.
 
 **-prof**
 > Enable profiling.
@@ -99,7 +99,7 @@ _FILES_
 > Set verbosity level (0-3).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -37,7 +37,7 @@ Netflix-powered internet speed test CLI
 > Reduce spacing and print output on a single line.
 
 **--json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 **--verbose**
 > Include latency and server location information.

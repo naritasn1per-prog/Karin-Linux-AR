@@ -8,7 +8,7 @@ Search for crates on a registry
 
 ```cargo search [serde]```
 
-**Search with more results**
+**البحث مع المزيد من النتائج**
 
 ```cargo search [async] --limit [50]```
 
@@ -38,10 +38,10 @@ By default, up to 10 results are returned, sorted by relevance. The `--limit` fl
 > Registry index URL
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--color** _when_
 > Color output: auto, always, never.

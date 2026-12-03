@@ -16,7 +16,7 @@ hybrid mobile app development framework
 
 ```cordova build```
 
-**Build for a specific platform**
+**بناء لمنصة محددة**
 
 ```cordova build [android]```
 
@@ -24,15 +24,15 @@ hybrid mobile app development framework
 
 ```cordova run [android]```
 
-**Add a plugin**
+**إضافة ملحق**
 
 ```cordova plugin add [cordova-plugin-camera]```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```cordova plugin list```
 
-**Remove a platform**
+**إزالة منصة**
 
 ```cordova platform remove [ios]```
 
@@ -49,7 +49,7 @@ hybrid mobile app development framework
 > Add a platform (android, ios, browser, electron).
 
 **platform remove** _PLATFORM_
-> Remove a platform from the project.
+> إزالة منصة من المشروع.
 
 **build** [_PLATFORM_]
 > Build the app for specified or all platforms.
@@ -73,10 +73,10 @@ hybrid mobile app development framework
 > Copy files into platform directories for building.
 
 **--release**
-> Build in release mode.
+> بناء في وضع الإفراج.
 
 **--device**
-> Deploy to connected device instead of emulator.
+> نشر إلى جهاز متصل بدلا من المحاكي.
 
 # DESCRIPTION
 

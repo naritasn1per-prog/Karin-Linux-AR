@@ -33,10 +33,10 @@ terminal-based hex editor for viewing and editing binary files at the byte level
 > Open file in read-only mode.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--nocolor**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 # KEYBOARD COMMANDS
 
@@ -62,7 +62,7 @@ terminal-based hex editor for viewing and editing binary files at the byte level
 > Save and exit.
 
 **Ctrl-C**
-> Exit without saving.
+> الخروج دون حفظ.
 
 **Ctrl-F** or **/**
 > Search forward (hex or ASCII).

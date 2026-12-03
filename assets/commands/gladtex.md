@@ -8,7 +8,7 @@ Convert LaTeX formulas in HTML to images
 
 ```gladtex [input.htex]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```gladtex -o [output.html] [input.htex]```
 
@@ -16,7 +16,7 @@ Convert LaTeX formulas in HTML to images
 
 ```gladtex -d [images/] [input.htex]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```gladtex -r [150] [input.htex]```
 
@@ -30,7 +30,7 @@ _FILE_
 > Input .htex file.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-d** _DIR_
 > Image directory.
@@ -39,10 +39,10 @@ _FILE_
 > Image resolution.
 
 **-b** _COLOR_
-> Background color.
+> لون الخلفية.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

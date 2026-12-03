@@ -4,7 +4,7 @@ compiler cache for faster recompilation
 
 # TLDR
 
-**Show cache statistics**
+**اعرض إحصائيات ذاكرة التخزين المؤقت**
 
 ```ccache -s```
 
@@ -12,15 +12,15 @@ compiler cache for faster recompilation
 
 ```ccache -sv```
 
-**Clear the cache**
+**مسح ذاكرة التخزين المؤقت**
 
 ```ccache -C```
 
-**Set maximum cache size**
+**ضبط الحد الأقصى لحجم ذاكرة التخزين المؤقت**
 
 ```ccache -M [5G]```
 
-**Show current configuration**
+**اعرض التشكيل الحالي**
 
 ```ccache -p```
 
@@ -36,7 +36,7 @@ compiler cache for faster recompilation
 
 ```ccache -o [max_size=10G]```
 
-**Show the cache directory path**
+**اعرض مسار دليل ذاكرة التخزين المؤقت**
 
 ```ccache -k cache_dir```
 
@@ -64,13 +64,13 @@ Supports GCC, Clang, MSVC and similar compilers for C, C++, Objective-C, CUDA, a
 > Zero statistics counters.
 
 **-C**, **--clear**
-> Clear entire cache.
+> مسح ذاكرة التخزين المؤقت بأكملها.
 
 **-M**, **--max-size** _size_
 > Set maximum cache size (e.g., 5G, 500M).
 
 **-F**, **--max-files** _count_
-> Set maximum number of files in the cache.
+> ضبط الحد الأقصى لعدد الملفات في ذاكرة التخزين المؤقت.
 
 **-p**, **--show-config**
 > Show current configuration with origins.
@@ -91,7 +91,7 @@ Supports GCC, Clang, MSVC and similar compilers for C, C++, Objective-C, CUDA, a
 > Remove files older than given age (e.g., 30d, 24h).
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # SETUP
 
@@ -121,7 +121,7 @@ export CXX="ccache g++"
 > Path to the cache directory (default: ~/.cache/ccache or ~/.ccache).
 
 **CCACHE_CONFIGPATH**
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **CCACHE_MAXSIZE**
 > Maximum cache size (overrides config file).

@@ -4,7 +4,7 @@ NixOS system configuration file
 
 # TLDR
 
-**Edit system configuration**
+**حرر تكوين النظام**
 
 ```sudo nano /etc/nixos/configuration.nix```
 
@@ -28,7 +28,7 @@ NixOS system configuration file
 
 ```nix-instantiate --parse /etc/nixos/configuration.nix```
 
-**Basic configuration example**
+**مثال التكوين الأساسي**
 
 ```nix
 { config, pkgs, ... }:
@@ -72,10 +72,10 @@ NixOS system configuration file
 > List of system-wide packages.
 
 **services.<name>.enable**
-> Enable system services.
+> تمكين خدمات النظام.
 
 **programs.<name>.enable**
-> Enable system programs.
+> تمكين برامج النظام.
 
 **nixpkgs.config.allowUnfree**
 > Allow proprietary packages.

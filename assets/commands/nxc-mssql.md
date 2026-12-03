@@ -35,10 +35,10 @@ Test Microsoft SQL Server credentials and execute queries via NetExec
 # PARAMETERS
 
 **-u** _user_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p** _pass_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **-q** _query_
 > Execute a SQL query on the target.
@@ -59,7 +59,7 @@ Test Microsoft SQL Server credentials and execute queries via NetExec
 > Module options (e.g., ACTION=privesc).
 
 **--put-file** _src_ _dst_
-> Upload a file to the target system.
+> قم بتحميل ملف إلى النظام المستهدف.
 
 **--get-file** _src_ _dst_
 > Download a file from the target system.

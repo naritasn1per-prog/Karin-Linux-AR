@@ -20,7 +20,7 @@ Upload Python packages to PyPI
 
 ```twine check dist/*```
 
-**Upload specific files**
+**رفع ملفات محددة**
 
 ```twine upload [dist/package-1.0.tar.gz]```
 
@@ -47,10 +47,10 @@ Upload Python packages to PyPI
 > Repository URL.
 
 **-u** _USER_, **--username** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** _PASS_, **--password** _PASS_
-> Password.
+> كلمة المرور.
 
 **--non-interactive**
 > Don't prompt for credentials.
@@ -59,13 +59,13 @@ Upload Python packages to PyPI
 > Sign files with GPG.
 
 **-c** _FILE_, **--config-file** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--skip-existing**
 > Skip already-uploaded files.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

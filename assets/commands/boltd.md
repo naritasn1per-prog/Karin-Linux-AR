@@ -42,7 +42,7 @@ The daemon is typically started automatically by systemd. Users interact with it
 > Replace existing daemon instance.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

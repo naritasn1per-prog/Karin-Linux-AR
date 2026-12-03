@@ -57,7 +57,7 @@ _COMMAND_
 > Validate flake.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

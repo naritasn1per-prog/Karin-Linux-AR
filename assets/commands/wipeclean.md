@@ -8,7 +8,7 @@ Animated terminal screen clearing
 
 ```wipeclean```
 
-**With specific animation**
+**مع الرسوم المتحركة محددة**
 
 ```wipeclean -a [1]```
 
@@ -29,7 +29,7 @@ Animated terminal screen clearing
 > Animation speed.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

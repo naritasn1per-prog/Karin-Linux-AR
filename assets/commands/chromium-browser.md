@@ -4,7 +4,7 @@ Open-source web browser with extensive command-line controls
 
 # TLDR
 
-**Open URL**
+**فتح عنوان URL**
 
 ```chromium-browser [https://example.com]```
 
@@ -24,7 +24,7 @@ Open-source web browser with extensive command-line controls
 
 ```chromium-browser --headless --screenshot [https://example.com]```
 
-**Use specific profile**
+**استخدم ملف تعريف محدد**
 
 ```chromium-browser --user-data-dir=[/path/to/profile]```
 
@@ -43,7 +43,7 @@ Chromium can be configured to use specific user profiles, proxy servers, and exp
 # PARAMETERS
 
 **--incognito**
-> Start in incognito mode
+> ابدأ في وضع التصفح المتخفي
 
 **--headless**
 > Run without UI
@@ -52,7 +52,7 @@ Chromium can be configured to use specific user profiles, proxy servers, and exp
 > Disable GPU hardware acceleration
 
 **--remote-debugging-port** _port_
-> Enable remote debugging
+> تمكين التصحيح عن بعد
 
 **--user-data-dir** _dir_
 > Custom profile directory
@@ -70,10 +70,10 @@ Chromium can be configured to use specific user profiles, proxy servers, and exp
 > Start in kiosk mode
 
 **--proxy-server** _server_
-> Use proxy server
+> استخدم خادم الوكيل
 
 **--enable-features** _features_
-> Enable experimental features
+> تمكين الميزات التجريبية
 
 **--disable-features** _features_
 > Disable features

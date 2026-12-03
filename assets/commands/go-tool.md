@@ -52,7 +52,7 @@ _ARGUMENTS_
 > Object file disassembler.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

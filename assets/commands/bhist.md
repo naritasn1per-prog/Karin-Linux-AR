@@ -16,7 +16,7 @@ Display historical information about LSF batch jobs
 
 ```bhist -a -u all```
 
-**Show detailed history**
+**أظهر التاريخ المفصل**
 
 ```bhist -l [job_id]```
 
@@ -58,7 +58,7 @@ bhist is part of IBM Spectrum LSF, a workload management platform used in HPC (H
 > Show both finished and unfinished jobs. Overrides **-d**, **-p**, **-s** and **-r**.
 
 **-d**
-> Show finished jobs.
+> اعرض الوظائف المنتهية.
 
 **-e**
 > Show exited jobs.
@@ -73,7 +73,7 @@ bhist is part of IBM Spectrum LSF, a workload management platform used in HPC (H
 > Show suspended jobs.
 
 **-l**
-> Long format with detailed information.
+> تنسيق طويل مع معلومات مفصلة.
 
 **-b**
 > Brief format.
@@ -97,10 +97,10 @@ bhist is part of IBM Spectrum LSF, a workload management platform used in HPC (H
 > Show jobs dispatched to specific host.
 
 **-J** _name_
-> Show jobs with matching name.
+> اعرض الوظائف مع مطابقة الاسم.
 
 **-Jd** _description_
-> Show jobs with matching job description.
+> إظهار الوظائف مع مطابقة الوصف الوظيفي.
 
 **-P** _project_
 > Show jobs in a specific project.

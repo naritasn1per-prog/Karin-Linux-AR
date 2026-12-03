@@ -47,7 +47,7 @@ cpdf is particularly useful for server-side PDF processing, shell scripts, and w
 # PARAMETERS
 
 **-o** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 **-encrypt** _level_ _owner_ _user_
 > Encrypt with specified bit level and passwords.
@@ -62,7 +62,7 @@ cpdf is particularly useful for server-side PDF processing, shell scripts, and w
 > Split into individual pages.
 
 **-scale-page** _"x y"_
-> Scale pages by factors.
+> صفحات مقياس حسب العوامل.
 
 **-merge**
 > Merge multiple PDFs.

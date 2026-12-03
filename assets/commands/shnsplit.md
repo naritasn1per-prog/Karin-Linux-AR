@@ -85,13 +85,13 @@ Extract only **specific tracks** from a CUE sheet
 > Suppress non-critical output (quiet mode)
 
 **-w**
-> Suppress warnings
+> يحجب التحذيرات
 
 **-D**
 > Print debugging information
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

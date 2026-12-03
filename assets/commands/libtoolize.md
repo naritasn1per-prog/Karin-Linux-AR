@@ -19,10 +19,10 @@ Initialize project for **libtool** with copy and force
 # PARAMETERS
 
 **-c, --copy**
-> Copy files instead of creating symbolic links
+> نسخ الملفات بدلا من إنشاء روابط رمزية
 
 **-f, --force**
-> Overwrite existing files
+> يستبدل الملفات الموجودة
 
 **-i, --install**
 > Install libtool support files

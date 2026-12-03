@@ -4,11 +4,11 @@ AI-powered agentic coding assistant from Alibaba
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```qwen```
 
-**Run in headless mode with a prompt**
+**تشغيل في وضع مقطوعة الرأس مع موجه**
 
 ```qwen -p "[explain this codebase]"```
 
@@ -20,7 +20,7 @@ AI-powered agentic coding assistant from Alibaba
 
 ```qwen``` then ```/auth```
 
-**Show session statistics**
+**اعرض إحصائيات الجلسات**
 
 ```qwen``` then ```/stats```
 
@@ -43,7 +43,7 @@ AI-powered agentic coding assistant from Alibaba
 > Display available commands
 
 **/auth**
-> Configure authentication method
+> اضبط طريقة التوثيق
 
 **/clear**
 > Clear conversation history
@@ -52,13 +52,13 @@ AI-powered agentic coding assistant from Alibaba
 > Compress history to save tokens
 
 **/stats**
-> Show current session information
+> اعرض معلومات الجلسة الحالية
 
 **/bug**
 > Submit a bug report
 
 **/exit**, **/quit**
-> Exit the application
+> الخروج من التطبيق
 
 # KEYBOARD SHORTCUTS
 

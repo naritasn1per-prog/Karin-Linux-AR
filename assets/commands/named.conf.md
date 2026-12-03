@@ -4,7 +4,7 @@ main configuration file for BIND, the most widely used DNS server software
 
 # TLDR
 
-**Basic options block**
+**كتلة الخيارات الأساسية**
 
 ```options { directory "/var/named"; };```
 
@@ -16,7 +16,7 @@ main configuration file for BIND, the most widely used DNS server software
 
 ```options { forwarders { 8.8.8.8; }; forward only; };```
 
-**Allow queries from network**
+**السماح بالاستعلامات من الشبكة**
 
 ```options { allow-query { 192.168.1.0/24; }; };```
 
@@ -27,13 +27,13 @@ main configuration file for BIND, the most widely used DNS server software
 # PARAMETERS
 
 **options**
-> Global server options.
+> خيارات خادم عالمية.
 
 **zone**
 > Zone definition block.
 
 **acl**
-> Access control list.
+> قائمة التحكم في الوصول.
 
 **logging**
 > Logging configuration.
@@ -42,7 +42,7 @@ main configuration file for BIND, the most widely used DNS server software
 > View definition.
 
 **include**
-> Include external file.
+> تضمين ملف خارجي.
 
 # DESCRIPTION
 

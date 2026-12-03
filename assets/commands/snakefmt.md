@@ -28,7 +28,7 @@ Opinionated code formatter for Snakemake workflow files
 
 ```cat [Snakefile] | snakefmt -```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```snakefmt -v [Snakefile]```
 
@@ -45,10 +45,10 @@ Opinionated code formatter for Snakemake workflow files
 > Show changes.
 
 **-l**, **--line-length** _N_
-> Max line length.
+> ماكس طول الخط.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--include** _PATTERN_
 > Regular expression for files to include when formatting directories.

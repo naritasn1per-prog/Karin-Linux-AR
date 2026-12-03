@@ -21,10 +21,10 @@ kernel random number generator interface
 # PARAMETERS
 
 _buf_
-> Buffer to receive random bytes.
+> المخزن المؤقت لتلقي بايت عشوائي.
 
 _buflen_
-> Number of bytes to read.
+> عدد البايتات للقراءة.
 
 _flags_
 > GRND_RANDOM (use /dev/random) or GRND_NONBLOCK.

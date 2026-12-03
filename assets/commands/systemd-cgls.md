@@ -16,7 +16,7 @@ Recursively show control group contents in a tree
 
 ```systemd-cgls -u [unit1] [unit2]```
 
-**Show all control groups including empty ones**
+**اعرض الكل تحكم المجموعات بما في ذلك فارغ منها**
 
 ```systemd-cgls --all```
 
@@ -40,7 +40,7 @@ Recursively show control group contents in a tree
 > Do not ellipsize (truncate) process tree members.
 
 **-k**
-> Include kernel threads in the output.
+> تضمين خيوط النواة في الإخراج.
 
 **--no-pager**
 > Do not pipe output into a pager.
@@ -49,7 +49,7 @@ Recursively show control group contents in a tree
 > Show control group contents in the specified container.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

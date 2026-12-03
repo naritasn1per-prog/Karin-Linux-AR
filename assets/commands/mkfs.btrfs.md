@@ -57,7 +57,7 @@ Create with specific **node size**
 > Set sector size
 
 **-O, --features LIST**
-> Enable or disable features
+> تمكين أو تعطيل الميزات
 
 **-r, --rootdir DIR**
 > Copy contents of directory to filesystem root

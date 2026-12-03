@@ -98,7 +98,7 @@ Output results as **pretty-printed JSON**
 > Verbose/debug mode. Display all queried URLs and log output to $HOME/asndebug.log.
 
 **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # SERVER OPTIONS
 

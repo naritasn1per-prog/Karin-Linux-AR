@@ -16,7 +16,7 @@ Manage content delivery network distributions and caching.
 
 ```aws cloudfront list-distributions```
 
-**Get distribution details**
+**الحصول على تفاصيل التوزيع**
 
 ```aws cloudfront get-distribution --id [EDFDVBD6EXAMPLE]```
 
@@ -55,13 +55,13 @@ Manage content delivery network distributions and caching.
 > Create a new CloudFront distribution
 
 **get-distribution**
-> Get distribution configuration and status
+> احصل على تكوين التوزيع والحالة
 
 **list-distributions**
 > List all distributions in the account
 
 **update-distribution**
-> Modify distribution settings
+> تعديل إعدادات التوزيع
 
 **delete-distribution**
 > Remove a distribution (must be disabled first)
@@ -91,7 +91,7 @@ Manage content delivery network distributions and caching.
 > JSON with paths and caller reference
 
 **--distribution-config** _json_
-> Distribution configuration file
+> ملف تكوين التوزيع
 
 **--id** _id_
 > Resource identifier (invalidation, distribution)

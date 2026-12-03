@@ -82,7 +82,7 @@ Record audio from sound input devices
 > Record from start position for specified duration
 
 **silence**
-> Stop recording based on silence detection
+> إيقاف التسجيل بناءً على اكتشاف الصمت
 
 **fade** _type_ _in_ _stop_ _out_
 > Apply fade effects

@@ -53,7 +53,7 @@ Route requests through a list of **proxies**
 > Download subtitles.
 
 **-e**, **--exercise**
-> Download exercise files.
+> تحميل ملفات التمرين.
 
 **-t**, **--throttle** _MIN,MAX_
 > Wait a random number of seconds between downloads (e.g. **10,30**, or a single value such as **5**) to avoid rate limits.
@@ -62,10 +62,10 @@ Route requests through a list of **proxies**
 > File with a list of proxies, one per line.
 
 **-v**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

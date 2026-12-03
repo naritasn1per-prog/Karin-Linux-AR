@@ -44,7 +44,7 @@ _COMMAND_
 > Manage server images and snapshots.
 
 **volume**
-> Manage block storage volumes.
+> إدارة أحجام تخزين كتلة.
 
 **network**
 > Manage private networks.
@@ -68,16 +68,16 @@ _COMMAND_
 > Manage local CLI configuration.
 
 **--context** _name_
-> Use a specific context instead of the active one.
+> استخدم سياقًا محددًا بدلاً من السياق النشط.
 
 **-o**, **--output** _format_
 > Output format: table, json, or yaml.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

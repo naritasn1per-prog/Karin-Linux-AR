@@ -12,7 +12,7 @@ TUI tool for generating and monitoring network packets
 
 ```sudo packemon generator```
 
-**Monitor on a specific interface**
+**مراقب على واجهة محددة**
 
 ```sudo packemon monitor --interface [eth0]```
 
@@ -34,7 +34,7 @@ TUI tool for generating and monitoring network packets
 > Monitor packets received and sent on the specified interface.
 
 **generator**, **gen**, **g**
-> Generate and send arbitrary network packets.
+> توليد وإرسال حزم الشبكة التعسفي.
 
 **interfaces**, **intfs**, **i**
 > List available network interfaces.
@@ -43,13 +43,13 @@ TUI tool for generating and monitoring network packets
 > Debugging mode intended for development.
 
 **version**, **v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--interface** _NAME_
 > Network interface to use (default: `eth0`).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

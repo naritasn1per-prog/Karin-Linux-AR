@@ -16,11 +16,11 @@ Manage Azure DevOps organizations and projects
 
 ```az devops project show --project [MyProject]```
 
-**Create a new project**
+**إنشاء مشروع جديد**
 
 ```az devops project create --name [MyProject] --org [https://dev.azure.com/contoso]```
 
-**Delete a project**
+**احذف مشروع**
 
 ```az devops project delete --id [project-id] --yes```
 
@@ -56,10 +56,10 @@ Manage Azure DevOps organizations and projects
 > Show project details.
 
 **project create**
-> Create a team project.
+> إنشاء مشروع فريق.
 
 **project delete**
-> Delete a team project.
+> حذف مشروع فريق.
 
 **admin**
 > Manage administration operations.
@@ -86,7 +86,7 @@ Manage Azure DevOps organizations and projects
 > Set credentials for a particular organization.
 
 **logout**
-> Clear credentials for a particular organization.
+> أوراق اعتماد واضحة لمنظمة معينة.
 
 **invoke**
 > Invoke a request for any DevOps REST API.

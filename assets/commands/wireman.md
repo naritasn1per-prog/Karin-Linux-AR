@@ -36,7 +36,7 @@ The client supports server reflection, server-side streaming, header and metadat
 > Activate server reflection mode (on the selection tab).
 
 **Enter**
-> Send the request or confirm a selection.
+> إرسال الطلب أو تأكيد الاختيار.
 
 **?**
 > Show in-app help.

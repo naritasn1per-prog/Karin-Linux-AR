@@ -46,7 +46,7 @@ Proxy that compresses CLI output to cut LLM token use
 
 **gain**
 
-> Show estimated token savings statistics.
+> إظهار إحصائيات التوفير الرمزية المقدرة.
 
 **git** *git-args...*
 

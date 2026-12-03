@@ -4,11 +4,11 @@ fast-paced terminal real-time strategy game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```curseofwar```
 
-**Start with a specific difficulty**
+**ابدأ بصعوبة محددة**
 
 ```curseofwar -d [5]```
 
@@ -16,7 +16,7 @@ fast-paced terminal real-time strategy game
 
 ```curseofwar -q [4]```
 
-**Start a game with a specific map seed**
+**بدء لعبة مع البذور خريطة محددة**
 
 ```curseofwar -r [12345]```
 
@@ -30,7 +30,7 @@ fast-paced terminal real-time strategy game
 > Difficulty level (1-9).
 
 **-q** _NUM_
-> Number of computer opponents.
+> عدد من المعارضين الكمبيوتر.
 
 **-r** _NUM_
 > Random seed for map generation.
@@ -42,7 +42,7 @@ fast-paced terminal real-time strategy game
 > Enable inequality mode.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # PREVIEW
 

@@ -25,7 +25,7 @@ Subset a TTF to the **Basic Latin** Unicode range
 > Convert font binaries to/from XML format
 
 **merge**
-> Merge multiple font files into one
+> دمج ملفات الخطوط المتعددة في واحد
 
 **help**
 > Display help for fonttools or a specific subcommand
@@ -37,7 +37,7 @@ Subset a TTF to the **Basic Latin** Unicode range
 > Specify output file path
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

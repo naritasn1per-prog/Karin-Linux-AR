@@ -4,7 +4,7 @@ command-line tool for writing ID3 tags to MP3 files
 
 # TLDR
 
-**Set song title**
+**تعيين عنوان الأغنية**
 
 ```id3tag -s "[title]" [file.mp3]```
 
@@ -51,7 +51,7 @@ command-line tool for writing ID3 tags to MP3 files
 > Set song title.
 
 **-A**, **--album** _ALBUM_
-> Set album name.
+> تعيين اسم الألبوم.
 
 **-y**, **--year** _NUM_
 > Set release year.
@@ -60,7 +60,7 @@ command-line tool for writing ID3 tags to MP3 files
 > Set track number.
 
 **-T**, **--total** _NUM_
-> Set total number of tracks on the album.
+> تعيين إجمالي عدد المسارات على الألبوم.
 
 **-g**, **--genre** _NUM_
 > Set genre by number.
@@ -69,13 +69,13 @@ command-line tool for writing ID3 tags to MP3 files
 > Set comment.
 
 **-C**, **--desc** _DESCRIPTION_
-> Set comment description.
+> ضبط تعليق وصف.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

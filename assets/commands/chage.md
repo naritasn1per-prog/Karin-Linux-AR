@@ -58,13 +58,13 @@ Setting the last password change date to 0 with -d forces an immediate password 
 > Display account aging information
 
 **-m, --mindays MIN_DAYS**
-> Minimum days between password changes
+> الحد الأدنى من الأيام بين تغييرات كلمة المرور
 
 **-M, --maxdays MAX_DAYS**
 > Maximum days before password change required
 
 **-W, --warndays WARN_DAYS**
-> Days before expiration to warn user
+> أيام قبل انتهاء الصلاحية لتحذير المستخدم
 
 # CONFIGURATION
 

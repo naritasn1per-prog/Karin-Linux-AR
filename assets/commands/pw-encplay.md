@@ -54,16 +54,16 @@ Play encoded audio streams through PipeWire
 > Connect to a specific PipeWire instance.
 
 **-P**, **--properties** _json_
-> Extra stream properties as a JSON object.
+> خصائص تدفّق إضافية في صيغة كائن JSON.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version details.
+> يعرض تفاصيل الإصدار.
 
 # DESCRIPTION
 

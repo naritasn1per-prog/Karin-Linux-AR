@@ -36,10 +36,10 @@ SSH directory and host browser
 > Port to listen on (default: 22).
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

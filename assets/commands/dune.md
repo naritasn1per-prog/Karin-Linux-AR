@@ -8,7 +8,7 @@ composable build system for OCaml projects
 
 ```dune build```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```dune test```
 
@@ -28,7 +28,7 @@ composable build system for OCaml projects
 
 ```dune fmt```
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```dune init project [name]```
 
@@ -42,7 +42,7 @@ composable build system for OCaml projects
 > Build specified targets or all.
 
 **test**
-> Run tests.
+> يشغّل الاختبارات.
 
 **exec** _program_
 > Build and execute program.

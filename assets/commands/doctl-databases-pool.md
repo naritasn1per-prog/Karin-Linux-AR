@@ -60,7 +60,7 @@ Manage PostgreSQL connection pools on DigitalOcean
 > Pool mode: transaction (default, fastest), session (preserves session state), or statement.
 
 **--format** _string_
-> Customize output columns.
+> تخصيص أعمدة الإخراج.
 
 # DESCRIPTION
 

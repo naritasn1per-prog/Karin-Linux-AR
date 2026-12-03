@@ -38,13 +38,13 @@ authenticated HTTP requests to GitHub REST and GraphQL APIs
 > HTTP method.
 
 **-f**, **--raw-field** _key=value_
-> Add a string parameter.
+> أضف معلمة سلسلة.
 
 **-F**, **--field** _key=value_
 > Add a typed parameter (non-string values, file references with @, booleans, null).
 
 **--input** _file_
-> Read body from file.
+> قراءة الجسم من الملف.
 
 **--jq** _query_
 > Filter JSON output.

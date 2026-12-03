@@ -68,10 +68,10 @@ Show **info** about a package
 > Install packages in the given order, stopping at the first failure
 
 **update**
-> Update installed packages
+> تحديث الحزم المثبتة
 
 **remove**
-> Remove installed packages
+> إزالة الحزم المثبتة
 
 **sysup**
 > Update all outdated packages, sorted by dependencies; locked packages are skipped
@@ -92,7 +92,7 @@ Show **info** about a package
 > List ports available in the ports tree
 
 **listinst**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **listorphans**
 > List installed packages that no other package depends on
@@ -104,7 +104,7 @@ Show **info** about a package
 > Print outdated packages on one line, for use as input to update
 
 **dependent**
-> List packages depending on a package
+> قائمة الحزم اعتمادا على حزمة
 
 **depends**
 > List recursive dependencies of packages
@@ -125,7 +125,7 @@ Show **info** about a package
 > List the files in a port directory
 
 **path**
-> Print the path to a port directory
+> اطبع المسار إلى دليل المنفذ
 
 **readme**
 > Print the README file of a port
@@ -134,16 +134,16 @@ Show **info** about a package
 > Prevent packages from being updated by sysup
 
 **unlock**
-> Remove a lock from packages
+> إزالة قفل من الحزم
 
 **listlocked**
 > List locked packages
 
 **isinst**
-> Check if a package is installed
+> تحقق مما إذا كانت الحزمة مثبتة
 
 **current**
-> Print the installed version of a package
+> طباعة النسخة المثبتة من حزمة
 
 **dup**
 > List ports found in more than one ports directory
@@ -152,7 +152,7 @@ Show **info** about a package
 > Create the cache file used with --cache
 
 **dumpconfig**
-> Print the active configuration
+> اطبع التكوين النشط
 
 # PARAMETERS
 
@@ -169,7 +169,7 @@ Show **info** about a package
 > Ignore MD5 mismatches
 
 **-uf**
-> Update the footprint
+> تحديث البصمة
 
 **-um**
 > Update the md5sum
@@ -208,10 +208,10 @@ Show **info** about a package
 > Show port paths in search, dsearch, list and depends
 
 **--regex**
-> Interpret patterns as regular expressions
+> تفسير الأنماط كتعبيرات منتظمة
 
 **--cache**
-> Use the cache file for this command
+> استخدم ملف ذاكرة التخزين المؤقت لهذا الأمر
 
 **--nodeps**
 > Do not sort by dependencies in sysup
@@ -226,7 +226,7 @@ Show **info** about a package
 > Run pre-install, post-install or both scripts if present
 
 **--config**=_file_
-> Use alternative configuration file
+> استخدم ملف التكوين البديل
 
 **--config-set**=_string_, **--config-append**=_string_, **--config-prepend**=_string_
 > Replace, append to or prepend to the configuration for this run

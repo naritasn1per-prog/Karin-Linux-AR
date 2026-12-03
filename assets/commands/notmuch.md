@@ -28,7 +28,7 @@ mail indexer and searcher
 
 ```notmuch count [tag:inbox]```
 
-**Reply to message**
+**الرد على الرسالة**
 
 ```notmuch reply [thread:id]```
 
@@ -57,7 +57,7 @@ _COMMAND_
 > Modify tags.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

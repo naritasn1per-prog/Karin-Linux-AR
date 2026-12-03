@@ -20,7 +20,7 @@ high-performance duplicate file finder
 
 ```fclones group [directory] | fclones link```
 
-**Show duplicate statistics**
+**إظهار الإحصائيات المكررة**
 
 ```fclones group [directory] --format fdupes```
 
@@ -44,22 +44,22 @@ _PATHS_
 > Maximum directory depth.
 
 **--min** _SIZE_
-> Minimum file size.
+> الحد الأدنى لحجم الملف.
 
 **--max** _SIZE_
-> Maximum file size.
+> الحد الأقصى لحجم الملف.
 
 **--format** _FORMAT_
 > Output format: default, fdupes, csv, json.
 
 **-R**, **--follow-links**
-> Follow symbolic links.
+> اتبع الروابط الرمزية.
 
 **--threads** _N_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -54,7 +54,7 @@ Set **number of bytes** to write to output file
 > Cache size in KiB words
 
 **-n**, **--number** _BYTES_
-> Number of bytes to write to output
+> عدد وحدات البايت للكتابة إلى الإخراج
 
 **-w**, **--write** _BYTES_
 > Write _BYTES_ to /dev/random at a time

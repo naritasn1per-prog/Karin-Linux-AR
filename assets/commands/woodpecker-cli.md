@@ -99,7 +99,7 @@ Server commands need a server URL and an authentication token. **woodpecker-cli 
 > Compile and run workflows from the local checkout (or **--repo-path**). **--backend-engine** selects **docker**, **kubernetes**, **local**, or auto-detect. **--env** _KEY=value_ sets pipeline environment. **--secrets** and **--secrets-file** supply secrets (not downloaded from the server). **--pipeline-event**, **--commit-branch**, **--commit-sha**, **--repo**, and related flags override CI metadata. **--metadata-file** replays metadata downloaded from the UI (same CLI/server version only). Default timeout is **1h**.
 
 **info**
-> Show the authenticated user.
+> اعرض المستخدم المصادق عليه.
 
 **repo**
 > Manage repositories: **ls**, **show**, **add**, **rm**, **sync**, **update**, **chown**, **repair**, plus **secret**, **registry**, and **cron** subcommands. **repo ls --all** includes inactive repos; **--org** filters by organization.

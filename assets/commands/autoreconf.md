@@ -39,7 +39,7 @@ The tool automatically determines which programs to run based on project configu
 > Force regeneration even if files are current
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-s**, **--symlink**
 > When used with --install, install symbolic links instead of copying auxiliary files

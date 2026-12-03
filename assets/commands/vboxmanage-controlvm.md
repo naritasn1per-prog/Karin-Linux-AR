@@ -86,22 +86,22 @@ Add a **NAT port forward** on adapter 1
 > Ask the guest OS to reboot. Requires Guest Additions.
 
 **keyboardputstring** _string_ [_string..._]
-> Send text as keyboard input.
+> إرسال النص كمدخل لوحة المفاتيح.
 
 **keyboardputscancode** _hex_ [_hex..._]
 > Send raw keyboard scancodes.
 
 **keyboardputfile** _file_
-> Send the contents of a file as keyboard input.
+> إرسال محتويات ملف كمدخل لوحة المفاتيح.
 
 **screenshotpng** _file_ [_display_]
 > Capture screen to a PNG file.
 
 **setvideomodehint** _xres_ _yres_ _bpp_
-> Ask the guest to use a video mode.
+> اطلب من الضيف استخدام وضع الفيديو.
 
 **clipboard mode** _disabled|hosttoguest|guesttohost|bidirectional_
-> Set shared clipboard mode.
+> ضبط نمط الحافظة المشتركة.
 
 **setlinkstate**_N_ _on|off_
 > Connect or disconnect virtual network cable N.
@@ -116,7 +116,7 @@ Add a **NAT port forward** on adapter 1
 > Add a NAT port forwarding rule to adapter N. Use **natpf**_N_ **delete** _rulename_ to remove one.
 
 **draganddrop** _disabled|hosttoguest|guesttohost|bidirectional_
-> Set drag and drop mode.
+> ضبط السحب والإفلات وضع.
 
 **usbattach** _uuid|address_
 > Attach a host USB device. Use **usbdetach** to detach.
@@ -131,7 +131,7 @@ Add a **NAT port forward** on adapter 1
 > Enable or disable the VirtualBox Remote Desktop server.
 
 **recording** _on|off_
-> Enable or disable screen recording.
+> تمكين أو تعطيل تسجيل الشاشة.
 
 **webcam** _attach|detach|list_
 > Manage webcams passed through to the VM.

@@ -8,11 +8,11 @@ CLI for Ktor, a Kotlin framework for building asynchronous servers
 
 ```ktor new```
 
-**Create with specific plugins**
+**إنشاء مع الإضافات محددة**
 
 ```ktor new --plugins [routing,content-negotiation,ktor-serialization]```
 
-**Create with custom name**
+**إنشاء مع اسم مخصص**
 
 ```ktor new --name [myapp]```
 
@@ -28,7 +28,7 @@ CLI for Ktor, a Kotlin framework for building asynchronous servers
 
 ```ktor plugins search [auth]```
 
-**Show version**
+**عرض الإصدار**
 
 ```ktor --version```
 
@@ -42,18 +42,18 @@ CLI for Ktor, a Kotlin framework for building asynchronous servers
 > Create new Ktor project.
 
 **plugins** list|search
-> Browse available plugins.
+> تصفح الإضافات المتاحة.
 
 **--version**
 > Display CLI version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # NEW OPTIONS
 
 **--name** _name_
-> Project name.
+> اسم المشروع.
 
 **--package** _package_
 > Base package name.
@@ -77,10 +77,10 @@ CLI for Ktor, a Kotlin framework for building asynchronous servers
 > Kotlin version.
 
 **--output** _path_
-> Output directory.
+> مجلد المخرجات.
 
 **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 # PLUGINS
 

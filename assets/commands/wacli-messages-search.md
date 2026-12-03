@@ -8,7 +8,7 @@ Search WhatsApp message history using full-text search
 
 ```wacli messages search "meeting notes" --json```
 
-**Search within a specific chat**
+**البحث داخل دردشة محددة**
 
 ```wacli messages search "project" --chat 491234567890@s.whatsapp.net --json```
 
@@ -24,7 +24,7 @@ Search WhatsApp message history using full-text search
 
 ```wacli messages search "invoice" --has-media --type document --json```
 
-**Limit and filter by date**
+**حد وتصفية حسب التاريخ**
 
 ```wacli messages search "budget" --chat 491234567890@s.whatsapp.net --after 2026-01-01 --limit 5 --json```
 
@@ -46,7 +46,7 @@ _query_
 > Search terms. Supports simple terms; quote phrases as needed for the shell.
 
 **--chat** _jid_
-> Limit search to one chat.
+> حد البحث إلى دردشة واحدة.
 
 **--from** _jid_
 > Limit to messages from this sender.
@@ -70,7 +70,7 @@ _query_
 > Maximum results.
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--store** _dir_
 > Override the store directory (cannot be combined with `--account`).

@@ -20,7 +20,7 @@ captures screenshots from iOS devices
 
 ```idevicescreenshot -n [output.tiff]```
 
-**Enable debug output**
+**مكّن مخرجات التصحيح**
 
 ```idevicescreenshot -d [output.tiff]```
 
@@ -43,10 +43,10 @@ _OUTPUT_
 > Enable communication debugging.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

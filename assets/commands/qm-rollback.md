@@ -19,7 +19,7 @@ Rollback a Proxmox VM to a snapshot
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the virtual machine
+> المعرّف الرقمي للآلة الافتراضية
 
 **snapname**
 > The name of the snapshot to rollback to

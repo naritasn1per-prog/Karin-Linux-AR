@@ -8,7 +8,7 @@ Internet Explorer cookie forensic parser
 
 ```galleta [index.dat]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```galleta [index.dat] > [cookies.txt]```
 
@@ -29,7 +29,7 @@ _FILE_
 > Delimited output for spreadsheets.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

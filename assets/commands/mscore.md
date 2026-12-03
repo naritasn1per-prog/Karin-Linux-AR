@@ -12,7 +12,7 @@ museScore music notation software
 
 ```mscore [score.mscz]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```mscore [score.mscz] -o [output.pdf]```
 
@@ -20,7 +20,7 @@ museScore music notation software
 
 ```mscore [score.mscz] -o [output.mid]```
 
-**Export to audio**
+**تصدير إلى الصوت**
 
 ```mscore [score.mscz] -o [output.mp3]```
 
@@ -41,7 +41,7 @@ _FILES_
 > Output file (format from extension).
 
 **--no-gui**
-> Run without graphical interface.
+> تشغيل بدون واجهة رسومية.
 
 **-S** _STYLE_
 > Use style file.
@@ -50,7 +50,7 @@ _FILES_
 > Set image resolution.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

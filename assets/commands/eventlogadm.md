@@ -26,13 +26,13 @@ _OPERATION_
 > Operation: addsource, dump, write.
 
 **-o** _OP_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **-s** _CONF_
 > Samba config file.
 
 **addsource** _NAME_ _PATH_
-> Create event log source.
+> أنشئ مصدر سجل الأحداث.
 
 **dump** _NAME_
 > Dump log contents.

@@ -4,39 +4,39 @@ Python package installer and manager
 
 # TLDR
 
-**Install a package**
+**تثبيت حزمة**
 
 ```pip install [package]```
 
-**Install a specific version**
+**تثبيت إصدار معين**
 
 ```pip install [package]==[1.0.0]```
 
-**Install packages from requirements file**
+**تثبيت الحزم من ملف المتطلبات**
 
 ```pip install -r [requirements.txt]```
 
-**Upgrade a package**
+**ترقية حزمة**
 
 ```pip install --upgrade [package]```
 
-**Uninstall a package**
+**إلغاء تثبيت حزمة**
 
 ```pip uninstall [package]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pip list```
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```pip show [package]```
 
-**Generate requirements file**
+**توليد ملف المتطلبات**
 
 ```pip freeze > [requirements.txt]```
 
-**Install for current user only**
+**تثبيت للمستخدم الحالي فقط**
 
 ```pip install --user [package]```
 
@@ -54,13 +54,13 @@ Python package installer and manager
 > Install packages
 
 **uninstall**
-> Remove packages
+> يزيل الحزم
 
 **list**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **show**
-> Show package information
+> اعرض معلومات الحزمة
 
 **freeze**
 > Output installed packages in requirements format
@@ -107,7 +107,7 @@ Python package installer and manager
 > Reinstall even if up-to-date
 
 **-I**, **--ignore-installed**
-> Ignore installed packages
+> تجاهل الحزم المثبتة
 
 **--pre**
 > Include pre-release versions
@@ -131,13 +131,13 @@ Python package installer and manager
 > Minimal output
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-V**, **--version**
-> Show version
+> يعرض الإصدار
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 

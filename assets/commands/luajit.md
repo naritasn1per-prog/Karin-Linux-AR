@@ -16,7 +16,7 @@ Just-In-Time Compiler for the Lua Language
 
 ```luajit -e "[print('Hello')]"```
 
-**Run a script with arguments**
+**تشغيل برنامج نصي مع الحجج**
 
 ```luajit [script.lua] [arg1] [arg2]```
 
@@ -54,7 +54,7 @@ Just-In-Time Compiler for the Lua Language
 > Control LuaJIT optimizations. -O0 disables all optimizations, -O (default) is equivalent to -O3.
 
 **-i**
-> Run in interactive mode after executing the script or code.
+> تشغيل في الوضع التفاعلي بعد تنفيذ البرنامج النصي أو التعليمات البرمجية.
 
 **-v**
 > Show LuaJIT version.
@@ -63,7 +63,7 @@ Just-In-Time Compiler for the Lua Language
 > Ignore environment variables.
 
 **--**
-> Stop processing options.
+> إيقاف خيارات المعالجة.
 
 # DESCRIPTION
 

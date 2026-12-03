@@ -46,13 +46,13 @@ Execute on a **remote host**
 > List current sessions
 
 **session-status [ID]**
-> Show runtime session status
+> اعرض وقت التشغيل حالة الجلسة
 
 **show-session [ID]**
 > Show properties of sessions
 
 **activate ID**
-> Activate a session
+> تفعيل جلسة
 
 **lock-session [ID]**
 > Lock sessions
@@ -61,7 +61,7 @@ Execute on a **remote host**
 > Unlock sessions
 
 **lock-sessions**
-> Lock all sessions
+> قفل جميع الجلسات
 
 **unlock-sessions**
 > Unlock all sessions
@@ -91,7 +91,7 @@ Execute on a **remote host**
 > List available seats
 
 **seat-status [SEAT]**
-> Show seat status
+> اعرض حالة المقعد
 
 # PARAMETERS
 
@@ -99,7 +99,7 @@ Execute on a **remote host**
 > Show all properties
 
 **-p, --property**
-> Show specific property
+> اعرض خاصيّة معيّنة
 
 **-H, --host**
 > Execute on remote host

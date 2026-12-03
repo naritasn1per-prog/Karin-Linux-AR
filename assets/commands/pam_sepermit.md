@@ -12,7 +12,7 @@ PAM module to allow/deny login based on SELinux enforcement state
 
 ```auth [success=done ignore=ignore default=bad] pam_sepermit.so debug```
 
-**Use custom configuration file**
+**استخدم ملف التكوين المخصص**
 
 ```auth [success=done ignore=ignore default=bad] pam_sepermit.so conf=/etc/security/custom_sepermit.conf```
 

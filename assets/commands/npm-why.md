@@ -4,15 +4,15 @@ shows why a package is installed
 
 # TLDR
 
-**Explain why a package is installed**
+**اشرح لماذا تم تثبيت الحزمة**
 
 ```npm why [package-name]```
 
-**Explain a specific version**
+**شرح نسخة محددة**
 
 ```npm why [package-name]@[version]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```npm why [package-name] --json```
 
@@ -20,7 +20,7 @@ shows why a package is installed
 
 ```npm why [package-name] --long```
 
-**Target a specific workspace**
+**استهدف مساحة عمل محددة**
 
 ```npm why [package-name] --workspace=[workspace-name]```
 
@@ -34,10 +34,10 @@ _PACKAGE-SPEC_
 > Package name, optionally with version range (e.g., lodash@^4).
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--long**
-> Show extended information.
+> اعرض معلومات موسعة.
 
 **--workspace** _NAME_
 > Limit to a named workspace or path.
@@ -46,7 +46,7 @@ _PACKAGE-SPEC_
 > Include root project in addition to workspaces.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

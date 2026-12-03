@@ -32,7 +32,7 @@ command-line interface for the Dart programming language
 
 ```dart format [path/to/directory]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```dart test```
 
@@ -80,7 +80,7 @@ command-line interface for the Dart programming language
 # PARAMETERS
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
 > Display the Dart SDK version.
@@ -89,7 +89,7 @@ command-line interface for the Dart programming language
 > Show additional diagnostic output.
 
 **--enable-experiment**=_NAME_
-> Enable experimental language features.
+> تمكين ميزات اللغة التجريبية.
 
 # DESCRIPTION
 

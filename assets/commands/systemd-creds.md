@@ -40,7 +40,7 @@ Create credential with **expiry**
 > List available credentials
 
 **cat** _CREDENTIAL_
-> Show credential content
+> اعرض محتوى الاعتماد
 
 # PARAMETERS
 
@@ -48,7 +48,7 @@ Create credential with **expiry**
 > Set credential name
 
 **--pretty**
-> Output in format suitable for unit files
+> الإخراج في شكل مناسب لملفات الوحدة
 
 **--not-after=** _TIMESTAMP_
 > Set credential expiry time

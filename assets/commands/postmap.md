@@ -4,11 +4,11 @@ Create and query Postfix lookup tables
 
 # TLDR
 
-**Create hash database from text file**
+**إنشاء قاعدة بيانات التجزئة من ملف نصي**
 
 ```postmap [/etc/postfix/virtual]```
 
-**Create database with specific type**
+**إنشاء قاعدة بيانات بنوع محدد**
 
 ```postmap hash:[/etc/postfix/transport]```
 
@@ -16,7 +16,7 @@ Create and query Postfix lookup tables
 
 ```postmap -q [key] [/etc/postfix/virtual]```
 
-**Show all entries**
+**اعرض كل الإدخالات**
 
 ```postmap -s [/etc/postfix/virtual]```
 
@@ -30,7 +30,7 @@ Create and query Postfix lookup tables
 > Query for key.
 
 **-s**
-> Show all entries.
+> اعرض كل الإدخالات.
 
 **-d** _key_
 > Delete key.
@@ -42,7 +42,7 @@ Create and query Postfix lookup tables
 > Include the table name as part of a lookup key or value.
 
 **-w**
-> Wait for locked files.
+> انتظر الملفات المقفلة.
 
 # DESCRIPTION
 

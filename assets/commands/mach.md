@@ -62,7 +62,7 @@ The compiler is self-hosted (written in Mach) and does not depend on LLVM. Build
 > Print the compiler version, build host, and registered target capabilities.
 
 **help**
-> Display usage information for a command.
+> عرض معلومات الاستخدام لأمر.
 
 # PARAMETERS
 

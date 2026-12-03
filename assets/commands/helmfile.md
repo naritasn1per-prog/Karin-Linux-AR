@@ -50,10 +50,10 @@ Declarative Helm chart deployment for Kubernetes
 > Kubernetes namespace override.
 
 **--kube-context** _context_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **--debug**
-> Enable verbose debug output.
+> يفعّل مخرجات تصحيح الأخطاء المفصّلة.
 
 **--quiet**
 > Suppress non-essential output.

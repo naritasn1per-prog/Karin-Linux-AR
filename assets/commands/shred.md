@@ -45,7 +45,7 @@ Securely overwrite and delete files
 > Overwrite N times (default: 3)
 
 **-z**, **--zero**
-> Add final overwrite with zeros to hide shredding
+> أضف الكتابة فوق النهائية مع الأصفار لإخفاء تمزيق
 
 **-v**, **--verbose**
 > Show progress

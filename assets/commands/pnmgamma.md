@@ -27,13 +27,13 @@ Apply gamma correction to PNM images
 # PARAMETERS
 
 _GAMMA_
-> Gamma correction value.
+> قيمة تصحيح جاما.
 
 _FILE_
-> Input PNM file.
+> ملف PNM للإدخال.
 
 **-ungamma**
-> Remove gamma correction.
+> إزالة تصحيح غاما.
 
 **-cieramp**
 > Use CIE luminance ramp.

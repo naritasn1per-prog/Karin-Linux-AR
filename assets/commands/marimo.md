@@ -4,11 +4,11 @@ reactive Python notebook that stores notebooks as pure Python files
 
 # TLDR
 
-**Create new notebook**
+**أنشئ دفتر ملاحظات جديد**
 
 ```marimo edit [notebook.py]```
 
-**Open existing notebook**
+**افتح دفتر الملاحظات الموجود**
 
 ```marimo edit [notebook.py]```
 
@@ -16,7 +16,7 @@ reactive Python notebook that stores notebooks as pure Python files
 
 ```marimo run [notebook.py]```
 
-**Run with custom port**
+**تشغيل مع منفذ مخصص**
 
 ```marimo run --port [8080] [notebook.py]```
 
@@ -28,11 +28,11 @@ reactive Python notebook that stores notebooks as pure Python files
 
 ```marimo export html [notebook.py] > [output.html]```
 
-**New notebook with template**
+**دفتر ملاحظات جديد مع قالب**
 
 ```marimo new```
 
-**Show version**
+**عرض الإصدار**
 
 ```marimo --version```
 
@@ -43,7 +43,7 @@ reactive Python notebook that stores notebooks as pure Python files
 # PARAMETERS
 
 **edit** _FILE_
-> Edit notebook in browser.
+> تحرير دفتر الملاحظات في المتصفح.
 
 **run** _FILE_
 > Run notebook as interactive app.
@@ -55,10 +55,10 @@ reactive Python notebook that stores notebooks as pure Python files
 > Export notebook (html, md, script).
 
 **new**
-> Create new notebook from template.
+> أنشئ دفتر ملاحظات جديد من القالب.
 
 **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **--host** _HOST_
 > Server host.
@@ -73,10 +73,10 @@ reactive Python notebook that stores notebooks as pure Python files
 > Run in sandbox environment.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

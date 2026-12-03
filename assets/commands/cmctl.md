@@ -28,7 +28,7 @@ cert-manager CLI for Kubernetes
 
 ```cmctl inspect secret [secret-name]```
 
-**Show version**
+**عرض الإصدار**
 
 ```cmctl version```
 
@@ -50,7 +50,7 @@ cmctl is particularly useful for debugging certificate issues, as the **status**
 > Verify cert-manager API is ready
 
 **status** certificate _name_
-> Show certificate status
+> اعرض حالة الشهادة
 
 **renew** _name_
 > Mark certificate for renewal
@@ -65,7 +65,7 @@ cmctl is particularly useful for debugging certificate issues, as the **status**
 > Show certificate details
 
 **create** certificaterequest
-> Create certificate request
+> إنشاء طلب شهادة
 
 **convert**
 > Convert between API versions

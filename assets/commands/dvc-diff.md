@@ -16,7 +16,7 @@ show changes in tracked data files
 
 ```dvc diff [rev1] [rev2]```
 
-**Show detailed output**
+**أظهر المخرجات التفصيلية**
 
 ```dvc diff --json```
 
@@ -31,7 +31,7 @@ show changes in tracked data files
 # PARAMETERS
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--show-hash**
 > Show file hashes.

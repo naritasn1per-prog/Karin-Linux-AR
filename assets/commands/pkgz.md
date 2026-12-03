@@ -4,31 +4,31 @@ Unified CLI for multiple Linux package managers
 
 # TLDR
 
-**Install a package**
+**تثبيت حزمة**
 
 ```pkgz install [package]```
 
-**Install from a specific source**
+**تثبيت من مصدر معين**
 
 ```pkgz install [package] --source [flatpak]```
 
-**Install several packages**
+**تثبيت عدة حزم**
 
 ```pkgz install [package1] [package2]```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```pkgz remove [package]```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```pkgz search [query]```
 
-**Check for available updates**
+**تحقق من وجود تحديثات متوفرة**
 
 ```pkgz refresh```
 
-**Apply all available updates**
+**تطبيق جميع التحديثات المتاحة**
 
 ```pkgz update```
 
@@ -49,10 +49,10 @@ Unified CLI for multiple Linux package managers
 # PARAMETERS
 
 **install** _PACKAGE_...
-> Install one or more packages.
+> تثبيت حزمة واحدة أو أكثر.
 
 **remove** _PACKAGE_
-> Remove a package.
+> يزيل حزمة.
 
 **search** _QUERY_
 > Search enabled sources.
@@ -64,7 +64,7 @@ Unified CLI for multiple Linux package managers
 > Check for available updates without installing them.
 
 **update**
-> Apply all available updates.
+> تطبيق جميع التحديثات المتاحة.
 
 **clean**
 > Clean up across enabled sources.

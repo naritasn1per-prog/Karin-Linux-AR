@@ -12,7 +12,7 @@ MVC web framework for Node.js
 
 ```sails new [project-name] --no-frontend```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```sails lift```
 
@@ -36,7 +36,7 @@ MVC web framework for Node.js
 
 ```sails console --dontLift```
 
-**Show version**
+**عرض الإصدار**
 
 ```sails --version```
 

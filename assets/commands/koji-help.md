@@ -33,7 +33,7 @@ Display **help** for this command
 > Show admin commands.
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

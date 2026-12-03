@@ -8,7 +8,7 @@ Google memory and hardware stress tester
 
 ```stressapptest -s [60]```
 
-**With specific memory**
+**مع ذاكرة محددة**
 
 ```stressapptest -M [1024] -s [60]```
 
@@ -16,7 +16,7 @@ Google memory and hardware stress tester
 
 ```stressapptest -f [/tmp/testfile] -s [60]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```stressapptest -v [2] -s [60]```
 
@@ -66,13 +66,13 @@ Google memory and hardware stress tester
 > Verbosity level.
 
 **-l** _FILE_
-> Log file.
+> ملف السجل.
 
 **-W**
 > Use warm copy (memory copy with cache warming).
 
 **-A**
-> Run in degraded mode on incompatible systems.
+> تشغيل في وضع المتدهورة على أنظمة غير متوافقة.
 
 # DESCRIPTION
 

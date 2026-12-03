@@ -12,7 +12,7 @@ Recursive grep through directories
 
 ```rgrep -i "[pattern]" [path]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```rgrep -n "[pattern]" [path]```
 
@@ -38,7 +38,7 @@ Recursive grep through directories
 > Case insensitive search.
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-l**
 > Print only names of files with matches.

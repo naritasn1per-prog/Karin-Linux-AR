@@ -4,11 +4,11 @@ Clojure CLI with readline support
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```clj```
 
-**Run script file**
+**تشغيل ملف البرنامج النصي**
 
 ```clj -M [script.clj]```
 
@@ -16,7 +16,7 @@ Clojure CLI with readline support
 
 ```clj -X [namespace/function]```
 
-**Add dependency alias**
+**إضافة اسم مستعار التبعية**
 
 ```clj -A:[alias]```
 
@@ -88,7 +88,7 @@ For non-interactive use cases such as shell scripts and CI pipelines, use the **
 > Prepare deps only, don't exec
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # BUILT-IN TOOLS
 

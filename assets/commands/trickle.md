@@ -16,7 +16,7 @@ Userspace bandwidth shaper for applications
 
 ```trickle -d [100] -u [50] [command]```
 
-**Run in standalone mode**
+**تشغيل في وضع مستقل**
 
 ```trickle -s -d [100] -u [50] [command]```
 
@@ -62,10 +62,10 @@ Userspace bandwidth shaper for applications
 > Increase verbosity level. Can be specified multiple times.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

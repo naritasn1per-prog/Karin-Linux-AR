@@ -37,7 +37,7 @@ Show the **version**
 > Install the driver for the device with the given ID (as shown by **list-devices**).
 
 **auto-install** _ARG_
-> Install the correct drivers for all detected devices.
+> تثبيت برامج التشغيل الصحيحة لجميع الأجهزة المكتشفة.
 
 **completion** _SHELL_
 > Generate a shell completion script.
@@ -46,7 +46,7 @@ Show the **version**
 > Show help for ikaros or a subcommand.
 
 **-v**, **--version**
-> Show the version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ compiles LaTeX documents directly to PDF format
 
 ```pdflatex -shell-escape [document.tex]```
 
-**Output to specific directory**
+**الإخراج إلى دليل محدد**
 
 ```pdflatex -output-directory=[outdir] [document.tex]```
 
@@ -40,7 +40,7 @@ The tool processes .tex files, handling typesetting, cross-references, and inclu
 > Interaction mode (batchmode, nonstopmode, scrollmode, errorstopmode).
 
 **-output-directory=** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-jobname=** _name_
 > Set output name.
@@ -70,7 +70,7 @@ The tool processes .tex files, handling typesetting, cross-references, and inclu
 > Enable filename recording (writes .fls file).
 
 **-fmt=** _name_
-> Use the specified format file.
+> استخدم ملف التنسيق المحدد.
 
 **-output-format=** _fmt_
 > Output format: pdf (default) or dvi.
@@ -79,7 +79,7 @@ The tool processes .tex files, handling typesetting, cross-references, and inclu
 > Show usage information and exit.
 
 **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

@@ -8,7 +8,7 @@ Create version release tags
 
 ```git release [version]```
 
-**Create with message**
+**إنشاء مع رسالة**
 
 ```git release [version] -m "[message]"```
 

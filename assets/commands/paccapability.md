@@ -32,10 +32,10 @@ _capability_
 > Capability to check: **nls**, **downloader** or **signatures**. Case-insensitive; the **ALPM_CAPABILITY_** prefix may be omitted.
 
 **--help**
-> Display usage information and exit.
+> يعرض معلومات الاستخدام ثم ينهي التنفيذ.
 
 **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

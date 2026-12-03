@@ -47,7 +47,7 @@ Cloud9 environments run on EC2 instances and support collaborative development w
 > Delete an environment and terminate its EC2 instance
 
 **describe-environments**
-> Get details about one or more environments
+> الحصول على تفاصيل حول واحد أو أكثر من البيئات
 
 **describe-environment-status**
 > Check the current status of an environment
@@ -62,7 +62,7 @@ Cloud9 environments run on EC2 instances and support collaborative development w
 > Change a member's permissions
 
 **delete-environment-membership**
-> Remove a user from an environment
+> إزالة مستخدم من بيئة
 
 # CAVEATS
 

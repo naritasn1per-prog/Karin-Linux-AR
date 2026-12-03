@@ -43,7 +43,7 @@ Remove a kernel you **no longer boot**
 > Remove the specified kernel
 
 **rmc**
-> Remove the current kernel after installing the new one
+> إزالة النواة الحالية بعد تثبيت واحد جديد
 
 # DESCRIPTION
 

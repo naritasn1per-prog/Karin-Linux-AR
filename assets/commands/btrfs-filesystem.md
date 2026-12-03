@@ -64,7 +64,7 @@ Create **swap file**
 > Create a swap file properly formatted for btrfs
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-r**
 > Recursive operation for defragment and du

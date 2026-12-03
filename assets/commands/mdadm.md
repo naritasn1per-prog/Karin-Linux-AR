@@ -43,13 +43,13 @@ Show **details**
 # PARAMETERS
 
 **--create** _device_
-> Create a new array
+> أنشئ صفيف جديد
 
 **--assemble** _device_
 > Assemble a previously created array
 
 **--stop** _device_
-> Stop an active array
+> أوقف صفيف نشط
 
 **--detail** _device_
 > Display detailed information about an array
@@ -58,19 +58,19 @@ Show **details**
 > Examine RAID superblock on a component device
 
 **--fail** _device_ _component_
-> Mark a component as failed
+> علّم المكون على أنه فشل
 
 **--remove** _device_ _component_
-> Remove a component from an array
+> إزالة مكون من صفيف
 
 **--add** _device_ _component_
-> Add a component to an array
+> إضافة مكون إلى صفيف
 
 **--level** _level_
 > RAID level (0, 1, 5, 6, 10, linear)
 
 **--raid-devices** _n_
-> Number of active devices in array
+> عدد الأجهزة النشطة في الصفيف
 
 **--zero-superblock** _device_
 > Erase RAID superblock from a device

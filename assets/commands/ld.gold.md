@@ -8,7 +8,7 @@ multi-threaded ELF linker from GNU binutils
 
 ```ld.gold -o [output] [file1.o] [file2.o]```
 
-**Link against a system library**
+**رابط ضد مكتبة النظام**
 
 ```ld.gold -o [output] [file.o] -l[library]```
 
@@ -20,7 +20,7 @@ multi-threaded ELF linker from GNU binutils
 
 ```ld.gold -shared -o [lib.so] [file.o]```
 
-**Cap the number of threads**
+**كاب عدد المواضيع**
 
 ```ld.gold --threads --thread-count=[4] -o [output] [*.o]```
 
@@ -68,7 +68,7 @@ _FILES_
 > Produce a relocatable object (partial link).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -50,7 +50,7 @@ _ARGS_
 > Entry function name.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

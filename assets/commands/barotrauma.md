@@ -42,10 +42,10 @@ Start a **public, password-protected** server
 > Require a password to join.
 
 **-nopassword**
-> Start without a password.
+> ابدأ بدون كلمة مرور.
 
 **-maxplayers** _n_
-> Maximum number of players.
+> الحد الأقصى لعدد اللاعبين.
 
 **-enableupnp** **true**|**false**
 > Try to forward ports automatically via UPnP.
@@ -54,7 +54,7 @@ Start a **public, password-protected** server
 > Server play style tag (**Serious**, **Casual**, **Roleplay**, **Rampage**, **SomethingDifferent**).
 
 **-karma** **true**|**false**
-> Enable or disable the karma system.
+> تمكين أو تعطيل نظام الكارما.
 
 **-karmapreset** _name_
 > Karma preset to use.
@@ -77,7 +77,7 @@ Server behaviour is driven mostly by **serversettings.xml** in the game director
 > Per-client permissions and admin rights.
 
 **Data/bannedplayers.xml**
-> List of banned players.
+> قائمة اللاعبين المحظورين.
 
 # CAVEATS
 

@@ -56,18 +56,18 @@ controls a running PulseAudio sound server from the command line
 > Output format (text or json)
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # COMMANDS
 
 **stat**
-> Show memory usage statistics
+> اعرض استخدام الذاكرة إحصائيات
 
 **info**
 > Display server information
@@ -106,7 +106,7 @@ controls a running PulseAudio sound server from the command line
 > Load a PulseAudio module
 
 **unload-module** _INDEX|NAME_
-> Unload a module
+> تفريغ وحدة نمطية
 
 **set-card-profile** _CARD_ _PROFILE_
 > Change sound card profile

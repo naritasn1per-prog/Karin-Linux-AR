@@ -8,11 +8,11 @@ Add dependencies to a Rust project
 
 ```cargo add [serde]```
 
-**Add with specific version**
+**إضافة مع إصدار محدد**
 
 ```cargo add [serde@1.0]```
 
-**Add with features**
+**إضافة مع الميزات**
 
 ```cargo add [tokio] --features [full]```
 
@@ -62,13 +62,13 @@ Add dependencies to a Rust project
 > Mark dependency as optional
 
 **--rename** _name_
-> Rename the dependency
+> إعادة تسمية التبعية
 
 **--features** _features_
 > Enable specific features
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 **--default-features**
 > Re-enable default features
@@ -92,7 +92,7 @@ Add dependencies to a Rust project
 > Package to modify
 
 **--dry-run**
-> Show changes without modifying files
+> اعرض التغييرات دون تعديل الملفات
 
 # OUTPUT
 

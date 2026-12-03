@@ -4,11 +4,11 @@ compile Go packages and dependencies
 
 # TLDR
 
-**Build current package**
+**بناء الحزمة الحالية**
 
 ```go build```
 
-**Build specific file**
+**بناء ملف محدد**
 
 ```go build [main.go]```
 
@@ -42,13 +42,13 @@ _PACKAGES_
 > Packages to build.
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-race**
-> Enable race detector.
+> تمكين كاشف السباق.
 
 **-ldflags** _FLAGS_
 > Linker flags.

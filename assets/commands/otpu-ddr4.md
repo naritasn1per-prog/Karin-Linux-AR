@@ -58,7 +58,7 @@ The bitstream must be register map 4 with a target whose platform mem is **ddr4*
 > Print ECC counters. **--clear** zeros them after the read (every DIMM's, not only **--dimm**).
 
 **--dev** _path_
-> XDMA device prefix (default `/dev/xdma0`).
+> بادئة جهاز XDMA (القيمة الافتراضية `/dev/xdma0`).
 
 **--dimm** _D_
 > DIMM index (repeatable). Default: every DIMM in the bitstream. Unknown indexes exit **2**.

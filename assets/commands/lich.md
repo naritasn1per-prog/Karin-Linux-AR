@@ -24,7 +24,7 @@ Worktree-scoped development stack orchestrator
 
 ```lich logs [service] --tail=[100] --no-follow```
 
-**Restart selected services**
+**إعادة تشغيل الخدمات المختارة**
 
 ```lich restart [service]```
 

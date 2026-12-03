@@ -45,10 +45,10 @@ Display **help**
 > With `submit`, print the JSON payload that would be sent instead of submitting.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CONFIGURATION
 

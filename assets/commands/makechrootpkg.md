@@ -86,7 +86,7 @@ builds Arch Linux packages in a clean chroot environment
 > Inspect the chroot with an interactive shell after the build: `never` (default), `always`, or `failure`.
 
 **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

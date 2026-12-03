@@ -73,7 +73,7 @@ Styled terminal Markdown viewer
 > Start rendering at substring _from_; supports _HEADING:N_ to limit to _N_ lines after a heading.
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 **-i**
 > Display the selected theme's metadata along with the rendering.

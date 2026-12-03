@@ -8,11 +8,11 @@ port of Meta's LLaMA model to C/C++ for efficient CPU and GPU inference
 
 ```./main -m [model.gguf] -i```
 
-**Generate text with prompt**
+**توليد نص مع موجه**
 
 ```./main -m [model.gguf] -p "[Your prompt here]"```
 
-**Set context size**
+**ضبط حجم السياق**
 
 ```./main -m [model.gguf] -c [4096] -p "[prompt]"```
 
@@ -41,19 +41,19 @@ port of Meta's LLaMA model to C/C++ for efficient CPU and GPU inference
 > Input prompt.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-c** _size_
 > Context size.
 
 **-t** _threads_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **-n** _tokens_
 > Number of tokens to generate.
 
 **--temp** _temp_
-> Temperature for sampling.
+> درجة الحرارة لأخذ العينات.
 
 **-ngl** _layers_
 > GPU layers to offload.

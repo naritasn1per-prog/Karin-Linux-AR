@@ -8,11 +8,11 @@ extracts RCS keywords from files
 
 ```ident [file]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```ident [file1] [file2]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```ident -q [file]```
 
@@ -30,13 +30,13 @@ _FILES_
 > Files to scan.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-V**
 > Show version only.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -35,7 +35,7 @@ Create an empty **temporary directory**
 # PARAMETERS
 
 **-d**, **--directory**
-> Create a directory instead of a file.
+> إنشاء دليل بدلا من ملف.
 
 **-u**, **--dry-run**
 > Print name without creating anything (unsafe; see CAVEATS).

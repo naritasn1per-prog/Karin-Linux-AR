@@ -4,11 +4,11 @@ checks, repairs, and optimizes MySQL tables
 
 # TLDR
 
-**Check all tables in database**
+**تحقق من جميع الجداول في قاعدة البيانات**
 
 ```mysqlcheck -u [user] -p [database]```
 
-**Check all databases**
+**تحقق من جميع قواعد البيانات**
 
 ```mysqlcheck -u [user] -p --all-databases```
 
@@ -39,13 +39,13 @@ checks, repairs, and optimizes MySQL tables
 # PARAMETERS
 
 _DATABASE_
-> Database name.
+> اسم قاعدة البيانات.
 
 _TABLES_
 > Specific tables to check.
 
 **--all-databases**
-> Check all databases.
+> تحقق من جميع قواعد البيانات.
 
 **--repair**
 > Repair corrupted tables.
@@ -60,7 +60,7 @@ _TABLES_
 > Auto repair issues.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

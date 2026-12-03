@@ -41,16 +41,16 @@ Select output **columns**
 > Don't print header line
 
 **-r, --raw**
-> Raw output format
+> تنسيق المخرجات الخام
 
 **-o, --output** _COLUMNS_
 > Select output columns (supported: UUID, VARIANT, TYPE, TIME).
 
 **-V, --version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

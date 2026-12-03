@@ -32,7 +32,7 @@ Reference Wayland compositor
 
 ```weston -S [wayland-1]```
 
-**Start with specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```weston -c [path/to/weston.ini]```
 
@@ -55,7 +55,7 @@ Reference Wayland compositor
 > Path to configuration file. Default is $XDG_CONFIG_HOME/weston.ini or ~/.config/weston/weston.ini.
 
 **--no-config**
-> Do not read configuration file.
+> لا تقرأ ملف التكوين.
 
 **--modules**=_module_
 > Load additional modules (comma-separated).
@@ -85,13 +85,13 @@ Reference Wayland compositor
 > Initial output height (windowed backends).
 
 **--scale**=_factor_
-> Output scale factor.
+> عامل مقياس الناتج.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

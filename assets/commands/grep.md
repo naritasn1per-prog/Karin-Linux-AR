@@ -16,7 +16,7 @@ Pattern-matching text search utility
 
 ```grep -r [pattern] [directory]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```grep -n [pattern] [file]```
 
@@ -51,10 +51,10 @@ Pattern-matching text search utility
 # PARAMETERS
 
 _PATTERN_
-> Regular expression pattern to match.
+> نمط تعبير منتظم لمطابقة.
 
 _FILES_
-> Files to search.
+> الملفات للبحث.
 
 **-i**, **--ignore-case**
 > Case insensitive matching.
@@ -66,7 +66,7 @@ _FILES_
 > Search directories recursively.
 
 **-n**, **--line-number**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-c**, **--count**
 > Print match count only.
@@ -111,7 +111,7 @@ _FILES_
 > Highlight matches.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

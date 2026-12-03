@@ -37,13 +37,13 @@ Python 3 documentation browser
 > Start HTTP server.
 
 **-b**
-> Open browser to server.
+> افتح المتصفح إلى الخادم.
 
 **-w** _module_
 > Write HTML file.
 
 **-n** _host_
-> Server hostname.
+> اسم مضيف الخادم.
 
 # DESCRIPTION
 

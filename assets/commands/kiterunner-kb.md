@@ -8,7 +8,7 @@ manages kiterunner knowledge bases
 
 ```kr kb list```
 
-**Download knowledge base**
+**تحميل قاعدة المعرفة**
 
 ```kr kb download [kbname]```
 
@@ -30,13 +30,13 @@ manages kiterunner knowledge bases
 > List available knowledge bases.
 
 **download** _NAME_
-> Download knowledge base.
+> تحميل قاعدة المعرفة.
 
 **info** _NAME_
 > Show knowledge base details.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

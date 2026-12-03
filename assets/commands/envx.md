@@ -30,16 +30,16 @@ Environment variable management tool
 > Load environment variables from file
 
 **export** [_FILE_]
-> Export current environment to file
+> صدِّر البيئة الحالية إلى ملف
 
 **run** [_options_] -- _COMMAND_
-> Run command with modified environment
+> تشغيل الأمر مع بيئة معدلة
 
 **check** _VARIABLES_
 > Verify required variables are set
 
 **-e, --env** _KEY=VALUE_
-> Set environment variable
+> تعيين متغير البيئة
 
 **-f, --file** _FILE_
 > Specify environment file
@@ -51,10 +51,10 @@ Environment variable management tool
 > Override existing variables
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

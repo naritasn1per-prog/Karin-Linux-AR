@@ -4,7 +4,7 @@ sets authentication failure delay
 
 # TLDR
 
-**Set authentication delay**
+**تعيين تأخير المصادقة**
 
 ```auth optional pam_faildelay.so delay=3000000```
 

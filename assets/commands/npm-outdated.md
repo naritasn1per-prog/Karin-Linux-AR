@@ -12,15 +12,15 @@ checks the registry for newer versions of installed packages
 
 ```npm outdated -g```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```npm outdated --json```
 
-**Check specific package**
+**تحقق من حزمة محددة**
 
 ```npm outdated [package]```
 
-**Long format output**
+**إخراج تنسيق طويل**
 
 ```npm outdated --long```
 
@@ -60,7 +60,7 @@ checks the registry for newer versions of installed packages
 > Run the command within the named workspace(s).
 
 **-ws**, **--workspaces**
-> Run across all configured workspaces.
+> تشغيل عبر جميع مساحات العمل التي تم تكوينها.
 
 **--include-workspace-root**
 > Include the workspace root when running with --workspaces.

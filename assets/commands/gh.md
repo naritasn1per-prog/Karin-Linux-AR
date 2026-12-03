@@ -4,7 +4,7 @@ GitHub official command line interface
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```gh repo clone [owner]/[repo]```
 
@@ -55,7 +55,7 @@ GitHub official command line interface
 > Authenticate with GitHub.
 
 **browse**
-> Open repository in browser.
+> افتح المستودع في المتصفح.
 
 **gist**
 > Manage gists.
@@ -100,10 +100,10 @@ GitHub official command line interface
 > Display status of relevant issues, pull requests, and notifications.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Feature-rich terminal pager alternative to less
 
 # TLDR
 
-**View a file**
+**عرض ملف**
 
 ```ov [path/to/file]```
 
@@ -12,7 +12,7 @@ Feature-rich terminal pager alternative to less
 
 ```ov [file.gz]```
 
-**View multiple files**
+**عرض ملفات متعددة**
 
 ```ov [file1] [file2]```
 
@@ -45,7 +45,7 @@ It can be used as a system-wide **PAGER** replacement.
 # PARAMETERS
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-d** _delimiter_
 > Column mode with specified delimiter.
@@ -60,7 +60,7 @@ It can be used as a system-wide **PAGER** replacement.
 > Follow all files simultaneously.
 
 **-w**
-> Wrap long lines.
+> لف خطوط طويلة.
 
 **--tab-width** _n_
 > Tab stop width (default 8).

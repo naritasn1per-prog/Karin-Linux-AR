@@ -24,7 +24,7 @@ install a Rust toolchain
 
 ```rustup install stable --profile minimal```
 
-**Install and add components**
+**تثبيت وإضافة مكونات**
 
 ```rustup install nightly --component rust-src --component rust-analyzer```
 
@@ -66,7 +66,7 @@ A toolchain is identified by a channel (**stable**, **beta**, **nightly**), an e
 > Allow choosing an older nightly if the most recent one is missing required components.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 # CAVEATS
 

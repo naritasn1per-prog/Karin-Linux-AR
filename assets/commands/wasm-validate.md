@@ -56,7 +56,7 @@ Validate WebAssembly binary files
 > Enable code metadata.
 
 **--enable-gc**
-> Enable garbage collection.
+> تمكين جمع القمامة.
 
 **--enable-memory64**
 > Enable 64-bit memory support.
@@ -68,7 +68,7 @@ Validate WebAssembly binary files
 > Enable extended constant expressions.
 
 **--enable-all**
-> Enable all features.
+> تمكين جميع الميزات.
 
 **--disable-mutable-globals**
 > Disable import/export mutable globals.
@@ -92,16 +92,16 @@ Validate WebAssembly binary files
 > Disable reference types (externref).
 
 **--no-debug-names**
-> Ignore debug names in the binary file.
+> تجاهل أسماء التصحيح في الملف الثنائي.
 
 **--ignore-custom-section-errors**
-> Ignore errors in custom sections.
+> تجاهل الأخطاء في الأقسام المخصصة.
 
 **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

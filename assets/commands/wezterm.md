@@ -12,7 +12,7 @@ GPU-accelerated terminal emulator
 
 ```wezterm start -- [command]```
 
-**Open new tab**
+**افتح لسان جديد**
 
 ```wezterm cli spawn```
 
@@ -43,10 +43,10 @@ GPU-accelerated terminal emulator
 # PARAMETERS
 
 **start** [_--_] _CMD_
-> Start terminal with command.
+> بدء المحطة الطرفية مع الأمر.
 
 **cli spawn**
-> Open new tab.
+> افتح لسان جديد.
 
 **cli split-pane**
 > Split current pane.
@@ -70,7 +70,7 @@ GPU-accelerated terminal emulator
 > Override config.
 
 **--config-file** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 # DESCRIPTION
 

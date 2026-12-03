@@ -16,7 +16,7 @@ Word-by-word file comparison tool
 
 ```wdiff -i [file1.txt] [file2.txt]```
 
-**Use color output**
+**استخدام إخراج اللون**
 
 ```wdiff -w $'\033[1;31m' -x $'\033[0m' -y $'\033[1;32m' -z $'\033[0m' [file1] [file2]```
 

@@ -12,7 +12,7 @@ Manage Sailfish SDK build engine
 
 ```sfdk engine stop```
 
-**Show engine status**
+**أظهر حالة المحرك**
 
 ```sfdk engine status```
 

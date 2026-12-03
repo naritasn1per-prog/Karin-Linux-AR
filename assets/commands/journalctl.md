@@ -59,10 +59,10 @@ Show messages by a specific **executable**
 > Show the most recent n lines
 
 **-f, --follow**
-> Follow new messages as they appear
+> اتبع الرسائل الجديدة كما تظهر
 
 **-S, --since time**
-> Show entries after specified time
+> اعرض الإدخالات بعد الوقت المحدد
 
 **-U, --until time**
 > Show entries before specified time
@@ -80,19 +80,19 @@ Show messages by a specific **executable**
 > Remove journal files older than time
 
 **--vacuum-size size**
-> Reduce journal to specified size
+> اختزل دفتر اليومية إلى الحجم المحدد
 
 **-g, --grep pattern**
 > Filter entries by regular expression (PCRE2)
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 **--list-boots**
 > Show a list of boot IDs with timestamps
 
 **--disk-usage**
-> Show current disk usage of journal
+> أظهر استخدام القرص الحالي للمجلة
 
 **_PID=pid**
 > Filter by process ID

@@ -16,7 +16,7 @@ manages compute instances in OpenStack clouds
 
 ```openstack server create --flavor [m1.small] --image [ubuntu] --network [private] --key-name [mykey] --wait [server_name]```
 
-**Show server details**
+**أظهر تفاصيل الخادم**
 
 ```openstack server show [server_name]```
 
@@ -24,7 +24,7 @@ manages compute instances in OpenStack clouds
 
 ```openstack server delete [server_name]```
 
-**Start a stopped server**
+**ابدأ خادم متوقف**
 
 ```openstack server start [server_name]```
 
@@ -54,13 +54,13 @@ manages compute instances in OpenStack clouds
 > List servers.
 
 **create** _name_
-> Create new server.
+> أنشئ خادماً جديداً.
 
 **delete** _name_
 > Delete server.
 
 **show** _name_
-> Show server details.
+> أظهر تفاصيل الخادم.
 
 **start** _name_
 > Start server.
@@ -72,7 +72,7 @@ manages compute instances in OpenStack clouds
 > Reboot server (**--soft** or **--hard**).
 
 **rebuild** _name_
-> Rebuild server from an image.
+> إعادة بناء الخادم من صورة.
 
 **resize** _name_ **--flavor** _flavor_
 > Resize server to a different flavor.
@@ -84,13 +84,13 @@ manages compute instances in OpenStack clouds
 > Roll back a resize.
 
 **add volume** _server_ _volume_
-> Attach a volume to the server.
+> إرفاق وحدة تخزين إلى الخادم.
 
 **add floating ip** _server_ _ip_
 > Associate a floating IP with the server.
 
 **image create** _name_
-> Create a new image from the server.
+> إنشاء صورة جديدة من الخادم.
 
 **ssh** _name_
 > SSH into the server. Arguments after **--** are passed to ssh.

@@ -49,16 +49,16 @@ _JOBFILES_
 > I/O queue depth.
 
 **--numjobs** _N_
-> Number of parallel jobs.
+> عدد الوظائف الموازية.
 
 **--runtime** _SEC_
 > Test duration.
 
 **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

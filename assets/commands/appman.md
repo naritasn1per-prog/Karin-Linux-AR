@@ -41,7 +41,7 @@ AppImage and portable application manager for local installations
 > Install AppImage packages specifically
 
 **-r**, **remove** _package_
-> Remove one or more installed applications
+> إزالة واحد أو أكثر من التطبيقات المثبتة
 
 **-u**, **update**
 > Update all installed applications and AppMan itself. Use **--apps** to update only programs
@@ -71,7 +71,7 @@ AppImage and portable application manager for local installations
 > Install applications from external GitHub repositories
 
 **-c**, **clean**
-> Remove temporary and cached files
+> إزالة الملفات المؤقتة والمخزنة مؤقتا
 
 **-s**, **sync**
 > Update AppMan modules and core script
@@ -86,16 +86,16 @@ AppImage and portable application manager for local installations
 > Remove sandbox isolation from an AppImage
 
 **--launcher** _package_
-> Integrate an application with desktop menus and launchers
+> دمج تطبيق مع قوائم سطح المكتب وقاذفات
 
 **--relocate**
 > Change the local installation directory for apps
 
 **-h**, **help**
-> Show all available options
+> اعرض كل الخيارات المتاحة
 
 **-v**, **version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

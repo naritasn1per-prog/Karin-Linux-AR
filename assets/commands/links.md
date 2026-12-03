@@ -59,7 +59,7 @@ View page **source** code
 > Number links in text mode for quick selection
 
 **-html-margin** _spaces_
-> Set margin width in text mode
+> اضبط عرض الهامش في وضع النص
 
 **-no-connect**
 > Run as a separate instance instead of connecting to an existing one
@@ -85,19 +85,19 @@ View page **source** code
 > Go back/forward in history
 
 **Enter**
-> Follow selected link
+> اتبع الرابط المحدد
 
 **g**
 > Go to URL
 
 **/**
-> Search text on page
+> نص البحث في الصفحة
 
 **Esc**
 > Open menu
 
 **d**
-> Download current link
+> تحميل الرابط الحالي
 
 **q**
 > Quit browser

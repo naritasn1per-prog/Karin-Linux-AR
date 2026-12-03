@@ -47,7 +47,7 @@ Top-like display backed by hardware performance counters
 > Show one line per thread instead of per process.
 
 **-i**
-> Include idle tasks.
+> تضمين المهام الخمول.
 
 **-K**
 > Count kernel-mode events (needs **perf_event_paranoid <= 1** or root).
@@ -65,7 +65,7 @@ Top-like display backed by hardware performance counters
 > Highlight/follow a single task.
 
 **-S** _COL_
-> Sort by the named column.
+> ترتيب حسب العمود المسمى.
 
 **--sticky**
 > Keep finished tasks in the table.

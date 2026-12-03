@@ -4,7 +4,7 @@ Remove packages from a project
 
 # TLDR
 
-**Remove a package**
+**إزالة حزمة**
 
 ```bun remove [package]```
 
@@ -23,7 +23,7 @@ Remove packages from a project
 # PARAMETERS
 
 **-g**, **--global**
-> Remove from global packages.
+> إزالة من الحزم العالمية.
 
 **-d**, **--dev**
 > Remove from devDependencies.

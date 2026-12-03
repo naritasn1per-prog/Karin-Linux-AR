@@ -41,10 +41,10 @@ _GROFF_ARGUMENT_
 > Build or update the cross-reference / index file and exit without producing output.
 
 **--help**
-> Show usage and exit.
+> يعرض طريقة الاستخدام ثم ينهي التنفيذ.
 
 **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

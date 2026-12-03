@@ -33,13 +33,13 @@ Git diff pager with file tree UI
 > Set display width for side-by-side view
 
 **--no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -50,7 +50,7 @@ The tool integrates with git to show file-by-file differences with syntax highli
 # KEYBINDINGS
 
 **↑/↓**
-> Navigate through files in the tree
+> التنقل من خلال الملفات في الشجرة
 
 **Enter**
 > View diff for selected file
@@ -65,7 +65,7 @@ The tool integrates with git to show file-by-file differences with syntax highli
 > Search within diffs
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

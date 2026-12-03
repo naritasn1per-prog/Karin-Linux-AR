@@ -12,7 +12,7 @@ Cross-platform IDE for .NET, Mono, C#, and F#
 
 ```monodevelop [solution.sln]```
 
-**Open a project file**
+**افتح ملف مشروع**
 
 ```monodevelop [project.csproj]```
 
@@ -20,7 +20,7 @@ Cross-platform IDE for .NET, Mono, C#, and F#
 
 ```monodevelop --new-window [solution.sln]```
 
-**Start without the start window**
+**ابدأ بدون نافذة البداية**
 
 ```monodevelop --no-start-window```
 
@@ -53,7 +53,7 @@ Cross-platform IDE for .NET, Mono, C#, and F#
 > Disable redirection of stdout/stderr to a log file.
 
 **-h**, **-?**, **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

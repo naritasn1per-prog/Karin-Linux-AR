@@ -4,7 +4,7 @@ splits a PDF into individual pages
 
 # TLDR
 
-**Extract all pages**
+**استخراج جميع الصفحات**
 
 ```pdfseparate [document.pdf] [output_%d.pdf]```
 
@@ -23,16 +23,16 @@ splits a PDF into individual pages
 # PARAMETERS
 
 **-f** _PAGE_
-> First page to extract.
+> الصفحة الأولى لاستخراج.
 
 **-l** _PAGE_
-> Last page to extract.
+> الصفحة الأخيرة لاستخراج.
 
 **-v**
-> Print version.
+> يطبع الإصدار.
 
 **-h**
-> Print help.
+> يطبع المساعدة.
 
 # OUTPUT PATTERN
 

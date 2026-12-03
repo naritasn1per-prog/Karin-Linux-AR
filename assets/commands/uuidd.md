@@ -53,7 +53,7 @@ UUID generation daemon service
 > Specify pathname for the pid file
 
 **-q, --quiet**
-> Suppress some failure messages
+> قمع بعض رسائل الفشل
 
 **-r, --random**
 > Test by requesting a random-based UUID

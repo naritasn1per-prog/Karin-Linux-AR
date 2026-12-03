@@ -16,7 +16,7 @@ load Docker images from tar archives
 
 ```docker load -i [image.tar.gz]```
 
-**Load with quiet output**
+**تحميل مع إخراج هادئ**
 
 ```docker load -q -i [image.tar]```
 

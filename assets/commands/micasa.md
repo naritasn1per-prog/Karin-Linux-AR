@@ -12,7 +12,7 @@ Terminal UI for home management and maintenance tracking
 
 ```micasa --demo```
 
-**Use a specific database file**
+**استخدم ملف قاعدة بيانات معين**
 
 ```micasa [path/to/house.db]```
 
@@ -37,10 +37,10 @@ Terminal UI for home management and maintenance tracking
 > Print the resolved database path to stdout and exit. Useful for scripting and backup.
 
 **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **_db-path_**
 > Optional positional argument specifying the SQLite database file location.

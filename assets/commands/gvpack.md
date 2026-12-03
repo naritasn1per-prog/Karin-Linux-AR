@@ -16,7 +16,7 @@ Merge and pack disjoint graphs
 
 ```gvpack -n [graph1.dot] [graph2.dot] > [merged.dot]```
 
-**Combine without packing**
+**الجمع بين دون التعبئة**
 
 ```gvpack -u [graph1.dot] [graph2.dot] > [merged.dot]```
 
@@ -24,7 +24,7 @@ Merge and pack disjoint graphs
 
 ```gvpack -array -m [20] [graph1.dot] [graph2.dot] > [merged.dot]```
 
-**Set graph attributes on output**
+**تعيين سمات الرسم البياني على الإخراج**
 
 ```gvpack -G "label=[My Graph]" [graph1.dot] [graph2.dot] > [merged.dot]```
 
@@ -63,7 +63,7 @@ Merge and pack disjoint graphs
 > Add attributes to the resulting union graph.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

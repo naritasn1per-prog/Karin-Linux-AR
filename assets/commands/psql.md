@@ -4,7 +4,7 @@ PostgreSQL interactive terminal client
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```psql -d [database]```
 
@@ -24,7 +24,7 @@ PostgreSQL interactive terminal client
 
 ```psql -l```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```psql [database]```
 
@@ -35,22 +35,22 @@ PostgreSQL interactive terminal client
 # PARAMETERS
 
 _DBNAME_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-h** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-p** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-U** _USER_
-> Username.
+> اسم المستخدم.
 
 **-d** _DBNAME_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-c** _COMMAND_
-> Execute command.
+> ينفّذ الأمر.
 
 **-f** _FILE_
 > Execute file.

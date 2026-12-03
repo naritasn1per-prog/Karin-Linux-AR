@@ -8,11 +8,11 @@ searches bibliographic databases
 
 ```lkbib [keyword]```
 
-**Search specific database**
+**ابحث في قاعدة بيانات محددة**
 
 ```lkbib -p [database] [keyword]```
 
-**Search multiple keywords**
+**بحث في كلمات رئيسية متعددة**
 
 ```lkbib [keyword1] [keyword2]```
 
@@ -30,16 +30,16 @@ _KEYS_
 > Search keywords.
 
 **-p** _DATABASE_
-> Bibliographic database file.
+> ملف قاعدة بيانات ببليوغرافية.
 
 **-i**
 > Case insensitive search.
 
 **-n** _NUM_
-> Maximum number of results.
+> الحد الأقصى لعدد النتائج.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

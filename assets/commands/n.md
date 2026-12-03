@@ -12,15 +12,15 @@ node
 
 ```n lts```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```n [18.16.0]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```n ls```
 
-**Switch to installed version**
+**التبديل إلى الإصدار المثبت**
 
 ```n```
 
@@ -46,25 +46,25 @@ _VERSION_
 > Node.js version number.
 
 **latest**
-> Install latest version.
+> تثبيت أحدث إصدار.
 
 **lts**
 > Install LTS version.
 
 **ls**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **rm** _VERSION_
 > Remove version.
 
 **run** _VERSION_
-> Run with specific version.
+> تشغيل مع نسخة محددة.
 
 **prune**
-> Remove old versions.
+> إزالة الإصدارات القديمة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

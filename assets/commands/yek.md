@@ -32,7 +32,7 @@ Serialize code repositories for LLM consumption
 
 ```yek --tree-header```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```yek --json```
 
@@ -53,7 +53,7 @@ Serialize code repositories for LLM consumption
 > Limit output by byte size (e.g., 10MB, 128K); default: 10MB
 
 **--json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 **--output-dir** _path_
 > Directory for output files; uses temp directory if not specified
@@ -71,7 +71,7 @@ Serialize code repositories for LLM consumption
 > Override built-in ignore rules
 
 **--line-numbers**
-> Include line numbers in output
+> تضمين أرقام الأسطر في الإخراج
 
 **-t**, **--tree-header**
 > Include directory tree at the start of output
@@ -80,13 +80,13 @@ Serialize code repositories for LLM consumption
 > Show only directory structure without file contents
 
 **--no-config**
-> Skip loading configuration files
+> تخطي تحميل ملفات التكوين
 
 **--config-file** _path_
-> Use specific configuration file
+> استخدم ملف تكوين محدد
 
 **--debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 # DESCRIPTION
 

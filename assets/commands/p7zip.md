@@ -4,11 +4,11 @@ unix port of 7-Zip, providing high-ratio compression
 
 # TLDR
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```7z x [archive.7z]```
 
-**Extract to specific directory**
+**مقتطف إلى دليل محدد**
 
 ```7z x [archive.7z] -o[/path/to/output]```
 
@@ -20,15 +20,15 @@ unix port of 7-Zip, providing high-ratio compression
 
 ```7z a -mx=9 [archive.7z] [files]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```7z l [archive.7z]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```7z t [archive.7z]```
 
-**Add password encryption**
+**إضافة كلمة المرور التشفير**
 
 ```7z a -p[password] [archive.7z] [files]```
 
@@ -43,16 +43,16 @@ unix port of 7-Zip, providing high-ratio compression
 # PARAMETERS
 
 **a**
-> Add files to archive.
+> إضافة ملفات إلى الأرشيف.
 
 **x**
 > Extract with full paths.
 
 **e**
-> Extract to current directory.
+> استخراج إلى المجلد الحالي.
 
 **l**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **t**
 > Test archive integrity.
@@ -61,7 +61,7 @@ unix port of 7-Zip, providing high-ratio compression
 > Delete from archive.
 
 **u**
-> Update files in archive.
+> تحديث الملفات في الأرشيف.
 
 **-mx=** _LEVEL_
 > Compression level (0=store, 1=fastest, 5=normal, 7=maximum, 9=ultra).

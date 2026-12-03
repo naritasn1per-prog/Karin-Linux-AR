@@ -101,7 +101,7 @@ private fun TipsTab(state: LinuxNavState) {
         var showInfo by rememberSaveable { mutableStateOf(false) }
         Column(modifier = Modifier.fillMaxSize()) {
             PaneTopBar(
-                title = "Tips",
+                title = "نصائح",
                 actions = {
                     IconButton(
                         modifier = Modifier.pointerHoverIcon(PointerIcon.Hand),
@@ -109,7 +109,7 @@ private fun TipsTab(state: LinuxNavState) {
                     ) {
                         Icon(
                             imageVector = AppIcons.Info,
-                            contentDescription = "Info",
+                            contentDescription = "حول التطبيق",
                         )
                     }
                 },

@@ -8,7 +8,7 @@ starts a built-in HTTP server for the repository
 
 ```hg serve```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```hg serve -p [8080]```
 
@@ -20,7 +20,7 @@ starts a built-in HTTP server for the repository
 
 ```hg serve --config web.push_ssl=false --config web.allow_push=*```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```hg serve -d```
 
@@ -34,13 +34,13 @@ starts a built-in HTTP server for the repository
 > Listen port (default 8000).
 
 **-a**, **--address** _ADDR_
-> Listen address.
+> عنوان الاستماع.
 
 **-d**, **--daemon**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 **--pid-file** _FILE_
-> PID file location.
+> موضع ملف PID.
 
 **-n**, **--name** _NAME_
 > Repository name.
@@ -61,7 +61,7 @@ starts a built-in HTTP server for the repository
 > Start the server and print only its URL.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

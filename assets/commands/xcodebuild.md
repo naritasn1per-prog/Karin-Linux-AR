@@ -20,7 +20,7 @@ Build Xcode projects from command line
 
 ```xcodebuild -workspace [App.xcworkspace] -scheme [SchemeName]```
 
-**Create an archive**
+**إنشاء أرشيف**
 
 ```xcodebuild archive -scheme [SchemeName] -archivePath [path/to/App.xcarchive]```
 
@@ -28,7 +28,7 @@ Build Xcode projects from command line
 
 ```xcodebuild -exportArchive -archivePath [App.xcarchive] -exportPath [output] -exportOptionsPlist [options.plist]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```xcodebuild test -scheme [SchemeName] -destination "platform=iOS Simulator,name=iPhone 15"```
 
@@ -62,7 +62,7 @@ Build Xcode projects from command line
 > Build with the specified SDK (iphoneos, iphonesimulator, macosx).
 
 **-destination** _destination_
-> Use the destination described by destination.
+> استخدم الوجهة الموصوفة حسب الوجهة.
 
 **-configuration** _config_
 > Build configuration: Debug or Release.
@@ -89,10 +89,10 @@ Build Xcode projects from command line
 > Build the target (default action).
 
 **archive**
-> Create an archive for distribution.
+> إنشاء أرشيف للتوزيع.
 
 **test**
-> Run unit tests.
+> يشغّل اختبارات الوحدات.
 
 **clean**
 > Remove build products.

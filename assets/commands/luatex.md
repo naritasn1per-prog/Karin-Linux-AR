@@ -20,7 +20,7 @@ extended TeX engine with embedded Lua scripting
 
 ```luatex --output-format=dvi [document.tex]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```luatex --output-directory=[dir] [document.tex]```
 
@@ -31,13 +31,13 @@ extended TeX engine with embedded Lua scripting
 # PARAMETERS
 
 **--fmt** _format_
-> Format file to use.
+> تنسيق ملف إلى استخدام.
 
 **--output-format** _fmt_
 > pdf or dvi.
 
 **--output-directory** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--shell-escape**
 > Enable shell commands.

@@ -8,7 +8,7 @@ Convert PPM to DEC Sixel terminal format
 
 ```ppmtosixel [input.ppm]```
 
-**Convert with raw output**
+**تحويل مع الناتج الخام**
 
 ```ppmtosixel -raw [input.ppm]```
 

@@ -46,13 +46,13 @@ _noun_
 > Path to the integration's entry point. Detected automatically if omitted.
 
 **-f**, **--force**
-> Overwrite an existing file.
+> اكتب فوق ملف موجود.
 
 **--no-help**
 > Skip adding helpful intro comments.
 
 **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 # DESCRIPTION
 

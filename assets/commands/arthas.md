@@ -61,7 +61,7 @@ Features include method tracing, class decompilation, monitoring metrics, and OG
 > Search loaded classes
 
 **thread**
-> Show thread info
+> اعرض معلومات الخيط
 
 **monitor** _class_ _method_
 > Monitor method stats

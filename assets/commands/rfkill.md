@@ -50,7 +50,7 @@ Output **JSON**
 > Specify output columns
 
 **-J, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-n, --noheadings**
 > Don't print column headers

@@ -8,19 +8,19 @@ command-line client for etcd key-value store
 
 ```etcdctl put [mykey] "[myvalue]"```
 
-**Get a key**
+**احصل على مفتاح**
 
 ```etcdctl get [mykey]```
 
-**Get all keys with prefix**
+**الحصول على جميع المفاتيح مع البادئة**
 
 ```etcdctl get --prefix [/myapp/]```
 
-**Delete a key**
+**احذف مفتاح**
 
 ```etcdctl del [mykey]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```etcdctl watch [mykey]```
 
@@ -39,7 +39,7 @@ command-line client for etcd key-value store
 # PARAMETERS
 
 **put** _key_ _value_
-> Set key to value.
+> تعيين مفتاح إلى قيمة.
 
 **get** _key_
 > Get key value.
@@ -66,7 +66,7 @@ command-line client for etcd key-value store
 > Check endpoint health.
 
 **snapshot save** _file_
-> Save cluster snapshot.
+> حفظ لقطة عنقودية.
 
 **snapshot restore** _file_
 > Restore from snapshot.

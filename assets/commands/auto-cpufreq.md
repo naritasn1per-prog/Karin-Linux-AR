@@ -50,7 +50,7 @@ Show **statistics**
 > Monitor CPU frequency, governor, and power information
 
 **--live**
-> Run in live mode with temporary optimization
+> تشغيل في الوضع المباشر مع التحسين المؤقت
 
 **--stats**
 > Display statistics from daemon mode
@@ -71,7 +71,7 @@ Show **statistics**
 > Force turbo boost behavior (always, never, auto)
 
 **--config=PATH**
-> Use a custom configuration file
+> استخدم ملف تكوين مخصص
 
 **--debug**
 > Show debug information

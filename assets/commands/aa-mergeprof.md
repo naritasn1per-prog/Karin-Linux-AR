@@ -26,7 +26,7 @@ Merge AppArmor security profiles
 > Specifies the target directory for merged profiles. Defaults to **/etc/apparmor.d**.
 
 **-h**, **--help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

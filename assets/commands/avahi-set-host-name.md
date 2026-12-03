@@ -31,10 +31,10 @@ _hostname_
 > Enable verbose mode.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # CAVEATS
 

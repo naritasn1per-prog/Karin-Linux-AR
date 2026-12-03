@@ -20,7 +20,7 @@ CLI for the nf-core community collection of Nextflow pipelines
 
 ```nf-core pipelines create```
 
-**Lint a pipeline for best practices**
+**خط أنابيب لينت لأفضل الممارسات**
 
 ```nf-core pipelines lint```
 
@@ -63,7 +63,7 @@ CLI for the nf-core community collection of Nextflow pipelines
 > Sync a pipeline's TEMPLATE branch with the nf-core template.
 
 **pipelines bump-version**
-> Update the version number in a pipeline.
+> تحديث رقم الإصدار في خط أنابيب.
 
 **modules**
 > Manage Nextflow DSL2 modules.
@@ -74,10 +74,10 @@ CLI for the nf-core community collection of Nextflow pipelines
 # PARAMETERS
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-v**, **--verbose**
 > Print verbose output to the console.

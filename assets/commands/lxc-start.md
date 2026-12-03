@@ -35,7 +35,7 @@ Display **help**
 # PARAMETERS
 
 **-n, --name NAME**
-> Container name
+> اسم الحاوية
 
 **-F, --foreground**
 > Run in foreground
@@ -47,13 +47,13 @@ Display **help**
 > Log priority (DEBUG, INFO, etc.)
 
 **-o, --logfile FILE**
-> Log output file
+> ملف إخراج السجل
 
 **-p, --pidfile FILE**
 > PID file for daemon mode
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

@@ -12,7 +12,7 @@
 
 ```ssh -i [~/.ssh/id_rsa] [user]@[hostname]```
 
-**Run a command on remote server**
+**تشغيل أمر على خادم بعيد**
 
 ```ssh [user]@[hostname] "[command]"```
 
@@ -64,7 +64,7 @@
 > Do not execute remote command (for tunnels)
 
 **-f**
-> Go to background after authentication
+> انتقل إلى الخلفية بعد المصادقة
 
 **-X**
 > Enable X11 forwarding
@@ -82,7 +82,7 @@
 > Verbose mode (use -vvv for more detail)
 
 **-o** _option_
-> Set configuration option
+> ضبط خيار الإعدادات
 
 **-J** _jump_host_
 > Connect via jump host (ProxyJump)

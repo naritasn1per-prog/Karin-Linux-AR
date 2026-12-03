@@ -12,7 +12,7 @@ Static security analyzer for PHP code
 
 ```progpilot [file.php] [folder/]```
 
-**Use a configuration file**
+**استخدم ملف التكوين**
 
 ```progpilot --configuration [configuration.yml] [src/]```
 
@@ -33,7 +33,7 @@ _files_
 > YAML configuration file. Without it, the default configuration is used.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # VULNERABILITIES DETECTED
 

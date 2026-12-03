@@ -4,7 +4,7 @@ outputs transactions from the journal
 
 # TLDR
 
-**Print all transactions**
+**طباعة جميع المعاملات**
 
 ```hledger print```
 
@@ -16,11 +16,11 @@ outputs transactions from the journal
 
 ```hledger print -b [2024-01-01] -e [2024-12-31]```
 
-**Print with cost**
+**طباعة مع التكلفة**
 
 ```hledger print --cost```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```hledger print -O csv```
 
@@ -49,7 +49,7 @@ _PATTERNS_
 > Output format (txt, csv).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

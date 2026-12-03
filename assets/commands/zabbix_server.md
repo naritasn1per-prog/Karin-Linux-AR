@@ -4,7 +4,7 @@ Central Zabbix monitoring server daemon
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```zabbix_server```
 
@@ -27,7 +27,7 @@ Central Zabbix monitoring server daemon
 # PARAMETERS
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **-f**
 > Foreground.
@@ -39,10 +39,10 @@ Central Zabbix monitoring server daemon
 > Validate the configuration file and exit.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

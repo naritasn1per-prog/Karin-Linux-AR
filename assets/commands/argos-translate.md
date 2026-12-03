@@ -12,7 +12,7 @@ Offline neural machine translation
 
 ```echo "[Text]" | argos-translate --from-lang [en] --to-lang [de]```
 
-**Translate from a file**
+**ترجمة من ملف**
 
 ```argos-translate --from-lang [en] --to-lang [fr] < [input.txt]```
 
@@ -49,7 +49,7 @@ Languages are provided as downloadable packages named **translate-_from_\__to_**
 > ISO 639-1 target language code.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

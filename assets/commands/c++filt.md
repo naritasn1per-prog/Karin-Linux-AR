@@ -12,7 +12,7 @@ Demangle C++ and Java symbol names
 
 ```echo "[_Z3fooi]" | c++filt```
 
-**Demangle without function parameters**
+**ديمانغل دون معلمات وظيفة**
 
 ```c++filt -p [symbol]```
 
@@ -59,10 +59,10 @@ Without arguments, reads symbols from stdin. Can process entire assembler source
 > Disable recursion limit (default: 2048 levels)
 
 **--help**
-> Display help
+> يعرض المساعدة
 
 **--version**
-> Display version
+> يعرض الإصدار
 
 # EXAMPLES
 

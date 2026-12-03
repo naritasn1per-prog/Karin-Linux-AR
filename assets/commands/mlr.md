@@ -44,7 +44,7 @@ _VERBS_
 > JSON format.
 
 **--ojson**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **filter**
 > Filter records.
@@ -56,7 +56,7 @@ _VERBS_
 > Sort records.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

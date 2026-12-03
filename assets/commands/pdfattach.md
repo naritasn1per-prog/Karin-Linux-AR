@@ -31,13 +31,13 @@ Display **version**
 # PARAMETERS
 
 **-replace**
-> Replace an existing attachment with the same name if it exists
+> استبدل مرفقاً موجوداً بنفس الاسم إذا كان موجوداً
 
 **-h, --help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 **-v**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

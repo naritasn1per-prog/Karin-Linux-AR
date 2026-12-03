@@ -8,7 +8,7 @@ OCaml bytecode compiler
 
 ```ocamlc -o [program] [source.ml]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```ocamlc -o [program] [file1.ml] [file2.ml]```
 
@@ -31,7 +31,7 @@ OCaml bytecode compiler
 # PARAMETERS
 
 **-o** _file_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-c**
 > Compile only (no link).

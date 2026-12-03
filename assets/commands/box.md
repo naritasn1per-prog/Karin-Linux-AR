@@ -32,7 +32,7 @@ official CLI for interacting with Box cloud storage
 
 ```box files:download [file_id] --destination [path/to/dir]```
 
-**Create a subfolder**
+**أنشئ مجلدا فرعيا**
 
 ```box folders:create [parent_id] "[folder_name]"```
 
@@ -52,7 +52,7 @@ official CLI for interacting with Box cloud storage
 
 ```box users:get [user_id] --as-user [user_id]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```box files:get [file_id] --json```
 
@@ -115,7 +115,7 @@ Commands are grouped by topic, e.g. `files:upload`, `folders:items`, `users:list
 > Read a CSV or JSON file of input rows and run the command once per row.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 # CONFIGURATION
 

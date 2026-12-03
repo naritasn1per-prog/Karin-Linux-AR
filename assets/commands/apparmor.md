@@ -16,7 +16,7 @@ Mandatory Access Control framework for confining applications.
 
 ```sudo aa-complain [/etc/apparmor.d/usr.bin.firefox]```
 
-**Disable a profile**
+**عطّل ملف التعريف**
 
 ```sudo aa-disable [/etc/apparmor.d/usr.bin.firefox]```
 

@@ -36,10 +36,10 @@ installs from package-lock
 > Ignore peer dep conflicts.
 
 **--silent**
-> Suppress output.
+> يحجب المخرجات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

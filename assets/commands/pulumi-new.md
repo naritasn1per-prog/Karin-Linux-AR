@@ -4,11 +4,11 @@ Create a new Pulumi project from template
 
 # TLDR
 
-**Create new project interactively**
+**إنشاء مشروع جديد بشكل تفاعلي**
 
 ```pulumi new```
 
-**Create from template**
+**إنشاء من قالب**
 
 ```pulumi new [template]```
 
@@ -20,7 +20,7 @@ Create a new Pulumi project from template
 
 ```pulumi new aws-python```
 
-**Create with project name**
+**إنشاء مع اسم المشروع**
 
 ```pulumi new [template] --name [project_name]```
 
@@ -31,7 +31,7 @@ Create a new Pulumi project from template
 # PARAMETERS
 
 **--name** _name_
-> Project name.
+> اسم المشروع.
 
 **--description** _desc_
 > Project description.
@@ -46,10 +46,10 @@ Create a new Pulumi project from template
 > Skip prompts with defaults.
 
 **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **-g**, **--generate-only**
-> Generate without creating stack.
+> توليد دون إنشاء كومة.
 
 # DESCRIPTION
 

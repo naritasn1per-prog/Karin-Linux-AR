@@ -47,7 +47,7 @@ debhelper extensions for Python packaging
 > Generate suggests from specified section.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-O**_opt_
 > Pass option to debhelper.

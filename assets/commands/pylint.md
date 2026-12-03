@@ -12,7 +12,7 @@ Analyze Python code for errors and style
 
 ```pylint --rcfile=[.pylintrc] [file.py]```
 
-**Disable specific warnings**
+**تعطيل التحذيرات المحددة**
 
 ```pylint --disable=[C0114] [file.py]```
 
@@ -20,7 +20,7 @@ Analyze Python code for errors and style
 
 ```pylint --generate-rcfile > [.pylintrc]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```pylint --output-format=json [file.py]```
 
@@ -34,7 +34,7 @@ _MODULES_
 > Python modules to check.
 
 **--rcfile** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--disable** _IDS_
 > Disable checks.
@@ -43,7 +43,7 @@ _MODULES_
 > Enable checks.
 
 **--output-format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--generate-rcfile**
 > Generate config.

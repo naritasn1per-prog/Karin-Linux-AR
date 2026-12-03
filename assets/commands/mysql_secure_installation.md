@@ -4,11 +4,11 @@ improves MySQL security after installation
 
 # TLDR
 
-**Run secure installation wizard**
+**تشغيل معالج التثبيت الآمن**
 
 ```mysql_secure_installation```
 
-**Run with socket**
+**تشغيل مع مأخذ**
 
 ```mysql_secure_installation --socket=[/var/run/mysqld/mysqld.sock]```
 
@@ -38,7 +38,7 @@ improves MySQL security after installation
 > Read only the specified option file.
 
 **--no-defaults**
-> Do not read any option files.
+> لا تقرأ أي ملفات الخيار.
 
 **--use-default**
 > Execute noninteractively using default answers. Useful for unattended installation.

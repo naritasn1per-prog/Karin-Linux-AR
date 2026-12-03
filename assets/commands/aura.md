@@ -63,7 +63,7 @@ Remove **orphan** packages
 > Sync database and upgrade packages
 
 **-R, --remove**
-> Remove packages
+> يزيل الحزم
 
 **-s, --recursive**
 > Remove dependencies recursively
@@ -78,7 +78,7 @@ Remove **orphan** packages
 > List orphan packages
 
 **-j, --abandon**
-> Remove orphan packages
+> إزالة حزم الأيتام
 
 **-k, --diff**
 > Show PKGBUILD diff before building

@@ -63,10 +63,10 @@ compare two sorted files line by line
 > Line delimiter is NUL
 
 **--help**
-> Display help
+> يعرض المساعدة
 
 **--version**
-> Show version
+> يعرض الإصدار
 
 # OUTPUT COLUMNS
 

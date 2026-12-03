@@ -8,11 +8,11 @@ launches JupyterLab, an interactive development environment
 
 ```jupyter lab```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```jupyter lab --port [8888]```
 
-**Start without opening browser**
+**ابدأ بدون فتح المتصفح**
 
 ```jupyter lab --no-browser```
 

@@ -47,13 +47,13 @@ Display **help**
 > Connect to a network
 
 **station** _STATION_ **disconnect**
-> Disconnect from current network
+> افصل من الشبكة الحالية
 
 **known-networks list**
 > List saved network profiles
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

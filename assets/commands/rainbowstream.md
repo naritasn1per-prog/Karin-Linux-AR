@@ -46,7 +46,7 @@ Terminal-based Twitter client with streaming
 > Post tweet.
 
 **home**
-> Show home timeline.
+> اعرض الخط الزمني للمنزل.
 
 **mentions**
 > Show mentions.

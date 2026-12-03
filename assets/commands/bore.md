@@ -60,7 +60,7 @@ The tool consists of a client that connects local ports to a remote bore server,
 > Server: address to bind the control connection to (default: 0.0.0.0)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

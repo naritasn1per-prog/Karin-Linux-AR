@@ -33,7 +33,7 @@ Open with a **password-protected** document
 > Fork into the background.
 
 **--password** _PASSWORD_
-> Provide the document password.
+> توفير كلمة مرور المستند.
 
 **-e** _XID_, **--reparent** _XID_
 > Reparent to window specified by XID.
@@ -51,7 +51,7 @@ Open with a **password-protected** document
 > Invert colors (recolor mode).
 
 **/**
-> Search for text.
+> البحث عن نص.
 
 **n/N**
 > Search next/previous result.
@@ -60,7 +60,7 @@ Open with a **password-protected** document
 > Toggle dual page view.
 
 **F5**
-> Switch to presentation mode.
+> التبديل إلى وضع العرض التقديمي.
 
 **F11**
 > Toggle fullscreen.

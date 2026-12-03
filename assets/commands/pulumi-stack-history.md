@@ -4,7 +4,7 @@ View stack deployment history
 
 # TLDR
 
-**Show stack deployment history**
+**أظهر سجل نشر المكدس**
 
 ```pulumi stack history```
 
@@ -12,7 +12,7 @@ View stack deployment history
 
 ```pulumi stack history --json```
 
-**Show specific number of entries**
+**أظهر عدد محدد من الإدخالات**
 
 ```pulumi stack history --page-size [n]```
 
@@ -27,10 +27,10 @@ View stack deployment history
 # PARAMETERS
 
 **-s**, **--stack** _name_
-> Target stack.
+> المكدّس المستهدف.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--page-size** _n_
 > Number of entries to show.

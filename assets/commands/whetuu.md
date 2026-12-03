@@ -64,7 +64,7 @@ Check for a newer release **without installing**
 > Name the waiting release and print its changelog. Writes the tag so the status line can show an update glyph. Installs nothing. whetuu runs this for itself at most once a day.
 
 **--version**
-> Print the version.
+> يطبع الإصدار.
 
 With no arguments, print the command list.
 

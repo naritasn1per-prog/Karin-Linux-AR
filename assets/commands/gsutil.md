@@ -12,11 +12,11 @@ command-line tool for Google Cloud Storage
 
 ```gsutil ls gs://[bucket-name]```
 
-**Copy file to bucket**
+**انسخ الملف إلى دلو**
 
 ```gsutil cp [file.txt] gs://[bucket]/```
 
-**Copy bucket to local**
+**انسخ الدلو إلى محلي**
 
 ```gsutil cp gs://[bucket]/[file] [./]```
 
@@ -24,7 +24,7 @@ command-line tool for Google Cloud Storage
 
 ```gsutil rsync -r [local_dir] gs://[bucket]/[path]```
 
-**Make object public**
+**جعل الكائن عامًا**
 
 ```gsutil acl ch -u AllUsers:R gs://[bucket]/[file]```
 

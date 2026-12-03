@@ -8,7 +8,7 @@ interactive cross-platform process killer
 
 ```fkill```
 
-**Kill by name**
+**اقتل بالاسم**
 
 ```fkill [process_name]```
 

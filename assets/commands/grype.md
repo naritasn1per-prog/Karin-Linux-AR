@@ -4,7 +4,7 @@ vulnerability scanner for container images and filesystems
 
 # TLDR
 
-**Scan container image**
+**صورة حاوية المسح الضوئي**
 
 ```grype [image:tag]```
 

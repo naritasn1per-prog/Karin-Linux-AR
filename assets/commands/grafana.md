@@ -12,11 +12,11 @@ Analytics and monitoring visualization platform
 
 ```grafana-server```
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```grafana server --config [/etc/grafana/grafana.ini]```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```grafana server -v```
 
@@ -35,7 +35,7 @@ Analytics and monitoring visualization platform
 # PARAMETERS
 
 **--config** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--homepath** _path_
 > Grafana home directory.
@@ -44,7 +44,7 @@ Analytics and monitoring visualization platform
 > PID file path.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

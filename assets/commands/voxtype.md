@@ -58,7 +58,7 @@ Transcription runs locally. Engines include Whisper (whisper.cpp), Parakeet, Moo
 > Daemon state for bars. **--format json**, **--follow**, **--extended**.
 
 **config**
-> Show the current configuration.
+> اعرض التشكيل الحالي.
 
 **meeting start** | **stop** | **status** | **export** | **list** | **summarize**
 > Continuous meeting transcription and export (Markdown, JSON, SRT, VTT).

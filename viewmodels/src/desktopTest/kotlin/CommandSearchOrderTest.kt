@@ -55,6 +55,12 @@ class CommandSearchOrderTest {
     }
 
     @Test
+    fun searchesReviewedArabicDescriptions() {
+        assertTrue(repository.getCommandsByQuery("مُحتويات المُجلّدات").any { it.name == "ls" })
+        assertEquals("ls", repository.getCommandsByQuery("ls").first().name)
+    }
+
+    @Test
     fun queryMatchingIsCaseInsensitive() {
         assertEquals(repository.getCommandsByQuery("grep"), repository.getCommandsByQuery("GrEp"))
     }

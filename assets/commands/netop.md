@@ -4,7 +4,7 @@ Terminal network traffic monitor using BPF
 
 # TLDR
 
-**Monitor all network traffic**
+**مراقبة جميع حركة مرور الشبكة**
 
 ```sudo netop```
 

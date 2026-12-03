@@ -4,7 +4,7 @@ age-of-sail naval warfare simulation game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```sail```
 
@@ -12,7 +12,7 @@ age-of-sail naval warfare simulation game
 
 ```sail -l```
 
-**Play a specific scenario**
+**لعب سيناريو محدد**
 
 ```sail -s [1]```
 
@@ -29,7 +29,7 @@ age-of-sail naval warfare simulation game
 > Select scenario number.
 
 **-x**
-> Play previously saved game.
+> لعب اللعبة المحفوظة سابقا.
 
 # PREVIEW
 

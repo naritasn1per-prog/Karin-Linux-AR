@@ -33,16 +33,16 @@ ABC music notation to LilyPond converter
 > Preserve ABC's notion of beams in the output.
 
 **-s**, **--strict**
-> Be strict about conversion success.
+> كن صارمًا بشأن نجاح التحويل.
 
 **-q**, **--quiet**
 > Suppress progress messages during conversion.
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -31,7 +31,7 @@ list files and directories from disk images
 # PARAMETERS
 
 _IMAGE_
-> Disk image file.
+> ملف صورة القرص.
 
 _INODE_
 > Starting inode (default: root).
@@ -40,10 +40,10 @@ _INODE_
 > Recursive listing.
 
 **-d**
-> Show deleted entries.
+> اعرض الإدخالات المحذوفة.
 
 **-l**
-> Long format output.
+> إخراج تنسيق طويل.
 
 **-p**
 > Show full paths.
@@ -55,7 +55,7 @@ _INODE_
 > Partition offset.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

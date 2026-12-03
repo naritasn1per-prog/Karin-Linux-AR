@@ -12,11 +12,11 @@ TUI client for the Bluesky social network
 
 ```tuisky -c [path/to/config.toml]```
 
-**Set maximum number of columns**
+**اضبط الحد الأقصى لعدد الأعمدة**
 
 ```tuisky -n [3]```
 
-**Show version**
+**عرض الإصدار**
 
 ```tuisky -V```
 
@@ -27,16 +27,16 @@ TUI client for the Bluesky social network
 # PARAMETERS
 
 **-c**, **--config** _CONFIG_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-n**, **--num-columns** _NUM_
 > Maximum number of columns to display (auto-determined by terminal width if not set).
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

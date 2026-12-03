@@ -46,7 +46,7 @@ Weblate command-line client
 > Commit changes.
 
 **--config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

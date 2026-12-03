@@ -55,16 +55,16 @@ The generated aclocal.m4 file contains all the M4 macros needed by autoconf to p
 > Always regenerate output file
 
 **--dry-run**
-> Do not actually create or modify any files
+> لا تقم في الواقع بإنشاء أو تعديل أي ملفات
 
 **--verbose**
-> Print names of files being processed
+> طباعة أسماء الملفات التي يجري تجهيزها
 
 **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

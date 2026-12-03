@@ -8,7 +8,7 @@ distributes hardware interrupts across CPUs
 
 ```sudo irqbalance```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```sudo irqbalance --foreground```
 
@@ -16,7 +16,7 @@ distributes hardware interrupts across CPUs
 
 ```sudo irqbalance --oneshot```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```sudo irqbalance --debug```
 
@@ -31,25 +31,25 @@ distributes hardware interrupts across CPUs
 # PARAMETERS
 
 **--foreground**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **--oneshot**
 > Balance once and exit.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--banirq** _IRQ_
 > Exclude IRQ from balancing.
 
 **--policyscript** _SCRIPT_
-> Custom placement policy.
+> سياسة التنسيب المخصصة.
 
 **--pid** _FILE_
-> PID file location.
+> موضع ملف PID.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

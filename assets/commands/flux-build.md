@@ -12,7 +12,7 @@ Build Flux manifests locally for inspection or piping to kubectl
 
 ```flux build kustomization my-app --path ./path/to/local/manifests --kustomization-file ./my-app.yaml --dry-run```
 
-**Build and apply directly**
+**بناء وتطبيق مباشرة**
 
 ```flux build kustomization my-app --path ./kustomize | kubectl apply -f -```
 
@@ -46,7 +46,7 @@ Build Flux manifests locally for inspection or piping to kubectl
 > Namespace scope (default `flux-system`).
 
 **--timeout** _duration_
-> Timeout for the operation (default `5m0s`).
+> المهلة الزمنية للعملية (القيمة الافتراضية `5m0s`).
 
 **--path** _path_ (kustomization and artifact)
 > Path to local manifests / kustomization directory, or a single file for artifact builds.

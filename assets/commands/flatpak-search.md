@@ -29,7 +29,7 @@ Choose which **columns** to print
 > Comma-separated columns to print, such as **name**, **application**, and **version**.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

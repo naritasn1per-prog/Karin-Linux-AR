@@ -12,7 +12,7 @@ Import VMs from OVF/OVA files or the cloud
 
 ```vboxmanage import [file.ova] --dry-run```
 
-**Import with new name**
+**استيراد باسم جديد**
 
 ```vboxmanage import [file.ova] --vsys=0 --vmname=[newname]```
 
@@ -82,16 +82,16 @@ Import VMs from OVF/OVA files or the cloud
 > SCSI controller type of the selected unit.
 
 **--disk**=_path_
-> Target path of the selected disk.
+> المسار المستهدف للقرص المحدد.
 
 **--controller**=_index_
-> Storage controller for the selected disk.
+> وحدة تحكم التخزين للقرص المحدد.
 
 **--port**=_n_
-> Controller port for the selected disk.
+> منفذ وحدة التحكم للقرص المحدد.
 
 **--cloud**
-> Import from a cloud service.
+> استيراد من خدمة سحابة.
 
 **--cloudprofile**=_profile_
 > Cloud profile to connect with.

@@ -8,11 +8,11 @@ graphical FTP and SFTP client
 
 ```gftp```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```gftp [ftp.example.com]```
 
-**Connect with port**
+**الاتصال مع المنفذ**
 
 ```gftp [ftp://server:2121]```
 
@@ -30,10 +30,10 @@ _URL_
 > Server URL to connect to.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

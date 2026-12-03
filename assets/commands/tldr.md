@@ -8,7 +8,7 @@ Simplified community-maintained man pages
 
 ```tldr [command]```
 
-**Update the local cache**
+**تحديث ذاكرة التخزين المؤقت المحلية**
 
 ```tldr --update```
 
@@ -31,7 +31,7 @@ Simplified community-maintained man pages
 # PARAMETERS
 
 **-u**, **--update**
-> Update the local page cache
+> تحديث ذاكرة التخزين المؤقت للصفحة المحلية
 
 **-l**, **--list**
 > List all available commands
@@ -43,10 +43,10 @@ Simplified community-maintained man pages
 > Show page in specified language
 
 **-v**, **--version**
-> Display version
+> يعرض الإصدار
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

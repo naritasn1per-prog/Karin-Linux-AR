@@ -42,7 +42,7 @@ It is the Wayland equivalent of tools like **xrandr** or **glxinfo** for X11, an
 
 **-h**, **--help**
 
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # CAVEATS
 

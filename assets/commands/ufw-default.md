@@ -56,7 +56,7 @@ Set Uncomplicated Firewall default incoming, outgoing, and routed policies
 > Forwarded traffic (FORWARD). Installation default is **deny** (disabled forwarding)
 
 **--dry-run**
-> Show what would change without applying it
+> يعرض التغييرات المتوقعة دون تطبيقها
 
 # DESCRIPTION
 

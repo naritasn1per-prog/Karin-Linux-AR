@@ -90,7 +90,7 @@ manage large files with git, without checking their contents into git
 > Set up a special remote such as S3, rsync or a directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

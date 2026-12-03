@@ -4,7 +4,7 @@ Redistribute data across btrfs devices
 
 # TLDR
 
-**Show balance status**
+**أظهر حالة الرصيد**
 
 ```sudo btrfs balance status [/mnt/data]```
 
@@ -50,22 +50,22 @@ Common use cases include rebalancing after adding or removing devices, convertin
 > Cancel a running balance
 
 **pause**
-> Pause a running balance
+> أوقف مؤقتًا توازنًا جاريًا
 
 **resume**
 > Resume a paused balance
 
 **-d** _filters_
-> Apply filters to data block groups
+> تطبيق المرشحات على مجموعات كتلة البيانات
 
 **-m** _filters_
 > Apply filters to metadata block groups
 
 **-s** _filters_
-> Apply filters to system block groups
+> تطبيق الفلاتر على مجموعات كتل النظام
 
 **--bg, --background**
-> Run in background
+> تشغيل في الخلفية
 
 **usage=** _percent_
 > Balance chunks with usage below percentage

@@ -16,15 +16,15 @@ Generate UML diagrams from text descriptions
 
 ```plantuml -tsvg [diagram.puml]```
 
-**Output to directory**
+**إخراج إلى الدليل**
 
 ```plantuml -o [output_dir] [diagram.puml]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "@startuml\nA -> B\n@enduml" | plantuml -pipe > [diagram.png]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```plantuml -gui```
 
@@ -44,10 +44,10 @@ The tool uses a simple text-based syntax that can be version-controlled and inte
 > Output format (png, svg, eps, pdf, txt).
 
 **-o** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-charset** _encoding_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 **-pipe**
 > Use stdin/stdout.
@@ -59,10 +59,10 @@ The tool uses a simple text-based syntax that can be version-controlled and inte
 > Include config file.
 
 **-checkversion**
-> Check for updates.
+> تحقق من التحديثات.
 
 **-verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DIAGRAM TYPES
 

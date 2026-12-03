@@ -28,7 +28,7 @@ IntelliSense-style command template manager for your shell
 
 ```intelli-shell import [path_or_url]```
 
-**Export your command library**
+**تصدير مكتبة الأوامر الخاصة بك**
 
 ```intelli-shell export [path]```
 
@@ -39,19 +39,19 @@ IntelliSense-style command template manager for your shell
 # SUBCOMMANDS
 
 **new**
-> Create a new command template.
+> أنشئ قالب أمر جديد.
 
 **search**
 > Search stored commands (optionally interactively).
 
 **replace**
-> Replace variables of a given command.
+> استبدال متغيرات أمر معين.
 
 **import**
 > Import commands from a file, URL, or Gist.
 
 **export**
-> Export commands to a file.
+> تصدير الأوامر إلى ملف.
 
 **fix**
 > Use an LLM to suggest fixes for a command.

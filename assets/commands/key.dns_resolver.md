@@ -25,7 +25,7 @@ _DOMAIN_
 > Key type (DNSKEY, DS).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

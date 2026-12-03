@@ -20,7 +20,7 @@ Secure CLI and TUI password and API key manager
 
 ```pass-cli get [name]```
 
-**Generate a random password**
+**توليد كلمة مرور عشوائية**
 
 ```pass-cli generate --length [32]```
 
@@ -49,10 +49,10 @@ Secure CLI and TUI password and API key manager
 > Remove a credential from the vault.
 
 **generate**
-> Create a random password.
+> إنشاء كلمة مرور عشوائية.
 
 **vault backup create**
-> Create a manual vault backup.
+> إنشاء نسخة احتياطية قبو اليدوي.
 
 **doctor**
 > Run vault health checks.

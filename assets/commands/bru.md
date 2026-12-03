@@ -16,7 +16,7 @@ Run API requests from Bruno collections
 
 ```bru run [folder/] --env [production]```
 
-**Run with environment variables**
+**تشغيل مع متغيرات البيئة**
 
 ```bru run [request.bru] --env-var [API_KEY=secret]```
 
@@ -81,7 +81,7 @@ Run API requests from Bruno collections
 > Format of the results file: json (default), junit or html.
 
 **--reporter-json** _file_
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--reporter-junit** _file_
 > Output results in JUnit XML format.
@@ -99,10 +99,10 @@ Run API requests from Bruno collections
 > Use only the **--cacert** certificate and ignore the default truststore.
 
 **--client-cert-config** _file_
-> Path to a client certificate configuration file.
+> المسار إلى ملف تكوين شهادة العميل.
 
 **--noproxy**
-> Disable all proxy settings.
+> عطّل كل إعدادات الوكيل.
 
 **--insecure**
 > Skip SSL certificate verification.

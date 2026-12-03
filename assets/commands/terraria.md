@@ -31,13 +31,13 @@ Set **port** and **player** limit
 # PARAMETERS
 
 **-config** _FILE_
-> Configuration file to use
+> ملف التكوين لاستخدامه
 
 **-port** _PORT_
 > Port to listen on (default: 7777)
 
 **-players**, **-maxplayers** _N_
-> Maximum number of players
+> الحد الأقصى لعدد اللاعبين
 
 **-pass**, **-password** _PASS_
 > Server password

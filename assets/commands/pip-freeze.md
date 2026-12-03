@@ -4,11 +4,11 @@ Output installed packages in requirements format
 
 # TLDR
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pip freeze```
 
-**Output to requirements file**
+**الإخراج إلى ملف المتطلبات**
 
 ```pip freeze > requirements.txt```
 
@@ -16,11 +16,11 @@ Output installed packages in requirements format
 
 ```pip freeze --all```
 
-**Exclude editable packages**
+**استبعاد الحزم القابلة للتحرير**
 
 ```pip freeze --exclude-editable```
 
-**Exclude specific packages**
+**استبعاد حزم محددة**
 
 ```pip freeze --exclude [package]```
 
@@ -44,13 +44,13 @@ Output installed packages in requirements format
 > Only show user packages.
 
 **--exclude** _package_
-> Exclude package from output.
+> استبعاد الحزمة من الناتج.
 
 **--all**
 > Include all packages, even pip and setuptools that are normally excluded.
 
 **--exclude-editable**
-> Exclude editable packages.
+> استبعاد الحزم القابلة للتحرير.
 
 **--path** _directory_
 > Restrict to the specified installation path for listing packages.

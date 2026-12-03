@@ -4,7 +4,7 @@ launches PhpStorm IDE
 
 # TLDR
 
-**Open project**
+**فتح مشروع**
 
 ```phpstorm [path/to/project]```
 
@@ -16,7 +16,7 @@ launches PhpStorm IDE
 
 ```phpstorm diff [file1.php] [file2.php]```
 
-**Open in new window**
+**افتح في نافذة جديدة**
 
 ```phpstorm --new-window [path/to/project]```
 
@@ -47,13 +47,13 @@ launches PhpStorm IDE
 > Wait until closed.
 
 **diff**
-> Compare two files.
+> قارن بين ملفين.
 
 **inspect**
 > Run code inspection.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

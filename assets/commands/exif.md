@@ -39,7 +39,7 @@ Show **raw contents** of a tag
 # PARAMETERS
 
 **-v**, **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 **-l**, **--list-tags**
 > List known EXIF tags.
@@ -48,13 +48,13 @@ Show **raw contents** of a tag
 > Extract embedded thumbnail.
 
 **-r**, **--remove-thumbnail**
-> Remove thumbnail from image.
+> إزالة الصورة المصغرة من الصورة.
 
 **-n**, **--insert-thumbnail** _file_
-> Insert file as thumbnail.
+> إدراج ملف كصورة مصغرة.
 
 **-o**, **--output** _file_
-> Output file for operations.
+> ملف الإخراج للعمليات.
 
 **-t**, **--tag** _tag_
 > Specify tag name or number.
@@ -63,7 +63,7 @@ Show **raw contents** of a tag
 > Show description of tag.
 
 **--set-value** _value_
-> Set tag to value.
+> اضبط العلامة على القيمة.
 
 **--remove**
 > Remove tag or entire IFD.

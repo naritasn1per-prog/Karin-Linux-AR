@@ -28,7 +28,7 @@ SpecBDD framework for designing and testing PHP code
 
 ```phpspec run --no-interaction```
 
-**Run with a custom configuration file**
+**تشغيل مع ملف التكوين المخصص**
 
 ```phpspec run --config [phpspec.ci.yml]```
 
@@ -56,7 +56,7 @@ SpecBDD framework for designing and testing PHP code
 > Show help for a specific command.
 
 **list**
-> List all available commands.
+> قائمة بجميع الأوامر المتاحة.
 
 # PARAMETERS
 
@@ -91,7 +91,7 @@ SpecBDD framework for designing and testing PHP code
 > Force or disable ANSI color output.
 
 **-q**, **--quiet**
-> Suppress all output.
+> قمع كل الإخراج.
 
 **-V**, **--version**
 > Display the phpspec version.

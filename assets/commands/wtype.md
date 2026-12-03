@@ -39,7 +39,7 @@ Read from **stdin**
 # PARAMETERS
 
 **-k** _KEY_
-> Type specific key by name
+> اكتب مفتاحًا محددًا بالاسم
 
 **-M** _MOD_
 > Press modifier key
@@ -48,13 +48,13 @@ Read from **stdin**
 > Release modifier key
 
 **-P** _KEY_
-> Press a named key
+> اضغط على مفتاح مسمى
 
 **-p** _KEY_
 > Release a named key
 
 **-d** _MS_
-> Delay between keystrokes in milliseconds
+> التأخير بين ضربات المفاتيح في ميلي ثانية
 
 **-s** _MS_
 > Sleep before next option (for complex sequences)

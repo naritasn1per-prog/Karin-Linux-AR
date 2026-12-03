@@ -4,15 +4,15 @@ Cross-platform Lua-based build system
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```xmake create [project_name]```
 
-**Build project**
+**بناء المشروع**
 
 ```xmake```
 
-**Build with specific mode**
+**بناء مع وضع محدد**
 
 ```xmake -m [release]```
 
@@ -20,7 +20,7 @@ Cross-platform Lua-based build system
 
 ```xmake run [target]```
 
-**Install package**
+**تثبيت حزمة**
 
 ```xmake require [package]```
 
@@ -55,28 +55,28 @@ Cross-platform Lua-based build system
 > Configure project.
 
 **require** _PKG_
-> Install package.
+> يثبّت الحزمة.
 
 **create** _NAME_
 > Create project.
 
 **project** **-k** _KIND_
-> Generate project files.
+> توليد ملفات المشروع.
 
 **-m** _MODE_
 > Build mode (debug, release).
 
 **-p** _PLATFORM_
-> Target platform.
+> المنصة المستهدفة.
 
 **-a** _ARCH_
 > Target architecture.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-j** _N_
-> Parallel jobs.
+> المهام المتوازية.
 
 # DESCRIPTION
 

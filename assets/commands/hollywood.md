@@ -30,10 +30,10 @@ Display **help**
 > The number of splits to divide the screen into.
 
 **-q**, **--quiet**, **--nosound**
-> Disable the theme song.
+> تعطيل أغنية الموضوع.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

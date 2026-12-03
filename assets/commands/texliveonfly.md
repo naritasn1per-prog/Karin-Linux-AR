@@ -8,7 +8,7 @@ Auto-install missing LaTeX packages
 
 ```texliveonfly [document.tex]```
 
-**Use specific engine**
+**استخدم محرك محدد**
 
 ```texliveonfly --compiler=[pdflatex] [document.tex]```
 
@@ -16,7 +16,7 @@ Auto-install missing LaTeX packages
 
 ```texliveonfly --arguments="[-shell-escape]" [document.tex]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```texliveonfly --dry-run [document.tex]```
 
@@ -39,7 +39,7 @@ Auto-install missing LaTeX packages
 > Console output only.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

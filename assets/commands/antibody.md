@@ -39,7 +39,7 @@ Plugins are specified in a text file with one repository per line. Antibody bund
 # PARAMETERS
 
 **bundle** [_plugin_]
-> Download and print source commands for plugins
+> تنزيل وطباعة أوامر المصدر للمكونات الإضافية
 
 **update**
 > Update all installed plugins

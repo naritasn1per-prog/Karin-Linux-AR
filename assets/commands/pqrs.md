@@ -70,7 +70,7 @@ Install from GitHub releases, **cargo install pqrs**, or Homebrew (**manojkarthi
 
 **sample** *file*
 
-> Random sample of records.
+> عينة عشوائية من السجلات.
 
 **merge** *files*...
 
@@ -78,7 +78,7 @@ Install from GitHub releases, **cargo install pqrs**, or Homebrew (**manojkarthi
 
 **-d**, **--debug**
 
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 # CAVEATS
 

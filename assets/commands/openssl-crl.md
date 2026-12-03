@@ -42,13 +42,13 @@ Show CRL **issuer** and update dates
 > Input CRL.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-inform** _format_
 > Input format (PEM, DER).
 
 **-outform** _format_
-> Output format.
+> تنسيق المخرجات.
 
 **-text**
 > Print CRL in human-readable text form.

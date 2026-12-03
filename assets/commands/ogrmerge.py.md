@@ -12,7 +12,7 @@ merges vector datasets
 
 ```ogrmerge.py -f GPKG -o [output.gpkg] [*.shp]```
 
-**Merge with single layer**
+**دمج مع طبقة واحدة**
 
 ```ogrmerge.py -single -o [output.shp] [*.shp]```
 
@@ -24,7 +24,7 @@ merges vector datasets
 
 ```ogrmerge.py -a_srs [EPSG:4326] -o [output.shp] [*.shp]```
 
-**Merge with source layer name as field**
+**دمج مع اسم طبقة المصدر كحقل**
 
 ```ogrmerge.py -single -src_layer_field_name [source] -o [output.gpkg] [*.shp]```
 
@@ -35,16 +35,16 @@ merges vector datasets
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-f** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-single**
 > Merge into single layer.
 
 **-overwrite_ds**
-> Overwrite existing output.
+> يستبدل المخرجات الموجودة.
 
 **-a_srs** _SRS_
 > Assign coordinate reference system.
@@ -59,7 +59,7 @@ merges vector datasets
 > Name for the merged output layer (used with -single).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

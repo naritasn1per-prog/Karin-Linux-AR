@@ -53,7 +53,7 @@ _SRPM_
 > Rebuild SRPM.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

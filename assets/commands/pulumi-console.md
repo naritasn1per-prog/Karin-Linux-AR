@@ -8,11 +8,11 @@ Open Pulumi web console in browser
 
 ```pulumi console```
 
-**Open a specific stack in the console**
+**افتح كومة محددة في وحدة التحكم**
 
 ```pulumi console -s [stack_name]```
 
-**Open the console from a different project directory**
+**افتح وحدة التحكم من دليل مشروع مختلف**
 
 ```pulumi console -C [path/to/project]```
 
@@ -32,7 +32,7 @@ Open Pulumi web console in browser
 > Control colorized output (always, never, raw, auto). Default is auto.
 
 **--non-interactive**
-> Disable interactive mode for all commands.
+> عطّل الوضع التفاعلي لكل الأوامر.
 
 # DESCRIPTION
 

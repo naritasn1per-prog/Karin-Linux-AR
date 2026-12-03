@@ -20,7 +20,7 @@ unified CLI for OpenStack cloud services
 
 ```openstack flavor list```
 
-**Show server details**
+**أظهر تفاصيل الخادم**
 
 ```openstack server show [server_name]```
 
@@ -44,7 +44,7 @@ unified CLI for OpenStack cloud services
 > Network commands.
 
 **volume**
-> Block storage commands.
+> أوامر تخزين كتلة.
 
 **flavor**
 > Flavor commands.
@@ -53,7 +53,7 @@ unified CLI for OpenStack cloud services
 > Use cloud config.
 
 **-f** _format_
-> Output format.
+> تنسيق المخرجات.
 
 # DESCRIPTION
 

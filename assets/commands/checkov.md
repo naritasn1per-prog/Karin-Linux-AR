@@ -65,7 +65,7 @@ Checkov also performs software composition analysis (SCA) and secrets detection 
 > Output format: cli, json, junitxml, sarif
 
 **--compact**
-> Show only failed checks
+> أظهر الشيكات الفاشلة فقط
 
 **--list**
 > List all available checks

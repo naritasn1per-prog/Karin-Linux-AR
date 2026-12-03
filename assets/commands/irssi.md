@@ -12,7 +12,7 @@ terminal-based IRC client known for its scriptability, themability
 
 ```irssi -c [irc.libera.chat]```
 
-**Connect with a specific nickname**
+**تواصل مع كنية محددة**
 
 ```irssi -c [irc.libera.chat] -n [nickname]```
 
@@ -20,11 +20,11 @@ terminal-based IRC client known for its scriptability, themability
 
 ```irssi -c [irc.libera.chat] -p [6697] --ssl```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```irssi --config=[path/to/config]```
 
-**Run a command on startup**
+**تشغيل أمر عند بدء التشغيل**
 
 ```irssi -c [server] -e "/join #[channel]"```
 
@@ -38,7 +38,7 @@ terminal-based IRC client known for its scriptability, themability
 > Connect to server on startup.
 
 **-p**, **--port** _port_
-> Server port number.
+> رقم منفذ الخادم.
 
 **-n**, **--nick** _nick_
 > Nickname to use.
@@ -53,7 +53,7 @@ terminal-based IRC client known for its scriptability, themability
 > Verify SSL certificate.
 
 **--config** _file_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **--home** _dir_
 > Use alternate irssi home directory.
@@ -70,28 +70,28 @@ terminal-based IRC client known for its scriptability, themability
 > Connect to a server.
 
 **/disconnect**
-> Disconnect from current server.
+> افصل من الخادم الحالي.
 
 **/join** _#channel_
-> Join a channel.
+> انضم إلى قناة.
 
 **/part** [_#channel_]
-> Leave a channel.
+> اترك قناة.
 
 **/msg** _nick message_
-> Send private message.
+> إرسال رسالة خاصة.
 
 **/query** _nick_
-> Open private query window.
+> افتح نافذة الاستعلام الخاصة.
 
 **/quit** [_message_]
 > Quit irssi.
 
 **/window** _number_
-> Switch to window number.
+> التبديل إلى رقم النافذة.
 
 **/wc**
-> Close current window.
+> أغلق النافذة الحالية.
 
 **/names**
 > List users in channel.

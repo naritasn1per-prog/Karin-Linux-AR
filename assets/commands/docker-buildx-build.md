@@ -67,7 +67,7 @@ Build with a **secret** and **SSH** forwarding for private fetches
 > Build only up to the named stage in a multi-stage Dockerfile.
 
 **--no-cache**
-> Do not use cache when building.
+> لا تستخدم ذاكرة التخزين المؤقت عند البناء.
 
 **--no-cache-filter** _stages_
 > Ignore cache for the named stages only (comma-separated).

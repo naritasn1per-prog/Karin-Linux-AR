@@ -8,11 +8,11 @@ lightweight SMTP client for sending email from the command line
 
 ```echo "[message]" | msmtp [recipient@example.com]```
 
-**Send email with subject**
+**إرسال بريد إلكتروني مع الموضوع**
 
 ```echo -e "Subject: [Hello]\n\n[Body]" | msmtp [recipient@example.com]```
 
-**Send from specific account**
+**إرسال من حساب محدد**
 
 ```msmtp -a [account_name] [recipient@example.com]```
 
@@ -20,7 +20,7 @@ lightweight SMTP client for sending email from the command line
 
 ```msmtp --serverinfo```
 
-**Check account configuration**
+**تحقق من تكوين الحساب**
 
 ```msmtp --configure [account_name]```
 
@@ -45,25 +45,25 @@ lightweight SMTP client for sending email from the command line
 > Set From address.
 
 **-C** _FILE_, **--file** _FILE_
-> Use configuration file.
+> استخدم ملف التكوين.
 
 **--serverinfo**
-> Print server information.
+> اطبع معلومات الخادم.
 
 **-P**, **--pretend**
 > Print configuration, don't send.
 
 **--configure** _ACCOUNT_
-> Show account configuration.
+> اعرض الحساب تشكيل.
 
 **-d**, **--debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-t**, **--read-recipients**
 > Read recipients from message.
 
 **-X** _FILE_, **--logfile** _FILE_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--tls**
 > Use TLS encryption.
@@ -78,10 +78,10 @@ lightweight SMTP client for sending email from the command line
 > SMTP server port.
 
 **--user** _USER_
-> Authentication username.
+> اسم المستخدم للمصادقة.
 
 **--passwordeval** _CMD_
-> Get password from command.
+> احصل على كلمة المرور من الأمر.
 
 # DESCRIPTION
 

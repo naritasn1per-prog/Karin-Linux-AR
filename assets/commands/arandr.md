@@ -22,10 +22,10 @@ Visual front end for display configuration
 > Use a specific X display for xrandr operations while showing the GUI on the display from the environment
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

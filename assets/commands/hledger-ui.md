@@ -20,15 +20,15 @@ terminal interface for hledger
 
 ```hledger-ui [assets:bank]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```hledger-ui --watch```
 
-**Start on the balance sheet screen**
+**ابدأ على شاشة الميزانية العمومية**
 
 ```hledger-ui --bs```
 
-**Use a specific display theme**
+**استخدم سمة عرض محددة**
 
 ```hledger-ui --theme [dark]```
 
@@ -72,7 +72,7 @@ _PATTERNS_
 > Show period balance changes at startup instead of historical (ending) balances.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -20,7 +20,7 @@ Container image signing and verification tool
 
 ```cosign verify --key [cosign.pub] [registry/image@sha256:digest]```
 
-**Generate key pair**
+**توليد زوج المفاتيح**
 
 ```cosign generate-key-pair```
 
@@ -65,10 +65,10 @@ cosign also handles SBOMs (Software Bill of Materials), attestations, and other 
 > Find signature location for image
 
 **copy**
-> Copy signatures between images
+> نسخ التوقيعات بين الصور
 
 **clean**
-> Remove signatures from image
+> إزالة التوقيعات من الصورة
 
 # PARAMETERS
 
@@ -82,7 +82,7 @@ cosign also handles SBOMs (Software Bill of Materials), attestations, and other 
 > Certificate chain
 
 **--certificate-identity** _identity_
-> Expected identity in certificate
+> الهوية المتوقعة في الشهادة
 
 **--certificate-oidc-issuer** _issuer_
 > Expected OIDC issuer

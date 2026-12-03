@@ -49,7 +49,7 @@ Adobe font metrics to TeX font metrics converter
 > Like **-v** but include original font encoding.
 
 **-T** _encfile_
-> Use encoding file for both input and output.
+> استخدم ملف الترميز لكل من الإدخال والإخراج.
 
 **-p** _encfile_
 > Use encoding for the PostScript font (input).

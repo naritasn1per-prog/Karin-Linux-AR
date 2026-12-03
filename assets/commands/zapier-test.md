@@ -4,7 +4,7 @@ Run Zapier integration tests
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```zapier-platform test```
 
@@ -24,7 +24,7 @@ Force **yarn** (for example from a sub-directory)
 
 ```zapier-platform test --yarn```
 
-**Run with environment variables**
+**تشغيل مع متغيرات البيئة**
 
 ```CLIENT_ID=[1234] CLIENT_SECRET=[abcd] zapier-platform test```
 
@@ -44,7 +44,7 @@ Force **yarn** (for example from a sub-directory)
 > Use pnpm instead of npm. Happens automatically if a pnpm-lock.yaml file exists.
 
 **-d, --debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 **--** _ARGS_
 > Forward all following arguments to the test script.

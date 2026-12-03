@@ -50,10 +50,10 @@ The registration persists only while the process is running. When terminated, th
 > Enable verbose mode.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # CAVEATS
 

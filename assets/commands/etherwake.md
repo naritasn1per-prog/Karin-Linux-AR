@@ -20,7 +20,7 @@ Wake-on-LAN magic packet sender
 
 ```sudo etherwake -p [password] [00:11:22:33:44:55]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```sudo etherwake -D [00:11:22:33:44:55]```
 
@@ -34,7 +34,7 @@ Wake-on-LAN magic packet sender
 > Network interface to use.
 
 **-b**
-> Use broadcast address.
+> استخدم عنوان البث.
 
 **-D**
 > Increase debug level; show packet contents (repeat for more).
@@ -43,7 +43,7 @@ Wake-on-LAN magic packet sender
 > SecureOn password (6 bytes).
 
 **-V**
-> Show version.
+> يعرض الإصدار.
 
 _mac-address_
 > Target MAC address (XX:XX:XX:XX:XX:XX).

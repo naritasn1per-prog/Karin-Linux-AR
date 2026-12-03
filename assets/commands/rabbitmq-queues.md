@@ -12,7 +12,7 @@ Inspect and manage RabbitMQ queues
 
 ```rabbitmq-queues info [queue_name]```
 
-**Check if queues are quorum**
+**تحقق مما إذا كانت الطوابير النصاب القانوني**
 
 ```rabbitmq-queues check_if_node_is_quorum_critical```
 
@@ -27,10 +27,10 @@ Inspect and manage RabbitMQ queues
 # PARAMETERS
 
 **list**
-> List all queues.
+> قائمة بجميع الطوابير.
 
 **info** _queue_
-> Show queue information.
+> اعرض معلومات قائمة الانتظار.
 
 **rebalance** _type_
 > Rebalance queue leaders (all, quorum, classic).

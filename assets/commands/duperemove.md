@@ -51,7 +51,7 @@ An extent is a contiguous area of storage allocated for a file.
 > Print human-readable sizes
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **--dedupe-options=**_OPTIONS_
 > Comma-separated dedupe options (e.g., partial, same)

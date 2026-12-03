@@ -37,19 +37,19 @@ _SPECIFICATION_
 > Output directory for generated code.
 
 **--lang** _LANGUAGE_
-> Target programming language.
+> لغة برمجة الهدف.
 
 **--template** _DIR_
-> Directory containing custom templates.
+> دليل يحتوي على قوالب مخصصة.
 
 **--validate**
 > Validate specification only.
 
 **--list-generators**
-> Show available code generators.
+> إظهار مولدات الكود المتاحة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Convert an IFF ILBM file into a PPM image
 
 ```ilbmtoppm [file.ilbm] > [output.ppm]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [file.ilbm] | ilbmtoppm > [output.ppm]```
 
@@ -52,7 +52,7 @@ Convert an IFF ILBM file into a PPM image
 > Treat the input as a deep (direct color) image.
 
 **-isnotdeep**
-> Do not treat the input as a deep image.
+> لا تعامل المدخلات كصورة عميقة.
 
 **-cmaponly**
 > Output a PPM of the color map only, not the image itself.

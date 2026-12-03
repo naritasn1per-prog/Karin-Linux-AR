@@ -8,7 +8,7 @@ command-line interface for automatic bug reporting
 
 ```abrt-cli list```
 
-**List only unreported problems**
+**قائمة فقط المشاكل غير المبلغ عنها**
 
 ```abrt-cli list -n```
 
@@ -20,7 +20,7 @@ command-line interface for automatic bug reporting
 
 ```abrt-cli report [problem_dir]```
 
-**Remove a crash report**
+**إزالة تقرير الانهيار**
 
 ```abrt-cli remove [problem_dir]```
 
@@ -63,13 +63,13 @@ Crash information includes identifiers, timestamps, package names, crash reasons
 > Analyze and report problems in batch.
 
 **auto-report** [**on**|**off**]
-> Enable or disable automatic reporting of detected problems.
+> تمكين أو تعطيل الإبلاغ التلقائي عن المشاكل المكتشفة.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

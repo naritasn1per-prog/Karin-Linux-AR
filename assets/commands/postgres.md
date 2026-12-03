@@ -12,7 +12,7 @@ Run PostgreSQL database server process
 
 ```postgres -D [/var/lib/postgresql/data] -c log_statement=all```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```postgres -D [/var/lib/postgresql/data] -p [5433]```
 
@@ -20,7 +20,7 @@ Run PostgreSQL database server process
 
 ```postgres --single -D [/var/lib/postgresql/data] [database]```
 
-**Show version**
+**عرض الإصدار**
 
 ```postgres --version```
 
@@ -31,13 +31,13 @@ Run PostgreSQL database server process
 # PARAMETERS
 
 **-D** _DIR_
-> Data directory.
+> مجلد البيانات.
 
 **-p** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-c** _NAME=VALUE_
-> Set runtime parameter.
+> ضبط وقت التشغيل معلمة.
 
 **-h** _HOST_
 > Listen addresses.
@@ -70,7 +70,7 @@ Run PostgreSQL database server process
 > Describe configuration parameters and exit.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

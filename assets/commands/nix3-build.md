@@ -93,7 +93,7 @@ _INSTALLABLE_
 > Consider all previously downloaded files as stale.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

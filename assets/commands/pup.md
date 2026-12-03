@@ -71,10 +71,10 @@ parse and query HTML at the command line using CSS selectors
 > Force input character encoding (default: auto-detect).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # SELECTORS AND DISPLAY FUNCTIONS
 

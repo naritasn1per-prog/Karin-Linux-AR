@@ -46,7 +46,7 @@ List containers matching a **regex filter**
 > Show running and frozen containers
 
 **--frozen**
-> Show only frozen containers
+> إظهار الحاويات المجمدة فقط
 
 **--running**
 > Show only running containers
@@ -58,16 +58,16 @@ List containers matching a **regex filter**
 > Column-formatted detailed output
 
 **-F, --fancy-format COLS**
-> Custom columns for fancy output
+> أعمدة مخصصة لإخراج يتوهم
 
 **-1**
-> One container per line
+> حاوية واحدة لكل خط
 
 **--filter** _regex_
-> Filter container names by regular expression
+> تصفية أسماء الحاويات حسب التعبير العادي
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # FANCY OUTPUT COLUMNS
 

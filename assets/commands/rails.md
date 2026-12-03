@@ -28,7 +28,7 @@ Ruby on Rails web application framework CLI
 
 ```rails generate controller [ControllerName] [action1] [action2]```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```rails db:migrate```
 
@@ -58,10 +58,10 @@ Ruby on Rails web application framework CLI
 > Run code generators for models, controllers, migrations, etc.
 
 **destroy**, **d**
-> Remove files created by a generator
+> إزالة الملفات التي تم إنشاؤها بواسطة مولد
 
 **db:migrate**
-> Run pending database migrations
+> تشغيل انتظار قاعدة بيانات الترحيلات
 
 **db:create**
 > Create the database
@@ -73,13 +73,13 @@ Ruby on Rails web application framework CLI
 > Create database, load schema, and seed data
 
 **db:prepare**
-> Create and migrate the database if needed
+> إنشاء وترحيل قاعدة البيانات إذا لزم الأمر
 
 **db:rollback**
 > Revert the most recent migration
 
 **credentials:edit**
-> Edit encrypted credentials
+> حرّر بيانات الاعتماد المشفرة
 
 **routes**
 > Display all defined routes

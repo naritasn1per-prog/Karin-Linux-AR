@@ -49,7 +49,7 @@ Install and manage Android SDK packages
 > List only installed packages.
 
 **--update**
-> Update all installed packages to the latest versions.
+> تحديث جميع الحزم المثبتة إلى أحدث الإصدارات.
 
 **--uninstall** _PACKAGES_
 > Remove specified packages.

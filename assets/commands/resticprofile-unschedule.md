@@ -4,7 +4,7 @@ Remove scheduled restic backup jobs
 
 # TLDR
 
-**Remove scheduled backup**
+**إزالة النسخ الاحتياطي المجدول**
 
 ```resticprofile unschedule [profile]```
 
@@ -22,7 +22,7 @@ _profile_
 > Profile name to unschedule.
 
 **--all**
-> Remove all scheduled profiles.
+> أزل كل الملفات الشخصية المجدولة.
 
 # DESCRIPTION
 

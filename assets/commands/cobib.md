@@ -43,10 +43,10 @@ Console-based bibliography manager
 # PARAMETERS
 
 **-c**, **--config** _CONFIG_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 # SUBCOMMANDS
 

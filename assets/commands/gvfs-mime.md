@@ -35,7 +35,7 @@ _HANDLER_
 > Set default handler.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

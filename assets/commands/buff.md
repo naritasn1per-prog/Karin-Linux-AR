@@ -56,7 +56,7 @@ Lint, format, and manage Protocol Buffer files
 > Check for breaking API changes.
 
 **generate**
-> Generate code using configured plugins.
+> توليد رمز باستخدام المكوّنات الإضافية المُهيّأة.
 
 **format**
 > Format Protobuf files.
@@ -95,7 +95,7 @@ Lint, format, and manage Protocol Buffer files
 > Reference to compare against for breaking changes.
 
 **-w**, **--write**
-> Write formatted output back to files.
+> اكتب الإخراج المنسق مرة أخرى إلى الملفات.
 
 **-d**, **--diff**
 > Display a diff instead of the formatted content (format).

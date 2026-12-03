@@ -8,7 +8,7 @@ Redirect application file paths using Linux namespaces.
 
 ```boxxy [application]```
 
-**Use custom configuration file**
+**استخدم ملف التكوين المخصص**
 
 ```boxxy --config [boxxy.yaml] [application]```
 
@@ -37,7 +37,7 @@ The tool is designed to manage applications that create dotfiles or directories 
 # PARAMETERS
 
 **--config** _file_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **--rule** _rule_
 > Add rule at command line (format: name:target:rewrite)
@@ -49,10 +49,10 @@ The tool is designed to manage applications that create dotfiles or directories 
 > Scan home directory and suggest rules
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # CONFIGURATION
 
@@ -62,7 +62,7 @@ Rules in boxxy.yaml include:
 > User-friendly rule identifier
 
 **target**
-> File or directory to shadow
+> ملف أو دليل إلى ظل
 
 **rewrite**
 > Replacement file or directory

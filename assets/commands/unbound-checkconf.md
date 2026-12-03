@@ -4,7 +4,7 @@ Validate Unbound DNS configuration files
 
 # TLDR
 
-**Check default configuration file**
+**تحقق من ملف التكوين الافتراضي**
 
 ```unbound-checkconf```
 
@@ -12,7 +12,7 @@ Validate Unbound DNS configuration files
 
 ```unbound-checkconf [/etc/unbound/unbound.conf]```
 
-**Print specific option value**
+**طباعة قيمة خيار محددة**
 
 ```unbound-checkconf -o [verbosity]```
 
@@ -27,7 +27,7 @@ Validate Unbound DNS configuration files
 # PARAMETERS
 
 **-h**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-f**
 > Print full pathname with chroot applied. Use with the -o option.

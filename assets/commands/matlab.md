@@ -12,11 +12,11 @@ launches MATLAB, a computing environment for numerical computation
 
 ```matlab -nodesktop```
 
-**Run script and exit**
+**تشغيل السيناريو والخروج**
 
 ```matlab -batch "[script_name]"```
 
-**Run with specific startup file**
+**تشغيل مع ملف بدء التشغيل محددة**
 
 ```matlab -r "[startup_commands]"```
 
@@ -24,7 +24,7 @@ launches MATLAB, a computing environment for numerical computation
 
 ```matlab -nosplash```
 
-**Run script with arguments**
+**تشغيل البرنامج النصي مع الحجج**
 
 ```matlab -batch "[myscript('[arg1]', '[arg2]')]"```
 
@@ -32,7 +32,7 @@ launches MATLAB, a computing environment for numerical computation
 
 ```matlab -nojvm```
 
-**Show version**
+**عرض الإصدار**
 
 ```matlab -help```
 
@@ -61,13 +61,13 @@ launches MATLAB, a computing environment for numerical computation
 > Run command on startup.
 
 **-logfile** _FILE_
-> Copy output to log file.
+> انسخ الإخراج إلى ملف السجل.
 
 **-sd** _DIR_
-> Set startup directory.
+> ضبط بدء التشغيل دليل.
 
 **-useStartupFolderPref**
-> Use preference for startup folder.
+> استخدم التفضيل لمجلد بدء التشغيل.
 
 **-singleCompThread**
 > Limit to single thread.

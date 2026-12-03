@@ -84,7 +84,7 @@ Common operations include searching for packages by name or description, inspect
 > Show policy settings, installation status, and repository priorities
 
 **depends** _package_
-> Show dependencies for a package
+> أظهر التبعيات لحزمة
 
 **rdepends** _package_
 > Show reverse dependencies (packages that depend on this one)
@@ -96,13 +96,13 @@ Common operations include searching for packages by name or description, inspect
 > List all package names in the cache, optionally filtered by prefix
 
 **stats**
-> Show cache statistics
+> اعرض إحصائيات ذاكرة التخزين المؤقت
 
 **dump**
 > Show a short listing of every package in the cache
 
 **unmet**
-> Show a summary of all unmet dependencies in the cache
+> أظهر ملخصاً لجميع التبعيات غير الملباة في ذاكرة التخزين المؤقت
 
 **-f, --full**
 > Print full package records when searching
@@ -114,7 +114,7 @@ Common operations include searching for packages by name or description, inspect
 > Print only Depends and Pre-Depends relations (for use with depends and unmet)
 
 **--installed**
-> Limit output to currently installed packages
+> حدّي المخرجات إلى الحزم المثبتة حالياً
 
 **--recurse**
 > Make depends and rdepends recursive

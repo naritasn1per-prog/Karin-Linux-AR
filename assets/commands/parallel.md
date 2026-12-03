@@ -4,7 +4,7 @@ runs jobs in parallel, utilizing multiple CPU cores
 
 # TLDR
 
-**Run command on multiple inputs**
+**تشغيل الأمر على مدخلات متعددة**
 
 ```parallel [gzip] ::: [*.txt]```
 
@@ -20,15 +20,15 @@ runs jobs in parallel, utilizing multiple CPU cores
 
 ```parallel [wget {}] ::: [url1] [url2]```
 
-**Multiple input sources**
+**مصادر إدخال متعددة**
 
 ```parallel [convert {1} {2}] ::: [*.jpg] ::: [--resize 50%]```
 
-**Run on remote hosts**
+**تشغيل على المضيفين البعيد**
 
 ```parallel -S [host1,host2] [command] ::: [args]```
 
-**Show progress bar**
+**أظهر شريط التقدم**
 
 ```parallel --bar [command] ::: [args]```
 
@@ -49,7 +49,7 @@ runs jobs in parallel, utilizing multiple CPU cores
 > Remote hosts for distributed execution.
 
 **-a**, **--arg-file** _FILE_
-> Read arguments from file.
+> قراءة الحجج من الملف.
 
 **:::**, **:::::**
 > Argument separators (inline or from file).
@@ -73,10 +73,10 @@ runs jobs in parallel, utilizing multiple CPU cores
 > Directory of argument.
 
 **--bar**
-> Show progress bar.
+> أظهر شريط التقدم.
 
 **--eta**
-> Show estimated time of arrival.
+> إظهار الوقت المقدر للوصول.
 
 **--dry-run**
 > Show commands without executing.
@@ -88,7 +88,7 @@ runs jobs in parallel, utilizing multiple CPU cores
 > When to halt: never, soon, now.
 
 **--results** _DIR_
-> Save output to files in directory.
+> احفظ الإخراج إلى الملفات في الدليل.
 
 **--delay** _TIME_
 > Delay between job starts.

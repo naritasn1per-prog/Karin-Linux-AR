@@ -39,7 +39,7 @@ Output in **JSON** format
 > Output format (basic, json)
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # DESCRIPTION
 

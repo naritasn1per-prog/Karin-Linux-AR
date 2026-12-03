@@ -46,7 +46,7 @@ Import a **VPN** connection from file
 > List connections or show details of a specific connection
 
 **up id|uuid**
-> Activate a connection
+> تفعيل اتصال
 
 **down id|uuid**
 > Deactivate a connection
@@ -64,13 +64,13 @@ Import a **VPN** connection from file
 > Duplicate an existing profile under a new name
 
 **delete id|uuid**
-> Remove a connection profile
+> إزالة ملف تعريف الاتصال
 
 **monitor [id|uuid]**
 > Watch activity changes for all or a specific profile in real time
 
 **reload**
-> Reload all connection files from disk
+> أعد تحميل جميع ملفات الاتصال من القرص
 
 **load filename**
 > Load a single connection file on disk into NetworkManager
@@ -82,7 +82,7 @@ Import a **VPN** connection from file
 > Import an external connection (e.g., VPN)
 
 **export id**
-> Export a connection profile
+> صدّر ملف تعريف اتصال
 
 # COMMON ADD OPTIONS
 

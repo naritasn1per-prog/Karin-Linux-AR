@@ -41,7 +41,7 @@ _PATH_
 > Packages to include.
 
 **--run** _CMD_
-> Command to execute.
+> الأمر المطلوب تنفيذه.
 
 **--pure**
 > Clear environment.
@@ -65,7 +65,7 @@ _PATH_
 > Use as a shebang interpreter (see `#!nix-shell` scripts).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

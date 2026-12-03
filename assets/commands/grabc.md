@@ -39,7 +39,7 @@ Given a window id and a pixel coordinate, grabc can also read a color non-intera
 # PARAMETERS
 
 **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**
 > Show usage help.

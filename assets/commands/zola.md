@@ -4,7 +4,7 @@ Fast Rust-based static site generator
 
 # TLDR
 
-**Create a new site**
+**إنشاء موقع جديد**
 
 ```zola init [site_name]```
 
@@ -12,7 +12,7 @@ Fast Rust-based static site generator
 
 ```zola build```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```zola serve```
 
@@ -24,7 +24,7 @@ Fast Rust-based static site generator
 
 ```zola build -o [public]```
 
-**Check for errors without building**
+**تحقق من الأخطاء دون بناء**
 
 ```zola check```
 
@@ -53,7 +53,7 @@ Fast Rust-based static site generator
 > Build the static site
 
 **serve**
-> Start local development server with live reload
+> بدء خادم التنمية المحلية مع إعادة تحميل الحية
 
 **check**
 > Validate site without building
@@ -88,7 +88,7 @@ Fast Rust-based static site generator
 > Overwrite existing output directory without prompting
 
 **--drafts**
-> Include draft content
+> تضمين مسودة المحتوى
 
 **--skip-external-links**
 > Skip external link validation (check only)

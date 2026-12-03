@@ -37,7 +37,7 @@ Display descriptions in a **specific language**
 > Do not trim output to terminal width
 
 **-r**, **--regex**
-> Interpret name as a regular expression
+> تفسير الاسم كتعبير عادي
 
 **-w**, **--wildcard**
 > Interpret name as a shell glob pattern
@@ -49,7 +49,7 @@ Display descriptions in a **specific language**
 > Search man pages from other systems
 
 **-M** _path_, **--manpath=**_path_
-> Set manual page search path
+> ضبط مسار البحث اليدوي للصفحة
 
 **-L** _locale_, **--locale=**_locale_
 > Set locale for searching

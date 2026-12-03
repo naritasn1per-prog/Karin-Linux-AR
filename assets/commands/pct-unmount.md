@@ -19,7 +19,7 @@ unmounts a container's filesystem that was previously mounted on the Proxmox
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the container
+> المعرّف الرقمي للحاوية
 
 # CAVEATS
 

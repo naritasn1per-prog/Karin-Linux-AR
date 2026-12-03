@@ -84,10 +84,10 @@ Text-mode interface for Git
 > Process stdin formatted as `git log --pretty=raw` output.
 
 **-v**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 
@@ -105,7 +105,7 @@ Configuration is read from **~/.config/tig/config** or **~/.tigrc**. Colors, key
 > Navigate up/down
 
 **Enter**
-> Open selected item
+> افتح العنصر المحدد
 
 **q**
 > Quit or close current view
@@ -120,7 +120,7 @@ Configuration is read from **~/.config/tig/config** or **~/.tigrc**. Colors, key
 > Stage/unstage file or hunk (in status view)
 
 **h**
-> Show help
+> يعرض المساعدة
 
 # CAVEATS
 

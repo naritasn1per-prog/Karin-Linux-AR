@@ -55,10 +55,10 @@ List **devices**
 > Timeout for non-interactive mode.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **list**
 > List available controllers
@@ -88,7 +88,7 @@ List **devices**
 > Disconnect from device
 
 **remove** _address_
-> Remove device from known list
+> إزالة الجهاز من القائمة المعروفة
 
 **trust** _address_
 > Mark device as trusted
@@ -97,13 +97,13 @@ List **devices**
 > Remove trust from device
 
 **info** _address_
-> Show device information
+> اعرض معلومات الجهاز
 
 **block** _address_
-> Block a device from connecting
+> احجب جهازاً من الاتصال
 
 **unblock** _address_
-> Unblock a previously blocked device
+> إلغاء حظر جهاز سبق حظره
 
 **discoverable** _on|off_
 > Set controller discoverability
@@ -112,7 +112,7 @@ List **devices**
 > Register or unregister agent
 
 **help**
-> Show available commands
+> اعرض الأوامر المتاحة
 
 # CAVEATS
 

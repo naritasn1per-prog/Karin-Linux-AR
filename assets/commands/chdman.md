@@ -75,7 +75,7 @@ The format provides efficient compression while maintaining perfect data integri
 > Input file
 
 **-o** _file_
-> Output file
+> ملف المخرجات
 
 **-c** _algorithms_
 > Compression: none, or up to four comma-separated algorithms (default: lzma,zlib,huff,flac)

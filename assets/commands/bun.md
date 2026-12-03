@@ -47,10 +47,10 @@ The tool aims to be a complete toolkit for JavaScript/TypeScript development wit
 > Install dependencies from package.json
 
 **add** _package_
-> Add package to dependencies
+> إضافة حزمة إلى التبعيات
 
 **remove** _package_
-> Remove package
+> يزيل الحزمة
 
 **test**
 > Run tests
@@ -59,7 +59,7 @@ The tool aims to be a complete toolkit for JavaScript/TypeScript development wit
 > Bundle for production
 
 **create** _template_
-> Create new project
+> إنشاء مشروع جديد
 
 **upgrade**
 > Upgrade Bun itself

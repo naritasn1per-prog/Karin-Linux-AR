@@ -49,10 +49,10 @@ Use a custom **config** file
 > Print a list of valid keys which can be used as config values.
 
 **--list-options**
-> Print all configurable options.
+> اطبع كل الخيارات القابلة للتكوين.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-c**, **--config** _file_
 > Use the provided config file (use - for stdin).
@@ -79,7 +79,7 @@ Use a custom **config** file
 > Exit after mode completion instead of dropping into normal mode.
 
 **--click** _button_
-> Send a mouse click and exit.
+> إرسال الماوس انقر فوق والخروج.
 
 **--move** _'x y'_
 > Position pointer at the specified coordinates.

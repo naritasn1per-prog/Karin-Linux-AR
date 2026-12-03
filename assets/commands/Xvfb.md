@@ -8,15 +8,15 @@ Virtual framebuffer X server
 
 ```Xvfb :99```
 
-**Start with specific screen size**
+**ابدأ بحجم شاشة محدد**
 
 ```Xvfb :99 -screen 0 [1920x1080x24]```
 
-**Start with multiple screens**
+**ابدأ بشاشات متعددة**
 
 ```Xvfb :1 -screen 0 [1280x1024x24] -screen 1 [800x600x16]```
 
-**Use shared memory**
+**استخدم الذاكرة المشتركة**
 
 ```Xvfb :99 -shmem -screen 0 [1024x768x24]```
 
@@ -65,7 +65,7 @@ Virtual framebuffer X server
 # XVFB-RUN OPTIONS
 
 **-a**, **--auto-servernum**
-> Find available display number automatically.
+> العثور على رقم العرض المتاح تلقائيا.
 
 **-s** _args_
 > Arguments to pass to Xvfb.

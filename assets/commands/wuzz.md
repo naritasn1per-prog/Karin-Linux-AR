@@ -40,16 +40,16 @@ Interactive terminal HTTP client
 > Set the HTTP method (GET, POST, PUT, etc.).
 
 **-t**, **--timeout** _MSECS_
-> Request timeout in milliseconds.
+> طلب مهلة في ميلي ثانية.
 
 **-F**, **--form** _FIELD_
 > Set multipart form data.
 
 **-c**, **--config** _FILE_
-> Use the specified configuration file.
+> استخدم ملف التكوين المحدد.
 
 **--insecure**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 # DESCRIPTION
 

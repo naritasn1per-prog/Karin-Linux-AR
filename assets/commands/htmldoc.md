@@ -12,7 +12,7 @@ converts HTML files to PDF or PostScript
 
 ```htmldoc --webpage --format ps -f [output.ps] [input.html]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```htmldoc --book -f [output.pdf] [chapter1.html] [chapter2.html]```
 
@@ -37,7 +37,7 @@ converts HTML files to PDF or PostScript
 > Multi-chapter book mode.
 
 **-f** _file_
-> Output filename.
+> اسم ملف المخرجات.
 
 **--format** _format_
 > Output format: pdf, ps, html.
@@ -46,7 +46,7 @@ converts HTML files to PDF or PostScript
 > Page size: letter, a4, legal.
 
 **--landscape**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **--header** _format_
 > Header format.
@@ -55,7 +55,7 @@ converts HTML files to PDF or PostScript
 > Footer format.
 
 **--title**
-> Include title page.
+> تضمين صفحة العنوان.
 
 **--toc**
 > Include table of contents.

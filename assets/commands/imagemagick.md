@@ -80,7 +80,7 @@ suite of tools for image manipulation
 > Remove all metadata and profiles from image.
 
 **-format** _type_
-> Set the output image format.
+> ضبط صورة الخرج تنسيق.
 
 # DESCRIPTION
 

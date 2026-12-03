@@ -4,7 +4,7 @@ test runner for .NET projects
 
 # TLDR
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```dotnet test```
 
@@ -12,11 +12,11 @@ test runner for .NET projects
 
 ```dotnet test [tests/Tests.csproj]```
 
-**Run with filter**
+**تشغيل مع مرشح**
 
 ```dotnet test --filter "[FullyQualifiedName~UnitTests]"```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```dotnet test --filter "Name=[TestMethodName]"```
 
@@ -28,7 +28,7 @@ test runner for .NET projects
 
 ```dotnet test --no-build```
 
-**Generate coverage report**
+**توليد تقرير التغطية**
 
 ```dotnet test --collect:"XPlat Code Coverage"```
 
@@ -57,10 +57,10 @@ test runner for .NET projects
 > Test logger.
 
 **--collect** _data_
-> Enable data collector.
+> تمكين جامع البيانات.
 
 **--blame**
-> Run tests in blame mode.
+> تشغيل الاختبارات في وضع اللوم.
 
 **-r**, **--results-directory** _dir_
 > Results directory.

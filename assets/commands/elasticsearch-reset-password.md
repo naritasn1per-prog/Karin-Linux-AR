@@ -27,13 +27,13 @@ Reset passwords for built-in Elasticsearch users
 # PARAMETERS
 
 **-u**, **--username** _user_
-> Username to reset.
+> اسم المستخدم لإعادة تعيين.
 
 **-a**, **--auto**
 > Reset the password to an auto-generated strong password. This is the default.
 
 **-i**, **--interactive**
-> Prompt for the new password instead of generating one.
+> موجه لكلمة المرور الجديدة بدلا من توليد واحد.
 
 **-b**, **--batch**
 > Run without prompting for confirmation.

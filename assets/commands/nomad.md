@@ -4,7 +4,7 @@ workload orchestrator by HashiCorp
 
 # TLDR
 
-**Start development agent**
+**ابدأ وكيل التطوير**
 
 ```nomad agent -dev```
 
@@ -12,11 +12,11 @@ workload orchestrator by HashiCorp
 
 ```nomad job run [job.nomad]```
 
-**Show job status**
+**اعرض حالة الوظيفة**
 
 ```nomad job status [job_name]```
 
-**Stop a job**
+**أوقف وظيفة**
 
 ```nomad job stop [job_name]```
 
@@ -24,7 +24,7 @@ workload orchestrator by HashiCorp
 
 ```nomad job status```
 
-**Show node status**
+**أظهر حالة العقدة**
 
 ```nomad node status```
 
@@ -81,7 +81,7 @@ The tool provides scheduling, service discovery, and rolling updates. It integra
 > Region to query.
 
 **-namespace** _ns_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **-token** _token_
 > ACL token to use.

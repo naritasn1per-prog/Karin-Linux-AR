@@ -4,11 +4,11 @@ Bun's built-in Jest-compatible test runner
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```bun test```
 
-**Run tests in specific file**
+**تشغيل الاختبارات في ملف معين**
 
 ```bun test [path/to/test.ts]```
 
@@ -61,7 +61,7 @@ Tests execute with the Bun runtime, providing significantly improved performance
 > Only run tests matching pattern
 
 **--timeout** _ms_
-> Test timeout in milliseconds
+> مهلة الاختبار في ميلي ثانية
 
 **--reporter** _type_
 > Output format (default, junit, etc.)
@@ -73,7 +73,7 @@ Tests execute with the Bun runtime, providing significantly improved performance
 > Stop after n test failures
 
 **--rerun-each** _n_
-> Run each test n times.
+> تشغيل كل اختبار ن مرات.
 
 **--preload** _module_
 > Preload a module before tests run.

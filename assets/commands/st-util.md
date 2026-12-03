@@ -38,7 +38,7 @@ STM32 GDB server via ST-Link
 > GDB server port.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-m**
 > Multi-target mode.

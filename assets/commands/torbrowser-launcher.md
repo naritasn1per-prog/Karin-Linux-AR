@@ -8,11 +8,11 @@ Download and launch Tor Browser
 
 ```torbrowser-launcher```
 
-**Open settings dialog**
+**افتح حوار الإعدادات**
 
 ```torbrowser-launcher --settings```
 
-**Check for updates**
+**تحقق من التحديثات**
 
 ```torbrowser-launcher```
 
@@ -26,7 +26,7 @@ Download and launch Tor Browser
 > Open the Tor Browser Launcher Settings dialog.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

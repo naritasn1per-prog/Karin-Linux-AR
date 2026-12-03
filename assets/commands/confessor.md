@@ -37,7 +37,7 @@ The same engine can scan ChatGPT, Claude.ai, and Gemini Takeout exports for past
 > Report output path (default HTML name)
 
 **--no-open**
-> Do not open the report in a browser
+> لا تفتح التقرير في متصفح
 
 **--json**
 > Machine-readable output

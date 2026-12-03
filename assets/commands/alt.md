@@ -57,10 +57,10 @@ By default, **alt** ignores hidden directory entries, globs defined in a **.igno
 > Truncate output to N alternate files (default 0, meaning show all).
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

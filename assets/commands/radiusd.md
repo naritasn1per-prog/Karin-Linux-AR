@@ -12,7 +12,7 @@ FreeRADIUS authentication and accounting server
 
 ```radiusd -X```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```radiusd -C```
 
@@ -37,16 +37,16 @@ FreeRADIUS authentication and accounting server
 > Check configuration only.
 
 **-f**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-d** _dir_
-> Configuration directory.
+> مجلد الإعدادات.
 
 **-n** _name_
 > Server name.
 
 **-l** _file_
-> Log file.
+> ملف السجل.
 
 # DESCRIPTION
 

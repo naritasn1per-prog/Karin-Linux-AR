@@ -12,7 +12,7 @@ Issue BlueCore commands to CSR Bluetooth chips
 
 ```bccmd clock```
 
-**Get random number from device**
+**الحصول على رقم عشوائي من الجهاز**
 
 ```bccmd rand```
 
@@ -55,7 +55,7 @@ The tool is part of the BlueZ Bluetooth stack and provides low-level access to C
 > Device to use (default: first HCI device or /dev/ttyS0 for serial)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # COMMANDS
 
@@ -75,7 +75,7 @@ The tool is part of the BlueZ Bluetooth stack and provides low-level access to C
 > Get local Bluetooth clock
 
 **rand**
-> Get random number
+> الحصول على رقم عشوائي
 
 **keylen** _handle_
 > Get current crypt key length

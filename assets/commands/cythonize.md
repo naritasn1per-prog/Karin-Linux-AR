@@ -12,7 +12,7 @@ Cython compilation wrapper for building extensions
 
 ```cythonize -b [module.pyx]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```cythonize -i [*.pyx]```
 
@@ -41,7 +41,7 @@ The tool handles the full compilation pipeline: generating C code, compiling wit
 # PARAMETERS
 
 **-i**, **--inplace**
-> Build extensions in place.
+> بناء ملحقات في المكان.
 
 **-b**, **--build**
 > Build using temporary build directory.

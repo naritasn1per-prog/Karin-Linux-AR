@@ -31,7 +31,7 @@ Drupal code deprecation checker
 # PARAMETERS
 
 _PATH_...
-> One or more directories or files to analyze.
+> واحد أو أكثر من الدلائل أو الملفات لتحليلها.
 
 **-d**, **--deprecations**
 > Check for deprecated API usage (default behavior).
@@ -61,10 +61,10 @@ _PATH_...
 > Suppress the progress bar.
 
 **-v**, **-vv**, **-vvv**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

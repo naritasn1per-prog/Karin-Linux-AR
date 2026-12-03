@@ -52,7 +52,7 @@ The tool is useful during penetration testing to identify weak or default passwo
 > Single password to test.
 
 **-P** _file_
-> File containing list of passwords.
+> ملف يحتوي على قائمة كلمات السر.
 
 **-v**
 > Verbose mode (show all attempts).

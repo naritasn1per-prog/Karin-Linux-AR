@@ -8,11 +8,11 @@ Keyboard-driven web browser with vim keybindings
 
 ```qutebrowser```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```qutebrowser [https://example.com]```
 
-**Open in new window**
+**افتح في نافذة جديدة**
 
 ```qutebrowser --target window [https://example.com]```
 
@@ -40,7 +40,7 @@ The browser is highly configurable through a Python config file and commands, ap
 > How to open URL (tab, tab-bg, window).
 
 **-T**, **--temp-basedir**
-> Use temporary directory.
+> استخدم دليل مؤقت.
 
 **-s** _opt_ _value_, **--set** _opt_ _value_
 > Set configuration option.
@@ -52,7 +52,7 @@ The browser is highly configurable through a Python config file and commands, ap
 > Base directory.
 
 **--debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 # KEY BINDINGS
 

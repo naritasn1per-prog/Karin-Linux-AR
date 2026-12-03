@@ -4,7 +4,7 @@ Run Linux distributions in containers with host integration
 
 # TLDR
 
-**Create a new container**
+**أنشئ حاوية جديدة**
 
 ```distrobox create --name [mycontainer] --image [ubuntu:latest]```
 
@@ -12,11 +12,11 @@ Run Linux distributions in containers with host integration
 
 ```distrobox list```
 
-**Enter a container**
+**أدخل حاوية**
 
 ```distrobox enter [mycontainer]```
 
-**Run a command inside a container**
+**تشغيل أمر داخل حاوية**
 
 ```distrobox enter [mycontainer] -- [command]```
 
@@ -24,15 +24,15 @@ Run Linux distributions in containers with host integration
 
 ```distrobox-export --app [application]```
 
-**Upgrade all containers**
+**ترقية جميع الحاويات**
 
 ```distrobox upgrade --all```
 
-**Stop a container**
+**أوقف الحاوية**
 
 ```distrobox stop [mycontainer]```
 
-**Remove a container**
+**إزالة حاوية**
 
 ```distrobox rm [mycontainer]```
 
@@ -43,25 +43,25 @@ Run Linux distributions in containers with host integration
 # PARAMETERS
 
 **create**
-> Create a new container.
+> إنشاء حاوية جديدة.
 
 **enter**
-> Enter an existing container.
+> أدخل حاوية موجودة.
 
 **list**
 > List containers created with distrobox.
 
 **rm**
-> Remove a container.
+> إزالة حاوية.
 
 **stop**
 > Stop a running container.
 
 **upgrade**
-> Upgrade one or more containers.
+> ترقية حاوية واحدة أو أكثر.
 
 **--help**, **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--root**
 > Run distrobox as root (using sudo/doas).

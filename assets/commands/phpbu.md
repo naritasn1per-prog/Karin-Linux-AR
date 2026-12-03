@@ -51,7 +51,7 @@ Print a **restore guide** for the configured backups
 > Limit backup execution to a comma-separated list of backup names.
 
 **--restore**
-> Print a restore guide for the configured backups.
+> طباعة دليل استعادة للنسخ الاحتياطية التي تم تكوينها.
 
 **--generate-configuration**
 > Create a new configuration skeleton interactively.
@@ -66,10 +66,10 @@ Print a **restore guide** for the configured backups
 > Output more verbose information.
 
 **-V**, **--version**
-> Output version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **--version-check**, **--self-update**
 > PHAR only. Self-update was removed; these now just recommend updating via phive.

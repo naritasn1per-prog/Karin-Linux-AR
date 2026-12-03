@@ -4,7 +4,7 @@ open-source AI coding assistant for terminals
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```forge```
 
@@ -16,7 +16,7 @@ open-source AI coding assistant for terminals
 
 ```forge -c [commands.txt]```
 
-**Run a workflow**
+**تشغيل سير عمل**
 
 ```forge -w [workflow.yaml]```
 
@@ -42,7 +42,7 @@ open-source AI coding assistant for terminals
 > Direct prompt to process without entering interactive mode
 
 **-c**, **--command** _FILE_
-> Path to a file containing initial commands to execute
+> المسار إلى ملف يحتوي على أوامر أولية لتنفيذها
 
 **-w**, **--workflow** _FILE_
 > Path to a file containing the workflow to execute
@@ -69,10 +69,10 @@ open-source AI coding assistant for terminals
 > Enable verbose output mode
 
 **-h**, **--help**
-> Print help information
+> يطبع معلومات المساعدة
 
 **-V**, **--version**
-> Print version
+> يطبع الإصدار
 
 # CONFIGURATION
 

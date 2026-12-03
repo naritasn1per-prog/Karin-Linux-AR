@@ -4,11 +4,11 @@ BBC iPlayer TV and radio downloader
 
 # TLDR
 
-**Search for programs**
+**البحث عن برامج**
 
 ```get_iplayer "[search term]"```
 
-**Download a program**
+**تحميل برنامج**
 
 ```get_iplayer --get [index_number]```
 
@@ -48,7 +48,7 @@ BBC iPlayer TV and radio downloader
 > Media type (tv, radio, podcast).
 
 **--output** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--tvmode** _mode_
 > TV quality preference (fhd, hd, sd, web, mobile), comma-delimited in descending preference.

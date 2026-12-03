@@ -4,7 +4,7 @@ executes a command while recording supply chain metadata
 
 # TLDR
 
-**Run and record command**
+**تشغيل وتسجيل الأمر**
 
 ```in-toto-run -n [step_name] -k [key.pem] -- [command]```
 
@@ -39,13 +39,13 @@ executes a command while recording supply chain metadata
 > Products (outputs) to record.
 
 **--exclude** _PATTERN_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **-c** _COMMAND_
 > Command to run (alternative to --).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

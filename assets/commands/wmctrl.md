@@ -41,7 +41,7 @@ Move window to **workspace**
 > Activate window matching title
 
 **-R** _TITLE_
-> Move window to current workspace and focus
+> انقل النافذة إلى مساحة العمل الحالية والتركيز
 
 **-s** _N_
 > Switch to workspace N

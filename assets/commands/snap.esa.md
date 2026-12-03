@@ -43,7 +43,7 @@ Launch in **headless mode**
 > List available items
 
 **--refresh**
-> Check for updates
+> تحقق من التحديثات
 
 **--update-all**
 > Update all installed modules; use with **--modules**
@@ -55,7 +55,7 @@ Launch in **headless mode**
 > Install the named module; use with **--modules**
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

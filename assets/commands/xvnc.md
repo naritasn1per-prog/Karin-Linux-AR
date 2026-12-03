@@ -8,7 +8,7 @@ VNC-accessible virtual X server
 
 ```Xvnc :1```
 
-**Start with specific geometry**
+**ابدأ بهندسة محددة**
 
 ```Xvnc :1 -geometry [1280x1024]```
 
@@ -16,11 +16,11 @@ VNC-accessible virtual X server
 
 ```Xvnc :1 -depth [24]```
 
-**Start with password file**
+**ابدأ بملف كلمة المرور**
 
 ```Xvnc :1 -PasswordFile [~/.vnc/passwd]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```Xvnc :1 -rfbport [5901]```
 
@@ -86,7 +86,7 @@ VNC-accessible virtual X server
 > Run from inetd.
 
 **-help**
-> List all options and parameters.
+> قائمة بجميع الخيارات والمعلمات.
 
 # DESCRIPTION
 

@@ -95,7 +95,7 @@ Fresh supports three types of sourced content: **shell files** (concatenated int
 > Add comment markers around sourced content for identification in built files. Only valid with **--file**.
 
 **--ignore-missing**
-> Suppress errors when a source file is not available.
+> قمع الأخطاء عندما لا يتوفر ملف مصدر.
 
 # CONFIGURATION
 

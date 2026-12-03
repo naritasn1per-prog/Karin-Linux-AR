@@ -30,7 +30,7 @@ Convert PNM images to PCL-XL printer format
 > Paper size: **letter**, **legal**, **a3**-**a6**, **jb4**-**jb6**, **exec**, **ledger**, **b5envelope**, **c5envelope**, **com10envelope**, **monarchenvelope**, **dlenvelope**, **jpostcard**, **jdoublepostcard**.
 
 **-dpi=**_N_
-> Print resolution in dots per inch.
+> دقة الطباعة في النقاط لكل بوصة.
 
 **-xoffs=**_N_, **-yoffs=**_N_
 > Horizontal/vertical offset (in dots) of the image on the page.
@@ -51,7 +51,7 @@ Convert PNM images to PCL-XL printer format
 > Force grayscale rendering.
 
 **-colorok**
-> Allow color output even on printers that report no color support.
+> اسمح بإخراج الألوان حتى على الطابعات التي تبلغ عن عدم وجود دعم للألوان.
 
 **-jobsetup=**_FILE_
 > Prepend the contents of _FILE_ as a PCL-XL job-setup prologue.

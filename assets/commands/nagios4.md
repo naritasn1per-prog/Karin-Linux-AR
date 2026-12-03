@@ -12,11 +12,11 @@ current stable IT infrastructure monitoring system
 
 ```nagios4 [/etc/nagios4/nagios.cfg]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```nagios4 -d [/etc/nagios4/nagios.cfg]```
 
-**Show version**
+**عرض الإصدار**
 
 ```nagios4 -V```
 
@@ -30,16 +30,16 @@ current stable IT infrastructure monitoring system
 > Verify configuration.
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-s**
-> Show scheduling information.
+> اعرض معلومات الجدولة.
 
 **-p**
 > Show pending events.
 
 **-V**
-> Show version.
+> يعرض الإصدار.
 
 **-W**
 > Pre-cache objects.

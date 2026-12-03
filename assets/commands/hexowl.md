@@ -4,7 +4,7 @@ Lightweight programmer's calculator with variables and functions
 
 # TLDR
 
-**Start the interactive calculator**
+**ابدأ الآلة الحاسبة التفاعلية**
 
 ```hexowl```
 

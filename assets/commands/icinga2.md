@@ -4,7 +4,7 @@ monitoring system that checks availability of hosts and services
 
 # TLDR
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```icinga2 daemon -C```
 
@@ -12,7 +12,7 @@ monitoring system that checks availability of hosts and services
 
 ```sudo systemctl start icinga2```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```sudo systemctl reload icinga2```
 
@@ -53,7 +53,7 @@ monitoring system that checks availability of hosts and services
 > Open debug console.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

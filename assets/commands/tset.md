@@ -58,7 +58,7 @@ Terminal initialization and reset utility
 > Do not send terminal or tab initialization strings
 
 **-m** _mapping_
-> Map port type and baud rate to terminal type
+> نوع منفذ الخريطة ومعدل الباود إلى نوع المحطة الطرفية
 
 **-Q**
 > Do not display erase, interrupt, and kill characters

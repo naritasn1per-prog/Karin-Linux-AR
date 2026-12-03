@@ -4,7 +4,7 @@ free, open-source office productivity suite including word processor
 
 # TLDR
 
-**Open a document**
+**افتح مستند**
 
 ```libreoffice [path/to/document]```
 
@@ -12,15 +12,15 @@ free, open-source office productivity suite including word processor
 
 ```libreoffice --headless --convert-to pdf [document.docx]```
 
-**Convert to another format**
+**تحويل إلى تنسيق آخر**
 
 ```libreoffice --headless --convert-to [xlsx] [spreadsheet.ods]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```libreoffice --headless --convert-to pdf [*.docx]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```libreoffice --headless --convert-to pdf --outdir [/output] [document.docx]```
 
@@ -46,10 +46,10 @@ free, open-source office productivity suite including word processor
 > Run without GUI (for conversion/scripting).
 
 **--convert-to** _format[:filter]_
-> Convert to specified format and exit.
+> تحويل إلى تنسيق وخروج محدد.
 
 **--outdir** _path_
-> Output directory for converted files.
+> دليل الإخراج للملفات المحولة.
 
 **--writer**
 > Open LibreOffice Writer.
@@ -70,7 +70,7 @@ free, open-source office productivity suite including word processor
 > Open LibreOffice Base.
 
 **--print-to-file** _file_
-> Print to file instead of printer.
+> الطباعة إلى ملف بدلا من الطابعة.
 
 **--infilter** _filter_
 > Force input filter.
@@ -112,13 +112,13 @@ free, open-source office productivity suite including word processor
 > Print the given files to the default printer and exit.
 
 **--pt** _printer_ _file..._
-> Print to the named printer and exit.
+> اطبع إلى الطابعة المسماة واخرج.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # CONVERSION FORMATS
 

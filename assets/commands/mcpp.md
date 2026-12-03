@@ -59,7 +59,7 @@ The tool is early-stage and self-hosted (written in pure C++23 modules). Full op
 > Compile the project (incremental; Ninja backend).
 
 **run** [**--** _args_]
-> Build and run the default target.
+> بناء وتشغيل الهدف الافتراضي.
 
 **test** [_pattern_]
 > Discover, build, and run tests; filter by name pattern.

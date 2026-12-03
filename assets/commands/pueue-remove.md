@@ -8,7 +8,7 @@ Remove tasks from the pueue queue
 
 ```pueue remove [task_id]```
 
-**Remove multiple tasks**
+**إزالة مهام متعددة**
 
 ```pueue remove [id1] [id2]```
 

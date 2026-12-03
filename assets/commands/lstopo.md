@@ -12,7 +12,7 @@ displays hardware topology including CPUs, caches, memory, and I/O devices
 
 ```lstopo-no-graphics```
 
-**Output as image**
+**الإخراج كصورة**
 
 ```lstopo [topology.png]```
 
@@ -32,7 +32,7 @@ displays hardware topology including CPUs, caches, memory, and I/O devices
 
 ```lstopo --whole-io```
 
-**Show physical indexes**
+**اعرض الفهارس الفيزيائية**
 
 ```lstopo -p```
 
@@ -46,7 +46,7 @@ displays hardware topology including CPUs, caches, memory, and I/O devices
 > Output format (png, pdf, svg, xml, txt, console).
 
 **--only** _TYPE_
-> Show only specific object types.
+> اعرض فقط أنواع كائنات محددة.
 
 **--whole-io**
 > Show all I/O devices.
@@ -58,25 +58,25 @@ displays hardware topology including CPUs, caches, memory, and I/O devices
 > Show physical/OS indexes.
 
 **-l**, **--logical**
-> Show logical indexes.
+> اعرض الفهارس المنطقية.
 
 **--merge**
-> Merge identical objects.
+> دمج الأجسام المتطابقة.
 
 **--no-legend**
-> Hide the legend.
+> إخفاء الأسطورة.
 
 **--no-caches**
-> Hide cache information.
+> إخفاء معلومات المخبأ.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--input** _FILE_
 > Read topology from XML file.
 
 **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

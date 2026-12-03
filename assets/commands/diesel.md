@@ -39,13 +39,13 @@ Rust ORM command-line interface
 # PARAMETERS
 
 **setup**
-> Create database and run migrations.
+> إنشاء قاعدة بيانات وتشغيل عمليات الترحيل.
 
 **migration generate** _name_
-> Create new migration files.
+> إنشاء ملفات هجرة جديدة.
 
 **migration run**
-> Run all pending migrations.
+> تشغيل جميع الهجرات المعلقة.
 
 **migration revert**
 > Revert the latest migration.
@@ -60,7 +60,7 @@ Rust ORM command-line interface
 > Output database schema as Rust code.
 
 **database setup**
-> Create the database.
+> إنشاء قاعدة البيانات.
 
 **database reset**
 > Drop and recreate database.

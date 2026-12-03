@@ -29,7 +29,7 @@ _BASE_
 > Background image.
 
 **-alpha** _FILE_
-> Alpha mask file.
+> ملف قناع ألفا.
 
 **-xoff** _PIXELS_
 > X offset.

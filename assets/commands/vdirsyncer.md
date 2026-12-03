@@ -20,7 +20,7 @@ Synchronize calendars and contacts
 
 ```vdirsyncer repair [storage_name]```
 
-**Show version**
+**عرض الإصدار**
 
 ```vdirsyncer --version```
 
@@ -47,10 +47,10 @@ Synchronize calendars and contacts
 > Use alternative config file.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ lists available printers and printer drivers known to CUPS
 
 ```lpinfo -m | grep -i [keyword]```
 
-**Show long printer names**
+**اعرض أسماء الطابعات الطويلة**
 
 ```lpinfo -l -v```
 
@@ -24,7 +24,7 @@ lists available printers and printer drivers known to CUPS
 
 ```lpinfo --make-and-model "[HP LaserJet]" -m```
 
-**Exclude specific schemes**
+**استبعاد مخططات محددة**
 
 ```lpinfo -v --exclude-schemes [dnssd]```
 
@@ -63,7 +63,7 @@ lists available printers and printer drivers known to CUPS
 > Connect to CUPS server.
 
 **--timeout** _SECONDS_
-> Timeout for device discovery.
+> مهلة لاكتشاف الجهاز.
 
 # DESCRIPTION
 

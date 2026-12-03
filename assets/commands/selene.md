@@ -68,10 +68,10 @@ Fast Lua linter written in Rust
 > Display only essential information. Equivalent to **--display-style=quiet**.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # SUBCOMMANDS
 
@@ -88,7 +88,7 @@ Fast Lua linter written in Rust
 > Update the Roblox standard library definition.
 
 **upgrade-std**
-> Upgrade standard library format to the latest version.
+> ترقية تنسيق المكتبة القياسية إلى أحدث إصدار.
 
 **help**
 > Print help for selene or a specific subcommand.

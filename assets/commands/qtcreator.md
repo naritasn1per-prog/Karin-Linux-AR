@@ -8,7 +8,7 @@ Integrated development environment for Qt
 
 ```qtcreator```
 
-**Open project**
+**فتح مشروع**
 
 ```qtcreator [project.pro]```
 
@@ -16,7 +16,7 @@ Integrated development environment for Qt
 
 ```qtcreator [CMakeLists.txt]```
 
-**Open file**
+**فتح ملف**
 
 ```qtcreator [file.cpp]```
 
@@ -24,7 +24,7 @@ Integrated development environment for Qt
 
 ```qtcreator [file.cpp:42]```
 
-**Start with clean settings**
+**ابدأ بإعدادات نظيفة**
 
 ```qtcreator -noload all```
 
@@ -51,7 +51,7 @@ Integrated development environment for Qt
 > Settings directory.
 
 **-pid** _PID_
-> Attach to process.
+> إرفاق إلى عملية.
 
 **-lastsession**
 > Restore last session.
@@ -60,10 +60,10 @@ Integrated development environment for Qt
 > Block until files closed.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ reproducible development environments built on Nix
 
 ```flox init```
 
-**Install package**
+**تثبيت حزمة**
 
 ```flox install [ripgrep]```
 
@@ -16,11 +16,11 @@ reproducible development environments built on Nix
 
 ```flox activate```
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```flox search [nodejs]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```flox list```
 
@@ -37,7 +37,7 @@ _COMMAND_
 > Initialize new environment.
 
 **install** _PACKAGES_
-> Install packages.
+> يثبّت الحزم.
 
 **activate**
 > Enter environment shell.
@@ -46,16 +46,16 @@ _COMMAND_
 > Search for packages.
 
 **list**
-> Show installed packages.
+> أظهر الحزم المثبتة.
 
 **uninstall** _PACKAGES_
-> Remove packages.
+> يزيل الحزم.
 
 **push**
 > Publish environment.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

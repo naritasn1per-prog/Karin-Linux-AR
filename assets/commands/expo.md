@@ -4,7 +4,7 @@ React Native development platform and build toolchain
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```expo init [project-name]```
 
@@ -16,7 +16,7 @@ React Native development platform and build toolchain
 
 ```expo start --ios```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```expo build:android```
 
@@ -28,7 +28,7 @@ React Native development platform and build toolchain
 
 ```expo login```
 
-**Install package**
+**تثبيت حزمة**
 
 ```expo install [expo-camera]```
 
@@ -42,10 +42,10 @@ _COMMAND_
 > Expo CLI command.
 
 **init** _NAME_
-> Create new project.
+> ينشئ مشروعًا جديدًا.
 
 **start**
-> Start development server.
+> يشغّل خادم التطوير.
 
 **build:android**/**build:ios**
 > Build for platform.
@@ -54,13 +54,13 @@ _COMMAND_
 > Publish to Expo.
 
 **install** _PACKAGE_
-> Install compatible package.
+> تثبيت حزمة متوافقة.
 
 **login**
 > Authenticate with Expo.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

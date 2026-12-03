@@ -4,7 +4,7 @@ Idle management daemon for Sway
 
 # TLDR
 
-**Lock screen on idle**
+**شاشة قفل على الخمول**
 
 ```swayidle timeout [300] 'swaylock -f'```
 
@@ -31,10 +31,10 @@ Idle management daemon for Sway
 # PARAMETERS
 
 **timeout** _SECONDS_ _COMMAND_
-> Run after idle time.
+> تشغيل بعد وقت الخمول.
 
 **resume** _COMMAND_
-> Run on activity.
+> تشغيل على النشاط.
 
 **before-sleep** _COMMAND_
 > Run before suspend.
@@ -52,7 +52,7 @@ Idle management daemon for Sway
 > Wait for command to finish before continuing
 
 **-d**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **-C** _path_
 > Path to config file (default: $XDG_CONFIG_HOME/swayidle/config)

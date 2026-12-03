@@ -19,7 +19,7 @@ verify container image structure
 # PARAMETERS
 
 **--remote** _image_
-> Validate a remote image.
+> التحقق من صحة صورة عن بعد.
 
 **--tarball** _file_
 > Validate a local tarball.

@@ -16,7 +16,7 @@ List installed Homebrew packages
 
 ```brew list --cask```
 
-**List with versions**
+**قائمة مع الإصدارات**
 
 ```brew list --versions```
 

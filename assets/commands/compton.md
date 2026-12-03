@@ -8,7 +8,7 @@ standalone compositor for X11 window systems
 
 ```compton```
 
-**Start with a configuration file**
+**ابدأ بملف التكوين**
 
 ```compton --config [~/.config/compton.conf]```
 
@@ -20,7 +20,7 @@ standalone compositor for X11 window systems
 
 ```compton -f```
 
-**Set shadow opacity**
+**تعيين الظل عتامة**
 
 ```compton -c -o [0.5]```
 
@@ -58,7 +58,7 @@ standalone compositor for X11 window systems
 > Shadow blur radius in pixels.
 
 **-l** _OFFSET_
-> Left offset for shadows in pixels.
+> إزاحة اليسار للظلال في بكسل.
 
 **-t** _OFFSET_
 > Top offset for shadows in pixels.

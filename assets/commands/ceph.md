@@ -90,7 +90,7 @@ Ceph organizes data into pools, which contain placement groups that map to OSDs 
 > Manage monitor daemons
 
 **mds**
-> Manage metadata servers
+> إدارة خوادم البيانات الوصفية
 
 **auth**
 > Manage authentication

@@ -27,16 +27,16 @@ Display **help**
 # PARAMETERS
 
 **-c, --config _file_**
-> Use alternate configuration file
+> يستخدم ملف إعدادات بديلًا
 
 **-v, --verbose**
 > Increase verbosity (use multiple times for more)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

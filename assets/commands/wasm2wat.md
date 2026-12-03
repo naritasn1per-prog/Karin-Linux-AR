@@ -8,7 +8,7 @@ Disassemble WebAssembly binary to text
 
 ```wasm2wat [input.wasm]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```wasm2wat [input.wasm] -o [output.wat]```
 
@@ -27,7 +27,7 @@ Disassemble WebAssembly binary to text
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--fold-exprs**
 > Fold expressions.
@@ -39,7 +39,7 @@ Disassemble WebAssembly binary to text
 > Inline exports.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

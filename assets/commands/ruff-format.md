@@ -8,7 +8,7 @@ Format Python code with Ruff
 
 ```ruff format```
 
-**Format specific files**
+**تنسيق ملفات محددة**
 
 ```ruff format [file.py]```
 
@@ -33,10 +33,10 @@ Format Python code with Ruff
 > Show formatting diff.
 
 **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--line-length** _n_
-> Maximum line length.
+> أقصى طول للخط.
 
 # DESCRIPTION
 

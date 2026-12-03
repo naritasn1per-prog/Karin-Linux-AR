@@ -43,7 +43,7 @@ standard Unix line editor
 # PARAMETERS
 
 _FILE_
-> File to edit.
+> ملف إلى تحرير.
 
 **-p** _STRING_, **--prompt=**_STRING_
 > Use STRING as the command prompt (there is no prompt by default).
@@ -52,7 +52,7 @@ _FILE_
 > Suppress diagnostics, byte counts and the '!' prompt: the usual choice for scripts.
 
 **-E**, **--extended-regexp**
-> Use extended regular expressions instead of basic ones.
+> استخدم تعبيرات عادية ممتدة بدلاً من التعبيرات الأساسية.
 
 **-G**, **--traditional**
 > Run in compatibility mode with the traditional Unix ed.
@@ -67,10 +67,10 @@ _FILE_
 > Print full error messages rather than a bare '?'.
 
 **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

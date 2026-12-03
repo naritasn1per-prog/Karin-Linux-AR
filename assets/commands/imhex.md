@@ -39,7 +39,7 @@ Display **version** information
 # PARAMETERS
 
 **--new**
-> Create a new empty file
+> أنشئ ملف فارغ جديد
 
 **--open** _FILE_
 > Open specified file
@@ -57,7 +57,7 @@ Display **version** information
 > Generate hexadecimal dump
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

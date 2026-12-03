@@ -23,13 +23,13 @@ compiles MPI Java programs
 # PARAMETERS
 
 **-d** _dir_
-> Output directory for class files.
+> إخراج دليل لـ صنف ملفات.
 
 **-cp** _path_
 > Classpath for compilation.
 
 **-sourcepath** _path_
-> Source file path.
+> مسار الملف المصدر.
 
 **--showme**
 > Show underlying javac command.

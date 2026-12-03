@@ -30,7 +30,7 @@ Display **help**
 > Show asterisks for the characters of the password and store it as a hexadecimal string
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 _INTERFACE_
 > Wireless interface to use; can be omitted if only one is available

@@ -58,7 +58,7 @@ Show **ISO URL**
 > Create config from existing ISO
 
 **os**
-> Operating system name
+> اسم نظام التشغيل
 
 **release**
 > Version/release number

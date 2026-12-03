@@ -4,7 +4,7 @@ Change the current working directory
 
 # TLDR
 
-**Change to a specific directory**
+**تغيير إلى دليل محدد**
 
 ```chdir [path/to/directory]```
 
@@ -16,7 +16,7 @@ Change the current working directory
 
 ```chdir ..```
 
-**Change to previous directory**
+**تغيير إلى الدليل السابق**
 
 ```chdir -```
 

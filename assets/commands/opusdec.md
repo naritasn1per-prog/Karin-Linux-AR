@@ -55,7 +55,7 @@ decodes Opus audio files to WAV or raw PCM
 > Simulate packet loss percentage for testing.
 
 **--quiet**
-> Suppress program output.
+> قمع إخراج البرنامج.
 
 **--save-range** _FILE_
 > Save decoder range data to file for debugging.

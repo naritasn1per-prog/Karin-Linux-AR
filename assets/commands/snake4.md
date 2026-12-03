@@ -33,7 +33,7 @@ Display **help**
 > Display the high score list and exit
 
 **-V, --version**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 **-M, --merge-highscores** _file_
 > Merge a separate high score file into the default (admin only)

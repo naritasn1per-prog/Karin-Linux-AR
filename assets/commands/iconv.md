@@ -28,7 +28,7 @@ converts text files from one character encoding to another
 
 ```iconv -f CP1252 -t UTF-8 [windows.txt]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [file.txt] | iconv -f UTF-8 -t UTF-16```
 
@@ -56,16 +56,16 @@ iconv is essential for handling files from different systems, migrating legacy d
 > List available encodings.
 
 **-o** _file_, **--output=** _file_
-> Output file.
+> ملف المخرجات.
 
 **-c**
 > Silently discard unconvertible characters.
 
 **-s**, **--silent**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **--verbose**
-> Print progress information.
+> طباعة معلومات التقدم.
 
 **//TRANSLIT**
 > Transliterate unconvertible characters.

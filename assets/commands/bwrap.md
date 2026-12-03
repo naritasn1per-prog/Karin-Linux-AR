@@ -51,13 +51,13 @@ The tool is commonly used by Flatpak and other sandboxing systems to isolate app
 > Create new PID namespace
 
 **--unshare-net**
-> Create new network namespace
+> إنشاء مساحة اسم شبكة جديدة
 
 **--unshare-user**
 > Create new user namespace
 
 **--unshare-all**
-> Unshare all available namespaces
+> إلغاء مشاركة جميع مساحات الأسماء المتاحة
 
 **--unshare-ipc**
 > Create new IPC namespace
@@ -69,19 +69,19 @@ The tool is commonly used by Flatpak and other sandboxing systems to isolate app
 > Create new cgroup namespace
 
 **--symlink** _SRC_ _DEST_
-> Create a symbolic link
+> إنشاء رابط رمزي
 
 **--dev** _DEST_
 > Mount new devtmpfs at destination
 
 **--dir** _DEST_
-> Create a directory
+> إنشاء دليل
 
 **--setenv** _VAR_ _VALUE_
-> Set environment variable
+> تعيين متغير البيئة
 
 **--unsetenv** _VAR_
-> Remove environment variable
+> إزالة متغير البيئة
 
 **--chdir** _DIR_
 > Change working directory

@@ -8,7 +8,7 @@ Espressif chip firmware flashing utility
 
 ```esptool --port [/dev/ttyUSB0] write-flash 0x00000 [firmware.bin]```
 
-**Read chip information**
+**قراءة معلومات رقاقة**
 
 ```esptool --port [/dev/ttyUSB0] chip-id```
 
@@ -16,11 +16,11 @@ Espressif chip firmware flashing utility
 
 ```esptool --port [/dev/ttyUSB0] erase-flash```
 
-**Read flash to file**
+**قراءة فلاش إلى ملف**
 
 ```esptool --port [/dev/ttyUSB0] read-flash 0 0x400000 [backup.bin]```
 
-**Flash at specific baud rate**
+**فلاش في معدل الباود محددة**
 
 ```esptool --port [/dev/ttyUSB0] --baud [921600] write-flash 0x0 [firmware.bin]```
 
@@ -35,7 +35,7 @@ Espressif chip firmware flashing utility
 # PARAMETERS
 
 **--port** _port_, **-p** _port_
-> Serial port device.
+> جهاز المنفذ التسلسلي.
 
 **--baud** _rate_, **-b** _rate_
 > Baud rate (default 115200).
@@ -56,7 +56,7 @@ Espressif chip firmware flashing utility
 > Read the MAC address.
 
 **write-flash** _addr_ _file_
-> Write a binary to flash at the given address.
+> اكتب ثنائيًا للوميض على العنوان المعطى.
 
 **read-flash** _addr_ _size_ _file_
 > Read flash contents to a file.

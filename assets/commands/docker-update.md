@@ -12,15 +12,15 @@ dynamically update container resource limits
 
 ```docker update --memory [512m] [container]```
 
-**Update restart policy**
+**تحديث سياسة إعادة التشغيل**
 
 ```docker update --restart [always] [container]```
 
-**Update multiple containers**
+**تحديث حاويات متعددة**
 
 ```docker update --memory [1g] [container1] [container2]```
 
-**Remove memory limit**
+**إزالة حد الذاكرة**
 
 ```docker update --memory [0] [container]```
 
@@ -31,7 +31,7 @@ dynamically update container resource limits
 # PARAMETERS
 
 **--cpus** _decimal_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--memory**, **-m** _bytes_
 > Memory limit.

@@ -49,13 +49,13 @@ _FILE_
 > Report rows that are shorter or longer than the header row.
 
 **--empty-columns**
-> Report empty columns as errors.
+> الإبلاغ عن الأعمدة الفارغة كأخطاء.
 
 **-a**, **--enable-all-checks**
 > Enable all error reporting checks.
 
 **--join-short-rows**
-> Merge consecutive short rows into a single row.
+> دمج صفوف قصيرة متتالية في صف واحد.
 
 **--separator** _SEPARATOR_
 > String used to join short rows (default: newline).
@@ -79,7 +79,7 @@ _FILE_
 > Strip leading/trailing whitespace and normalize whitespace in headers.
 
 **-d** _CHAR_, **--delimiter** _CHAR_
-> Field delimiter (default: comma).
+> محرف الفصل بين الحقول (الفاصلة افتراضيًا).
 
 **-t**, **--tabs**
 > Use tabs as delimiter. Overrides **-d**.
@@ -100,7 +100,7 @@ _FILE_
 > Maximum length of a single field in the input.
 
 **-e** _ENCODING_, **--encoding** _ENCODING_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 **-S**, **--skipinitialspace**
 > Ignore whitespace immediately following the delimiter.
@@ -121,7 +121,7 @@ _FILE_
 > Print detailed tracebacks when errors occur.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

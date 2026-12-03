@@ -24,11 +24,11 @@ Install the Cradle PHP framework and its packages
 
 ```cradle install --skip-sql```
 
-**Install without updating package versions**
+**تثبيت دون تحديث إصدارات الحزمة**
 
 ```cradle install --skip-versioning```
 
-**Skip directory creation and permission changes**
+**تخطي إنشاء الدليل والتغييرات الإذن**
 
 ```cradle install --skip-mkdir --skip-chmod```
 

@@ -8,7 +8,7 @@ combines multiple single-plane images into a multi-plane PAM
 
 ```pamstack [red.pgm] [green.pgm] [blue.pgm] > [rgb.pam]```
 
-**Stack with alpha channel**
+**مكدس مع قناة ألفا**
 
 ```pamstack [image.ppm] [alpha.pgm] > [rgba.pam]```
 

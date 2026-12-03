@@ -57,7 +57,7 @@ Note that on many Linux systems, cdrecord has been replaced or supplemented by w
 > Recording speed multiplier.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-audio**
 > Write audio CD from WAV files.
@@ -81,7 +81,7 @@ Note that on many Linux systems, cdrecord has been replaced or supplemented by w
 > Scan for available SCSI devices.
 
 **-toc**
-> Show table of contents.
+> اعرض جدول المحتويات.
 
 **-dao**
 > Write in Disc At Once mode with no gaps between tracks.

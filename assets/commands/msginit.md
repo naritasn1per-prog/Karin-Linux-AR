@@ -16,7 +16,7 @@ creates a new PO file from a POT file
 
 ```msginit -i [messages.pot] -o [es.po] -l [es] --no-translator```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```msginit -i [messages.pot] -l [ja] -o [locale/ja/messages.po]```
 

@@ -4,7 +4,7 @@ lists installed packages
 
 # TLDR
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```npm ls```
 
@@ -20,7 +20,7 @@ lists installed packages
 
 ```npm ls -g```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```npm ls --json```
 
@@ -42,19 +42,19 @@ _PACKAGE_
 > Package to find.
 
 **--all**
-> Show all dependencies.
+> إظهار جميع التبعيات.
 
 **-g**
 > Global packages.
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--depth** _N_
 > Tree depth.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

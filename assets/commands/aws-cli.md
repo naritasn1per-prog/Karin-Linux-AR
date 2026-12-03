@@ -32,7 +32,7 @@ Unified command-line interface for Amazon Web Services.
 
 ```aws lambda invoke --function-name [function_name] [output.json]```
 
-**Use a specific profile**
+**استخدم ملف تعريف معين**
 
 ```aws --profile [profile_name] s3 ls```
 
@@ -46,7 +46,7 @@ Unified command-line interface for Amazon Web Services.
 > Interactive setup for credentials and default region.
 
 **--profile** _name_
-> Use named profile from credentials file.
+> استخدم ملف التعريف المسمى من ملف بيانات الاعتماد.
 
 **--region** _region_
 > Override the default region.
@@ -70,7 +70,7 @@ Unified command-line interface for Amazon Web Services.
 > Format for binary input/output (base64 or raw-in-base64-out).
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--dry-run**
 > Preview operation without executing (supported commands).

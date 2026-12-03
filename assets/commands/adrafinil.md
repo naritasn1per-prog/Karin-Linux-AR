@@ -52,7 +52,7 @@ Keep macOS awake only while AI coding agents are working
 > Report whether the background daemon and privileged helper are running.
 
 **version**
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 # DESCRIPTION
 

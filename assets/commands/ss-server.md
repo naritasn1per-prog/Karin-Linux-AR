@@ -12,11 +12,11 @@
 
 ```ss-server -c [config.json] -v```
 
-**Start with a specific user**
+**ابدأ مع مستخدم معين**
 
 ```ss-server -c [config.json] -a [nobody]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```ss-server -c [config.json] -f [/var/run/ss-server.pid]```
 
@@ -33,16 +33,16 @@
 > Server address to bind to.
 
 **-p**, **--server-port** _port_
-> Server port number.
+> رقم منفذ الخادم.
 
 **-k**, **--password** _password_
-> Password for encryption.
+> كلمة المرور للتشفير.
 
 **-m**, **--encrypt-method** _method_
 > Encryption method (aes-256-gcm, chacha20-ietf-poly1305, etc.).
 
 **-t**, **--timeout** _seconds_
-> Socket timeout in seconds.
+> مهلة المقبس في ثوان.
 
 **-a**, **--user** _user_
 > Run as specified user.
@@ -57,16 +57,16 @@
 > Enable TCP fast open.
 
 **--reuse-port**
-> Enable port reuse for multiple instances.
+> تمكين إعادة استخدام المنفذ لمثيلات متعددة.
 
 **-u**, **--udp**
 > Enable UDP relay.
 
 **-v**, **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

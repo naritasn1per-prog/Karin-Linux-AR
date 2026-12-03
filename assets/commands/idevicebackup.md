@@ -8,7 +8,7 @@ creates and restores backups of iOS devices
 
 ```idevicebackup backup [backup-dir]```
 
-**Restore from backup**
+**استعادة من النسخ الاحتياطي**
 
 ```idevicebackup restore [backup-dir]```
 
@@ -26,7 +26,7 @@ creates and restores backups of iOS devices
 > Create device backup.
 
 **restore**
-> Restore from backup.
+> استعادة من النسخ الاحتياطي.
 
 # PARAMETERS
 
@@ -37,7 +37,7 @@ creates and restores backups of iOS devices
 > Connect over network.
 
 **-d**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

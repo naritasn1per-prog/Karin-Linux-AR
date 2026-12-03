@@ -8,11 +8,11 @@ displays an income statement showing revenues and expenses for the report
 
 ```hledger incomestatement```
 
-**Show from specific file**
+**اعرض من ملفّ معيّن**
 
 ```hledger incomestatement -f [journal.ledger]```
 
-**Show for specific period**
+**اعرض لفترة محددة**
 
 ```hledger incomestatement -p "[this month]"```
 
@@ -31,16 +31,16 @@ displays an income statement showing revenues and expenses for the report
 # PARAMETERS
 
 **-f**, **--file** _file_
-> Use specified journal file.
+> استخدم ملف دفتر اليومية المحدد.
 
 **-p**, **--period** _expr_
 > Report period (e.g., "this month", "2024").
 
 **--monthly**
-> Show monthly columns.
+> اعرض الأعمدة الشهرية.
 
 **--quarterly**
-> Show quarterly columns.
+> اعرض الأعمدة الفصلية.
 
 **--yearly**
 > Show yearly columns.
@@ -49,7 +49,7 @@ displays an income statement showing revenues and expenses for the report
 > Limit account depth.
 
 **--tree**
-> Show accounts as tree.
+> إظهار الحسابات كشجرة.
 
 **--flat**
 > Show accounts as flat list (default).
@@ -64,7 +64,7 @@ displays an income statement showing revenues and expenses for the report
 > Omit the final total row.
 
 **--sort-amount**
-> Sort by amount instead of account name.
+> رتّب حسب المبلغ بدلاً من اسم الحساب.
 
 **--output-format** _fmt_
 > Output format (txt, html, csv, tsv, json).

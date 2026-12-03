@@ -54,16 +54,16 @@ command-line JSON viewer with vim-like navigation
 > Minimum lines above/below cursor.
 
 **-n**, **--line-numbers**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-N**, **--no-line-numbers**
-> Hide line numbers.
+> إخفاء أرقام الأسطر.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBOARD COMMANDS
 
@@ -83,7 +83,7 @@ command-line JSON viewer with vim-like navigation
 > Toggle collapse of current node.
 
 **c**
-> Collapse all nodes.
+> اطوِ كل العقد.
 
 **e**
 > Expand all nodes.
@@ -104,7 +104,7 @@ command-line JSON viewer with vim-like navigation
 > Repeat last command.
 
 **:q** or **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

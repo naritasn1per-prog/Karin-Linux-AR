@@ -40,7 +40,7 @@ Rust programming language compiler
 
 ```rustc --emit=metadata [main.rs]```
 
-**Show version**
+**عرض الإصدار**
 
 ```rustc --version```
 
@@ -59,7 +59,7 @@ rustc uses LLVM for code generation, providing excellent optimization and suppor
 # PARAMETERS
 
 **-o** _file_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-O**
 > Optimize (equivalent to -C opt-level=3).
@@ -89,7 +89,7 @@ rustc uses LLVM for code generation, providing excellent optimization and suppor
 > Rust edition (2015, 2018, 2021, 2024).
 
 **--test**
-> Build a test harness.
+> بناء تسخير اختبار.
 
 **--print** _info_
 > Print compiler information (e.g., target-list, cfg, sysroot).
@@ -98,13 +98,13 @@ rustc uses LLVM for code generation, providing excellent optimization and suppor
 > Forbid lint (cannot be overridden).
 
 **--target=** _triple_
-> Target platform.
+> المنصة المستهدفة.
 
 **--explain** _code_
-> Explain an error code.
+> شرح رمز الخطأ.
 
 **-L** _path_
-> Add library search path.
+> إضافة مسار بحث المكتبة.
 
 **--extern** _name=path_
 > Specify external crate location.

@@ -55,7 +55,7 @@ terminal-based SQL IDE supporting multiple database backends
 > Database username.
 
 **-d**, **--database** _name_
-> Database name.
+> اسم قاعدة البيانات.
 
 **--password** _password_
 > Database password.
@@ -76,10 +76,10 @@ terminal-based SQL IDE supporting multiple database backends
 > Skip downloading timezone data for DuckDB.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBOARD COMMANDS
 
@@ -90,25 +90,25 @@ terminal-based SQL IDE supporting multiple database backends
 > Execute query (alternative).
 
 **Ctrl+o**
-> Open query file.
+> افتح ملف الاستعلام.
 
 **Ctrl+s**
-> Save query to file.
+> احفظ الاستعلام إلى ملف.
 
 **F1-F10**
-> Switch between query tabs.
+> التبديل بين علامات التبويب الاستعلام.
 
 **Ctrl+n**
-> New query tab.
+> علامة تبويب للاستعلام جديد.
 
 **Ctrl+w**
-> Close current tab.
+> أغلق اللسان الحالي.
 
 **Ctrl+e**
 > Export results.
 
 **Ctrl+q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

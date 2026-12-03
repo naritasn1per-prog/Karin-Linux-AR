@@ -20,7 +20,7 @@ Manipulate WebP metadata and animation
 
 ```webpmux -frame [1.webp] +[100] -frame [2.webp] +[100] -loop [0] -o [output.webp]```
 
-**Show file info**
+**اعرض ملف معلومات**
 
 ```webpmux -info [input.webp]```
 
@@ -51,7 +51,7 @@ Manipulate WebP metadata and animation
 > Add frame for animation (file +duration[+x+y[+method[blend]]]).
 
 **-duration** _DURATION[,START[,END]]_
-> Set frame duration in milliseconds.
+> تعيين مدة الإطار في ميلي ثانية.
 
 **-loop** _COUNT_
 > Loop count for animation (0=infinite, range 0-65535).
@@ -60,13 +60,13 @@ Manipulate WebP metadata and animation
 > Background color for animation canvas (values 0-255).
 
 **-info**
-> Display file information.
+> عرض معلومات الملف.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 # DESCRIPTION
 

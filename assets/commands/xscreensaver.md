@@ -12,11 +12,11 @@ X11 screen saver and locker
 
 ```xscreensaver --no-splash &```
 
-**Activate the screensaver immediately**
+**تفعيل شاشة التوقف على الفور**
 
 ```xscreensaver-command -activate```
 
-**Lock the screen**
+**قفل الشاشة**
 
 ```xscreensaver-command -lock```
 
@@ -59,10 +59,10 @@ X11 screen saver and locker
 # COMMANDS (xscreensaver-command)
 
 **-activate**
-> Turn on the screensaver immediately.
+> قم بتشغيل شاشة التوقف على الفور.
 
 **-deactivate**
-> Turn off the screensaver if it is active.
+> قم بإيقاف تشغيل شاشة التوقف إذا كانت نشطة.
 
 **-lock**
 > Lock the screen immediately.
@@ -71,10 +71,10 @@ X11 screen saver and locker
 > Switch to screensaver number n.
 
 **-next**
-> Switch to the next screensaver in the cycle.
+> التبديل إلى شاشة التوقف القادمة في الدورة.
 
 **-prev**
-> Switch to the previous screensaver.
+> التبديل إلى شاشة التوقف السابقة.
 
 **-restart**
 > Restart the screensaver daemon with current settings.

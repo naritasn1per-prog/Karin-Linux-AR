@@ -4,7 +4,7 @@ Manage isolated infrastructure environments
 
 # TLDR
 
-**Show current stack**
+**اعرض الحالي كومة**
 
 ```pulumi stack```
 
@@ -16,7 +16,7 @@ Manage isolated infrastructure environments
 
 ```pulumi stack select [stack]```
 
-**Create new stack**
+**إنشاء جديد كومة**
 
 ```pulumi stack init [name]```
 
@@ -38,7 +38,7 @@ Manage isolated infrastructure environments
 > List stacks.
 
 **select** _name_
-> Switch to stack.
+> التبديل إلى كومة.
 
 **init** _name_
 > Create stack.

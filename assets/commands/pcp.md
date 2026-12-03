@@ -30,7 +30,7 @@ Not related to the Performance Co-Pilot toolkit (also abbreviated PCP).
 
 *path*
 
-> File or directory to send.
+> الملف أو الدليل لإرساله.
 
 **--peer** *address*
 

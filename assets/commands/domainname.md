@@ -16,7 +16,7 @@ Display or set the system's NIS/YP domain name
 
 ```sudo domainname -F [/etc/nisdomain]```
 
-**Clear domain name**
+**امسح اسم المجال**
 
 ```sudo domainname ""```
 
@@ -42,10 +42,10 @@ Without arguments, it shows the current NIS domain. With an argument, it sets th
 > Display the NIS domain name (default behavior when invoked as domainname).
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

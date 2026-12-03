@@ -24,7 +24,7 @@ Exoscale managed Kubernetes cluster management
 
 ```exo compute sks nodepool scale [cluster_name] [nodepool_name] [5]```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```exo compute sks delete [cluster_name]```
 
@@ -53,7 +53,7 @@ _ACTION_
 > Availability zone.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

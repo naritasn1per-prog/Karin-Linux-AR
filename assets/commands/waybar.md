@@ -8,11 +8,11 @@ Customizable status bar for Wayland
 
 ```waybar```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```waybar -c [~/.config/waybar/config]```
 
-**Start with specific style**
+**ابدأ بأسلوب محدد**
 
 ```waybar -s [~/.config/waybar/style.css]```
 
@@ -31,7 +31,7 @@ Customizable status bar for Wayland
 # PARAMETERS
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **-s** _FILE_
 > Style file (CSS).
@@ -40,13 +40,13 @@ Customizable status bar for Wayland
 > Bar name.
 
 **-l** _FILE_
-> Log file.
+> ملف السجل.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

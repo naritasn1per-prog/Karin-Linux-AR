@@ -41,7 +41,7 @@ Install packages from a **list file**
 > Search for packages by name
 
 **check** _package_
-> Check if a package is installed
+> تحقق مما إذا كانت الحزمة مثبتة
 
 **cat** _package_
 > Display README and .info files for a package

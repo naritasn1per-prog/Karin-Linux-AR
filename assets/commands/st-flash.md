@@ -27,13 +27,13 @@
 # PARAMETERS
 
 **write**
-> Write to flash.
+> اكتب إلى فلاش.
 
 **read**
-> Read from flash.
+> اقرأ من فلاش.
 
 **erase**
-> Erase all flash.
+> محو كل فلاش.
 
 **reset**
 > Reset chip.
@@ -42,7 +42,7 @@
 > Verify after write.
 
 **--reset**
-> Reset after operation.
+> إعادة تعيين بعد العملية.
 
 **--serial** _SN_
 > Device serial.

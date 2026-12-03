@@ -12,7 +12,7 @@ connects to Microsoft SQL Server databases for executing queries and database
 
 ```impacket-mssqlclient -windows-auth [domain]/[user]:[password]@[target]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```impacket-mssqlclient -port [1433] [user]:[password]@[target]```
 
@@ -33,7 +33,7 @@ connects to Microsoft SQL Server databases for executing queries and database
 > SQL Server port (default 1433).
 
 **-q** _query_
-> Execute query and exit.
+> تنفيذ الاستعلام والخروج.
 
 **-file** _file_
 > Execute SQL from file.

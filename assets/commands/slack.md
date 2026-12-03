@@ -32,7 +32,7 @@ Slack app development command-line interface
 
 ```slack login```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```slack version```
 
@@ -70,7 +70,7 @@ Slack app development command-line interface
 > Use experiment(s) in the command.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # COMMANDS
 
@@ -84,7 +84,7 @@ Slack app development command-line interface
 > Deploy the app to Slack infrastructure.
 
 **trigger** **create**|**list**|**delete**
-> Manage workflow triggers.
+> إدارة مشغلات سير العمل.
 
 **datastore** **query**|**put**|**delete**
 > Interact with app datastores.

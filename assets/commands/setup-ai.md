@@ -38,7 +38,7 @@ Show **recorded setup**
 
 **--dry-run**
 
-> Print the plan and exit.
+> طباعة الخطة والخروج.
 
 **--yes**, **-y**
 

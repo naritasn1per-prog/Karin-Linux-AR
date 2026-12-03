@@ -27,7 +27,7 @@ CSV file viewer with search and navigation
 # PARAMETERS
 
 **-f, --filter** _PATTERN_
-> Filter rows matching the pattern
+> صفوف تصفية مطابقة النمط
 
 **-d, --delimiter** _CHAR_
 > Specify delimiter character (default: comma)
@@ -39,7 +39,7 @@ CSV file viewer with search and navigation
 > Treat the first row as data, not headers
 
 **-n, --line-number**
-> Show line numbers
+> يعرض أرقام الأسطر
 
 **--tab**
 > Use tab as delimiter
@@ -48,10 +48,10 @@ CSV file viewer with search and navigation
 > Use semicolon as delimiter
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-V, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -77,7 +77,7 @@ The tool automatically detects and aligns columns for easy reading, supports var
 > Go to first/last row
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

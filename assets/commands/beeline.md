@@ -8,7 +8,7 @@ JDBC command-line client for Apache Hive
 
 ```beeline -u jdbc:hive2://[localhost]:10000/[default]```
 
-**Connect with username and password**
+**الاتصال مع اسم المستخدم وكلمة المرور**
 
 ```beeline -u jdbc:hive2://[localhost]:10000/[default] -n [username] -p [password]```
 
@@ -38,13 +38,13 @@ JDBC command-line client for Apache Hive
 > JDBC connection URL (e.g., jdbc:hive2://localhost:10000/default).
 
 **-n** _USERNAME_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p** _PASSWORD_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **-w** _FILE_
-> Path to file containing password.
+> المسار إلى ملف يحتوي على كلمة مرور.
 
 **-d** _DRIVER_
 > JDBC driver class to use.
@@ -86,7 +86,7 @@ JDBC command-line client for Apache Hive
 > Display rows immediately as fetched.
 
 **--help**
-> Display usage message.
+> عرض رسالة الاستخدام.
 
 # DESCRIPTION
 

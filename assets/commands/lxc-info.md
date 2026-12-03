@@ -23,7 +23,7 @@ Display **help**
 # PARAMETERS
 
 **-n, --name NAME**
-> Container name
+> اسم الحاوية
 
 **-s, --state**
 > Show state only
@@ -38,10 +38,10 @@ Display **help**
 > Show specific config value
 
 **-S, --stats**
-> Show usage statistics
+> اعرض إحصائيات الاستخدام
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # OUTPUT
 

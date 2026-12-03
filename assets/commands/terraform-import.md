@@ -52,7 +52,7 @@ Read variables from a **tfvars file**
 
 **-no-color**
 
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-parallelism** _=n_
 

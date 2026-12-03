@@ -8,7 +8,7 @@ user-space encrypted filesystem using FUSE
 
 ```encfs [~/.encrypted] [~/private]```
 
-**Create with standard mode**
+**إنشاء مع الوضع القياسي**
 
 ```encfs -s [~/.encrypted] [~/private]```
 
@@ -44,10 +44,10 @@ The tool is useful for encrypting cloud-synced folders or sensitive directories.
 > Single-threaded mode.
 
 **-f**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-i** _minutes_
 > Idle timeout before unmount.
@@ -59,13 +59,13 @@ The tool is useful for encrypting cloud-synced folders or sensitive directories.
 > Use standard (safer) settings.
 
 **--paranoid**
-> Use paranoid settings.
+> استخدمي إعدادات جنون العظمة.
 
 **--reverse**
-> Reverse mode for backups.
+> وضع عكسي للنسخ الاحتياطية.
 
 **--extpass** _cmd_
-> External password program.
+> برنامج كلمة المرور الخارجية.
 
 # CONFIGURATION
 

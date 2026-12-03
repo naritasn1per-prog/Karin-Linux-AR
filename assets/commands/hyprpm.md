@@ -52,7 +52,7 @@ plugin manager for Hyprland, a dynamic tiling Wayland compositor
 > Enable a plugin.
 
 **disable** _NAME_|_AUTHOR/NAME_
-> Disable a plugin.
+> عطّل ملحق.
 
 **update**
 > Check and update all plugins if needed, rebuilding them against current headers.
@@ -67,10 +67,10 @@ plugin manager for Hyprland, a dynamic tiling Wayland compositor
 > Remove the entire hyprpm cache, built plugins, hyprpm settings and headers.
 
 **-h**, **--help**
-> Show the help menu.
+> اعرض قائمة المساعدة.
 
 **-v**, **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **-f**, **--force**
 > Force an operation, ignoring checks (for example `hyprpm update -f`).

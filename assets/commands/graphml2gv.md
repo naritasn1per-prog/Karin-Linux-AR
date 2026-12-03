@@ -12,7 +12,7 @@ GraphML to Graphviz DOT format converter
 
 ```graphml2gv [input.graphml]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```graphml2gv [file1.graphml] [file2.graphml] -o [output.gv]```
 
@@ -35,7 +35,7 @@ _FILES_
 > Enable verbose mode.
 
 **-?**
-> Print usage information and exit.
+> يطبع معلومات الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

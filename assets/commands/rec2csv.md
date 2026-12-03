@@ -8,7 +8,7 @@ Export GNU recutils records to CSV format
 
 ```rec2csv [file.rec] > [output.csv]```
 
-**Select specific fields**
+**اختر حقولاً محددة**
 
 ```rec2csv -f [field1,field2] [file.rec]```
 
@@ -36,7 +36,7 @@ Export GNU recutils records to CSV format
 > Include column headers.
 
 **-s**, **--sort** _field_
-> Sort by field.
+> فرز حسب الحقل.
 
 **-n**, **--num** _n_
 > Limit number of records.

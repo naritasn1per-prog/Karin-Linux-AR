@@ -54,7 +54,7 @@ Organize large file with **print signatures** for binding
 > Same as --signature but allow incomplete last signature
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

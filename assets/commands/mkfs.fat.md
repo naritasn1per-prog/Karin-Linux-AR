@@ -65,7 +65,7 @@ Use **4 file allocation tables** instead of the default 2
 > Number of reserved sectors; default 1 for FAT12/16, 32 for FAT32
 
 **-a**
-> Disable alignment of data structures
+> عطّل محاذاة هياكل البيانات
 
 **-A**
 > Toggle Atari filesystem variant

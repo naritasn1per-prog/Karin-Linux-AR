@@ -8,7 +8,7 @@ Spring Boot application framework CLI
 
 ```spring init --dependencies=[web,data-jpa,postgresql] [myapp]```
 
-**Create with specific options**
+**إنشاء مع خيارات محددة**
 
 ```spring init --build=[gradle] --java-version=[17] --packaging=[war] [myapp.zip]```
 
@@ -53,13 +53,13 @@ Spring Boot application framework CLI
 > Encode a password for use with Spring Security.
 
 **shell**
-> Start interactive shell.
+> ابدأ قذيفة التفاعلية.
 
 **version**
 > Show CLI version.
 
 **help** [_command_]
-> Display help.
+> يعرض المساعدة.
 
 # INIT OPTIONS
 
@@ -76,7 +76,7 @@ Spring Boot application framework CLI
 > Language: java, kotlin, groovy.
 
 **-n**, **--name** _name_
-> Project name.
+> اسم المشروع.
 
 **-g**, **--group-id** _group_
 > Maven group ID.
@@ -94,7 +94,7 @@ Spring Boot application framework CLI
 > Spring Boot version.
 
 **-x**, **--extract**
-> Extract the project archive.
+> استخراج أرشيف المشروع.
 
 **-f**, **--force**
 > Force overwrite of existing files.
@@ -114,10 +114,10 @@ Spring Boot application framework CLI
 > Create executable JAR.
 
 **spring-boot:start** / **bootStart**
-> Start application in background.
+> ابدأ التطبيق في الخلفية.
 
 **spring-boot:stop** / **bootStop**
-> Stop background application.
+> أوقف تطبيق الخلفية.
 
 # DESCRIPTION
 

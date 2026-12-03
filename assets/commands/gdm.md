@@ -20,7 +20,7 @@ graphical login manager for GNOME
 
 ```systemctl restart gdm```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```systemctl status gdm```
 
@@ -31,10 +31,10 @@ graphical login manager for GNOME
 # PARAMETERS
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -35,7 +35,7 @@ View remote virtual machine displays
 # PARAMETERS
 
 **-f**, **--full-screen**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **-t** _TITLE_, **--title** _TITLE_
 > Set the window title.
@@ -50,10 +50,10 @@ View remote virtual machine displays
 > Use the SPICE controller to initialize the connection.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 # DESCRIPTION
 

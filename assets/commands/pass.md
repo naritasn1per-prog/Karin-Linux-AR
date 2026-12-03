@@ -8,11 +8,11 @@ simple password manager that stores passwords in GPG-encrypted files organized
 
 ```pass init [gpg-id]```
 
-**List all passwords**
+**قائمة بجميع كلمات المرور**
 
 ```pass```
 
-**Show a password**
+**اعرض كلمة مرور**
 
 ```pass [folder/name]```
 
@@ -20,7 +20,7 @@ simple password manager that stores passwords in GPG-encrypted files organized
 
 ```pass -c [folder/name]```
 
-**Generate new password**
+**توليد كلمة مرور جديدة**
 
 ```pass generate [folder/name] [20]```
 
@@ -32,11 +32,11 @@ simple password manager that stores passwords in GPG-encrypted files organized
 
 ```pass insert [folder/name]```
 
-**Edit a password**
+**تحرير كلمة مرور**
 
 ```pass edit [folder/name]```
 
-**Remove a password**
+**إزالة كلمة مرور**
 
 ```pass rm [folder/name]```
 
@@ -69,16 +69,16 @@ pass provides a simple, Unix-philosophy approach to password management, using e
 > List passwords.
 
 **show** _name_
-> Decrypt and show password.
+> فك تشفير وإظهار كلمة المرور.
 
 **insert** _name_
 > Insert new password.
 
 **edit** _name_
-> Edit password with editor.
+> تحرير كلمة المرور مع محرر.
 
 **generate** _name_ [_length_]
-> Generate new password.
+> توليد كلمة مرور جديدة.
 
 **rm** _name_
 > Remove password.
@@ -99,10 +99,10 @@ pass provides a simple, Unix-philosophy approach to password management, using e
 > Execute git command.
 
 **help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 **version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-c**, **--clip**
 > Copy to clipboard instead of displaying.

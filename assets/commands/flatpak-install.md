@@ -50,7 +50,7 @@ install applications from Flatpak repositories
 > Install in a specific system-wide installation.
 
 **--reinstall**
-> Uninstall first if already installed.
+> أزل التثبيت أولاً إذا كان مثبتاً بالفعل.
 
 **--or-update**
 > Update silently if already installed.
@@ -71,10 +71,10 @@ install applications from Flatpak repositories
 > Deploy from local cache without downloading.
 
 **-v**, **--verbose**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

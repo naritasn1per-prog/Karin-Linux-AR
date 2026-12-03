@@ -12,11 +12,11 @@ Multi-cloud security assessment tool
 
 ```prowler aws --services [s3] [iam] [ec2]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```prowler aws -M json -o [report.json]```
 
-**Use specific profile**
+**استخدم ملف تعريف محدد**
 
 ```prowler aws -p [profile_name]```
 
@@ -57,10 +57,10 @@ Multi-cloud security assessment tool
 > AWS profile.
 
 **-M**, **--output-modes** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-o**, **--output-filename** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--severity** _LEVEL_
 > Filter by severity.

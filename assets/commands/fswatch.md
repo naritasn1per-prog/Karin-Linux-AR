@@ -57,31 +57,31 @@ fswatch is useful for development workflows, build automation, backup triggers, 
 > Recurse into subdirectories.
 
 **-t**, **--timestamp**
-> Print timestamps with events.
+> طباعة الطوابع الزمنية مع الأحداث.
 
 **-l** _seconds_, **--latency=** _seconds_
 > Set latency (debounce period).
 
 **-1**, **--one-event**
-> Exit after first event.
+> الخروج بعد الحدث الأول.
 
 **-0**, **--print0**
 > Separate paths with NUL character.
 
 **--event** _type_
-> Filter by event type.
+> تصفية حسب نوع الحدث.
 
 **--include** _regex_
 > Include only matching files.
 
 **--exclude** _regex_
-> Exclude matching files.
+> استبعاد ملفات المطابقة.
 
 **-m** _monitor_, **--monitor=** _monitor_
 > Use specific monitor backend.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-n**, **--numeric**
 > Print numeric event codes.

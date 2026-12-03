@@ -16,7 +16,7 @@ Extensible terminal-based chat client
 
 ```/join [#channel]```
 
-**Send private message**
+**إرسال رسالة خاصة**
 
 ```/msg [nickname] [message]```
 
@@ -24,7 +24,7 @@ Extensible terminal-based chat client
 
 ```weechat -d [~/.config/weechat]```
 
-**Run command on startup**
+**تشغيل الأمر عند بدء التشغيل**
 
 ```weechat -r "/connect libera"```
 
@@ -46,7 +46,7 @@ Extensible terminal-based chat client
 > Disable auto-connect to servers.
 
 **-c**, **--colors**
-> Display colors in terminal.
+> عرض الألوان في المحطة الطرفية.
 
 **-d**, **--dir** _DIR_
 > Set configuration directory.
@@ -58,22 +58,22 @@ Extensible terminal-based chat client
 > Load only specified plugins.
 
 **-r**, **--run-command** _CMD_
-> Run commands after startup.
+> تشغيل الأوامر بعد بدء التشغيل.
 
 **-s**, **--no-script**
 > Don't load scripts.
 
 **-t**, **--temp-dir**
-> Use temporary directory.
+> استخدم دليل مؤقت.
 
 **-u**, **--upgrade**
-> Upgrade from previous session.
+> الترقية من الجلسة السابقة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # COMMANDS
 
@@ -81,7 +81,7 @@ Extensible terminal-based chat client
 > Connect to server.
 
 **/disconnect**
-> Disconnect from server.
+> افصل من الخادم.
 
 **/join** _CHANNEL_
 > Join channel.
@@ -108,7 +108,7 @@ Extensible terminal-based chat client
 > Exit WeeChat.
 
 **/help** [_COMMAND_]
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

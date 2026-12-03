@@ -46,7 +46,7 @@ _directory_
 > **npm**, **pnpm**, **yarn**, or **bun**. Overrides auto-detection
 
 **--skip-install**
-> Do not install dependencies after scaffolding
+> لا تقم بتثبيت التبعيات بعد السقالات
 
 **--skip-onboarding**
 > Skip the database connection prompt
@@ -67,7 +67,7 @@ _directory_
 > Print the create-chkit version
 
 **-h**, **--help**
-> Print help
+> يطبع المساعدة
 
 # CAVEATS
 

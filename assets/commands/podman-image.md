@@ -53,7 +53,7 @@ Manage container images in Podman
 > Show image details.
 
 **prune**
-> Remove unused images.
+> إزالة الصور غير المستخدمة.
 
 **tag** _src_ _dest_
 > Tag an image.

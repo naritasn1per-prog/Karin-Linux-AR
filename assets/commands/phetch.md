@@ -60,7 +60,7 @@ Quick terminal client for browsing the Gopher protocol
 > Autoplay media files without prompting.
 
 **-A**, **--no-autoplay**
-> Prompt before playing media files.
+> موجه قبل تشغيل ملفات الوسائط.
 
 **-r**, **--raw**
 > Print raw Gopher response only.
@@ -84,10 +84,10 @@ Quick terminal client for browsing the Gopher protocol
 > Use FILE for color theme or print current theme.
 
 **-h**, **--help**
-> Show help screen.
+> اعرض شاشة المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

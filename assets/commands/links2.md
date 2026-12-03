@@ -4,11 +4,11 @@ Web browser with both text and graphics mode support
 
 # TLDR
 
-**Browse in graphics mode**
+**تصفح في وضع الرسومات**
 
 ```links2 -g [https://example.com]```
 
-**Browse in text mode**
+**تصفح في وضع النص**
 
 ```links2 [https://example.com]```
 
@@ -47,7 +47,7 @@ Web browser with both text and graphics mode support
 > Graphics mode resolution and color depth (e.g., 1024x768x24).
 
 **-depth** _N_
-> Color depth in graphics mode.
+> عمق اللون في وضع الرسومات.
 
 **-anonymous**
 > Anonymous browsing mode (disables local file access and bookmarks).
@@ -62,7 +62,7 @@ Web browser with both text and graphics mode support
 > Dump raw HTML page source to stdout and exit.
 
 **-version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

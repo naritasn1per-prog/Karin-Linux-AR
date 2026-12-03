@@ -4,11 +4,11 @@ Pipe live streams to media players
 
 # TLDR
 
-**Open stream in default player**
+**افتح دفق في المشغل الافتراضي**
 
 ```streamlink [URL] [best]```
 
-**Open stream in specific player**
+**فتح تيار في لاعب معين**
 
 ```streamlink --player [mpv] [URL] [best]```
 
@@ -20,7 +20,7 @@ Pipe live streams to media players
 
 ```streamlink -o [output.ts] [URL] [best]```
 
-**Open with specific quality**
+**فتح مع نوعية محددة**
 
 ```streamlink [URL] [720p]```
 
@@ -39,10 +39,10 @@ Pipe live streams to media players
 # PARAMETERS
 
 **-p** _PLAYER_, **--player** _PLAYER_
-> Player to use.
+> لاعب لاستخدام.
 
 **-a** _ARGS_, **--player-args** _ARGS_
-> Arguments for player.
+> الحجج للاعب.
 
 **-o** _FILE_, **--output** _FILE_
 > Record to file.
@@ -51,7 +51,7 @@ Pipe live streams to media players
 > Record while also playing.
 
 **-f**, **--force**
-> Overwrite output file.
+> الكتابة فوق ملف الإخراج.
 
 **--default-stream** _QUALITY_
 > Default stream quality.
@@ -60,13 +60,13 @@ Pipe live streams to media players
 > Print stream URL only.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--retry-streams** _SEC_
 > Retry if stream offline.
 
 **--retry-max** _NUM_
-> Maximum retry attempts.
+> أقصى محاولات إعادة المحاولة.
 
 **--retry-open** _NUM_
 > Retry opening stream.
@@ -78,7 +78,7 @@ Pipe live streams to media players
 > Disable Twitch ads.
 
 **--twitch-low-latency**
-> Enable low latency mode.
+> تمكين وضع الكمون المنخفض.
 
 **--http-header** _HEADER_
 > Add HTTP header.

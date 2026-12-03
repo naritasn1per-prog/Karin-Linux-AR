@@ -4,7 +4,7 @@ Secure copy files over SSH
 
 # TLDR
 
-**Copy a local file to a remote host**
+**انسخ ملف محلي إلى مضيف بعيد**
 
 ```scp [path/to/file] [user]@[host]:[path/to/destination]```
 
@@ -24,7 +24,7 @@ Secure copy files over SSH
 
 ```scp -i [~/.ssh/id_rsa] [path/to/file] [user]@[host]:[path/to/destination]```
 
-**Copy with compression enabled**
+**نسخ مع تمكين الضغط**
 
 ```scp -C [path/to/file] [user]@[host]:[path/to/destination]```
 
@@ -81,7 +81,7 @@ Secure copy files over SSH
 > Batch mode; disable password prompts
 
 **-3**
-> Copy between remote hosts through local host
+> نسخ بين المضيفين البعيدين من خلال المضيف المحلي
 
 **-4**
 > Force IPv4 only

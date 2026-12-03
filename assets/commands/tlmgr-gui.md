@@ -12,7 +12,7 @@ Built-in graphical TeX Live Manager interface
 
 ```tlmgr --repository [url] gui```
 
-**Load the default repository at startup**
+**تحميل المستودع الافتراضي عند بدء التشغيل**
 
 ```tlmgr gui --load```
 
@@ -33,7 +33,7 @@ Built-in graphical TeX Live Manager interface
 # PARAMETERS
 
 **--load**
-> Load the default repository at startup.
+> قم بتحميل المستودع الافتراضي عند بدء التشغيل.
 
 **--gui-lang** _code_
 > Interface language as an ISO 639-1 based code; by default deduced from the environment.

@@ -54,7 +54,7 @@ Query Winbind for domain information
 > List all domain users.
 
 **-g**, **--domain-groups**
-> List all domain groups.
+> قائمة بجميع مجموعات المجال.
 
 **-p**, **--ping**
 > Check if winbindd is running.
@@ -69,7 +69,7 @@ Query Winbind for domain information
 > List trusted domains.
 
 **-D**, **--domain-info** _domain_
-> Show domain information.
+> اعرض معلومات المجال.
 
 **--all-domains**
 > List all domains.

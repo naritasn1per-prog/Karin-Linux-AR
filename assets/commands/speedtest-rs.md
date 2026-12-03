@@ -12,7 +12,7 @@ Rust-based internet speed test tool
 
 ```speedtest-rs --list```
 
-**Use specific server**
+**استخدم خادماً محدداً**
 
 ```speedtest-rs --server [server-id]```
 

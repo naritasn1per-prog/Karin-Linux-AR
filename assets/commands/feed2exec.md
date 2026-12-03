@@ -8,7 +8,7 @@ RSS/Atom feed automation tool
 
 ```feed2exec fetch```
 
-**Add a new feed**
+**إضافة تغذية جديدة**
 
 ```feed2exec add [feedname] [https://example.com/feed.xml]```
 
@@ -16,7 +16,7 @@ RSS/Atom feed automation tool
 
 ```feed2exec ls```
 
-**Remove a feed**
+**إزالة تغذية**
 
 ```feed2exec rm [feedname]```
 
@@ -34,7 +34,7 @@ RSS/Atom feed automation tool
 > Fetch and process all feeds.
 
 **add** _name_ _url_
-> Add new feed.
+> إضافة تغذية جديدة.
 
 **rm** _name_
 > Remove feed.
@@ -46,13 +46,13 @@ RSS/Atom feed automation tool
 > Parse feed without processing.
 
 **--config** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--verbose**, **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 # CONFIGURATION
 

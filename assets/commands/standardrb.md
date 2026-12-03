@@ -60,13 +60,13 @@ Zero-configuration Ruby style linter
 > Run in parallel mode for faster linting.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-V**, **--verbose-version**
 > Display the version of Standard and its dependencies.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

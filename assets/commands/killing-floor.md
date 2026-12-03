@@ -39,7 +39,7 @@ Start the usual **Linux dedicated** line
 > Turn Valve Anti-Cheat on or off for the session.
 
 **MaxPlayers=**_count_
-> Maximum number of players.
+> الحد الأقصى لعدد اللاعبين.
 
 **-nohomedir**
 > Do not read or write configuration under the invoking user's home directory.

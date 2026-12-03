@@ -4,7 +4,7 @@ creates Kubernetes resources from files or command-line input
 
 # TLDR
 
-**Create resource from file**
+**إنشاء مورد من ملف**
 
 ```kubectl create -f [manifest.yaml]```
 
@@ -34,13 +34,13 @@ creates Kubernetes resources from files or command-line input
 > Create from file or URL.
 
 **namespace** _name_
-> Create a namespace.
+> إنشاء مساحة اسم.
 
 **deployment** _name_
 > Create a deployment.
 
 **secret** _type_ _name_
-> Create a secret.
+> خلق سر.
 
 **configmap** _name_
 > Create a configmap.
@@ -49,7 +49,7 @@ creates Kubernetes resources from files or command-line input
 > Preview without creating (client, server).
 
 **-o**, **--output** _format_
-> Output format.
+> تنسيق المخرجات.
 
 # DESCRIPTION
 

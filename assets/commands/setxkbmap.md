@@ -65,13 +65,13 @@ Set layout for a specific **input device**
 > Output component names in xkbcomp format, then exit
 
 **-I** _directory_
-> Add directory to search path for layout files
+> إضافة دليل إلى مسار البحث لملفات التخطيط
 
 **-v, -verbose** [_level_]
 > Set verbosity level (0-10, default 5)
 
 **-help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 **-version**
 > Print program version

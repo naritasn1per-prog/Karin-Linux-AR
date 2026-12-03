@@ -32,7 +32,7 @@ _entry_
 > Print help message and exit.
 
 **-V**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-v**, **--verbose**
 > Print verbose messages.

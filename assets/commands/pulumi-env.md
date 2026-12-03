@@ -8,7 +8,7 @@ Manage Pulumi ESC environments and secrets
 
 ```pulumi env ls```
 
-**Open and evaluate an environment**
+**فتح وتقييم بيئة**
 
 ```pulumi env open [org/env]```
 
@@ -28,7 +28,7 @@ Manage Pulumi ESC environments and secrets
 
 ```pulumi env edit [org/env]```
 
-**Remove an environment**
+**إزالة بيئة**
 
 ```pulumi env rm [org/env]```
 
@@ -49,13 +49,13 @@ Manage Pulumi ESC environments and secrets
 > Open and evaluate an environment, displaying resolved values.
 
 **get** _name_ _key_
-> Get a specific value from an environment.
+> الحصول على قيمة محددة من بيئة.
 
 **set** _name_ _key_ _value_
 > Set a value in an environment.
 
 **init** _name_
-> Create a new environment.
+> خلق بيئة جديدة.
 
 **edit** _name_
 > Edit an environment definition in an editor.
@@ -64,7 +64,7 @@ Manage Pulumi ESC environments and secrets
 > Remove an environment.
 
 **run** _name_ **--** _command_
-> Run a command with environment variables set.
+> تشغيل أمر مع مجموعة متغيرات البيئة.
 
 **version-tag** _name_
 > Manage environment version tags.

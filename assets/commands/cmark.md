@@ -8,15 +8,15 @@ CommonMark Markdown parser and renderer
 
 ```cmark [input.md]```
 
-**Convert to specific format**
+**تحويل إلى تنسيق محدد**
 
 ```cmark --to [html|xml|man|latex] [input.md]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [input.md] | cmark```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```cmark [input.md] > [output.html]```
 
@@ -64,7 +64,7 @@ CommonMark Markdown parser and renderer
 > Wrap text at N columns (default 0, no wrap). Only affects commonmark and man output.
 
 **--sourcepos**
-> Include source position information in output.
+> تضمين معلومات موقف المصدر في الإخراج.
 
 # DESCRIPTION
 

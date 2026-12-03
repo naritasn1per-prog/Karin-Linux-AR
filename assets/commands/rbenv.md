@@ -4,11 +4,11 @@ Manage multiple Ruby versions per project
 
 # TLDR
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```rbenv versions```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```rbenv install -l```
 
@@ -20,11 +20,11 @@ Manage multiple Ruby versions per project
 
 ```rbenv global [3.2.0]```
 
-**Set local version**
+**عيّن الإصدار المحلي**
 
 ```rbenv local [3.2.0]```
 
-**Show current version**
+**اعرض النسخة الحالية**
 
 ```rbenv version```
 
@@ -49,10 +49,10 @@ The tool uses shims to intercept Ruby commands and route them to the appropriate
 # PARAMETERS
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
-> Show current version.
+> اعرض النسخة الحالية.
 
 **install** _version_
 > Install Ruby version.
@@ -73,7 +73,7 @@ The tool uses shims to intercept Ruby commands and route them to the appropriate
 > Rebuild shims.
 
 **which** _name_
-> Show executable path.
+> اعرض المسار القابل للتنفيذ.
 
 **init**
 > Set up rbenv shims in the current shell.

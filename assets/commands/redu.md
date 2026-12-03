@@ -12,7 +12,7 @@ TUI for analyzing restic backup repository disk usage
 
 ```redu -r [path/to/restic/repo]```
 
-**Use a password file**
+**استخدم ملف كلمة مرور**
 
 ```redu -r [path/to/repo] --password-file [path/to/pwfile]```
 
@@ -39,10 +39,10 @@ TUI for analyzing restic backup repository disk usage
 > Do not use or write to the redu cache.
 
 **-h, --help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V, --version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

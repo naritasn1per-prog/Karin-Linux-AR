@@ -8,7 +8,7 @@ compiles LLVM intermediate representation to machine code
 
 ```llc [input.ll]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```llc -o [output.s] [input.ll]```
 
@@ -38,7 +38,7 @@ _FILE_
 > LLVM bitcode or IR file.
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-filetype** _TYPE_
 > Output type (asm, obj, null).
@@ -53,7 +53,7 @@ _FILE_
 > Target triple.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -16,11 +16,11 @@ Go toolchain telemetry management
 
 ```gotelemetry off```
 
-**Set to local mode**
+**ضبط إلى محلي نمط**
 
 ```gotelemetry local```
 
-**View collected data**
+**عرض البيانات التي تم جمعها**
 
 ```gotelemetry view```
 
@@ -46,10 +46,10 @@ Go toolchain telemetry management
 > Print the current telemetry environment (mode and data directory).
 
 **clean**
-> Remove all local telemetry data.
+> إزالة جميع البيانات المحلية القياس عن بعد.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,11 +12,11 @@ Validate SPF email authentication records
 
 ```spfquery -ip [ip] -sender [email] -helo [mail.example.com]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```spfquery -debug -ip [ip] -sender [email]```
 
-**Show version**
+**عرض الإصدار**
 
 ```spfquery -version```
 
@@ -36,16 +36,16 @@ Validate SPF email authentication records
 > HELO hostname.
 
 **-debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-version**
-> Show version.
+> يعرض الإصدار.
 
 **-rcpt-to** _EMAIL_
 > Envelope recipient address (for secondary MX checking).
 
 **-help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

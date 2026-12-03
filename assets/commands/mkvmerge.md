@@ -20,7 +20,7 @@ creates Matroska files
 
 ```mkvmerge -o [output.mkv] --default-track-flag [0:1] [input.mkv]```
 
-**Split by size**
+**تقسيم حسب الحجم**
 
 ```mkvmerge -o [output.mkv] --split [700M] [input.mkv]```
 
@@ -43,7 +43,7 @@ creates Matroska files
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 _INPUTS_
 > Input files.
@@ -55,13 +55,13 @@ _INPUTS_
 > Select audio tracks to include.
 
 **--video-tracks** _IDS_
-> Select video tracks to include.
+> حدد مسارات الفيديو لتضمينها.
 
 **--subtitle-tracks** _IDS_
 > Select subtitle tracks to include.
 
 **--no-audio**
-> Exclude all audio tracks.
+> استبعاد جميع المسارات الصوتية.
 
 **--no-subtitles**
 > Exclude all subtitle tracks.

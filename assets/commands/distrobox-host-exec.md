@@ -25,7 +25,7 @@ Useful for running host-specific commands like flatpak, snap, or system utilitie
 # PARAMETERS
 
 _command_
-> Command to execute on host
+> أمر لتنفيذ على المضيف
 
 _arguments_
 > Arguments to pass to the command

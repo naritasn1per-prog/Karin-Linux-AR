@@ -58,10 +58,10 @@ Mount in **foreground**
 > Show hidden shares (default: off).
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

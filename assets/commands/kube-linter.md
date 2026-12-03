@@ -24,7 +24,7 @@ analyzes Kubernetes YAML files and Helm charts for security and best practices
 
 ```kube-linter lint --exclude [run-as-non-root] [path]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```kube-linter lint --format json [path]```
 
@@ -47,7 +47,7 @@ analyzes Kubernetes YAML files and Helm charts for security and best practices
 > Skip specified checks.
 
 **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--format** _format_
 > Output format: plain, json, sarif.

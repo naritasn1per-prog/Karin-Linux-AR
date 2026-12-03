@@ -4,7 +4,7 @@ resizes NTFS filesystems without data loss
 
 # TLDR
 
-**Show current size and minimum shrinkable size**
+**اعرض الحالي حجم و الحد الأدنى قابل للتقلص حجم**
 
 ```sudo ntfsresize --info /dev/[sda1]```
 
@@ -60,16 +60,16 @@ resizes NTFS filesystems without data loss
 > Support disks with bad sectors that would otherwise be refused.
 
 **-P**, **--no-progress-bar**
-> Disable the progress bar.
+> عطّل شريط التقدّم.
 
 **-v**, **--verbose**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-V**, **--version**
 > Display version number and exit.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

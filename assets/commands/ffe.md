@@ -45,7 +45,7 @@ Configuration files define record layouts with field names, widths, and types. T
 > Print only the listed fields (comma-separated).
 
 **-e**, **--expression** _expr_
-> Print only records where the expression matches.
+> اطبع السجلات التي يتطابق فيها التعبير فقط.
 
 **-a**, **--and**
 > Combine multiple expressions with logical AND (default is OR).
@@ -54,13 +54,13 @@ Configuration files define record layouts with field names, widths, and types. T
 > Use case-insensitive expression evaluation.
 
 **-v**, **--invert-match**
-> Print only records that do not match the expression.
+> اطبع السجلات التي لا تتطابق مع التعبير فقط.
 
 **-r**, **--replace** _field=value_
 > Replace field contents with the given value in output.
 
 **-l**, **--loose**
-> Do not abort on invalid input lines.
+> لا تُجهض على خطوط الإدخال غير صالحة.
 
 **-d**, **--debug**
 > Write invalid input lines to `ffe_error_<pid>.log`.

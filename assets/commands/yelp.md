@@ -4,15 +4,15 @@ GNOME desktop help browser
 
 # TLDR
 
-**Open help browser**
+**افتح متصفح المساعدة**
 
 ```yelp```
 
-**Open specific help document**
+**افتح مستند مساعدة محدد**
 
 ```yelp [help:gnome-terminal]```
 
-**Open man page**
+**صفحة الرجل المفتوح**
 
 ```yelp [man:ls]```
 
@@ -20,7 +20,7 @@ GNOME desktop help browser
 
 ```yelp [info:bash]```
 
-**Open local file**
+**افتح ملف محلي**
 
 ```yelp [file:///usr/share/doc/package/manual.html]```
 
@@ -38,7 +38,7 @@ GNOME desktop help browser
 > Display help options.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # URI SCHEMES
 

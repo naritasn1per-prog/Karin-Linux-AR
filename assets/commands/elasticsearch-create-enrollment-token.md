@@ -43,7 +43,7 @@ Generate enrollment tokens for nodes and Kibana
 > Override an Elasticsearch or X-Pack setting from elasticsearch.yml for this command.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

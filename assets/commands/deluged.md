@@ -12,7 +12,7 @@ daemon component for Deluge BitTorrent client
 
 ```deluged -p [58846]```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```deluged -d```
 
@@ -38,13 +38,13 @@ daemon component for Deluge BitTorrent client
 > Daemon listen port (default: 58846).
 
 **-i**, **--interface** _IP_
-> Interface to listen on.
+> واجهة للاستماع على.
 
 **-d**, **--do-not-daemonize**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-c**, **--config** _DIR_
-> Configuration directory.
+> مجلد الإعدادات.
 
 **-l**, **--logfile** _FILE_
 > Log to specified file.
@@ -53,10 +53,10 @@ daemon component for Deluge BitTorrent client
 > Log level: none, error, warning, info, debug.
 
 **-P**, **--pidfile** _FILE_
-> PID file location.
+> موضع ملف PID.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

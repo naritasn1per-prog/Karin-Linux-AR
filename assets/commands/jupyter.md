@@ -4,7 +4,7 @@ provides interactive computing environments
 
 # TLDR
 
-**Start notebook server**
+**ابدأ خادم دفتر الملاحظات**
 
 ```jupyter notebook```
 
@@ -12,7 +12,7 @@ provides interactive computing environments
 
 ```jupyter lab```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```jupyter notebook --port [8888]```
 
@@ -35,7 +35,7 @@ provides interactive computing environments
 # PARAMETERS
 
 **notebook**
-> Classic notebook interface.
+> واجهة دفتر ملاحظات كلاسيكية.
 
 **lab**
 > JupyterLab interface.
@@ -44,7 +44,7 @@ provides interactive computing environments
 > Convert notebooks.
 
 **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **--no-browser**
 > Don't open browser.
@@ -53,7 +53,7 @@ provides interactive computing environments
 > Server IP address.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

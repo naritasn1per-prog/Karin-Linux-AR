@@ -45,7 +45,7 @@ Managed pool-based Linux storage
 > List started pools, or stopped pools with **--stopped**
 
 **pool add-data** _pool_ _devices_...
-> Add one or more devices to a pool
+> إضافة جهاز واحد أو أكثر إلى بركة
 
 **pool extend-data** _pool_
 > Use space added to existing data devices, for example after RAID expansion
@@ -54,7 +54,7 @@ Managed pool-based Linux storage
 > Remove a pool (requires no filesystems)
 
 **pool rename** _old_ _new_
-> Rename a pool
+> إعادة تسمية بركة
 
 **pool stop** **--name** _pool_
 > Tear down the storage stack but keep all metadata

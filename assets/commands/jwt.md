@@ -12,7 +12,7 @@ encodes and decodes JSON Web Tokens
 
 ```jwt encode --secret [secret] --payload '[{"sub":"user"}]'```
 
-**Decode without verification**
+**فك الترميز دون التحقق**
 
 ```jwt decode --no-verify [token]```
 
@@ -49,7 +49,7 @@ encodes and decodes JSON Web Tokens
 > Skip signature verification.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

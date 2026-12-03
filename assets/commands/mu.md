@@ -16,19 +16,19 @@ Mail indexer and searcher for Maildir
 
 ```mu find [from:john subject:report]```
 
-**View a message**
+**عرض رسالة**
 
 ```mu view [path/to/message]```
 
-**Search with a specific output format**
+**البحث مع تنسيق إخراج محدد**
 
 ```mu find --format=links [query]```
 
-**Search by date range**
+**البحث عن طريق نطاق التاريخ**
 
 ```mu find date:2024-01-01..2024-12-31```
 
-**Extract attachments from a message**
+**استخراج المرفقات من رسالة**
 
 ```mu extract [path/to/message]```
 
@@ -43,7 +43,7 @@ Mail indexer and searcher for Maildir
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **init**
 > Initialize the mu database.
@@ -52,10 +52,10 @@ _COMMAND_
 > (Re)index mail messages in a Maildir.
 
 **find** _QUERY_
-> Search for messages in the database.
+> البحث عن الرسائل في قاعدة البيانات.
 
 **view** _FILE_
-> Display message content.
+> عرض محتوى الرسالة.
 
 **extract** _FILE_
 > Extract attachments and other MIME parts from a message.
@@ -64,7 +64,7 @@ _COMMAND_
 > Search contacts from indexed messages.
 
 **add** _FILE_
-> Add specific messages to the database.
+> إضافة رسائل محددة إلى قاعدة البيانات.
 
 **remove** _FILE_
 > Remove specific messages from the database.
@@ -85,7 +85,7 @@ _COMMAND_
 > Sort by field (date, from, to, subject, size).
 
 **--reverse**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **-d**, **--debug**
 > Generate extra debug information.
@@ -97,7 +97,7 @@ _COMMAND_
 > Disable ANSI color output.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

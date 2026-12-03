@@ -39,13 +39,13 @@ Autoconf is part of the GNU Build System (autotools), used by thousands of open 
 > Warning category
 
 **-I** _dir_
-> Add directory to search path
+> إضافة دليل إلى مسار البحث
 
 **-f**, **--force**
 > Force regeneration
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **--trace=**_macro_
 > Trace macro calls in configure.ac

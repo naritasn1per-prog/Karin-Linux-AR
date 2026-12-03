@@ -41,10 +41,10 @@ fast HTTP toolkit for probing web servers
 > Probe a specific target host directly instead of reading a list.
 
 **-title**
-> Display the page title.
+> عرض عنوان الصفحة.
 
 **-sc**, **-status-code**
-> Display the response status code.
+> عرض رمز حالة الاستجابة.
 
 **-td**, **-tech-detect**
 > Display detected technologies (based on the Wappalyzer dataset).
@@ -68,7 +68,7 @@ fast HTTP toolkit for probing web servers
 > Only show responses matching the given status codes (e.g. `-mc 200,301`).
 
 **-fc**, **-filter-code** _CODES_
-> Exclude responses matching the given status codes.
+> استبعاد الردود المطابقة لرموز الحالة المعطاة.
 
 **-t**, **-threads** _N_
 > Number of concurrent threads (default 50).
@@ -89,10 +89,10 @@ fast HTTP toolkit for probing web servers
 > Store output in JSONL(ines) format.
 
 **-o**, **-output** _FILE_
-> File to write results to.
+> ملف لكتابة النتائج إلى.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

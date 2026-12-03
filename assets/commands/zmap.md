@@ -20,11 +20,11 @@ Fast internet-wide network scanner
 
 ```sudo zmap -p [80] -B [10M] [target_subnet]```
 
-**Use specific interface**
+**استخدم واجهة محددة**
 
 ```sudo zmap -p [80] -i [eth0] [target]```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```sudo zmap -p [80] -o [results.csv] -O csv [target]```
 
@@ -38,7 +38,7 @@ Fast internet-wide network scanner
 > Port to scan
 
 **-o**, **--output-file** _file_
-> Output results to file
+> نتائج الإخراج إلى ملف
 
 **-b**, **--blacklist-file** _file_
 > File of addresses to exclude

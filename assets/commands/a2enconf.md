@@ -1,14 +1,14 @@
 # TAGLINE
 
-Enable Apache2 configuration files
+يفعّل ملفات إعدادات Apache2
 
 # TLDR
 
-**Enable** a configuration file
+**تفعيل** ملف إعدادات
 
 ```sudo a2enconf [configuration_file]```
 
-Don't show **informative messages**
+إخفاء **الرسائل الإعلامية**
 
 ```sudo a2enconf -q [configuration_file]```
 
@@ -18,25 +18,25 @@ Don't show **informative messages**
 
 # DESCRIPTION
 
-**a2enconf** is a Debian-specific utility that enables Apache2 configuration files by creating symbolic links in **/etc/apache2/conf-enabled** pointing to files in **/etc/apache2/conf-available**.
+**a2enconf** أداة خاصة بتوزيعة Debian، تفعّل ملفات إعدادات Apache2 بإنشاء روابط رمزية في **/etc/apache2/conf-enabled** تشير إلى ملفات في **/etc/apache2/conf-available**.
 
-The tool works alongside **a2disconf**, which disables configurations. After enabling a configuration, Apache must be restarted or reloaded for changes to take effect.
+تعمل الأداة إلى جانب **a2disconf** الذي يعطّل الإعدادات. بعد التفعيل، يجب إعادة تشغيل Apache أو إعادة تحميله كي تدخل التغييرات حيّز التنفيذ.
 
 # PARAMETERS
 
 **-q, --quiet**
-> Don't show informative messages
+> يخفي الرسائل الإعلامية
 
 **-m, --maintmode**
-> Enables maintainer mode; the program invocation is effectuated automatically by a maintainer script
+> يفعّل وضع صيانة الحزمة، بحيث يستدعي سكربت الصيانة البرنامج تلقائيًا
 
 # CAVEATS
 
-This utility is **Debian-specific** and not available on other Linux distributions. Configuration changes require an Apache restart or reload to take effect.
+هذه الأداة **خاصة بتوزيعة Debian** ولا تتوفر في توزيعات Linux الأخرى. تتطلب تغييرات الإعدادات إعادة تشغيل Apache أو إعادة تحميله حتى تدخل حيّز التنفيذ.
 
 # HISTORY
 
-Created as part of the Apache2 package for **Debian GNU/Linux**. The manual page was authored by Arno Toell and dates to **February 2012**.
+أُنشئت الأداة ضمن حزمة Apache2 لنظام **Debian GNU/Linux**. كتب Arno Toell صفحة الدليل في **فبراير 2012**.
 
 # INSTALL
 

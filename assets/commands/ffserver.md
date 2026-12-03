@@ -4,11 +4,11 @@ deprecated HTTP/RTSP streaming server
 
 # TLDR
 
-**Start streaming server**
+**ابدأ خادم البث**
 
 ```ffserver -f [ffserver.conf]```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```ffserver -f [ffserver.conf] &```
 
@@ -23,19 +23,19 @@ deprecated HTTP/RTSP streaming server
 # PARAMETERS
 
 **-f** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-n**
 > No launch (parse config only).
 
 **-d**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-loglevel** _LEVEL_
 > Log verbosity: quiet, error, warning, info, verbose.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -30,16 +30,16 @@ terminal UI for managing Docker containers, images, volumes, and networks
 > Path to a Docker Compose config file or lazydocker config file.
 
 **--no-live**
-> Disable live update of container stats.
+> عطّل التحديث الحيّ لإحصائيات الحاوية.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-d**, **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # KEYBOARD SHORTCUTS
 
@@ -62,7 +62,7 @@ terminal UI for managing Docker containers, images, volumes, and networks
 > Restart container.
 
 **a**
-> Attach to container.
+> إرفاق إلى الحاوية.
 
 **m**
 > View container logs.
@@ -86,10 +86,10 @@ terminal UI for managing Docker containers, images, volumes, and networks
 > Open menu.
 
 **q** or **Ctrl+c**
-> Quit.
+> إنهاء التنفيذ.
 
 **?**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

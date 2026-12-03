@@ -20,7 +20,7 @@ troff preprocessor for drawing diagrams
 
 ```pic -n [diagram.pic]```
 
-**Show version**
+**عرض الإصدار**
 
 ```pic --version```
 
@@ -49,10 +49,10 @@ troff preprocessor for drawing diagrams
 > Draw invisible lines and boxes as zero-size objects (GNU extension).
 
 **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ lightweight Dropbox client for Linux and macOS
 
 ```maestral stop```
 
-**Show sync status**
+**اعرض حالة المزامنة**
 
 ```maestral status```
 
@@ -32,7 +32,7 @@ lightweight Dropbox client for Linux and macOS
 
 ```maestral activity```
 
-**Exclude folder from sync**
+**استثنِ المجلد من المزامنة**
 
 ```maestral excluded add [/path/to/folder]```
 
@@ -52,7 +52,7 @@ lightweight Dropbox client for Linux and macOS
 > Restart the sync daemon.
 
 **status**
-> Show current sync status.
+> اعرض حالة المزامنة الحالية.
 
 **pause**
 > Pause syncing.
@@ -67,7 +67,7 @@ lightweight Dropbox client for Linux and macOS
 > Unlink Dropbox account.
 
 **activity**
-> Show recent sync activity.
+> أظهر نشاط المزامنة الأخير.
 
 **excluded add** _PATH_
 > Exclude folder from sync.
@@ -82,7 +82,7 @@ lightweight Dropbox client for Linux and macOS
 > List folder contents.
 
 **notify** _LEVEL_
-> Set notification level.
+> ضبط مستوى الإشعار.
 
 **autostart**
 > Configure automatic startup.

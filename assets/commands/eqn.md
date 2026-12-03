@@ -23,7 +23,7 @@ Mathematical equation preprocessor for troff
 # PARAMETERS
 
 _FILES_
-> Input files containing equations.
+> ملفات الإدخال التي تحتوي على المعادلات.
 
 **-d** _XY_
 > Set delimiters for inline equations.

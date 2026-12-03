@@ -59,7 +59,7 @@ Toggle **abort** on error
 > Show printer status as a decimal number and a list of active flags
 
 **-r, --reset**
-> Reset the parallel port
+> إعادة تعيين المنفذ المتوازي
 
 **-q, --print-irq** _on|off_
 > Set whether the current IRQ is displayed

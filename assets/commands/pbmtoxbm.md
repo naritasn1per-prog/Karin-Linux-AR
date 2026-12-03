@@ -8,7 +8,7 @@ converts PBM bitmap images to X11 bitmap format
 
 ```pbmtoxbm [input.pbm] > [output.xbm]```
 
-**Convert with custom name**
+**تحويل مع اسم مخصص**
 
 ```pbmtoxbm -name [icon] [input.pbm] > [icon.xbm]```
 
@@ -19,7 +19,7 @@ converts PBM bitmap images to X11 bitmap format
 # PARAMETERS
 
 **-name** _name_
-> Variable name in output.
+> اسم متغير في الإخراج.
 
 # DESCRIPTION
 

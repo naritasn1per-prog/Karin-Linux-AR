@@ -16,7 +16,7 @@ terminal reversi (othello) game
 
 ```nbreversi -p [5]```
 
-**Play two humans**
+**لعب اثنين من البشر**
 
 ```nbreversi -1 h -2 h```
 
@@ -43,7 +43,7 @@ terminal reversi (othello) game
 > Don't ask for replay after the game ends.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

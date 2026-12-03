@@ -63,7 +63,7 @@ Display **filesystem types**
 > Limit listing to local filesystems
 
 **--total**
-> Print a total line
+> طباعة سطر إجمالي
 
 **-P, --portability**
 > Use POSIX output format

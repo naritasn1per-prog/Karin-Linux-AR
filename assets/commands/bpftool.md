@@ -112,7 +112,7 @@ eBPF is a powerful Linux kernel technology used for networking, security, tracin
 > When showing programs, show file names of pinned objects.
 
 **-V**, **--version**
-> Print version number and supported features.
+> طباعة رقم الإصدار والميزات المدعومة.
 
 # CAVEATS
 

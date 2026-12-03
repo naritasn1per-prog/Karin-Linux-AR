@@ -62,13 +62,13 @@ Get **mouse location**
 > Activate (focus and raise) a window
 
 **windowmove [options] window_id x y**
-> Move a window
+> حرّك نافذة
 
 **windowsize [options] window_id width height**
-> Resize a window
+> تغيير حجم نافذة
 
 **windowminimize window_id**
-> Minimize a window
+> صغّر النافذة
 
 **key [options] keystroke**
 > Send a keystroke
@@ -77,7 +77,7 @@ Get **mouse location**
 > Press/release a key
 
 **type [options] text**
-> Type a string of characters
+> اكتب سلسلة من الأحرف
 
 **click [options] button**
 > Click mouse button (1=left, 2=middle, 3=right)
@@ -86,15 +86,15 @@ Get **mouse location**
 > Press/release mouse button
 
 **mousemove [options] x y**
-> Move mouse cursor
+> حرّك مؤشر الماوس
 
 **getmouselocation**
-> Get current mouse position
+> احصل على موضع الماوس الحالي
 
 # PARAMETERS
 
 **--delay milliseconds**
-> Delay between keystrokes when typing
+> التأخير بين ضربات المفاتيح عند الكتابة
 
 **--clearmodifiers**
 > Clear modifier keys before command
@@ -103,10 +103,10 @@ Get **mouse location**
 > Wait for window to be visible
 
 **--onlyvisible**
-> Search only visible windows
+> البحث فقط النوافذ المرئية
 
 **--name**
-> Search by window name
+> البحث عن طريق اسم النافذة
 
 **--class**
 > Search by window class

@@ -12,11 +12,11 @@ Cross-platform desktop apps with web technologies
 
 ```electron [path/to/app]```
 
-**Run with remote debugging**
+**تشغيل مع التصحيح عن بعد**
 
 ```electron --remote-debugging-port=[9222] [.]```
 
-**Show version**
+**عرض الإصدار**
 
 ```electron --version```
 
@@ -41,7 +41,7 @@ _path_
 > Show Electron version.
 
 **--remote-debugging-port** _port_
-> Enable remote debugging.
+> تمكين التصحيح عن بعد.
 
 **--enable-logging**
 > Enable logging to console.
@@ -56,7 +56,7 @@ _path_
 > Enable Node.js inspector.
 
 **--inspect-brk** _port_
-> Enable inspector and break on start.
+> تمكين المفتش وكسر على البداية.
 
 # DESCRIPTION
 

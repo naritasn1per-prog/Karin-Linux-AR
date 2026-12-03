@@ -50,7 +50,7 @@ Mask a specific **branch** of an application
 > Output debug information during processing
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

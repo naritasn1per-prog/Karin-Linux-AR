@@ -4,11 +4,11 @@ Haskell build tool and project manager
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```stack new [project_name]```
 
-**Build project**
+**بناء المشروع**
 
 ```stack build```
 
@@ -16,7 +16,7 @@ Haskell build tool and project manager
 
 ```stack run```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```stack test```
 
@@ -24,7 +24,7 @@ Haskell build tool and project manager
 
 ```stack ghci```
 
-**Install package globally**
+**تثبيت حزمة على الصعيد العالمي**
 
 ```stack install [package_name]```
 
@@ -32,11 +32,11 @@ Haskell build tool and project manager
 
 ```stack script [script.hs]```
 
-**Update package index**
+**فهرس حزمة التحديث**
 
 ```stack update```
 
-**Show project paths**
+**اعرض مسارات المشروع**
 
 ```stack path```
 
@@ -47,7 +47,7 @@ Haskell build tool and project manager
 # PARAMETERS
 
 **new** _NAME_ [_TEMPLATE_]
-> Create new project.
+> ينشئ مشروعًا جديدًا.
 
 **init**
 > Initialize stack in existing project.
@@ -59,7 +59,7 @@ Haskell build tool and project manager
 > Build and run executable.
 
 **test**
-> Build and run tests.
+> بناء وتشغيل الاختبارات.
 
 **bench**
 > Build and run benchmarks.
@@ -113,13 +113,13 @@ Haskell build tool and project manager
 > Enable benchmark building.
 
 **--file-watch**
-> Rebuild on file changes.
+> إعادة بناء على تغييرات الملف.
 
 **--ghc-options** _OPTS_
 > Additional GHC options.
 
 **--jobs** _N_, **-j** _N_
-> Number of concurrent jobs.
+> عدد الوظائف المتزامنة.
 
 **--stack-yaml** _FILE_
 > Override project stack.yaml file.

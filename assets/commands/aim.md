@@ -8,7 +8,7 @@ Command-line download/upload tool with resume
 
 ```aim [https://domain.com/file.tar.gz] .```
 
-**Upload a local file**
+**رفع ملف محلي**
 
 ```aim [local.file] [https://domain.com/destination.file]```
 
@@ -46,7 +46,7 @@ Command-line download/upload tool with resume
 > Navigate remote directories with fuzzy search before downloading
 
 **-s**, **--silent**
-> Do not show the progress meter or error messages
+> لا تظهر التقدم متر أو رسائل الخطأ
 
 **-u**, **--update**
 > Self-update the binary in place
@@ -55,7 +55,7 @@ Command-line download/upload tool with resume
 > Download the source, extract it if it is an archive, and install the binary to ~/.local/bin
 
 **-v**, **--version**
-> Print the version
+> يطبع الإصدار
 
 **--no-follow-redirects**
 > Disable automatic HTTP redirect following

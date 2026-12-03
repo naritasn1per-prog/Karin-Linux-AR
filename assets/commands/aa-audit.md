@@ -48,7 +48,7 @@ Change the file but **leave the running policy alone**
 > Disable audit mode for the specified profile (reverses the effect of aa-audit).
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

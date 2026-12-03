@@ -4,15 +4,15 @@ checks network link status
 
 # TLDR
 
-**Show interface status**
+**اعرض الواجهة الحالة**
 
 ```mii-tool [eth0]```
 
-**Show all interfaces**
+**اعرض كل الواجهات**
 
 ```mii-tool```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mii-tool -v [eth0]```
 
@@ -35,10 +35,10 @@ checks network link status
 # PARAMETERS
 
 _INTERFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-w**
 > Watch for changes.
@@ -53,10 +53,10 @@ _INTERFACE_
 > Advertise only specified media types for autonegotiation.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -20,7 +20,7 @@ manages lightweight microVMs
 
 ```krunvm delete [myvm]```
 
-**Create with port mapping**
+**إنشاء مع تعيين المنفذ**
 
 ```krunvm create [image] --name [vm] -p [8080:80]```
 
@@ -50,7 +50,7 @@ manages lightweight microVMs
 > VM name.
 
 **--cpus** _N_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--mem** _MB_
 > Memory in MB.

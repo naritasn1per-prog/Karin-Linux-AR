@@ -51,16 +51,16 @@ Terminal-based SSH config manager with groups
 > Display details for a single host. **--graph** shows the connection/tunnel path.
 
 **host create** _name_
-> Add a new host entry.
+> إضافة إدخال مضيف جديد.
 
 **host set** _name_ ...
 > Modify parameters, info lines or group of existing hosts.
 
 **host rename** _name_ _new-name_
-> Rename a host.
+> إعادة تسمية مضيف.
 
 **host delete** _name_ ...
-> Remove host entries.
+> أزل إدخالات المضيف.
 
 **host install** _name_
 > Install an SSH key to hosts (experimental).
@@ -107,7 +107,7 @@ Terminal-based SSH config manager with groups
 > Skip confirmation prompts on delete and bulk set.
 
 **--version**
-> Show the version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

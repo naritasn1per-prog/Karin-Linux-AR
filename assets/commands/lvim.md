@@ -72,10 +72,10 @@ pre-configured Neovim distribution with IDE-like features
 > Use alternate config file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # EDITOR COMMANDS
 

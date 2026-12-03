@@ -64,13 +64,13 @@ _port_[**/**_protocol_]
 > Direction of traffic
 
 **on** _interface_
-> Limit rule to a network interface
+> قاعدة الحد إلى واجهة الشبكة
 
 **comment** '_text_'
 > Attach a human-readable comment to the rule
 
 **--dry-run**
-> Show what would change without applying it
+> يعرض التغييرات المتوقعة دون تطبيقها
 
 # DESCRIPTION
 

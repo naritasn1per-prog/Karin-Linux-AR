@@ -19,7 +19,7 @@ Display **help**
 # PARAMETERS
 
 **-h**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

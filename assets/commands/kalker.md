@@ -4,11 +4,11 @@ Scientific calculator with math syntax and user-defined functions
 
 # TLDR
 
-**Start the interactive calculator**
+**ابدأ الآلة الحاسبة التفاعلية**
 
 ```kalker```
 
-**Evaluate an expression**
+**تقييم تعبير ما**
 
 ```kalker "sin(pi/4) + sqrt(2)"```
 

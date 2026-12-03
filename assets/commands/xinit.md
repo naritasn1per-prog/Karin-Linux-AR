@@ -34,7 +34,7 @@ Start X Window System server
 > Client program to start (must begin with / or .)
 
 **--**
-> Separator between client and server arguments
+> فاصل بين العميل والخادم الوسيطات
 
 **server**
 > X server program to run (must begin with / or .)

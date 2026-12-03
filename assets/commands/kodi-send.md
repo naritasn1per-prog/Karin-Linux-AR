@@ -4,11 +4,11 @@ sends commands to Kodi media center
 
 # TLDR
 
-**Send an action**
+**إرسال إجراء**
 
 ```kodi-send --action="[PlayPause]"```
 
-**Send to a specific host**
+**إرسال إلى مضيف معين**
 
 ```kodi-send --host=[192.168.1.100] --action="[Stop]"```
 
@@ -65,7 +65,7 @@ sends commands to Kodi media center
 > Specify a custom keymap.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

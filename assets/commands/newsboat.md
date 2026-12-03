@@ -66,24 +66,24 @@ terminal RSS/Atom feed reader forked from Newsbeuter
 > Quiet startup.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # KEYBOARD SHORTCUTS
 
 **r**
-> Reload current feed.
+> إعادة تحميل تغذية الحالية.
 
 **R**
-> Reload all feeds.
+> أعد تحميل كلّ التلقيمات.
 
 **Enter**
-> Open selected item.
+> افتح عنصر مُنتقى.
 
 **o**
-> Open in browser.
+> يفتح في المتصفح.
 
 **n / p**
 > Next / previous unread.
@@ -104,7 +104,7 @@ terminal RSS/Atom feed reader forked from Newsbeuter
 > Search.
 
 **?**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

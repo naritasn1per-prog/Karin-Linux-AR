@@ -4,7 +4,7 @@ Python dependency management with virtual environments
 
 # TLDR
 
-**Create virtual environment and install packages**
+**إنشاء بيئة افتراضية وتثبيت الحزم**
 
 ```pipenv install [requests]```
 
@@ -16,7 +16,7 @@ Python dependency management with virtual environments
 
 ```pipenv install```
 
-**Activate virtual environment**
+**تفعيل البيئة الافتراضية**
 
 ```pipenv shell```
 
@@ -32,7 +32,7 @@ Python dependency management with virtual environments
 
 ```pipenv graph```
 
-**Remove virtual environment**
+**إزالة البيئة الافتراضية**
 
 ```pipenv --rm```
 
@@ -46,7 +46,7 @@ Python dependency management with virtual environments
 > Install packages and add to Pipfile.
 
 **uninstall** _packages_
-> Remove packages from environment.
+> إزالة الحزم من البيئة.
 
 **lock**
 > Generate Pipfile.lock.
@@ -70,7 +70,7 @@ Python dependency management with virtual environments
 > Generate requirements.txt output.
 
 **update** [_packages_]
-> Update packages.
+> يحدّث الحزم.
 
 **clean**
 > Remove packages not in Pipfile.lock.
@@ -85,7 +85,7 @@ Python dependency management with virtual environments
 > Show virtual environment path.
 
 **--rm**
-> Remove virtual environment.
+> إزالة البيئة الافتراضية.
 
 **--where**
 > Show project home.

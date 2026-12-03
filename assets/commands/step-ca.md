@@ -12,7 +12,7 @@ Private certificate authority server
 
 ```step-ca [$(step path)/config/ca.json]```
 
-**Request a certificate**
+**طلب شهادة**
 
 ```step ca certificate [hostname] [host.crt] [host.key]```
 
@@ -62,10 +62,10 @@ Private certificate authority server
 > Initialize a new PKI and CA configuration.
 
 **certificate** _name_ _crt_ _key_
-> Request a new certificate.
+> اطلب شهادة جديدة.
 
 **renew** _crt_ _key_
-> Renew a certificate.
+> تجديد شهادة.
 
 **revoke** [_serial_|_crt_]
 > Revoke a certificate.
@@ -106,7 +106,7 @@ Private certificate authority server
 > Key size.
 
 **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 # DESCRIPTION
 

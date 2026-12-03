@@ -20,7 +20,7 @@ Terminal user interface for Reddit
 
 ```tuir -l [post-url]```
 
-**Use different theme**
+**استخدم سمة مختلفة**
 
 ```tuir --theme [molokai]```
 
@@ -40,10 +40,10 @@ Terminal user interface for Reddit
 > Color theme.
 
 **--config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

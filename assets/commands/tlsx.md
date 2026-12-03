@@ -16,11 +16,11 @@ Fast TLS certificate and cipher probing
 
 ```tlsx -l [hosts.txt]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```tlsx -u [example.com] -json```
 
-**Check specific port**
+**تحقق من منفذ معين**
 
 ```tlsx -u [example.com:8443]```
 
@@ -50,7 +50,7 @@ Fast TLS certificate and cipher probing
 > Show cipher suites.
 
 **-json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

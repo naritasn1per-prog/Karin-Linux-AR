@@ -4,7 +4,7 @@ Control Supervisor managed processes
 
 # TLDR
 
-**Show status**
+**عرض الحالة**
 
 ```supervisorctl status```
 
@@ -20,7 +20,7 @@ Control Supervisor managed processes
 
 ```supervisorctl restart [process_name]```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```supervisorctl reread && supervisorctl update```
 
@@ -79,7 +79,7 @@ Control Supervisor managed processes
 > Supervisor server URL (e.g. unix:///path or http://host:port).
 
 **-u** _USER_ / **-p** _PASSWORD_
-> Username and password for server authentication.
+> اسم المستخدم وكلمة المرور لمصادقة الخادم.
 
 # DESCRIPTION
 

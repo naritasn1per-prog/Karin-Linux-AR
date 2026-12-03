@@ -55,13 +55,13 @@ windows password cracker that uses rainbow tables to recover passwords from LM
 > Log all output to file
 
 **-n** _NUM_
-> Number of threads to use
+> عدد الخيوط المراد استخدامها
 
 **-a**
 > Disable audit mode (default)
 
 **-A**
-> Enable audit mode
+> تمكين وضع التدقيق
 
 **-b**
 > Disable bruteforce
@@ -73,7 +73,7 @@ windows password cracker that uses rainbow tables to recover passwords from LM
 > Specify configuration file
 
 **-e**
-> Do not display empty passwords
+> لا تعرض كلمات مرور فارغة
 
 **-i**
 > Hide usernames in output
@@ -85,7 +85,7 @@ windows password cracker that uses rainbow tables to recover passwords from LM
 > Preload level (0=none, 1=index, 2=index+end, 3=all)
 
 **-q**
-> Quiet mode
+> الوضع الصامت
 
 **-r**
 > Start cracking immediately (GUI only)
@@ -100,10 +100,10 @@ windows password cracker that uses rainbow tables to recover passwords from LM
 > Display statistics
 
 **-D**
-> Display debugging information
+> عرض معلومات تصحيح الأخطاء
 
 **-h**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 

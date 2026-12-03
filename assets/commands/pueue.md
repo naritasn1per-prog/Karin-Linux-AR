@@ -4,7 +4,7 @@ Command-line task queue manager
 
 # TLDR
 
-**Add a command to the queue**
+**إضافة أمر إلى قائمة الانتظار**
 
 ```pueue add -- [command]```
 
@@ -72,16 +72,16 @@ Command-line task queue manager
 > Show captured output of finished tasks.
 
 **kill** [_ID_]
-> Kill a running task or all tasks in a group.
+> قتل مهمة قيد التشغيل أو كل المهام في مجموعة.
 
 **restart** _ID_
-> Restart a finished or failed task.
+> إعادة تشغيل مهمة منتهية أو فاشلة.
 
 **clean**
 > Remove all finished tasks from the list.
 
 **reset**
-> Kill all tasks and remove everything.
+> اقتل كل المهام وأزل كل شيء.
 
 **group** [_add_|_remove_] _name_
 > Manage task groups. Groups allow independent parallel queues.

@@ -56,13 +56,13 @@ _FILE_
 > Loop images then exit.
 
 **-immutable**
-> Prevent image modifications.
+> منع تعديلات الصورة.
 
 **-verbose**
-> Print detailed information about the image.
+> طباعة معلومات مفصلة عن الصورة.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

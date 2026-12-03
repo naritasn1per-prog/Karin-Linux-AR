@@ -60,7 +60,7 @@ Print full **Apache configuration**
 > Graceful stop without aborting current connections
 
 **configtest**
-> Validate syntax in configuration files
+> التحقق من صحة بناء الجملة في ملفات التكوين
 
 **status**
 > Display brief operational status (requires lynx and mod_status)
@@ -84,7 +84,7 @@ Print full **Apache configuration**
 > List statically compiled modules
 
 **-h**
-> Display help
+> يعرض المساعدة
 
 # CONFIGURATION
 

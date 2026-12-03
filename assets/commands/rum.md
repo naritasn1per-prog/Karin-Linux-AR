@@ -43,10 +43,10 @@ Simple tool for managing running background jobs
 > Remove a tracked run by its ID.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

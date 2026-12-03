@@ -20,15 +20,15 @@ cross-platform text expansion tool
 
 ```espanso edit```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```espanso package search [keyword]```
 
-**Install package**
+**تثبيت حزمة**
 
 ```espanso package install [package_name]```
 
-**Show status**
+**عرض الحالة**
 
 ```espanso status```
 
@@ -54,13 +54,13 @@ _COMMAND_
 > Open config in editor.
 
 **package search** _KEYWORD_
-> Search packages.
+> يبحث عن الحزم.
 
 **package install** _NAME_
-> Install package.
+> يثبّت الحزمة.
 
 **status**
-> Show service status.
+> إظهار حالة الخدمة.
 
 **service register**
 > Register espanso to start automatically on login.
@@ -69,13 +69,13 @@ _COMMAND_
 > Add the espanso binary to the system PATH.
 
 **match list**
-> List all currently active matches.
+> قائمة بجميع المباريات النشطة حاليا.
 
 **path**
 > Print the resolved config, packages and runtime directories.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

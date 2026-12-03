@@ -16,7 +16,7 @@ curl with browser TLS fingerprint impersonation
 
 ```curl_safari17_0 [https://example.com]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```curl_chrome124 -o [output.html] [https://example.com]```
 

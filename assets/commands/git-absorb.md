@@ -24,7 +24,7 @@ Automatically create fixup commits for staged changes
 
 ```git absorb --force```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```git absorb --verbose```
 
@@ -59,10 +59,10 @@ Automatically create fixup commits for staged changes
 > Create squash commits instead of fixup commits.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

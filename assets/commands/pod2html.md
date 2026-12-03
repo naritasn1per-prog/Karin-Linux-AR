@@ -16,7 +16,7 @@ Convert Perl POD documentation to HTML
 
 ```pod2html --css=[style.css] --infile=[file.pod] --outfile=[file.html]```
 
-**Convert without generating a table of contents**
+**تحويل دون توليد جدول المحتويات**
 
 ```pod2html --noindex --infile=[file.pod] --outfile=[file.html]```
 
@@ -65,19 +65,19 @@ Convert Perl POD documentation to HTML
 > Colon-separated list of directories containing pod files used for resolving L<> links.
 
 **--podroot=**_name_
-> Base directory for library pod files.
+> دليل قاعدة لملفات جراب المكتبة.
 
 **--cachedir=**_name_
 > Directory in which pod2html stores its cache. Default: current directory.
 
 **--flush**
-> Clear the cache before processing.
+> مسح ذاكرة التخزين المؤقت قبل المعالجة.
 
 **--recurse** / **--norecurse**
 > Recurse into subdirectories specified by **--podpath**.
 
 **--quiet** / **--verbose**
-> Suppress warnings or show progress messages.
+> قمع التحذيرات أو إظهار رسائل التقدم.
 
 **--poderrors** / **--nopoderrors**
 > Include or omit a POD errors section in the output.

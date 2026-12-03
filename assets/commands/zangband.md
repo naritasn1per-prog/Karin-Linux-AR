@@ -4,7 +4,7 @@ Roguelike dungeon exploration game
 
 # TLDR
 
-**Start a new game**
+**ابدأ لعبة جديدة**
 
 ```zangband```
 
@@ -35,7 +35,7 @@ Roguelike dungeon exploration game
 > Enable verbose mode
 
 **--**
-> Ignore remaining options
+> تجاهل الخيارات المتبقية
 
 # PREVIEW
 

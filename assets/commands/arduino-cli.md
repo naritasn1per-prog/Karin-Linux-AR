@@ -28,11 +28,11 @@ Official command-line tool for Arduino development
 
 ```arduino-cli core install [arduino:avr]```
 
-**Search for a library**
+**البحث عن مكتبة**
 
 ```arduino-cli lib search [servo]```
 
-**Install a library**
+**تثبيت مكتبة**
 
 ```arduino-cli lib install "[Servo]"```
 
@@ -75,7 +75,7 @@ Official command-line tool for Arduino development
 > Install a library from the library manager
 
 **lib search** _query_
-> Search for libraries
+> البحث عن المكتبات
 
 **lib list**
 > List installed libraries
@@ -84,10 +84,10 @@ Official command-line tool for Arduino development
 > Open serial monitor to communicate with the board
 
 **config init**
-> Create a default configuration file
+> أنشئ ملف تكوين افتراضي
 
 **core upgrade**
-> Upgrade all installed board platforms to the latest version
+> ترقية جميع منصات المجلس المثبتة إلى أحدث إصدار
 
 **-b**, **--fqbn** _string_
 > Fully Qualified Board Name (e.g., arduino:avr:uno)

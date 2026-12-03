@@ -61,10 +61,10 @@ Generate a default **configuration file**
 > Write a default **arch-update.conf**. Add **--force** to overwrite an existing file.
 
 **--show-config**
-> Print the current configuration file.
+> اطبع ملفّ التشكيل الحالي.
 
 **--edit-config**
-> Open the configuration file in the configured editor.
+> افتح ملف التكوين في المحرر الذي تم تكوينه.
 
 **--tray**
 > Start the systray applet. Combine with **--enable** to install an XDG Autostart desktop file so it starts at login.
@@ -73,7 +73,7 @@ Generate a default **configuration file**
 > Print debug traces.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
 > Print the help message.
@@ -94,7 +94,7 @@ Optional file, read from **$XDG_CONFIG_HOME/arch-update/arch-update.conf** or **
 > Do not colorize output.
 
 **NoVersion**
-> Hide version changes when listing pending updates.
+> إخفاء تغييرات الإصدار عند سرد التحديثات المعلقة.
 
 **NoAUR**
 > Ignore AUR packages.
@@ -103,7 +103,7 @@ Optional file, read from **$XDG_CONFIG_HOME/arch-update/arch-update.conf** or **
 > Ignore Flatpak packages.
 
 **NoNotification**
-> Do not send desktop notifications.
+> لا ترسل إشعارات سطح المكتب.
 
 **NewsNum=**_n_
 > How many Arch news items to show (default 5).

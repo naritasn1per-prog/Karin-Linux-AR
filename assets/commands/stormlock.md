@@ -72,7 +72,7 @@ simple centralized lock with lease expiration
 > Override the time to live, written as `N unit` with unit `days`, `hours`, `minutes`, or `seconds` (prefixes like `30m` or `2h` also work). Defaults come from the config file.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # CONFIGURATION
 

@@ -12,7 +12,7 @@ Generate SAML Service Provider metadata
 
 ```elasticsearch-saml-metadata --realm [realm_name]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```elasticsearch-saml-metadata --out [metadata.xml]```
 

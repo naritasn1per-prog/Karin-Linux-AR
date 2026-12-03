@@ -28,7 +28,7 @@ Terraform static security scanner
 
 ```tfsec --minimum-severity HIGH```
 
-**Save results to a file**
+**حفظ النتائج إلى ملف**
 
 ```tfsec --format json --out [results.json]```
 
@@ -76,10 +76,10 @@ Terraform static security scanner
 > Include checks that passed in the output.
 
 **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -69,7 +69,7 @@ The tool reports statistics including requests per second, time per request, tra
 > File containing data to PUT (also set -T)
 
 **-X** _proxy[:port]_
-> Use a proxy server for the requests
+> استخدم خادم وكيل للطلبات
 
 **-e** _csv-file_
 > Write a CSV file with response time percentiles (1%-100%)

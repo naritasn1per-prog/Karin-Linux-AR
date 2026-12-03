@@ -4,11 +4,11 @@ JVM build automation tool
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```gradle build```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```gradle test```
 
@@ -85,7 +85,7 @@ _TASKS_
 > Continuous build; re-execute on file changes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

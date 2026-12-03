@@ -12,7 +12,7 @@ prepares PHP extensions for compilation
 
 ```phpize --clean```
 
-**Show version**
+**عرض الإصدار**
 
 ```phpize --version```
 
@@ -33,7 +33,7 @@ prepares PHP extensions for compilation
 > Show phpize version.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

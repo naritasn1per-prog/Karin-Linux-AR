@@ -4,7 +4,7 @@ Locate executable in PATH
 
 # TLDR
 
-**Find the path of a command**
+**ابحث عن مسار الأمر**
 
 ```which [command]```
 

@@ -8,11 +8,11 @@ Automated PHP code refactoring and upgrades
 
 ```vendor/bin/rector process [src/]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```vendor/bin/rector process [src/] --dry-run```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```vendor/bin/rector process [src/] --config [rector.php]```
 
@@ -32,7 +32,7 @@ Automated PHP code refactoring and upgrades
 
 ```vendor/bin/rector validate-config```
 
-**Clear cache before processing**
+**مسح ذاكرة التخزين المؤقت قبل المعالجة**
 
 ```vendor/bin/rector process --clear-cache```
 
@@ -63,7 +63,7 @@ Automated PHP code refactoring and upgrades
 > Only show the diff of changes, without saving them.
 
 **--config**, **-c** _FILE_
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **--autoload-file**, **-a** _FILE_
 > Extra autoload file to include.
@@ -84,7 +84,7 @@ Automated PHP code refactoring and upgrades
 > Hide diffs of changed files.
 
 **--no-progress-bar**
-> Hide the progress bar.
+> اخف شريط التقدم.
 
 **--max-changes** _N_
 > Stop after this many changes. Forces a non-parallel run.

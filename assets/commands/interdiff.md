@@ -4,7 +4,7 @@ compares two unified diff files and generates a diff representing the changes
 
 # TLDR
 
-**Show differences between two patches**
+**اعرض الاختلافات بين رقعتين**
 
 ```interdiff [old.patch] [new.patch]```
 
@@ -61,10 +61,10 @@ compares two unified diff files and generates a diff representing the changes
 > Do not revert portions of the first patch that are omitted from the second.
 
 **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 # DESCRIPTION
 

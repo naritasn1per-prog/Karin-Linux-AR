@@ -69,7 +69,7 @@ LALR parser generator for C
 > Generate verbose description file **y.output**.
 
 **-V**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

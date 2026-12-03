@@ -8,7 +8,7 @@ netkit FTP client
 
 ```netkit-ftp [ftp.example.com]```
 
-**Connect to a server on a specific port**
+**اتصل بخادم على منفذ معين**
 
 ```netkit-ftp [ftp.example.com] [2121]```
 

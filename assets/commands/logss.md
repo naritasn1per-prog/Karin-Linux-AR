@@ -16,11 +16,11 @@ CLI tool for log stream splitting and visualization
 
 ```logss -C "[command]" -c "[pattern]"```
 
-**Use a configuration file**
+**استخدم ملف التكوين**
 
 ```logss -f [config.yaml]```
 
-**Start in vertical view mode**
+**ابدأ في وضع العرض الرأسي**
 
 ```tail -f [logfile] | logss -c "[pattern]" -V```
 
@@ -58,7 +58,7 @@ CLI tool for log stream splitting and visualization
 > Exit on empty input.
 
 **-h**
-> Print help.
+> يطبع المساعدة.
 
 # DESCRIPTION
 

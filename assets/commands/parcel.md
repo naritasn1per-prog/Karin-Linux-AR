@@ -4,15 +4,15 @@ zero-configuration web application bundler
 
 # TLDR
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```parcel [index.html]```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```parcel build [index.html]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```parcel build [index.html] --dist-dir [dist]```
 
@@ -79,7 +79,7 @@ zero-configuration web application bundler
 > Path to the private key to use with HTTPS.
 
 **--no-hmr**
-> Disable hot module replacement.
+> تعطيل استبدال وحدة الساخنة.
 
 **--hmr-port** _port_
 > Hot module replacement port.
@@ -97,7 +97,7 @@ zero-configuration web application bundler
 > Path prefix for absolute URLs.
 
 **--no-cache**
-> Disable reading from the filesystem cache.
+> عطّل القراءة من ذاكرة التخزين المؤقت لنظام الملفات.
 
 **--cache-dir** _dir_
 > Set cache directory (default: .parcel-cache).
@@ -136,7 +136,7 @@ zero-configuration web application bundler
 > Enable build tracing.
 
 **-V**, **--version**
-> Output the version number.
+> إخراج رقم الإصدار.
 
 **--log-level** _level_
 > Set the log level (none, error, warn, info, verbose).

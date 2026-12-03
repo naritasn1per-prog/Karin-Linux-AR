@@ -4,7 +4,7 @@ opens the package's bug tracker URL in a web browser
 
 # TLDR
 
-**Open package bugs page**
+**افتح صفحة علل الحزمة**
 
 ```npm bugs [package-name]```
 
@@ -27,10 +27,10 @@ opens the package's bug tracker URL in a web browser
 > npm registry URL (default: https://registry.npmjs.org/).
 
 **-w**, **--workspace** _NAME_
-> Run in the context of a specific workspace.
+> تشغيل في سياق مساحة عمل محددة.
 
 **--workspaces**
-> Run across all configured workspaces.
+> تشغيل عبر جميع مساحات العمل التي تم تكوينها.
 
 **--include-workspace-root**
 > Include the root project when using workspaces.

@@ -12,7 +12,7 @@ upgrade everything on a system with a single command
 
 ```topgrade --only [system] --only [brew]```
 
-**Skip specific steps**
+**تخطي خطوات محددة**
 
 ```topgrade --disable [flatpak] --disable [snap]```
 
@@ -32,7 +32,7 @@ upgrade everything on a system with a single command
 
 ```topgrade --check```
 
-**Edit the configuration file**
+**تحرير ملف التكوين**
 
 ```topgrade --edit-config```
 
@@ -67,7 +67,7 @@ upgrade everything on a system with a single command
 > Open the topgrade configuration file in `$EDITOR`.
 
 **--config** _FILE_
-> Use an alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **--no-retry**
 > Do not prompt to retry failed steps.
@@ -85,10 +85,10 @@ upgrade everything on a system with a single command
 > Limit remote execution to hosts matching the regex (when using the remote-hosts feature).
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

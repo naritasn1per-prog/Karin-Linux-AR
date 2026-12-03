@@ -68,7 +68,7 @@ JPEG image compressor
 > Force baseline JPEG output (8-bit, non-progressive).
 
 **-verbose** or **-debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

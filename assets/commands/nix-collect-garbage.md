@@ -16,7 +16,7 @@ removes unreferenced store paths from the Nix store
 
 ```nix-collect-garbage --delete-older-than [30d]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```nix-collect-garbage --dry-run```
 

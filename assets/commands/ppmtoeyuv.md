@@ -8,7 +8,7 @@ Convert PPM to Berkeley Encoder YUV format
 
 ```ppmtoeyuv [input.ppm] > [output.eyuv]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [input.ppm] | ppmtoeyuv > [output.eyuv]```
 

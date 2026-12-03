@@ -4,7 +4,7 @@ displays information about image files
 
 # TLDR
 
-**Show image information**
+**اعرض صورة معلومات**
 
 ```magick identify [image.png]```
 
@@ -12,7 +12,7 @@ displays information about image files
 
 ```magick identify -verbose [image.png]```
 
-**Show specific property**
+**اعرض خاصيّة معيّنة**
 
 ```magick identify -format "%wx%h" [image.png]```
 
@@ -33,7 +33,7 @@ displays information about image files
 > Output format string.
 
 **-quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **-ping**
 > Only read basic attributes.

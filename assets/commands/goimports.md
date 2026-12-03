@@ -20,11 +20,11 @@ Go import line management and formatting
 
 ```goimports -l [file.go]```
 
-**Separate local packages**
+**باقات محلية منفصلة**
 
 ```goimports -local [github.com/myorg] [file.go]```
 
-**Format all files in directory**
+**تنسيق جميع الملفات في الدليل**
 
 ```goimports -w .```
 
@@ -41,7 +41,7 @@ Go import line management and formatting
 > List files whose imports differ.
 
 **-w**
-> Write result to source file.
+> اكتب النتيجة إلى ملف المصدر.
 
 **-local** _prefix_
 > Comma-separated prefixes for local packages.
@@ -53,7 +53,7 @@ Go import line management and formatting
 > Do not fix imports; only format the code. In this mode goimports is effectively gofmt with grouped imports.
 
 **-v**
-> Verbose logging.
+> التسجيل المفصّل.
 
 **-srcdir** _dir_
 > Choose imports as if source code is from the specified directory.

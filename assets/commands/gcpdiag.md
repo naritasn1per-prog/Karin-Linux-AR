@@ -4,7 +4,7 @@ Google Cloud Platform diagnostics tool
 
 # TLDR
 
-**Run lint checks**
+**تشغيل الشيكات الوبر**
 
 ```gcpdiag lint --project [project_id]```
 
@@ -16,7 +16,7 @@ Google Cloud Platform diagnostics tool
 
 ```gcpdiag lint --project [project_id] --exclude [gke/*]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```gcpdiag lint --project [project_id] --output json```
 
@@ -48,7 +48,7 @@ Google Cloud Platform diagnostics tool
 > Output format (text, json).
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--auth-adc**
 > Use Application Default Credentials.

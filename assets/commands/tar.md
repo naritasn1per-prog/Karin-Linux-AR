@@ -20,7 +20,7 @@ Archive and compress files
 
 ```tar -cJvf [archive.tar.xz] [directory/]```
 
-**Extract an archive**
+**استخراج أرشيف**
 
 ```tar -xvf [archive.tar]```
 
@@ -28,7 +28,7 @@ Archive and compress files
 
 ```tar -xzvf [archive.tar.gz]```
 
-**Extract to a specific directory**
+**مقتطف إلى دليل معين**
 
 ```tar -xvf [archive.tar] -C [directory/]```
 
@@ -36,7 +36,7 @@ Archive and compress files
 
 ```tar -tvf [archive.tar]```
 
-**Extract specific files**
+**استخراج ملفات محددة**
 
 ```tar -xvf [archive.tar] [file1] [file2]```
 
@@ -47,16 +47,16 @@ Archive and compress files
 # PARAMETERS
 
 **-c**, **--create**
-> Create a new archive
+> أنشئ أرشيفاً جديداً
 
 **-x**, **--extract**
-> Extract files from archive
+> استخراج الملفات من الأرشيف
 
 **-t**, **--list**
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-f** _file_, **--file**=_file_
 > Use specified archive file
@@ -80,13 +80,13 @@ Archive and compress files
 > Preserve file permissions
 
 **--exclude**=_pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **-r**, **--append**
 > Append files to archive
 
 **-u**, **--update**
-> Update archive with newer files
+> تحديث الأرشيف مع ملفات أحدث
 
 **-k**, **--keep-old-files**
 > Don't replace existing files when extracting
@@ -107,7 +107,7 @@ Archive and compress files
 > Follow symbolic links; archive the files they point to
 
 **-O**, **--to-stdout**
-> Extract files to standard output
+> استخراج الملفات إلى الإخراج القياسي
 
 # DESCRIPTION
 

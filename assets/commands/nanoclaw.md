@@ -4,7 +4,7 @@ Self-hosted AI assistant that runs each agent in its own container
 
 # TLDR
 
-**Install and run the setup wizard**
+**تثبيت وتشغيل معالج الإعداد**
 
 ```git clone https://github.com/nanocoai/nanoclaw.git && cd nanoclaw && bash nanoclaw.sh```
 
@@ -12,7 +12,7 @@ Self-hosted AI assistant that runs each agent in its own container
 
 ```/add-telegram```
 
-**Show the host status**
+**اعرض حالة المضيف**
 
 ```ncl status```
 
@@ -28,7 +28,7 @@ Self-hosted AI assistant that runs each agent in its own container
 
 ```ncl tasks create --group [agent_group_id] --prompt "[Send me a news briefing]" --process-after "[2026-01-15T09:00:00]" --recurrence "[0 9 * * 1-5]"```
 
-**Cancel a scheduled task**
+**إلغاء مهمة مجدولة**
 
 ```ncl tasks cancel --id [series_id]```
 
@@ -65,7 +65,7 @@ Self-hosted AI assistant that runs each agent in its own container
 > Coding agent skill that installs a channel adapter (Slack, WhatsApp, Telegram, Discord, Signal, Matrix, and more).
 
 **/customize**, **/debug**
-> Coding agent skills for guided changes and troubleshooting.
+> مهارات وكيل الترميز للتغييرات الموجهة واستكشاف الأخطاء وإصلاحها.
 
 # DESCRIPTION
 

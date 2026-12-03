@@ -8,7 +8,7 @@ start one or more stopped containers
 
 ```docker container start [container]```
 
-**Start multiple containers**
+**بدء حاويات متعددة**
 
 ```docker container start [container1] [container2]```
 

@@ -4,7 +4,7 @@ GTK+ webcam viewer and capture application
 
 # TLDR
 
-**Start webcam viewer**
+**ابدأ كاميرا ويب المشاهد**
 
 ```guvcview```
 
@@ -44,7 +44,7 @@ GTK+ webcam viewer and capture application
 > Request a video format/FourCC (e.g. MJPG, YUYV).
 
 **-F**, **--fps** _NUM[/DENOM]_
-> Request a frame rate.
+> طلب معدل إطار.
 
 **-g**, **--gui** _API_
 > Select the GUI toolkit: none, gtk3, or qt6.
@@ -89,10 +89,10 @@ GTK+ webcam viewer and capture application
 > Set verbosity level (default: 0).
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ Embeddable Common Lisp interpreter
 
 ```ecl -load [file.lisp]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```ecl -eval "(print \"Hello\")"```
 
@@ -20,11 +20,11 @@ Embeddable Common Lisp interpreter
 
 ```ecl -compile [file.lisp]```
 
-**Run script and exit**
+**تشغيل السيناريو والخروج**
 
 ```ecl -shell [script.lisp]```
 
-**Start without initialization**
+**ابدأ بدون تهيئة**
 
 ```ecl -norc```
 
@@ -38,7 +38,7 @@ Embeddable Common Lisp interpreter
 > Load Lisp file.
 
 **-eval** _expr_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-compile** _file_
 > Translate file to C and compile to a shared library (.fas).
@@ -65,7 +65,7 @@ Embeddable Common Lisp interpreter
 > Don't load init file (~/.eclrc).
 
 **-dir** _directory_
-> Use directory as system directory.
+> استخدم الدليل كدليل نظام.
 
 **-q**
 > Reduce compiler output verbosity.

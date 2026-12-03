@@ -27,13 +27,13 @@ Encode PPM image sequences to MPEG video
 # PARAMETERS
 
 _parameter_file_
-> File with encoding parameters.
+> ملف مع معلمات الترميز.
 
 **-stat** _file_
 > Append encoding statistics to a file.
 
 **-realquiet**
-> Suppress all output except errors.
+> قمع جميع الإخراج باستثناء الأخطاء.
 
 **-quiet** _n_
 > Limit time-remaining reports to every n seconds.

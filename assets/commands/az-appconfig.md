@@ -73,7 +73,7 @@ Manage Azure App Configuration stores
 > Manage replicas (Premium tier).
 
 **snapshot**
-> Manage configuration snapshots.
+> إدارة اللقطات التكوين.
 
 # DESCRIPTION
 

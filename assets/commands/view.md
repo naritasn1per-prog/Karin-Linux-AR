@@ -44,10 +44,10 @@ All vim options are available. Common ones include:
 > Open files in horizontal splits.
 
 **-O**
-> Open files in vertical splits.
+> افتح الملفات في انقسامات عمودية.
 
 **-p**
-> Open files in tabs.
+> افتح الملفات في الألسنة.
 
 # DESCRIPTION
 

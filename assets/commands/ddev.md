@@ -8,15 +8,15 @@ Docker-based local development environment manager
 
 ```ddev start```
 
-**Stop the project**
+**أوقف المشروع**
 
 ```ddev stop```
 
-**Configure a new project**
+**اضبط مشروع جديد**
 
 ```ddev config```
 
-**Open project in browser**
+**افتح المشروع في المتصفح**
 
 ```ddev launch```
 
@@ -36,7 +36,7 @@ Docker-based local development environment manager
 
 ```ddev exec [command]```
 
-**Show project status**
+**اعرض حالة المشروع**
 
 ```ddev describe```
 
@@ -51,16 +51,16 @@ Docker-based local development environment manager
 # SUBCOMMANDS
 
 **start**
-> Start the project containers.
+> ابدأ حاويات المشروع.
 
 **stop**
-> Stop the project containers.
+> وقف حاويات المشروع.
 
 **config**
 > Create or modify project configuration.
 
 **launch**
-> Open project in browser.
+> افتح المشروع في المتصفح.
 
 **ssh**
 > SSH into the web container.
@@ -78,7 +78,7 @@ Docker-based local development environment manager
 > Import a database dump.
 
 **export-db**
-> Export the database.
+> تصدير قاعدة البيانات.
 
 **describe**
 > Show project details.
@@ -87,13 +87,13 @@ Docker-based local development environment manager
 > List all DDEV projects.
 
 **restart**
-> Restart the project containers.
+> إعادة تشغيل حاويات المشروع.
 
 **delete**
 > Remove project information (does not delete code).
 
 **snapshot**
-> Create a database snapshot.
+> إنشاء لقطة قاعدة بيانات.
 
 # CONFIGURATION
 

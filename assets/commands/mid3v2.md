@@ -70,7 +70,7 @@ edits ID3v2 tags in MP3 files
 > List all tags.
 
 **-D**, **--delete-all**
-> Remove all tags.
+> أزل كل الوسوم.
 
 **-d**, **--delete-frames** _FRAMES_
 > Delete specific frames.
@@ -79,7 +79,7 @@ edits ID3v2 tags in MP3 files
 > Convert ID3v1 to ID3v2.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

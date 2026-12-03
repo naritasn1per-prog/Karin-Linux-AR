@@ -24,7 +24,7 @@ Animated pipes terminal screensaver
 
 ```pipes.sh -t [0]```
 
-**No bold colors**
+**لا ألوان جريئة**
 
 ```pipes.sh -B```
 
@@ -69,10 +69,10 @@ Animated pipes terminal screensaver
 > No change of colors and types when hitting screen edges.
 
 **-v**
-> Print version number.
+> طباعة رقم الإصدار.
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

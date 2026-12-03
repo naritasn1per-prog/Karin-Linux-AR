@@ -53,13 +53,13 @@ The service issues unique identity IDs and vends temporary AWS credentials throu
 > Create a new identity pool with specified settings.
 
 **describe-identity-pool**
-> Get details about an identity pool.
+> الحصول على تفاصيل حول تجمع الهوية.
 
 **update-identity-pool**
 > Modify identity pool configuration.
 
 **delete-identity-pool**
-> Remove an identity pool.
+> إزالة تجمع الهوية.
 
 **delete-identities**
 > Delete previously merged or associated identities.
@@ -95,25 +95,25 @@ The service issues unique identity IDs and vends temporary AWS credentials throu
 > Assign tags to an identity pool.
 
 **untag-resource**
-> Remove tags from an identity pool.
+> إزالة العلامات من تجمع الهوية.
 
 **--identity-pool-id** _id_
 > The identity pool ID (format: region:uuid).
 
 **--identity-pool-name** _name_
-> Name for the identity pool.
+> اسم لتجمع الهوية.
 
 **--allow-unauthenticated-identities**
-> Enable guest access without authentication.
+> تمكين وصول الضيف دون مصادقة.
 
 **--no-allow-unauthenticated-identities**
-> Disable guest access.
+> عطّل دخول الضيوف.
 
 **--logins** _map_
 > Map of provider names to tokens for authentication.
 
 **--max-results** _number_
-> Maximum number of results to return.
+> الحد الأقصى لعدد النتائج للعودة.
 
 # CAVEATS
 

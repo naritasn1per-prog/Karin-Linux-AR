@@ -12,11 +12,11 @@ encrypted bandwidth-efficient backup tool
 
 ```duplicity --full-if-older-than [30D] [/path/to/source] [file:///backup/destination]```
 
-**Restore from backup**
+**استعادة من النسخ الاحتياطي**
 
 ```duplicity restore [sftp://user@host/backup] [/path/to/restore]```
 
-**Restore specific file**
+**استعادة ملف معين**
 
 ```duplicity restore --file-to-restore [relative/path/file] [backup_url] [/path/to/restore]```
 
@@ -28,7 +28,7 @@ encrypted bandwidth-efficient backup tool
 
 ```duplicity verify [backup_url] [/path/to/source]```
 
-**Remove old backups**
+**إزالة النسخ الاحتياطية القديمة**
 
 ```duplicity remove-older-than [60D] [backup_url]```
 
@@ -57,13 +57,13 @@ A full backup is periodically created, with subsequent incremental backups stori
 > Force incremental backup.
 
 **restore**
-> Restore from backup.
+> استعادة من النسخ الاحتياطي.
 
 **verify**
 > Verify backup integrity.
 
 **list-current-files**
-> List files in current backup.
+> قائمة الملفات في النسخ الاحتياطي الحالي.
 
 **remove-older-than** _time_
 > Delete old backup sets.
@@ -72,7 +72,7 @@ A full backup is periodically created, with subsequent incremental backups stori
 > Keep only n full backups.
 
 **--full-if-older-than** _time_
-> Full backup if last one is older than time.
+> النسخ الاحتياطي الكامل إذا كان آخر واحد أقدم من الوقت.
 
 **--encrypt-key** _key_id_
 > GPG key for encryption.
@@ -87,16 +87,16 @@ A full backup is periodically created, with subsequent incremental backups stori
 > Include files matching pattern.
 
 **--exclude** _pattern_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **--file-to-restore** _path_
-> Restore specific file.
+> استعادة ملف معين.
 
 **-t** _time_, **--restore-time** _time_
-> Restore from specific time.
+> استعادة من وقت محدد.
 
 **--tempdir** _path_
-> Use specific directory for temporary files.
+> استخدم دليلًا محددًا للملفات المؤقتة.
 
 **--progress**
 > Display upload progress and estimated upload time.

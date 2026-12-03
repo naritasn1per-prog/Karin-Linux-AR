@@ -46,7 +46,7 @@ Manage AgentBox cloud sandboxes and templates from the terminal
 > Authenticate the CLI against AgentBox cloud and persist credentials locally.
 
 **auth logout**
-> Remove stored credentials from the local machine.
+> إزالة بيانات الاعتماد المخزنة من الجهاز المحلي.
 
 **sandbox list**
 > List sandboxes visible to the authenticated account.

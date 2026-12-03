@@ -12,7 +12,7 @@ Deprecated Python 3.4 package installer
 
 ```pysetup3.4 list```
 
-**Run setup command**
+**تشغيل أمر الإعداد**
 
 ```pysetup3.4 run [command]```
 
@@ -23,16 +23,16 @@ Deprecated Python 3.4 package installer
 # PARAMETERS
 
 **run**
-> Run one or several commands.
+> تشغيل واحد أو عدة أوامر.
 
 **metadata**
 > Display the metadata of a project.
 
 **install**
-> Install a project.
+> تثبيت مشروع.
 
 **remove**
-> Remove a project.
+> إزالة مشروع.
 
 **search**
 > Search for a project in the indexes.
@@ -44,7 +44,7 @@ Deprecated Python 3.4 package installer
 > Display a graph.
 
 **create**
-> Create a project.
+> إنشاء مشروع.
 
 **generate-setup**
 > Generate a backward-compatible setup.py.

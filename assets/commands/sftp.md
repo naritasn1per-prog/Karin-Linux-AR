@@ -12,11 +12,11 @@ Secure interactive file transfer over SSH
 
 ```sftp -P [port] [user]@[hostname]```
 
-**Upload a file**
+**رفع ملف**
 
 ```sftp> put [local_file] [remote_path]```
 
-**Download a file**
+**تحميل ملف**
 
 ```sftp> get [remote_file] [local_path]```
 
@@ -32,7 +32,7 @@ Secure interactive file transfer over SSH
 
 ```sftp> ls```
 
-**Change remote directory**
+**تغيير الدليل البعيد**
 
 ```sftp> cd [remote_path]```
 
@@ -58,7 +58,7 @@ Secure interactive file transfer over SSH
 > Recursively copy directories (with get/put)
 
 **-v**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-o** _option_
 > Pass option to SSH (e.g., -o "ProxyJump=jump-host")

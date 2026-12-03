@@ -4,7 +4,7 @@ manage sensitive data in Docker Swarm
 
 # TLDR
 
-**Create secret from file**
+**إنشاء سر من الملف**
 
 ```docker secret create [name] [file]```
 
@@ -20,7 +20,7 @@ manage sensitive data in Docker Swarm
 
 ```docker secret inspect [name]```
 
-**Remove a secret**
+**إزالة سر**
 
 ```docker secret rm [name]```
 

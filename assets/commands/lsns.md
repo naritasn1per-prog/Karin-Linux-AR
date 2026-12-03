@@ -42,7 +42,7 @@ List **persistent** namespaces only
 > Filter by namespace type (mnt, net, ipc, user, pid, uts, cgroup, time)
 
 **-p, --task PID**
-> Show namespaces for specific process
+> اعرض مساحات الأسماء لعملية محددة
 
 **-o, --output LIST**
 > Specify columns to display
@@ -51,13 +51,13 @@ List **persistent** namespaces only
 > Use list output format
 
 **-J, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-r, --raw**
-> Use raw output format
+> استخدام تنسيق المخرجات الخام
 
 **-n, --noheadings**
-> Do not print headers
+> لا تطبع ترويسات
 
 **-u, --notruncate**
 > Do not truncate text in columns

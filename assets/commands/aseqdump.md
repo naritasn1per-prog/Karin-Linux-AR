@@ -37,13 +37,13 @@ The output shows event type, channel, note numbers, velocity, control changes, a
 # PARAMETERS
 
 **-h**, **--help**
-> Print a list of options
+> طباعة قائمة من الخيارات
 
 **-V**, **--version**
-> Print the current version
+> طباعة النسخة الحالية
 
 **-l**, **--list**
-> Print a list of possible input ports
+> طباعة قائمة بمنافذ الإدخال الممكنة
 
 **-p**, **--port**=_client:port,..._
 > Set the sequencer port(s) from which events are received. A client can be specified by its number, its name, or a prefix of its name. A port is specified by its number; for port 0, the ":0" part can be omitted

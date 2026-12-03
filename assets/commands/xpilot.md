@@ -8,7 +8,7 @@ Multiplayer space combat game
 
 ```xpilot```
 
-**Connect to a specific server**
+**اتصل بخادم معين**
 
 ```xpilot -join [server_address]```
 
@@ -20,7 +20,7 @@ Multiplayer space combat game
 
 ```xpilot -join [server] -team [team_number]```
 
-**Use a specific ship shape**
+**استخدم شكل سفينة محدد**
 
 ```xpilot -shipShape "[shape_string]"```
 
@@ -54,16 +54,16 @@ Multiplayer space combat game
 > Query and list available servers on the network.
 
 **-port** _n_
-> Use specified port number for server connection.
+> استخدم رقم المنفذ المحدد لاتصال الخادم.
 
 **-shipShape** _shape_
 > Define custom ship appearance using shape string.
 
 **-geometry** _WxH+X+Y_
-> Set window geometry.
+> ضبط هندسة النافذة.
 
 **-fps** _n_
-> Target frames per second.
+> إطارات الهدف في الثانية الواحدة.
 
 **-keyTurnLeft** _key_
 > Bind key for turning left.

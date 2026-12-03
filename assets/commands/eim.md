@@ -24,7 +24,7 @@ ESP-IDF Installation Manager
 
 ```eim select [version]```
 
-**Rename an installed version**
+**إعادة تسمية إصدار مثبت**
 
 ```eim rename [old_name] [new_name]```
 
@@ -87,13 +87,13 @@ _COMMAND_
 > ESP-IDF versions to install (comma-separated).
 
 **-p**, **--path** _path_
-> Base path for all installed files and folders.
+> مسار قاعدة لجميع الملفات والمجلدات المثبتة.
 
 **-t**, **--target** _targets_
 > Target platforms (comma-separated).
 
 **-c**, **--config** _file_
-> Path to a configuration file.
+> المسار إلى ملف التكوين.
 
 **-m**, **--mirror** _url_
 > Mirror for tool downloads instead of github.com.
@@ -105,7 +105,7 @@ _COMMAND_
 > Non-interactive mode (default: true). Set to false to run interactively.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

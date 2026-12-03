@@ -63,7 +63,7 @@ Skip **/sys interface**
 > Machine-readable output: text, short, json, nrpe, prometheus
 
 **--no-color**
-> Disable color output
+> عطّل إخراج اللون
 
 **-v, --verbose**
 > Increase verbosity (repeatable)

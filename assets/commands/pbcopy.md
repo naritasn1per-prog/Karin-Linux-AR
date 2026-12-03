@@ -4,7 +4,7 @@ copies standard input to the macOS clipboard
 
 # TLDR
 
-**Copy text to clipboard**
+**انسخ النص إلى الحافظة**
 
 ```echo "[text]" | pbcopy```
 
@@ -16,11 +16,11 @@ copies standard input to the macOS clipboard
 
 ```ls -la | pbcopy```
 
-**Paste from clipboard**
+**لصق من الحافظة**
 
 ```pbpaste```
 
-**Paste to file**
+**لصق إلى ملف**
 
 ```pbpaste > [file.txt]```
 
@@ -55,7 +55,7 @@ These tools integrate the command line with the graphical clipboard, enabling sc
 > With **pbpaste** only, the data type to look for first: txt, rtf, or ps.
 
 **-help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # USAGE EXAMPLES
 

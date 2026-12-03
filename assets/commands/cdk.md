@@ -62,7 +62,7 @@ The workflow typically involves initializing a project with `cdk init`, writing 
 > Delete stacks from AWS
 
 **diff**
-> Show differences between stacks
+> أظهر الاختلافات بين المكدسات
 
 **bootstrap**
 > Deploy CDK bootstrap stack
@@ -82,7 +82,7 @@ The workflow typically involves initializing a project with `cdk init`, writing 
 > Deploy/destroy all stacks
 
 **--hotswap**
-> Fast deployment when possible
+> سرعة النشر عندما يكون ذلك ممكنا
 
 **--require-approval** _level_
 > Approval level: never, any-change, broadening
@@ -97,7 +97,7 @@ The workflow typically involves initializing a project with `cdk init`, writing 
 > Output directory for synthesized templates
 
 **--verbose**, **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CONFIGURATION
 

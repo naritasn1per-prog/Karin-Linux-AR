@@ -8,7 +8,7 @@ Randomly shift image rows horizontally
 
 ```ppmshift [shift] [input.ppm] > [output.ppm]```
 
-**Random horizontal shift**
+**التحول الأفقي العشوائي**
 
 ```ppmshift 10 [input.ppm] > [output.ppm]```
 
@@ -22,7 +22,7 @@ _SHIFT_
 > Maximum shift amount.
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 **-seed** _N_
 > Random seed.

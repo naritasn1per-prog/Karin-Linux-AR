@@ -27,16 +27,16 @@ concatenates and merges gettext PO files
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **--use-first**
-> Use first translation for duplicates.
+> استخدم الترجمة الأولى للنسخ المكررة.
 
 **--sort-output**
 > Sort messages alphabetically.
 
 **--unique**
-> Remove duplicate messages.
+> إزالة الرسائل المكررة.
 
 **-t** _encoding_
 > Output encoding.

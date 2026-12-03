@@ -92,7 +92,7 @@ Encrypted TCP tunnel with a local SOCKS5 proxy
 > Show help. Also accepted after **client** or **server**.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

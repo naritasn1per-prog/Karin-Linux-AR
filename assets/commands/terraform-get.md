@@ -44,7 +44,7 @@ Load those values from a **tfvars file**
 
 **-no-color**
 
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 # DESCRIPTION
 

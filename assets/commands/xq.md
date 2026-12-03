@@ -54,7 +54,7 @@ XML processor using jq syntax
 > Force element to always be a list.
 
 **-i**, **--in-place**
-> Edit files in place.
+> تحرير الملفات في مكانها.
 
 **-c**, **--compact-output**
 > Compact JSON output.
@@ -63,10 +63,10 @@ XML processor using jq syntax
 > Raw string output.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

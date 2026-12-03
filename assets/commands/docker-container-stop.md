@@ -8,7 +8,7 @@ Stop one or more running Docker containers
 
 ```docker container stop mycontainer```
 
-**Stop multiple containers**
+**إيقاف حاويات متعددة**
 
 ```docker container stop container1 container2```
 

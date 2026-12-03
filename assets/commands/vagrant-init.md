@@ -36,7 +36,7 @@ Create a new Vagrantfile configuration
 > Specify box version.
 
 **-o**, **--output** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 # DESCRIPTION
 

@@ -12,11 +12,11 @@ Print files in reverse line order
 
 ```tac [file1.txt] [file2.txt]```
 
-**Reverse with custom separator**
+**عكس مع فاصل مخصص**
 
 ```tac -s "[separator]" [file.txt]```
 
-**Reverse with regex separator**
+**عكس مع فاصل ريجكس**
 
 ```tac -r -s "[pattern]" [file.txt]```
 
@@ -52,10 +52,10 @@ The tool is handy for viewing log files (newest first), reversing sorted output,
 > Use string as separator instead of newline.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

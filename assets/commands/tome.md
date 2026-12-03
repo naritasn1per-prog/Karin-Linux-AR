@@ -4,7 +4,7 @@ Roguelike dungeon crawler in Middle Earth
 
 # TLDR
 
-**Start the game**
+**ابدأ اللعبة**
 
 ```tome```
 
@@ -20,11 +20,11 @@ Roguelike dungeon crawler in Middle Earth
 
 ```tome -o```
 
-**Use a specific module**
+**استخدم وحدة نمطية محددة**
 
 ```tome -M[module]```
 
-**Display help**
+**عرض المساعدة**
 
 ```tome -h```
 
@@ -50,7 +50,7 @@ Roguelike dungeon crawler in Middle Earth
 > Request wizard mode.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **--**
 > Pass the remaining options to the display front end.

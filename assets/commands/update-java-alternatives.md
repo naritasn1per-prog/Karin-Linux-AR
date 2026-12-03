@@ -46,13 +46,13 @@ Switch between installed Java versions
 > Limit actions to headless runtime alternatives (no GUI support).
 
 **--plugin**
-> Limit actions to browser plugin alternatives.
+> الحد من الإجراءات إلى بدائل البرنامج المساعد المتصفح.
 
 **-v**, **--verbose**
 > Verbose output. With **--list**, shows each alternative provided by the packages.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

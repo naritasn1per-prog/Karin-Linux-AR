@@ -51,7 +51,7 @@ Show the installed **version** of a package
 # COMMANDS
 
 **list** [**--name**] [**--depend-on** _pkg_]
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **install** _file.spk_
 > Install package from SPK file
@@ -60,31 +60,31 @@ Show the installed **version** of a package
 > Download and install a package and its dependencies from the Synology server
 
 **uninstall** _package_
-> Remove installed package
+> إزالة الحزمة المثبتة
 
 **start** _package_
-> Start a package service
+> ابدأ خدمة الباقة
 
 **stop** _package_
 > Stop a package service
 
 **restart** _package_
-> Restart a package service
+> إعادة تشغيل خدمة حزمة
 
 **status** _package_
-> Show package running status
+> اعرض حالة تشغيل الحزمة
 
 **is_onoff** _package_
-> Check if package is enabled
+> تحقق مما إذا كانت الحزمة مُمكّنة
 
 **version** _package_
-> Show installed package version
+> أظهر إصدار الحزمة المثبت
 
 **checkupdate** _package_
-> Check for package updates
+> تحقق من تحديثات الحزمة
 
 **upgradeall**
-> Upgrade all packages to latest versions
+> ترقية جميع الحزم إلى أحدث الإصدارات
 
 **log** _package_
 > View package logs

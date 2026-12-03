@@ -4,7 +4,7 @@ Display environment variable values
 
 # TLDR
 
-**Print all environment variables**
+**طباعة جميع متغيرات البيئة**
 
 ```printenv```
 
@@ -12,7 +12,7 @@ Display environment variable values
 
 ```printenv [HOME]```
 
-**Print multiple variables**
+**طباعة متغيرات متعددة**
 
 ```printenv [PATH] [USER] [SHELL]```
 
@@ -38,10 +38,10 @@ printenv is part of GNU coreutils and provides a straightforward way to inspect 
 > End each line with NUL instead of newline.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

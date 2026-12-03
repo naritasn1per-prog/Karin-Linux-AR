@@ -64,10 +64,10 @@ report and convert end-of-line characters in text files
 > Run the tool's self-tests and exit.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

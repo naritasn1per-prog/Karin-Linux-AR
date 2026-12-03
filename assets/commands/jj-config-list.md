@@ -28,7 +28,7 @@ displays all Jujutsu configuration values
 
 ```jj config list --workspace```
 
-**List values using a custom template**
+**اسرد القيم باستخدام قالب مخصص**
 
 ```jj config list -T [template]```
 
@@ -39,7 +39,7 @@ displays all Jujutsu configuration values
 # PARAMETERS
 
 **--user**
-> Show user configuration only.
+> اعرض مستخدم تشكيل فقط.
 
 **--repo**
 > Show repository configuration only.
@@ -51,7 +51,7 @@ displays all Jujutsu configuration values
 > Include values overridden by higher-priority configs.
 
 **--include-defaults**
-> Include default values in the output.
+> تضمين القيم الافتراضية في الإخراج.
 
 **-T**, **--template** _TEMPLATE_
 > Render output with a custom template.

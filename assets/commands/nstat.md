@@ -43,10 +43,10 @@ Output in **JSON** format
 > Don't update history (show stats without resetting)
 
 **-z, --zeros**
-> Show entries with zero values
+> أظهر الإدخالات ذات القيم الصفرية
 
 **-j, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-p, --pretty**
 > Pretty print JSON output (use with -j)
@@ -58,7 +58,7 @@ Output in **JSON** format
 > Time interval to average rates (default: 60 seconds)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

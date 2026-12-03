@@ -49,7 +49,7 @@ syntax-aware structural diff tool
 > Force a specific language parser (auto-detected by default).
 
 **--list-languages**
-> Show all supported languages.
+> إظهار جميع اللغات المدعومة.
 
 **--skip-unchanged**
 > Don't show unchanged parts of the file.
@@ -76,7 +76,7 @@ syntax-aware structural diff tool
 > Maximum number of parse errors before falling back to text diff.
 
 **--byte-limit** _n_
-> Skip files larger than this size.
+> تخطي الملفات أكبر من هذا الحجم.
 
 **--graph-limit** _n_
 > Maximum graph size for structural diff algorithm.

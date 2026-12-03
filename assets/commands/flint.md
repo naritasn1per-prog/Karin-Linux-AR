@@ -49,7 +49,7 @@ Experimental C/C++ package manager and build tool driven by composition.json
 > Clone _url_ into **deps/** and register it. The remote repository must contain a **composition.json** that lists its sources and include paths.
 
 **add-lib** [_path_...]
-> Register one or more local libraries.
+> تسجيل مكتبة محلية واحدة أو أكثر.
 
 **add-flag** [_flag_...]
 > Append compiler/build flags to the project configuration.

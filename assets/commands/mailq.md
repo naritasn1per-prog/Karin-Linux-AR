@@ -4,7 +4,7 @@ displays the mail queue
 
 # TLDR
 
-**Show mail queue**
+**اعرض قائمة انتظار البريد**
 
 ```mailq```
 
@@ -12,7 +12,7 @@ displays the mail queue
 
 ```mailq -p```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```mailq -v```
 
@@ -26,10 +26,10 @@ displays the mail queue
 > Print queue summary.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

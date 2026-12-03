@@ -24,7 +24,7 @@ List commit objects in reverse chronological order
 
 ```git rev-list [branch1] [branch2] --not [main]```
 
-**First parent only**
+**الوالد الأول فقط**
 
 ```git rev-list --first-parent HEAD```
 
@@ -47,7 +47,7 @@ List commit objects in reverse chronological order
 > Commits before date.
 
 **--author** _pattern_
-> Filter by author.
+> تصفية حسب المؤلف.
 
 **--first-parent**
 > Follow first parent only.

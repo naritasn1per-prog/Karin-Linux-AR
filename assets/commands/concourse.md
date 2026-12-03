@@ -12,7 +12,7 @@ container-based continuous integration server
 
 ```concourse web --postgres-host [localhost] --postgres-user [concourse] --postgres-password [password]```
 
-**Start a worker node**
+**ابدأ عقدة عامل**
 
 ```concourse worker --work-dir [/var/lib/concourse/worker] --tsa-host [127.0.0.1:2222]```
 
@@ -24,7 +24,7 @@ container-based continuous integration server
 
 ```concourse generate-key -t ssh -f [/path/to/tsa_host_key]```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```concourse migrate --postgres-host [localhost] --postgres-user [concourse]```
 
@@ -66,7 +66,7 @@ container-based continuous integration server
 # PARAMETERS
 
 **--add-local-user** _USER_:_PASSWORD_
-> Add a local user for authentication.
+> إضافة مستخدم محلي للمصادقة.
 
 **--main-team-local-user** _USER_
 > Grant main team access to a local user.

@@ -24,7 +24,7 @@ SQL query engine for CSV files
 
 ```csvq "SELECT * FROM [data.csv] ORDER BY [column] DESC"```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```csvq -f json "SELECT * FROM [data.csv]"```
 
@@ -32,7 +32,7 @@ SQL query engine for CSV files
 
 ```cat [data.csv] | csvq "SELECT * FROM STDIN"```
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```csvq```
 

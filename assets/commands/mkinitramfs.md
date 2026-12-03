@@ -20,7 +20,7 @@ creates an initial ramdisk image for Linux
 
 ```sudo mkinitramfs -k -o [/boot/initrd.img]```
 
-**Use a specific configuration directory**
+**استخدم دليل تكوين محدد**
 
 ```sudo mkinitramfs -d [/etc/initramfs-tools] -o [/boot/initrd.img]```
 
@@ -59,10 +59,10 @@ creates an initial ramdisk image for Linux
 > Override the ROOT setting in initramfs.conf.
 
 **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display usage information and exit.
+> يعرض معلومات الاستخدام ثم ينهي التنفيذ.
 
 _VERSION_
 > Kernel version to generate initramfs for. Defaults to the currently running kernel.

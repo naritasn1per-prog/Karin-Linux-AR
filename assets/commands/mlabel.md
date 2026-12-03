@@ -34,7 +34,7 @@ Set a **specific serial number** (8 hex digits)
 > Clear existing label without prompting
 
 **-s**
-> Show existing label without prompting
+> أظهر الملصق الموجود دون حث
 
 **-n**
 > Assign new random serial number to disk

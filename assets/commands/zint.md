@@ -59,7 +59,7 @@ Multi-format barcode generator
 > Disable human-readable text
 
 **-i** _file_
-> Read data from file
+> قراءة البيانات من الملف
 
 **--batch**
 > Process batch data from file

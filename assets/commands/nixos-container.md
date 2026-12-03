@@ -70,7 +70,7 @@ Run **one command** inside it
 > List all containers
 
 **create _name_**
-> Create a new container
+> أنشئ حاوية جديدة
 
 **start _name_**
 > Start a stopped container
@@ -85,7 +85,7 @@ Run **one command** inside it
 > Remove a container and its configuration
 
 **status _name_**
-> Show container status
+> اعرض حالة الحاوية
 
 **run _name_ -- _command_**
 > Execute a command inside the container
@@ -94,7 +94,7 @@ Run **one command** inside it
 > Open an interactive root shell in the container
 
 **update _name_**
-> Rebuild container after configuration changes
+> إعادة بناء الحاوية بعد تغييرات التكوين
 
 **--config-file _path_**
 > Nix configuration file for the container

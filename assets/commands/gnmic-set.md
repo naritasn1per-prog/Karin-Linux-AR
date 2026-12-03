@@ -24,7 +24,7 @@ modify configuration on gNMI devices
 
 ```gnmic set -a [router:57400] --update [/system/name:::string:::router1]```
 
-**Preview a set without sending it**
+**معاينة مجموعة دون إرسالها**
 
 ```gnmic set -a [router:57400] --update-path [/system/name] --update-value "[router1]" --dry-run```
 
@@ -65,13 +65,13 @@ modify configuration on gNMI devices
 > Define a full replace in one flag, using the `:::` delimiter.
 
 **--delete** _PATH_
-> Path to delete.
+> مسار إلى حذف.
 
 **--dry-run**
 > Build and print the SetRequest without sending it to the target.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ reads a file from an NTFS volume and outputs it to stdout
 
 ```ntfscat /dev/[sda1] -i [12345] > [output]```
 
-**Extract named data stream**
+**استخراج اسمه تدفق البيانات**
 
 ```ntfscat /dev/[sda1] [file]:stream > [output]```
 
@@ -39,7 +39,7 @@ reads a file from an NTFS volume and outputs it to stdout
 > Force operation.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 # DESCRIPTION
 

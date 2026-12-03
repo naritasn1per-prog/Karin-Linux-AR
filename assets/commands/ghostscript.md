@@ -34,7 +34,7 @@ Interpreter for PostScript and PDF file manipulation
 > Don't pause between pages.
 
 **-dBATCH**
-> Exit after processing.
+> الخروج بعد المعالجة.
 
 **-sDEVICE** _device_
 > Output device (pdfwrite, png16m, jpeg, etc.).

@@ -76,7 +76,7 @@ Print **environment and project info** for bug reports
 > Print system and project environment information.
 
 **integrations** **enable**|**disable** _NAME_
-> Add or remove integrations such as capacitor or cordova.
+> إضافة أو إزالة التكاملات مثل مكثف أو كوردوفا.
 
 **repair**
 > Remove and recreate dependencies and generated files.

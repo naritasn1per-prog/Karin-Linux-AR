@@ -4,7 +4,7 @@ Compile a Rust package and its dependencies
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```cargo build```
 
@@ -12,7 +12,7 @@ Compile a Rust package and its dependencies
 
 ```cargo build --release```
 
-**Build specific package**
+**بناء حزمة محددة**
 
 ```cargo build -p [package]```
 
@@ -20,11 +20,11 @@ Compile a Rust package and its dependencies
 
 ```cargo build --workspace```
 
-**Build with specific features**
+**بناء مع ميزات محددة**
 
 ```cargo build --features [feature1,feature2]```
 
-**Build all features**
+**بناء جميع الميزات**
 
 ```cargo build --all-features```
 
@@ -52,7 +52,7 @@ Debug builds compile faster but run slower. Release builds are optimized but tak
 > Build with optimizations (release profile)
 
 **--profile** _name_
-> Build with specific profile
+> بناء مع ملف تعريف محدد
 
 **-p**, **--package** _spec_
 > Build only specified packages
@@ -67,10 +67,10 @@ Debug builds compile faster but run slower. Release builds are optimized but tak
 > Build library only
 
 **--bins**
-> Build all binaries
+> بناء جميع الثنائيات
 
 **--examples**
-> Build all examples
+> بناء جميع الأمثلة
 
 **--target** _triple_
 > Build for target platform
@@ -82,13 +82,13 @@ Debug builds compile faster but run slower. Release builds are optimized but tak
 > Parallel build jobs
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 **--offline**
 > Build without network access

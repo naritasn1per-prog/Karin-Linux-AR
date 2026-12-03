@@ -50,7 +50,7 @@ _target_
 > Port (`3000`), host:port (`localhost:3000`), URL (`https+insecure://localhost:8443`), absolute file or directory path, or `text:` followed by a static string.
 
 **--bg**
-> Run in the background until disabled.
+> تشغيل في الخلفية حتى تعطيل.
 
 **--https**=_port_
 > HTTPS listener port (default). Certificates are provisioned automatically.
@@ -80,7 +80,7 @@ _target_
 > App capabilities to forward, comma-separated.
 
 **--yes**
-> Update without interactive prompts.
+> تحديث بدون مطالبات تفاعلية.
 
 **off**
 > Remove this serve mapping. Original flags are required; _target_ is optional.

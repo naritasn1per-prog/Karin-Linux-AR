@@ -12,7 +12,7 @@ software-defined radio signal processing toolkit
 
 ```python3 [flowgraph.py]```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```gnuradio-config-info --version```
 
@@ -44,10 +44,10 @@ _file.grc_
 > Output path for the generated Python file.
 
 **-v**, **--version**
-> Show program version number and exit.
+> إظهار رقم إصدار البرنامج والخروج.
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

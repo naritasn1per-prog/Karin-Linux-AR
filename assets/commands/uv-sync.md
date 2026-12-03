@@ -16,7 +16,7 @@ Synchronize project virtual environment
 
 ```uv sync --extra [name]```
 
-**Sync from frozen lock**
+**مزامنة من القفل المجمد**
 
 ```uv sync --frozen```
 

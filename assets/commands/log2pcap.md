@@ -12,7 +12,7 @@ Extract network traces from Samba log files
 
 ```log2pcap [samba.log] [output.pcap]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```log2pcap < [/var/log/samba/log.smbd] > [output.pcap]```
 
@@ -43,7 +43,7 @@ _pcap_file_
 > Quiet mode. Suppress warnings about missing or incomplete data.
 
 **-?**, **--help**
-> Print a summary of command line options.
+> طباعة ملخص خيارات سطر الأوامر.
 
 # DESCRIPTION
 

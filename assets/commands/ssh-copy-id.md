@@ -30,7 +30,7 @@
 > Use the specified identity file (public key)
 
 **-p** _port_
-> Connect to the specified port on the remote host
+> الاتصال بالمنفذ المحدد على المضيف البعيد
 
 **-f**
 > Force mode; don't check if keys already exist on remote

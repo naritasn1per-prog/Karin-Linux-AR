@@ -26,7 +26,7 @@ Perform a **dry run** to see which profiles would be removed
 > Show which profiles would be removed without actually removing them
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

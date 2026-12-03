@@ -41,7 +41,7 @@ open-source VPN solution using SSL/TLS for key exchange
 > Remote VPN server address.
 
 **--port** _num_
-> Local and remote port number.
+> رقم المنفذ المحلي والبعيد.
 
 **--dev** _type_
 > TUN/TAP device type (tun, tap).
@@ -50,13 +50,13 @@ open-source VPN solution using SSL/TLS for key exchange
 > Protocol: udp, tcp-client, tcp-server.
 
 **--ca** _file_
-> Certificate authority file.
+> ملف سلطة الشهادة.
 
 **--cert** _file_
-> Local certificate file.
+> ملف الشهادة المحلية.
 
 **--key** _file_
-> Local private key file.
+> ملف المفتاح الخاص المحلي.
 
 **--auth-user-pass** [_file_]
 > Username/password authentication.
@@ -77,7 +77,7 @@ open-source VPN solution using SSL/TLS for key exchange
 > Daemonize after initialization.
 
 **--log** _file_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--verb** _level_
 > Verbosity level (0-11).

@@ -28,11 +28,11 @@ Cloud-native HTTP reverse proxy
 
 ```traefik --api.dashboard=true```
 
-**Check health status**
+**تحقق من الحالة الصحية**
 
 ```traefik healthcheck```
 
-**Display help**
+**عرض المساعدة**
 
 ```traefik --help```
 
@@ -52,13 +52,13 @@ Cloud-native HTTP reverse proxy
 > Docker daemon endpoint (e.g., unix:///var/run/docker.sock).
 
 **--providers.file.filename** _file_
-> Enable file provider with configuration file.
+> مكّن مزود الملف بملف التكوين.
 
 **--entrypoints.**_name_**.address** _address_
 > Define entrypoint address (e.g., :80, :443).
 
 **--api.dashboard**
-> Enable the web dashboard.
+> تمكين لوحة معلومات الويب.
 
 **--api.insecure**
 > Allow insecure access to API (for development).
@@ -76,10 +76,10 @@ Cloud-native HTTP reverse proxy
 > Check Traefik health via /ping endpoint.
 
 **version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

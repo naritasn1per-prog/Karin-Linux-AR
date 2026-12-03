@@ -46,13 +46,13 @@ _COMMAND_
 > Execute command in container.
 
 **up**
-> Start project containers.
+> بدء حاويات المشروع.
 
 **stop**
-> Stop project containers.
+> وقف حاويات المشروع.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

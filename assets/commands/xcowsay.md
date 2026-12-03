@@ -44,7 +44,7 @@ Use custom **image**
 > Use thought bubble instead of speech
 
 **--image** _FILE_
-> Use custom image instead of cow
+> استخدم صورة مخصصة بدلاً من البقرة
 
 **--time** _SECONDS_
 > Display duration

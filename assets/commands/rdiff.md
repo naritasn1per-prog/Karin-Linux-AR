@@ -4,15 +4,15 @@ Compute and apply rsync-style file deltas
 
 # TLDR
 
-**Create signature file**
+**أنشئ ملف توقيع**
 
 ```rdiff signature [original] [signature.sig]```
 
-**Create delta from signature**
+**إنشاء دلتا من التوقيع**
 
 ```rdiff delta [signature.sig] [new_file] [delta.delta]```
 
-**Apply delta to recreate**
+**تطبيق دلتا لإعادة إنشاء**
 
 ```rdiff patch [original] [delta.delta] [output]```
 
@@ -49,7 +49,7 @@ Compute and apply rsync-style file deltas
 > Select the rolling checksum variant (rabinkarp is the default).
 
 **-f**, **--force**
-> Overwrite the output file if it already exists.
+> اكتب فوق ملف الإخراج إذا كان موجودًا بالفعل.
 
 **-z**, **--compress** _FORMAT_
 > Compress deltas with `gzip` or `bzip2` when writing.

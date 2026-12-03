@@ -24,7 +24,7 @@ File watching service for large codebases
 
 ```watchman find [/path/to/dir] -p ["*.js"]```
 
-**Trigger command on file changes**
+**أمر الزناد على تغييرات الملف**
 
 ```watchman -- trigger [/path/to/dir] [triggername] ["*.js"] -- [command]```
 
@@ -32,7 +32,7 @@ File watching service for large codebases
 
 ```watchman shutdown-server```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```watchman version```
 
@@ -58,7 +58,7 @@ File watching service for large codebases
 > Find files matching criteria.
 
 **query** _ROOT_ _EXPR_
-> Query files with expression.
+> استعلام عن الملفات مع التعبير.
 
 **since** _ROOT_ _CLOCK_
 > Find files changed since clock.

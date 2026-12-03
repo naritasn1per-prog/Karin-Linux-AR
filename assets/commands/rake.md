@@ -8,7 +8,7 @@ Ruby build automation and task runner
 
 ```rake -T```
 
-**Run the default task**
+**تشغيل المهمة الافتراضية**
 
 ```rake```
 
@@ -16,7 +16,7 @@ Ruby build automation and task runner
 
 ```rake [task_name]```
 
-**Run a task in a namespace**
+**تشغيل مهمة في مساحة اسم**
 
 ```rake [namespace]:[task_name]```
 
@@ -79,10 +79,10 @@ Ruby build automation and task runner
 > Describe tasks (show full descriptions)
 
 **-W**, **--where** [_pattern_]
-> Show where tasks are defined
+> أظهر أين يتم تعريف المهام
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ legacy dependency management for Go
 
 ```dep ensure -add [github.com/pkg/errors]```
 
-**Update all dependencies**
+**تحديث جميع التبعيات**
 
 ```dep ensure -update```
 
@@ -20,7 +20,7 @@ legacy dependency management for Go
 
 ```dep ensure -update [github.com/pkg/errors]```
 
-**Check dependency status**
+**تحقق من حالة التبعية**
 
 ```dep status```
 
@@ -44,22 +44,22 @@ _COMMAND_
 > Ensure dependencies are satisfied.
 
 **-add** _PACKAGE_
-> Add a dependency.
+> إضافة التبعية.
 
 **-update** [_PACKAGE_]
-> Update dependencies.
+> يحدّث التبعيات.
 
 **status**
 > Show status of dependencies.
 
 **prune**
-> Remove unused dependencies.
+> إزالة التبعيات غير المستخدمة.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -59,7 +59,7 @@ The utility chooses appropriate UID/GID values, creates home directories with sk
 > Set primary group by name
 
 **--system**
-> Create system account
+> إنشاء حساب النظام
 
 **--group**
 > Create group (or named group for system user)

@@ -45,7 +45,7 @@ List VirtualBox objects and information
 > Sort entries alphabetically.
 
 **-p**, **--platform-arch**=**x86**|**arm**
-> Filter by platform architecture where applicable.
+> تصفية حسب بنية المنصة حيثما ينطبق ذلك.
 
 **vms**
 > All registered VMs.
@@ -96,7 +96,7 @@ List VirtualBox objects and information
 > Host USB devices and global USB filters.
 
 **systemproperties**
-> Global settings and limits.
+> الإعدادات العالمية وحدود.
 
 **cpu-profiles**
 > Known CPU profiles.

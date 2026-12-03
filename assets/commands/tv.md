@@ -24,7 +24,7 @@ Terminal viewer for tabular data
 
 ```tv --no-header [data.csv]```
 
-**Use a specific color palette**
+**استخدم لوحة ألوان محددة**
 
 ```tv -c [1] [data.csv]```
 
@@ -60,7 +60,7 @@ Terminal viewer for tabular data
 > Lower (minimum) column width. Must be 2 or larger. Default: 2.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ imports data into MongoDB
 
 ```mongoimport --db [dbname] --collection [coll] --type csv --headerline --file [data.csv]```
 
-**Import with authentication**
+**استيراد مع مصادقة**
 
 ```mongoimport -u [user] -p [pass] --db [dbname] --collection [coll] --file [data.json]```
 
@@ -35,25 +35,25 @@ imports data into MongoDB
 # PARAMETERS
 
 **--db** _NAME_
-> Database name.
+> اسم قاعدة البيانات.
 
 **--collection** _NAME_
 > Collection name.
 
 **--file** _FILE_
-> Input file path.
+> مسار ملف الإدخال.
 
 **--type** _TYPE_
 > File type (json, csv, tsv).
 
 **--headerline**
-> Use first line as field names.
+> استخدم السطر الأول كأسماء حقول.
 
 **--drop**
-> Drop collection before import.
+> إسقاط جمع قبل الاستيراد.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

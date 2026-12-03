@@ -20,15 +20,15 @@ Lossy PNG compression via color quantization
 
 ```pngquant [256] [image.png]```
 
-**Compress multiple files**
+**ضغط ملفات متعددة**
 
 ```pngquant [*.png]```
 
-**Compress with maximum quality**
+**ضغط مع أقصى قدر من الجودة**
 
 ```pngquant --quality=[90-100] [image.png]```
 
-**Skip if quality cannot be met**
+**تخطي إذا لم يمكن الوفاء بالجودة**
 
 ```pngquant --skip-if-larger [image.png]```
 
@@ -46,13 +46,13 @@ Lossy PNG compression via color quantization
 > Quality range (0-100). Skip if quality below MIN.
 
 **-o**, **--output** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **--ext** _SUFFIX_
 > Set output filename suffix (default: -or8.png or -fs8.png depending on dithering).
 
 **-f**, **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **-s** _N_, **--speed** _N_
 > Speed/quality tradeoff (1=slowest/best, 10=fastest; default 3).
@@ -73,7 +73,7 @@ Lossy PNG compression via color quantization
 > Set dithering level (0.0-1.0).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-**
 > Read from stdin, write to stdout.

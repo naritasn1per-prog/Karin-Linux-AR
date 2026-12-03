@@ -28,7 +28,7 @@ Create **shadow directory** of symlinks
 > Suppress diagnostic messages
 
 **-ignorelinks**
-> Ignore symbolic links in source
+> تجاهل الروابط الرمزية في المصدر
 
 # CAVEATS
 

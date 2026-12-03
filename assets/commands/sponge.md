@@ -4,11 +4,11 @@ Soak up stdin before writing to file
 
 # TLDR
 
-**Overwrite file with pipeline output**
+**الكتابة فوق الملف مع إخراج خط أنابيب**
 
 ```cat [file.txt] | sort | sponge [file.txt]```
 
-**Filter and save in place**
+**تصفية وحفظ في المكان**
 
 ```grep "[pattern]" [file.txt] | sponge [file.txt]```
 

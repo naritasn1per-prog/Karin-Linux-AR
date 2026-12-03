@@ -4,7 +4,7 @@ Sailfish OS application development toolkit
 
 # TLDR
 
-**Create a project**
+**إنشاء مشروع**
 
 ```sfdk init --type [qtquick2-app]```
 
@@ -32,7 +32,7 @@ Sailfish OS application development toolkit
 
 ```sfdk config device=[device-name] && sfdk deploy --sdk```
 
-**Run a command on the device**
+**تشغيل أمر على الجهاز**
 
 ```sfdk device exec [command]```
 
@@ -99,10 +99,10 @@ Sailfish OS application development toolkit
 > Shorthand for the **specfile** configuration option.
 
 **--quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **--debug**
-> Enable diagnostic messages and disable reverse path mapping in command output.
+> تمكين الرسائل التشخيصية وتعطيل تعيين المسار العكسي في إخراج الأوامر.
 
 **--no-pager**
 > Do not paginate output.

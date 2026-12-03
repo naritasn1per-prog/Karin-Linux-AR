@@ -24,7 +24,7 @@ Compare RCS file revisions
 
 ```rcsdiff -r[1.5] [file]```
 
-**Side by side**
+**جنبا إلى جنب**
 
 ```rcsdiff -y [file]```
 
@@ -44,10 +44,10 @@ Compare RCS file revisions
 > Context diff output.
 
 **-y**
-> Side by side.
+> جنباً إلى جنب.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-n**
 > RCS format output.

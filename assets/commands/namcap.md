@@ -40,7 +40,7 @@ Output in **machine-readable** format
 > List available checking rules
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # OUTPUT TYPES
 

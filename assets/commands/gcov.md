@@ -59,7 +59,7 @@ Write file level and **function level summaries**
 > Search for object files in _DIR_
 
 **-s**, **--source-prefix** _PREFIX_
-> Remove source path prefix for shorter output names
+> أزل بادئة مسار المصدر لأسماء الإخراج الأقصر
 
 # DESCRIPTION
 

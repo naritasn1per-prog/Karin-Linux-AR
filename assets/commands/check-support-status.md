@@ -58,10 +58,10 @@ Evaluate against **another Debian release**
 > Use the given file to record alerts so each affected package is reported only once. **--semaphore** is a transitional alias.
 
 **-V**, **--version**
-> Show the version number and exit.
+> اعرض رقم الإصدار و الخروج.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

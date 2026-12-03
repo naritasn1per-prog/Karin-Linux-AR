@@ -39,7 +39,7 @@ Also make the drive **bootable as a floppy**
 > Use device map from _FILE_
 
 **-f**, **--force**
-> Install even if problems are detected
+> تثبيت حتى إذا تم الكشف عن مشاكل
 
 **-a**, **--allow-floppy**
 > Make the drive also bootable as a floppy (may break on some BIOSes)
@@ -51,7 +51,7 @@ Also make the drive **bootable as a floppy**
 > Do not add Reed-Solomon error-correcting codes (x86 BIOS targets only)
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # DESCRIPTION
 

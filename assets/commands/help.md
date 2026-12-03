@@ -37,7 +37,7 @@ _PATTERN_
 > Short description only.
 
 **-m**
-> Man page format.
+> تنسيق صفحة الرجل.
 
 **-s**
 > Usage synopsis only.

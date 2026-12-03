@@ -8,7 +8,7 @@ Check a Samba smb.conf configuration file for correctness
 
 ```testparm```
 
-**Check a specific configuration file**
+**تحقق من ملف تكوين معين**
 
 ```testparm [path/to/smb.conf]```
 
@@ -54,7 +54,7 @@ Check a Samba smb.conf configuration file for correctness
 > Restrict **--parameter-name** output to a specific configuration section.
 
 **--show-all-parameters**
-> Show all parameters with their types and possible values.
+> إظهار جميع المعلمات مع أنواعها والقيم الممكنة.
 
 **-d**, **--debuglevel** _LEVEL_
 > Set debug verbosity level (0-10, default 1).
@@ -69,10 +69,10 @@ Check a Samba smb.conf configuration file for correctness
 > Set a specific smb.conf option on the command line.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-?**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

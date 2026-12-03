@@ -26,7 +26,7 @@ Launch a session with **authentication**
 > Set HTTP basic authentication credentials
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

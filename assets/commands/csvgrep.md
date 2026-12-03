@@ -20,7 +20,7 @@ CSV row filter by column values
 
 ```csvgrep -c [column] -m "[value]" -i [data.csv]```
 
-**Match against multiple columns**
+**مباراة ضد أعمدة متعددة**
 
 ```csvgrep -c "[col1,col2]" -m "[value]" [data.csv]```
 
@@ -41,7 +41,7 @@ CSV row filter by column values
 > Exact string to search for.
 
 **-r** _REGEX_, **--regex** _REGEX_
-> Regular expression pattern to match.
+> نمط تعبير منتظم لمطابقة.
 
 **-f** _FILE_, **--file** _FILE_
 > File containing values to match (one per line).
@@ -53,10 +53,10 @@ CSV row filter by column values
 > Match if any column matches (with multiple columns).
 
 **-d** _CHAR_, **--delimiter** _CHAR_
-> Field delimiter (default: comma).
+> محرف الفصل بين الحقول (الفاصلة افتراضيًا).
 
 **-e** _ENCODING_, **--encoding** _ENCODING_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 # DESCRIPTION
 

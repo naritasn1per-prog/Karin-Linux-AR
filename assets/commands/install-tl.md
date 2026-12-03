@@ -97,7 +97,7 @@ Start the **graphical installer**
 > Print the detected platform identifier and exit.
 
 **-logfile** _FILE_
-> Write all messages to a log file.
+> اكتب كل الرسائل إلى ملف سجل.
 
 **-q**
 > Omit informational messages.
@@ -106,7 +106,7 @@ Start the **graphical installer**
 > Do not clear the screen in text mode.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

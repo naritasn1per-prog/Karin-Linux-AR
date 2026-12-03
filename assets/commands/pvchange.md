@@ -52,7 +52,7 @@ Change **all** visible physical volumes
 > Add a tag to the physical volume
 
 **--deltag TAG**
-> Remove a tag from the physical volume
+> إزالة علامة من وحدة التخزين المادية
 
 **--uuid**
 > Generate a new UUID for the physical volume
@@ -64,7 +64,7 @@ Change **all** visible physical volumes
 > Force operation
 
 **-v, --verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 # CAVEATS
 

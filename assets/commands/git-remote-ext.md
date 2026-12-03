@@ -8,7 +8,7 @@ External command transport helper
 
 ```git clone "ext::[command] [args]"```
 
-**Use with custom transport**
+**استخدام مع النقل المخصص**
 
 ```git remote add myremote "ext::[transport-cmd] %S [host]"```
 
@@ -37,7 +37,7 @@ _URL_
 > Literal percent sign.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

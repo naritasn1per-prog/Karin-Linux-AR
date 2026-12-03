@@ -16,11 +16,11 @@ command-line interface for Hugging Face Hub
 
 ```huggingface-cli download [model-name] [config.json] [model.safetensors]```
 
-**Download to a local directory**
+**تحميل إلى دليل محلي**
 
 ```huggingface-cli download [model-name] --local-dir [path]```
 
-**Download a dataset**
+**نزّل مجموعة بيانات**
 
 ```huggingface-cli download [dataset-name] --repo-type dataset```
 
@@ -55,7 +55,7 @@ command-line interface for Hugging Face Hub
 > Download files from the Hub.
 
 **upload** _repo_ [_local_path_] [_path_in_repo_]
-> Upload files or folders to a repository.
+> تحميل الملفات أو المجلدات إلى مستودع.
 
 **upload-large-folder** _repo_ _local_path_
 > Upload a large folder with resumable chunked uploads.
@@ -64,7 +64,7 @@ command-line interface for Hugging Face Hub
 > Create a new repository on the Hub.
 
 **scan-cache**
-> Scan and report on the local cache directory.
+> مسح وتقرير على دليل ذاكرة التخزين المؤقت المحلي.
 
 **delete-cache**
 > Interactively delete unused cache revisions.
@@ -84,7 +84,7 @@ command-line interface for Hugging Face Hub
 > Repository type: model, dataset, or space (default: model).
 
 **--local-dir** _path_
-> Download to a specific local directory instead of cache.
+> قم بالتنزيل إلى دليل محلي محدد بدلاً من ذاكرة التخزين المؤقت.
 
 **--include** _pattern_
 > Glob pattern for files to include in download.

@@ -58,13 +58,13 @@ The tool is useful for troubleshooting search issues, reclaiming disk space used
 > Display current indexer status, or the status of the given files
 
 **enable**
-> Enable the file indexer
+> مكّن مفهرس الملفات
 
 **disable**
-> Disable the file indexer
+> عطّل مفهرس الملفات
 
 **purge**
-> Delete the index database
+> احذف قاعدة بيانات الفهرس
 
 **suspend**
 > Temporarily suspend indexing
@@ -73,7 +73,7 @@ The tool is useful for troubleshooting search issues, reclaiming disk space used
 > Resume suspended indexing
 
 **indexSize**
-> Show disk space used by index
+> اعرض مساحة القرص المستخدمة بواسطة الفهرس
 
 **check**
 > Find and index unindexed files
@@ -82,7 +82,7 @@ The tool is useful for troubleshooting search issues, reclaiming disk space used
 > Manually index specific files
 
 **clear** _file..._
-> Remove specific files from the index
+> إزالة ملفات محددة من الفهرس
 
 **config**
 > Modify Baloo configuration
@@ -97,10 +97,10 @@ The tool is useful for troubleshooting search issues, reclaiming disk space used
 > Output format for **status** with file arguments: multiline (default), json, or simple
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 **-v**, **--version**
-> Display version
+> يعرض الإصدار
 
 # CONFIGURATION
 

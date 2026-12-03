@@ -8,7 +8,7 @@ high-performance DNS stub resolver for bulk lookups
 
 ```massdns -r [resolvers.txt] -t A [domains.txt]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```massdns -r [resolvers.txt] -t A -o S [domains.txt] > [results.txt]```
 
@@ -20,7 +20,7 @@ high-performance DNS stub resolver for bulk lookups
 
 ```massdns -r [resolvers.txt] -t [MX] [domains.txt]```
 
-**Simple output format**
+**تنسيق إخراج بسيط**
 
 ```massdns -r [resolvers.txt] -t A -o S [domains.txt]```
 
@@ -49,7 +49,7 @@ The tool is designed for subdomain enumeration and DNS reconnaissance during aut
 > Queries per second.
 
 **-w** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 **-c** _num_
 > Concurrent queries.
@@ -58,7 +58,7 @@ The tool is designed for subdomain enumeration and DNS reconnaissance during aut
 > Allow binding to privileged ports.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 # CAVEATS
 

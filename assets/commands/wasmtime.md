@@ -8,7 +8,7 @@ Standalone WebAssembly runtime
 
 ```wasmtime [program.wasm]```
 
-**Run with directory access**
+**تشغيل مع الوصول إلى الدليل**
 
 ```wasmtime --dir [/path/to/dir] [program.wasm]```
 
@@ -51,10 +51,10 @@ Standalone WebAssembly runtime
 # PARAMETERS
 
 **--dir** _path_
-> Grant access to host directory.
+> منح الوصول إلى دليل المضيف.
 
 **--env** _key=value_
-> Set environment variable.
+> تعيين متغير البيئة.
 
 **--invoke** _expr_
 > Invoke specific exported function.
@@ -63,7 +63,7 @@ Standalone WebAssembly runtime
 > Optimization settings.
 
 **-C**, **--codegen** _options_
-> Code generation settings.
+> إعدادات توليد الشفرة.
 
 **-D**, **--debug** _options_
 > Debug settings.
@@ -78,10 +78,10 @@ Standalone WebAssembly runtime
 > Load settings from TOML file.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

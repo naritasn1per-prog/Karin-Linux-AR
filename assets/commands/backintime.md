@@ -59,7 +59,7 @@ The term **snapshot** was used until version 1.6.0; starting with 1.6.0 the proj
 # PARAMETERS
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-p** _NAME_|_ID_, **--profile** _NAME_|_ID_
 > Select the profile by name or numeric ID.
@@ -74,10 +74,10 @@ The term **snapshot** was used until version 1.6.0; starting with 1.6.0 the proj
 > Print debug messages.
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 **--license**
-> Print the license.
+> طباعة الرخصة.
 
 **--diagnostics**
 > Print diagnostic information for bug reports.

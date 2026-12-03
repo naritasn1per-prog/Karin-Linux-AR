@@ -24,7 +24,7 @@ distributed SQL database CLI
 
 ```cockroach init --insecure --host=[localhost]```
 
-**Show node status**
+**أظهر حالة العقدة**
 
 ```cockroach node status --insecure```
 
@@ -108,7 +108,7 @@ The tool supports both secure production deployments with TLS certificates and i
 > Manage web sessions and authentication tokens for the HTTP interface
 
 **version**
-> Show version
+> يعرض الإصدار
 
 **demo**
 > Start temporary demo cluster
@@ -161,7 +161,7 @@ The tool supports both secure production deployments with TLS certificates and i
 > Memory for SQL queries (default: 25%)
 
 **--background**
-> Start the node in the background
+> ابدأ العقدة في الخلفية
 
 # ENVIRONMENT
 

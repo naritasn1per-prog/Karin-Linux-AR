@@ -4,7 +4,7 @@ Show the working tree status
 
 # TLDR
 
-**Show working tree status**
+**اعرض حالة شجرة العمل**
 
 ```git status```
 
@@ -16,7 +16,7 @@ Show the working tree status
 
 ```git status -sb```
 
-**Show ignored files**
+**اعرض الملفات المتجاهلة**
 
 ```git status --ignored```
 

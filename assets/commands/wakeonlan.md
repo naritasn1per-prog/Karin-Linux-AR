@@ -20,7 +20,7 @@ Send Wake-on-LAN magic packets
 
 ```wakeonlan -f [hosts.txt]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```wakeonlan -v [00:11:22:33:44:55]```
 
@@ -40,7 +40,7 @@ Send Wake-on-LAN magic packets
 > Read MACs from file.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ displays manual pages
 
 ```man [command]```
 
-**View specific section**
+**عرض قسم محدد**
 
 ```man [5 passwd]```
 
@@ -35,19 +35,19 @@ displays manual pages
 # PARAMETERS
 
 _PAGE_
-> Manual page name.
+> اسم الصفحة اليدوي.
 
 _SECTION_
 > Section number (1-9).
 
 **-k** _KEYWORD_
-> Search by keyword.
+> البحث عن طريق الكلمة الرئيسية.
 
 **-a**
-> Show all matching pages.
+> اعرض كل الصفحات المطابقة.
 
 **-w**
-> Show file location.
+> أظهر موقع الملف.
 
 **-f** _NAME_
 > Display short description (equivalent to whatis).
@@ -59,7 +59,7 @@ _SECTION_
 > Format the man page using groff to PostScript for printing or PDF conversion.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

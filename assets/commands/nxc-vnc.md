@@ -16,7 +16,7 @@ netExec VNC module
 
 ```nxc vnc [target] --screenshot```
 
-**Scan multiple hosts**
+**مسح مضيفين متعددين**
 
 ```nxc vnc [targets.txt]```
 
@@ -39,7 +39,7 @@ _TARGET_
 > VNC port (default: 5900).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

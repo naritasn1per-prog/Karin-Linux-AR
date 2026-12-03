@@ -12,7 +12,7 @@ modern ls replacement written in Rust
 
 ```exa -l```
 
-**Show hidden files**
+**اعرض الملفات المخفية**
 
 ```exa -a```
 
@@ -43,13 +43,13 @@ modern ls replacement written in Rust
 # PARAMETERS
 
 _FILES_
-> Files or directories to list.
+> الملفات أو الدلائل إلى قائمة.
 
 **-l**, **--long**
 > Long format.
 
 **-a**, **--all**
-> Show hidden files.
+> يعرض الملفات المخفية.
 
 **--tree**
 > Tree view.
@@ -58,10 +58,10 @@ _FILES_
 > Show git status.
 
 **-s**, **--sort** _FIELD_
-> Sort by field.
+> فرز حسب الحقل.
 
 **-h**, **--header**
-> Show header row.
+> اعرض صف ترويسة.
 
 **--icons**
 > Show file icons.
@@ -70,7 +70,7 @@ _FILES_
 > Color mode: always, auto, never.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

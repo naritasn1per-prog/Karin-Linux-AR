@@ -4,7 +4,7 @@ Terminal-based Tetris game
 
 # TLDR
 
-**Start the game**
+**ابدأ اللعبة**
 
 ```vitetris```
 
@@ -16,11 +16,11 @@ Terminal-based Tetris game
 
 ```vitetris listen [34034]```
 
-**Connect to a network game**
+**الاتصال إلى لعبة شبكة**
 
 ```vitetris connect [hostname:34034]```
 
-**Show high scores**
+**اظهر درجات عالية**
 
 ```vitetris -hiscores```
 

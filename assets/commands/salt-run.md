@@ -16,11 +16,11 @@ Execute Salt runner modules on the master
 
 ```salt-run state.orchestrate [orch.deploy]```
 
-**Show job status**
+**اعرض حالة الوظيفة**
 
 ```salt-run jobs.lookup_jid [job_id]```
 
-**Check minion versions**
+**تحقق إصدارات مينيون**
 
 ```salt-run manage.versions```
 

@@ -12,7 +12,7 @@ Download videos from streaming sites
 
 ```you-get -i [https://example.com/video]```
 
-**Download specific format**
+**نزّل تنسيقاً محدداً**
 
 ```you-get --format [dash-flv720] [url]```
 
@@ -32,7 +32,7 @@ Download videos from streaming sites
 
 ```you-get -x [127.0.0.1:1080] [url]```
 
-**Download with cookies**
+**تحميل مع الكوكيز**
 
 ```you-get -c [cookies.txt] [url]```
 
@@ -46,10 +46,10 @@ Download videos from streaming sites
 > Show video info only.
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-O** _NAME_
-> Output filename.
+> اسم ملف المخرجات.
 
 **--format** _FMT_
 > Specific format.
@@ -76,7 +76,7 @@ Download videos from streaming sites
 > Force download.
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

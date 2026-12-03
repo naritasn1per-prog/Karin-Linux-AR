@@ -4,11 +4,11 @@ allows viewing multiple log files in a single terminal window
 
 # TLDR
 
-**Follow multiple files**
+**اتبع ملفات متعددة**
 
 ```multitail [file1.log] [file2.log]```
 
-**Split screen horizontally**
+**تقسيم الشاشة أفقيا**
 
 ```multitail -s 2 [file1.log] [file2.log]```
 
@@ -16,7 +16,7 @@ allows viewing multiple log files in a single terminal window
 
 ```multitail -I [file1.log] -I [file2.log]```
 
-**Follow with color scheme**
+**اتبع مع نظام الألوان**
 
 ```multitail -cS [apache] [access.log]```
 
@@ -62,10 +62,10 @@ The tool provides filtering, searching, and highlighting capabilities for effect
 > Follow mode.
 
 **-i** _file_
-> Add file in new window.
+> إضافة ملف في نافذة جديدة.
 
 **-n** _lines_
-> Number of lines per window.
+> عدد الخطوط لكل نافذة.
 
 **-m** _lines_
 > Scrollback buffer size.

@@ -4,7 +4,7 @@ Display TeX Live package information
 
 # TLDR
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```tlmgr info [package]```
 
@@ -12,7 +12,7 @@ Display TeX Live package information
 
 ```tlmgr info```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```tlmgr info --only-installed```
 
@@ -55,7 +55,7 @@ Display TeX Live package information
 > Show only locally installed packages, without using the repository.
 
 **--only-remote**
-> Only list packages from the remote repository.
+> قائمة الحزم فقط من المستودع البعيد.
 
 **--data** _fields_
 > Output a comma or colon separated list of fields as CSV (name, category, localrev, remoterev, shortdesc, longdesc, installed, size, relocatable, depends, cat-version, cat-date, cat-license).

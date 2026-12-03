@@ -49,7 +49,7 @@ The command is a subcommand of **apt**. **apt-get clean** does the same work. **
 > Set a configuration option for this run. `Dir::Cache::Archives` selects the directory that is cleaned.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

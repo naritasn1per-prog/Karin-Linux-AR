@@ -8,7 +8,7 @@ Wireshark for MCP – transparent proxy and live TUI for AI client/server traffi
 
 ```mcpsnoop -- node build/index.js```
 
-**Run the demo**
+**تشغيل التجريبي**
 
 ```mcpsnoop demo```
 

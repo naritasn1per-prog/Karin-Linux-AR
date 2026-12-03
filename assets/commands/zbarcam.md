@@ -27,7 +27,7 @@ Specify **device**
 # PARAMETERS
 
 **--nodisplay**
-> Disable video window
+> عطّل نافذة الفيديو
 
 **--raw**
 > Print barcode data without type
@@ -39,7 +39,7 @@ Specify **device**
 > Increase verbosity
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 # DESCRIPTION
 

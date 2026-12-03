@@ -8,7 +8,7 @@ displays information about logged-in users
 
 ```pinky```
 
-**Show specific user**
+**أظهر مستخدماً محدداً**
 
 ```pinky [username]```
 
@@ -38,7 +38,7 @@ displays information about logged-in users
 > Long output format.
 
 **-s**
-> Short output format.
+> تنسيق المخرجات القصير.
 
 **-f**
 > Omit full name.
@@ -56,7 +56,7 @@ displays information about logged-in users
 > Omit project in long format.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

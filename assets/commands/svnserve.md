@@ -16,7 +16,7 @@ Lightweight Subversion repository server
 
 ```svnserve -d -r [/path/to/repos] --listen-port [3690]```
 
-**Listen on specific interface**
+**الاستماع على واجهة محددة**
 
 ```svnserve -d -r [/path/to/repos] --listen-host [192.168.1.1]```
 
@@ -28,7 +28,7 @@ Lightweight Subversion repository server
 
 ```svnserve -t```
 
-**Use custom configuration file**
+**استخدم ملف التكوين المخصص**
 
 ```svnserve -d -r [/path/to/repos] --config-file [/etc/svnserve.conf]```
 
@@ -66,7 +66,7 @@ Lightweight Subversion repository server
 > Override authenticated username in tunnel mode.
 
 **--config-file** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **--pid-file** _file_
 > Write process ID to file.
@@ -78,16 +78,16 @@ Lightweight Subversion repository server
 > Use threads instead of forking.
 
 **--min-threads** _n_
-> Minimum number of threads in pool.
+> الحد الأدنى لعدد الخيوط في بركة.
 
 **--max-threads** _n_
-> Maximum number of threads in pool.
+> الحد الأقصى لعدد الخيوط في بركة.
 
 **-h**, **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

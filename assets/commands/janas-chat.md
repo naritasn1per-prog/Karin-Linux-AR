@@ -131,7 +131,7 @@ _model_
 # CONFIGURATION
 
 **~/.local/share/janas/models**
-> Default model directory.
+> افتراضي نموذج دليل.
 
 **~/.config/janas/chat.conf**
 > Global chat settings (`/save-config global`).

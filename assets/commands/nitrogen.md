@@ -56,7 +56,7 @@ Set wallpaper **tiled**
 > Set wallpaper zoomed and cropped to fill
 
 **--save**
-> Save current settings
+> احفظ الإعدادات الحالية
 
 **--head _n_**
 > Set wallpaper on specific monitor (Xinerama)

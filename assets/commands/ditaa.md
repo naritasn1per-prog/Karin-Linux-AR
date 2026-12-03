@@ -16,7 +16,7 @@ convert ASCII art diagrams to graphics
 
 ```ditaa -S [input.txt] [output.png]```
 
-**Convert with rounded corners**
+**تحويل مع زوايا مدورة**
 
 ```ditaa -r [input.txt] [output.png]```
 
@@ -28,7 +28,7 @@ convert ASCII art diagrams to graphics
 
 ```ditaa --svg [input.txt] [output.svg]```
 
-**Convert with transparent background**
+**تحويل مع خلفية شفافة**
 
 ```ditaa -T [input.txt] [output.png]```
 
@@ -42,7 +42,7 @@ convert ASCII art diagrams to graphics
 > Disable antialiasing.
 
 **-S**, **--no-shadows**
-> Disable drop shadows.
+> تعطيل إسقاط الظلال.
 
 **-r**, **--round-corners**
 > Use rounded corners for boxes.
@@ -51,22 +51,22 @@ convert ASCII art diagrams to graphics
 > Scale output by factor.
 
 **-T**, **--transparent**
-> Use transparent background.
+> استخدم خلفية شفافة.
 
 **-E**, **--no-separation**
 > Disable shape edge separation.
 
 **-e**, **--encoding** _enc_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 **--svg**
 > Output as SVG instead of PNG.
 
 **-t**, **--tabs** _n_
-> Tab size for input.
+> حجم لسان للإدخال.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

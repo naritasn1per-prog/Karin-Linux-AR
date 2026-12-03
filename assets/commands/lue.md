@@ -12,7 +12,7 @@ Terminal eBook reader with text-to-speech
 
 ```lue```
 
-**Start the navigation guide**
+**ابدأ دليل الملاحة**
 
 ```lue --guide```
 
@@ -20,7 +20,7 @@ Terminal eBook reader with text-to-speech
 
 ```lue --tts [kokoro] [path/to/book.epub]```
 
-**Read with a specific voice and speed**
+**قراءة بصوت محدد وسرعة**
 
 ```lue --voice [en-US-AriaNeural] --speed [1.5] [path/to/book.epub]```
 

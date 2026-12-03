@@ -8,7 +8,7 @@ version control system for machine learning projects
 
 ```dvc init```
 
-**Track a data file or directory**
+**تتبع ملف بيانات أو دليل**
 
 ```dvc add [data/dataset.csv]```
 
@@ -28,11 +28,11 @@ version control system for machine learning projects
 
 ```dvc dag```
 
-**Configure remote storage**
+**اضبط التخزين البعيد**
 
 ```dvc remote add -d [myremote] [s3://bucket/path]```
 
-**Show differences in tracked data**
+**إظهار الاختلافات في البيانات المتعقبة**
 
 ```dvc diff```
 
@@ -73,7 +73,7 @@ _COMMAND_
 > Garbage-collect unused cache files.
 
 **remote add** _NAME_ _URL_
-> Add remote storage.
+> إضافة التخزين عن بعد.
 
 **config** _OPTION_ [_VALUE_]
 > Get or set DVC configuration options.
@@ -88,16 +88,16 @@ _COMMAND_
 > Change to directory before executing the command.
 
 **-v**, **--verbose**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--version**
 > Show DVC version.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

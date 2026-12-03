@@ -8,11 +8,11 @@ JSON query language tool written in Rust
 
 ```cat [data.json] | jql '"name"'```
 
-**Extract nested field**
+**استخراج حقل متداخلة**
 
 ```cat [data.json] | jql '"users".[0]."name"'```
 
-**Select multiple fields**
+**انتقِ متعدد حقول**
 
 ```cat [data.json] | jql '"name" "age"'```
 
@@ -40,10 +40,10 @@ _SELECTORS_
 > Read a stream of JSON lines (one JSON object per line).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

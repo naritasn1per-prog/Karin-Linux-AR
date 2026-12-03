@@ -40,19 +40,19 @@ Display **help**
 > Reset file group GID
 
 **--mtime**
-> Reset file modification time
+> إعادة تعيين وقت تعديل الملف
 
 **--package=**_pkgname_
 > Search pkgname for file properties. May be repeated. Without it, all installed packages are searched.
 
 **--quiet**
-> Do not display progress information
+> لا تعرض معلومات التقدم
 
 **--config=**_path_
 > Set an alternate configuration file path.
 
 **--dbpath=**_path_
-> Set an alternate database path.
+> تعيين مسار قاعدة بيانات بديل.
 
 **--root=**_path_
 > Set an alternate installation root.
@@ -61,10 +61,10 @@ Display **help**
 > Set an alternate system root.
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

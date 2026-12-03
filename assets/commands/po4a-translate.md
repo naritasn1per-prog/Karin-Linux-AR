@@ -36,7 +36,7 @@ Generate translated documents from PO files
 > Path to the translated PO file.
 
 **-l**, **--localized** _file_
-> Output path for the translated document.
+> مسار الإخراج للمستند المترجم.
 
 **-k**, **--keep** _percent_
 > Minimum translation percentage required to produce output (default: 80).
@@ -69,10 +69,10 @@ Generate translated documents from PO files
 > Output debugging information.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

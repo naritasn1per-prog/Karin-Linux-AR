@@ -8,11 +8,11 @@ submits print jobs
 
 ```lpr [file]```
 
-**Print to specific printer**
+**طباعة إلى طابعة محددة**
 
 ```lpr -P [printer] [file]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```lpr -# [3] [file]```
 
@@ -20,7 +20,7 @@ submits print jobs
 
 ```cat [file] | lpr```
 
-**Remove file after printing**
+**إزالة الملف بعد الطباعة**
 
 ```lpr -r [file]```
 
@@ -41,10 +41,10 @@ _FILES_
 > Destination printer.
 
 **-#** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-r**
-> Remove file after printing.
+> إزالة الملف بعد الطباعة.
 
 **-T** _TITLE_
 > Job title.
@@ -53,7 +53,7 @@ _FILES_
 > Printer option.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

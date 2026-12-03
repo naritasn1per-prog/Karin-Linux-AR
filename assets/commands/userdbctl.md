@@ -34,7 +34,7 @@ List **services** providing definitions
 > List users or show specific user
 
 **group** [_NAME_]
-> List groups or show specific group
+> قائمة المجموعات أو إظهار مجموعة محددة
 
 **services**
 > List services providing user/group definitions

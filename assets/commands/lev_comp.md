@@ -12,7 +12,7 @@ NetHack special levels compiler
 
 ```lev_comp -w [file.des]```
 
-**Compile several files**
+**تجميع عدة ملفات**
 
 ```lev_comp [file1.des] [file2.des]```
 

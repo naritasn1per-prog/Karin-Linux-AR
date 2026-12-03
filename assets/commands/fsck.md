@@ -45,7 +45,7 @@ Show **progress**
 > Check all filesystems listed in /etc/fstab
 
 **-C [FD]**
-> Show progress bar
+> أظهر شريط التقدم
 
 **-f**
 > Force check even if filesystem seems clean
@@ -78,7 +78,7 @@ Show **progress**
 > Specify filesystem type
 
 **-V**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-y**
 > Answer "yes" to all questions

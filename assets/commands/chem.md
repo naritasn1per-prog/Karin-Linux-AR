@@ -16,7 +16,7 @@ groff preprocessor for chemical structure diagrams
 
 ```echo '.cstart\nCH3\nbond\nCH3\n.cend' | chem | groffer```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```chem --version```
 
@@ -51,7 +51,7 @@ Since chem is a pic preprocessor, raw pic statements can be included within diag
 > Display usage message and exit
 
 **-v, --version**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 **filespec**
 > Input file or **-** for stdin. Without arguments, reads stdin

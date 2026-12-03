@@ -27,7 +27,7 @@ manages Git remotes for Jujutsu repositories
 # PARAMETERS
 
 **add** _NAME_ _URL_
-> Add new remote.
+> إضافة جهاز تحكم عن بعد جديد.
 
 **list**
 > List configured remotes.
@@ -39,7 +39,7 @@ manages Git remotes for Jujutsu repositories
 > Rename remote.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

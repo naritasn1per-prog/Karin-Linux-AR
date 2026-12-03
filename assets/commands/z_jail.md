@@ -39,13 +39,13 @@ Multi-layer Linux sandbox for native code execution
 > Suppress JSON audit output.
 
 **--verbose**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--version**
 > Print build ID and exit.
 
 **--help**
-> Show usage and exit.
+> يعرض طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

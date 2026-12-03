@@ -12,7 +12,7 @@ Shell loop with conditional execution
 
 ```while true; do [command]; sleep [1]; done```
 
-**Read file line by line**
+**قراءة ملف سطرا سطرا**
 
 ```while IFS= read -r line; do echo "$line"; done < [file.txt]```
 
@@ -28,7 +28,7 @@ Shell loop with conditional execution
 
 ```[command] | while IFS= read -r line; do echo "$line"; done```
 
-**Loop with break**
+**حلقة مع كسر**
 
 ```while true; do if [condition]; then break; fi; done```
 
@@ -53,7 +53,7 @@ Common patterns include reading files line by line with **read**, implementing r
 > Exit N levels of nested loops.
 
 **continue**
-> Skip remaining commands and start next iteration.
+> تخطي الأوامر المتبقية وابدأ التكرار التالي.
 
 **continue** _N_
 > Continue at the Nth enclosing loop.

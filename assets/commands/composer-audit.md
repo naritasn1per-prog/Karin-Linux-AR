@@ -12,7 +12,7 @@ scan PHP dependencies for security vulnerabilities
 
 ```composer audit --format=json```
 
-**Audit only production dependencies**
+**مراجعة حسابات فقط تبعيات الإنتاج**
 
 ```composer audit --no-dev```
 

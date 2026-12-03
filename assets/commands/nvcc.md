@@ -28,7 +28,7 @@ NVIDIA's CUDA compiler driver
 
 ```nvcc -ptx [kernel.cu]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```nvcc -O3 [program.cu] -o [program]```
 
@@ -51,7 +51,7 @@ NVIDIA's CUDA compiler driver
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-c**
 > Compile only, don't link.
@@ -135,10 +135,10 @@ NVIDIA's CUDA compiler driver
 > Maximum number of threads for parallel compilation steps, useful with multiple architectures. 0 uses the number of CPUs.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

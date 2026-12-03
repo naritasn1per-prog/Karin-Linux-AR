@@ -16,7 +16,7 @@ Python deterministic profiler
 
 ```python -m cProfile -o [profile.prof] [script.py]```
 
-**Sort by total time in function**
+**فرز حسب الوقت الكلي في الدالة**
 
 ```python -m cProfile -s tottime [script.py]```
 

@@ -4,11 +4,11 @@ Install and run Python CLI tools
 
 # TLDR
 
-**Run a tool without installing**
+**تشغيل أداة دون تثبيت**
 
 ```uv tool run [tool]```
 
-**Run a tool from a specific package**
+**تشغيل أداة من حزمة محددة**
 
 ```uv tool run --from [package] [command]```
 
@@ -24,15 +24,15 @@ Install and run Python CLI tools
 
 ```uv tool list```
 
-**Upgrade a specific tool**
+**ترقية أداة محددة**
 
 ```uv tool upgrade [tool]```
 
-**Upgrade all installed tools**
+**ترقية جميع الأدوات المثبتة**
 
 ```uv tool upgrade --all```
 
-**Uninstall a tool**
+**إلغاء تثبيت أداة**
 
 ```uv tool uninstall [tool]```
 
@@ -46,7 +46,7 @@ Install and run Python CLI tools
 > Run a tool in a temporary isolated environment. Alias: **uvx**.
 
 **install** _tool_
-> Install a tool globally in an isolated virtual environment.
+> تثبيت أداة على مستوى العالم في بيئة افتراضية معزولة.
 
 **uninstall** _tool_
 > Remove an installed tool and its environment.
@@ -55,10 +55,10 @@ Install and run Python CLI tools
 > List installed tools and their executables.
 
 **upgrade** _tool_
-> Upgrade an installed tool.
+> ترقية أداة مثبتة.
 
 **upgrade** **--all**
-> Upgrade all installed tools.
+> ترقية جميع الأدوات المثبتة.
 
 **dir**
 > Show the tools installation directory.
@@ -70,7 +70,7 @@ Install and run Python CLI tools
 > Specify the package to install or run the command from.
 
 **--with** _package_
-> Include additional packages in the tool environment.
+> تضمين حزم إضافية في بيئة الأداة.
 
 **--python** _version_
 > Specify the Python interpreter or version to use.

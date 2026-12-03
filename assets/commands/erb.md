@@ -12,7 +12,7 @@ Embedded Ruby template processor
 
 ```erb -r [./vars.rb] [template.erb]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```erb [template.erb] > [output.html]```
 
@@ -46,13 +46,13 @@ Embedded Ruby template processor
 > Print Ruby script instead of executing.
 
 **-n**
-> Print line numbers in output.
+> طباعة أرقام الأسطر في الإخراج.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -4,11 +4,11 @@ updatable project template tool
 
 # TLDR
 
-**Create project from template**
+**إنشاء مشروع من قالب**
 
 ```copier copy [gh:user/template] [destination/]```
 
-**Create from local template**
+**إنشاء من قالب محلي**
 
 ```copier copy [./template] [./project]```
 
@@ -16,7 +16,7 @@ updatable project template tool
 
 ```copier update```
 
-**Update to specific version**
+**تحديث إلى إصدار محدد**
 
 ```copier update --vcs-ref [v2.0.0]```
 
@@ -43,10 +43,10 @@ copier stores metadata about template answers in the generated project, enabling
 # COMMANDS
 
 **copy** _template_ _destination_
-> Create new project from template
+> إنشاء مشروع جديد من قالب
 
 **update**
-> Update project from template
+> تحديث المشروع من القالب
 
 **recopy**
 > Regenerate with new answers
@@ -63,10 +63,10 @@ copier stores metadata about template answers in the generated project, enabling
 > Trust template (run tasks)
 
 **--pretend**
-> Preview without creating files
+> معاينة دون إنشاء ملفات
 
 **--skip** _path_
-> Skip specific paths
+> تخطي مسارات محددة
 
 **--force**
 > Overwrite without prompting

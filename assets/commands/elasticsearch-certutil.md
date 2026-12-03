@@ -75,7 +75,7 @@ Elasticsearch TLS certificate generator
 > Comma-separated key usage restrictions for the generated CA (default: **keyCertSign,cRLSign**, ca mode only).
 
 **--out** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 **--pem**
 > Output in PEM format instead of PKCS#12.
@@ -114,10 +114,10 @@ Elasticsearch TLS certificate generator
 > Minimal output.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-h**, **--help**
-> Show all command parameters.
+> أظهر كل معلمات الأوامر.
 
 # DESCRIPTION
 

@@ -50,10 +50,10 @@ Add a user to a **group**
 > List all users.
 
 **user** **add** _user_
-> Add new user.
+> إضافة مستخدم جديد.
 
 **user** **modify** _user_
-> Update user configuration.
+> تحديث تكوين المستخدم.
 
 **user** **delete** _user_
 > Delete user.
@@ -65,7 +65,7 @@ Add a user to a **group**
 > Remove an API token.
 
 **passwd** _user_
-> Change user password.
+> غيّر كلمة مرور المستخدم.
 
 **acl** **list**
 > List access control entries.
@@ -80,13 +80,13 @@ Add a user to a **group**
 > List groups.
 
 **group** **add** _group_
-> Create a new group.
+> إنشاء مجموعة جديدة.
 
 **role** **list**
 > List roles.
 
 **role** **add** _role_ **--privs** _privileges_
-> Create a custom role.
+> إنشاء دور مخصص.
 
 **realm** **list**
 > List authentication realms.

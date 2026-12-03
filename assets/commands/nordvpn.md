@@ -75,7 +75,7 @@ Block traffic entirely if the **tunnel drops**
 > Disconnect from the VPN
 
 **status**
-> Show current connection status
+> اعرض حالة الاتصال الحالية
 
 **countries**
 > List available server countries
@@ -90,7 +90,7 @@ Block traffic entirely if the **tunnel drops**
 > Display current settings
 
 **whitelist**
-> Manage whitelisted ports and subnets
+> إدارة المنافذ والشبكات الفرعية المدرجة في القائمة البيضاء
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ fast port scanner written in Go
 
 ```naabu -host [example.com] -p [80,443,8080]```
 
-**Scan port range**
+**مسح نطاق منفذ**
 
 ```naabu -host [example.com] -p [1-1000]```
 
@@ -24,7 +24,7 @@ fast port scanner written in Go
 
 ```naabu -list [targets.txt]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```naabu -host [example.com] -o [results.txt]```
 
@@ -32,7 +32,7 @@ fast port scanner written in Go
 
 ```naabu -host [example.com] -rate [1000]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```naabu -host [example.com] -json```
 
@@ -46,7 +46,7 @@ fast port scanner written in Go
 > Target to scan.
 
 **-list** _FILE_
-> File with targets.
+> ملف مع الأهداف.
 
 **-p** _PORTS_
 > Ports to scan.
@@ -58,10 +58,10 @@ fast port scanner written in Go
 > Ports to exclude.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **-rate** _N_
 > Packets per second.
@@ -85,7 +85,7 @@ fast port scanner written in Go
 > Silent mode.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

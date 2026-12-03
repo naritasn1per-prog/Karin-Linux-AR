@@ -62,7 +62,7 @@ Cloudflare API v4 command-line client
 > HTTP DELETE request.
 
 **-j**, **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **-y**, **--yaml**
 > Output as YAML.
@@ -71,13 +71,13 @@ Cloudflare API v4 command-line client
 > Output as newline-delimited JSON.
 
 **-i**, **--image**
-> Output an image result.
+> إخراج نتيجة صورة.
 
 **-r**, **--raw**
 > Return the raw API response, including paging information.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-v**, **--verbose**
 > Show debugging output.
@@ -95,19 +95,19 @@ Cloudflare API v4 command-line client
 > Treat an uploaded file as binary.
 
 **-p**, **--profile** _NAME_
-> Use the named profile from the configuration file.
+> استخدم الملف الشخصي المسمى من ملف التكوين.
 
 **--header** _HEADER_
 > Add an HTTP header to the request.
 
 **-w**, **--warnings** _True|False_
-> Enable or disable warnings.
+> تمكين أو تعطيل التحذيرات.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show usage.
+> يعرض طريقة الاستخدام.
 
 # DESCRIPTION
 

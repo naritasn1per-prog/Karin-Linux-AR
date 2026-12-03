@@ -8,7 +8,7 @@ AI agent framework with built-in tools
 
 ```pip install bondai```
 
-**Start an interactive chat session**
+**ابدأ جلسة دردشة تفاعلية**
 
 ```bondai```
 
@@ -44,7 +44,7 @@ Built-in tools include **DuckDuckGoSearchTool** and **GoogleSearchTool** for web
 > Query and extract content from webpages.
 
 **FileWriteTool**
-> Create and write files.
+> إنشاء وكتابة الملفات.
 
 **PythonREPLTool**
 > Execute Python code (Docker recommended).

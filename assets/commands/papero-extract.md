@@ -88,7 +88,7 @@ Start the **HTTP API** and browser app
 
 **--no-tables**
 
-> Skip table detection.
+> تخطي كشف الجدول.
 
 **--no-formulas**
 
@@ -160,11 +160,11 @@ Start the **HTTP API** and browser app
 
 **--port** _port_
 
-> Listen port.
+> منفذ الاستماع.
 
 **--version**
 
-> Print the package version and exit.
+> طباعة النسخة حزمة والخروج.
 
 # CAVEATS
 

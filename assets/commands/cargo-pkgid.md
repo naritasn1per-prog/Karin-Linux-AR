@@ -40,7 +40,7 @@ This command is primarily useful when multiple versions of the same package exis
 > Package to query
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **--locked**
 > Assert that the exact same dependencies and versions are used as when the existing Cargo.lock was generated

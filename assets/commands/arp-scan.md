@@ -44,7 +44,7 @@ The tool shows IP addresses, MAC addresses, and optionally vendor names from the
 > Scan all addresses on local network
 
 **-I** _interface_
-> Network interface to use
+> واجهة الشبكة لاستخدامها
 
 **-q**, **--quiet**
 > Quiet mode (only show responding hosts)

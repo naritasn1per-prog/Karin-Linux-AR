@@ -32,7 +32,7 @@ Internet Archive command-line tool
 
 ```ia metadata [item-name]```
 
-**Modify a metadata field**
+**عدّل حقل بيانات فوقية**
 
 ```ia metadata [item-name] --modify="[title:New Title]"```
 
@@ -58,40 +58,40 @@ _COMMAND_
 > Subcommand to execute. Each has a two-letter alias shown in parentheses below.
 
 **download** (do)
-> Download files from an item.
+> تنزيل الملفات من عنصر.
 
 **upload** (up)
-> Upload files to an item.
+> تحميل الملفات إلى عنصر.
 
 **delete** (rm)
-> Delete files from an item.
+> حذف الملفات من عنصر.
 
 **copy** (cp)
 > Copy files between items.
 
 **move** (mv)
-> Move or rename files in items.
+> نقل أو إعادة تسمية الملفات في العناصر.
 
 **search** (se)
 > Search items on archive.org.
 
 **metadata** (md)
-> Retrieve or modify item metadata.
+> استرجاع أو تعديل بيانات التعريف البند.
 
 **list** (ls)
-> List files in an item.
+> قائمة الملفات في عنصر.
 
 **tasks** (ta)
-> Retrieve information about catalog tasks.
+> استرجع المعلومات حول مهام الكتالوج.
 
 **reviews** (re)
 > Submit and modify reviews for items.
 
 **flag** (fl)
-> Manage flags on items.
+> إدارة الأعلام على العناصر.
 
 **simplelists** (sl)
-> Manage simple lists.
+> إدارة القوائم البسيطة.
 
 **account** (ac)
 > Manage an archive.org account (requires admin privileges).
@@ -100,7 +100,7 @@ _COMMAND_
 > Configure Internet Archive credentials.
 
 **-c**, **--config-file** _FILE_
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **-l**, **--log**
 > Enable logging.
@@ -118,7 +118,7 @@ _COMMAND_
 > Display help information. Use **ia** _command_ **--help** for subcommands.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

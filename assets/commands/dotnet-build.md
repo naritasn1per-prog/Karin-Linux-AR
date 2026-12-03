@@ -44,7 +44,7 @@ _PROJECT_
 > Target framework.
 
 **-o**, **--output** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--no-restore**
 > Build without restoring dependencies.
@@ -56,7 +56,7 @@ _PROJECT_
 > Verbosity: quiet, minimal, normal, detailed.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

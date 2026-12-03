@@ -8,7 +8,7 @@ scans documents from HP all-in-one devices
 
 ```hp-scan```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```hp-scan -o [output.pdf]```
 
@@ -31,7 +31,7 @@ scans documents from HP all-in-one devices
 # PARAMETERS
 
 **-o**, **--output** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-t**, **--type** _TYPE_
 > Output format (pdf, jpeg, png).
@@ -40,7 +40,7 @@ scans documents from HP all-in-one devices
 > Scan resolution.
 
 **--adf**
-> Use automatic document feeder.
+> استخدم وحدة تغذية المستندات التلقائية.
 
 **-p** _PRINTER_
 > Printer/scanner name.
@@ -49,7 +49,7 @@ scans documents from HP all-in-one devices
 > Device URI.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

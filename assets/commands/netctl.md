@@ -4,11 +4,11 @@ arch Linux's network profile manager
 
 # TLDR
 
-**Start a profile**
+**ابدأ ملف تعريف**
 
 ```sudo netctl start [profile]```
 
-**Stop a profile**
+**أوقف ملف تعريف**
 
 ```sudo netctl stop [profile]```
 
@@ -20,7 +20,7 @@ arch Linux's network profile manager
 
 ```netctl list```
 
-**Check profile status**
+**تحقق من حالة الملف الشخصي**
 
 ```netctl status [profile]```
 
@@ -35,10 +35,10 @@ arch Linux's network profile manager
 # PARAMETERS
 
 **start** _profile_
-> Start network profile.
+> ابدأ ملف تعريف الشبكة.
 
 **stop** _profile_
-> Stop network profile.
+> أوقف ملف تعريف الشبكة.
 
 **enable** _profile_
 > Enable at boot.

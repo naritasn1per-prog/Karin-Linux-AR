@@ -20,7 +20,7 @@ generate sparkline graphs from numbers in the terminal
 
 ```seq [100] | sort -R | head -20 | spark```
 
-**Display help**
+**عرض المساعدة**
 
 ```spark -h```
 

@@ -16,11 +16,11 @@ command-line interface for Ember.js framework
 
 ```ember serve```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```ember build --environment production```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```ember test```
 
@@ -38,25 +38,25 @@ _COMMAND_
 > Ember CLI command: new, generate, serve, build, test, install.
 
 **new** _NAME_
-> Create new application.
+> إنشاء تطبيق جديد.
 
 **generate** _TYPE_ _NAME_
 > Generate blueprint (component, route, etc.).
 
 **serve**, **s**
-> Start development server.
+> يشغّل خادم التطوير.
 
 **build**, **b**
 > Build application.
 
 **test**, **t**
-> Run test suite.
+> تشغيل جناح الاختبار.
 
 **install** _ADDON_
 > Install Ember addon.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

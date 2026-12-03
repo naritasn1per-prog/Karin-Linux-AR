@@ -39,7 +39,7 @@ Start a new shell with **both role and type**
 > Preserve environment variables when transitioning
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

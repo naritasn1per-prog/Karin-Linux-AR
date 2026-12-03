@@ -36,7 +36,7 @@ Minimal terminal AI coding agent with pluggable LLM providers
 
 ```keen --model-config [model-config.json] --mcp-config [mcp-config.json]```
 
-**Check the installed version**
+**تحقق من النسخة المثبتة**
 
 ```keen --version```
 
@@ -55,7 +55,7 @@ Minimal terminal AI coding agent with pluggable LLM providers
 > Load MCP servers from _file_ instead of **~/.keen/mcp/configs.json**, without merging.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **run** _prompt_
 > Execute one non-interactive turn and exit. Piped stdin is appended to the prompt; progress streams to stderr.
@@ -96,13 +96,13 @@ Minimal terminal AI coding agent with pluggable LLM providers
 > Have a separately configured model critique the main agent's work.
 
 **/btw** _question_
-> Ask a side question without adding it to the conversation.
+> اطرح سؤالًا جانبيًا دون إضافته إلى المحادثة.
 
 **/clear**, **/new**
 > Start a fresh session.
 
 **/exit**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

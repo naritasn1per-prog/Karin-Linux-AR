@@ -12,11 +12,11 @@ Generate qmltypes files on a Sailfish emulator
 
 ```sfdk qmltypes --no-deploy```
 
-**Leave the emulator in its modified state**
+**اترك المحاكي في حالته المعدلة**
 
 ```sfdk qmltypes --no-restore-emulator```
 
-**Restore the emulator after a failed run**
+**استعادة المحاكي بعد فشل تشغيل**
 
 ```sfdk qmltypes --restore-emulator```
 

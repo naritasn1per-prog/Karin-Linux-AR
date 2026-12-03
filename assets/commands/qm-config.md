@@ -27,7 +27,7 @@ Show **snapshot** configuration
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the virtual machine
+> المعرّف الرقمي للآلة الافتراضية
 
 **--current** _boolean_
 > Show current configuration values instead of pending

@@ -8,7 +8,7 @@ guacamole proxy daemon, the core component of Apache Guacamole
 
 ```guacd```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```guacd -f```
 
@@ -37,13 +37,13 @@ guacamole proxy daemon, the core component of Apache Guacamole
 > Listen on specified port (default 4822).
 
 **-f**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-L** _level_
 > Log level (error, warning, info, debug).
 
 **-p** _file_
-> PID file location.
+> موضع ملف PID.
 
 **-C** _file_
 > SSL certificate file.

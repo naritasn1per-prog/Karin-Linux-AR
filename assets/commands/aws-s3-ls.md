@@ -47,7 +47,7 @@ When listing bucket contents, objects are displayed with timestamps and sizes, w
 > Display file sizes in human-readable format (KB, MB, GB)
 
 **--summarize**
-> Display summary information including total number of objects and total size
+> عرض معلومات الملخص بما في ذلك العدد الإجمالي للكائنات والحجم الإجمالي
 
 **--page-size** _value_
 > Number of results to return in each response (default: 1000)

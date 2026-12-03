@@ -4,7 +4,7 @@ Execute commands in project virtual environment
 
 # TLDR
 
-**Run command in project**
+**تشغيل الأمر في المشروع**
 
 ```uv run [command]```
 
@@ -54,10 +54,10 @@ Execute commands in project virtual environment
 > Use a specific Python version or interpreter.
 
 **--no-project**
-> Avoid discovering a project or workspace.
+> تجنب اكتشاف مشروع أو مساحة عمل.
 
 **--package** _name_
-> Run the command in a specific package within a workspace.
+> قم بتشغيل الأمر في حزمة محددة داخل مساحة عمل.
 
 **--extra** _name_
 > Include optional dependency group.

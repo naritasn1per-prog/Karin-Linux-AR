@@ -8,7 +8,7 @@ Erlang runtime system and interactive shell
 
 ```erl```
 
-**Run with module**
+**تشغيل مع وحدة**
 
 ```erl -s [module] [function]```
 
@@ -28,7 +28,7 @@ Erlang runtime system and interactive shell
 
 ```erl -pa [ebin/]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```erl -eval "[io:format(\"Hello~n\")]"```
 
@@ -42,7 +42,7 @@ Erlang runtime system and interactive shell
 > Start module function.
 
 **-noshell**
-> Run without interactive shell.
+> تشغيل دون صدفة تفاعلية.
 
 **-name** _NAME_
 > Long node name.
@@ -57,7 +57,7 @@ Erlang runtime system and interactive shell
 > Prepend to code path.
 
 **-eval** _EXPR_
-> Evaluate expression at startup.
+> تقييم التعبير عند بدء التشغيل.
 
 **-run** _MOD_ [_FUNC_ [_ARGS_]]
 > Similar to -s but passes arguments as a list of strings.

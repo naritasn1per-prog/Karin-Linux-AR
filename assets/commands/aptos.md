@@ -8,7 +8,7 @@ Aptos blockchain CLI for accounts and smart contracts
 
 ```aptos init```
 
-**Create a new account on chain**
+**إنشاء حساب جديد على السلسلة**
 
 ```aptos account create --account [address]```
 
@@ -32,7 +32,7 @@ Aptos blockchain CLI for accounts and smart contracts
 
 ```aptos account transfer --account [recipient] --amount [amount]```
 
-**Get transaction details**
+**الحصول على تفاصيل المعاملات**
 
 ```aptos transaction show --hash [transaction_hash]```
 
@@ -61,7 +61,7 @@ Aptos blockchain CLI for accounts and smart contracts
 > Configuration management.
 
 **--profile** _name_
-> Use a specific profile from configuration.
+> استخدم ملف تعريف معين من التكوين.
 
 **--network** _network_
 > Target network: mainnet, testnet, devnet, or custom URL.

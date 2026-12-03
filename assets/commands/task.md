@@ -100,7 +100,7 @@ Command-line task management system
 > Enable debugging output.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 
@@ -119,10 +119,10 @@ Configuration is stored in **~/.taskrc** and task data in **~/.task/**. These lo
 > Default data directory containing task database, undo log, and backlog for sync
 
 **TASKRC**
-> Environment variable to override the configuration file location
+> متغير البيئة لتجاوز موقع ملف التكوين
 
 **TASKDATA**
-> Environment variable to override the data directory location
+> متغير البيئة لتجاوز موقع دليل البيانات
 
 # CAVEATS
 

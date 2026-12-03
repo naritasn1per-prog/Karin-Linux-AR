@@ -34,7 +34,7 @@ The tool is typically used as part of the font installation process for groff, a
 > Groff font name (R, I, B, BI, etc.)
 
 **-v**, **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # CAVEATS
 

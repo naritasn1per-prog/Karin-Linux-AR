@@ -33,7 +33,7 @@ _FILES_
 > Enable AT&T troff compatibility mode (also passed through to the guessed command).
 
 **-v**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
 > Display a usage message and exit.

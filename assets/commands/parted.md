@@ -39,10 +39,10 @@ Print **partition information**
 # PARAMETERS
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-l**, **--list**
-> List partition layout on all block devices.
+> قائمة تخطيط التقسيم على جميع الأجهزة كتلة.
 
 **-m**, **--machine**
 > Show machine-parseable output.
@@ -57,7 +57,7 @@ Print **partition information**
 > Auto-answer "fix" to exceptions in script mode.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-a**, **--align** _TYPE_
 > Set alignment for new partitions (none, cylinder, minimal, optimal).
@@ -68,7 +68,7 @@ Print **partition information**
 > Create new partition table (gpt, msdos, etc.)
 
 **mkpart NAME START END**
-> Create new partition with optional filesystem type
+> إنشاء قسم جديد مع نوع نظام الملفات الاختياري
 
 **print**
 > Display partition table

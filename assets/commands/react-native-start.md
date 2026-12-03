@@ -8,11 +8,11 @@ Start the React Native Metro bundler server
 
 ```npx react-native start```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```npx react-native start --port [8082]```
 
-**Start and reset cache**
+**ابدأ وإعادة تعيين ذاكرة التخزين المؤقت**
 
 ```npx react-native start --reset-cache```
 
@@ -45,7 +45,7 @@ Start the React Native Metro bundler server
 > Server hostname (default localhost).
 
 **--reset-cache**, **--resetCache**
-> Remove cached files before starting.
+> إزالة الملفات المخزنة مؤقتا قبل البدء.
 
 **--projectRoot** _path_
 > Path to the project root.
@@ -81,7 +81,7 @@ Start the React Native Metro bundler server
 > Metro config file.
 
 **--no-interactive**
-> Disable interactive key commands.
+> عطّل الأوامر المفتاحية التفاعلية.
 
 **--client-logs**
 > Deprecated. Enable plain text JavaScript log streaming for all connected apps.

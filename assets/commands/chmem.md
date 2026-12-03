@@ -40,7 +40,7 @@ Memory blocks are chunks of physical memory that can be individually managed. Th
 > Operate on memory blocks by block number
 
 **-d, --disable**
-> Set memory offline
+> اضبط الذاكرة دون اتصال
 
 **-e, --enable**
 > Set memory online
@@ -49,7 +49,7 @@ Memory blocks are chunks of physical memory that can be individually managed. Th
 > Assign memory to a specific zone (DMA, DMA32, Normal, Movable)
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # CAVEATS
 

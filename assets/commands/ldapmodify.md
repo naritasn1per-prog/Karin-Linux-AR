@@ -12,7 +12,7 @@ modifies LDAP directory entries
 
 ```ldapmodify -a -x -D "[binddn]" -W -f [entry.ldif]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```ldapmodify -x -D "[binddn]" -W```
 

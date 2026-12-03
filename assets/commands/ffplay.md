@@ -4,7 +4,7 @@ simple media player using ffmpeg libraries
 
 # TLDR
 
-**Play media file**
+**تشغيل ملف الوسائط**
 
 ```ffplay [video.mp4]```
 
@@ -16,7 +16,7 @@ simple media player using ffmpeg libraries
 
 ```ffplay -loop [0] [video.mp4]```
 
-**Play audio only**
+**تشغيل الصوت فقط**
 
 ```ffplay -nodisp [audio.mp3]```
 
@@ -31,7 +31,7 @@ simple media player using ffmpeg libraries
 # PARAMETERS
 
 _INPUT_
-> Media file or stream to play.
+> ملف الوسائط أو تيار للعب.
 
 **-x** _WIDTH_
 > Display width.
@@ -61,7 +61,7 @@ _INPUT_
 > Start fullscreen.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

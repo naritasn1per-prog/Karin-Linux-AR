@@ -16,11 +16,11 @@ Natural language interface for the command line
 
 ```betty [find me all files that contain california]```
 
-**Check current time**
+**تحقق من الوقت الحالي**
 
 ```betty [what time is it]```
 
-**Count lines in file**
+**عد الخطوط في الملف**
 
 ```betty [count lines in myfile.txt]```
 
@@ -28,7 +28,7 @@ Natural language interface for the command line
 
 ```betty [compress this directory]```
 
-**Download file**
+**تنزيل ملف**
 
 ```betty [download https://example.com/file.zip]```
 
@@ -60,7 +60,7 @@ Betty displays the command it inferred before running it. If multiple interpreta
 > Download files, web queries, weather
 
 **Permissions**
-> Change file ownership and permissions
+> تغيير ملكية الملف والأذونات
 
 **Media control**
 > Control iTunes and Spotify (play, pause, next track)

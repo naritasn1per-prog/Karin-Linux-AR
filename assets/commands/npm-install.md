@@ -4,11 +4,11 @@ installs packages and their dependencies
 
 # TLDR
 
-**Install all dependencies**
+**تثبيت جميع التبعيات**
 
 ```npm install```
 
-**Install specific package**
+**تثبيت حزمة محددة**
 
 ```npm install [package]```
 
@@ -16,7 +16,7 @@ installs packages and their dependencies
 
 ```npm install -D [package]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```npm install [package]@[version]```
 

@@ -34,13 +34,13 @@ Open a **serial line**
 > Increase/decrease font size
 
 **Ctrl+Shift+Home**
-> Reset font size
+> إعادة تعيين حجم الخط
 
 **Ctrl+Shift+c**
-> Copy to clipboard
+> نسخ إلى الحافظة
 
 **Ctrl+Shift+v**
-> Paste from clipboard
+> لصق من الحافظة
 
 **Ctrl+Shift+y**, **Shift+Insert**
 > Paste from selection
@@ -100,7 +100,7 @@ Open a **serial line**
 > Fixate the position given with -g
 
 **-v**
-> Print version
+> يطبع الإصدار
 
 # DESCRIPTION
 

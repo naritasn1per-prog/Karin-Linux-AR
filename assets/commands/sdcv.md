@@ -24,11 +24,11 @@ Console dictionary using StarDict format
 
 ```sdcv -e [word]```
 
-**Use data directory**
+**استخدم دليل البيانات**
 
 ```sdcv --data-dir [/path/to/dicts] [word]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```sdcv --json [word]```
 
@@ -42,10 +42,10 @@ Console dictionary using StarDict format
 > List available dictionaries.
 
 **-u** _DICT_
-> Use specific dictionary.
+> استخدم قاموساً محدداً.
 
 **-n**, **--non-interactive**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 **-e**, **--exact-search**
 > Exact matches only.
@@ -54,10 +54,10 @@ Console dictionary using StarDict format
 > Only use dictionaries in data-dir, do not search in user and system directories.
 
 **--data-dir** _DIR_
-> Dictionary data directory.
+> دليل بيانات القاموس.
 
 **-j**, **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--color**
 > Colored output.
@@ -69,10 +69,10 @@ Console dictionary using StarDict format
 > UTF-8 output.
 
 **-v**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

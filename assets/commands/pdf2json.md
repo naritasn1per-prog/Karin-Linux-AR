@@ -12,7 +12,7 @@ extracts PDF content to JSON format
 
 ```pdf2json -f [1] -l [1] [input.pdf] [output.json]```
 
-**Include form fields**
+**تضمين حقول النموذج**
 
 ```pdf2json -form [input.pdf] [output.json]```
 
@@ -33,10 +33,10 @@ extracts PDF content to JSON format
 > Last page.
 
 **-form**
-> Include form data.
+> تضمين بيانات النموذج.
 
 **-split**
-> One file per page.
+> ملف واحد لكل صفحة.
 
 **-enc** _encoding_
 > Text encoding.

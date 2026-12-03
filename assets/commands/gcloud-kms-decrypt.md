@@ -40,7 +40,7 @@ Decrypt data that was encrypted with **additional authenticated data**
 > Crypto key name or full resource ID. For symmetric keys the key version is detected from the ciphertext and must not be specified.
 
 **--keyring** _KEYRING_
-> Key ring name.
+> اسم حلقة المفتاح.
 
 **--location** _LOCATION_
 > Key location.
@@ -55,7 +55,7 @@ Decrypt data that was encrypted with **additional authenticated data**
 > Global flag selecting the project that owns the key.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Convert Perl4 libraries to Perl5 modules
 
 ```pl2pm [library.pl] > [Module.pm]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```pl2pm [lib1.pl] [lib2.pl]```
 

@@ -12,7 +12,7 @@ mounts NTFS filesystems with read-write support
 
 ```ntfs-3g -o ro [/dev/sda1] [/mnt/windows]```
 
-**Mount with permissions**
+**جبل مع الأذونات**
 
 ```ntfs-3g -o uid=[1000],gid=[1000] [/dev/sda1] [/mnt]```
 
@@ -46,7 +46,7 @@ _MOUNT_POINT_
 > Force mount.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

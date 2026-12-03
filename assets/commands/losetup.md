@@ -90,7 +90,7 @@ Attach **read-only**
 > Output as JSON (use with --list).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

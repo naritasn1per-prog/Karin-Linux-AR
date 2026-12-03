@@ -47,7 +47,7 @@ Resolve a stored file to its **path on disk**
 # PARAMETERS
 
 **status**, **st**
-> Show status of all storage
+> أظهر حالة كل التخزين
 
 **list**, **l** _storage_
 > List contents of specified storage

@@ -51,10 +51,10 @@ specific version of ndiswrapper
 > Assign device (PCI/USB ID) to driver.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

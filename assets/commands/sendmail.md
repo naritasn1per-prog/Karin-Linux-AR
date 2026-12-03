@@ -12,7 +12,7 @@ Send email via mail transfer agent
 
 ```printf "Subject: Test\n\nMessage body" | sendmail [recipient@example.com]```
 
-**Send email from a file**
+**إرسال بريد إلكتروني من ملف**
 
 ```sendmail [recipient@example.com] < [message.txt]```
 
@@ -38,13 +38,13 @@ Send email via mail transfer agent
 > Read recipients from message headers (To:, Cc:, Bcc:)
 
 **-f** _address_
-> Set envelope sender address
+> تعيين عنوان المرسل المغلف
 
 **-F** _name_
 > Set full name of sender
 
 **-i**
-> Ignore dots alone on lines
+> تجاهل النقاط وحدها على الخطوط
 
 **-q**
 > Process saved messages in queue
@@ -62,10 +62,10 @@ Send email via mail transfer agent
 > Use SMTP protocol on stdin/stdout
 
 **-v**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-O** _option_=_value_
-> Set mail server option
+> تعيين خادم البريد الخيار
 
 # DESCRIPTION
 

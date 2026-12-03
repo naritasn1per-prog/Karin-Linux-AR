@@ -75,7 +75,7 @@ SICStus Prolog development system
 > Keep the default OS signal behavior on UNIX-like systems.
 
 **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--**, **-a** _argument..._
 > End of flags. Remaining arguments are passed as Prolog arguments.

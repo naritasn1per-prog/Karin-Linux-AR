@@ -16,7 +16,7 @@ Compare two commit ranges
 
 ```git range-diff [main]..@{1} [main]..@```
 
-**Show with color**
+**اعرض مع اللون**
 
 ```git range-diff --color [range1] [range2]```
 
@@ -30,7 +30,7 @@ Compare two commit ranges
 > Commit matching threshold.
 
 **--no-dual-color**
-> Disable dual color mode.
+> تعطيل وضع اللون المزدوج.
 
 **--notes** _ref_
 > Show notes.

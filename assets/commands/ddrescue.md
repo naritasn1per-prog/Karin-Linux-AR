@@ -31,7 +31,7 @@ ddrescue employs sophisticated algorithms to maximize data recovery from failing
 # PARAMETERS
 
 **-f, --force**
-> Overwrite output device
+> الكتابة فوق جهاز الإخراج
 
 **-n, --no-scrape**
 > Skip scraping phase (faster first pass)
@@ -43,7 +43,7 @@ ddrescue employs sophisticated algorithms to maximize data recovery from failing
 > Use direct I/O
 
 **-R, --reverse**
-> Read input in reverse
+> قراءة المدخلات بالترتيب العكسي
 
 # CAVEATS
 

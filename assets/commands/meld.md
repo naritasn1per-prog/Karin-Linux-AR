@@ -4,11 +4,11 @@ visual diff and merge tool
 
 # TLDR
 
-**Compare two files**
+**قارن ملفين**
 
 ```meld [file1] [file2]```
 
-**Compare three files**
+**قارن بين ثلاثة ملفات**
 
 ```meld [file1] [file2] [file3]```
 
@@ -20,7 +20,7 @@ visual diff and merge tool
 
 ```meld [file.txt]```
 
-**Start new comparison**
+**ابدأ مقارنة جديدة**
 
 ```meld --newtab [file1] [file2]```
 
@@ -38,7 +38,7 @@ _FILES_
 > Files or directories to compare.
 
 **--newtab**
-> Open in new tab.
+> افتح في لسان جديد.
 
 **--output** _FILE_
 > Write merged result.
@@ -47,7 +47,7 @@ _FILES_
 > Start in diff mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

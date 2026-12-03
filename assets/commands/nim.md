@@ -28,7 +28,7 @@ programming language compiler
 
 ```nim cpp [program.nim]```
 
-**Check syntax and semantics**
+**تحقق بناء الجملة و الدلالات**
 
 ```nim check [program.nim]```
 
@@ -73,7 +73,7 @@ _COMMAND_
 > Enable release optimizations.
 
 **-d:danger**
-> Disable all runtime checks for maximum speed.
+> تعطيل جميع الشيكات وقت التشغيل لأقصى سرعة.
 
 **-o:**_FILE_
 > Set the output filename.
@@ -91,7 +91,7 @@ _COMMAND_
 > Force full rebuild of all modules.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

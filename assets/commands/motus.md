@@ -4,7 +4,7 @@ Dead simple secure password generator
 
 # TLDR
 
-**Generate a memorable passphrase**
+**توليد عبارة مرور لا تنسى**
 
 ```motus```
 
@@ -27,7 +27,7 @@ Dead simple secure password generator
 # PARAMETERS
 
 **random**
-> Generate a random character string.
+> توليد سلسلة حرف عشوائي.
 
 **pin**
 > Generate a numeric PIN.
@@ -39,7 +39,7 @@ Dead simple secure password generator
 > Score entropy and flag weak password choices.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

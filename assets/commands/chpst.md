@@ -4,11 +4,11 @@ run a program with a changed process state
 
 # TLDR
 
-**Run command as different user**
+**تشغيل الأمر كمستخدم مختلف**
 
 ```chpst -u [user] [command]```
 
-**Run with specific user and group**
+**تشغيل مع مستخدم معين ومجموعة**
 
 ```chpst -u [user:group] [command]```
 
@@ -28,7 +28,7 @@ run a program with a changed process state
 
 ```chpst -o [1000] [command]```
 
-**Set nice level**
+**تعيين مستوى لطيف**
 
 ```chpst -n [10] [command]```
 
@@ -50,7 +50,7 @@ Environment directories (used with **-e**) contain files named for environment v
 > Set UID and GID before running command.
 
 **-e** _directory_
-> Set environment variables from files in directory.
+> تعيين متغيرات البيئة من الملفات في الدليل.
 
 **-m** _bytes_
 > Limit data segment, stack, and locked memory.
@@ -65,7 +65,7 @@ Environment directories (used with **-e**) contain files named for environment v
 > Limit number of processes.
 
 **-f** _bytes_
-> Limit output file size.
+> حدّ حجم ملف الإخراج.
 
 **-c** _bytes_
 > Limit core dump size.

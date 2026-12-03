@@ -4,7 +4,7 @@ Automate infrastructure deployment with Python
 
 # TLDR
 
-**Deploy to servers**
+**نشر إلى خوادم**
 
 ```pyinfra [inventory] [deploy.py]```
 

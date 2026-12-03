@@ -50,7 +50,7 @@
 > Whitelist a MAC or SSID from attacks (repeatable)
 
 **--targetlist** _file_
-> Load targets from a file
+> تحميل الأهداف من ملف
 
 **--whitelist** _file_
 > Load whitelist from a file
@@ -80,7 +80,7 @@
 > Connect to GPS daemon for wardriving
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

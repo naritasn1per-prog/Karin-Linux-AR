@@ -37,7 +37,7 @@ WireGuard VPN configuration utility
 > Show configuration in config file format
 
 **genkey**
-> Generate a new private key
+> توليد مفتاح خاص جديد
 
 **pubkey**
 > Generate public key from private key on stdin

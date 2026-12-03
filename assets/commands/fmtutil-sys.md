@@ -42,7 +42,7 @@ Exactly one command is required (**--all**, **--missing**, **--byfmt**, and so o
 > Recreate all format files
 
 **--missing**
-> Create all missing format files
+> إنشاء كل ملفات التنسيق المفقودة
 
 **--byfmt** _FORMAT_
 > (Re)create format FORMAT
@@ -78,7 +78,7 @@ Exactly one command is required (**--all**, **--missing**, **--byfmt**, and so o
 > Be silent
 
 **--version**, **--help**
-> Show version or help and exit
+> اعرض الإصدار أو المساعدة والخروج
 
 # CAVEATS
 

@@ -31,13 +31,13 @@ Record terminal sessions as GIFs
 # PARAMETERS
 
 **new** _FILE_
-> Create tape file.
+> إنشاء ملف الشريط.
 
 **validate** _FILE_
 > Check tape syntax.
 
 **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--theme** _NAME_
 > Terminal theme.

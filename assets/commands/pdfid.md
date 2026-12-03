@@ -51,7 +51,7 @@ scans PDF files for keywords that indicate potentially malicious content
 > Process the file even if it lacks a valid %PDF header.
 
 **--nozero**
-> Suppress keywords with zero counts in the output.
+> قمع الكلمات الرئيسية مع صفر التهم في الإخراج.
 
 **--output** _FILE_
 > Write results to the specified file.
@@ -63,7 +63,7 @@ scans PDF files for keywords that indicate potentially malicious content
 > Load one or more plugin modules (comma-separated) for extended analysis.
 
 **--pluginoptions** _OPTIONS_
-> Pass options to the loaded plugins.
+> تمرير خيارات إلى الإضافات المحملة.
 
 **--select** _EXPR_
 > Filter results using a Python expression.

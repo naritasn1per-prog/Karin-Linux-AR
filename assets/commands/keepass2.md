@@ -8,7 +8,7 @@ free, open-source password manager that stores passwords in an encrypted
 
 ```keepass2```
 
-**Open specific database**
+**افتح قاعدة بيانات محددة**
 
 ```keepass2 [database.kdbx]```
 
@@ -23,7 +23,7 @@ free, open-source password manager that stores passwords in an encrypted
 # PARAMETERS
 
 **-keyfile:**_file_
-> Use key file for authentication.
+> استخدم ملف المفتاح للمصادقة.
 
 **-pw:**_password_
 > Database password (insecure).

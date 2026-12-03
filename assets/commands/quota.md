@@ -16,7 +16,7 @@ Display disk usage and quota limits
 
 ```quota -g [groupname]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```quota -v```
 
@@ -31,7 +31,7 @@ Display disk usage and quota limits
 # PARAMETERS
 
 _USER_
-> User to check.
+> المستخدم للتحقق.
 
 **-u**
 > User quota.
@@ -40,7 +40,7 @@ _USER_
 > Group quota.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-s**
 > Human-readable sizes.

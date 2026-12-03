@@ -78,13 +78,13 @@ SQLite database manipulation CLI and library
 > Full-text search.
 
 **create-table** _DB_ _TABLE_ _COLUMNS_
-> Create table with columns.
+> إنشاء جدول مع الأعمدة.
 
 **drop-table** _DB_ _TABLE_
 > Drop table.
 
 **add-column** _DB_ _TABLE_ _COL_ [_TYPE_]
-> Add column to table.
+> إضافة عمود إلى جدول.
 
 **indexes** _DB_ [_TABLE_]
 > List indexes.
@@ -99,13 +99,13 @@ SQLite database manipulation CLI and library
 > Input is newline-delimited JSON.
 
 **--pk** _COLUMN_
-> Primary key column.
+> عمود المفتاح الأساسي.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--table**
-> Output as table.
+> الناتج كما الجدول.
 
 **-c**, **--csv**
 > Output as CSV.

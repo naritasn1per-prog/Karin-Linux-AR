@@ -8,7 +8,7 @@ compute a pixel-by-pixel difference image between two input images
 
 ```diffimg [image1.png] [image2.png] [diff.png]```
 
-**Use it for visual regression tests**
+**استخدمه لاختبارات الانحدار البصري**
 
 ```diffimg [expected.png] [actual.png] [report/diff.png]```
 

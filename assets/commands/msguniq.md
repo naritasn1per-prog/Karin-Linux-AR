@@ -4,7 +4,7 @@ removes duplicate translations from PO files
 
 # TLDR
 
-**Remove duplicate messages**
+**إزالة الرسائل المكررة**
 
 ```msguniq [input.po] -o [output.po]```
 
@@ -34,10 +34,10 @@ _INPUTFILE_
 > PO file to process.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-u**
-> Keep only unique messages.
+> احتفظ بالرسائل الفريدة فقط.
 
 **-d**
 > Report duplicate messages.
@@ -49,7 +49,7 @@ _INPUTFILE_
 > Use first of duplicates.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

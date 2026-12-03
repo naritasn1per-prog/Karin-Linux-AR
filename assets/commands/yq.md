@@ -8,7 +8,7 @@ Lightweight YAML and JSON processor
 
 ```yq '.[key]' [file.yaml]```
 
-**Read a nested value**
+**اقرأ قيمة متداخلة**
 
 ```yq '.[parent].[child]' [file.yaml]```
 
@@ -20,7 +20,7 @@ Lightweight YAML and JSON processor
 
 ```yq -p=json [file.json]```
 
-**Edit a file in place**
+**حرر ملف في مكانه**
 
 ```yq -i '.[key] = "value"' [file.yaml]```
 
@@ -43,7 +43,7 @@ Lightweight YAML and JSON processor
 # PARAMETERS
 
 **-i**, **--inplace**
-> Edit files in place.
+> تحرير الملفات في مكانها.
 
 **-p**, **--input-format** _format_
 > Input format: yaml, json, xml, props, csv, tsv, toml.
@@ -58,7 +58,7 @@ Lightweight YAML and JSON processor
 > Force colored output.
 
 **-M**, **--no-colors**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-N**, **--no-doc**
 > Don't print document separators.
@@ -67,22 +67,22 @@ Lightweight YAML and JSON processor
 > Set exit status based on expression result.
 
 **--from-file** _file_
-> Load expression from a file.
+> تحميل التعبير من ملف.
 
 **-n**, **--null-input**
 > Don't read input; useful for creating new documents.
 
 **-s**, **--split-exp** _expression_
-> Split output into multiple files.
+> تقسيم الإخراج إلى ملفات متعددة.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

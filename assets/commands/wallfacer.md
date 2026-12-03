@@ -80,7 +80,7 @@ Bare **wallfacer** (when stdout is a TTY) opens a full-screen browser: session l
 > Set the display title.
 
 **tag add**|**rm** _ref_ _tag_...
-> Add or remove tags.
+> إضافة أو إزالة العلامات.
 
 **project set**|**clear** _ref_
 > Assign or clear a project group.

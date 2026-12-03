@@ -12,7 +12,7 @@ Google Cloud Platform command-line interface
 
 ```gcloud auth login```
 
-**Set the active project**
+**تعيين المشروع النشط**
 
 ```gcloud config set project [project-id]```
 
@@ -123,7 +123,7 @@ _GROUP_
 > Flatten nested list or map output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

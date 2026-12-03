@@ -4,7 +4,7 @@ maxCompute Console
 
 # TLDR
 
-**Start interactive console**
+**ابدأ وحدة التحكم التفاعلية**
 
 ```odpscmd```
 
@@ -12,7 +12,7 @@ maxCompute Console
 
 ```odpscmd -e "[SELECT * FROM table]"```
 
-**Run script file**
+**تشغيل ملف البرنامج النصي**
 
 ```odpscmd -f [script.sql]```
 
@@ -39,10 +39,10 @@ maxCompute Console
 > Service endpoint.
 
 **-u** _CONFIG_
-> User configuration file.
+> ملف تكوين المستخدم.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,23 +8,23 @@ Manage /etc/hosts with profiles
 
 ```hostctl list```
 
-**Add entries to a profile**
+**إضافة إدخالات إلى ملف شخصي**
 
 ```hostctl add [profile_name] [ip] [hostname]```
 
-**Enable a profile**
+**مكّن ملف تعريف**
 
 ```hostctl enable [profile_name]```
 
-**Disable a profile**
+**عطّل ملف التعريف**
 
 ```hostctl disable [profile_name]```
 
-**Remove a profile**
+**إزالة ملف تعريف**
 
 ```hostctl remove [profile_name]```
 
-**Import a profile from a file**
+**استيراد ملف تعريف من ملف**
 
 ```hostctl set [profile_name] -from [path/to/file]```
 
@@ -52,22 +52,22 @@ Profiles allow grouping host entries for different environments (development, st
 > Show a detailed list of profiles and entries
 
 **add** _profile_ _ip_ _hostname_
-> Add an entry to a profile
+> إضافة إدخال إلى ملف تعريف
 
 **enable** _profile_
-> Enable a profile
+> مكّن ملف تعريف
 
 **disable** _profile_
-> Disable a profile
+> عطّل ملف التعريف
 
 **remove** _profile_
 > Remove a profile entirely
 
 **set** _profile_
-> Replace content of a profile
+> استبدل محتوى ملف تعريف
 
 **backup**
-> Create a backup of the hosts file
+> إنشاء نسخة احتياطية من ملف المضيفين
 
 **sync**
 > Sync with Docker or Docker Compose

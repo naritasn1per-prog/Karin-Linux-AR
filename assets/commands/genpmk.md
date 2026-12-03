@@ -4,7 +4,7 @@ WPA/WPA2 PSK precomputation tool
 
 # TLDR
 
-**Generate hash table**
+**توليد جدول التجزئة**
 
 ```genpmk -f [wordlist.txt] -d [hashfile] -s [SSID]```
 
@@ -28,7 +28,7 @@ The tool creates hash files that cowpatty can use for fast offline attacks durin
 > Dictionary wordlist file.
 
 **-d** _file_
-> Output hash table file.
+> إخراج ملف جدول التجزئة.
 
 **-s** _ssid_
 > Target SSID.

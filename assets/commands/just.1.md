@@ -8,11 +8,11 @@ command runner that reads recipes from a justfile
 
 ```just```
 
-**Run specific recipe**
+**تشغيل وصفة محددة**
 
 ```just [recipe]```
 
-**Run recipe with arguments**
+**تشغيل وصفة مع الحجج**
 
 ```just [recipe] [arg1] [arg2]```
 
@@ -20,7 +20,7 @@ command runner that reads recipes from a justfile
 
 ```just --list```
 
-**Show recipe source**
+**اعرض مصدر الوصفة**
 
 ```just --show [recipe]```
 
@@ -54,7 +54,7 @@ Run a recipe from the **global justfile**
 > List available recipes with their doc comments.
 
 **-s**, **--show** _recipe_
-> Show recipe source code.
+> أظهر شفرة مصدر الوصفة.
 
 **--summary**
 > List recipe names on one line.
@@ -81,7 +81,7 @@ Run a recipe from the **global justfile**
 > Edit the justfile with $VISUAL or $EDITOR.
 
 **--evaluate** [_variable_]
-> Evaluate and print variables.
+> تقييم وطباعة المتغيرات.
 
 **--variables**
 > List variable names.
@@ -99,7 +99,7 @@ Run a recipe from the **global justfile**
 > List recipe groups.
 
 **--completions** _shell_
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 **--man**
 > Print the man page.
@@ -120,13 +120,13 @@ Run a recipe from the **global justfile**
 > List recipes in justfile order instead of alphabetically.
 
 **-q**, **--quiet**
-> Suppress all output.
+> قمع كل الإخراج.
 
 **-v**, **--verbose**
 > Use verbose output; repeat for more.
 
 **--timestamp**
-> Print timestamps with recipe lines.
+> طباعة الطوابع الزمنية مع خطوط الوصفة.
 
 # DESCRIPTION
 

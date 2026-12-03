@@ -8,11 +8,11 @@ launches Microsoft Edge browser from command line
 
 ```msedge```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```msedge [https://example.com]```
 
-**Open in new window**
+**افتح في نافذة جديدة**
 
 ```msedge --new-window [https://example.com]```
 
@@ -20,7 +20,7 @@ launches Microsoft Edge browser from command line
 
 ```msedge --inprivate [https://example.com]```
 
-**Open with developer tools**
+**افتح باستخدام أدوات المطورين**
 
 ```msedge --auto-open-devtools-for-tabs [https://example.com]```
 
@@ -47,7 +47,7 @@ Enable **remote debugging** for automation tools
 # PARAMETERS
 
 **--new-window**
-> Open in new window.
+> افتح في نافذة جديدة.
 
 **--inprivate**
 > Open in InPrivate mode.
@@ -65,7 +65,7 @@ Enable **remote debugging** for automation tools
 > Open DevTools automatically.
 
 **--headless**
-> Run without a visible window.
+> تشغيل بدون نافذة مرئية.
 
 **--screenshot**[=_file_]
 > Headless: save a screenshot of the page.

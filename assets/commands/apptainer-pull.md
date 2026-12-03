@@ -71,19 +71,19 @@ Downloaded images are cached locally to speed up subsequent operations. The resu
 > Pull image for a specific architecture variant (e.g., 6 for armv6).
 
 **-F**, **--force**
-> Overwrite an existing local image file.
+> الكتابة فوق ملف صورة محلي موجود.
 
 **--sandbox**
 > Create a writable directory instead of a SIF file.
 
 **--disable-cache**
-> Do not use or update the image cache.
+> لا تستخدم أو تحديث ذاكرة التخزين المؤقت للصورة.
 
 **--no-https**
 > Use HTTP instead of HTTPS for downloads.
 
 **--dir** _path_
-> Download images to the specified directory.
+> تنزيل الصور إلى الدليل المحدد.
 
 # CONFIGURATION
 

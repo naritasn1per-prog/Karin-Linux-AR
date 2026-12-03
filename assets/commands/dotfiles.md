@@ -4,7 +4,7 @@ hidden configuration files in Unix systems
 
 # TLDR
 
-**Show hidden files in current directory**
+**اعرض الملفات المخفية في المجلد الحالي**
 
 ```ls -a```
 

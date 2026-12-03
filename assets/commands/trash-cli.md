@@ -4,7 +4,7 @@ FreeDesktop.org trash command-line tools
 
 # TLDR
 
-**Move file to trash**
+**نقل الملف إلى سلة المهملات**
 
 ```trash-put [file]```
 
@@ -65,16 +65,16 @@ FreeDesktop.org trash command-line tools
 > Silently ignore nonexistent files (trash-put).
 
 **-v**, **--verbose**
-> Explain what is being done.
+> شرح ما يجري القيام به.
 
 **--trash-dir** _DIR_
 > Use specified directory as trash folder instead of the default.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

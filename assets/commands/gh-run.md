@@ -49,16 +49,16 @@ Manage GitHub Actions workflow runs
 > Cancel a running workflow.
 
 **--workflow** _NAME_
-> Filter by workflow name.
+> تصفية حسب اسم سير العمل.
 
 **--branch** _BRANCH_
-> Filter by branch.
+> تصفية حسب الفرع.
 
 **--failed**
 > Only rerun failed jobs.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

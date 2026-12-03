@@ -12,7 +12,7 @@ Display Vulkan GPU and driver information
 
 ```vulkaninfo```
 
-**Output to a file**
+**إخراج إلى ملف**
 
 ```vulkaninfo -o [vulkan_info.txt]```
 
@@ -60,7 +60,7 @@ Display Vulkan GPU and driver information
 > Display all available information.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

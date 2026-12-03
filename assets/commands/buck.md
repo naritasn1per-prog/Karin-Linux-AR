@@ -4,15 +4,15 @@ Fast multi-language build system
 
 # TLDR
 
-**Build a target**
+**بناء هدف**
 
 ```buck build //[path/to:target]```
 
-**Run a binary target**
+**تشغيل هدف ثنائي**
 
 ```buck run //[path/to:target]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```buck test //[path/to:target]```
 
@@ -24,7 +24,7 @@ Fast multi-language build system
 
 ```buck targets //[path/to/package]:```
 
-**Build with specific configuration**
+**بناء مع تكوين محدد**
 
 ```buck build //[target] --config [section.option=value]```
 
@@ -56,10 +56,10 @@ Buck supports many languages including C++, Java, Python, Go, Rust, and others t
 > Build specified targets.
 
 **run** _target_
-> Build and run a binary target.
+> بناء وتشغيل هدف ثنائي.
 
 **test** _targets_
-> Build and run tests.
+> بناء وتشغيل الاختبارات.
 
 **clean**
 > Delete build artifacts.
@@ -86,7 +86,7 @@ Buck supports many languages including C++, Java, Python, Go, Rust, and others t
 > Ignore cached results.
 
 **-j** _jobs_
-> Number of parallel jobs.
+> عدد الوظائف الموازية.
 
 **-v** _verbosity_
 > Verbosity level (0-10).
@@ -95,7 +95,7 @@ Buck supports many languages including C++, Java, Python, Go, Rust, and others t
 > Show full output paths including hash.
 
 **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

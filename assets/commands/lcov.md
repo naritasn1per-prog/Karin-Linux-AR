@@ -4,7 +4,7 @@ processes gcov code coverage data
 
 # TLDR
 
-**Capture coverage data**
+**بيانات تغطية التقاط**
 
 ```lcov --capture --directory [.] --output-file [coverage.info]```
 
@@ -16,7 +16,7 @@ processes gcov code coverage data
 
 ```lcov --remove [coverage.info] '*/test/*' -o [filtered.info]```
 
-**Extract specific files**
+**استخراج ملفات محددة**
 
 ```lcov --extract [coverage.info] '*/src/*' -o [src.info]```
 
@@ -35,7 +35,7 @@ processes gcov code coverage data
 # PARAMETERS
 
 **--capture**
-> Capture coverage data.
+> التقاط بيانات التغطية.
 
 **--directory** _DIR_
 > Source directory.
@@ -44,16 +44,16 @@ processes gcov code coverage data
 > Output trace file.
 
 **--remove** _FILE_ _PATTERN_
-> Remove matching files.
+> إزالة ملفات مطابقة.
 
 **--extract** _FILE_ _PATTERN_
-> Extract matching files.
+> استخراج ملفات مطابقة.
 
 **--add-tracefile** _FILE_
 > Add trace file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -45,10 +45,10 @@ TUI personal finance manager for ledger, hledger and CSV data
 > Print a stack trace on panic
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 **-v**, **--version**
-> Show the version
+> أظهر النسخة
 
 # DESCRIPTION
 

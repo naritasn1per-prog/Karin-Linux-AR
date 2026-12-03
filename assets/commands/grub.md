@@ -39,16 +39,16 @@ GRand Unified Bootloader for Linux systems
 > Boot directory location.
 
 **--target** _TARGET_
-> Target platform.
+> المنصة المستهدفة.
 
 **--recheck**
 > Probe devices again.
 
 **--removable**
-> Install for removable media.
+> تثبيت للوسائط القابلة للإزالة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

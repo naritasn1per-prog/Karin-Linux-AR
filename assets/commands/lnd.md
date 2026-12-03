@@ -57,10 +57,10 @@ Lightning Network Daemon for Bitcoin
 > Logging level (trace, debug, info, warn, error, critical).
 
 **--help**, **-h**
-> Show help.
+> يعرض المساعدة.
 
 **--version**, **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

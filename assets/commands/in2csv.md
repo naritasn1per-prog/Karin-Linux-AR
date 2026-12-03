@@ -82,7 +82,7 @@ Convert JSON nested under a **top-level key**
 > Limit CSV dialect sniffing; **0** disables it, **-1** sniffs the whole file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

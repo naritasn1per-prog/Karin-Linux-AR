@@ -8,7 +8,7 @@ GUI version of Vim
 
 ```gvim [file]```
 
-**Open multiple files in tabs**
+**افتح ملفات متعددة في الألسنة**
 
 ```gvim -p [file1] [file2]```
 
@@ -39,19 +39,19 @@ GUI version of Vim
 # PARAMETERS
 
 _FILES_
-> Files to edit.
+> الملفات المطلوب تحريرها.
 
 **-p**
-> Open files in tabs.
+> افتح الملفات في الألسنة.
 
 **-o**
 > Open files in horizontal splits.
 
 **-O**
-> Open files in vertical splits.
+> افتح الملفات في انقسامات عمودية.
 
 **-R**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **-d**
 > Diff mode.
@@ -84,7 +84,7 @@ _FILES_
 > End of options. Arguments after this are treated as file names.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

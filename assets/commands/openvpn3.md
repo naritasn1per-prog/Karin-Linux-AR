@@ -52,16 +52,16 @@ next-generation OpenVPN client for Linux, providing a D-Bus based architecture
 > Display configuration details
 
 **log** **-c** _config_
-> Show session log output
+> اعرض مخرجات سجل الجلسة
 
 **-c**, **--config** _path_
 > Path to OpenVPN configuration file
 
 **-D**, **--disconnect**
-> Disconnect the session
+> افصل الجلسة
 
 **-R**, **--restart**
-> Restart the session
+> إعادة بدء الجلسة
 
 **-P**, **--pause**
 > Pause the session

@@ -12,11 +12,11 @@ OSINT email and subdomain gatherer
 
 ```theHarvester -d [example.com] -b [crtsh,certspotter]```
 
-**Limit the number of results**
+**الحد من عدد النتائج**
 
 ```theHarvester -d [example.com] -b [crtsh] -l [100]```
 
-**Save results to files**
+**حفظ النتائج إلى الملفات**
 
 ```theHarvester -d [example.com] -b all -f [report]```
 
@@ -85,7 +85,7 @@ OSINT email and subdomain gatherer
 > Wordlist for API endpoint scanning.
 
 **--screenshot** _dir_
-> Save screenshots of discovered hosts to a directory.
+> احفظ لقطات شاشة من المستضيفين المكتشفين إلى دليل.
 
 **-q, --quiet**
 > Suppress missing API key warnings and reading the api-keys file.

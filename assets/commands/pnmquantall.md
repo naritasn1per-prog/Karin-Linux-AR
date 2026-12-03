@@ -15,7 +15,7 @@ Quantize multiple images to shared palette
 # PARAMETERS
 
 _ncolors_
-> Maximum number of colors.
+> الحد الأقصى لعدد الألوان.
 
 _files_
 > Input image files (modified in place).

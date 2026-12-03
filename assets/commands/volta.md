@@ -8,7 +8,7 @@ JavaScript toolchain version manager
 
 ```volta install node@[18]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```volta install node@[18.17.0]```
 
@@ -28,7 +28,7 @@ JavaScript toolchain version manager
 
 ```volta list```
 
-**Show current versions**
+**اعرض الإصدارات الحالية**
 
 ```volta which node```
 
@@ -61,19 +61,19 @@ JavaScript toolchain version manager
 > Run tool.
 
 **which** _TOOL_
-> Show tool path.
+> أظهر مسار الأداة.
 
 **setup**
 > Configure shell.
 
 **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

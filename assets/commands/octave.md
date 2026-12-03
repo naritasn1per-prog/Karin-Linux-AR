@@ -65,10 +65,10 @@ _FILE_
 > Enable the JIT compiler for accelerating loops.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -8,11 +8,11 @@ displays the current host's unique identifier as a 32-bit hexadecimal value
 
 ```hostid```
 
-**Show version**
+**عرض الإصدار**
 
 ```hostid --version```
 
-**Show help**
+**عرض المساعدة**
 
 ```hostid --help```
 
@@ -23,10 +23,10 @@ displays the current host's unique identifier as a 32-bit hexadecimal value
 # PARAMETERS
 
 **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

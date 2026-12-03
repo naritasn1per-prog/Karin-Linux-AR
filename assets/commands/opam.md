@@ -8,15 +8,15 @@ OCaml Package Manager
 
 ```opam init```
 
-**Install package**
+**تثبيت حزمة**
 
 ```opam install [package]```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```opam search [query]```
 
-**Update package list**
+**تحديث قائمة الحزم**
 
 ```opam update```
 
@@ -38,10 +38,10 @@ OCaml Package Manager
 > Initialize opam.
 
 **install** _PACKAGE_
-> Install package.
+> يثبّت الحزمة.
 
 **search** _QUERY_
-> Search packages.
+> يبحث عن الحزم.
 
 **update**
 > Update repository.
@@ -53,7 +53,7 @@ OCaml Package Manager
 > Manage compiler switches.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

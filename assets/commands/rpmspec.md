@@ -60,10 +60,10 @@ Query with **macro definitions**
 > Define a macro for spec file processing.
 
 **--target** _platform_
-> Set target platform for the query.
+> تعيين هدف منصة لـ استعلام.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

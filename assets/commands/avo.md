@@ -16,7 +16,7 @@ CLI for the Avo analytics tracking plan platform
 
 ```avo pull [source_name]```
 
-**Check implementation status**
+**تحقق من حالة التنفيذ**
 
 ```avo status```
 
@@ -78,10 +78,10 @@ CLI for the Avo analytics tracking plan platform
 > For **merge**: proceed when the incoming branch is open. For **pull**: proceed ignoring unsupported features.
 
 **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -66,7 +66,7 @@ cloudflared also provides Cloudflare Access integration for authenticating users
 > Configure routing
 
 **info** _name_
-> Show tunnel details
+> أظهر تفاصيل النفق
 
 **cleanup**
 > Delete stale connections
@@ -80,7 +80,7 @@ cloudflared also provides Cloudflare Access integration for authenticating users
 > Public hostname
 
 **--config** _file_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **--credentials-file** _file_
 > Tunnel credentials

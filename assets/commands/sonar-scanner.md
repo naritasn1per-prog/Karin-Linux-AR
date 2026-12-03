@@ -8,7 +8,7 @@ SonarQube static code analysis scanner
 
 ```sonar-scanner```
 
-**With project key**
+**مع مفتاح المشروع**
 
 ```sonar-scanner -Dsonar.projectKey=[myproject]```
 
@@ -24,7 +24,7 @@ SonarQube static code analysis scanner
 
 ```sonar-scanner -Dsonar.sources=[src]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```sonar-scanner -X```
 
@@ -42,13 +42,13 @@ SonarQube static code analysis scanner
 > Set property.
 
 **-X**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # PROPERTIES
 

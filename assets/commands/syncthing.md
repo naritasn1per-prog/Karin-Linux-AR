@@ -8,11 +8,11 @@ Peer-to-peer continuous file synchronization
 
 ```syncthing```
 
-**Start without opening browser**
+**ابدأ بدون فتح المتصفح**
 
 ```syncthing --no-browser```
 
-**Start with specific home directory**
+**ابدأ مع دليل منزل محدد**
 
 ```syncthing --home=[/path/to/config]```
 
@@ -28,7 +28,7 @@ Peer-to-peer continuous file synchronization
 
 ```syncthing --device-id```
 
-**Show version**
+**عرض الإصدار**
 
 ```syncthing --version```
 
@@ -39,13 +39,13 @@ Peer-to-peer continuous file synchronization
 # PARAMETERS
 
 **--home** _DIR_
-> Configuration directory.
+> مجلد الإعدادات.
 
 **--config** _DIR_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--data** _DIR_
-> Data directory path.
+> مسار مجلد البيانات.
 
 **--no-browser**
 > Don't open browser on start.
@@ -72,16 +72,16 @@ Peer-to-peer continuous file synchronization
 > Reset delta index.
 
 **--logfile** _FILE_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--logflags** _FLAGS_
 > Log flags.
 
 **--paused**
-> Start with all devices paused.
+> ابدأ مع إيقاف جميع الأجهزة مؤقتًا.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

@@ -12,11 +12,11 @@ minecraft server management CLI
 
 ```mcli server info [server]```
 
-**Start a server**
+**ابدأ خادم**
 
 ```mcli server start [server]```
 
-**Stop a server**
+**أوقف الخادم**
 
 ```mcli server stop [server]```
 
@@ -24,7 +24,7 @@ minecraft server management CLI
 
 ```mcli server attach [server]```
 
-**Create a backup**
+**إنشاء نسخة احتياطية**
 
 ```mcli backup create [server]```
 
@@ -51,7 +51,7 @@ minecraft server management CLI
 > Read or modify mcli/server configuration.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Convert PostScript files to PDF format
 
 ```ps2pdf [input.ps] [output.pdf]```
 
-**Convert with quality settings**
+**تحويل مع إعدادات الجودة**
 
 ```ps2pdf -dPDFSETTINGS=/prepress [input.ps] [output.pdf]```
 

@@ -8,7 +8,7 @@ Manage sandboxed snap packages
 
 ```snap find [query]```
 
-**Install a package**
+**تثبيت حزمة**
 
 ```snap install [package]```
 
@@ -16,7 +16,7 @@ Manage sandboxed snap packages
 
 ```snap install --classic [package]```
 
-**Update all packages**
+**تحديث جميع الحزم**
 
 ```snap refresh```
 
@@ -28,7 +28,7 @@ Manage sandboxed snap packages
 
 ```snap info [package]```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```snap remove [package]```
 

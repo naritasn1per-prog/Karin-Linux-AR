@@ -4,7 +4,7 @@ Debian package build tool
 
 # TLDR
 
-**Build package**
+**بناء حزمة**
 
 ```dpkg-buildpackage```
 
@@ -12,7 +12,7 @@ Debian package build tool
 
 ```dpkg-buildpackage -us -uc```
 
-**Build binary only**
+**بناء ثنائي فقط**
 
 ```dpkg-buildpackage -b```
 
@@ -60,7 +60,7 @@ The tool handles dependencies, runs debian/rules targets, calls dpkg-source for 
 > Don't sign changes file.
 
 **-j** _n_
-> Parallel jobs.
+> المهام المتوازية.
 
 **-nc**
 > Don't clean before build.

@@ -4,7 +4,7 @@ Display audio file format information
 
 # TLDR
 
-**Show file info**
+**اعرض ملف معلومات**
 
 ```soxi [audio.wav]```
 
@@ -12,7 +12,7 @@ Display audio file format information
 
 ```soxi -D [audio.wav]```
 
-**Show sample rate**
+**اعرض معدل العينة**
 
 ```soxi -r [audio.wav]```
 
@@ -20,7 +20,7 @@ Display audio file format information
 
 ```soxi -c [audio.wav]```
 
-**Show bit depth**
+**أظهر عمق البت**
 
 ```soxi -b [audio.wav]```
 
@@ -28,11 +28,11 @@ Display audio file format information
 
 ```soxi -e [audio.wav]```
 
-**Show file type**
+**اعرض نوع الملف**
 
 ```soxi -t [audio.wav]```
 
-**Show total duration of multiple files**
+**اعرض إجمالي مدة ملفات متعددة**
 
 ```soxi -T [file1.wav] [file2.wav]```
 
@@ -43,10 +43,10 @@ Display audio file format information
 # PARAMETERS
 
 **-D**
-> Duration in seconds.
+> المدة بالثواني.
 
 **-d**
-> Duration in time format.
+> المدة الزمنية في شكل زمني.
 
 **-r**
 > Sample rate.
@@ -55,7 +55,7 @@ Display audio file format information
 > Channel count.
 
 **-b**
-> Bits per sample.
+> بت لكل عينة.
 
 **-e**
 > Encoding type.
@@ -70,7 +70,7 @@ Display audio file format information
 > Set verbosity level.
 
 **-T**
-> Total duration when multiple files are given.
+> المدة الإجمالية عندما يتم إعطاء ملفات متعددة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ VS Code in the browser on a remote server
 
 ```code-server```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```code-server --bind-addr [0.0.0.0:8080]```
 
@@ -58,7 +58,7 @@ Authentication can be password-based or disabled for trusted networks. TLS certi
 > TLS key file
 
 **--config** _file_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **--user-data-dir** _dir_
 > User data directory

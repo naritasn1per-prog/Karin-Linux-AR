@@ -4,7 +4,7 @@ print tag information from a Koji build system
 
 # TLDR
 
-**Print information about a tag**
+**طباعة معلومات حول علامة**
 
 ```koji taginfo [tag]```
 
@@ -12,7 +12,7 @@ print tag information from a Koji build system
 
 ```koji taginfo [tag1] [tag2]```
 
-**Display help**
+**عرض المساعدة**
 
 ```koji taginfo --help```
 
@@ -39,7 +39,7 @@ print tag information from a Koji build system
 > Show inherited information for the tag.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # INSTALL
 

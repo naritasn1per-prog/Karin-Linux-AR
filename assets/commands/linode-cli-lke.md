@@ -24,7 +24,7 @@ manages Linode Kubernetes Engine clusters
 
 ```linode-cli lke pools-list [cluster_id]```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```linode-cli lke cluster-delete [cluster_id]```
 
@@ -82,16 +82,16 @@ _SUBCOMMAND_
 > Linode instance type for node pool nodes.
 
 **--count** _N_
-> Number of nodes in a node pool.
+> عدد العقد في بركة العقدة.
 
 **--text**
-> Output in plain text format.
+> الإخراج في شكل نص عادي.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

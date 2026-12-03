@@ -79,7 +79,7 @@ Turn **GPG checks** off for an existing remote
 > Set the collection ID published by the remote. Set this only to the ID the remote itself provides.
 
 **-v**, **--verbose**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 # DESCRIPTION
 

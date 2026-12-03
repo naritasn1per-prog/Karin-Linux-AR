@@ -79,7 +79,7 @@ _FILE_
 > Show compiled-in modules.
 
 **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-c** _PATH_
 > Use a specific php.ini file or directory.

@@ -20,7 +20,7 @@ Reset current HEAD to a specified state
 
 ```git reset --hard [commit]```
 
-**Reset to upstream**
+**إعادة تعيين إلى المنبع**
 
 ```git reset --hard @{u}```
 
@@ -51,7 +51,7 @@ Reset current HEAD to a specified state
 > Reset but keep local changes.
 
 **--merge**
-> Reset to merge state.
+> إعادة تعيين إلى دمج حالة.
 
 **-p**, **--patch**
 > Interactive reset.

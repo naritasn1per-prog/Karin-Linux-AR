@@ -24,11 +24,11 @@ Quick Google answers from the terminal
 
 ```tuxi -u [search_terms]```
 
-**Suppress suggestions and show results only**
+**قمع الاقتراحات وتظهر النتائج فقط**
 
 ```tuxi -q [search_terms]```
 
-**Search in a specific language**
+**البحث بلغة معينة**
 
 ```tuxi -l LANG_[language_code] [search_terms]```
 
@@ -68,7 +68,7 @@ Quick Google answers from the terminal
 > Allow a **LANG_** word in the query to override the language (e.g., LANG_en_US, LANG_fr_FR).
 
 **-d**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **-s**
 > Save HTML results to ~/.cache/tuxi.
@@ -77,13 +77,13 @@ Quick Google answers from the terminal
 > Use most recent cached result instead of fetching.
 
 **-p**
-> Disable pipe support.
+> تعطيل دعم الأنابيب.
 
 **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **TUXI_LANG**=_lang_
 > Environment variable: default search language.

@@ -28,7 +28,7 @@ searches for text patterns in PDF files, similar to grep but for PDFs
 
 ```pdfgrep -e "[pattern1]" -e "[pattern2]" [file.pdf]```
 
-**Limit search to a page range**
+**حد البحث إلى نطاق صفحة**
 
 ```pdfgrep --page-range=[1-10] "[pattern]" [file.pdf]```
 
@@ -53,7 +53,7 @@ searches for text patterns in PDF files, similar to grep but for PDFs
 > Read patterns from a file, one per line.
 
 **-i**, **--ignore-case**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-F**, **--fixed-strings**
 > Treat the pattern as a fixed string (no regular expression interpretation).
@@ -83,7 +83,7 @@ searches for text patterns in PDF files, similar to grep but for PDFs
 > Print the filename with each match (default when searching multiple files).
 
 **-h**, **--no-filename**
-> Suppress filename prefix in output.
+> قمع اسم الملف البادئة في الإخراج.
 
 **-Z**, **--null**
 > Use a null byte instead of a colon to separate the filename from the rest of the output line. Useful for filenames containing colons or spaces.
@@ -137,7 +137,7 @@ searches for text patterns in PDF files, similar to grep but for PDFs
 > Suppress all output. Exit status indicates whether a match was found.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 
@@ -154,13 +154,13 @@ The **--unac** option is useful when PDFs use typographic ligatures or accented 
 # EXIT STATUS
 
 **0**
-> One or more matches were found.
+> تم العثور على واحد أو أكثر من المباريات.
 
 **1**
 > No matches were found.
 
 **2**
-> An error occurred.
+> حدث خطأ.
 
 # CAVEATS
 

@@ -44,7 +44,7 @@ Abort if the pack is **larger than a size limit**
 > When unpacking a corrupt packfile, keep going instead of dying at the first corruption and recover as many objects as possible.
 
 **--strict**
-> Do not write objects with broken content or links.
+> لا تكتب كائنات ذات محتوى أو روابط مكسورة.
 
 **--max-input-size=**_size_
 > Die if the pack is larger than _size_.

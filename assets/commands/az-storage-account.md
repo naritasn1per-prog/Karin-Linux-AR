@@ -4,7 +4,7 @@ Manage Azure Storage accounts
 
 # TLDR
 
-**Create a storage account**
+**إنشاء حساب تخزين**
 
 ```az storage account create -n [account-name] -g [resource-group] -l [westus] --sku [Standard_LRS]```
 
@@ -32,7 +32,7 @@ Manage Azure Storage accounts
 
 ```az storage account check-name --name [proposed-name]```
 
-**Delete a storage account**
+**حذف حساب تخزين**
 
 ```az storage account delete -n [account-name] -g [resource-group] --yes```
 

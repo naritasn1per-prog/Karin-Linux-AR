@@ -20,7 +20,7 @@ Export Poetry dependencies to other formats
 
 ```poetry export --only [main,docs] -f requirements.txt```
 
-**Export to standard output**
+**تصدير إلى الإخراج القياسي**
 
 ```poetry export -f requirements.txt```
 
@@ -44,7 +44,7 @@ Export Poetry dependencies to other formats
 > Include optional dependency groups.
 
 **--without** _groups_
-> Exclude dependency groups.
+> استبعاد مجموعات التبعية.
 
 **--only** _groups_
 > Include only the specified dependency groups.

@@ -21,7 +21,7 @@ _height_
 > Image height.
 
 _bits_
-> Bits per sample.
+> بت لكل عينة.
 
 # DESCRIPTION
 

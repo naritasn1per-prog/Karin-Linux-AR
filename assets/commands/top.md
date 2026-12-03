@@ -54,7 +54,7 @@ Show **full command lines** instead of program names
 > Run in batch mode (non-interactive), useful for piping output.
 
 **-c**, **--cmdline-toggle**
-> Toggle between command line and program name display.
+> تبديل بين سطر الأوامر و برنامج الاسم عرض.
 
 **-d** _SECS_, **--delay=SECS**
 > Set the delay between screen updates (default: 3.0 seconds).

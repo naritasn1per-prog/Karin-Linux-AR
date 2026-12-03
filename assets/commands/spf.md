@@ -8,7 +8,7 @@ Modern terminal file manager
 
 ```spf```
 
-**Open a specific directory**
+**افتح دليلًا محددًا**
 
 ```spf [/path/to/directory]```
 
@@ -20,15 +20,15 @@ Modern terminal file manager
 
 ```spf path-list```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```spf -c [/path/to/config.toml]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```spf --version```
 
-**Show help**
+**عرض المساعدة**
 
 ```spf --help```
 
@@ -39,10 +39,10 @@ Modern terminal file manager
 # PARAMETERS
 
 **-c**, **--config-file** _path_
-> Use a custom configuration file instead of the default
+> استخدم ملف تكوين مخصص بدلاً من الافتراضي
 
 **-hf**, **--hotkey-file** _path_
-> Use a custom hotkey file
+> استخدم ملف هوتكي مخصص
 
 **-fh**, **--fix-hotkeys**
 > Add any missing hotkeys to the hotkey file
@@ -57,13 +57,13 @@ Modern terminal file manager
 > On opening a file, write its path to this file and exit
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 **path-list**, **pl**
-> Print paths of all configuration files
+> طباعة مسارات جميع ملفات التكوين
 
 **debug-info**, **di**
 > Print debug information

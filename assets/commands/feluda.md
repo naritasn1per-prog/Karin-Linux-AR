@@ -23,7 +23,7 @@ License usage detector for Rust dependencies
 # PARAMETERS
 
 **--json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 **--include-dev**
 > Include dev dependencies
@@ -32,7 +32,7 @@ License usage detector for Rust dependencies
 > Include build dependencies
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-V, --version**> Display version and exit
 

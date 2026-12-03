@@ -75,7 +75,7 @@ List **connected blink(1) devices**
 > Select which LED to address (0=all, 1=top, 2=bottom) on blink(1) mk2+.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

@@ -56,10 +56,10 @@ Use **lower resolution** for faster margin detection
 > Turn on restricted mode (safer for web use)
 
 **--verbose**
-> Print additional processing information
+> طباعة معلومات معالجة إضافية
 
 **--debug**
-> Enable debug mode with more output
+> تمكين وضع التصحيح مع المزيد من الإخراج
 
 **--gscmd** _command_
 > Specify Ghostscript command to use
@@ -68,10 +68,10 @@ Use **lower resolution** for faster margin detection
 > Specify pdftex command to use
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

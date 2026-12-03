@@ -45,7 +45,7 @@ Universal command-line database client
 > Execute file.
 
 **-o** _FILE_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **-w**, **--no-password**
 > Never prompt for password.
@@ -60,16 +60,16 @@ Universal command-line database client
 > Only print rows.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v** _NAME=VALUE_
 > Set variable.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

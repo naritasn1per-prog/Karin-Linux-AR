@@ -89,7 +89,7 @@ Locate and run macOS developer tools
 > Remove the cache so all values are re-cached.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

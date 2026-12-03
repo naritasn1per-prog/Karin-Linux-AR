@@ -28,7 +28,7 @@ Display images and videos in terminal
 
 ```timg -pk [path/to/image.png]```
 
-**Display with specific dimensions**
+**عرض مع أبعاد محددة**
 
 ```timg -g [80x24] [path/to/image.png]```
 
@@ -45,7 +45,7 @@ Display images and videos in terminal
 > Pixelation mode: h (half blocks), q (quarter blocks), k (kitty protocol), i (iTerm2 protocol), s (sixel).
 
 **--grid**=_cols_
-> Arrange images in a grid with specified number of columns.
+> ترتيب الصور في شبكة مع عدد محدد من الأعمدة.
 
 **--loops**=_num_
 > Number of animation loops. -1 for infinite, default is 1 for videos, infinite for GIFs.
@@ -57,7 +57,7 @@ Display images and videos in terminal
 > Use 8-bit color mode (216 colors) for older terminals.
 
 **--center**
-> Center image in available space.
+> صورة المركز في المساحة المتاحة.
 
 **--clear**
 > Clear screen before displaying.
@@ -78,7 +78,7 @@ Display images and videos in terminal
 > Show help message or detailed manpage.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

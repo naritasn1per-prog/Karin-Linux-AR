@@ -8,7 +8,7 @@ Fast interactive directory tree viewer
 
 ```wisu```
 
-**Interactive mode with file icons**
+**الوضع التفاعلي مع أيقونات الملف**
 
 ```wisu -i --icons```
 
@@ -76,16 +76,16 @@ _PATH_
 > Show at most N files per directory.
 
 **--expand-level** _N_
-> Initial expansion depth in interactive mode.
+> عمق التوسع الأولي في الوضع التفاعلي.
 
 **--sort** _KEY_
 > Sort entries by `name` (default), `size`, `accessed`, `created`, `modified` or `extension`.
 
 **-r**, **--reverse**
-> Reverse the sort order.
+> عكس ترتيب الفرز.
 
 **--dirs-first**
-> Sort directories before files.
+> فرز الدلائل قبل الملفات.
 
 **--natural-sort**
 > Natural/version sorting (file2 before file10).

@@ -73,7 +73,7 @@ manages Jira sprints from the command line
 > Project key. Defaults to the project in the jira-cli config file.
 
 **--table**
-> Display results in table view instead of explorer view.
+> عرض النتائج في عرض الجدول بدلاً من عرض المستكشف.
 
 **--plain**
 > Output plain text (useful for scripting).
@@ -91,7 +91,7 @@ manages Jira sprints from the command line
 > Show all fields in plain mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

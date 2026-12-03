@@ -48,7 +48,7 @@ Rich git commit graph in your terminal
 > Show help text and exit.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # CONFIGURATION
 

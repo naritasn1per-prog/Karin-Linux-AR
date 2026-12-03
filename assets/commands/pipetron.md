@@ -36,10 +36,10 @@ PipeWire node manager for Electron audio streams
 > Start the audio daemon (experimental).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Show version details.
+> يعرض تفاصيل الإصدار.
 
 # DESCRIPTION
 

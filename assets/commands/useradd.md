@@ -52,7 +52,7 @@ Create a **system user** without home directory
 > Set account expiration date (YYYY-MM-DD)
 
 **-f, --inactive DAYS**
-> Days after password expires until account is disabled
+> بعد أيام من انتهاء صلاحية كلمة المرور حتى يتم تعطيل الحساب
 
 **-g, --gid GROUP**
 > Assign primary group
@@ -67,13 +67,13 @@ Create a **system user** without home directory
 > Create the user's home directory
 
 **-M, --no-create-home**
-> Do not create home directory
+> لا تقم بإنشاء دليل المنزل
 
 **-p, --password PASSWORD**
-> Set encrypted password
+> تعيين كلمة مرور مشفرة
 
 **-r, --system**
-> Create a system account
+> إنشاء حساب نظام
 
 **-s, --shell SHELL**
 > Set login shell
@@ -85,10 +85,10 @@ Create a **system user** without home directory
 > Create a group with same name as user
 
 **-N, --no-user-group**
-> Do not create a matching group
+> لا تنشئ مجموعة مطابقة
 
 **-D**
-> Display or modify default values
+> عرض القيم الافتراضية أو تعديلها
 
 # CONFIGURATION
 

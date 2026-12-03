@@ -24,7 +24,7 @@ mozilla's VPN client
 
 ```mozillavpn servers```
 
-**Login to account**
+**تسجيل الدخول إلى الحساب**
 
 ```mozillavpn login```
 
@@ -44,7 +44,7 @@ _COMMAND_
 > Disconnect from VPN.
 
 **status**
-> Show connection status.
+> اعرض حالة الاتصال.
 
 **select** _SERVER_
 > Choose server location.
@@ -53,7 +53,7 @@ _COMMAND_
 > List available servers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

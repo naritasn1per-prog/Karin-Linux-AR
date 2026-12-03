@@ -42,7 +42,7 @@ _expression_
 > Show verbose output.
 
 **-h**, **--help**
-> Show the command parameters.
+> أظهر معلمات الأوامر.
 
 # DESCRIPTION
 

@@ -24,7 +24,7 @@ Compute and verify SHA-1 checksums
 
 ```sha1sum -c --quiet [checksums.sha1]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo -n "[text]" | sha1sum```
 

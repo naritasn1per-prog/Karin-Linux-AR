@@ -16,11 +16,11 @@ Network intrusion detection and prevention engine
 
 ```suricata -c /etc/suricata/suricata.yaml -q [0]```
 
-**Test configuration file**
+**ملف تكوين الاختبار**
 
 ```suricata -c /etc/suricata/suricata.yaml -T```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```suricata -c /etc/suricata/suricata.yaml -i [eth0] -D```
 
@@ -43,10 +43,10 @@ Network intrusion detection and prevention engine
 # PARAMETERS
 
 **-c** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-T**
-> Test configuration and exit.
+> اختبار التكوين والخروج.
 
 **-i** _interface_
 > Network interface for packet capture.
@@ -73,10 +73,10 @@ Network intrusion detection and prevention engine
 > Increase verbosity (can be used multiple times).
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--user** _user_
-> Run as specified user after initialization.
+> تشغيل كمستخدم محدد بعد التهيئة.
 
 **--group** _group_
 > Run as specified group after initialization.
@@ -106,7 +106,7 @@ Network intrusion detection and prevention engine
 > Override a configuration value (e.g., --set default-log-dir=/tmp).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

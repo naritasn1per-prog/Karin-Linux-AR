@@ -37,19 +37,19 @@ The editor emphasized community packages and Git integration.
 # PARAMETERS
 
 **-n**, **--new-window**
-> Open in new window
+> افتح في نافذة جديدة
 
 **-a**, **--add**
-> Add to current window
+> اضف الى النافذة الحالية
 
 **-w**, **--wait**
-> Wait for window to close
+> انتظر النافذة لتغلق
 
 **--dev**
-> Run in development mode
+> تشغيل في وضع التطوير
 
 **--safe**
-> Disable all packages
+> عطّل كل الحزم
 
 **--package** _name_
 > Run with package loaded

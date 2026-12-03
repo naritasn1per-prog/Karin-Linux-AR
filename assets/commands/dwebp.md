@@ -42,7 +42,7 @@ _INPUT_
 > WebP file to decode.
 
 **-o** _FILE_
-> Output file path.
+> مسار ملف المخرجات.
 
 **-ppm**
 > Output PPM format.
@@ -66,7 +66,7 @@ _INPUT_
 > Print image info only.
 
 **-flip**
-> Flip image vertically.
+> قلب الصورة عموديا.
 
 **-crop** _x_ _y_ _w_ _h_
 > Decode only the given rectangle of the image.
@@ -93,7 +93,7 @@ _INPUT_
 > Print the library version and exit.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

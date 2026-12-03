@@ -97,10 +97,10 @@ It is part of the larger MakerChecker security gateway project but the scanner c
 > Explicitly run without a key where supported.
 
 **-h**, **--help**  
-> Show usage.
+> يعرض طريقة الاستخدام.
 
 **--version**, **-v**  
-> Print version.
+> يطبع الإصدار.
 
 # CAVEATS
 

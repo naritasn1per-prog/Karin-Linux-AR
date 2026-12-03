@@ -30,7 +30,7 @@ _PATH_
 > Specific file to resolve.
 
 **-l**, **--list**
-> List files with conflicts instead of launching a merge tool.
+> قائمة الملفات مع الصراعات بدلا من إطلاق أداة دمج.
 
 **--tool** _NAME_
 > Merge tool to use. The tool must be configured in `ui.merge-editor` or `merge-tools.<name>`. Mutually exclusive with **--list**.
@@ -39,7 +39,7 @@ _PATH_
 > Revision whose conflicts should be resolved (default `@`).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

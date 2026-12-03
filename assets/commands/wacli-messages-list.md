@@ -20,7 +20,7 @@ List messages from a WhatsApp chat
 
 ```wacli messages list --from-me --limit 20 --json```
 
-**List messages in a date range**
+**اسرد الرسائل في نطاق تاريخ**
 
 ```wacli messages list --chat 491234567890@s.whatsapp.net --after 2026-01-01 --before 2026-01-31 --json```
 

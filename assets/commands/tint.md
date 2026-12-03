@@ -4,7 +4,7 @@ Terminal-based Tetris clone
 
 # TLDR
 
-**Start the game**
+**ابدأ اللعبة**
 
 ```tint```
 
@@ -12,7 +12,7 @@ Terminal-based Tetris clone
 
 ```tint -l [5]```
 
-**Show high scores**
+**اظهر درجات عالية**
 
 ```tint -s```
 
@@ -30,7 +30,7 @@ Terminal-based Tetris clone
 > Start at specified level (1-9).
 
 **-s**
-> Show high score table.
+> اظهري جدول النقاط العالية.
 
 **-n**
 > Disable colors.
@@ -39,10 +39,10 @@ Terminal-based Tetris clone
 > Draw dots inside blocks.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-v**
-> Display version.
+> يعرض الإصدار.
 
 # CONTROLS
 

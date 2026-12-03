@@ -58,7 +58,7 @@ Manage ZFS filesystems and snapshots
 > Rollback to snapshot
 
 **clone** _snapshot_ _dataset_
-> Create clone from snapshot
+> إنشاء استنساخ من لقطة
 
 **send** _snapshot_
 > Generate stream for replication

@@ -93,10 +93,10 @@ Mermaid CLI for generating diagrams from text
 > Suppress log output to stdout.
 
 **-V**, **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

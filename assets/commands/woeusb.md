@@ -22,7 +22,7 @@ Create bootable **partition** (no format)
 > Format entire device and make bootable (wipes all data)
 
 **-p**, **--partition**
-> Use existing partition without erasing other partitions
+> استخدم التقسيم الموجود دون محو الأقسام الأخرى
 
 **--target-filesystem** _FS_, **--tgt-fs** _FS_
 > Target partition filesystem: FAT or NTFS (device mode only)
@@ -34,16 +34,16 @@ Create bootable **partition** (no format)
 > Toggle the partition boot flag for BIOSes that require it
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-V**, **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

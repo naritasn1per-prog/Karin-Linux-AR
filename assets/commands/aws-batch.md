@@ -64,7 +64,7 @@ AWS Batch eliminates the need to install or manage batch computing software, rem
 > List jobs filtered by queue and status
 
 **register-job-definition**
-> Register a new job definition
+> تسجيل تعريف وظيفة جديدة
 
 **describe-job-definitions**
 > Describe job definitions

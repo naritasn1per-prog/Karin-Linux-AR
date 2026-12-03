@@ -32,7 +32,7 @@ Fast recursive text search with smart defaults
 
 ```rg -t [py] "[pattern]"```
 
-**Search hidden files and directories**
+**البحث في الملفات والدلائل المخفية**
 
 ```rg --hidden "[pattern]"```
 
@@ -75,7 +75,7 @@ Fast recursive text search with smart defaults
 > Show line numbers (default when terminal)
 
 **-H**, **--with-filename**
-> Show filename with matches
+> اعرض اسم الملف مع التطابقات
 
 **-A** _num_, **--after-context**
 > Show num lines after match
@@ -96,7 +96,7 @@ Fast recursive text search with smart defaults
 > Include/exclude files matching glob
 
 **--hidden**
-> Search hidden files and directories
+> البحث في الملفات والدلائل المخفية
 
 **-u**, **--unrestricted**
 > Reduce filtering (repeatable: -uu, -uuu)
@@ -108,7 +108,7 @@ Fast recursive text search with smart defaults
 > Specify pattern (allows multiple)
 
 **-r** _replacement_, **--replace**
-> Replace matches with text
+> استبدال مباريات مع النص
 
 **-o**, **--only-matching**
 > Show only matched parts

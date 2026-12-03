@@ -8,7 +8,7 @@ graphical FTP/SFTP client
 
 ```filezilla```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```filezilla [ftp://user@host]```
 
@@ -46,10 +46,10 @@ _URL_
 > Logon type (ask or interactive) when connecting via an FTP URL.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 
@@ -57,7 +57,7 @@ _URL_
 > Saved FTP/SFTP site configurations and connection profiles.
 
 **~/.config/filezilla/filezilla.xml**
-> General application settings and preferences.
+> إعدادات التطبيق العامة والتفضيلات.
 
 # DESCRIPTION
 

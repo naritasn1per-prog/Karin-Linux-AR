@@ -4,7 +4,7 @@ sets the working copy to a specific revision for editing
 
 # TLDR
 
-**Edit specific revision**
+**تحرير تنقيح محدد**
 
 ```jj edit [revision]```
 

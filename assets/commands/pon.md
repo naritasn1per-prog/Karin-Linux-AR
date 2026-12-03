@@ -26,7 +26,7 @@ _PROVIDER_
 > PPP provider name.
 
 **debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

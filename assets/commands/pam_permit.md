@@ -4,7 +4,7 @@ always returns success
 
 # TLDR
 
-**Allow all authentication**
+**اسمح لكل المصادقة**
 
 ```auth sufficient pam_permit.so```
 

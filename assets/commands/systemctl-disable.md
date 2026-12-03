@@ -31,7 +31,7 @@ Disable a unit **temporarily** until next reboot
 # PARAMETERS
 
 **--now**
-> Also stop the unit after disabling
+> أيضا إيقاف الوحدة بعد تعطيل
 
 **--user**
 > Disable user service manager units instead of system units

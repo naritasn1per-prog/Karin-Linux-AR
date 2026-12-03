@@ -52,13 +52,13 @@ tells the Linux kernel about the presence and numbering of on-disk partitions
 > Do not print headings
 
 **-b**, **--bytes**
-> Print sizes in bytes
+> أحجام الطباعة في بايت
 
 **-r**, **--raw**
-> Use raw output format
+> استخدام تنسيق المخرجات الخام
 
 **-v**, **--verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 # DESCRIPTION
 

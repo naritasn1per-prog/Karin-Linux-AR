@@ -28,7 +28,7 @@ formats JavaScript, HTML, and CSS files with consistent indentation and style
 
 ```js-beautify -t [file.js]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```js-beautify [input.js] -o [output.js]```
 
@@ -42,7 +42,7 @@ formats JavaScript, HTML, and CSS files with consistent indentation and style
 > Replace file in place.
 
 **-o** _file_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **-s** _size_
 > Indent size (default 4).
@@ -60,10 +60,10 @@ formats JavaScript, HTML, and CSS files with consistent indentation and style
 > Force type: js, html, css.
 
 **-f** _file_
-> Input file.
+> ملف الإدخال.
 
 **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

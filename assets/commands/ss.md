@@ -83,7 +83,7 @@ Print **summary** statistics
 > Display IPv6 sockets only
 
 **-o, --options**
-> Show timer information
+> اعرض معلومات المؤقت
 
 **-e, --extended**
 > Show detailed socket information (UID, inode, cookie)
@@ -98,7 +98,7 @@ Print **summary** statistics
 > Forcibly close sockets
 
 **-s, --summary**
-> Print summary statistics
+> إحصاءات ملخص الطباعة
 
 **-E, --events**
 > Continually display sockets as they are destroyed

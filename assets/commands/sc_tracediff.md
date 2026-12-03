@@ -15,10 +15,10 @@ Compare traceroute paths from scamper data
 # PARAMETERS
 
 **-a**
-> Show all differences.
+> إظهار جميع الاختلافات.
 
 **-d**
-> Show detailed output.
+> أظهر المخرجات التفصيلية.
 
 # DESCRIPTION
 

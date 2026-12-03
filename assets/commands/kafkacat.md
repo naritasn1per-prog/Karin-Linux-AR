@@ -12,7 +12,7 @@ command-line Kafka producer and consumer
 
 ```kafkacat -C -b [localhost:9092] -t [topic]```
 
-**Consume from beginning**
+**تستهلك من البداية**
 
 ```kafkacat -C -b [localhost:9092] -t [topic] -o beginning```
 
@@ -49,7 +49,7 @@ command-line Kafka producer and consumer
 > Consumer mode.
 
 **-L**
-> Metadata list mode.
+> نمط قائمة البيانات الوصفية.
 
 **-b** _brokers_
 > Broker list.

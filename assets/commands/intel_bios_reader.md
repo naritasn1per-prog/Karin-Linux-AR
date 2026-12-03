@@ -49,7 +49,7 @@ extracts and displays Intel graphics BIOS information
 > Dump only the BIOS Data Block number N.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

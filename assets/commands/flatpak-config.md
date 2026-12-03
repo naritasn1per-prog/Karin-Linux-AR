@@ -60,7 +60,7 @@ Configure the **system-wide** installation
 > Configure the named system-wide installation from `/etc/flatpak/installations.d/`. **--installation=default** is the same as **--system**.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--verbose**
 > Print debug information during command processing.

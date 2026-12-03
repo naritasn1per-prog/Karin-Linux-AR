@@ -8,11 +8,11 @@ Journaling archiver with high compression
 
 ```zpaq add [archive.zpaq] [files...]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```zpaq extract [archive.zpaq]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```zpaq list [archive.zpaq]```
 
@@ -20,7 +20,7 @@ Journaling archiver with high compression
 
 ```zpaq add [archive.zpaq] [files] -method 5```
 
-**Extract to specific directory**
+**مقتطف إلى دليل محدد**
 
 ```zpaq extract [archive.zpaq] -to [/output/dir]```
 
@@ -35,13 +35,13 @@ Journaling archiver with high compression
 # COMMANDS
 
 **add**
-> Add or update files in archive
+> إضافة أو تحديث الملفات في الأرشيف
 
 **extract**
-> Extract files from archive
+> استخراج الملفات من الأرشيف
 
 **list**
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **compare**
 > Compare archive with filesystem
@@ -58,10 +58,10 @@ Journaling archiver with high compression
 > Destination directory for extraction
 
 **-all**
-> Include hidden files and empty directories
+> تضمين الملفات المخفية والدلائل الفارغة
 
 **-not** _pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **-only** _pattern_
 > Include only matching files
@@ -70,7 +70,7 @@ Journaling archiver with high compression
 > Extract version as of date
 
 **-threads** _n_
-> Number of threads to use
+> عدد الخيوط المراد استخدامها
 
 **-key** _password_
 > Encrypt/decrypt with password

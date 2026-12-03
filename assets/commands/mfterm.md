@@ -8,7 +8,7 @@ interactive MIFARE terminal
 
 ```mfterm```
 
-**Load dump file**
+**تحميل ملف تفريغ**
 
 ```mfterm -l [dump.mfd]```
 
@@ -20,7 +20,7 @@ interactive MIFARE terminal
 
 ```mfterm -r```
 
-**Write to card**
+**اكتب إلى بطاقة**
 
 ```mfterm -w [dump.mfd]```
 
@@ -31,7 +31,7 @@ interactive MIFARE terminal
 # PARAMETERS
 
 **-l** _FILE_
-> Load dump file.
+> تحميل ملف تفريغ.
 
 **-k** _FILE_
 > Load key file.
@@ -40,10 +40,10 @@ interactive MIFARE terminal
 > Read card.
 
 **-w** _FILE_
-> Write dump to card.
+> اكتب تفريغ إلى بطاقة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

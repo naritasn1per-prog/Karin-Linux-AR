@@ -20,11 +20,11 @@ D programming language reference compiler
 
 ```dmd -c [file.d]```
 
-**Include import paths**
+**تضمين مسارات الاستيراد**
 
 ```dmd -I[/path/to/imports] [file.d]```
 
-**Enable all warnings**
+**تمكين جميع التحذيرات**
 
 ```dmd -w [file.d]```
 
@@ -42,7 +42,7 @@ _FILE_
 > D source file(s) to compile.
 
 **-of**=_FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-O**
 > Enable optimizations.
@@ -51,10 +51,10 @@ _FILE_
 > Compile only (no link).
 
 **-I**_PATH_
-> Add import path.
+> إضافة استيراد المسار.
 
 **-w**
-> Enable all warnings.
+> تمكين جميع التحذيرات.
 
 **-g**
 > Generate debug information.
@@ -66,7 +66,7 @@ _FILE_
 > Compile and run unit tests.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

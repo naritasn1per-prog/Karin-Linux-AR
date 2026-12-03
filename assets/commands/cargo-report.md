@@ -36,10 +36,10 @@ When Cargo detects future-incompatible warnings during a build, it stores a repo
 > Package to report on
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 # FUTURE INCOMPATIBILITIES
 

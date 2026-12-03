@@ -4,11 +4,11 @@ Fast async terminal file manager
 
 # TLDR
 
-**Start file manager**
+**ابدأ مدير الملفات**
 
 ```yazi```
 
-**Open specific directory**
+**افتح دليلًا محددًا**
 
 ```yazi [/path/to/directory]```
 
@@ -34,7 +34,7 @@ Fast async terminal file manager
 > Write CWD to file on exit.
 
 **--chooser-file** _FILE_
-> Write selected files to file.
+> اكتب الملفات المحددة إلى ملف.
 
 **--config-dir** _DIR_
 > Custom config directory.
@@ -46,10 +46,10 @@ Fast async terminal file manager
 > Print debug information for bug reports.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # KEYBOARD SHORTCUTS
 
@@ -93,13 +93,13 @@ Fast async terminal file manager
 > Switch to next tab.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **~**
 > Go to home directory.
 
 **?**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -62,7 +62,7 @@ Epic Games version control system for large binary assets
 > Use _path_ as the repository instead of the current working tree.
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-f**, **--force**
 > Force the operation if possible.

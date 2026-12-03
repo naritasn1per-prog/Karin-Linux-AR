@@ -44,10 +44,10 @@ Security research and recovery tool for forgotten passwords.
 > Use brute-force mode
 
 **-D, --dictionary**
-> Use dictionary mode
+> استخدم وضع القاموس
 
 **-l, --length** _min-max_
-> Password length range
+> نطاق طول كلمة المرور
 
 **-c, --charset** _set_
 > Character set (a=lowercase, A=uppercase, 1=digits, !=special)
@@ -59,7 +59,7 @@ Security research and recovery tool for forgotten passwords.
 > Use unzip to verify
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-B, --benchmark**
 > Performance benchmark

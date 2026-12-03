@@ -37,7 +37,7 @@ _COMMAND_
 > Pair with device.
 
 **validate**
-> Check pairing status.
+> تحقق من حالة الإقران.
 
 **unpair**
 > Remove pairing.
@@ -49,7 +49,7 @@ _COMMAND_
 > Target device.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

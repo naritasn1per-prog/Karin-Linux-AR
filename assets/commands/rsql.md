@@ -4,7 +4,7 @@ Interactive SQL client for multiple databases
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```rsql --url [postgres://user:pass@host/db]```
 
@@ -16,11 +16,11 @@ Interactive SQL client for multiple databases
 
 ```rsql --url [postgres://user:pass@host/db] -f [query.sql]```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```rsql --url [postgres://user:pass@host/db] -c "[query]" --csv```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```rsql --url [postgres://user:pass@host/db] -c "[query]" --json```
 
@@ -64,10 +64,10 @@ Interactive SQL client for multiple databases
 > Enable command history.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

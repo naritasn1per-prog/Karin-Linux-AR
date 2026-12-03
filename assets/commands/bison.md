@@ -33,7 +33,7 @@ The tool is a GNU replacement for yacc with additional features and better error
 # PARAMETERS
 
 **-o**, **--output=**_file_
-> Output file name
+> اسم ملف المخرجات
 
 **-d**, **--defines**
 > Generate a header file with token definitions (also spelled **--header**)
@@ -45,7 +45,7 @@ The tool is a GNU replacement for yacc with additional features and better error
 > Create .output file with parser states
 
 **-t**, **--debug**
-> Enable debug output in parser
+> مكّن مخرجات التصحيح في المحلل
 
 **-g**, **--graph**
 > Generate VCG graph of parser

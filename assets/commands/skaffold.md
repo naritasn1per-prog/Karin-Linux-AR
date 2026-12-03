@@ -28,7 +28,7 @@ Automate Kubernetes development workflows
 
 ```skaffold delete```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```skaffold debug```
 
@@ -61,16 +61,16 @@ Automate Kubernetes development workflows
 > Remove deployment.
 
 **debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-f**, **--filename** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **-p**, **--profile** _NAME_
 > Use profile.
 
 **-n**, **--namespace** _NS_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 **--default-repo** _REPO_
 > Default image repository (overrides global config).
@@ -90,7 +90,7 @@ Automate Kubernetes development workflows
 # COMMANDS
 
 **verify**
-> Run verification tests against deployments.
+> تشغيل اختبارات التحقق ضد عمليات النشر.
 
 **test**
 > Run tests against built application images.

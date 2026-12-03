@@ -4,7 +4,7 @@ shows the evolution history of a change
 
 # TLDR
 
-**Show evolution log**
+**اعرض سجل التطور**
 
 ```jj evolog```
 
@@ -28,7 +28,7 @@ shows the evolution history of a change
 
 ```jj evolog -r [change_id] -p```
 
-**Show oldest entries first**
+**أظهر أقدم الإدخالات أولاً**
 
 ```jj evolog --reversed```
 
@@ -69,7 +69,7 @@ shows the evolution history of a change
 > Show only path names of changed files.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

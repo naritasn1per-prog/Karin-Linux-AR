@@ -12,7 +12,7 @@ Syntax-aware prose linter
 
 ```vale [docs/**/*.md]```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```vale --config [.vale.ini] [file.md]```
 
@@ -20,7 +20,7 @@ Syntax-aware prose linter
 
 ```vale --minAlertLevel error [file.md]```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```vale --output JSON [file.md]```
 
@@ -73,21 +73,21 @@ Syntax-aware prose linter
 > Report paths relative to the current directory.
 
 **--sort**
-> Sort output by file path and line number.
+> فرز الإخراج حسب مسار الملف ورقم السطر.
 
 **--ignore-syntax**
 > Treat all input as plain text (skip syntax-aware parsing).
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # SUBCOMMANDS
 
 **sync**
-> Download and install packages declared in the configuration.
+> تنزيل الحزم المعلنة في التكوين وتثبيتها.
 
 **ls-config**
 > Print the active configuration as JSON.
@@ -99,7 +99,7 @@ Syntax-aware prose linter
 > Print readability and other metrics for the given file.
 
 **ls-vars**
-> Print the supported environment variables.
+> طباعة متغيرات البيئة المدعومة.
 
 # DESCRIPTION
 

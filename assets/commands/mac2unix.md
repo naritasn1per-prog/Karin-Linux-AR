@@ -31,7 +31,7 @@ Handle **BOM** (Byte Order Mark)
 # PARAMETERS
 
 **-n, --newfile SRC DST**
-> Write output to new file
+> اكتب الإخراج إلى ملف جديد
 
 **-i, --info**
 > Display file information
@@ -46,10 +46,10 @@ Handle **BOM** (Byte Order Mark)
 > Remove Byte Order Mark
 
 **-k, --keepdate**
-> Keep original file date
+> أبقِ تاريخ الملف الأصلي
 
 **-q, --quiet**
-> Quiet mode
+> الوضع الصامت
 
 # CAVEATS
 

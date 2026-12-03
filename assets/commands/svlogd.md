@@ -20,7 +20,7 @@ Runit logging daemon with auto-rotation
 
 ```svlogd [/var/log/service1] [/var/log/service2]```
 
-**Set buffer length**
+**تعيين طول المخزن المؤقت**
 
 ```svlogd -b [8192] [/var/log/myservice]```
 
@@ -44,7 +44,7 @@ Runit logging daemon with auto-rotation
 > Prefix lines with ISO 8601 UTC timestamp (YYYY-MM-DDTHH:MM:SS.xxxxx).
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-r** _c_
 > Replace unprintable characters with character c.
@@ -53,7 +53,7 @@ Runit logging daemon with auto-rotation
 > Character replacement specification.
 
 **-l** _len_
-> Set maximum line length.
+> ضبط الحد الأقصى لطول الخط.
 
 **-b** _buflen_
 > Set buffer length (default 1024).

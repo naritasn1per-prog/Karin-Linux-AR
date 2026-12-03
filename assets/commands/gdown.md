@@ -16,7 +16,7 @@ command-line Google Drive downloader
 
 ```gdown --folder [https://drive.google.com/drive/folders/FOLDER_ID]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```gdown [file_id] -O [output.zip]```
 
@@ -46,7 +46,7 @@ _URL_OR_ID_
 > Treat the positional argument strictly as a file ID (deprecated: now inferred automatically).
 
 **--continue**, **-c**
-> Resume a partially downloaded file.
+> استئناف ملف تم تنزيله جزئيًا.
 
 **--format** _FMT_
 > Export format for Google Docs/Sheets/Slides (e.g. docx, xlsx, pptx, pdf).
@@ -61,7 +61,7 @@ _URL_OR_ID_
 > Ignore the cookie cache at `~/.cache/gdown/cookies.txt`.
 
 **--no-check-certificate**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **--user-agent** _STRING_
 > Override the default User-Agent header.
@@ -73,10 +73,10 @@ _URL_OR_ID_
 > Suppress progress and informational output.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

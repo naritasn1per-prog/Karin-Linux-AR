@@ -8,11 +8,11 @@ list available logs in Cloud Logging
 
 ```gcloud logging logs list```
 
-**List with limit**
+**قائمة مع الحد**
 
 ```gcloud logging logs list --limit [10]```
 
-**List in specific project**
+**قائمة في مشروع محدد**
 
 ```gcloud logging logs list --project [project_id]```
 
@@ -33,7 +33,7 @@ list available logs in Cloud Logging
 > Project ID.
 
 **--format** _format_
-> Output format.
+> تنسيق المخرجات.
 
 # DESCRIPTION
 

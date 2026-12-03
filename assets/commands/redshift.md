@@ -48,16 +48,16 @@ Adjust screen color temperature for eye comfort
 > Set screen brightness (0.1-1.0)
 
 **-O** _temp_
-> Set specific color temperature immediately
+> ضبط درجة حرارة اللون محددة على الفور
 
 **-o**
 > One-shot mode; set temperature and exit
 
 **-x**
-> Reset color temperature to default
+> إعادة ضبط درجة حرارة اللون إلى افتراضي
 
 **-p**
-> Print current settings and parameters
+> اطبع الإعدادات والمعلمات الحالية
 
 **-m** _method_
 > Adjustment method (randr, vidmode, drm, wayland)
@@ -66,10 +66,10 @@ Adjust screen color temperature for eye comfort
 > Set gamma correction
 
 **-r**
-> Disable temperature transitions
+> عطّل انتقالات درجة الحرارة
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-c** _file_
 > Load configuration from file

@@ -8,7 +8,7 @@ Wikipedia summaries from the terminal
 
 ```wikit [topic]```
 
-**Multiple word query**
+**استعلام كلمة متعددة**
 
 ```wikit "[linux kernel]"```
 
@@ -16,7 +16,7 @@ Wikipedia summaries from the terminal
 
 ```wikit -l [es] [topic]```
 
-**Open in browser**
+**افتح في المتصفح**
 
 ```wikit -b [topic]```
 
@@ -24,7 +24,7 @@ Wikipedia summaries from the terminal
 
 ```wikit -a [topic]```
 
-**Disable line breaks**
+**عطّل فواصل الخطوط**
 
 ```wikit -n [topic]```
 
@@ -38,13 +38,13 @@ Wikipedia summaries from the terminal
 > Wikipedia language.
 
 **-b**, **--browser**
-> Open in browser.
+> يفتح في المتصفح.
 
 **-a**, **--all**
 > Full article.
 
 **-n**, **--line**
-> No line breaks.
+> لا يوجد فواصل خطوط.
 
 **-d**, **--disambig**
 > Show disambiguation.

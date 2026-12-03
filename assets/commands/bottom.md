@@ -60,22 +60,22 @@ Cross-platform graphical system and process monitor
 > Set the default widget to focus on startup.
 
 **-C** _FILE_, **--config** _FILE_
-> Use a custom configuration file.
+> استخدم ملف تكوين مخصص.
 
 **--color** _SCHEME_
 > Use a color scheme (default, gruvbox, nord, etc.).
 
 **--mem_as_value**
-> Show memory usage as values rather than percentages.
+> إظهار استخدام الذاكرة كقيم بدلاً من النسب المئوية.
 
 **--battery**
 > Show battery widget.
 
 **-h**, **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

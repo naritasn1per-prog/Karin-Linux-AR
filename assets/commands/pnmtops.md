@@ -16,7 +16,7 @@ Convert PNM images to PostScript
 
 ```pnmtops -dpi [300] [input.pnm] > [output.ps]```
 
-**Scale to fit page**
+**مقياس لتناسب الصفحة**
 
 ```pnmtops -scale [0.5] [input.pnm] > [output.ps]```
 

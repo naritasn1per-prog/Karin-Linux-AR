@@ -32,7 +32,7 @@ connect to running Emacs server for fast editing
 
 ```emacsclient -cn [file.txt]```
 
-**Connect to specific socket**
+**الاتصال بمقبس معين**
 
 ```emacsclient -s [server_name] [file.txt]```
 
@@ -66,7 +66,7 @@ This workflow is common for using Emacs as an external editor for other programs
 > Use editor if no server (empty string starts daemon).
 
 **-s** _name_, **--socket-name=** _name_
-> Connect to named server socket.
+> اتصل بمقبس الخادم المسمى.
 
 **-f** _file_, **--server-file=** _file_
 > Use server file for TCP connection.
@@ -75,10 +75,10 @@ This workflow is common for using Emacs as an external editor for other programs
 > Don't display messages.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

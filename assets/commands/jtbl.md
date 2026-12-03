@@ -56,13 +56,13 @@ converts JSON to ASCII tables for terminal display
 > Wrap long cell values at the specified column count.
 
 **-q**, **--quiet**
-> Suppress warning messages.
+> يحجب رسائل التحذير.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

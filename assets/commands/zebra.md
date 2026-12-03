@@ -12,7 +12,7 @@ Quagga routing manager daemon
 
 ```sudo zebra -d -f [/etc/quagga/zebra.conf]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```sudo zebra -A [127.0.0.1]```
 
@@ -34,7 +34,7 @@ Quagga routing manager daemon
 > Run as daemon in background.
 
 **-f**, **--config_file** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-P**, **--vty_port** _port_
 > VTY (telnet) port number.
@@ -46,13 +46,13 @@ Quagga routing manager daemon
 > Run as specified user.
 
 **-g**, **--group** _group_
-> Run as specified group.
+> تشغيل ك مجموعة مُحدّدة.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

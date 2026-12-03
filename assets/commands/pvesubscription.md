@@ -43,7 +43,7 @@ Force refresh even if local cache is valid
 > With **update**: always contact the server even if the local cache is still valid
 
 **delete**
-> Remove the subscription key from this node
+> إزالة مفتاح الاشتراك من هذه العقدة
 
 **help**
 > Show help for pvesubscription or a subcommand

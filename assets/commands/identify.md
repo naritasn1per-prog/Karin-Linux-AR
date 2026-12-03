@@ -12,11 +12,11 @@ describes image format and characteristics
 
 ```identify -verbose [image.png]```
 
-**Show specific property**
+**اعرض خاصيّة معيّنة**
 
 ```identify -format "%wx%h" [image.jpg]```
 
-**Check multiple images**
+**تحقق من صور متعددة**
 
 ```identify [*.png]```
 
@@ -37,22 +37,22 @@ _FILES_
 > Detailed output.
 
 **-format** _STRING_
-> Custom output format.
+> تنسيق مخصّص للمخرجات.
 
 **-quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **-ping**
 > Efficiently determine image attributes without fully decoding pixels.
 
 **-regard-warnings**
-> Pay attention to warnings when loading the image.
+> انتبه إلى التحذيرات عند تحميل الصورة.
 
 **-list** _type_
 > List supported values for the specified option (e.g. format, color).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

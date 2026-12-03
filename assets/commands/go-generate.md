@@ -8,7 +8,7 @@ run code generation directives in Go source files
 
 ```go generate```
 
-**Run generators in all packages**
+**تشغيل المولدات في جميع الحزم**
 
 ```go generate ./...```
 
@@ -20,7 +20,7 @@ run code generation directives in Go source files
 
 ```go generate -n```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```go generate -v```
 
@@ -44,7 +44,7 @@ run code generation directives in Go source files
 > Print commands without executing.
 
 **-v**
-> Print package names as processed.
+> طباعة أسماء الحزم كما تمت معالجتها.
 
 **-x**
 > Print commands as executed.

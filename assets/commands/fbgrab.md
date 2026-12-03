@@ -35,7 +35,7 @@ capture framebuffer screenshots to PNG
 # PARAMETERS
 
 **-?**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **-a**
 > Ignore the alpha channel. Useful for pixel formats like BGR32 where drivers incorrectly report alpha.
@@ -68,7 +68,7 @@ capture framebuffer screenshots to PNG
 > Seconds to wait before grabbing the screenshot.
 
 **-v**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-w** _width_
 > The width of the framebuffer in pixels. Optional when reading from device.

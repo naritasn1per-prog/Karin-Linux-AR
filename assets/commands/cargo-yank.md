@@ -49,13 +49,13 @@ Requires authentication via cargo login.
 > API token
 
 **-h**, **--help**
-> Print help information
+> يطبع معلومات المساعدة
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--color** _WHEN_
 > Coloring: auto, always, never

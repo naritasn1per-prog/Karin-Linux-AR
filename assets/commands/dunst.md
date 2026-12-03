@@ -43,7 +43,7 @@ lightweight notification daemon for desktops
 # PARAMETERS
 
 **-config** _file_
-> Use the specified configuration file.
+> استخدم ملف التكوين المحدد.
 
 **-print**
 > Print notifications to stdout instead of displaying them.
@@ -55,10 +55,10 @@ lightweight notification daemon for desktops
 > Display a notification on startup.
 
 **-v**, **-version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

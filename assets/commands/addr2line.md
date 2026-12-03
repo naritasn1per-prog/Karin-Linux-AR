@@ -58,7 +58,7 @@ This is particularly useful for interpreting crash dumps and debugging informati
 > Display the address before the function name, file, and line
 
 **-j, --section** _NAME_
-> Treat input addresses as offsets within the named section.
+> تعامل مع عناوين الإدخال كتعويضات داخل القسم المسمى.
 
 **--target** _BFDNAME_
 > Specify the binary format of the object file (auto-detected by default).

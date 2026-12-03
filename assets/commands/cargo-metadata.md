@@ -4,11 +4,11 @@ Output workspace and dependency metadata as JSON
 
 # TLDR
 
-**Output project metadata**
+**بيانات وصفية لمشروع الناتج**
 
 ```cargo metadata```
 
-**Output with format version**
+**الإخراج مع إصدار تنسيق**
 
 ```cargo metadata --format-version 1```
 
@@ -41,22 +41,22 @@ Output workspace and dependency metadata as JSON
 > Skip dependency resolution (faster, workspace only)
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 **--filter-platform** _triple_
 > Filter to specified platform
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress log messages
@@ -73,7 +73,7 @@ Output workspace and dependency metadata as JSON
 > Absolute path to workspace root
 
 **target_directory**
-> Path to build output directory
+> مسار إلى بناء مخرجات دليل
 
 **resolve**
 > Dependency resolution graph

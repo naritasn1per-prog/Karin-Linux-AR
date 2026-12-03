@@ -50,7 +50,7 @@ List **orphan** packages
 > Synchronize packages from remote repositories
 
 **-R, --remove**
-> Remove packages from the system
+> إزالة الحزم من النظام
 
 **-Q, --query**
 > Query the local package database
@@ -65,7 +65,7 @@ List **orphan** packages
 > Query the files database
 
 **-T, --deptest**
-> Check if dependencies are satisfied
+> تحقق مما إذا كانت التبعيات راضية
 
 # COMMON OPTIONS
 
@@ -79,7 +79,7 @@ List **orphan** packages
 > Search for packages matching a pattern
 
 **-i, --info**
-> Display package information
+> يعرض معلومات الحزمة
 
 **-l, --list**
 > List files owned by a package
@@ -88,7 +88,7 @@ List **orphan** packages
 > Remove packages and all dependent packages
 
 **-n, --nosave**
-> Remove configuration files during removal
+> إزالة ملفات التكوين أثناء الإزالة
 
 **-w, --downloadonly**
 > Download packages without installing
@@ -100,7 +100,7 @@ List **orphan** packages
 > Skip reinstalling up-to-date packages
 
 **-d, --nodeps**
-> Skip dependency checks
+> تخطي الشيكات التبعية
 
 **-q, --quiet**
 > Produce less output

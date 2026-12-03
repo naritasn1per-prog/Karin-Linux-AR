@@ -28,7 +28,7 @@ Animated Wayland wallpaper daemon
 
 ```swww kill```
 
-**Set wallpaper with a transition effect**
+**تعيين خلفية مع تأثير الانتقال**
 
 ```swww img --transition-type [wipe] --transition-duration [1] [path/to/image]```
 
@@ -55,7 +55,7 @@ Animated Wayland wallpaper daemon
 > Restore last wallpaper
 
 **query**
-> Display output information
+> عرض معلومات الإخراج
 
 **kill**
 > Stop the daemon
@@ -125,7 +125,7 @@ Animated Wayland wallpaper daemon
 > Layer to display on: background, bottom
 
 **-n, --namespace** _name_
-> Run under a custom namespace
+> تشغيل تحت مساحة اسم مخصصة
 
 **--no-cache**
 > Do not restore the cached wallpaper on startup

@@ -43,7 +43,7 @@ Display **help**
 > Use alternate container path
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

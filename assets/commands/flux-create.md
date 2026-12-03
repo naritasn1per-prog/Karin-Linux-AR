@@ -39,7 +39,7 @@ It supports the major Flux resource kinds and many common configuration options.
 # COMMON KINDS
 
 **source git**, **source helm**, **source oci**
-> Create source repositories.
+> إنشاء مستودعات المصدر.
 
 **kustomization**
 > Define a Kustomize sync.

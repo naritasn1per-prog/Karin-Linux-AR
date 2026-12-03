@@ -4,11 +4,11 @@ Serve ebook libraries over the network
 
 # TLDR
 
-**Start content server with library**
+**بدء خادم المحتوى مع المكتبة**
 
 ```calibre-server [/path/to/library]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```calibre-server --port [8080] [/path/to/library]```
 
@@ -16,7 +16,7 @@ Serve ebook libraries over the network
 
 ```calibre-server --enable-auth --userdb [users.sqlite] [/path/to/library]```
 
-**Manage user accounts**
+**إدارة حسابات المستخدمين**
 
 ```calibre-server --manage-users --userdb [users.sqlite]```
 
@@ -55,7 +55,7 @@ Serve ebook libraries over the network
 > Path to SQLite user database
 
 **--manage-users**
-> Interactive user management mode
+> وضع إدارة المستخدم التفاعلي
 
 **--enable-local-write**
 > Allow local clients to modify library

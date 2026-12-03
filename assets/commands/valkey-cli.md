@@ -4,7 +4,7 @@ Command-line client for Valkey data store
 
 # TLDR
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```valkey-cli```
 
@@ -12,7 +12,7 @@ Command-line client for Valkey data store
 
 ```valkey-cli -h [host] -p [6379]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```valkey-cli SET [key] [value]```
 
@@ -32,11 +32,11 @@ Command-line client for Valkey data store
 
 ```valkey-cli --latency```
 
-**Scan keys matching a pattern**
+**مفاتيح المسح الضوئي مطابقة نمط**
 
 ```valkey-cli --scan --pattern '[user:*]'```
 
-**Find large keys in the dataset**
+**ابحث عن مفاتيح كبيرة في مجموعة البيانات**
 
 ```valkey-cli --bigkeys```
 
@@ -59,7 +59,7 @@ Command-line client for Valkey data store
 > Connection URI (valkey://user:password@host:port/db).
 
 **-a** _PASSWORD_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **--user** _USERNAME_
 > Username for ACL authentication.

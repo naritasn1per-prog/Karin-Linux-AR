@@ -8,7 +8,7 @@ Transform SVG files into React components
 
 ```svgr [icon.svg]```
 
-**Output to a file**
+**إخراج إلى ملف**
 
 ```svgr [icon.svg] > [Icon.jsx]```
 
@@ -24,11 +24,11 @@ Transform SVG files into React components
 
 ```svgr --icon [icon.svg]```
 
-**Replace an attribute value**
+**استبدل قيمة سمة**
 
 ```svgr --replace-attr-values "[#fff]=[currentColor]" [icon.svg]```
 
-**With a custom template**
+**مع قالب مخصص**
 
 ```svgr --template [template.js] [icon.svg]```
 
@@ -68,13 +68,13 @@ Transform SVG files into React components
 > Forward ref to the SVG root element.
 
 **--template** _FILE_
-> Custom component template.
+> قالب مكون مخصص.
 
 **--index-template** _FILE_
 > Custom index.js template.
 
 **--no-index**
-> Disable index file generation.
+> عطّل توليد ملف الفهرس.
 
 **--no-prettier**, **--no-svgo**
 > Disable Prettier or SVGO.
@@ -83,7 +83,7 @@ Transform SVG files into React components
 > Path of the SVGR config.
 
 **--silent**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

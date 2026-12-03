@@ -4,7 +4,7 @@ Remove files from the working tree and index
 
 # TLDR
 
-**Remove file from tracking**
+**إزالة الملف من التتبع**
 
 ```git rm [file.txt]```
 
@@ -12,7 +12,7 @@ Remove files from the working tree and index
 
 ```git rm -r [directory/]```
 
-**Remove from index only**
+**إزالة من الفهرس فقط**
 
 ```git rm --cached [file.txt]```
 
@@ -20,7 +20,7 @@ Remove files from the working tree and index
 
 ```git rm -f [file.txt]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```git rm -n [file.txt]```
 
@@ -49,7 +49,7 @@ _FILES_
 > Exit successfully even if no match.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

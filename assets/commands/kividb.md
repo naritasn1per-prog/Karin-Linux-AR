@@ -125,10 +125,10 @@ Redis-compatible in-memory store with built-in full-text and vector search
 > On a release build, ask GitHub once at startup whether a newer tag exists (default: yes). `KIVIDB_NO_UPDATE_CHECK=1` also turns it off.
 
 **--help**
-> Print the full flag list.
+> طباعة قائمة العلم الكامل.
 
 **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

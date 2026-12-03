@@ -4,7 +4,7 @@ track data files with DVC
 
 # TLDR
 
-**Track a file**
+**تتبع ملف**
 
 ```dvc add [data.csv]```
 
@@ -12,7 +12,7 @@ track data files with DVC
 
 ```dvc add [data/]```
 
-**Track with external storage**
+**المسار مع التخزين الخارجي**
 
 ```dvc add --external [/external/data]```
 
@@ -26,7 +26,7 @@ track data files with DVC
 > Specify .dvc filename.
 
 **--external**
-> Track external files.
+> تتبع الملفات الخارجية.
 
 **--no-commit**
 > Don't auto-commit to git.

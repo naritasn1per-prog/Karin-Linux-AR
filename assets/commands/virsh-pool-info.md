@@ -4,11 +4,11 @@ Display storage pool details
 
 # TLDR
 
-**Show pool information**
+**اعرض معلومات المسبح**
 
 ```virsh pool-info [pool]```
 
-**Show sizes in bytes**
+**اعرض الأحجام بالبايت**
 
 ```virsh pool-info [pool] --bytes```
 

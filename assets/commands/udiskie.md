@@ -35,22 +35,22 @@ Enable **verbose** output
 # PARAMETERS
 
 **-h**, **--help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 **-V**, **--version**
 > Show version information and exit
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-q**, **--quiet**
 > Suppress output messages
 
 **-c** _FILE_, **--config**=_FILE_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **-C**, **--no-config**
-> Ignore all configuration files
+> تجاهل كل ملفات التهيئة
 
 **-a**, **--automount**
 > Enable automatic mounting of new devices (default)
@@ -65,7 +65,7 @@ Enable **verbose** output
 > Disable pop-up notifications
 
 **-t**, **--tray**
-> Show system tray icon
+> إظهار أيقونة صينية النظام
 
 **-s**, **--smart-tray**
 > Show tray icon that auto-hides when there is no action available
@@ -92,7 +92,7 @@ Enable **verbose** output
 > Cache passwords for the specified number of minutes
 
 **--no-password-cache**
-> Disable password caching
+> عطّل التخزين المؤقت لكلمة المرور
 
 **--event-hook** _COMMAND_
 > Execute command on device events

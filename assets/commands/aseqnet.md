@@ -52,7 +52,7 @@ Running without arguments starts a server; specifying a hostname connects as cli
 > Specify the MIDI name of the process
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CAVEATS
 

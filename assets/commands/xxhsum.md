@@ -66,10 +66,10 @@ Run **benchmark**
 > Display checksum in little-endian format (default is big-endian)
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 **-V, --version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

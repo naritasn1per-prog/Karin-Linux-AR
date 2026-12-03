@@ -35,7 +35,7 @@ _COMMAND_
 > Remove owner.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

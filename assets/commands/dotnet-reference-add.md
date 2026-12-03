@@ -36,10 +36,10 @@ _project_
 > Add the reference only when targeting this framework.
 
 **--interactive**
-> Allow the command to wait for input.
+> اسمح للأمر بإنتظار الإدخال.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -42,7 +42,7 @@ The server speaks both eras of the protocol, as **janas-mcp** does. **janas-chat
 # PARAMETERS
 
 **-h**, **--help**
-> Print usage and exit 0. Any other argument exits 2.
+> يطبع طريقة الاستخدام وينهي التنفيذ بحالة الخروج 0. عند تمرير أي معامل آخر ينهي التنفيذ بحالة الخروج 2.
 
 # CONFIGURATION
 

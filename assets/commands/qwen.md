@@ -16,7 +16,7 @@ Open-source AI coding agent for the terminal
 
 ```qwen -i "[prompt]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```qwen -m [model] -p "[prompt]"```
 
@@ -24,7 +24,7 @@ Open-source AI coding agent for the terminal
 
 ```qwen --continue```
 
-**Resume a specific session**
+**استئناف جلسة محددة**
 
 ```qwen --resume [session_id]```
 
@@ -60,28 +60,28 @@ Open-source AI coding agent for the terminal
 > Continue the most recent session.
 
 **--resume** _ID_
-> Resume a specific session.
+> استئناف جلسة محددة.
 
 **--approval-mode** _MODE_
 > Set the approval mode for tool calls.
 
 **--yolo**
-> Automatically approve all tool calls.
+> الموافقة تلقائيا على جميع المكالمات أداة.
 
 **-s**, **--sandbox**
-> Enable sandbox mode.
+> تمكين وضع صندوق الرمل.
 
 **--include-directories** _DIRS_
 > Add directories to the workspace.
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--version**
-> Show the version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

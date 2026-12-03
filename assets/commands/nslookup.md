@@ -28,11 +28,11 @@ queries DNS servers for hostname and IP information
 
 ```nslookup -vc [example.com]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```nslookup```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```nslookup -debug [example.com]```
 
@@ -79,7 +79,7 @@ The tool operates in interactive or non-interactive mode, with interactive mode 
 > Do not request recursive resolution from the server.
 
 **-version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # INTERACTIVE COMMANDS
 

@@ -16,7 +16,7 @@ comprehensive suite for network MITM attacks
 
 ```ettercap -Tq -i [eth0]```
 
-**Use text interface**
+**استخدم واجهة النص**
 
 ```ettercap -T```
 
@@ -55,7 +55,7 @@ _TARGET_
 > MITM attack method.
 
 **-i** _INTERFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-P** _PLUGIN_
 > Load plugin.
@@ -79,7 +79,7 @@ _TARGET_
 > Log all traffic to this file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

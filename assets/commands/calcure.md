@@ -29,7 +29,7 @@ TUI calendar and task manager
 > Import events from an iCal (.ics) file.
 
 **--config** _FILE_
-> Use a custom configuration file.
+> استخدم ملف تكوين مخصص.
 
 **-p**, **--privacy**
 > Launch in privacy mode (hide event details).

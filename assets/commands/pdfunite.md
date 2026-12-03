@@ -23,10 +23,10 @@ merges multiple PDF files into a single document
 # PARAMETERS
 
 **-v**
-> Print version.
+> يطبع الإصدار.
 
 **-h**
-> Print help.
+> يطبع المساعدة.
 
 # DESCRIPTION
 

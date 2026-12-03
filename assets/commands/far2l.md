@@ -48,7 +48,7 @@ Print **version**
 > Short help and exit.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-cd** _path_
 > Set a panel directory (folder, file, archive, or prefixed command). First **-cd** is the active panel, second is the passive panel.
@@ -81,7 +81,7 @@ Print **version**
 > Load plugins from cache only.
 
 **-m**
-> Do not load macros.
+> لا تقم بتحميل وحدات الماكرو.
 
 **-ma**
 > Do not run auto-start macros.
@@ -137,7 +137,7 @@ Print **version**
 > Copy.
 
 **F6**
-> Move or rename.
+> نقل أو إعادة تسمية.
 
 **F7**
 > Create directory.
@@ -149,7 +149,7 @@ Print **version**
 > Menu bar.
 
 **F10**
-> Quit.
+> إنهاء التنفيذ.
 
 **Tab**
 > Switch panels.

@@ -4,7 +4,7 @@ JetBrains JavaScript IDE launcher
 
 # TLDR
 
-**Open project**
+**فتح مشروع**
 
 ```webstorm [path/to/project]```
 
@@ -16,7 +16,7 @@ JetBrains JavaScript IDE launcher
 
 ```webstorm diff [file1.js] [file2.js]```
 
-**Open in new window**
+**افتح في نافذة جديدة**
 
 ```webstorm --new-window [path/to/project]```
 

@@ -8,7 +8,7 @@ finds duplicate code in PHP projects
 
 ```phpcpd [src/]```
 
-**Set minimum lines**
+**حدّد الحد الأدنى للخطوط**
 
 ```phpcpd --min-lines [10] [src/]```
 
@@ -20,7 +20,7 @@ finds duplicate code in PHP projects
 
 ```phpcpd --exclude [vendor] [src/]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```phpcpd --log-pmd [report.xml] [src/]```
 
@@ -54,13 +54,13 @@ finds duplicate code in PHP projects
 > Fuzzy matching.
 
 **--suffix** _EXT_
-> File suffix to check.
+> لاحقة الملف للتحقق.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

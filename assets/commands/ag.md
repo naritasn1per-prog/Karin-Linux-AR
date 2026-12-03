@@ -44,7 +44,7 @@ The tool is optimized for speed, using multiple threads and memory-mapped I/O. I
 > Case insensitive search
 
 **-s**, **--case-sensitive**
-> Case sensitive search
+> بحث حساس لحالة الأحرف
 
 **-v**, **--invert-match**
 > Invert the match
@@ -56,7 +56,7 @@ The tool is optimized for speed, using multiple threads and memory-mapped I/O. I
 > Print only file names with matches
 
 **-L**, **--files-without-matches**
-> Print file names without matches
+> طباعة أسماء الملفات دون مباريات
 
 **-c**, **--count**
 > Print count of matches per file
@@ -80,7 +80,7 @@ The tool is optimized for speed, using multiple threads and memory-mapped I/O. I
 > Search file names matching pattern
 
 **--hidden**
-> Search hidden files
+> البحث في الملفات المخفية
 
 **-u**, **--unrestricted**
 > Search all files (ignore .gitignore)

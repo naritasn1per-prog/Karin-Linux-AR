@@ -4,23 +4,23 @@ creates virtual raster mosaics
 
 # TLDR
 
-**Create virtual mosaic**
+**إنشاء فسيفساء افتراضية**
 
 ```gdalbuildvrt [output.vrt] [input1.tif] [input2.tif]```
 
-**Create from file list**
+**إنشاء من قائمة الملفات**
 
 ```gdalbuildvrt -input_file_list [files.txt] [output.vrt]```
 
-**Create with resolution**
+**إنشاء مع القرار**
 
 ```gdalbuildvrt -resolution [average] [output.vrt] [*.tif]```
 
-**Create with overwrite**
+**إنشاء مع الكتابة فوق**
 
 ```gdalbuildvrt -overwrite [output.vrt] [*.tif]```
 
-**Create with band selection**
+**إنشاء مع اختيار الفرقة**
 
 ```gdalbuildvrt -b [1] -b [2] -b [3] [output.vrt] [input.tif]```
 
@@ -37,7 +37,7 @@ creates virtual raster mosaics
 > Resolution calculation (highest, lowest, average, user).
 
 **-overwrite**
-> Overwrite existing output.
+> يستبدل المخرجات الموجودة.
 
 **-b** _band_
 > Select specific band.

@@ -40,7 +40,7 @@ _COMMAND_
 > Authenticate with server.
 
 **server-info**
-> Show server information.
+> اعرض معلومات الخادم.
 
 **--album** _NAME_
 > Target album.
@@ -49,7 +49,7 @@ _COMMAND_
 > Simulate upload.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -54,7 +54,7 @@ Show the **active toolchain** versions
 > Run as if started in _dir_ instead of the current working directory.
 
 **-V**, **--version**
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 **create**
 > Scaffold a new app, library, or monorepo from a template.
@@ -66,13 +66,13 @@ Show the **active toolchain** versions
 > Install all dependencies, or add packages when names are given. Detects npm, pnpm, Yarn, or Bun from `packageManager`, lockfiles, and related config.
 
 **add**
-> Add packages to dependencies.
+> إضافة حزم إلى التبعيات.
 
 **remove**, **rm**, **un**, **uninstall**
-> Remove packages from dependencies.
+> إزالة الحزم من التبعيات.
 
 **update**, **up**
-> Update packages to their latest versions.
+> تحديث الحزم إلى أحدث إصداراتها.
 
 **dev**
 > Start the Vite development server with HMR. Powered by Vite and Rolldown.
@@ -90,7 +90,7 @@ Show the **active toolchain** versions
 > Run tests with Vitest.
 
 **build**
-> Build the application for production.
+> بناء التطبيق للإنتاج.
 
 **preview**
 > Serve the production build locally.

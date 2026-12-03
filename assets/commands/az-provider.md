@@ -38,7 +38,7 @@ Manage Azure resource providers
 > List resource providers for a subscription.
 
 **show**
-> Get details about a resource provider.
+> الحصول على تفاصيل حول مزود الموارد.
 
 **register**
 > Register a resource provider.
@@ -64,7 +64,7 @@ Manage Azure resource providers
 > Wait for the registration to finish. Default: false.
 
 **--management-group-id** **-m**
-> The management group id to register the provider against.
+> معرف مجموعة الإدارة لتسجيل مقدم الخدمة ضد.
 
 **--consent-to-permissions** **-c**
 > Indicate whether authorization is consented (used by register). Default: false.

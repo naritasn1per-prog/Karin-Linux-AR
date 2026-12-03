@@ -12,7 +12,7 @@ Deep learning framework with GPU acceleration
 
 ```python -c "import torch; print(torch.cuda.is_available())"```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```python -c "import torch; print(torch.__version__)"```
 

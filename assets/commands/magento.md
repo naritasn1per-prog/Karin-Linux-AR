@@ -12,7 +12,7 @@ command-line interface for Magento/Adobe Commerce e-commerce platform
 
 ```bin/magento maintenance:enable --ip=[203.0.113.10]```
 
-**Disable maintenance mode**
+**عطّل وضع الصيانة**
 
 ```bin/magento maintenance:disable```
 
@@ -69,13 +69,13 @@ Create an **admin user**
 > Flush the cache storage, including entries not created by Magento.
 
 **cache:status**
-> Show cache status.
+> اعرض حالة ذاكرة التخزين المؤقت.
 
 **cache:enable** _TYPE_
-> Enable cache types.
+> مكّن ذاكرة التخزين المؤقت أنواع.
 
 **cache:disable** _TYPE_
-> Disable cache types.
+> عطّل أنواع المخبأ.
 
 **indexer:reindex** [_INDEXER_...]
 > Reindex all or the given indexers.
@@ -90,7 +90,7 @@ Create an **admin user**
 > Enable maintenance mode, optionally exempting IP addresses.
 
 **maintenance:disable**
-> Disable maintenance mode.
+> تعطيل وضع الصيانة.
 
 **setup:upgrade** [_--keep-generated_]
 > Upgrade database schema and data after module changes.

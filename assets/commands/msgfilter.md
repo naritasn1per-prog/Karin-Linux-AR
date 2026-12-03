@@ -8,7 +8,7 @@ filters PO file translations through a command
 
 ```msgfilter [sed -e 's/old/new/g'] < [input.po] > [output.po]```
 
-**Apply filter to messages**
+**تطبيق الفلتر على الرسائل**
 
 ```msgfilter -i [input.po] -o [output.po] [tr a-z A-Z]```
 
@@ -42,7 +42,7 @@ _FILTER-COMMAND_
 > Filter msgid instead of msgstr.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

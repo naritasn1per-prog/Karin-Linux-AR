@@ -4,7 +4,7 @@ runs a specified shell command on each image in a multi-image PAM stream
 
 # TLDR
 
-**Apply command to each image in stream**
+**تطبيق الأمر على كل صورة في الدفق**
 
 ```pamexec "[pnmflip -lr]" [input.pam] > [output.pam]```
 

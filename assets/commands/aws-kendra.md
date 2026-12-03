@@ -24,7 +24,7 @@ Manage ML-powered enterprise search indexes and data sources.
 
 ```aws kendra create-data-source --index-id [index-id] --name [s3-source] --type S3 --configuration file://[s3-config.json] --role-arn [arn:aws:iam::account:role/kendra-role]```
 
-**Start a data source sync**
+**ابدأ مصدر البيانات مزامنة**
 
 ```aws kendra start-data-source-sync-job --index-id [index-id] --id [data-source-id]```
 
@@ -48,7 +48,7 @@ Kendra indexes documents from various data sources including S3, SharePoint, Sal
 > Create a new search index
 
 **delete-index**
-> Delete an index
+> احذف فهرسا
 
 **list-indices**
 > List all indexes
@@ -57,10 +57,10 @@ Kendra indexes documents from various data sources including S3, SharePoint, Sal
 > Submit a search query
 
 **batch-put-document**
-> Add documents to an index
+> إضافة مستندات إلى فهرس
 
 **batch-delete-document**
-> Remove documents from an index
+> إزالة المستندات من فهرس
 
 **create-data-source**
 > Create a connector to external content

@@ -12,7 +12,7 @@ input method framework for Linux
 
 ```ibus list-engine```
 
-**Show current input engine**
+**اعرض محرك الإدخال الحالي**
 
 ```ibus engine```
 
@@ -28,7 +28,7 @@ input method framework for Linux
 
 ```ibus version```
 
-**Print current configuration**
+**اطبع التكوين الحالي**
 
 ```ibus read-config```
 
@@ -42,7 +42,7 @@ _COMMAND_
 > IBus subcommand to execute.
 
 **list-engine**
-> Show available input engines.
+> اعرض محركات الإدخال المتاحة.
 
 **engine** [_ENGINE_NAME_]
 > Show current engine, or set engine to ENGINE_NAME.

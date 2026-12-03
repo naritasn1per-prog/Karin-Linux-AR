@@ -49,7 +49,7 @@ The tool reads audit events from standard input or a specified file. It is typic
 # PARAMETERS
 
 **-a**, **--all**
-> Read input from both the audit log and the message log.
+> قراءة المدخلات من كل من سجل التدقيق وسجل الرسائل.
 
 **-b**, **--boot**
 > Read input from audit messages since the last boot.
@@ -70,7 +70,7 @@ The tool reads audit events from standard input or a specified file. It is typic
 > Show the reason for each denial (default behavior for audit2why).
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # CAVEATS
 

@@ -16,7 +16,7 @@ Search xz compressed files with grep
 
 ```xzgrep -c "[pattern]" [file.xz]```
 
-**Show line numbers with matches**
+**اعرض أرقام الأسطر مع المباريات**
 
 ```xzgrep -n "[pattern]" [file.xz]```
 
@@ -38,10 +38,10 @@ Search xz compressed files with grep
 > Case insensitive search.
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-c**
-> Count matching lines.
+> عد خطوط مطابقة.
 
 **-l**
 > List only filenames containing matches.
@@ -56,10 +56,10 @@ Search xz compressed files with grep
 > Use fixed strings instead of regular expressions (like fgrep).
 
 **-h**
-> Suppress filename prefix on output.
+> قمع اسم الملف البادئة على الإخراج.
 
 **-H**
-> Always print filename prefix.
+> دائما طباعة اسم الملف البادئة.
 
 # DESCRIPTION
 

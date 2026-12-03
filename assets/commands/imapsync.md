@@ -8,7 +8,7 @@ synchronizes IMAP mailboxes between servers
 
 ```imapsync --host1 [src] --user1 [user] --password1 [pass] --host2 [dst] --user2 [user] --password2 [pass]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```imapsync --dry --host1 [src] --user1 [user] ...```
 
@@ -20,7 +20,7 @@ synchronizes IMAP mailboxes between servers
 
 ```imapsync --ssl1 --ssl2 --host1 [src] ...```
 
-**Delete source after sync**
+**احذف المصدر بعد المزامنة**
 
 ```imapsync --delete1 --host1 [src] ...```
 
@@ -52,7 +52,7 @@ synchronizes IMAP mailboxes between servers
 > Use SSL.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

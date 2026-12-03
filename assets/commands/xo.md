@@ -24,7 +24,7 @@ Opinionated JavaScript and TypeScript linter
 
 ```xo --print-config=[file.js]```
 
-**Show only errors**
+**اعرض الأخطاء فقط**
 
 ```xo --quiet```
 
@@ -57,7 +57,7 @@ Opinionated JavaScript and TypeScript linter
 > Print the effective ESLint config for the given file.
 
 **--reporter** _name_
-> Reporter to use.
+> مراسل لاستخدامها.
 
 **--config** _path_
 > Path to an XO configuration file.
@@ -84,7 +84,7 @@ Opinionated JavaScript and TypeScript linter
 > Path to a custom ESLint suppressions file.
 
 **--cwd**=_dir_
-> Working directory for files.
+> دليل العمل للملفات.
 
 **--version**
 > Print XO version.

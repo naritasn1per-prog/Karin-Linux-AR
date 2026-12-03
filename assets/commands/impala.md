@@ -38,10 +38,10 @@ Show **hotkeys**
 > Set operating mode: "station" (default) or "ap" (Access Point)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

@@ -16,11 +16,11 @@ command-line tool for inspecting and converting Apache Parquet files
 
 ```parquet head -n [10] [file.parquet]```
 
-**Print selected columns**
+**اطبع الأعمدة المنتقاة**
 
 ```parquet cat -c [col1,col2] [file.parquet]```
 
-**Show the size of each column**
+**أظهر حجم كل عمود**
 
 ```parquet column-size [file.parquet]```
 
@@ -52,10 +52,10 @@ command-line tool for inspecting and converting Apache Parquet files
 > Print the file footer in JSON format.
 
 **pages**
-> Print page summaries.
+> طباعة ملخصات الصفحات.
 
 **dictionary**
-> Print dictionaries for a column.
+> طباعة القواميس لعمود.
 
 **head**, **cat**
 > Print the first N records from a file.
@@ -64,13 +64,13 @@ command-line tool for inspecting and converting Apache Parquet files
 > Scan all records from a file.
 
 **column-size**
-> Print the column sizes.
+> طباعة أحجام الأعمدة.
 
 **column-index**
 > Print the column and offset indexes.
 
 **size-stats**
-> Print size statistics.
+> احصائيات حجم الطباعة.
 
 **bloom-filter**
 > Check bloom filters for a column.
@@ -102,10 +102,10 @@ command-line tool for inspecting and converting Apache Parquet files
 > Number of records to print (head, cat).
 
 **-c**, **--column**, **--columns** _names_
-> Columns to read.
+> الأعمدة للقراءة.
 
 **-o**, **--output** _file_
-> Output file.
+> ملف المخرجات.
 
 **-s**, **--schema** _file_
 > Avro schema file to use.
@@ -114,7 +114,7 @@ command-line tool for inspecting and converting Apache Parquet files
 > Compression codec for the output file.
 
 **--overwrite**
-> Replace an existing output file.
+> استبدل ملف الإخراج الموجود.
 
 **--delimiter** _char_
 > CSV delimiter character.

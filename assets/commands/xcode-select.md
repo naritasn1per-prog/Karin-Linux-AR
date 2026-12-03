@@ -8,7 +8,7 @@ Manage macOS developer tool directories
 
 ```xcode-select --install```
 
-**Print the current developer directory path**
+**اطبع مسار دليل المطور الحالي**
 
 ```xcode-select -p```
 
@@ -16,7 +16,7 @@ Manage macOS developer tool directories
 
 ```sudo xcode-select -s [/Applications/Xcode.app]```
 
-**Switch to command line tools only**
+**التبديل إلى أدوات سطر الأوامر فقط**
 
 ```sudo xcode-select -s [/Library/Developer/CommandLineTools]```
 
@@ -24,7 +24,7 @@ Manage macOS developer tool directories
 
 ```sudo xcode-select -r```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```xcode-select --version```
 
@@ -38,7 +38,7 @@ Manage macOS developer tool directories
 > Install the command line developer tools (opens installer dialog)
 
 **-p**, **--print-path**
-> Print path to the currently selected developer directory
+> اطبع المسار إلى دليل المطور المحدد حاليا
 
 **-s** _path_, **--switch** _path_
 > Set the active developer directory to the specified path (requires sudo)
@@ -50,7 +50,7 @@ Manage macOS developer tool directories
 > Print xcode-select version
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

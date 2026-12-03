@@ -23,7 +23,7 @@ Manage yadm configuration settings
 # PARAMETERS
 
 **--list**
-> List all settings.
+> قائمة كل الإعدادات.
 
 **--get** _name_
 > Get setting value.

@@ -8,7 +8,7 @@ RIP routing protocol daemon
 
 ```ripd -d```
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```ripd -d -f [/etc/frr/ripd.conf]```
 
@@ -52,10 +52,10 @@ RIP routing protocol daemon
 > Override ZAPI socket path for zebra communication.
 
 **-u**, **--user** _user_
-> Run as user.
+> يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **-g**, **--group** _group_
-> Run as group.
+> اركض كمجموعة.
 
 # DESCRIPTION
 

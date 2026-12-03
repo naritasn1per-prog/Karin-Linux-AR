@@ -63,7 +63,7 @@ manages the Samba user database, allowing administrators to add
 > Display or change account policy
 
 **--policies-reset**
-> Reset account policies to default
+> إعادة تعيين سياسات الحساب إلى الافتراضي
 
 # DESCRIPTION
 

@@ -56,7 +56,7 @@ Display **help**
 > Use alternate pacman configuration file
 
 **--dbpath** _path_
-> Use alternate database path
+> استخدم مسار قاعدة بيانات بديل
 
 **--dbext** _ext_
 > Use alternate sync database extension
@@ -68,10 +68,10 @@ Display **help**
 > Use alternate system root (see pacutils-sysroot(7))
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

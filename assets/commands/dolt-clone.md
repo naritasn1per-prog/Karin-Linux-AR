@@ -56,7 +56,7 @@ _DIRECTORY_
 > User name for authentication with the remote. Password is read from the DOLT_REMOTE_PASSWORD environment variable.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

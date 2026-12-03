@@ -16,7 +16,7 @@ Show the entries of a **named object**
 
 ```pw-metadata --name [settings] [0]```
 
-**Read one property**
+**قراءة خاصية واحدة**
 
 ```pw-metadata --name [settings] [0] [log.level]```
 
@@ -58,10 +58,10 @@ Change the **default audio sink**
 > Name of the remote instance to connect to (default: default PipeWire instance).
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

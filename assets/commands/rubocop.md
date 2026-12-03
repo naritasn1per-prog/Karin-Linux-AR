@@ -4,7 +4,7 @@ Ruby static code analyzer and formatter
 
 # TLDR
 
-**Check current directory**
+**تحقق من المجلد الحالي**
 
 ```rubocop```
 
@@ -52,10 +52,10 @@ Ruby static code analyzer and formatter
 > Run specific cops only.
 
 **--except** _COPS_
-> Exclude specific cops.
+> استبعد رجال شرطة محددين.
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--auto-gen-config**
 > Generate todo config.
@@ -64,7 +64,7 @@ Ruby static code analyzer and formatter
 > Create .rubocop.yml.
 
 **-f** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--display-cop-names**
 > Show cop names.
@@ -76,10 +76,10 @@ Ruby static code analyzer and formatter
 > List files to check.
 
 **--parallel**
-> Run in parallel.
+> تشغيل بالتوازي.
 
 **--safe-auto-correct**
-> Only safe corrections.
+> تصحيحات آمنة فقط.
 
 # DESCRIPTION
 

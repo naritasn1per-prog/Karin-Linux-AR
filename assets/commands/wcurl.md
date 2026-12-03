@@ -4,7 +4,7 @@ Simplified curl wrapper for downloading
 
 # TLDR
 
-**Download file**
+**تنزيل ملف**
 
 ```wcurl [https://example.com/file.zip]```
 
@@ -16,7 +16,7 @@ Simplified curl wrapper for downloading
 
 ```wcurl -c [url]```
 
-**With output name**
+**مع اسم الإخراج**
 
 ```wcurl -o [filename] [url]```
 
@@ -30,10 +30,10 @@ Simplified curl wrapper for downloading
 > Continue/resume.
 
 **-o** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

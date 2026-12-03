@@ -16,7 +16,7 @@ Terminal file manager with vim keybindings
 
 ```ranger --show-hidden```
 
-**Generate default configuration files**
+**توليد ملفات التكوين الافتراضية**
 
 ```ranger --copy-config=all```
 
@@ -40,16 +40,16 @@ Terminal file manager with vim keybindings
 > Write last visited directory to target file on exit
 
 **--show-hidden**
-> Show hidden files by default
+> اعرض الملفات المخفية افتراضياً
 
 **--cmd**=_command_
 > Execute ranger command after startup
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

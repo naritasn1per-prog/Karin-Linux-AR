@@ -4,7 +4,7 @@ modern terminal text editor
 
 # TLDR
 
-**Open file**
+**فتح ملف**
 
 ```micro [file.txt]```
 
@@ -12,7 +12,7 @@ modern terminal text editor
 
 ```micro [file.txt]:[line]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```micro [file1.txt] [file2.txt]```
 
@@ -24,7 +24,7 @@ modern terminal text editor
 
 ```micro -readonly [file.txt]```
 
-**Show version**
+**عرض الإصدار**
 
 ```micro -version```
 
@@ -50,7 +50,7 @@ _FILES_
 > Open the editor with the log buffer (`Ctrl-E logbuffer`) shown.
 
 **-readonly**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **-plugin** _CMD_ [_PLUGIN..._]
 > Manage plugins: `install`, `remove`, `update`, `list`, `available`, `search`.
@@ -59,10 +59,10 @@ _FILES_
 > Open all files matching the glob pattern.
 
 **-version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

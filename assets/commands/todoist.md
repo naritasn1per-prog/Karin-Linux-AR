@@ -16,11 +16,11 @@ Command-line Todoist service client
 
 ```todoist close [task-id]```
 
-**Add with due date**
+**إضافة مع تاريخ الاستحقاق**
 
 ```todoist add "[task]" --date "[tomorrow]"```
 
-**Add to project**
+**أضف إلى المشروع**
 
 ```todoist add "[task]" --project "[Project Name]"```
 

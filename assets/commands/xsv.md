@@ -24,7 +24,7 @@ Fast CSV command-line toolkit
 
 ```xsv search "[pattern]" [file.csv]```
 
-**Sort by column**
+**رتّب حسب العمود**
 
 ```xsv sort -s [column] [file.csv]```
 
@@ -58,7 +58,7 @@ Fast CSV command-line toolkit
 > Format CSV output (delimiter, quoting).
 
 **frequency**
-> Show frequency tables for columns.
+> اعرض جداول التردد للأعمدة.
 
 **headers**
 > Display column headers.
@@ -85,7 +85,7 @@ Fast CSV command-line toolkit
 > Slice rows from the CSV.
 
 **sort**
-> Sort rows by columns.
+> فرز الصفوف حسب الأعمدة.
 
 **split**
 > Split CSV into multiple files.
@@ -97,13 +97,13 @@ Fast CSV command-line toolkit
 > Format as aligned ASCII table.
 
 **-d**, **--delimiter** _char_
-> Field delimiter (default: comma).
+> محرف الفصل بين الحقول (الفاصلة افتراضيًا).
 
 **--no-headers**
 > Input has no header row.
 
 **-o**, **--output** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 # DESCRIPTION
 

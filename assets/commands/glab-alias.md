@@ -33,7 +33,7 @@ Manage command aliases for GitLab CLI
 > Create an alias for a glab command, or for an external command with **--shell**.
 
 **delete** _name_
-> Remove an alias.
+> إزالة اسم مستعار.
 
 # PARAMETERS
 

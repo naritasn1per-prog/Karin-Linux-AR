@@ -4,7 +4,7 @@ Next-generation frontend build tool
 
 # TLDR
 
-**Start the development server**
+**ابدأ خادم التطوير**
 
 ```vite```
 
@@ -12,7 +12,7 @@ Next-generation frontend build tool
 
 ```vite --port [3000]```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```vite build```
 
@@ -24,7 +24,7 @@ Next-generation frontend build tool
 
 ```vite --config [vite.config.js]```
 
-**Build with a specific base path**
+**بناء مع مسار قاعدة محددة**
 
 ```vite build --base [/my/public/path/]```
 
@@ -32,7 +32,7 @@ Next-generation frontend build tool
 
 ```vite --force```
 
-**Build in specific mode**
+**بناء في وضع محدد**
 
 ```vite build --mode [production]```
 
@@ -85,10 +85,10 @@ Next-generation frontend build tool
 > Enable debug mode with optional filter.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

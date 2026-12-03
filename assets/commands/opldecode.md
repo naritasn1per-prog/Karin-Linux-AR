@@ -16,7 +16,7 @@ Decode a Raster Object (OPL) stream into human readable form
 
 ```opldecode -d [basename] < [file.opl]```
 
-**Decode with debug output**
+**فك مع إخراج التصحيح**
 
 ```opldecode -D [2] < [file.opl]```
 

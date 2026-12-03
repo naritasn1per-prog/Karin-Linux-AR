@@ -29,7 +29,7 @@ _FILES_
 > Produce no output; only check the input for valid DOT syntax.
 
 **-?**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 # DESCRIPTION
 

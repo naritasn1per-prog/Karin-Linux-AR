@@ -8,7 +8,7 @@ Convert a PBM image to GEM .img format
 
 ```pbmtogem [input.pbm] > [output.img]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [input.pbm] | pbmtogem > [output.img]```
 

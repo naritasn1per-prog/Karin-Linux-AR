@@ -47,7 +47,7 @@ Common use cases include monitoring system resources, network statistics, and ap
 > Test plugin data collection
 
 **-C** _file_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **-P** _file_
 > Write PID to specified file

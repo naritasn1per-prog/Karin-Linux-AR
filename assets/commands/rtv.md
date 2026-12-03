@@ -12,7 +12,7 @@ Browse Reddit in the terminal
 
 ```rtv -s [linux]```
 
-**Open user page**
+**افتح صفحة المستخدم**
 
 ```rtv -s /u/[username]```
 
@@ -33,10 +33,10 @@ Browse Reddit in the terminal
 > Deprecated; pass the link as a positional argument instead.
 
 **--log** _file_
-> Log file.
+> ملف السجل.
 
 **--config** _file_
-> Config file.
+> ملف الإعدادات.
 
 **--ascii**
 > ASCII-only mode.

@@ -4,11 +4,11 @@ a safe and ergonomic alternative to rm
 
 # TLDR
 
-**Delete file safely**
+**حذف الملف بأمان**
 
 ```rip [file.txt]```
 
-**Delete multiple files and directories**
+**حذف ملفات وأدلة متعددة**
 
 ```rip [file1.txt] [file2.txt] [directory/]```
 
@@ -62,10 +62,10 @@ a safe and ergonomic alternative to rm
 > Set directory where deleted files go to rest.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

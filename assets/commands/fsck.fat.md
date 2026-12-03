@@ -76,7 +76,7 @@ Repair and **test** clusters for read errors
 > Treat lowercase volume and boot labels as invalid. By default lowercase labels are allowed.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **-V**
 > Run an extra verification pass.
@@ -91,7 +91,7 @@ Repair and **test** clusters for read errors
 > Same as **-a**.
 
 **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ Command-line task and todo manager
 
 ```task [1] done```
 
-**Add task with project and priority**
+**إضافة مهمة مع المشروع والأولوية**
 
 ```task add [description] project:[Home] priority:[H]```
 
@@ -24,11 +24,11 @@ Command-line task and todo manager
 
 ```task add [description] due:[tomorrow]```
 
-**Add task with tags**
+**إضافة مهمة مع العلامات**
 
 ```task add [description] +[work] +[urgent]```
 
-**Start working on a task**
+**ابدأ العمل على مهمة**
 
 ```task [1] start```
 
@@ -36,7 +36,7 @@ Command-line task and todo manager
 
 ```task [1] info```
 
-**Delete a task**
+**احذف مهمة**
 
 ```task [1] delete```
 

@@ -20,7 +20,7 @@ plan 9's make replacement
 
 ```mk -f [mkfile.custom]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```mk -n```
 
@@ -50,7 +50,7 @@ _TARGET_
 > Force rebuild all.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

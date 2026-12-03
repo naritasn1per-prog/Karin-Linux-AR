@@ -24,7 +24,7 @@ Read lines from stdin into a bash array
 
 ```mapfile -d '' [array] < <(find [path] -print0)```
 
-**Read from a command**
+**قراءة من أمر**
 
 ```mapfile -t [array] < <([command])```
 

@@ -8,15 +8,15 @@ Transform images into ASCII art for terminal display
 
 ```ascii-image-converter [image.png]```
 
-**Convert with color output**
+**تحويل مع إخراج اللون**
 
 ```ascii-image-converter -C [image.png]```
 
-**Convert with specific width**
+**تحويل مع عرض محدد**
 
 ```ascii-image-converter -W [80] [image.png]```
 
-**Convert using braille characters**
+**تحويل باستخدام أحرف برايل**
 
 ```ascii-image-converter -b [image.png]```
 
@@ -45,7 +45,7 @@ The tool supports various image formats and can produce colored output using ANS
 # PARAMETERS
 
 **-C**, **--color**
-> Display with colors from the original image
+> عرض مع الألوان من الصورة الأصلية
 
 **-b**, **--braille**
 > Use Braille characters instead of ASCII
@@ -63,7 +63,7 @@ The tool supports various image formats and can produce colored output using ANS
 > Custom character string (darkest to lightest)
 
 **-d** _width_,_height_, **--dimensions** _width_,_height_
-> Set width and height in character lengths
+> تعيين العرض والارتفاع في أطوال الأحرف
 
 **-W** _width_, **--width** _width_
 > Set width; height calculated by aspect ratio

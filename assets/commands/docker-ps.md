@@ -12,7 +12,7 @@ list Docker containers and their status
 
 ```docker ps -a```
 
-**List with custom format**
+**قائمة مع تنسيق مخصص**
 
 ```docker ps --format "{{.ID}}: {{.Names}}"```
 
@@ -28,7 +28,7 @@ list Docker containers and their status
 
 ```docker ps -f status=[running|exited|paused]```
 
-**Show container sizes**
+**اعرض أحجام الحاويات**
 
 ```docker ps -s```
 
@@ -58,10 +58,10 @@ list Docker containers and their status
 > Display total file sizes.
 
 **-f**, **--filter** _filter_
-> Filter output based on conditions.
+> تصفية الإخراج على أساس الظروف.
 
 **--format** _string_
-> Format output using Go template.
+> ينسّق المخرجات باستخدام قالب Go.
 
 **--no-trunc**
 > Don't truncate output.

@@ -37,7 +37,7 @@ lists all resource types available in the Kubernetes cluster
 > Filter by API group.
 
 **--verbs** _verbs_
-> Filter by supported verbs.
+> تصفية بواسطة الأفعال المدعومة.
 
 **-o** _format_
 > Output format (wide, name).

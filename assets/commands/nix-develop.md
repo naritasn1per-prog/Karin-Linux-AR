@@ -4,7 +4,7 @@ enters a development shell
 
 # TLDR
 
-**Enter development shell**
+**أدخل قذيفة التطوير**
 
 ```nix develop```
 
@@ -38,7 +38,7 @@ _INSTALLABLE_
 > Flake reference or path.
 
 **--command** _CMD_
-> Run command in shell.
+> تشغيل الأمر في صدفة.
 
 **--impure**
 > Allow impure evaluation.
@@ -47,7 +47,7 @@ _INSTALLABLE_
 > Build before entering.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

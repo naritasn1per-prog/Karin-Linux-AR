@@ -56,22 +56,22 @@ List tasks by **filter**
 > Import your Todoist projects
 
 **task quick-add**
-> Create a new task using natural language
+> إنشاء مهمة جديدة باستخدام اللغة الطبيعية
 
 **task create**
-> Create a new task without natural language processing
+> إنشاء مهمة جديدة دون معالجة اللغة الطبيعية
 
 **task next**
-> Get the next task by priority
+> الحصول على المهمة التالية حسب الأولوية
 
 **task complete**
 > Complete the last task fetched with next
 
 **list view**
-> View tasks by project or filter
+> عرض المهام حسب المشروع أو الفلتر
 
 **list process**
-> Work through tasks one at a time interactively
+> العمل من خلال المهام واحد في وقت واحد بشكل تفاعلي
 
 **list schedule**, **list prioritize**
 > Schedule or prioritize groups of tasks
@@ -82,7 +82,7 @@ List tasks by **filter**
 # PARAMETERS
 
 **-c**, **--config** _PATH_
-> Absolute path to the configuration file
+> المسار المطلق إلى ملف التكوين
 
 **-j**, **--json**
 > Output results as JSON and suppress interactive prompts

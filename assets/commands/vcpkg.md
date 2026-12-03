@@ -8,7 +8,7 @@ C/C++ cross-platform package manager
 
 ```vcpkg search [package_name]```
 
-**Install a package**
+**تثبيت حزمة**
 
 ```vcpkg install [package_name]```
 
@@ -16,11 +16,11 @@ C/C++ cross-platform package manager
 
 ```vcpkg install [package_name]:[triplet]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```vcpkg list```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```vcpkg remove [package_name]```
 
@@ -32,7 +32,7 @@ C/C++ cross-platform package manager
 
 ```vcpkg integrate install```
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```vcpkg search [package_name] --x-full-desc```
 
@@ -49,10 +49,10 @@ C/C++ cross-platform package manager
 > Install a package, optionally specifying a target triplet.
 
 **remove** _package_
-> Remove an installed package.
+> إزالة حزمة مثبتة.
 
 **list**
-> List all installed packages.
+> قائمة كل الحزم المثبتة.
 
 **update**
 > Update vcpkg itself and refresh the package catalog.
@@ -67,7 +67,7 @@ C/C++ cross-platform package manager
 > Remove system-wide integration.
 
 **export** _package_ **--zip**|**--nuget**
-> Export installed packages to a portable format.
+> تصدير الحزم المثبتة إلى تنسيق محمول.
 
 **help** [_topic_]
 > Display help on a specific command or topic.

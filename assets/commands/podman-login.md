@@ -12,7 +12,7 @@ Authenticate with container registries
 
 ```podman login [registry.example.com]```
 
-**Login with credentials**
+**تسجيل الدخول مع بيانات الاعتماد**
 
 ```podman login -u [username] -p [password] [registry]```
 
@@ -62,7 +62,7 @@ Authenticate with container registries
 > Read the password from a podman secret.
 
 **-v**, **--verbose**
-> Print detailed information about the credential store.
+> طباعة معلومات مفصلة عن مخزن الاعتماد.
 
 # DESCRIPTION
 

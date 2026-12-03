@@ -53,10 +53,10 @@ Arch Linux news reader and pacman hook
 > Show items newest first (with `list`).
 
 **-n**, **--count** _NUM_
-> Number of items to display.
+> عدد العناصر المراد عرضها.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

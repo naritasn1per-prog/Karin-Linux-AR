@@ -8,15 +8,15 @@ wrapper around pacman, the Arch Linux package manager
 
 ```paci [package_name]```
 
-**Install package**
+**تثبيت حزمة**
 
 ```paci -S [package]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```paci -R [package]```
 
-**Update all packages**
+**تحديث جميع الحزم**
 
 ```paci -Syu```
 
@@ -24,11 +24,11 @@ wrapper around pacman, the Arch Linux package manager
 
 ```paci -Qi [package]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```paci -Q```
 
-**Clean package cache**
+**مخبأ حزمة نظيفة**
 
 ```paci -Sc```
 
@@ -43,16 +43,16 @@ wrapper around pacman, the Arch Linux package manager
 # PARAMETERS
 
 **-S** _PACKAGE_
-> Install package.
+> يثبّت الحزمة.
 
 **-R** _PACKAGE_
-> Remove package.
+> يزيل الحزمة.
 
 **-Q**
 > Query installed packages.
 
 **-Qi** _PACKAGE_
-> Show package information.
+> اعرض معلومات الحزمة.
 
 **-Qs** _QUERY_
 > Search installed packages.

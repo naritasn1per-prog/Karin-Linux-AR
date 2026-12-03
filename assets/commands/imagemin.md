@@ -12,7 +12,7 @@ image optimization tool
 
 ```imagemin [image.png] > [image-optimized.png]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [image.png] | imagemin > [image-optimized.png]```
 

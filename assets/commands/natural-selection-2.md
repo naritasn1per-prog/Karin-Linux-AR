@@ -43,7 +43,7 @@ A **complete private server** in one line
 # PARAMETERS
 
 **-name _name_**
-> Server name displayed in the browser
+> اسم الخادم المعروض في المتصفح
 
 **-port _port_**
 > UDP port for client connections (default: 27015)
@@ -55,7 +55,7 @@ A **complete private server** in one line
 > Initial map to load
 
 **-password _pass_**
-> Server password for private games
+> كلمة سر الخادم للألعاب الخاصة
 
 **-webadmin**
 > Enable web administration interface
@@ -64,7 +64,7 @@ A **complete private server** in one line
 > Port for web admin interface
 
 **-config _file_**
-> Custom configuration file
+> ملف التكوين المخصص
 
 # DESCRIPTION
 

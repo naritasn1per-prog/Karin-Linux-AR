@@ -43,7 +43,7 @@ When given both a user and group name, it removes the user from that group witho
 > Remove all files owned by user
 
 **--backup**
-> Backup files before removal
+> ملفات النسخ الاحتياطي قبل الإزالة
 
 **--backup-to** _dir_
 > Backup destination directory
@@ -54,7 +54,7 @@ When given both a user and group name, it removes the user from that group witho
 # CONFIGURATION
 
 **/etc/deluser.conf**
-> Controls default behavior including removal of home directories and backup settings.
+> يتحكم في السلوك الافتراضي بما في ذلك إزالة الدلائل المنزلية وإعدادات النسخ الاحتياطي.
 
 # CAVEATS
 

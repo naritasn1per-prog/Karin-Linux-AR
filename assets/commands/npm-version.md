@@ -16,7 +16,7 @@ bumps package version
 
 ```npm version major```
 
-**Set specific version**
+**عيّن إصدارة محددة**
 
 ```npm version [1.2.3]```
 
@@ -50,7 +50,7 @@ _VERSION_
 > Don't create git tag.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

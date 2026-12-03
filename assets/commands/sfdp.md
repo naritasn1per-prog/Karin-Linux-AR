@@ -30,7 +30,7 @@ Scalable force-directed graph layout engine
 > Output format (png, svg, pdf).
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-G** _ATTR=VAL_
 > Graph attribute.

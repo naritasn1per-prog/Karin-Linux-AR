@@ -12,7 +12,7 @@ Cloudflare WARP VPN client CLI
 
 ```warp-cli disconnect```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```warp-cli status```
 
@@ -41,13 +41,13 @@ Cloudflare WARP VPN client CLI
 > Disconnect.
 
 **status**
-> Show status.
+> يعرض الحالة.
 
 **register**
 > Register device.
 
 **set-mode** _MODE_
-> Set connection mode.
+> ضبط اتصال نمط.
 
 **settings**
 > Show settings.

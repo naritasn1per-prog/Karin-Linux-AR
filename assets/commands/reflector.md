@@ -31,7 +31,7 @@ Display **help**
 # PARAMETERS
 
 **-c, --country _country_**
-> Filter by country
+> تصفية حسب البلد
 
 **-p, --protocol _proto_**
 > Filter by protocol (http, https, ftp)
@@ -43,7 +43,7 @@ Display **help**
 > Sort by: rate, country, score, delay
 
 **--save _file_**
-> Save output to file
+> احفظ المخرجات إلى ملف
 
 **--age _hours_**
 > Only mirrors synced within N hours

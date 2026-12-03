@@ -72,13 +72,13 @@ _"prompt"_
 > Verify install paths, model files, and environment
 
 **app**
-> Start the server in the background and open the chat page
+> ابدأ الخادم في الخلفية وافتح صفحة الدردشة
 
 **serve**
 > Run the local server in the foreground on 127.0.0.1:8642
 
 **serve --stop**
-> Stop the background server
+> أوقف خادم الخلفية
 
 # CAVEATS
 

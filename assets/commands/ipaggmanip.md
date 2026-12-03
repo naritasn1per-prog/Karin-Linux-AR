@@ -41,7 +41,7 @@ Manipulate IP address aggregate files created by ipaggcreate
 > Write results to FILE (default: stdout).
 
 **-b**, **--binary**
-> Output in binary format.
+> الإخراج في شكل ثنائي.
 
 **-A**, **--text**
 > Output in ASCII text format.
@@ -95,10 +95,10 @@ Manipulate IP address aggregate files created by ipaggcreate
 > Keep labels present in exactly one file.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 # DESCRIPTION
 

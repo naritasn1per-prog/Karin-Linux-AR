@@ -12,7 +12,7 @@ shows why a package is installed
 
 ```npm explain [package-name] --json```
 
-**Explain specific version**
+**شرح نسخة محددة**
 
 ```npm explain [package@version]```
 
@@ -23,13 +23,13 @@ shows why a package is installed
 # PARAMETERS
 
 _PACKAGE_
-> Package to explain.
+> حزمة لشرح.
 
 **--json**
 > JSON output format.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

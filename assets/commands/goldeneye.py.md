@@ -31,25 +31,25 @@ Display **help**
 # PARAMETERS
 
 **-u**, **--useragents** _FILE_
-> File containing a list of user agents to rotate through
+> ملف يحتوي على قائمة من وكلاء المستخدم لتدوير من خلال
 
 **-s**, **--sockets** _NUM_
 > Number of concurrent sockets
 
 **-w**, **--workers** _NUM_
-> Number of workers
+> عدد العمال
 
 **-n**, **--nosslcheck**
 > Do not verify SSL certificates
 
 **-d**, **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **-m**, **--method** _METHOD_
 > HTTP method: GET, POST, RANDOM
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

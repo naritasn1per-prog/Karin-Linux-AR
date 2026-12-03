@@ -4,7 +4,7 @@ extracts specific images from a multi-image PAM stream by index number
 
 # TLDR
 
-**Extract specific images from stream**
+**استخراج صور محددة من تيار**
 
 ```pampick [0] [2] [5] < [input.pam] > [output.pam]```
 

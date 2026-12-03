@@ -12,11 +12,11 @@ Official Ookla internet speed test CLI
 
 ```speedtest --servers```
 
-**Use specific server**
+**استخدم خادماً محدداً**
 
 ```speedtest --server-id [12345]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```speedtest --format json```
 

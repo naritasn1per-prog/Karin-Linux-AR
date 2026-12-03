@@ -16,7 +16,7 @@ Display data in columns
 
 ```echo "[one two three four five six]" | git column --mode=column --width=[40]```
 
-**Add indentation to each line**
+**أضف المسافة البادئة إلى كل سطر**
 
 ```seq 1 12 | git column --mode=column --indent="[  ]"```
 

@@ -24,7 +24,7 @@ Show the current state of the cgroups and system contexts stored by **systemd-oo
 > Print version string and exit
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 # DESCRIPTION
 

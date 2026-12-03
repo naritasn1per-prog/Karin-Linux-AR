@@ -35,7 +35,7 @@ Portable jq wrapper with XML and YAML support
 > Number of spaces per indentation level (default: 2).
 
 **--tab**
-> Use tabs instead of spaces for indentation.
+> استخدم الألسنة بدلاً من المسافات للمسافة البادئة.
 
 **-h**, **--help**
 > Display help. All other arguments are passed through to jq.

@@ -8,7 +8,7 @@ Matrix chat client for Vim addicts
 
 ```iamb```
 
-**Start with a specific profile**
+**ابدأ بملف تعريف محدد**
 
 ```iamb -P [profile_name]```
 

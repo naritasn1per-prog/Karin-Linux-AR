@@ -8,7 +8,7 @@ show repository changes made by a Jujutsu operation
 
 ```jj operation show```
 
-**Show a specific operation**
+**أظهر عملية محددة**
 
 ```jj op show [operation-id]```
 
@@ -38,7 +38,7 @@ _OPERATION_
 > Operation to inspect, compared to its parent(s). Default: `@` (the current operation).
 
 **-p**, **--patch**
-> Show a patch of modifications to changes.
+> إظهار رقعة من التعديلات على التغييرات.
 
 **-s**, **--summary**
 > For each path, show only whether it was modified, added, or deleted.
@@ -47,7 +47,7 @@ _OPERATION_
 > Show a histogram of the changes.
 
 **-G**, **--no-graph**
-> Flat list of modified changes instead of a graph.
+> قائمة مسطحة من التغييرات المعدلة بدلا من الرسم البياني.
 
 **-T**, **--template** _TEMPLATE_
 > Render the operation with a template expression.
@@ -68,7 +68,7 @@ _OPERATION_
 > Generate the diff with an external command, or a builtin such as `:git`.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,15 +8,15 @@ Visualize molecular 3D structures
 
 ```pymol```
 
-**Open structure file**
+**افتح ملف الهيكل**
 
 ```pymol [structure.pdb]```
 
-**Run script**
+**تشغيل سكربت**
 
 ```pymol [script.pml]```
 
-**Command line mode**
+**نمط سطر الأوامر**
 
 ```pymol -c [script.pml]```
 
@@ -34,19 +34,19 @@ Visualize molecular 3D structures
 > Command line only (no GUI).
 
 **-d** _command_
-> Execute command.
+> ينفّذ الأمر.
 
 **-p**
 > Read commands from stdin.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-r** _script_
 > Run Python script.
 
 **-e**
-> Exit after script.
+> الخروج بعد السيناريو.
 
 # DESCRIPTION
 

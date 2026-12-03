@@ -16,7 +16,7 @@ F-Droid repository management tool
 
 ```fdroid build [app.id]:[versionCode]```
 
-**Build only the latest version**
+**بناء فقط أحدث إصدار**
 
 ```fdroid build --latest [app.id]```
 
@@ -36,7 +36,7 @@ F-Droid repository management tool
 
 ```fdroid lint [app.id]```
 
-**Check for app updates**
+**تحقق من تحديثات التطبيق**
 
 ```fdroid checkupdates [app.id]```
 
@@ -50,10 +50,10 @@ _COMMAND_
 > Operation: update, build, init, publish, lint, etc.
 
 **update**
-> Update the repository index.
+> تحديث فهرس المستودع.
 
 **build** _APP_
-> Build application from source.
+> بناء التطبيق من المصدر.
 
 **init**
 > Initialize new repository.
@@ -74,7 +74,7 @@ _COMMAND_
 > Reformat and normalize metadata files.
 
 **deploy**
-> Deploy the repository to a server.
+> نشر المستودع إلى خادم.
 
 **verify**
 > Verify the integrity of downloaded packages.
@@ -101,16 +101,16 @@ _COMMAND_
 > Download complete mirrors of small repos.
 
 **import**
-> Extract application metadata from a source repository.
+> استخراج البيانات الوصفية التطبيق من مستودع مصدر.
 
 **readmeta**
-> Read and validate metadata.
+> قراءة والتحقق من صحة البيانات الوصفية.
 
 **-v**, **--verbose**
 > More verbose output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

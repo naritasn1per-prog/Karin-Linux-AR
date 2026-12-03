@@ -8,7 +8,7 @@ Manage Docker container image repositories on AWS.
 
 ```aws ecr get-login-password | docker login --username AWS --password-stdin [account-id].dkr.ecr.[region].amazonaws.com```
 
-**Create a new repository**
+**أنشئ مستودعاً جديداً**
 
 ```aws ecr create-repository --repository-name [my-repo]```
 
@@ -48,7 +48,7 @@ ECR provides private repositories with IAM-based access control, automatic image
 > Get authentication token for Docker login
 
 **create-repository**
-> Create a new image repository
+> أنشئ مستودع صور جديد
 
 **describe-repositories**
 > List repository details
@@ -60,7 +60,7 @@ ECR provides private repositories with IAM-based access control, automatic image
 > Get detailed image information
 
 **batch-delete-image**
-> Delete one or more images
+> حذف صورة واحدة أو أكثر
 
 **put-lifecycle-policy**
 > Set image retention rules
@@ -69,7 +69,7 @@ ECR provides private repositories with IAM-based access control, automatic image
 > Initiate vulnerability scanning
 
 **describe-image-scan-findings**
-> Get scan results
+> الحصول على نتائج المسح الضوئي
 
 **put-replication-configuration**
 > Configure cross-region replication

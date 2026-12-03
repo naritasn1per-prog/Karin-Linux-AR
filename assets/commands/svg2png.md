@@ -27,19 +27,19 @@ Rasterize SVG vector graphics to PNG
 # PARAMETERS
 
 **-w** _WIDTH_
-> Output width.
+> عرض المخرجات.
 
 **-h** _HEIGHT_
-> Output height.
+> ارتفاع المخرجات.
 
 **--scale** _FACTOR_
 > Scale multiplier.
 
 **--background** _COLOR_
-> Background color.
+> لون الخلفية.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

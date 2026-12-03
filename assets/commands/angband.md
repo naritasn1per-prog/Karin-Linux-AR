@@ -4,7 +4,7 @@ Roguelike dungeon exploration game
 
 # TLDR
 
-**Start a new game**
+**ابدأ لعبة جديدة**
 
 ```angband```
 
@@ -43,7 +43,7 @@ Roguelike dungeon exploration game
 # PARAMETERS
 
 **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **-n**
 > Start a new character (do not load an existing savefile).
@@ -58,7 +58,7 @@ Roguelike dungeon exploration game
 > Rebalance monsters.
 
 **-s**_num_
-> Show the specified number of high scores and exit.
+> إظهار العدد المحدد من الدرجات العالية والخروج.
 
 **-u**_who_
 > Load the savefile belonging to character _who_.

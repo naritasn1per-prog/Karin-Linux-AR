@@ -43,7 +43,7 @@ Minimal serial monitor for the terminal
 > Show detailed connection info.
 
 **-l**, **--log**
-> Save output to a log file.
+> احفظ الإخراج إلى ملف سجل.
 
 **--plot**
 > Enable real-time terminal-based graphing of sensor data.
@@ -52,7 +52,7 @@ Minimal serial monitor for the terminal
 > Generate a default configuration file at ~/.config/comchan/comchan.toml.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

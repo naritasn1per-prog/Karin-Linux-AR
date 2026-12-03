@@ -33,16 +33,16 @@ The command is useful for setting variables temporarily or debugging environment
 # PARAMETERS
 
 **-i**, **--ignore-environment**
-> Start with empty environment
+> ابدأ ببيئة فارغة
 
 **-u** _var_, **--unset=**_var_
-> Remove variable from environment
+> إزالة المتغير من البيئة
 
 **-0**, **--null**
 > End lines with NUL, not newline
 
 **-C** _dir_, **--chdir=**_dir_
-> Change directory before running command
+> غيّر الدليل قبل تشغيل الأمر
 
 **-S** _string_
 > Process and split string into arguments (useful in shebang lines)

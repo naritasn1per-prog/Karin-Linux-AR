@@ -4,11 +4,11 @@ FreeBSD binary package manager
 
 # TLDR
 
-**Install a package**
+**تثبيت حزمة**
 
 ```pkg install [package]```
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```pkg search [query]```
 
@@ -16,11 +16,11 @@ FreeBSD binary package manager
 
 ```pkg update```
 
-**Upgrade all installed packages**
+**ترقية جميع الحزم المثبتة**
 
 ```pkg upgrade```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```pkg delete [package]```
 
@@ -36,7 +36,7 @@ FreeBSD binary package manager
 
 ```pkg audit -F```
 
-**Lock a package to prevent upgrades**
+**قفل حزمة لمنع ترقيات**
 
 ```pkg lock [package]```
 
@@ -53,13 +53,13 @@ FreeBSD binary package manager
 > Search for packages in remote repositories.
 
 **update**
-> Update the remote repository catalog.
+> تحديث كتالوج المستودع البعيد.
 
 **upgrade**
-> Upgrade installed packages to latest available versions.
+> ترقية الحزم المثبتة إلى أحدث الإصدارات المتاحة.
 
 **delete** _PACKAGE_
-> Remove a package.
+> يزيل حزمة.
 
 **info** [_PACKAGE_]
 > Show information about installed packages, or details for a specific package.
@@ -68,7 +68,7 @@ FreeBSD binary package manager
 > Audit installed packages for known security vulnerabilities. -F fetches the latest database.
 
 **lock** _PACKAGE_
-> Lock a package to prevent modification or deletion.
+> قفل حزمة لمنع التعديل أو الحذف.
 
 **unlock** _PACKAGE_
 > Unlock a previously locked package.

@@ -53,7 +53,7 @@ The same shell is **python3 -m apsw** with the same arguments.
 # PARAMETERS
 
 **-init** _filename_
-> Read and process this file before anything else
+> قراءة ومعالجة هذا الملف قبل أي شيء آخر
 
 **-echo**
 > Print each command before it runs

@@ -12,11 +12,11 @@ View and kill processes listening on ports
 
 ```gruyere --details```
 
-**Filter by a specific port**
+**تصفية بواسطة منفذ معين**
 
 ```gruyere --port [8000]```
 
-**Filter by current user**
+**تصفية حسب المستخدم الحالي**
 
 ```gruyere --user```
 

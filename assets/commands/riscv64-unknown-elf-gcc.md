@@ -33,7 +33,7 @@ Cross-compile C code for RISC-V targets
 > Integer and floating-point calling convention (e.g. lp64, lp64d, lp64f, ilp32).
 
 **-nostdlib**
-> Do not link standard library or startup files.
+> لا تربط مكتبة قياسية أو ملفات بدء التشغيل.
 
 **-T** _script_
 > Use the specified linker script.

@@ -8,7 +8,7 @@ netExec WinRM module
 
 ```nxc winrm [target] -u [user] -p [password]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```nxc winrm [target] -u [user] -p [password] -x "[command]"```
 
@@ -16,7 +16,7 @@ netExec WinRM module
 
 ```nxc winrm [target] -u [user] -p [password] -X "[ps_command]"```
 
-**Use hash authentication**
+**استخدم مصادقة التجزئة**
 
 ```nxc winrm [target] -u [user] -H [hash]```
 
@@ -30,10 +30,10 @@ _TARGET_
 > WinRM server address.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-x** _COMMAND_
 > Execute cmd command.
@@ -45,7 +45,7 @@ _TARGET_
 > NT hash for pass-the-hash.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

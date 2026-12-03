@@ -39,10 +39,10 @@ Process **user databases** only
 # PARAMETERS
 
 **--filename FILE**
-> Update single file entry
+> تحديث إدخال ملف واحد
 
 **-c, --create**
-> Create database from scratch
+> إنشاء قاعدة بيانات من الصفر
 
 **-u, --user-db**
 > Process only user databases
@@ -54,7 +54,7 @@ Process **user databases** only
 > Test validity without updating
 
 **-q, --quiet**
-> Suppress warnings
+> يحجب التحذيرات
 
 **-d, --debug**
 > Print debugging information

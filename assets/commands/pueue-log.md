@@ -4,11 +4,11 @@ Display pueue task output logs
 
 # TLDR
 
-**Show task log**
+**اعرض سجل المهام**
 
 ```pueue log [task_id]```
 
-**Show all task logs**
+**أظهر كل سجلات المهام**
 
 ```pueue log```
 
@@ -30,10 +30,10 @@ _TASK_IDS_
 > Tasks to show logs for.
 
 **--lines** _N_
-> Number of lines.
+> عدد الخطوط.
 
 **--full**
-> Show full output.
+> أظهر الناتج الكامل.
 
 # DESCRIPTION
 

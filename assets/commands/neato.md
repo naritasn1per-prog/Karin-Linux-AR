@@ -16,7 +16,7 @@ graphviz layout program for undirected graphs
 
 ```neato -Tpdf [graph.dot] -o [output.pdf]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "graph { a -- b }" | neato -Tpng -o [output.png]```
 
@@ -34,7 +34,7 @@ graphviz layout program for undirected graphs
 > Output format (png, svg, pdf, etc.).
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-G** _attr=val_
 > Graph attribute.

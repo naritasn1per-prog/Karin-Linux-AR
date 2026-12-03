@@ -8,7 +8,7 @@ lightweight, highly configurable window manager
 
 ```openbox```
 
-**Start as session manager**
+**ابدأ كمدير الجلسة**
 
 ```openbox-session```
 
@@ -35,7 +35,7 @@ lightweight, highly configurable window manager
 # PARAMETERS
 
 **--reconfigure**
-> Reload configuration.
+> يعيد تحميل الإعدادات.
 
 **--restart**
 > Restart Openbox.
@@ -56,16 +56,16 @@ lightweight, highly configurable window manager
 > Run the specified command after startup.
 
 **--debug**
-> Display debugging output.
+> عرض إخراج تصحيح الأخطاء.
 
 **--debug-focus**
 > Display debugging output for focus handling.
 
 **--version**
-> Show the version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Show command line options summary and exit.
+> اعرض سطر الأوامر خيارات الملخص والخروج.
 
 # DESCRIPTION
 

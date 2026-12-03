@@ -8,7 +8,7 @@ Capture PPPoE packets for debugging
 
 ```pppoe-sniff -I [eth0]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```pppoe-sniff -I [eth0] -V```
 
@@ -19,10 +19,10 @@ Capture PPPoE packets for debugging
 # PARAMETERS
 
 **-I** _INTERFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-V**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

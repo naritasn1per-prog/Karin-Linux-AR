@@ -24,7 +24,7 @@ Trace packet route to network host
 
 ```traceroute -q [1] [host]```
 
-**Use a specific port**
+**استخدم منفذًا محددًا**
 
 ```traceroute -p [80] [host]```
 
@@ -82,7 +82,7 @@ Trace packet route to network host
 > Specify network interface
 
 **-s** _SOURCE_
-> Use specified source address
+> استخدم عنوان المصدر المحدد
 
 **-z** _PAUSE_
 > Pause between probes (seconds or milliseconds if >10)
@@ -94,7 +94,7 @@ Trace packet route to network host
 > Discover MTU along the path
 
 **-V**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

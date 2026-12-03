@@ -20,11 +20,11 @@ DICT protocol dictionary client
 
 ```dict -m [word*]```
 
-**Use specific server**
+**استخدم خادماً محدداً**
 
 ```dict -h [dict.org] [word]```
 
-**Show database information**
+**اعرض معلومات قاعدة البيانات**
 
 ```dict -i [wn]```
 
@@ -35,10 +35,10 @@ DICT protocol dictionary client
 # PARAMETERS
 
 _WORD_
-> Word or phrase to look up.
+> كلمة أو عبارة للنظر إلى أعلى.
 
 **-d** _DATABASE_
-> Search specific dictionary database.
+> ابحث في قاعدة بيانات قاموس محددة.
 
 **-D**
 > List available databases.
@@ -59,10 +59,10 @@ _WORD_
 > Port number (default: 2628).
 
 **-i** _DATABASE_
-> Show database information.
+> اعرض قاعدة البيانات معلومات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

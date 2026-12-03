@@ -8,7 +8,7 @@ Generate beautiful source code images
 
 ```silicon [source.rs] -o [code.png]```
 
-**Generate from clipboard**
+**توليد من الحافظة**
 
 ```silicon --from-clipboard -o [code.png]```
 
@@ -16,15 +16,15 @@ Generate beautiful source code images
 
 ```silicon --language [python] -o [code.png] < [code.py]```
 
-**Use specific theme**
+**استخدم سمة محددة**
 
 ```silicon --theme [Dracula] [source.rs] -o [code.png]```
 
-**Add line numbers**
+**إضافة أرقام الأسطر**
 
 ```silicon --line-number [source.rs] -o [code.png]```
 
-**Custom background color**
+**لون خلفية مخصص**
 
 ```silicon --background ["#1e1e2e"] [source.rs] -o [code.png]```
 
@@ -32,7 +32,7 @@ Generate beautiful source code images
 
 ```silicon --shadow-blur-radius [10] [source.rs] -o [code.png]```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```silicon --list-themes```
 
@@ -43,10 +43,10 @@ Generate beautiful source code images
 # PARAMETERS
 
 **-o** _FILE_, **--output** _FILE_
-> Output image file.
+> إخراج صورة ملفّ.
 
 **-l** _LANG_, **--language** _LANG_
-> Source language for highlighting.
+> لغة المصدر للتسليط الضوء.
 
 **--theme** _NAME_
 > Color theme.
@@ -55,28 +55,28 @@ Generate beautiful source code images
 > Show available themes.
 
 **--list-fonts**
-> Show available fonts.
+> اعرض الخطوط المتاحة.
 
 **--from-clipboard**
-> Read code from clipboard.
+> قراءة التعليمات البرمجية من الحافظة.
 
 **--to-clipboard**
-> Write image to clipboard.
+> اكتب الصورة إلى الحافظة.
 
 **-f** _FONT_, **--font** _FONT_
 > Font name.
 
 **--line-number**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **--line-offset** _NUM_
-> Start line number.
+> رقم خط البداية.
 
 **--highlight-lines** _RANGE_
-> Highlight specific lines.
+> تسليط الضوء على خطوط محددة.
 
 **--background** _COLOR_
-> Background color.
+> لون الخلفية.
 
 **--shadow-blur-radius** _PX_
 > Shadow blur radius.
@@ -97,7 +97,7 @@ Generate beautiful source code images
 > Disable rounded corners.
 
 **--no-window-controls**
-> Hide window buttons.
+> إخفاء أزرار النافذة.
 
 # DESCRIPTION
 

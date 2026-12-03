@@ -4,23 +4,23 @@ General-purpose multi-paradigm programming language
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```racket```
 
-**Run script**
+**تشغيل سكربت**
 
 ```racket [script.rkt]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```racket -e "(+ 1 2 3)"```
 
-**Run with specific language**
+**تشغيل مع لغة محددة**
 
 ```racket -l [typed/racket] [script.rkt]```
 
-**Interactive with file**
+**التفاعلية مع ملف**
 
 ```racket -it [script.rkt]```
 
@@ -39,7 +39,7 @@ General-purpose multi-paradigm programming language
 # PARAMETERS
 
 **-e** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-l** _LANG_
 > Use language.
@@ -51,7 +51,7 @@ General-purpose multi-paradigm programming language
 > Require file.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-it** _FILE_
 > Load and interact.
@@ -63,10 +63,10 @@ General-purpose multi-paradigm programming language
 > Run main submodule.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--**
 > End options.

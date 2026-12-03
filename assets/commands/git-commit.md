@@ -43,7 +43,7 @@ Record changes to the repository
 # PARAMETERS
 
 **-m**, **--message** _msg_
-> Commit message.
+> رسالة الالتزام.
 
 **-a**, **--all**
 > Stage all modified files.
@@ -52,7 +52,7 @@ Record changes to the repository
 > Amend previous commit.
 
 **--no-edit**
-> Use previous message.
+> استخدم الرسالة السابقة.
 
 **-s**, **--signoff**
 > Add Signed-off-by.

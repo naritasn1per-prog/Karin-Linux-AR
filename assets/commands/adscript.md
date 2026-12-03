@@ -49,7 +49,7 @@ By default the compiler produces an object file for the host platform. It can al
 > Target triple to compile for (e.g. i386-linux-elf).
 
 **-h**, **--help**
-> Print a short help text.
+> طباعة نص مساعدة قصيرة.
 
 **-v**, **--version**
 > Print information about the Adscript version.

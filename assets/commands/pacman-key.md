@@ -68,7 +68,7 @@ Import a key **from a file**
 > List keys from the public keyring
 
 **-a, --add _file_**
-> Add keys from a file
+> إضافة مفاتيح من ملف
 
 **-r, --recv-keys _keyid_**
 > Fetch keys from a keyserver

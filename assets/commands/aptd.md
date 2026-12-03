@@ -28,13 +28,13 @@ The daemon handles authentication through PolicyKit and queues package operation
 > Don't exit after idle timeout
 
 **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **--dummy**
-> Run in simulation mode
+> تشغيل في وضع المحاكاة
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # CONFIGURATION
 

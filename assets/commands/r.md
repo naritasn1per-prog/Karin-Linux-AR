@@ -8,7 +8,7 @@ Statistical computing and graphics language
 
 ```R```
 
-**Run script**
+**تشغيل سكربت**
 
 ```R --file=[script.R]```
 
@@ -16,7 +16,7 @@ Statistical computing and graphics language
 
 ```Rscript -e "[print(1+1)]"```
 
-**Run script silently**
+**تشغيل البرنامج النصي بصمت**
 
 ```R --slave --file=[script.R]```
 

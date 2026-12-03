@@ -32,7 +32,7 @@ Build and deploy Go container images without a Dockerfile
 
 ```ko login [registry.example.com] -u [username] -p [password]```
 
-**Print the version**
+**طباعة النسخة**
 
 ```ko version```
 
@@ -67,7 +67,7 @@ Build and deploy Go container images without a Dockerfile
 > Print the Go module dependency tree that would be baked into the image.
 
 **ko version**
-> Print client version.
+> طباعة إصدار العميل.
 
 # PARAMETERS
 
@@ -75,7 +75,7 @@ Build and deploy Go container images without a Dockerfile
 > Tag images with only the final path component (e.g. _app_).
 
 **-P**, **--preserve-import-paths**
-> Tag images with the full import path.
+> صور الوسم مع مسار الاستيراد الكامل.
 
 **--bare**
 > Use _$KO_DOCKER_REPO_ as the image name verbatim, with no suffix.
@@ -105,7 +105,7 @@ Build and deploy Go container images without a Dockerfile
 > Path to a kubeconfig used by **apply**, **create**, **run**, **delete**.
 
 **--selector** _label=value_
-> Apply only to resources matching the label selector.
+> تنطبق فقط على الموارد المطابقة لمحدد التسمية.
 
 # CONFIGURATION
 

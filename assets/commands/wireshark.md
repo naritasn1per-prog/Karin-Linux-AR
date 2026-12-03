@@ -8,7 +8,7 @@ Graphical network protocol analyzer
 
 ```wireshark```
 
-**Open a capture file**
+**افتح ملف التقاط**
 
 ```wireshark [capture.pcapng]```
 
@@ -56,10 +56,10 @@ Wireshark is the industry standard for network troubleshooting, security analysi
 > Display filter.
 
 **-w** _file_
-> Write capture to file.
+> اكتب التقاط إلى ملف.
 
 **-r** _file_
-> Read capture file.
+> قراءة ملف القبض.
 
 **-a** _condition_
 > Autostop condition (duration, filesize, packets).

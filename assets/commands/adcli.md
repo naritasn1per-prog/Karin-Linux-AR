@@ -39,10 +39,10 @@ The tool uses standard Kerberos and LDAP protocols to communicate with domain co
 > Pre-create a computer account in the domain
 
 **reset-computer**
-> Reset the computer account password
+> إعادة تعيين كلمة مرور حساب الكمبيوتر
 
 **delete-computer**
-> Delete a computer account from the domain
+> حذف حساب كمبيوتر من النطاق
 
 **update**
 > Update machine account attributes
@@ -63,7 +63,7 @@ The tool uses standard Kerberos and LDAP protocols to communicate with domain co
 > Kerberos realm for the domain, if it differs from the domain name
 
 **-S** _server_, **--domain-server** _server_
-> Connect to a specific domain controller
+> اتصل بوحدة تحكم مجال محددة
 
 **-O** _ou_, **--domain-ou** _ou_
 > Distinguished name of the organizational unit for the computer account

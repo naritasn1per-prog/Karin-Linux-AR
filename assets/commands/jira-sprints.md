@@ -63,7 +63,7 @@ alias of jira sprint for listing and managing sprints
 > Project key.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

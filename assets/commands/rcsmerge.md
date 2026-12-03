@@ -8,7 +8,7 @@ Merge RCS file revisions
 
 ```rcsmerge -r[1.1] -r[1.2] [file]```
 
-**Merge specific revision**
+**دمج تنقيح محدد**
 
 ```rcsmerge -r[1.3] [file]```
 
@@ -16,7 +16,7 @@ Merge RCS file revisions
 
 ```rcsmerge -p -r[1.1] -r[1.2] [file]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```rcsmerge -q -r[1.1] -r[1.2] [file]```
 

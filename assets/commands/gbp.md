@@ -8,7 +8,7 @@ Git integration for Debian package building
 
 ```gbp import-dsc [path/to/package.dsc]```
 
-**Build the package using the default builder**
+**بناء الحزمة باستخدام منشئ الافتراضي**
 
 ```gbp buildpackage -jauto -us -uc```
 
@@ -82,13 +82,13 @@ Git integration for Debian package building
 > Import several Debian source packages into a Git repository, sorted by version.
 
 **--list-cmds**
-> List all available commands.
+> قائمة بجميع الأوامر المتاحة.
 
 **--version**
 > Print the program version.
 
 **--help**
-> Print help.
+> يطبع المساعدة.
 
 # CONFIGURATION
 

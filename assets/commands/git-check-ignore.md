@@ -8,11 +8,11 @@ Debug gitignore patterns and ignored files
 
 ```git check-ignore [file.txt]```
 
-**Show matching rule**
+**اعرض قاعدة المطابقة**
 
 ```git check-ignore -v [file.txt]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```git check-ignore [file1.txt] [file2.txt]```
 
@@ -20,7 +20,7 @@ Debug gitignore patterns and ignored files
 
 ```echo "[path]" | git check-ignore --stdin```
 
-**Check all ignored files**
+**تحقق من كل الملفات المتجاهلة**
 
 ```git check-ignore *```
 
@@ -31,10 +31,10 @@ Debug gitignore patterns and ignored files
 # PARAMETERS
 
 _PATHSPEC_
-> File paths to check.
+> مسارات الملفات للتحقق.
 
 **-v**, **--verbose**
-> Show source and pattern.
+> أظهر المصدر والنمط.
 
 **--stdin**
 > Read paths from stdin.
@@ -49,7 +49,7 @@ _PATHSPEC_
 > Exit with status only.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

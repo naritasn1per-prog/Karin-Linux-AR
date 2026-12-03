@@ -52,7 +52,7 @@ Output is in the format **package:com.example.app** with one package per line. A
 > Only third-party (user-installed) packages
 
 **-i**
-> Show package installer
+> إظهار حزمة المثبت
 
 **-u**
 > Include uninstalled packages with data

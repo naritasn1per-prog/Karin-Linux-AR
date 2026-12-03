@@ -12,7 +12,7 @@ sends commands to a running i3 window manager
 
 ```i3-msg move left```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```i3-msg exec [firefox]```
 
@@ -44,10 +44,10 @@ _COMMAND_
 > Socket path.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

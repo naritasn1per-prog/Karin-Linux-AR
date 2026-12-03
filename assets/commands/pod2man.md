@@ -35,7 +35,7 @@ _FILE_
 > Release version string.
 
 **--center** _TEXT_
-> Center header text.
+> نص ترويسة المركز.
 
 **--date** _DATE_
 > Date for left-hand footer (default: input file modification date).

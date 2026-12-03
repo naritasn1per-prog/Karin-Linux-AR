@@ -62,7 +62,7 @@ Output as **JSON**
 > Display statistics
 
 **set** **dev** _DEVICE_
-> Configure statistics collection
+> اضبط جمع الإحصاءات
 
 **group** _GROUP_
 > Statistics group: link, offload, xstats, xstats_slave, afstats. Several groups may be given

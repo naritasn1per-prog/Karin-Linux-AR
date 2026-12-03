@@ -12,11 +12,11 @@ fast mail indexing and searching tool for Maildir and MH mailboxes
 
 ```mairix s:[search term]```
 
-**Search by sender**
+**البحث عن طريق المرسل**
 
 ```mairix f:[sender@example.com]```
 
-**Search by date range**
+**البحث عن طريق نطاق التاريخ**
 
 ```mairix d:[1w-]```
 
@@ -24,7 +24,7 @@ fast mail indexing and searching tool for Maildir and MH mailboxes
 
 ```mairix s:[report] f:[boss] d:[1m-]```
 
-**Search body content**
+**محتوى جسم البحث**
 
 ```mairix b:[keyword]```
 
@@ -35,7 +35,7 @@ fast mail indexing and searching tool for Maildir and MH mailboxes
 # PARAMETERS
 
 **-f** _config_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-p**
 > Purge results folder.
@@ -44,7 +44,7 @@ fast mail indexing and searching tool for Maildir and MH mailboxes
 > Force full re-index.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-Q**
 > Quick (stop at 100 matches).

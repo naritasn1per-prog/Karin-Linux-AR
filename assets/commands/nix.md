@@ -4,7 +4,7 @@ package manager CLI
 
 # TLDR
 
-**Search packages**
+**البحث عن الحزم**
 
 ```nix search nixpkgs [package]```
 
@@ -16,7 +16,7 @@ package manager CLI
 
 ```nix build```
 
-**Enter development shell**
+**أدخل قذيفة التطوير**
 
 ```nix develop```
 
@@ -28,7 +28,7 @@ package manager CLI
 
 ```nix flake update```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```nix eval --expr "[1 + 1]"```
 
@@ -36,7 +36,7 @@ package manager CLI
 
 ```nix store gc```
 
-**Install a package to profile**
+**تثبيت حزمة إلى ملف التعريف**
 
 ```nix profile install nixpkgs#[package]```
 
@@ -44,7 +44,7 @@ package manager CLI
 
 ```nix repl```
 
-**Start a temporary shell with a package**
+**ابدأ صدفة مؤقتة مع حزمة**
 
 ```nix shell nixpkgs#[package]```
 
@@ -58,7 +58,7 @@ package manager CLI
 > Search packages in a flake.
 
 **run** _installable_
-> Build and run a package.
+> بناء وتشغيل حزمة.
 
 **build** [_installable_]
 > Build a derivation or fetch a store path.
@@ -85,10 +85,10 @@ package manager CLI
 > Evaluate a Nix expression.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

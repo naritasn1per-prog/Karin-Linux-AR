@@ -91,7 +91,7 @@ React Native integration platform for native apps
 > Manage installed Electrode Native platform versions and configuration.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

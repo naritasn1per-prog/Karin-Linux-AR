@@ -47,7 +47,7 @@ Set MPV as the default for all **audio files**
 > List all configured default applications
 
 **unset** _MIME|EXT_
-> Remove default application setting
+> إزالة الإعداد الافتراضي للتطبيق
 
 **add** _MIME|EXT_ _HANDLER_
 > Add handler to list without setting as default

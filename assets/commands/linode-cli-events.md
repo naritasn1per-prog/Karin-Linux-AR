@@ -8,11 +8,11 @@ manages Linode account events
 
 ```linode-cli events list```
 
-**View specific event**
+**عرض حدث محدد**
 
 ```linode-cli events view [event_id]```
 
-**Mark event as read**
+**حدث علامة كما يقرأ**
 
 ```linode-cli events mark-read [event_id]```
 
@@ -38,7 +38,7 @@ _SUBCOMMAND_
 > Events operation.
 
 **list**
-> List all events.
+> قائمة بجميع الأحداث.
 
 **view** _ID_
 > View specific event.
@@ -53,10 +53,10 @@ _SUBCOMMAND_
 > Filter by event action (e.g., linode_boot, linode_create, linode_reboot).
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -51,7 +51,7 @@ Validate X.509 certificate chains
 > File containing untrusted intermediate certificates for chain building.
 
 **-trusted** _file_
-> File containing explicitly trusted certificates.
+> ملف يحتوي على شهادات موثوق بها صراحة.
 
 **-show_chain**
 > Display the full certificate chain that was built.

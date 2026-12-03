@@ -24,7 +24,7 @@ Convert AsciiDoc markup to HTML and DocBook
 
 ```asciidoc -a toc -a icons [document.txt]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```asciidoc -o [output.html] [document.txt]```
 
@@ -51,10 +51,10 @@ Convert AsciiDoc markup to HTML and DocBook
 > Set a document attribute
 
 **-f** _file_, **--conf-file=**_file_
-> Use additional configuration file
+> استخدم ملف تكوين إضافي
 
 **-e**, **--no-conf**
-> Exclude implicitly loaded configuration files
+> استبعاد ملفات التكوين المحملة ضمنيا
 
 **-n**, **--section-numbers**
 > Auto-number section titles

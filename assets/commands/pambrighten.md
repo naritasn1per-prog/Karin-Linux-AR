@@ -12,11 +12,11 @@ adjusts brightness and saturation of Netpbm images using HSV color model
 
 ```pambrighten -saturation -30 [input.pam] > [output.pam]```
 
-**Adjust both brightness and saturation**
+**ضبط كل من السطوع والتشبع**
 
 ```pambrighten -value [20] -saturation [10] [input.pam] > [output.pam]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [input.pam] | pambrighten -value [50] > [output.pam]```
 

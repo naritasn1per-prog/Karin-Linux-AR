@@ -4,7 +4,7 @@ manages MaxCompute (ODPS) project resources
 
 # TLDR
 
-**List all resources in the current project**
+**قائمة بجميع الموارد في المشروع الحالي**
 
 ```odpscmd resource list```
 
@@ -45,7 +45,7 @@ manages MaxCompute (ODPS) project resources
 > Upload a resource. TYPE is one of: jar, py, file, archive, table.
 
 **drop** _NAME_
-> Delete a resource by name.
+> حذف مورد بالاسم.
 
 **desc** _NAME_
 > Show metadata and details of a resource.
@@ -57,7 +57,7 @@ manages MaxCompute (ODPS) project resources
 > Force overwrite if a resource with the same name already exists.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

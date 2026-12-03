@@ -20,7 +20,7 @@ Copy files to and from S3 buckets
 
 ```aws s3 cp [./local-dir] s3://[bucket-name]/[prefix/] --recursive```
 
-**Copy with specific storage class**
+**نسخ مع فئة تخزين محددة**
 
 ```aws s3 cp [file.txt] s3://[bucket-name]/ --storage-class [STANDARD_IA]```
 

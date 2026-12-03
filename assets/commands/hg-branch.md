@@ -8,7 +8,7 @@ manages named branches in Mercurial
 
 ```hg branch```
 
-**Create a new branch**
+**إنشاء فرع جديد**
 
 ```hg branch [branch-name]```
 
@@ -16,7 +16,7 @@ manages named branches in Mercurial
 
 ```hg branches```
 
-**Switch to a branch**
+**التبديل إلى فرع**
 
 ```hg update [branch-name]```
 
@@ -28,7 +28,7 @@ manages named branches in Mercurial
 
 ```hg branch -C```
 
-**Close current branch**
+**إغلاق الفرع الحالي**
 
 ```hg commit --close-branch -m "[message]"```
 
@@ -42,7 +42,7 @@ manages named branches in Mercurial
 > Set branch name even if shadowing an existing branch.
 
 **-C**, **--clean**
-> Reset branch name to parent branch name.
+> إعادة تعيين اسم الفرع إلى اسم الفرع الأم.
 
 # DESCRIPTION
 

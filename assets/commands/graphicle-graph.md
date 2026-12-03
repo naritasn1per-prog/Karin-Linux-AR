@@ -63,7 +63,7 @@ A first argument that is an existing path is treated as `extract`. Piped stdin w
 > Refresh code without an LLM.
 
 **watch** [_PATH_] [**--debounce** _S_]
-> Rebuild when files change.
+> إعادة بناء عندما تتغير الملفات.
 
 **check-update** _PATH_
 > Report pending semantic updates without applying them.
@@ -108,7 +108,7 @@ A first argument that is an existing path is treated as `extract`. Piped stdin w
 > Native JSON Lines API (also the default when stdin is piped).
 
 **--version**
-> Program name and package version.
+> اسم البرنامج ونسخة الحزمة.
 
 # CONFIGURATION
 

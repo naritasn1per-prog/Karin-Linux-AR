@@ -55,13 +55,13 @@ CloudWatch enables setting alarms that trigger notifications or automated action
 > Retrieve metric values using queries
 
 **get-metric-statistics**
-> Get statistics for a specific metric
+> الحصول على إحصاءات لمقياس معين
 
 **list-metrics**
 > List available metrics by namespace
 
 **put-metric-alarm**
-> Create or update a metric alarm
+> إنشاء أو تحديث إنذار متري
 
 **describe-alarms**
 > List configured alarms and their states

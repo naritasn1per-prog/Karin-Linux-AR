@@ -43,10 +43,10 @@ The tool automatically handles certificate renewal through cron jobs and support
 > Install issued certificate to specified locations
 
 **--renew**
-> Renew a specific certificate
+> تجديد شهادة محددة
 
 **--renew-all**
-> Renew all issued certificates
+> تجديد جميع الشهادات الصادرة
 
 **--list**
 > List all issued certificates
@@ -70,13 +70,13 @@ The tool automatically handles certificate renewal through cron jobs and support
 > Use Apache mode for validation
 
 **--key-file** _path_
-> Path to install private key
+> مسار لتثبيت المفتاح الخاص
 
 **--fullchain-file** _path_
 > Path to install full certificate chain
 
 **--reloadcmd** _cmd_
-> Command to reload service after installation
+> الأمر لإعادة تحميل الخدمة بعد التثبيت
 
 **--force**
 > Force renewal regardless of expiry
@@ -85,7 +85,7 @@ The tool automatically handles certificate renewal through cron jobs and support
 > Revoke a certificate
 
 **--remove** **-d** _domain_
-> Remove a certificate from the renewal list
+> إزالة شهادة من قائمة التجديد
 
 **--server** _url_
 > Specify ACME server (default: Let's Encrypt). Use letsencrypt, zerossl, buypass, or a custom URL.

@@ -8,7 +8,7 @@ Document-oriented NoSQL database server
 
 ```couchdb```
 
-**Start in the background**
+**ابدأ في الخلفية**
 
 ```couchdb -b```
 
@@ -41,7 +41,7 @@ Document-oriented NoSQL database server
 > Shutdown a running CouchDB instance.
 
 **-c** _FILE_
-> Use additional configuration file.
+> استخدم ملف تكوين إضافي.
 
 **-i**
 > Start an interactive Erlang shell.
@@ -65,7 +65,7 @@ Document-oriented NoSQL database server
 > Kill a background CouchDB process (will respawn if -r is set).
 
 **-V**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

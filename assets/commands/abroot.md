@@ -69,10 +69,10 @@ This approach allows safe system updates where changes can be rolled back if iss
 > Display current kernel parameters
 
 **status**
-> Display current system status
+> عرض حالة النظام الحالي
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

@@ -30,7 +30,7 @@ The tool is designed for AUR package maintainers to simplify the update and publ
 # PARAMETERS
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

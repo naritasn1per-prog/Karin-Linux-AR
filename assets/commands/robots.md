@@ -4,7 +4,7 @@ fight off villainous robots in a grid-based chase game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```robots```
 

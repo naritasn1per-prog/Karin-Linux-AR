@@ -30,7 +30,7 @@ _MODE_
 > File mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

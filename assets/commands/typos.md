@@ -76,13 +76,13 @@ Low false-positive source code spell checker
 > Do not respect _.ignore_ files.
 
 **--no-ignore-global**
-> Do not respect global ignore files.
+> لا تحترم ملفات تجاهل العالمية.
 
 **--no-ignore-parent**
 > Do not respect ignore files from parent directories.
 
 **--binary**
-> Also check binary files as if they were text.
+> أيضا التحقق من الملفات الثنائية كما لو كانت نص.
 
 **--no-unicode**
 > Restrict identifiers to ASCII.
@@ -97,10 +97,10 @@ Low false-positive source code spell checker
 > Exclude files of the given type.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 # DESCRIPTION
 

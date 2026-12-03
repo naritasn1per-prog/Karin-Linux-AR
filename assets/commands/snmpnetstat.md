@@ -4,15 +4,15 @@ Display remote network status via SNMP
 
 # TLDR
 
-**Show network connections**
+**اعرض شبكة الاتصالات**
 
 ```snmpnetstat -v [2c] -c [public] [host]```
 
-**Show routing table**
+**اعرض جدول التوجيه**
 
 ```snmpnetstat -v [2c] -c [public] -Cr [host]```
 
-**Show interface statistics**
+**اعرض احصائيات الواجهة**
 
 ```snmpnetstat -v [2c] -c [public] -Ci [host]```
 
@@ -23,10 +23,10 @@ Display remote network status via SNMP
 # PARAMETERS
 
 **-v** _version_
-> SNMP version (1, 2c, 3).
+> إصدار SNMP ‏(1, 2c, 3).
 
 **-c** _community_
-> Community string.
+> سلسلة المجموعة.
 
 **-Ci**
 > Interface statistics.

@@ -8,11 +8,11 @@ sets window transparency for the picom compositor
 
 ```picom-trans -w [window_id] [75]```
 
-**Set by clicking**
+**تعيين بالنقر فوق**
 
 ```picom-trans -c [75]```
 
-**Set by window name**
+**تعيين بواسطة اسم النافذة**
 
 ```picom-trans -n [firefox] [90]```
 
@@ -41,7 +41,7 @@ sets window transparency for the picom compositor
 > Window name/class.
 
 **-c**
-> Click to select window.
+> انقر لتحديد نافذة.
 
 **-t**
 > Toggle transparency.
@@ -53,7 +53,7 @@ sets window transparency for the picom compositor
 > Set opacity (0-100).
 
 **-s**
-> Select focused window.
+> اختر نافذة مركزة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ runs a dedicated Luanti game server
 
 ```luantiserver --world [/path/to/world] --gameid [minetest_game]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```luantiserver --port [30000]```
 
@@ -52,7 +52,7 @@ runs a dedicated Luanti game server
 > Display an interactive terminal over ncurses during execution.
 
 **--info**
-> Print more information to console.
+> طباعة المزيد من المعلومات إلى وحدة التحكم.
 
 **--verbose**
 > Print even more information to console.
@@ -73,13 +73,13 @@ runs a dedicated Luanti game server
 > Migrate from current auth backend to another (sqlite3, leveldb, files).
 
 **--go**
-> Run server without a client directly.
+> تشغيل الخادم دون عميل مباشرة.
 
 **--help**
-> Print allowed options and exit.
+> طباعة الخيارات المسموح بها والخروج.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

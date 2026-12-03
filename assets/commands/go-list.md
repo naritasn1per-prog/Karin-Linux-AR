@@ -8,7 +8,7 @@ list Go packages and module information
 
 ```go list```
 
-**List all packages**
+**قائمة جميع الحزم**
 
 ```go list ./...```
 
@@ -16,7 +16,7 @@ list Go packages and module information
 
 ```go list -json [package]```
 
-**List with dependencies**
+**قائمة مع التبعيات**
 
 ```go list -deps [package]```
 
@@ -28,7 +28,7 @@ list Go packages and module information
 
 ```go list -m -u all```
 
-**Custom format output**
+**إخراج تنسيق مخصص**
 
 ```go list -f '{{.ImportPath}}: {{.Dir}}'```
 
@@ -49,7 +49,7 @@ list Go packages and module information
 > Output in JSON format. Optionally accepts comma-separated field names to limit output.
 
 **-m**
-> List modules instead of packages.
+> قائمة وحدات بدلا من الحزم.
 
 **-deps**
 > Include all dependencies in depth-first post-order traversal.

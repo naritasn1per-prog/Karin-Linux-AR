@@ -67,7 +67,7 @@ _COMMAND_
 > Refresh repository index.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

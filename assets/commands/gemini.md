@@ -4,7 +4,7 @@ AI-powered agentic coding assistant from Google
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```gemini```
 
@@ -12,7 +12,7 @@ AI-powered agentic coding assistant from Google
 
 ```gemini -p "[explain this code]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```gemini -m [flash]```
 
@@ -28,11 +28,11 @@ AI-powered agentic coding assistant from Google
 
 ```gemini -r latest```
 
-**Run with sandbox mode enabled**
+**تشغيل مع تمكين وضع صندوق الرمل**
 
 ```gemini --sandbox```
 
-**Include a file in the conversation**
+**تضمين ملف في المحادثة**
 
 ```gemini -i "@[path/to/file.py] [explain this code]"```
 
@@ -74,7 +74,7 @@ _PROMPT_
 > List available sessions for the current project and exit.
 
 **--delete-session** _INDEX_
-> Delete a session by index number.
+> حذف جلسة حسب رقم الفهرس.
 
 **-s**, **--sandbox**
 > Run in a sandboxed environment for safer execution.
@@ -104,16 +104,16 @@ _PROMPT_
 > Trust the current workspace for this session, skipping the folder trust check.
 
 **--screen-reader**
-> Enable screen reader mode.
+> تمكين وضع قارئ الشاشة.
 
 **-d**, **--debug**
 > Enable debug mode with verbose logging.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 # IN-CHAT COMMANDS
 
@@ -124,10 +124,10 @@ _PROMPT_
 > Clear the screen and conversation context, starting a new session
 
 **/resume**
-> Browse and resume previous conversations
+> تصفح واستئناف المحادثات السابقة
 
 **/stats**
-> Show session usage statistics
+> اعرض إحصائيات استخدام الجلسة
 
 **/compress**
 > Summarize chat context to save tokens

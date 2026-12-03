@@ -30,13 +30,13 @@ Display hardware sensor readings
 > Show temperatures in Fahrenheit
 
 **-u**
-> Raw output format
+> تنسيق المخرجات الخام
 
 **-A**
 > Do not show chip adapters
 
 **-j**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--no-adapter**
 > Do not show adapter information

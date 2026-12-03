@@ -4,15 +4,15 @@ Create new Python project structure
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```poetry new [project-name]```
 
-**Create with specific source directory**
+**إنشاء مع دليل مصدر محدد**
 
 ```poetry new --src [project-name]```
 
-**Create with custom name**
+**إنشاء مع اسم مخصص**
 
 ```poetry new --name [package-name] [directory]```
 

@@ -8,11 +8,11 @@ Convert PostScript and PDF to PNM format
 
 ```pstopnm [input.ps]```
 
-**Convert with resolution**
+**تحويل مع القرار**
 
 ```pstopnm -dpi [300] [input.ps]```
 
-**Convert to specific format**
+**تحويل إلى تنسيق محدد**
 
 ```pstopnm -ppm [input.ps]```
 
@@ -30,10 +30,10 @@ Convert PostScript and PDF to PNM format
 > Output resolution.
 
 **-xsize** _n_
-> Output width.
+> عرض المخرجات.
 
 **-ysize** _n_
-> Output height.
+> ارتفاع المخرجات.
 
 **-ppm**
 > Force PPM output.
@@ -45,7 +45,7 @@ Convert PostScript and PDF to PNM format
 > Force PBM output.
 
 **-stdout**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 # DESCRIPTION
 

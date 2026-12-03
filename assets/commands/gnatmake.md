@@ -8,7 +8,7 @@ Ada program build utility
 
 ```gnatmake [main.adb]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```gnatmake -O2 [main.adb]```
 
@@ -56,10 +56,10 @@ Ada program build utility
 > Quiet mode, less output.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-I**_dir_
-> Add directory to source search path.
+> إضافة دليل إلى مسار البحث المصدر.
 
 **--RTS=**_runtime_
 > Specify Ada runtime library.

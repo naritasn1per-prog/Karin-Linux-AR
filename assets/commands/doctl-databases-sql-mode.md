@@ -16,7 +16,7 @@ manage MySQL SQL mode settings
 
 ```doctl databases sql-mode get [cluster_id] --format Name --no-header```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```doctl databases sql-mode get [cluster_id] -o json```
 

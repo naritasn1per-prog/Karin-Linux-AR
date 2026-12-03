@@ -44,7 +44,7 @@ Start with a **search filter**
 > Preselect a feed at startup.
 
 **--search** _QUERY_
-> Apply a search filter at startup.
+> تطبيق مرشح بحث عند بدء التشغيل.
 
 **--opml-import** _FILE_
 > Import feeds from OPML.
@@ -71,10 +71,10 @@ Start with a **search filter**
 > Disable logging to files.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Show the version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

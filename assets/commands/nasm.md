@@ -24,7 +24,7 @@ portable x86 and x86-64 assembler using Intel syntax
 
 ```nasm -D [MACRO_NAME]=[value] [source.asm]```
 
-**Include search path**
+**تضمين مسار البحث**
 
 ```nasm -I [/path/to/includes/] [source.asm]```
 
@@ -32,7 +32,7 @@ portable x86 and x86-64 assembler using Intel syntax
 
 ```nasm -E [source.asm]```
 
-**Show available output formats**
+**اعرض تنسيقات الإخراج المتاحة**
 
 ```nasm -hf```
 
@@ -46,7 +46,7 @@ portable x86 and x86-64 assembler using Intel syntax
 > Output format (elf64, elf32, win64, win32, macho64, bin, etc.).
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-l** _file_
 > Generate listing file.
@@ -61,7 +61,7 @@ portable x86 and x86-64 assembler using Intel syntax
 > Preprocess only, no output.
 
 **-D** _macro_[=_value_]
-> Define preprocessor macro.
+> يعرّف ماكرو للمعالج المسبق.
 
 **-U** _macro_
 > Undefine preprocessor macro.
@@ -94,13 +94,13 @@ portable x86 and x86-64 assembler using Intel syntax
 > Output errors to stdout.
 
 **-v**
-> Display version.
+> يعرض الإصدار.
 
 **-y**
 > List available debug info formats for a given output format.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-hf**
 > List available output formats.

@@ -88,10 +88,10 @@ Convert between measurement units
 > Interpret **-** as multiplication.
 
 **-V**, **--version**
-> Print version and data file location.
+> طباعة الإصدار وموقع ملف البيانات.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

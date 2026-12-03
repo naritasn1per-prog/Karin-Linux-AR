@@ -40,16 +40,16 @@ _OBJECT_
 > Show changed file names.
 
 **--name-status**
-> Show names and status.
+> إظهار الأسماء والحالة.
 
 **--format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-p**, **--patch**
 > Show diff (default for commits).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -93,7 +93,7 @@ Ordinary application work uses `dotnet build` / `dotnet publish`. After `dotnet 
 > Print the option summary (short form **-?**).
 
 **@**_file_
-> Read more options from a response file.
+> اقرأ المزيد من الخيارات من ملف الاستجابة.
 
 # COMMANDS
 

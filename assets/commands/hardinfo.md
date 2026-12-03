@@ -36,7 +36,7 @@ graphical system information and benchmark tool for Linux
 > Load specific module
 
 **-a**, **--autoload**
-> Automatically load all modules
+> تحميل تلقائيا جميع الوحدات
 
 **-l**, **--list-modules**
 > List available modules

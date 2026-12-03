@@ -28,7 +28,7 @@ rename files by editing their names in a text editor
 
 ```qmv --dummy [files]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```qmv -v [files]```
 
@@ -63,10 +63,10 @@ rename files by editing their names in a text editor
 > Do everything as usual except the actual renames (dry run).
 
 **--help**
-> Show option summary.
+> أظهر ملخص الخيار.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # FORMATS
 

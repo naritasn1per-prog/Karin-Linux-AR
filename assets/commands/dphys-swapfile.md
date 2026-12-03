@@ -24,7 +24,7 @@ swap file management for Debian-based systems
 
 ```sudo dphys-swapfile swapoff && sudo dphys-swapfile setup && sudo dphys-swapfile swapon```
 
-**Check the result**
+**تحقق من النتيجة**
 
 ```swapon --show```
 

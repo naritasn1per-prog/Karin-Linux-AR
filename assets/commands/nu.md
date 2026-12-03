@@ -8,11 +8,11 @@ nushell, a modern shell with structured data
 
 ```nu```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```nu -c "[command]"```
 
-**Run script**
+**تشغيل سكربت**
 
 ```nu [script.nu]```
 
@@ -67,10 +67,10 @@ _SCRIPT_
 > IDE-friendly syntax check of the input.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

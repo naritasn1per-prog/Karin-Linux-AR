@@ -26,10 +26,10 @@ verify eCryptfs encryption setup
 > Verify home directory encryption.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

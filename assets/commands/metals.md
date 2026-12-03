@@ -41,7 +41,7 @@ Scala language server with rich IDE features
 > Client to generate config for (e.g., vscode, cursor).
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
 > Print usage message.

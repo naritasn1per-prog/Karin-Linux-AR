@@ -16,11 +16,11 @@ Manage TigerGraph Cloud instances
 
 ```tgcloud solution create```
 
-**Start a solution**
+**ابدأ الحل**
 
 ```tgcloud solution start [solution_id]```
 
-**Stop a solution**
+**أوقفوا الحل**
 
 ```tgcloud solution stop [solution_id]```
 
@@ -28,7 +28,7 @@ Manage TigerGraph Cloud instances
 
 ```tgcloud solution terminate [solution_id]```
 
-**Backup a solution**
+**النسخ الاحتياطي الحل**
 
 ```tgcloud backup create [solution_id]```
 
@@ -51,10 +51,10 @@ Manage TigerGraph Cloud instances
 > Create a new solution (configure region, tier, version, etc.).
 
 **solution start** _id_ / **solution stop** _id_
-> Start or stop a solution.
+> ابدأ أو أوقف الحل.
 
 **solution terminate** _id_
-> Permanently delete a solution and its data.
+> حذف الحل وبياناته بشكل دائم.
 
 **backup create** _id_ / **backup list** _id_ / **backup restore** _id_
 > Manage solution backups.
@@ -68,7 +68,7 @@ Manage TigerGraph Cloud instances
 > Show command help.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

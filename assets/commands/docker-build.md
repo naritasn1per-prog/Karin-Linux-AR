@@ -16,11 +16,11 @@ Docker image builder
 
 ```docker build --build-arg [VAR=value] -t [image_name] .```
 
-**Build without cache**
+**بناء بدون ذاكرة التخزين المؤقت**
 
 ```docker build --no-cache -t [image_name] .```
 
-**Build for specific platform**
+**بناء لمنصة محددة**
 
 ```docker build --platform [linux/amd64] -t [image_name] .```
 

@@ -20,7 +20,7 @@ converts between terminal encoding and application encoding
 
 ```luit -list```
 
-**Run shell with encoding**
+**تشغيل صدفة مع الترميز**
 
 ```luit -encoding [KOI8-R]```
 
@@ -31,7 +31,7 @@ converts between terminal encoding and application encoding
 # PARAMETERS
 
 _COMMAND_
-> Command to run with encoding.
+> الأمر لتشغيل مع الترميز.
 
 **-encoding** _ENC_
 > Character encoding.
@@ -46,7 +46,7 @@ _COMMAND_
 > GL character set.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

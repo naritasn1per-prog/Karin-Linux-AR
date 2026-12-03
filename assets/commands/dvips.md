@@ -38,7 +38,7 @@ convert DVI to PostScript
 > Output file name (- for stdout).
 
 **-p** _num_
-> First page to output.
+> الصفحة الأولى إلى الإخراج.
 
 **-l** _num_
 > Last page to output.
@@ -53,7 +53,7 @@ convert DVI to PostScript
 > Magnification factor.
 
 **-c** _copies_
-> Number of copies.
+> عدد النسخ.
 
 **-e** _num_
 > Maximum drift in pixels.

@@ -57,7 +57,7 @@ Create a **chat server**
 > Connection timeout in seconds
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-z**
 > Zero-I/O mode; report connection status only
@@ -69,7 +69,7 @@ Create a **chat server**
 > Execute command after connection
 
 **--chat**
-> Enable chat mode for multiple users
+> تمكين وضع الدردشة لعدة مستخدمين
 
 **--proxy _host:port_**
 > Connect through proxy

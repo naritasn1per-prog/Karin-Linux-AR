@@ -12,7 +12,7 @@ provides a shebang-capable scripting interface for R
 
 ```r [script.R]```
 
-**Install package**
+**تثبيت حزمة**
 
 ```r -e "install.packages('[package]')"```
 
@@ -20,7 +20,7 @@ provides a shebang-capable scripting interface for R
 
 ```echo "[1,2,3]" | r -e "sum(scan())"```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```r [script.R] [arg1] [arg2]```
 
@@ -31,7 +31,7 @@ provides a shebang-capable scripting interface for R
 # PARAMETERS
 
 **-e** _expr_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-p**
 > Print result.
@@ -40,16 +40,16 @@ provides a shebang-capable scripting interface for R
 > Load package.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-n**
-> No implicit printing.
+> لا الطباعة الضمنية.
 
 **-t**
-> Use temporary directory.
+> استخدم دليل مؤقت.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ Optimize and clean SVG files
 
 ```scour -i [input.svg] -o [output.svg] --enable-viewboxing --enable-id-stripping --enable-comment-stripping --shorten-ids --indent=none```
 
-**Remove metadata and editor data**
+**إزالة البيانات الوصفية وبيانات المحرر**
 
 ```scour -i [input.svg] -o [output.svg] --remove-metadata```
 
@@ -24,7 +24,7 @@ Optimize and clean SVG files
 
 ```cat [input.svg] | scour > [output.svg]```
 
-**Show optimization statistics**
+**اعرض إحصائيات التحسين**
 
 ```scour -i [input.svg] -o [output.svg] -v```
 
@@ -47,13 +47,13 @@ Optimize and clean SVG files
 > Remove unreferenced ID attributes
 
 **--enable-comment-stripping**
-> Remove all comments
+> إزالة جميع التعليقات
 
 **--shorten-ids**
 > Replace IDs with shorter versions
 
 **--remove-metadata**
-> Remove metadata elements
+> إزالة عناصر البيانات الوصفية
 
 **--enable-viewboxing**
 > Enable automatic viewBox creation from width/height

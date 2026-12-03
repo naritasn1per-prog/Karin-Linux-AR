@@ -20,7 +20,7 @@ Crack password hashes using rainbow tables
 
 ```rcrack [path/to/tables] -ntlm [pwdump.txt]```
 
-**Use multiple table directories**
+**استخدم أدلة الجداول المتعددة**
 
 ```rcrack [tables1/] [tables2/] -h [hash]```
 

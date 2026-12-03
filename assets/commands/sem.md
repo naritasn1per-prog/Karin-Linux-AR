@@ -57,13 +57,13 @@ Counting semaphore for parallel job control
 > Wait for all commands in this semaphore to complete before exiting.
 
 **--pipe**
-> Pass standard input to the command.
+> مرر الإدخال القياسي إلى الأمر.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

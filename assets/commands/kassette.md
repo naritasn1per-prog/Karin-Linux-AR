@@ -44,7 +44,7 @@ The library embeds in your process (no separate server). The CLI helps humans an
 > Summarize run state (success, suspended, error, …)
 
 **dump** _runId_ [**--offset** _N_]
-> Print journal entries
+> طباعة إدخالات دفتر اليومية
 
 **fork** _srcRunId_ **--from-offset** _N_
 > Create a new run replaying a journal prefix then continuing live

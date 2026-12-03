@@ -12,7 +12,7 @@ Alias for deploying infrastructure changes
 
 ```pulumi update --yes```
 
-**Update a specific stack**
+**تحديث كومة محددة**
 
 ```pulumi update --stack [stack_name]```
 

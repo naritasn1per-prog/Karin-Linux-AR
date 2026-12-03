@@ -12,7 +12,7 @@ stack-based interactive programming language
 
 ```gforth [script.fs]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```gforth -e "[1 2 + .] [bye]"```
 
@@ -36,7 +36,7 @@ stack-based interactive programming language
 > Data stack size.
 
 **-r** _size_
-> Return stack size.
+> عودة حجم كومة.
 
 _file_
 > Forth source file to load.

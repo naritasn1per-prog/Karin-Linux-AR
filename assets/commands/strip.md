@@ -39,7 +39,7 @@ Keep only **debug** information
 # PARAMETERS
 
 **-s, --strip-all**
-> Remove all symbols
+> إزالة جميع الرموز
 
 **-g, -S, -d, --strip-debug**
 > Remove debugging symbols only
@@ -102,10 +102,10 @@ Keep only **debug** information
 > List all processed files
 
 **--help**
-> Display help
+> يعرض المساعدة
 
 **--version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

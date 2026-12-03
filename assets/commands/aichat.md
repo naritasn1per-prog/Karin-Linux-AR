@@ -4,15 +4,15 @@ Chat with AI models from the terminal
 
 # TLDR
 
-**Ask a question**
+**اطرح سؤالاً**
 
 ```aichat "[explain quicksort]"```
 
-**Pipe input for analysis**
+**إدخال الأنابيب للتحليل**
 
 ```cat [file.py] | aichat "[review this code]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```aichat --model [claude:claude-sonnet-4-20250514] "[question]"```
 
@@ -48,7 +48,7 @@ Chat with AI models from the terminal
 > Execute mode: translate natural language to shell commands.
 
 **--file** _FILE_
-> Include file in the conversation.
+> تضمين ملف في المحادثة.
 
 **-S**, **--no-stream**
 > Disable streaming output.
@@ -60,7 +60,7 @@ Chat with AI models from the terminal
 > List available roles.
 
 **--info**
-> Show current configuration.
+> اعرض الحالي تشكيل.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ Simple, fast fuzzy text selector for the terminal
 
 ```[command] | fzy -l [20]```
 
-**Show help**
+**عرض المساعدة**
 
 ```fzy --help```
 
@@ -56,7 +56,7 @@ Simple, fast fuzzy text selector for the terminal
 
 **-j** *workers*
 
-> Parallel scoring workers.
+> عمال التهديف المتوازي.
 
 # CAVEATS
 

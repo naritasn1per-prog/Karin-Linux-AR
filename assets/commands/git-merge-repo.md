@@ -4,7 +4,7 @@ Merge repository into subdirectory
 
 # TLDR
 
-**Merge another repository**
+**دمج مستودع آخر**
 
 ```git merge-repo [repo-url] [branch] [directory]```
 
@@ -28,7 +28,7 @@ _DIRECTORY_
 > Target subdirectory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

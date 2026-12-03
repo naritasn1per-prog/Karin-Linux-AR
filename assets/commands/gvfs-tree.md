@@ -4,7 +4,7 @@ displays directory contents in tree format using GVFS
 
 # TLDR
 
-**Show directory tree**
+**اعرض شجرة الدليل**
 
 ```gvfs-tree [directory]```
 
@@ -12,7 +12,7 @@ displays directory contents in tree format using GVFS
 
 ```gvfs-tree smb://server/share/```
 
-**Show hidden files**
+**اعرض الملفات المخفية**
 
 ```gvfs-tree -h [directory]```
 
@@ -30,13 +30,13 @@ _LOCATION_
 > Directory path or URI.
 
 **-h**, **--hidden**
-> Show hidden files.
+> يعرض الملفات المخفية.
 
 **-l**, **--follow-symlinks**
 > Follow symbolic links, mounts and shortcuts.
 
 **-?**, **--help**
-> Print a short help text and exit.
+> يطبع نص مساعدة موجزًا ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

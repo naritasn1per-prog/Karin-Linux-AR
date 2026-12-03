@@ -16,15 +16,15 @@ Erlang compiler for BEAM bytecode
 
 ```erlc +debug_info [module.erl]```
 
-**Include header directory**
+**تضمين رأس الدليل**
 
 ```erlc -I [include] [module.erl]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```erlc [*.erl]```
 
-**Show warnings as errors**
+**أظهر التحذيرات كأخطاء**
 
 ```erlc -Werror [module.erl]```
 
@@ -41,7 +41,7 @@ The compiler supports various options for optimization, debugging, and include p
 # PARAMETERS
 
 **-o** _directory_
-> Output directory for compiled files.
+> دليل الإخراج للملفات المجمعة.
 
 **-I** _directory_
 > Add include directory.
@@ -53,7 +53,7 @@ The compiler supports various options for optimization, debugging, and include p
 > Warning level.
 
 **-Werror**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **+debug_info**
 > Include debug information.
@@ -65,10 +65,10 @@ The compiler supports various options for optimization, debugging, and include p
 > Output type (beam, asm, etc.).
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-pa** _path_
-> Add code path.
+> أضف مسار الكود.
 
 # CAVEATS
 

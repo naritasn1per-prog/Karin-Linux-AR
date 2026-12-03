@@ -8,7 +8,7 @@ Interactive SIP traffic analyzer
 
 ```sngrep```
 
-**Capture on interface**
+**التقاط على واجهة**
 
 ```sngrep -d [eth0]```
 
@@ -63,7 +63,7 @@ Interactive SIP traffic analyzer
 > Capture RTP packet payloads.
 
 **-R**
-> Rotate calls when capture limit is reached.
+> تدوير المكالمات عند الوصول إلى حد الالتقاط.
 
 **-k** _FILE_
 > RSA private key for TLS decryption.
@@ -78,7 +78,7 @@ Interactive SIP traffic analyzer
 > Load specific configuration file.
 
 **-D**
-> Print active configuration and exit.
+> اطبع التكوين النشط و الخروج.
 
 # DESCRIPTION
 

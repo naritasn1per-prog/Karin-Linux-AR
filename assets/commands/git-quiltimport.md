@@ -12,7 +12,7 @@ Import quilt patches to commits
 
 ```git quiltimport --patches [patches/]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```git quiltimport -n```
 
@@ -38,7 +38,7 @@ Import quilt patches to commits
 > Pass -b flag to git mailinfo to keep non-patch content in the commit message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

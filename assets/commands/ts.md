@@ -49,7 +49,7 @@ Prepend timestamps to command output lines
 > Show time elapsed since program start
 
 **-m**
-> Include milliseconds in timestamps
+> تضمين ميلي ثانية في الطوابع الزمنية
 
 **-u**
 > Use UTC time instead of local time
@@ -72,7 +72,7 @@ The **-r** option converts existing timestamps in the input to human-readable re
 
 # EXAMPLES
 
-**Monitor log file with timestamps**
+**ملف سجل مراقب مع الطوابع الزمنية**
 ```
 tail -f /var/log/syslog | ts
 ```
@@ -82,7 +82,7 @@ tail -f /var/log/syslog | ts
 make 2>&1 | ts -i '[%H:%M:%S]'
 ```
 
-**Track total script runtime**
+**تتبع مجموع وقت تشغيل البرنامج النصي**
 ```
 ./long_script.sh | ts -s '%.T'
 ```

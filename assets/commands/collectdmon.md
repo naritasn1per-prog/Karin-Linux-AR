@@ -8,11 +8,11 @@ monitoring daemon wrapper for collectd with auto-restart
 
 ```collectdmon```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```collectdmon -c [/etc/collectd.conf]```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```collectdmon -f```
 
@@ -42,7 +42,7 @@ The daemon ensures continuous metric collection by maintaining collectd uptime. 
 > Run in foreground (don't daemonize).
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -8,11 +8,11 @@ Automatically commit changes when files are modified
 
 ```gitwatch [path]```
 
-**Watch with custom message**
+**مشاهدة مع رسالة مخصصة**
 
 ```gitwatch -m "[Auto commit]" [path]```
 
-**Watch and push**
+**مشاهدة ودفع**
 
 ```gitwatch -r [remote] -b [branch] [path]```
 
@@ -72,7 +72,7 @@ Automatically commit changes when files are modified
 > Verbose/debug output.
 
 **-h**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

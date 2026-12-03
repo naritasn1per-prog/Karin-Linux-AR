@@ -4,7 +4,7 @@ Symfony PHP framework development CLI
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```symfony new [project_name]```
 
@@ -16,7 +16,7 @@ Create a project with a **specific Symfony version**
 
 ```symfony new [project_name] --version=[lts]```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```symfony server:start```
 
@@ -28,7 +28,7 @@ Start the server **in the background** and open the browser
 
 ```symfony server:ca:install```
 
-**Follow the server logs**
+**اتبع سجلات الخادم**
 
 ```symfony server:log```
 
@@ -36,11 +36,11 @@ Start the server **in the background** and open the browser
 
 ```symfony server:stop```
 
-**Show server status**
+**اعرض حالة الخادوم**
 
 ```symfony server:status```
 
-**Open in browser**
+**افتح في المتصفح**
 
 ```symfony open:local```
 
@@ -70,13 +70,13 @@ Run **Composer** with the project's PHP version
 > Create project.
 
 **server:start**
-> Start local server.
+> بدء الخادم المحلي.
 
 **server:stop**
 > Stop server.
 
 **server:status**
-> Show status of the local server.
+> إظهار حالة الخادم المحلي.
 
 **server:ca:install**
 > Create and trust a local certificate authority for HTTPS.

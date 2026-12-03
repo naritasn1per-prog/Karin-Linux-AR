@@ -8,7 +8,7 @@ spell checker and morphological analyzer
 
 ```hunspell [file.txt]```
 
-**Use specific dictionary**
+**استخدم قاموساً محدداً**
 
 ```hunspell -d [en_US] [file.txt]```
 
@@ -52,7 +52,7 @@ _FILES_
 > Print only correct words or lines.
 
 **-L**
-> Print lines containing misspelled words.
+> خطوط الطباعة التي تحتوي على كلمات مكتوبة خطأ.
 
 **-H**
 > Input is HTML/SGML.
@@ -82,10 +82,10 @@ _FILES_
 > Also check URLs, e-mail addresses, and file paths.
 
 **-v**, **--version**
-> Print version number.
+> طباعة رقم الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

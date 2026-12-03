@@ -40,7 +40,7 @@ Fast lossless compression algorithm
 
 ```zstd -T0 [file]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```zstd -t [file.zst]```
 
@@ -62,10 +62,10 @@ zstd supports dictionary compression for small files, parallel compression, and 
 > Decompress files.
 
 **-k**, **--keep**
-> Keep source files.
+> احتفظ بملفات المصدر.
 
 **-c**, **--stdout**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **-1** to **-19**
 > Compression level (default 3).
@@ -86,7 +86,7 @@ zstd supports dictionary compression for small files, parallel compression, and 
 > Force overwrite/compression.
 
 **-r**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **--rm**
 > Remove source file after compression.
@@ -98,10 +98,10 @@ zstd supports dictionary compression for small files, parallel compression, and 
 > Create dictionary from samples.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # CAVEATS
 

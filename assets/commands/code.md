@@ -16,11 +16,11 @@ Visual Studio Code editor launcher
 
 ```code -g [file.txt]:[line]:[column]```
 
-**Open a new window**
+**افتح نافذة جديدة**
 
 ```code -n```
 
-**Open a file in an existing window**
+**افتح ملفاً في نافذة موجودة**
 
 ```code -r [path/to/file]```
 
@@ -46,7 +46,7 @@ Visual Studio Code editor launcher
 > Open a new VS Code window.
 
 **-r**, **--reuse-window**
-> Open files in the last active window.
+> افتح الملفات في النافذة النشطة الأخيرة.
 
 **-g**, **--goto**
 > Open file at specific line and column (file:line:column).
@@ -70,16 +70,16 @@ Visual Studio Code editor launcher
 > List all installed extensions.
 
 **--disable-extensions**
-> Disable all installed extensions for this session.
+> عطّل كلّ الامتدادات المثبتة لهذه الجلسة.
 
 **--user-data-dir** _DIR_
 > Specify the directory for user data.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

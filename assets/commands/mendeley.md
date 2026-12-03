@@ -8,7 +8,7 @@ reference manager and academic social network
 
 ```mendeleydesktop```
 
-**Open specific database**
+**افتح قاعدة بيانات محددة**
 
 ```mendeleydesktop --db [database.sqlite]```
 
@@ -29,7 +29,7 @@ reference manager and academic social network
 > Start minimized to tray.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ friendly greeting program
 
 ```hello -g "Custom greeting"```
 
-**Show version**
+**عرض الإصدار**
 
 ```hello -v```
 
@@ -33,7 +33,7 @@ friendly greeting program
 > Use the traditional "hello, world" greeting.
 
 **-h**, **--help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
 > Show version and licensing information and exit.

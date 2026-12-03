@@ -32,7 +32,7 @@ _FILE_
 > Pretty-print output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

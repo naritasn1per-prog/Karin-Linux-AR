@@ -90,10 +90,10 @@ The sandbox exposes a computer-use API so agents can take screenshots, click, ty
 > Double-click at the given coordinates.
 
 **--move** _x_ _y_
-> Move the mouse to the coordinates.
+> حرك الماوس إلى الإحداثيات.
 
 **--mousedown** / **--mouseup** _x_ _y_ [_button_]
-> Press or release a mouse button.
+> اضغط أو حرر زر الماوس.
 
 **--drag** _x1_ _y1_ _x2_ _y2_
 > Drag from one coordinate to another.
@@ -119,7 +119,7 @@ The sandbox exposes a computer-use API so agents can take screenshots, click, ty
 > Use a named isolated session (separate container and port).
 
 **-h**, **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # CAVEATS
 

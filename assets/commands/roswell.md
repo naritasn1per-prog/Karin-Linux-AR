@@ -16,7 +16,7 @@ Common Lisp implementation manager
 
 ```ros run```
 
-**Run script**
+**تشغيل سكربت**
 
 ```ros [script.ros]```
 
@@ -46,7 +46,7 @@ Common Lisp implementation manager
 > List available.
 
 **init** _name_
-> Create script template.
+> أنشئ قالب سكربت.
 
 # DESCRIPTION
 

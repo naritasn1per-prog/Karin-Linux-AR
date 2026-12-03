@@ -4,11 +4,11 @@ Text editor in less than 1024 lines of Rust
 
 # TLDR
 
-**Open a file**
+**فتح ملف**
 
 ```kibi [path/to/file]```
 
-**Create a new file**
+**أنشئ ملفا جديدا**
 
 ```kibi```
 

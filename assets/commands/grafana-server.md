@@ -52,7 +52,7 @@ Print the version, then the version **with dependencies**
 > Replace one default for this process. Example: **cfg:default.paths.log=/dev/null**.
 
 **-v**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--vv**
 > Print the version and dependency versions, then exit.

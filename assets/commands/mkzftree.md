@@ -16,7 +16,7 @@ creates compressed filesystem trees
 
 ```mkzftree -f [input/] [output/]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mkzftree -v [input/] [output/]```
 
@@ -68,16 +68,16 @@ _OUTPUT_
 > Relax preservation of file modes, times, and ownership.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
-> Suppress all messages including errors.
+> قمع جميع الرسائل بما في ذلك الأخطاء.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-w**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

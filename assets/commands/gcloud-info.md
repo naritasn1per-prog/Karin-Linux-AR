@@ -36,7 +36,7 @@ display gcloud installation and configuration details
 > Omit personal information.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

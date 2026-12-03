@@ -52,7 +52,7 @@ View and modify Slurm configuration and state
 > Modify job, node, or partition properties
 
 **-d, --details**
-> Show detailed information
+> اعرض معلومات مفصلة
 
 # DESCRIPTION
 

@@ -4,19 +4,19 @@ Linter for English prose style
 
 # TLDR
 
-**Check a text file**
+**تحقق من ملف نصي**
 
 ```proselint [document.txt]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```proselint [*.md]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```proselint --json [document.txt]```
 
-**Show version**
+**عرض الإصدار**
 
 ```proselint --version```
 
@@ -24,7 +24,7 @@ Linter for English prose style
 
 ```cat [document.txt] | proselint```
 
-**Clear the cache**
+**مسح ذاكرة التخزين المؤقت**
 
 ```proselint --clean```
 
@@ -41,10 +41,10 @@ The tool draws on advice from style guides and editorial best practices, providi
 # PARAMETERS
 
 **-j**, **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--config** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--compact**
 > Compact output format.
@@ -59,16 +59,16 @@ The tool draws on advice from style guides and editorial best practices, providi
 > Run over built-in demo file.
 
 **--dump-config**
-> Print current configuration.
+> اطبع الحالي تشكيل.
 
 **--dump-default-config**
-> Print default configuration.
+> اطبع التكوين الافتراضي.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # CHECKS
 

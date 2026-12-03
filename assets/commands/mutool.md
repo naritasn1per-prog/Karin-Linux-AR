@@ -35,13 +35,13 @@ muPDF command-line tool
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **draw**
 > Render document to image/text.
 
 **info**
-> Show document information.
+> اعرض معلومات المستند.
 
 **merge**
 > Merge/extract pages.
@@ -86,7 +86,7 @@ _COMMAND_
 > Page rendering height in pixels (for draw).
 
 **-p** _PASSWORD_
-> Password for encrypted files.
+> كلمة المرور للملفات المشفرة.
 
 # DESCRIPTION
 

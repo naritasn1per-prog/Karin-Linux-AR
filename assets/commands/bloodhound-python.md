@@ -16,7 +16,7 @@ Collect Active Directory data for BloodHound analysis
 
 ```bloodhound-python -d [domain.local] -u [username] --hashes [LM:NT] -ns [dc_ip] -c all```
 
-**Output to zip file**
+**إخراج إلى ملف مضغوط**
 
 ```bloodhound-python -d [domain.local] -u [username] -p [password] -c all --zip```
 
@@ -48,10 +48,10 @@ The tool uses graph theory to identify attack paths in Active Directory environm
 > Target Active Directory domain
 
 **-u, --username** _user_
-> Username for authentication
+> اسم المستخدم للمصادقة
 
 **-p, --password** _pass_
-> Password for authentication
+> كلمة المرور للمصادقة
 
 **--hashes** _LMHASH:NTHASH_
 > NTLM hashes for pass-the-hash authentication. The LM portion may be left blank
@@ -96,7 +96,7 @@ The tool uses graph theory to identify attack paths in Active Directory environm
 > Use LDAP over TLS (port 636) for the connection
 
 **-v**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # CAVEATS
 

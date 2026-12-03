@@ -12,11 +12,11 @@ Live Varnish request latency histogram
 
 ```varnishhist -n [instance_name]```
 
-**Read from log file**
+**قراءة من ملف السجل**
 
 ```varnishhist -r [/var/log/varnish.log]```
 
-**Set update delay**
+**تعيين تأخير التحديث**
 
 ```varnishhist -d [2]```
 
@@ -38,7 +38,7 @@ Live Varnish request latency histogram
 > Specify varnishd instance name.
 
 **-r** _file_
-> Read log from file instead of shared memory.
+> قراءة السجل من الملف بدلاً من الذاكرة المشتركة.
 
 **-d** _delay_
 > Delay between updates in seconds (default: 1).
@@ -53,10 +53,10 @@ Live Varnish request latency histogram
 > Transaction timeout (default: 120).
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 # DISPLAY
 

@@ -43,10 +43,10 @@ extract track split points from CUE sheets
 > Split gaps between tracks.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

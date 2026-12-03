@@ -4,7 +4,7 @@ CMake test driver program
 
 # TLDR
 
-**Run all tests in current build directory**
+**تشغيل جميع الاختبارات في دليل البناء الحالي**
 
 ```ctest```
 
@@ -16,7 +16,7 @@ CMake test driver program
 
 ```ctest -R [test_name_pattern]```
 
-**Exclude tests by name**
+**استبعاد الاختبارات بالاسم**
 
 ```ctest -E [exclude_pattern]```
 
@@ -47,7 +47,7 @@ CMake test driver program
 # PARAMETERS
 
 **-V**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-R** _regex_
 > Run tests matching regex.
@@ -68,10 +68,10 @@ CMake test driver program
 > Only run previously failed tests.
 
 **-L** _label_
-> Run tests with specific label.
+> تشغيل الاختبارات مع تسمية محددة.
 
 **--output-on-failure**
-> Show output only for failed tests.
+> اعرض المخرجات فقط للاختبارات الفاشلة.
 
 **-C** _config_, **--build-config** _config_
 > Choose configuration to test (e.g., Debug, Release).

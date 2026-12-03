@@ -12,7 +12,7 @@ compare CSV files and show differences
 
 ```csv-diff [old.csv] [new.csv] --key [id]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```csv-diff [old.csv] [new.csv] --key [id] --json```
 
@@ -39,7 +39,7 @@ Add a **templated extra field** to each reported row
 # PARAMETERS
 
 **--key** _column_
-> Column to use as unique identifier.
+> العمود لاستخدامه كمعرف فريد.
 
 **--format** _csv|tsv|json_
 > Explicitly specify the input format instead of auto-detecting it.
@@ -60,7 +60,7 @@ Add a **templated extra field** to each reported row
 > Display an extra field built from a Python format string such as "{id}". Can be repeated.
 
 **--version**
-> Show the version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

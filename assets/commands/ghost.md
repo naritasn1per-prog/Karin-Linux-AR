@@ -20,7 +20,7 @@ Command-line interface for the Ghost publishing platform
 
 ```ghost restart```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```ghost status```
 
@@ -51,7 +51,7 @@ Command-line interface for the Ghost publishing platform
 > Restart Ghost.
 
 **status**
-> Show status.
+> يعرض الحالة.
 
 **update**
 > Update Ghost.
@@ -63,7 +63,7 @@ Command-line interface for the Ghost publishing platform
 > View/set configuration.
 
 **log**
-> View logs.
+> يعرض السجلات.
 
 **doctor**
 > Check installation.
@@ -80,10 +80,10 @@ Command-line interface for the Ghost publishing platform
 # PARAMETERS
 
 **--production**
-> Run in production mode.
+> تشغيل في وضع الإنتاج.
 
 **-D**, **--development**
-> Run in development mode.
+> تشغيل في وضع التنمية.
 
 **-d**, **--dir** _path_
 > Installation directory.

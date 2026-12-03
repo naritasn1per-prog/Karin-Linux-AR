@@ -53,7 +53,7 @@ Set **track language** for audio track 1
 > Add, replace, or remove chapters
 
 **--add-attachment _filename_**
-> Attach file to container
+> إرفاق ملف إلى حاوية
 
 **--delete-attachment _selector_**
 > Remove attachment

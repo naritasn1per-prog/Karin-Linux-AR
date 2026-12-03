@@ -4,7 +4,7 @@ sets the X11 root window background
 
 # TLDR
 
-**Set solid color background**
+**تعيين خلفية لون الصلبة**
 
 ```hsetroot -solid "[#1a1b26]"```
 
@@ -24,7 +24,7 @@ sets the X11 root window background
 
 ```hsetroot -add "[#1a1b26]" -add "[#24283b]" -gradient [0]```
 
-**Set with cover mode**
+**تعيين مع وضع الغطاء**
 
 ```hsetroot -cover [wallpaper.jpg]```
 
@@ -50,10 +50,10 @@ sets the X11 root window background
 > Cover screen, preserve aspect.
 
 **-add** _color_
-> Add color to gradient.
+> إضافة اللون إلى التدرج.
 
 **-gradient** _angle_
-> Create gradient at angle.
+> إنشاء التدرج في زاوية.
 
 **-screens** _n_
 > Apply to n screens.

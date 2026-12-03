@@ -34,19 +34,19 @@ Edit libvirt domain XML configuration
 > Edit existing configuration
 
 **--add-device**
-> Add a new device
+> إضافة جهاز جديد
 
 **--update**
 > Apply changes to running VM
 
 **--disk**
-> Disk configuration options
+> خيارات تكوين القرص
 
 **--network**
-> Network configuration options
+> خيارات تكوين الشبكة
 
 **--boot**
-> Boot configuration options
+> خيارات تكوين التمهيد
 
 **--metadata**
 > Metadata options (description, title, etc.)

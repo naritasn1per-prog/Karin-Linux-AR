@@ -8,7 +8,7 @@ Convert Ghostscript output to HBPL2 format for Dell and Xerox printers
 
 ```foo2hbpl2 [options] < [input.pbm] > [output.hbpl]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2hbpl2 -r [1200x600] < [input.pbm] > [output.hbpl]```
 
@@ -16,7 +16,7 @@ Convert Ghostscript output to HBPL2 format for Dell and Xerox printers
 
 ```foo2hbpl2 -p 4 < [input.pbm] > [output.hbpl]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```foo2hbpl2 -n [3] < [input.pbm] > [output.hbpl]```
 

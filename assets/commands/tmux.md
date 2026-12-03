@@ -4,7 +4,7 @@ Terminal multiplexer with session persistence
 
 # TLDR
 
-**Start a new session**
+**ابدأ جلسة جديدة**
 
 ```tmux```
 
@@ -36,7 +36,7 @@ Terminal multiplexer with session persistence
 
 ```tmux new -d -s [session_name] '[command]'```
 
-**Reload the configuration file**
+**أعد تحميل ملف التكوين**
 
 ```tmux source-file ~/.tmux.conf```
 

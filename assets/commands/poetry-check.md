@@ -8,7 +8,7 @@ Validate pyproject.toml configuration
 
 ```poetry check```
 
-**Check with lock file validation**
+**تحقق مع التحقق من صحة ملف القفل**
 
 ```poetry check --lock```
 

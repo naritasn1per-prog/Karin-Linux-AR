@@ -53,7 +53,7 @@ The first virtual host handles unmatched requests, so it should be named **000-d
 # FILES
 
 **/etc/apache2/sites-available/**
-> Directory containing available site configuration files.
+> دليل يحتوي على ملفات تكوين الموقع المتاحة.
 
 **/etc/apache2/sites-enabled/**
 > Directory of symlinks to enabled site configurations (managed by a2ensite/a2dissite).

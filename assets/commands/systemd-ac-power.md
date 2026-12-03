@@ -22,7 +22,7 @@ Check with **verbose** output
 > Print "yes" or "no" to stdout in addition to exit code
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

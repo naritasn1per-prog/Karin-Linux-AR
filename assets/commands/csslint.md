@@ -24,11 +24,11 @@ Treat specific **rules as warnings**
 
 ```csslint --warnings=[rule1,rule2] [file.css]```
 
-**Output in specific format**
+**الإخراج في شكل محدد**
 
 ```csslint --format=[compact|json|checkstyle-xml] [file.css]```
 
-**Ignore specific rules**
+**تجاهل قواعد محددة**
 
 ```csslint --ignore=[rule1,rule2] [file.css]```
 
@@ -61,7 +61,7 @@ Treat specific **rules as warnings**
 > Read options from the given file instead of **.csslintrc**.
 
 **--list-rules**
-> Show all available rules.
+> إظهار جميع القواعد المتاحة.
 
 **--quiet**
 > Only produce output when problems are found.
@@ -70,7 +70,7 @@ Treat specific **rules as warnings**
 > Print the csslint version and exit.
 
 **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

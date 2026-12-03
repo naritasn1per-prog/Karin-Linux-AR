@@ -8,7 +8,7 @@ displays raster dataset information
 
 ```gdalinfo [file.tif]```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```gdalinfo -stats [file.tif]```
 
@@ -16,7 +16,7 @@ displays raster dataset information
 
 ```gdalinfo -json [file.tif]```
 
-**Check specific dataset**
+**افحص مجموعة بيانات محددة**
 
 ```gdalinfo [file.vrt]```
 
@@ -34,7 +34,7 @@ _DATASETNAME_
 > Input raster file.
 
 **-json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **-stats**
 > Compute and display statistics.
@@ -49,10 +49,10 @@ _DATASETNAME_
 > Suppress GCP output.
 
 **-nomd**
-> Suppress metadata output.
+> قمع إخراج البيانات الوصفية.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -82,7 +82,7 @@ Salesforce development command-line interface
 > Create a record in an org
 
 **package create**
-> Create a package
+> إنشاء حزمة
 
 **package install**
 > Install a package in an org
@@ -99,7 +99,7 @@ Salesforce development command-line interface
 > Specify the target org by username or alias
 
 **--json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 **--help**
 > Display help for a command

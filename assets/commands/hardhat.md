@@ -4,7 +4,7 @@ ethereum development environment
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```npx hardhat init```
 
@@ -12,11 +12,11 @@ ethereum development environment
 
 ```npx hardhat compile```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```npx hardhat test```
 
-**Start local node**
+**ابدأ العقدة المحلية**
 
 ```npx hardhat node```
 
@@ -42,7 +42,7 @@ ethereum development environment
 > Compile Solidity contracts.
 
 **test**
-> Run test suite.
+> تشغيل جناح الاختبار.
 
 **node**
 > Start local Ethereum node.
@@ -54,7 +54,7 @@ ethereum development environment
 > Open interactive console.
 
 **clean**
-> Clear cache and artifacts.
+> مسح مخبأ والتحف.
 
 **--network** _name_
 > Target network.

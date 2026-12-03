@@ -8,11 +8,11 @@ Create and manage RAR compressed archives
 
 ```rar a [archive.rar] [files]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```rar x [archive.rar]```
 
-**Extract to directory**
+**استخراج إلى الدليل**
 
 ```rar x [archive.rar] [destination/]```
 
@@ -32,7 +32,7 @@ Create and manage RAR compressed archives
 
 ```rar t [archive.rar]```
 
-**Add recovery record**
+**إضافة سجل الاسترداد**
 
 ```rar a -rr[5%] [archive.rar] [files]```
 
@@ -43,7 +43,7 @@ Create and manage RAR compressed archives
 # PARAMETERS
 
 **a**
-> Add files to archive.
+> إضافة ملفات إلى الأرشيف.
 
 **x**
 > Extract with full paths.
@@ -52,7 +52,7 @@ Create and manage RAR compressed archives
 > Extract without paths.
 
 **l**, **v**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **t**
 > Test archive.

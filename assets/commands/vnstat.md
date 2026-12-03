@@ -31,7 +31,7 @@ Console-based network traffic monitor
 # PARAMETERS
 
 **-i, --iface _interface_**
-> Select specific interface
+> اختر واجهة محددة
 
 **-l, --live**
 > Display live traffic statistics
@@ -46,16 +46,16 @@ Console-based network traffic monitor
 > Show daily statistics
 
 **-m, --months**
-> Show monthly statistics
+> اعرض الإحصائيات الشهرية
 
 **-t, --top**
 > Show top traffic days
 
 **-s, --short**
-> Use short output format
+> استخدم تنسيق المخرجات القصير
 
 **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--xml**
 > Output in XML format

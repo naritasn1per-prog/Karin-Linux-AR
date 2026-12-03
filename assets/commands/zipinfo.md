@@ -63,7 +63,7 @@ Display ZIP archive information
 > Print timestamps in sortable decimal format (yymmdd.hhmmss).
 
 **-z**
-> Print archive comment.
+> طباعة تعليق الأرشيف.
 
 **-v**
 > Verbose multi-page format with all available info.
@@ -72,7 +72,7 @@ Display ZIP archive information
 > Pipe output through internal pager (like more).
 
 **-x** _PATTERN_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 # OUTPUT FIELDS
 

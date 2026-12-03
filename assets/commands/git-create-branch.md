@@ -4,11 +4,11 @@ Create and optionally switch to new branch
 
 # TLDR
 
-**Create and switch to branch**
+**إنشاء والتبديل إلى فرع**
 
 ```git create-branch [branch_name]```
 
-**Create and switch to branch from a specific starting point**
+**إنشاء والتبديل إلى فرع من نقطة انطلاق محددة**
 
 ```git create-branch [name] [start_point]```
 

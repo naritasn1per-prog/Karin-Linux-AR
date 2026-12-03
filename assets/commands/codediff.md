@@ -96,10 +96,10 @@ _before_ _after_
 > Print a roff man page (section 1) on stdout.
 
 **-h**, **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

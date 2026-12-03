@@ -77,7 +77,7 @@ High QPS DNS benchmark tool
 > Output format: text, json, csv.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

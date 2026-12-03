@@ -8,7 +8,7 @@ Privacy-focused anonymous web browser
 
 ```tor-browser```
 
-**Launch with a specific profile**
+**إطلاق مع ملف تعريف محدد**
 
 ```tor-browser --profile [path/to/profile]```
 
@@ -24,7 +24,7 @@ Privacy-focused anonymous web browser
 
 ```tor-browser --new-instance```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```tor-browser --version```
 
@@ -53,10 +53,10 @@ Privacy-focused anonymous web browser
 > Run without a visible UI (for automation).
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ terminal Spotify client
 
 ```ncspot```
 
-**Search for music**
+**البحث عن الموسيقى**
 
 ```ncspot -s "[search query]"```
 
@@ -23,13 +23,13 @@ terminal Spotify client
 # PARAMETERS
 
 **-s** _QUERY_
-> Search for music.
+> البحث عن الموسيقى.
 
 **play** _URI_
 > Play Spotify URI.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

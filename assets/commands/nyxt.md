@@ -8,7 +8,7 @@ keyboard-oriented web browser
 
 ```nyxt```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```nyxt [https://example.com]```
 
@@ -30,7 +30,7 @@ _URL_
 > URL to open.
 
 **--config** _FILE_
-> Use configuration file.
+> استخدم ملف التكوين.
 
 **--headless**
 > Run without GUI.
@@ -39,10 +39,10 @@ _URL_
 > Execute Lisp script.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

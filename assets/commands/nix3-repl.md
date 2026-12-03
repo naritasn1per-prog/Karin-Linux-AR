@@ -4,7 +4,7 @@ starts interactive Nix shell
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```nix repl```
 
@@ -58,12 +58,12 @@ _INSTALLABLES_
 > Allow impure evaluation.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # REPL COMMANDS
 
 **:?**
-> Show all special commands.
+> اعرض كل الأوامر الخاصة.
 
 **:l** _file_, **:lf** _flake_
 > Load a Nix file or a flake into scope.
@@ -78,10 +78,10 @@ _INSTALLABLES_
 > Evaluate and print the result recursively.
 
 **:e** _expr_
-> Open a package or function in the editor.
+> افتح حزمة أو وظيفة في المحرر.
 
 **:t** _expr_
-> Describe the type of the result.
+> وصف نوع النتيجة.
 
 **:doc** _expr_
 > Show documentation of a builtin function.
@@ -90,7 +90,7 @@ _INSTALLABLES_
 > Show the build log of a derivation.
 
 **:q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

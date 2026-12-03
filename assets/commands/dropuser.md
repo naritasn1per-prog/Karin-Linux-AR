@@ -4,11 +4,11 @@ PostgreSQL user removal utility
 
 # TLDR
 
-**Drop a user**
+**إسقاط مستخدم**
 
 ```dropuser [username]```
 
-**Drop with confirmation**
+**إسقاط مع تأكيد**
 
 ```dropuser -i [username]```
 
@@ -34,10 +34,10 @@ _USERNAME_
 > PostgreSQL role/user to drop.
 
 **-h**, **--host** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-p**, **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-U**, **--username** _USER_
 > Connect as this user.
@@ -61,10 +61,10 @@ _USERNAME_
 > Database to connect to in order to issue the command. Defaults to `postgres`.
 
 **-V**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

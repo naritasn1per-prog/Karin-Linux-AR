@@ -98,7 +98,7 @@ Wallpaper-based colorscheme manager
 > Select and set a pywal theme.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

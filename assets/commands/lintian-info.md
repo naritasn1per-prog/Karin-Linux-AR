@@ -4,11 +4,11 @@ provides information about lintian tags
 
 # TLDR
 
-**Show tag information**
+**أظهر معلومات العلامة**
 
 ```lintian-info [tag-name]```
 
-**List all tags**
+**قائمة كل العلامات**
 
 ```lintian-info --list-tags```
 
@@ -34,10 +34,10 @@ _TAG_
 > Lintian tag name.
 
 **-t** _TAG_
-> Show tag description.
+> أظهر وصف العلامة.
 
 **--list-tags**
-> List all available tags.
+> قائمة بجميع العلامات المتاحة.
 
 **--tags** _PATTERN_
 > Search for matching tags.
@@ -46,7 +46,7 @@ _TAG_
 > Show check information.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

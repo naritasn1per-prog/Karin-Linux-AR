@@ -16,7 +16,7 @@ Scientific and technical publishing system
 
 ```quarto preview [document.qmd]```
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```quarto create project [website]```
 
@@ -70,13 +70,13 @@ Scientific and technical publishing system
 > Verify installation.
 
 **install** _tool_
-> Install optional tools.
+> تثبيت أدوات اختيارية.
 
 **--to** _FORMAT_
 > Output format (html, pdf, docx, etc.).
 
 **--output** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **--execute**
 > Execute code cells.
@@ -88,10 +88,10 @@ Scientific and technical publishing system
 > Cache code execution results.
 
 **--port** _NUM_
-> Preview server port.
+> معاينة خادم منفذ.
 
 **--browser**
-> Open in browser.
+> يفتح في المتصفح.
 
 # DESCRIPTION
 

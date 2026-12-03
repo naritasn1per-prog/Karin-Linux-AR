@@ -74,22 +74,22 @@ List configuration files **changed since install**
 > Install packages
 
 **remove**
-> Remove packages
+> يزيل الحزم
 
 **update**
 > Update package lists from repositories
 
 **upgrade**
-> Upgrade installed packages
+> ترقية الحزم المثبتة
 
 **info**
-> Display package information
+> يعرض معلومات الحزمة
 
 **list**
 > List available packages
 
 **list-installed**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **search**
 > Find which package owns a file
@@ -98,10 +98,10 @@ List configuration files **changed since install**
 > List files installed by a package
 
 **--force-depends**
-> Ignore dependency errors
+> تجاهل أخطاء التبعية
 
 **--force-overwrite**
-> Overwrite files from other packages
+> الكتابة فوق الملفات من الحزم الأخرى
 
 # DESCRIPTION
 

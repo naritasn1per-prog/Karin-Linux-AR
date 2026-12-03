@@ -38,16 +38,16 @@ _INTERFACE_
 > Network interface(s) to configure.
 
 **-r**
-> Release the current lease.
+> الافراج عن الإيجار الحالي.
 
 **-d**
 > Run in foreground (debug mode).
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-cf** _FILE_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-lf** _FILE_
 > Use specified lease file.
@@ -62,7 +62,7 @@ _INTERFACE_
 > Use DHCPv6 only.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

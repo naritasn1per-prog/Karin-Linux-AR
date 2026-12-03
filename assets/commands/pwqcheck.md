@@ -4,11 +4,11 @@ Validate password strength against policy
 
 # TLDR
 
-**Check password strength**
+**تحقق من قوة كلمة المرور**
 
 ```echo "[password]" | pwqcheck```
 
-**Check with old password**
+**تحقق مع كلمة المرور القديمة**
 
 ```pwqcheck -1 [old_password] [new_password]```
 
@@ -36,10 +36,10 @@ Validate password strength against policy
 > Use specified config file.
 
 **min=**_n_
-> Minimum password length.
+> الحد الأدنى لطول كلمة المرور.
 
 **max=**_n_
-> Maximum password length.
+> الحد الأقصى لطول كلمة المرور.
 
 # DESCRIPTION
 

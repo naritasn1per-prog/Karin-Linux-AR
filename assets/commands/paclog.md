@@ -70,19 +70,19 @@ Reconstruct the **installed package list** from the log
 > List packages that are currently installed according to log
 
 **--after _date_**
-> Show entries after specified date
+> اعرض الإدخالات بعد التاريخ المحدد
 
 **--before _date_**
-> Show entries before specified date
+> اعرض الإدخالات قبل التاريخ المحدد
 
 **--logfile _file_**
-> Use alternate log file
+> استخدم ملف سجل بديل
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

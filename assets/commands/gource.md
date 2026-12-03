@@ -20,7 +20,7 @@ Animated version control history visualization
 
 ```gource -1280x720 -o - | ffmpeg -y -r 60 -f image2pipe -vcodec ppm -i - -vcodec libx264 -pix_fmt yuv420p [output.mp4]```
 
-**Set time scale**
+**ضبط مقياس الوقت**
 
 ```gource --seconds-per-day [0.1]```
 
@@ -75,7 +75,7 @@ _PATH_
 > Save current options to a configuration file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -22,7 +22,7 @@ export Jujutsu bookmarks and tags into the backing Git repository
 > Do not snapshot or update the working copy. In a colocated workspace, **jj git export** is otherwise a no-op because export already runs automatically; this flag forces an export.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

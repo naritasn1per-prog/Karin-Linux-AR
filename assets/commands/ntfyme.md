@@ -8,7 +8,7 @@ sends desktop notifications when commands complete
 
 ```ntfyme [command]```
 
-**Run command with notification**
+**تشغيل الأمر مع الإخطار**
 
 ```ntfyme -c "[command]"```
 
@@ -27,7 +27,7 @@ sends desktop notifications when commands complete
 # PARAMETERS
 
 **-c** _COMMAND_
-> Command to execute.
+> الأمر المطلوب تنفيذه.
 
 **-m** _MESSAGE_
 > Custom notification message.
@@ -36,10 +36,10 @@ sends desktop notifications when commands complete
 > Wait for process ID.
 
 **--sound**
-> Play notification sound.
+> تشغيل صوت الإخطار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

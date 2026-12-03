@@ -8,7 +8,7 @@ Format and print data with specifiers
 
 ```printf "%s\n" "Hello"```
 
-**Print with variables**
+**طباعة مع المتغيرات**
 
 ```printf "Name: %s, Age: %d\n" "[name]" [25]```
 
@@ -16,7 +16,7 @@ Format and print data with specifiers
 
 ```printf "%x\n" [255]```
 
-**Print with padding**
+**طباعة مع الحشو**
 
 ```printf "%10s\n" "text"```
 

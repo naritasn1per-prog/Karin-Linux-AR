@@ -16,7 +16,7 @@ calculates VESA Generalized Timing Formula modelines
 
 ```gtf 1920 1080 60 -x```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```gtf 1920 1080 60 -v```
 
@@ -39,10 +39,10 @@ _REFRESH_
 > Output in X11 modeline format.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

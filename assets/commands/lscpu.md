@@ -51,7 +51,7 @@ Display information in **JSON format**
 > Display details about CPU caches
 
 **-J, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-p, --parse**
 > Optimize output for parsing

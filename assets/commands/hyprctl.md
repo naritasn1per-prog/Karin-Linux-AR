@@ -66,7 +66,7 @@ Dump the **system information** used in bug reports
 > Reload Hyprland configuration
 
 **activewindow**
-> Show active window information
+> اعرض معلومات النافذة النشطة
 
 **devices**
 > List input devices
@@ -84,7 +84,7 @@ Dump the **system information** used in bug reports
 > Execute a dispatcher (window actions, workspace changes)
 
 **keyword** _KEY_ _VALUE_
-> Set configuration option at runtime
+> ضبط خيار التهيئة في وقت التشغيل
 
 **setcursor** _THEME_ _SIZE_
 > Set cursor theme and size
@@ -117,7 +117,7 @@ Dump the **system information** used in bug reports
 > Execute multiple commands in one request, separated by semicolons - cuts down IPC round-trips versus many separate calls
 
 **-j**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-r**
 > Force a state refresh after issuing the command (e.g. after a layout or rule change)

@@ -8,11 +8,11 @@ Create tree object from ls-tree format
 
 ```git ls-tree HEAD | git mktree```
 
-**Create tree from file**
+**إنشاء شجرة من ملف**
 
 ```git mktree < [tree-listing.txt]```
 
-**Allow missing objects**
+**اسمح للكائنات المفقودة**
 
 ```git mktree --missing```
 
@@ -32,7 +32,7 @@ Create tree object from ls-tree format
 > Process multiple trees.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

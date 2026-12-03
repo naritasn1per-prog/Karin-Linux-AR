@@ -60,7 +60,7 @@ Command-line interface for crash reporting and bug filing.
 > Save the report to a file instead of submitting it
 
 **-w**, **--window**
-> Click on an application window to report a bug against it
+> انقر على نافذة التطبيق للإبلاغ عن علة ضده
 
 # DESCRIPTION
 

@@ -24,7 +24,7 @@ displays PostgreSQL installation configuration
 
 ```pg_config --pkglibdir```
 
-**Show version**
+**عرض الإصدار**
 
 ```pg_config --version```
 

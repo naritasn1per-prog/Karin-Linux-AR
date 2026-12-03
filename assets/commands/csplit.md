@@ -56,7 +56,7 @@ Unlike split which divides by size, csplit divides by content structure, making 
 > Repeat previous pattern n times
 
 **{*}**
-> Repeat previous pattern as many times as possible
+> كرر النمط السابق عدة مرات قدر الإمكان
 
 # CAVEATS
 

@@ -53,7 +53,7 @@ Display **verbose** information about matched rules
 > Find rules with matching target type/attribute
 
 **-c, --class** _NAME_
-> Find rules with matching object class
+> ابحث عن القواعد مع مطابقة فئة الكائن
 
 **-p, --perm** _P1[,P2,...]_
 > Find rules with matching permissions (comma-separated)
@@ -71,7 +71,7 @@ Display **verbose** information about matched rules
 > Display additional rule information
 
 **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

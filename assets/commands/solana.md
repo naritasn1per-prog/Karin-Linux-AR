@@ -4,7 +4,7 @@ Solana blockchain command-line interface
 
 # TLDR
 
-**Check wallet balance**
+**تحقق من رصيد المحفظة**
 
 ```solana balance```
 
@@ -52,13 +52,13 @@ Solana blockchain command-line interface
 > Configuration file to use.
 
 **--no-address-labels**
-> Do not use address labels in output.
+> لا تستخدم ملصقات العناوين في الإخراج.
 
 **--skip-preflight**
 > Skip the preflight transaction simulation.
 
 **--skip-seed-phrase-validation**
-> Skip validation of seed phrases.
+> تخطي التحقق من صحة العبارات البذور.
 
 **--commitment** _LEVEL_
 > Return information at the selected commitment level (processed, confirmed, finalized).
@@ -73,10 +73,10 @@ Solana blockchain command-line interface
 > Output format: json, json-compact.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # SUBCOMMANDS
 
@@ -96,7 +96,7 @@ Solana blockchain command-line interface
 > Show account contents.
 
 **address**
-> Get your public key.
+> احصل على مفتاحك العام.
 
 **program deploy**
 > Deploy a Solana program.
@@ -111,13 +111,13 @@ Solana blockchain command-line interface
 > Get information about the current epoch.
 
 **slot**
-> Get current slot.
+> احصل على فتحة الحالية.
 
 **block-height**
 > Get current block height.
 
 **logs**
-> Stream transaction logs.
+> دفق سجلات المعاملات.
 
 **confirm**
 > Confirm a transaction by signature.

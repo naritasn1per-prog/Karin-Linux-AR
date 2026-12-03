@@ -44,7 +44,7 @@ Modern fast file copy tool with progress bars
 > Resume interrupted transfers with checksum verification.
 
 **-f**, **--force**
-> Remove and retry if destination is unavailable.
+> إزالة وإعادة المحاولة إذا كانت الوجهة غير متوفرة.
 
 **-i**, **--interactive**
 > Prompt before overwriting.

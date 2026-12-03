@@ -81,7 +81,7 @@ Manage multiple working trees for a repository
 > Report what **prune** would remove, without removing it.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -20,7 +20,7 @@ DOS emulator for classic games and applications
 
 ```dosbox -fullscreen```
 
-**Exit after running a program**
+**الخروج بعد تشغيل برنامج**
 
 ```dosbox [program.exe] -exit```
 
@@ -49,7 +49,7 @@ DOS emulator for classic games and applications
 > Execute a DOS command after startup. Can be specified multiple times.
 
 **-fullscreen**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **-exit**
 > Exit DOSBox when the program terminates.
@@ -79,10 +79,10 @@ DOS emulator for classic games and applications
 > Load user configuration file.
 
 **-version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-lang** _file_
-> Use the specified language file.
+> استخدم ملف اللغة المحدد.
 
 **-printconf**
 > Print the location of the default configuration file.

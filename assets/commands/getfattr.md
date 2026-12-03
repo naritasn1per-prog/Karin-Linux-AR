@@ -37,7 +37,7 @@ Get a **specific attribute** of a file
 > Follow symbolic links (default)
 
 **-P**, **--physical**
-> Do not follow symbolic links
+> لا تتبع الروابط الرمزية
 
 **--only-values**
 > Print only attribute values, not names

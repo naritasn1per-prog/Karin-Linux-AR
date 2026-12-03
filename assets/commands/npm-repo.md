@@ -36,7 +36,7 @@ _PACKAGES_
 > Print the repository URL to stdout instead of opening a browser.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -50,7 +50,7 @@ The tool helps maintain consistent, high-quality Ansible code and catch common m
 > Skip specific rules or tags
 
 **-w** _rules_, **--warn-list** _rules_
-> Treat the listed rules or tags as warnings only
+> تعامل مع القواعد أو العلامات المدرجة كتحذيرات فقط
 
 **--profile** _profile_
 > Select a rule profile: min, basic, moderate, safety, shared, or production
@@ -68,7 +68,7 @@ The tool helps maintain consistent, high-quality Ansible code and catch common m
 > Return a non-zero exit code on warnings
 
 **--offline**
-> Disable installation of requirements and dependencies
+> تعطيل تثبيت المتطلبات والاعتماديات
 
 **-c** _file_, **--config-file** _file_
 > Use the specified configuration file

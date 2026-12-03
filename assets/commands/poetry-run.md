@@ -12,11 +12,11 @@ Execute commands in virtual environment
 
 ```poetry run python [script.py]```
 
-**Run installed tool**
+**تشغيل أداة مثبتة**
 
 ```poetry run pytest```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```poetry run python -m [module] [args]```
 
@@ -27,10 +27,10 @@ Execute commands in virtual environment
 # PARAMETERS
 
 _COMMAND_
-> Command to execute.
+> الأمر المطلوب تنفيذه.
 
 _ARGS_
-> Arguments to pass.
+> الحجج لتمرير.
 
 # DESCRIPTION
 

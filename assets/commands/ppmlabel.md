@@ -4,7 +4,7 @@ Add text labels to PPM images
 
 # TLDR
 
-**Add text label to image**
+**إضافة نص تسمية إلى صورة**
 
 ```ppmlabel -text "[Hello World]" [input.ppm] > [output.ppm]```
 
@@ -12,7 +12,7 @@ Add text labels to PPM images
 
 ```ppmlabel -x [10] -y [20] -text "[Label]" [input.ppm] > [output.ppm]```
 
-**Add label with custom color and size**
+**إضافة تسمية مع لون مخصص وحجم**
 
 ```ppmlabel -color [white] -size [24] -text "[Label]" [input.ppm] > [output.ppm]```
 
@@ -41,7 +41,7 @@ Add text labels to PPM images
 > Read label commands from a file, one per line.
 
 **-x** _pixels_
-> Horizontal position of the label from the left edge.
+> الموضع الأفقي للتسمية من الحافة اليسرى.
 
 **-y** _pixels_
 > Vertical position of the label baseline from the top edge.

@@ -16,7 +16,7 @@ CLI for deploying apps on the Fly.io platform
 
 ```flyctl apps list```
 
-**View logs**
+**عرض السجلات**
 
 ```flyctl logs```
 
@@ -51,7 +51,7 @@ _COMMAND_
 > Manage applications.
 
 **logs**
-> View application logs.
+> عرض سجلات التطبيق.
 
 **ssh** _SUBCMD_
 > SSH access to machines.
@@ -66,13 +66,13 @@ _COMMAND_
 > Show app deployment status.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-t**, **--access-token** _TOKEN_
 > Fly API access token.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--debug**
 > Print additional logs and traces.

@@ -89,7 +89,7 @@ Resources are addressed as **PROJECT:DATASET.TABLE**; the project prefix can be 
 > Load data into table
 
 **extract** _table_ _destination_
-> Export table data
+> تصدير بيانات الجدول
 
 **cp** _source_ _destination_
 > Copy table

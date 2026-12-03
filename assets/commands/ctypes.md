@@ -51,7 +51,7 @@ from ctypes import CDLL, c_int, c_char_p, POINTER
 > Void pointer.
 
 **POINTER(type)**
-> Pointer to type.
+> المؤشر إلى نوع.
 
 **Structure**, **Union**
 > Base classes for C structs/unions.

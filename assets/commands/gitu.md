@@ -23,16 +23,16 @@ TUI Git client inspired by Magit
 # PARAMETERS
 
 **-c, --config** _FILE_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **--log-level** _LEVEL_
 > Set logging level
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -70,7 +70,7 @@ The tool shows the repository status with sections for staged/unstaged changes, 
 > Pull
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 **?**
 > Help

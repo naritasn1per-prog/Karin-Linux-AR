@@ -42,10 +42,10 @@ open-source system for processing and editing 3D triangular meshes
 > Filter script (.mlx).
 
 **-l** _file_
-> Log file.
+> ملف السجل.
 
 **-om** _mask_
-> Output mask options.
+> خيارات قناع الإخراج.
 
 # DESCRIPTION
 

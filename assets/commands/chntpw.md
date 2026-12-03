@@ -32,13 +32,13 @@ The tool works by modifying the Windows SAM (Security Account Manager) database 
 > List users in the SAM file
 
 **-u** _username_
-> Select user to edit
+> اختر مستخدما لتحرير
 
 **-i**
-> Interactive mode with menu
+> الوضع التفاعلي مع القائمة
 
 **-e**
-> Registry editor mode
+> وضع محرر التسجيل
 
 **-L**
 > Write names of changed files to /tmp/changed

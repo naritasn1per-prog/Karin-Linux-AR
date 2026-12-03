@@ -8,7 +8,7 @@ Static Composer repository generator
 
 ```satis build [satis.json] [output-dir]```
 
-**Build specific packages**
+**بناء حزم محددة**
 
 ```satis build [satis.json] [output-dir] [vendor/package1] [vendor/package2]```
 
@@ -55,7 +55,7 @@ Static Composer repository generator
 > Remove a repository URL from the configuration.
 
 **purge** [_file_] [_output-dir_] [_dry-run_]
-> Delete archives that are no longer referenced.
+> حذف المحفوظات التي لم تعد مرجعية.
 
 **--repository-url** _URL_
 > Only update the repository at the given URL (**build**, repeatable).
@@ -82,10 +82,10 @@ Static Composer repository generator
 > No interaction.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Quiet output.
+> مخرجات مقتضبة.
 
 # DESCRIPTION
 

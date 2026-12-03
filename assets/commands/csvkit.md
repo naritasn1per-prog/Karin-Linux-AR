@@ -16,7 +16,7 @@ Suite of command-line CSV processing tools
 
 ```csvcut -c [col1,col2] [data.csv]```
 
-**Sort by a column**
+**رتّب حسب عمود**
 
 ```csvsort -c [column] [data.csv]```
 
@@ -58,10 +58,10 @@ _tool_ [_options_] [_file_]
 > Select and reorder columns.
 
 **csvgrep**
-> Filter rows by column values.
+> تصفية الصفوف حسب قيم العمود.
 
 **csvsort**
-> Sort rows by columns.
+> فرز الصفوف حسب الأعمدة.
 
 **csvjoin**
 > Join two CSV files on common columns.

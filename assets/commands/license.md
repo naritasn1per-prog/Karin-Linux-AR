@@ -20,11 +20,11 @@ Generate open source license files
 
 ```license gpl-3.0```
 
-**Generate and redirect to file**
+**توليد وإعادة توجيه إلى ملف**
 
 ```license mit > LICENSE```
 
-**With author name and year**
+**مع اسم المؤلف والسنة**
 
 ```license -n "[Your Name]" -y [2025] mit```
 
@@ -54,7 +54,7 @@ _LICENSE_
 > Save the license to the specified file instead of stdout.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

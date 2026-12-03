@@ -4,7 +4,7 @@ multiplayer terminal fantasy RPG game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```phantasia```
 
@@ -12,7 +12,7 @@ multiplayer terminal fantasy RPG game
 
 ```phantasia -s```
 
-**List all character names**
+**قائمة بجميع أسماء الأحرف**
 
 ```phantasia -a```
 

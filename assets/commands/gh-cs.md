@@ -60,7 +60,7 @@ shorthand for codespaces management
 > List and manage port forwarding.
 
 **cp**
-> Copy files between local and remote file systems.
+> نسخ الملفات بين أنظمة الملفات المحلية والبعيدة.
 
 **logs**
 > Access codespace logs.
@@ -84,7 +84,7 @@ shorthand for codespaces management
 > Repository for new codespace.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

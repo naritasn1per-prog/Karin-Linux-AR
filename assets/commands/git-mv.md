@@ -4,15 +4,15 @@ Move or rename tracked files
 
 # TLDR
 
-**Rename a file**
+**إعادة تسمية ملف**
 
 ```git mv [old-name.txt] [new-name.txt]```
 
-**Move file to directory**
+**نقل الملف إلى الدليل**
 
 ```git mv [file.txt] [directory/]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```git mv -f [source] [destination]```
 
@@ -20,7 +20,7 @@ Move or rename tracked files
 
 ```git mv [file1.txt] [file2.txt] [directory/]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```git mv -n [source] [destination]```
 
@@ -32,10 +32,10 @@ Move or rename tracked files
 # PARAMETERS
 
 _SOURCE_
-> File or directory to move.
+> الملف أو الدليل للتحرك.
 
 _DESTINATION_
-> Target path or directory.
+> المسار المستهدف أو الدليل.
 
 **-f**, **--force**
 > Force move/rename even if the destination exists.
@@ -50,7 +50,7 @@ _DESTINATION_
 > Report moved files.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

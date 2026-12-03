@@ -39,16 +39,16 @@ pluggable JavaScript and TypeScript linter
 # PARAMETERS
 
 _FILES_
-> Files or directories to lint.
+> الملفات أو الدلائل إلى الوبر.
 
 **--fix**
-> Automatically fix problems.
+> إصلاح المشاكل تلقائيا.
 
 **-c**, **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-f**, **--format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--cache**
 > Only check files that changed since the last run.
@@ -66,10 +66,10 @@ _FILES_
 > Load additional custom rules from a directory (deprecated).
 
 **--stdin**
-> Lint source read from standard input.
+> مصدر الوبر قراءة من المدخلات القياسية.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,15 +8,15 @@ Laravel's command-line interface for PHP development tasks.
 
 ```php artisan list```
 
-**Start the development server**
+**ابدأ خادم التطوير**
 
 ```php artisan serve```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```php artisan migrate```
 
-**Create a new controller**
+**إنشاء وحدة تحكم جديدة**
 
 ```php artisan make:controller [UserController]```
 
@@ -24,7 +24,7 @@ Laravel's command-line interface for PHP development tasks.
 
 ```php artisan make:model [Post] --migration```
 
-**Generate application key**
+**توليد مفتاح التطبيق**
 
 ```php artisan key:generate```
 
@@ -49,7 +49,7 @@ Laravel's command-line interface for PHP development tasks.
 > Start the built-in development server
 
 **migrate**
-> Run database migrations
+> تشغيل ترحيلات قاعدة البيانات
 
 **migrate:rollback**
 > Rollback the last database migration
@@ -76,13 +76,13 @@ Laravel's command-line interface for PHP development tasks.
 > Create a new database seeder class
 
 **make:factory** _name_
-> Create a new model factory
+> إنشاء مصنع نموذج جديد
 
 **cache:clear**
 > Clear the application cache
 
 **config:cache**
-> Cache the configuration files
+> ذاكرة التخزين المؤقت ملفات التكوين
 
 **route:list**
 > List all registered routes
@@ -103,7 +103,7 @@ Laravel's command-line interface for PHP development tasks.
 > Open an interactive REPL shell
 
 **key:generate**
-> Generate application encryption key
+> توليد مفتاح تشفير التطبيق
 
 **optimize**
 > Cache configuration, routes, and views
@@ -118,7 +118,7 @@ Laravel's command-line interface for PHP development tasks.
 > Increase verbosity of output
 
 **--quiet**, **-q**
-> Suppress all output
+> قمع كل الإخراج
 
 **--no-interaction**, **-n**
 > Do not ask any interactive questions

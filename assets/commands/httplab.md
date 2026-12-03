@@ -62,7 +62,7 @@ Interactive web server for inspecting and mocking HTTP requests
 > Custom config path.
 
 **-v**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

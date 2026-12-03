@@ -46,10 +46,10 @@ To automatically capture clipboard entries as they are copied, run `wl-paste --w
 > Decode an entry for pasting
 
 **delete** _id_
-> Delete a specific entry
+> احذف إدخالاً محدداً
 
 **wipe**
-> Delete all entries
+> احذف كل الإدخالات
 
 # CAVEATS
 

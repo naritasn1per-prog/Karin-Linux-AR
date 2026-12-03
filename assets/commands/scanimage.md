@@ -54,10 +54,10 @@ Scan a specific **area**
 > Scan mode (Lineart, Gray, Color)
 
 **-l, --left mm**
-> Left edge of scan area in mm
+> الحافة اليسرى لمنطقة المسح في مم
 
 **-t, --top mm**
-> Top edge of scan area in mm
+> الحافة العليا لمنطقة المسح في مم
 
 **-x, --width mm**
 > Width of scan area in mm
@@ -69,19 +69,19 @@ Scan a specific **area**
 > Set brightness level
 
 **--contrast value**
-> Set contrast level
+> تعيين مستوى التباين
 
 **-b, --batch**
-> Enable batch scanning mode
+> مكّن وضع مسح الدُفعات
 
 **-p, --progress**
 > Show progress during scan
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-A, --all-options**
-> List all available options for the device
+> قائمة بجميع الخيارات المتاحة للجهاز
 
 # CAVEATS
 

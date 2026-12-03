@@ -4,7 +4,7 @@ Python SSH automation and deployment tool
 
 # TLDR
 
-**Run a shell command on a remote host**
+**تشغيل أمر صدفة على مضيف بعيد**
 
 ```fab -H [host] -- [command]```
 
@@ -12,7 +12,7 @@ Python SSH automation and deployment tool
 
 ```fab [taskname]```
 
-**Run a task on a specific host**
+**تشغيل مهمة على مضيف معين**
 
 ```fab -H [user@host] [taskname]```
 
@@ -56,7 +56,7 @@ Python SSH automation and deployment tool
 > Run shell command directly.
 
 **-c**, **--config** _file_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-r**, **--roles** _roles_
 > Roles to operate on.

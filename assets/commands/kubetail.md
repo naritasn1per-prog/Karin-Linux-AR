@@ -12,7 +12,7 @@ tails logs from multiple pods simultaneously
 
 ```kubetail -l [app=myapp]```
 
-**Tail in a specific namespace**
+**الذيل في مساحة اسم محددة**
 
 ```kubetail [pattern] -n [namespace]```
 
@@ -49,13 +49,13 @@ _PATTERN_
 > Container name (repeatable for multiple containers).
 
 **-t**, **--context** _CONTEXT_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **-l**, **--selector** _SELECTOR_
 > Label selector (e.g., app=myapp).
 
 **-n**, **--namespace** _NAMESPACE_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **-e**, **--regex** _MODE_
 > Match mode: regex or substring.
@@ -97,13 +97,13 @@ _PATTERN_
 > Display timestamps on log lines.
 
 **-i**, **--show-color-index** _BOOL_
-> Display color index with pod prefix.
+> عرض فهرس الألوان مع بادئة جراب.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

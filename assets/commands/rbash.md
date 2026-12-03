@@ -4,11 +4,11 @@ Restricted mode of the Bash shell
 
 # TLDR
 
-**Start restricted shell**
+**ابدأ صدفة مقيدة**
 
 ```rbash```
 
-**Run command in restricted mode**
+**تشغيل الأمر في الوضع المقيد**
 
 ```rbash -c "[command]"```
 
@@ -26,7 +26,7 @@ Restricted mode of the Bash shell
 > Execute command string.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-l**
 > Login shell.

@@ -8,7 +8,7 @@ extracts printable GPG key data
 
 ```paperkey --secret-key [secret.gpg] --output [paperkey.txt]```
 
-**Restore from paper backup**
+**استعادة من النسخ الاحتياطي للورق**
 
 ```paperkey --pubring [public.gpg] --secrets [paperkey.txt] --output [restored.gpg]```
 
@@ -23,7 +23,7 @@ extracts printable GPG key data
 # PARAMETERS
 
 **--secret-key** _FILE_
-> Secret key file.
+> ملف المفتاح السري.
 
 **--pubring** _FILE_
 > Public keyring for restore.
@@ -32,7 +32,7 @@ extracts printable GPG key data
 > Paper backup file.
 
 **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--output-type** _TYPE_
 > Output format (raw, base16).

@@ -40,7 +40,7 @@ The tool requires a wireless interface in monitor mode with injection capability
 > Deauthentication attack (0 = continuous)
 
 **-1** _delay_
-> Fake authentication attack
+> هجوم مصادقة وهمية
 
 **-2**
 > Interactive packet replay

@@ -27,7 +27,7 @@ Enable on **boot**
 # PARAMETERS
 
 **-c, --makeconf**
-> Run initial configuration wizard
+> تشغيل معالج التكوين الأولي
 
 **-d, --datadir** _DIR_
 > Use specified data directory
@@ -36,7 +36,7 @@ Enable on **boot**
 > Run in foreground (no daemon)
 
 **-D, --debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # DESCRIPTION
 

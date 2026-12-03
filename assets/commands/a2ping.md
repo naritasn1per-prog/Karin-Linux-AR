@@ -44,7 +44,7 @@ The tool is particularly useful for converting EPS graphics with proper bounding
 > Pass extra options to Ghostscript
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

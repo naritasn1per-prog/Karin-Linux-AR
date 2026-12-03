@@ -23,7 +23,7 @@ Show **user** service manager environment
 # PARAMETERS
 
 **--user**
-> Show user service manager environment
+> إظهار بيئة مدير خدمة المستخدم
 
 **--system**
 > Show system manager environment (default)

@@ -90,7 +90,7 @@ The tool uses private keys and certificate chains stored in keystores (created w
 > Enable certificate revocation checking.
 
 **-strict**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-tsa** _url_
 > Timestamp authority URL.

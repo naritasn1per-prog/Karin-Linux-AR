@@ -30,7 +30,7 @@ Display **help**
 > Skip testing for Vulkan support
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

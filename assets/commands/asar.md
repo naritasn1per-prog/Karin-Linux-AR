@@ -40,10 +40,10 @@ The format allows Electron to read files directly from the archive without extra
 > Create archive from directory
 
 **extract** _archive_ _dest_ (alias **e**)
-> Extract archive to directory
+> استخراج الأرشيف إلى الدليل
 
 **list** _archive_ (alias **l**)
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **extract-file** _archive_ _file_ _dest_ (alias **ef**)
 > Extract single file
@@ -58,7 +58,7 @@ The format allows Electron to read files directly from the archive without extra
 > Exclude hidden (dotfile) files from the archive
 
 **--ordering** _file_
-> Pack files in the order listed in the given file
+> حزم الملفات بالترتيب المدرج في الملف المعطى
 
 # CAVEATS
 

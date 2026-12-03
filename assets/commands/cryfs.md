@@ -35,13 +35,13 @@ cryptographic filesystem for cloud storage
 # PARAMETERS
 
 _CIPHER_DIR_
-> Directory where encrypted data is stored.
+> دليل حيث يتم تخزين البيانات المشفرة.
 
 _MOUNT_POINT_
 > Directory where the decrypted filesystem is mounted.
 
 **-c** _FILE_, **--config** _FILE_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-f**, **--foreground**
 > Run in foreground instead of daemonizing.

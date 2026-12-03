@@ -28,7 +28,7 @@ displays and edits MP3 file ID3 tags
 
 ```mp3info -n [1] [file.mp3]```
 
-**Delete all tags**
+**احذف كل الوسوم**
 
 ```mp3info -d [file.mp3]```
 
@@ -60,7 +60,7 @@ _FILES_
 > Delete all ID3 tags.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

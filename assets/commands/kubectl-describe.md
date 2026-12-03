@@ -40,13 +40,13 @@ _NAME_
 > Label selector.
 
 **-n** _NAMESPACE_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--all-namespaces**
-> Search all namespaces.
+> ابحث في كل فضاءات الأسماء.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

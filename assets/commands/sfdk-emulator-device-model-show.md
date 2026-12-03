@@ -4,7 +4,7 @@ Show Sailfish emulator device model details
 
 # TLDR
 
-**Show device model details**
+**إظهار تفاصيل طراز الجهاز**
 
 ```sfdk emulator device-model-show [model_name]```
 

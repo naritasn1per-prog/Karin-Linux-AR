@@ -32,11 +32,11 @@ measures network bandwidth between two endpoints
 
 ```iperf -c [server_ip] -u -b [100M]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```iperf -c [server_ip] -p [5001]```
 
-**Report at intervals**
+**تقرير على فترات**
 
 ```iperf -c [server_ip] -i [1]```
 
@@ -49,7 +49,7 @@ measures network bandwidth between two endpoints
 # PARAMETERS
 
 **-s**
-> Run in server mode.
+> تشغيل في وضع الخادم.
 
 **-c** _HOST_
 > Run in client mode, connecting to server at HOST.
@@ -70,7 +70,7 @@ measures network bandwidth between two endpoints
 > Transmit specified number of bytes instead of using a time duration (e.g., 100M, 1G).
 
 **-i** _INTERVAL_
-> Report interval in seconds.
+> تقرير الفاصل الزمني في ثوان.
 
 **-P** _STREAMS_
 > Number of parallel client streams.

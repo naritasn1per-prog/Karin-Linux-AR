@@ -50,7 +50,7 @@ Open-source AI coding agent with iOS and Android device previews
 > Model to use, in **provider/model** form (for example **anthropic/claude-sonnet-4**).
 
 **--continue**, **-c**
-> Resume the last session.
+> استئناف الجلسة الأخيرة.
 
 **--session**, **-s** _ID_
 > Continue a specific session by ID.
@@ -80,10 +80,10 @@ Open-source AI coding agent with iOS and Android device previews
 > Run without external plugins.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # COMMANDS
 
@@ -94,7 +94,7 @@ Open-source AI coding agent with iOS and Android device previews
 > Start a headless MobileCode server.
 
 **web**
-> Start the server and open the web interface.
+> بدء الخادم وفتح واجهة الويب.
 
 **attach** _url_
 > Connect the TUI to a running server (for example **http://localhost:4096**).

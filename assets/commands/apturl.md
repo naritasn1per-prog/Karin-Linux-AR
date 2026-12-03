@@ -35,7 +35,7 @@ It has been pre-installed on Ubuntu since version 7.10, providing a user-friendl
 > Package to install
 
 **apt:_package1_,_package2_**
-> Multiple packages to install
+> حزم متعددة لتثبيت
 
 **?channel=**
 > Repository or PPA source (e.g., ?channel=lucid-partner)

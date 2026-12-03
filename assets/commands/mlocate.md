@@ -8,7 +8,7 @@ finds files by searching a pre-built database rather than scanning
 
 ```locate [pattern]```
 
-**Case-insensitive search**
+**البحث دون تمييز حالة الأحرف**
 
 ```locate -i [pattern]```
 
@@ -16,7 +16,7 @@ finds files by searching a pre-built database rather than scanning
 
 ```sudo updatedb```
 
-**Show only existing files**
+**اعرض الملفات الموجودة فقط**
 
 ```locate -e [pattern]```
 
@@ -44,16 +44,16 @@ finds files by searching a pre-built database rather than scanning
 > Print count only.
 
 **-e**, **--existing**
-> Only existing files.
+> الملفات الموجودة فقط.
 
 **-b**, **--basename**
 > Match basename only.
 
 **-r**, **--regexp**
-> Use regex pattern.
+> استخدم نمط ريجكس.
 
 **-d** _path_
-> Use specific database.
+> استخدم قاعدة بيانات محددة.
 
 # DESCRIPTION
 

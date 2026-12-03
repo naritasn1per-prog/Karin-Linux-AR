@@ -12,11 +12,11 @@ Manage GitHub releases and distribution assets
 
 ```gh release create [tag]```
 
-**Create with title and notes**
+**إنشاء مع العنوان والملاحظات**
 
 ```gh release create [tag] -t "[title]" -n "[notes]"```
 
-**Create with assets**
+**إنشاء مع الأصول**
 
 ```gh release create [tag] [file1] [file2]```
 
@@ -55,7 +55,7 @@ Manage GitHub releases and distribution assets
 > Download assets.
 
 **delete**
-> Delete a release.
+> حذف الإفراج.
 
 **upload**
 > Upload assets.
@@ -72,7 +72,7 @@ Manage GitHub releases and distribution assets
 > Release notes.
 
 **-F**, **--notes-file** _file_
-> Read notes from file.
+> قراءة الملاحظات من الملف.
 
 **--draft**
 > Create as draft.
@@ -87,13 +87,13 @@ Manage GitHub releases and distribution assets
 > Target branch or commit SHA for tag creation.
 
 **--latest**
-> Mark as latest release.
+> مارك كآخر إصدار.
 
 **--verify-tag**
 > Abort release if the given tag does not exist in the remote repository.
 
 **--notes-start-tag** _tag_
-> Tag to use as the starting point for generating release notes.
+> العلامة لاستخدامها كنقطة انطلاق لتوليد ملاحظات الإصدار.
 
 **--discussion-category** _name_
 > Start a discussion in the specified category.

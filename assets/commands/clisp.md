@@ -12,7 +12,7 @@ ANSI Common Lisp implementation
 
 ```clisp [script.lisp]```
 
-**Evaluate an expression**
+**تقييم تعبير ما**
 
 ```clisp -x "(print \"Hello World\")"```
 
@@ -24,11 +24,11 @@ ANSI Common Lisp implementation
 
 ```clisp -c [source.lisp]```
 
-**Run without startup messages**
+**تشغيل بدون رسائل بدء التشغيل**
 
 ```clisp -q```
 
-**Set memory limits**
+**تعيين حدود الذاكرة**
 
 ```clisp -m [100MB]```
 
@@ -42,7 +42,7 @@ ANSI Common Lisp implementation
 > Compile file to bytecode (.fas).
 
 **-x** _expression_
-> Execute expression and exit.
+> تنفيذ التعبير والخروج.
 
 **-i** _file_
 > Load file before entering REPL.
@@ -51,13 +51,13 @@ ANSI Common Lisp implementation
 > Output file for compilation.
 
 **-q**, **--quiet**
-> Suppress banner and startup messages.
+> قمع لافتة ورسائل بدء التشغيل.
 
 **-m** _size_
 > Set memory size limit.
 
 **-M** _file_
-> Use memory image file.
+> استخدم ملف صورة الذاكرة.
 
 **-modern**
 > Use modern (lowercase) symbol case.
@@ -81,10 +81,10 @@ ANSI Common Lisp implementation
 > Do not use GNU readline for input.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

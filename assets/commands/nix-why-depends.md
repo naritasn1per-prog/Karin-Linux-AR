@@ -50,7 +50,7 @@ _DEPENDENCY_
 > Operate on the store derivations (build-time dependencies) rather than their outputs.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Deploy Sailfish apps to devices or emulators
 
 # TLDR
 
-**Select the target device**
+**اختر الجهاز المستهدف**
 
 ```sfdk config device="[device_name]"```
 

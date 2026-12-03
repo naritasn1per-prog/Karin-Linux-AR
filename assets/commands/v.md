@@ -20,7 +20,7 @@ V programming language compiler
 
 ```v fmt [file.v]```
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```v repl```
 
@@ -50,7 +50,7 @@ V programming language compiler
 > Subcommands for module scaffolding and dependency management.
 
 **-o** _FILE_
-> Output binary filename.
+> إخراج اسم الملف الثنائي.
 
 **-prod**
 > Enable production optimizations (slower compile, faster binary).

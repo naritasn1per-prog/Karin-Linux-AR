@@ -4,7 +4,7 @@ Alias for removing packages from a project
 
 # TLDR
 
-**Remove a package**
+**إزالة حزمة**
 
 ```bun rm [package]```
 
@@ -23,7 +23,7 @@ Alias for removing packages from a project
 # PARAMETERS
 
 **-g**, **--global**
-> Remove from global packages.
+> إزالة من الحزم العالمية.
 
 # DESCRIPTION
 

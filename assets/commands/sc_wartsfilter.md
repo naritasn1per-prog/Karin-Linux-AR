@@ -8,7 +8,7 @@ Filter records from scamper warts files
 
 ```sc_wartsfilter -i [input.warts] -o [output.warts] -t [traceroute]```
 
-**Filter by destination**
+**تصفية حسب الوجهة**
 
 ```sc_wartsfilter -i [input.warts] -o [output.warts] -d [192.168.0.0/16]```
 
@@ -28,7 +28,7 @@ Filter records from scamper warts files
 > Filter by measurement type.
 
 **-d** _prefix_
-> Filter by destination prefix.
+> تصفية حسب الوجهة البادئة.
 
 # DESCRIPTION
 

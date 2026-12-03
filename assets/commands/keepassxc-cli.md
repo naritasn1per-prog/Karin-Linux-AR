@@ -12,11 +12,11 @@ command-line interface for KeePassXC password manager
 
 ```keepassxc-cli show [database.kdbx] [entry]```
 
-**Copy password to clipboard**
+**انسخ كلمة المرور إلى الحافظة**
 
 ```keepassxc-cli clip [database.kdbx] [entry]```
 
-**Add new entry**
+**إضافة إدخال جديد**
 
 ```keepassxc-cli add [database.kdbx] [entry]```
 
@@ -24,7 +24,7 @@ command-line interface for KeePassXC password manager
 
 ```keepassxc-cli generate -L [20]```
 
-**Create new database**
+**إنشاء قاعدة بيانات جديدة**
 
 ```keepassxc-cli db-create [database.kdbx]```
 
@@ -73,7 +73,7 @@ command-line interface for KeePassXC password manager
 > Generate random password. Use **-L** to set length (default 16).
 
 **db-create** _database_
-> Create new database.
+> إنشاء قاعدة بيانات جديدة.
 
 **search** _database_ _term_
 > Search entries.
@@ -94,7 +94,7 @@ command-line interface for KeePassXC password manager
 > Open database in interactive shell mode.
 
 **attachment-export** _database_ _entry_ _name_ _export-file_
-> Export an attachment to a file.
+> تصدير مرفق إلى ملف.
 
 **attachment-import** _database_ _entry_ _name_ _import-file_
 > Import a file as an attachment into an entry.

@@ -37,7 +37,7 @@ Printhead cleaning utility for HPLIP-supported HP inkjet printers
 > Specify the target printer by CUPS queue name.
 
 **-i**, **--interactive**
-> Run in interactive mode.
+> تشغيل في الوضع التفاعلي.
 
 **-l** _level_, **--logging**=_level_
 > Set logging verbosity: none, info (default), error, warn, or debug.
@@ -46,7 +46,7 @@ Printhead cleaning utility for HPLIP-supported HP inkjet printers
 > Run with debug-level logging (equivalent to **-l debug**).
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -8,11 +8,11 @@ Hex viewer with syntax highlighting
 
 ```hevi [path/to/file]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [path/to/file] | hevi```
 
-**Disable colored output**
+**تعطيل الإخراج الملونة**
 
 ```hevi --no-color [path/to/file]```
 
@@ -28,7 +28,7 @@ Hex viewer with syntax highlighting
 
 ```hevi --raw [path/to/file]```
 
-**Show the active color palette**
+**اعرض لوحة الألوان النشطة**
 
 ```hevi --show-palette```
 
@@ -45,10 +45,10 @@ Custom color palettes can be specified using standard ANSI colors or truecolor. 
 # PARAMETERS
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 **-v**, **--version**
-> Print version
+> يطبع الإصدار
 
 **--color**, **--no-color**
 > Enable or disable colored output
@@ -60,7 +60,7 @@ Custom color palettes can be specified using standard ANSI colors or truecolor. 
 > Show or hide the size column
 
 **--offset**, **--no-offset**
-> Show or hide the offset column
+> اعرض أو أخفِ عمود الإزاحة
 
 **--ascii**, **--no-ascii**
 > Show or hide the ASCII representation
@@ -75,7 +75,7 @@ Custom color palettes can be specified using standard ANSI colors or truecolor. 
 > Force the specified file-format parser (e.g. elf, pe)
 
 **--show-palette**
-> Print the active color palette and exit
+> اطبع لوحة الألوان النشطة واخرج
 
 # CAVEATS
 

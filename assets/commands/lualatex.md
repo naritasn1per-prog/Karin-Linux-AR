@@ -28,7 +28,7 @@ teX engine that combines LaTeX with the Lua programming language
 
 ```lualatex -jobname=[output] [document.tex]```
 
-**Show version**
+**عرض الإصدار**
 
 ```lualatex --version```
 
@@ -39,7 +39,7 @@ teX engine that combines LaTeX with the Lua programming language
 # PARAMETERS
 
 **-output-directory**=_DIR_
-> Write output files to directory.
+> اكتب ملفات الإخراج إلى الدليل.
 
 **-jobname**=_NAME_
 > Set output file base name.
@@ -51,7 +51,7 @@ teX engine that combines LaTeX with the Lua programming language
 > Enable \\write18 shell commands.
 
 **-no-shell-escape**
-> Disable shell commands.
+> عطّل أوامر الصدف.
 
 **-draftmode**
 > Run without output, for syntax checking.
@@ -69,10 +69,10 @@ teX engine that combines LaTeX with the Lua programming language
 > Use specified format file.
 
 **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Compares two files using mtools
 
 ```mcomp [a:file.txt] [path/to/local_file.txt]```
 
-**Compare a file from a disk image with a local file**
+**مقارنة ملف من صورة قرص مع ملف محلي**
 
 ```mcomp -i [path/to/disk.img] [::/file.txt] [path/to/local_file.txt]```
 

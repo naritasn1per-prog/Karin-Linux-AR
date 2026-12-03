@@ -4,11 +4,11 @@ Assemble a local package into a distributable archive
 
 # TLDR
 
-**Create package archive**
+**إنشاء أرشيف الحزمة**
 
 ```cargo package```
 
-**Package without verification**
+**حزمة دون التحقق**
 
 ```cargo package --no-verify```
 
@@ -16,7 +16,7 @@ Assemble a local package into a distributable archive
 
 ```cargo package --list```
 
-**Allow uncommitted changes**
+**اسمح بالتغييرات غير الملتزم بها**
 
 ```cargo package --allow-dirty```
 
@@ -40,13 +40,13 @@ During packaging, the Cargo.toml manifest is normalized: workspace inheritance i
 > List files that would be included
 
 **--no-verify**
-> Skip extraction and build verification
+> تخطي استخراج وبناء التحقق
 
 **--allow-dirty**
 > Allow uncommitted VCS changes
 
 **--no-metadata**
-> Ignore warnings about missing metadata
+> تجاهل التحذيرات حول البيانات الوصفية المفقودة
 
 **--exclude-lockfile**
 > Don't include Cargo.lock
@@ -61,7 +61,7 @@ During packaging, the Cargo.toml manifest is normalized: workspace inheritance i
 > Package all workspace members
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # MANIFEST PROCESSING
 

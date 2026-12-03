@@ -95,7 +95,7 @@ List the **collections saved**
 > Save current environment state to collection
 
 **restore [_collection_]**
-> Restore saved environment collection
+> استعادة مجموعة البيئة المحفوظة
 
 **savelist**
 > List saved collections
@@ -110,10 +110,10 @@ List the **collections saved**
 > Add directories to modulefile search path
 
 **--json, -j**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--long, -l**
-> Long format output
+> إخراج تنسيق طويل
 
 **--terse, -t**
 > Short format output

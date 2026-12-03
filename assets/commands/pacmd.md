@@ -12,7 +12,7 @@ command-line tool for reconfiguring PulseAudio at runtime
 
 ```pacmd list-sources```
 
-**Set default sink**
+**ضبط افتراضي بالوعة**
 
 ```pacmd set-default-sink [sink_name]```
 
@@ -24,7 +24,7 @@ command-line tool for reconfiguring PulseAudio at runtime
 
 ```pacmd move-sink-input [index] [sink_name]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```pacmd```
 
@@ -44,7 +44,7 @@ command-line tool for reconfiguring PulseAudio at runtime
 > List playback streams.
 
 **list-source-outputs**
-> List recording streams.
+> قائمة تسجيل تيارات.
 
 **list-modules**
 > List loaded PulseAudio modules.
@@ -71,7 +71,7 @@ command-line tool for reconfiguring PulseAudio at runtime
 > Move a playback stream to another sink.
 
 **move-source-output** _idx_ _source_
-> Move a recording stream to another source.
+> انقل دفق تسجيل إلى مصدر آخر.
 
 **load-module** _name_ [_args_]
 > Load a PulseAudio module.
@@ -80,7 +80,7 @@ command-line tool for reconfiguring PulseAudio at runtime
 > Unload a module by index or name.
 
 **help**
-> Show all supported commands.
+> أظهر كل الأوامر المدعومة.
 
 **exit**
 > Terminate the PulseAudio daemon (in interactive mode, use Ctrl+D to quit).

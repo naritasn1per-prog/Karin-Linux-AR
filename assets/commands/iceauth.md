@@ -8,7 +8,7 @@ manages ICE authorization entries
 
 ```iceauth list```
 
-**Extract to file**
+**استخراج إلى ملف**
 
 ```iceauth extract [auth-file]```
 
@@ -39,13 +39,13 @@ _COMMAND_
 > Remove entry.
 
 **extract**
-> Extract to file.
+> استخراج إلى ملف.
 
 **merge**
 > Merge from file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

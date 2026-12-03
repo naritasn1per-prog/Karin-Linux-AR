@@ -42,10 +42,10 @@ Specify **full context**
 > Compute the target process security context before modifying.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Output version information.
+> معلومات إصدار الإخراج.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ random identifier and UUID generator
 
 ```genid --uuid```
 
-**Generate specific length**
+**توليد طول محدد**
 
 ```genid -l [32]```
 
@@ -33,13 +33,13 @@ random identifier and UUID generator
 > Generate UUID format.
 
 **--alphanumeric**
-> Use only letters and numbers.
+> استخدم الحروف والأرقام فقط.
 
 **--hex**
 > Hexadecimal output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ high-quality MP3 encoder
 
 ```lame -V [2] [input.wav] [output.mp3]```
 
-**High quality preset**
+**جودة عالية مسبقا**
 
 ```lame --preset extreme [input.wav] [output.mp3]```
 
@@ -59,7 +59,7 @@ _OUTPUT_
 > Decode MP3 to WAV.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

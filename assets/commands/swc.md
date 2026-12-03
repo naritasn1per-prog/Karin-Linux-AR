@@ -16,11 +16,11 @@ Fast Rust-based JavaScript and TypeScript compiler
 
 ```swc [src/] -d [dist/] -w```
 
-**With source maps**
+**مع خرائط المصدر**
 
 ```swc [input.js] -o [output.js] --source-maps```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```swc [input.js] -o [output.js] --config-file [.swcrc]```
 
@@ -31,10 +31,10 @@ Fast Rust-based JavaScript and TypeScript compiler
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-d** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-w**
 > Watch mode.
@@ -43,7 +43,7 @@ Fast Rust-based JavaScript and TypeScript compiler
 > Generate source maps.
 
 **--config-file** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--sync**
 > Synchronous mode.

@@ -8,7 +8,7 @@ source code line counter
 
 ```cloc [directory]```
 
-**Count lines in file**
+**عد الخطوط في الملف**
 
 ```cloc [file.cpp]```
 
@@ -20,15 +20,15 @@ source code line counter
 
 ```cloc [archive.tar.gz]```
 
-**Compare two versions**
+**قارن بين نسختين**
 
 ```cloc --diff [old/] [new/]```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```cloc --csv [directory]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```cloc --json [directory]```
 
@@ -67,7 +67,7 @@ Written in Perl with no external module dependencies, cloc is easy to install an
 > Output in CSV format
 
 **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--sql**=_file_
 > Output as SQL insert statements

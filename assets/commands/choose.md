@@ -8,7 +8,7 @@ human-friendly alternative to cut and awk
 
 ```echo "one two three" | choose 0```
 
-**Select third field**
+**اختر الحقل الثالث**
 
 ```echo "a b c d e" | choose 2```
 
@@ -20,7 +20,7 @@ human-friendly alternative to cut and awk
 
 ```echo "a b c d e" | choose -1```
 
-**Select last three fields**
+**اختر آخر ثلاثة حقول**
 
 ```echo "a b c d e" | choose -3:```
 
@@ -58,7 +58,7 @@ Unlike **cut**, which requires exact delimiter specification and uses 1-based in
 > Exclude end index from range
 
 **-c**, **--character-wise**
-> Select characters instead of fields
+> اختر الأحرف بدلاً من الحقول
 
 **-n**, **--non-greedy**
 > Use non-greedy field splitting

@@ -12,7 +12,7 @@ Terminal spreadsheet with vim keybindings
 
 ```scim --txtdelim="," [file.csv]```
 
-**Start with file**
+**ابدأ مع الملف**
 
 ```scim [file.xlsx]```
 
@@ -30,16 +30,16 @@ Terminal spreadsheet with vim keybindings
 > Text delimiter.
 
 **-R**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **--nocurses**
 > No ncurses mode.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

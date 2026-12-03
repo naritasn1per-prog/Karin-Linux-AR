@@ -66,10 +66,10 @@ Allow a **subnet** to reach a host on one port and protocol
 > Remove the route rule given in the rest of the command. Numbered removal is `ufw delete NUM` after `ufw status numbered`
 
 **comment** '_text_'
-> Attach a comment to the rule
+> أرفق تعليقاً بالقاعدة
 
 **--dry-run**
-> Show what would change without applying it
+> يعرض التغييرات المتوقعة دون تطبيقها
 
 # DESCRIPTION
 

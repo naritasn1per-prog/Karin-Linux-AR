@@ -4,7 +4,7 @@ Classic Unix visual text editor
 
 # TLDR
 
-**Open a file**
+**فتح ملف**
 
 ```vi [file]```
 
@@ -16,7 +16,7 @@ Classic Unix visual text editor
 
 ```vi -R [file]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```vi [file1] [file2]```
 

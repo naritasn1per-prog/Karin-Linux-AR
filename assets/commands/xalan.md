@@ -41,7 +41,7 @@ Apache XSLT processor for XML transformation
 > XSLT stylesheet URL.
 
 **-OUT** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-PARAM** _name_ _value_
 > Set stylesheet parameter.
@@ -53,13 +53,13 @@ Apache XSLT processor for XML transformation
 > Output as HTML.
 
 **-TEXT**
-> Output as plain text.
+> الإخراج كنص عادي.
 
 **-XSLTC**
 > Use XSLTC compiled transformation.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 **-EDUMP** _file_
 > Dump stack trace on error.

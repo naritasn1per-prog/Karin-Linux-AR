@@ -67,7 +67,7 @@ Matches are peer-to-peer over the iroh networking library, with no central game 
 # PARAMETERS
 
 **--bots** _N_
-> Number of bot players to add.
+> عدد اللاعبين بوت لإضافة.
 
 **--http-port** _PORT_
 > Serve the web interface on the given port.
@@ -90,7 +90,7 @@ Matches are peer-to-peer over the iroh networking library, with no central game 
 > Pick up items.
 
 **h** / **m**
-> Use a medkit.
+> استخدمي ميدكيت.
 
 **t**
 > Throw a grenade.
@@ -99,7 +99,7 @@ Matches are peer-to-peer over the iroh networking library, with no central game 
 > Mute or unmute sound.
 
 **q** / **Esc**
-> Quit.
+> إنهاء التنفيذ.
 
 # CAVEATS
 

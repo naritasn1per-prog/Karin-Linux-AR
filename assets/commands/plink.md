@@ -12,11 +12,11 @@ PuTTY command-line SSH connection tool
 
 ```plink [user]@[host] [command]```
 
-**Use specific port**
+**استخدم منفذًا محددًا**
 
 ```plink -P [port] [user]@[host]```
 
-**Use private key**
+**استخدم المفتاح الخاص**
 
 ```plink -i [key.ppk] [user]@[host]```
 
@@ -46,7 +46,7 @@ _HOST_
 > Login with the given password (insecure; prefer -pwfile).
 
 **-pwfile** _FILE_
-> Read password from file.
+> قراءة كلمة المرور من الملف.
 
 **-i** _KEY_
 > Private key file for authentication (.ppk format).
@@ -55,7 +55,7 @@ _HOST_
 > Load settings from a saved PuTTY session.
 
 **-L** [_bindaddr_:]_port_:_host_:_hostport_
-> Forward local port to remote destination.
+> إلى الأمام ميناء محلي إلى الوجهة النائية.
 
 **-R** [_bindaddr_:]_port_:_host_:_hostport_
 > Forward remote port to local destination.
@@ -82,10 +82,10 @@ _HOST_
 > Disable all interactive prompts.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

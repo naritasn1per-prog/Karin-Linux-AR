@@ -19,10 +19,10 @@ Convert raw grayscale data to PGM format
 # PARAMETERS
 
 _width_
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 _height_
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **-headerskip** _BYTES_
 > Skip the first _BYTES_ bytes of the input before reading pixel data (for files with proprietary headers).

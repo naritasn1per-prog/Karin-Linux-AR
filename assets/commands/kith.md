@@ -90,7 +90,7 @@ The license is AGPL-3.0-only, with a separate commercial license from the author
 > Create or replace a record. Types include A, AAAA, CNAME, and TXT.
 
 **dns rm** _NETWORK_ _NAME_
-> Delete a record.
+> احذف سجلا.
 
 **exit use** _NETWORK_ _NODE_
 > Send this device's internet traffic through _NODE_.

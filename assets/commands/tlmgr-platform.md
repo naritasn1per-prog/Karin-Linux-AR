@@ -24,7 +24,7 @@ Manage TeX Live platform binaries
 
 ```tlmgr platform set auto```
 
-**Show the detected platform**
+**أظهر المنصة المكتشفة**
 
 ```tlmgr print-platform```
 
@@ -40,7 +40,7 @@ Manage TeX Live platform binaries
 > List platforms available at the repository; installed ones are marked with (i). This is the default.
 
 **add** _platform_...
-> Add platform binaries.
+> إضافة ثنائيات منصة.
 
 **remove** _platform_...
 > Remove platform binaries; the currently running platform is always kept.
@@ -52,7 +52,7 @@ Manage TeX Live platform binaries
 > Switch back to auto detection.
 
 **--dry-run**
-> Print the actions without installing anything.
+> طباعة الإجراءات دون تثبيت أي شيء.
 
 # DESCRIPTION
 

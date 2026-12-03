@@ -40,7 +40,7 @@ Open an **interactive console** with the app loaded
 
 ```middleman console```
 
-**Show version**
+**عرض الإصدار**
 
 ```middleman version```
 
@@ -66,7 +66,7 @@ Open an **interactive console** with the app loaded
 > Output the project configuration in JSON format.
 
 **extension** _NAME_
-> Create a new extension skeleton.
+> إنشاء هيكل عظمي تمديد جديد.
 
 **article** _TITLE_
 > Create a new blog article (middleman-blog). Options include **-t** tags, **-d** date and **-b** blog.
@@ -81,7 +81,7 @@ Open an **interactive console** with the app loaded
 > Address the preview server binds to.
 
 **-d**, **--daemon**
-> Run the preview server in the background.
+> تشغيل خادم المعاينة في الخلفية.
 
 **-e**, **--environment** _ENV_
 > Environment (default development for server and console, production for build).
@@ -105,7 +105,7 @@ Open an **interactive console** with the app loaded
 > Print instrumentation messages or generate a profiling report.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

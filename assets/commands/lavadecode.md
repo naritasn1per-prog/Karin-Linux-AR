@@ -20,7 +20,7 @@ Decode a LAVAFLOW stream into human readable form
 
 ```lavadecode -d [basename] < [path/to/file.lava]```
 
-**Decode with debug output**
+**فك مع إخراج التصحيح**
 
 ```lavadecode -D [level] < [path/to/file.lava]```
 

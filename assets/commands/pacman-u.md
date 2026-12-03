@@ -8,7 +8,7 @@ This command is an alias of **pacman --upgrade**. See the full documentation:
 
 ```tldr pacman upgrade```
 
-**Install a local package file**
+**تثبيت ملف حزمة محلي**
 
 ```sudo pacman -U [package.pkg.tar.zst]```
 
@@ -47,10 +47,10 @@ Unlike `-S`, which resolves names against the sync databases, `-U` operates dire
 > Mark the installed package as a dependency (not explicitly requested).
 
 **--asexplicit**
-> Mark the installed package as explicitly installed.
+> ضع علامة على الحزمة المثبتة كما هو مثبت بشكل صريح.
 
 **--needed**
-> Skip install if the same version is already installed.
+> تخطي تثبيت إذا تم تثبيت نفس الإصدار بالفعل.
 
 **--overwrite** _GLOB_
 > Overwrite conflicting files matching _GLOB_ (use with caution).
@@ -59,7 +59,7 @@ Unlike `-S`, which resolves names against the sync databases, `-U` operates dire
 > Do not ask for any confirmation.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # CAVEATS
 

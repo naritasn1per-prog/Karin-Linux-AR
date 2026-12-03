@@ -8,7 +8,7 @@ Border Gateway Protocol routing daemon
 
 ```bgpd```
 
-**Start with a specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```bgpd -f [/etc/bgpd.conf]```
 
@@ -45,7 +45,7 @@ The daemon reads its configuration from /etc/bgpd.conf, which defines neighbors,
 > Define a macro to be used in config.
 
 **-f** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-n**
 > Check configuration syntax only.
@@ -54,7 +54,7 @@ The daemon reads its configuration from /etc/bgpd.conf, which defines neighbors,
 > Produce verbose output.
 
 **-V**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

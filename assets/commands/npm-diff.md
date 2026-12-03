@@ -4,7 +4,7 @@ shows differences between package versions or between local package and registry
 
 # TLDR
 
-**Compare versions of package**
+**قارن إصدارات الحزمة**
 
 ```npm diff --diff=[package]@[1.0.0] --diff=[package]@[2.0.0]```
 
@@ -12,7 +12,7 @@ shows differences between package versions or between local package and registry
 
 ```npm diff --diff=[package-name]```
 
-**Compare specific files**
+**قارن ملفات محددة**
 
 ```npm diff --diff=[pkg]@[1.0.0] --diff=[pkg]@[2.0.0] [./file.js]```
 
@@ -32,7 +32,7 @@ shows differences between package versions or between local package and registry
 > Number of lines of context to show (default 3).
 
 **--diff-ignore-all-space**
-> Ignore whitespace when comparing lines.
+> تجاهل الفراغ الأبيض عند مقارنة الأسطر.
 
 **--diff-no-prefix**
 > Omit source and destination prefixes from output.
@@ -44,7 +44,7 @@ shows differences between package versions or between local package and registry
 > Destination prefix in output (default "b/").
 
 **--diff-text**
-> Treat all files as text.
+> تعامل مع جميع الملفات كنص.
 
 # DESCRIPTION
 

@@ -12,11 +12,11 @@ infrastructure monitoring system that tracks hosts, services, and network
 
 ```nagios -d [/etc/nagios/nagios.cfg]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```nagios [/etc/nagios/nagios.cfg]```
 
-**Show version**
+**عرض الإصدار**
 
 ```nagios --version```
 
@@ -34,10 +34,10 @@ infrastructure monitoring system that tracks hosts, services, and network
 > Verify configuration file.
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-s**
-> Show scheduling information.
+> اعرض معلومات الجدولة.
 
 **-p** _FILE_
 > Specify precached objects file.
@@ -49,10 +49,10 @@ infrastructure monitoring system that tracks hosts, services, and network
 > Dump objects to file.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

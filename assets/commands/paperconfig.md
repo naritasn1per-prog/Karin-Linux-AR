@@ -4,7 +4,7 @@ sets system paper size
 
 # TLDR
 
-**Set default paper size**
+**ضبط افتراضي حجم ورقة**
 
 ```paperconfig -p [a4]```
 
@@ -26,7 +26,7 @@ sets system paper size
 > Set paper size.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

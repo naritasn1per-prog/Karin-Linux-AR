@@ -31,16 +31,16 @@ Set **working directory**
 # PARAMETERS
 
 **--new-window**
-> Open in new window
+> افتح في نافذة جديدة
 
 **--tab**
-> Open new tab in last window
+> افتح لسان جديد في النافذة الأخيرة
 
 **-x, --execute _command_**
 > Execute command in new terminal
 
 **-d, --working-directory _dir_**
-> Set working directory
+> يضبط مجلد العمل
 
 **-T, --title _title_**
 > Set terminal title

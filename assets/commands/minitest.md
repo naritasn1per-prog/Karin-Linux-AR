@@ -4,11 +4,11 @@ testing framework for Ruby that provides a complete suite of testing facilities
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```ruby -Ilib:test [test/test_*.rb]```
 
-**Run specific test file**
+**تشغيل ملف اختبار محدد**
 
 ```ruby -Ilib:test [test/test_example.rb]```
 
@@ -31,10 +31,10 @@ testing framework for Ruby that provides a complete suite of testing facilities
 # PARAMETERS
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--name** _pattern_
-> Run matching tests.
+> تشغيل اختبارات مطابقة.
 
 **--seed** _n_
 > Random seed.

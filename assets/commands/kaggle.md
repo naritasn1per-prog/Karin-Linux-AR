@@ -4,7 +4,7 @@ CLI for Kaggle, a data science competition platform
 
 # TLDR
 
-**Download competition files**
+**تحميل ملفات المنافسة**
 
 ```kaggle competitions download -c [competition-name]```
 
@@ -16,7 +16,7 @@ CLI for Kaggle, a data science competition platform
 
 ```kaggle datasets list -s "[search-term]"```
 
-**Download a dataset**
+**نزّل مجموعة بيانات**
 
 ```kaggle datasets download -d [owner/dataset-name]```
 
@@ -28,7 +28,7 @@ CLI for Kaggle, a data science competition platform
 
 ```kaggle models download -m [owner/model-name/framework/variation]```
 
-**Create new dataset**
+**إنشاء مجموعة بيانات جديدة**
 
 ```kaggle datasets create -p [path/to/dataset]```
 
@@ -46,7 +46,7 @@ CLI for Kaggle, a data science competition platform
 > Manage competition data and submissions.
 
 **datasets** list|files|download|create|version|init|metadata|status
-> Browse and manage datasets.
+> تصفح وإدارة مجموعات البيانات.
 
 **kernels** list|init|push|pull|output|status
 > Manage notebooks (kernels).
@@ -75,7 +75,7 @@ CLI for Kaggle, a data science competition platform
 > Local directory path.
 
 **-o**, **--output** _directory_
-> Download output directory.
+> تنزيل دليل الإخراج.
 
 **--unzip**
 > Unzip downloaded files.
@@ -84,7 +84,7 @@ CLI for Kaggle, a data science competition platform
 > Search term for listings.
 
 **--sort-by** _field_
-> Sort results by field.
+> فرز النتائج حسب الحقل.
 
 **--force**
 > Overwrite existing files without prompting.

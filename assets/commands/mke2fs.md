@@ -80,7 +80,7 @@ Create ext4 with **no reserved blocks** for root
 > Quiet mode (suppress informational output, useful in scripts).
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

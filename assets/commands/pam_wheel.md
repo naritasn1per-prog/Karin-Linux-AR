@@ -31,7 +31,7 @@ restricts root access through su to wheel group members
 # PARAMETERS
 
 **debug**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **deny**
 > Reverse the result: members of the group requesting uid 0 are denied. Non-members get PAM_IGNORE, or PAM_SUCCESS if **trust** is also set.

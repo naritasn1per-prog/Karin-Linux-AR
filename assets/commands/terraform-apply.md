@@ -16,7 +16,7 @@ Apply Terraform infrastructure changes
 
 ```terraform apply -auto-approve```
 
-**Apply with a variable**
+**تطبيق مع متغير**
 
 ```terraform apply -var="[key]=[value]"```
 
@@ -41,7 +41,7 @@ Apply Terraform infrastructure changes
 > Set an input variable value. Can be specified multiple times.
 
 **-var-file** _file_
-> Load variable values from a file.
+> حمّل قيم متغيرة من ملف.
 
 **-replace** _resource_
 > Force replacement of a specific resource instance.
@@ -65,7 +65,7 @@ Apply Terraform infrastructure changes
 > Duration to retry acquiring a state lock. Default is **0s**.
 
 **-no-color**
-> Disable color codes in the output.
+> عطّل رموز الألوان في المخرجات.
 
 **-json**
 > Enable machine-readable JSON output. Implies **-input=false**.

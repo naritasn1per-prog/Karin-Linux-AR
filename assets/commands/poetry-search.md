@@ -4,11 +4,11 @@ Search for packages on PyPI
 
 # TLDR
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```poetry search [query]```
 
-**Search with specific term**
+**البحث مع مصطلح محدد**
 
 ```poetry search requests```
 

@@ -46,7 +46,7 @@ _FILES_
 > Use me macros.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

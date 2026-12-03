@@ -16,7 +16,7 @@ Safely update Git reference values
 
 ```git update-ref --symbolic-ref [ref] [target]```
 
-**Update with old value check**
+**تحديث مع التحقق من القيمة القديمة**
 
 ```git update-ref [ref] [new] [old]```
 

@@ -96,10 +96,10 @@ High-velocity Git workflow tools with smartlog and undo
 > Show hidden commits (with smartlog).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 # DESCRIPTION
 

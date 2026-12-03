@@ -4,7 +4,7 @@ simple text editor
 
 # TLDR
 
-**Open file**
+**فتح ملف**
 
 ```nano [file.txt]```
 
@@ -16,7 +16,7 @@ simple text editor
 
 ```nano -v [file.txt]```
 
-**Enable line numbers**
+**مكّن أرقام الأسطر**
 
 ```nano -l [file.txt]```
 
@@ -24,11 +24,11 @@ simple text editor
 
 ```nano -w [file.txt]```
 
-**Open with backup**
+**فتح مع النسخ الاحتياطي**
 
 ```nano -B [file.txt]```
 
-**Set tab size**
+**اضبط حجم اللسان**
 
 ```nano -T [4] [file.txt]```
 
@@ -39,7 +39,7 @@ simple text editor
 # PARAMETERS
 
 _FILE_
-> File to edit.
+> ملف إلى تحرير.
 
 **+** _LINE_
 > Start at line number.
@@ -48,19 +48,19 @@ _FILE_
 > View mode (read-only).
 
 **-l**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-w**
 > Don't wrap long lines.
 
 **-B**
-> Create backup files.
+> إنشاء ملفات النسخ الاحتياطي.
 
 **-T** _NUM_
 > Tab size.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

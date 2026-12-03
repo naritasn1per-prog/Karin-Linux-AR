@@ -48,10 +48,10 @@ Keep **full** logs and journals
 > Obfuscate secrets in an archive before you share it. Aliases **cleaner** and **mask**. **sos report** and **sos collect** accept **--clean**, **--cleaner**, and **--mask** for the same pass.
 
 **upload**
-> Upload an existing archive.
+> تحميل أرشيف موجود.
 
 **help**
-> Help for a component.
+> مساعدة لمكون.
 
 # PARAMETERS
 
@@ -74,7 +74,7 @@ Keep **full** logs and journals
 > Collect from a system mounted at this path.
 
 **--tmp-dir** _DIRECTORY_
-> Write the archive and temporary files here.
+> اكتب الأرشيف والملفات المؤقتة هنا.
 
 **--threads** _THREADS_
 > Worker threads. The default is **4**.
@@ -91,7 +91,7 @@ Keep **full** logs and journals
 # REPORT OPTIONS
 
 **-l**, **--list-plugins**
-> Print the plugins and exit.
+> اطبع الإضافات و اخرج.
 
 **-n**, **--skip-plugins** _PLUGINS_
 > Skip these plugins (comma-separated).
@@ -109,7 +109,7 @@ Keep **full** logs and journals
 > Use a named profile. **--list-profiles** prints them.
 
 **--label** _LABEL_
-> Store a short label in the archive.
+> تخزين تسمية قصيرة في الأرشيف.
 
 **--case-id** _NUMBER_
 > Attach a support case id.

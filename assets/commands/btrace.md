@@ -20,7 +20,7 @@ Dynamic tracing tool for Java applications
 
 ```btracec [script.java]```
 
-**Run with debug output**
+**تشغيل مع إخراج التصحيح**
 
 ```btrace -v [pid] [script.java]```
 
@@ -47,7 +47,7 @@ Common use cases include performance profiling, debugging production issues, mon
 > BTrace script file (.java).
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-u**
 > Unsafe mode (enables more operations).

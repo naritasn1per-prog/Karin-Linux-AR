@@ -8,7 +8,7 @@ Modern iperf3 alternative with live TUI and QUIC
 
 ```xfr server```
 
-**Run a client test against a server**
+**تشغيل اختبار عميل ضد خادم**
 
 ```xfr client -c [192.168.1.1]```
 

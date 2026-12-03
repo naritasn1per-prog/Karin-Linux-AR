@@ -39,10 +39,10 @@ Trust a gateway by its **certificate SHA256 sum**
 > Trust gateway certificate with this SHA256 fingerprint
 
 **--user-cert=**_file_
-> Client certificate file for authentication
+> ملف شهادة العميل للمصادقة
 
 **--user-key=**_file_
-> Client private key file
+> ملف مفتاح العميل الخاص
 
 **--realm=**_realm_
 > Specify authentication realm

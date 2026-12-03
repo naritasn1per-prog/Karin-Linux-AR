@@ -44,16 +44,16 @@ cpio is the preferred format for Linux initial ramdisk images because of its sim
 > Copy files (pass-through mode)
 
 **-t**, **--list**
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **-v**, **--verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-d**, **--make-directories**
-> Create directories as needed
+> إنشاء الدلائل حسب الحاجة
 
 **-u**, **--unconditional**
-> Overwrite files unconditionally
+> الكتابة فوق الملفات دون قيد أو شرط
 
 **-m**, **--preserve-modification-time**
 > Preserve modification times
@@ -61,13 +61,13 @@ cpio is the preferred format for Linux initial ramdisk images because of its sim
 # MODES
 
 **Copy-out (-o):**
-> Create archive from file list
+> إنشاء أرشيف من قائمة الملفات
 
 **Copy-in (-i):**
-> Extract from archive
+> مقتطف من الأرشيف
 
 **Pass-through (-p):**
-> Copy files without archiving
+> نسخ الملفات دون أرشفة
 
 # WORKFLOW
 

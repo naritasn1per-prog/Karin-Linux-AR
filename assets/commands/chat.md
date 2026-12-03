@@ -47,7 +47,7 @@ chat is part of the ppp package and is typically invoked by pppd rather than run
 # PARAMETERS
 
 **-f** _file_
-> Read script from file
+> قراءة السيناريو من ملف
 
 **-t** _seconds_
 > Timeout for expecting responses
@@ -56,7 +56,7 @@ chat is part of the ppp package and is typically invoked by pppd rather than run
 > Verbose logging to syslog
 
 **-r** _file_
-> Log specific strings to report file
+> سجّل سلاسل محددة إلى ملف التقرير
 
 **-T** _string_
 > Substitute \T in script with string

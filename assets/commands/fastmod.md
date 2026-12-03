@@ -12,7 +12,7 @@ Fast, interactive codebase-wide find and replace
 
 ```fastmod -m "[pattern]" "[replacement]"```
 
-**Replace in a specific directory**
+**استبدل في دليل محدد**
 
 ```fastmod "[old]" "[new]" [path/to/directory]```
 

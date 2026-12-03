@@ -64,7 +64,7 @@ CLI for NATS messaging system
 > Key-value store operations.
 
 **object** add|get|put|del|ls
-> Object store operations.
+> عمليات مخزن الكائن.
 
 **server** info|list|ping|report
 > Server information.
@@ -81,13 +81,13 @@ CLI for NATS messaging system
 > NATS server URL. Default: nats://localhost:4222.
 
 **--creds** _file_
-> Credentials file for authentication.
+> ملف أوراق الاعتماد للمصادقة.
 
 **--user** _user_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **--password** _pass_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **--nkey** _file_
 > NKey file for authentication.

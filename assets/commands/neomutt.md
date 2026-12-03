@@ -8,11 +8,11 @@ Terminal email client based on Mutt
 
 ```neomutt```
 
-**Open a specific mailbox**
+**افتح صندوق بريد معين**
 
 ```neomutt -f [/path/to/mailbox]```
 
-**Send an email**
+**إرسال بريد إلكتروني**
 
 ```echo "[body]" | neomutt -s "[subject]" [recipient@example.com]```
 
@@ -54,7 +54,7 @@ Terminal email client based on Mutt
 > Execute a configuration command after reading config files.
 
 **-f** _MAILBOX_
-> Open the specified mailbox.
+> افتح صندوق البريد المحدد.
 
 **-F** _FILE_
 > Use the specified file as the configuration file instead of the default.
@@ -66,7 +66,7 @@ Terminal email client based on Mutt
 > Specify a file to be embedded in the message body.
 
 **-l** _FILE_
-> Write debugging output to this file instead of the default.
+> اكتب مخرجات تصحيح الأخطاء إلى هذا الملف بدلاً من الافتراضي.
 
 **-m** _TYPE_
 > Set the default mailbox format (mbox, MMDF, MH, or Maildir).

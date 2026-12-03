@@ -47,19 +47,19 @@ Graphviz radial graph layout engine
 > Set default node attribute.
 
 **-E**_name_=_value_
-> Set default edge attribute.
+> اضبط سمة الحافة الافتراضية.
 
 **-K** _layout_
 > Specify layout engine (default: twopi).
 
 **-V**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-s** _scale_
 > Set input scale to _scale_. If omitted, a default value of 72 is used.
 
 **-?**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 # DESCRIPTION
 

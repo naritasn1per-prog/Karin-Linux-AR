@@ -128,7 +128,7 @@ _path_
 > Latent connections, bridges, and capability clusters.
 
 **features**
-> Identify product features from code structure.
+> تحديد ميزات المنتج من بنية التعليمات البرمجية.
 
 **patterns**
 > Match the graph against a set of architecture patterns.
@@ -140,7 +140,7 @@ _path_
 > Plain-language explanation of a node and its neighbors.
 
 **path** _A_ _B_
-> Shortest path between two nodes.
+> أقصر مسار بين عقدتين.
 
 **query** _question_
 > Natural-language query over the graph (requires an LLM extra). **--dfs**, **--budget** _N_, **--context** _C_ (repeatable).

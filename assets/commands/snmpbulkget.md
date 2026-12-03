@@ -26,7 +26,7 @@ Bulk retrieve SNMP MIB values efficiently
 > SNMP version (2c, 3).
 
 **-c** _community_
-> Community string.
+> سلسلة المجموعة.
 
 **-Cn** _num_
 > Non-repeaters count.

@@ -49,13 +49,13 @@ Use a **custom delimiter** (useful when pattern contains slashes)
 > Add script commands to execute
 
 **-f** _file_, **--file=**_file_
-> Read script from file
+> قراءة السيناريو من ملف
 
 **-n**, **--quiet**, **--silent**
 > Suppress automatic printing; only print when p command used
 
 **-r**, **-E**, **--regexp-extended**
-> Use extended regular expressions
+> استخدم تعبيرات عادية ممتدة
 
 **-s**, **--separate**
 > Treat files as separate rather than single stream

@@ -92,10 +92,10 @@ These bindings are installed by **zhist init**:
 > Toggle global versus current-directory history.
 
 **ctrl-d**
-> Delete the selected entry.
+> احذف الإدخال المحدد.
 
 **ctrl-x**
-> Delete all entries with the same command.
+> حذف جميع الإدخالات بنفس الأمر.
 
 **tab**
 > Accept and leave the command on the line.

@@ -51,7 +51,7 @@ _HOST_
 > Search for subdomains.
 
 **-e**
-> Search for email addresses.
+> البحث عن عناوين البريد الإلكتروني.
 
 **-p**
 > Perform TCP port scan.
@@ -66,13 +66,13 @@ _HOST_
 > Set TTL for the portscan module (default 2 seconds).
 
 **-o** _FILE_
-> Save output to file.
+> احفظ الإخراج إلى ملف.
 
 **-i**
 > Perform Internet number whois lookup.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

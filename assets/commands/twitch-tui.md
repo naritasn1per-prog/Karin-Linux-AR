@@ -8,7 +8,7 @@ Twitch chat client in the terminal
 
 ```twt```
 
-**Display help**
+**عرض المساعدة**
 
 ```twt --help```
 
@@ -20,7 +20,7 @@ Twitch chat client in the terminal
 
 ```twt -c [channel_name]```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```twt --config [path/to/config.toml]```
 
@@ -34,16 +34,16 @@ Twitch chat client in the terminal
 > Channel to connect to on launch (overrides config).
 
 **-C** _PATH_, **--config** _PATH_
-> Path to a custom configuration file.
+> المسار إلى ملف تكوين مخصص.
 
 **-t** _TOKEN_, **--token** _TOKEN_
 > Twitch OAuth token (overrides config token).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Generate color schemes from images
 
 # TLDR
 
-**Generate colors from image**
+**توليد الألوان من الصورة**
 
 ```wal -i [image.png]```
 

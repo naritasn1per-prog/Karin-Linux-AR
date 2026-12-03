@@ -8,7 +8,7 @@ Task runner for local and remote hosts via SSH
 
 ```sake init```
 
-**Run a task on all servers**
+**تشغيل مهمة على جميع الخوادم**
 
 ```sake run [ping] --all```
 
@@ -48,10 +48,10 @@ Task runner for local and remote hosts via SSH
 > Open the corresponding sake.yaml entry in **$EDITOR**.
 
 **completion** _bash_|_zsh_|_fish_
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 **--all**
-> Target all servers.
+> استهدفوا كل الخوادم.
 
 **--tags** _TAG_
 > Target servers matching one or more tags.

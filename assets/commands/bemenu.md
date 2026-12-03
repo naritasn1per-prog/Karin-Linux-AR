@@ -52,13 +52,13 @@ Unlike dmenu which only works on X11, bemenu provides native Wayland support, ma
 > Set the prompt text.
 
 **-i**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-l**, **--list** _lines_
-> Show items in a vertical list.
+> اعرض العناصر في قائمة عمودية.
 
 **-b**, **--bottom**
-> Display at bottom of screen.
+> عرض في الجزء السفلي من الشاشة.
 
 **-m**, **--monitor** _index_
 > Show on specific monitor.
@@ -85,7 +85,7 @@ Unlike dmenu which only works on X11, bemenu provides native Wayland support, ma
 > Title bar foreground color.
 
 **--fb** _color_
-> Filter background color.
+> تصفية الخلفية اللون.
 
 **--ff** _color_
 > Filter foreground color.

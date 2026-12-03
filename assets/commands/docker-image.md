@@ -24,11 +24,11 @@ manage Docker images
 
 ```docker image inspect [image]```
 
-**Show image history**
+**أظهر محفوظات الصور**
 
 ```docker image history [image]```
 
-**Remove unused images**
+**إزالة الصور غير المستخدمة**
 
 ```docker image prune```
 
@@ -45,7 +45,7 @@ manage Docker images
 > Download image from registry.
 
 **push**
-> Upload image to registry.
+> تحميل الصورة إلى التسجيل.
 
 **rm**
 > Remove images.
@@ -57,13 +57,13 @@ manage Docker images
 > Display detailed information.
 
 **history**
-> Show image layers.
+> أظهر طبقات الصورة.
 
 **tag**
 > Create image tag.
 
 **prune**
-> Remove unused images.
+> إزالة الصور غير المستخدمة.
 
 **save**
 > Save image to tar archive.

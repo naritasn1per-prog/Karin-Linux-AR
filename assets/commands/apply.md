@@ -24,7 +24,7 @@ Run a command repeatedly over groups of arguments.
 
 ```apply -d echo *```
 
-**Run a command once per argument with no arguments passed**
+**تشغيل أمر مرة واحدة لكل حجة مع عدم وجود حجج مرت**
 
 ```apply -0 who [a] [b] [c]```
 

@@ -4,7 +4,7 @@ Interactive package manager and resource monitor for GNU/Linux
 
 # TLDR
 
-**Launch the package dashboard**
+**إطلاق لوحة معلومات الحزمة**
 
 ```pkgtop```
 
@@ -22,10 +22,10 @@ Interactive package manager and resource monitor for GNU/Linux
 > List packages alphabetically instead of by size.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

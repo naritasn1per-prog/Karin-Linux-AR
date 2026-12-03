@@ -40,7 +40,7 @@ _COMMAND_
 > Authenticate with a Concourse server (use **-c** _url_ for concourse URL, **-n** _team_ for team).
 
 **logout**
-> Clear saved token for a target.
+> امسح الرمز المميز المحفوظ لهدف.
 
 **targets**
 > List all configured targets and their token expiration.
@@ -55,7 +55,7 @@ _COMMAND_
 > Remove a pipeline (**-p** _pipeline_).
 
 **unpause-pipeline**, **pause-pipeline**
-> Enable or disable a pipeline.
+> تمكين أو تعطيل خط أنابيب.
 
 **trigger-job**
 > Start job execution (**-j** _pipeline/job_).
@@ -70,7 +70,7 @@ _COMMAND_
 > Update local fly binary to match server version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

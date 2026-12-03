@@ -12,7 +12,7 @@ Fast terminal UI for Git written in Rust
 
 ```gitui -d [path]```
 
-**Use custom theme**
+**استخدم سمة مخصصة**
 
 ```gitui --theme [theme.ron]```
 
@@ -20,7 +20,7 @@ Fast terminal UI for Git written in Rust
 
 ```gitui --watcher```
 
-**Generate a bug report**
+**توليد تقرير علة**
 
 ```gitui --bugreport```
 
@@ -61,10 +61,10 @@ Fast terminal UI for Git written in Rust
 > Generate a bug report.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

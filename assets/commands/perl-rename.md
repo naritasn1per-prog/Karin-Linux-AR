@@ -32,7 +32,7 @@ renames files using Perl regular expressions
 
 ```perl-rename 's/ /_/g' [*]```
 
-**Remove numbers from names**
+**حذف الأرقام من الأسماء**
 
 ```perl-rename 's/\d//g' [*]```
 
@@ -49,7 +49,7 @@ renames files using Perl regular expressions
 > Show renames as they occur.
 
 **-f**, **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **-0**, **--null**
 > Read null-terminated filenames from stdin.
@@ -61,10 +61,10 @@ renames files using Perl regular expressions
 > Expression (can use multiple).
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

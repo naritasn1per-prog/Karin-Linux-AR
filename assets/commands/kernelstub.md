@@ -4,7 +4,7 @@ Automatic kernel EFI stub manager
 
 # TLDR
 
-**Print the current configuration**
+**اطبع التشكيل الحالي**
 
 ```sudo kernelstub -p```
 
@@ -41,7 +41,7 @@ Automatic kernel EFI stub manager
 > Simulate all actions without actually performing them.
 
 **-p**, **--print-config**
-> Print the current configuration and exit.
+> اطبع التكوين الحالي و الخروج.
 
 **-e** _PATH_, **--esp-path** _PATH_
 > Manually specify the path to the EFI System Partition (default: /boot/efi).

@@ -4,11 +4,11 @@ Update project dependencies
 
 # TLDR
 
-**Update all dependencies**
+**تحديث جميع التبعيات**
 
 ```poetry update```
 
-**Update specific packages**
+**تحديث حزم محددة**
 
 ```poetry update [package1] [package2]```
 
@@ -40,7 +40,7 @@ Update project dependencies
 > Include optional dependency groups.
 
 **--without** _groups_
-> Exclude dependency groups.
+> استبعاد مجموعات التبعية.
 
 **--only** _groups_
 > Only update the specified dependency groups.
@@ -52,7 +52,7 @@ Update project dependencies
 > Synchronize the environment by removing packages not in the lock file.
 
 **-v**, **-vv**, **-vvv**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 # DESCRIPTION
 

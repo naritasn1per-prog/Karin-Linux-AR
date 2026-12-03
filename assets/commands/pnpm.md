@@ -8,7 +8,7 @@ Fast disk-efficient Node.js package manager
 
 ```pnpm install```
 
-**Add a package**
+**إضافة حزمة**
 
 ```pnpm add [package]```
 
@@ -16,7 +16,7 @@ Fast disk-efficient Node.js package manager
 
 ```pnpm add -D [package]```
 
-**Run script**
+**تشغيل سكربت**
 
 ```pnpm run [script]```
 
@@ -24,7 +24,7 @@ Fast disk-efficient Node.js package manager
 
 ```pnpm update```
 
-**Remove package**
+**إزالة حزمة**
 
 ```pnpm remove [package]```
 
@@ -35,19 +35,19 @@ Fast disk-efficient Node.js package manager
 # PARAMETERS
 
 **install**
-> Install all dependencies.
+> تثبيت جميع التبعيات.
 
 **add** _PACKAGE_
-> Add a package.
+> إضافة حزمة.
 
 **-D**, **--save-dev**
 > Save as dev dependency.
 
 **remove** _PACKAGE_
-> Remove a package.
+> يزيل حزمة.
 
 **update**
-> Update packages.
+> يحدّث الحزم.
 
 **run** _SCRIPT_
 > Run a script.
@@ -56,7 +56,7 @@ Fast disk-efficient Node.js package manager
 > Execute a command.
 
 **-r**, **--recursive**
-> Run in all workspaces.
+> تشغيل في جميع مساحات العمل.
 
 # DESCRIPTION
 

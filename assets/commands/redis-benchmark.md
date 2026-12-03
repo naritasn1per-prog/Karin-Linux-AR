@@ -24,7 +24,7 @@ Benchmark Redis server performance
 
 ```redis-benchmark -t [get,set]```
 
-**Test with specific data size**
+**اختبار مع حجم بيانات محددة**
 
 ```redis-benchmark -d [256]```
 
@@ -32,7 +32,7 @@ Benchmark Redis server performance
 
 ```redis-benchmark -P [16]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```redis-benchmark -q```
 
@@ -43,10 +43,10 @@ Benchmark Redis server performance
 # PARAMETERS
 
 **-h** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-p** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-c** _N_
 > Concurrent clients.
@@ -58,7 +58,7 @@ Benchmark Redis server performance
 > Test commands.
 
 **-d** _SIZE_
-> Data size in bytes.
+> حجم البيانات في بايت.
 
 **-P** _N_
 > Pipeline N requests.
@@ -67,7 +67,7 @@ Benchmark Redis server performance
 > Quiet, show query/sec.
 
 **-a** _PASSWORD_
-> Authentication password.
+> كلمة مرور المصادقة.
 
 **--csv**
 > CSV output.

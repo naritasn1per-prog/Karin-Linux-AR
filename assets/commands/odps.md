@@ -4,7 +4,7 @@ command-line client for Alibaba Cloud MaxCompute (ODPS)
 
 # TLDR
 
-**Start the interactive client**
+**ابدأ العميل التفاعلي**
 
 ```odps```
 
@@ -62,7 +62,7 @@ command-line client for Alibaba Cloud MaxCompute (ODPS)
 > Number of times to retry a failed job.
 
 **-h**, **--help**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

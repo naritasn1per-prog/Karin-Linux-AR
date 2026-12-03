@@ -16,7 +16,7 @@ remove unused packages and cached files
 
 ```conda clean --packages```
 
-**Remove index cache**
+**إزالة ذاكرة التخزين المؤقت للفهرس**
 
 ```conda clean --index-cache```
 
@@ -37,10 +37,10 @@ remove unused packages and cached files
 > Remove cached package tarballs.
 
 **-p**, **--packages**
-> Remove unused packages.
+> أزل الحزم غير المستخدمة.
 
 **-i**, **--index-cache**
-> Remove cached channel index files.
+> إزالة ملفات فهرس القناة المخزنة مؤقتا.
 
 **--dry-run**
 > Show what would be removed without removing.

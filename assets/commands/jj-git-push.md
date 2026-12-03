@@ -12,7 +12,7 @@ pushes changes to Git remotes
 
 ```jj git push --bookmark [name]```
 
-**Push all bookmarks**
+**دفع جميع الإشارات المرجعية**
 
 ```jj git push --all```
 
@@ -24,7 +24,7 @@ pushes changes to Git remotes
 
 ```jj git push --change [change_id]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```jj git push --dry-run```
 
@@ -63,7 +63,7 @@ pushes changes to Git remotes
 > Show what would be pushed without actually pushing.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

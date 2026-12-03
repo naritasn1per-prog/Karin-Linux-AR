@@ -4,7 +4,7 @@ converts between image formats and applies transformations
 
 # TLDR
 
-**Convert image format**
+**تحويل تنسيق الصورة**
 
 ```magick convert [input.png] [output.jpg]```
 
@@ -16,7 +16,7 @@ converts between image formats and applies transformations
 
 ```magick convert [input.png] -quality [85] [output.jpg]```
 
-**Convert to grayscale**
+**تحويل إلى تدرج رمادي**
 
 ```magick convert [input.png] -colorspace Gray [output.png]```
 
@@ -68,7 +68,7 @@ converts between image formats and applies transformations
 > Set placement gravity (Center, NorthWest, etc.).
 
 **-compose** _operator_
-> Set image composite operator.
+> ضبط صورة مركب عامل.
 
 **-extent** _geometry_
 > Set image size, padding with background color if needed.

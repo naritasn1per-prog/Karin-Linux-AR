@@ -8,7 +8,7 @@ high-performance TCP/HTTP load balancer and proxy
 
 ```haproxy -f [/etc/haproxy/haproxy.cfg]```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```haproxy -c -f [/etc/haproxy/haproxy.cfg]```
 
@@ -24,7 +24,7 @@ high-performance TCP/HTTP load balancer and proxy
 
 ```haproxy -Ws -f [/etc/haproxy/haproxy.cfg] -p [/run/haproxy.pid]```
 
-**Show version**
+**عرض الإصدار**
 
 ```haproxy -v```
 
@@ -35,10 +35,10 @@ high-performance TCP/HTTP load balancer and proxy
 # PARAMETERS
 
 **-f** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-c**
-> Check configuration and exit.
+> تحقق من التكوين والخروج.
 
 **-D**
 > Daemon mode.
@@ -80,7 +80,7 @@ high-performance TCP/HTTP load balancer and proxy
 > Retrieve listening sockets from an old process (used internally for seamless reloads).
 
 **-C** _dir_
-> Change to this directory before loading configuration files.
+> تغيير إلى هذا الدليل قبل تحميل ملفات التكوين.
 
 # DESCRIPTION
 

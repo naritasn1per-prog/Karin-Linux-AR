@@ -4,11 +4,11 @@ manages tags in a Jujutsu repository
 
 # TLDR
 
-**List all tags**
+**قائمة كل العلامات**
 
 ```jj tag list```
 
-**Create a tag**
+**أنشئ وسماً**
 
 ```jj tag set [tagname]```
 
@@ -26,7 +26,7 @@ manages tags in a Jujutsu repository
 > List tags, optionally filtered.
 
 **set** _name_
-> Create or update a tag.
+> إنشاء أو تحديث علامة.
 
 **delete** _name_
 > Delete a tag.

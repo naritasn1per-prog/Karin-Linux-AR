@@ -8,7 +8,7 @@ Compile YARA rules to binary
 
 ```yarac [rules.yar] [rules.yarc]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```yarac [rule1.yar] [rule2.yar] [output.yarc]```
 
@@ -29,7 +29,7 @@ Compile YARA rules to binary
 > Define variable.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

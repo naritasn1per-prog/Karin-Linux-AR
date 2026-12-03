@@ -44,7 +44,7 @@ Display **help**
 > Force English messages and print them on the console instead of a message box. Useful when scripting **--remove**.
 
 **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

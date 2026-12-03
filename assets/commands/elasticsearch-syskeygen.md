@@ -4,7 +4,7 @@ Generate Elasticsearch system encryption key
 
 # TLDR
 
-**Generate system key**
+**توليد مفتاح النظام**
 
 ```elasticsearch-syskeygen```
 
@@ -18,7 +18,7 @@ Generate Elasticsearch system encryption key
 > Configure a setting.
 
 **-h**, **--help**
-> Show all command parameters.
+> أظهر كل معلمات الأوامر.
 
 **-s**, **--silent**
 > Show minimal output.

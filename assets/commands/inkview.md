@@ -8,7 +8,7 @@ simple SVG viewer bundled with Inkscape
 
 ```inkview [file.svg]```
 
-**View multiple files**
+**عرض ملفات متعددة**
 
 ```inkview [file1.svg] [file2.svg]```
 
@@ -29,10 +29,10 @@ _FILE_
 > Slideshow timer interval.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

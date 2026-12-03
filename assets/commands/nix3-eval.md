@@ -16,7 +16,7 @@ man page for nix eval, the Nix expression evaluator
 
 ```nix eval nixpkgs#hello.version```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```nix eval --json nixpkgs#hello.meta.license```
 
@@ -24,7 +24,7 @@ man page for nix eval, the Nix expression evaluator
 
 ```nix eval --raw nixpkgs#hello.name```
 
-**Read from file**
+**قراءة من ملف**
 
 ```nix eval -f [file.nix]```
 
@@ -49,13 +49,13 @@ man page for nix eval, the Nix expression evaluator
 > Interpret installables as attribute paths relative to the expression in file. Implies --impure.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--raw**
 > Raw output (no quotes). The result must be a string.
 
 **--apply** _expr_
-> Apply function to result.
+> تطبيق الدالة إلى نتيجة.
 
 **--write-to** _path_
 > Write a string or attribute set of strings to files under path.

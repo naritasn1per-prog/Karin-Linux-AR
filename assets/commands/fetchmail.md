@@ -12,7 +12,7 @@ retrieve mail from remote servers
 
 ```fetchmail [mail.example.com]```
 
-**Keep messages on server**
+**حافظ على الرسائل على الخادم**
 
 ```fetchmail -k```
 
@@ -20,11 +20,11 @@ retrieve mail from remote servers
 
 ```fetchmail -c```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```fetchmail -v```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```fetchmail -d [300]```
 
@@ -48,7 +48,7 @@ The tool is configured through ~/.fetchmailrc or command-line options. It can ru
 > Check for mail only, don't fetch.
 
 **-k**, **--keep**
-> Keep messages on server.
+> حافظ على الرسائل على الخادم.
 
 **-a**, **--all**
 > Fetch all messages (including seen).
@@ -72,7 +72,7 @@ The tool is configured through ~/.fetchmailrc or command-line options. It can ru
 > SSL/TLS protocol version and STARTTLS control. Recommended: tls1.2+.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-s**, **--silent**
 > Suppress progress messages.

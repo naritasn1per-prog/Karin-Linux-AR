@@ -41,7 +41,7 @@ Android SDK emulator for testing apps
 > List available AVDs.
 
 **-wipe-data**
-> Reset user data.
+> إعادة تعيين بيانات المستخدم.
 
 **-no-snapshot-load**
 > Don't load snapshot.

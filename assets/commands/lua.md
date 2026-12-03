@@ -8,7 +8,7 @@ programming language interpreter
 
 ```lua```
 
-**Run script**
+**تشغيل سكربت**
 
 ```lua [script.lua]```
 
@@ -16,11 +16,11 @@ programming language interpreter
 
 ```lua -e "[print('Hello')]"```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```lua [script.lua] [arg1] [arg2]```
 
-**Show version**
+**عرض الإصدار**
 
 ```lua -v```
 
@@ -44,19 +44,19 @@ _ARGS_
 > Execute string.
 
 **-i**
-> Interactive mode after script.
+> الوضع التفاعلي بعد السيناريو.
 
 **-l** _MODULE_
 > Require module.
 
 **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-W**
 > Turn warnings on.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

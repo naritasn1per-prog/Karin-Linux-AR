@@ -39,13 +39,13 @@ Modularity is used in RHEL 8+ and Fedora for software like Python, Node.js, and 
 > Enable a module stream
 
 **disable** _module_
-> Disable a module
+> عطّل وحدة نمطية
 
 **install** _module:stream_
 > Install module packages
 
 **remove** _module_
-> Remove module packages
+> إزالة حزم وحدة نمطية
 
 **reset** _module_
 > Reset module state

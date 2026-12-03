@@ -4,7 +4,7 @@ TUI workspace for AI coding agents
 
 # TLDR
 
-**Launch from any project directory**
+**إطلاق من أي دليل مشروع**
 
 ```sidecar```
 
@@ -51,7 +51,7 @@ TUI workspace for AI coding agents
 > Path to the config file.
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--enable-feature** _LIST_
 > Enable feature flags (comma-separated).
@@ -60,7 +60,7 @@ TUI workspace for AI coding agents
 > Disable feature flags (comma-separated).
 
 **-v**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # COMMANDS
 

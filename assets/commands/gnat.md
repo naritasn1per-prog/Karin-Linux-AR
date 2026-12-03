@@ -84,7 +84,7 @@ GNU Ada compiler toolchain
 > Quiet mode: suppress the compilation commands gnatmake normally echoes.
 
 **-gnatwa**
-> Enable all warnings.
+> تمكين جميع التحذيرات.
 
 **-gnato**
 > Enable numeric overflow checking.

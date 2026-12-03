@@ -23,7 +23,7 @@ converts GTS files to STL format
 # PARAMETERS
 
 **-v**, **--verbose**
-> Print statistics about the surface.
+> طباعة إحصاءات حول السطح.
 
 **-r**, **--revert**
 > Revert face normals (flip the orientation of triangles).

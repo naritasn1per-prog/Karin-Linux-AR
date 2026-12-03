@@ -20,7 +20,7 @@ creates or updates Kubernetes resources
 
 ```kubectl apply -k [directory/]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```kubectl apply -f [manifest.yaml] --dry-run=client```
 
@@ -50,10 +50,10 @@ creates or updates Kubernetes resources
 > Force apply on conflicts.
 
 **-n** _NAMESPACE_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

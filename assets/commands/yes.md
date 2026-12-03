@@ -16,7 +16,7 @@ Repeatedly output a string
 
 ```yes n | [command]```
 
-**Output for a limited number of lines**
+**الناتج لعدد محدود من الخطوط**
 
 ```yes | head -n [10]```
 
@@ -30,10 +30,10 @@ _string..._
 > One or more strings to output repeatedly, joined by spaces (default: "y").
 
 **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

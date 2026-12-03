@@ -4,23 +4,23 @@ GNOME graphical archive manager
 
 # TLDR
 
-**Open archive manager**
+**افتح مدير الأرشيف**
 
 ```file-roller```
 
-**Open specific archive**
+**افتح أرشيفاً محدداً**
 
 ```file-roller [archive.zip]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```file-roller --extract-here [archive.tar.gz]```
 
-**Extract to directory**
+**استخراج إلى الدليل**
 
 ```file-roller --extract-to=[directory] [archive.zip]```
 
-**Create new archive**
+**إنشاء أرشيف جديد**
 
 ```file-roller --add [file1] [file2]```
 
@@ -31,10 +31,10 @@ GNOME graphical archive manager
 # PARAMETERS
 
 _ARCHIVES_
-> Archive files to open.
+> ملفات الأرشيف لفتحها.
 
 **--extract-here**
-> Extract to current directory.
+> استخراج إلى المجلد الحالي.
 
 **--extract-to** _DIR_
 > Extract to specified directory.
@@ -46,7 +46,7 @@ _ARCHIVES_
 > Add files to existing archive.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

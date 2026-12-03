@@ -49,7 +49,7 @@ VS Code extension manager CLI
 > Publish the extension to the Marketplace. _VERSION_ may be `major`, `minor`, `patch`, or an explicit version.
 
 **login** _PUBLISHER_
-> Store credentials for a publisher.
+> بيانات اعتماد المتجر لناشر.
 
 **logout** _PUBLISHER_
 > Remove a publisher's stored credentials.
@@ -70,7 +70,7 @@ VS Code extension manager CLI
 > List known publishers.
 
 **delete-publisher** _NAME_
-> Delete a publisher.
+> حذف ناشر.
 
 **unpublish** [_EXTENSION_]
 > Remove an extension from the Marketplace.
@@ -91,7 +91,7 @@ VS Code extension manager CLI
 > Force use of npm or Yarn for dependency installation.
 
 **--skip-duplicate**
-> Skip publishing when the same version already exists.
+> تخطي النشر عندما يكون نفس الإصدار موجودًا بالفعل.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Run a command for each file matched by glob expressions
 
 # TLDR
 
-**Run a command for each matching file**
+**تشغيل أمر لكل ملف مطابق**
 
 ```cada '[command] [*.txt]'```
 
@@ -39,7 +39,7 @@ Number files, **sorted** by creation time
 # PARAMETERS
 
 **-H**, **--include-hidden**
-> Include files that start with a period.
+> تضمين الملفات التي تبدأ بفترة.
 
 **-f**, **--filter** _expr_
 > Python expression that determines which files to skip. Can be repeated.
@@ -51,7 +51,7 @@ Number files, **sorted** by creation time
 > Key expression used for sorting.
 
 **-r**, **--reverse**
-> Reverse execution order.
+> عكس أمر التنفيذ.
 
 **-i**, **--import** _symbol_
 > Import an extra symbol for use in eval expressions. Can be repeated.
@@ -72,10 +72,10 @@ Number files, **sorted** by creation time
 > When to use terminal colors: always, auto (default) or never.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -4,11 +4,11 @@ Generate Tarsnap encryption keys
 
 # TLDR
 
-**Generate new key**
+**توليد مفتاح جديد**
 
 ```tarsnap-keygen --keyfile [/root/tarsnap.key] --user [email@example.com] --machine [hostname]```
 
-**Generate with passphrase**
+**توليد مع عبارة المرور**
 
 ```tarsnap-keygen --keyfile [/root/tarsnap.key] --user [email@example.com] --machine [hostname] --passphrased```
 
@@ -25,10 +25,10 @@ Generate Tarsnap encryption keys
 > Tarsnap account email.
 
 **--machine** _name_
-> Machine name identifier.
+> معرّف اسم الآلة.
 
 **--passphrased**
-> Encrypt key with passphrase.
+> تشفير المفتاح مع عبارة المرور.
 
 # DESCRIPTION
 

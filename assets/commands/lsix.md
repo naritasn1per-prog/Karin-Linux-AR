@@ -16,7 +16,7 @@ displays images in the terminal
 
 ```lsix [image1.png] [image2.png]```
 
-**Set thumbnail size**
+**ضبط حجم الصورة المصغرة**
 
 ```LSIX_SIZE=[200x200] lsix```
 
@@ -31,13 +31,13 @@ displays images in the terminal
 # PARAMETERS
 
 _FILES_
-> Image files to display.
+> ملفات الصور لعرضها.
 
 **-b**
 > Show border around images.
 
 **LSIX_SIZE**
-> Environment variable for size.
+> متغير البيئة للحجم.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Open-source machine emulator and virtualizer
 
 ```qemu-system-x86_64 -hda [disk.img]```
 
-**Run with memory**
+**تشغيل مع الذاكرة**
 
 ```qemu-system-x86_64 -m [2048] -hda [disk.img]```
 
@@ -20,7 +20,7 @@ Open-source machine emulator and virtualizer
 
 ```qemu-system-x86_64 -enable-kvm -hda [disk.img]```
 
-**Network with port forwarding**
+**شبكة مع إعادة توجيه المنفذ**
 
 ```qemu-system-x86_64 -hda [disk.img] -netdev user,id=net0,hostfwd=tcp::2222-:22 -device e1000,netdev=net0```
 

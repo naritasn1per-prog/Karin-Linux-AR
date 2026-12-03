@@ -36,7 +36,7 @@ remote control interface for cmus music player
 
 ```cmus-remote -v [50]%```
 
-**Add file to queue**
+**إضافة ملف إلى قائمة الانتظار**
 
 ```cmus-remote -q [file.mp3]```
 
@@ -65,7 +65,7 @@ The tool allows controlling playback, managing playlists, and querying player st
 > Stop playback.
 
 **-n**, **--next**
-> Play next track.
+> إلعبْ المسارَ التاليَ.
 
 **-r**, **--prev**
 > Play previous track.
@@ -77,10 +77,10 @@ The tool allows controlling playback, managing playlists, and querying player st
 > Set volume (absolute or +/-).
 
 **-q** _file_
-> Add file to queue.
+> أضف ملف إلى قائمة الانتظار.
 
 **-c** _file_
-> Add file to library.
+> إضافة ملف إلى المكتبة.
 
 **-l** _file_
 > Load playlist.

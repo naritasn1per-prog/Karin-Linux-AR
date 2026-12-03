@@ -24,7 +24,7 @@ Manage Azure CLI extensions
 
 ```az extension update --name [extension_name]```
 
-**Remove an extension**
+**إزالة امتداد**
 
 ```az extension remove --name [extension_name]```
 
@@ -32,7 +32,7 @@ Manage Azure CLI extensions
 
 ```az extension add --source [path/to/extension.whl]```
 
-**Show extension details**
+**أظهر تفاصيل الامتداد**
 
 ```az extension show --name [extension_name]```
 
@@ -78,7 +78,7 @@ Extensions are installed per-user and can have different versions than what is b
 > Path or URL to wheel file.
 
 **--version** _version_
-> Specific version to install.
+> نسخة محددة لتثبيت.
 
 **--yes**
 > Do not prompt for confirmation.

@@ -24,7 +24,7 @@ Terminal YouTube search and playback client
 
 ```youtube-viewer --player=[vlc] [query]```
 
-**Search for channels**
+**البحث عن القنوات**
 
 ```youtube-viewer -sc [channel_name]```
 
@@ -62,7 +62,7 @@ Terminal YouTube search and playback client
 > Search for YouTube channels.
 
 **-sp**, **--search-playlists**
-> Search for playlists.
+> البحث عن قوائم التشغيل.
 
 **-u**, **--uploads** _NAME_
 > List videos uploaded by a channel/user.

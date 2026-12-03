@@ -64,7 +64,7 @@ versatile testing tool for IPP printers and servers
 > Use encryption (TLS/SSL) when connecting to the printer.
 
 **-T** _SECONDS_
-> Request timeout in seconds.
+> طلب مهلة في ثوان.
 
 **-V** _VERSION_
 > IPP version to advertise (**1.0**, **1.1**, **2.0**, **2.1**, **2.2**).
@@ -76,7 +76,7 @@ versatile testing tool for IPP printers and servers
 > Use HTTP/1.1 chunked transfer encoding for requests.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

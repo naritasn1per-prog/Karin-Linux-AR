@@ -62,16 +62,16 @@ The standalone launcher **exec**s a patched **pi** binary with the same argv. Fl
 > Allowlist tool names. Built-ins include **read**, **write**, **edit**, **bash**, **grep**, **find**, **ls**.
 
 **--no-session**
-> Do not save a session file.
+> لا تقم بحفظ ملف جلسة.
 
 **-n** _name_, **--name** _name_
 > Session display name at startup.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **PI_BLACK_NO_UPDATE_CHECK**
 > Set to **1** to skip the launcher checksum check against GitHub Releases. **PI_OFFLINE=1** also disables it.

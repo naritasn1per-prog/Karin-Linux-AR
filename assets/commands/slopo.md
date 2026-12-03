@@ -8,7 +8,7 @@ Embedding-based code duplication detector
 
 ```slopo init```
 
-**Index source code for analysis**
+**شفرة مصدر الفهرس للتحليل**
 
 ```slopo index```
 
@@ -20,7 +20,7 @@ Embedding-based code duplication detector
 
 ```slopo analyze```
 
-**Validate configuration and show parameters**
+**التحقق من صحة التكوين وإظهار المعلمات**
 
 ```slopo show-config```
 
@@ -31,7 +31,7 @@ Embedding-based code duplication detector
 # PARAMETERS
 
 **init**
-> Create a configuration file template.
+> أنشئ قالب ملف تكوين.
 
 **index**
 > Parse and index code units from **source_dir**.

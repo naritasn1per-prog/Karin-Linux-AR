@@ -34,7 +34,7 @@ Format tables for groff and troff
 > Enable AT&T compatibility mode; recognize .TS and .TE even when followed by a character other than space or newline.
 
 **-v**, **--version**
-> Print version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 **--help**
 > Display usage information and exit

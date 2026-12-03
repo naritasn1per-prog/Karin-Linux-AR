@@ -4,7 +4,7 @@ multipurpose media automation tool
 
 # TLDR
 
-**Run all tasks**
+**تشغيل جميع المهام**
 
 ```flexget execute```
 
@@ -24,7 +24,7 @@ multipurpose media automation tool
 
 ```flexget daemon stop```
 
-**Show task status**
+**اعرض حالة المهمة**
 
 ```flexget status```
 
@@ -48,7 +48,7 @@ multipurpose media automation tool
 > Manage daemon.
 
 **status**
-> Show status.
+> يعرض الحالة.
 
 **series**
 > Manage series.
@@ -68,7 +68,7 @@ multipurpose media automation tool
 > Run specific task.
 
 **-c**, **--config** _file_
-> Config file.
+> ملف الإعدادات.
 
 **--test**
 > Test mode (no actions).

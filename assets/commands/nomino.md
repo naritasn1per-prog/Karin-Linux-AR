@@ -24,7 +24,7 @@ Batch rename utility for developers
 
 ```nomino -m [map.json]```
 
-**Rename in a specific directory**
+**إعادة تسمية في دليل معين**
 
 ```nomino -d [/path/to/dir] -r "[regex]" "[output_pattern]"```
 
@@ -47,7 +47,7 @@ Batch rename utility for developers
 > Store a JSON map file after renaming.
 
 **-d**, **--dir** _PATH_
-> Set the working directory.
+> ضبط دليل العمل.
 
 **-E**, **--no-extension**
 > Do not preserve file extensions in sort and regex modes.
@@ -62,7 +62,7 @@ Batch rename utility for developers
 > Do not print the map table to stdout.
 
 **-t**, **--test**
-> Run in test mode without renaming actual files.
+> تشغيل في وضع الاختبار دون إعادة تسمية الملفات الفعلية.
 
 **-w**, **--overwrite**
 > Overwrite output files. Otherwise a '_' is prepended to the filename.

@@ -8,15 +8,15 @@ moves files using GVFS
 
 ```gvfs-move [source] [destination]```
 
-**Move to remote**
+**انقل إلى البعيد**
 
 ```gvfs-move [local-file] smb://server/share/```
 
-**Move with progress**
+**تحرك مع التقدم**
 
 ```gvfs-move -p [source] [destination]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```gvfs-move -i [source] [destination]```
 
@@ -36,7 +36,7 @@ _DESTINATION_
 > Show progress.
 
 **-i**, **--interactive**
-> Prompt before overwriting files.
+> موجه قبل الكتابة فوق الملفات.
 
 **-b**, **--backup**
 > Backup existing destination files.
@@ -45,7 +45,7 @@ _DESTINATION_
 > Don't move into destination even if it is a directory.
 
 **-h**, **--help**
-> Print a short help text and exit.
+> يطبع نص مساعدة موجزًا ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

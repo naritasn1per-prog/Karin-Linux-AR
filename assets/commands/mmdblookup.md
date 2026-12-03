@@ -43,10 +43,10 @@ _DATA_PATH_
 > Also print the database metadata.
 
 **--version**
-> Print the program version and exit.
+> طباعة نسخة البرنامج والخروج.
 
 **-h**, **-?**, **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

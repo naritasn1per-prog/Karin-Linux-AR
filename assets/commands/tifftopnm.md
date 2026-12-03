@@ -23,7 +23,7 @@ Convert TIFF images to PNM format
 # PARAMETERS
 
 **-page** _n_
-> Extract specific page.
+> استخراج صفحة محددة.
 
 **-headerdump**
 > Dump TIFF headers.

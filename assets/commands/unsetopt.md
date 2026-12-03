@@ -16,7 +16,7 @@ Disable zsh shell options
 
 ```unsetopt extendedglob```
 
-**Show all options**
+**اعرض كل الخيارات**
 
 ```unsetopt```
 

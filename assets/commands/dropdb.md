@@ -4,7 +4,7 @@ remove a PostgreSQL database
 
 # TLDR
 
-**Drop a database**
+**إسقاط قاعدة بيانات**
 
 ```dropdb [database_name]```
 
@@ -38,10 +38,10 @@ _DBNAME_
 > Database name to drop.
 
 **-h**, **--host** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-p**, **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-U**, **--username** _USER_
 > Connect as user.
@@ -59,7 +59,7 @@ _DBNAME_
 > Never prompt for password.
 
 **-W**, **--password**
-> Force password prompt.
+> يفرض إظهار مطالبة إدخال كلمة المرور.
 
 **--maintenance-db** _dbname_
 > Database to connect to for issuing the drop (default: postgres).
@@ -68,10 +68,10 @@ _DBNAME_
 > Show SQL command executed.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

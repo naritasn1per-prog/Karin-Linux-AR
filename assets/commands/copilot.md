@@ -89,7 +89,7 @@ AI-powered terminal coding assistant
 > Display visual overview of current token usage.
 
 **/compact**
-> Manually compress conversation history.
+> ضغط يدويا تاريخ المحادثة.
 
 **/feedback**
 > Submit feedback, bug reports, or feature suggestions.

@@ -70,7 +70,7 @@ _ARGS_
 > Perform prompt expansion on the arguments.
 
 **-s**
-> Save arguments in the history list instead of printing.
+> احفظ الوسيطات في قائمة التاريخ بدلاً من الطباعة.
 
 **-v** _name_ (zsh)
 > Store the output in the parameter _name_ instead of printing.

@@ -8,7 +8,7 @@ Base16 color scheme manager
 
 ```flavours apply [theme-name]```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```flavours list```
 
@@ -37,7 +37,7 @@ Base16 color scheme manager
 > List available themes.
 
 **info** _theme_
-> Show theme information.
+> أظهر معلومات السمة.
 
 **build** _template_
 > Build configuration from template.

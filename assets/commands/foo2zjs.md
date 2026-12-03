@@ -8,7 +8,7 @@ PBM to ZjStream converter for HP and Minolta printers
 
 ```foo2zjs [options] < [input.pbm] > [output.prn]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2zjs -r [600] < [input.pbm] > [output.prn]```
 
@@ -20,7 +20,7 @@ PBM to ZjStream converter for HP and Minolta printers
 
 ```foo2zjs -c < [input.ppm] > [output.prn]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```foo2zjs -n [3] < [input.pbm] > [output.prn]```
 
@@ -43,7 +43,7 @@ PBM to ZjStream converter for HP and Minolta printers
 > Media type code.
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-d** _DUPLEX_
 > Duplex mode: 1=off, 2=long edge, 3=short edge.
@@ -52,7 +52,7 @@ PBM to ZjStream converter for HP and Minolta printers
 > Page dimensions in pixels (default 10200x6600).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

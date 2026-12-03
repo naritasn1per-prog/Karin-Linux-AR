@@ -20,7 +20,7 @@ Resolve symbolic links and canonical paths
 
 ```readlink -m [path]```
 
-**Print each resolved path on a new line**
+**اطبع كل مسار تم حله على سطر جديد**
 
 ```readlink -f [path1] [path2]```
 
@@ -49,16 +49,16 @@ Resolve symbolic links and canonical paths
 > Suppress error messages (same as -q)
 
 **-v**, **--verbose**
-> Report error messages
+> الإبلاغ عن رسائل الخطأ
 
 **-z**, **--zero**
 > End each output line with NUL, not newline
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
-> Output version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

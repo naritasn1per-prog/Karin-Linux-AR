@@ -12,7 +12,7 @@ cross-platform audio spectrum visualizer for the terminal
 
 ```cava -p [/path/to/config]```
 
-**Show version**
+**عرض الإصدار**
 
 ```cava -v```
 
@@ -29,15 +29,15 @@ The visualizer supports multiple audio backends including ALSA, PulseAudio, Pipe
 # PARAMETERS
 
 **-p** _path_
-> Path to configuration file
+> المسار إلى ملف التكوين
 
 **-v**
-> Print version
+> يطبع الإصدار
 
 # CONTROLS
 
 **q** / **Ctrl+C**
-> Quit
+> إنهاء التنفيذ
 
 **r**
 > Reload configuration

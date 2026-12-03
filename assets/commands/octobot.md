@@ -4,7 +4,7 @@ open-source cryptocurrency trading bot
 
 # TLDR
 
-**Start the bot**
+**ابدأ تشغيل البوت**
 
 ```octobot```
 
@@ -12,11 +12,11 @@ open-source cryptocurrency trading bot
 
 ```octobot --standalone```
 
-**Start in simulated trading mode**
+**ابدأ في وضع التداول المحاكي**
 
 ```octobot --simulate```
 
-**Start without the web interface**
+**ابدأ بدون واجهة الويب**
 
 ```octobot --no_web```
 
@@ -44,7 +44,7 @@ open-source cryptocurrency trading bot
 > Start with trader simulator mode only (no live trading).
 
 **-nw**, **--no_web**
-> Start without the web interface.
+> ابدأ بدون واجهة الويب.
 
 **-nt**, **--no-telegram**
 > Start without the Telegram interface.
@@ -59,7 +59,7 @@ open-source cryptocurrency trading bot
 > Specify backtesting data files (requires `-b`).
 
 **-wdr**, **--whole-data-range**
-> Use the entire dataset instead of the common overlap when backtesting.
+> استخدام مجموعة البيانات بأكملها بدلا من التداخل المشترك عند باكتستينغ.
 
 **-ebt**, **--enable-backtesting-timeout**
 > Limit backtesting run to 30 minutes.
@@ -104,7 +104,7 @@ open-source cryptocurrency trading bot
 > Set the OctoBot community identifier.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

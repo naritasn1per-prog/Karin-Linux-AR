@@ -8,7 +8,7 @@ manages SSH and GPG agent processes
 
 ```eval $(keychain --eval [id_rsa])```
 
-**Add multiple keys**
+**إضافة مفاتيح متعددة**
 
 ```eval $(keychain --eval [id_rsa] [id_ed25519])```
 
@@ -20,11 +20,11 @@ manages SSH and GPG agent processes
 
 ```keychain --clear```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```eval $(keychain -q --eval [id_rsa])```
 
-**Show status**
+**عرض الحالة**
 
 ```keychain -l```
 
@@ -47,7 +47,7 @@ _KEYS_
 > Clear cached keys.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-l**, **--list**
 > List cached keys.
@@ -68,7 +68,7 @@ _KEYS_
 > Suppress warnings if specified keys cannot be found.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

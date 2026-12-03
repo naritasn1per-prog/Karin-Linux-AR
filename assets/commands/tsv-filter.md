@@ -8,7 +8,7 @@ Filter TSV files by column values
 
 ```tsv-filter --eq [1]:[100] [file.tsv]```
 
-**Filter by string value**
+**تصفية حسب قيمة السلسلة**
 
 ```tsv-filter --str-eq [1]:[value] [file.tsv]```
 
@@ -16,7 +16,7 @@ Filter TSV files by column values
 
 ```tsv-filter --gt [2]:[100] [file.tsv]```
 
-**Field contains a string**
+**يحتوي الحقل على سلسلة نصية**
 
 ```tsv-filter --str-in-fld [1]:[pattern] [file.tsv]```
 
@@ -28,7 +28,7 @@ Filter TSV files by column values
 
 ```tsv-filter --ge [2]:[10] --le [2]:[100] [file.tsv]```
 
-**Match any condition**
+**تطابق أي شرط**
 
 ```tsv-filter --or --str-eq [1]:[a] --str-eq [1]:[b] [file.tsv]```
 
@@ -65,7 +65,7 @@ Filter TSV files by column values
 > Empty and blank field tests.
 
 **--is-numeric** _FIELD_
-> Field can be interpreted as a number.
+> يمكن تفسير الحقل على أنه رقم.
 
 **--or**
 > Evaluate tests as OR rather than AND.
@@ -77,7 +77,7 @@ Filter TSV files by column values
 > Print only a count of matched lines.
 
 **-H**, **--header**
-> Treat the first line of each file as a header.
+> تعامل مع السطر الأول من كل ملف كرأس.
 
 **-d**, **--delimiter** _CHR_
 > Field delimiter (default: TAB).
@@ -86,7 +86,7 @@ Filter TSV files by column values
 > Add a field marking whether each record passed, rather than filtering.
 
 **--help-verbose**
-> Print detailed help.
+> طباعة مساعدة مفصلة.
 
 # DESCRIPTION
 

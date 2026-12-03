@@ -4,7 +4,7 @@ remove files from version control
 
 # TLDR
 
-**Delete a file**
+**احذف ملف**
 
 ```fossil delete [file]```
 

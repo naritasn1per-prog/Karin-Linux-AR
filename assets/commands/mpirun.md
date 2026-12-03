@@ -8,7 +8,7 @@ launches MPI parallel programs
 
 ```mpirun -np [4] [program]```
 
-**Run on multiple hosts**
+**تشغيل على مضيفين متعددين**
 
 ```mpirun -np [8] --hostfile [hosts.txt] [program]```
 
@@ -26,7 +26,7 @@ launches MPI parallel programs
 > Number of processes.
 
 **--hostfile** _file_
-> File with host list.
+> ملف مع قائمة المضيف.
 
 **--host** _hosts_
 > Comma-separated hosts.

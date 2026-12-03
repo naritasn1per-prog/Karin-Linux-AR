@@ -32,7 +32,7 @@ cron job monitoring service CLI
 
 ```cronitor ping [monitor-key] --complete```
 
-**Start web dashboard**
+**ابدأ لوحة معلومات الويب**
 
 ```cronitor dash --port [9000]```
 
@@ -65,7 +65,7 @@ cron job monitoring service CLI
 > View monitor status.
 
 **dash**
-> Start web dashboard.
+> ابدأ لوحة تحكم الويب.
 
 **configure**
 > Save configuration.
@@ -74,7 +74,7 @@ cron job monitoring service CLI
 > Run cron-like shell.
 
 **update**
-> Update to latest version.
+> تحديث إلى أحدث إصدار.
 
 **monitor**, **statuspage**, **issue**, **notification**, **integration**, **connect**
 > Manage Cronitor resources from the command line.
@@ -85,7 +85,7 @@ cron job monitoring service CLI
 > Cronitor API key. Prefer the **CRONITOR_API_KEY** variable, since flags appear in shell history.
 
 **-c**, **--config** _file_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **--env** _name_
 > Cronitor environment.
@@ -106,7 +106,7 @@ cron job monitoring service CLI
 > Cronitor API version.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-l**, **--log** _file_
 > Debug log file.

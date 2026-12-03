@@ -32,7 +32,7 @@ A2A Protocol client TUI and CLI
 
 ```handler --output json task list --server [name]```
 
-**Cancel a task**
+**إلغاء مهمة**
 
 ```handler task cancel [task_id] --server [name]```
 
@@ -91,16 +91,16 @@ Servers can be stored in a global or repository-scoped configuration with authen
 > Attach a local file or URL (repeatable)
 
 **-C**, **--continue**
-> Continue the saved conversation with the agent
+> استمر في المحادثة المحفوظة مع الوكيل
 
 **--output** _text_|_json_|_ndjson_
 > Output format (global option, default **text**)
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-d**, **--debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 # CAVEATS
 

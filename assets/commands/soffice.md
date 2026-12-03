@@ -12,7 +12,7 @@ LibreOffice suite launcher and converter
 
 ```soffice [document.odt]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```soffice --convert-to pdf [document.docx]```
 
@@ -28,7 +28,7 @@ LibreOffice suite launcher and converter
 
 ```soffice --calc```
 
-**Start in safe mode**
+**ابدأ في الوضع الآمن**
 
 ```soffice --safe-mode```
 
@@ -54,10 +54,10 @@ LibreOffice suite launcher and converter
 > Start Impress.
 
 **--safe-mode**
-> Safe mode start.
+> الوضع الآمن ابدأ.
 
 **--outdir** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

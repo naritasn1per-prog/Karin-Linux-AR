@@ -4,15 +4,15 @@ starts a local development server with live reload
 
 # TLDR
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```hugo server```
 
-**Include draft content**
+**تضمين مسودة المحتوى**
 
 ```hugo server -D```
 
-**Start on a custom port**
+**ابدأ على منفذ مخصص**
 
 ```hugo server -p [8080]```
 
@@ -20,7 +20,7 @@ starts a local development server with live reload
 
 ```hugo server --bind 0.0.0.0```
 
-**Disable live reload**
+**عطّل إعادة التحميل الحي**
 
 ```hugo server --disableLiveReload```
 
@@ -39,10 +39,10 @@ starts a local development server with live reload
 # PARAMETERS
 
 **-D**, **--buildDrafts**
-> Include draft content.
+> تضمين محتوى مسودة.
 
 **-E**, **--buildExpired**
-> Include expired content.
+> تضمين محتوى منتهي الصلاحية.
 
 **-F**, **--buildFuture**
 > Include content with future publish dates.
@@ -75,7 +75,7 @@ starts a local development server with live reload
 > Serve static files from disk and dynamic files from memory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

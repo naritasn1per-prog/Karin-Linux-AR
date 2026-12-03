@@ -62,7 +62,7 @@ List scheduled **tasks**
 > Prepare the available system image update in the background
 
 **upgrade check** [**--json**]
-> Check for system updates
+> تحقق من تحديثات النظام
 
 **native init** [**-f**]
 > Initialize the VSO subsystem used for package management
@@ -71,7 +71,7 @@ List scheduled **tasks**
 > Install applications in the subsystem
 
 **native remove**
-> Remove applications from the subsystem
+> إزالة التطبيقات من النظام الفرعي
 
 **native sideload**
 > Sideload DEB/APK packages inside the subsystem
@@ -83,13 +83,13 @@ List scheduled **tasks**
 > Upgrade the packages inside the subsystem
 
 **native shell**
-> Enter the subsystem shell
+> أدخل صدفة النظام الفرعي
 
 **native run** [**--no-reset**]
-> Run an application from the subsystem
+> تشغيل تطبيق من النظام الفرعي
 
 **native export**
-> Export an application or binary from the subsystem
+> تصدير تطبيق أو ثنائي من النظام الفرعي
 
 **native unexport**
 > Remove an exported application or binary
@@ -104,13 +104,13 @@ List scheduled **tasks**
 > Change a configuration value (requires administrative privileges)
 
 **tasks list** [**-j**]
-> List all scheduled tasks
+> قائمة بجميع المهام المجدولة
 
 **tasks new**
-> Create a new task
+> أنشئ مهمة جديدة
 
 **tasks rm** [**-n** _NAME_] [**-f**]
-> Remove a task
+> أزل مهمة
 
 **tasks rotate**
 > Rotate tasks
@@ -145,10 +145,10 @@ List scheduled **tasks**
 > With **tasks list**: output in JSON format
 
 **-h**, **--help**
-> Show help information
+> اعرض معلومات المساعدة
 
 **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # CONFIGURATION
 

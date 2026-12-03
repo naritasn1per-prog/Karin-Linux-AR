@@ -46,7 +46,7 @@ Filter and search BGP routing data in MRT format
 > Write output to a file instead of standard output (option form, before the file list).
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--dump-bytecode**
 > Dump the filtering engine bytecode to standard error.

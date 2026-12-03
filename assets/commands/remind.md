@@ -40,7 +40,7 @@ Calendar and reminder system
 > Daemon mode.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-n**
 > Next occurrence only.

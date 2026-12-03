@@ -4,7 +4,7 @@ Unity Editor version manager
 
 # TLDR
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```u3d list```
 
@@ -58,7 +58,7 @@ Unity Editor version manager
 > Target Unity version.
 
 **--verbose**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--no-central**
 > Skip the central version cache.

@@ -12,7 +12,7 @@ manage GitHub CLI settings and preferences
 
 ```gh config set [key] [value]```
 
-**List all configuration**
+**قائمة كل التكوين**
 
 ```gh config list```
 
@@ -37,13 +37,13 @@ manage GitHub CLI settings and preferences
 > Set a configuration value.
 
 **list**
-> List all configuration settings.
+> قائمة كل إعدادات التهيئة.
 
 **--host** _HOSTNAME_
 > Apply to specific GitHub host.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

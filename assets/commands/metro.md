@@ -8,11 +8,11 @@ JavaScript bundler used by React Native
 
 ```npx react-native start```
 
-**Start with cache reset**
+**ابدأ مع إعادة تعيين ذاكرة التخزين المؤقت**
 
 ```npx react-native start --reset-cache```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```npx react-native start --port [8082]```
 
@@ -83,10 +83,10 @@ JavaScript bundler used by React Native
 > Generate a source map (**metro build**).
 
 **-c**, **--config** _file_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-j**, **--max-workers** _N_
-> Number of transformer workers.
+> عدد عمال المحولات.
 
 **--reset-cache**
 > Clear bundler cache. Deprecated on the **metro** CLI in favor of the **resetCache** config option.

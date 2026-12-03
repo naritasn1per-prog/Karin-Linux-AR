@@ -74,7 +74,7 @@ It targets Open Source Distribution-style registries. **reg ls** does not work a
 
 **version**
 
-> Show version.
+> يعرض الإصدار.
 
 **-u**, **--username** *user*
 
@@ -86,7 +86,7 @@ It targets Open Source Distribution-style registries. **reg ls** does not work a
 
 **-k**, **--insecure**
 
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **-f**, **--force-non-ssl**
 

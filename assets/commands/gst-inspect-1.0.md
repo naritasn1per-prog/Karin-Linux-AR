@@ -69,7 +69,7 @@ GStreamer plugin and element inspector
 > Show GStreamer version information.
 
 **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

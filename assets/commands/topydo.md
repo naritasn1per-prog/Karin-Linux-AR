@@ -24,7 +24,7 @@ Feature-rich todo.txt task manager
 
 ```topydo postpone [number] [1w]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```topydo prompt```
 
@@ -50,7 +50,7 @@ Feature-rich todo.txt task manager
 > Delay task.
 
 **prompt**
-> Interactive mode.
+> الوضع التفاعلي.
 
 # DESCRIPTION
 

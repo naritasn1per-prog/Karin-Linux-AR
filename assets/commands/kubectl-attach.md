@@ -20,7 +20,7 @@ attaches to a running container in a pod
 
 ```kubectl attach rs/[nginx]```
 
-**Attach within a namespace**
+**إرفاق ضمن مساحة اسم**
 
 ```kubectl attach [pod-name] -n [namespace]```
 
@@ -49,10 +49,10 @@ attaches to a running container in a pod
 > Namespace scope for the request.
 
 **--context** _name_
-> Kubeconfig context to use.
+> السياق المطلوب استخدامه من ملف kubeconfig.
 
 **--kubeconfig** _path_
-> Path to the kubeconfig file.
+> مسار ملف kubeconfig.
 
 # DESCRIPTION
 

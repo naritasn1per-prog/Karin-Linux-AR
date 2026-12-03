@@ -43,7 +43,7 @@ Sync files to and from cloud storage
 # PARAMETERS
 
 **config**
-> Interactive configuration of remotes
+> التكوين التفاعلي لأجهزة التحكم عن بعد
 
 **copy**
 > Copy files from source to destination (no deletion)
@@ -64,10 +64,10 @@ Sync files to and from cloud storage
 > Mount remote as FUSE filesystem
 
 **check**
-> Check if source and destination match
+> تحقق مما إذا كان المصدر والوجهة مطابقة
 
 **delete**
-> Remove files in path
+> إزالة الملفات في المسار
 
 **--dry-run**, **-n**
 > Preview changes without executing

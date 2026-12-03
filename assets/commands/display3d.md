@@ -4,7 +4,7 @@ Render and animate 3D models in the terminal
 
 # TLDR
 
-**Show help**
+**عرض المساعدة**
 
 ```display3d --help```
 

@@ -12,7 +12,7 @@ Decompose graphs into biconnected components
 
 ```bcomps -v [input.gv]```
 
-**Print each component as separate graph**
+**طباعة كل مكون كرسم بياني منفصل**
 
 ```bcomps -x [input.gv]```
 
@@ -20,11 +20,11 @@ Decompose graphs into biconnected components
 
 ```bcomps -t [input.gv]```
 
-**Write components to separate files**
+**كتابة مكونات لفصل الملفات**
 
 ```bcomps -o [output.gv] [input.gv]```
 
-**Silent mode with statistics only**
+**وضع صامت مع الإحصاءات فقط**
 
 ```bcomps -sv [input.gv]```
 
@@ -56,7 +56,7 @@ The tool is part of the Graphviz graph visualization suite and works with DOT la
 > Write each root graph to different file derived from outfile
 
 **-?**
-> Display help information
+> يعرض معلومات المساعدة
 
 # OUTPUT FORMAT
 
@@ -70,7 +70,7 @@ When both -o and -x are used, each block is written to a separate file. If _outf
 > All input graphs are biconnected
 
 **non-zero**
-> Any graph has multiple blocks or an error occurred
+> أي رسم بياني له كتل متعددة أو حدث خطأ
 
 # CAVEATS
 

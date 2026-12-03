@@ -20,7 +20,7 @@ merges lines from multiple files side by side
 
 ```paste - - < [file.txt]```
 
-**Merge multiple files**
+**دمج ملفات متعددة**
 
 ```paste [file1] [file2] [file3]```
 
@@ -46,10 +46,10 @@ The tool is useful for combining data from different sources into columnar forma
 > Use NUL as line delimiter.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # CAVEATS
 

@@ -12,7 +12,7 @@ networkManager system tray applet
 
 ```nm-applet --indicator```
 
-**Start with debug output**
+**ابدأ مع إخراج التصحيح**
 
 ```nm-applet --debug```
 
@@ -26,10 +26,10 @@ networkManager system tray applet
 > Use indicator (appindicator) style.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

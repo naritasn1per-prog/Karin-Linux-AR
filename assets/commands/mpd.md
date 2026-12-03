@@ -8,7 +8,7 @@ server-side music player
 
 ```mpd```
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```mpd [~/.config/mpd/mpd.conf]```
 
@@ -16,15 +16,15 @@ server-side music player
 
 ```mpd --kill```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```mpd --no-daemon```
 
-**Show version**
+**عرض الإصدار**
 
 ```mpd --version```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mpd --verbose```
 
@@ -35,22 +35,22 @@ server-side music player
 # PARAMETERS
 
 _CONFIG_FILE_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--kill**
 > Kill running MPD instance.
 
 **--no-daemon**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

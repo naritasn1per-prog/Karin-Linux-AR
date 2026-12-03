@@ -16,7 +16,7 @@ Manage Virtual Private Cloud networks, subnets, and gateways.
 
 ```aws ec2 describe-subnets --filters Name=vpc-id,Values=[vpc-xxxxxxxx]```
 
-**Create a subnet**
+**إنشاء شبكة فرعية**
 
 ```aws ec2 create-subnet --vpc-id [vpc-xxxxxxxx] --cidr-block [10.0.1.0/24] --availability-zone [us-east-1a]```
 
@@ -66,7 +66,7 @@ VPC Peering connects VPCs privately. Transit Gateway connects multiple VPCs and 
 > Create a subnet in a VPC.
 
 **delete-subnet**
-> Remove a subnet.
+> إزالة شبكة فرعية.
 
 **describe-internet-gateways**
 > List internet gateways.

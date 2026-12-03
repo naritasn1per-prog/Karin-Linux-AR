@@ -20,7 +20,7 @@ Telegram messaging desktop client
 
 ```telegram-desktop -workdir [~/.telegram]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```telegram-desktop -debug```
 
@@ -34,10 +34,10 @@ Telegram messaging desktop client
 > Start minimized to tray.
 
 **-workdir** _DIR_
-> Data directory.
+> مجلد البيانات.
 
 **-debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-scale** _N_
 > UI scale factor.

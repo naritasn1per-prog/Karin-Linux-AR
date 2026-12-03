@@ -16,7 +16,7 @@ Needleman-Wunsch global pairwise sequence alignment (EMBOSS)
 
 ```needle -asequence [a.fa] -bsequence [b.fa] -datafile [EBLOSUM62] -gapopen [10] -gapextend [0.5] -outfile [out.needle]```
 
-**Choose an alternative output format**
+**اختر تنسيق إخراج بديل**
 
 ```needle -asequence [a.fa] -bsequence [b.fa] -gapopen [10] -gapextend [0.5] -aformat3 [markx10] -outfile [out.txt]```
 
@@ -49,7 +49,7 @@ Needleman-Wunsch global pairwise sequence alignment (EMBOSS)
 > Apply end-gap penalties (default: false; end gaps are free).
 
 **-outfile** _file_
-> Path to the alignment report.
+> الطريق إلى تقرير المحاذاة.
 
 **-aformat3** _format_
 > Output alignment format (_pair_, _markx0_..._markx10_, _msf_, _fasta_, ...).

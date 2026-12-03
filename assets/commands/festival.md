@@ -12,11 +12,11 @@ general-purpose speech synthesis system
 
 ```festival --tts [file.txt]```
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```festival```
 
-**Speak with specific voice**
+**التحدث بصوت محدد**
 
 ```echo "[text]" | festival --tts --voice [voice_name]```
 
@@ -47,7 +47,7 @@ The system supports multiple languages and voices, and can be extended with new 
 > Evaluate Scheme expression.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **--voice** _name_
 > Select voice.
@@ -56,13 +56,13 @@ The system supports multiple languages and voices, and can be extended with new 
 > Output type (riff, aiff, etc.).
 
 **--server**
-> Run as server.
+> تشغيل كخادم.
 
 **--heap** _size_
 > Heap size in bytes.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # RELATED COMMANDS
 

@@ -69,7 +69,7 @@ Build and install SlackBuild packages
 > Do not prompt
 
 **-t, --simulate**
-> Show what will be done
+> إظهار ما سيتم القيام به
 
 **-n, --no-dep**
 > Do not look for dependencies
@@ -87,13 +87,13 @@ Build and install SlackBuild packages
 > Skip slackbuilds available via slapt-get; applies to **--upgrade-all**
 
 **-c, --config** _file_
-> Use alternate configuration file
+> يستخدم ملف إعدادات بديلًا
 
 **-v, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

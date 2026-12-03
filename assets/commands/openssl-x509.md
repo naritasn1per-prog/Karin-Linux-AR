@@ -4,7 +4,7 @@ multi-purpose certificate utility
 
 # TLDR
 
-**View certificate details**
+**عرض تفاصيل الشهادة**
 
 ```openssl x509 -in [certificate.crt] -text -noout```
 
@@ -16,7 +16,7 @@ multi-purpose certificate utility
 
 ```openssl x509 -in [cert.pem] -outform DER -out [cert.der]```
 
-**Check expiration date**
+**تحقق من تاريخ انتهاء الصلاحية**
 
 ```openssl x509 -in [certificate.crt] -enddate -noout```
 
@@ -38,10 +38,10 @@ multi-purpose certificate utility
 > Input certificate.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-text**
-> Print text form.
+> طباعة نموذج النص.
 
 **-noout**
 > Don't output certificate.

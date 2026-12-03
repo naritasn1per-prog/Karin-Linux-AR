@@ -8,7 +8,7 @@ Text-based science fiction adventure game
 
 ```battlestar```
 
-**Restore a saved game from a file**
+**استعادة لعبة محفوظة من ملف**
 
 ```battlestar -r [savefile]```
 
@@ -35,7 +35,7 @@ The game uses a parser-based input system where players type natural language co
 # PARAMETERS
 
 **-r**
-> Restore a previously saved game.
+> استعادة لعبة محفوظة سابقا.
 
 _file_
 > Name of saved game file to restore.

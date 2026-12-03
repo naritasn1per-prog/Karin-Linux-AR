@@ -62,7 +62,7 @@ CodeArtifact organizes packages into **repositories** within **domains**. Domain
 > Publish a generic package version to a repository
 
 **describe-package-version**
-> Get details about a specific package version
+> الحصول على تفاصيل حول إصدار حزمة محددة
 
 **copy-package-versions**
 > Copy package versions between repositories

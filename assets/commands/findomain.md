@@ -8,7 +8,7 @@ fast cross-platform subdomain enumerator
 
 ```findomain -t [example.com]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```findomain -t [example.com] -o```
 
@@ -47,7 +47,7 @@ The tool aggregates results from certificate transparency logs, search engines, 
 > Read domains from file.
 
 **-o**
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **-a**, **--all-apis**
 > Use all available APIs.
@@ -59,7 +59,7 @@ The tool aggregates results from certificate transparency logs, search engines, 
 > Show IP addresses.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-q**, **--quiet**
 > Suppress informational output.

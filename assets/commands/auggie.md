@@ -24,7 +24,7 @@ AI-powered agentic coding CLI from Augment Code
 
 ```auggie --resume [session_id]```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```auggie --model [sonnet4.5]```
 
@@ -109,16 +109,16 @@ AI-powered agentic coding CLI from Augment Code
 > Improve prompts automatically before sending to the agent (non-interactive mode).
 
 **--image** _PATH_
-> Attach an image to the prompt.
+> إرفاق صورة إلى موجه.
 
 **--shell** _SHELL_
-> Set the shell to use for command execution.
+> ضبط صدفة إلى استخدام ل أمر تنفيذ.
 
 **--startup-script** _SCRIPT_
 > Inline script to run before each command.
 
 **--startup-script-file** _PATH_
-> Path to a script file to run before each command.
+> المسار إلى ملف نصي للتشغيل قبل كل أمر.
 
 **--mcp**
 > Run auggie as an MCP tool server.
@@ -142,10 +142,10 @@ AI-powered agentic coding CLI from Augment Code
 > Provide the authentication session as JSON or as a path to a JSON file. Alternative to the AUGMENT_SESSION_AUTH environment variable.
 
 **--help**, **-h**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display the installed version.
+> عرض النسخة المثبتة.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ Cross-platform PowerShell shell
 
 ```pwsh -File [script.ps1]```
 
-**Run without loading the profile**
+**تشغيل دون تحميل الملف الشخصي**
 
 ```pwsh -NoProfile -Command "[command]"```
 
@@ -32,7 +32,7 @@ Cross-platform PowerShell shell
 
 ```pwsh -WorkingDirectory [/path/to/dir]```
 
-**Show version**
+**عرض الإصدار**
 
 ```pwsh -Version```
 
@@ -91,7 +91,7 @@ Cross-platform PowerShell shell
 > Present an interactive prompt. Inverse of -NonInteractive.
 
 **-Version** | **-v**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

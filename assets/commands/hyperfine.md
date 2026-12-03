@@ -16,7 +16,7 @@ command-line benchmarking tool that measures command execution time
 
 ```hyperfine --warmup [3] '[command]'```
 
-**Set minimum number of runs**
+**تعيين الحد الأدنى لعدد أشواط**
 
 ```hyperfine --min-runs [20] '[command]'```
 
@@ -49,10 +49,10 @@ command-line benchmarking tool that measures command execution time
 > Minimum number of runs (default: 10).
 
 **-M**, **--max-runs** _n_
-> Maximum number of runs.
+> الحد الأقصى لعدد من أشواط.
 
 **-r**, **--runs** _n_
-> Exact number of runs.
+> العدد الدقيق للركض.
 
 **-p**, **--prepare** _cmd_
 > Command to run before each timing run.
@@ -88,7 +88,7 @@ command-line benchmarking tool that measures command execution time
 > Export to Markdown.
 
 **--show-output**
-> Show command output.
+> أظهر مخرجات الأوامر.
 
 **--style** _type_
 > Output style: auto, full, basic, nocolor, color, none.

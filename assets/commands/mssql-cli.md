@@ -32,7 +32,7 @@ Interactive Microsoft SQL Server command-line query tool
 
 **-d** *database*
 
-> Database name.
+> اسم قاعدة البيانات.
 
 **-Q** *query*
 
@@ -40,7 +40,7 @@ Interactive Microsoft SQL Server command-line query tool
 
 **-E**
 
-> Use integrated authentication where supported.
+> استخدم المصادقة المتكاملة حيثما تكون مدعومة.
 
 Full options: **mssql-cli --help**.
 

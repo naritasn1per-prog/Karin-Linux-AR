@@ -12,7 +12,7 @@ extracts data from HTML using CSS selectors
 
 ```htmlq -a href [a.link] < [page.html]```
 
-**Get text content**
+**احصل على محتوى نصي**
 
 ```htmlq -t [p] < [page.html]```
 
@@ -65,10 +65,10 @@ _SELECTOR_
 > When printing text nodes, ignore whitespace-only nodes.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

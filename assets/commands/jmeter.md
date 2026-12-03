@@ -12,7 +12,7 @@ load testing tool for web applications
 
 ```jmeter -n -t [test.jmx]```
 
-**Run with log output**
+**تشغيل مع إخراج السجل**
 
 ```jmeter -n -t [test.jmx] -l [results.jtl]```
 
@@ -20,11 +20,11 @@ load testing tool for web applications
 
 ```jmeter -n -t [test.jmx] -l [results.jtl] -e -o [report/]```
 
-**Run with properties**
+**تشغيل مع الخصائص**
 
 ```jmeter -n -t [test.jmx] -J[threads=100]```
 
-**Remote distributed test**
+**اختبار الموزعة عن بعد**
 
 ```jmeter -n -t [test.jmx] -R [server1,server2]```
 
@@ -44,7 +44,7 @@ load testing tool for web applications
 > Log results file (.jtl).
 
 **-e**
-> Generate report after test.
+> توليد تقرير بعد الاختبار.
 
 **-o** _DIR_
 > Report output directory.
@@ -56,7 +56,7 @@ load testing tool for web applications
 > Remote servers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

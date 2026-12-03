@@ -28,7 +28,7 @@ Change the **group ID**
 > Allow non-unique GID
 
 **-p**, **--password** _PASSWORD_
-> Set encrypted group password
+> تعيين كلمة سر المجموعة المشفرة
 
 **-a**, **--append**
 > With **-U**, append the given users to the group's existing members instead of replacing the list
@@ -43,7 +43,7 @@ Change the **group ID**
 > Apply changes in prefix directory (uses config files there without chrooting)
 
 **-h**, **--help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

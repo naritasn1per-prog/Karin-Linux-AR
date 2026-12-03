@@ -12,7 +12,7 @@ PHP CodeSniffer
 
 ```phpcs [src/]```
 
-**Use specific standard**
+**استخدم معيارًا محددًا**
 
 ```phpcs --standard=PSR12 [file.php]```
 
@@ -31,7 +31,7 @@ PHP CodeSniffer
 # PARAMETERS
 
 _FILES_
-> Files or directories.
+> الملفات أو الدلائل.
 
 **--standard** _NAME_
 > Coding standard.
@@ -40,7 +40,7 @@ _FILES_
 > Report format.
 
 **--report-file** _FILE_
-> Save report to file.
+> حفظ التقرير إلى ملف.
 
 **-n**
 > Ignore warnings.
@@ -52,13 +52,13 @@ _FILES_
 > Show progress.
 
 **--extensions** _LIST_
-> File extensions to check.
+> امتدادات الملفات للتحقق.
 
 **--ignore** _PATTERNS_
-> Paths to skip.
+> مسارات للتخطي.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

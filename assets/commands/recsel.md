@@ -8,7 +8,7 @@ Query and filter GNU recutils database records
 
 ```recsel [file.rec]```
 
-**Select records matching a condition**
+**اختر السجلات المطابقة لشرط**
 
 ```recsel -e "[field] = '[value]'" [file.rec]```
 
@@ -28,7 +28,7 @@ Query and filter GNU recutils database records
 
 ```recsel -c -e "[condition]" [file.rec]```
 
-**Sort records by a field**
+**فرز السجلات حسب الحقل**
 
 ```recsel -S [field] [file.rec]```
 
@@ -39,7 +39,7 @@ Query and filter GNU recutils database records
 # PARAMETERS
 
 **-e** _expression_
-> Select records matching the expression
+> اختر السجلات المطابقة للتعبير
 
 **-t** _type_
 > Select records of specified type only

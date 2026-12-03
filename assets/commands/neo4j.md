@@ -12,7 +12,7 @@ native graph database platform for connected data
 
 ```neo4j stop```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```neo4j status```
 
@@ -35,7 +35,7 @@ native graph database platform for connected data
 # PARAMETERS
 
 **start**
-> Start server in background.
+> ابدأ الخادم في الخلفية.
 
 **stop**
 > Stop server.
@@ -44,10 +44,10 @@ native graph database platform for connected data
 > Restart server.
 
 **status**
-> Check server status.
+> تحقق من حالة الخادم.
 
 **console**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **version**
 > Print Neo4j version information and exit.

@@ -16,7 +16,7 @@ Record desktop screen to video file
 
 ```recordmydesktop -x [100] -y [100] --width [800] --height [600] -o [output.ogv]```
 
-**Record without sound**
+**سجل بدون صوت**
 
 ```recordmydesktop --no-sound -o [output.ogv]```
 
@@ -27,10 +27,10 @@ Record desktop screen to video file
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **--windowid** _id_
-> Record specific window.
+> سجل نافذة محددة.
 
 **-x**, **-y**
 > Starting position.

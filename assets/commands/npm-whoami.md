@@ -4,7 +4,7 @@ displays the logged-in username
 
 # TLDR
 
-**Show current user**
+**أظهر المستخدم الحالي**
 
 ```npm whoami```
 
@@ -22,7 +22,7 @@ displays the logged-in username
 > Registry to check.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

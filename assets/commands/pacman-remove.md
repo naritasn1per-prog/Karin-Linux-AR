@@ -39,7 +39,7 @@ removes packages from an Arch Linux system
 # PARAMETERS
 
 **-R**, **--remove**
-> Remove packages from the system.
+> إزالة الحزم من النظام.
 
 **-s**, **--recursive**
 > Remove specified targets and their dependencies not required by other packages and not explicitly installed. Pass twice (**-ss**) to also remove explicitly installed dependencies.

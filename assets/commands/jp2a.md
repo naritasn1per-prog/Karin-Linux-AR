@@ -24,7 +24,7 @@ converts JPEG images to ASCII art
 
 ```jp2a --chars="[.:-=+*#%@]" [image.jpg]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```jp2a [image.jpg] --output=[output.txt]```
 
@@ -41,7 +41,7 @@ _FILE_
 > Output width in characters.
 
 **--height** _N_
-> Output height.
+> ارتفاع المخرجات.
 
 **--colors**
 > Use ANSI colors.
@@ -53,10 +53,10 @@ _FILE_
 > Character ramp to use.
 
 **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

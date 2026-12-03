@@ -8,15 +8,15 @@ generates password hashes suitable for /etc/shadow or similar uses
 
 ```mkpasswd [password]```
 
-**Generate with specific method**
+**توليد مع طريقة محددة**
 
 ```mkpasswd -m sha-512 [password]```
 
-**Generate with salt**
+**توليد مع الملح**
 
 ```mkpasswd -S [salt] [password]```
 
-**Generate random password**
+**توليد كلمة مرور عشوائية**
 
 ```mkpasswd -l [16]```
 
@@ -46,7 +46,7 @@ The tool is useful for creating encrypted passwords for system configuration fil
 > SHA rounds count.
 
 **-l** _length_
-> Generate random password of length.
+> توليد كلمة مرور عشوائية من الطول.
 
 **-s**, **--stdin**
 > Read password from stdin.

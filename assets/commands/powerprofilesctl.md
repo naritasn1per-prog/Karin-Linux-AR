@@ -22,7 +22,7 @@ Switch system power profiles
 > List all available power profiles
 
 **get**
-> Get current active profile
+> الحصول على ملف تعريف نشط الحالي
 
 **set _profile_**
 > Set the active power profile

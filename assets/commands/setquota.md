@@ -8,7 +8,7 @@ Set disk quotas from the command line
 
 ```sudo setquota -u [username] [block-soft] [block-hard] [inode-soft] [inode-hard] [/path/to/filesystem]```
 
-**Set quota for a group**
+**تعيين حصة لمجموعة**
 
 ```sudo setquota -g [groupname] [block-soft] [block-hard] [inode-soft] [inode-hard] [/path/to/filesystem]```
 
@@ -44,7 +44,7 @@ Set disk quotas from the command line
 > Set user quotas for the named user. This is the default.
 
 **-g**, **--group**
-> Set group quotas for the named group.
+> تعيين حصص المجموعة للمجموعة المسماة.
 
 **-P**, **--project**
 > Set project quotas for the named project.

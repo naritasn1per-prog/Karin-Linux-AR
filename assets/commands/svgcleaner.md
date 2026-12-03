@@ -20,7 +20,7 @@ Lossless SVG file optimizer
 
 ```svgcleaner --indent [2] [input.svg] [output.svg]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```svgcleaner -q [input.svg] [output.svg]```
 
@@ -40,7 +40,7 @@ Lossless SVG file optimizer
 > Indentation spaces.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **--multipass**
 > Multiple optimization passes.

@@ -4,7 +4,7 @@ Self-hosted bookmark manager with web interface
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```shiori serve```
 
@@ -12,7 +12,7 @@ Self-hosted bookmark manager with web interface
 
 ```shiori add [https://example.com]```
 
-**Add with title**
+**إضافة مع العنوان**
 
 ```shiori add -t "[Title]" [https://example.com]```
 
@@ -43,7 +43,7 @@ Self-hosted bookmark manager with web interface
 # PARAMETERS
 
 **serve**
-> Start web server.
+> ابدأ خادم الويب.
 
 **add** _URL_
 > Add bookmark.

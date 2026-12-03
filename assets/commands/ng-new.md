@@ -12,7 +12,7 @@ creates a new Angular workspace and generates an initial application
 
 ```ng new [my-app] --defaults```
 
-**Create with specific style format**
+**إنشاء مع تنسيق نمط معين**
 
 ```ng new [my-app] --style [css|scss|sass|less|tailwind]```
 
@@ -24,7 +24,7 @@ creates a new Angular workspace and generates an initial application
 
 ```ng new [my-app] --skip-git```
 
-**Create without installing dependencies**
+**إنشاء دون تثبيت التبعيات**
 
 ```ng new [my-app] --skip-install```
 
@@ -45,7 +45,7 @@ creates a new Angular workspace and generates an initial application
 # PARAMETERS
 
 _NAME_
-> Name for the new workspace and initial project.
+> اسم لمساحة العمل الجديدة والمشروع الأولي.
 
 **--routing**
 > Enable routing in the initial application (default: true). Use **--no-routing** to disable.
@@ -60,7 +60,7 @@ _NAME_
 > Configure the initial git commit (default: true).
 
 **--skip-install**
-> Do not install dependency packages.
+> لا تقم بتثبيت حزم التبعية.
 
 **-S**, **--skip-tests**
 > Do not generate spec files for the initial project.
@@ -129,7 +129,7 @@ _NAME_
 > Schematics collection to use for generating the initial application.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

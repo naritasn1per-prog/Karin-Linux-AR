@@ -12,7 +12,7 @@ extracts detailed information about the hardware configuration of the machine
 
 ```sudo lshw -class processor```
 
-**Show disk and storage devices**
+**اعرض القرص و أجهزة التخزين**
 
 ```sudo lshw -class disk -class storage -short```
 
@@ -20,7 +20,7 @@ extracts detailed information about the hardware configuration of the machine
 
 ```sudo lshw -class network```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```sudo lshw -json```
 
@@ -73,10 +73,10 @@ extracts detailed information about the hardware configuration of the machine
 > Suppress status messages
 
 **-notime**
-> Exclude timing information from output
+> استبعاد معلومات التوقيت من المخرجات
 
 **-enable TEST**
-> Enable specific test
+> مكّن إختبار معيّن
 
 **-disable TEST**
 > Disable specific test

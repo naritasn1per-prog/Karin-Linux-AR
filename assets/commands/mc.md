@@ -12,7 +12,7 @@ Midnight Commander, a visual file manager
 
 ```mc [dir1] [dir2]```
 
-**Black and white mode**
+**وضع أبيض وأسود**
 
 ```mc -b```
 
@@ -20,11 +20,11 @@ Midnight Commander, a visual file manager
 
 ```mc -v [file]```
 
-**Edit a file using the internal editor**
+**تحرير ملف باستخدام المحرر الداخلي**
 
 ```mc -e [file]```
 
-**Disable mouse support**
+**تعطيل دعم الماوس**
 
 ```mc -d```
 
@@ -50,7 +50,7 @@ _PATH1_ _PATH2_
 > Specify a different color set.
 
 **-d**, **--nomouse**
-> Disable mouse support.
+> تعطيل دعم الماوس.
 
 **-e** _FILE_
 > Start the internal editor on the specified file.
@@ -59,7 +59,7 @@ _PATH1_ _PATH2_
 > Start the internal viewer on the specified file.
 
 **-s**, **--slow**
-> Slow terminal mode.
+> وضع المحطة الطرفية البطيء.
 
 **-u**, **--nosubshell**
 > Disable concurrent subshell.
@@ -80,7 +80,7 @@ _PATH1_ _PATH2_
 > Do not use X11 to query modifier-key state.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # KEYBOARD COMMANDS
 
@@ -94,7 +94,7 @@ _PATH1_ _PATH2_
 > Edit file.
 
 **F5**
-> Copy file or directory.
+> نسخ الملف أو الدليل.
 
 **F6**
 > Move/rename file or directory.
@@ -103,13 +103,13 @@ _PATH1_ _PATH2_
 > Create directory.
 
 **F8**
-> Delete file or directory.
+> حذف ملف أو دليل.
 
 **F9**
 > Access top menu bar.
 
 **F10**
-> Quit.
+> إنهاء التنفيذ.
 
 **Tab**
 > Switch between panels.

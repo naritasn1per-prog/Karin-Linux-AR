@@ -24,7 +24,7 @@ Copy files and directories
 
 ```cp -a [path/to/source_dir] [path/to/dest_dir]```
 
-**Copy multiple files to a directory**
+**نسخ ملفات متعددة إلى دليل**
 
 ```cp [file1] [file2] [file3] [path/to/dest_dir/]```
 
@@ -61,25 +61,25 @@ The command is a fundamental tool for file management on Unix systems.
 > Archive mode (same as -dR --preserve=all)
 
 **-u**, **--update**
-> Copy only when source is newer
+> نسخ فقط عندما يكون المصدر أحدث
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-l**, **--link**
-> Hard link instead of copy
+> رابط صلب بدلا من نسخ
 
 **-s**, **--symbolic-link**
-> Symbolic link instead of copy
+> رابط رمزي بدلا من نسخ
 
 **-t**, **--target-directory** _DIR_
 > Copy all sources into DIR
 
 **-T**, **--no-target-directory**
-> Treat destination as a normal file
+> معاملة الوجهة كملف عادي
 
 **--backup**[=_CONTROL_]
-> Backup existing files
+> نسخ احتياطي للملفات الموجودة
 
 **-d**
 > Same as --no-dereference --preserve=links

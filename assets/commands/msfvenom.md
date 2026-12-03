@@ -87,7 +87,7 @@ generates payloads for Metasploit
 > Local port number (payload variable).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

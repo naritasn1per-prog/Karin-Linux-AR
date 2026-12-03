@@ -12,7 +12,7 @@ scans networks for NetBIOS name information
 
 ```nbtscan [192.168.1.10]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```nbtscan -v [192.168.1.0/24]```
 
@@ -20,11 +20,11 @@ scans networks for NetBIOS name information
 
 ```nbtscan -h [192.168.1.0/24]```
 
-**Show all names**
+**عرض جميع الأسماء**
 
 ```nbtscan -f [192.168.1.0/24]```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```nbtscan -t [5] [192.168.1.0/24]```
 
@@ -38,7 +38,7 @@ _TARGET_
 > IP address or network range.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-h**
 > Human readable output.
@@ -47,10 +47,10 @@ _TARGET_
 > Show full NBT resource records.
 
 **-t** _SECS_
-> Timeout in seconds.
+> مهلة في ثوان.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

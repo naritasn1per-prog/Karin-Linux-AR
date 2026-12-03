@@ -41,7 +41,7 @@ Change **file extensions**
 > Do not make any changes; add **--verbose** to see what would change
 
 **-o**, **--no-overwrite**
-> Do not overwrite existing files
+> لا تقم بالكتابة فوق الملفات الموجودة
 
 **-a**, **--all**
 > Replace all occurrences, not just the first
@@ -59,10 +59,10 @@ Change **file extensions**
 > Copy files instead of renaming them (recent versions)
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

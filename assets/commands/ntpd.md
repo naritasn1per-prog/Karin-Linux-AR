@@ -23,7 +23,7 @@ Synchronize a single time allowing **big adjustments**
 # PARAMETERS
 
 **-q, --quit**
-> Set the time once and exit
+> حدد الوقت مرة واحدة والخروج
 
 **-g, --panicgate**
 > Allow large time corrections (normally refused if >1000 seconds off)
@@ -32,7 +32,7 @@ Synchronize a single time allowing **big adjustments**
 > Run in foreground, don't daemonize
 
 **-c _file_, --configfile _file_**
-> Use alternate configuration file
+> يستخدم ملف إعدادات بديلًا
 
 **-p _file_, --pidfile _file_**
 > Specify PID file location

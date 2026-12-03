@@ -135,7 +135,7 @@ The repository is written so a coding agent can author `script.md` and `scenes.j
 > Print the command summary.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # CONFIGURATION
 

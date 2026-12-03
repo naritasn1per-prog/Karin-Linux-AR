@@ -8,15 +8,15 @@ text-based email client
 
 ```mutt```
 
-**Send email from command line**
+**إرسال بريد إلكتروني من سطر الأوامر**
 
 ```echo "[body]" | mutt -s "[subject]" [recipient@example.com]```
 
-**Send with attachment**
+**إرسال مع المرفق**
 
 ```mutt -s "[subject]" -a [file.pdf] -- [recipient@example.com]```
 
-**Open specific mailbox**
+**افتح صندوق بريد محدد**
 
 ```mutt -f [/path/to/mailbox]```
 
@@ -35,7 +35,7 @@ text-based email client
 # PARAMETERS
 
 _ADDRESS_
-> Email recipient address.
+> عنوان مستلم البريد الإلكتروني.
 
 **-s** _SUBJECT_
 > Email subject.
@@ -50,10 +50,10 @@ _ADDRESS_
 > Open mailbox.
 
 **-F** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

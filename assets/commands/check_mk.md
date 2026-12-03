@@ -4,11 +4,11 @@ IT infrastructure monitoring tool
 
 # TLDR
 
-**Check a host manually**
+**تحقق من المضيف يدويا**
 
 ```cmk -nv [hostname]```
 
-**Discover services on a host**
+**اكتشاف الخدمات على مضيف**
 
 ```cmk -I [hostname]```
 
@@ -20,7 +20,7 @@ IT infrastructure monitoring tool
 
 ```cmk -vII [hostname]```
 
-**Update configuration and reload**
+**تحديث التكوين وإعادة تحميل**
 
 ```cmk -O```
 
@@ -47,7 +47,7 @@ IT infrastructure monitoring tool
 # PARAMETERS
 
 **-I**, **--discover**
-> Discover new services on hosts.
+> اكتشاف خدمات جديدة على المضيفين.
 
 **-II**
 > Tabula rasa: remove all automatically discovered services and discover them again.
@@ -77,7 +77,7 @@ IT infrastructure monitoring tool
 > Show the host's configuration.
 
 **-l**, **--list-hosts**
-> List all configured hosts.
+> قائمة كل المضيفين المهيأين.
 
 **-L**, **--list-checks**
 > List all available check plugins.
@@ -101,7 +101,7 @@ IT infrastructure monitoring tool
 > Use cached agent data, ignore it, or avoid TCP connections to agents.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

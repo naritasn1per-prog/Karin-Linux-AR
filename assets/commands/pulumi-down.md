@@ -12,7 +12,7 @@ Alias for pulumi destroy
 
 ```pulumi down --yes```
 
-**Destroy a specific stack**
+**تدمير كومة محددة**
 
 ```pulumi down --stack [name]```
 
@@ -20,7 +20,7 @@ Alias for pulumi destroy
 
 ```pulumi down --skip-preview --yes```
 
-**Destroy and remove the stack**
+**تدمير وإزالة المكدس**
 
 ```pulumi down --remove --yes```
 

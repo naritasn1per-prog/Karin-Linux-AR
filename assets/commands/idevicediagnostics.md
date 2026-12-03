@@ -12,7 +12,7 @@ Interact with the diagnostics interface of an iOS device
 
 ```idevicediagnostics shutdown```
 
-**Put device to sleep**
+**وضع الجهاز للنوم**
 
 ```idevicediagnostics sleep```
 
@@ -48,13 +48,13 @@ Interact with the diagnostics interface of an iOS device
 > Print IORegistry of device, optionally by plane (IODeviceTree, IOPower, IOService). iOS 5+ only.
 
 **restart**
-> Restart the device.
+> أعد تشغيل الجهاز.
 
 **shutdown**
 > Shut down the device.
 
 **sleep**
-> Put device to sleep.
+> ضع الجهاز في وضع النوم.
 
 # PARAMETERS
 
@@ -62,16 +62,16 @@ Interact with the diagnostics interface of an iOS device
 > Target specific device by its UDID.
 
 **-n**, **--network**
-> Connect to network device.
+> الاتصال بجهاز الشبكة.
 
 **-d**, **--debug**
 > Enable communication debugging.
 
 **-h**, **--help**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

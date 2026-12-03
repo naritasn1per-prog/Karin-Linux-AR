@@ -4,7 +4,7 @@ file carving and data recovery tool
 
 # TLDR
 
-**Recover files from disk image**
+**استعادة الملفات من صورة القرص**
 
 ```foremost -i [disk.img] -o [output_dir]```
 
@@ -12,7 +12,7 @@ file carving and data recovery tool
 
 ```foremost -t [jpg,png,pdf] -i [disk.img]```
 
-**Recover from device**
+**استرداد من الجهاز**
 
 ```sudo foremost -i [/dev/sda1] -o [output_dir]```
 
@@ -20,7 +20,7 @@ file carving and data recovery tool
 
 ```foremost -h```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```foremost -v -i [disk.img] -o [output_dir]```
 
@@ -41,22 +41,22 @@ The tool is useful for data recovery and forensic analysis, recovering files eve
 # PARAMETERS
 
 **-i** _input_
-> Input file or device.
+> ملف الإدخال أو الجهاز.
 
 **-o** _directory_
-> Output directory.
+> مجلد المخرجات.
 
 **-t** _types_
 > File types to extract.
 
 **-c** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 **-q**
 > Quick mode.

@@ -42,10 +42,10 @@ Desktop text expansion and automation utility
 > Like --verbose but also logs mouse button events.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

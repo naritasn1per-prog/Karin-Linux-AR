@@ -62,13 +62,13 @@ The tool replaces Ctrl+R with a smarter search that prioritizes commands based o
 > Session ID to record or search under.
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

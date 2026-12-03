@@ -16,7 +16,7 @@ open-source autonomous AI agent that runs locally or on private servers
 
 ```openclaw gateway install```
 
-**Send a task to the agent**
+**إرسال مهمة إلى الوكيل**
 
 ```openclaw agent --message "[task]"```
 
@@ -75,7 +75,7 @@ open-source autonomous AI agent that runs locally or on private servers
 > Run diagnostics to identify configuration or connectivity issues.
 
 **cron**
-> Manage scheduled recurring tasks.
+> إدارة المهام المتكررة المجدولة.
 
 **sessions**
 > List active and past agent sessions.
@@ -87,10 +87,10 @@ open-source autonomous AI agent that runs locally or on private servers
 > Enable verbose logging output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

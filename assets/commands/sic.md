@@ -39,18 +39,18 @@ Connect to a specific **port**
 > Password for nick registration/authentication
 
 **-v**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 # COMMANDS
 
 **:j #channel**
-> Join a channel
+> انضم إلى قناة
 
 **:l #channel**
 > Leave (part) a channel
 
 **:m #channel|user message**
-> Send message to channel or user
+> إرسال رسالة إلى القناة أو المستخدم
 
 **:s #channel|user**
 > Set default active channel/user for messages.

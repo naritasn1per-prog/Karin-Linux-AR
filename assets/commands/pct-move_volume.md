@@ -33,7 +33,7 @@ _volume_
 > Volume to move (rootfs, mp0-mp255, or unused0-unused255).
 
 _storage_
-> Target storage identifier.
+> الهدف التخزين المعرف.
 
 **--bwlimit** _number_
 > Override I/O bandwidth limit in KiB/s (default: from datacenter or storage config).

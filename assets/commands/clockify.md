@@ -8,7 +8,7 @@ Clockify time tracking CLI client
 
 ```clockify-cli start "[Task description]"```
 
-**Start with project and tags**
+**ابدأ مع المشروع والعلامات**
 
 ```clockify-cli start "[Task]" -p [project_id] -t [tag1,tag2]```
 
@@ -52,7 +52,7 @@ Clockify time tracking CLI client
 > Display currently running entry.
 
 **report** [_options_]
-> Show time entry reports.
+> اعرض تقارير دخول الوقت.
 
 **project list**
 > List all projects.

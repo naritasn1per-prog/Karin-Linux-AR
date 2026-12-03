@@ -31,7 +31,7 @@ command-line D-Bus method invocation and signaling
 # PARAMETERS
 
 **--session**
-> Send to session bus.
+> إرسال إلى حافلة الجلسة.
 
 **--system**
 > Send to system bus.
@@ -61,7 +61,7 @@ _MESSAGE_
 > Typed arguments appended to the message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

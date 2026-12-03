@@ -69,7 +69,7 @@ _template_
 > Enable the pre-commit hook dispatcher
 
 **--no-hooks**
-> Skip hook setup
+> تخطي هوك الإعداد
 
 **--approve-builds**
 > Approve and run gated dependency build scripts without prompting
@@ -78,7 +78,7 @@ _template_
 > Do not prompt. A template is required
 
 **--verbose**
-> Print detailed scaffolding output
+> طباعة إخراج السقالات مفصلة
 
 **--list**
 > Print the built-in templates and the popular shorthand templates, then exit

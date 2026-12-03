@@ -8,7 +8,7 @@ Remove an installed Rust toolchain
 
 ```rustup uninstall nightly```
 
-**Uninstall specific version**
+**إلغاء تثبيت إصدار معين**
 
 ```rustup uninstall [1.70.0]```
 

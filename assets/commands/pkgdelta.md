@@ -4,7 +4,7 @@ Create delta files between package versions
 
 # TLDR
 
-**Create delta package**
+**إنشاء حزمة دلتا**
 
 ```pkgdelta [old_package] [new_package]```
 
@@ -19,13 +19,13 @@ Create delta files between package versions
 # PARAMETERS
 
 _OLD_PKG_
-> Original package file.
+> ملف الحزمة الأصلي.
 
 _NEW_PKG_
-> New package file.
+> ملف حزمة جديدة.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 # DESCRIPTION
 

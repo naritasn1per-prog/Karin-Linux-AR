@@ -4,7 +4,7 @@ extracts printable strings from binary files
 
 # TLDR
 
-**Extract strings from binary**
+**سلاسل استخراج من ثنائي**
 
 ```llvm-strings [file]```
 

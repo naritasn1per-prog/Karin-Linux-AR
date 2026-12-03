@@ -4,7 +4,7 @@ general-purpose key processing tool
 
 # TLDR
 
-**View private key details**
+**عرض تفاصيل المفتاح الخاص**
 
 ```openssl pkey -in [private.key] -text -noout```
 
@@ -35,22 +35,22 @@ general-purpose key processing tool
 # PARAMETERS
 
 **-in** _file_
-> Input file.
+> ملف الإدخال.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-inform** _format_
 > Input format (PEM, DER).
 
 **-outform** _format_
-> Output format.
+> تنسيق المخرجات.
 
 **-pubout**
 > Output public key.
 
 **-text**
-> Print text form.
+> طباعة نموذج النص.
 
 **-noout**
 > Don't output key.

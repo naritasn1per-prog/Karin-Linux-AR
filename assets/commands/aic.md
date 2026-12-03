@@ -50,7 +50,7 @@ _source_
 > Tool to show: **claude**, **codex**, **opencode**, **gemini**, **copilot**, **openclaw**, **kimi**, **qwen** or **goose**
 
 **-j**, **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-m**, **--md**
 > Output in Markdown format
@@ -59,7 +59,7 @@ _source_
 > List all available versions
 
 **-p**, **--pick**
-> Interactive version selector
+> محدد النسخة التفاعلية
 
 **--version** _ver_
 > After a source: fetch a specific version. Without a source: show the aic version

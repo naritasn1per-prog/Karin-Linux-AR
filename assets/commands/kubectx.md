@@ -12,7 +12,7 @@ switches between Kubernetes contexts quickly
 
 ```kubectx [context-name]```
 
-**Switch to previous**
+**التبديل إلى السابق**
 
 ```kubectx -```
 
@@ -24,7 +24,7 @@ switches between Kubernetes contexts quickly
 
 ```kubectx [new-name]=[old-name]```
 
-**Show current context**
+**أظهر السياق الحالي**
 
 ```kubectx -c```
 
@@ -35,19 +35,19 @@ switches between Kubernetes contexts quickly
 # PARAMETERS
 
 _CONTEXT_
-> Context to switch to.
+> السياق إلى التحول إلى.
 
 **-**
 > Switch to previous context.
 
 **-c**
-> Show current context.
+> اعرض السياق الحالي.
 
 **-d** _NAME_
 > Delete context.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

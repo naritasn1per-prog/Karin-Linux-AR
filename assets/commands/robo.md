@@ -12,19 +12,19 @@ PHP task runner framework
 
 ```robo [task-name]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```robo [task-name] [--arg=value]```
 
-**Use specific file**
+**استخدم ملفاً محدداً**
 
 ```robo -f [RoboFile.php] [task]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```robo [task] -v```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```robo [task] --simulate```
 
@@ -38,7 +38,7 @@ PHP task runner framework
 > RoboFile path.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--simulate**
 > Dry run mode.
@@ -50,7 +50,7 @@ PHP task runner framework
 > No interaction.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

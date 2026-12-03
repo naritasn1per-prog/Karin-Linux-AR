@@ -39,7 +39,7 @@ Generate and print 128-bit identifiers
 # PARAMETERS
 
 **new**
-> Generate a new random identifier.
+> توليد معرف عشوائي جديد.
 
 **machine-id**
 > Print the machine ID from /etc/machine-id.
@@ -69,7 +69,7 @@ Generate and print 128-bit identifiers
 > Output in JSON format. MODE is short, pretty, or off.
 
 **--no-pager**
-> Disable pager output.
+> عطّل مخرجات جهاز النداء.
 
 **--no-legend**
 > Omit column headers and footer with show command.

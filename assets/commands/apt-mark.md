@@ -67,7 +67,7 @@ Show **held** packages
 > Show list of packages marked as install
 
 **showremove**
-> Show list of packages marked for removal
+> اعرض قائمة الحزم التي تم وضع علامة عليها للإزالة
 
 **showpurge**
 > Show list of packages marked for purge
@@ -79,7 +79,7 @@ Show **held** packages
 > Read/write package stats from the specified filename instead of default location
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-c, --config-file**
 > Specify a configuration file to use

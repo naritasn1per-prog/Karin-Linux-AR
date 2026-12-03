@@ -12,15 +12,15 @@ Oh My Zsh management CLI
 
 ```omz plugin list```
 
-**Enable a plugin**
+**مكّن ملحق**
 
 ```omz plugin enable [plugin_name]```
 
-**Disable a plugin**
+**عطّل ملحق**
 
 ```omz plugin disable [plugin_name]```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```omz theme list```
 
@@ -40,7 +40,7 @@ Oh My Zsh management CLI
 
 ```omz changelog```
 
-**Show the installed version**
+**اعرض النسخة المثبتة**
 
 ```omz version```
 
@@ -94,7 +94,7 @@ Oh My Zsh management CLI
 > Fetch and test a pull request.
 
 **version**
-> Show the installed version.
+> أظهر النسخة المثبتة.
 
 **shop**
 > Open the Oh My Zsh shop.
@@ -103,7 +103,7 @@ Oh My Zsh management CLI
 > Launch a terminal screensaver (aquarium by default).
 
 **help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

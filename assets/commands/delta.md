@@ -8,7 +8,7 @@ syntax-highlighting pager for diffs
 
 ```git diff | delta```
 
-**Compare two files**
+**قارن ملفين**
 
 ```delta [file1.txt] [file2.txt]```
 
@@ -16,7 +16,7 @@ syntax-highlighting pager for diffs
 
 ```delta -s [file1.txt] [file2.txt]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```delta -n [file1.txt] [file2.txt]```
 
@@ -53,7 +53,7 @@ _FILE1_ _FILE2_
 > Side-by-side display mode.
 
 **-n**, **--line-numbers**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **--syntax-theme** _THEME_
 > Syntax highlighting theme.
@@ -101,7 +101,7 @@ _FILE1_ _FILE2_
 > Number of spaces to replace tab characters with (default: 4).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

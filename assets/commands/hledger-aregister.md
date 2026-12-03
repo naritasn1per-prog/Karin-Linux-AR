@@ -28,7 +28,7 @@ shows transactions and running balance for a single account in bank-statement fo
 
 ```hledger aregister [checking] -E```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```hledger aregister [checking] -O csv```
 
@@ -39,7 +39,7 @@ shows transactions and running balance for a single account in bank-statement fo
 # PARAMETERS
 
 **-f**, **--file** _file_
-> Use specified journal file.
+> استخدم ملف دفتر اليومية المحدد.
 
 **--daily**
 > Show daily summaries.
@@ -63,7 +63,7 @@ shows transactions and running balance for a single account in bank-statement fo
 > Limit account depth.
 
 **-w**, **--width** _n_
-> Set output width.
+> ضبط عرض الإخراج.
 
 **-O**, **--output-format** _fmt_
 > Output format: txt, csv, tsv, html, fods, json.

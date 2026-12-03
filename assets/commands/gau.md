@@ -8,7 +8,7 @@ URL fetcher from multiple archive sources
 
 ```gau [example.com]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```gau [example.com] -o [urls.txt]```
 
@@ -20,7 +20,7 @@ URL fetcher from multiple archive sources
 
 ```gau --subs [example.com]```
 
-**Filter by date**
+**تصفية حسب التاريخ**
 
 ```gau --from [202201] --to [202212] [example.com]```
 
@@ -34,7 +34,7 @@ _DOMAINS_
 > Target domains to fetch URLs for.
 
 **-o** _FILE_, **--o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--providers** _LIST_
 > URL sources: wayback, otx, commoncrawl.
@@ -49,7 +49,7 @@ _DOMAINS_
 > End date (YYYYMM).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

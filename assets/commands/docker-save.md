@@ -12,15 +12,15 @@ save Docker images to tar archives
 
 ```docker save [image] > [image.tar]```
 
-**Save with compression**
+**حفظ مع ضغط**
 
 ```docker save [image] | gzip > [image.tar.gz]```
 
-**Save multiple images**
+**حفظ صور متعددة**
 
 ```docker save -o [images.tar] [image1] [image2]```
 
-**Save specific tag**
+**احفظ وسماً محدداً**
 
 ```docker save -o [image.tar] [image]:[tag]```
 

@@ -8,11 +8,11 @@ runs a dedicated Minetest game server
 
 ```minetestserver```
 
-**Start with specific world**
+**ابدأ بعالم محدد**
 
 ```minetestserver --world [/path/to/world]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```minetestserver --port [30000]```
 
@@ -36,13 +36,13 @@ runs a dedicated Minetest game server
 > Game ID to use.
 
 **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--logfile** _file_
 > Log output file.
 
 **--terminal**
-> Run in terminal mode.
+> تشغيل في وضع المحطة الطرفية.
 
 **--migrate** _backend_
 > Migrate map data to backend.

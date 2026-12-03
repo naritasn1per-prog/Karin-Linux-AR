@@ -19,7 +19,7 @@ card game Mille Bornes
 # PARAMETERS
 
 _file_
-> Saved game file to resume.
+> ملف اللعبة المحفوظة لاستئناف.
 
 # PREVIEW
 
@@ -56,7 +56,7 @@ Part of the **bsdgames** package.
 > Save the game in a file
 
 **R** / **Ctrl-L**
-> Redraw the screen
+> أعد رسم الشاشة
 
 **W**
 > Toggle the score window type

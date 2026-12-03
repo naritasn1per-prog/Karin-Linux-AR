@@ -30,7 +30,7 @@ On Linux, HTML parsing runs in a sandboxed subprocess using **seccomp** (Pledge 
 
 *URL*
 
-> Page to fetch and process.
+> صفحة لجلب وعملية.
 
 **-B** *browser*
 

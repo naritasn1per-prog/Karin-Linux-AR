@@ -20,11 +20,11 @@ adds npm packages with Angular schematics support to your project
 
 ```ng add @angular/ssr```
 
-**Add a specific version**
+**إضافة إصدارة محددة**
 
 ```ng add [package]@[version]```
 
-**Install without the confirmation prompt**
+**تثبيت دون تأكيد موجه**
 
 ```ng add [package] --skip-confirmation```
 
@@ -43,10 +43,10 @@ adds npm packages with Angular schematics support to your project
 # PARAMETERS
 
 **--skip-confirmation**
-> Skip the confirmation prompt before installing and executing the package.
+> تخطي تأكيد موجه قبل تثبيت وتنفيذ الحزمة.
 
 **-d**, **--dry-run**
-> Run through and report activity without writing results.
+> تشغيل من خلال والإبلاغ عن النشاط دون كتابة النتائج.
 
 **--defaults**
 > Disable interactive prompts for options that have a default.

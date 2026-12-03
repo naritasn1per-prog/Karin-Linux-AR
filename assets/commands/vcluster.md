@@ -16,7 +16,7 @@ Create virtual Kubernetes clusters
 
 ```vcluster list```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```vcluster delete [name]```
 
@@ -50,7 +50,7 @@ Create virtual Kubernetes clusters
 > Disconnect kubectl.
 
 **--namespace** _NS_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 # DESCRIPTION
 

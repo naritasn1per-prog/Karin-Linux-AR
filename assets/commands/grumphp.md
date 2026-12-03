@@ -8,7 +8,7 @@ PHP code quality enforcement via git hooks
 
 ```grumphp configure```
 
-**Run all configured tasks**
+**تشغيل كل المهام التي تم تكوينها**
 
 ```grumphp run```
 
@@ -66,7 +66,7 @@ _COMMAND_
 > Only run tasks belonging to the given testsuite.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

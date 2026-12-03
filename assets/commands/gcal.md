@@ -4,11 +4,11 @@ advanced calendar with holiday calculations
 
 # TLDR
 
-**Show current month**
+**اعرض الشهر الحالي**
 
 ```gcal```
 
-**Show specific month**
+**اعرض شهر محدد**
 
 ```gcal [3] [2024]```
 
@@ -35,7 +35,7 @@ advanced calendar with holiday calculations
 # PARAMETERS
 
 **-K**
-> Show week numbers.
+> اعرض أرقام الأسبوع.
 
 **-q** _country_
 > Show country holidays.

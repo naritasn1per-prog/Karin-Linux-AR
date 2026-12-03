@@ -95,7 +95,7 @@ _COMMAND_
 > Read flash contents to file.
 
 **verify_flash** _ADDR_ _FILE_ [_ADDR_ _FILE_ ...]
-> Compare flash contents with binary files.
+> مقارنة محتويات فلاش مع الملفات الثنائية.
 
 **erase_flash**
 > Erase entire flash.
@@ -113,7 +113,7 @@ _COMMAND_
 > Display the MAC address burned into the chip.
 
 **image_info** _FILE_
-> Display metadata about a binary image file.
+> عرض بيانات التعريف حول ملف صورة ثنائي.
 
 **merge_bin** **-o** _OUTPUT_ _ADDR_ _FILE_ [_ADDR_ _FILE_ ...]
 > Merge multiple binaries into a single flashable file.
@@ -125,7 +125,7 @@ _COMMAND_
 > Display security information such as secure boot and flash encryption state.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

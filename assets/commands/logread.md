@@ -54,7 +54,7 @@ Print log and **follow** new messages
 > Include a human-readable timestamp with each message.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

@@ -16,7 +16,7 @@ display user information and status
 
 ```finger```
 
-**Long format output**
+**إخراج تنسيق طويل**
 
 ```finger -l [username]```
 
@@ -37,7 +37,7 @@ _USER@HOST_
 > Remote user lookup.
 
 **-l**
-> Long format output.
+> إخراج تنسيق طويل.
 
 **-s**
 > Short format output.
@@ -49,7 +49,7 @@ _USER@HOST_
 > Omit .plan and .project files.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

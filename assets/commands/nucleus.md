@@ -80,7 +80,7 @@ It runs in distinct modes. The default agent mode creates ephemeral sandboxes wi
 > Apply a Landlock filesystem access policy.
 
 **--detach**
-> Run the container in the background.
+> تشغيل الحاوية في الخلفية.
 
 # CAVEATS
 

@@ -12,7 +12,7 @@ package manager for OCaml libraries
 
 ```ocamlfind ocamlopt -package [core,yojson] -linkpkg [program.ml] -o [program]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```ocamlfind list```
 
@@ -24,15 +24,15 @@ package manager for OCaml libraries
 
 ```ocamlfind query -d [package]```
 
-**Show package dependencies**
+**أظهر تبعيات الحزمة**
 
 ```ocamlfind query -r [package]```
 
-**Install package**
+**تثبيت حزمة**
 
 ```ocamlfind install [package] META [*.cmi] [*.cmo] [*.cma]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```ocamlfind remove [package]```
 
@@ -49,16 +49,16 @@ package manager for OCaml libraries
 > Run native compiler.
 
 **query** _PKG_
-> Query package information.
+> استعلام عن معلومات الحزمة.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **install** _PKG_ _FILES_
-> Install package.
+> يثبّت الحزمة.
 
 **remove** _PKG_
-> Remove package.
+> يزيل الحزمة.
 
 **-package** _PKGS_
 > Packages to use (comma-separated).
@@ -73,7 +73,7 @@ package manager for OCaml libraries
 > Set syntax extension.
 
 **-d**
-> Show package directory.
+> اعرض دليل الحزم.
 
 **-r**
 > Recursive dependencies.

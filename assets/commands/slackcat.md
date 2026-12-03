@@ -16,7 +16,7 @@ pipe command output and files to Slack channels
 
 ```[command] | slackcat -c [channel]```
 
-**Upload a file**
+**رفع ملف**
 
 ```slackcat -c [channel] [file.txt]```
 
@@ -77,10 +77,10 @@ pipe command output and files to Slack channels
 > Run interactive OAuth configuration to create/update the slackcat config.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

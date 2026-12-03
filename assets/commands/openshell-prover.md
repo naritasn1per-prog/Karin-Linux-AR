@@ -52,7 +52,7 @@ The crate **openshell-prover-cli** builds this binary. Desktop packages ship it 
 
 **-V**, **--version**
 
-> Print the version.
+> يطبع الإصدار.
 
 With no subcommand the binary prints help and exits **0**.
 

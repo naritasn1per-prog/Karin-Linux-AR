@@ -8,11 +8,11 @@ converts terminal descriptions from terminfo format to termcap format
 
 ```infotocap [terminfo_file]```
 
-**Convert specific entry**
+**تحويل إدخال محدد**
 
 ```infotocap -1 [term_name]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```infotocap [input] > [output.cap]```
 
@@ -30,16 +30,16 @@ _FILE_
 > Terminfo source file to convert.
 
 **-1**
-> One entry per line.
+> مدخل واحد لكل سطر.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 **-w** _N_
-> Set output width.
+> ضبط عرض الإخراج.
 
 # DESCRIPTION
 

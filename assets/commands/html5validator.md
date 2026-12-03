@@ -24,11 +24,11 @@ command-line HTML5 validation tool using the Nu Html Checker
 
 ```html5validator --root [path] --blacklist "node_modules vendor"```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```html5validator --format json [file.html]```
 
-**Ignore specific errors**
+**تجاهل أخطاء محددة**
 
 ```html5validator --ignore-re 'Attribute "ng-[a-z-]+" not allowed' [file.html]```
 
@@ -45,10 +45,10 @@ command-line HTML5 validation tool using the Nu Html Checker
 > File patterns to match (default *.html).
 
 **--blacklist** _dirs_
-> Directory names to skip.
+> أسماء الدليل لتخطي.
 
 **--show-warnings**
-> Show warnings as errors.
+> إظهار التحذيرات كأخطاء.
 
 **--format** _fmt_
 > Output format: gnu, xml, json, text.
@@ -63,7 +63,7 @@ command-line HTML5 validation tool using the Nu Html Checker
 > Also validate CSS files (matches *.html and *.css by default).
 
 **--config** _file_
-> Read options from a configuration file.
+> قراءة الخيارات من ملف التكوين.
 
 # DESCRIPTION
 

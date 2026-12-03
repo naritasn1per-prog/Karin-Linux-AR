@@ -16,7 +16,7 @@ Clone VirtualBox virtual machines
 
 ```vboxmanage clonevm [vmname] --name=[newname] --register```
 
-**Create a linked clone from a snapshot**
+**إنشاء استنساخ مرتبط من لقطة**
 
 ```vboxmanage clonevm [vmname] --snapshot=[snapshot] --options=link --name=[newname] --register```
 

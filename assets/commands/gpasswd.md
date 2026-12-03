@@ -39,10 +39,10 @@ Name the group's **administrators**
 # PARAMETERS
 
 **-a**, **--add** _USER_
-> Add user to the group
+> إضافة مستخدم إلى المجموعة
 
 **-d**, **--delete** _USER_
-> Remove user from the group
+> إزالة المستخدم من المجموعة
 
 **-A**, **--administrators** _USER,..._
 > Set list of group administrators
@@ -51,7 +51,7 @@ Name the group's **administrators**
 > Set list of group members (replaces existing)
 
 **-r**, **--remove-password**
-> Remove group password
+> إزالة كلمة مرور المجموعة
 
 **-R**, **--restrict**
 > Restrict access to group (only members can use newgrp)

@@ -24,7 +24,7 @@ list the IP routing tables in a column-formatted view
 
 ```routel main [10.0.0.0/8]```
 
-**Show the local table**
+**اعرض الجدول المحلي**
 
 ```routel [local]```
 
@@ -44,7 +44,7 @@ list the IP routing tables in a column-formatted view
 > Restrict to the given address family.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 _tablenr_
 > Routing table name (e.g. `main`, `local`, `default`) or numeric id.

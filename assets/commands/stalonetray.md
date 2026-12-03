@@ -8,11 +8,11 @@ Stand-alone X11 system tray
 
 ```stalonetray```
 
-**Start with custom background color**
+**ابدأ بلون الخلفية المخصص**
 
 ```stalonetray --background "[#2e3440]"```
 
-**Start with custom icon size**
+**ابدأ بحجم الأيقونة المخصص**
 
 ```stalonetray --icon-size [32]```
 
@@ -28,7 +28,7 @@ Stand-alone X11 system tray
 
 ```stalonetray --icon-gravity [SE]```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```stalonetray --config [~/.config/stalonetray/stalonetrayrc]```
 
@@ -54,7 +54,7 @@ Stand-alone X11 system tray
 > Initial tray window geometry (WIDTHxHEIGHT+X+Y).
 
 **--max-geometry** _geometry_
-> Maximum tray dimensions.
+> أبعاد صينية الحد الأقصى.
 
 **--window-type** _type_
 > EWMH window type: **desktop**, **dock**, **normal**, **toolbar**, **utility**. Default: dock.
@@ -72,7 +72,7 @@ Stand-alone X11 system tray
 > Make tray window appear on all desktops.
 
 **--skip-taskbar**
-> Remove tray window from taskbar.
+> أزل نافذة الدرج من شريط المهام.
 
 **--kludges** _list_
 > Enable workarounds: fix_window_pos, force_icons_size, use_icons_hints.
@@ -81,7 +81,7 @@ Stand-alone X11 system tray
 > Logging verbosity: **err**, **info**, or **trace**.
 
 **-c**, **--config** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 # DESCRIPTION
 

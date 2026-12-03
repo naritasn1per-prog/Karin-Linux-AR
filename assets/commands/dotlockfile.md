@@ -8,7 +8,7 @@ mailbox-style file locking utility
 
 ```dotlockfile [file.lock]```
 
-**Create with retry**
+**إنشاء مع إعادة المحاولة**
 
 ```dotlockfile -r [5] [file.lock]```
 
@@ -53,7 +53,7 @@ _LOCKFILE_
 > Check if lock is stale.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

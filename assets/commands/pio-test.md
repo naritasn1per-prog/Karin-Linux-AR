@@ -4,7 +4,7 @@ Run unit tests for PlatformIO projects
 
 # TLDR
 
-**Run unit tests**
+**تشغيل اختبارات وحدة**
 
 ```pio test```
 
@@ -12,7 +12,7 @@ Run unit tests for PlatformIO projects
 
 ```pio test -e [native]```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```pio test -f [test_example]```
 
@@ -30,7 +30,7 @@ Run unit tests for PlatformIO projects
 > Test environment.
 
 **-f**, **--filter** _pattern_
-> Test filter pattern.
+> نمط مرشح الاختبار.
 
 **-i**, **--ignore** _pattern_
 > Ignore tests matching pattern.

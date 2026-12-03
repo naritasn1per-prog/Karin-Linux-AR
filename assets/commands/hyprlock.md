@@ -46,16 +46,16 @@ Unlock from another TTY (**SIGUSR1**)
 > Skip the fade-in animation.
 
 **-v**, **--verbose**
-> Verbose logging.
+> التسجيل المفصّل.
 
 **-q**, **--quiet**
 > Disable logging.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

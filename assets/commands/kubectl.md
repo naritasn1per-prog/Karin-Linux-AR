@@ -20,7 +20,7 @@ kubernetes command-line tool
 
 ```kubectl delete [pod] [name]```
 
-**View logs**
+**عرض السجلات**
 
 ```kubectl logs [pod-name]```
 
@@ -48,7 +48,7 @@ kubernetes command-line tool
 > Apply configuration from file or directory.
 
 **delete** _TYPE_ _NAME_
-> Delete a resource.
+> حذف مورد.
 
 **logs** _POD_ [**-c** _container_]
 > Show pod logs, optionally for a specific container.
@@ -66,22 +66,22 @@ kubernetes command-line tool
 > Create a resource imperatively.
 
 **edit** _TYPE_ _NAME_
-> Edit a resource in your default editor.
+> تحرير مورد في محرر الافتراضي الخاص بك.
 
 **-n**, **--namespace** _NAMESPACE_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **-o**, **--output** _FORMAT_
 > Output format: json, yaml, wide, name.
 
 **-l**, **--selector** _LABEL_
-> Filter by label selector.
+> تصفية بواسطة محدد التسمية.
 
 **--context** _CONTEXT_
-> Kubeconfig context to use.
+> السياق المطلوب استخدامه من ملف kubeconfig.
 
 **-A**, **--all-namespaces**
-> List resources across all namespaces.
+> قائمة الموارد عبر جميع مساحات الأسماء.
 
 # DESCRIPTION
 

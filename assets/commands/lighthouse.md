@@ -12,7 +12,7 @@ google's automated web auditing tool
 
 ```lighthouse [https://example.com] --output-path [report.html]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```lighthouse [https://example.com] --output json```
 
@@ -38,7 +38,7 @@ google's automated web auditing tool
 > Output format (html, json, csv).
 
 **--output-path** _file_
-> Path to save report.
+> المسار إلى حفظ التقرير.
 
 **--only-categories** _list_
 > Categories to audit.
@@ -50,10 +50,10 @@ google's automated web auditing tool
 > Audit preset (desktop, perf).
 
 **--view**
-> Open report in browser.
+> افتح التقرير في المتصفح.
 
 **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--port** _PORT_
 > Port to use for the debugging protocol.
@@ -68,7 +68,7 @@ google's automated web auditing tool
 > Path to a performance budget JSON file.
 
 **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 # DESCRIPTION
 

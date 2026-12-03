@@ -63,7 +63,7 @@ _COMMAND_
 > Custom status file location.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

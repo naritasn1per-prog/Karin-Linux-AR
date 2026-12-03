@@ -8,11 +8,11 @@ Manage GitLab merge requests from the command line
 
 ```glab mr list```
 
-**Create merge request**
+**إنشاء طلب دمج**
 
 ```glab mr create```
 
-**View merge request**
+**اعرض طلب الدمج**
 
 ```glab mr view [number]```
 
@@ -38,7 +38,7 @@ Manage GitLab merge requests from the command line
 > List merge requests.
 
 **create**
-> Open a new merge request.
+> افتح طلب دمج جديد.
 
 **view**
 > Display a merge request.
@@ -65,19 +65,19 @@ Manage GitLab merge requests from the command line
 > Revoke approval of a merge request.
 
 **close**
-> Close a merge request.
+> أغلق طلب الدمج.
 
 **reopen**
-> Reopen a closed merge request.
+> أعد فتح طلب الدمج المغلق.
 
 **delete**
 > Delete a merge request.
 
 **diff**
-> Show changes in a merge request.
+> أظهر التغييرات في طلب الدمج.
 
 **note**
-> Add a comment to a merge request.
+> إضافة تعليق إلى طلب دمج.
 
 **issues**
 > View issues linked to a merge request.

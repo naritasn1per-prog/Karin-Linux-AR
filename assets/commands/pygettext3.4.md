@@ -26,7 +26,7 @@ _FILES_
 > Python files to extract from.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-d** _DOMAIN_
 > Write to DOMAIN.pot instead of messages.pot.

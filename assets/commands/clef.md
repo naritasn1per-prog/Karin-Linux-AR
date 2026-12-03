@@ -32,7 +32,7 @@ standalone Ethereum account manager and transaction signer
 
 ```clef --stdio-ui```
 
-**Create a new account**
+**إنشاء حساب جديد**
 
 ```clef newaccount```
 
@@ -55,7 +55,7 @@ standalone Ethereum account manager and transaction signer
 > Remove a credential for a keystore file.
 
 **newaccount**
-> Create a new account.
+> أنشئ حساب جديد.
 
 **gendoc**
 > Generate documentation about the JSON-RPC format.
@@ -114,7 +114,7 @@ standalone Ethereum account manager and transaction signer
 > Suppress the boot warning display.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

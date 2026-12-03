@@ -4,19 +4,19 @@ Extract files from shell archives
 
 # TLDR
 
-**Extract a shell archive**
+**استخراج أرشيف صدفة**
 
 ```unshar [archive.shar]```
 
-**Extract to specific directory**
+**مقتطف إلى دليل محدد**
 
 ```unshar -d [/path/to/directory] [archive.shar]```
 
-**Overwrite existing files**
+**الكتابة فوق الملفات الموجودة**
 
 ```unshar -c [archive.shar]```
 
-**Extract from compressed archive**
+**مقتطف من أرشيف مضغوط**
 
 ```gzip -dc [archive.shar.gz] | unshar```
 
@@ -50,10 +50,10 @@ Extract files from shell archives
 > Force overwrite without prompting.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

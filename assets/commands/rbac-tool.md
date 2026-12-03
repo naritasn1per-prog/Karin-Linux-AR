@@ -4,7 +4,7 @@ Analyze and visualize Kubernetes RBAC policies
 
 # TLDR
 
-**Show who can perform an action on a resource**
+**إظهار من يمكنه تنفيذ إجراء على مورد**
 
 ```rbac-tool who-can [get] [secret/some-secret]```
 

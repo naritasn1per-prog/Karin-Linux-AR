@@ -38,7 +38,7 @@ Host keys are typically stored in /etc/dropbear/, while user keys can be placed 
 > Key type: **rsa**, **ecdsa**, **ed25519**, or **dss**.
 
 **-f** _file_
-> File to write the private key to.
+> ملف لكتابة المفتاح الخاص ل.
 
 **-s** _bits_
 > Key size in bits, which should be a multiple of 8. Applies to RSA and ECDSA; Ed25519 has a fixed size and ignores it.

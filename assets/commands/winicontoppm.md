@@ -8,7 +8,7 @@ Convert Windows icons to PPM format
 
 ```winicontoppm [input.ico] > [output.ppm]```
 
-**Extract specific image**
+**استخراج صورة محددة**
 
 ```winicontoppm -image [0] [input.ico] > [output.ppm]```
 
@@ -22,7 +22,7 @@ Convert Windows icons to PPM format
 > Extract specific image index.
 
 **-verbose**
-> Print icon information.
+> طباعة معلومات الأيقونة.
 
 # DESCRIPTION
 

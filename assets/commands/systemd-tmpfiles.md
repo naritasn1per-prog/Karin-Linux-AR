@@ -39,13 +39,13 @@ Manage temporary files and directories
 # PARAMETERS
 
 **--create**
-> Create files and directories as configured
+> إنشاء الملفات والدلائل كما تكوينها
 
 **--clean**
 > Clean up files older than configured age
 
 **--remove**
-> Remove files and directories
+> إزالة الملفات والدلائل
 
 **--user**
 > Apply user configuration
@@ -75,7 +75,7 @@ Manage temporary files and directories
 > Print the contents of configuration files to stdout
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 **-h**, **--help**
 > Print help text and exit

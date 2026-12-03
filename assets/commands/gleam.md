@@ -4,11 +4,11 @@ Gleam programming language compiler and build tool
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```gleam new [project_name]```
 
-**Build project**
+**بناء المشروع**
 
 ```gleam build```
 
@@ -16,7 +16,7 @@ Gleam programming language compiler and build tool
 
 ```gleam run```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```gleam test```
 
@@ -43,7 +43,7 @@ Gleam programming language compiler and build tool
 # PARAMETERS
 
 **new** _NAME_
-> Create a new project with standard directory structure.
+> إنشاء مشروع جديد مع هيكل الدليل القياسي.
 
 **build**
 > Compile the project and its dependencies.
@@ -85,7 +85,7 @@ Gleam programming language compiler and build tool
 > Compile target: erlang or javascript.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

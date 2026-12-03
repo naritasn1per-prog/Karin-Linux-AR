@@ -87,7 +87,7 @@ Cost and token observability dashboard for AI coding assistants
 > Output format for non-interactive commands: _table_ or _json_.
 
 **--from** _YYYY-MM-DD_
-> Start date for a custom window.
+> تاريخ البدء لـ مخصص نافذة.
 
 **--to** _YYYY-MM-DD_
 > End date for a custom window.
@@ -104,7 +104,7 @@ Cost and token observability dashboard for AI coding assistants
 > Switch between Today / 7 Days / 30 Days / Month / All Time.
 
 **c**
-> Open the model comparison view.
+> افتح عرض مقارنة النموذج.
 
 **p**
 > Cycle through providers.
@@ -116,7 +116,7 @@ Cost and token observability dashboard for AI coding assistants
 > Back out of compare/optimize.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

@@ -55,13 +55,13 @@ Prometheus exporter for X.509 certificate expiration
 > Bind address for the readiness/liveness probe endpoint.
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--profile**
 > Enable Go pprof endpoints for profiling.
 
 **-v**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

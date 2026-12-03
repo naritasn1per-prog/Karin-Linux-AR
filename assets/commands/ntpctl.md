@@ -4,7 +4,7 @@ queries the OpenNTPD daemon for synchronization status
 
 # TLDR
 
-**Show synchronization status**
+**اعرض حالة التزامن**
 
 ```ntpctl -s status```
 
@@ -12,7 +12,7 @@ queries the OpenNTPD daemon for synchronization status
 
 ```ntpctl -s peers```
 
-**Show all sensors**
+**اعرض كلّ أجهزة الاستشعار**
 
 ```ntpctl -s sensors```
 
@@ -27,13 +27,13 @@ queries the OpenNTPD daemon for synchronization status
 # PARAMETERS
 
 **-s status**
-> Show synchronization status.
+> أظهر حالة التزامن.
 
 **-s peers**
-> Show peer status.
+> أظهر حالة النظير.
 
 **-s sensors**
-> Show sensor status.
+> أظهر حالة المستشعر.
 
 **-s all**
 > Show all information.

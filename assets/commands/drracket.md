@@ -8,11 +8,11 @@ integrated development environment for Racket
 
 ```drracket```
 
-**Open a file**
+**فتح ملف**
 
 ```drracket [file.rkt]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```drracket [file1.rkt] [file2.rkt]```
 
@@ -27,10 +27,10 @@ integrated development environment for Racket
 # PARAMETERS
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 _file_
 > Racket source file to open.

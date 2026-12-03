@@ -8,7 +8,7 @@ Run Haskell programs without compilation
 
 ```runghc [script.hs]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```runghc [script.hs] [arg1] [arg2]```
 
@@ -33,10 +33,10 @@ Run Haskell programs without compilation
 > Use different GHC.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -35,7 +35,7 @@ For crates.io, obtain your token from https://crates.io/me
 > Verbose output. May be specified twice for extra detail.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--color** _when_
 > Control colored output (auto, always, never).

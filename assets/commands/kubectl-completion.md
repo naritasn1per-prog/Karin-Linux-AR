@@ -12,7 +12,7 @@ generates shell autocompletion scripts
 
 ```kubectl completion zsh```
 
-**Enable for current session**
+**مكّن لـ الحالي جلسة**
 
 ```source <(kubectl completion bash)```
 
@@ -43,7 +43,7 @@ _SHELL_
 > Generate fish completion.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

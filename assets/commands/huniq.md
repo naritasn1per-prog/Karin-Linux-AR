@@ -46,7 +46,7 @@ It is intended as a faster alternative to **sort | uniq** or **sort -u** when so
 
 **-h**
 
-> Show help.
+> يعرض المساعدة.
 
 # CAVEATS
 

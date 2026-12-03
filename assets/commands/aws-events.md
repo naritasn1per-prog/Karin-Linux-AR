@@ -28,7 +28,7 @@ Manage Amazon EventBridge rules and event routing
 
 ```aws events put-targets --rule [rule_name] --targets Id=1,Arn=[arn:aws:lambda:region:account:function:name]```
 
-**Disable a rule**
+**عطّل قاعدة**
 
 ```aws events disable-rule --name [rule_name]```
 
@@ -54,19 +54,19 @@ Event buses act as routers: the default bus receives AWS service events, while c
 > List rules on an event bus.
 
 **describe-rule**
-> Get details about a specific rule.
+> الحصول على تفاصيل حول قاعدة محددة.
 
 **put-rule**
-> Create or update a rule.
+> إنشاء أو تحديث قاعدة.
 
 **delete-rule**
 > Remove a rule.
 
 **enable-rule**
-> Activate a disabled rule.
+> تفعيل قاعدة معطّلة.
 
 **disable-rule**
-> Deactivate a rule without deleting it.
+> إلغاء تنشيط قاعدة دون حذفها.
 
 **list-targets-by-rule**
 > List targets attached to a rule.
@@ -81,7 +81,7 @@ Event buses act as routers: the default bus receives AWS service events, while c
 > List event buses in the account.
 
 **put-events**
-> Send custom events to an event bus.
+> إرسال أحداث مخصصة إلى حافلة الحدث.
 
 **--name** _rule-name_
 > Name of the rule.

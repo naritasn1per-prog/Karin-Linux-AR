@@ -27,7 +27,7 @@ The viewer supports navigation and zooming within the displayed image.
 > Zoom in / out.
 
 **x**
-> Reset the view.
+> إعادة تعيين وجهة النظر.
 
 **f**
 > Toggle fullscreen.
@@ -39,7 +39,7 @@ The viewer supports navigation and zooming within the displayed image.
 > Cycle antialiasing mode.
 
 **q** or **Esc**
-> Quit.
+> إنهاء التنفيذ.
 
 # INSTALL
 

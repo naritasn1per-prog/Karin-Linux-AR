@@ -66,7 +66,7 @@ uses ICMP ECHO_REQUEST packets to test network connectivity to a host
 > Quiet output; only show summary
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-a**
 > Audible ping (beep on reply)

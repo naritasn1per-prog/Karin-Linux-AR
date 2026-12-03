@@ -16,7 +16,7 @@ command-line interface for batch RAW photo processing
 
 ```darktable-cli [input.raw] [output.tiff] --bpp 16```
 
-**Export with specific dimensions**
+**تصدير مع أبعاد محددة**
 
 ```darktable-cli [input.raw] [output.jpg] --width [1920] --height [1080]```
 
@@ -35,10 +35,10 @@ command-line interface for batch RAW photo processing
 # PARAMETERS
 
 **--width** _pixels_
-> Maximum output width.
+> أقصى عرض الإخراج.
 
 **--height** _pixels_
-> Maximum output height.
+> أقصى ارتفاع الإخراج.
 
 **--bpp** _bits_
 > Bits per pixel (8, 16, 32).
@@ -62,7 +62,7 @@ command-line interface for batch RAW photo processing
 > Pass options to darktable core.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

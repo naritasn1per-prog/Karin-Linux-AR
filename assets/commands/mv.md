@@ -8,7 +8,7 @@ moves and renames files and directories
 
 ```mv [source] [directory/]```
 
-**Rename a file**
+**إعادة تسمية ملف**
 
 ```mv [oldname.txt] [newname.txt]```
 
@@ -39,7 +39,7 @@ moves and renames files and directories
 # PARAMETERS
 
 **-i**, **--interactive**
-> Prompt before overwriting an existing file.
+> موجه قبل الكتابة فوق ملف موجود.
 
 **-f**, **--force**
 > Do not prompt before overwriting. Overrides **-i** and **-n**.
@@ -51,7 +51,7 @@ moves and renames files and directories
 > Print the name of each file being moved.
 
 **-u**, **--update**
-> Move only when the source is newer than the destination or the destination does not exist.
+> التحرك فقط عندما يكون المصدر أحدث من الوجهة أو الوجهة غير موجودة.
 
 **--backup**[=_CONTROL_]
 > Make a backup of each existing destination file. CONTROL can be numbered, existing, simple, or none.

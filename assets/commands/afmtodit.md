@@ -56,13 +56,13 @@ The tool maps PostScript glyph names to groff character names using a user-suppl
 > Do not output a ligatures command; use for monospaced fonts.
 
 **-o** _file_
-> Output file name
+> اسم ملف المخرجات
 
 **-s**
 > Mark the font as special.
 
 **-v**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-x**
 > Do not use the built-in Adobe Glyph List.

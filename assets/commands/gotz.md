@@ -30,16 +30,16 @@ CLI timezone info tool for cross-timezone teams
 > List all supported timezones
 
 **-c, --config** _FILE_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **-f, --format** _FORMAT_
 > Time format string
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

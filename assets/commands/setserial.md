@@ -55,7 +55,7 @@ Set **custom baud rate** divisor
 > Verbose mode; display additional status info
 
 **-V**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 **-z**
 > Zero out flags before setting new values

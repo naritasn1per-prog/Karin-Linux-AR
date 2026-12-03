@@ -94,19 +94,19 @@ GitOps continuous delivery tool for Kubernetes
 # PARAMETERS
 
 **--kubeconfig** _FILE_
-> Path to kubeconfig file.
+> مسار ملف kubeconfig.
 
 **-n**, **--namespace** _NAMESPACE_
 > Namespace for CLI operations (default: flux-system).
 
 **--context** _CONTEXT_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **--timeout** _DURATION_
 > Timeout for operations (default: 5m0s).
 
 **--verbose**
-> Print generated objects.
+> طباعة الكائنات المتولدة.
 
 **-h**, **--help**
 > Display help for command.

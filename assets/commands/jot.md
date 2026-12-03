@@ -12,7 +12,7 @@ generates sequential or random data
 
 ```jot [10] [1] [100]```
 
-**Generate with step**
+**توليد مع الخطوة**
 
 ```jot - [1] [100] [5]```
 
@@ -35,7 +35,7 @@ generates sequential or random data
 # PARAMETERS
 
 _REPS_
-> Number of repetitions.
+> عدد التكرار.
 
 _BEGIN_
 > Starting value.
@@ -59,7 +59,7 @@ _STEP_
 > Separator.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

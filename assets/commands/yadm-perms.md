@@ -8,7 +8,7 @@ Fix sensitive file permissions
 
 ```yadm perms```
 
-**Disable automatic permission updates**
+**عطّل تحديثات الأذونات التلقائية**
 
 ```yadm config yadm.auto-perms false```
 

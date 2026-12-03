@@ -57,13 +57,13 @@ The tool is written in Rust for performance and handles large directory trees ef
 > Number of items to show.
 
 **-r**, **--reverse**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **-s**, **--apparent-size**
 > Show apparent size instead of disk usage.
 
 **-f**
-> Show file count instead of size.
+> اعرض ملفّ عدّ بدلا من حجم.
 
 **-H**, **--si**
 > Print sizes in SI units (powers of 1000 instead of 1024).
@@ -72,7 +72,7 @@ The tool is written in Rust for performance and handles large directory trees ef
 > Hide percentage bars.
 
 **-c**, **--no-colors**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-b**, **--no-bars**
 > Hide bars entirely.
@@ -84,7 +84,7 @@ The tool is written in Rust for performance and handles large directory trees ef
 > Only show files, not directories.
 
 **-e** _regex_, **--filter** _regex_
-> Filter by regular expression.
+> تصفية بواسطة التعبير العادي.
 
 **-v** _regex_, **--invert-filter** _regex_
 > Exclude items matching regex.
@@ -96,7 +96,7 @@ The tool is written in Rust for performance and handles large directory trees ef
 > Stay on one filesystem.
 
 **-j**, **--threads** _n_
-> Number of threads to use.
+> عدد الخيوط التي يجب استخدامها.
 
 **-z** _size_, **--min-size** _size_
 > Minimum size to display (e.g., 1M).

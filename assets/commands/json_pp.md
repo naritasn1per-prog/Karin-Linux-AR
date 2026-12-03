@@ -12,7 +12,7 @@ JSON pretty printer from Perl
 
 ```json_pp < [input.json] > [output.json]```
 
-**Sort keys alphabetically**
+**فرز المفاتيح أبجديا**
 
 ```json_pp -json_opt canonical < [data.json]```
 
@@ -20,7 +20,7 @@ JSON pretty printer from Perl
 
 ```json_pp -t dumper < [data.json]```
 
-**Use multiple formatting options**
+**استخدم خيارات تنسيق متعددة**
 
 ```json_pp -json_opt pretty,canonical,utf8 < [data.json]```
 
@@ -47,7 +47,7 @@ JSON pretty printer from Perl
 > Verbose mode (currently no action).
 
 **-V**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

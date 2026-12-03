@@ -12,7 +12,7 @@ executes scripts defined in package
 
 ```npm run```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```npm run [script] -- [--flag]```
 
@@ -34,16 +34,16 @@ _SCRIPT_
 > Script name from package.json.
 
 _ARGS_
-> Arguments to pass to script.
+> الحجج لتمرير إلى السيناريو.
 
 **--silent**
-> Suppress output.
+> يحجب المخرجات.
 
 **--if-present**
 > Don't fail if missing.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

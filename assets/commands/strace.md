@@ -79,10 +79,10 @@ Trace **network** operations with child processes
 > Print file paths associated with file descriptors
 
 **-z, --successful-only**
-> Show only successful system calls
+> إظهار مكالمات النظام الناجحة فقط
 
 **-Z, --failed-only**
-> Show only failed system calls
+> أظهر مكالمات النظام الفاشلة فقط
 
 **-P, --trace-path path**
 > Trace only syscalls accessing given path

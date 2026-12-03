@@ -22,7 +22,7 @@ Disable Uncomplicated Firewall and unload rules
 > Disable the firewall, unload rules, and prevent loading them on boot
 
 **--dry-run**
-> Show what would change without applying it
+> يعرض التغييرات المتوقعة دون تطبيقها
 
 # DESCRIPTION
 

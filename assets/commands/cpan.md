@@ -8,7 +8,7 @@ Perl module installer from CPAN
 
 ```cpan [Module::Name]```
 
-**Install multiple modules**
+**تثبيت وحدات متعددة**
 
 ```cpan [Module::One] [Module::Two]```
 
@@ -24,15 +24,15 @@ Perl module installer from CPAN
 
 ```cpan -M [http://cpan.org] [Module::Name]```
 
-**Upgrade all installed modules**
+**ترقية جميع الوحدات المثبتة**
 
 ```cpan -u```
 
-**Get information about a module**
+**الحصول على معلومات حول وحدة نمطية**
 
 ```cpan -D [Module::Name]```
 
-**Install without testing**
+**تثبيت دون اختبار**
 
 ```cpan -T [Module::Name]```
 
@@ -76,10 +76,10 @@ Perl module installer from CPAN
 > Recompile dynamically loaded modules.
 
 **-j** _file_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-g** _module_
-> Download to current directory without installing.
+> تحميل إلى المجلد الحالي دون تثبيت.
 
 **-v**
 > Print CPAN.pm version.

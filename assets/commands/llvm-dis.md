@@ -20,7 +20,7 @@ LLVM bitcode disassembler
 
 ```llvm-dis --time-passes [file.bc]```
 
-**Show version**
+**عرض الإصدار**
 
 ```llvm-dis --version```
 
@@ -34,10 +34,10 @@ LLVM bitcode disassembler
 > Output file name. If omitted, input filename with .ll extension is used.
 
 **-f**, **--force**
-> Enable binary output on terminals and overwrite existing output files.
+> تمكين الإخراج الثنائي على المحطات والكتابه فوق ملفات الإخراج الموجودة.
 
 **--show-annotations**
-> Show annotations in output.
+> أظهر الشروح في الإخراج.
 
 **--disable-output**
 > Discard output (useful with --time-passes for benchmarking).

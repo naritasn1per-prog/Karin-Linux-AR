@@ -67,7 +67,7 @@ Low-level node recovery and cluster operations
 > Override an Elasticsearch configuration setting for the tool invocation.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-s**, **--silent**
 > Show minimal output (mutually exclusive with **--verbose**).

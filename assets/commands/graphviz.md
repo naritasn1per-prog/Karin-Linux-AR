@@ -12,7 +12,7 @@ Graph visualization toolkit
 
 ```dot -Tsvg [graph.dot] -o [graph.svg]```
 
-**Use different layout engine**
+**استخدم محرك تخطيط مختلف**
 
 ```neato -Tpng [graph.dot] -o [graph.png]```
 
@@ -34,7 +34,7 @@ Graph visualization toolkit
 > Output format: png, svg, pdf, ps, jpg.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-K** _engine_
 > Layout engine: dot, neato, fdp, sfdp, circo, twopi.
@@ -43,7 +43,7 @@ Graph visualization toolkit
 > Set graph attribute.
 
 **-N** _name=value_
-> Set node attribute.
+> تعيين سمة العقدة.
 
 **-E** _name=value_
 > Set edge attribute.

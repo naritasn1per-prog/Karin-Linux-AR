@@ -32,7 +32,7 @@ Manage Azure Quantum workspaces and jobs
 
 ```az quantum job list```
 
-**Show job status**
+**اعرض حالة الوظيفة**
 
 ```az quantum job show --job-id [job_id]```
 
@@ -79,7 +79,7 @@ Manage Azure Quantum workspaces and jobs
 > Get a job's status and details.
 
 **job output**
-> Get the results of a completed job.
+> الحصول على نتائج وظيفة مكتملة.
 
 **job wait**
 > Wait until a job finishes running.
@@ -105,7 +105,7 @@ Manage Azure Quantum workspaces and jobs
 > Execution engine (target) for the job, for example `ionq.simulator`. Configure a default with **az quantum target set**.
 
 **--job-input-file**
-> Path to the program or circuit file to submit.
+> المسار إلى البرنامج أو ملف الدائرة لتقديم.
 
 **--job-input-format**
 > Format of the input file, for example `ionq.circuit.v1` or `qir.v1`.

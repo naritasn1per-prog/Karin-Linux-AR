@@ -68,7 +68,7 @@ Run with **verbose** output
 > Wait N microseconds before starting work
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-q, --quiet**
 > Suppress non-error messages

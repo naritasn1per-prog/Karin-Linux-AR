@@ -8,7 +8,7 @@ lightweight BitTorrent client with plugin architecture
 
 ```deluge```
 
-**Add a torrent file**
+**إضافة ملف تورنت**
 
 ```deluge [file.torrent]```
 
@@ -44,7 +44,7 @@ _UI_
 > Set the default UI to be run when no UI is specified.
 
 **-c**, **--config** _DIR_
-> Configuration directory.
+> مجلد الإعدادات.
 
 **-l**, **--logfile** _FILE_
 > Output log to file.
@@ -56,7 +56,7 @@ _UI_
 > Quieten logging output (same as loglevel none).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

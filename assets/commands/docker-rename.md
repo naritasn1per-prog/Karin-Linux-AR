@@ -4,7 +4,7 @@ change container name identifier
 
 # TLDR
 
-**Rename a container**
+**إعادة تسمية حاوية**
 
 ```docker rename [old_name] [new_name]```
 

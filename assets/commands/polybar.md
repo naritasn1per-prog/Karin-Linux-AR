@@ -12,7 +12,7 @@ Customizable status bar for X11 window managers
 
 ```polybar [bar_name]```
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```polybar -c [~/.config/polybar/config.ini] [bar_name]```
 
@@ -20,7 +20,7 @@ Customizable status bar for X11 window managers
 
 ```polybar -m```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```polybar-msg cmd restart```
 
@@ -28,7 +28,7 @@ Customizable status bar for X11 window managers
 
 ```polybar-msg action [module_name] [action]```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```polybar -c [config.ini] --check```
 
@@ -39,7 +39,7 @@ Customizable status bar for X11 window managers
 # PARAMETERS
 
 **-c**, **--config** _FILE_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-m**, **--list-monitors**
 > List available monitors/outputs.
@@ -48,7 +48,7 @@ Customizable status bar for X11 window managers
 > Reload when config changes.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-l**, **--log** _LEVEL_
 > Log level: error, warning, info, trace.
@@ -62,7 +62,7 @@ Customizable status bar for X11 window managers
 # MODULES
 
 **internal/battery**
-> Battery status and capacity.
+> حالة البطارية والقدرة.
 
 **internal/network**
 > Network connection info.
@@ -74,7 +74,7 @@ Customizable status bar for X11 window managers
 > Memory usage.
 
 **internal/date**
-> Date and time.
+> التاريخ والوقت.
 
 **internal/volume** / **internal/pulseaudio**
 > Audio volume control.

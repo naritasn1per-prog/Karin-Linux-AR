@@ -36,7 +36,7 @@ This command reverses the effects of **aa-complain** (which sets complain mode) 
 > Specifies the directory containing AppArmor profiles; defaults to /etc/apparmor.d
 
 **--no-reload**
-> Do not reload the profile after modifying it
+> لا تقم بإعادة تحميل الملف الشخصي بعد تعديله
 
 # CAVEATS
 

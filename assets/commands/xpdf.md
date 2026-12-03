@@ -16,7 +16,7 @@ Lightweight X11 PDF viewer
 
 ```xpdf -z [150] [document.pdf]```
 
-**Full screen mode**
+**وضع ملء الشاشة**
 
 ```xpdf -fullscreen [document.pdf]```
 
@@ -28,7 +28,7 @@ Lightweight X11 PDF viewer
 
 ```xpdf -rv [document.pdf]```
 
-**Remote control mode**
+**وضع التحكم عن بعد**
 
 ```xpdf -remote [name] [document.pdf]```
 
@@ -42,7 +42,7 @@ Lightweight X11 PDF viewer
 > Initial zoom (percent, page, width).
 
 **-fullscreen**
-> Full screen mode.
+> وضع ملء الشاشة.
 
 **-opw** _PASSWORD_
 > Owner password.
@@ -51,28 +51,28 @@ Lightweight X11 PDF viewer
 > User password.
 
 **-remote** _NAME_
-> Start in remote mode.
+> ابدأ في الوضع البعيد.
 
 **-g** _GEOMETRY_
 > Window geometry.
 
 **-rv**
-> Reverse video mode.
+> وضع الفيديو العكسي.
 
 **-papercolor** _COLOR_
 > Paper background color.
 
 **-mattecolor** _COLOR_
-> Matte color around page area.
+> لون ماتي حول منطقة الصفحة.
 
 **-cfg** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **-v**
-> Show version.
+> يعرض الإصدار.
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 # KEY BINDINGS
 
@@ -86,7 +86,7 @@ Lightweight X11 PDF viewer
 > Zoom in/out.
 
 **z**
-> Zoom to page.
+> تكبير إلى الصفحة.
 
 **w**
 > Zoom to width.
@@ -98,7 +98,7 @@ Lightweight X11 PDF viewer
 > Search backward.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

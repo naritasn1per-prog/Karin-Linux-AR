@@ -12,11 +12,11 @@ disassembles
 
 ```monodis --assembly [assembly.dll]```
 
-**Show type definitions**
+**اعرض نوع تعريفات**
 
 ```monodis --typedef [assembly.dll]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```monodis [assembly.dll] > [output.il]```
 
@@ -27,22 +27,22 @@ disassembles
 # PARAMETERS
 
 **--assembly**
-> Show assembly table.
+> اعرض طاولة التجميع.
 
 **--typedef**
-> Show type definitions.
+> اعرض نوع تعريفات.
 
 **--typeref**
-> Show type references.
+> أظهر مراجع النوع.
 
 **--methoddef**
-> Show method definitions.
+> اعرض تعريفات الأسلوب.
 
 **--method** _name_
 > Disassemble specific method.
 
 **--output** _file_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **--mscorlib**
 > Reference mscorlib for disassembly.

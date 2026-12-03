@@ -8,7 +8,7 @@ Convert BMP images to PPM format
 
 ```bmptoppm [image.bmp] > [output.ppm]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [image.bmp] | bmptoppm > [output.ppm]```
 

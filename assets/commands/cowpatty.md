@@ -12,7 +12,7 @@ WPA/WPA2 PSK offline auditing tool
 
 ```cowpatty -d [hashfile] -r [capture.cap] -s [SSID]```
 
-**Generate hash table**
+**توليد جدول التجزئة**
 
 ```genpmk -f [wordlist.txt] -d [hashfile] -s [SSID]```
 
@@ -51,7 +51,7 @@ The tool processes four-way handshake captures and tests passphrases against the
 > Check for valid handshake only.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-2**
 > Use frames 1 and 2 or 2 and 3.

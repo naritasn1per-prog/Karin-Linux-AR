@@ -56,7 +56,7 @@ By default it downloads from APKPure, which requires no credentials. Downloading
 > Where to download from: **apk-pure** (default), **google-play**, **f-droid**, **huawei-app-gallery**.
 
 **-l, --list-versions**
-> List the available versions of an app instead of downloading.
+> قم بإدراج الإصدارات المتاحة من التطبيق بدلاً من التنزيل.
 
 **-e, --email** _email_
 > Google account email address (required for google-play).

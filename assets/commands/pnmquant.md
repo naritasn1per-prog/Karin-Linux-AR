@@ -27,7 +27,7 @@ Reduce color count in PNM images
 # PARAMETERS
 
 _ncolors_
-> Target number of colors.
+> الهدف رقم من الألوان.
 
 **-floyd**, **-fs**
 > Enable Floyd-Steinberg dithering to improve visual quality.
@@ -45,7 +45,7 @@ _ncolors_
 > Choose the mean weighted by pixel count in each box.
 
 **-spreadbrightness**
-> Spread boxes based on brightness range rather than color population.
+> صناديق انتشار على أساس نطاق السطوع بدلا من السكان اللون.
 
 **-spreadluminosity**
 > Spread boxes based on luminosity range.

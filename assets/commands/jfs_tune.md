@@ -42,7 +42,7 @@ _DEVICE_
 > External journal options.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

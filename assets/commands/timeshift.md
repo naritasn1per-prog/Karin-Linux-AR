@@ -49,16 +49,16 @@ System backup and restore using snapshots
 > List available devices.
 
 **--check**
-> Create snapshot if one is scheduled.
+> إنشاء لقطة إذا كان من المقرر واحد.
 
 **--create**
 > Create a new snapshot (even if not scheduled).
 
 **--restore**
-> Restore a snapshot.
+> استعادة لقطة.
 
 **--delete**
-> Delete a snapshot.
+> احذف لقطة.
 
 **--delete-all**
 > Delete all snapshots.

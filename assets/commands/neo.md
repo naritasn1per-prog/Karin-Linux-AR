@@ -8,11 +8,11 @@ Simulate the digital rain from "The Matrix"
 
 ```neo```
 
-**Run with a specific color**
+**تشغيل مع لون معين**
 
 ```neo -c [green|red|blue|cyan|gold|rainbow|purple|pink|vaporwave]```
 
-**Run with a specific character set**
+**تشغيل مع مجموعة أحرف محددة**
 
 ```neo --charset [katakana|ascii|cyrillic|greek|braille|runic|binary|hex]```
 
@@ -56,7 +56,7 @@ Simulate the digital rain from "The Matrix"
 > Display centered ASCII text revealed as characters stream past
 
 **-a, --async**
-> Enable faster asynchronous scrolling
+> تمكين التمرير غير المتزامن بشكل أسرع
 
 **-F, --fullwidth**
 > Use fullwidth character rendering
@@ -65,7 +65,7 @@ Simulate the digital rain from "The Matrix"
 > Disable glitch effects
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

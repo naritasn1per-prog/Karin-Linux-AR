@@ -53,10 +53,10 @@ The tool simplifies power management and performance tuning on dual-GPU systems 
 > Reset to default settings
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-v**, **--version**
-> Display version
+> يعرض الإصدار
 
 # CAVEATS
 

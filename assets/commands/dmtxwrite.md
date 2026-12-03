@@ -49,7 +49,7 @@ Data Matrix barcode encoder
 > Module (cell) size in pixels.
 
 **-m**, **--margin** _pixels_
-> Margin size in pixels.
+> حجم الهامش بالبكسل.
 
 **-s**, **--symbol-size** _size_
 > Symbol size: s(quare auto), r(ectangle auto), or RxC (e.g., 24x24).
@@ -70,10 +70,10 @@ Data Matrix barcode encoder
 > Create non-standard Data Mosaic barcode.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

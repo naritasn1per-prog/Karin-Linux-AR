@@ -16,7 +16,7 @@ clean up problematic filenames
 
 ```detox -n [files]```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```detox -v [files]```
 
@@ -38,7 +38,7 @@ _FILE_
 > Files or directories to process.
 
 **-r**, **--recurse**
-> Process directories recursively.
+> يعالج المجلدات ومجلداتها الفرعية تكراريًا.
 
 **-n**, **--dry-run**
 > Show what would be renamed without changes.
@@ -59,7 +59,7 @@ _FILE_
 > Use specified configuration file instead of the defaults.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

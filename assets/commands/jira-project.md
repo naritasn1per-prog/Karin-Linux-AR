@@ -26,7 +26,7 @@ manages Jira projects from the command line
 > List the Jira projects the current user has access to.
 
 **-c**, **--config** _FILE_
-> Use the given configuration file.
+> استخدم ملف التكوين المعطى.
 
 **--debug**
 > Turn on debug output.

@@ -50,7 +50,7 @@ The first argument is always the configuration name, followed by a subcommand. *
 > List the disklist entries Amanda will back up
 
 **force** _host_ [_disk_]
-> Force a full backup of the host or disk on the next run
+> فرض نسخة احتياطية كاملة من المضيف أو القرص على المدى التالي
 
 **unforce** _host_ [_disk_]
 > Undo a previous force request

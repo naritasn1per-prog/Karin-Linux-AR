@@ -63,13 +63,13 @@ The tool can also securely shred individual files to prevent recovery. It provid
 > Use cleaner options configured in the graphical interface
 
 **-o, --overwrite**
-> Overwrite files to hide contents
+> الكتابة فوق الملفات لإخفاء المحتويات
 
 **--wipe-free-space** _path_
 > Wipe free disk space in the given path's partition
 
 **--sysinfo**
-> Show system information
+> اعرض معلومات النظام
 
 **--all-but-warning**
 > Enable all cleaners except those with warnings
@@ -84,7 +84,7 @@ The tool can also securely shred individual files to prevent recovery. It provid
 > Exit after performing the operation
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

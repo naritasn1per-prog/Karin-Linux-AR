@@ -97,10 +97,10 @@ Open a **TTY shell** on the VM
 > Upload a local file to the VM.
 
 **download** [**-s** _NAME_] _REMOTE_ _LOCAL_
-> Download a remote file.
+> تنزيل ملف بعيد.
 
 **rm** [**-s** _NAME_] _PATH_
-> Delete a remote file.
+> حذف ملف بعيد.
 
 **edit** [**-s** _NAME_] _PATH_
 > Download a remote file, open `$EDITOR`, upload if it changed. A missing remote file starts empty.

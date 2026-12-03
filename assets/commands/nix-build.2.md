@@ -36,7 +36,7 @@ _PATH_
 > Skip result symlink.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

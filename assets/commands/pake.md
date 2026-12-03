@@ -8,7 +8,7 @@ converts web pages to desktop apps
 
 ```pake [https://example.com]```
 
-**Package with custom name**
+**حزمة مع اسم مخصص**
 
 ```pake [url] --name [AppName]```
 
@@ -16,7 +16,7 @@ converts web pages to desktop apps
 
 ```pake [url] --icon [icon.png]```
 
-**Package for specific platform**
+**حزمة لمنصة محددة**
 
 ```pake [url] --targets [macos|linux|windows]```
 
@@ -45,7 +45,7 @@ _URL_
 > Window height.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

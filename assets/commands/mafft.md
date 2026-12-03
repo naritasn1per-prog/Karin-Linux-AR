@@ -20,7 +20,7 @@ high-performance multiple sequence alignment program
 
 ```mafft --thread [8] --auto [input.fasta] > [aligned.fasta]```
 
-**Add sequences to existing alignment**
+**إضافة تسلسلات إلى المحاذاة الموجودة**
 
 ```mafft --add [new.fasta] [existing.fasta] > [combined.fasta]```
 
@@ -43,10 +43,10 @@ high-performance multiple sequence alignment program
 > Use G-INS-i.
 
 **--thread** _n_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **--add** _file_
-> Add to alignment.
+> أضف إلى المحاذاة.
 
 **--retree** _n_
 > Number of tree-building iterations in progressive alignment. 1 is fast, 2 is default.

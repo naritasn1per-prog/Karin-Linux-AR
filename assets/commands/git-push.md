@@ -24,7 +24,7 @@ Upload local commits to remote
 
 ```git push --force-with-lease```
 
-**Delete a remote branch**
+**احذف فرع بعيد**
 
 ```git push [origin] --delete [branch]```
 
@@ -77,7 +77,7 @@ _REFSPEC_
 > Force progress status output even if stderr is not a terminal.
 
 **--prune**
-> Remove remote branches that do not have a local counterpart.
+> إزالة الفروع البعيدة التي ليس لديها نظير محلي.
 
 **-o** _option_, **--push-option** _option_
 > Transmit string to server-side receive hooks.

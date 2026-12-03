@@ -8,7 +8,7 @@ word-by-word file comparison
 
 ```dwdiff [file1.txt] [file2.txt]```
 
-**Use color output**
+**استخدام إخراج اللون**
 
 ```dwdiff -c [file1.txt] [file2.txt]```
 
@@ -16,7 +16,7 @@ word-by-word file comparison
 
 ```dwdiff -3 [file1.txt] [file2.txt]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```dwdiff -L [file1.txt] [file2.txt]```
 
@@ -55,7 +55,7 @@ word-by-word file comparison
 > Print word counts and change percentages when done.
 
 **-i**, **--ignore-case**
-> Ignore differences in case when comparing words.
+> تجاهل الاختلافات في حالة عند مقارنة الكلمات.
 
 **-I**, **--ignore-formatting**
 > Ignore formatting changes such as bold or underline markup.

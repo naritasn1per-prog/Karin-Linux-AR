@@ -4,7 +4,7 @@ Retrieve SNMP agent status summary
 
 # TLDR
 
-**Show host status**
+**اعرض حالة المضيف**
 
 ```snmpstatus -v [2c] -c [public] [host]```
 
@@ -19,10 +19,10 @@ Retrieve SNMP agent status summary
 # PARAMETERS
 
 **-v** _version_
-> SNMP version (1, 2c, 3).
+> إصدار SNMP ‏(1, 2c, 3).
 
 **-c** _community_
-> Community string.
+> سلسلة المجموعة.
 
 **-u** _user_
 > SNMPv3 username.

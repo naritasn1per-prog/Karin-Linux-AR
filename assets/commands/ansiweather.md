@@ -81,7 +81,7 @@ The tool provides a quick, colorful weather overview without leaving the command
 > Toggle UV index display (true/false).
 
 **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CONFIGURATION
 

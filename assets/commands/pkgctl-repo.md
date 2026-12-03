@@ -31,7 +31,7 @@ Clone a package repository over **HTTPS**
 # PARAMETERS
 
 **clone**
-> Clone a package repository
+> استنسخ مستودع الحزم
 
 **create**
 > Create a new GitLab repository
@@ -40,7 +40,7 @@ Clone a package repository over **HTTPS**
 > Switch to a specific version/branch
 
 **web**
-> Open repository in web browser
+> مستودع مفتوح في متصفح الويب
 
 **clean**
 > Remove untracked files from the working tree
@@ -58,7 +58,7 @@ Clone a package repository over **HTTPS**
 > Clone all existing packages, useful for cache warming
 
 **--switch _version_**
-> Switch to a specific version after cloning
+> التبديل إلى إصدار معين بعد الاستنساخ
 
 **-j**, **--jobs _n_**
 > Run up to N jobs in parallel

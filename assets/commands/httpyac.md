@@ -20,7 +20,7 @@ CLI for executing HTTP, gRPC, WebSocket, and MQTT requests from files
 
 ```httpyac send --all [path/to/requests.http]```
 
-**Run in interactive mode**
+**تشغيل في الوضع التفاعلي**
 
 ```httpyac send -i [path/to/requests.http]```
 

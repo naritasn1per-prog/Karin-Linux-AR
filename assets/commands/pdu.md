@@ -20,11 +20,11 @@ Highly parallelized, fast directory tree disk usage analyzer
 
 ```pdu --quantity=apparent-size [path/to/directory]```
 
-**Show all entries regardless of size**
+**اعرض كل الإدخالات بغض النظر عن الحجم**
 
 ```pdu --min-ratio=0 [path/to/directory]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```pdu --json-output [path/to/directory]```
 
@@ -80,7 +80,7 @@ By default, **pdu** measures block size, sorts entries by size (largest first), 
 > Width in characters of the entire visualization. Conflicts with **--column-width**.
 
 **--column-width** _TREE_WIDTH_ _BAR_WIDTH_
-> Maximum width of the tree column and width of the bar column.
+> أقصى عرض للعمود شجرة وعرض العمود شريط.
 
 **--top-down**
 > Print the tree top-down instead of bottom-up.
@@ -116,10 +116,10 @@ By default, **pdu** measures block size, sorts entries by size (largest first), 
 > Leave `.shared.details` or `.shared.summary` out of the JSON output. Require **--json-output** and **--deduplicate-hardlinks**.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # HISTORY
 

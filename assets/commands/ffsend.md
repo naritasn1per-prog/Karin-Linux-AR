@@ -16,11 +16,11 @@ encrypted file sharing client
 
 ```ffsend upload -d [5] [file.zip]```
 
-**Download file**
+**تنزيل ملف**
 
 ```ffsend download [url]```
 
-**Delete uploaded file**
+**حذف الملف الذي تم تحميله**
 
 ```ffsend delete [url]```
 
@@ -34,13 +34,13 @@ _COMMAND_
 > Operation: upload, download, delete, info, history.
 
 **upload** _FILE_
-> Upload file and get share link.
+> تحميل الملف والحصول على رابط المشاركة.
 
 **download** _URL_
 > Download from share link.
 
 **delete** _URL_
-> Delete uploaded file.
+> حذف الملف الذي تم تحميله.
 
 **-p** _PASSWORD_, **--password** _PASSWORD_
 > Protect with password.
@@ -52,7 +52,7 @@ _COMMAND_
 > Expiry time (e.g., 1h, 7d).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

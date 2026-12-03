@@ -4,11 +4,11 @@ Remove file from entire history
 
 # TLDR
 
-**Remove file from entire history**
+**إزالة ملف من التاريخ بأكمله**
 
 ```git obliterate [filename]```
 
-**Remove multiple files**
+**إزالة ملفات متعددة**
 
 ```git obliterate [file1] [file2]```
 

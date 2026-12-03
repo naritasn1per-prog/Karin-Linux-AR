@@ -4,7 +4,7 @@ Generate contribution statistics by author
 
 # TLDR
 
-**Show line statistics**
+**اعرض إحصائيات الخطوط**
 
 ```git fame```
 
@@ -20,7 +20,7 @@ Generate contribution statistics by author
 
 ```git fame [src/]```
 
-**Show emails instead of names**
+**إظهار رسائل البريد الإلكتروني بدلاً من الأسماء**
 
 ```git fame --show-email```
 
@@ -59,7 +59,7 @@ _GITDIR_
 > Estimate cost via months, cocomo, hours, or commits.
 
 **-e**, **--show-email**
-> Show author emails instead of names.
+> إظهار رسائل البريد الإلكتروني للمؤلف بدلاً من الأسماء.
 
 **-w**, **--ignore-whitespace**
 > Ignore whitespace-only changes when attributing blame.
@@ -80,7 +80,7 @@ _GITDIR_
 > Output format: pipe, md, yaml, json, csv, tsv, or tabulate.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

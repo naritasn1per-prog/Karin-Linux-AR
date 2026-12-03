@@ -16,7 +16,7 @@ Modern modular TUI hex editor
 
 ```hexabyte [path/to/file1] [path/to/file2]```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```hexabyte -c [path/to/config.toml] [path/to/file]```
 
@@ -33,7 +33,7 @@ Modern modular TUI hex editor
 > Use a custom config file (default: `~/.config/hexabyte/config.toml`).
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -46,10 +46,10 @@ JavaScript tooling for WebAssembly Components
 > Generate TypeScript types.
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

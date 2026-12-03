@@ -24,7 +24,7 @@ Node.js process daemon and monitor
 
 ```forever restart [app.js]```
 
-**Start with log files**
+**ابدأ بملفات السجل**
 
 ```forever start -l [forever.log] -o [out.log] -e [err.log] [app.js]```
 
@@ -151,10 +151,10 @@ Node.js process daemon and monitor
 > Disable output coloring.
 
 **--version**
-> Print the current version.
+> طباعة النسخة الحالية.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

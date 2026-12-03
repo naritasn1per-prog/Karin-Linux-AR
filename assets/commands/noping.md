@@ -20,7 +20,7 @@ Ncurses-based visual ping tool for multiple hosts
 
 ```noping -4 [host]```
 
-**Read hosts from a file**
+**قراءة المضيفين من ملف**
 
 ```noping -f [hosts.txt]```
 
@@ -61,7 +61,7 @@ Ncurses-based visual ping tool for multiple hosts
 > Set the source address (IP or hostname).
 
 **-D** _DEVICE_
-> Set the outgoing network device.
+> ضبط جهاز الشبكة الصادر.
 
 **-f** _FILENAME_
 > Read hostnames from FILENAME instead of the command line. Use - for stdin.

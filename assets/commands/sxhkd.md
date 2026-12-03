@@ -39,10 +39,10 @@ Simple X11 hotkey daemon
 # PARAMETERS
 
 **-h**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-v**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-c** _config_file_
 > Read configuration from specified file instead of default

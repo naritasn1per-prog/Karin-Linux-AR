@@ -4,11 +4,11 @@ development platform for embedded systems
 
 # TLDR
 
-**Initialize new project**
+**تهيئة مشروع جديد**
 
 ```pio project init --board [uno]```
 
-**Build project**
+**بناء المشروع**
 
 ```pio run```
 
@@ -28,11 +28,11 @@ development platform for embedded systems
 
 ```pio pkg install --library "[library_name]"```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```pio test```
 
-**Check for updates**
+**تحقق من التحديثات**
 
 ```pio pkg update```
 
@@ -43,7 +43,7 @@ development platform for embedded systems
 # PARAMETERS
 
 **project init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **run**
 > Build project.
@@ -64,16 +64,16 @@ development platform for embedded systems
 > Search boards.
 
 **pkg install**
-> Install package.
+> يثبّت الحزمة.
 
 **pkg update**
-> Update packages.
+> يحدّث الحزم.
 
 **pkg list**
 > List packages.
 
 **test**
-> Run unit tests.
+> يشغّل اختبارات الوحدات.
 
 **-e** _ENV_
 > Target environment.
@@ -82,7 +82,7 @@ development platform for embedded systems
 > Project directory.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

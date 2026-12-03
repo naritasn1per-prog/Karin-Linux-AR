@@ -69,7 +69,7 @@ Simple Network Time Protocol client
 > KoD (Kiss-of-Death) history file (default: /var/db/ntp-kod). The file is not created if missing
 
 **-a** _keyid_, **--authentication**=_keyid_
-> Enable authentication with the specified key number
+> مكّن المصادقة مع رقم المفتاح المحدد
 
 **-k** _file_, **--keyfile**=_file_
 > Key file used with **-a**

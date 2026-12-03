@@ -4,11 +4,11 @@ command-line bibliography manager
 
 # TLDR
 
-**Add document from file**
+**إضافة مستند من ملف**
 
 ```papis add [document.pdf]```
 
-**Add with metadata**
+**إضافة مع البيانات الوصفية**
 
 ```papis add --set author "[Name]" --set title "[Title]" [document.pdf]```
 
@@ -16,7 +16,7 @@ command-line bibliography manager
 
 ```papis add --from doi [10.1007/s00214-007-0422-6]```
 
-**Search and open a document**
+**ابحث وافتح مستند**
 
 ```papis open "[query]"```
 
@@ -54,16 +54,16 @@ command-line bibliography manager
 > List documents.
 
 **browse**
-> Open in browser.
+> يفتح في المتصفح.
 
 **rm**
 > Remove document.
 
 **rename**
-> Rename document folder.
+> أعد تسمية مجلد المستند.
 
 **doctor**
-> Check and fix document metadata.
+> تحقق من البيانات الوصفية للمستندات وإصلاحها.
 
 **cite**
 > Retrieve citation information.

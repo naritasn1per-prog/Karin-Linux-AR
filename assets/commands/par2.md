@@ -4,7 +4,7 @@ creates and uses PAR2 files for data recovery
 
 # TLDR
 
-**Create recovery files**
+**إنشاء ملفات الاسترداد**
 
 ```par2 create [backup.par2] [files]```
 
@@ -45,7 +45,7 @@ creates and uses PAR2 files for data recovery
 > Verify files using PAR2.
 
 **repair**, **r**
-> Repair damaged files.
+> إصلاح الملفات التالفة.
 
 **-r** _PERCENT_
 > Redundancy percentage.
@@ -54,22 +54,22 @@ creates and uses PAR2 files for data recovery
 > Block count.
 
 **-b** _SIZE_
-> Block size in bytes.
+> حجم كتلة في بايت.
 
 **-n** _COUNT_
-> Number of recovery files.
+> عدد ملفات الاسترداد.
 
 **-u**
 > Uniform recovery file sizes.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--**
-> End of options.
+> نهاية الخيارات.
 
 # DESCRIPTION
 

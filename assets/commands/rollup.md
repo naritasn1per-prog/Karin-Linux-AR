@@ -8,7 +8,7 @@ Bundle JavaScript modules for distribution
 
 ```rollup [main.js] --file [bundle.js]```
 
-**Use configuration file**
+**استخدم ملف التكوين**
 
 ```rollup -c```
 
@@ -16,7 +16,7 @@ Bundle JavaScript modules for distribution
 
 ```rollup [main.js] -o [bundle.js] -f [es]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```rollup -c --watch```
 
@@ -41,10 +41,10 @@ The tool produces efficient bundles for libraries and applications, supporting m
 # PARAMETERS
 
 **-c** _file_, **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-o** _file_, **--file** _file_
-> Output file.
+> ملف المخرجات.
 
 **-f** _fmt_, **--format** _fmt_
 > Output format (es, cjs, umd, iife, amd, system).
@@ -71,7 +71,7 @@ The tool produces efficient bundles for libraries and applications, supporting m
 > Comma-separated global:module pairs for UMD/IIFE.
 
 **--no-treeshake**
-> Disable tree shaking.
+> تعطيل شجرة تهز.
 
 # CONFIGURATION
 

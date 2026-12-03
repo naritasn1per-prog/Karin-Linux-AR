@@ -58,7 +58,7 @@ Print **NTP system variables** values
 > Print a summary of all configured peers (same as interactive `peers`).
 
 **-V, --version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

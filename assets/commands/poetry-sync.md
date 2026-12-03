@@ -16,7 +16,7 @@ Synchronize environment with lock file
 
 ```poetry sync --with [group]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```poetry sync --dry-run```
 
@@ -33,7 +33,7 @@ Synchronize environment with lock file
 > Include specific groups.
 
 **--without** _GROUPS_
-> Exclude specific groups.
+> استبعاد مجموعات محددة.
 
 **--dry-run**
 > Simulate sync.

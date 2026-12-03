@@ -19,7 +19,7 @@ GNOME Display Manager daemon process
 # PARAMETERS
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--nodaemon**
 > Don't become a daemon.

@@ -4,7 +4,7 @@ AI text-to-audio synthesis with expressive speech.
 
 # TLDR
 
-**Generate speech from text**
+**توليد الكلام من النص**
 
 ```python -m bark --text "[Hello, how are you?]" --output_filename [output.wav]```
 
@@ -16,11 +16,11 @@ AI text-to-audio synthesis with expressive speech.
 
 ```python -m bark --text "[laughs] Oh that's funny! [sighs]" --output_filename [output.wav]```
 
-**Generate in another language**
+**توليد في لغة أخرى**
 
 ```python -m bark --text "[Bonjour le monde]" --output_filename [output.wav] --history_prompt [v2/fr_speaker_1]```
 
-**Generate with music notation**
+**توليد مع تدوين الموسيقى**
 
 ```python -m bark --text "[♪ La la la ♪]" --output_filename [output.wav]```
 

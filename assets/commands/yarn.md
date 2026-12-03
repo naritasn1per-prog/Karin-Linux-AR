@@ -16,7 +16,7 @@ Fast JavaScript dependency manager
 
 ```yarn add --dev [package]```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```yarn remove [package]```
 
@@ -49,7 +49,7 @@ Fast JavaScript dependency manager
 > Add a package to project dependencies.
 
 **remove** _package_
-> Remove a package from the project.
+> إزالة حزمة من المشروع.
 
 **upgrade** [_package_]
 > Upgrade packages to their latest version based on version range.
@@ -76,7 +76,7 @@ Fast JavaScript dependency manager
 > Add package as a dev dependency.
 
 **--global**, **-g**
-> Install package globally.
+> تثبيت حزمة على الصعيد العالمي.
 
 **--verbose**
 > Print verbose output for the command.
@@ -91,7 +91,7 @@ Fast JavaScript dependency manager
 > Display help for a command.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

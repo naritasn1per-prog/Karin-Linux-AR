@@ -4,7 +4,7 @@ Steam command-line dedicated server tool
 
 # TLDR
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```steamcmd```
 
@@ -16,7 +16,7 @@ Steam command-line dedicated server tool
 
 ```steamcmd +login anonymous +app_update [740] +quit```
 
-**Install to directory**
+**تثبيت إلى الدليل**
 
 ```steamcmd +force_install_dir [/path/to/server] +login anonymous +app_update [740] +quit```
 
@@ -24,7 +24,7 @@ Steam command-line dedicated server tool
 
 ```steamcmd +login anonymous +app_update [740] validate +quit```
 
-**Login with credentials**
+**تسجيل الدخول مع بيانات الاعتماد**
 
 ```steamcmd +login [username] [password]```
 
@@ -53,7 +53,7 @@ Steam command-line dedicated server tool
 > Show app info.
 
 **+workshop_download_item** _APPID_ _ITEMID_
-> Download workshop item.
+> تحميل بند ورشة عمل.
 
 # DESCRIPTION
 

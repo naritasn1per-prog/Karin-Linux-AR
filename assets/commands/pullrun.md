@@ -64,7 +64,7 @@ Default backends depend on platform: Apple Virtualization on macOS Apple Silicon
 > List workloads (pending/running/exited).
 
 **stop** _id_
-> Stop a workload.
+> أوقفوا عبء العمل.
 
 **exec** _id_ [_command_]
 > Run a command in a workload; **-t** for TTY re-attach patterns.

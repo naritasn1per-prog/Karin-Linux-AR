@@ -20,7 +20,7 @@ CLI for building Angular web applications
 
 ```ng generate component [component-name]```
 
-**Generate a service**
+**توليد خدمة**
 
 ```ng generate service [service-name]```
 
@@ -36,7 +36,7 @@ CLI for building Angular web applications
 
 ```ng update @angular/core @angular/cli```
 
-**Run unit tests**
+**تشغيل اختبارات وحدة**
 
 ```ng test```
 
@@ -108,7 +108,7 @@ CLI for building Angular web applications
 > Display help for any command
 
 **--dry-run**
-> Preview changes without writing files
+> معاينة التغييرات دون كتابة الملفات
 
 **--verbose**
 > Enable verbose logging output

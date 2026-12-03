@@ -8,7 +8,7 @@ converts document formats
 
 ```pandoc [input.md] -o [output.html]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```pandoc [input.md] -o [output.pdf]```
 
@@ -20,7 +20,7 @@ converts document formats
 
 ```pandoc -f [latex] -t [html] [input.tex] -o [output.html]```
 
-**With table of contents**
+**مع جدول المحتويات**
 
 ```pandoc [input.md] --toc -o [output.html]```
 
@@ -38,13 +38,13 @@ _INPUT_
 > Input file(s).
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-f** _FORMAT_
 > Input format.
 
 **-t** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--toc**
 > Include table of contents.
@@ -53,7 +53,7 @@ _INPUT_
 > Use template.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

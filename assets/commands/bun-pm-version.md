@@ -4,7 +4,7 @@ Print the package manager version
 
 # TLDR
 
-**Show package manager version**
+**اعرض إصدار مدير الحزم**
 
 ```bun pm version```
 

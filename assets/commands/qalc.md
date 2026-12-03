@@ -12,7 +12,7 @@ Command-line calculator with unit conversion
 
 ```qalc "[5 kilometers to miles]"```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```qalc```
 
@@ -54,10 +54,10 @@ _EXPRESSION_
 > Set the number base for results.
 
 **-c**, **--color**
-> Use colors to highlight expressions and results.
+> استخدم الألوان لتسليط الضوء على التعبيرات والنتائج.
 
 **-i**, **--interactive**
-> Start in interactive mode.
+> ابدأ في الوضع التفاعلي.
 
 **-l** [_TERM_], **--list** [_TERM_]
 > List matching variables, functions, units, and prefixes.

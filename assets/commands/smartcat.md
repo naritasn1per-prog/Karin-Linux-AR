@@ -12,7 +12,7 @@ AI-powered Unix pipe text processor
 
 ```cat [file.txt] | sc "[translate to French]"```
 
-**Use with command output**
+**استخدم مع إخراج الأوامر**
 
 ```git diff | sc "[write a commit message for these changes]"```
 
@@ -20,11 +20,11 @@ AI-powered Unix pipe text processor
 
 ```echo "[text]" | sc -c [my_template]```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```echo "[text]" | sc -m [claude]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```sc -i "[explain Kubernetes networking]"```
 
@@ -38,13 +38,13 @@ _PROMPT_
 > Instruction for processing the input.
 
 **-c**, **--config** _NAME_
-> Use a named prompt template.
+> استخدم قالب موجه مسمى.
 
 **-m**, **--model** _NAME_
 > Model or API to use.
 
 **-i**, **--interactive**
-> Interactive conversation mode.
+> وضع المحادثة التفاعلية.
 
 **-r**, **--repeat**
 > Repeat last command.

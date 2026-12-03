@@ -70,7 +70,7 @@ Detect motion using a video4linux device or network camera
 > Start in pause mode (motion detection initially disabled).
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

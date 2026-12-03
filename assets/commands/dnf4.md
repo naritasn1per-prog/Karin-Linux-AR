@@ -49,7 +49,7 @@ On Fedora 41+, dnf defaults to version 5. Use dnf4 explicitly for the older vers
 # PARAMETERS
 
 **upgrade**
-> Upgrade installed packages
+> ترقية الحزم المثبتة
 
 **search** _keywords_
 > Search package names and summaries
@@ -61,7 +61,7 @@ On Fedora 41+, dnf defaults to version 5. Use dnf4 explicitly for the older vers
 > Install packages
 
 **remove** _packages_
-> Remove packages
+> يزيل الحزم
 
 **list**
 > List packages
@@ -70,7 +70,7 @@ On Fedora 41+, dnf defaults to version 5. Use dnf4 explicitly for the older vers
 > Find package owning file
 
 **history**
-> View transaction history
+> عرض تاريخ المعاملات
 
 # CAVEATS
 

@@ -59,10 +59,10 @@ Show **last access times**
 > Show details for specific resource
 
 **-l**, **--limits**
-> Show system limits
+> اعرض حدود النظام
 
 **-u**, **--summary**
-> Show usage summary
+> أظهر ملخص الاستخدام
 
 **-c**, **--creator**
 > Show creator and owner UIDs/PIDs

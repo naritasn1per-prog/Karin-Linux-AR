@@ -20,7 +20,7 @@ Manage remote repository connections
 
 ```git remote rename [old] [new]```
 
-**Show remote details**
+**اعرض التفاصيل البعيدة**
 
 ```git remote show [origin]```
 
@@ -31,7 +31,7 @@ Manage remote repository connections
 # PARAMETERS
 
 **add** _NAME_ _URL_
-> Add new remote.
+> إضافة جهاز تحكم عن بعد جديد.
 
 **remove** _NAME_
 > Remove remote.
@@ -55,7 +55,7 @@ Manage remote repository connections
 > Show URLs.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

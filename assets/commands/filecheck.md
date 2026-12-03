@@ -48,7 +48,7 @@ _CHECK-FILE_
 > Comma-separated list of check prefixes.
 
 **-vv**
-> Print information useful for diagnostic analysis.
+> طباعة المعلومات المفيدة للتحليل التشخيصي.
 
 **--dump-input** _MODE_
 > Dump annotated input on failure (help, always, fail, never).
@@ -57,7 +57,7 @@ _CHECK-FILE_
 > Allow the check file to be empty.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

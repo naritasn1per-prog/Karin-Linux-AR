@@ -4,7 +4,7 @@ creates oil painting effect
 
 # TLDR
 
-**Apply oil painting effect**
+**تطبيق تأثير اللوحة الزيتية**
 
 ```pamoil [input.pam] > [output.pam]```
 

@@ -12,7 +12,7 @@ Convert PNM images to HP PPA printer format
 
 ```pnm2ppa -i [image.pnm] -o - | lpr```
 
-**Convert with a specific paper size**
+**تحويل مع حجم ورقة محددة**
 
 ```pnm2ppa --paper [a4] -i [input.pnm] -o [output.ppa]```
 
@@ -33,7 +33,7 @@ Convert PNM images to HP PPA printer format
 > Output PPA file (use - for stdout).
 
 **--paper** _SIZE_
-> Paper size (letter, a4, legal).
+> حجم الورق (letter, a4, legal).
 
 **--dpi** _DPI_
 > Resolution (300 or 600).
@@ -48,13 +48,13 @@ Convert PNM images to HP PPA printer format
 > Printer model (710, 720, 820, 1000).
 
 **--gamma** _VALUE_
-> Gamma correction value for color adjustment.
+> قيمة تصحيح غاما لتعديل اللون.
 
 **-f** _FILE_
 > Read configuration from file.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

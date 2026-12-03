@@ -19,7 +19,7 @@ Show pending Proxmox VM configuration changes
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the virtual machine
+> المعرّف الرقمي للآلة الافتراضية
 
 # CAVEATS
 

@@ -128,10 +128,10 @@ Connect to a **Hyper-V console** (port 2179)
 > Read credentials from stdin.
 
 **/version**
-> Print version.
+> يطبع الإصدار.
 
 **/help**, **/?**
-> Print help.
+> يطبع المساعدة.
 
 # DESCRIPTION
 
@@ -153,7 +153,7 @@ Graphics, clipboard, drives, printers, smart cards, USB, audio, microphone, and 
 > Minimize the window.
 
 **Ctrl+Alt+D**
-> Disconnect and exit.
+> افصل واخرج.
 
 **Ctrl+Alt+C**
 > Toggle remote control in a remote-assistance session.

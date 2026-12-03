@@ -8,7 +8,7 @@ Convert SVG images to other formats
 
 ```rsvg-convert [input.svg] -o [output.png]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```rsvg-convert -f pdf [input.svg] -o [output.pdf]```
 
@@ -27,7 +27,7 @@ Convert SVG images to other formats
 # PARAMETERS
 
 **-o**, **--output** _file_
-> Output file.
+> ملف المخرجات.
 
 **-f**, **--format** _format_
 > Output format (png, pdf, ps, eps, svg).
@@ -48,7 +48,7 @@ Convert SVG images to other formats
 > Preserve aspect ratio.
 
 **-b**, **--background-color** _color_
-> Background color.
+> لون الخلفية.
 
 # DESCRIPTION
 

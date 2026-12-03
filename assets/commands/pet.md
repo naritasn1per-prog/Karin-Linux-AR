@@ -8,7 +8,7 @@ Simple command-line snippet manager
 
 ```pet new```
 
-**Add a new snippet with tags**
+**إضافة مقتطف جديد مع العلامات**
 
 ```pet new -t```
 
@@ -61,19 +61,19 @@ Simple command-line snippet manager
 > Open the snippet file in your editor.
 
 **configure**
-> Edit the configuration file.
+> تحرير ملف التكوين.
 
 **sync**
 > Sync snippets via Gist, GitLab Snippets, or GitHub Enterprise.
 
 **version**
-> Print the version number.
+> طباعة رقم الإصدار.
 
 **--config** _string_
 > Specify config file (default $HOME/.config/pet/config.toml).
 
 **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 # DESCRIPTION
 

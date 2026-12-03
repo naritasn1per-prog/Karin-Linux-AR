@@ -16,7 +16,7 @@ lightweight GNOME spreadsheet application
 
 ```ssconvert [input.xlsx] [output.csv]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```ssconvert [input.xlsx] [output.pdf]```
 
@@ -30,13 +30,13 @@ _FILES_
 > Spreadsheet files to open.
 
 **-n**, **--new**
-> Open new window.
+> افتح نافذة جديدة.
 
 **--no-splash**
 > Start without showing the splash screen.
 
 **-g**, **--geometry** _WIDTHxHEIGHT+XOFF+YOFF_
-> Set the size and position of the first window.
+> قم بتعيين حجم وموضع النافذة الأولى.
 
 **-L** _LOCALE_, **--locale** _LOCALE_
 > Set locale.
@@ -45,7 +45,7 @@ _FILES_
 > Display the version of Gnumeric.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

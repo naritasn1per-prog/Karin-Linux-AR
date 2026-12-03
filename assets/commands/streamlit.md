@@ -8,11 +8,11 @@ Build data web apps from Python scripts
 
 ```streamlit run [app.py]```
 
-**Run with specific port**
+**تشغيل مع منفذ محدد**
 
 ```streamlit run [app.py] --server.port [8501]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```streamlit run [app.py] -- [--arg1] [--arg2]```
 
@@ -28,7 +28,7 @@ Build data web apps from Python scripts
 
 ```streamlit cache clear```
 
-**Show version**
+**عرض الإصدار**
 
 ```streamlit version```
 
@@ -51,19 +51,19 @@ Build data web apps from Python scripts
 > Clear cache.
 
 **version**
-> Show version.
+> يعرض الإصدار.
 
 **--server.port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **--server.address** _ADDR_
 > Server address.
 
 **--server.headless** _BOOL_
-> Run without browser.
+> تشغيل بدون متصفح.
 
 **--browser.serverAddress** _ADDR_
-> Browser server address.
+> عنوان خادم المتصفح.
 
 **--theme.base** _THEME_
 > Theme (light/dark).

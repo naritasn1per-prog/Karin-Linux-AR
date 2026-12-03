@@ -4,19 +4,19 @@ Update field values in GNU recutils databases
 
 # TLDR
 
-**Update field value**
+**حدّث قيمة الحقل**
 
 ```recset -f [Field] -v "[new_value]" -e "[condition]" [file.rec]```
 
-**Set field in all records**
+**تعيين الحقل في جميع السجلات**
 
 ```recset -f [Status] -v "[active]" [file.rec]```
 
-**Update specific type**
+**تحديث نوع معين**
 
 ```recset -t [Type] -f [Field] -v "[value]" -e "[condition]" [file.rec]```
 
-**Add field if missing**
+**إضافة حقل إذا مفقود**
 
 ```recset -a -f [NewField] -v "[value]" [file.rec]```
 
@@ -39,7 +39,7 @@ Update field values in GNU recutils databases
 > Selection expression.
 
 **-a**, **--add**
-> Add field if missing.
+> إضافة حقل إذا مفقود.
 
 **-n**, **--num** _n_
 > Update first n matches.

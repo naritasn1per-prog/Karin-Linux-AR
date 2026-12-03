@@ -62,7 +62,7 @@ Ideal for freelancers and developers who want terminal-native tracking without a
 
 **report** [same filters as **list**]
 
-> Summarize time spent.
+> تلخيص الوقت المستغرق.
 
 **edit** / **cancel** / **change**
 

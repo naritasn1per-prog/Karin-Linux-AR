@@ -8,7 +8,7 @@ CLI tool for managing Kyma Kubernetes modules and applications
 
 ```kyma module list```
 
-**View available modules in the catalog**
+**عرض الوحدات المتاحة في الكتالوج**
 
 ```kyma module catalog```
 
@@ -24,7 +24,7 @@ CLI tool for managing Kyma Kubernetes modules and applications
 
 ```kyma app push --name [my-app] --image [image:tag] --container-port [8080]```
 
-**Push and expose an application**
+**دفع وفضح تطبيق**
 
 ```kyma app push --name [my-app] --image [image:tag] --expose --container-port [80]```
 

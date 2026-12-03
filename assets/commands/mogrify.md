@@ -4,7 +4,7 @@ modifies images in place
 
 # TLDR
 
-**Resize images in place**
+**تغيير حجم الصور في المكان**
 
 ```mogrify -resize [800x600] [*.jpg]```
 
@@ -35,13 +35,13 @@ modifies images in place
 # PARAMETERS
 
 _FILES_
-> Image files to modify.
+> ملفات الصور لتعديلها.
 
 **-resize** _GEOM_
 > Resize geometry.
 
 **-format** _FMT_
-> Output format.
+> تنسيق المخرجات.
 
 **-rotate** _DEG_
 > Rotation degrees.
@@ -71,7 +71,7 @@ _FILES_
 > Rotate by EXIF orientation so the image displays correctly.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

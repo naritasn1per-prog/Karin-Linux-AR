@@ -32,7 +32,7 @@ Manage Azure AI and Cognitive Services accounts
 
 ```az cognitiveservices account list-skus --kind [TextAnalytics] --location [eastus]```
 
-**Delete an account**
+**حذف حساب**
 
 ```az cognitiveservices account delete --name [myaccount] --resource-group [myRG]```
 

@@ -8,7 +8,7 @@ Typing tutor program
 
 ```gtypist```
 
-**Start a specific lesson file**
+**ابدأ ملف درس محدد**
 
 ```gtypist [path/to/lesson.typ]```
 
@@ -59,10 +59,10 @@ _script_
 > Word processor mode.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

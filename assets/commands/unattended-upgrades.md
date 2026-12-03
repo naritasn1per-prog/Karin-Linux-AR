@@ -16,11 +16,11 @@ Automatic security update installer
 
 ```sudo unattended-upgrades --download-only```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```sudo unattended-upgrades -v```
 
-**Run with debug output**
+**تشغيل مع إخراج التصحيح**
 
 ```sudo unattended-upgrades -d```
 
@@ -28,7 +28,7 @@ Automatic security update installer
 
 ```sudo dpkg-reconfigure -plow unattended-upgrades```
 
-**Check if automatic updates are enabled**
+**تحقق مما إذا كانت التحديثات التلقائية مفعّلة**
 
 ```cat /etc/apt/apt.conf.d/20auto-upgrades```
 
@@ -60,7 +60,7 @@ Automatic security update installer
 > Perform upgrade without minimal steps (all packages at once).
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

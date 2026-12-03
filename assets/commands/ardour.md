@@ -8,7 +8,7 @@ Professional digital audio workstation for recording and mixing
 
 ```ardour```
 
-**Open a specific session**
+**افتح جلسة محددة**
 
 ```ardour [path/to/session]```
 
@@ -60,7 +60,7 @@ Professional digital audio workstation for recording and mixing
 > Set debug flags. Use -D list for available options.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-k**, **--keybindings** _FILE_
 > Load key bindings from specified file.
@@ -72,22 +72,22 @@ Professional digital audio workstation for recording and mixing
 > Suppress splash screen display.
 
 **-N**, **--new** _SESSION-NAME_
-> Create a new session via command line.
+> إنشاء جلسة جديدة عبر سطر الأوامر.
 
 **-O**, **--no-hw-optimizations**
 > Disable hardware-specific optimizations.
 
 **-P**, **--no-connect-ports**
-> Skip automatic port connections at startup.
+> تخطي اتصالات المنفذ التلقائي عند بدء التشغيل.
 
 **-S**, **--sync**
 > Draw GUI synchronously.
 
 **-T**, **--template** _NAME_
-> Apply template to new session.
+> تطبيق قالب إلى جلسة جديدة.
 
 **-v**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

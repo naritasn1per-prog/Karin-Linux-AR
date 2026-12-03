@@ -55,10 +55,10 @@ Open the **launcher dialog** for advanced options
 > Open dialog for advanced screenshot options
 
 **config**
-> Configure application settings
+> اضبط إعدادات التطبيق
 
 **-c, --clipboard**
-> Copy capture to clipboard
+> انسخ الالتقاط إلى الحافظة
 
 **-d, --delay** _ms_
 > Wait specified milliseconds before capture
@@ -70,7 +70,7 @@ Open the **launcher dialog** for advanced options
 > Output PNG data to stdout
 
 **-u, --upload**
-> Upload screenshot to external service
+> تحميل لقطة شاشة إلى خدمة خارجية
 
 **--region** _WxH+X+Y_
 > Capture specific region dimensions

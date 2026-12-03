@@ -8,11 +8,11 @@ interactive Elixir shell
 
 ```iex```
 
-**Start with project**
+**ابدأ مع المشروع**
 
 ```iex -S mix```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```iex -e "IO.puts(:hello)"```
 
@@ -41,7 +41,7 @@ _FILE_
 > Run script (e.g., mix).
 
 **-e** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **--remsh** _NODE_
 > Remote shell to node.
@@ -50,10 +50,10 @@ _FILE_
 > Short node name.
 
 **--name** _NAME_
-> Full node name.
+> اسم العقدة الكامل.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

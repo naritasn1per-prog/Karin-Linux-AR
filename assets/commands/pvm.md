@@ -51,7 +51,7 @@ PVM provides a single logical parallel computer from networked workstations, mak
 # CONSOLE COMMANDS
 
 **add** _hostname(s)_
-> Add one or more hosts to the virtual machine.
+> إضافة مضيف واحد أو أكثر إلى الجهاز الظاهري.
 
 **alias**
 > Define or list command aliases.
@@ -60,10 +60,10 @@ PVM provides a single logical parallel computer from networked workstations, mak
 > List the current virtual machine configuration (hosts, archs, IDs).
 
 **delete** _hostname(s)_
-> Remove hosts from the virtual machine.
+> إزالة المضيفين من الجهاز الظاهري.
 
 **echo** _args_
-> Echo arguments to the console.
+> حجج صدى إلى وحدة التحكم.
 
 **export** _VAR_
 > Add environment variables to the spawn export list.
@@ -84,7 +84,7 @@ PVM provides a single logical parallel computer from networked workstations, mak
 > Terminate a task by its PVM task ID.
 
 **mstat** _host_
-> Show status of hosts.
+> إظهار حالة المضيفين.
 
 **pstat** _task-tid_
 > Show status of a specific task.
@@ -99,16 +99,16 @@ PVM provides a single logical parallel computer from networked workstations, mak
 > Kill all PVM tasks.
 
 **setenv**
-> Display or set environment variables.
+> عرض أو تعيين متغيرات البيئة.
 
 **sig** _signum_ _task_
-> Send a signal to a task.
+> إرسال إشارة إلى مهمة.
 
 **spawn** [_options_] _a.out_
 > Spawn a task. Options: **-**_count_ (number of copies), **-**_host_ (target host), **-**_ARCH_ (architecture).
 
 **unalias** _name_
-> Remove an alias.
+> إزالة اسم مستعار.
 
 **version**
 > Print the PVM version.

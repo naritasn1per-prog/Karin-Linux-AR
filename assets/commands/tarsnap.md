@@ -16,7 +16,7 @@ Encrypted deduplicated online backup
 
 ```tarsnap -t -f [backup-name]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```tarsnap -x -f [backup-name]```
 
@@ -24,7 +24,7 @@ Encrypted deduplicated online backup
 
 ```tarsnap -d -f [backup-name]```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```tarsnap --print-stats```
 
@@ -45,7 +45,7 @@ Encrypted deduplicated online backup
 > Extract archive.
 
 **-t**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **-d**
 > Delete archive.
@@ -57,13 +57,13 @@ Encrypted deduplicated online backup
 > List all archives.
 
 **--print-stats**
-> Show usage statistics.
+> إظهار إحصائيات الاستخدام.
 
 **--dry-run**
 > Simulation mode.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **--keyfile** _FILE_
 > Key file location.

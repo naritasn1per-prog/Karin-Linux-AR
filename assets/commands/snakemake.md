@@ -91,10 +91,10 @@ Reproducible workflow management system
 > Use Singularity containers defined in rules.
 
 **-q**, **--quiet**
-> Suppress output except warnings and errors.
+> قمع الإخراج باستثناء التحذيرات والأخطاء.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -54,10 +54,10 @@ Local AWS cloud emulator for integration tests
 > Directory used to persist emulated state between runs.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

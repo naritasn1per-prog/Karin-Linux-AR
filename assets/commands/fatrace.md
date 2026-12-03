@@ -50,7 +50,7 @@ Useful for debugging, security monitoring, and understanding application file ac
 > Show only the given event types: C (close), R (read), O (open), W (write), D (delete), + (create), < (move).
 
 **-o**, **--output** _FILE_
-> Write events to the given file instead of standard output.
+> اكتب الأحداث إلى الملف المعطى بدلاً من الإخراج القياسي.
 
 **-p**, **--ignore-pid** _PID_
 > Ignore events for this process ID. Can be specified multiple times.
@@ -62,7 +62,7 @@ Useful for debugging, security monitoring, and understanding application file ac
 > Add timestamps to events. Specify twice for epoch format.
 
 **-h**, **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

@@ -24,7 +24,7 @@ Manage conda environments
 
 ```conda env create -n [env_name] -f [environment.yml]```
 
-**Remove an environment**
+**إزالة بيئة**
 
 ```conda env remove --name [env_name]```
 

@@ -31,7 +31,7 @@ Switch to **bleeding edge**
 # PARAMETERS
 
 **-c**
-> View current branch
+> عرض الفرع الحالي
 
 **-l**
 > List all available branches
@@ -45,7 +45,7 @@ Switch to **bleeding edge**
 > Beta testing channel with newer features
 
 **main**
-> Bleeding edge development channel
+> قناة تطوير حافة النزيف
 
 # DESCRIPTION
 

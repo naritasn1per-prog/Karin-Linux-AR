@@ -28,7 +28,7 @@ Install a **package file**
 
 ```pactrans --print-only --install [package]```
 
-**Install from a specific repository**
+**تثبيت من مستودع معين**
 
 ```sudo pactrans [repo]/[package]```
 
@@ -57,7 +57,7 @@ Install a **package file**
 > Interpret following targets as packages to remove.
 
 **--sysupgrade**
-> Upgrade all installed packages to the latest available versions.
+> ترقية جميع الحزم المثبتة إلى أحدث الإصدارات المتاحة.
 
 **--file**
 > Interpret following targets as local package files to install.
@@ -93,16 +93,16 @@ Install a **package file**
 > Mark all installed packages as dependencies or as explicitly installed.
 
 **--download-only**
-> Download packages without installing them.
+> تنزيل الحزم دون تثبيتها.
 
 **--cascade**
-> Uninstall all installed packages that depend on a package being uninstalled.
+> إلغاء تثبيت جميع الحزم المثبتة التي تعتمد على حزمة يجري إلغاء تثبيت.
 
 **--recursive**
 > Uninstall dependencies of removed packages that no other package requires.
 
 **--unneeded**
-> Do not uninstall packages required by an installed package.
+> لا تقم بإلغاء تثبيت الحزم المطلوبة بواسطة حزمة مثبتة.
 
 **--no-backup**
 > Do not save .pacsave backups.
@@ -117,13 +117,13 @@ Install a **package file**
 > Set all prompt dispositions to their all or yes value and set **--no-confirm**.
 
 **--dbonly**
-> Make changes to the database without extracting or removing files.
+> إجراء تغييرات على قاعدة البيانات دون استخراج أو إزالة الملفات.
 
 **--config=**_file_
-> Use an alternate pacman configuration file.
+> استخدم ملف تكوين باكمان بديل.
 
 **--dbpath=**_path_
-> Use an alternate database path.
+> استخدم مسار قاعدة بيانات بديل.
 
 **--cachedir=**_path_
 > Use an alternate cache directory.

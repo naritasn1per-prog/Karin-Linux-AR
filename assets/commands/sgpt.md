@@ -4,7 +4,7 @@ AI-powered shell assistant using large language models
 
 # TLDR
 
-**Ask a question**
+**اطرح سؤالاً**
 
 ```sgpt "[How do I list files?]"```
 
@@ -32,7 +32,7 @@ AI-powered shell assistant using large language models
 
 ```sgpt --repl [temp]```
 
-**Use specific role**
+**استخدام دور محدد**
 
 ```sgpt --role [code] "[question]"```
 
@@ -53,7 +53,7 @@ AI-powered shell assistant using large language models
 > With **--shell**, print the command to stdout without prompting.
 
 **-d**, **--describe-shell**
-> Describe a shell command.
+> صف أمر صدفة.
 
 **-c**, **--code**
 > Generate only code.
@@ -74,10 +74,10 @@ AI-powered shell assistant using large language models
 > Use a system role.
 
 **--create-role** _NAME_
-> Create a custom role.
+> إنشاء دور مخصص.
 
 **--show-role** _NAME_
-> Show a role.
+> اظهار دور.
 
 **-lr**, **--list-roles**
 > List roles.
@@ -104,7 +104,7 @@ AI-powered shell assistant using large language models
 > Add the Ctrl+L shell integration to **.bashrc** or **.zshrc**.
 
 **--install-functions**
-> Install the default function calls.
+> تثبيت المكالمات الدالة الافتراضية.
 
 # DESCRIPTION
 

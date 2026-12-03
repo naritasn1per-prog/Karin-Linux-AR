@@ -19,7 +19,7 @@ converts Palm Pilot image format to PNM
 # PARAMETERS
 
 **-verbose**
-> Print image information.
+> طباعة معلومات الصورة.
 
 **-rendition** _n_
 > Select specific rendition from multirendition image.

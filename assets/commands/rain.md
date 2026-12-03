@@ -12,7 +12,7 @@ Interactive AWS CloudFormation deployment tool
 
 ```rain deploy [template.yaml] [stack-name]```
 
-**Get the template from a running stack**
+**احصل على القالب من كومة قيد التشغيل**
 
 ```rain cat [stack-name]```
 
@@ -85,7 +85,7 @@ Interactive AWS CloudFormation deployment tool
 > Enable experimental commands
 
 **--help**, **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

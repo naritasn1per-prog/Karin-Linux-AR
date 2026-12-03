@@ -4,7 +4,7 @@ streams torrents directly
 
 # TLDR
 
-**Stream a torrent to the default player**
+**دفق سيل إلى المشغل الافتراضي**
 
 ```peerflix "[magnet_link]"```
 
@@ -16,7 +16,7 @@ streams torrents directly
 
 ```peerflix "[magnet_link]" --mpv```
 
-**Select a specific file by index**
+**اختر ملفاً محدداً حسب الفهرس**
 
 ```peerflix "[magnet_link]" -i [1]```
 
@@ -24,7 +24,7 @@ streams torrents directly
 
 ```peerflix "[magnet_link]" -l```
 
-**Stream with subtitles**
+**تيار مع ترجمات**
 
 ```peerflix "[magnet_link]" --vlc -t [subtitles.srt]```
 
@@ -35,7 +35,7 @@ streams torrents directly
 # PARAMETERS
 
 _TORRENT_
-> Torrent file or magnet link.
+> ملف التورنت أو رابط المغناطيس.
 
 **--vlc**
 > Open stream in VLC.
@@ -68,7 +68,7 @@ _TORRENT_
 > Delete files after streaming.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

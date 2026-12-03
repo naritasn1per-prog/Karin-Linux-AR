@@ -25,7 +25,7 @@ _URI..._
 > Optional URIs/files to open with the application
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ strip LaTeX commands from documents
 
 ```detex [document.tex]```
 
-**Process and output to file**
+**عملية والإخراج إلى ملف**
 
 ```detex [document.tex] > [output.txt]```
 
@@ -56,7 +56,7 @@ strip LaTeX commands from documents
 > Force plain TeX mode.
 
 **-w**
-> Output one word per line.
+> إخراج كلمة واحدة لكل سطر.
 
 # DESCRIPTION
 

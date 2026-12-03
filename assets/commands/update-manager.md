@@ -24,7 +24,7 @@ Ubuntu graphical software update manager
 
 ```update-manager -p```
 
-**Start without checking for updates**
+**ابدأ دون التحقق من وجود تحديثات**
 
 ```update-manager --no-update```
 
@@ -59,10 +59,10 @@ Ubuntu graphical software update manager
 > Show debug messages.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

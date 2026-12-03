@@ -64,10 +64,10 @@ _CONFIGFILE_
 > Run with unbuffered output, so progress appears immediately when piped.
 
 **-v**, **--version**
-> Show the version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

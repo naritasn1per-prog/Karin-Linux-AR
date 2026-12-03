@@ -4,7 +4,7 @@ Update PlatformIO packages and libraries (deprecated)
 
 # TLDR
 
-**Update all packages**
+**تحديث جميع الحزم**
 
 ```pio update```
 
@@ -12,7 +12,7 @@ Update PlatformIO packages and libraries (deprecated)
 
 ```pio update --core-packages```
 
-**Check for updates without installing**
+**تحقق من وجود تحديثات دون تثبيت**
 
 ```pio update --dry-run```
 

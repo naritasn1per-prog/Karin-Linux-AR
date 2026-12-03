@@ -12,7 +12,7 @@ Kubernetes developer tool with hot reloading
 
 ```devspace deploy```
 
-**Start development mode**
+**ابدأ وضع التطوير**
 
 ```devspace dev```
 
@@ -20,11 +20,11 @@ Kubernetes developer tool with hot reloading
 
 ```devspace enter```
 
-**View logs**
+**عرض السجلات**
 
 ```devspace logs```
 
-**Run a command in container**
+**تشغيل أمر في الحاوية**
 
 ```devspace run [command]```
 
@@ -48,13 +48,13 @@ Kubernetes developer tool with hot reloading
 > Start development mode with hot reloading.
 
 **enter**
-> Open terminal in container.
+> فتح محطة في الحاوية.
 
 **logs**
 > View container logs.
 
 **run**
-> Run a predefined command.
+> تشغيل أمر محدد مسبقا.
 
 **purge**
 > Delete deployed resources.

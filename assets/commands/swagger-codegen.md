@@ -20,7 +20,7 @@ Generate API client code from OpenAPI specs
 
 ```swagger-codegen validate -i [api.yaml]```
 
-**Show help for language**
+**اعرض مساعدة للغة**
 
 ```swagger-codegen config-help -l [typescript-angular]```
 
@@ -46,10 +46,10 @@ Generate API client code from OpenAPI specs
 > Target language.
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

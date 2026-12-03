@@ -4,7 +4,7 @@ Dovecot mail server administration tool
 
 # TLDR
 
-**Show mailbox status**
+**اعرض حالة صندوق البريد**
 
 ```doveadm mailbox status -u [user@example.com] all '*'```
 
@@ -45,16 +45,16 @@ The tool handles tasks like mailbox maintenance, message search and manipulation
 # PARAMETERS
 
 **-u** _user_
-> Target user for operation.
+> المستخدم المستهدف للتشغيل.
 
 **-A**
-> Apply to all users.
+> تنطبق على جميع المستخدمين.
 
 **-D**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-f** _format_
 > Output format (flow, pager, tab, table).

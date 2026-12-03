@@ -25,7 +25,7 @@ This tool complements the standard checkupdates command by covering packages not
 # PARAMETERS
 
 **-h**, **--help**
-> Display a short usage message
+> عرض رسالة استخدام قصيرة
 
 # ENVIRONMENT
 

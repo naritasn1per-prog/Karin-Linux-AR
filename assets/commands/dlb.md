@@ -71,7 +71,7 @@ dynamic load balancing library and tools for HPC parallel applications
 > Colorize output (no disables it).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **dlb -a**, **--affinity**
 > Print process affinity.

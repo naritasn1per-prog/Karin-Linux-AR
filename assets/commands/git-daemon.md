@@ -16,11 +16,11 @@ Simple Git protocol server for repository access
 
 ```git daemon --enable=receive-pack --base-path=[/repos]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```git daemon --verbose --base-path=[/repos]```
 
-**Export all directories**
+**تصدير جميع الدلائل**
 
 ```git daemon --export-all --base-path=[/repos]```
 
@@ -46,7 +46,7 @@ Simple Git protocol server for repository access
 > Listen port (default 9418).
 
 **--listen** _host_
-> Listen address.
+> عنوان الاستماع.
 
 **--verbose**
 > Log details.

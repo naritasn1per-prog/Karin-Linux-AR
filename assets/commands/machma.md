@@ -12,7 +12,7 @@ Run commands in parallel with live feedback
 
 ```cat [hosts.txt] | machma ssh {} uptime```
 
-**Show help**
+**عرض المساعدة**
 
 ```machma -h```
 

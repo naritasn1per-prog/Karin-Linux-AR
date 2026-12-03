@@ -79,16 +79,16 @@ Monitor all your coding agent sessions from one terminal
 > Use generated fake data instead of real sessions
 
 **--version**
-> Print the version and exit
+> طباعة النسخة والخروج
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **sessions**, **history**
 > List and reopen sessions for the current directory; **--yolo** reopens in YOLO mode
 
 **latest**
-> Resume the most recent session in the current directory
+> استئناف أحدث جلسة في المجلد الحالي
 
 **search** _query_
 > Search transcripts of file-based agents with highlighted snippets

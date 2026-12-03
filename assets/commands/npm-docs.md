@@ -26,7 +26,7 @@ _PACKAGES_
 > Package names to open docs for.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

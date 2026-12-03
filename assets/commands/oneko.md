@@ -12,7 +12,7 @@ displays a cute cat that chases the mouse cursor around the screen
 
 ```oneko -tora```
 
-**Use dog instead**
+**استخدم الكلب بدلاً من ذلك**
 
 ```oneko -dog```
 
@@ -24,7 +24,7 @@ displays a cute cat that chases the mouse cursor around the screen
 
 ```oneko -speed [16]```
 
-**Follow specific window**
+**اتبع نافذة محددة**
 
 ```oneko -name "[window_name]"```
 
@@ -38,7 +38,7 @@ displays a cute cat that chases the mouse cursor around the screen
 > Tiger-striped cat.
 
 **-dog**
-> Use dog instead.
+> استخدم الكلب بدلاً من ذلك.
 
 **-sakura**
 > Sakura character.
@@ -50,13 +50,13 @@ displays a cute cat that chases the mouse cursor around the screen
 > Foreground color.
 
 **-bg** _color_
-> Background color.
+> لون الخلفية.
 
 **-speed** _n_
 > Animation speed.
 
 **-name** _window_
-> Follow named window.
+> اتبع النافذة المسماة.
 
 # DESCRIPTION
 

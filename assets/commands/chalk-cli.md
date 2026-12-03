@@ -8,7 +8,7 @@ terminal string styling with colors and formatting
 
 ```chalk red "Hello World"```
 
-**Apply multiple styles**
+**تطبيق أنماط متعددة**
 
 ```chalk red bold "Important text"```
 
@@ -16,7 +16,7 @@ terminal string styling with colors and formatting
 
 ```chalk -t "{red.bold Unicorns} are {blue fun}"```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "text" | chalk --stdin green```
 
@@ -58,7 +58,7 @@ Input can come from command arguments or stdin, making it useful in shell pipeli
 > Don't emit newline after output
 
 **--demo**
-> Show demo of all available styles
+> اعرض العرض التوضيحي لجميع الأنماط المتاحة
 
 **-c**, **--color**
 > Force color support

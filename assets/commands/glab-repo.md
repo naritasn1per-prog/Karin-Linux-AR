@@ -4,11 +4,11 @@ Manage GitLab repositories from the command line
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```glab repo clone [owner/repo]```
 
-**Create a new repository**
+**أنشئ مستودعاً جديداً**
 
 ```glab repo create [name]```
 
@@ -43,10 +43,10 @@ Manage GitLab repositories from the command line
 # SUBCOMMANDS
 
 **clone**
-> Clone a repository.
+> استنسخ مستودعاً.
 
 **create**
-> Create new repository.
+> أنشئ مستودعاً جديداً.
 
 **fork**
 > Fork a repository.
@@ -55,7 +55,7 @@ Manage GitLab repositories from the command line
 > View repository details.
 
 **archive**
-> Download repository archive.
+> تحميل أرشيف المستودع.
 
 **search**
 > Search for repositories.
@@ -69,7 +69,7 @@ Manage GitLab repositories from the command line
 # PARAMETERS
 
 **--public**
-> Create as public repository.
+> إنشاء كمستودع عام.
 
 **--private**
 > Create as private repository.

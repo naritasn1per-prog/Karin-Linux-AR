@@ -8,11 +8,11 @@ Send ARP requests to discover and test network hosts
 
 ```sudo arping [192.168.1.1]```
 
-**Ping using a specific interface**
+**بينغ باستخدام واجهة محددة**
 
 ```sudo arping -I [eth0] [192.168.1.1]```
 
-**Send a specific number of requests**
+**إرسال عدد محدد من الطلبات**
 
 ```sudo arping -c [5] [192.168.1.1]```
 
@@ -70,7 +70,7 @@ The tool is useful for verifying layer 2 connectivity, finding MAC addresses, an
 > Quit after the first reply confirming target is alive.
 
 **-V**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

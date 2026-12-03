@@ -39,13 +39,13 @@ Run **headless** with command
 # PARAMETERS
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-H**
-> Show internal help text
+> أظهر نص المساعدة الداخلي
 
 **-V**
-> Print version details
+> طباعة تفاصيل الإصدار
 
 **-n**
 > Run in headless mode without UI
@@ -54,10 +54,10 @@ Run **headless** with command
 > Execute command after loading files
 
 **-f PATH**
-> Run commands from a configuration file
+> تشغيل الأوامر من ملف التكوين
 
 **-I PATH**
-> Add directory to configuration search path
+> إضافة دليل إلى مسار بحث التكوين
 
 **-q**
 > Quiet mode; suppress messages

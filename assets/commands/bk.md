@@ -4,7 +4,7 @@ Distributed version control system
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```bk clone [bk://server/repository]```
 
@@ -28,7 +28,7 @@ Distributed version control system
 
 ```bk changes```
 
-**Get all user files**
+**الحصول على جميع ملفات المستخدم**
 
 ```bk -U get```
 
@@ -49,16 +49,16 @@ BitKeeper provides a simple command-line interface for managing source code hist
 # SUBCOMMANDS
 
 **clone**
-> Create a copy of a repository
+> إنشاء نسخة من مستودع
 
 **new**
-> Add new files to version control
+> إضافة ملفات جديدة إلى التحكم في الإصدار
 
 **commit**
 > Record changes to the repository
 
 **push**
-> Send changes to a remote repository
+> إرسال التغييرات إلى مستودع بعيد
 
 **pull**
 > Fetch and merge changes from a remote
@@ -67,7 +67,7 @@ BitKeeper provides a simple command-line interface for managing source code hist
 > Show commit history
 
 **status**
-> Show working tree status
+> اعرض حالة شجرة العمل
 
 **diff**
 > Show differences between revisions

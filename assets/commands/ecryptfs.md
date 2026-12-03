@@ -41,7 +41,7 @@ stacked cryptographic filesystem
 > Key size in bytes (16, 24, 32).
 
 **ecryptfs_passthrough** _yes|no_
-> Allow unencrypted files.
+> اسمح بملفات غير مشفرة.
 
 **ecryptfs_enable_filename_crypto** _yes|no_
 > Encrypt filenames.

@@ -24,7 +24,7 @@ diagnostic tool for smart cards
 
 ```opensc-tool --send-apdu [00:A4:04:00:00]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```opensc-tool -v --info```
 
@@ -59,10 +59,10 @@ diagnostic tool for smart cards
 > Print the name of the inserted card driver.
 
 **--serial**
-> Print the card serial number in hex.
+> طباعة الرقم التسلسلي للبطاقة في عرافة.
 
 **-D**, **--list-drivers**
-> List all installed card drivers.
+> قائمة جميع برامج تشغيل البطاقات المثبتة.
 
 **-c** _driver_, **--card-driver** _driver_
 > Use the specified card driver (use '?' to list).

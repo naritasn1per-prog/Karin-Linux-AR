@@ -4,11 +4,11 @@ enhanced PostgreSQL client with auto-completion and syntax highlighting
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```pgcli [database]```
 
-**Connect with user and host**
+**تواصل مع المستخدم والمضيف**
 
 ```pgcli -h [hostname] -u [user] [database]```
 
@@ -39,19 +39,19 @@ enhanced PostgreSQL client with auto-completion and syntax highlighting
 # PARAMETERS
 
 **-h** _HOST_, **--host** _HOST_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-p** _PORT_, **--port** _PORT_
 > Database port.
 
 **-u** _USER_, **--user** _USER_
-> Username.
+> اسم المستخدم.
 
 **-W**, **--password**
 > Prompt for password.
 
 **-d** _DB_, **--dbname** _DB_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-c** _CMD_
 > Execute command and exit.
@@ -60,19 +60,19 @@ enhanced PostgreSQL client with auto-completion and syntax highlighting
 > List databases.
 
 **--auto-vertical-output**
-> Automatic vertical display for wide output.
+> عرض عمودي تلقائي لإخراج واسع.
 
 **--row-limit** _N_
 > Limit displayed rows.
 
 **-l**, **--log-file** _FILE_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--pgclirc** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

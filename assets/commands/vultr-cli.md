@@ -20,11 +20,11 @@ Official command-line client for the Vultr API
 
 ```vultr-cli account```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```vultr-cli -o json instance list```
 
-**Show version**
+**عرض الإصدار**
 
 ```vultr-cli version```
 

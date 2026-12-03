@@ -8,7 +8,7 @@ Build MIME type cache for desktop applications
 
 ```sudo update-desktop-database```
 
-**Update cache for a specific directory**
+**تحديث ذاكرة التخزين المؤقت لدليل معين**
 
 ```update-desktop-database [path/to/applications]```
 
@@ -31,13 +31,13 @@ Build MIME type cache for desktop applications
 # PARAMETERS
 
 **-q**, **--quiet**
-> Do not display any information about processing and updating progress.
+> لا تعرض أي معلومات حول معالجة وتحديث التقدم.
 
 **-v**, **--verbose**
 > Display detailed information about processing and updating progress.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

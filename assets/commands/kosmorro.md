@@ -46,7 +46,7 @@ computes astronomical ephemerides including moon phases and planet visibility
 > Output format (text, json, pdf).
 
 **--output** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 # DESCRIPTION
 

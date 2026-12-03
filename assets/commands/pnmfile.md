@@ -4,7 +4,7 @@ Display information about PNM image files
 
 # TLDR
 
-**Show image information**
+**اعرض صورة معلومات**
 
 ```pnmfile [image.pnm]```
 

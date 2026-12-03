@@ -12,11 +12,11 @@ Search bzip2 files using extended regular expressions
 
 ```bzegrep -i "[pattern]" [path/to/file.bz2]```
 
-**Print line numbers with matches**
+**طباعة أرقام الأسطر مع المباريات**
 
 ```bzegrep -n "[pattern]" [path/to/file.bz2]```
 
-**Search multiple compressed files**
+**بحث في ملفات مضغوطة متعددة**
 
 ```bzegrep "[pattern]" [file1.bz2] [file2.bz2]```
 
@@ -45,10 +45,10 @@ The command is equivalent to running **bzgrep** but using **egrep** (extended gr
 All **egrep** options are supported, including:
 
 **-i**
-> Case-insensitive matching
+> المطابقة دون تمييز حالة الأحرف
 
 **-n**
-> Print line numbers
+> اطبع أرقام الأسطر
 
 **-c**
 > Print only a count of matching lines

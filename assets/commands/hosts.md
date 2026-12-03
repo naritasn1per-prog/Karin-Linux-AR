@@ -36,7 +36,7 @@ Command-line editor for the system hosts file
 
 ```hosts enable [example.com]```
 
-**Create a backup**
+**إنشاء نسخة احتياطية**
 
 ```hosts backups create```
 

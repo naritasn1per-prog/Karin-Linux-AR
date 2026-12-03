@@ -4,11 +4,11 @@ lightweight Kubernetes distribution
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```sudo k3s server```
 
-**Join as agent**
+**انضم كوكيل**
 
 ```sudo k3s agent --server [https://server:6443] --token [token]```
 
@@ -35,10 +35,10 @@ lightweight Kubernetes distribution
 # PARAMETERS
 
 **server**
-> Start control plane.
+> إبدأْ طائرةَ التحكمَ.
 
 **agent**
-> Start worker node.
+> ابدأ عقدة العامل.
 
 **kubectl**
 > Run kubectl commands.
@@ -53,7 +53,7 @@ lightweight Kubernetes distribution
 > Disable component.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

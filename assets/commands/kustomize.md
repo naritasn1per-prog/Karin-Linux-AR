@@ -24,7 +24,7 @@ customizes Kubernetes YAML configurations without templates
 
 ```kustomize create --autodetect```
 
-**Edit to add a resource**
+**تحرير لإضافة مورد**
 
 ```kustomize edit add resource [deployment.yaml]```
 
@@ -81,13 +81,13 @@ customizes Kubernetes YAML configurations without templates
 > Control file loading: LoadRestrictionsRootOnly or LoadRestrictionsNone.
 
 **-o**, **--output** _path_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **--stack-trace**
 > Print stack trace on error.
 
 **-h**, **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 # EDIT SUBCOMMANDS
 
@@ -98,7 +98,7 @@ customizes Kubernetes YAML configurations without templates
 > Add a patch file.
 
 **edit set namespace** _name_
-> Set the namespace for all resources.
+> تعيين مساحة الاسم لجميع الموارد.
 
 **edit set image** _name:tag_
 > Set or override an image tag.

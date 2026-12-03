@@ -53,16 +53,16 @@ allows any application to be docked to the system tray
 > Wait the specified number of seconds before docking.
 
 **-t**
-> Remove the tray icon when the application window is closed.
+> إزالة أيقونة الدرج عند إغلاق نافذة التطبيق.
 
 **-q**
-> Disable notification balloon messages.
+> عطّل رسائل بالون الإشعارات.
 
 **-w** _WINDOW_ID_
 > Dock the window with the specified X11 window ID.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

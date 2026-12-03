@@ -16,11 +16,11 @@ Node.js-based SVG optimization tool
 
 ```svgo -f [./icons] -o [./optimized]```
 
-**Show file info**
+**اعرض ملف معلومات**
 
 ```svgo [file.svg] --show-plugins```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```svgo --config [svgo.config.js] [file.svg]```
 
@@ -43,13 +43,13 @@ Node.js-based SVG optimization tool
 # PARAMETERS
 
 **-o**, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-f**, **--folder** _DIR_
 > Input folder.
 
 **--config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--disable** _PLUGIN_
 > Disable plugin.
@@ -64,7 +64,7 @@ Node.js-based SVG optimization tool
 > Multiple passes.
 
 **-q**, **--quiet**
-> Quiet output.
+> مخرجات مقتضبة.
 
 # DESCRIPTION
 

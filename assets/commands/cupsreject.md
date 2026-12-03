@@ -22,7 +22,7 @@ prevent printer from accepting new jobs
 > Set reason message for rejecting.
 
 **-h** _server[:port]_
-> Connect to specific server.
+> الاتصال بخادم معين.
 
 # DESCRIPTION
 

@@ -43,7 +43,7 @@ Self-hosted AI coding assistant
 > Port to expose the API server. Default: 8080.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

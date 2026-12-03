@@ -87,10 +87,10 @@ Dogecoin Core daemon and CLI client
 > Send trace and debug output to the console instead of debug.log.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

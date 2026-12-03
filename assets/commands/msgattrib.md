@@ -4,11 +4,11 @@ filters gettext PO files by message attributes
 
 # TLDR
 
-**Extract translated messages**
+**استخراج الرسائل المترجمة**
 
 ```msgattrib --translated [input.po] -o [output.po]```
 
-**Extract untranslated messages**
+**استخراج الرسائل غير المترجمة**
 
 ```msgattrib --untranslated [input.po] -o [output.po]```
 
@@ -27,10 +27,10 @@ filters gettext PO files by message attributes
 # PARAMETERS
 
 **--translated**
-> Keep only translated messages.
+> احتفظ بالرسائل المترجمة فقط.
 
 **--untranslated**
-> Keep only untranslated messages.
+> احتفظ بالرسائل غير المترجمة فقط.
 
 **--fuzzy**
 > Keep only fuzzy messages.
@@ -42,7 +42,7 @@ filters gettext PO files by message attributes
 > Set fuzzy flags.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 # DESCRIPTION
 

@@ -36,7 +36,7 @@ Terminal interface for Hardcover book tracking
 > With **auth login**: the API token to save
 
 **-v**, **--version**
-> Show the version
+> أظهر النسخة
 
 # KEYBINDINGS
 
@@ -44,7 +44,7 @@ Terminal interface for Hardcover book tracking
 > Switch to Home, Search, Lists, or Stats and Goals
 
 **Tab**, **Shift+Tab**
-> Cycle through tabs
+> دورة من خلال علامات التبويب
 
 **j**, **k** or arrow keys
 > Move selection
@@ -56,7 +56,7 @@ Terminal interface for Hardcover book tracking
 > Go back or close
 
 **s**
-> Change reading status
+> تغيير حالة القراءة
 
 **r**
 > Rate or review a book
@@ -71,7 +71,7 @@ Terminal interface for Hardcover book tracking
 > Log out
 
 **q**, **Ctrl+C**
-> Quit
+> إنهاء التنفيذ
 
 # DESCRIPTION
 

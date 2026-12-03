@@ -34,7 +34,7 @@ Manage cloud instances from VirtualBox
 > Short cloud provider name (e.g., OCI).
 
 **--profile**=_name_
-> Cloud profile name.
+> اسم الملف الشخصي للسحابة.
 
 **list** **instances**|**images**|**vnicattachments**
 > List resources in a compartment; **--compartment-id** is required for images and VNIC attachments.
@@ -46,7 +46,7 @@ Manage cloud instances from VirtualBox
 > Manage cloud images.
 
 **network** **setup**|**create**|**update**|**delete**|**info**
-> Set up and manage cloud network environments.
+> إعداد وإدارة بيئات الشبكة السحابية.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ ASCII Boulder Dash clone
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```phear```
 
@@ -12,7 +12,7 @@ ASCII Boulder Dash clone
 
 ```phear [path/to/map]```
 
-**Open a map in the level editor**
+**افتح خريطة في محرر المستوى**
 
 ```phear -e [path/to/map]```
 
@@ -46,7 +46,7 @@ ASCII Boulder Dash clone
 > Display program version.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # CONTROLS
 
@@ -66,7 +66,7 @@ ASCII Boulder Dash clone
 > Toggle sound
 
 **w**
-> Highlight your current position
+> تسليط الضوء على موقفك الحالي
 
 # CAVEATS
 

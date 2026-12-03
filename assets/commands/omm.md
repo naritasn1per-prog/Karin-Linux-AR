@@ -4,7 +4,7 @@ Keyboard-driven task manager for the command line
 
 # TLDR
 
-**Launch the task manager**
+**إطلاق مدير المهام**
 
 ```omm```
 

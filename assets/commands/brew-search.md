@@ -28,7 +28,7 @@ Search for available Homebrew packages
 
 ```brew search --json [text]```
 
-**Search with descriptions**
+**البحث مع الأوصاف**
 
 ```brew search --desc [text]```
 
@@ -51,10 +51,10 @@ Without arguments, it lists all locally available formulae.
 > Search only casks (GUI applications)
 
 **--desc**
-> Include package descriptions in search
+> تضمين أوصاف الحزمة في البحث
 
 **--json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 **--pull-request**
 > Search for GitHub pull requests containing text

@@ -12,7 +12,7 @@ Arch Linux package building scripts
 
 ```testing-x86_64-build```
 
-**Build staging package**
+**بناء حزمة التدريج**
 
 ```staging-x86_64-build```
 
@@ -28,7 +28,7 @@ Arch Linux package building scripts
 
 ```arch-nspawn [/path/to/chroot/root] [command]```
 
-**Sign a package**
+**وقع حزمة**
 
 ```signpkg [package.pkg.tar.zst]```
 
@@ -77,7 +77,7 @@ Arch Linux package building scripts
 > Compare package with repository version.
 
 **diffpkg** _pkg_
-> Compare package files using different modes.
+> قارن ملفات الحزمة باستخدام أوضاع مختلفة.
 
 **find-libdeps** _pkg_
 > Find shared library dependencies.
@@ -89,7 +89,7 @@ Arch Linux package building scripts
 > Find broken library links on your system.
 
 **sogrep** _repo_ _lib_
-> Search for packages using a library.
+> ابحث عن الحزم باستخدام مكتبة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ queries and manages compute nodes in a PBS cluster
 
 ```pbsnodes -a```
 
-**Show specific node**
+**اعرض عقدة محددة**
 
 ```pbsnodes [node_name]```
 
@@ -20,7 +20,7 @@ queries and manages compute nodes in a PBS cluster
 
 ```pbsnodes -o [node_name]```
 
-**Clear offline status**
+**امسح حالة عدم الاتصال**
 
 ```pbsnodes -c [node_name]```
 
@@ -35,7 +35,7 @@ queries and manages compute nodes in a PBS cluster
 # PARAMETERS
 
 **-a**
-> Show all nodes.
+> أظهر كل العقد.
 
 **-l** _state_
 > List nodes in state.

@@ -4,7 +4,7 @@ Manage Azure resource groups
 
 # TLDR
 
-**Create a resource group**
+**إنشاء مجموعة موارد**
 
 ```az group create -l [westus] -n [MyResourceGroup]```
 

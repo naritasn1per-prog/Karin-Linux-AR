@@ -29,10 +29,10 @@ Query systemd file hierarchy paths
 > Don't pipe output through a pager
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

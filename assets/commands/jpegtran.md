@@ -35,7 +35,7 @@ Crop and save to **specific file**
 # PARAMETERS
 
 **-flip** _horizontal|vertical_
-> Mirror the image
+> مرآة الصورة
 
 **-rotate** _90|180|270_
 > Rotate clockwise by specified degrees
@@ -47,7 +47,7 @@ Crop and save to **specific file**
 > Transpose across anti-diagonal
 
 **-grayscale**
-> Convert to grayscale
+> تحويل إلى تدرج رمادي
 
 **-crop** _WxH+X+Y_
 > Crop to width W, height H, at offset X,Y

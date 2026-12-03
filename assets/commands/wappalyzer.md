@@ -28,11 +28,11 @@ Identify technologies used on websites
 
 ```webanalyze -host https://example.com```
 
-**Update technology fingerprints**
+**تحديث بصمات التكنولوجيا**
 
 ```webanalyze -update```
 
-**Scan multiple hosts from file**
+**مسح مضيفين متعددين من الملف**
 
 ```webanalyze -hosts [urls.txt] -output json```
 
@@ -95,7 +95,7 @@ Identify technologies used on websites
 > Follow HTTP redirects.
 
 **-silent**
-> Avoid printing the header.
+> تجنب طباعة الترويسة.
 
 **-worker** _num_
 > Number of workers (default: 4).

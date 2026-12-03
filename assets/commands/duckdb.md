@@ -8,7 +8,7 @@ embedded analytical database engine
 
 ```duckdb```
 
-**Open or create a database file**
+**افتح أو أنشئ ملف قاعدة بيانات**
 
 ```duckdb [path/to/database.db]```
 
@@ -36,7 +36,7 @@ embedded analytical database engine
 
 ```duckdb -readonly [database.db]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```duckdb -json -c "[SELECT * FROM 'data.csv' LIMIT 10]"```
 
@@ -68,7 +68,7 @@ embedded analytical database engine
 > Exit after processing options instead of reading stdin.
 
 **-json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **-csv**
 > Output results in CSV format.
@@ -95,7 +95,7 @@ embedded analytical database engine
 > Output results in HTML format.
 
 **-list**
-> Output results in list format.
+> نتائج الإخراج في شكل قائمة.
 
 **-separator** _SEP_
 > Set column separator (default: |).
@@ -110,7 +110,7 @@ embedded analytical database engine
 > Include column headers in output.
 
 **-noheader**
-> Exclude column headers from output.
+> استبعاد ترويسات الأعمدة من الإخراج.
 
 **-echo**
 > Print commands before execution.
@@ -131,7 +131,7 @@ embedded analytical database engine
 > Refuse to open symbolic links to database files.
 
 **-version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-help**
 > Display available options.

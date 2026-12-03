@@ -51,7 +51,7 @@ Display **help**
 > Global **ip** options to restrict output to IPv4 or IPv6 groups
 
 **help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

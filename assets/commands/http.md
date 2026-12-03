@@ -20,7 +20,7 @@ user-friendly HTTP client
 
 ```http [url] Authorization:"Bearer [token]"```
 
-**Download file**
+**تنزيل ملف**
 
 ```http --download [url]```
 
@@ -28,11 +28,11 @@ user-friendly HTTP client
 
 ```http --auth [user]:[password] [url]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```http --verbose [url]```
 
-**Use a named session**
+**استخدم جلسة مسماة**
 
 ```http --session=[name] [url]```
 
@@ -52,7 +52,7 @@ _DATA_
 > Request data (key=value pairs).
 
 **-d**, **--download**
-> Download file.
+> ينزّل الملف.
 
 **-f**, **--form**
 > Form encoded data.
@@ -61,10 +61,10 @@ _DATA_
 > JSON data.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-o**, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-a**, **--auth** _USER:PASS_
 > Basic or digest authentication credentials.
@@ -91,7 +91,7 @@ _DATA_
 > Follow HTTP redirects.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

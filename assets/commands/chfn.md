@@ -42,10 +42,10 @@ Users can change their own information; root can change any user's information.
 > Set office phone number
 
 **-h, --home-phone** _phone_
-> Set home phone number
+> ضبط رقم هاتف المنزل
 
 **-u, --help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # CAVEATS
 

@@ -23,7 +23,7 @@ converts man page encodings
 # PARAMETERS
 
 _FILE_
-> Input file.
+> ملف الإدخال.
 
 **-f** _ENCODINGS_, **--from-code** _ENCODINGS_
 > Source encodings, a colon-separated list to try in sequence. The default is to guess likely encodings from the file name.
@@ -38,10 +38,10 @@ _FILE_
 > Print debugging information.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

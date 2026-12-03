@@ -4,7 +4,7 @@ CLI for NestJS, a progressive Node
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```nest new [project-name]```
 
@@ -24,15 +24,15 @@ CLI for NestJS, a progressive Node
 
 ```nest generate resource [name]```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```nest start --watch```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```nest build```
 
-**Show help**
+**عرض المساعدة**
 
 ```nest --help```
 
@@ -43,7 +43,7 @@ CLI for NestJS, a progressive Node
 # PARAMETERS
 
 **new** _NAME_
-> Create new project.
+> ينشئ مشروعًا جديدًا.
 
 **generate**, **g** _TYPE_ _NAME_
 > Generate component.

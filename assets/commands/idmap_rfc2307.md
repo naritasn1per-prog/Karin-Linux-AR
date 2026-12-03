@@ -31,7 +31,7 @@ samba ID mapping backend using RFC 2307 LDAP schema
 > User search base.
 
 **bind_path_group**
-> Group search base.
+> قاعدة بحث المجموعة.
 
 # DESCRIPTION
 

@@ -39,7 +39,7 @@ Cancel **user** job
 > Execute the operation on a remote host over SSH
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 # DESCRIPTION
 

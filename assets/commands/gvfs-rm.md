@@ -8,7 +8,7 @@ removes files using GVFS
 
 ```gvfs-rm [file]```
 
-**Remove remote file**
+**إزالة الملف البعيد**
 
 ```gvfs-rm smb://server/share/file.txt```
 
@@ -29,7 +29,7 @@ _LOCATION_
 > Ignore nonexistent and non-deletable files.
 
 **-?**, **--help**
-> Print a short help text and exit.
+> يطبع نص مساعدة موجزًا ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

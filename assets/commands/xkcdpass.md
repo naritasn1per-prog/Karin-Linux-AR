@@ -8,7 +8,7 @@ Generate memorable XKCD-style passphrases
 
 ```xkcdpass```
 
-**Generate with specific word count**
+**توليد مع عدد الكلمات محددة**
 
 ```xkcdpass -n [6]```
 
@@ -16,7 +16,7 @@ Generate memorable XKCD-style passphrases
 
 ```xkcdpass -d "-"```
 
-**Generate multiple passphrases**
+**توليد عبارات مرور متعددة**
 
 ```xkcdpass -c [5]```
 
@@ -24,11 +24,11 @@ Generate memorable XKCD-style passphrases
 
 ```xkcdpass -w [/path/to/wordlist]```
 
-**Filter by word length**
+**تصفية حسب طول الكلمة**
 
 ```xkcdpass --min [4] --max [8]```
 
-**Generate with numbers**
+**توليد مع الأرقام**
 
 ```xkcdpass --valid-chars "[a-z0-9]"```
 
@@ -39,7 +39,7 @@ Generate memorable XKCD-style passphrases
 # PARAMETERS
 
 **-n** _COUNT_
-> Number of words.
+> عدد الكلمات.
 
 **-d** _DELIM_
 > Delimiter between words.
@@ -51,10 +51,10 @@ Generate memorable XKCD-style passphrases
 > Number of passphrases.
 
 **--min** _N_
-> Minimum word length.
+> الحد الأدنى لطول الكلمة.
 
 **--max** _N_
-> Maximum word length.
+> الحد الأقصى لطول الكلمة.
 
 **--valid-chars** _CHARS_
 > Valid characters regex.
@@ -66,10 +66,10 @@ Generate memorable XKCD-style passphrases
 > Acrostic pattern.
 
 **-i**, **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

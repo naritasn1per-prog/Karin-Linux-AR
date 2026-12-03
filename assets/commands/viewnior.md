@@ -4,7 +4,7 @@ Simple and fast image viewer
 
 # TLDR
 
-**Open an image file**
+**افتح ملف صورة**
 
 ```viewnior [path/to/image.jpg]```
 
@@ -16,7 +16,7 @@ Simple and fast image viewer
 
 ```viewnior --slideshow [path/to/image.jpg]```
 
-**Browse all images in a directory**
+**تصفح كل الصور في دليل**
 
 ```viewnior [path/to/folder/]```
 
@@ -34,13 +34,13 @@ Simple and fast image viewer
 > Start the viewer in fullscreen mode.
 
 **--slideshow**
-> Launch in slideshow mode.
+> إطلاق في وضع عرض الشرائح.
 
 **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-?, --help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

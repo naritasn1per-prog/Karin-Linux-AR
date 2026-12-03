@@ -8,7 +8,7 @@ Auto-install and run package executables
 
 ```bunx [prisma] migrate```
 
-**Run specific package version**
+**تشغيل إصدار حزمة محددة**
 
 ```bunx [uglify-js@3.14.0] [app.js]```
 
@@ -53,10 +53,10 @@ A locally installed package is used first; otherwise the package is installed in
 > Force running with Bun even if the executable carries a Node shebang.
 
 **--no-install**
-> Skip installation if the package is not already installed.
+> تخطي التثبيت إذا لم يتم تثبيت الحزمة بالفعل.
 
 **--cwd** _dir_
-> Set the working directory.
+> ضبط دليل العمل.
 
 **--env-file** _file_
 > Load environment variables from the specified file(s).

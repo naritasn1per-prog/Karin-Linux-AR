@@ -41,10 +41,10 @@ Used for managing jail status, banning/unbanning IPs, and server control.
 > Check server is alive
 
 **start**
-> Start the server
+> ابدأ الخادم
 
 **stop**
-> Stop the server
+> أوقف الخادم
 
 **reload**
 > Reload configuration

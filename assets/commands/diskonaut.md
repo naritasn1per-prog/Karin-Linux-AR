@@ -33,13 +33,13 @@ _FOLDER_
 > Show apparent file size instead of disk usage.
 
 **-d**, **--disable-delete-confirmation**
-> Skip the confirmation prompt when deleting files or folders.
+> تخطي موجه التأكيد عند حذف الملفات أو المجلدات.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

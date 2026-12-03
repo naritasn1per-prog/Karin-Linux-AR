@@ -12,7 +12,7 @@ YAML syntax and style linter
 
 ```yamllint [path/to/directory]```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```yamllint -c [.yamllint.yaml] [file.yaml]```
 
@@ -39,7 +39,7 @@ YAML syntax and style linter
 # PARAMETERS
 
 **-c**, **--config-file** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-d**, **--config-data** _data_
 > Configuration as YAML string or preset name (default, relaxed).
@@ -51,16 +51,16 @@ YAML syntax and style linter
 > Return non-zero exit code on warnings (not just errors).
 
 **--no-warnings**
-> Suppress warning messages in output.
+> قمع رسائل التحذير في الإخراج.
 
 **--list-files**
 > List files that would be processed without linting.
 
 **-v**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -42,7 +42,7 @@ Show one **slice** of the ruleset
 > Rules that run after the user rules.
 
 **logging-rules**
-> The logging chains.
+> سلاسل قطع الأشجار.
 
 **listening**
 > TCP ports in the listen state and UDP ports in the open state, with the interface address and the program bound to the port. An asterisk means the program is bound on every address. Matching rules follow, in kernel evaluation order. The default policy is not listed. tcp6 and udp6 appear only when IPv6 is enabled.

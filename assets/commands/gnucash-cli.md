@@ -20,11 +20,11 @@ command-line interface for GnuCash reports and quotes
 
 ```gnucash-cli --report list```
 
-**Run a report**
+**تشغيل تقرير**
 
 ```gnucash-cli --report run --name "[Balance Sheet]" [file.gnucash]```
 
-**Export report to file**
+**تقرير التصدير إلى ملف**
 
 ```gnucash-cli --report run --name "[report]" --output-file [output.html] [file.gnucash]```
 
@@ -35,7 +35,7 @@ command-line interface for GnuCash reports and quotes
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
 > Show GnuCash version.
@@ -53,7 +53,7 @@ command-line interface for GnuCash reports and quotes
 > Report name for run command.
 
 **--output-file** _file_
-> Output file for report.
+> ملف الإخراج للتقرير.
 
 **--export-type** _type_
 > Export format type.

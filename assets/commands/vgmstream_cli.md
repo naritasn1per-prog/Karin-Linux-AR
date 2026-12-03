@@ -12,7 +12,7 @@ Decode video game audio formats
 
 ```vgmstream_cli -p [file.brstm] | aplay```
 
-**Show file info**
+**اعرض ملف معلومات**
 
 ```vgmstream_cli -m [file.fsb]```
 

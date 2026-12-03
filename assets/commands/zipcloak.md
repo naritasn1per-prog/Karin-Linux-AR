@@ -12,11 +12,11 @@ Encrypt or decrypt ZIP archives
 
 ```zipcloak -d [archive.zip]```
 
-**Encrypt with output**
+**تشفير مع الإخراج**
 
 ```zipcloak -O [encrypted.zip] [archive.zip]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```zipcloak -q [archive.zip]```
 
@@ -30,19 +30,19 @@ Encrypt or decrypt ZIP archives
 > Decrypt archive.
 
 **-O** _FILE_
-> Output to new file.
+> إخراج إلى ملف جديد.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-b** _PATH_
 > Temp file path.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ open source MQTT message broker
 
 ```mosquitto```
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```mosquitto -c [/etc/mosquitto/mosquitto.conf]```
 
@@ -16,11 +16,11 @@ open source MQTT message broker
 
 ```mosquitto -v```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```mosquitto -p [1883]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```mosquitto -d```
 
@@ -35,22 +35,22 @@ open source MQTT message broker
 # PARAMETERS
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-p** _PORT_
 > Listening port.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **--log-dest** _TYPE_
 > Log destination.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

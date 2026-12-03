@@ -12,7 +12,7 @@ Compile and run Go programs
 
 ```go run .```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```go run [main.go] [arg1] [arg2]```
 
@@ -27,19 +27,19 @@ Compile and run Go programs
 # PARAMETERS
 
 _PACKAGE_
-> Go files or package to run.
+> انتقل الملفات أو حزمة لتشغيل.
 
 _ARGUMENTS_
 > Arguments passed to program.
 
 **-race**
-> Enable race detector.
+> تمكين كاشف السباق.
 
 **-exec** _CMD_
 > Execution wrapper.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

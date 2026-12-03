@@ -61,7 +61,7 @@ Run a **command** when a file is accessed
 > Exclude files matching regex pattern
 
 **--format** _FMT_
-> Custom output format
+> تنسيق مخصّص للمخرجات
 
 **-c**, **--csv**
 > Output in CSV format

@@ -8,11 +8,11 @@ manages multiple Perl installations in user space
 
 ```perlbrew install perl-[5.38.0]```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```perlbrew available```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```perlbrew list```
 
@@ -46,13 +46,13 @@ manages multiple Perl installations in user space
 > Install Perl version.
 
 **available**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **list**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **switch** _VERSION_
-> Set default version.
+> عيّن النسخة الافتراضية.
 
 **use** _VERSION_
 > Use version in current shell.
@@ -82,7 +82,7 @@ manages multiple Perl installations in user space
 > Install cpanminus.
 
 **install-multiple**
-> Install multiple versions and flavors.
+> تثبيت إصدارات ونكهات متعددة.
 
 **self-upgrade**
 > Upgrade perlbrew itself.

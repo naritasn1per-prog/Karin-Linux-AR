@@ -12,11 +12,11 @@ fast parallel disk usage analyzer
 
 ```dua [/path/to/directory]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```dua i```
 
-**Interactive with specific path**
+**التفاعلية مع مسار معين**
 
 ```dua i [/path/to/directory]```
 
@@ -36,7 +36,7 @@ fast parallel disk usage analyzer
 
 ```dua -x [/path/to/directory]```
 
-**Show version**
+**عرض الإصدار**
 
 ```dua --version```
 
@@ -99,7 +99,7 @@ fast parallel disk usage analyzer
 > Go up to parent.
 
 **o**
-> Open in file manager.
+> افتح في مدير الملفات.
 
 **d**
 > Mark for deletion.
@@ -108,7 +108,7 @@ fast parallel disk usage analyzer
 > Toggle expansion.
 
 **s**
-> Sort by size.
+> فرز حسب الحجم.
 
 **r**
 > Refresh.
@@ -117,10 +117,10 @@ fast parallel disk usage analyzer
 > Go to top.
 
 **G**
-> Go to bottom.
+> اذهب إلى القاع.
 
 **Ctrl+c** or **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

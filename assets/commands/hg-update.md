@@ -8,11 +8,11 @@ updates the working directory to a specific revision
 
 ```hg update```
 
-**Update to specific revision**
+**تحديث لتنقيح محدد**
 
 ```hg update -r [revision]```
 
-**Update to branch**
+**تحديث إلى فرع**
 
 ```hg update [branch-name]```
 
@@ -24,7 +24,7 @@ updates the working directory to a specific revision
 
 ```hg update -C```
 
-**Check for uncommitted changes first**
+**تحقق من التغييرات غير الملتزم بها أولاً**
 
 ```hg update -c [revision]```
 

@@ -4,7 +4,7 @@ Type-aware CSV file sorter
 
 # TLDR
 
-**Sort by column**
+**رتّب حسب العمود**
 
 ```csvsort -c [column] [data.csv]```
 
@@ -12,7 +12,7 @@ Type-aware CSV file sorter
 
 ```csvsort -r -c [column] [data.csv]```
 
-**Sort by multiple columns**
+**رتّب حسب أعمدة متعددة**
 
 ```csvsort -c [col1,col2] [data.csv]```
 
@@ -24,7 +24,7 @@ Type-aware CSV file sorter
 
 ```csvsort -H -c [1] [data.csv]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [data.csv] | csvsort -c [name]```
 
@@ -50,7 +50,7 @@ The tool maintains CSV structure during sorting, preserving headers and quoted f
 > Input has no header.
 
 **-d** _char_
-> Field delimiter.
+> محرف الفصل بين الحقول.
 
 **-q** _char_
 > Quote character.

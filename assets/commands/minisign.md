@@ -4,7 +4,7 @@ creates and verifies signatures
 
 # TLDR
 
-**Generate key pair**
+**توليد زوج المفاتيح**
 
 ```minisign -G```
 
@@ -16,7 +16,7 @@ creates and verifies signatures
 
 ```minisign -Vm [file] -p [pubkey.pub]```
 
-**Sign with comment**
+**التوقيع مع التعليق**
 
 ```minisign -Sm [file] -c "[Signed by me]"```
 
@@ -31,10 +31,10 @@ creates and verifies signatures
 # PARAMETERS
 
 **-G**
-> Generate a new key pair.
+> توليد زوج مفاتيح جديد.
 
 **-S**
-> Sign a file.
+> وقع على ملف.
 
 **-V**
 > Verify a signature.
@@ -61,7 +61,7 @@ creates and verifies signatures
 > Secret key file (default `~/.minisign/minisign.key`).
 
 **-p** _FILE_
-> Public key file.
+> ملف المفتاح العام.
 
 **-P** _KEY_
 > Public key supplied on the command line (base64).
@@ -85,7 +85,7 @@ creates and verifies signatures
 > Show the minisign version and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

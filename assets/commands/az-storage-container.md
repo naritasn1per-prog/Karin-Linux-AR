@@ -4,7 +4,7 @@ Manage Azure Blob Storage containers
 
 # TLDR
 
-**Create a container**
+**إنشاء حاوية**
 
 ```az storage container create -n [container-name] --account-name [account]```
 
@@ -20,7 +20,7 @@ Manage Azure Blob Storage containers
 
 ```az storage container exists -n [container-name] --account-name [account]```
 
-**Show container properties**
+**اعرض خصائص الحاوية**
 
 ```az storage container show -n [container-name] --account-name [account]```
 
@@ -72,10 +72,10 @@ Containers can have different access levels: private (default), blob (anonymous 
 > Name of the container
 
 **--account-name** _value_
-> Storage account name
+> اسم حساب التخزين
 
 **--account-key** _value_
-> Storage account key
+> مفتاح حساب التخزين
 
 **--public-access** _value_
 > Public access level: blob, container, off. Default off (private).
@@ -84,7 +84,7 @@ Containers can have different access levels: private (default), blob (anonymous 
 > Authentication mode: key (legacy account key) or login (your Azure AD credentials).
 
 **--fail-on-exist**
-> Throw an exception if the container already exists.
+> رمي استثناء إذا كانت الحاوية موجودة بالفعل.
 
 **--permissions** _value_
 > SAS permissions: (a)dd, (c)reate, (d)elete, (l)ist, (r)ead, (w)rite

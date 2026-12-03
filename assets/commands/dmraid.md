@@ -60,7 +60,7 @@ firmware RAID metadata discovery and activation
 > Dry run (show but don't execute).
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

@@ -22,10 +22,10 @@ Set a user's **login shell to nologin** to prevent logging in
 > Ignored (accepted only for shell compatibility).
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 Other shell options (**-i**, **-l**, **--noprofile**, **--norc**, **--posix**, **--rcfile**, **-r**) are also accepted and ignored so that programs invoking a shell do not crash.
 

@@ -20,7 +20,7 @@ character-based email and news client
 
 ```pine -o```
 
-**Start in the folder index instead of the main menu**
+**ابدأ في فهرس المجلد بدلاً من القائمة الرئيسية**
 
 ```pine -i```
 
@@ -45,7 +45,7 @@ character-based email and news client
 > View a text file in Pine's browser.
 
 **-i**
-> Start in the folder index screen instead of the main menu.
+> ابدأ في شاشة فهرس المجلد بدلاً من القائمة الرئيسية.
 
 **-I** _keystrokes_
 > Execute comma-separated initial keystrokes on startup (e.g., CR, SPACE, ^C).
@@ -75,16 +75,16 @@ character-based email and news client
 > Use file as the system-wide configuration file.
 
 **-attach** _file_
-> Send mail with file as an attachment.
+> إرسال البريد مع ملف كمرفق.
 
 **-attachlist** _files_
-> Send mail with a list of files as attachments.
+> إرسال بريد مع قائمة الملفات كمرفقات.
 
 **-url** _url_
 > Open the given URL.
 
 **-k**
-> Use function keys for commands.
+> استخدم مفاتيح الدالة للأوامر.
 
 **-z**
 > Allow suspending Pine with Ctrl-Z.
@@ -99,7 +99,7 @@ character-based email and news client
 > Display help listing valid command-line options.
 
 **-v**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

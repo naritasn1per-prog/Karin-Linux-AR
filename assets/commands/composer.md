@@ -44,16 +44,16 @@ The tool is essential for modern PHP development and used by virtually all PHP f
 > Install dependencies from composer.json
 
 **require** _package_
-> Add package to dependencies
+> إضافة حزمة إلى التبعيات
 
 **update** [_packages_]
 > Update dependencies
 
 **remove** _package_
-> Remove package
+> يزيل الحزمة
 
 **create-project** _package_ _dir_
-> Create new project
+> إنشاء مشروع جديد
 
 **show** [_package_]
 > Show packages
@@ -70,7 +70,7 @@ The tool is essential for modern PHP development and used by virtually all PHP f
 # CONFIGURATION
 
 **composer.json**
-> Project dependencies and metadata.
+> تبعيات المشروع والبيانات الوصفية.
 
 **composer.lock**
 > Locked dependency versions for reproducible installs.

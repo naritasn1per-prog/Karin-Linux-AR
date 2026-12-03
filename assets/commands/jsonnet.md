@@ -8,7 +8,7 @@ data templating language that generates JSON
 
 ```jsonnet [file.jsonnet]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```jsonnet [file.jsonnet] -o [output.json]```
 
@@ -20,7 +20,7 @@ data templating language that generates JSON
 
 ```jsonnet -m [output_dir] [file.jsonnet]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```jsonnet -e "[{a: 1, b: 2}]"```
 
@@ -35,22 +35,22 @@ data templating language that generates JSON
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-m** _dir_
 > Multi-file output directory.
 
 **-e** _code_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **--ext-str** _name=value_
 > External string variable.
 
 **--ext-code** _name=code_
-> External code variable.
+> متغير الشفرة الخارجية.
 
 **-J** _dir_
-> Add library search path.
+> إضافة مسار بحث المكتبة.
 
 **-S**, **--string**
 > Output as string.

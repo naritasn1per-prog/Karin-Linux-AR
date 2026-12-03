@@ -16,7 +16,7 @@ creates NTFS filesystems
 
 ```mkntfs -L "[Label]" [/dev/sdb1]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mkntfs -v [/dev/sdb1]```
 
@@ -44,7 +44,7 @@ _DEVICE_
 > Volume label.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-F**
 > Force creation.
@@ -53,7 +53,7 @@ _DEVICE_
 > Cluster size.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ joins PDF files
 
 ```pdfjoin -o [output.pdf] [file1.pdf] [file2.pdf]```
 
-**Join specific pages**
+**انضم إلى صفحات محددة**
 
 ```pdfjoin [file.pdf] [1-5] [file2.pdf] [2,4,6]```
 
@@ -31,7 +31,7 @@ joins PDF files
 # PARAMETERS
 
 **-o** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **--rotateoversize** _BOOL_
 > Rotate oversized pages.
@@ -40,7 +40,7 @@ joins PDF files
 > Paper size (a4, letter).
 
 **--landscape**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **--tidy**, **--no-tidy**
 > Remove or keep temporary files.
@@ -52,7 +52,7 @@ joins PDF files
 > Suffix for the output filename (pdfjoin defaults to joined).
 
 **--**
-> End of options.
+> نهاية الخيارات.
 
 # DESCRIPTION
 

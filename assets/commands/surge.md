@@ -36,7 +36,7 @@ Instant static website publishing platform
 
 ```surge logout```
 
-**Show current user**
+**أظهر المستخدم الحالي**
 
 ```surge whoami```
 

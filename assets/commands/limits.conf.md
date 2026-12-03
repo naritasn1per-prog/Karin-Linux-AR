@@ -4,7 +4,7 @@ PAM configuration file that sets resource limits for users and groups
 
 # TLDR
 
-**Set maximum open files for user**
+**ضبط الحد الأقصى للملفات المفتوحة للمستخدم**
 
 ```[username] hard nofile [65535]```
 
@@ -16,7 +16,7 @@ PAM configuration file that sets resource limits for users and groups
 
 ```[username] hard as [4194304]```
 
-**Set for all users**
+**تعيين لجميع المستخدمين**
 
 ```* soft nproc [1024]```
 
@@ -24,7 +24,7 @@ PAM configuration file that sets resource limits for users and groups
 
 ```@[groupname] hard maxlogins [10]```
 
-**Allow unlimited locked memory for a group**
+**اسمح بذاكرة مقفلة غير محدودة لمجموعة**
 
 ```@[groupname] - memlock unlimited```
 
@@ -101,7 +101,7 @@ _domain_ _type_ _item_ _value_
 > Maximum logins for this user (not applied to uid 0).
 
 **maxsyslogins**
-> Maximum number of all logins on the system.
+> الحد الأقصى لعدد جميع جلسات الولوج على النظام.
 
 **priority**
 > Priority to run user processes with.

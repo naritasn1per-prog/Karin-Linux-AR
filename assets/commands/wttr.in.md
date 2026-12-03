@@ -40,7 +40,7 @@ Show **help** for all options
 
 ```curl wttr.in/:help```
 
-**Get weather in metric units**
+**احصل على الطقس في وحدات متري**
 
 ```curl "wttr.in/[NewYork]?m"```
 

@@ -39,7 +39,7 @@ AWS SSO session and credential manager with an interactive terminal UI
 # PARAMETERS
 
 **-v**, **--version**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 **-b**, **--browser**
 > Open the AWS console in the default browser instead of setting credentials

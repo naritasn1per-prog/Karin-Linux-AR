@@ -52,7 +52,7 @@ The tool is designed to be a more practical alternative to man pages for everyda
 > List cheatsheet directories
 
 **-v**, **--version**
-> Show version
+> يعرض الإصدار
 
 # CONFIGURATION
 

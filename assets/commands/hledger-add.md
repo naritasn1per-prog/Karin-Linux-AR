@@ -4,7 +4,7 @@ interactively prompts for new transactions and appends them to the journal file
 
 # TLDR
 
-**Add transactions interactively**
+**إضافة المعاملات بشكل تفاعلي**
 
 ```hledger add```
 

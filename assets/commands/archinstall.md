@@ -46,7 +46,7 @@ Run in **silent mode** with predefined config
 > Run without user prompts (requires --config).
 
 **--dry-run**
-> Test the installation without making changes.
+> اختبار التثبيت دون إجراء تغييرات.
 
 # CAVEATS
 

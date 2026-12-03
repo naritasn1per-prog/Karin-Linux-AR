@@ -65,7 +65,7 @@ Core node software for the Cardano blockchain network
 > Path to the operational certificate for stake pool
 
 **--non-producing-node**
-> Start as a relay node even if credentials are specified
+> ابدأ كعقدة تتابع حتى إذا تم تحديد بيانات الاعتماد
 
 **--validate-db**
 > Validate all database files on startup
@@ -80,10 +80,10 @@ Core node software for the Cardano blockchain network
 > Shut down when the inherited file descriptor reaches EOF
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

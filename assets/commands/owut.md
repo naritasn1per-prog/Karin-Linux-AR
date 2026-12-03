@@ -73,7 +73,7 @@ The tool communicates with the ASU server to request a build matching the device
 > Display the JSON blob for the ASU build request.
 
 **dump**
-> Collect all resources and dump internal data structures.
+> جمع جميع الموارد و تفريغ هياكل البيانات الداخلية.
 
 # PARAMETERS
 
@@ -123,10 +123,10 @@ The tool communicates with the ASU server to request a build matching the device
 > Reduce verbosity. Repeat for total silence.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

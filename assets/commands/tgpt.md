@@ -8,7 +8,7 @@ Terminal AI chatbot client
 
 ```tgpt "[What is Linux?]"```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```tgpt -i```
 
@@ -20,7 +20,7 @@ Terminal AI chatbot client
 
 ```tgpt -m```
 
-**With specific provider**
+**مع مزود معين**
 
 ```tgpt --provider [openai] "[question]"```
 
@@ -35,7 +35,7 @@ Terminal AI chatbot client
 # PARAMETERS
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-c**
 > Code generation.

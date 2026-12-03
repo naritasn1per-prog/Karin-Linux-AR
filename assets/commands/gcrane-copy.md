@@ -39,7 +39,7 @@ copies container images between registries
 > Allow pushing non-distributable (foreign) layers.
 
 **--insecure**
-> Allow image references to be fetched without TLS.
+> يسمح بجلب مراجع الصور دون TLS.
 
 # DESCRIPTION
 

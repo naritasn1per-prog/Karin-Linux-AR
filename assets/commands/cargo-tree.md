@@ -8,15 +8,15 @@ Display the dependency graph as a tree
 
 ```cargo tree```
 
-**Show inverted tree for package**
+**اعرض شجرة مقلوب لحزمة**
 
 ```cargo tree --invert [package]```
 
-**Show duplicate dependencies**
+**أظهر التبعيات المكررة**
 
 ```cargo tree --duplicates```
 
-**Show features enabled by dependencies**
+**اعرض الميزات التي تم تمكينها بواسطة التبعيات**
 
 ```cargo tree --edges features```
 
@@ -78,7 +78,7 @@ The command supports several analysis modes: `--invert` traces which packages de
 > Filter for target platform
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--features** _features_
 > Enable specific features

@@ -8,7 +8,7 @@ Perl utility for creating custom Encode modules
 
 ```enc2xs -M [ModuleName] [encoding.ucm]```
 
-**Build and install**
+**بناء وتثبيت**
 
 ```enc2xs -C [encoding.ucm]```
 
@@ -32,13 +32,13 @@ _UCM-FILES_
 > Compile and install.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--perl** _PATH_
 > Perl interpreter path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

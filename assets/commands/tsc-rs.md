@@ -68,7 +68,7 @@ Show **help** (same flags as `tsc`)
 > Write a `tsconfig.json`
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 **--version**
 > Print the TypeScript version this port is pinned to (not the npm package version)

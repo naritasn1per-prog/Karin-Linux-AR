@@ -16,11 +16,11 @@ Check Python docstring conventions
 
 ```pydocstyle --convention [google] [module.py]```
 
-**Ignore specific errors**
+**تجاهل أخطاء محددة**
 
 ```pydocstyle --ignore [D100,D101] [module.py]```
 
-**Select specific errors**
+**اختر أخطاء معينة**
 
 ```pydocstyle --select [D200,D201] [module.py]```
 
@@ -52,7 +52,7 @@ Check Python docstring conventions
 > Check only the comma-separated _CODES_.
 
 **-s**, **--source**
-> Show the source code for each error.
+> اعرض الكود المصدري لكل خطأ.
 
 **-e**, **--explain**
 > Show an explanation of each error.
@@ -85,7 +85,7 @@ Check Python docstring conventions
 > Use the specified configuration file instead of auto-discovery.
 
 **-d**, **--debug**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **-v**, **--verbose**
 > Print status information during run.

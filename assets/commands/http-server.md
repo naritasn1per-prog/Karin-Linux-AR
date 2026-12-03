@@ -4,11 +4,11 @@ simple static file server
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```http-server```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```http-server -p [8080]```
 
@@ -41,7 +41,7 @@ _PATH_
 > Port number (default 8080).
 
 **-a** _ADDRESS_
-> Listen address.
+> عنوان الاستماع.
 
 **-c** _SECONDS_
 > Cache time.
@@ -62,7 +62,7 @@ _PATH_
 > SSL key file (default: key.pem).
 
 **-o**
-> Open browser after starting.
+> افتح المتصفح بعد البدء.
 
 **-P**, **--proxy** _URL_
 > Proxy unresolvable requests to this URL.

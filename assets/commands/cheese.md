@@ -16,7 +16,7 @@ GNOME webcam photo and video application
 
 ```cheese --wide```
 
-**Use a specific video device**
+**استخدم جهاز فيديو محدد**
 
 ```cheese --device=[/dev/video0]```
 
@@ -33,19 +33,19 @@ The application supports over 20 visual effects including distortions, color fil
 # PARAMETERS
 
 **-w, --wide**
-> Start in wide mode with thumbnails displayed to the right of the video preview
+> ابدأ في وضع واسع مع عرض الصور المصغرة على يمين معاينة الفيديو
 
 **-d, --device** _DEVICE_
 > Use the specified device as the video capture device (e.g., /dev/video0)
 
 **-f, --fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-h, --help**
 > Print help information and exit
 
 **-v, --version**
-> Print version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # CAVEATS
 

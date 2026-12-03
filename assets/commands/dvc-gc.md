@@ -35,7 +35,7 @@ Clean unused DVC cache files
 # PARAMETERS
 
 **-w**, **--workspace**
-> Keep files used in current workspace.
+> الاحتفاظ بالملفات المستخدمة في مساحة العمل الحالية.
 
 **-a**, **--all-branches**
 > Keep files used in all Git branch tips.
@@ -47,7 +47,7 @@ Clean unused DVC cache files
 > Keep files used in all Git commits.
 
 **--all-experiments**
-> Keep files used in all experiments.
+> الحفاظ على الملفات المستخدمة في جميع التجارب.
 
 **-c**, **--cloud**
 > Also garbage collect in remote storage in addition to local cache.

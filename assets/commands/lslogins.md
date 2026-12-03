@@ -28,7 +28,7 @@ display information about known users and groups on the system
 
 ```lslogins --last```
 
-**Show failed login attempts**
+**اعرض محاولات الولوج الفاشلة**
 
 ```lslogins --failed```
 
@@ -77,7 +77,7 @@ By default it prints a table with one row per user. Output columns and format ca
 > Only show users whose login name or UID is in the comma-separated list.
 
 **-n**, **--newline**
-> Print each field on its own line.
+> طباعة كل حقل على خطها الخاص.
 
 **--noheadings**
 > Suppress column headers.
@@ -89,10 +89,10 @@ By default it prints a table with one row per user. Output columns and format ca
 > Comma-separated list of columns to display. Use `--help` for the full column list.
 
 **--output-all**
-> Print all available columns.
+> طباعة جميع الأعمدة المتاحة.
 
 **-p**, **--pwd**
-> Show password status information.
+> اعرض كلمة مرور حالة معلومات.
 
 **-r**, **--raw**
 > Raw, unformatted output.
@@ -113,10 +113,10 @@ By default it prints a table with one row per user. Output columns and format ca
 > `short`, `full`, or `iso` formatting for date columns.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Show help and the list of supported columns.
+> اعرض المساعدة وقائمة الأعمدة المدعومة.
 
 # CAVEATS
 

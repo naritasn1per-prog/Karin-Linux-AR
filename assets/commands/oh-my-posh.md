@@ -8,11 +8,11 @@ prompt theme engine
 
 ```eval "$(oh-my-posh init [bash|zsh|fish])"```
 
-**Use specific theme**
+**استخدم سمة محددة**
 
 ```eval "$(oh-my-posh init bash --config [theme.json])"```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```oh-my-posh get themes```
 
@@ -37,7 +37,7 @@ prompt theme engine
 > List available themes.
 
 **get shell**
-> Display current shell information.
+> عرض معلومات الصدف الحالية.
 
 **config export**
 > Export current theme configuration.

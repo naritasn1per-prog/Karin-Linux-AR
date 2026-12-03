@@ -12,7 +12,7 @@ sets configuration values in Jujutsu config files
 
 ```jj config set --repo [key] "[value]"```
 
-**Set user email**
+**تعيين البريد الإلكتروني للمستخدم**
 
 ```jj config set --user user.email "[email@example.com]"```
 

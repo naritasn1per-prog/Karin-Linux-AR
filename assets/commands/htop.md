@@ -16,11 +16,11 @@ interactive process viewer and system monitor
 
 ```htop -F [string]```
 
-**Start with tree view**
+**ابدأ مع عرض شجرة**
 
 ```htop -t```
 
-**Sort by memory usage**
+**فرز حسب استخدام الذاكرة**
 
 ```htop -s PERCENT_MEM```
 
@@ -28,7 +28,7 @@ interactive process viewer and system monitor
 
 ```htop -C```
 
-**Show help**
+**عرض المساعدة**
 
 ```htop -h```
 
@@ -69,7 +69,7 @@ Users can filter the process list in real time (F4), search for processes by nam
 > Highlight new/changed processes.
 
 **--readonly**
-> Disable process manipulation.
+> تعطيل التلاعب عملية.
 
 # KEYBOARD CONTROLS
 

@@ -33,7 +33,7 @@ Output to **directory**
 > Pause between creating each part
 
 **-b** _PATH_
-> Output directory for split archives
+> دليل الإخراج للأرشيفات المقسمة
 
 **-t**
 > Report how many files would be created without actually creating them
@@ -51,7 +51,7 @@ Output to **directory**
 > Show a short help message
 
 **-v**
-> Show version information
+> يعرض معلومات الإصدار
 
 **-L**
 > Show software license

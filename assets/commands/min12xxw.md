@@ -8,15 +8,15 @@ driver for Minolta PagePro printers
 
 ```min12xxw [file.prn]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```min12xxw -r [600] [file.prn]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```min12xxw -p [a4] [file.prn]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```min12xxw -v [file.prn]```
 
@@ -45,13 +45,13 @@ _FILE_
 > Thick paper mode.
 
 **-c** _N_
-> Number of copies.
+> عدد النسخ.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

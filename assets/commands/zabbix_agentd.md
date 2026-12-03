@@ -28,7 +28,7 @@ Zabbix monitoring agent daemon
 
 ```zabbix_agentd -T```
 
-**Increase log level at runtime**
+**زيادة مستوى السجل في وقت التشغيل**
 
 ```zabbix_agentd -R log_level_increase```
 
@@ -57,10 +57,10 @@ Zabbix monitoring agent daemon
 > Validate configuration file and exit.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Output version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

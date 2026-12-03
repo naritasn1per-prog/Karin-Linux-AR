@@ -12,7 +12,7 @@ List Zapier integration versions
 
 ```zapier-platform versions --all```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```zapier-platform versions --format json```
 
@@ -29,7 +29,7 @@ List Zapier integration versions
 > Output format: **plain**, **json**, **raw**, **row** or **table** (default).
 
 **-d**, **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 # DESCRIPTION
 

@@ -70,10 +70,10 @@ Generate /etc/group from Windows group information (Cygwin)
 > Print UNIX groups when using **-l** on a UNIX Samba server. _GROUPLIST_ is a comma-separated list of names or GID ranges (e.g. root,-25,50-100).
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

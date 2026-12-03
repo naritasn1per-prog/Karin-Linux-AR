@@ -8,7 +8,7 @@ Fetch archived URLs from the Wayback Machine
 
 ```echo "[example.com]" | waybackurls```
 
-**Fetch from multiple domains**
+**جلب من نطاقات متعددة**
 
 ```cat [domains.txt] | waybackurls```
 
@@ -16,11 +16,11 @@ Fetch archived URLs from the Wayback Machine
 
 ```echo "[example.com]" | waybackurls -no-subs```
 
-**Include dates in output**
+**تضمين التواريخ في الإخراج**
 
 ```echo "[example.com]" | waybackurls -dates```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```echo "[example.com]" | waybackurls -json```
 
@@ -42,10 +42,10 @@ Fetch archived URLs from the Wayback Machine
 > Don't include subdomains in results.
 
 **-dates**
-> Include archive dates in output.
+> تضمين تواريخ الأرشيف في الإخراج.
 
 **-json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 # DESCRIPTION
 

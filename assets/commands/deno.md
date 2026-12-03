@@ -12,15 +12,15 @@ secure runtime for JavaScript and TypeScript
 
 ```deno run --allow-net [script.ts]```
 
-**Run with all permissions**
+**تشغيل مع جميع الأذونات**
 
 ```deno run -A [script.ts]```
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```deno repl```
 
-**Run remote script**
+**تشغيل البرنامج النصي البعيد**
 
 ```deno run [https://example.com/script.ts]```
 
@@ -32,7 +32,7 @@ secure runtime for JavaScript and TypeScript
 
 ```deno fmt```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```deno test```
 
@@ -73,7 +73,7 @@ _SCRIPT_
 > Allow environment variable access.
 
 **-A**, **--allow-all**
-> Allow all permissions.
+> اسمح بكل الأذونات.
 
 **--unstable-**_FEATURE_
 > Enable a specific unstable API feature (e.g. `--unstable-kv`, `--unstable-ffi`). The generic `--unstable` flag was removed in Deno 2.
@@ -82,7 +82,7 @@ _SCRIPT_
 > Watch for changes and restart.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

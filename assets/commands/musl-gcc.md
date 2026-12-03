@@ -12,7 +12,7 @@ GCC wrapper that compiles programs against musl libc instead of glibc
 
 ```musl-gcc -static -o [program] [source.c]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```musl-gcc -O2 -o [program] [source.c]```
 
@@ -23,7 +23,7 @@ GCC wrapper that compiles programs against musl libc instead of glibc
 # PARAMETERS
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-static**
 > Create statically linked binary.

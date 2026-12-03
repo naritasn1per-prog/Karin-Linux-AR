@@ -8,15 +8,15 @@ Convert documents between formats via LibreOffice
 
 ```unoconv -f pdf [document.docx]```
 
-**Convert to specific format**
+**تحويل إلى تنسيق محدد**
 
 ```unoconv -f [odt] [document.docx]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```unoconv -f pdf [*.docx]```
 
-**Output to specific directory**
+**الإخراج إلى دليل محدد**
 
 ```unoconv -o [/output/dir] -f pdf [document.docx]```
 
@@ -28,7 +28,7 @@ Convert documents between formats via LibreOffice
 
 ```unoconv --show```
 
-**Convert with export options**
+**تحويل مع خيارات التصدير**
 
 ```unoconv -f pdf -e PageRange=[1-5] [document.docx]```
 
@@ -66,7 +66,7 @@ Convert documents between formats via LibreOffice
 > Port for listener (default: 2002).
 
 **--server** _address_
-> Server address for listener.
+> عنوان الخادم للمستمع.
 
 **-n**, **--no-launch**
 > Don't start own listener if none found.
@@ -81,10 +81,10 @@ Convert documents between formats via LibreOffice
 > List available output formats.
 
 **-T**, **--timeout** _seconds_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

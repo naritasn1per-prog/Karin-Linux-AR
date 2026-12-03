@@ -8,7 +8,7 @@ Manage GitHub secrets
 
 ```gh secret list```
 
-**Set a secret**
+**تعيين سر**
 
 ```gh secret set [SECRET_NAME]```
 
@@ -24,7 +24,7 @@ Manage GitHub secrets
 
 ```gh secret set --env-file [.env]```
 
-**Delete a secret**
+**حذف سر**
 
 ```gh secret delete [SECRET_NAME]```
 
@@ -32,7 +32,7 @@ Manage GitHub secrets
 
 ```gh secret list --org [orgname]```
 
-**Set a secret for a specific application**
+**تعيين سر لتطبيق معين**
 
 ```gh secret set [SECRET_NAME] --app [actions|codespaces|dependabot]```
 
@@ -46,10 +46,10 @@ Manage GitHub secrets
 > List secrets.
 
 **set** _NAME_
-> Create or update a secret.
+> إنشاء أو تحديث سر.
 
 **delete** _NAME_
-> Delete a secret.
+> حذف سر.
 
 **--org** _ORGNAME_
 > Target organization secrets.
@@ -82,7 +82,7 @@ Manage GitHub secrets
 > Output the encrypted, base64-encoded value without storing on GitHub.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

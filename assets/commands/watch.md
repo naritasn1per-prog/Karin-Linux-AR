@@ -16,7 +16,7 @@ Execute command periodically and display output
 
 ```watch -d [command]```
 
-**Exit when output changes**
+**الخروج عند تغيير المخرجات**
 
 ```watch -g [command]```
 
@@ -49,7 +49,7 @@ Execute command periodically and display output
 > Highlight differences; permanent shows all changes since start
 
 **-g**, **--chgexit**
-> Exit when output changes
+> الخروج عند تغيير المخرجات
 
 **-e**, **--errexit**
 > Freeze on error and exit after key press
@@ -70,7 +70,7 @@ Execute command periodically and display output
 > Disable line wrapping
 
 **-p**, **--precise**
-> Run command at precise intervals from start time
+> تشغيل الأمر على فترات دقيقة من وقت البدء
 
 **-f**, **--follow**
 > Scroll output like tail -f instead of clearing
@@ -82,10 +82,10 @@ Execute command periodically and display output
 > Pass command to exec instead of sh -c
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 **-v**, **--version**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

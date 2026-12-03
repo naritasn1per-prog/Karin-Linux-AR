@@ -1,22 +1,22 @@
 # TAGLINE
 
-Render 3D models as ASCII art in the terminal
+يرسم النماذج ثلاثية الأبعاد بفن ASCII داخل الطرفية
 
 # TLDR
 
-**View an OBJ** model as ASCII art in the terminal
+**عرض نموذج OBJ** بفن ASCII في الطرفية
 
 ```3d-ascii-viewer [path/to/model.obj]```
 
-**View an STL** model
+**عرض نموذج STL**
 
 ```3d-ascii-viewer [path/to/model.stl]```
 
-**Enable color** using materials referenced in the OBJ's MTL file
+**تفعيل الألوان** باستخدام الخامات المشار إليها في ملف MTL المرافق لنموذج OBJ
 
 ```3d-ascii-viewer --color [model.obj]```
 
-**Show help** and list all supported options
+**عرض المساعدة** وسرد جميع الخيارات المدعومة
 
 ```3d-ascii-viewer --help```
 
@@ -27,29 +27,29 @@ Render 3D models as ASCII art in the terminal
 # PARAMETERS
 
 _model_file_
-> Path to a Wavefront `.obj` or `.stl` model file.
+> مسار ملف نموذج Wavefront بصيغة `.obj` أو `.stl`.
 
 **--color**
-> Use the **diffuse color** of each material referenced in the companion MTL file. Requires a terminal supporting color redefinition and enough ncurses color pairs.
+> يستخدم **اللون المنتشر** لكل خامة مشار إليها في ملف MTL المرافق. يتطلب طرفية تدعم إعادة تعريف الألوان وعددًا كافيًا من أزواج الألوان في ncurses.
 
 **--help**
-> Print usage information and exit.
+> يطبع معلومات الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 
-**3d-ascii-viewer** (by autopawn) is a minimal viewer that renders 3D models as animated ASCII art directly in the terminal, using ncurses and no graphics library. It continuously rotates the model, with characters of varying density representing surface shading and depth.
+**3d-ascii-viewer** عارض بسيط من autopawn يرسم النماذج ثلاثية الأبعاد بفن ASCII متحرك مباشرةً في الطرفية باستخدام ncurses دون مكتبة رسوميات. يدير النموذج باستمرار، وتعبّر المحارف بكثافاتها المختلفة عن تظليل الأسطح وعمقها.
 
-The viewer supports Wavefront `.obj` and `.stl` files. For OBJ files, an accompanying `.mtl` material file can be used together with **--color** to tint each face by its diffuse material color.
+يدعم العارض ملفات Wavefront بصيغتي `.obj` و`.stl`. مع ملفات OBJ، يمكن استخدام ملف خامات `.mtl` مرافق إلى جانب **--color** لتلوين كل وجه باللون المنتشر لخامتِه.
 
-Because output is text in a standard terminal, the viewer is useful over SSH, in tmux panes, or in any environment where a full 3D GUI is not available.
+لأن المخرجات نصية وتُعرض في طرفية عادية، يفيد العارض عبر SSH أو في أجزاء شاشة tmux أو في أي بيئة لا تتوفر فيها واجهة رسومية ثلاثية الأبعاد كاملة.
 
 # CAVEATS
 
-Requires the ncurses developer libraries to build (`libncurses-dev` on Debian-based systems). Complex, high-polygon models may render slowly or lose detail. The visual result depends strongly on the terminal's font, aspect ratio, and color capabilities; very small windows may produce unrecognizable output. The **--color** mode needs a terminal that supports redefining colors and enough color pairs.
+يتطلب البناء مكتبات التطوير في ncurses، ومنها `libncurses-dev` في الأنظمة المبنية على Debian. قد يتباطأ رسم النماذج المعقّدة ذات المضلّعات الكثيرة أو تفقد بعض تفاصيلها. تتأثر النتيجة المرئية كثيرًا بخط الطرفية ونسبة أبعادها وقدراتها اللونية، وقد تنتج النوافذ الصغيرة جدًا صورة يتعذّر تمييزها. يتطلب الوضع **--color** طرفية تدعم إعادة تعريف الألوان وعددًا كافيًا من أزواج الألوان.
 
 # HISTORY
 
-**3d-ascii-viewer** is an open-source experiment by `autopawn` demonstrating real-time 3D rasterization to ASCII characters without any graphics libraries. It continues a long tradition of terminal 3D renderers from the demoscene and ASCII-art communities.
+**3d-ascii-viewer** تجربة مفتوحة المصدر من `autopawn` تبيّن كيفية تحويل الرسوم ثلاثية الأبعاد إلى محارف ASCII في الزمن الحقيقي دون مكتبات رسوميات. تواصل هذه التجربة تقليدًا عريقًا من عوارض الرسوم ثلاثية الأبعاد في الطرفية لدى مجتمعات demoscene وفن ASCII.
 
 # INSTALL
 

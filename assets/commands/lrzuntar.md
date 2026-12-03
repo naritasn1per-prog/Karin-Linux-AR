@@ -8,7 +8,7 @@ Extract whole tarballs from .tar.lrz files
 
 ```lrzuntar [archive.tar.lrz]```
 
-**Extract to a specific output directory**
+**مقتطف إلى دليل إخراج محدد**
 
 ```lrzuntar -O [output_directory] [archive.tar.lrz]```
 
@@ -29,13 +29,13 @@ Extract whole tarballs from .tar.lrz files
 > Force overwrite of existing files.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**
 > Quiet operation.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # INSTALL
 

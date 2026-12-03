@@ -152,7 +152,7 @@ Session data lives in a SQLite store with full-text search, per-profile director
 > Set by the Python shim to stop recursive re-entry. Do not set by hand
 
 **ANTHROPIC_API_KEY**, **OPENAI_API_KEY**, **MOONSHOT_API_KEY**
-> Cloud chat providers
+> مقدمي الدردشة السحابية
 
 **YANA_COMPACT**, **YANA_COMPACT_BYPASS**
 > Enable or force-bypass Bash-output compaction

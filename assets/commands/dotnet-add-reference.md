@@ -4,15 +4,15 @@ project-to-project reference adder
 
 # TLDR
 
-**Add project reference**
+**إضافة مرجع المشروع**
 
 ```dotnet add reference [../Other/Other.csproj]```
 
-**Add multiple references**
+**إضافة مراجع متعددة**
 
 ```dotnet add reference [../Lib1/Lib1.csproj] [../Lib2/Lib2.csproj]```
 
-**Add reference to specific project**
+**إضافة إشارة إلى مشروع محدد**
 
 ```dotnet add [src/App/App.csproj] reference [../Lib/Lib.csproj]```
 

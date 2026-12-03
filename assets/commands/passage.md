@@ -12,15 +12,15 @@ Age-based password and secret manager (pass-compatible)
 
 ```passage insert path/to/entry```
 
-**Show a password**
+**اعرض كلمة مرور**
 
 ```passage path/to/entry```
 
-**Copy password to clipboard**
+**انسخ كلمة المرور إلى الحافظة**
 
 ```passage -c path/to/entry```
 
-**Generate a password**
+**توليد كلمة مرور**
 
 ```passage generate path/to/entry 20```
 
@@ -53,7 +53,7 @@ For decryption, age identities at `~/.passage/identities` (or `$PASSAGE_IDENTITI
 Common subcommands and flags (password-store–compatible where applicable):
 
 **-c**, **--clip**
-> Copy the secret to the clipboard instead of printing.
+> انسخ السر إلى الحافظة بدلاً من الطباعة.
 
 **insert** [_-m_ | _--multiline_] _name_
 > Add or overwrite an entry. `-m` for multiline.
@@ -65,10 +65,10 @@ Common subcommands and flags (password-store–compatible where applicable):
 > Edit an entry in $EDITOR.
 
 **ls**, **list**
-> Show the store tree.
+> اعرض شجرة المتجر.
 
 **rm**, **remove** _name_
-> Delete an entry.
+> حذف إدخال.
 
 **show** _name_ (or just _name_)
 > Decrypt and print an entry.

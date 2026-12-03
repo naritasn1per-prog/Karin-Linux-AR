@@ -32,7 +32,7 @@ Shell-based todo.txt task management
 
 ```todo.sh archive```
 
-**Delete a task**
+**احذف مهمة**
 
 ```todo.sh del [1]```
 
@@ -74,7 +74,7 @@ Shell-based todo.txt task management
 > Force actions without confirmation.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-p**
 > Plain mode (no colors).
@@ -89,10 +89,10 @@ Shell-based todo.txt task management
 > Don't prepend date on add.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 **-d** _file_
 > Use alternate config file.

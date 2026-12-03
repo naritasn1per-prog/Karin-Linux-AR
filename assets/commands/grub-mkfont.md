@@ -12,7 +12,7 @@ convert fonts to GRUB PF2 format
 
 ```grub-mkfont -s [16] -o [font16.pf2] [input.ttf]```
 
-**Include specific characters**
+**تضمين أحرف محددة**
 
 ```grub-mkfont --range=[0x0-0xff] -o [font.pf2] [input.ttf]```
 
@@ -33,7 +33,7 @@ _FONT-FILE_
 > Output PF2 file.
 
 **-s**, **--size** _N_
-> Font size in pixels.
+> حجم الخط بالبكسل.
 
 **-i**, **--index** _N_
 > Face index for TTC.
@@ -48,10 +48,10 @@ _FONT-FILE_
 > Unicode range(s) to include (comma-separated).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

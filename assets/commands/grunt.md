@@ -4,7 +4,7 @@ JavaScript task runner for automation
 
 # TLDR
 
-**Run default task**
+**تشغيل المهمة الافتراضية**
 
 ```grunt```
 
@@ -12,7 +12,7 @@ JavaScript task runner for automation
 
 ```grunt [task-name]```
 
-**Run multiple tasks in sequence**
+**تشغيل مهام متعددة في تسلسل**
 
 ```grunt [task-one] [task-two]```
 
@@ -20,7 +20,7 @@ JavaScript task runner for automation
 
 ```grunt --help```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```grunt --verbose```
 
@@ -55,7 +55,7 @@ _TASKS_
 > Alternate base path; file paths are relative to the Gruntfile by default.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--gruntfile** _FILE_
 > Specify an alternate Gruntfile.
@@ -64,7 +64,7 @@ _TASKS_
 > Disable writing files (dry run).
 
 **-d**, **--debug**
-> Enable debugging mode for tasks that support it.
+> تمكين وضع التصحيح للمهام التي تدعمه.
 
 **--stack**
 > Print a stack trace when exiting with a warning or fatal error.
@@ -73,7 +73,7 @@ _TASKS_
 > Print the Grunt version; combine with --verbose for plugin versions too.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

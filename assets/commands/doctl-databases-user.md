@@ -8,7 +8,7 @@ manage database cluster users
 
 ```doctl databases user list [cluster_id]```
 
-**Create a user**
+**إنشاء مستخدم**
 
 ```doctl databases user create [cluster_id] [username]```
 
@@ -28,7 +28,7 @@ manage database cluster users
 
 ```doctl databases user list [cluster_id] --format Name,Role```
 
-**Delete a user**
+**حذف مستخدم**
 
 ```doctl databases user delete [cluster_id] [username]```
 
@@ -39,13 +39,13 @@ manage database cluster users
 # SUBCOMMANDS
 
 **list**
-> Retrieve a list of database users.
+> استرجاع قائمة مستخدمي قاعدة البيانات.
 
 **create**
 > Create a database user. New users are given a role of normal and an automatically-generated password.
 
 **get**
-> Retrieve details about a database user.
+> استرجاع تفاصيل حول مستخدم قاعدة بيانات.
 
 **delete**
 > Delete a database user.

@@ -8,7 +8,7 @@ package manager for Ruby libraries
 
 ```gem install [package_name]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```gem install [package_name] -v [1.2.3]```
 
@@ -46,13 +46,13 @@ _COMMAND_
 > Update gems.
 
 **search** _TERM_
-> Search for gems.
+> البحث عن الأحجار الكريمة.
 
 **-v** _VERSION_
 > Specify version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

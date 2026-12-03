@@ -8,7 +8,7 @@ Build desktop apps with web technologies
 
 ```tauri init```
 
-**Start the development server**
+**ابدأ خادم التطوير**
 
 ```tauri dev```
 
@@ -32,7 +32,7 @@ Build desktop apps with web technologies
 
 ```tauri build --no-bundle```
 
-**Add a plugin**
+**إضافة ملحق**
 
 ```tauri add [plugin]```
 
@@ -89,7 +89,7 @@ Build desktop apps with web technologies
 # PARAMETERS
 
 **-v**, **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **-d**, **--debug**
 > Build with the debug profile (build and bundle).
@@ -119,7 +119,7 @@ Build desktop apps with web technologies
 > JSON string or path to a JSON, JSON5 or TOML file to merge with the default configuration.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

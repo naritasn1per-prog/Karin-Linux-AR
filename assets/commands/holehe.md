@@ -8,7 +8,7 @@ checks if an email is registered on various websites
 
 ```holehe [email@example.com]```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```holehe [email@example.com] --csv```
 
@@ -16,7 +16,7 @@ checks if an email is registered on various websites
 
 ```holehe --only-used [email@example.com]```
 
-**Disable colored output**
+**تعطيل الإخراج الملونة**
 
 ```holehe --no-color [email@example.com]```
 
@@ -40,13 +40,13 @@ _EMAIL_
 > Show only positive results.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-t**, **--timeout** _SEC_
-> Request timeout.
+> المهلة الزمنية للطلب.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

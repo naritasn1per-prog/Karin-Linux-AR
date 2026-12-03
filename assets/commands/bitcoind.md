@@ -36,7 +36,7 @@ Running a full node contributes to Bitcoin network decentralization and allows t
 > Run as background daemon
 
 **-conf=**_file_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **-datadir=**_dir_
 > Data directory
@@ -51,13 +51,13 @@ Running a full node contributes to Bitcoin network decentralization and allows t
 > Use signet network
 
 **-regtest**
-> Regression test mode
+> وضع اختبار الانحدار
 
 **-prune=**_n_
 > Enable pruning (keep only N MB)
 
 **-txindex**
-> Maintain full transaction index
+> الحفاظ على مؤشر المعاملات الكامل
 
 **-rpcuser=**_user_
 > RPC username

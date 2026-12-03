@@ -12,7 +12,7 @@ visual PDF comparison tool
 
 ```diff-pdf --output-diff=[diff.pdf] [file1.pdf] [file2.pdf]```
 
-**Show visual comparison**
+**اعرض مقارنة بصرية**
 
 ```diff-pdf --view [file1.pdf] [file2.pdf]```
 
@@ -34,7 +34,7 @@ visual PDF comparison tool
 > Output the visual difference to a PDF file.
 
 **--view**
-> Open the comparison in an interactive viewer window.
+> افتح المقارنة في نافذة المشاهد التفاعلية.
 
 **-m**, **--mark-differences**
 > Additionally mark differences on left-side pages with a rectangle.
@@ -55,7 +55,7 @@ visual PDF comparison tool
 > In the output PDF, skip pages that are identical.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

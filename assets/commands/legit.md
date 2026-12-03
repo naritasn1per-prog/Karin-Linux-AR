@@ -47,10 +47,10 @@ After installation, legit commands are available as Git subcommands (e.g., `git 
 > Synchronize current branch with remote (merge or rebase)
 
 **publish BRANCH**
-> Push branch to remote server
+> دفع فرع إلى خادم بعيد
 
 **unpublish BRANCH**
-> Remove branch from remote server
+> إزالة الفرع من الخادم البعيد
 
 **branches [PATTERN]**
 > List branches with publication status

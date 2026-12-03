@@ -163,10 +163,10 @@ Install the optional **Qwen draft models** for faster raw completions
 > Pack the resident spine into contiguous DFSP files, convert the spine to row-int8 (quantized, not weight-exact), or build lossless scale4 expert sidecars.
 
 **-h**, **--help**
-> Print the full help document.
+> طباعة وثيقة المساعدة الكاملة.
 
 **-V**, **--version**
-> Print the binary version.
+> طباعة النسخة الثنائية.
 
 # DESCRIPTION
 

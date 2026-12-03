@@ -58,7 +58,7 @@ Install a package without prompts, keeping build files
 > Install a package from a repository or a pacscript.
 
 **-R**, **--remove** _package_
-> Remove a package from the system.
+> إزالة حزمة من النظام.
 
 **-S**, **--search** _query_
 > Search for packages from all available repositories.
@@ -82,10 +82,10 @@ Install a package without prompts, keeping build files
 > Update pacstall and needed scripts, optionally from a specific fork and branch.
 
 **-Up**, **--upgrade**
-> Upgrade packages that have a newer version.
+> ترقية الحزم التي تحتوي على إصدار أحدث.
 
 **-L**, **--list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **-Lu**, **--list-upgrades**
 > List upgrades for installed packages.
@@ -103,10 +103,10 @@ Install a package without prompts, keeping build files
 > Test a package from a pull request prior to merging.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-x**, **--debug**
 > Enable debug output. Must be the first argument.
@@ -121,7 +121,7 @@ Install a package without prompts, keeping build files
 > Build the deb but do not install it.
 
 **-Q**, **--quiet**
-> Download package entries quietly.
+> تحميل إدخالات الحزمة بهدوء.
 
 **-Nc**, **--nocheck**
 > Skip the check() function if present in the pacscript.

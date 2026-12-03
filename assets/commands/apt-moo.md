@@ -1,10 +1,10 @@
 # TAGLINE
 
-Display an ASCII cow easter egg.
+يعرض رسمة بقرة بمحارف ASCII بوصفها ميزة طريفة مخفية.
 
 # TLDR
 
-Show apt's **ASCII cow** easter egg
+عرض **بقرة مرسومة بمحارف ASCII** ضمن ميزات apt المخفية
 
 ```apt moo```
 
@@ -14,13 +14,13 @@ Show apt's **ASCII cow** easter egg
 
 # DESCRIPTION
 
-**apt moo** is a classic APT easter egg that displays an ASCII art cow asking "Have you mooed today?". Both **apt moo** and **apt-get moo** produce the same cow.
+**apt moo** ميزة طريفة مخفية معروفة في APT، تعرض رسمة بقرة بمحارف ASCII مع السؤال "Have you mooed today?". ينتج كلٌّ من **apt moo** و**apt-get moo** رسمة البقرة نفسها.
 
-The "Super Cow Powers" reference is a separate joke: the line "This APT has Super Cow Powers." appears at the bottom of **apt help** and **apt-get help** output.
+الإشارة إلى "Super Cow Powers" مزحة منفصلة. يظهر السطر "This APT has Super Cow Powers." في آخر مخرجات **apt help** و**apt-get help**.
 
 # HISTORY
 
-The moo easter egg has been part of APT since the early 2000s. It is an in-joke from the Debian culture of hiding playful features in software. The same cow is shown whether invoked via **apt moo** or **apt-get moo**.
+كانت مزحة moo جزءًا من APT منذ أوائل العقد الأول من الألفية. وهي مزحة داخلية من ثقافة Debian التي تتضمّن إخفاء ميزات طريفة في البرمجيات. تظهر رسمة البقرة نفسها سواء استُدعيت باستخدام **apt moo** أو **apt-get moo**.
 
 # INSTALL
 

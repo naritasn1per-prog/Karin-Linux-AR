@@ -20,7 +20,7 @@ monitors MIDI messages
 
 ```midisnoop -x```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```midisnoop -v```
 
@@ -40,10 +40,10 @@ monitors MIDI messages
 > Hex output.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

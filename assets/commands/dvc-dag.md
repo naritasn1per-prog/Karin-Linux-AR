@@ -33,7 +33,7 @@ visualize DVC pipeline dependencies
 > Show full graph including deps.
 
 **-o**, **--out** _file_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 # DESCRIPTION
 

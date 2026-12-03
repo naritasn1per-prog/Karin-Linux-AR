@@ -8,7 +8,7 @@ command-line client for Google Drive
 
 ```gdrive files list```
 
-**Upload a file**
+**رفع ملف**
 
 ```gdrive files upload [file.txt]```
 
@@ -16,7 +16,7 @@ command-line client for Google Drive
 
 ```gdrive files download [file_id]```
 
-**Create a folder**
+**أنشئ مجلداً**
 
 ```gdrive files mkdir [foldername]```
 
@@ -24,7 +24,7 @@ command-line client for Google Drive
 
 ```gdrive account list```
 
-**Show file info**
+**اعرض ملف معلومات**
 
 ```gdrive files info [file_id]```
 
@@ -44,7 +44,7 @@ command-line client for Google Drive
 > Show Drive account information.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -4,11 +4,11 @@ Translated nucleotide to nucleotide search
 
 # TLDR
 
-**Search query against database**
+**استعلام البحث ضد قاعدة البيانات**
 
 ```tblastx -query [sequence.fasta] -db [database] -out [results.txt]```
 
-**Search with specific output format**
+**البحث مع تنسيق المخرجات محددة**
 
 ```tblastx -query [sequence.fasta] -db [database] -outfmt [6]```
 
@@ -28,7 +28,7 @@ Translated nucleotide to nucleotide search
 
 ```tblastx -query [sequence.fasta] -db [database] -max_target_seqs [10]```
 
-**Display help**
+**عرض المساعدة**
 
 ```tblastx -help```
 
@@ -63,10 +63,10 @@ Translated nucleotide to nucleotide search
 > Number of CPU threads to use.
 
 **-query_gencode** _code_
-> Genetic code for query translation.
+> الشفرة الوراثية لترجمة الاستعلام.
 
 **-db_gencode** _code_
-> Genetic code for database translation.
+> الشفرة الوراثية لترجمة قاعدة البيانات.
 
 **-strand** _strand_
 > Query strand(s) to search: both, plus, minus.
@@ -84,7 +84,7 @@ Translated nucleotide to nucleotide search
 > Word size for initial match.
 
 **-h**, **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

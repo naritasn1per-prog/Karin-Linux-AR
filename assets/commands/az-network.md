@@ -12,7 +12,7 @@ Manage Azure networking resources
 
 ```az network dns record-set a add-record -g [resource-group] --zone-name [example.com] --record-set-name [www] --ipv4-address [1.2.3.4]```
 
-**Create an application security group**
+**إنشاء مجموعة أمان تطبيق**
 
 ```az network asg create -g [resource-group] --name [myASG]```
 
@@ -24,11 +24,11 @@ Manage Azure networking resources
 
 ```az network vnet list -g [resource-group]```
 
-**Create a virtual network**
+**إنشاء شبكة افتراضية**
 
 ```az network vnet create -g [resource-group] --name [myVNet] --address-prefix [10.0.0.0/16]```
 
-**Create a network security group**
+**إنشاء مجموعة أمان شبكة**
 
 ```az network nsg create -g [resource-group] --name [myNSG]```
 

@@ -20,7 +20,7 @@ Multi-purpose weather client for the terminal
 
 ```outside -o simple```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```outside -o json```
 
@@ -53,10 +53,10 @@ Multi-purpose weather client for the terminal
 > Use a 24-hour time format.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # CONFIGURATION
 

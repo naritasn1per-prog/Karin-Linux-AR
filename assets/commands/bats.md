@@ -40,7 +40,7 @@ The tool enables test-driven development and continuous integration for shell sc
 > Count tests without running
 
 **-f**, **--filter** _pattern_
-> Filter tests by name pattern
+> اختبارات التصفية حسب نمط الاسم
 
 **-t**, **--tap**
 > Output in TAP format
@@ -79,7 +79,7 @@ The tool enables test-driven development and continuous integration for shell sc
 > Automatically print $output on failed tests
 
 **-v**, **--version**
-> Display version number
+> يعرض رقم الإصدار
 
 # TEST SYNTAX
 
@@ -112,7 +112,7 @@ Uses standard bash test operators:
 > Load helper library
 
 **skip** [_reason_]
-> Skip current test
+> تخطي الاختبار الحالي
 
 # CAVEATS
 

@@ -73,7 +73,7 @@ This command is useful for enabling specific codegen options, changing optimizat
 > Enable features
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 # RUSTC OPTIONS
 

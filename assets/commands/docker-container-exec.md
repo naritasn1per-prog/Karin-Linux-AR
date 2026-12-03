@@ -8,11 +8,11 @@ execute a command in a running container
 
 ```docker container exec [container] [command]```
 
-**Start an interactive shell in a container**
+**ابدأ صدفة تفاعلية في حاوية**
 
 ```docker container exec -it [container] /bin/bash```
 
-**Run a command as a specific user**
+**تشغيل أمر كمستخدم معين**
 
 ```docker container exec -u [user] [container] [command]```
 
@@ -51,13 +51,13 @@ execute a command in a running container
 > Working directory inside the container.
 
 **-e**, **--env** _list_
-> Set environment variables.
+> تعيين متغيرات البيئة.
 
 **--env-file** _file_
-> Read environment variables from a file.
+> قراءة متغيرات البيئة من ملف.
 
 **-d**, **--detach**
-> Run command in the background.
+> تشغيل الأمر في الخلفية.
 
 **--detach-keys** _string_
 > Override the key sequence for detaching a container.

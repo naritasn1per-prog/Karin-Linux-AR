@@ -8,7 +8,7 @@ Find duplicate files and filesystem lint
 
 ```rmlint [/path/to/directory]```
 
-**Find duplicates and generate removal script**
+**البحث عن التكرارات وتوليد البرنامج النصي إزالة**
 
 ```rmlint [/path/to/directory]```
 
@@ -32,7 +32,7 @@ Find duplicate files and filesystem lint
 
 ```rmlint --dry-run [/path/to/directory]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```rmlint -o json [/path/to/directory]```
 
@@ -58,7 +58,7 @@ Find duplicate files and filesystem lint
 > Configure output handler.
 
 **-s**, **--size** _RANGE_
-> Filter by file size.
+> تصفية حسب حجم الملف.
 
 **-d**, **--max-depth** _N_
 > Maximum directory depth.
@@ -67,22 +67,22 @@ Find duplicate files and filesystem lint
 > Don't write output files.
 
 **-g**, **--progress**
-> Show progress bar.
+> أظهر شريط التقدم.
 
 **-p**, **--paranoid**
 > Byte-by-byte comparison.
 
 **-S** _CRITERIA_, **--sortcriteria** _CRITERIA_
-> Sorting for original selection.
+> فرز للاختيار الأصلي.
 
 **-n**, **--newer-than-stamp** _FILE_
 > Only files newer than file.
 
 **-r**, **--hidden**
-> Include hidden files.
+> تضمين الملفات المخفية.
 
 **-f**, **--followlinks**
-> Follow symbolic links.
+> اتبع الروابط الرمزية.
 
 # DESCRIPTION
 

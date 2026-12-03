@@ -45,7 +45,7 @@ Display records **more recent than** N days
 > Apply changes in the CHROOT_DIR directory and use its configuration files
 
 **-h**, **--help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

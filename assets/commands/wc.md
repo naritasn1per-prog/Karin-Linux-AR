@@ -46,13 +46,13 @@ Count lines, words, and bytes in files
 > Print line count
 
 **-w**, **--words**
-> Print word count
+> طباعة عدد الكلمات
 
 **-c**, **--bytes**
 > Print byte count
 
 **-m**, **--chars**
-> Print character count
+> طباعة عدد الأحرف
 
 **-L**, **--max-line-length**
 > Print length of longest line

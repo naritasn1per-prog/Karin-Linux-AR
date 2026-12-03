@@ -28,11 +28,11 @@ command-line Git information tool that displays repository summary with ASCII
 
 ```onefetch --hide-info [authors,commits]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```onefetch --output json```
 
-**Use custom image**
+**استخدم صورة مخصصة**
 
 ```onefetch --image [/path/to/image.png]```
 
@@ -64,22 +64,22 @@ command-line Git information tool that displays repository summary with ASCII
 > Hide specified info fields.
 
 **--no-bold**
-> Disable bold text.
+> عطّل النص الغامق.
 
 **--no-color-palette**
-> Hide color palette.
+> إخفاء لوحة الألوان.
 
 **--number-of-authors** _NUM_
 > Number of authors to display.
 
 **--number-of-languages** _NUM_
-> Number of languages to display.
+> عدد اللغات المراد عرضها.
 
 **-e**, **--exclude** _PATTERNS_
-> Ignore files matching patterns.
+> تجاهل الملفات مطابقة أنماط.
 
 **--no-bots**
-> Exclude bot commits from statistics.
+> استبعاد بوت يرتكب من الإحصاءات.
 
 **-T**, **--true-color** _WHEN_
 > True color: auto, always, never.

@@ -12,7 +12,7 @@ Pick out and massage parameters for other git commands
 
 ```git rev-parse --short HEAD```
 
-**Get branch name**
+**الحصول على اسم الفرع**
 
 ```git rev-parse --abbrev-ref HEAD```
 

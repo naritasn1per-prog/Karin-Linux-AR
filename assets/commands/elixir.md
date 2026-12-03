@@ -8,7 +8,7 @@ Functional language runtime on Erlang VM
 
 ```elixir [script.exs]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```elixir -e "[IO.puts \"Hello\"]"```
 
@@ -62,13 +62,13 @@ _SCRIPT_
 > Pass switches through to the underlying erl command.
 
 **--rpc-eval** _NODE_ _CODE_
-> Evaluate code on a remote running node.
+> تقييم التعليمات البرمجية على عقدة تشغيل عن بعد.
 
 **-v**, **--version**
 > Print the Elixir and Erlang/OTP versions.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

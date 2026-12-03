@@ -8,7 +8,7 @@ was an AI-powered code completion engine
 
 ```kite```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```kite status```
 
@@ -27,7 +27,7 @@ was an AI-powered code completion engine
 # PARAMETERS
 
 **status**
-> Check service status.
+> تحقق من حالة الخدمة.
 
 **start**
 > Start Kite engine.
@@ -39,7 +39,7 @@ was an AI-powered code completion engine
 > Install editor plugin.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

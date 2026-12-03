@@ -8,7 +8,7 @@ ImageMagick 6 version of identify
 
 ```identify.im6 [image.jpg]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```identify.im6 -verbose [image.png]```
 
@@ -16,7 +16,7 @@ ImageMagick 6 version of identify
 
 ```identify.im6 -format "%wx%h" [image]```
 
-**Quick ping mode**
+**وضع بينغ سريعة**
 
 ```identify.im6 -ping [image.jpg]```
 
@@ -39,7 +39,7 @@ _FILES_
 > Quick identification.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

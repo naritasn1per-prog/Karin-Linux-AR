@@ -23,7 +23,7 @@ environment command executor
 # PARAMETERS
 
 **-n**, **--name** _name_
-> Run in named environment.
+> تشغيل في بيئة اسمه.
 
 **-p**, **--prefix** _path_
 > Run in environment at path.
@@ -37,10 +37,10 @@ environment command executor
 # CONFIGURATION
 
 **~/.condarc**
-> User-level conda configuration for channels, package settings, and solver options.
+> إعدادات conda على مستوى المستخدم للقنوات وإعدادات الحزم وخيارات محلّل التبعيات.
 
 **/opt/conda/.condarc**
-> System-wide conda configuration.
+> إعدادات conda على مستوى النظام.
 
 # DESCRIPTION
 

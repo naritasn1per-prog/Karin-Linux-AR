@@ -69,7 +69,7 @@ For dotfiles management, stow directories typically mirror home directory struct
 > Dry run, don't make changes.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **--adopt**
 > Adopt existing files into package.

@@ -20,7 +20,7 @@ Read or write a private key in Raspberry Pi OTP memory
 
 ```sudo rpi-otp-private-key -w $(cat [d.hex])```
 
-**Write without the confirmation prompt**
+**اكتب بدون موجه التأكيد**
 
 ```sudo rpi-otp-private-key -y -w [64_hex_digits]```
 
@@ -56,7 +56,7 @@ Read or write a private key in Raspberry Pi OTP memory
 > Word offset into the keystore, e.g. 0-7 on Pi 4, 0-15 on Pi 5. Defaults to 0.
 
 **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

@@ -88,7 +88,7 @@ Query and examine SELinux policy components
 > Display help documentation.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -23,7 +23,7 @@ Display **help**
 # PARAMETERS
 
 **-n, --name NAME**
-> Container name
+> اسم الحاوية
 
 **-k, --kill**
 > Kill container immediately (SIGKILL)
@@ -38,7 +38,7 @@ Display **help**
 > Reboot instead of stop
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

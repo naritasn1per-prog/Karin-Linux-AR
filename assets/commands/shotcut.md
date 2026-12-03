@@ -8,11 +8,11 @@ Free cross-platform video editor
 
 ```shotcut```
 
-**Open project**
+**فتح مشروع**
 
 ```shotcut [project.mlt]```
 
-**Open video file**
+**افتح ملف الفيديو**
 
 ```shotcut [video.mp4]```
 
@@ -37,7 +37,7 @@ Free cross-platform video editor
 > Fill the screen with the Shotcut window.
 
 **--noupgrade**
-> Hide upgrade prompt and menu item.
+> إخفاء ترقية موجه و عنصر القائمة.
 
 **--glaxnimate**
 > Run Glaxnimate instead of Shotcut.
@@ -49,10 +49,10 @@ Free cross-platform video editor
 > Specify directory for app configuration and data.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

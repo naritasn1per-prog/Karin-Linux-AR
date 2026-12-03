@@ -8,15 +8,15 @@ Open-source reference management software
 
 ```zotero```
 
-**Open specific profile**
+**افتح ملف تعريف محدد**
 
 ```zotero -P [profile_name]```
 
-**Open with profile manager**
+**افتح مع مدير الملف الشخصي**
 
 ```zotero -ProfileManager```
 
-**Import from file**
+**استيراد من ملف**
 
 ```zotero -import [file.bib]```
 
@@ -34,7 +34,7 @@ Open-source reference management software
 > Start with specified profile
 
 **-ProfileManager**
-> Open profile manager at startup
+> افتح مدير الملف الشخصي عند بدء التشغيل
 
 **-import** _file_
 > Import from specified file
@@ -46,13 +46,13 @@ Open-source reference management software
 > Open JavaScript console
 
 **-purgecaches**
-> Clear all caches on startup
+> امسح كل المخابئ عند بدء التشغيل
 
 **-ZoteroDebugText**
-> Enable debug output to terminal
+> مكّن مخرجات التصحيح إلى الطرفية
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

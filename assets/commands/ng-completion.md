@@ -8,7 +8,7 @@ sets up shell autocompletion for Angular CLI commands
 
 ```ng completion```
 
-**Print the completion script**
+**اطبع النص البرمجي للإنجاز**
 
 ```ng completion script```
 

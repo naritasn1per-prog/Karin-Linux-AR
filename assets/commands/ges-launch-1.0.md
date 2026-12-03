@@ -50,7 +50,7 @@ Create and render GStreamer multimedia timelines
 > Save the current timeline to a project file before rendering.
 
 **-p**, **--sample-path** _PATH_
-> Search for missing assets in the specified directory.
+> البحث عن الأصول المفقودة في الدليل المحدد.
 
 **-o**, **--outputuri** _URI_
 > Render the timeline to the given file URI instead of playing it back.
@@ -71,7 +71,7 @@ Create and render GStreamer multimedia timelines
 > Set the audio output sink for playback.
 
 **-m**, **--mute**
-> Mute audio and video during playback.
+> كتم الصوت والفيديو أثناء التشغيل.
 
 **--disable-mixing**
 > Disable layer mixing and compositing.

@@ -28,7 +28,7 @@ move crash reports from a device to a local directory
 
 ```idevicecrashreport -u [device-udid] [output-dir]```
 
-**Connect to a network device**
+**الاتصال بجهاز شبكة**
 
 ```idevicecrashreport -n [output-dir]```
 
@@ -42,13 +42,13 @@ move crash reports from a device to a local directory
 > Target specific device by UDID.
 
 **-n**, **--network**
-> Connect to network device.
+> الاتصال بجهاز الشبكة.
 
 **-e**, **--extract**
 > Extract raw crash report into separate '.crash' files.
 
 **-k**, **--keep**
-> Copy but do not remove crash reports from device.
+> انسخ ولكن لا تزيل تقارير الأعطال من الجهاز.
 
 **-f**, **--filter** _NAME_
 > Filter crash reports by NAME (case sensitive).
@@ -60,10 +60,10 @@ move crash reports from a device to a local directory
 > Enable communication debugging.
 
 **-h**, **--help**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

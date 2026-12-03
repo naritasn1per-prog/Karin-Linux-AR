@@ -37,7 +37,7 @@ The tool is the primary interface for monitoring and controlling BIRD.
 # PARAMETERS
 
 **-s** _socket_
-> Control socket path
+> مسار مأخذ التحكم
 
 **-r**
 > Restricted mode
@@ -51,7 +51,7 @@ The tool is the primary interface for monitoring and controlling BIRD.
 > Display routing table
 
 **show interfaces**
-> Show network interfaces
+> أظهر واجهات الشبكة
 
 **show status**
 > Show daemon status

@@ -4,7 +4,7 @@ Generate memorable or random passwords
 
 # TLDR
 
-**Generate a password**
+**توليد كلمة مرور**
 
 ```pwgen```
 
@@ -12,7 +12,7 @@ Generate memorable or random passwords
 
 ```pwgen [16]```
 
-**Generate multiple passwords**
+**توليد كلمات مرور متعددة**
 
 ```pwgen [16] [5]```
 
@@ -24,7 +24,7 @@ Generate memorable or random passwords
 
 ```pwgen -y [16]```
 
-**Generate without ambiguous characters**
+**توليد دون أحرف غامضة**
 
 ```pwgen -B [16]```
 
@@ -51,7 +51,7 @@ pwgen is commonly used for creating initial passwords, generating secrets for sc
 # PARAMETERS
 
 **-s**, **--secure**
-> Generate completely random passwords.
+> توليد كلمات مرور عشوائية تماما.
 
 **-y**, **--symbols**
 > Include at least one special character.
@@ -63,7 +63,7 @@ pwgen is commonly used for creating initial passwords, generating secrets for sc
 > Include at least one capital letter.
 
 **-A**, **--no-capitalize**
-> No capital letters.
+> لا حروف كبيرة.
 
 **-0**, **--no-numerals**
 > No numbers.
@@ -72,7 +72,7 @@ pwgen is commonly used for creating initial passwords, generating secrets for sc
 > Avoid ambiguous characters (0O1lI).
 
 **-1**
-> Print one password per line.
+> طباعة كلمة مرور واحدة لكل سطر.
 
 **-v**, **--no-vowels**
 > No vowels (avoid offensive words).

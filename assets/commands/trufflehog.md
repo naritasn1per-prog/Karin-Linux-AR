@@ -24,11 +24,11 @@ Secret and credential scanner for code
 
 ```trufflehog s3 --bucket [bucket-name]```
 
-**Only verified secrets**
+**الأسرار التي تم التحقق منها فقط**
 
 ```trufflehog git --only-verified [https://github.com/user/repo]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```trufflehog git --json [https://github.com/user/repo]```
 
@@ -64,10 +64,10 @@ Secret and credential scanner for code
 > Scan Docker image.
 
 **--only-verified**
-> Only report verified credentials.
+> أبلغ فقط عن بيانات الاعتماد التي تم التحقق منها.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--no-update**
 > Don't check for updates.
@@ -79,7 +79,7 @@ Secret and credential scanner for code
 > Only scan matching paths.
 
 **--exclude-paths** _FILE_
-> Skip matching paths.
+> تخطي مسارات مطابقة.
 
 **--include-detectors** _LIST_
 > Only use specified detectors.

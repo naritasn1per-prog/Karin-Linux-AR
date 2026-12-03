@@ -39,7 +39,7 @@ encodes files into MIME format for email transmission
 # PARAMETERS
 
 **-s** _subject_
-> Email subject line.
+> سطر موضوع البريد الإلكتروني.
 
 **-d** _descriptionfile_
 > Include the contents of _descriptionfile_ as an introductory text part before the attachment.

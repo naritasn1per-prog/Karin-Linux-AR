@@ -38,10 +38,10 @@ Unlike audio players, aplaymidi only sends MIDI messages; actual sound generatio
 > Delay after the end of each MIDI file, to allow the last notes to die away.
 
 **-h**, **--help**
-> Print a list of options.
+> طباعة قائمة من الخيارات.
 
 **-V**, **--version**
-> Print the current version.
+> طباعة النسخة الحالية.
 
 # CAVEATS
 

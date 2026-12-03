@@ -8,7 +8,7 @@ DOS to Unix line ending converter (Cygwin alias of dos2unix)
 
 ```d2u [file.txt]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```d2u [file1.txt] [file2.txt] [file3.txt]```
 
@@ -20,7 +20,7 @@ DOS to Unix line ending converter (Cygwin alias of dos2unix)
 
 ```d2u -k [file.txt]```
 
-**Convert files quietly**
+**تحويل الملفات بهدوء**
 
 ```d2u -q [file.txt]```
 
@@ -51,7 +51,7 @@ _FILE_
 > Write to standard output, like a Unix filter.
 
 **-q**, **--quiet**
-> Suppress all warnings and messages.
+> قمع جميع التحذيرات والرسائل.
 
 **-v**, **--verbose**
 > Print extra verbose messages.
@@ -96,10 +96,10 @@ _FILE_
 > Keep symbolic links and targets unchanged (default).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

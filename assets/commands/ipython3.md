@@ -12,7 +12,7 @@ enhanced interactive Python shell
 
 ```ipython3 [script.py]```
 
-**Start with specific profile**
+**ابدأ بملف تعريف محدد**
 
 ```ipython3 --profile=[myprofile]```
 
@@ -24,7 +24,7 @@ enhanced interactive Python shell
 
 ```ipython3 qtconsole```
 
-**Start notebook server**
+**ابدأ خادم دفتر الملاحظات**
 
 ```jupyter notebook```
 
@@ -35,19 +35,19 @@ enhanced interactive Python shell
 # PARAMETERS
 
 **--profile** _name_
-> Use specific profile.
+> استخدم ملف تعريف محدد.
 
 **--no-banner**
 > Don't show startup banner.
 
 **-i**
-> Run in interactive mode after script.
+> تشغيل في الوضع التفاعلي بعد السيناريو.
 
 **-c** _command_
-> Execute command.
+> ينفّذ الأمر.
 
 **--pdb**
-> Enable automatic debugger on exceptions.
+> تمكين مصحح الأخطاء التلقائي على الاستثناءات.
 
 **--matplotlib** _backend_
 > Configure matplotlib backend.

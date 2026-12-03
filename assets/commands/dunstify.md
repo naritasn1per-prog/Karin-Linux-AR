@@ -16,11 +16,11 @@ desktop notification sender for dunst
 
 ```dunstify -u [critical] "[message]"```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```dunstify -t [5000] "[message]"```
 
-**Add action button**
+**إضافة زر إجراء**
 
 ```dunstify -A "[action,label]" "[message]"```
 
@@ -59,7 +59,7 @@ desktop notification sender for dunst
 > Replace notification with ID.
 
 **-A**, **--action** _action,label_
-> Add action button.
+> زر إضافة إجراء.
 
 **-C**, **--close** _id_
 > Close notification by ID.
@@ -86,7 +86,7 @@ desktop notification sender for dunst
 > Print notification server information and exit.
 
 **-v**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

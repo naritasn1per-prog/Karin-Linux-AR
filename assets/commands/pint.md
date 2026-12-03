@@ -12,7 +12,7 @@ validates Prometheus alerting and recording rules
 
 ```pint -c [config.yaml] lint [rules.yaml]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```pint watch [rules/]```
 
@@ -35,7 +35,7 @@ validates Prometheus alerting and recording rules
 # PARAMETERS
 
 **lint**
-> Check rules for problems.
+> تحقق من القواعد للمشاكل.
 
 **watch**
 > Watch and lint continuously.
@@ -47,16 +47,16 @@ validates Prometheus alerting and recording rules
 > List available checks.
 
 **-c**, **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--output** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--no-color**
 > Disable colors.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # CHECKS
 

@@ -12,7 +12,7 @@ Syntax highlighter for diff output
 
 ```git config --global pager.diff riff```
 
-**Highlight differences between two files**
+**تسليط الضوء على الاختلافات بين ملفين**
 
 ```diff [file1.txt] [file2.txt] | riff```
 

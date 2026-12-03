@@ -20,7 +20,7 @@ TUI playground to experiment with jq
 
 ```jqp -f [path/to/file.json] -t [monokai]```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```jqp -f [path/to/file.json] --config [path/to/.jqp.yaml]```
 
@@ -43,10 +43,10 @@ TUI playground to experiment with jq
 > Path to config file (default: **$HOME/.jqp.yaml**).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

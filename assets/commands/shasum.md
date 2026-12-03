@@ -75,7 +75,7 @@ Compute and verify SHA message digests
 > BSD-style output including algorithm name.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

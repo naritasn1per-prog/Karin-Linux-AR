@@ -102,7 +102,7 @@ Commands are grouped into nouns such as **auth**, **repo**, **issue**, **pr**, a
 
 **release**
 
-> List and manage repository releases.
+> قائمة وإدارة إصدارات المستودع.
 
 **whoami**
 

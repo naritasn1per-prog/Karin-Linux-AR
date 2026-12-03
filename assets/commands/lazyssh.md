@@ -15,7 +15,7 @@ Terminal-based interactive SSH manager
 # KEYBINDINGS
 
 **/**
-> Toggle search bar.
+> تبديل شريط البحث.
 
 **Up/Down** or **j/k**
 > Navigate servers.
@@ -51,10 +51,10 @@ Terminal-based interactive SSH manager
 > Toggle sort field.
 
 **S**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

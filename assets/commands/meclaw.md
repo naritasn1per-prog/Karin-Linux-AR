@@ -113,7 +113,7 @@ Store a **secret from stdin** into a vault cell
 > Print the clap help listing.
 
 **-V**, **--version**
-> Print the binary version.
+> طباعة النسخة الثنائية.
 
 # DESCRIPTION
 

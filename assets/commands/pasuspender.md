@@ -25,10 +25,10 @@ Suspend PulseAudio for **any command**
 > Separator between pasuspender options and command
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

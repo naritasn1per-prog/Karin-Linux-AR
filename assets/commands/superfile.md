@@ -8,7 +8,7 @@ Pretty fancy and modern terminal file manager
 
 ```spf```
 
-**Open in a specific directory**
+**افتح في دليل محدد**
 
 ```spf [/path/to/dir]```
 
@@ -16,15 +16,15 @@ Pretty fancy and modern terminal file manager
 
 ```spf [/path/one] [/path/two]```
 
-**Print configuration and data file paths**
+**طباعة التكوين ومسارات ملف البيانات**
 
 ```spf path-list```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```spf --config-file [/path/to/config.toml]```
 
-**Use a custom hotkey file**
+**استخدم ملف هوتكي مخصص**
 
 ```spf --hotkey-file [/path/to/hotkeys.toml]```
 
@@ -41,10 +41,10 @@ Pretty fancy and modern terminal file manager
 # PARAMETERS
 
 **--config-file**, **-c** _PATH_
-> Use a different configuration file.
+> استخدم ملف تكوين مختلف.
 
 **--hotkey-file**, **-hf** _PATH_
-> Use a different hotkey configuration file.
+> استخدم ملف تهيئة مفتاح هوت كي مختلف.
 
 **--chooser-file**, **-cf** _PATH_
 > Write the path of opened files to this file and exit.
@@ -59,10 +59,10 @@ Pretty fancy and modern terminal file manager
 > Add any missing fields to the config file.
 
 **--debug-info**, **-di**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **--version**, **-v**
-> Print version.
+> يطبع الإصدار.
 
 **path-list**, **pl**
 > Print paths to configuration, hotkeys, log, and data directories.

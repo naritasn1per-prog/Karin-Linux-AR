@@ -28,7 +28,7 @@ Secure file deletion with overwrite patterns
 
 ```wipe -k [file]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```wipe -v [file]```
 

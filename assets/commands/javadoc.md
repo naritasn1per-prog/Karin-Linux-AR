@@ -8,7 +8,7 @@ generates API documentation from Java source code
 
 ```javadoc [*.java]```
 
-**Output to directory**
+**إخراج إلى الدليل**
 
 ```javadoc -d [docs/] [*.java]```
 
@@ -39,10 +39,10 @@ generates API documentation from Java source code
 # PARAMETERS
 
 **-d** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--source-path**, **-sourcepath** _PATH_
-> Source file path.
+> مسار الملف المصدر.
 
 **--class-path**, **-classpath**, **-cp** _PATH_
 > Classpath for dependencies.
@@ -87,10 +87,10 @@ generates API documentation from Java source code
 > Browser window title.
 
 **-doctitle** _TITLE_
-> Title on the overview page.
+> العنوان في صفحة النظرة العامة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

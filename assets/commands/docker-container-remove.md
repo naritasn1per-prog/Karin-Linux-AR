@@ -4,7 +4,7 @@ remove one or more containers
 
 # TLDR
 
-**Remove a container**
+**إزالة حاوية**
 
 ```docker container remove [container]```
 

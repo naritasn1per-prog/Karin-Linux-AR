@@ -20,7 +20,7 @@ character encoding detection and conversion
 
 ```enca -d [file.txt]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```enca -L [russian] [*.txt]```
 
@@ -46,10 +46,10 @@ _FILES_
 > Output best guess only.
 
 **-i**, **--info**
-> Show available encodings.
+> اعرض الترميزات المتاحة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -4,11 +4,11 @@ Static analysis tool for shell scripts
 
 # TLDR
 
-**Check a shell script**
+**تحقق من نص برمجي صدفة**
 
 ```shellcheck [script.sh]```
 
-**Check multiple scripts**
+**تحقق من النصوص البرمجية المتعددة**
 
 ```shellcheck [script1.sh] [script2.sh]```
 
@@ -20,7 +20,7 @@ Static analysis tool for shell scripts
 
 ```shellcheck --format=[json|gcc|checkstyle] [script.sh]```
 
-**Exclude specific warnings**
+**استبعاد التحذيرات المحددة**
 
 ```shellcheck --exclude=[SC2034,SC2086] [script.sh]```
 
@@ -28,7 +28,7 @@ Static analysis tool for shell scripts
 
 ```cat [script.sh] | shellcheck -```
 
-**Enable optional checks**
+**تمكين الشيكات الاختيارية**
 
 ```shellcheck --enable=all [script.sh]```
 
@@ -63,13 +63,13 @@ Static analysis tool for shell scripts
 > Minimum severity (error, warning, info, style)
 
 **-V**, **--version**
-> Display version
+> يعرض الإصدار
 
 **-C**, **--color** _when_
 > Colorize output (auto, always, never).
 
 **--wiki-link-count** _n_
-> Include wiki links for first n warnings.
+> تضمين روابط ويكي للتحذيرات ن الأولى.
 
 # DESCRIPTION
 

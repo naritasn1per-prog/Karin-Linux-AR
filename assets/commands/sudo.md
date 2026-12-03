@@ -8,7 +8,7 @@ Execute commands with elevated privileges
 
 ```sudo [command]```
 
-**Run a command as another user**
+**تشغيل أمر كمستخدم آخر**
 
 ```sudo -u [username] [command]```
 
@@ -16,7 +16,7 @@ Execute commands with elevated privileges
 
 ```sudo -i```
 
-**Start a shell as another user**
+**ابدأ صدفة كمستخدم آخر**
 
 ```sudo -u [username] -s```
 
@@ -36,7 +36,7 @@ Execute commands with elevated privileges
 
 ```sudo -k```
 
-**Run command in background**
+**تشغيل الأمر في الخلفية**
 
 ```sudo -b [command]```
 
@@ -57,7 +57,7 @@ Execute commands with elevated privileges
 > Run command with specified primary group
 
 **-i**, **--login**
-> Run login shell as target user
+> تشغيل صدفة تسجيل الدخول كمستخدم مستهدف
 
 **-s**, **--shell**
 > Run shell (from $SHELL or user's default)
@@ -72,7 +72,7 @@ Execute commands with elevated privileges
 > Set HOME to target user's home directory
 
 **-b**, **--background**
-> Run command in background
+> تشغيل الأمر في الخلفية
 
 **-l**, **--list**
 > List allowed commands for user
@@ -96,13 +96,13 @@ Execute commands with elevated privileges
 > Read password from stdin
 
 **-p** _PROMPT_, **--prompt** _PROMPT_
-> Custom password prompt
+> مطالبة مخصّصة بإدخال كلمة المرور
 
 **-T** _TIMEOUT_
 > Command timeout in seconds
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

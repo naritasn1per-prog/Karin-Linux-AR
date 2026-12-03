@@ -8,7 +8,7 @@ non-linear video editor for KDE
 
 ```kdenlive```
 
-**Open project**
+**فتح مشروع**
 
 ```kdenlive [project.kdenlive]```
 
@@ -23,7 +23,7 @@ non-linear video editor for KDE
 # PARAMETERS
 
 _file_
-> Project file to open.
+> ملف المشروع لفتحه.
 
 **--config** _file_
 > Use alternative config.
@@ -32,7 +32,7 @@ _file_
 > MLT debug output.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

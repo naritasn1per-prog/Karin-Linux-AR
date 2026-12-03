@@ -8,7 +8,7 @@ creates geographical-style maps from graphs
 
 ```gvmap [input.gv] > map.gv```
 
-**Include edges in the output**
+**تضمين حواف في الإخراج**
 
 ```gvmap -e [input.gv] > map.gv```
 
@@ -16,7 +16,7 @@ creates geographical-style maps from graphs
 
 ```gvmap -c [2] [input.gv] > colored.gv```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```gvmap -o [output.gv] [input.gv]```
 
@@ -34,10 +34,10 @@ _FILES_
 > Input DOT files.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-e**
-> Include edges in the final output.
+> تضمين الحواف في الإخراج النهائي.
 
 **-c** _K_
 > Use color scheme K (1: pastel, 2: blue-yellow, 3: white-red, etc.).
@@ -67,13 +67,13 @@ _FILES_
 > Make N attempts to improve cluster contiguity.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-z** _COLOR_
 > Set polygon line color. Default is black.
 
 **-h**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Command-line BitTorrent downloader
 
 # TLDR
 
-**Download a torrent**
+**تحميل سيل**
 
 ```transmission-cli [path/to/file.torrent]```
 
@@ -66,7 +66,7 @@ Command-line BitTorrent downloader
 > Quiet mode. Suppress most output, show only critical messages.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
 > Display version number and exit.

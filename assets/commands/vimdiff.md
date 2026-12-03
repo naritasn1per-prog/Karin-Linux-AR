@@ -8,7 +8,7 @@ Compare files side-by-side in Vim
 
 ```vimdiff [file1] [file2]```
 
-**Compare three files**
+**قارن بين ثلاثة ملفات**
 
 ```vimdiff [file1] [file2] [file3]```
 

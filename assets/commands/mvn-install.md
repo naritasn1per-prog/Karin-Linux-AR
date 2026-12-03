@@ -4,7 +4,7 @@ Build project and install artifact to local Maven repository
 
 # TLDR
 
-**Install to local repository**
+**تثبيت إلى مستودع محلي**
 
 ```mvn install```
 
@@ -16,7 +16,7 @@ Build project and install artifact to local Maven repository
 
 ```mvn clean install```
 
-**Install with a specific profile**
+**تثبيت مع ملف تعريف معين**
 
 ```mvn install -P [profile]```
 
@@ -39,7 +39,7 @@ Build project and install artifact to local Maven repository
 # PARAMETERS
 
 **-DskipTests**
-> Skip test execution but still compile tests.
+> تخطي تنفيذ الاختبار ولكن لا يزال تجميع الاختبارات.
 
 **-Dmaven.test.skip=true**
 > Skip test compilation and execution entirely.

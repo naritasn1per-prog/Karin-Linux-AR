@@ -4,7 +4,7 @@ modifies images in place
 
 # TLDR
 
-**Resize images in place**
+**تغيير حجم الصور في المكان**
 
 ```magick mogrify -resize [800x600] [*.jpg]```
 
@@ -34,7 +34,7 @@ modifies images in place
 > Resize images.
 
 **-format** _format_
-> Convert to format.
+> تحويل إلى تنسيق.
 
 **-quality** _value_
 > Set output quality.
@@ -46,7 +46,7 @@ modifies images in place
 > Remove metadata.
 
 **-path** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

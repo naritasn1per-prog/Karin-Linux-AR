@@ -28,7 +28,7 @@ goals manage Maven dependencies
 
 ```mvn dependency:tree -Dverbose```
 
-**Filter tree by scope**
+**شجرة تصفية حسب النطاق**
 
 ```mvn dependency:tree -Dscope=[compile]```
 
@@ -52,7 +52,7 @@ _GOAL_
 > Analyze used/unused deps.
 
 **list**
-> List all dependencies.
+> قائمة بجميع التبعيات.
 
 **copy-dependencies**
 > Copy deps to target.

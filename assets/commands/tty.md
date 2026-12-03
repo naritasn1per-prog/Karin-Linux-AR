@@ -1,22 +1,22 @@
 # TAGLINE
 
-Print terminal device file name
+يطبع اسم ملف جهاز الطرفية
 
 # TLDR
 
-**Print the terminal device** name
+**طباعة اسم ملف جهاز الطرفية**
 
 ```tty```
 
-**Check silently** if stdin is a terminal (exit status only)
+**التحقّق دون طباعة** مما إذا كان الإدخال القياسي طرفية، باستخدام حالة الخروج فقط
 
 ```tty -s```
 
-**Use in a script** to check for interactive mode
+**الاستخدام في سكربت** للتحقّق من الوضع التفاعلي
 
 ```if tty -s; then echo "Interactive"; fi```
 
-**Show version**
+**عرض الإصدار**
 
 ```tty --version```
 
@@ -27,36 +27,36 @@ Print terminal device file name
 # PARAMETERS
 
 **-s**, **--silent**, **--quiet**
-> Print nothing; only return exit status
+> لا يطبع شيئًا ويعيد حالة الخروج فقط
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
-> Output version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 
-**tty** prints the file name of the terminal connected to standard input. The output is typically a device path like **/dev/pts/0** (pseudo-terminal) or **/dev/tty1** (virtual console).
+**tty** يطبع اسم ملف الطرفية المتصلة بالإدخال القياسي. تكون المخرجات عادةً مسار جهاز مثل **/dev/pts/0** (طرفية زائفة) أو **/dev/tty1** (وحدة تحكّم افتراضية).
 
-If standard input is not connected to a terminal (e.g., when input is piped or redirected from a file), tty prints "not a tty" and exits with status 1.
+إذا لم يكن الإدخال القياسي متصلًا بطرفية، مثلًا عند تمريره عبر أنبوب أو إعادة توجيهه من ملف، يطبع tty الرسالة "not a tty" ويخرج بالحالة 1.
 
-The **-s** option suppresses output entirely, making it useful in scripts where only the exit status matters. This allows testing whether a script is running interactively or in a batch/piped context.
+يمنع الخيار **-s** طباعة المخرجات بالكامل، مما يفيد في السكربتات التي تحتاج إلى حالة الخروج فقط. يتيح ذلك التحقّق مما إذا كان السكربت يعمل تفاعليًا أو في سياق دفعة أو أنبوب.
 
 # EXIT STATUS
 
 **0**
-> Standard input is a terminal
+> الإدخال القياسي طرفية
 
 **1**
-> Standard input is not a terminal
+> الإدخال القياسي ليس طرفية
 
 **2**
-> Invalid option specified
+> حُدّد خيار غير صالح
 
 # EXAMPLES
 
-**Check if running interactively**
+**التحقّق من التشغيل التفاعلي**
 ```
 if tty -s; then
     echo "Running in terminal"
@@ -65,7 +65,7 @@ else
 fi
 ```
 
-**Get the terminal device path**
+**الحصول على مسار جهاز الطرفية**
 ```
 MYTERM=$(tty)
 echo "Connected to: $MYTERM"
@@ -73,11 +73,11 @@ echo "Connected to: $MYTERM"
 
 # CAVEATS
 
-The tty command only checks standard input. If stdin is redirected but stdout/stderr are still connected to a terminal, tty will report "not a tty". For more detailed terminal checks, consider using **test -t** or examining **/proc/self/fd/**.
+يفحص tty الإدخال القياسي فقط. إذا أُعيد توجيه stdin وظلّ stdout/stderr متصلًا بطرفية، فسيُبلغ tty بالرسالة "not a tty". لإجراء فحوص أكثر تفصيلًا للطرفية، يمكن استخدام **test -t** أو فحص **/proc/self/fd/**.
 
 # HISTORY
 
-The **tty** command dates back to the earliest versions of Unix at Bell Labs in the **1970s**. The name comes from "teletypewriter," the original terminal devices. The GNU coreutils version was written by **David MacKenzie**. The command is specified in POSIX.
+يعود الأمر **tty** إلى أوائل إصدارات Unix في Bell Labs في **سبعينيات القرن العشرين**. اسمه مشتقّ من "teletypewriter"، أي جهاز الطباعة البرقية الذي استُخدم طرفيةً في البداية. كتب **David MacKenzie** نسخة GNU coreutils من الأمر. ويحدّد POSIX مواصفاته.
 
 # INSTALL
 

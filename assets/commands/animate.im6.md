@@ -45,7 +45,7 @@ The .im6 suffix distinguishes it from the ImageMagick 7 version, allowing both v
 > Merge GIF animation layers
 
 **-remote**
-> Enable remote control
+> تمكين التحكم عن بعد
 
 # CAVEATS
 

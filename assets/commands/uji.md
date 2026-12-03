@@ -47,7 +47,7 @@ Print the **version**
 # PARAMETERS
 
 **-h**, **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 **-V**, **--version**
 > Print `uji` and the version, then exit.
@@ -104,7 +104,7 @@ Print the **version**
 > Offer the model only these tools, separated by commas.
 
 **--append-prompt** _TEXT_
-> Add the text to the end of the system prompt.
+> إضافة النص إلى نهاية موجه النظام.
 
 **--title** _TEXT_
 > Title the session. The default is the first line of the prompt.
@@ -158,7 +158,7 @@ Typed on the input line inside the screen.
 > List screen-drawing errors, newest first.
 
 **/quit**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

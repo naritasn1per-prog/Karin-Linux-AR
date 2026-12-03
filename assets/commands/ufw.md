@@ -62,25 +62,25 @@ Allow **routed** traffic between interfaces
 > Enable the firewall and load rules on boot
 
 **disable**
-> Disable the firewall and unload rules
+> تعطيل جدار الحماية وتفريغ القواعد
 
 **reload**
-> Reload the firewall configuration
+> أعد تحميل تكوين جدار الحماية
 
 **reset**
 > Reset to installation defaults
 
 **status**
-> Show firewall status and rules
+> أظهر حالة جدار الحماية والقواعد
 
 **status verbose**
 > Show detailed status with logging and default policies
 
 **status numbered**
-> Show rules with line numbers for deletion
+> اعرض القواعد مع أرقام الأسطر للحذف
 
 **--dry-run**
-> Show changes without applying them
+> إظهار التغييرات دون تطبيقها
 
 **--force**
 > Execute without confirmation prompts
@@ -91,10 +91,10 @@ Allow **routed** traffic between interfaces
 > Permit matching traffic
 
 **deny**
-> Block matching traffic silently
+> كتلة مطابقة حركة المرور بصمت
 
 **reject**
-> Block matching traffic and notify sender
+> احجب حركة المرور المطابقة واخطر المرسل
 
 **limit**
 > Rate-limit connections (blocks after 6+ attempts in 30 seconds)
@@ -131,7 +131,7 @@ Allow **routed** traffic between interfaces
 > Show information about an application profile
 
 **app default allow|deny|reject|skip**
-> Set default application policy
+> تعيين سياسة التطبيق الافتراضية
 
 # REPORTS
 
@@ -142,7 +142,7 @@ Allow **routed** traffic between interfaces
 > Show rules as they were added on the command line
 
 **show listening**
-> Show listening ports and associated rules
+> اعرض منافذ الاستماع والقواعد المرتبطة بها
 
 **show builtins**
 > Show default built-in rules

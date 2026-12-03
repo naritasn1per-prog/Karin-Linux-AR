@@ -46,10 +46,10 @@ manage Docker Swarm cluster nodes
 > List nodes in the swarm.
 
 **inspect**
-> Display detailed node information.
+> عرض معلومات العقدة التفصيلية.
 
 **update**
-> Update a node.
+> تحديث عقدة.
 
 **promote**
 > Promote nodes to manager.
@@ -58,7 +58,7 @@ manage Docker Swarm cluster nodes
 > Demote managers to workers.
 
 **rm**
-> Remove nodes from swarm.
+> إزالة العقد من سرب.
 
 **ps**
 > List tasks running on nodes.

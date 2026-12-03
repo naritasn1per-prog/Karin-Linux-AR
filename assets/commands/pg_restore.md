@@ -4,7 +4,7 @@ restores PostgreSQL databases from archives created by pg_dump
 
 # TLDR
 
-**Restore from custom format**
+**استعادة من تنسيق مخصص**
 
 ```pg_restore -d [database] [backup.dump]```
 
@@ -34,25 +34,25 @@ restores PostgreSQL databases from archives created by pg_dump
 > Database to restore to.
 
 **-t**, **--table** _name_
-> Restore specific table.
+> استعادة جدول معين.
 
 **-n**, **--schema** _name_
 > Restore specific schema.
 
 **-j**, **--jobs** _num_
-> Parallel jobs.
+> المهام المتوازية.
 
 **-c**, **--clean**
-> Drop objects before creating.
+> إسقاط الكائنات قبل إنشاء.
 
 **-C**, **--create**
-> Create the database.
+> إنشاء قاعدة البيانات.
 
 **-l**, **--list**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **-L** _file_
-> Use table of contents file.
+> استخدم ملف جدول المحتويات.
 
 # DESCRIPTION
 

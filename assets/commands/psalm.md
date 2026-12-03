@@ -28,7 +28,7 @@ Static analysis tool for PHP type safety
 
 ```psalm --show-info=true```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```psalm --output-format=json```
 
@@ -54,16 +54,16 @@ Static analysis tool for PHP type safety
 > Error level (1-9, where 1 is strictest).
 
 **--config**, **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--init**
 > Initialize psalm.xml.
 
 **--set-baseline** _FILE_
-> Generate baseline file.
+> توليد ملف خط الأساس.
 
 **--use-baseline** _FILE_
-> Use baseline file.
+> استخدم ملف خط الأساس.
 
 **--ignore-baseline**
 > Ignore baseline.
@@ -81,7 +81,7 @@ Static analysis tool for PHP type safety
 > Issues to fix with --alter.
 
 **--threads** _N_
-> Parallel analysis threads.
+> خيوط التحليل المتوازي.
 
 **--memory-limit** _SIZE_
 > Memory limit.

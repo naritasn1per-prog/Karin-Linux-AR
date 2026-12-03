@@ -42,7 +42,7 @@ _DIRECTORY_
 > Checkout _BRANCH_ instead of the remote's default branch. Passed straight through to git clone.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

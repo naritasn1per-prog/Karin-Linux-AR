@@ -8,7 +8,7 @@ searches PO files for messages
 
 ```msggrep -K -e "[pattern]" [input.po] -o [output.po]```
 
-**Search in translations**
+**البحث في الترجمات**
 
 ```msggrep -T -e "[pattern]" [input.po]```
 
@@ -49,7 +49,7 @@ _INPUTFILE_
 > Invert match.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

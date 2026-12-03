@@ -8,7 +8,7 @@ Metrics collection and monitoring toolkit
 
 ```prometheus --config.file=[prometheus.yml]```
 
-**Start with storage path**
+**ابدأ بمسار التخزين**
 
 ```prometheus --config.file=[prometheus.yml] --storage.tsdb.path=[/data]```
 
@@ -27,16 +27,16 @@ Metrics collection and monitoring toolkit
 # PARAMETERS
 
 **--config.file** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--storage.tsdb.path** _path_
 > Data storage directory.
 
 **--storage.tsdb.retention.time** _duration_
-> Data retention period.
+> فترة الاحتفاظ بالبيانات.
 
 **--web.listen-address** _addr_
-> Listen address.
+> عنوان الاستماع.
 
 **--web.enable-admin-api**
 > Enable admin endpoints.

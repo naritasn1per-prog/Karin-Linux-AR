@@ -23,10 +23,10 @@ Check developer mode **status**
 # COMMANDS
 
 **enable**
-> Enable developer mode
+> مكّن وضع المطوّر
 
 **status**
-> Check if developer mode is enabled
+> تحقق مما إذا كان وضع المطور مُفعّلًا
 
 # PARAMETERS
 

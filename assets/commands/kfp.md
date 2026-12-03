@@ -80,7 +80,7 @@ Kubeflow Pipelines CLI for managing ML workflows on Kubernetes
 > Watch the run status until it finishes.
 
 **pipeline create -p**, **--pipeline-name** _name_
-> Name of the pipeline.
+> اسم خط الأنابيب.
 
 **dsl compile --py** _file_ **--output** _file_
 > Python file containing the pipeline, and the output YAML path.

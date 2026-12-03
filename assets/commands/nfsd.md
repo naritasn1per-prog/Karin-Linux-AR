@@ -32,7 +32,7 @@ handles NFS requests from clients
 
 ```sudo rpc.nfsd 0```
 
-**Show the running thread count**
+**اعرض جاري التشغيل موضوع عدّ**
 
 ```cat /proc/fs/nfsd/threads```
 
@@ -46,7 +46,7 @@ handles NFS requests from clients
 > Number of server threads (default: 8). If the server is already running, only this value is applied and the thread count is adjusted; **0** stops all threads.
 
 **-d**, **--debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-H**, **--host** _addr_
 > Specify a particular hostname or address to accept NFS requests on. Can be repeated. By default, all known network addresses are used.

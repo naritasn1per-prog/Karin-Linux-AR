@@ -20,7 +20,7 @@ Automatically format Python code to PEP 8 style
 
 ```autopep8 --in-place --recursive [directory/]```
 
-**Fix only specific error codes**
+**إصلاح رموز خطأ محددة فقط**
 
 ```autopep8 --select E501,W293 --in-place [file.py]```
 
@@ -45,7 +45,7 @@ The tool integrates with editors and CI pipelines to enforce consistent Python s
 # PARAMETERS
 
 **-i**, **--in-place**
-> Modify files in place.
+> تعديل الملفات في مكانها.
 
 **-d**, **--diff**
 > Print the unified diff of changes instead of modifying the file.
@@ -87,7 +87,7 @@ The tool integrates with editors and CI pipelines to enforce consistent Python s
 > Maximum number of additional formatting passes (default: infinite until no more changes).
 
 **--hang-closing**
-> Hang the closing bracket instead of matching indentation of the opening line.
+> شنق قوس الإغلاق بدلا من مطابقة المسافة البادئة من خط الافتتاح.
 
 **--exit-code**
 > Return exit code 2 when changes were made with `--diff` or `--in-place`.
@@ -96,13 +96,13 @@ The tool integrates with editors and CI pipelines to enforce consistent Python s
 > Specify a custom global configuration file for pycodestyle rules.
 
 **--ignore-local-config**
-> Skip reading local configuration files.
+> تخطي قراءة ملفات التكوين المحلية.
 
 **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # ERROR CODES
 

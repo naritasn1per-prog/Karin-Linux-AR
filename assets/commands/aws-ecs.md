@@ -69,7 +69,7 @@ ECS Exec enables interactive shell access to running containers for debugging, s
 > Get service details, deployments, and events.
 
 **create-service**
-> Create a new service.
+> إنشاء خدمة جديدة.
 
 **update-service**
 > Modify service configuration or trigger deployment.
@@ -90,7 +90,7 @@ ECS Exec enables interactive shell access to running containers for debugging, s
 > Terminate a running task.
 
 **execute-command**
-> Run interactive command in a container.
+> تشغيل الأمر التفاعلي في حاوية.
 
 **register-task-definition**
 > Create a new task definition revision.

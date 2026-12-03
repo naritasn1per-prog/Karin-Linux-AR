@@ -8,7 +8,7 @@ Display Terraform state or plan in human-readable form
 
 ```terraform show```
 
-**Show a saved plan file**
+**اعرض ملف خطة محفوظ**
 
 ```terraform show [plan.tfplan]```
 
@@ -34,7 +34,7 @@ Display Terraform state or plan in human-readable form
 > Output the state or plan in machine-readable JSON format. Sensitive values are shown in plain text.
 
 **-no-color**
-> Disable terminal color codes in the output.
+> عطّل رموز الألوان الطرفية في الإخراج.
 
 # DESCRIPTION
 

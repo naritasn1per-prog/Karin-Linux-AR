@@ -16,7 +16,7 @@ list containers on the system
 
 ```docker container ls --format "{{.Names}}: {{.Status}}"```
 
-**Filter by status**
+**تصفية حسب الحالة**
 
 ```docker container ls -f status=[running|exited|paused]```
 
@@ -24,7 +24,7 @@ list containers on the system
 
 ```docker container ls -q```
 
-**Filter by name**
+**تصفية حسب الاسم**
 
 ```docker container ls -f name=[container_name]```
 
@@ -48,7 +48,7 @@ list containers on the system
 > Filter output based on conditions (e.g., status, name, label, ancestor, network, exited).
 
 **--format** _string_
-> Format output using Go template.
+> ينسّق المخرجات باستخدام قالب Go.
 
 **-n**, **--last** _n_
 > Show n last created containers (includes all states).

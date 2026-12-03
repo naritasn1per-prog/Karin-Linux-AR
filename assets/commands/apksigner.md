@@ -98,7 +98,7 @@ The tool ensures APKs meet Android's signing requirements for installation and u
 > Enable APK Signature Scheme v4, producing a separate .idsig file.
 
 **--verbose**, **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--print-certs**
 > Print certificate details (verify only).

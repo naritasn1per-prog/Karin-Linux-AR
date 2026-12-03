@@ -24,7 +24,7 @@ Multipurpose bidirectional data relay
 
 ```socat EXEC:'[command1]' EXEC:'[command2]'```
 
-**Create a simple chat server**
+**إنشاء خادم دردشة بسيط**
 
 ```socat TCP-LISTEN:[12345],fork,reuseaddr STDOUT```
 

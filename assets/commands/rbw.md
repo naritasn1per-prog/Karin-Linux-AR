@@ -20,7 +20,7 @@ Unofficial Bitwarden CLI password manager
 
 ```rbw get --full [entry-name]```
 
-**Get a specific field**
+**الحصول على حقل معين**
 
 ```rbw get --field username [entry-name]```
 
@@ -55,7 +55,7 @@ Unofficial Bitwarden CLI password manager
 # PARAMETERS
 
 **config**
-> Get or set configuration options.
+> الحصول على أو تعيين خيارات التكوين.
 
 **register**
 > Register this device with the Bitwarden server.
@@ -82,16 +82,16 @@ Unofficial Bitwarden CLI password manager
 > Display the TOTP authenticator code for a given entry.
 
 **list**
-> List all entries.
+> قائمة بجميع الإدخالات.
 
 **add** _NAME_
-> Add a new entry.
+> إضافة إدخال جديد.
 
 **edit** _NAME_
-> Modify an existing entry.
+> تعديل إدخال موجود.
 
 **remove** _NAME_
-> Delete an entry.
+> حذف إدخال.
 
 **generate** _NAME_ _USER_
 > Generate a new password and store it.
@@ -106,10 +106,10 @@ Unofficial Bitwarden CLI password manager
 > Output username, password, and notes.
 
 **--field** _FIELD_
-> Output a specific field.
+> إخراج حقل معين.
 
 **--folder** _FOLDER_
-> Restrict to a specific folder.
+> تقييد إلى مجلد معين.
 
 # DESCRIPTION
 

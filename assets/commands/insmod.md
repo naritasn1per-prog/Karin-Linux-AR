@@ -44,10 +44,10 @@ _module options_
 > Print detailed information about what insmod is doing.
 
 **-V**, **--version**
-> Show program version and exit.
+> أظهر إصدار البرنامج والخروج.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # CAVEATS
 

@@ -16,7 +16,7 @@ image gallery downloader for multiple sites
 
 ```gallery-dl --list-extractors```
 
-**Download with metadata**
+**تحميل مع البيانات الوصفية**
 
 ```gallery-dl --write-metadata [url]```
 
@@ -52,7 +52,7 @@ _URLS_
 > Set config option.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

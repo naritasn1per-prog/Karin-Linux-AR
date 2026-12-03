@@ -4,19 +4,19 @@ executes System V style init script actions
 
 # TLDR
 
-**Start a service**
+**ابدأ خدمة**
 
 ```sudo invoke-rc.d [service] start```
 
-**Stop a service**
+**أوقف الخدمة**
 
 ```sudo invoke-rc.d [service] stop```
 
-**Restart a service**
+**إعادة تشغيل الخدمة**
 
 ```sudo invoke-rc.d [service] restart```
 
-**Check service status**
+**تحقق من حالة الخدمة**
 
 ```invoke-rc.d [service] status```
 
@@ -59,7 +59,7 @@ _ACTION_
 > Ignore any fallback action requests by the policy layer.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

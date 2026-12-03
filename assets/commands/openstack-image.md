@@ -8,7 +8,7 @@ manages virtual machine images in OpenStack Glance
 
 ```openstack image list```
 
-**Show image details**
+**اعرض تفاصيل الصورة**
 
 ```openstack image show [ubuntu-22.04]```
 
@@ -28,7 +28,7 @@ manages virtual machine images in OpenStack Glance
 
 ```openstack image set --property [hw_disk_bus=scsi] [image_name]```
 
-**Delete an image**
+**احذف صورة**
 
 ```openstack image delete [image_name]```
 
@@ -48,13 +48,13 @@ manages virtual machine images in OpenStack Glance
 > Create or upload an image.
 
 **set** _image_
-> Change image properties.
+> تغيير خصائص الصورة.
 
 **save** _image_
 > Download an image.
 
 **delete** _image_
-> Delete an image.
+> احذف صورة.
 
 **--file** _path_
 > Image file to upload (create) or write to (save).

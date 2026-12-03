@@ -58,13 +58,13 @@ ethtool works directly with network device drivers, exposing hardware-specific c
 > Blink device LEDs for identification
 
 **-s, --change**
-> Change device settings
+> تغيير إعدادات الجهاز
 
 **speed** _10|100|1000|10000_
 > Set link speed in Mbps
 
 **duplex** _half|full_
-> Set duplex mode
+> ضبط وضع الدوبلكس
 
 **autoneg** _on|off_
 > Enable/disable auto-negotiation

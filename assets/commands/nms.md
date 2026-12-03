@@ -16,7 +16,7 @@ Recreate the on-screen decryption effect from the movie Sneakers
 
 ```echo "[text]" | nms -f green```
 
-**Clear the screen before and restore it after**
+**امسح الشاشة قبل واستعادتها بعد**
 
 ```ls -l | nms -c```
 
@@ -47,7 +47,7 @@ Recreate the on-screen decryption effect from the movie Sneakers
 > Clear the screen before running and restore the terminal state after completion.
 
 **-v**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

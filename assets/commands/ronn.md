@@ -4,7 +4,7 @@ Convert markdown to man pages and HTML
 
 # TLDR
 
-**Convert to man page**
+**تحويل إلى صفحة رجل**
 
 ```ronn [file.ronn]```
 
@@ -12,15 +12,15 @@ Convert markdown to man pages and HTML
 
 ```ronn --html [file.ronn]```
 
-**Convert to both**
+**تحويل إلى كليهما**
 
 ```ronn --roff --html [file.ronn]```
 
-**Preview in browser**
+**معاينة في المتصفح**
 
 ```ronn --server [file.ronn]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```ronn --output-dir [man/] [file.ronn]```
 
@@ -46,7 +46,7 @@ Convert markdown to man pages and HTML
 > HTML style.
 
 **--output-dir** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--manual** _name_
 > Manual name.

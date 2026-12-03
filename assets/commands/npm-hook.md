@@ -42,7 +42,7 @@ _COMMAND_
 > Update hook.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

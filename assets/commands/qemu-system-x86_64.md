@@ -20,7 +20,7 @@ Emulate x86_64 systems with QEMU
 
 ```qemu-system-x86_64 -enable-kvm -m [4G] -hda [disk.qcow2]```
 
-**Boot with network**
+**التمهيد مع الشبكة**
 
 ```qemu-system-x86_64 -hda [disk.qcow2] -nic user,hostfwd=tcp::2222-:22```
 
@@ -34,7 +34,7 @@ Emulate x86_64 systems with QEMU
 > RAM size (e.g., 2G, 4096M).
 
 **-smp** _cpus_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **-hda** _file_
 > Primary hard disk image.
@@ -52,7 +52,7 @@ Emulate x86_64 systems with QEMU
 > Network configuration.
 
 **-nographic**
-> Disable graphical output.
+> عطّل مخرجات الرسوم البيانية.
 
 **-vnc** _display_
 > Enable VNC server.

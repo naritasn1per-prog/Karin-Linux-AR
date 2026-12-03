@@ -4,7 +4,7 @@ Check if required executables are installed on the system
 
 # TLDR
 
-**Check if tools are installed and show their versions**
+**تحقق مما إذا كانت الأدوات مثبتة وأظهر إصداراتها**
 
 ```needs [tool1] [tool2] [tool3]```
 
@@ -16,7 +16,7 @@ Check if required executables are installed on the system
 
 ```needs --no-versions [tool1] [tool2]```
 
-**Show full version strings instead of short versions**
+**اعرض النسخة الكاملة سلاسل نصية بدلاً من الإصدارات القصيرة**
 
 ```needs --full-versions [tool1] [tool2]```
 
@@ -47,7 +47,7 @@ Check if required executables are installed on the system
 > Increase verbosity level. Can be repeated (-vvv for logs, -vvvv for per-binary timings).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
 > Show the version of needs itself.

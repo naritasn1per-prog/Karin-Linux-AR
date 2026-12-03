@@ -8,7 +8,7 @@ highly configurable X11 window manager
 
 ```fvwm```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```fvwm -f [~/.fvwm/config]```
 
@@ -16,7 +16,7 @@ highly configurable X11 window manager
 
 ```fvwm --replace```
 
-**Show version**
+**عرض الإصدار**
 
 ```fvwm --version```
 
@@ -27,13 +27,13 @@ highly configurable X11 window manager
 # PARAMETERS
 
 **-f** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-c** _command_
 > Execute command on startup.
 
 **-d** _display_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **--replace**
 > Replace running window manager.
@@ -42,7 +42,7 @@ highly configurable X11 window manager
 > Single screen mode.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

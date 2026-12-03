@@ -8,11 +8,11 @@ Display documentation for Git commands
 
 ```git help [commit]```
 
-**Open in web browser**
+**افتح في متصفح الويب**
 
 ```git help --web [rebase]```
 
-**Show all commands**
+**أظهر كل الأوامر**
 
 ```git help --all```
 
@@ -43,7 +43,7 @@ _GUIDE_
 > List available guides.
 
 **--web**, **-w**
-> Open in browser.
+> يفتح في المتصفح.
 
 **--man**, **-m**
 > Use man format (default).
@@ -58,7 +58,7 @@ _GUIDE_
 > Print a one-line description of each command with **--all**.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

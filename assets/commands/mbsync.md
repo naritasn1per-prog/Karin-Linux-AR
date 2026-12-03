@@ -8,11 +8,11 @@ synchronizes IMAP mailboxes with local Maildir folders
 
 ```mbsync -a```
 
-**Sync specific channel**
+**مزامنة قناة محددة**
 
 ```mbsync [channel]```
 
-**Sync specific group**
+**مزامنة مجموعة محددة**
 
 ```mbsync [group]```
 
@@ -20,7 +20,7 @@ synchronizes IMAP mailboxes with local Maildir folders
 
 ```mbsync -V [channel]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```mbsync -n [channel]```
 
@@ -47,13 +47,13 @@ synchronizes IMAP mailboxes with local Maildir folders
 > Show what would happen.
 
 **-V**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-D**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-c** _file_
-> Config file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

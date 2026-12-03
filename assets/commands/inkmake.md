@@ -35,13 +35,13 @@ Run via **Docker**
 # PARAMETERS
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-s**, **--svg** _PATH_
 > SVG source base path.
 
 **-o**, **--out** _PATH_
-> Output base path.
+> مسار قاعدة الإخراج.
 
 **-f**, **--force**
 > Force regeneration (skip modification time check).
@@ -50,7 +50,7 @@ Run via **Docker**
 > Path to the Inkscape binary.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

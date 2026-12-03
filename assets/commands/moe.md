@@ -8,7 +8,7 @@ modeless text editor
 
 ```moe [file.txt]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```moe [file1.txt] [file2.txt]```
 
@@ -27,16 +27,16 @@ modeless text editor
 # PARAMETERS
 
 _FILES_
-> Files to edit.
+> الملفات المطلوب تحريرها.
 
 **-r**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **-t** _WIDTH_
 > Tab width.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,19 +12,19 @@ Create and modify ZIP archives
 
 ```zip -r [archive.zip] [directory/]```
 
-**Add files to existing archive**
+**إضافة ملفات إلى الأرشيف الموجود**
 
 ```zip [archive.zip] [newfile.txt]```
 
-**Create archive with compression level**
+**إنشاء أرشيف بمستوى ضغط**
 
 ```zip -9 [archive.zip] [files]```
 
-**Create encrypted archive**
+**إنشاء أرشيف مشفر**
 
 ```zip -e [archive.zip] [files]```
 
-**Exclude files from archive**
+**استبعاد الملفات من الأرشيف**
 
 ```zip -r [archive.zip] [directory/] -x "*.log"```
 
@@ -48,7 +48,7 @@ Create and modify ZIP archives
 
 ```zip -s [100m] [archive.zip] [files]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```zip -T [archive.zip]```
 
@@ -67,7 +67,7 @@ zip can create new archives, add files to existing ones, update changed files, o
 # PARAMETERS
 
 **-r**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **-9**
 > Maximum compression.
@@ -91,7 +91,7 @@ zip can create new archives, add files to existing ones, update changed files, o
 > Delete entries from archive.
 
 **-x** _pattern_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **-i** _pattern_
 > Include only matching files.
@@ -100,10 +100,10 @@ zip can create new archives, add files to existing ones, update changed files, o
 > Junk directory paths.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-m**
 > Move files into archive (delete originals after successful archiving).

@@ -36,7 +36,7 @@ The tool abstracts away the boilerplate needed for mixed precision training, gra
 > Run the configuration wizard to set up your environment
 
 **launch**
-> Launch a training script with the configured settings
+> إطلاق برنامج نصي التدريب مع الإعدادات التي تم تكوينها
 
 **--num_processes** _n_
 > Total number of processes to launch
@@ -48,7 +48,7 @@ The tool abstracts away the boilerplate needed for mixed precision training, gra
 > Enable mixed precision: no, fp16, bf16
 
 **--num_machines** _n_
-> Number of machines for distributed training
+> عدد الآلات للتدريب الموزع
 
 **--machine_rank** _n_
 > Rank of the current machine (0-indexed)

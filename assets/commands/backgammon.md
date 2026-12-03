@@ -42,7 +42,7 @@ The companion program **teachgammon** teaches the rules and strategy of backgamm
 # PARAMETERS
 
 **-**
-> Print a description of the possible arguments
+> طباعة وصفا للحجج المحتملة
 
 **-n**
 > Don't ask for rules or instructions
@@ -69,7 +69,7 @@ The companion program **teachgammon** teaches the rules and strategy of backgamm
 > Specify terminal type
 
 **-s** _file_
-> Restore a saved game from file
+> استعادة لعبة محفوظة من الملف
 
 # CONTROLS
 

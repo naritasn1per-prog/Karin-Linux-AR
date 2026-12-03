@@ -16,7 +16,7 @@ verifies HPLIP installation and dependencies
 
 ```hp-check -r```
 
-**Check specific dependency**
+**تحقق من التبعية المحددة**
 
 ```hp-check -t```
 
@@ -39,7 +39,7 @@ verifies HPLIP installation and dependencies
 > Force all checks.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

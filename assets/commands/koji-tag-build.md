@@ -54,7 +54,7 @@ Display **help**
 > Force the operation (e.g. tag a package not in the tag's package list or override policy; typically needs admin rights)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

@@ -8,11 +8,11 @@ Convert XML to various output formats
 
 ```xmlto html [document.xml]```
 
-**Convert to PDF**
+**التحويل إلى PDF**
 
 ```xmlto pdf [document.xml]```
 
-**Convert to man page**
+**تحويل إلى صفحة رجل**
 
 ```xmlto man [document.xml]```
 
@@ -31,19 +31,19 @@ Convert XML to various output formats
 # PARAMETERS
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-x** _XSL_
 > Custom stylesheet.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **--skip-validation**
 > Skip DTD validation.
 
 _format_
-> Output format.
+> تنسيق المخرجات.
 
 # DESCRIPTION
 

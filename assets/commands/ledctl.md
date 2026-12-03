@@ -45,7 +45,7 @@ Turn off **all** LEDs (normal state)
 > Set failure pattern (solid red)
 
 **ica**=_DEVICES_, **degraded**=_DEVICES_
-> In a critical array.
+> في صفيف حرج.
 
 **ifa**=_DEVICES_, **failed_array**=_DEVICES_
 > In a failed array.
@@ -73,10 +73,10 @@ Devices may be given either comma-separated (e.g. **locate=/dev/sda,/dev/sdb**) 
 > Set logging verbosity.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

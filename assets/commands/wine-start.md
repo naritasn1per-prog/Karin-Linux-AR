@@ -65,7 +65,7 @@ Launch **without a new console window**
 > Treat the filename as a Unix path and start it the way Windows Explorer would. Wine-specific; not present on Windows.
 
 **/?**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

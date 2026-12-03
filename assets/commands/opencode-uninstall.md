@@ -49,10 +49,10 @@ Uninstall opencode
 > Log level: `DEBUG`, `INFO`, `WARN`, or `ERROR`.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 # DESCRIPTION
 

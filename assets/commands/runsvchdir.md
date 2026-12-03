@@ -8,7 +8,7 @@ Change the runit service directory
 
 ```runsvchdir [multi-user]```
 
-**Switch to rescue mode**
+**التبديل إلى وضع الإنقاذ**
 
 ```runsvchdir [single]```
 

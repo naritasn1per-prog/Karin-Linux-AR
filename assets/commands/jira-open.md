@@ -12,7 +12,7 @@ opens Jira issues or projects in the default web browser
 
 ```jira open```
 
-**Open a different project**
+**افتح مشروع مختلف**
 
 ```jira open -p [PROJECT]```
 
@@ -39,7 +39,7 @@ _ISSUE_
 > Use an alternative config file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

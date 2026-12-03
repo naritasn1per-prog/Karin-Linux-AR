@@ -26,7 +26,7 @@ Remove **all** volumes in group
 > Force removal without confirmation
 
 **-y, --yes**
-> Answer yes to all prompts
+> يجيب بنعم عن جميع المطالبات
 
 **--noudevsync**
 > Skip udev synchronization

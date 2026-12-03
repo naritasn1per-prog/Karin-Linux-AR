@@ -12,7 +12,7 @@ fast recursive web content discovery tool
 
 ```feroxbuster --url [https://example.com] --wordlist [path/to/wordlist.txt]```
 
-**Scan with specific extensions**
+**مسح مع ملحقات محددة**
 
 ```feroxbuster --url [https://example.com] --extensions [php,html,txt]```
 
@@ -20,7 +20,7 @@ fast recursive web content discovery tool
 
 ```feroxbuster --url [https://example.com] --depth [3]```
 
-**Scan with multiple threads**
+**مسح مع المواضيع متعددة**
 
 ```feroxbuster --url [https://example.com] --threads [100]```
 
@@ -28,7 +28,7 @@ fast recursive web content discovery tool
 
 ```feroxbuster --url [https://example.com] --filter-status [404,403]```
 
-**Output results to a file**
+**نتائج الإخراج إلى ملف**
 
 ```feroxbuster --url [https://example.com] --output [results.txt]```
 
@@ -58,7 +58,7 @@ fast recursive web content discovery tool
 > Maximum recursion depth (default: 4, 0 for infinite).
 
 **-o**, **--output** _file_
-> Output file for results.
+> ملف الإخراج للنتائج.
 
 **-n**, **--no-recursion**
 > Disable recursive scanning.
@@ -91,7 +91,7 @@ fast recursive web content discovery tool
 > Minimal output.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

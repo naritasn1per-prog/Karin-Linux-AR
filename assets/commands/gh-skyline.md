@@ -61,7 +61,7 @@ Generate a 3D model of your GitHub contribution history
 > Open the GitHub profile in a web browser.
 
 **-d**, **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 # DESCRIPTION
 

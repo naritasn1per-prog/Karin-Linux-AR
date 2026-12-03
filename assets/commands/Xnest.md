@@ -12,7 +12,7 @@ A nested X server that runs as a client window
 
 ```Xnest :1 -geometry [800x600]```
 
-**Start with multiple screens**
+**ابدأ بشاشات متعددة**
 
 ```Xnest :1 -scrns [2]```
 
@@ -40,7 +40,7 @@ A nested X server that runs as a client window
 > Number of screens to create.
 
 **-depth** _n_
-> Default color depth.
+> عمق اللون الافتراضي.
 
 **-fullscreen**
 > Run fullscreen on the parent display.
@@ -52,7 +52,7 @@ A nested X server that runs as a client window
 > Window name for the nested server.
 
 **-sss**
-> Enable separate screen saver for each screen.
+> تمكين شاشة منفصلة التوقف لكل شاشة.
 
 **-sync**
 > Synchronize window and graphics operations with the parent server. Useful for debugging but significantly slows performance.

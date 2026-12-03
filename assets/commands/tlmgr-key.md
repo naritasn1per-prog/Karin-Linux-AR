@@ -12,7 +12,7 @@ Manage TeX Live GPG verification keys
 
 ```tlmgr key add [keyfile]```
 
-**Add key from standard input**
+**إضافة مفتاح من المدخلات القياسية**
 
 ```gpg --armor --export [keyid] | tlmgr key add -```
 
@@ -31,7 +31,7 @@ Manage TeX Live GPG verification keys
 # PARAMETERS
 
 **list**
-> List all keys.
+> قائمة بجميع المفاتيح.
 
 **add** _file_
 > Add GPG key from file, or from standard input if _file_ is **-**.

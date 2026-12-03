@@ -4,7 +4,7 @@ Automate Python testing across versions
 
 # TLDR
 
-**Run all test environments**
+**تشغيل جميع بيئات الاختبار**
 
 ```tox```
 
@@ -24,7 +24,7 @@ Automate Python testing across versions
 
 ```tox -r```
 
-**Run in parallel**
+**تشغيل بالتوازي**
 
 ```tox -p```
 
@@ -43,34 +43,34 @@ Automate Python testing across versions
 # PARAMETERS
 
 **-e** _ENVLIST_, **--envlist** _ENVLIST_
-> Environments to run.
+> البيئات لتشغيل.
 
 **-r**, **--recreate**
 > Recreate virtual environments.
 
 **-p**, **--parallel**
-> Run environments in parallel.
+> تشغيل البيئات بالتوازي.
 
 **-l**, **--list**
 > List environments.
 
 **-a**, **--listenvs-all**
-> List all environments including generated.
+> قائمة بجميع البيئات بما في ذلك ولدت.
 
 **--devenv** _PATH_
 > Create development environment.
 
 **-c** _FILE_, **--conf** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--skip-missing-interpreters**
-> Skip environments without interpreter.
+> تخطي البيئات دون مترجم.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Quiet output.
+> مخرجات مقتضبة.
 
 **--notest**
 > Install but don't test.

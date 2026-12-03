@@ -50,7 +50,7 @@ packet capture file editor and converter
 > Split by time interval.
 
 **-F** _format_
-> Output file format.
+> تنسيق ملف الإخراج.
 
 **-s** _snaplen_
 > Truncate packets to length.
@@ -59,7 +59,7 @@ packet capture file editor and converter
 > Adjust timestamps.
 
 **-S** _offset_
-> Set start time.
+> حدد وقت البدء.
 
 **-A** _time_
 > Keep packets after time.

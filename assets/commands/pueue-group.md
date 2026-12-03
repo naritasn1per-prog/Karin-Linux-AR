@@ -16,7 +16,7 @@ Manage pueue task execution groups
 
 ```pueue group remove [name]```
 
-**Set parallel tasks**
+**تعيين المهام المتوازية**
 
 ```pueue parallel [N] --group [name]```
 

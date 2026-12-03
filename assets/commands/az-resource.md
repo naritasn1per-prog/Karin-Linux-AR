@@ -60,7 +60,7 @@ This command is useful for scripting cross-resource operations, bulk management,
 > Create a resource from properties.
 
 **delete**
-> Remove a resource.
+> إزالة مورد.
 
 **update**
 > Update a resource by PUT request.

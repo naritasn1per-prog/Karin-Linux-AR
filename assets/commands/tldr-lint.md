@@ -12,7 +12,7 @@ Validate TLDR page formatting
 
 ```tldr-lint [pages/]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```tldr-lint -v [page.md]```
 
@@ -31,19 +31,19 @@ Validate TLDR page formatting
 # PARAMETERS
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-f** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-I** _RULES_
 > Ignore rules.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

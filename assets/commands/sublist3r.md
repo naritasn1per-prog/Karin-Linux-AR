@@ -8,7 +8,7 @@ Subdomain enumeration using search engines
 
 ```sublist3r -d [example.com]```
 
-**Save to file**
+**حفظ إلى ملف**
 
 ```sublist3r -d [example.com] -o [subdomains.txt]```
 
@@ -24,7 +24,7 @@ Subdomain enumeration using search engines
 
 ```sublist3r -d [example.com] -b```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sublist3r -d [example.com] -v```
 
@@ -42,7 +42,7 @@ Subdomain enumeration using search engines
 > Target domain.
 
 **-o**, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-e**, **--engines** _LIST_
 > Search engines.
@@ -57,7 +57,7 @@ Subdomain enumeration using search engines
 > Scan ports.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

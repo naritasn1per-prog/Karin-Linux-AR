@@ -24,7 +24,7 @@ specify bash command argument completion
 
 ```complete -r [command]```
 
-**List all completions**
+**قائمة بجميع الإكمالات**
 
 ```complete -p```
 
@@ -82,7 +82,7 @@ specify bash command argument completion
 > Complete from wordlist
 
 **-F** _function_
-> Call shell function
+> استدعاء وظيفة صدفة
 
 **-C** _command_
 > Run command for completions

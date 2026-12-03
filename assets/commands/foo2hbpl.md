@@ -12,7 +12,7 @@ pbmraw to HBPL2 converter for Dell and Xerox printers
 
 ```foo2hbpl2-wrapper [file.ps] > [output.prn]```
 
-**Convert with specific resolution**
+**تحويل مع قرار محدد**
 
 ```foo2hbpl2 -r[1200x600] < [input.pbm] > [output.hbpl]```
 
@@ -39,13 +39,13 @@ pbmraw to HBPL2 converter for Dell and Xerox printers
 > Set device resolution in pixels per inch (default: 1200x600).
 
 **-p** _WIDTHxHEIGHT_
-> Set page dimensions in pixels.
+> اضبط أبعاد الصفحة بالبكسل.
 
 **-n** _COPIES_
 > Number of copies to print (default: 1).
 
 **-d** _DUPLEX_
-> Duplex code to send to printer.
+> رمز دوبلكس لإرساله إلى الطابعة.
 
 **-u** _XOFFxYOFF_
 > Set offset of printable region from upper left corner in pixels.

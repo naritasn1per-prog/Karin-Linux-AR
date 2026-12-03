@@ -4,7 +4,7 @@ C and C++ type declaration translator
 
 # TLDR
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```cdecl```
 
@@ -48,7 +48,7 @@ C and C++ type declaration translator
 > Enter interactive mode (default if no command given).
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **explain** _declaration_
 > Convert C/C++ declaration to English.

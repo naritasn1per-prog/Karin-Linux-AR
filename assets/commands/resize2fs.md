@@ -43,13 +43,13 @@ Resize to **specific size** with progress
 > Flush buffer cache before resize
 
 **-M**
-> Shrink to minimum size
+> يتقلص إلى الحد الأدنى لحجم
 
 **-p**
-> Show progress bar
+> أظهر شريط التقدم
 
 **-P**
-> Print minimum size and exit
+> طباعة الحد الأدنى لحجم والخروج
 
 **-s**
 > Disable 64-bit block numbers

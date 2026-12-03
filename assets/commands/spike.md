@@ -38,7 +38,7 @@ RISC-V reference ISA simulator
 > ISA specification.
 
 **-d**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **-p** _N_
 > Number of processors.

@@ -12,7 +12,7 @@ Combine multiple images into a montage
 
 ```pnmmontage -margin [5] [image*.pnm] > [montage.pnm]```
 
-**Create specific layout**
+**إنشاء تخطيط محدد**
 
 ```pnmmontage -across [3] [image*.pnm] > [montage.pnm]```
 
@@ -32,7 +32,7 @@ Combine multiple images into a montage
 > Border around montage.
 
 **-back** _color_
-> Background color.
+> لون الخلفية.
 
 # DESCRIPTION
 

@@ -33,7 +33,7 @@ _user_
 > Remote username. If omitted, the current local username is used.
 
 _command_
-> Optional command to execute on the remote host.
+> أمر اختياري للتنفيذ على المضيف البعيد.
 
 Standard SSH flags (e.g., **-v**, **-p**, **-L**) are passed through to the underlying SSH connection.
 

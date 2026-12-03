@@ -83,7 +83,7 @@ blktrace produces binary trace files that are analyzed with blkparse, btt, or ot
 > Connect to the given network server when tracing.
 
 **-V**, **-v**
-> Display version.
+> يعرض الإصدار.
 
 # CAVEATS
 

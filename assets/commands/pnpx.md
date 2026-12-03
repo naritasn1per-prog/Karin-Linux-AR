@@ -4,7 +4,7 @@ Execute packages without installing them
 
 # TLDR
 
-**Run package without installing**
+**تشغيل حزمة دون تثبيت**
 
 ```pnpx [package] [args]```
 

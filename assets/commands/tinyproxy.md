@@ -8,7 +8,7 @@ Lightweight HTTP and HTTPS proxy daemon
 
 ```tinyproxy```
 
-**Start with a custom configuration file**
+**ابدأ بملف تكوين مخصص**
 
 ```tinyproxy -c [path/to/tinyproxy.conf]```
 
@@ -20,11 +20,11 @@ Lightweight HTTP and HTTPS proxy daemon
 
 ```tinyproxy -d -c [path/to/tinyproxy.conf]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```tinyproxy -v```
 
-**Show help**
+**عرض المساعدة**
 
 ```tinyproxy -h```
 
@@ -41,13 +41,13 @@ Lightweight HTTP and HTTPS proxy daemon
 > Do not daemonize. Stay in the foreground, useful for debugging.
 
 **-h**
-> Display a short help screen and exit.
+> عرض شاشة مساعدة قصيرة والخروج.
 
 **-l**
 > Display the licensing agreement and exit.
 
 **-v**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 
@@ -65,7 +65,7 @@ Signals can control the running daemon: SIGHUP triggers garbage collection on co
 > Main configuration file specifying listening port, allowed clients, log settings, upstream proxies, filtering rules, and access control lists.
 
 **-c** _file_
-> Use an alternate configuration file at runtime.
+> استخدم ملف تكوين بديل في وقت التشغيل.
 
 # CAVEATS
 

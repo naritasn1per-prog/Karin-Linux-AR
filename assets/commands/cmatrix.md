@@ -24,7 +24,7 @@ terminal-based Matrix digital rain effect
 
 ```cmatrix -s -u [2]```
 
-**Display using rainbow colors**
+**عرض باستخدام ألوان قوس قزح**
 
 ```cmatrix -r```
 
@@ -38,7 +38,7 @@ terminal-based Matrix digital rain effect
 > Enable asynchronous scrolling mode
 
 **-b**
-> Bold characters on
+> شخصيات جريئة على
 
 **-B**
 > All bold characters (overrides -b)
@@ -65,7 +65,7 @@ terminal-based Matrix digital rain effect
 > X window mode, exits on each keypress if run in a X terminal
 
 **-V**
-> Print version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 **-u** _delay_
 > Screen update delay (0-9, default 4)

@@ -4,11 +4,11 @@ Manage multiple Perl installations
 
 # TLDR
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```plenv versions```
 
-**Show current version**
+**اعرض النسخة الحالية**
 
 ```plenv version```
 
@@ -16,7 +16,7 @@ Manage multiple Perl installations
 
 ```plenv global [5.38.0]```
 
-**Set local version**
+**عيّن الإصدار المحلي**
 
 ```plenv local [5.36.0]```
 
@@ -24,7 +24,7 @@ Manage multiple Perl installations
 
 ```plenv install [5.38.0]```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```plenv install --list```
 
@@ -46,13 +46,13 @@ Manage multiple Perl installations
 > Install Perl version.
 
 **install --list**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
-> Show current version.
+> اعرض النسخة الحالية.
 
 **global** [_VERSION_]
 > Set/show global version.

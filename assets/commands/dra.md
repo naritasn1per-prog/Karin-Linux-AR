@@ -12,7 +12,7 @@ Download GitHub release assets from the command line
 
 ```dra download -s [owner/repo]```
 
-**Download a specific tag**
+**نزّل وسماً محدداً**
 
 ```dra download -t [v1.2.3] [owner/repo]```
 
@@ -40,7 +40,7 @@ Download GitHub release assets from the command line
 
 **-s**, **--select**
 
-> Interactive asset selection.
+> اختيار الأصول التفاعلية.
 
 **-a**, **--asset** *pattern*
 

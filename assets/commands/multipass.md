@@ -32,7 +32,7 @@ lightweight VM manager for Ubuntu instances
 
 ```multipass stop [instance_name]```
 
-**Delete and purge instance**
+**حذف وتطهير مثيل**
 
 ```multipass delete [instance_name] && multipass purge```
 
@@ -43,7 +43,7 @@ lightweight VM manager for Ubuntu instances
 # PARAMETERS
 
 **launch** [_image_]
-> Create and start a new instance.
+> إنشاء وبدء مثيل جديد.
 
 **list**, **ls**
 > List all instances.
@@ -70,7 +70,7 @@ lightweight VM manager for Ubuntu instances
 > Permanently remove deleted instances.
 
 **recover** _instance_
-> Restore deleted instance.
+> استعادة مثيل المحذوف.
 
 **info** _instance_
 > Show instance details.
@@ -91,7 +91,7 @@ lightweight VM manager for Ubuntu instances
 > Instance name.
 
 **--cpus** _NUM_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--memory** _SIZE_
 > RAM allocation (e.g., 2G).

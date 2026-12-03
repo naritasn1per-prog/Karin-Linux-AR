@@ -1,18 +1,18 @@
 # TAGLINE
 
-disable an Apache2 configuration file
+يعطّل ملف إعدادات Apache2
 
 # TLDR
 
-**Disable** a configuration file
+**تعطيل** ملف إعدادات
 
 ```sudo a2disconf [configuration_file]```
 
-Don't show **informative messages**
+إخفاء **الرسائل الإعلامية**
 
 ```sudo a2disconf -q [configuration_file]```
 
-Disable a configuration and **purge** all traces from the internal state database
+تعطيل الإعدادات و**إزالة** جميع آثارها من قاعدة بيانات الحالة الداخلية
 
 ```sudo a2disconf -p [configuration_file]```
 
@@ -22,28 +22,28 @@ Disable a configuration and **purge** all traces from the internal state databas
 
 # DESCRIPTION
 
-**a2disconf** is a Debian-specific utility that disables Apache2 configuration files by removing symbolic links from **/etc/apache2/conf-enabled**. It works alongside **a2enconf**, which enables configurations.
+**a2disconf** أداة خاصة بتوزيعة Debian، تعطّل ملفات إعدادات Apache2 بحذف الروابط الرمزية من **/etc/apache2/conf-enabled**. تعمل إلى جانب **a2enconf** الذي يفعّل الإعدادات.
 
-The tool silently succeeds if the specified configuration is already disabled, making it safe for use in scripts. After disabling a configuration, Apache must be restarted or reloaded for changes to take effect.
+إذا كان ملف الإعدادات المحدّد معطّلًا بالفعل، ينجح الأمر دون طباعة رسالة، مما يجعله مناسبًا للاستخدام في السكربتات. بعد التعطيل، يجب إعادة تشغيل Apache أو إعادة تحميله كي تدخل التغييرات حيّز التنفيذ.
 
 # PARAMETERS
 
 **-q, --quiet**
-> Don't show informative messages
+> يخفي الرسائل الإعلامية
 
 **-m, --maintmode**
-> Enables maintainer mode; the program invocation is effectuated automatically by a maintainer script
+> يفعّل وضع صيانة الحزمة، بحيث يستدعي سكربت الصيانة البرنامج تلقائيًا
 
 **-p, --purge**
-> When disabling a configuration, purge all traces from the internal state database
+> يزيل جميع الآثار من قاعدة بيانات الحالة الداخلية عند تعطيل الإعدادات
 
 # CAVEATS
 
-This utility is **Debian-specific** and not available on other Linux distributions. Configuration changes require an Apache restart or reload to take effect.
+هذه الأداة **خاصة بتوزيعة Debian** ولا تتوفر في توزيعات Linux الأخرى. تتطلب تغييرات الإعدادات إعادة تشغيل Apache أو إعادة تحميله حتى تدخل حيّز التنفيذ.
 
 # HISTORY
 
-Created as part of the Apache2 package for **Debian GNU/Linux**. The manual page was authored by Arno Toell and dates to **February 2012**.
+أُنشئت الأداة ضمن حزمة Apache2 لنظام **Debian GNU/Linux**. كتب Arno Toell صفحة الدليل في **فبراير 2012**.
 
 # INSTALL
 

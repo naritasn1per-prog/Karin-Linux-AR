@@ -20,11 +20,11 @@ Display images in terminal using ANSI
 
 ```tiv [image1.png] [image2.jpg] [image3.gif]```
 
-**Show a directory as a thumbnail grid**
+**اعرض دليل كشبكة صور مصغرة**
 
 ```tiv [/path/to/images/]```
 
-**Use a custom number of thumbnail columns**
+**استخدم عدد مخصص من أعمدة الصور المصغرة**
 
 ```tiv -c [5] [/path/to/images/]```
 
@@ -66,7 +66,7 @@ Display images in terminal using ANSI
 > Use new Unicode Teletext/legacy characters (experimental).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

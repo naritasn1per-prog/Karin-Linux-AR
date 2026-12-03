@@ -97,13 +97,13 @@ Automated wireless network security auditing
 > Return interface to managed mode on exit
 
 **--infinite**
-> Enable infinite attack mode
+> مكّن وضع الهجوم اللانهائي
 
 **-v**, **--verbose**
-> Show more output and commands
+> أظهر المزيد من المخرجات والأوامر
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 

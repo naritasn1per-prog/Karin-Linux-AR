@@ -8,7 +8,7 @@ Passive subdomain discovery tool
 
 ```subfinder -d [example.com]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```subfinder -d [example.com] -o [subdomains.txt]```
 
@@ -16,7 +16,7 @@ Passive subdomain discovery tool
 
 ```subfinder -d [example.com] -all```
 
-**Show only active hosts**
+**اعرض فقط المضيفين النشطين**
 
 ```subfinder -d [example.com] -active```
 
@@ -47,28 +47,28 @@ The tool is designed for authorized security assessments and bug bounty hunting.
 > List of domains.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-oJ**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **-all**
-> Use all sources.
+> استخدام جميع المصادر.
 
 **-active**
 > Verify active subdomains.
 
 **-silent**
-> Output subdomains only.
+> إخراج النطاقات الفرعية فقط.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-t** _n_
 > Threads.
 
 **-timeout** _n_
-> Timeout in seconds.
+> مهلة في ثوان.
 
 **-rl** _n_
 > Rate limit.

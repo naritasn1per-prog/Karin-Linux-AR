@@ -16,7 +16,7 @@ downloads galleries from nhentai
 
 ```nhentai --id [123456] --cbz```
 
-**Search for content**
+**البحث عن المحتوى**
 
 ```nhentai --search "[query]"```
 
@@ -34,7 +34,7 @@ downloads galleries from nhentai
 > Gallery ID to download.
 
 **--output** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--cbz**
 > Save as CBZ archive.
@@ -46,7 +46,7 @@ downloads galleries from nhentai
 > Download favorites.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

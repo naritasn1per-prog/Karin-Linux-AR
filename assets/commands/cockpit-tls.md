@@ -30,7 +30,7 @@ This component is typically managed by systemd via the **cockpit.socket** unit a
 > Listen on specified port instead of 9090
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CONFIGURATION
 

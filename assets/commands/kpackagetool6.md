@@ -51,13 +51,13 @@ Install, list, and remove KDE Plasma 6 packages
 > Upgrade an existing package.
 
 **-r**, **--remove** _NAME_
-> Remove an installed package.
+> إزالة حزمة مثبتة.
 
 **-l**, **--list**
 > List installed packages of the given type.
 
 **-s**, **--show** _NAME_
-> Show information about an installed package.
+> إظهار معلومات حول حزمة مثبتة.
 
 **-g**, **--global**
 > Operate on global (system-wide) packages.

@@ -76,7 +76,7 @@ Transform and manipulate PDF file structure
 > Use empty PDF as input base.
 
 **--replace-input**
-> Overwrite input file with output instead of writing to a separate file.
+> الكتابة فوق ملف الإدخال مع الإخراج بدلا من الكتابة إلى ملف منفصل.
 
 **--check**
 > Check PDF structure.
@@ -97,13 +97,13 @@ Transform and manipulate PDF file structure
 > Stream decoding: none, generalized, specialized, all.
 
 **--normalize-content**[=_y|n_]
-> Normalize content streams.
+> تطبيع تيارات المحتوى.
 
 **--split-pages**[=_n_]
 > Split into n-page files.
 
 **--overlay** _file_
-> Overlay pages from file.
+> صفحات تراكب من ملف.
 
 **--underlay** _file_
 > Underlay pages from file.
@@ -121,7 +121,7 @@ Transform and manipulate PDF file structure
 > Use efficient compression for images.
 
 **--remove-unreferenced-resources**[=_auto|yes|no_]
-> Remove unused resources from page dictionaries.
+> إزالة الموارد غير المستخدمة من قواميس الصفحات.
 
 **--json**
 > Output PDF structure as JSON.
@@ -136,7 +136,7 @@ Transform and manipulate PDF file structure
 > Output additional information about operations performed.
 
 **--progress**
-> Show progress indicator when writing files.
+> إظهار مؤشر التقدم عند كتابة الملفات.
 
 **--is-encrypted**
 > Test whether file is encrypted (exit code indicates result).

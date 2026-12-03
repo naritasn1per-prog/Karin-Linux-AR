@@ -55,7 +55,7 @@ Manage SQLAlchemy database migrations
 > Downgrade database to a target revision (use '-1' for one step back).
 
 **current**
-> Show the current revision of the database.
+> إظهار التنقيح الحالي لقاعدة البيانات.
 
 **history**
 > List revision history.
@@ -64,7 +64,7 @@ Manage SQLAlchemy database migrations
 > Show all current head revisions.
 
 **branches**
-> Show all branch points.
+> اعرض كل نقاط الفرع.
 
 **stamp** _revision_
 > Set the revision table to a specific version without running migrations.
@@ -76,7 +76,7 @@ Manage SQLAlchemy database migrations
 > Check whether autogenerate would produce new migration operations (non-zero exit if the schema is out of date).
 
 **merge** _revisions_ [_-m message_]
-> Merge multiple branch heads into one.
+> دمج رؤوس فروع متعددة في واحد.
 
 **-c**, **--config** _file_
 > Path to alembic.ini configuration file.

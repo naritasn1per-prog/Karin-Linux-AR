@@ -4,15 +4,15 @@ simple Python packaging and publishing
 
 # TLDR
 
-**Initialize new project**
+**تهيئة مشروع جديد**
 
 ```flit init```
 
-**Build package**
+**بناء حزمة**
 
 ```flit build```
 
-**Install in development mode**
+**تثبيت في وضع التطوير**
 
 ```flit install --symlink```
 
@@ -28,7 +28,7 @@ simple Python packaging and publishing
 
 ```flit install --only-deps```
 
-**Check project configuration**
+**تحقق من تكوين المشروع**
 
 ```flit check```
 

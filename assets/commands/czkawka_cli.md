@@ -53,7 +53,7 @@ fast multi-function file cleaner written in Rust
 > Find similar images.
 
 **music**
-> Find similar music by tags.
+> البحث عن موسيقى مماثلة بواسطة العلامات.
 
 **symlinks**
 > Find invalid symlinks.
@@ -70,7 +70,7 @@ fast multi-function file cleaner written in Rust
 > Directories to exclude.
 
 **-f**, **--file-to-save** _file_
-> Save results to file.
+> حفظ النتائج إلى ملف.
 
 **-D**, **--delete-files**
 > Delete found files.

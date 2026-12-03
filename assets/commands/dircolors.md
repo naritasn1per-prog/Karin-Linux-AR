@@ -8,7 +8,7 @@ color scheme configurator for ls
 
 ```dircolors```
 
-**Use a specific database file**
+**استخدم ملف قاعدة بيانات معين**
 
 ```dircolors [/path/to/dircolors.db]```
 
@@ -20,7 +20,7 @@ color scheme configurator for ls
 
 ```dircolors -c```
 
-**Print default database**
+**اطبع قاعدة البيانات الافتراضية**
 
 ```dircolors -p```
 
@@ -37,7 +37,7 @@ color scheme configurator for ls
 > Output C shell commands.
 
 **-p**, **--print-database**
-> Print the default database.
+> اطبع قاعدة البيانات الافتراضية.
 
 # CONFIGURATION
 

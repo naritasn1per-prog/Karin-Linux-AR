@@ -8,11 +8,11 @@ Generate highly customizable changelogs from commits
 
 ```git cliff```
 
-**Generate since tag**
+**توليد منذ وسم**
 
 ```git cliff --tag [v1.0.0]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```git cliff -o CHANGELOG.md```
 
@@ -31,7 +31,7 @@ Generate highly customizable changelogs from commits
 # PARAMETERS
 
 **-o** _FILE_, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--tag** _TAG_
 > Process commits until tag.
@@ -46,7 +46,7 @@ Generate highly customizable changelogs from commits
 > Bump the version for the unreleased changes based on conventional commits.
 
 **-c** _FILE_, **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-w** _DIR_, **--workdir** _DIR_
 > Run as if git-cliff was started in the given directory.
@@ -61,7 +61,7 @@ Generate highly customizable changelogs from commits
 > Generate a default configuration file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

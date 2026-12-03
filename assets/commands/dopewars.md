@@ -4,7 +4,7 @@ drug trading strategy game set in New York City
 
 # TLDR
 
-**Start a game in text mode**
+**ابدأ لعبة في وضع النص**
 
 ```dopewars -t```
 
@@ -22,16 +22,16 @@ drug trading strategy game set in New York City
 > Text-mode (curses) interface.
 
 **-n** _NAME_
-> Set player name.
+> تعيين اسم اللاعب.
 
 **-s**
 > Run as server for multiplayer.
 
 **-c**
-> Connect to a multiplayer server.
+> الاتصال بخادم متعدد اللاعبين.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # PREVIEW
 

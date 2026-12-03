@@ -39,7 +39,7 @@ Display **network** devices
 # PARAMETERS
 
 **--short**
-> Show brief summary instead of full details
+> عرض ملخص مختصر بدلاً من التفاصيل الكاملة
 
 **--all**
 > Probe for all hardware

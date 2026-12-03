@@ -8,7 +8,7 @@ Validate Perl POD documentation syntax
 
 ```podchecker [file.pod]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```podchecker [*.pod]```
 
@@ -35,7 +35,7 @@ _FILES_
 > Print usage message and exit.
 
 **-man**
-> Print the manual page and exit.
+> طباعة الصفحة اليدوية والخروج.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Build Vue.js applications for production
 
 # TLDR
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```vue build```
 
@@ -29,7 +29,7 @@ Build Vue.js applications for production
 > Library or component name.
 
 **--dest** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--modern**
 > Build for modern browsers with auto legacy fallback (Vue CLI 4 only, removed in CLI 5).

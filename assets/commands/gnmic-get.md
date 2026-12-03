@@ -16,7 +16,7 @@ retrieve configuration or state from gNMI devices
 
 ```gnmic get -a [router:57400] --path [/interfaces] --path [/system]```
 
-**Get with type**
+**الحصول على مع نوع**
 
 ```gnmic get -a [router:57400] --path [/interfaces] --type config```
 
@@ -62,7 +62,7 @@ retrieve configuration or state from gNMI devices
 > gNMI extension depth value, limiting how deep results are returned.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

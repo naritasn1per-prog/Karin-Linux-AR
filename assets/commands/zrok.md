@@ -8,7 +8,7 @@ Secure tunneling and sharing platform
 
 ```zrok share public localhost:[port]```
 
-**Share with reserved subdomain**
+**حصة مع نطاق فرعي محجوز**
 
 ```zrok reserve public localhost:[port] --unique-name [subdomain]```
 
@@ -20,7 +20,7 @@ Secure tunneling and sharing platform
 
 ```zrok access private [share_token]```
 
-**Copy files to share**
+**نسخ الملفات للمشاركة**
 
 ```zrok copy [file] [share_token]:[remote_path]```
 
@@ -37,7 +37,7 @@ Secure tunneling and sharing platform
 > Share local resource
 
 **reserve** _mode_ _target_
-> Create reserved share
+> إنشاء حصة محفوظة
 
 **release** _share_
 > Release reserved share
@@ -49,7 +49,7 @@ Secure tunneling and sharing platform
 > Copy files to/from shares
 
 **status**
-> Show environment status
+> أظهر حالة البيئة
 
 **disable**
 > Disable zrok environment

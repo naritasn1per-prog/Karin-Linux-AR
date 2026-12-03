@@ -4,11 +4,11 @@ Faster experimental Homebrew alternative written in Rust
 
 # TLDR
 
-**Install one or more packages**
+**تثبيت حزمة واحدة أو أكثر**
 
 ```zb install [ripgrep] [jq]```
 
-**Uninstall a package**
+**إلغاء تثبيت حزمة**
 
 ```zb uninstall [ripgrep]```
 
@@ -41,10 +41,10 @@ Faster experimental Homebrew alternative written in Rust
 # PARAMETERS
 
 **install** _PACKAGE_...
-> Install one or more packages.
+> تثبيت حزمة واحدة أو أكثر.
 
 **uninstall** _PACKAGE_...
-> Remove packages.
+> يزيل الحزم.
 
 **bundle**
 > Install packages listed in a Brewfile.
@@ -59,7 +59,7 @@ Faster experimental Homebrew alternative written in Rust
 > Uninstall all packages.
 
 **zbx**
-> Run a package without creating system links.
+> تشغيل حزمة دون إنشاء روابط النظام.
 
 # DESCRIPTION
 

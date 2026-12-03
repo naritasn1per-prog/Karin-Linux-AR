@@ -4,7 +4,7 @@ displays status information about the current print service
 
 # TLDR
 
-**Show all printers**
+**اعرض كل الطابعات**
 
 ```lpstat -p```
 
@@ -16,7 +16,7 @@ displays status information about the current print service
 
 ```lpstat```
 
-**Show jobs for specific printer**
+**اعرض وظائف لطابعة محددة**
 
 ```lpstat -P [printer]```
 
@@ -48,13 +48,13 @@ The tool helps troubleshoot printing issues and monitor job queues.
 > Show accepting status.
 
 **-d**
-> Show default destination.
+> اعرض الوجهة الافتراضية.
 
 **-o** [_dest_]
 > Show jobs.
 
 **-p** [_printers_]
-> Show printer status.
+> أظهر حالة الطابعة.
 
 **-r**
 > Show scheduler running.
@@ -63,7 +63,7 @@ The tool helps troubleshoot printing issues and monitor job queues.
 > Show summary.
 
 **-t**
-> Show all status.
+> إظهار كل الحالة.
 
 **-u** [_users_]
 > Show user jobs.

@@ -8,7 +8,7 @@ generates convolution kernels as PGM images for use with pnmconvol
 
 ```pgmkernel [7] [7] > [kernel.pgm]```
 
-**Generate with weight**
+**توليد مع الوزن**
 
 ```pgmkernel -weight [6.0] [5] [5] > [kernel.pgm]```
 

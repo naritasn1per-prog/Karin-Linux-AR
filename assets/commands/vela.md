@@ -8,7 +8,7 @@ KubeVela application delivery CLI
 
 ```vela up -f [app.yaml]```
 
-**Show application status**
+**أظهر حالة التطبيق**
 
 ```vela status [appname]```
 
@@ -62,16 +62,16 @@ KubeVela application delivery CLI
 > Create or update an application from file or URL.
 
 **status**
-> Show application status and health.
+> إظهار حالة التطبيق والصحة.
 
 **ls**
-> List all applications.
+> قائمة بجميع التطبيقات.
 
 **delete**
-> Remove an application.
+> إزالة تطبيق.
 
 **logs**
-> View application logs.
+> عرض سجلات التطبيق.
 
 **exec**
 > Execute a command in an application container.
@@ -86,7 +86,7 @@ KubeVela application delivery CLI
 > Remove KubeVela from a Kubernetes cluster.
 
 **init**
-> Create an application description interactively.
+> إنشاء وصف التطبيق بشكل تفاعلي.
 
 **dry-run**
 > Render an application and print the resulting Kubernetes resources without applying them.
@@ -113,7 +113,7 @@ KubeVela application delivery CLI
 > Operate application delivery workflows (suspend, resume, terminate, restart, rollback, logs, debug).
 
 **version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-n**, **--namespace** _NAMESPACE_
 > Specify the namespace scope for the request.

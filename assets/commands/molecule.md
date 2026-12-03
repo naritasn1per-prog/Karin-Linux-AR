@@ -8,11 +8,11 @@ testing framework for Ansible roles
 
 ```molecule init scenario```
 
-**Run full test sequence**
+**تشغيل تسلسل الاختبار الكامل**
 
 ```molecule test```
 
-**Create test instances**
+**إنشاء مثيلات الاختبار**
 
 ```molecule create```
 
@@ -45,7 +45,7 @@ testing framework for Ansible roles
 > Add scenario to existing role.
 
 **test**
-> Run full test sequence.
+> تشغيل تسلسل الاختبار الكامل.
 
 **create**
 > Create instances.
@@ -54,7 +54,7 @@ testing framework for Ansible roles
 > Run playbook.
 
 **verify**
-> Run verification tests.
+> تشغيل اختبارات التحقق.
 
 **destroy**
 > Destroy instances.
@@ -78,10 +78,10 @@ testing framework for Ansible roles
 > Driver: docker, podman, delegated, vagrant.
 
 **--all**
-> Run against all scenarios.
+> تشغيل ضد جميع السيناريوهات.
 
 **--parallel**
-> Run scenarios in parallel.
+> تشغيل السيناريوهات بالتوازي.
 
 **--destroy** _WHEN_
 > When to destroy: always, never, passing.

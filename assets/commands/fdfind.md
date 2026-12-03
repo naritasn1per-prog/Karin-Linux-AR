@@ -20,11 +20,11 @@ fast and user-friendly file finder
 
 ```fdfind -t f [pattern]```
 
-**Search hidden files**
+**البحث في الملفات المخفية**
 
 ```fdfind -H [pattern]```
 
-**Search specific directory**
+**بحث دليل محدد**
 
 ```fdfind [pattern] [/path/to/search]```
 
@@ -43,13 +43,13 @@ fast and user-friendly file finder
 # PARAMETERS
 
 **-e**, **--extension** _ext_
-> Filter by extension.
+> تصفية بواسطة التمديد.
 
 **-t**, **--type** _type_
 > Filter by type (f, d, l, x).
 
 **-H**, **--hidden**
-> Include hidden files.
+> تضمين الملفات المخفية.
 
 **-I**, **--no-ignore**
 > Don't respect ignore files.

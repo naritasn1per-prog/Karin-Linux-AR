@@ -16,11 +16,11 @@ Remove outdated downloads and old package versions
 
 ```brew cleanup [formula]```
 
-**Remove cache files older than specified days**
+**إزالة ملفات ذاكرة التخزين المؤقت أقدم من أيام محددة**
 
 ```brew cleanup --prune=[30]```
 
-**Remove all cached downloads**
+**إزالة جميع التنزيلات المخزنة مؤقتا**
 
 ```brew cleanup --prune=all```
 
@@ -28,7 +28,7 @@ Remove outdated downloads and old package versions
 
 ```brew cleanup -s```
 
-**Delete entire cache**
+**احذف ذاكرة التخزين المؤقت بالكامل**
 
 ```rm -rf "$(brew --cache)"```
 

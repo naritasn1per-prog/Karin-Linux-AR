@@ -12,7 +12,7 @@ Debug and inspect unique identifiers (UUID, ULID, etc.)
 
 ```echo "[some-uuid]" | uuinfo -```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```uuinfo -o json [id]```
 
@@ -24,7 +24,7 @@ Debug and inspect unique identifiers (UUID, ULID, etc.)
 
 ```uuinfo -f [xid] [id]```
 
-**Try every known format**
+**جرب كل تنسيق معروف**
 
 ```uuinfo -e [id]```
 
@@ -70,10 +70,10 @@ _ID_
 > Override the epoch for time-based IDs, in seconds since 1970-01-01 UTC.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

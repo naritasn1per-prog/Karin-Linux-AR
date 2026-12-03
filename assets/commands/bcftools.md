@@ -117,7 +117,7 @@ All commands work transparently with both VCF and BCF files, compressed or uncom
 > Exclude sites matching filter expression
 
 **-o** _file_
-> Output file name
+> اسم ملف المخرجات
 
 # CAVEATS
 

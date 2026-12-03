@@ -8,7 +8,7 @@ Interactive grep with editor integration
 
 ```vgrep "[pattern]"```
 
-**Search in directory**
+**البحث في الدليل**
 
 ```vgrep "[pattern]" [path]```
 
@@ -16,7 +16,7 @@ Interactive grep with editor integration
 
 ```vgrep -s "[pattern]"```
 
-**Show specific result**
+**أظهر نتيجة محددة**
 
 ```vgrep --show [index]```
 
@@ -31,10 +31,10 @@ Interactive grep with editor integration
 # PARAMETERS
 
 **-s**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **--show** _INDEX_
-> Show result by index.
+> إظهار النتيجة حسب الفهرس.
 
 **--no-git**
 > Don't use gitignore.
@@ -43,7 +43,7 @@ Interactive grep with editor integration
 > Line numbers.
 
 **-i**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 # DESCRIPTION
 

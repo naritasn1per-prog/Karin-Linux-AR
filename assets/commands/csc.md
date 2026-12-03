@@ -8,7 +8,7 @@ C# compiler from .NET SDK
 
 ```csc [Program.cs]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```csc [File1.cs] [File2.cs] [File3.cs]```
 
@@ -28,7 +28,7 @@ C# compiler from .NET SDK
 
 ```csc -optimize [Program.cs]```
 
-**Enable all warnings**
+**تمكين جميع التحذيرات**
 
 ```csc -warn:4 [Program.cs]```
 
@@ -39,7 +39,7 @@ C# compiler from .NET SDK
 # PARAMETERS
 
 **-out:**_FILE_
-> Specify output file name.
+> حدّد مخرجات ملفّ الاسم.
 
 **-target:**_TYPE_
 > Output type: exe, winexe, library, module.
@@ -60,7 +60,7 @@ C# compiler from .NET SDK
 > Warning level (0-4).
 
 **-nowarn:**_WARNINGS_
-> Disable specific warnings.
+> تعطيل التحذيرات المحددة.
 
 **-define:**_SYMBOLS_
 > Define conditional compilation symbols.
@@ -69,7 +69,7 @@ C# compiler from .NET SDK
 > Generate XML documentation file.
 
 **-?**, **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

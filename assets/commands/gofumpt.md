@@ -53,7 +53,7 @@ _FILES_
 > List files whose formatting differs from gofumpt's.
 
 **-version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

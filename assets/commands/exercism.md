@@ -20,7 +20,7 @@ CLI for Exercism coding practice platform
 
 ```exercism tracks```
 
-**Show workspace path**
+**اعرض مساحة العمل المسار**
 
 ```exercism workspace```
 
@@ -47,10 +47,10 @@ CLI for Exercism coding practice platform
 > List available language tracks.
 
 **workspace**
-> Show workspace directory.
+> اعرض مساحة العمل الدليل.
 
 **open**
-> Open exercise in browser.
+> افتح التمرين في المتصفح.
 
 **--track** _name_
 > Programming language track.
@@ -62,7 +62,7 @@ CLI for Exercism coding practice platform
 > API token for authentication.
 
 **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 # DESCRIPTION
 

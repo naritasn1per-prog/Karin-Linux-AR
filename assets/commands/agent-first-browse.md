@@ -33,7 +33,7 @@ Open a browser for a **manual login**
 > Browser engine. **v2** is the current engine. **legacy** is the frozen baseline. The default is the engine already selected in the environment.
 
 **--headless**
-> Do not open a visible browser window.
+> لا تفتح نافذة متصفح مرئية.
 
 **login**
 > Open a browser so you can sign in by hand. The agent is not started.

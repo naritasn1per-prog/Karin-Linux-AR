@@ -44,7 +44,7 @@ NVIDIA CUDA kernel debugger
 > Execute GDB commands from file.
 
 **-tui**
-> Enable text user interface mode.
+> تمكين وضع واجهة مستخدم النص.
 
 **-q**, **--quiet**
 > Suppress startup messages.
@@ -61,7 +61,7 @@ NVIDIA CUDA kernel debugger
 > Switch to specified kernel.
 
 **cuda block** _x,y,z_
-> Switch to specified block.
+> بدّل إلى كتلة مُحدّدة.
 
 **cuda thread** _x,y,z_
 > Switch to specified thread within block.

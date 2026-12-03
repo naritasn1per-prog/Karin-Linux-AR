@@ -4,7 +4,7 @@ Query and manage macOS package receipts
 
 # TLDR
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pkgutil --pkgs```
 
@@ -53,7 +53,7 @@ Query and manage macOS package receipts
 > List installed package IDs matching REGEXP. The equal sign is required.
 
 **--pkg-info** _id_
-> Print extended information about the package.
+> طباعة معلومات موسعة حول الحزمة.
 
 **--pkg-info-plist** _id_
 > Print extended information about the package in plist format.
@@ -62,7 +62,7 @@ Query and manage macOS package receipts
 > Print all receipt information about the package in plist format.
 
 **--files** _id_
-> List all files installed under the package.
+> قائمة بجميع الملفات المثبتة تحت الحزمة.
 
 **--forget** _id_
 > Discard all receipt data about the package, without touching installed files.

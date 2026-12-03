@@ -39,7 +39,7 @@ Render TheDraw ANSI font text
 > Color mode.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

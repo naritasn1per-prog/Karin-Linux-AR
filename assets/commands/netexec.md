@@ -12,7 +12,7 @@ network security tool for Windows/Active Directory environments
 
 ```netexec smb [target] -u [user] -p [password]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```netexec smb [target] -u [admin] -p [password] -x "[whoami]"```
 
@@ -73,10 +73,10 @@ network security tool for Windows/Active Directory environments
 > NFS protocol.
 
 **-u** _USER_
-> Username or file.
+> اسم المستخدم أو الملف.
 
 **-p** _PASS_
-> Password or file.
+> كلمة المرور أو الملف.
 
 **-H** _HASH_
 > NTLM hash.
@@ -85,7 +85,7 @@ network security tool for Windows/Active Directory environments
 > Domain name.
 
 **-x** _CMD_
-> Execute command.
+> ينفّذ الأمر.
 
 **-X** _PS_CMD_
 > Execute PowerShell.
@@ -100,7 +100,7 @@ network security tool for Windows/Active Directory environments
 > Enumerate groups.
 
 **--local-auth**
-> Use local authentication.
+> استخدم المصادقة المحلية.
 
 **--sam**
 > Dump SAM database.
@@ -115,13 +115,13 @@ network security tool for Windows/Active Directory environments
 > Max timeout in seconds for connections.
 
 **--jitter** _INTERVAL_
-> Random delay between connections.
+> تأخير عشوائي بين الاتصالات.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--debug**
-> Enable debug level information.
+> تمكين معلومات مستوى التصحيح.
 
 # DESCRIPTION
 

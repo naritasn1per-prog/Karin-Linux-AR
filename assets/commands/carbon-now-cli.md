@@ -8,7 +8,7 @@ Generate beautiful images of source code
 
 ```carbon-now [file.js]```
 
-**Create image from clipboard**
+**إنشاء صورة من الحافظة**
 
 ```carbon-now --from-clipboard```
 
@@ -16,7 +16,7 @@ Generate beautiful images of source code
 
 ```echo "const x = 1;" | carbon-now```
 
-**Use interactive mode to customize everything**
+**استخدم الوضع التفاعلي لتخصيص كل شيء**
 
 ```carbon-now [file.js] --interactive```
 
@@ -28,11 +28,11 @@ Generate beautiful images of source code
 
 ```carbon-now [file.js] --save-to [~/Pictures]```
 
-**Open in browser instead of saving**
+**افتح في المتصفح بدلاً من الحفظ**
 
 ```carbon-now [file.js] --open-in-browser```
 
-**Create image and copy to clipboard**
+**إنشاء صورة ونسخ إلى الحافظة**
 
 ```carbon-now [file.js] --to-clipboard```
 

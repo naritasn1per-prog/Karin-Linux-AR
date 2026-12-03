@@ -27,10 +27,10 @@ VESA CVT display modeline calculator
 # PARAMETERS
 
 _WIDTH_
-> Horizontal resolution in pixels.
+> الدقة الأفقية في بكسل.
 
 _HEIGHT_
-> Vertical resolution in pixels.
+> دقة عمودية في بكسل.
 
 _REFRESH_
 > Refresh rate in Hz (default: 60).
@@ -42,13 +42,13 @@ _REFRESH_
 > Generate reduced blanking v2 timings (CVT-RBv2).
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

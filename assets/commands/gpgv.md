@@ -20,7 +20,7 @@ Simplified OpenPGP signature verifier
 
 ```gpgv -v [file.sig]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```gpgv -q [file.sig]```
 
@@ -31,7 +31,7 @@ Simplified OpenPGP signature verifier
 # PARAMETERS
 
 **-v**, **--verbose**
-> More information during processing.
+> مزيد من المعلومات أثناء المعالجة.
 
 **-q**, **--quiet**
 > Try to be as quiet as possible.

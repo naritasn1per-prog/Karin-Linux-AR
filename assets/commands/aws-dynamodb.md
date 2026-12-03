@@ -48,13 +48,13 @@ Tables store items identified by primary keys (partition key, or partition + sor
 > Create a new DynamoDB table
 
 **delete-table**
-> Delete a table
+> احذف جدول
 
 **describe-table**
-> Get table metadata and status
+> الحصول على الجدول البيانات الوصفية والحالة
 
 **put-item**
-> Insert or replace an item
+> إدراج أو استبدال عنصر
 
 **get-item**
 > Retrieve an item by primary key
@@ -69,7 +69,7 @@ Tables store items identified by primary keys (partition key, or partition + sor
 > Retrieve items by partition key with optional filtering
 
 **scan**
-> Read all items in a table
+> قراءة جميع العناصر في جدول
 
 **batch-write-item**
 > Write or delete multiple items across tables (up to 25 per request)

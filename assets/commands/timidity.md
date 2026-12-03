@@ -72,7 +72,7 @@ Software MIDI synthesizer and converter
 > Unload instruments from memory between files to reduce memory usage.
 
 **-c** _file_
-> Read additional configuration file.
+> اقرأ ملف التكوين الإضافي.
 
 **-L** _path_
 > Add path to search for patch files.
@@ -106,7 +106,7 @@ TiMidity++ offers multiple interfaces including a dumb terminal interface, ncurs
 > Per-user configuration overrides.
 
 **-c** _file_
-> Load an additional configuration file at runtime.
+> تحميل ملف تكوين إضافي في وقت التشغيل.
 
 # CAVEATS
 

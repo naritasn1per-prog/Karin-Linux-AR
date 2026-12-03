@@ -20,7 +20,7 @@ Mozilla's open source web browser
 
 ```firefox --private-window```
 
-**Use specific profile**
+**استخدم ملف تعريف محدد**
 
 ```firefox -P [profilename]```
 
@@ -40,13 +40,13 @@ _URLS_
 > Open URL in new tab.
 
 **--private-window**
-> Start private browsing.
+> ابدأ التصفح الخاص.
 
 **-P** _PROFILE_
 > Use named profile.
 
 **--ProfileManager**
-> Open profile manager.
+> افتح مدير الملف الشخصي.
 
 **--safe-mode**
 > Start with extensions disabled.
@@ -58,7 +58,7 @@ _URLS_
 > Capture page to file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 
@@ -66,7 +66,7 @@ _URLS_
 > Profile configuration and location mappings.
 
 **~/.mozilla/firefox/[profile]/prefs.js**
-> User preferences for a specific profile.
+> تفضيلات المستخدم لملف تعريف معين.
 
 **~/.mozilla/firefox/[profile]/user.js**
 > Custom user overrides for preferences.

@@ -4,11 +4,11 @@ Install Python packages from PyPI and other sources
 
 # TLDR
 
-**Install package**
+**تثبيت حزمة**
 
 ```pip install [package]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```pip install [package]==[version]```
 
@@ -16,7 +16,7 @@ Install Python packages from PyPI and other sources
 
 ```pip install -r requirements.txt```
 
-**Install in editable mode**
+**تثبيت في وضع قابل للتحرير**
 
 ```pip install -e [path]```
 
@@ -53,13 +53,13 @@ Install Python packages from PyPI and other sources
 > Include pre-release versions.
 
 **-i**, **--index-url** _url_
-> Use custom package index.
+> استخدم فهرس الحزمة المخصصة.
 
 **--extra-index-url** _url_
 > Additional package index.
 
 **-t**, **--target** _dir_
-> Install to specific directory.
+> تثبيت في دليل محدد.
 
 **--force-reinstall**
 > Reinstall even if up-to-date.

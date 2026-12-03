@@ -35,10 +35,10 @@ GNU linker
 # PARAMETERS
 
 _FILES_
-> Object files to link.
+> ملفات كائن إلى وصلة.
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-l** _NAME_
 > Link with library.
@@ -47,16 +47,16 @@ _FILES_
 > Library search path.
 
 **-shared**
-> Create shared library.
+> إنشاء مكتبة مشتركة.
 
 **-e** _SYMBOL_
 > Entry point symbol.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

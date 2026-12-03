@@ -4,11 +4,11 @@ neovim, a modern Vim fork
 
 # TLDR
 
-**Open file**
+**فتح ملف**
 
 ```nvim [file]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```nvim [file1] [file2]```
 
@@ -47,7 +47,7 @@ _FILE_
 > Diff mode.
 
 **-R**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **-u** _FILE_
 > Use alternate config.
@@ -56,7 +56,7 @@ _FILE_
 > Run without UI.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

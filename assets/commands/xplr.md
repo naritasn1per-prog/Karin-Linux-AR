@@ -35,7 +35,7 @@ Hackable terminal file explorer
 # PARAMETERS
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--print-pwd-as-result**
 > Print current directory on exit instead of focused path.
@@ -56,10 +56,10 @@ Hackable terminal file explorer
 > Send a message to xplr without quoting the value.
 
 **--version**, **-V**
-> Show version.
+> يعرض الإصدار.
 
 **--help**, **-h**
-> Show help.
+> يعرض المساعدة.
 
 # KEY BINDINGS
 
@@ -70,7 +70,7 @@ Hackable terminal file explorer
 > Open/select.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **/**
 > Search.

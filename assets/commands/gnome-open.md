@@ -8,7 +8,7 @@ open files with associated GNOME applications (deprecated)
 
 ```gnome-open [file.pdf]```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```gnome-open [https://example.com]```
 
@@ -26,7 +26,7 @@ _LOCATION_
 > File, URL, or directory to open.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

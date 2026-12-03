@@ -4,15 +4,15 @@ modern Python project manager
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```hatch new [project-name]```
 
-**Build package**
+**بناء حزمة**
 
 ```hatch build```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```hatch run test```
 
@@ -35,7 +35,7 @@ modern Python project manager
 # PARAMETERS
 
 **new** _name_
-> Create new project.
+> ينشئ مشروعًا جديدًا.
 
 **build**
 > Build distributions.
@@ -47,7 +47,7 @@ modern Python project manager
 > Run command in environment.
 
 **shell**
-> Enter project environment.
+> أدخل بيئة المشروع.
 
 **env** _subcommand_
 > Manage environments.

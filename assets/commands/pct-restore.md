@@ -4,15 +4,15 @@ restores an LXC container from a Proxmox backup file
 
 # TLDR
 
-**Restore container from backup**
+**استعادة الحاوية من النسخ الاحتياطي**
 
 ```pct restore [VMID] [/path/to/backup.tar.zst]```
 
-**Restore with specific storage**
+**استعادة مع تخزين محددة**
 
 ```pct restore [VMID] [backup.tar.zst] --storage [local-lvm]```
 
-**Restore and start the container**
+**استعادة وبدء الحاوية**
 
 ```pct restore [VMID] [backup.tar.zst] --start 1```
 
@@ -24,7 +24,7 @@ restores an LXC container from a Proxmox backup file
 
 ```pct restore [VMID] [backup.tar.zst] --unprivileged 1```
 
-**Overwrite an existing container**
+**الكتابة فوق حاوية موجودة**
 
 ```pct restore [VMID] [backup.tar.zst] --force 1```
 
@@ -81,7 +81,7 @@ restores an LXC container from a Proxmox backup file
 > Set a mount point. **STORAGE_ID:SIZE_IN_GiB** allocates a new volume.
 
 **--net**_N_ _spec_
-> Set a network interface.
+> تعيين واجهة الشبكة.
 
 # DESCRIPTION
 

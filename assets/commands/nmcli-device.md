@@ -47,10 +47,10 @@ Show **detailed information** about a device
 # COMMANDS
 
 **status**
-> Print status of all network devices
+> حالة طباعة جميع أجهزة الشبكة
 
 **show [ifname]**
-> Display detailed information about a device
+> عرض معلومات مفصلة حول جهاز
 
 **set ifname [property value]**
 > Set device properties (autoconnect, managed)
@@ -62,10 +62,10 @@ Show **detailed information** about a device
 > Reapply connection settings to a device
 
 **disconnect ifname**
-> Disconnect a device
+> افصل جهاز
 
 **delete ifname**
-> Delete a software device
+> حذف جهاز برمجي
 
 **monitor [ifname]**
 > Monitor device activity

@@ -16,7 +16,7 @@ GitHub release binary downloader
 
 ```eget [owner/repo] --to [/usr/local/bin]```
 
-**Download specific version**
+**تنزيل إصدار معين**
 
 ```eget [owner/repo] --tag [v1.2.3]```
 
@@ -55,7 +55,7 @@ _REPOSITORY_
 > Specific version tag.
 
 **--file** _NAME_
-> Extract specific file from archive.
+> استخراج ملف معين من الأرشيف.
 
 **--sha256** _HASH_
 > Verify downloaded file against SHA-256 checksum.
@@ -67,13 +67,13 @@ _REPOSITORY_
 > Download asset without extracting.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--upgrade-only**
 > Only download if newer version is available.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

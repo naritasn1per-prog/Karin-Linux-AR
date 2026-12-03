@@ -27,13 +27,13 @@ Backup tool for databases and files
 # PARAMETERS
 
 **perform**
-> Run backup task
+> تشغيل مهمة النسخ الاحتياطي
 
 **list**
-> List all backups
+> قائمة بجميع النسخ الاحتياطية
 
 **restore** _ID_
-> Restore from backup
+> استعادة من النسخ الاحتياطي
 
 **-c, --config** _FILE_
 > Configuration file (default: ~/.gobackup/gobackup.yml)
@@ -42,10 +42,10 @@ Backup tool for databases and files
 > Specify backup model to run
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Neural text-to-speech synthesis
 
 ```tts --text "[Hello world]"```
 
-**Save to file**
+**حفظ إلى ملف**
 
 ```tts --text "[Hello]" --out_path [output.wav]```
 
@@ -16,7 +16,7 @@ Neural text-to-speech synthesis
 
 ```tts --list_models```
 
-**Use specific model**
+**استخدم نموذجًا محددًا**
 
 ```tts --text "[text]" --model_name [tts_models/en/ljspeech/tacotron2-DDC]```
 
@@ -34,7 +34,7 @@ Neural text-to-speech synthesis
 > Input text.
 
 **--out_path** _FILE_
-> Output audio file.
+> إخراج ملف الصوت.
 
 **--model_name** _MODEL_
 > TTS model.

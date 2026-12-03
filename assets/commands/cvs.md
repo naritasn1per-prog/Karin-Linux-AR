@@ -28,7 +28,7 @@ Concurrent Versions System for version control
 
 ```cvs log [filename]```
 
-**Create a branch**
+**إنشاء فرع**
 
 ```cvs tag -b [branch_name]```
 
@@ -48,19 +48,19 @@ Concurrent Versions System for version control
 > Commit changes to the repository.
 
 **add**
-> Add files to version control.
+> إضافة ملفات إلى التحكم في الإصدار.
 
 **remove** (rm)
-> Remove files from version control.
+> إزالة الملفات من التحكم في الإصدار.
 
 **diff**
-> Show differences between versions.
+> إظهار الاختلافات بين الإصدارات.
 
 **log**
 > Show revision history.
 
 **status**
-> Show working copy status.
+> إظهار حالة نسخة العمل.
 
 **tag**
 > Add a symbolic tag to revisions.
@@ -69,7 +69,7 @@ Concurrent Versions System for version control
 > Specify the repository root.
 
 **-m** _MESSAGE_
-> Commit message.
+> رسالة الالتزام.
 
 # DESCRIPTION
 

@@ -4,11 +4,11 @@ ASCII art ski jumping game
 
 # TLDR
 
-**Start the game**
+**ابدأ اللعبة**
 
 ```asciijump```
 
-**Start with a custom hill**
+**ابدأ مع تلة مخصصة**
 
 ```asciijump -n [hillname]```
 
@@ -22,7 +22,7 @@ ASCII art ski jumping game
 > Use the specified hill from the hills directory.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # PREVIEW
 

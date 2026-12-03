@@ -83,7 +83,7 @@ List **every fwconsole command**
 > Install, enable, disable, upgrade or remove FreePBX modules
 
 **sysadmin**
-> System administration tasks
+> مهام إدارة النظام
 
 **list**
 > Display all available fwconsole commands
@@ -95,7 +95,7 @@ List **every fwconsole command**
 > Increase verbosity level
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 # DESCRIPTION
 

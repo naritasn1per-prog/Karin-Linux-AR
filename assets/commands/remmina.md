@@ -8,7 +8,7 @@ Remote desktop client application
 
 ```remmina```
 
-**Connect to saved connection**
+**الاتصال باتصال محفوظ**
 
 ```remmina -c [connection_name]```
 
@@ -34,7 +34,7 @@ Remote desktop client application
 > Connect to a desktop described in a file or a supported URI (RDP, VNC, SSH, SPICE).
 
 **-e**, **--edit** _file_
-> Open and edit a connection profile file.
+> افتح ملف ملف تعريف الاتصال وحرره.
 
 **-n**, **--new**
 > Create a new connection profile.
@@ -46,7 +46,7 @@ Remote desktop client application
 > Use default server name for new connections (used with --new).
 
 **-p**, **--pref** _tabindex_
-> Show preferences dialog page.
+> أظهر صفحة حوار التفضيلات.
 
 **-i**, **--icon**
 > Start as tray icon.
@@ -58,7 +58,7 @@ Remote desktop client application
 > Quit the application.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--update-profile**
 > Modify a connection profile non-interactively (requires --set-option).

@@ -57,13 +57,13 @@ Divide files into smaller pieces
 > Do not generate empty output files with -n
 
 **--verbose**
-> Print message for each output file
+> اطبع رسالة لكل ملف إخراج
 
 **--additional-suffix**=_suf_
 > Append additional suffix to file names
 
 **-x**, **--hex-suffixes**
-> Use hexadecimal suffixes
+> استخدم اللواحق السداسية العشرية
 
 # DESCRIPTION
 

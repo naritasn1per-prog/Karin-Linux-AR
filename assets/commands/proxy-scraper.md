@@ -4,7 +4,7 @@ Find public proxies that pass a live check
 
 # TLDR
 
-**Open the setup wizard**
+**افتح معالج الإعداد**
 
 ```proxy-scraper```
 
@@ -64,7 +64,7 @@ The PyPI package is **proxy-scraper-cli**. The shell command is **proxy-scraper*
 
 **-V**, **--version**
 
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--types** _http_ _socks4_ _socks5_
 

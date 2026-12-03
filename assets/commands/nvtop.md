@@ -52,16 +52,16 @@ The tool supports a wide range of accelerators: NVIDIA (Kepler and newer, propri
 > Show only processes.
 
 **-f** _file_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **--no-header**
 > Hide header.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # KEYBOARD SHORTCUTS
 

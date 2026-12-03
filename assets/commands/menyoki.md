@@ -35,10 +35,10 @@ Screenshot, screencast, and image operations on the command line
 # PARAMETERS
 
 **-v**, **--verbose**
-> Increase logging verbosity.
+> يزيد مستوى تفصيل السجل.
 
 **-q**, **--quiet**
-> Do not show output.
+> لا تظهر الإخراج.
 
 **-c**, **--config** _FILE_
 > Set the configuration file.
@@ -53,7 +53,7 @@ Screenshot, screencast, and image operations on the command line
 > Record an animation. Accepts format subcommand (gif, apng).
 
 **split**
-> Split an animation into frames.
+> تقسيم الرسوم المتحركة إلى إطارات.
 
 **make**
 > Make an animation from frames.
@@ -62,7 +62,7 @@ Screenshot, screencast, and image operations on the command line
 > Edit an image. Supports --grayscale, --invert, --convert, --crop, --resize, --rotate, --flip, --blur, --hue, --contrast, --brightness.
 
 **analyze**
-> Analyze an image and print its properties.
+> تحليل صورة وطباعة خصائصها.
 
 **view**
 > View an image in the terminal.

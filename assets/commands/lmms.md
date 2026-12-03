@@ -8,7 +8,7 @@ digital audio workstation
 
 ```lmms```
 
-**Open project**
+**فتح مشروع**
 
 ```lmms [project.mmp]```
 
@@ -35,7 +35,7 @@ digital audio workstation
 # PARAMETERS
 
 _FILE_
-> Project file to open.
+> ملف المشروع لفتحه.
 
 **-r** _FILE_
 > Render project to audio.
@@ -50,7 +50,7 @@ _FILE_
 > Import MIDI file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

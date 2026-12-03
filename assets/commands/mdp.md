@@ -16,7 +16,7 @@ A command-line based markdown presentation tool
 
 ```mdp -f [presentation.md]```
 
-**Present with inverted colors**
+**الحاضر مع ألوان مقلوب**
 
 ```mdp -i [presentation.md]```
 

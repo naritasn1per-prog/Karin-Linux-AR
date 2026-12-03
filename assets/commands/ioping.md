@@ -28,7 +28,7 @@ monitors disk I/O latency in real time, similar to how ping shows network
 
 ```ioping -D [path]```
 
-**Quiet mode with statistics**
+**وضع هادئ مع الإحصاءات**
 
 ```ioping -q -c [100] [path]```
 

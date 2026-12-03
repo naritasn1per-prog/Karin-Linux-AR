@@ -24,11 +24,11 @@ Find and handle duplicate files efficiently
 
 ```rdfind -makesymlinks true [directory]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```rdfind -dryrun true [directory]```
 
-**Output results file**
+**ملف نتائج الإخراج**
 
 ```rdfind -outputname [results.txt] [directory]```
 
@@ -51,7 +51,7 @@ Find and handle duplicate files efficiently
 > Simulate only.
 
 **-ignoreempty** _BOOL_
-> Ignore empty files.
+> تجاهل الملفات الفارغة.
 
 **-removeidentinode** _BOOL_
 > Remove same inode files.
@@ -60,7 +60,7 @@ Find and handle duplicate files efficiently
 > Results filename.
 
 **-minsize** _BYTES_
-> Minimum file size.
+> الحد الأدنى لحجم الملف.
 
 # DESCRIPTION
 

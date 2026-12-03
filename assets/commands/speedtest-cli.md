@@ -16,11 +16,11 @@ Command-line internet speed test client
 
 ```speedtest-cli --list```
 
-**Use specific server**
+**استخدم خادماً محدداً**
 
 ```speedtest-cli --server [12345]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```speedtest-cli --json```
 
@@ -52,7 +52,7 @@ Command-line internet speed test client
 > Specific server.
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--csv**
 > CSV output.
@@ -85,7 +85,7 @@ Command-line internet speed test client
 > Set HTTP timeout (default: 10).
 
 **--exclude** _ID_
-> Exclude a server from selection.
+> استبعاد خادم من التحديد.
 
 # DESCRIPTION
 

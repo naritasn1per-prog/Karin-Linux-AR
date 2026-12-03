@@ -4,7 +4,7 @@ Sourcegraph Cody AI coding assistant CLI
 
 # TLDR
 
-**Log in via web browser**
+**تسجيل الدخول عبر متصفح الويب**
 
 ```cody auth login --web```
 
@@ -16,7 +16,7 @@ Sourcegraph Cody AI coding assistant CLI
 
 ```cody chat --context-file [src/app.ts] -m "[Are there code smells here?]"```
 
-**Use a remote repository as context**
+**استخدم مستودع بعيد كسياق**
 
 ```cody chat --context-repo [github.com/owner/repo] -m "[question]"```
 
@@ -24,7 +24,7 @@ Sourcegraph Cody AI coding assistant CLI
 
 ```git diff | cody chat --stdin -m "Write a commit message for this diff"```
 
-**Check authentication status**
+**تحقق من حالة المصادقة**
 
 ```cody auth whoami```
 
@@ -38,7 +38,7 @@ Sourcegraph Cody AI coding assistant CLI
 > Message to send to Cody.
 
 **--context-file** _path_
-> Include a local file as context for the query.
+> تضمين ملف محلي كسياق للاستعلام.
 
 **--context-repo** _repository_
 > Include a remote repository as context (e.g. github.com/owner/repo). Sourcegraph Enterprise only.
@@ -56,7 +56,7 @@ Sourcegraph Cody AI coding assistant CLI
 > Disable streaming of the reply.
 
 **-C**, **--dir** _dir_
-> Run in the given directory.
+> تشغيل في الدليل المعطى.
 
 **--endpoint** _url_
 > URL of the Sourcegraph instance. Also set by **SRC_ENDPOINT**.
@@ -65,7 +65,7 @@ Sourcegraph Cody AI coding assistant CLI
 > Sourcegraph access token. Also set by **SRC_ACCESS_TOKEN**.
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **auth login** [**--web**]
 > Authenticate with Sourcegraph. Use **--web** for browser-based login or **--access-token** to provide a token.

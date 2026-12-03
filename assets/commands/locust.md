@@ -61,7 +61,7 @@ open-source load testing tool written in Python
 > Run without web UI.
 
 **--autostart**
-> Start test immediately without waiting.
+> ابدأ الاختبار على الفور دون انتظار.
 
 **--autoquit** _SECONDS_
 > Quit after test completes (headless mode).
@@ -94,13 +94,13 @@ open-source load testing tool written in Python
 > Generate HTML report.
 
 **--json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 **--loglevel** _LEVEL_
 > Log level: DEBUG, INFO, WARNING, ERROR.
 
 **--exit-code-on-error** _CODE_
-> Exit code when errors occur.
+> رمز الخروج عند حدوث أخطاء.
 
 **-L**, **--list**
 > List available user classes.

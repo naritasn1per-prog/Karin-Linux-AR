@@ -4,7 +4,7 @@ Shell-level integration testing library
 
 # TLDR
 
-**Create a basic test script**
+**إنشاء برنامج نصي اختبار أساسي**
 
 ```rlJournalStart && rlPhaseStart FAIL "Setup" && rlRun "command" && rlPhaseEnd && rlJournalEnd```
 
@@ -28,7 +28,7 @@ Shell-level integration testing library
 
 ```rlLog "Informational message"```
 
-**Backup and restore a file**
+**النسخ الاحتياطي واستعادة ملف**
 
 ```rlFileBackup [path/to/file] && rlRun "[modify file]" && rlFileRestore```
 
@@ -53,7 +53,7 @@ Test scripts source BeakerLib and use its functions:
 > End the current test phase.
 
 **rlRun** _command_ [_expected_exit_] [_comment_]
-> Run command and check exit code.
+> تشغيل الأمر والتحقق من رمز الخروج.
 
 **rlAssertEquals** _comment_ _value1_ _value2_
 > Assert two values are equal.
@@ -74,7 +74,7 @@ Test scripts source BeakerLib and use its functions:
 > Backup files for later restoration.
 
 **rlFileRestore**
-> Restore previously backed up files.
+> استعادة الملفات التي تم نسخها احتياطياً سابقاً.
 
 **rlServiceStart** / **rlServiceStop**
 > Start or stop a system service.

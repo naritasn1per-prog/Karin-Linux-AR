@@ -58,7 +58,7 @@ Build with an **extra repository and package**
 > Show information about an image description, such as profiles or the resolved package list.
 
 **image resize**
-> Resize a built disk image to a new size.
+> تغيير حجم صورة قرص بنيت إلى حجم جديد.
 
 **result list**
 > List the files produced by the last build.

@@ -48,7 +48,7 @@ The tool was formerly known as **vrms** (Virtual Richard M. Stallman) and helps 
 > Generate debugging information
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 Options can be prefixed with **--no** to turn them off, for example **--noexplain**.
 

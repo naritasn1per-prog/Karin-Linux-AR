@@ -43,10 +43,10 @@ Get current **backlight** value
 > Get current brightness (default)
 
 **-O**
-> Save current brightness
+> حفظ السطوع الحالي
 
 **-I**
-> Restore previously saved brightness
+> استعادة السطوع المحفوظة سابقا
 
 **-N PERCENT**
 > Set minimum brightness cap
@@ -58,7 +58,7 @@ Get current **backlight** value
 > List available devices
 
 **-s DEVICE**
-> Select specific device
+> اختر جهازاً محدداً
 
 **-r**
 > Interpret values in raw mode (device-specific values instead of percent)

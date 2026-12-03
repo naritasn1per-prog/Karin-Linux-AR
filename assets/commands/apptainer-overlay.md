@@ -44,7 +44,7 @@ Overlays can be embedded directly into a SIF file or created as standalone image
 > Size of the EXT3 writable overlay in MiB (default: 64).
 
 **-S, --sparse**
-> Create a sparse file instead of allocating full disk space.
+> إنشاء ملف متفرق بدلا من تخصيص مساحة القرص الكامل.
 
 **-f, --fakeroot**
 > Make the overlay layout usable by actions run with --fakeroot.

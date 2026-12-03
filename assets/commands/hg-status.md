@@ -8,11 +8,11 @@ displays the state of files in the working directory
 
 ```hg status```
 
-**Show only modified files**
+**اعرض الملفات المعدلة فقط**
 
 ```hg status -m```
 
-**Show only added files**
+**اعرض الملفات المضافة فقط**
 
 ```hg status -a```
 
@@ -24,7 +24,7 @@ displays the state of files in the working directory
 
 ```hg status --change [rev]```
 
-**Show clean files**
+**اعرض ملفات نظيفة**
 
 ```hg status -c```
 
@@ -35,7 +35,7 @@ displays the state of files in the working directory
 # PARAMETERS
 
 **-m**, **--modified**
-> Show only modified files.
+> اعرض الملفات المعدلة فقط.
 
 **-a**, **--added**
 > Show only added files.

@@ -4,7 +4,7 @@ Initialize a new Python project with uv
 
 # TLDR
 
-**Initialize new project**
+**تهيئة مشروع جديد**
 
 ```uv init```
 
@@ -27,13 +27,13 @@ Initialize a new Python project with uv
 # PARAMETERS
 
 **--name** _name_
-> Project name.
+> اسم المشروع.
 
 **--lib**
-> Create library structure.
+> إنشاء هيكل المكتبة.
 
 **--app**
-> Create application structure.
+> إنشاء هيكل التطبيق.
 
 **--no-workspace**
 > Don't add to workspace.

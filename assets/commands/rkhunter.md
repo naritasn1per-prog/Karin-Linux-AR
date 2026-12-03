@@ -66,7 +66,7 @@ Run from **cron** reporting warnings only
 > Optimize output for cron execution (no colors, no keypress).
 
 **--configfile** _file_
-> Use an alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-l**, **--logfile** _file_
 > Write log output to a specific file.
@@ -84,16 +84,16 @@ Run from **cron** reporting warnings only
 > Use package manager verification (RPM, DPKG, BSD, SOLARIS, NONE).
 
 **-q**, **--quiet**
-> Suppress all output.
+> قمع كل الإخراج.
 
 **--nocolors**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 
@@ -110,7 +110,7 @@ The tool maintains a database of known malware signatures and file checksums, co
 > Database directory containing malware signatures, file property hashes, and known-good checksums used for comparison during scans.
 
 **/var/log/rkhunter.log**
-> Default log file where scan results and warnings are recorded.
+> ملف السجل الافتراضي حيث يتم تسجيل نتائج المسح والتحذيرات.
 
 # CAVEATS
 

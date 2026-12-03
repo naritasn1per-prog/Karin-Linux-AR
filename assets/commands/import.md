@@ -8,7 +8,7 @@ ImageMagick utility for capturing X Window screenshots
 
 ```import screenshot.png```
 
-**Capture entire screen**
+**التقاط الشاشة بأكملها**
 
 ```import -window root screenshot.png```
 
@@ -24,7 +24,7 @@ ImageMagick utility for capturing X Window screenshots
 
 ```import -crop [640x480+100+100] screenshot.png```
 
-**Set image format**
+**ضبط تنسيق الصورة**
 
 ```import screenshot.[jpg|png|gif]```
 
@@ -44,7 +44,7 @@ ImageMagick utility for capturing X Window screenshots
 > Crop to specified geometry.
 
 **-frame**
-> Include window frame.
+> تضمين إطار النافذة.
 
 **-border**
 > Include window border.
@@ -56,7 +56,7 @@ ImageMagick utility for capturing X Window screenshots
 > Suppress progress monitor.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

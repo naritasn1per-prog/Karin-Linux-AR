@@ -66,10 +66,10 @@ Test a **single speaker** channel
 > Sample rate in Hz
 
 **-b, --buffer** _time_
-> Buffer size in microseconds
+> حجم المخزن المؤقت في ميكروثانية
 
 **-p, --period** _time_
-> Period size in microseconds
+> حجم الفترة في ميكروثانية
 
 **-P, --nperiods** _periods_
 > Number of periods (default: 4)
@@ -81,7 +81,7 @@ Test a **single speaker** channel
 > Allow frequencies outside 30-8000Hz range
 
 **--help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 # DESCRIPTION
 

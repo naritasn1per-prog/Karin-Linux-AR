@@ -8,7 +8,7 @@ AI coding agent for complex multi-file tasks
 
 ```plandex```
 
-**Describe a task or ask a question**
+**وصف مهمة أو طرح سؤال**
 
 ```plandex tell "[add a cancel button to the left of the submit button]"```
 
@@ -24,7 +24,7 @@ AI coding agent for complex multi-file tasks
 
 ```plandex tell -a -c "[fix the authentication bug]"```
 
-**View plan history**
+**عرض تاريخ الخطة**
 
 ```plandex log```
 
@@ -51,7 +51,7 @@ AI coding agent for complex multi-file tasks
 > Load files, directories, URLs, notes, or piped data into context
 
 **apply**, **ap**
-> Apply plan changes to project files
+> تطبيق تغييرات الخطة على ملفات المشروع
 
 **rewind**
 > Go back to a previous step in the plan history
@@ -62,16 +62,16 @@ AI coding agent for complex multi-file tasks
 # TELL OPTIONS
 
 **-f** _FILE_
-> Read prompt from a file
+> قراءة موجه من ملف
 
 **-a**, **--apply**
-> Automatically apply changes after generation
+> تطبيق التغييرات تلقائيا بعد جيل
 
 **-c**, **--commit**
 > Commit changes to git when used with --apply
 
 **--auto-load-context**
-> Automatically load context using project map
+> تحميل السياق تلقائيا باستخدام خريطة المشروع
 
 # DESCRIPTION
 

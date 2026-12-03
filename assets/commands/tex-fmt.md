@@ -31,13 +31,13 @@ Fast LaTeX source code formatter
 # PARAMETERS
 
 **-w**
-> Write in place.
+> اكتب في المكان.
 
 **--check**
 > Check only.
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--stdin**
 > Read stdin.

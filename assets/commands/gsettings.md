@@ -59,7 +59,7 @@ Use schemas from a **directory that is not installed system-wide**
 # PARAMETERS
 
 **get** _SCHEMA_ _KEY_
-> Get the value of a key
+> احصل على قيمة المفتاح
 
 **set** _SCHEMA_ _KEY_ _VALUE_
 > Set a key's value (must match schema type)
@@ -77,13 +77,13 @@ Use schemas from a **directory that is not installed system-wide**
 > List all settings (optionally filtered by schema)
 
 **range** _SCHEMA_ _KEY_
-> Show valid values for a key
+> اعرض قيم صالحة لمفتاح
 
 **describe** _SCHEMA_ _KEY_
 > Show human-readable description
 
 **monitor** _SCHEMA_ [_KEY_]
-> Watch for changes
+> راقب التغييرات
 
 # DESCRIPTION
 

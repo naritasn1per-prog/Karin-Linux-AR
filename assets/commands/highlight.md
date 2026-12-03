@@ -20,7 +20,7 @@ converts source code to formatted output with syntax highlighting
 
 ```highlight --syntax=[python] [file]```
 
-**Use specific theme**
+**استخدم سمة محددة**
 
 ```highlight --style=[molokai] [file.py]```
 
@@ -28,7 +28,7 @@ converts source code to formatted output with syntax highlighting
 
 ```highlight --list-scripts=langs```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```highlight --list-scripts=themes```
 
@@ -54,13 +54,13 @@ The tool is useful for documentation, presentations, and generating printable so
 > Color theme (add a "base16/" prefix to use a Base16 theme).
 
 **-l**, **--line-numbers**
-> Include line numbers.
+> تضمين أرقام الأسطر.
 
 **-i**, **--input** _file_
-> Input file.
+> ملف الإدخال.
 
 **-o**, **--output** _file_
-> Output file.
+> ملف المخرجات.
 
 **--list-scripts** _type_
 > List langs, themes, or plugins.
@@ -81,7 +81,7 @@ The tool is useful for documentation, presentations, and generating printable so
 > In batch mode, write output to stdout instead of files.
 
 **-t**, **--replace-tabs** _num_
-> Replace tabs with the given number of spaces.
+> استبدل الألسنة بعدد المسافات المعطى.
 
 **-u**, **--encoding** _enc_
 > Set output encoding to match the input file's encoding.

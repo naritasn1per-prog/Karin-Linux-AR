@@ -22,6 +22,7 @@ import androidx.compose.ui.Modifier
 import com.linuxcommandlibrary.app.NavEvent
 import com.linuxcommandlibrary.app.nav.TabStackEntry
 import com.linuxcommandlibrary.app.nav.TabStackEntryContent
+import com.linuxcommandlibrary.app.ui.arabicCategoryTitle
 import com.linuxcommandlibrary.app.ui.composables.InlineSearchField
 import com.linuxcommandlibrary.app.ui.composables.SearchOverlayBox
 import com.linuxcommandlibrary.app.ui.composables.SearchState
@@ -102,7 +103,7 @@ internal fun BasicsPaneScreen(
                         .fillMaxSize()
                         .background(MaterialTheme.colorScheme.surface),
                 ) {
-                    InlineSearchField(searchState = searchState, placeholder = "Search")
+                    InlineSearchField(searchState = searchState, placeholder = "بحث")
                     SearchOverlayBox(
                         searchState = searchState,
                         onNavigate = onNavigate,
@@ -129,11 +130,11 @@ internal fun BasicsPaneScreen(
                 } else {
                     val navSelectedId = navigator.currentDestination?.contentKey
                     if (navSelectedId == null) {
-                        EmptyDetailPlaceholder("Select a category")
+                        EmptyDetailPlaceholder("اختر تصنيفًا")
                     } else {
                         BasicCategoryDetail(
                             categoryId = navSelectedId,
-                            title = categories.firstOrNull { it.id == navSelectedId }?.title.orEmpty(),
+                            title = arabicCategoryTitle(categories.firstOrNull { it.id == navSelectedId }?.title.orEmpty()),
                             onBack = {
                                 scope.launch {
                                     navigator.navigateBack(BackNavigationBehavior.PopUntilContentChange)

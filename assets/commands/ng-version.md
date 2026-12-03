@@ -26,7 +26,7 @@ displays Angular CLI and package versions
 > Output version information in JSON format.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

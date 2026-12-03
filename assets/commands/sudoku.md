@@ -8,11 +8,11 @@ Terminal-based ncurses Sudoku game (nudoku)
 
 ```nudoku```
 
-**Start with a specific difficulty**
+**ابدأ بصعوبة محددة**
 
 ```nudoku -d [hard]```
 
-**Resume the last saved game**
+**استئناف آخر لعبة المحفوظة**
 
 ```nudoku -r```
 
@@ -24,7 +24,7 @@ Terminal-based ncurses Sudoku game (nudoku)
 
 ```nudoku -i [sudoku.png] -d [easy]```
 
-**Display help**
+**عرض المساعدة**
 
 ```nudoku -h```
 
@@ -38,10 +38,10 @@ Terminal-based ncurses Sudoku game (nudoku)
 > Set difficulty level (easy, normal, hard)
 
 **-c**
-> Do not use colors
+> لا تستخدم الألوان
 
 **-r**
-> Resume the last saved game
+> استئناف آخر لعبة المحفوظة
 
 **-s** _STREAM_
 > Use a user-provided sudoku stream
@@ -62,10 +62,10 @@ Terminal-based ncurses Sudoku game (nudoku)
 > PDF paper size, such as a4, letter, legal or WIDTHxHEIGHT[unit] (default: a4)
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v**
-> Display version information
+> يعرض معلومات الإصدار
 
 # IN-GAME CONTROLS
 
@@ -73,13 +73,13 @@ Terminal-based ncurses Sudoku game (nudoku)
 > Move cursor
 
 **1-9**
-> Enter a number in current cell
+> أدخل رقماً في الخلية الحالية
 
 **x**, **Delete** or **Backspace**
-> Clear current cell
+> امسح الخلية الحالية
 
 **c**
-> Check the solution
+> تحقق من الحل
 
 **H**
 > Get a hint
@@ -91,16 +91,16 @@ Terminal-based ncurses Sudoku game (nudoku)
 > Undo previous action
 
 **G**
-> Save the game
+> حفظ اللعبة
 
 **N**
-> Start a new puzzle
+> ابدأ لغز جديد
 
 **S**
 > Solve the puzzle
 
 **r**
-> Redraw the screen
+> أعد رسم الشاشة
 
 **Q** or **Esc**
 > Quit the game

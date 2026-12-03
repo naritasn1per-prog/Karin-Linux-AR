@@ -8,7 +8,7 @@ classic static analysis tool for C programs
 
 ```lint [program.c]```
 
-**Check with library**
+**تحقق مع المكتبة**
 
 ```lint -l[library] [program.c]```
 
@@ -45,7 +45,7 @@ classic static analysis tool for C programs
 > Portable C checking.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ TUI for browsing and searching Python Enhancement Proposals
 
 ```peplum --sort-by ~created```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```peplum --theme "?"```
 
@@ -43,13 +43,13 @@ _pep_
 > List commands that can have their bindings changed.
 
 **--license**, **--licence**
-> Show license information.
+> اعرض معلومات الترخيص.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 
@@ -58,7 +58,7 @@ _pep_
 # CONFIGURATION
 
 **~/.config/peplum/configuration.json**
-> Configuration file.
+> ملف الإعدادات.
 
 **~/.local/share/peplum/**
 > Locally held PEP data and cached PEP source files.

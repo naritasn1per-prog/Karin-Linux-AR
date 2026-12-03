@@ -49,7 +49,7 @@ More detailed than /proc/cpuinfo, it shows low-level processor capabilities.
 > Use the kernel CPUID module (/dev/cpu/*/cpuid); may require root
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v, --version**
 > Display cpuid version

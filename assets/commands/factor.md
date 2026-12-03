@@ -38,10 +38,10 @@ prime factorization utility
 > Print factors in the form p^e instead of repeating prime p e times. If the exponent e is 1, it is omitted.
 
 **--help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 _NUMBER_
 > One or more integers to factorize. If no numbers are given, reads from stdin.

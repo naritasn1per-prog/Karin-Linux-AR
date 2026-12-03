@@ -37,13 +37,13 @@ By default the command prompts for confirmation before deleting. Use **/f** to s
 # PARAMETERS
 
 **/v**  _value_
-> Delete the named value under the key.
+> احذف القيمة المسماة تحت المفتاح.
 
 **/ve**
 > Delete the key's default (unnamed) value.
 
 **/va**
-> Delete all values under the key while leaving the key and its subkeys intact.
+> احذف كل القيم الموجودة تحت المفتاح مع ترك المفتاح ومفاتيحه الفرعية سليمة.
 
 **/f**
 > Force the deletion without a confirmation prompt.

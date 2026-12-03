@@ -78,7 +78,7 @@ manage DigitalOcean managed database clusters
 > View or update engine-level cluster configuration.
 
 **maintenance-window**
-> Schedule the automatic maintenance window.
+> جدولة نافذة الصيانة التلقائية.
 
 **storage-autoscale**
 > Manage automatic storage scaling for the cluster.

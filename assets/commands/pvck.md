@@ -57,16 +57,16 @@ Repair only **PV header and label**
 > Sector number to read the PV label from (0-3, default: 1).
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-y**, **--yes**
 > Answer yes to all prompts automatically.
 
 **-t**, **--test**
-> Run in test mode without making changes.
+> تشغيل في وضع الاختبار دون إجراء تغييرات.
 
 # DESCRIPTION
 

@@ -24,7 +24,7 @@ Generate parsers from grammar files
 
 ```antlr4 -package [com.example.parser] [Grammar.g4]```
 
-**Generate both listener and visitor**
+**توليد كل من المستمع والزائر**
 
 ```antlr4 -listener -visitor [Grammar.g4]```
 
@@ -69,7 +69,7 @@ Generate parsers from grammar files
 > Generate DOT graph files for ATN visualization
 
 **-depend**
-> Generate file dependency information
+> توليد معلومات تبعية الملف
 
 **-message-format** _format_
 > Output message format: antlr, gnu, vs2005

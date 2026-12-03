@@ -36,13 +36,13 @@ Edit the group or shadow-group file with locking
 > Edit the passwd database (equivalent to running vipw).
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-R**, **--root** _CHROOT_DIR_
 > Apply changes in a chroot environment.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # CAVEATS
 

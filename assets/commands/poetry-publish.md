@@ -16,7 +16,7 @@ Publish packages to PyPI or repositories
 
 ```poetry publish -r [repository]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```poetry publish --dry-run```
 
@@ -27,7 +27,7 @@ Publish packages to PyPI or repositories
 # PARAMETERS
 
 **--build**
-> Build the package before publishing.
+> قم ببناء الحزمة قبل النشر.
 
 **-r**, **--repository** _NAME_
 > Target repository (default: pypi). Must match a name configured via **poetry config**.

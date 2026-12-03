@@ -8,7 +8,7 @@ creates named pipes
 
 ```mkfifo [pipe_name]```
 
-**Create with permissions**
+**إنشاء مع الأذونات**
 
 ```mkfifo -m [600] [pipe_name]```
 
@@ -39,10 +39,10 @@ _NAME_
 > Set the SELinux or SMACK security context to the specified value.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Output version information.
+> معلومات إصدار الإخراج.
 
 # DESCRIPTION
 

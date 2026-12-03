@@ -16,7 +16,7 @@ manages Angular CLI persistent disk cache
 
 ```ng cache clean```
 
-**Print cache configuration and statistics**
+**طباعة التكوين ذاكرة التخزين المؤقت والإحصاءات**
 
 ```ng cache info```
 

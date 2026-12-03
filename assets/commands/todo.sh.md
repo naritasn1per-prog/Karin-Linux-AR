@@ -12,7 +12,7 @@ Plain-text todo.txt task manager
 
 ```todo.sh list```
 
-**List by priority**
+**قائمة حسب الأولوية**
 
 ```todo.sh listpri [A]```
 
@@ -41,7 +41,7 @@ Plain-text todo.txt task manager
 > List tasks.
 
 **listpri**, **lsp**
-> List by priority.
+> قائمة حسب الأولوية.
 
 **do**
 > Complete task.

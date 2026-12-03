@@ -4,7 +4,7 @@ PuTTY secure file copy client
 
 # TLDR
 
-**Copy file to remote**
+**انسخ الملف إلى بعيد**
 
 ```pscp [file] [user]@[host]:[path]```
 
@@ -16,11 +16,11 @@ PuTTY secure file copy client
 
 ```pscp -r [directory] [user]@[host]:[path]```
 
-**Use specific key**
+**استخدم مفتاح محدد**
 
 ```pscp -i [key.ppk] [file] [user]@[host]:[path]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```pscp -P [2222] [file] [user]@[host]:[path]```
 
@@ -46,10 +46,10 @@ PuTTY secure file copy client
 > Password (insecure).
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

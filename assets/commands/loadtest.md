@@ -112,7 +112,7 @@ Run the bundled **test server** on port 7357
 > Do not show any messages.
 
 **-V**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

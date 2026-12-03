@@ -24,7 +24,7 @@ Uptime record tracking daemon
 
 ```uprecords -d```
 
-**Show records in short format**
+**اعرض السجلات بتنسيق قصير**
 
 ```uprecords -s```
 
@@ -37,7 +37,7 @@ Uptime record tracking daemon
 # UPTIMED PARAMETERS
 
 **-f** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-p** _file_
 > Use specified PID file.
@@ -46,7 +46,7 @@ Uptime record tracking daemon
 > Send email at milestones and new records.
 
 **-i** _interval_
-> Set loop interval in seconds.
+> تعيين الفاصل الزمني حلقة في ثوان.
 
 **-m** _count_
 > Log a maximum of count entries.
@@ -58,7 +58,7 @@ Uptime record tracking daemon
 > Create bootid and exit.
 
 **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # UPRECORDS PARAMETERS
 
@@ -69,19 +69,19 @@ Uptime record tracking daemon
 > Show downtime between reboots.
 
 **-s**
-> Short output format.
+> تنسيق المخرجات القصير.
 
 **-a**
 > Show all records.
 
 **-b**
-> Sort by boot time.
+> ترتيب حسب وقت التمهيد.
 
 **-w**
 > Wide output format.
 
 **-v**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

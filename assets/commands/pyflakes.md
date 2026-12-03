@@ -8,7 +8,7 @@ Fast static error checker for Python
 
 ```pyflakes [file.py]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```pyflakes [file1.py] [file2.py]```
 
@@ -30,7 +30,7 @@ _FILES_
 > Python files or directories to check
 
 **--version**
-> Show program version and exit
+> أظهر إصدار البرنامج والخروج
 
 **-h**, **--help**
 > Show help message and exit

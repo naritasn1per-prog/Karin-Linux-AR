@@ -60,7 +60,7 @@ patch is essential for software development, applying updates to source code, an
 > Ignore already applied patches.
 
 **-b**, **--backup**
-> Create backup files.
+> إنشاء ملفات النسخ الاحتياطي.
 
 **-d** _dir_, **--directory=** _dir_
 > Change to directory first.
@@ -75,7 +75,7 @@ patch is essential for software development, applying updates to source code, an
 > Read patch from file.
 
 **-o** _file_, **--output=** _file_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **-F** _num_, **--fuzz=** _num_
 > Set max fuzz factor.

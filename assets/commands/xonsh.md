@@ -12,7 +12,7 @@ Python-powered cross-platform shell
 
 ```xonsh -c "[print('hello')]"```
 
-**Run script**
+**تشغيل سكربت**
 
 ```xonsh [script.xsh]```
 
@@ -27,16 +27,16 @@ Python-powered cross-platform shell
 # PARAMETERS
 
 **-c** _CMD_
-> Execute command.
+> ينفّذ الأمر.
 
 **-i**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **--login**
 > Login shell.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

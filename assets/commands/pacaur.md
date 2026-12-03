@@ -49,7 +49,7 @@ Synchronize and update only **AUR packages**
 > Query the local package database
 
 **-R**, **--remove**
-> Remove packages
+> يزيل الحزم
 
 **-y**, **--refresh**
 > Download fresh package databases
@@ -70,10 +70,10 @@ Synchronize and update only **AUR packages**
 > Search for packages matching pattern
 
 **-i**, **--info**
-> Display package information
+> يعرض معلومات الحزمة
 
 **-c**, **--clean**
-> Remove old packages from cache
+> إزالة الحزم القديمة من ذاكرة التخزين المؤقت
 
 **--devel**
 > Consider development packages during upgrade

@@ -43,10 +43,10 @@ _path_
 > Convert a VSCode theme JSON file and write it to `~/.config/toast/themes/`. Set `"theme"` in the config to the imported name to use it.
 
 **-v**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 
@@ -69,16 +69,16 @@ Defaults can be remapped or unbound in `~/.config/toast/config.json`. `Cmd` is a
 > Command palette over every editor action.
 
 **Ctrl+S**
-> Save the current buffer.
+> احفظ المخزن المؤقت الحالي.
 
 **Ctrl+W**
-> Close the current tab.
+> أغلق اللسان الحالي.
 
 **Ctrl+B**
 > Toggle the file-tree sidebar.
 
 **Ctrl+Shift+E**
-> Move focus between the editor and the file tree.
+> نقل التركيز بين المحرر وشجرة الملفات.
 
 **Ctrl+Shift+F**
 > Project-wide search.
@@ -87,7 +87,7 @@ Defaults can be remapped or unbound in `~/.config/toast/config.json`. `Cmd` is a
 > Find and replace in the current file.
 
 **Ctrl+G**
-> Go to line.
+> إذهب إلى الخط.
 
 **Ctrl+Shift+M**
 > Toggle Markdown preview.
@@ -108,7 +108,7 @@ Defaults can be remapped or unbound in `~/.config/toast/config.json`. `Cmd` is a
 > Previous / next tab.
 
 **Ctrl+Q**
-> Quit.
+> إنهاء التنفيذ.
 
 # CONFIGURATION
 

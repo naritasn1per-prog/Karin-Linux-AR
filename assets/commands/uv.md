@@ -76,13 +76,13 @@ Extremely fast Python package and project manager
 > Install a CLI tool globally
 
 **tool run** _tool_
-> Run a tool without installing
+> تشغيل أداة دون تثبيت
 
 **--help**, **-h**
-> Show help
+> يعرض المساعدة
 
 **--version**, **-V**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

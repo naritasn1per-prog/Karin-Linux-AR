@@ -12,7 +12,7 @@ Ethereum blockchain interaction tool from Foundry
 
 ```cast call [0x...contract] "balanceOf(address)" [0x...holder] --rpc-url [rpc_url]```
 
-**Send a transaction**
+**إرسال معاملة**
 
 ```cast send [0x...contract] "transfer(address,uint256)" [0x...to] [amount] --rpc-url [rpc_url] --private-key [0x...]```
 
@@ -28,7 +28,7 @@ Ethereum blockchain interaction tool from Foundry
 
 ```cast to-wei [1.5]```
 
-**Get current gas price**
+**احصل على سعر الغاز الحالي**
 
 ```cast gas-price --rpc-url [rpc_url]```
 
@@ -58,7 +58,7 @@ The tool also provides utilities for working with Ethereum data formats, includi
 > Call a contract function (read-only).
 
 **send** _contract_ _sig_ [_args_]
-> Send a transaction to a contract.
+> إرسال معاملة إلى عقد.
 
 **balance** _address_
 > Get ETH balance of address.
@@ -67,13 +67,13 @@ The tool also provides utilities for working with Ethereum data formats, includi
 > Get block information.
 
 **tx** _hash_
-> Get transaction details.
+> الحصول على تفاصيل المعاملات.
 
 **receipt** _hash_
-> Get transaction receipt.
+> الحصول على إيصال المعاملة.
 
 **gas-price**
-> Get current gas price.
+> احصل على سعر الغاز الحالي.
 
 **abi-encode** _sig_ [_args_]
 > ABI encode function call data.

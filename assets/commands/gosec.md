@@ -54,7 +54,7 @@ It is designed to run in continuous-integration pipelines: results can be emitte
 
 **-out** _file_
 
-> Write the report to the given file instead of standard output.
+> اكتب التقرير إلى الملف المعطى بدلاً من الإخراج القياسي.
 
 **-include** _ids_
 

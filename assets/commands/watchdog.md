@@ -16,7 +16,7 @@ System health monitoring and reset daemon
 
 ```sudo watchdog -v```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```sudo watchdog -f```
 
@@ -37,16 +37,16 @@ System health monitoring and reset daemon
 > Force test mode.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-c** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-s**, **--sync**
 > Sync before reboot.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # CONFIGURATION
 

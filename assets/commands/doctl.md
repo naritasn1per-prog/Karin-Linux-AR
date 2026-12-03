@@ -48,7 +48,7 @@ official DigitalOcean command-line interface
 
 ```doctl compute ssh-key list```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```doctl compute droplet list --output json```
 
@@ -71,7 +71,7 @@ _COMMAND_
 > Manage Droplets (create, list, delete, get, etc.).
 
 **compute** **volume** _ACTION_
-> Manage block storage volumes.
+> إدارة أحجام تخزين كتلة.
 
 **compute** **domain** _ACTION_
 > Manage DNS domains and records.
@@ -116,16 +116,16 @@ _COMMAND_
 > Comma-separated list of columns to display in table output.
 
 **--context** _NAME_
-> Use named authentication context.
+> استخدم سياق المصادقة المسمى.
 
 **--trace**
 > Show a log of network activity while performing a command.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

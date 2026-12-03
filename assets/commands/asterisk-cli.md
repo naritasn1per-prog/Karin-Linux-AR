@@ -20,7 +20,7 @@ Interactive console for managing the Asterisk PBX server
 
 ```asterisk -rx "dialplan reload"```
 
-**Show active calls**
+**أظهر المكالمات النشطة**
 
 ```asterisk -rx "core show channels"```
 
@@ -85,7 +85,7 @@ Interactive console for managing the Asterisk PBX server
 > Display PJSIP endpoints (modern SIP stack)
 
 **module reload** _module_
-> Reload a specific module
+> أعد تحميل وحدة نمطية محددة
 
 **logger reload**
 > Reload logging configuration

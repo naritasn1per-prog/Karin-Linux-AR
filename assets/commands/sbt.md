@@ -16,7 +16,7 @@ Scala build tool for JVM projects
 
 ```sbt run```
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```sbt test```
 
@@ -43,19 +43,19 @@ Scala build tool for JVM projects
 # PARAMETERS
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v**, **--verbose**
 > Enable verbose logging
 
 **--debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 **-no-colors**
 > Disable ANSI color codes in output
 
 **--batch**
-> Disable interactive mode
+> عطّل الوضع التفاعلي
 
 **--sbt-version** _version_
 > Use specified sbt version
@@ -86,7 +86,7 @@ Key features include **incremental compilation** (only recompiling changed files
 > Compile main sources
 
 **test**
-> Run all tests
+> تشغيل جميع الاختبارات
 
 **run**
 > Run the main class
@@ -107,7 +107,7 @@ Key features include **incremental compilation** (only recompiling changed files
 > Create JAR file from compiled classes
 
 **publish**
-> Publish artifacts to configured repository
+> انشر القطع الأثرية إلى مستودع مهيأ
 
 **publishLocal**
 > Publish artifacts to local Ivy repository

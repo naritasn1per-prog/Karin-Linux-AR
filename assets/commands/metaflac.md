@@ -4,11 +4,11 @@ command-line FLAC metadata editor
 
 # TLDR
 
-**List all metadata**
+**قائمة بجميع البيانات الوصفية**
 
 ```metaflac --list [file.flac]```
 
-**Show all tags**
+**اعرض كل الوسوم**
 
 ```metaflac --export-tags-to=- [file.flac]```
 
@@ -54,7 +54,7 @@ command-line FLAC metadata editor
 > Remove tag.
 
 **--remove-all-tags**
-> Remove all tags.
+> أزل كل الوسوم.
 
 **--export-picture-to** _file_
 > Export the embedded picture (cover art) to file.

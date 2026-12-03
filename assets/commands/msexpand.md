@@ -8,7 +8,7 @@ expand Microsoft COMPRESS.EXE compressed files
 
 ```msexpand [file.ex_]```
 
-**Expand a file and save the result**
+**توسيع ملف وحفظ النتيجة**
 
 ```msexpand [file.ex_] > [file.exe]```
 
@@ -16,7 +16,7 @@ expand Microsoft COMPRESS.EXE compressed files
 
 ```cat [file.ex_] | msexpand > [file.exe]```
 
-**Expand multiple files**
+**توسيع ملفات متعددة**
 
 ```msexpand [file1.dl_] [file2.ex_]```
 
@@ -41,7 +41,7 @@ _name_
 > Display a short usage message.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

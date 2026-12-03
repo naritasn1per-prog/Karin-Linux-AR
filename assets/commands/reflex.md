@@ -4,11 +4,11 @@ Run commands when files change
 
 # TLDR
 
-**Watch and run command**
+**مشاهدة وتشغيل الأمر**
 
 ```reflex [command]```
 
-**Watch specific pattern**
+**مشاهدة نمط معين**
 
 ```reflex -r '\.go$' [go build]```
 
@@ -54,10 +54,10 @@ Run commands when files change
 > Glob pattern.
 
 **-c** _CONFIG_
-> Config file.
+> ملف الإعدادات.
 
 **--all**
-> Match all files.
+> تطابق كل الملفات.
 
 **--decoration** _MODE_
 > Output decoration.

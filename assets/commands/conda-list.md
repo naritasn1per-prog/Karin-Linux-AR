@@ -20,7 +20,7 @@ installed packages viewer
 
 ```conda list --revisions```
 
-**Export to file**
+**تصدير إلى ملف**
 
 ```conda list --export > [packages.txt]```
 
@@ -31,7 +31,7 @@ installed packages viewer
 # PARAMETERS
 
 **-n**, **--name** _name_
-> List packages in named environment.
+> قائمة الحزم في بيئة مسمى.
 
 **--export**
 > Output in format for conda create --file.
@@ -40,15 +40,15 @@ installed packages viewer
 > List revision history.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 # CONFIGURATION
 
 **~/.condarc**
-> User-level conda configuration for channels, package settings, and solver options.
+> إعدادات conda على مستوى المستخدم للقنوات وإعدادات الحزم وخيارات محلّل التبعيات.
 
 **/opt/conda/.condarc**
-> System-wide conda configuration.
+> إعدادات conda على مستوى النظام.
 
 # DESCRIPTION
 

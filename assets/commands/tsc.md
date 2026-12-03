@@ -24,7 +24,7 @@ TypeScript to JavaScript compiler
 
 ```tsc --target [ES2020] [file.ts]```
 
-**Output to a specific directory**
+**إخراج إلى دليل محدد**
 
 ```tsc --outDir [dist] [file.ts]```
 
@@ -52,7 +52,7 @@ TypeScript to JavaScript compiler
 > ECMAScript target version (ES5, ES2015, ES2020, ES2022, ESNext)
 
 **--outDir** _directory_
-> Redirect output to specified directory
+> إعادة توجيه الإخراج إلى الدليل المحدد
 
 **--outFile** _file_
 > Concatenate and emit output to single file
@@ -106,10 +106,10 @@ TypeScript to JavaScript compiler
 > Print the final resolved configuration instead of compiling
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 **-v**, **--version**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

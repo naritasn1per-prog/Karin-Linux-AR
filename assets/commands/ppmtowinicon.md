@@ -19,7 +19,7 @@ Convert PPM to Windows icon format
 # PARAMETERS
 
 **-andmask** _file_
-> Transparency mask file.
+> ملف قناع الشفافية.
 
 # DESCRIPTION
 

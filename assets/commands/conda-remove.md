@@ -4,15 +4,15 @@ package uninstaller
 
 # TLDR
 
-**Remove a package**
+**إزالة حزمة**
 
 ```conda remove [package_name]```
 
-**Remove from specific environment**
+**إزالة من بيئة محددة**
 
 ```conda remove -n [env_name] [package_name]```
 
-**Remove an entire environment**
+**إزالة بيئة بأكملها**
 
 ```conda remove -n [env_name] --all```
 
@@ -20,7 +20,7 @@ package uninstaller
 
 ```conda remove [package1] [package2]```
 
-**Remove without confirmation**
+**إزالة دون تأكيد**
 
 ```conda remove -y [package_name]```
 
@@ -31,10 +31,10 @@ package uninstaller
 # PARAMETERS
 
 **-n**, **--name** _name_
-> Remove from named environment.
+> إزالة من البيئة المسماة.
 
 **--all**
-> Remove entire environment.
+> إزالة البيئة بأكملها.
 
 **-y**, **--yes**
 > Don't ask for confirmation.
@@ -45,10 +45,10 @@ package uninstaller
 # CONFIGURATION
 
 **~/.condarc**
-> User-level conda configuration for channels, package settings, and solver options.
+> إعدادات conda على مستوى المستخدم للقنوات وإعدادات الحزم وخيارات محلّل التبعيات.
 
 **/opt/conda/.condarc**
-> System-wide conda configuration.
+> إعدادات conda على مستوى النظام.
 
 # DESCRIPTION
 

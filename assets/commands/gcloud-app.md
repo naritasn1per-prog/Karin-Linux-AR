@@ -40,7 +40,7 @@ Google App Engine management commands
 
 ```gcloud app versions list```
 
-**Delete a version**
+**احذف إصدارة**
 
 ```gcloud app versions delete [version-id] --service=[service]```
 
@@ -78,7 +78,7 @@ Google App Engine management commands
 > Update application settings such as **--split-health-checks** or **--service-account**.
 
 **logs tail** | **logs read**
-> Stream or read application logs.
+> دفق أو قراءة سجلات التطبيق.
 
 **services** list | describe | browse | set-traffic | delete
 > Manage services and traffic splitting.
@@ -93,7 +93,7 @@ Google App Engine management commands
 > Global flag selecting the Google Cloud project.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

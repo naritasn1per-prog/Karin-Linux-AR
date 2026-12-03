@@ -64,7 +64,7 @@ Create a backup, answering **yes** to all prompts
 > Read and display metadata from an archive backup.
 
 **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **--help**
 > Show usage information and exit.

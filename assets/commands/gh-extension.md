@@ -12,11 +12,11 @@ extend CLI functionality with community plugins
 
 ```gh extension list```
 
-**Upgrade all extensions**
+**ترقية جميع الامتدادات**
 
 ```gh extension upgrade --all```
 
-**Remove an extension**
+**إزالة امتداد**
 
 ```gh extension remove [name]```
 
@@ -52,7 +52,7 @@ extend CLI functionality with community plugins
 > Apply to all extensions (upgrade).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -73,7 +73,7 @@ While emerge is used for normal package management, ebuild gives fine-grained co
 > Remove temporary build files
 
 **fetch**
-> Download source files
+> تحميل الملفات المصدر
 
 **unpack**
 > Extract sources
@@ -88,7 +88,7 @@ While emerge is used for normal package management, ebuild gives fine-grained co
 > Merge to live filesystem
 
 **merge**
-> All steps combined
+> كل الخطوات مجتمعة
 
 **unmerge**
 > Remove from live filesystem
@@ -103,7 +103,7 @@ While emerge is used for normal package management, ebuild gives fine-grained co
 > Run configure phase
 
 **test**
-> Run package tests
+> تشغيل اختبارات حزمة
 
 **prerm**
 > Execute pre-removal tasks

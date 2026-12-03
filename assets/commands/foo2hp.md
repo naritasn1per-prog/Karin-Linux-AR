@@ -8,11 +8,11 @@ PBM to HP ZjStream converter
 
 ```foo2hp [options] < [input.pbm] > [output.prn]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2hp -r [600] < [input.pbm] > [output.prn]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```foo2hp -p [letter] < [input.pbm] > [output.prn]```
 
@@ -30,22 +30,22 @@ PBM to HP ZjStream converter
 > Resolution (300, 600, 1200).
 
 **-p** _PAPER_
-> Paper size (letter, a4, legal).
+> حجم الورق (letter, a4, legal).
 
 **-c**
 > Color mode (requires PPM input).
 
 **-m** _MEDIA_
-> Media type.
+> نوع الوسائط.
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-d** _DUPLEX_
 > Duplex mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

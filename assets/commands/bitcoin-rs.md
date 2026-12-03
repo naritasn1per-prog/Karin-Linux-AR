@@ -84,7 +84,7 @@ This is a separately designed implementation, not Bitcoin Core. Consensus is che
 > Serve unauthenticated Core REST on the RPC listener. Bare **--rest** is not an enable switch; pass an explicit boolean.
 
 **--txindex** _true|false_
-> Maintain a full transaction index.
+> الحفاظ على مؤشر المعاملات الكامل.
 
 **--scriptindex** [_utxo_|_full_]
 > Script/address index. Bare **--scriptindex** means **full** (live UTXOs plus confirmed history). **utxo** is the live view only.

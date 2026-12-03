@@ -44,7 +44,7 @@ Show **VLAN** info
 > Forwarding database management
 
 **mdb**
-> Multicast group database management
+> إدارة قاعدة بيانات مجموعة الإرسال المتعدد
 
 **monitor**
 > Watch for changes in bridge configuration

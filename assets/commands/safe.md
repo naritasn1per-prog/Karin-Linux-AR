@@ -4,19 +4,19 @@ Simplified CLI for HashiCorp Vault
 
 # TLDR
 
-**Write a secret**
+**اكتب سرًا**
 
 ```safe set [secret/path] [key]=[value]```
 
-**Read a secret**
+**اقرأ سر**
 
 ```safe get [secret/path]```
 
-**List all secret paths as a tree**
+**قائمة بجميع المسارات السرية كشجرة**
 
 ```safe tree```
 
-**Delete a secret**
+**حذف سر**
 
 ```safe rm [secret/path]```
 
@@ -28,11 +28,11 @@ Simplified CLI for HashiCorp Vault
 
 ```safe auth [ldap|token|github]```
 
-**Copy a secret to a new path**
+**انسخ سرًا إلى مسار جديد**
 
 ```safe cp [secret/old/path] [secret/new/path]```
 
-**Generate a random password**
+**توليد كلمة مرور عشوائية**
 
 ```safe gen [secret/path] [key]```
 
@@ -49,7 +49,7 @@ Simplified CLI for HashiCorp Vault
 > Read and display a secret.
 
 **rm** (alias: **delete**)
-> Delete one or more secret paths.
+> حذف واحد أو أكثر من المسارات السرية.
 
 **tree**
 > Print a tree listing of all reachable keys.
@@ -64,10 +64,10 @@ Simplified CLI for HashiCorp Vault
 > Authenticate against the currently targeted Vault.
 
 **export**
-> Export secrets to a backup file.
+> تصدير الأسرار إلى ملف النسخ الاحتياطي.
 
 **import**
-> Import secrets from a backup file.
+> استورد الأسرار من ملف النسخ الاحتياطي.
 
 **cp** (alias: **copy**)
 > Copy a secret from one path to another.
@@ -76,7 +76,7 @@ Simplified CLI for HashiCorp Vault
 > Move a secret from one path to another.
 
 **gen**
-> Generate a random secret.
+> توليد سر عشوائي.
 
 **ssh**
 > Generate a new SSH RSA keypair.

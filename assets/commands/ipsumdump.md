@@ -38,7 +38,7 @@ summarizes network traffic by extracting and displaying selected
 > Read from pcap file
 
 **-i** _interface_
-> Capture live traffic from interface
+> التقاط حركة المرور الحية من واجهة
 
 **--filter** _expression_
 > BPF filter expression
@@ -50,7 +50,7 @@ summarizes network traffic by extracting and displaying selected
 > Output destination IP address
 
 **--sport**
-> Output source port
+> منفذ مصدر الإخراج
 
 **--dport**
 > Output destination port
@@ -71,7 +71,7 @@ summarizes network traffic by extracting and displaying selected
 > Don't set interface to promiscuous mode
 
 **-o** _file_
-> Write output to file
+> اكتب الإخراج إلى ملف
 
 # DESCRIPTION
 

@@ -44,7 +44,7 @@ VirtualBox command-line management interface
 
 ```vboxmanage snapshot [vmname] take [snapname]```
 
-**Restore a snapshot**
+**استعادة لقطة**
 
 ```vboxmanage snapshot [vmname] restore [snapname]```
 
@@ -79,7 +79,7 @@ VirtualBox command-line management interface
 > Clone an existing VM.
 
 **storagectl**
-> Manage storage controllers.
+> إدارة وحدات تحكم التخزين.
 
 **storageattach**
 > Attach storage media to a VM.
@@ -103,10 +103,10 @@ VirtualBox command-line management interface
 > Supply the settings password as a value or from a file.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

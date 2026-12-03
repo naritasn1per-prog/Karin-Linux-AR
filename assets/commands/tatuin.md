@@ -8,7 +8,7 @@ Task aggregator TUI for multiple providers
 
 ```tatuin```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```tatuin --config [path/to/config]```
 

@@ -4,7 +4,7 @@ build and run GStreamer multimedia pipelines
 
 # TLDR
 
-**Play a video file**
+**تشغيل ملف فيديو**
 
 ```gst-launch-1.0 filesrc location=[video.mp4] ! decodebin ! autovideosink```
 
@@ -12,7 +12,7 @@ build and run GStreamer multimedia pipelines
 
 ```gst-launch-1.0 videotestsrc ! autovideosink```
 
-**Play audio file**
+**تشغيل ملف الصوت**
 
 ```gst-launch-1.0 filesrc location=[audio.mp3] ! decodebin ! autoaudiosink```
 
@@ -24,7 +24,7 @@ build and run GStreamer multimedia pipelines
 
 ```gst-launch-1.0 rtspsrc location=[rtsp://url] ! decodebin ! autovideosink```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```gst-launch-1.0 -v videotestsrc ! autovideosink```
 

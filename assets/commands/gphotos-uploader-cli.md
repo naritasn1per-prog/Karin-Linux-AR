@@ -28,7 +28,7 @@ Mass upload media folders to Google Photos
 
 ```gphotos-uploader-cli list albums```
 
-**Show version**
+**عرض الإصدار**
 
 ```gphotos-uploader-cli version```
 
@@ -62,7 +62,7 @@ Workflow: **init** creates config under **~/.gphotos-uploader-cli** (override wi
 
 **version**
 
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 **reset**
 

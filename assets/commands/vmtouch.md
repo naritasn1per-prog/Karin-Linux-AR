@@ -16,11 +16,11 @@ Control file system page cache
 
 ```vmtouch -e [file]```
 
-**Lock in memory**
+**قفل في الذاكرة**
 
 ```vmtouch -l [file]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```vmtouch -v [file]```
 
@@ -41,13 +41,13 @@ Control file system page cache
 > Evict from cache.
 
 **-l**
-> Lock in memory.
+> قفل في الذاكرة.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-m** _SIZE_
 > Max memory.

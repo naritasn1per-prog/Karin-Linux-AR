@@ -58,7 +58,7 @@ Launch on a specific **display** number
 > Automatically kill the server when the session script exits (default: yes).
 
 **-xstartup** _script_
-> Run a custom startup script instead of the default session script.
+> تشغيل برنامج نصي لبدء التشغيل مخصص بدلاً من البرنامج النصي للجلسة الافتراضية.
 
 **-noxstartup**
 > Do not run any startup script after launching the server.

@@ -12,7 +12,7 @@ displays technical information about media files
 
 ```mediainfo -f [video.mp4]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```mediainfo --Output=JSON [video.mp4]```
 
@@ -44,13 +44,13 @@ _FILE_
 > Output format (XML, JSON, CSV).
 
 **--Inform** _TEMPLATE_
-> Custom output template.
+> قالب إخراج مخصص.
 
 **--Version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

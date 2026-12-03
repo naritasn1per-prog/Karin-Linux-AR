@@ -12,7 +12,7 @@ Convert C header files to Perl header files
 
 ```cd /usr/include && h2ph -r -l *.h```
 
-**Output to a specific directory**
+**إخراج إلى دليل محدد**
 
 ```h2ph -d [/usr/lib/perl5] [header.h]```
 
@@ -42,7 +42,7 @@ _HEADERFILES_
 > Create symbolic links for duplicate output files instead of separate copies.
 
 **-D** _DIR_
-> Search the specified directory for included header files.
+> ابحث في الدليل المحدد عن ملفات رأس المضمنة.
 
 **-e**
 > If an error is encountered during conversion, output file names and continue parsing.

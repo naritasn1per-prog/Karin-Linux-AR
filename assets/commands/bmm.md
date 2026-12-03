@@ -35,7 +35,7 @@ Fast local bookmark manager with CLI and TUI
 # PARAMETERS
 
 **add** _URL_
-> Add a new bookmark with optional title and tags.
+> أضف إشارة مرجعية جديدة مع عنوان وعلامات اختيارية.
 
 **search** _QUERY_
 > Search bookmarks by title, URL, or tags.
@@ -47,10 +47,10 @@ Fast local bookmark manager with CLI and TUI
 > Delete a bookmark by its ID.
 
 **import** _FILE_
-> Import bookmarks from a file.
+> استيراد الإشارات المرجعية من ملف.
 
 **export** _FILE_
-> Export bookmarks to a file.
+> صدِّر الإشارات المرجعية إلى ملف.
 
 **--title** _TEXT_
 > Set the title for a bookmark.

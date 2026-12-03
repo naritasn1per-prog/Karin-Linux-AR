@@ -44,7 +44,7 @@ Delete a workspace **even if it has resources**
 
 **show**
 
-> Print only the name of the selected workspace
+> اطبع فقط اسم مساحة العمل المحددة
 
 **new** _NAME_
 

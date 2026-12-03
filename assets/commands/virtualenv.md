@@ -84,7 +84,7 @@ virtualenv is the original virtual environment tool for Python, predating the bu
 > Activators to generate (comma-separated: bash, fish, cshell, powershell, etc.).
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
 > Decrease verbosity.

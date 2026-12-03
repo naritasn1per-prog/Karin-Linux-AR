@@ -16,7 +16,7 @@ Discover NAT type using STUN protocol
 
 ```pystun3 -p [54320]```
 
-**Use specific interface**
+**استخدم واجهة محددة**
 
 ```pystun3 -i [192.168.1.100]```
 
@@ -47,13 +47,13 @@ Discover NAT type using STUN protocol
 > Local address to bind the client to (default: 0.0.0.0).
 
 **-d**, **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Show program version.
+> يعرض إصدار البرنامج.
 
 # DESCRIPTION
 

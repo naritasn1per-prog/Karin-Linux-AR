@@ -12,11 +12,11 @@ Launch with the **API token** taken from the environment
 
 ```BRAINDROP_API_TOKEN=[token] braindrop```
 
-**Use a custom theme**
+**استخدم سمة مخصصة**
 
 ```braindrop --theme [textual-dark]```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```braindrop --theme ?```
 
@@ -43,13 +43,13 @@ Rather than acting as a thin API client, braindrop downloads your bookmark data 
 > List the commands that can have their key bindings changed, with their defaults.
 
 **--license**, **--licence**
-> Show license information.
+> اعرض معلومات الترخيص.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # CONFIGURATION
 
@@ -59,7 +59,7 @@ Requires a **Raindrop.io API token**, created under Settings, Integrations, "For
 > Environment variable that supplies the API token instead of the stored copy.
 
 **~/.config/braindrop/configuration.json**
-> Configuration file.
+> ملف الإعدادات.
 
 **~/.local/share/braindrop/.token**
 > Stored API token.

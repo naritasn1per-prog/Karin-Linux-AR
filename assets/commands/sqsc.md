@@ -49,10 +49,10 @@ AWS SQS queue inspection CLI
 > List messages in a queue.
 
 **cp** _from-queue-name_ _to-queue-name_
-> Copy all messages to another queue.
+> انسخ كل الرسائل إلى قائمة انتظار أخرى.
 
 **mv** _from-queue-name_ _to-queue-name_
-> Move all messages to another queue.
+> انقل كل الرسائل إلى قائمة انتظار أخرى.
 
 **describe** _queue-name_
 > Show queue attributes.

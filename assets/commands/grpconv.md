@@ -4,11 +4,11 @@ convert to shadow group format
 
 # TLDR
 
-**Convert to shadow groups**
+**تحويل إلى مجموعات ظل**
 
 ```sudo grpconv```
 
-**Check current status first**
+**تحقق من الحالة الحالية أولاً**
 
 ```ls -la /etc/gshadow```
 
@@ -22,7 +22,7 @@ convert to shadow group format
 > Chroot directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -51,7 +51,7 @@
 # PARAMETERS
 
 **run**
-> Run the application locally.
+> تشغيل التطبيق محليا.
 
 **build**
 > Build containers for the application.

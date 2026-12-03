@@ -8,7 +8,7 @@ Terminal-based graphical activity monitor
 
 ```gotop```
 
-**Use specific color scheme**
+**استخدم نظام ألوان محدد**
 
 ```gotop -c [monokai]```
 
@@ -32,7 +32,7 @@ Terminal-based graphical activity monitor
 
 ```gotop --no-cpu```
 
-**Use specific network interface**
+**استخدم واجهة شبكة محددة**
 
 ```gotop -i [eth0]```
 
@@ -61,7 +61,7 @@ Terminal-based graphical activity monitor
 > Update interval. Default: 1s.
 
 **-i**, **--interface** _name_
-> Network interface filter.
+> مرشح واجهة الشبكة.
 
 **-l**, **--layout** _name_
 > Named or custom layout (e.g. minimal, battery, kitchensink).
@@ -88,15 +88,15 @@ Terminal-based graphical activity monitor
 > Disable network widget.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # KEYBOARD COMMANDS
 
 **q**, **Ctrl+c**
-> Quit.
+> إنهاء التنفيذ.
 
 **Tab**
 > Move to next widget.
@@ -120,7 +120,7 @@ Terminal-based graphical activity monitor
 > Sort by CPU.
 
 **m**
-> Sort by memory.
+> ترتيب حسب الذاكرة.
 
 **p**
 > Sort by PID.

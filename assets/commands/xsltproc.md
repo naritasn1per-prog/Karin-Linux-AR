@@ -8,7 +8,7 @@ Command-line XSLT processor
 
 ```xsltproc [stylesheet.xsl] [input.xml]```
 
-**Save output to a file**
+**احفظ المخرجات إلى ملف**
 
 ```xsltproc -o [output.html] [stylesheet.xsl] [input.xml]```
 
@@ -28,7 +28,7 @@ Command-line XSLT processor
 
 ```xsltproc --html [stylesheet.xsl] [input.html]```
 
-**Show timing information**
+**اعرض معلومات التوقيت**
 
 ```xsltproc --timing [stylesheet.xsl] [input.xml]```
 
@@ -43,7 +43,7 @@ Command-line XSLT processor
 # PARAMETERS
 
 **-o**, **--output** _file_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **--stringparam** _name_ _value_
 > Pass a string parameter to the stylesheet.
@@ -76,7 +76,7 @@ Command-line XSLT processor
 > Maximum template stack depth (default: 3000).
 
 **--nowrite**
-> Refuse to write to any file.
+> رفض الكتابة إلى أي ملف.
 
 **--nomkdir**
 > Refuse to create directories.

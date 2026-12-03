@@ -8,11 +8,11 @@ Z-machine interactive fiction interpreter
 
 ```frotz [game.z5]```
 
-**Set screen width and height**
+**تعيين عرض الشاشة والارتفاع**
 
 ```frotz -w [80] -h [24] [game.z5]```
 
-**Play in dumb terminal mode**
+**العب في وضع الطرفية البكم**
 
 ```dfrotz [game.z5]```
 
@@ -57,16 +57,16 @@ The tool provides terminal and graphical interfaces for playing these games, wit
 > Watch attribute testing.
 
 **-b** _color_
-> Background color.
+> لون الخلفية.
 
 **-c** _n_
-> Context lines for scrolling.
+> خطوط السياق للتمرير.
 
 **-d**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **-e**
-> Enable sound effects.
+> تمكين المؤثرات الصوتية.
 
 **-f** _color_
 > Foreground color.
@@ -84,13 +84,13 @@ The tool provides terminal and graphical interfaces for playing these games, wit
 > Interpreter number to report to the game.
 
 **-l** _n_
-> Left margin in characters.
+> الهامش الأيسر في الشخصيات.
 
 **-L** _file_
 > Load a saved game file on startup.
 
 **-m**
-> Enable mouse support.
+> تمكين دعم الماوس.
 
 **-o**
 > Watch object movement.
@@ -108,7 +108,7 @@ The tool provides terminal and graphical interfaces for playing these games, wit
 > Quiet mode (disable sound effects).
 
 **-r** _n_
-> Right margin in characters.
+> الهامش الأيمن في الشخصيات.
 
 **-R** _directory_
 > Restrict file read/write to specified directory.
@@ -123,10 +123,10 @@ The tool provides terminal and graphical interfaces for playing these games, wit
 > Set Tandy bit.
 
 **-u** _n_
-> Number of undo slots.
+> عدد فتحات التراجع.
 
 **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-w** _columns_
 > Screen width.

@@ -8,11 +8,11 @@ Manage RabbitMQ virtual hosts
 
 ```rabbitmqctl list_vhosts```
 
-**Add virtual host**
+**إضافة مضيف ظاهري**
 
 ```rabbitmqctl add_vhost [vhost_name]```
 
-**Delete virtual host**
+**احذف المضيف الظاهري**
 
 ```rabbitmqctl delete_vhost [vhost_name]```
 
@@ -27,16 +27,16 @@ Manage RabbitMQ virtual hosts
 # PARAMETERS
 
 **list_vhosts**
-> List all virtual hosts.
+> قائمة بجميع المضيفين الظاهري.
 
 **add_vhost** _name_
-> Create virtual host.
+> إنشاء مضيف ظاهري.
 
 **delete_vhost** _name_
-> Remove virtual host.
+> إزالة المضيف الظاهري.
 
 **set_vhost_limits** _json_
-> Set resource limits.
+> تعيين حدود الموارد.
 
 **clear_vhost_limits**
 > Remove limits.

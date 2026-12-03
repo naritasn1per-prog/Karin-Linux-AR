@@ -19,7 +19,7 @@ converts PAM/PNM images to QOI format
 # PARAMETERS
 
 **-quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **-version**
 > Display program version and exit.

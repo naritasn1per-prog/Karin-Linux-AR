@@ -4,7 +4,7 @@ lists the contents of archive files
 
 # TLDR
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```lsar [archive.zip]```
 
@@ -16,7 +16,7 @@ lists the contents of archive files
 
 ```lsar -L [archive.7z]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```lsar -t [archive.zip]```
 
@@ -48,7 +48,7 @@ lists the contents of archive files
 > Test archive integrity.
 
 **-p** _PASSWORD_
-> Specify password for encrypted archives.
+> حدّد كلمة سرّ للمحفوظات المشفرة.
 
 **-e** _ENCODING_
 > Force character encoding for filenames.
@@ -57,16 +57,16 @@ lists the contents of archive files
 > Print only filenames, one per line.
 
 **-j**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-nr**
 > Don't recurse into nested archives.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

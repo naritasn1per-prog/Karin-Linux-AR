@@ -8,11 +8,11 @@ analyze Microsoft Office documents to detect potential security issues
 
 ```oleid [document.doc]```
 
-**Analyze multiple files**
+**تحليل ملفات متعددة**
 
 ```oleid [file1.docx] [file2.xlsx]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```oleid -j [document.xlsm]```
 
@@ -27,7 +27,7 @@ analyze Microsoft Office documents to detect potential security issues
 # PARAMETERS
 
 **-j**, **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **-v**, **--verbose**
 > Verbose output with additional details.
@@ -39,7 +39,7 @@ analyze Microsoft Office documents to detect potential security issues
 > Set log level (DEBUG, INFO, WARNING, ERROR, CRITICAL).
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

@@ -76,7 +76,7 @@ The tool supports various scan types: standard enumeration, zone transfers to ex
 > Filter out wildcard-resolved records from brute force results.
 
 **--threads** _THREADS_
-> Number of threads to use for parallel processing.
+> عدد الخيوط التي يجب استخدامها للمعالجة المتوازية.
 
 **--lifetime** _LIFETIME_
 > Time in seconds to wait for a server to respond to a query (default: 3).
@@ -97,10 +97,10 @@ The tool supports various scan types: standard enumeration, zone transfers to ex
 > SQLite 3 file to save found records.
 
 **-v**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

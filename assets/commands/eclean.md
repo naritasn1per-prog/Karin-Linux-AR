@@ -75,7 +75,7 @@ eclean provides both conservative and aggressive cleaning modes. Normal mode kee
 > Exclusion file listing categories, packages or file names to protect. Defaults to **/etc/eclean/distfiles.exclude** or **/etc/eclean/packages.exclude**.
 
 **-i, --interactive**
-> Ask for confirmation before removing each file.
+> اطلب تأكيدًا قبل إزالة كل ملف.
 
 **-q, --quiet**
 > Only display errors.
@@ -84,10 +84,10 @@ eclean provides both conservative and aggressive cleaning modes. Normal mode kee
 > Display more verbose messages.
 
 **-h, --help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V, --version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DISTFILES OPTIONS
 

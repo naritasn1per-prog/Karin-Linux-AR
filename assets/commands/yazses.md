@@ -54,7 +54,7 @@ Show **daemon state, model, and hotkey**
 > Show grouped command help. Every subcommand also accepts **-h** / **--help**.
 
 **-V**, **--version**
-> Print the installed version.
+> طباعة النسخة المثبتة.
 
 **--install-completion**
 > Install shell tab completion for commands and options.

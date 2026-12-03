@@ -25,7 +25,7 @@ _path_
 > Force Python-only mode, disabling the Cython extension.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

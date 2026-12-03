@@ -35,7 +35,7 @@ Mount **read-only**
 > Disable block discarding
 
 **defaults**
-> Use standard mount behavior
+> استخدام سلوك جبل القياسية
 
 # DESCRIPTION
 

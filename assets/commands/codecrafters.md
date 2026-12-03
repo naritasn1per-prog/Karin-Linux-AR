@@ -16,11 +16,11 @@ hands-on software engineering challenges platform CLI
 
 ```codecrafters submit```
 
-**Show current challenge status**
+**اعرض حالة التحدي الحالية**
 
 ```codecrafters status```
 
-**View the current challenge instructions**
+**عرض تعليمات التحدي الحالية**
 
 ```codecrafters instructions```
 
@@ -56,10 +56,10 @@ hands-on software engineering challenges platform CLI
 > Log out from your CodeCrafters account.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

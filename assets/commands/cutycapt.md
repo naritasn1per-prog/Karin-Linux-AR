@@ -42,7 +42,7 @@ WebKit web page to image converter
 > URL to capture (http://, file://, etc.)
 
 **--out** _file_
-> Output file path
+> مسار ملف المخرجات
 
 **--out-format** _format_
 > Output format (overrides extension)
@@ -78,7 +78,7 @@ WebKit web page to image converter
 > HTTP proxy
 
 **--header** _name:value_
-> Custom request header
+> ترويسة طلب مخصصة
 
 **--method** get|post|put
 > HTTP method

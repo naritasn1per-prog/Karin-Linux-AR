@@ -51,7 +51,7 @@ List **installed modules**
 > Install a built module for a kernel
 
 **uninstall**
-> Uninstall a module from a kernel
+> إلغاء تثبيت وحدة نمطية من نواة
 
 **autoinstall**
 > Install all modules for current kernel
@@ -60,7 +60,7 @@ List **installed modules**
 > Show status of DKMS-managed modules
 
 **mkdriverdisk**
-> Create a driver disk image
+> إنشاء صورة قرص برنامج التشغيل
 
 **mktarball**
 > Create a tarball of module source

@@ -28,7 +28,7 @@ Encode text into QR code images
 
 ```qrencode -M -o [qr.png] "[text]"```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "[text]" | qrencode -o [qr.png]```
 
@@ -90,7 +90,7 @@ _STRING_
 > Disable automatic version adjustment.
 
 **-V**, **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 # DESCRIPTION
 

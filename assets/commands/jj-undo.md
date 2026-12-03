@@ -20,7 +20,7 @@ reverses the last repository operation
 
 ```jj op log```
 
-**Restore the repo to a specific operation**
+**استعادة الريبو إلى عملية محددة**
 
 ```jj op restore [op_id]```
 
@@ -45,7 +45,7 @@ reverses the last repository operation
 > Path to the repository to operate on.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

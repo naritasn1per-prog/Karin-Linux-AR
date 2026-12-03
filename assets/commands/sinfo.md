@@ -50,13 +50,13 @@ Display Slurm cluster partition and node status
 > List reasons nodes are down or drained
 
 **-l, --long**
-> Long output format with more details
+> تنسيق المخرجات طويل مع مزيد من التفاصيل
 
 **-N, --Node**
 > Display node-centric output
 
 **-o, --format _format_**
-> Customize output format
+> تخصيص تنسيق المخرجات
 
 # DESCRIPTION
 

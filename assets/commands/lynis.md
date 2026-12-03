@@ -65,7 +65,7 @@ Run only tests from a **specific category**
 > Suppress output to screen. Implies --quick.
 
 **--no-colors**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--pentest**
 > Non-privileged scan, show points of interest for penetration testing.

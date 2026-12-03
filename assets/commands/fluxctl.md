@@ -12,7 +12,7 @@ CLI for Flux v1 GitOps tool
 
 ```fluxctl list-images --workload=[namespace:deployment/name]```
 
-**Release new image**
+**الافراج عن صورة جديدة**
 
 ```fluxctl release --workload=[namespace:deployment/name] --update-image=[image:tag]```
 
@@ -34,10 +34,10 @@ _COMMAND_
 > Operation: list-workloads, list-images, release, sync, etc.
 
 **list-workloads**
-> Show all managed workloads.
+> إظهار جميع أعباء العمل المدارة.
 
 **list-images** _WORKLOAD_
-> Show available images.
+> اعرض الصور المتاحة.
 
 **release**
 > Update workload to new image.
@@ -52,7 +52,7 @@ _COMMAND_
 > Allow automated updates.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

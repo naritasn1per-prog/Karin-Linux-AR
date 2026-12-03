@@ -4,7 +4,7 @@ Super Lotsa Added Stuff Hack roguelike game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```slashem```
 
@@ -12,7 +12,7 @@ Super Lotsa Added Stuff Hack roguelike game
 
 ```slashem -u [name]```
 
-**Show high scores**
+**اظهر درجات عالية**
 
 ```slashem -s```
 
@@ -23,10 +23,10 @@ Super Lotsa Added Stuff Hack roguelike game
 # PARAMETERS
 
 **-u** _NAME_
-> Set player name.
+> تعيين اسم اللاعب.
 
 **-s**
-> Show high scores.
+> اظهر درجات عالية.
 
 **-X**
 > Discovery mode (non-scoring).

@@ -8,15 +8,15 @@ In-memory key-value data store server
 
 ```valkey-server```
 
-**Start with configuration file**
+**ابدأ بملف التكوين**
 
 ```valkey-server [/etc/valkey/valkey.conf]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```valkey-server --port [6379]```
 
-**Start with password**
+**ابدأ بكلمة المرور**
 
 ```valkey-server --requirepass [password]```
 
@@ -66,10 +66,10 @@ In-memory key-value data store server
 > Maximum client connections.
 
 **--daemonize** _yes|no_
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **--pidfile** _file_
-> PID file location.
+> موضع ملف PID.
 
 **--logfile** _file_
 > Log file location.
@@ -84,7 +84,7 @@ In-memory key-value data store server
 > Snapshot save rules.
 
 **--protected-mode** _yes|no_
-> Enable protected mode.
+> مكّن وضع محمي.
 
 **--dir** _directory_
 > Working directory for persistence.
@@ -102,7 +102,7 @@ In-memory key-value data store server
 > Number of I/O threads for improved performance (default: 1, disabled).
 
 **--cluster-enabled** _yes|no_
-> Enable cluster mode.
+> مكّن عنقود نمط.
 
 **--dbfilename** _file_
 > Filename for the RDB snapshot (default: dump.rdb).

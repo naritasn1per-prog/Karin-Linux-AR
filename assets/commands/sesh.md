@@ -60,7 +60,7 @@ This binary is not the AWS SSO tool that is also started by typing **sesh**. Tha
 > Config file to load instead of the default. The file must already exist. This flag is global.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **list** (alias **l**)
 > Print sessions. With no source flags, every source is included.

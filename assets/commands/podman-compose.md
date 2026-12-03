@@ -8,7 +8,7 @@ Run multi-container applications with Podman
 
 ```podman-compose up```
 
-**Start in background**
+**ابدأ في الخلفية**
 
 ```podman-compose up -d```
 
@@ -16,7 +16,7 @@ Run multi-container applications with Podman
 
 ```podman-compose down```
 
-**View logs**
+**عرض السجلات**
 
 ```podman-compose logs```
 
@@ -60,7 +60,7 @@ Run multi-container applications with Podman
 > List containers belonging to the project.
 
 **exec** [_service_] _command_
-> Run a command in a running service.
+> تشغيل أمر في خدمة قيد التشغيل.
 
 **run** [_service_] _command_
 > Start a one-off container with the service's configuration.
@@ -98,7 +98,7 @@ Run multi-container applications with Podman
 > Print the Podman commands that would be executed without running them.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

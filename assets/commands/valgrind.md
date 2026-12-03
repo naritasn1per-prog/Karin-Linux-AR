@@ -4,7 +4,7 @@ Memory debugging and profiling framework
 
 # TLDR
 
-**Check for memory leaks**
+**تحقق من وجود تسرب للذاكرة**
 
 ```valgrind --leak-check=full [./program]```
 
@@ -51,7 +51,7 @@ Memory debugging and profiling framework
 > Track origins of uninitialized values
 
 **--log-file=**_file_
-> Write output to file
+> اكتب الإخراج إلى ملف
 
 **--xml=**_yes_
 > Output in XML format

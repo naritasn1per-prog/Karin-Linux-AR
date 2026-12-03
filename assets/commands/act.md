@@ -69,7 +69,7 @@ The tool supports most GitHub Actions features including matrix builds, secrets,
 > Set a workflow input (KEY=VALUE)
 
 **--input-file** _file_
-> Load workflow inputs from file
+> تحميل مدخلات سير العمل من الملف
 
 **--matrix** _matrix_
 > Select specific matrix configuration to run
@@ -84,7 +84,7 @@ The tool supports most GitHub Actions features including matrix builds, secrets,
 > Show what would be run without executing
 
 **-r**, **--reuse**
-> Reuse containers between runs
+> إعادة استخدام الحاويات بين أشواط
 
 **-b**, **--bind**
 > Bind working directory instead of copying

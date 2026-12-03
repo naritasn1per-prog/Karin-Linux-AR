@@ -8,7 +8,7 @@ livecoding environment
 
 ```orca-c```
 
-**Open file**
+**فتح ملف**
 
 ```orca-c [file.orca]```
 
@@ -30,13 +30,13 @@ _FILE_
 > Orca file to open.
 
 **--bpm** _BPM_
-> Beats per minute.
+> دقات في الدقيقة.
 
 **--portmidi-list**
 > List MIDI devices.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

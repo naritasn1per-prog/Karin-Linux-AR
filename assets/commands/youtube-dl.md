@@ -4,7 +4,7 @@ Download videos from YouTube and other sites
 
 # TLDR
 
-**Download a video**
+**تحميل فيديو**
 
 ```youtube-dl "[url]"```
 
@@ -16,11 +16,11 @@ Download videos from YouTube and other sites
 
 ```youtube-dl -F "[url]"```
 
-**Download a specific format**
+**نزّل تنسيقاً محدداً**
 
 ```youtube-dl -f [format_code] "[url]"```
 
-**Download a playlist**
+**تحميل قائمة التشغيل**
 
 ```youtube-dl "[playlist_url]"```
 
@@ -46,13 +46,13 @@ Download videos from YouTube and other sites
 > Video format code. Use **-F** to list available formats.
 
 **-F**, **--list-formats**
-> List all available formats for the video.
+> قائمة بجميع الأشكال المتاحة للفيديو.
 
 **-o**, **--output** _template_
 > Output filename template with variables like %(title)s, %(ext)s.
 
 **-x**, **--extract-audio**
-> Extract audio track only.
+> استخراج المسار الصوتي فقط.
 
 **--audio-format** _format_
 > Audio format for extraction: mp3, aac, flac, wav, etc.
@@ -64,13 +64,13 @@ Download videos from YouTube and other sites
 > Read URLs from a file (one per line).
 
 **-c**, **--continue**
-> Resume partially downloaded files.
+> استئناف الملفات التي تم تنزيلها جزئيا.
 
 **-i**, **--ignore-errors**
 > Continue on errors (useful for playlists).
 
 **--playlist-start** _num_
-> Start playlist at video number.
+> ابدأ تشغيل قائمة التشغيل عند رقم الفيديو.
 
 **--playlist-end** _num_
 > End playlist at video number.
@@ -100,10 +100,10 @@ Download videos from YouTube and other sites
 > Login with account password.
 
 **-v**, **--verbose**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

@@ -8,15 +8,15 @@ Manage background services for Homebrew packages
 
 ```brew services list```
 
-**Start a service**
+**ابدأ خدمة**
 
 ```brew services start [postgresql]```
 
-**Stop a service**
+**أوقف الخدمة**
 
 ```brew services stop [postgresql]```
 
-**Restart a service**
+**إعادة تشغيل الخدمة**
 
 ```brew services restart [postgresql]```
 
@@ -24,7 +24,7 @@ Manage background services for Homebrew packages
 
 ```brew services run [postgresql]```
 
-**Stop all services**
+**أوقف جميع الخدمات**
 
 ```brew services stop --all```
 
@@ -60,10 +60,10 @@ Services configured with this command start automatically on user login.
 > Run service in foreground (no login startup)
 
 **cleanup**
-> Remove unused service files
+> إزالة ملفات الخدمة غير المستخدمة
 
 **info** _formula_
-> Show service information
+> إظهار معلومات الخدمة
 
 # PARAMETERS
 
@@ -71,10 +71,10 @@ Services configured with this command start automatically on user login.
 > Apply to all services
 
 **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--file** _path_
-> Use custom service file
+> استخدم ملف خدمة مخصص
 
 # SERVICE FILES
 

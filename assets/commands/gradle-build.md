@@ -4,7 +4,7 @@ Gradle full build lifecycle task
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```gradle build```
 
@@ -68,7 +68,7 @@ Gradle full build lifecycle task
 > Set a project property.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

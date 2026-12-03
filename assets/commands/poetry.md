@@ -4,7 +4,7 @@ Python dependency management and packaging tool
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```poetry new [project-name]```
 
@@ -16,19 +16,19 @@ Python dependency management and packaging tool
 
 ```poetry install```
 
-**Add a package**
+**إضافة حزمة**
 
 ```poetry add [package]```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```poetry remove [package]```
 
-**Run a command**
+**تشغيل أمر**
 
 ```poetry run [command]```
 
-**Activate virtual environment**
+**تفعيل البيئة الافتراضية**
 
 ```poetry shell```
 
@@ -39,7 +39,7 @@ Python dependency management and packaging tool
 # PARAMETERS
 
 **new** _NAME_
-> Create new project.
+> ينشئ مشروعًا جديدًا.
 
 **init**
 > Initialize interactively.
@@ -60,7 +60,7 @@ Python dependency management and packaging tool
 > Spawn shell in venv.
 
 **update**
-> Update dependencies.
+> يحدّث التبعيات.
 
 # DESCRIPTION
 

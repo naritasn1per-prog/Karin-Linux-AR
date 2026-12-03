@@ -30,7 +30,7 @@ simplifies Hyperledger Fabric network deployment
 > Start Fabric network.
 
 **down**
-> Stop and remove network.
+> إيقاف وإزالة الشبكة.
 
 **install**
 > Install chaincode.

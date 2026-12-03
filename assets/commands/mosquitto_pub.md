@@ -44,10 +44,10 @@ publishes messages to an MQTT broker
 > Message payload.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-P** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-q** _QOS_
 > Quality of service (0, 1, 2).
@@ -56,7 +56,7 @@ publishes messages to an MQTT broker
 > Retain message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

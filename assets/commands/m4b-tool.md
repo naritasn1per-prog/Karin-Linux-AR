@@ -20,7 +20,7 @@ build, split, and tag M4B audiobooks from MP3 or other audio sources
 
 ```m4b-tool merge --jobs=4 --batch-pattern="[input/%a/%s/%p - %n/]" --output-file=[output/] [input/]```
 
-**Merge with full metadata**
+**دمج مع البيانات الوصفية الكاملة**
 
 ```m4b-tool merge [folder/] --output-file=[book.m4b] --name="[Title]" --artist="[Author]" --album="[Series]"```
 
@@ -84,13 +84,13 @@ build, split, and tag M4B audiobooks from MP3 or other audio sources
 > Merge every audiobook in a directory tree matching placeholders like **%a** (author), **%n** (name), **%s** (series), **%p** (series part).
 
 **-f**, **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **--jobs** _N_
 > Number of parallel encoding jobs.
 
 **--no-cache**
-> Clear the cache completely before doing anything.
+> امسح ذاكرة التخزين المؤقت تمامًا قبل القيام بأي شيء.
 
 # DESCRIPTION
 

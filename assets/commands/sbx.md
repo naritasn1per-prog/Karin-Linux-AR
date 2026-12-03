@@ -68,7 +68,7 @@ The host directory is mounted at the same absolute path inside the sandbox. That
 > Dispatch to the Docker Cloud Sandboxes API instead of local `sandboxd`. Not every subcommand supports it. `sbx --cloud --help` lists the ones that do.
 
 **-D**, **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **login**
 > Sign in to Docker in a browser. Required before creating sandboxes.
@@ -89,7 +89,7 @@ The host directory is mounted at the same absolute path inside the sandbox. That
 > Run a command in a sandbox. The default working directory is the primary workspace. Detached exec is not supported.
 
 **stop** _sandbox_...
-> Stop one or more sandboxes without deleting them.
+> إيقاف واحد أو أكثر من صناديق الرمل دون حذفها.
 
 **rm** [**-f**] _sandbox_...
 > Remove one or more sandboxes. Prompts for confirmation. **--force** skips the prompt and allows removal while a session, SSH connection, or SFTP transfer is active.
@@ -134,13 +134,13 @@ The host directory is mounted at the same absolute path inside the sandbox. That
 > Manage Docker Sandboxes settings.
 
 **diagnose**
-> Check the local installation.
+> تحقق من التركيب المحلي.
 
 **version**
-> Print the version.
+> يطبع الإصدار.
 
 **completion** _shell_
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 **tui**
 > Open the interactive dashboard. This is also the default when no command is given.

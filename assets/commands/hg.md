@@ -12,7 +12,7 @@ distributed version control system
 
 ```hg clone [url]```
 
-**Show status**
+**عرض الحالة**
 
 ```hg status```
 
@@ -76,13 +76,13 @@ _COMMAND_
 > Increase amount of output.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--version**
-> Output version information.
+> معلومات إصدار الإخراج.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

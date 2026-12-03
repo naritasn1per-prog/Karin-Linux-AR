@@ -8,7 +8,7 @@ Write a message to all logged-in users
 
 ```wall [message]```
 
-**Send a message to a specific group**
+**إرسال رسالة إلى مجموعة معينة**
 
 ```wall -g [group_name] [message]```
 
@@ -20,7 +20,7 @@ Write a message to all logged-in users
 
 ```wall -t [seconds] [message]```
 
-**Send a message without the banner**
+**إرسال رسالة بدون لافتة**
 
 ```wall -n [message]```
 

@@ -8,7 +8,7 @@ laravel framework's command line interface
 
 ```php artisan list```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```php artisan serve```
 
@@ -55,7 +55,7 @@ laravel framework's command line interface
 # PARAMETERS
 
 **serve**
-> Start development server.
+> يشغّل خادم التطوير.
 
 **migrate**
 > Run database migrations.
@@ -70,7 +70,7 @@ laravel framework's command line interface
 > Generate migration.
 
 **cache:clear**
-> Clear application cache.
+> مسح ذاكرة التخزين المؤقت للتطبيق.
 
 **config:cache**
 > Cache configuration.
@@ -79,13 +79,13 @@ laravel framework's command line interface
 > List all routes.
 
 **tinker**
-> Start interactive shell.
+> ابدأ قذيفة التفاعلية.
 
 **queue:work**
 > Start processing jobs on the queue.
 
 **schedule:run**
-> Run the scheduled commands.
+> تشغيل الأوامر المجدولة.
 
 **migrate:rollback**
 > Rollback the last database migration.

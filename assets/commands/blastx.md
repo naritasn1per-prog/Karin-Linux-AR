@@ -28,7 +28,7 @@ Translated nucleotide-to-protein sequence search
 
 ```blastx -query [sequences.fasta] -db [nr] -num_threads [8] -out [results.txt]```
 
-**Show help**
+**عرض المساعدة**
 
 ```blastx -help```
 
@@ -51,7 +51,7 @@ This tool is useful for identifying protein homologs of nucleotide sequences, an
 > Protein database to search against (e.g., nr, swissprot)
 
 **-out** _file_
-> Output file for results
+> ملف الإخراج للنتائج
 
 **-outfmt** _format_
 > Output format: 0=pairwise, 5=XML, 6=tabular, 7=tabular with comments

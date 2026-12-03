@@ -4,7 +4,7 @@ Set X11 window transparency
 
 # TLDR
 
-**Set window transparency by clicking**
+**ضبط شفافية النافذة بالنقر فوق**
 
 ```transset [0.8]```
 
@@ -16,7 +16,7 @@ Set X11 window transparency
 
 ```transset -t```
 
-**Increase transparency of clicked window**
+**زيادة شفافية النافذة التي تم النقر عليها**
 
 ```transset --inc [0.1]```
 
@@ -24,7 +24,7 @@ Set X11 window transparency
 
 ```transset --dec [0.1]```
 
-**Apply to all windows**
+**تنطبق على جميع النوافذ**
 
 ```transset -a [0.9]```
 
@@ -38,19 +38,19 @@ Set X11 window transparency
 > Select window by X window ID.
 
 **-n**, **--name** _name_
-> Select window by name.
+> اختر نافذة بالاسم.
 
 **-t**, **--toggle**
 > Toggle between current opacity and fully opaque.
 
 **--inc** _value_
-> Increase opacity by specified amount.
+> زيادة التعتيم بمقدار محدد.
 
 **--dec** _value_
 > Decrease opacity by specified amount.
 
 **-a**, **--all**
-> Apply to all windows.
+> تنطبق على جميع النوافذ.
 
 **-p**, **--point**
 > Select window under pointer (default).
@@ -59,7 +59,7 @@ Set X11 window transparency
 > Print verbose output.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

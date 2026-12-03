@@ -8,7 +8,7 @@ validates PAM/PNM image files
 
 ```pamvalidate [input.pam]```
 
-**Validate and copy to output**
+**التحقق من صحة ونسخ إلى الإخراج**
 
 ```pamvalidate [input.pam] > [output.pam]```
 

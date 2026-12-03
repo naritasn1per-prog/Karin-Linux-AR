@@ -12,7 +12,7 @@ Microsoft 365 tenant security assessment
 
 ```prowler m365 --checks [conditional_access_policies]```
 
-**Run with compliance framework**
+**تشغيل مع إطار الامتثال**
 
 ```prowler m365 --compliance [cis_2.0_m365]```
 
@@ -23,7 +23,7 @@ Microsoft 365 tenant security assessment
 # PARAMETERS
 
 **--checks** _checks_
-> Specific checks to run.
+> عمليات فحص محددة لتشغيل.
 
 **--services** _services_
 > Services to check.
@@ -32,10 +32,10 @@ Microsoft 365 tenant security assessment
 > Compliance framework.
 
 **-M**, **--output-modes** _format_
-> Output format.
+> تنسيق المخرجات.
 
 **-o**, **--output-directory** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

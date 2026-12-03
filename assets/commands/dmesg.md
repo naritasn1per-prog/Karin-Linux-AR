@@ -85,7 +85,7 @@ Filter messages by **facility**
 > Display records until the specified time
 
 **-J, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-t, --notime**
 > Do not print kernel timestamps

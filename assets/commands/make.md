@@ -82,7 +82,7 @@ _TARGET_
 > Search _DIR_ for included makefiles.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

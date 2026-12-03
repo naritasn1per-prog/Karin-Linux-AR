@@ -52,7 +52,7 @@ Fast encrypted deduplicated backup tool
 > Password file.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--dry-run**
 > Simulate only.

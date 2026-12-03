@@ -82,7 +82,7 @@ Manage dotfiles with multiple Git repos
 > Push all repos.
 
 **rename** _old_ _new_
-> Rename a repository.
+> إعادة تسمية مستودع.
 
 **status** [_reponame_]
 > Show status of all or one repo.

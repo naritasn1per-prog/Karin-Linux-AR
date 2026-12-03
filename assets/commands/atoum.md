@@ -37,13 +37,13 @@ The framework uses a natural, fluent assertion syntax and includes tools for tes
 # PARAMETERS
 
 **-f** _file_
-> Run specific test file
+> تشغيل ملف اختبار محدد
 
 **-d** _directory_
-> Run all tests in directory
+> تشغيل جميع الاختبارات في الدليل
 
 **-c**, **--coverage**
-> Generate code coverage
+> توليد تغطية رمز
 
 **--coverage-html** _dir_
 > HTML coverage report
@@ -58,7 +58,7 @@ The framework uses a natural, fluent assertion syntax and includes tools for tes
 > Run tests in continuous mode
 
 **-p** _n_, **--max-children-number** _n_
-> Parallel test execution
+> تنفيذ الاختبار المتوازي
 
 **--fail-if-void-methods**
 > Fail if test methods are empty

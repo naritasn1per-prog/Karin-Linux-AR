@@ -51,10 +51,10 @@ converts command output to JSON format
 > Raw parser output.
 
 **-q**, **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **-m**, **--monochrome**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-M**, **--meta-out**
 > Include metadata in output (timestamp, parser name, exit codes).
@@ -75,10 +75,10 @@ converts command output to JSON format
 > Disable output buffering for streaming.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

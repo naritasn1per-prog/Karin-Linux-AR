@@ -28,7 +28,7 @@ Fast code formatter and linter for JavaScript, TypeScript, and CSS
 
 ```biome check [path/to/file.js]```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```biome check --reporter=json [path/to/directory]```
 
@@ -52,7 +52,7 @@ Fast code formatter and linter for JavaScript, TypeScript, and CSS
 > Format source files.
 
 **lint**
-> Lint source files.
+> ملفات مصدر الوبر.
 
 **ci**
 > Check for CI environments (stricter mode).
@@ -82,7 +82,7 @@ Fast code formatter and linter for JavaScript, TypeScript, and CSS
 > Output format: summary, json, github, gitlab.
 
 **--config-path** _path_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--vcs-enabled** _bool_
 > Use VCS ignore files (.gitignore).

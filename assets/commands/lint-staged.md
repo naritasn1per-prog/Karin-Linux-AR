@@ -24,7 +24,7 @@ Run linters on git staged files
 
 ```npx lint-staged --diff="[branch1]...[branch2]"```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```npx lint-staged --verbose```
 
@@ -38,7 +38,7 @@ Run linters on git staged files
 > Path to config file or npm package name.
 
 **--debug**, **-d**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **--dry-run**
 > Show what would run without executing.
@@ -71,7 +71,7 @@ Run linters on git staged files
 > Allow creating empty git commits when tasks revert all staged changes.
 
 **--cwd** _dir_
-> Run all tasks in a specific directory.
+> تشغيل جميع المهام في دليل معين.
 
 **--max-arg-length** _number_
 > Override the maximum length of the generated command string.

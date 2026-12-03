@@ -24,7 +24,7 @@ Shell conditional statement
 
 ```if [[ "$a" == "$b" ]]; then echo "equal"; fi```
 
-**Test command exit status**
+**حالة خروج أمر الاختبار**
 
 ```if grep -q "pattern" file; then echo "found"; fi```
 

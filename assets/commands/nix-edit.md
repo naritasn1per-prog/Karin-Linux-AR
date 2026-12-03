@@ -4,7 +4,7 @@ opens the Nix expression for a package in your editor
 
 # TLDR
 
-**Edit package definition**
+**تحرير تعريف الحزمة**
 
 ```nix edit nixpkgs#[package]```
 

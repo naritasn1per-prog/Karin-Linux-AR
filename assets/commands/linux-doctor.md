@@ -186,10 +186,10 @@ Guided **first-run** setup (config, timer, notification test)
 > Show Pro add-on status and exit.
 
 **-h**, **--help**
-> Show usage.
+> يعرض طريقة الاستخدام.
 
 **--version**
-> Show the version number.
+> اعرض رقم الإصدار.
 
 # DESCRIPTION
 
@@ -244,10 +244,10 @@ Drop any trusted `.js` file that exports `{ id, run }` into **~/.config/linux-do
 # ENVIRONMENT
 
 **LINUX_DOCTOR_CONFIG**
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **LINUX_DOCTOR_HISTORY**
-> Path to the history file.
+> الطريق إلى ملف التاريخ.
 
 **LINUX_DOCTOR_PLUGINS**
 > Directory of plugin checks.

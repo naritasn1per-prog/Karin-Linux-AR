@@ -56,7 +56,7 @@ Cinnamon supports extensive customization through applets (panel widgets), deskl
 > Make X calls synchronous
 
 **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 # CAVEATS
 

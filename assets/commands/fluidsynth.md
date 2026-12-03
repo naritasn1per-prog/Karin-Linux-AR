@@ -54,7 +54,7 @@ A real-time software MIDI synthesizer using SoundFont 2
 > Disable MIDI input.
 
 **-i**, **--no-shell**
-> Disable interactive shell.
+> عطّل القشرة التفاعلية.
 
 **-s**, **--server**
 > Run as background server process.
@@ -72,7 +72,7 @@ A real-time software MIDI synthesizer using SoundFont 2
 > Enable or disable reverb effect.
 
 **-C**, **--chorus** _0|1_
-> Enable or disable chorus effect.
+> تمكين أو تعطيل تأثير الجوقة.
 
 **-o** _setting=value_
 > Set arbitrary synth setting (e.g., `synth.polyphony`).
@@ -84,10 +84,10 @@ A real-time software MIDI synthesizer using SoundFont 2
 > Size of each audio buffer in frames.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

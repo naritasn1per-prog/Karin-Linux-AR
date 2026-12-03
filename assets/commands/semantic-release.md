@@ -8,7 +8,7 @@ Automate versioning and package publishing
 
 ```npx semantic-release```
 
-**Run with a specific version**
+**تشغيل مع إصدار معين**
 
 ```npx semantic-release@[25]```
 
@@ -62,10 +62,10 @@ Automate versioning and package publishing
 > Shareable configuration to extend.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

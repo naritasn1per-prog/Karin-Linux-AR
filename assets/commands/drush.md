@@ -57,7 +57,7 @@ _COMMAND_
 > Clear all caches.
 
 **pm:install** _NAME_, **en**
-> Enable and install a module.
+> تمكين وتثبيت وحدة نمطية.
 
 **pm:uninstall** _NAME_, **pmu**
 > Uninstall a module.
@@ -72,7 +72,7 @@ _COMMAND_
 > Import configuration.
 
 **user:login**, **uli**
-> Generate login link.
+> توليد رابط تسجيل الدخول.
 
 **sql:dump**
 > Export database to a SQL file.
@@ -90,7 +90,7 @@ _COMMAND_
 > Drupal URI for multi-site setups.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

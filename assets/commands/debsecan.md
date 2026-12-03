@@ -46,7 +46,7 @@ Useful for security auditing and identifying packages that need updates.
 > Output format (summary, detail, report, packages)
 
 **--mailto** _address_
-> Email report to address
+> تقرير البريد الإلكتروني إلى العنوان
 
 **--update-history**
 > Track vulnerability history

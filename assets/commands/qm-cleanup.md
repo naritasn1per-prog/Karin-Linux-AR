@@ -19,7 +19,7 @@ Clean up Proxmox VM resources after shutdown
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the virtual machine
+> المعرّف الرقمي للآلة الافتراضية
 
 **clean-shutdown**
 > Whether this was a clean shutdown (0 or 1)

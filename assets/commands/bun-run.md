@@ -20,7 +20,7 @@ Execute files and package scripts
 
 ```bun run```
 
-**Evaluate code string**
+**قيّم سلسلة التعليمات البرمجية**
 
 ```bun run --eval "[console.log('hello')]"```
 
@@ -28,7 +28,7 @@ Execute files and package scripts
 
 ```bun run --print "[1 + 2]"```
 
-**Run with environment file**
+**تشغيل مع ملف البيئة**
 
 ```bun run --env-file [.env] [script.ts]```
 
@@ -53,7 +53,7 @@ The command can be shortened to just **bun** followed by the file or script name
 > Enable hot reloading instead of full restart on file changes.
 
 **--eval, -e** _code_
-> Evaluate argument as script
+> تقييم الوسيطة كبرنامج نصي
 
 **--print, -p** _code_
 > Evaluate and print result
@@ -62,7 +62,7 @@ The command can be shortened to just **bun** followed by the file or script name
 > Load environment variables from file
 
 **--cwd** _directory_
-> Set working directory
+> يضبط مجلد العمل
 
 **--silent**
 > Suppress script output

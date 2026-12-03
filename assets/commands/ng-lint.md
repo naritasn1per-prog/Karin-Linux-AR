@@ -16,11 +16,11 @@ runs linting on Angular project source code
 
 ```ng lint [project-name]```
 
-**Fix lint issues automatically**
+**إصلاح قضايا الوبر تلقائيا**
 
 ```ng lint --fix```
 
-**Output in specific format**
+**الإخراج في شكل محدد**
 
 ```ng lint --format json```
 
@@ -51,7 +51,7 @@ runs linting on Angular project source code
 > Succeed even with lint errors.
 
 **--silent**
-> Suppress output.
+> يحجب المخرجات.
 
 **--quiet**
 > Report errors only, ignoring warnings.
@@ -60,7 +60,7 @@ runs linting on Angular project source code
 > Only check files changed since the last run.
 
 **--cache-location** _path_
-> Path to the cache file or directory.
+> المسار إلى ملف ذاكرة التخزين المؤقت أو الدليل.
 
 **--max-warnings** _N_
 > Fail (exit code 1) if more than _N_ warnings are reported.

@@ -12,7 +12,7 @@ Download RPM packages without installing
 
 ```dnf download [package] --destdir [path/to/directory]```
 
-**Download a package and all its dependencies**
+**قم بتنزيل حزمة وجميع تبعياتها**
 
 ```dnf download --resolve [package]```
 

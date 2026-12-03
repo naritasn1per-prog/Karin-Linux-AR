@@ -8,7 +8,7 @@ wraps websites as desktop applications using Electron
 
 ```nativefier "[https://example.com]"```
 
-**Create with custom name**
+**إنشاء مع اسم مخصص**
 
 ```nativefier --name "[App Name]" "[https://example.com]"```
 
@@ -16,7 +16,7 @@ wraps websites as desktop applications using Electron
 
 ```nativefier --icon [icon.png] "[https://example.com]"```
 
-**Create in specific directory**
+**إنشاء في دليل محدد**
 
 ```nativefier "[https://example.com]" [/output/dir]```
 
@@ -96,7 +96,7 @@ Keep **login and OAuth pages** inside the app
 > Custom user agent, or a preset such as **firefox** or **safari**.
 
 **-m**, **--show-menu-bar**
-> Show the menu bar.
+> اعرض شريط القوائم.
 
 **-c**, **--conceal**
 > Pack the app source into an asar archive.
@@ -111,7 +111,7 @@ Keep **login and OAuth pages** inside the app
 > URLs to open internally.
 
 **--file-download-options** _JSON_
-> Download behavior settings.
+> نزّل إعدادات السلوك.
 
 **--disable-context-menu**
 > Disable right-click menu.

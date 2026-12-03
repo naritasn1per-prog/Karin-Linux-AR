@@ -23,13 +23,13 @@ Command-line file transfer between computers with end-to-end encryption
 # PARAMETERS
 
 **send** _FILES_...
-> Send files or directories to another computer.
+> إرسال الملفات أو الدلائل إلى كمبيوتر آخر.
 
 **receive** _PASSWORD_
-> Receive files using the temporary password displayed by the sender.
+> تلقي الملفات باستخدام كلمة المرور المؤقتة التي عرضها المرسل.
 
 **serve**
-> Run a relay server.
+> تشغيل خادم التتابع.
 
 **-r**, **--relay** _ADDRESS_
 > Specify a custom relay server address.

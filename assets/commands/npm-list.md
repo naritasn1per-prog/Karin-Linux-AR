@@ -4,7 +4,7 @@ displays the dependency tree of installed packages
 
 # TLDR
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```npm list```
 
@@ -41,7 +41,7 @@ displays the dependency tree of installed packages
 > Dependency tree depth.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--prod**
 > Production dependencies only.
@@ -50,7 +50,7 @@ displays the dependency tree of installed packages
 > Development dependencies only.
 
 **--all**
-> Show all packages.
+> عرض كل الحزم.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Automatically fix PHP coding standards issues
 
 ```php-cs-fixer fix```
 
-**Fix specific file**
+**إصلاح ملف معين**
 
 ```php-cs-fixer fix [file.php]```
 
@@ -54,7 +54,7 @@ Automatically fix PHP coding standards issues
 > Coding standard rules or rule sets (e.g., @PSR12, @Symfony).
 
 **--config** _FILE_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--allow-risky** _yes|no_
 > Allow risky rules that may change code behavior.

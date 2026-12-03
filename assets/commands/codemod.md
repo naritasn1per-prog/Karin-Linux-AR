@@ -8,7 +8,7 @@ interactive regex-based codebase refactoring tool
 
 ```codemod -m -d [directory] '[old_pattern]' '[new_pattern]'```
 
-**Replace in specific file types**
+**استبدل في أنواع ملفات محددة**
 
 ```codemod --extensions [php,html] '[pattern]' '[replacement]'```
 
@@ -60,7 +60,7 @@ Developed by Facebook and released as open source, codemod was designed for thei
 > Exclude paths matching pattern
 
 **--include-extensionless**
-> Process files without extensions
+> ملفات العملية بدون ملحقات
 
 # INTERACTIVE PROMPTS
 

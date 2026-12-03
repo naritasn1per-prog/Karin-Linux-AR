@@ -12,7 +12,7 @@ Permanently empty the trash
 
 ```trash-empty [days]```
 
-**Skip the confirmation prompt**
+**تخطي موجه التأكيد**
 
 ```trash-empty -f```
 
@@ -45,10 +45,10 @@ _days_
 > Show what would be deleted without actually removing anything.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

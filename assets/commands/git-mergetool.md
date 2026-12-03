@@ -4,11 +4,11 @@ Visual conflict resolution tool
 
 # TLDR
 
-**Run merge tool**
+**تشغيل أداة دمج**
 
 ```git mergetool```
 
-**Use specific tool**
+**استخدم أداة محددة**
 
 ```git mergetool --tool=[vimdiff]```
 
@@ -49,7 +49,7 @@ _FILE_
 > Use `merge.guitool` instead of `merge.tool`.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

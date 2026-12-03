@@ -20,7 +20,7 @@ Calculate and verify file checksums
 
 ```rhash -c [hashfile.sha256]```
 
-**Create hash file**
+**إنشاء ملف التجزئة**
 
 ```rhash --sha256 [file] -o [file.sha256]```
 
@@ -67,7 +67,7 @@ Calculate and verify file checksums
 > Calculate all supported hashes.
 
 **--list-hashes**
-> Display names of supported hash functions.
+> عرض أسماء وظائف التجزئة المدعومة.
 
 **-c**, **--check**
 > Verify hashes from file.
@@ -82,7 +82,7 @@ Calculate and verify file checksums
 > Run benchmark for selected hash algorithm(s).
 
 **-r**, **--recursive**
-> Process directories recursively.
+> يعالج المجلدات ومجلداتها الفرعية تكراريًا.
 
 **--follow**
 > Follow symbolic links when processing recursively.
@@ -91,7 +91,7 @@ Calculate and verify file checksums
 > Calculate hash of a text message instead of a file.
 
 **-o**, **--output** _FILE_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **--bsd**
 > Use BSD output format.
@@ -115,7 +115,7 @@ Calculate and verify file checksums
 > Show progress percentage during processing.
 
 **--speed**
-> Display processing speed.
+> سرعة معالجة العرض.
 
 **-p** _FMT_, **--printf** _FMT_
 > Custom output format using format directives.

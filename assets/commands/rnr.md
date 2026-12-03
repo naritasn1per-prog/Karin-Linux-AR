@@ -42,7 +42,7 @@ Always run a dry-run first and review the planned operations. Exact flags for fo
 
 **-r**, **--recursive**
 
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **-f**, **--force** / apply flags
 

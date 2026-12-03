@@ -4,11 +4,11 @@ terminal file manager
 
 # TLDR
 
-**Start file manager**
+**ابدأ مدير الملفات**
 
 ```lf```
 
-**Open specific directory**
+**افتح دليلًا محددًا**
 
 ```lf [/path/to/dir]```
 
@@ -16,7 +16,7 @@ terminal file manager
 
 ```lf -command "[set hidden]"```
 
-**Print selected files**
+**اطبع الملفات المنتقاة**
 
 ```lf -print-selection```
 
@@ -37,13 +37,13 @@ _PATH_
 > Execute command on start.
 
 **-config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-print-selection**
 > Print selection on exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -43,7 +43,7 @@ Ruby programming language interpreter
 # PARAMETERS
 
 **-e** _command_
-> Execute command as one line of script
+> تنفيذ الأمر كخط واحد من النص البرمجي
 
 **-c**
 > Check syntax only, don't execute
@@ -61,7 +61,7 @@ Ruby programming language interpreter
 > Print version and enable verbose mode
 
 **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 **-n**
 > Wrap script in while gets() ... end loop

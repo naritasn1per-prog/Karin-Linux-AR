@@ -49,7 +49,7 @@ Clusters are subgraphs whose name begins with **cluster**, the same convention *
 > Count edges.
 
 **-c**
-> Count connected components.
+> عد المكونات المتصلة.
 
 **-C**
 > Count clusters (subgraphs whose name starts with **cluster**).
@@ -70,10 +70,10 @@ Clusters are subgraphs whose name begins with **cluster**, the same convention *
 > Only process undirected graphs.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-?**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 # CAVEATS
 

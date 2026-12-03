@@ -4,11 +4,11 @@ inspects PlatformIO project configuration and metadata
 
 # TLDR
 
-**Show project configuration**
+**اعرض مشروع تشكيل**
 
 ```pio project config```
 
-**Show project metadata**
+**اعرض بيانات المشروع الوصفية**
 
 ```pio project metadata -e [uno]```
 
@@ -29,7 +29,7 @@ inspects PlatformIO project configuration and metadata
 > Show project metadata.
 
 **init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **-e**, **--environment** _name_
 > Target environment.
@@ -38,7 +38,7 @@ inspects PlatformIO project configuration and metadata
 > Project directory.
 
 **--json-output**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

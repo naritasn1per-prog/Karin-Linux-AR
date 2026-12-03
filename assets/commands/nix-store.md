@@ -4,7 +4,7 @@ manages the Nix store
 
 # TLDR
 
-**Query package dependencies**
+**اعتماديات حزمة الاستعلام**
 
 ```nix-store -q --references [/nix/store/...path]```
 
@@ -50,7 +50,7 @@ manages the Nix store
 > Show dependencies.
 
 **--referrers**
-> Show reverse dependencies.
+> إظهار التبعيات العكسية.
 
 **--tree**
 > Show dependency tree.

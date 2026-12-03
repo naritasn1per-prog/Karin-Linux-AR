@@ -12,7 +12,7 @@ Azure cloud security assessment
 
 ```prowler azure --checks [storage_account_public_access]```
 
-**Run with compliance framework**
+**تشغيل مع إطار الامتثال**
 
 ```prowler azure --compliance [cis_2.0_azure]```
 
@@ -27,7 +27,7 @@ Azure cloud security assessment
 # PARAMETERS
 
 **--checks** _checks_
-> Specific checks to run.
+> عمليات فحص محددة لتشغيل.
 
 **--services** _services_
 > Services to check.
@@ -39,10 +39,10 @@ Azure cloud security assessment
 > Azure subscription IDs.
 
 **-M**, **--output-modes** _format_
-> Output format.
+> تنسيق المخرجات.
 
 **-o**, **--output-directory** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

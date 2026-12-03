@@ -37,7 +37,7 @@ _path_
 > Integration description for package.json.
 
 **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 # DESCRIPTION
 

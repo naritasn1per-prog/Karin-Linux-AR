@@ -16,7 +16,7 @@ cache cleaning utility for pacman, the Arch Linux package manager
 
 ```paccache -d```
 
-**Remove all cached versions of uninstalled packages**
+**إزالة جميع الإصدارات المخبأة من الحزم غير المثبتة**
 
 ```sudo paccache -ruk0```
 
@@ -76,7 +76,7 @@ cache cleaning utility for pacman, the Arch Linux package manager
 > Specify packages to ignore, comma-separated. Use "-" to read from stdin.
 
 **--nocolor**
-> Remove color from the output.
+> إزالة اللون من الإخراج.
 
 **--min-atime** _time_, **--min-mtime** _time_
 > Keep packages with an atime/mtime not older than _time_, even if exceeding **--keep**. Accepts date strings such as "30 days ago".
@@ -85,10 +85,10 @@ cache cleaning utility for pacman, the Arch Linux package manager
 > Use null delimiters for candidate names (only with -v and -vv).
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

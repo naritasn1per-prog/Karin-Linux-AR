@@ -47,7 +47,7 @@ Display **help**
 > Do not print task information
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

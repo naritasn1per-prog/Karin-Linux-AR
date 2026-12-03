@@ -4,7 +4,7 @@ Apache Maven build automation and dependency management tool
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```mvn package```
 
@@ -12,7 +12,7 @@ Apache Maven build automation and dependency management tool
 
 ```mvn clean install```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```mvn test```
 
@@ -32,11 +32,11 @@ Apache Maven build automation and dependency management tool
 
 ```mvn dependency:tree```
 
-**Check for dependency updates**
+**تحقق من تحديثات التبعية**
 
 ```mvn versions:display-dependency-updates```
 
-**Run with a specific profile**
+**تشغيل مع ملف تعريف محدد**
 
 ```mvn clean install -P [profile-name]```
 
@@ -63,19 +63,19 @@ _PHASES_
 > Compile project sources.
 
 **test**
-> Run unit tests.
+> يشغّل اختبارات الوحدات.
 
 **package**
 > Package compiled code (JAR, WAR, etc.).
 
 **verify**
-> Run integration tests and checks.
+> تشغيل اختبارات التكامل والشيكات.
 
 **install**
 > Install package to local repository (~/.m2/repository).
 
 **deploy**
-> Deploy package to remote repository.
+> نشر حزمة إلى مستودع بعيد.
 
 **-D** _PROPERTY=VALUE_
 > Set a system property (e.g., -DskipTests, -Dmaven.test.skip=true).
@@ -93,7 +93,7 @@ _PHASES_
 > Use an alternative POM file.
 
 **-o**, **--offline**
-> Work offline without downloading dependencies.
+> العمل دون اتصال دون تنزيل التبعيات.
 
 **-U**, **--update-snapshots**
 > Force update of snapshot dependencies.
@@ -117,13 +117,13 @@ _PHASES_
 > Do not recurse into sub-projects (build reactor root only).
 
 **-s** _FILE_, **--settings** _FILE_
-> Use alternate user settings file.
+> استخدم ملف إعدادات المستخدم البديل.
 
 **-gs** _FILE_, **--global-settings** _FILE_
 > Use alternate global settings file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

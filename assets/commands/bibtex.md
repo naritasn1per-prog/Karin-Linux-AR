@@ -39,10 +39,10 @@ The tool is essential for academic writing and managing citations in LaTeX.
 > Minimum number of cross references required before a crossref base entry is automatically included in the bibliography (default: 2). Set a large value to disable automatic inclusion.
 
 **-help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # WORKFLOW
 

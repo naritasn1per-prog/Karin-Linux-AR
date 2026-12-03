@@ -4,11 +4,11 @@ the Ripper, a password security auditing tool
 
 # TLDR
 
-**Crack password file**
+**ملف كلمة مرور الكراك**
 
 ```john [hashes.txt]```
 
-**Show cracked passwords**
+**اعرض كلمات السر المتشققة**
 
 ```john --show [hashes.txt]```
 
@@ -24,7 +24,7 @@ the Ripper, a password security auditing tool
 
 ```john --incremental [hashes.txt]```
 
-**Resume cracking session**
+**استئناف جلسة تكسير**
 
 ```john --restore```
 
@@ -38,7 +38,7 @@ _PASSWORD_FILES_
 > Files containing hashes.
 
 **--show**
-> Show cracked passwords.
+> اعرض كلمات السر المتصدعة.
 
 **--wordlist** _FILE_
 > Use wordlist attack.
@@ -47,13 +47,13 @@ _PASSWORD_FILES_
 > Hash format (md5crypt, sha256, etc.).
 
 **--incremental**
-> Brute force mode.
+> وضع القوة الغاشمة.
 
 **--restore**
 > Resume previous session.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

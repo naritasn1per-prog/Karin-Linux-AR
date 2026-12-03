@@ -20,7 +20,7 @@ Report running process status
 
 ```ps -p [pid]```
 
-**Custom output format**
+**تنسيق مخصّص للمخرجات**
 
 ```ps -eo pid,ppid,cmd,%mem,%cpu```
 
@@ -61,7 +61,7 @@ Report running process status
 > Select by PID.
 
 **-u** _USER_
-> Select by user.
+> اختر من قبل المستخدم.
 
 **--forest**
 > Process tree.
@@ -73,7 +73,7 @@ Report running process status
 > Show threads with LWP and NLWP columns.
 
 **-C** _CMD_
-> Select by command name.
+> اختر من قبل اسم الأمر.
 
 **--sort** _KEY_
 > Sort output (e.g., --sort=-%mem).

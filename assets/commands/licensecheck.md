@@ -49,7 +49,7 @@ scans files for license information and copyright statements
 > Show copyright statements.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

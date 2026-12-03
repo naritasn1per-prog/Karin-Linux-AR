@@ -19,7 +19,7 @@ Escape special XML characters
 # PARAMETERS
 
 _text_
-> Text to escape.
+> نص للهروب.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ classic word-guessing game
 
 ```hangman```
 
-**Use custom word list**
+**استخدم قائمة الكلمات المخصصة**
 
 ```hangman -w [wordlist.txt]```
 
@@ -26,13 +26,13 @@ classic word-guessing game
 > Word list file.
 
 **-l** _LEN_
-> Minimum word length.
+> الحد الأدنى لطول الكلمة.
 
 **-k**
 > Show keyboard.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

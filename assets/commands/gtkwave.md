@@ -4,11 +4,11 @@ waveform viewer for digital simulation results
 
 # TLDR
 
-**Open waveform file**
+**افتح ملف الموجي**
 
 ```gtkwave [dump.vcd]```
 
-**Open with save file**
+**افتح مع حفظ الملف**
 
 ```gtkwave [dump.vcd] [signals.gtkw]```
 
@@ -51,7 +51,7 @@ _savefile_
 > Tcl command script file to load on startup.
 
 **-N**, **--nowm**
-> Disable the window manager for most windows.
+> قم بتعطيل مدير النوافذ لمعظم النوافذ.
 
 **-6**, **--dark**
 > Prefer the dark theme.
@@ -60,10 +60,10 @@ _savefile_
 > Exit immediately after loading the trace (useful for scripted conversions).
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

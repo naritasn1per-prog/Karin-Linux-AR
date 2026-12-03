@@ -8,7 +8,7 @@ Text-based web browser and pager
 
 ```w3m [https://example.com]```
 
-**Open a local file**
+**افتح ملف محلي**
 
 ```w3m [file.html]```
 
@@ -66,7 +66,7 @@ w3m handles both HTTP and HTTPS, supports basic authentication, and can work wit
 > Monochrome mode.
 
 **-B**
-> Open bookmark file.
+> افتح ملف الإشارة المرجعية.
 
 **-m**
 > Use mouse in certain terminals.
@@ -87,7 +87,7 @@ w3m handles both HTTP and HTTPS, supports basic authentication, and can work wit
 > Specify document input character encoding.
 
 **-O** _encoding_
-> Specify output character encoding for dump.
+> حدّد مخرجات حرف ترميز لـ تفريغ.
 
 **-o** _option=value_
 > Set configuration option.

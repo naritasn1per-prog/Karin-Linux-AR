@@ -45,7 +45,7 @@ Windows registry editor via Wine
 > Create a new registry from the specified .reg file (replaces entire registry).
 
 **/V**
-> Open in advanced mode.
+> افتح في الوضع المتقدم.
 
 # DESCRIPTION
 

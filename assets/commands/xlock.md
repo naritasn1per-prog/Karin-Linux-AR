@@ -4,15 +4,15 @@ Lock X display with screensaver
 
 # TLDR
 
-**Lock screen immediately**
+**قفل الشاشة على الفور**
 
 ```xlock```
 
-**Lock with specific mode**
+**قفل مع وضع محدد**
 
 ```xlock -mode [blank]```
 
-**Lock with message**
+**قفل مع رسالة**
 
 ```xlock -message "[Away from desk]"```
 
@@ -38,16 +38,16 @@ Lock X display with screensaver
 > Display mode (blank, life, maze, etc.).
 
 **-message** _text_
-> Message to display on lock screen.
+> رسالة لعرضها على شاشة القفل.
 
 **-nolock**
 > Demo mode; no password required.
 
 **-timeout** _seconds_
-> Password timeout in seconds.
+> مهلة كلمة المرور في ثوان.
 
 **-echokeys**
-> Echo characters when typing password.
+> أحرف الصدى عند كتابة كلمة المرور.
 
 **-usefirst**
 > Use first character of password prompt.

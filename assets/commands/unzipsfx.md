@@ -33,7 +33,7 @@ Show **comments**
 # PARAMETERS
 
 **-t**
-> Test archive for errors
+> أرشيف الاختبار للأخطاء
 
 **-c** _FILE_
 > Print file content without extraction

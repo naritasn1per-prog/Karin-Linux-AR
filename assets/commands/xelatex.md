@@ -39,7 +39,7 @@ Unicode-aware LaTeX to PDF compiler
 # PARAMETERS
 
 **-output-directory** _DIR_
-> Write output files to the specified directory.
+> اكتب ملفات الإخراج إلى الدليل المحدد.
 
 **-jobname** _NAME_
 > Set the output file base name.
@@ -57,10 +57,10 @@ Unicode-aware LaTeX to PDF compiler
 > Generate SyncTeX data for editor synchronization.
 
 **-halt-on-error**
-> Stop processing at the first error.
+> توقف عن المعالجة عند الخطأ الأول.
 
 **-file-line-error**
-> Show file name and line number in error messages.
+> اعرض اسم الملف ورقم السطر في رسائل الخطأ.
 
 **-no-pdf**
 > Generate XDV (XeTeX DeVice-independent) output rather than PDF.
@@ -69,13 +69,13 @@ Unicode-aware LaTeX to PDF compiler
 > Use CMD as the XDV-to-PDF driver instead of the default xdvipdfmx.
 
 **-8bit**
-> Make all characters printable by default.
+> اجعل جميع الأحرف قابلة للطباعة افتراضيًا.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

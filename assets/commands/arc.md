@@ -33,13 +33,13 @@ The tool handles various compression methods used in historical ARC files, inclu
 # PARAMETERS
 
 **a**
-> Add files to archive
+> إضافة ملفات إلى الأرشيف
 
 **x**
 > Extract files
 
 **e**
-> Extract to current directory
+> مقتطف إلى المجلد الحالي
 
 **l**
 > List contents
@@ -54,7 +54,7 @@ The tool handles various compression methods used in historical ARC files, inclu
 > Print file contents
 
 **v**
-> View with details
+> عرض مع التفاصيل
 
 # CAVEATS
 

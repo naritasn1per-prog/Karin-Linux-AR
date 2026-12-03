@@ -38,7 +38,7 @@ Unset a **nameref** itself, not its target (bash)
 > Unset function.
 
 **-v**
-> Treat each name as a variable.
+> تعامل مع كل اسم كمتغير.
 
 **-n**
 > Unset the nameref variable itself rather than the variable it references.

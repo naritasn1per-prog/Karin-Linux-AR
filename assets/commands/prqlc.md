@@ -16,7 +16,7 @@ Compile PRQL queries to SQL
 
 ```prqlc fmt [query.prql]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```prqlc compile [query.prql] -o [output.sql]```
 
@@ -33,7 +33,7 @@ Compile PRQL queries to SQL
 > Format PRQL code.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--target** _DB_
 > Target database.

@@ -8,11 +8,11 @@ Search gzip-compressed files for fixed strings
 
 ```zfgrep "[string]" [file.gz]```
 
-**Case-insensitive search**
+**البحث دون تمييز حالة الأحرف**
 
 ```zfgrep -i "[string]" [file.gz]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```zfgrep -n "[string]" [file.gz]```
 
@@ -31,10 +31,10 @@ Search gzip-compressed files for fixed strings
 # PARAMETERS
 
 **-i**
-> Case-insensitive matching
+> المطابقة دون تمييز حالة الأحرف
 
 **-n**
-> Show line numbers
+> يعرض أرقام الأسطر
 
 **-l**
 > List filenames with matches only

@@ -32,7 +32,7 @@ secure IMAP and POP3 email server
 
 ```dovecot stop```
 
-**Show version**
+**عرض الإصدار**
 
 ```dovecot --version```
 
@@ -49,7 +49,7 @@ secure IMAP and POP3 email server
 > Print non-default configuration and exit
 
 **-a**
-> Print all configuration settings and exit
+> اطبع كل إعدادات التهيئة و اخرج
 
 **-c** _config_file_
 > Use specified configuration file instead of /etc/dovecot/dovecot.conf

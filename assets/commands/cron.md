@@ -51,7 +51,7 @@ The cron daemon starts at boot and runs continuously, waking up every minute to 
 > Operate on user's crontab (requires root)
 
 **-i**
-> Prompt before removal
+> موجه قبل الإزالة
 
 # CRON DAEMON OPTIONS
 

@@ -4,7 +4,7 @@ Apply embossed relief effect to images
 
 # TLDR
 
-**Create embossed relief effect**
+**إنشاء تأثير الإغاثة تنقش**
 
 ```ppmrelief [input.ppm] > [output.ppm]```
 
@@ -15,7 +15,7 @@ Apply embossed relief effect to images
 # PARAMETERS
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 # DESCRIPTION
 

@@ -62,10 +62,10 @@ high-performance packet sniffer
 > Pin the capture process to the given CPU.
 
 **-H**, **--prio-high**
-> Run the process with high scheduling priority.
+> تشغيل العملية مع أولوية جدولة عالية.
 
 **-V**, **--version**, **-h**, **--help**
-> Show version or help information.
+> إظهار الإصدار أو معلومات المساعدة.
 
 # DESCRIPTION
 

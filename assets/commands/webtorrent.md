@@ -12,7 +12,7 @@ Streaming torrent client for the terminal
 
 ```webtorrent download [file.torrent] -o [./downloads]```
 
-**Stream to player**
+**تيار إلى لاعب**
 
 ```webtorrent download [magnet] --vlc```
 
@@ -66,7 +66,7 @@ Streaming torrent client for the terminal
 > Create torrent.
 
 **-o**, **--out** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--vlc**
 > Open in VLC.

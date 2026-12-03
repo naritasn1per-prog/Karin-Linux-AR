@@ -47,16 +47,16 @@ Fast CSV manipulation utility
 > Transpose rows and columns.
 
 **paste**
-> Paste files side by side.
+> لصق الملفات جنبا إلى جنب.
 
 **replace** _COL_ _OLD_ _NEW_
-> Replace values in a column.
+> استبدل القيم في عمود.
 
 **join** _COL_
 > Join files on a column.
 
 **call** _COMMAND_
-> Run command for each row.
+> تشغيل الأمر لكل صف.
 
 **-t** _CHAR_
 > Input delimiter (default: comma).
@@ -65,7 +65,7 @@ Fast CSV manipulation utility
 > Output delimiter.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 # DESCRIPTION
 

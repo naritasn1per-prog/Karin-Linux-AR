@@ -54,28 +54,28 @@ If the package contains multiple binary targets, a specific one must be selected
 > Run with release profile optimizations
 
 **--profile** _name_
-> Build with specific profile
+> بناء مع ملف تعريف محدد
 
 **-p**, **--package** _spec_
 > Run from specified package
 
 **--target** _triple_
-> Run for target platform
+> تشغيل للمنصة المستهدفة
 
 **-j**, **--jobs** _n_
 > Parallel build jobs
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # WORKING DIRECTORY
 

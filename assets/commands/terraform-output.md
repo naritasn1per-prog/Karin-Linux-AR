@@ -8,11 +8,11 @@ Display Terraform output values
 
 ```terraform output```
 
-**Show specific output**
+**أظهر مخرجات محددة**
 
 ```terraform output [name]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```terraform output -json```
 
@@ -27,7 +27,7 @@ Display Terraform output values
 # PARAMETERS
 
 **-json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **-raw**
 > Output raw string value.
@@ -36,7 +36,7 @@ Display Terraform output values
 > Read from state file.
 
 **-no-color**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 # DESCRIPTION
 

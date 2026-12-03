@@ -20,7 +20,7 @@ Create **reproducible** noise with a fixed seed
 
 ```rgb3toppm <(pgmnoise 256 256) <(pgmnoise 256 256) <(pgmnoise 256 256) > [noise.ppm]```
 
-**Add noise to an existing image**
+**إضافة ضوضاء إلى صورة موجودة**
 
 ```pamaddnoise -type=gaussian -sigma2=[20] [image.pnm] > [noisy.pnm]```
 
@@ -33,10 +33,10 @@ Create **reproducible** noise with a fixed seed
 # PARAMETERS
 
 **width**
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 **height**
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **-maxval=**_n_
 > Maximum sample value of the generated image (default 255).

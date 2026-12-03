@@ -4,11 +4,11 @@ creates directories with the specified names
 
 # TLDR
 
-**Create a directory**
+**إنشاء دليل**
 
 ```mkdir [directory]```
 
-**Create multiple directories**
+**إنشاء أدلة متعددة**
 
 ```mkdir [dir1] [dir2] [dir3]```
 
@@ -16,7 +16,7 @@ creates directories with the specified names
 
 ```mkdir -p [path/to/nested/directory]```
 
-**Create a directory with specific permissions**
+**إنشاء دليل مع أذونات محددة**
 
 ```mkdir -m [755] [directory]```
 
@@ -46,7 +46,7 @@ creates directories with the specified names
 > Display help information and exit
 
 **--version**
-> Output version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

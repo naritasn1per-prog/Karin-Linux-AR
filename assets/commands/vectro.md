@@ -12,7 +12,7 @@ RPN calculator with a TUI for your terminal
 
 ```vectro -q```
 
-**Show the version**
+**أظهر النسخة**
 
 ```vectro --version```
 
@@ -67,7 +67,7 @@ RPN calculator with a TUI for your terminal
 > Undo.
 
 **Backspace**
-> Drop the top value.
+> إسقاط القيمة العليا.
 
 **Enter**
 > Push the typed number, or duplicate the top value when the input is empty.
@@ -76,7 +76,7 @@ RPN calculator with a TUI for your terminal
 > Clear.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

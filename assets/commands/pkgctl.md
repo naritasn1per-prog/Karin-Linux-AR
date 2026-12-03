@@ -50,7 +50,7 @@ Display **pkgctl version** information
 > Show pkgctl version information.
 
 **-h**, **--help**
-> Show help text.
+> أظهر نص المساعدة.
 
 # COMMANDS
 
@@ -73,13 +73,13 @@ Display **pkgctl version** information
 > Update the pacman database as the final release step
 
 **diff**
-> Compare package files using different modes
+> قارن ملفات الحزمة باستخدام أوضاع مختلفة
 
 **issue**
 > Work with GitLab packaging issues
 
 **license**
-> Check and manage package licenses
+> فحص وإدارة تراخيص الحزمة
 
 **release**
 > Commit, tag and upload build artifacts

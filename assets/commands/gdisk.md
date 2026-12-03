@@ -15,10 +15,10 @@ Start the **interactive** partition manipulator
 # INTERACTIVE COMMANDS
 
 **?**
-> Open help menu
+> افتح قائمة المساعدة
 
 **p**
-> Print partition table
+> طباعة جدول التقسيم
 
 **n**
 > Add new partition
@@ -33,7 +33,7 @@ Start the **interactive** partition manipulator
 > Change partition name
 
 **w**
-> Write table to disk and exit
+> اكتب جدولًا إلى القرص والخروج
 
 **q**
 > Quit without saving changes

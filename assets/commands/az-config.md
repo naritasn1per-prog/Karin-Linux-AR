@@ -4,7 +4,7 @@ Manage Azure CLI configuration settings
 
 # TLDR
 
-**Get all configurations**
+**احصل على جميع التكوينات**
 
 ```az config get```
 
@@ -16,7 +16,7 @@ Manage Azure CLI configuration settings
 
 ```az config get [core.no_color]```
 
-**Disable color output**
+**عطّل إخراج اللون**
 
 ```az config set core.no_color=true```
 
@@ -28,7 +28,7 @@ Manage Azure CLI configuration settings
 
 ```az config set logging.enable_log_file=true```
 
-**Unset a configuration**
+**ألغِ تعيين تكوين**
 
 ```az config unset [core.no_color]```
 

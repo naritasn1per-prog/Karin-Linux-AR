@@ -52,7 +52,7 @@ _SELECTOR_
 > Make npm exit non-zero if the result count does not match.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

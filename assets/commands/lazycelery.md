@@ -16,7 +16,7 @@ TUI for monitoring and managing Celery workers and tasks
 
 ```lazycelery --broker [redis://localhost:6379/0]```
 
-**Show current configuration**
+**اعرض التشكيل الحالي**
 
 ```lazycelery config```
 
@@ -42,7 +42,7 @@ TUI for monitoring and managing Celery workers and tasks
 > Run interactive configuration setup.
 
 **config**
-> Show the current configuration.
+> اعرض التشكيل الحالي.
 
 **set-broker** _URL_
 > Set the broker URL in the configuration.
@@ -57,7 +57,7 @@ TUI for monitoring and managing Celery workers and tasks
 > Set the result backend URL.
 
 **-c**, **--config** _FILE_
-> Use a custom configuration file.
+> استخدم ملف تكوين مخصص.
 
 # DESCRIPTION
 
@@ -89,10 +89,10 @@ Features include real-time worker monitoring, queue management with message coun
 > Purge queue
 
 **?**
-> Show help
+> يعرض المساعدة
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

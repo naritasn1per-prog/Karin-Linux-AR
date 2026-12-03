@@ -30,7 +30,7 @@ File explorer TUI with cloud storage support
 > Set the color theme.
 
 **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 # DESCRIPTION
 

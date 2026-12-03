@@ -67,10 +67,10 @@ Read barcodes from image files
 > Increase debug output level. Use multiple -v for more detail, or specify n directly.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # SUPPORTED FORMATS
 

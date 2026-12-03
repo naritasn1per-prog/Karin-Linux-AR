@@ -8,7 +8,7 @@ ISC DHCP server daemon for IP address assignment
 
 ```sudo dhcpd```
 
-**Start on specific interface**
+**ابدأ على واجهة محددة**
 
 ```sudo dhcpd [eth0]```
 
@@ -16,7 +16,7 @@ ISC DHCP server daemon for IP address assignment
 
 ```sudo dhcpd -f -d```
 
-**Test configuration file**
+**ملف تكوين الاختبار**
 
 ```sudo dhcpd -t```
 
@@ -35,19 +35,19 @@ ISC DHCP server daemon for IP address assignment
 # PARAMETERS
 
 **-f**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-d**
 > Log to stderr (implies -f).
 
 **-t**
-> Test configuration and exit.
+> اختبار التكوين والخروج.
 
 **-T**
 > Test lease file and exit.
 
 **-cf** _file_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-lf** _file_
 > Use alternate lease database.
@@ -83,7 +83,7 @@ ISC DHCP server daemon for IP address assignment
 > Don't write PID file.
 
 **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # CONFIGURATION
 

@@ -96,7 +96,7 @@ PyInstaller is cross-platform but not cross-compiling: a bundle built on Linux r
 
 **-y**, **--noconfirm**
 
-> Replace the output directory without asking for confirmation.
+> استبدل دليل الإخراج دون طلب تأكيد.
 
 **--log-level** _LEVEL_
 

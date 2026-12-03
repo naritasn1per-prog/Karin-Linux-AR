@@ -23,7 +23,7 @@ receives logical replication changes
 # PARAMETERS
 
 **-d**, **--dbname** _name_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-S**, **--slot** _name_
 > Replication slot.

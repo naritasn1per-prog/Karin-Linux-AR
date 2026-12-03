@@ -4,7 +4,7 @@ Delete all resources in a Pulumi stack
 
 # TLDR
 
-**Destroy all resources**
+**تدمير جميع الموارد**
 
 ```pulumi destroy```
 
@@ -12,7 +12,7 @@ Delete all resources in a Pulumi stack
 
 ```pulumi destroy --yes```
 
-**Destroy specific stack**
+**تدمير كومة محددة**
 
 ```pulumi destroy -s [stack]```
 
@@ -20,7 +20,7 @@ Delete all resources in a Pulumi stack
 
 ```pulumi destroy --preview-only```
 
-**Destroy specific targets**
+**تدمير أهداف محددة**
 
 ```pulumi destroy --target [urn]```
 
@@ -31,10 +31,10 @@ Delete all resources in a Pulumi stack
 # PARAMETERS
 
 **-s**, **--stack** _name_
-> Target stack.
+> المكدّس المستهدف.
 
 **-y**, **--yes**
-> Skip confirmation.
+> يتجاوز طلب التأكيد.
 
 **--preview-only**
 > Preview without executing.

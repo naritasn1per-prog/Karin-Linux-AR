@@ -64,10 +64,10 @@ Omit the **first boot report** and show only active devices
 > Display extended statistics
 
 **-k**
-> Display statistics in kilobytes per second
+> عرض الإحصاءات بالكيلوبايت في الثانية
 
 **-m**
-> Display statistics in megabytes per second
+> عرض الإحصاءات بالميغابايت في الثانية
 
 **-N**
 > Display registered device mapper names (LVM)
@@ -85,7 +85,7 @@ Omit the **first boot report** and show only active devices
 > Omit first report (boot statistics)
 
 **-z**
-> Exclude inactive devices from report
+> استبعاد الأجهزة غير النشطة من التقرير
 
 **-g GROUP**
 > Display statistics grouped together
@@ -97,7 +97,7 @@ Omit the **first boot report** and show only active devices
 > Display persistent device names
 
 **-o JSON**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **--human**
 > Print sizes in human-readable format
@@ -109,7 +109,7 @@ Omit the **first boot report** and show only active devices
 > Display short (narrow) report fitting 80-column screens.
 
 **-V**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

@@ -12,7 +12,7 @@ SSH key generator and format converter
 
 ```fzputtygen [key] -o [key.ppk]```
 
-**Export public key**
+**المفتاح العام للتصدير**
 
 ```fzputtygen [key.ppk] -L```
 
@@ -37,10 +37,10 @@ _KEYFILE_
 > Key type: rsa, dsa, ecdsa, ed25519.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-O** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-L**
 > Output public key.
@@ -49,7 +49,7 @@ _KEYFILE_
 > Change passphrase.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

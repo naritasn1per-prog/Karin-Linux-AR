@@ -16,11 +16,11 @@ Concise NVIDIA GPU status monitor
 
 ```gpustat -i [1]```
 
-**Show full command names**
+**أظهر أسماء الأوامر الكاملة**
 
 ```gpustat -cp```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```gpustat --json```
 
@@ -59,10 +59,10 @@ Concise NVIDIA GPU status monitor
 > Run in watch mode, refreshing every _seconds_.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--no-color**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **--no-header**
 > Hide header.
@@ -77,7 +77,7 @@ Concise NVIDIA GPU status monitor
 > Show specific GPU only.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

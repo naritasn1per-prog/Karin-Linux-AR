@@ -47,13 +47,13 @@ Build Python packages for distribution
 > Build without creating isolated environment.
 
 **--skip-dependency-check**
-> Skip dependency verification.
+> تخطي التحقق من التبعية.
 
 **--config-setting** _key=value_
 > Pass settings to the build backend.
 
 **-v**, **--verbose**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-C** _setting_
 > Short form of --config-setting.

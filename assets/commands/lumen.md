@@ -4,7 +4,7 @@ PHP micro-framework by Laravel
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```lumen new [project-name]```
 
@@ -38,10 +38,10 @@ _COMMAND_
 > Lumen command to execute.
 
 **new** _NAME_
-> Create new project.
+> ينشئ مشروعًا جديدًا.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

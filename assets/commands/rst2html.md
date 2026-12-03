@@ -36,13 +36,13 @@ Convert reStructuredText to HTML
 > Document template.
 
 **--no-doc-title**
-> No document title.
+> لا عنوان وثيقة.
 
 **--strict**
 > Strict mode.
 
 **--quiet**, **-q**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 # DESCRIPTION
 

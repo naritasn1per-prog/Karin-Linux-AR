@@ -36,7 +36,7 @@ Environment snapshot and diff tool
 > List all saved snapshots
 
 **delete** _NAME_
-> Delete a snapshot
+> احذف لقطة
 
 **--format** _FORMAT_
 > Output format: text, json, yaml (default: text)
@@ -51,10 +51,10 @@ Environment snapshot and diff tool
 > Include sensitive variables (masked by default)
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

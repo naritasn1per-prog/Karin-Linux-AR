@@ -16,7 +16,7 @@ DVD and Blu-ray disc burning tool
 
 ```growisofs -M /dev/dvd -R -J [directory]```
 
-**Burn with verification**
+**حرق مع التحقق**
 
 ```growisofs -dvd-compat -Z /dev/dvd=[image.iso] && md5sum /dev/dvd```
 
@@ -27,7 +27,7 @@ DVD and Blu-ray disc burning tool
 # PARAMETERS
 
 **-Z** _DEVICE_
-> Create new session on device.
+> إنشاء جلسة جديدة على الجهاز.
 
 **-M** _DEVICE_
 > Append to existing multisession.
@@ -45,7 +45,7 @@ DVD and Blu-ray disc burning tool
 > Override safety checks.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

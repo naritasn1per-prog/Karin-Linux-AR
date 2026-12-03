@@ -50,7 +50,7 @@ The tool provides access to Apple's audio codecs and can perform sample rate con
 > Total bit rate in bits per second for compressed formats. Has no effect with **-s 3** (true VBR), which is controlled by **-u vbrq**.
 
 **-c**, **--channels** _number_
-> Number of output channels.
+> عدد قنوات الإخراج.
 
 **-l**, **--channellayout** _tag_
 > Channel layout tag.
@@ -89,7 +89,7 @@ The tool provides access to Apple's audio codecs and can perform sample rate con
 > Display progress information.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-hf**, **--help-formats**
 > List all supported file and data formats.

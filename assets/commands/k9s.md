@@ -8,11 +8,11 @@ terminal UI for Kubernetes
 
 ```k9s```
 
-**Start in namespace**
+**ابدأ في مساحة الاسم**
 
 ```k9s -n [namespace]```
 
-**Start with specific context**
+**ابدأ بسياق محدد**
 
 ```k9s --context [context-name]```
 
@@ -35,13 +35,13 @@ terminal UI for Kubernetes
 # PARAMETERS
 
 **-n** _NAMESPACE_
-> Start in namespace.
+> ابدأ في مساحة الاسم.
 
 **--context** _NAME_
 > Kubernetes context.
 
 **--readonly**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **--command** _RESOURCE_
 > Initial resource view.
@@ -50,7 +50,7 @@ terminal UI for Kubernetes
 > All namespaces.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

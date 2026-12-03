@@ -8,7 +8,7 @@ read a line from the zsh buffer stack
 
 ```getln [variable_name]```
 
-**Read a line and process it**
+**اقرأ سطرًا وقم بمعالجته**
 
 ```getln line && echo $line```
 

@@ -29,16 +29,16 @@ Terminal Matrix client
 > Homeserver URL
 
 **-c, --config** _FILE_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **-d, --debug**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -55,7 +55,7 @@ The client is designed for users who prefer terminal-based workflows and need Ma
 > Switch between rooms
 
 **Ctrl+N**
-> Next room with unread messages
+> الغرفة التالية مع رسائل غير مقروءة
 
 **Ctrl+P**
 > Previous room
@@ -67,24 +67,24 @@ The client is designed for users who prefer terminal-based workflows and need Ma
 > Command mode
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 **?**
-> Show help
+> يعرض المساعدة
 
 # COMMANDS
 
 **/join** _#room:server_
-> Join a room
+> انضم إلى غرفة
 
 **/part**
 > Leave current room
 
 **/nick** _name_
-> Change display name
+> تغيير اسم العرض
 
 **/me** _action_
-> Send action message
+> إرسال رسالة الإجراء
 
 **/react** _emoji_
 > React to message

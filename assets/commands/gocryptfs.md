@@ -4,7 +4,7 @@ Encrypted overlay filesystem using FUSE
 
 # TLDR
 
-**Create encrypted directory**
+**إنشاء دليل مشفر**
 
 ```gocryptfs -init [cipher-dir]```
 
@@ -46,13 +46,13 @@ _MOUNTPOINT_
 > Show volume info.
 
 **-fg**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-allow_other**
-> Allow other users.
+> السماح للمستخدمين الآخرين.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -34,7 +34,7 @@ _OPERATION_
 > The operation to integrate. The ID is printed by a command that ran with **--no-integrate-operation**, or recovered after an interrupted/failed integrate.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

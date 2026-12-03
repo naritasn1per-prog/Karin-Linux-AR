@@ -8,7 +8,7 @@ Prettier and powerful ls for the pros
 
 ```pls```
 
-**List with detailed metadata**
+**قائمة مع بيانات وصفية مفصلة**
 
 ```pls -d```
 

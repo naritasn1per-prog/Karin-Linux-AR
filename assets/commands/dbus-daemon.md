@@ -49,7 +49,7 @@ The daemon enforces security policies defined in its configuration files, contro
 # PARAMETERS
 
 **--config-file** _file_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **--session**
 > Use session bus configuration

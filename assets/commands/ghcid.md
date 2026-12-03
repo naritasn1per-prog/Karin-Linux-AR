@@ -82,7 +82,7 @@ auto-reloading GHCi daemon for rapid Haskell development
 > Project name shown in the title. Defaults to the current directory.
 
 **--clear**
-> Clear the screen when reloading.
+> امسح الشاشة عند إعادة التحميل.
 
 **-S**, **--no-status**
 > Suppress status messages.
@@ -91,7 +91,7 @@ auto-reloading GHCi daemon for rapid Haskell development
 > Reverse the output order. Works best with **--no-height-limit**.
 
 **--no-height-limit**
-> Disable the height limit and print all messages.
+> عطّل حد الارتفاع وطباعة كل الرسائل.
 
 **--height**=_N_
 > Number of lines to use. Defaults to the console height.
@@ -127,7 +127,7 @@ auto-reloading GHCi daemon for rapid Haskell development
 > Enable the local ghcid socket server.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

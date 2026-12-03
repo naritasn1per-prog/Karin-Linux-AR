@@ -4,11 +4,11 @@ command-driven graphing and plotting utility
 
 # TLDR
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```gnuplot```
 
-**Run script**
+**تشغيل سكربت**
 
 ```gnuplot [script.gp]```
 
@@ -34,7 +34,7 @@ _FILES_
 > Script files to run.
 
 **-e** _COMMAND_
-> Execute command.
+> ينفّذ الأمر.
 
 **-p**, **--persist**
 > Keep window after script.
@@ -43,7 +43,7 @@ _FILES_
 > Call script with args.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

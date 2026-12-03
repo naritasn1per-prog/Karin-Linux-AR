@@ -4,7 +4,7 @@ executes npm packages
 
 # TLDR
 
-**Run package command**
+**تشغيل أمر الحزمة**
 
 ```npx [package-name]```
 
@@ -12,11 +12,11 @@ executes npm packages
 
 ```npx [package]@[version]```
 
-**Run without installing**
+**تشغيل دون تثبيت**
 
 ```npx --no-install [package]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```npx [create-react-app] [my-app]```
 
@@ -42,13 +42,13 @@ _PACKAGE_
 > Package to execute.
 
 _ARGS_
-> Arguments to pass.
+> الحجج لتمرير.
 
 **--no-install**
 > Don't install missing.
 
 **-p** _PKG_
-> Package to install.
+> حزمة لتثبيت.
 
 **-c** _CMD_
 > Command to run.
@@ -57,7 +57,7 @@ _ARGS_
 > Automatically confirm prompts.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ Share terminal as a web application
 
 ```gotty -w [bash]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```gotty -p [8080] [command]```
 
@@ -34,10 +34,10 @@ _COMMAND_
 > Command to share.
 
 **-w**, **--permit-write**
-> Allow input from browser.
+> اسمح بإدخال من المتصفح.
 
 **-p** _PORT_, **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-c** _CRED_, **--credential** _CRED_
 > Basic authentication credentials in the form user:pass.
@@ -61,10 +61,10 @@ _COMMAND_
 > Quit after the first client disconnects.
 
 **--config** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

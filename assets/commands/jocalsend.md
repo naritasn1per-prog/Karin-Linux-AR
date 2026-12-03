@@ -8,7 +8,7 @@ TUI file-sharing tool using the LocalSend protocol
 
 ```jocalsend```
 
-**Send a specific file**
+**إرسال ملف معين**
 
 ```jocalsend -f [path/to/file]```
 

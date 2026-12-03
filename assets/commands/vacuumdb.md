@@ -4,7 +4,7 @@ Garbage-collect and analyze a PostgreSQL database
 
 # TLDR
 
-**Vacuum a database**
+**فراغ قاعدة بيانات**
 
 ```vacuumdb [database]```
 
@@ -20,7 +20,7 @@ Garbage-collect and analyze a PostgreSQL database
 
 ```vacuumdb --full [database]```
 
-**Vacuum a specific table**
+**فراغ جدول معين**
 
 ```vacuumdb -t [table_name] [database]```
 
@@ -53,7 +53,7 @@ Garbage-collect and analyze a PostgreSQL database
 > Database to clean or analyze.
 
 **-z**, **--analyze**
-> Also calculate statistics for use by the optimizer.
+> أيضا حساب الإحصاءات للاستخدام من قبل المحسن.
 
 **-Z**, **--analyze-only**
 > Only calculate statistics, do not vacuum.
@@ -101,7 +101,7 @@ Garbage-collect and analyze a PostgreSQL database
 > Only process tables with a multixact ID age of at least AGE.
 
 **-e**, **--echo**
-> Echo the commands sent to the server.
+> صدى الأوامر المرسلة إلى الخادم.
 
 **-q**, **--quiet**
 > Do not display progress messages.
@@ -110,10 +110,10 @@ Garbage-collect and analyze a PostgreSQL database
 > Print detailed information during processing.
 
 **-h** _HOST_, **--host** _HOST_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-p** _PORT_, **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-U** _USER_, **--username** _USER_
 > Username to connect as.
@@ -122,7 +122,7 @@ Garbage-collect and analyze a PostgreSQL database
 > Never prompt for password.
 
 **-W**, **--password**
-> Force password prompt.
+> يفرض إظهار مطالبة إدخال كلمة المرور.
 
 **--maintenance-db** _DBNAME_
 > Database to connect to when using --all.

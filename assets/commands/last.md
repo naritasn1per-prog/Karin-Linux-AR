@@ -62,10 +62,10 @@ View **failed logins** (requires root)
 > Display IP addresses instead of hostnames
 
 **-n, --limit NUM**
-> Show only the specified number of lines
+> اعرض فقط العدد المحدد من الأسطر
 
 **-R, --nohostname**
-> Do not display the hostname field
+> لا تعرض الحقل اسم المضيف
 
 **-s, --since TIME**
 > Display logins since the specified time

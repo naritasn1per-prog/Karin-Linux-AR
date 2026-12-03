@@ -12,7 +12,7 @@ Run SQL queries on data stored in Amazon S3
 
 ```aws athena start-query-execution --query-string "[SELECT * FROM logs]" --result-configuration OutputLocation=s3://[bucket/results/]```
 
-**Get query execution status**
+**الحصول على حالة تنفيذ الاستعلام**
 
 ```aws athena get-query-execution --query-execution-id [query-id]```
 
@@ -24,7 +24,7 @@ Run SQL queries on data stored in Amazon S3
 
 ```aws athena list-query-executions --work-group [primary]```
 
-**Create a database**
+**إنشاء قاعدة بيانات**
 
 ```aws athena start-query-execution --query-string "CREATE DATABASE [mydb]" --work-group [primary]```
 
@@ -42,13 +42,13 @@ Run SQL queries on data stored in Amazon S3
 > Execute a SQL query asynchronously
 
 **get-query-execution**
-> Get information about a query execution
+> الحصول على معلومات حول تنفيذ الاستعلام
 
 **get-query-results**
 > Retrieve results of a completed query
 
 **stop-query-execution**
-> Cancel a running query
+> إلغاء استعلام قيد التشغيل
 
 **list-query-executions**
 > List query execution IDs

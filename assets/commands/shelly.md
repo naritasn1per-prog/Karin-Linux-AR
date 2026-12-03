@@ -85,7 +85,7 @@ Shelly also ships a separate GUI; the CLI binary is the scriptable entry point d
 > Emit JSON output for scripting.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # CAVEATS
 

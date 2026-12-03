@@ -24,7 +24,7 @@ Download RTMP streaming media
 
 ```rtmpdump -r "[rtmp://server/path]" -o [output.flv] --resume```
 
-**Download with progress indicators**
+**تحميل مع مؤشرات التقدم**
 
 ```rtmpdump -r "[rtmp://server/path]" -o [output.flv] --hashes```
 
@@ -74,10 +74,10 @@ Download RTMP streaming media
 > Display a hash mark for each 1% of progress.
 
 **-q**, **--quiet**
-> Suppress all command output.
+> قمع كل إخراج الأوامر.
 
 **-V**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-z**, **--debug**
 > Debug level output with hex dumps of all packet data.

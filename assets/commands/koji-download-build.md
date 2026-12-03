@@ -87,10 +87,10 @@ Display **help**
 > Do not display the progress meter
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

@@ -4,11 +4,11 @@ Install Python CLI apps in isolated environments
 
 # TLDR
 
-**Install application in isolated environment**
+**تثبيت التطبيق في بيئة معزولة**
 
 ```pipx install [httpie]```
 
-**Run application without installing**
+**تشغيل التطبيق دون تثبيت**
 
 ```pipx run [black] [file.py]```
 
@@ -16,11 +16,11 @@ Install Python CLI apps in isolated environments
 
 ```pipx list```
 
-**Upgrade an application**
+**ترقية تطبيق**
 
 ```pipx upgrade [youtube-dl]```
 
-**Upgrade all applications**
+**ترقية جميع التطبيقات**
 
 ```pipx upgrade-all```
 
@@ -32,7 +32,7 @@ Install Python CLI apps in isolated environments
 
 ```pipx inject [ipython] [matplotlib]```
 
-**Reinstall all applications**
+**إعادة تثبيت جميع التطبيقات**
 
 ```pipx reinstall-all```
 
@@ -43,7 +43,7 @@ Install Python CLI apps in isolated environments
 # PARAMETERS
 
 **install** _PACKAGE_
-> Install package in isolated environment.
+> تثبيت حزمة في بيئة معزولة.
 
 **run** _PACKAGE_ [_args_]
 > Run app in temporary environment.
@@ -55,7 +55,7 @@ Install Python CLI apps in isolated environments
 > Upgrade package.
 
 **upgrade-all**
-> Upgrade all installed packages.
+> ترقية جميع الحزم المثبتة.
 
 **list**
 > List installed applications.
@@ -64,13 +64,13 @@ Install Python CLI apps in isolated environments
 > Add packages to app's environment.
 
 **uninject** _APP_ _PACKAGES_
-> Remove injected packages.
+> إزالة الحزم المحقونة.
 
 **reinstall** _PACKAGE_
 > Reinstall package.
 
 **reinstall-all**
-> Reinstall all packages.
+> أعد تثبيت كل الحزم.
 
 **ensurepath**
 > Add pipx directories to PATH.
@@ -82,7 +82,7 @@ Install Python CLI apps in isolated environments
 > Python interpreter to use.
 
 **--system-site-packages**
-> Include system packages.
+> تضمين حزم النظام.
 
 **--pip-args** _ARGS_
 > Arguments to pass to pip.
@@ -91,7 +91,7 @@ Install Python CLI apps in isolated environments
 > Force installation.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

@@ -38,7 +38,7 @@ Storage device management D-Bus daemon
 > Do not load modules even when asked for it.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -48,7 +48,7 @@ Set **reserved blocks** percentage
 > Set error behavior (continue, remount-ro, panic)
 
 **-E EXTENDED-OPTIONS**
-> Set extended options
+> تعيين خيارات موسعة
 
 **-f**
 > Force operation on filesystems with errors
@@ -69,7 +69,7 @@ Set **reserved blocks** percentage
 > Set filesystem label
 
 **-m RESERVED-BLOCKS-PERCENTAGE**
-> Set percentage of reserved blocks
+> تعيين نسبة مئوية من الكتل المحجوزة
 
 **-o OPTIONS**
 > Set/clear default mount options
@@ -84,7 +84,7 @@ Set **reserved blocks** percentage
 > Set time of last filesystem check
 
 **-u USER**
-> Set user who can use reserved blocks
+> تعيين المستخدم الذي يمكن استخدام كتل محفوظة
 
 **-U UUID**
 > Set filesystem UUID

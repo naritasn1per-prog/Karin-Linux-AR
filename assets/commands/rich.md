@@ -24,11 +24,11 @@ Render rich text and markdown in terminal
 
 ```python -m rich.color```
 
-**Show emoji codes**
+**اعرض رموز الرموز التعبيرية**
 
 ```python -m rich.emoji```
 
-**Demo all features**
+**ديمو جميع الميزات**
 
 ```python -m rich```
 

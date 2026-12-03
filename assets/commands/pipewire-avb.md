@@ -8,7 +8,7 @@ PipeWire daemon variant for AVB audio-video bridging
 
 ```pipewire-avb```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```pipewire-avb -c [path/to/pipewire-avb.conf]```
 
@@ -16,7 +16,7 @@ PipeWire daemon variant for AVB audio-video bridging
 
 ```pipewire-avb -v```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```pipewire-avb --version```
 
@@ -33,7 +33,7 @@ PipeWire daemon variant for AVB audio-video bridging
 > Increase logging verbosity (may be repeated).
 
 **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-c** _FILE_, **--config**=_FILE_
 > Load the given configuration file (default **pipewire-avb.conf**).

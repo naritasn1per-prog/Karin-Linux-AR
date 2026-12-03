@@ -4,15 +4,15 @@ build Debian packages from source
 
 # TLDR
 
-**Build package in current directory**
+**بناء حزمة في المجلد الحالي**
 
 ```debuild```
 
-**Build binary package only**
+**بناء حزمة ثنائية فقط**
 
 ```debuild -b```
 
-**Build source package only**
+**بناء حزمة المصدر فقط**
 
 ```debuild -S```
 
@@ -40,7 +40,7 @@ build Debian packages from source
 
 ```debuild -e [VARIABLE]```
 
-**Pass options to lintian**
+**خيارات تمرير إلى لينتيان**
 
 ```debuild --lintian-opts -i -I```
 
@@ -74,7 +74,7 @@ debuild climbs the directory tree until it finds _debian/changelog_, so it can b
 > Skip lintian checks after build.
 
 **--lintian-opts** _options_
-> Pass all following options to lintian.
+> تمرير جميع الخيارات التالية إلى لينتيان.
 
 **-e** _var_, **--preserve-envvar**=_var_
 > Keep _var_ in the environment. A trailing * matches a prefix.
@@ -109,10 +109,10 @@ debuild climbs the directory tree until it finds _debian/changelog_, so it can b
 The following are passed through to **dpkg-buildpackage**:
 
 **-b**
-> Build binary package only.
+> بناء حزمة ثنائية فقط.
 
 **-S**
-> Build source package only.
+> بناء حزمة المصدر فقط.
 
 **-sa**
 > Always include the upstream tarball in the upload.

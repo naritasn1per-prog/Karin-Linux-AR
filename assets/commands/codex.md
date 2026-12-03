@@ -16,7 +16,7 @@ OpenAI terminal-based coding agent
 
 ```codex exec "[refactor this function]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```codex --model [gpt-5.2-codex]```
 
@@ -60,7 +60,7 @@ OpenAI terminal-based coding agent
 > Grant additional directories write access
 
 **--image**, **-i** _PATH_
-> Attach image files to the initial prompt
+> إرفاق ملفات الصور إلى موجه الأولية
 
 **--oss**
 > Use local open-source model via Ollama
@@ -72,7 +72,7 @@ OpenAI terminal-based coding agent
 > Load configuration profile from config.toml
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # COMMANDS
 
@@ -95,7 +95,7 @@ OpenAI terminal-based coding agent
 > Authenticate via ChatGPT OAuth or API key
 
 **logout**
-> Remove stored credentials
+> إزالة بيانات الاعتماد المخزنة
 
 **mcp**
 > Manage Model Context Protocol servers (add, list, remove)

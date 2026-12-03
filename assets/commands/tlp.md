@@ -31,7 +31,7 @@ Show **disk device IDs** for configuration
 # COMMANDS
 
 **start**
-> Apply settings based on current power source
+> تطبيق الإعدادات بناءً على مصدر الطاقة الحالي
 
 **bat**
 > Apply battery profile (ignore actual power source)

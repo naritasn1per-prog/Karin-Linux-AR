@@ -12,7 +12,7 @@ run static code analysis on a PlatformIO project
 
 ```pio check -e [native]```
 
-**Choose the analysis tool**
+**اختر أداة التحليل**
 
 ```pio check --tool [cppcheck]```
 
@@ -79,7 +79,7 @@ run static code analysis on a PlatformIO project
 > Suppress output except errors.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

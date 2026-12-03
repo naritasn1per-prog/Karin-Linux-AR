@@ -26,7 +26,7 @@ screen color sampling tool
 > Output format: hex, rgb, hsl.
 
 **--clipboard**
-> Copy result to clipboard.
+> انسخ النتيجة إلى الحافظة.
 
 # DESCRIPTION
 

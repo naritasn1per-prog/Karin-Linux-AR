@@ -12,11 +12,11 @@ disassembler and debugger for analyzing binary executables
 
 ```ida -T [binary]```
 
-**Batch mode analysis**
+**تحليل وضع دفعة**
 
 ```ida -B [binary]```
 
-**Run script**
+**تشغيل سكربت**
 
 ```ida -S[script.py] [binary]```
 
@@ -48,13 +48,13 @@ _file_
 > Run script on startup.
 
 **-L**_logfile_
-> Log file.
+> ملف السجل.
 
 **-c**
-> Create new database.
+> إنشاء قاعدة بيانات جديدة.
 
 **-o**_database_
-> Output database file.
+> ملف قاعدة بيانات الإخراج.
 
 # DESCRIPTION
 

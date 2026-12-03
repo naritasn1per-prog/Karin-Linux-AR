@@ -24,7 +24,7 @@ classic roguelike dungeon exploration game where you descend through the Mazes
 
 ```nethack -d [path/to/directory]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```nethack --version```
 
@@ -59,21 +59,21 @@ classic roguelike dungeon exploration game where you descend through the Mazes
 > Display high scores and exit
 
 **-v**
-> Show version information
+> يعرض معلومات الإصدار
 
 **-p** _PROFESSION_
 > Filter scores by profession/role
 
 **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 **--showpaths**
-> Show expected configuration file locations
+> أظهر مواقع ملفات التكوين المتوقعة
 
 # ENVIRONMENT
 
 **NETHACKOPTIONS**
-> Game options and settings
+> خيارات اللعبة وإعداداتها
 
 **NETHACKDIR**, **HACKDIR**
 > Game directory location
@@ -82,7 +82,7 @@ classic roguelike dungeon exploration game where you descend through the Mazes
 > User home directory for config files
 
 **TERM**
-> Terminal type for display
+> نوع المحطة الطرفية للعرض
 
 # PREVIEW
 

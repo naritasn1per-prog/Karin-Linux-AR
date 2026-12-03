@@ -32,7 +32,7 @@ Cross-platform utility to prevent system from sleeping
 
 ```keepalive --while [zoom]```
 
-**Stop when the battery drops to a percentage**
+**توقف عندما تنخفض البطارية إلى نسبة مئوية**
 
 ```keepalive -d [4h] -b [20]```
 
@@ -103,16 +103,16 @@ Cross-platform utility to prevent system from sleeping
 > Inspect or control the running instance.
 
 **service install**, **service status**, **service uninstall**
-> Manage a login service.
+> إدارة خدمة تسجيل الدخول.
 
 **doctor**
 > Diagnose input, monitoring and idle counters.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

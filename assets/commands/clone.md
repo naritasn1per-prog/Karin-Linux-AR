@@ -31,7 +31,7 @@ int clone(int (*fn)(void *), void *stack, int flags, void *arg, ...);
 # PARAMETERS
 
 **CLONE_NEWNS**
-> Create new mount namespace.
+> إنشاء جديد جبل مساحة الاسم.
 
 **CLONE_NEWUTS**
 > Create new UTS namespace (hostname/domainname).
@@ -43,7 +43,7 @@ int clone(int (*fn)(void *), void *stack, int flags, void *arg, ...);
 > Create new PID namespace.
 
 **CLONE_NEWNET**
-> Create new network namespace.
+> إنشاء مساحة اسم شبكة جديدة.
 
 **CLONE_NEWUSER**
 > Create new user namespace.

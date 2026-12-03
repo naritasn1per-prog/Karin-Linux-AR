@@ -37,7 +37,7 @@ Email filtering with Sieve language
 > Compile the script and dump disassembled Sieve code to the terminal.
 
 **-v**, **--verbose**
-> Increase verbosity level.
+> يزيد مستوى تفصيل المخرجات.
 
 **--debug=**_level_
 > Set debugging level. Sieve-specific levels: **trace1** (parse tree before optimization), **trace2** (parse tree after optimization), **trace3** (parser traces), **trace4** (tests and actions executed), **trace9** (each instruction executed).
@@ -46,10 +46,10 @@ Email filtering with Sieve language
 > Execute the script (disable compile-only mode).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

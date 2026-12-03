@@ -4,11 +4,11 @@ Simple command line media playback tool using GStreamer
 
 # TLDR
 
-**Play a media file**
+**تشغيل ملف الوسائط**
 
 ```gst-play-1.0 [path/to/file.mp4]```
 
-**Play multiple files**
+**تشغيل ملفات متعددة**
 
 ```gst-play-1.0 [file1.mp3] [file2.mp3] [file3.mp3]```
 
@@ -16,7 +16,7 @@ Simple command line media playback tool using GStreamer
 
 ```gst-play-1.0 [path/to/directory]```
 
-**Play a file with a specific video sink**
+**تشغيل ملف مع بالوعة فيديو محددة**
 
 ```gst-play-1.0 --videosink=ximagesink [path/to/file.mp4]```
 
@@ -55,7 +55,7 @@ Simple command line media playback tool using GStreamer
 > Play files in random order.
 
 **--no-interactive**
-> Disable interactive keyboard control.
+> تعطيل التحكم التفاعلي في لوحة المفاتيح.
 
 **--gapless**
 > Enable gapless (seamless) playback between tracks.
@@ -64,7 +64,7 @@ Simple command line media playback tool using GStreamer
 > Output status information and property notifications.
 
 **-q**, **--quiet**
-> Suppress all output except errors.
+> قمع جميع الإخراج باستثناء الأخطاء.
 
 **--use-playbin3**
 > Use the playbin3 pipeline instead of the default playbin.
@@ -76,10 +76,10 @@ Simple command line media playback tool using GStreamer
 > Control playback behavior via the playbin **flags** property.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Show available options and exit.
+> اعرض الخيارات المتاحة والخروج.
 
 # DESCRIPTION
 

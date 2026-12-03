@@ -22,7 +22,7 @@ Use a **specific configuration** file
 > Run as a daemon in the background
 
 **-c**, **--config** _FILE_
-> Use specified configuration file
+> يستخدم ملف الإعدادات المحدّد
 
 **-i**, **--interface** _IF_
 > Network interface to listen on

@@ -8,7 +8,7 @@ Build Python packages for Debian
 
 ```pybuild --build```
 
-**Install to directory**
+**تثبيت إلى الدليل**
 
 ```pybuild --install --dest-dir [dir]```
 
@@ -40,13 +40,13 @@ Build Python packages for Debian
 > Run the build step for all requested Python versions.
 
 **--test**
-> Run the tests.
+> قم بإجراء الفحوصات.
 
 **--list-systems**
 > List available build systems.
 
 **--install**
-> Install the package.
+> تثبيت الحزمة.
 
 **--clean**
 > Clean build files.

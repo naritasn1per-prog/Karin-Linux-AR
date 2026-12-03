@@ -46,7 +46,7 @@ Music library manager and metadata organizer
 > Import music files into the library, tagging via MusicBrainz.
 
 **list** (**ls**) [_query_]
-> List tracks or albums matching query.
+> قائمة المسارات أو الألبومات مطابقة الاستعلام.
 
 **modify** _query_ _field=value_
 > Modify metadata for matching items.

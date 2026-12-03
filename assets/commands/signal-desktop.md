@@ -49,7 +49,7 @@ Encrypted messaging desktop application
 > Disable Chromium sandboxing (not recommended for security).
 
 **--proxy-server=**_URL_
-> Use a proxy server for network connections.
+> استخدم خادم وكيل لاتصالات الشبكة.
 
 # DESCRIPTION
 

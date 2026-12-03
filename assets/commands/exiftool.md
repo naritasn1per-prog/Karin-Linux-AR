@@ -16,7 +16,7 @@ read, write, and edit meta information in files
 
 ```exiftool [/path/to/directory]```
 
-**Remove all metadata**
+**إزالة جميع البيانات الوصفية**
 
 ```exiftool -all= [image.jpg]```
 
@@ -50,7 +50,7 @@ read, write, and edit meta information in files
 > Extract specific tag.
 
 **-**_tag_**=** _value_
-> Set tag to value.
+> اضبط العلامة على القيمة.
 
 **-all=**
 > Remove all writable metadata.
@@ -59,19 +59,19 @@ read, write, and edit meta information in files
 > Copy tags from another file.
 
 **-r**, **-recurse**
-> Process directories recursively.
+> يعالج المجلدات ومجلداتها الفرعية تكراريًا.
 
 **-overwrite_original**
-> Overwrite file instead of creating backup.
+> الكتابة فوق الملف بدلا من إنشاء النسخ الاحتياطي.
 
 **-d** _fmt_
 > Set date/time output format (strftime syntax).
 
 **-FileName<** _tag_
-> Rename file based on tag.
+> أعد تسمية الملف بناءً على العلامة.
 
 **-json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **-csv**
 > Output as CSV.
@@ -80,16 +80,16 @@ read, write, and edit meta information in files
 > Output binary data.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-n**
-> Disable print conversion.
+> عطّل تحويل الطباعة.
 
 **-s**
-> Short output format.
+> تنسيق المخرجات القصير.
 
 **-G**
-> Show group name for each tag.
+> اعرض اسم المجموعة لكل علامة.
 
 **-ext** _EXT_
 > Process only files with specified extension.
@@ -98,7 +98,7 @@ read, write, and edit meta information in files
 > Output in RDF/XML format.
 
 **-p** _FMT_
-> Print output in custom format using tag names.
+> طباعة الإخراج في تنسيق مخصص باستخدام أسماء العلامات.
 
 **-if** _EXPR_
 > Conditionally process files using Perl expression.

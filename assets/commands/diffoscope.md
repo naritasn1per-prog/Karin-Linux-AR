@@ -4,7 +4,7 @@ deep recursive file comparison tool
 
 # TLDR
 
-**Compare two files**
+**قارن ملفين**
 
 ```diffoscope [file1] [file2]```
 
@@ -42,7 +42,7 @@ deep recursive file comparison tool
 > Write HTML report to file.
 
 **--text** _file_
-> Write text report to file.
+> اكتب تقرير نصي إلى ملف.
 
 **--json** _file_
 > Write JSON report to file.
@@ -54,7 +54,7 @@ deep recursive file comparison tool
 > Maximum report size.
 
 **--exclude** _pattern_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **--exclude-directory-metadata**
 > Ignore directory metadata differences.
@@ -66,7 +66,7 @@ deep recursive file comparison tool
 > Treat absent files as empty.
 
 **--no-default-limits**
-> Remove default size limits.
+> إزالة حدود الحجم الافتراضي.
 
 **--diff-tool** _tool_
 > External diff tool to use.

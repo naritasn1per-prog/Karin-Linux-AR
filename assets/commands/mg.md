@@ -4,7 +4,7 @@ micro GNU Emacs-style editor
 
 # TLDR
 
-**Open a file**
+**فتح ملف**
 
 ```mg [file.txt]```
 
@@ -27,7 +27,7 @@ micro GNU Emacs-style editor
 # PARAMETERS
 
 _FILES_
-> Files to edit.
+> الملفات المطلوب تحريرها.
 
 **+** _LINE_
 > Start at specified line number.

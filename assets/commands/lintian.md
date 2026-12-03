@@ -8,11 +8,11 @@ checks Debian packages for policy compliance
 
 ```lintian [package.deb]```
 
-**Check changes file**
+**تحقق من ملف التغييرات**
 
 ```lintian [package.changes]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```lintian -v [package.deb]```
 
@@ -20,7 +20,7 @@ checks Debian packages for policy compliance
 
 ```lintian -I [package.deb]```
 
-**Show all tags**
+**اعرض كل الوسوم**
 
 ```lintian -iI [package.deb]```
 
@@ -38,13 +38,13 @@ _PACKAGES_
 > Debian packages, changes, or dsc files.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-I**
 > Display info tags.
 
 **-i**
-> Display tag descriptions.
+> عرض أوصاف العلامة.
 
 **--tags** _TAG_
 > Check specific tags only.
@@ -53,7 +53,7 @@ _PACKAGES_
 > Suppress specific tags.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -36,10 +36,10 @@ Submit to specific **queue**
 > Job name
 
 **-o _path_**
-> Standard output file path
+> مسار ملف الإخراج القياسي
 
 **-e _path_**
-> Standard error file path
+> مسار ملف الخطأ القياسي
 
 **-j oe**
 > Join stdout and stderr

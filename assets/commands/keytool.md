@@ -4,7 +4,7 @@ manages Java keystores and certificates
 
 # TLDR
 
-**Generate key pair**
+**توليد زوج المفاتيح**
 
 ```keytool -genkeypair -alias [mykey] -keyalg [RSA] -keysize [2048] -validity [365] -keystore [keystore.p12]```
 
@@ -32,7 +32,7 @@ manages Java keystores and certificates
 
 ```keytool -certreq -alias [mykey] -keystore [keystore.jks] -file [request.csr]```
 
-**Print certificate details from a file**
+**طباعة تفاصيل الشهادة من ملف**
 
 ```keytool -printcert -file [cert.cer]```
 
@@ -47,7 +47,7 @@ manages Java keystores and certificates
 # PARAMETERS
 
 **-genkeypair**
-> Generate key pair.
+> توليد زوج المفاتيح.
 
 **-list**
 > List keystore entries.
@@ -62,7 +62,7 @@ manages Java keystores and certificates
 > Generate a certificate signing request (CSR).
 
 **-printcert**
-> Print the content of a certificate file.
+> طباعة محتوى ملف الشهادة.
 
 **-importkeystore**
 > Import entries from another keystore.
@@ -77,10 +77,10 @@ manages Java keystores and certificates
 > Generate a secret (symmetric) key.
 
 **-gencert**
-> Generate a certificate from a certificate request.
+> توليد شهادة من طلب شهادة.
 
 **-printcertreq**
-> Print the content of a certificate request.
+> طباعة محتوى طلب الشهادة.
 
 **-printcrl**
 > Print the content of a CRL file.
@@ -119,13 +119,13 @@ manages Java keystores and certificates
 > Distinguished name for the certificate subject.
 
 **-file** _FILE_
-> Input or output file.
+> ملف الإدخال أو الإخراج.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Merge two Uniforum style PO files
 
 # TLDR
 
-**Merge translations with template**
+**دمج الترجمات مع القالب**
 
 ```msgmerge [old.po] [new.pot] -o [merged.po]```
 
@@ -20,7 +20,7 @@ Merge two Uniforum style PO files
 
 ```msgmerge --previous [old.po] [new.pot] -o [merged.po]```
 
-**Backup before update**
+**النسخ الاحتياطي قبل التحديث**
 
 ```msgmerge -U --backup=numbered [file.po] [template.pot]```
 
@@ -28,7 +28,7 @@ Merge two Uniforum style PO files
 
 ```msgmerge -C [compendium.po] [old.po] [new.pot] -o [merged.po]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```msgmerge -q [old.po] [new.pot] -o [merged.po]```
 
@@ -42,10 +42,10 @@ _DEF.PO_
 > Existing translations file.
 
 _REF.POT_
-> Reference template file.
+> ملف قالب المرجع.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-U**, **--update**
 > Update def.po in place.
@@ -69,16 +69,16 @@ _REF.POT_
 > Suppress progress indicators.
 
 **-v**, **--verbose**
-> Increase verbosity level.
+> يزيد مستوى تفصيل المخرجات.
 
 **--no-wrap**
 > Do not break long message lines.
 
 **-s**, **--sort-output**
-> Generate sorted output.
+> توليد الناتج فرزها.
 
 **-F**, **--sort-by-file**
-> Sort output by file location.
+> فرز الإخراج حسب موقع الملف.
 
 # DESCRIPTION
 

@@ -20,7 +20,7 @@ search Exploit Database archive locally
 
 ```searchsploit --cve [2021-44228]```
 
-**Copy exploit to current directory**
+**نسخ استغلال إلى الحالي دليل**
 
 ```searchsploit -m [39446]```
 
@@ -32,7 +32,7 @@ search Exploit Database archive locally
 
 ```searchsploit -p [39446]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```searchsploit -j [linux kernel] [3.2]```
 
@@ -81,13 +81,13 @@ search Exploit Database archive locally
 > Show full path to exploit file and copy it to the clipboard if possible
 
 **-m**, **--mirror** _ID_
-> Copy exploit to current directory
+> نسخ استغلال إلى الحالي دليل
 
 **-x**, **--examine** _ID_
 > Open the exploit using **$PAGER**
 
 **-j**, **--json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-w**, **--www**
 > Show Exploit-DB.com URLs instead of local paths
@@ -114,7 +114,7 @@ search Exploit Database archive locally
 > Check for and install exploitdb package updates (apt, brew, or git)
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

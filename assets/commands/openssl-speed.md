@@ -43,7 +43,7 @@ Benchmark cryptographic algorithm performance
 # PARAMETERS
 
 **-help**
-> Display usage information and exit.
+> يعرض معلومات الاستخدام ثم ينهي التنفيذ.
 
 **-elapsed**
 > Use wall-clock time instead of CPU user time when calculating throughput.

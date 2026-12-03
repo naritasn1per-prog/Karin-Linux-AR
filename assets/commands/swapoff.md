@@ -40,13 +40,13 @@ Disable swap by **UUID**
 > Disable swap partition with the specified UUID
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-h, --help**
 > Display help text and exit
 
 **-V, --version**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 # CAVEATS
 

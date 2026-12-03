@@ -35,7 +35,7 @@ Set for **namespace**
 # PARAMETERS
 
 **-r**
-> Remove all capabilities from file
+> إزالة جميع القدرات من الملف
 
 **-v**
 > Verify specified capabilities match file

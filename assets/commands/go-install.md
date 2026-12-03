@@ -8,15 +8,15 @@ compile and install Go packages and binaries
 
 ```go install```
 
-**Install specific package**
+**تثبيت حزمة محددة**
 
 ```go install [package]```
 
-**Install latest version of a tool**
+**تثبيت أحدث إصدار من أداة**
 
 ```go install [example.com/tool]@latest```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```go install [example.com/tool]@v1.2.3```
 
@@ -31,7 +31,7 @@ compile and install Go packages and binaries
 # PARAMETERS
 
 **-v**
-> Print package names as compiled.
+> طباعة أسماء الحزم كما تم تجميعها.
 
 **-n**
 > Print commands without executing.

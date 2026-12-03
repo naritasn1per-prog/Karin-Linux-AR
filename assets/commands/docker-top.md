@@ -12,7 +12,7 @@ Display the running processes of a container
 
 ```docker top [container] aux```
 
-**Show with specific columns**
+**اعرض مع أعمدة محددة**
 
 ```docker top [container] -o pid,user,comm```
 

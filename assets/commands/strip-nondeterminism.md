@@ -8,7 +8,7 @@ Remove non-deterministic data for reproducible builds
 
 ```strip-nondeterminism [file]```
 
-**Strip with type**
+**قطاع مع نوع**
 
 ```strip-nondeterminism --type [zip] [file.zip]```
 
@@ -16,11 +16,11 @@ Remove non-deterministic data for reproducible builds
 
 ```strip-nondeterminism --timestamp [1234567890] [file]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```strip-nondeterminism -v [file]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```strip-nondeterminism -n [file]```
 
@@ -37,13 +37,13 @@ Remove non-deterministic data for reproducible builds
 > Replace embedded timestamps with the given Unix epoch value. If unset, **strip-nondeterminism** falls back to the **SOURCE_DATE_EPOCH** environment variable.
 
 **-v**, **--verbose**
-> Print each modification.
+> طباعة كل تعديل.
 
 **-n**, **--dry-run**
 > Show what would change without writing to disk.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

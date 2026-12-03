@@ -8,19 +8,19 @@ displays information about previously executed commands from process
 
 ```lastcomm```
 
-**Show commands by user**
+**أظهر الأوامر من قبل المستخدم**
 
 ```lastcomm [username]```
 
-**Show specific command**
+**أظهر أمر محدد**
 
 ```lastcomm --command [vim]```
 
-**Show from specific file**
+**اعرض من ملفّ معيّن**
 
 ```lastcomm -f [/var/account/pacct]```
 
-**Show commands by terminal**
+**أظهر الأوامر بواسطة الطرفية**
 
 ```lastcomm --tty [pts/0]```
 
@@ -31,16 +31,16 @@ displays information about previously executed commands from process
 # PARAMETERS
 
 **--command** _name_
-> Filter by command name.
+> تصفية حسب اسم الأمر.
 
 **--user** _name_
-> Filter by user.
+> تصفية حسب المستخدم.
 
 **--tty** _name_
-> Filter by terminal.
+> تصفية حسب المحطة الطرفية.
 
 **-f** _file_
-> Use specific accounting file.
+> استخدم ملف محاسبة محدد.
 
 **--forwards**
 > Show oldest first.
@@ -49,7 +49,7 @@ displays information about previously executed commands from process
 > Exact match only.
 
 **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

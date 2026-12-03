@@ -32,7 +32,7 @@ controls Particle IoT devices
 
 ```particle call [device_name] [function] [arg]```
 
-**Get device variable**
+**الحصول على متغير الجهاز**
 
 ```particle get [device_name] [variable]```
 
@@ -50,7 +50,7 @@ controls Particle IoT devices
 > Save or revoke the access token for the CLI session.
 
 **list**
-> List your devices with their functions and variables.
+> قائمة الأجهزة الخاصة بك مع وظائفها والمتغيرات.
 
 **flash**
 > Flash firmware to a device, over the air or with **--local** over USB.
@@ -71,7 +71,7 @@ controls Particle IoT devices
 > Call device function.
 
 **get**
-> Get device variable.
+> الحصول على متغير الجهاز.
 
 **device**
 > Add, rename or remove devices with **add**, **rename** and **remove**.

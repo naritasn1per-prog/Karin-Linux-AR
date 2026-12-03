@@ -12,7 +12,7 @@ SUSE system configuration tool
 
 ```sudo yast2 --ncurses```
 
-**Open specific module**
+**افتح وحدة محددة**
 
 ```sudo yast2 [sw_single]```
 
@@ -51,16 +51,16 @@ SUSE system configuration tool
 > List available modules.
 
 **--install** _pkg_
-> Install package.
+> يثبّت الحزمة.
 
 **--remove** _pkg_
-> Remove package.
+> يزيل الحزمة.
 
 **--update** _pkg_
 > Update package.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # COMMON MODULES
 

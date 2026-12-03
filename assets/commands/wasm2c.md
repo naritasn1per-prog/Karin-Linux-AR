@@ -32,7 +32,7 @@ Convert WebAssembly to portable C code
 > C module name.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

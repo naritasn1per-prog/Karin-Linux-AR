@@ -41,13 +41,13 @@ Display jobs from **one week ago**
 > Show specific job
 
 **-X**, **--allocations**
-> Show only allocations
+> اعرض المخصصات فقط
 
 **-o**, **--format** _fields_
-> Custom output format
+> تنسيق مخصّص للمخرجات
 
 **-S**, **--starttime** _date_
-> Filter by start time
+> تصفية حسب وقت البدء
 
 # DESCRIPTION
 

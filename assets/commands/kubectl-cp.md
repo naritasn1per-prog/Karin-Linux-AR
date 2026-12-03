@@ -12,11 +12,11 @@ copies files and directories between local filesystem and containers in pods
 
 ```kubectl cp [pod-name]:[/path/in/container] [localfile]```
 
-**Copy to specific container**
+**نسخ إلى حاوية محددة**
 
 ```kubectl cp [localfile] [pod-name]:[path] -c [container]```
 
-**Copy entire directory**
+**انسخ الدليل بالكامل**
 
 ```kubectl cp [localdir] [pod-name]:[/remote/dir]```
 
@@ -38,7 +38,7 @@ copies files and directories between local filesystem and containers in pods
 > Container name in multi-container pod.
 
 **-n**, **--namespace** _name_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 **--no-preserve**
 > Do not preserve file ownership and permissions.

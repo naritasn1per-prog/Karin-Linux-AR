@@ -4,11 +4,11 @@ Manage GitHub repositories from the command line
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```gh repo clone [owner]/[repo]```
 
-**Create a new repository**
+**أنشئ مستودعاً جديداً**
 
 ```gh repo create [name] --public```
 
@@ -34,7 +34,7 @@ Manage GitHub repositories from the command line
 > Clone a repository locally.
 
 **create** _NAME_
-> Create a new repository.
+> أنشئ مستودع جديد.
 
 **fork** _REPO_
 > Fork a repository.
@@ -49,7 +49,7 @@ Manage GitHub repositories from the command line
 > Delete a repository.
 
 **rename** _NEW-NAME_
-> Rename current repository.
+> إعادة تسمية مستودع الحالي.
 
 **sync**
 > Sync fork with upstream.
@@ -61,7 +61,7 @@ Manage GitHub repositories from the command line
 > Make repository private.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

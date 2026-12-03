@@ -91,7 +91,7 @@ The metadata provides valuable information for understanding container provenanc
 > Display all available metadata (implies --json)
 
 **-j, --json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 # INSTALL
 

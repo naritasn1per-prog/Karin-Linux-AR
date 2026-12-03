@@ -32,7 +32,7 @@ Modern typesetting system and compiler
 
 ```typst compile --font-path [/path/to/fonts] [document.typ]```
 
-**Initialize new project**
+**تهيئة مشروع جديد**
 
 ```typst init```
 
@@ -82,10 +82,10 @@ Modern typesetting system and compiler
 > Open output after compile.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

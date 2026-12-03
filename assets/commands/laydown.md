@@ -76,10 +76,10 @@ Add a topic for a **sidebar** discussion
 > Print the location of the laydown data directory.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ displays a grayscale histogram of a PGM image
 
 ```pgmhist [input.pgm]```
 
-**Show median value**
+**اعرض القيمة الوسيطة**
 
 ```pgmhist -median [input.pgm]```
 

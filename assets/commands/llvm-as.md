@@ -27,10 +27,10 @@ assembler that reads LLVM assembly language and outputs LLVM bitcode
 # PARAMETERS
 
 **-o** _filename_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-f**
-> Enable binary on terminal.
+> تمكين ثنائي على المحطة الطرفية.
 
 **-disable-output**
 > Don't write output (syntax check).
@@ -39,10 +39,10 @@ assembler that reads LLVM assembly language and outputs LLVM bitcode
 > Override data layout string.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

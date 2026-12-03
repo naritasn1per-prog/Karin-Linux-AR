@@ -40,10 +40,10 @@ _profile_
 > Write logs to a file (default: no logs)
 
 **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -63,7 +63,7 @@ Supported formats are Go pprof, Brendan Gregg's folded stacks, Python **austin**
 > Zoom out
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

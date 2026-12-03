@@ -16,7 +16,7 @@ deployment package builder and publisher
 
 ```dotnet publish -r [linux-x64] -p:PublishSingleFile=true```
 
-**Publish to a directory**
+**انشر إلى دليل**
 
 ```dotnet publish -o [./publish]```
 

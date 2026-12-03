@@ -51,7 +51,7 @@ Offline documentation search engine
 > HTML viewer for wiki pages (default: w3m).
 
 **-q**
-> Enable quick search mode.
+> تمكين وضع البحث السريع.
 
 **-a**
 > Enable AND operator mode (all keywords must match).
@@ -63,10 +63,10 @@ Offline documentation search engine
 > Keep wikiman open after viewing a result.
 
 **-c**
-> Show source column in results.
+> اعرض عمود المصدر في النتائج.
 
 **-R**
-> Print raw output without interactive selection.
+> طباعة الإخراج الخام دون اختيار تفاعلي.
 
 **-S**
 > List available sources and exit.
@@ -75,10 +75,10 @@ Offline documentation search engine
 > Print widget code for the specified shell (bash, zsh, fish) and exit.
 
 **-v**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # SOURCES
 

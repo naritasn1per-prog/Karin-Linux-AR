@@ -4,7 +4,7 @@ Automatically fix compiler warnings in Rust code
 
 # TLDR
 
-**Fix all warnings**
+**إصلاح جميع التحذيرات**
 
 ```cargo fix```
 
@@ -28,11 +28,11 @@ Automatically fix compiler warnings in Rust code
 
 ```cargo fix --allow-dirty```
 
-**Allow uncommitted changes**
+**اسمح بالتغييرات غير الملتزم بها**
 
 ```cargo fix --allow-staged```
 
-**Fix a specific package in a workspace**
+**إصلاح حزمة محددة في مساحة عمل**
 
 ```cargo fix -p [package_name]```
 
@@ -68,10 +68,10 @@ Automatically fix compiler warnings in Rust code
 > Fix all targets (lib, bins, tests, benches, examples).
 
 **--all-features**
-> Activate all available features.
+> تفعيل جميع الميزات المتاحة.
 
 **--no-default-features**
-> Do not activate the default feature.
+> لا تقم بتنشيط الميزة الافتراضية.
 
 **-F**, **--features** _features_
 > Space or comma-separated list of features to activate.
@@ -83,7 +83,7 @@ Automatically fix compiler warnings in Rust code
 > Fix all binaries.
 
 **--tests**
-> Fix all test targets.
+> إصلاح جميع أهداف الاختبار.
 
 **--benches**
 > Fix all benchmark targets.

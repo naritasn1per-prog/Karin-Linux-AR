@@ -16,7 +16,7 @@ list Docker images on the system
 
 ```docker image ls -q```
 
-**Filter by reference**
+**تصفية حسب المرجع**
 
 ```docker image ls [repository]```
 
@@ -40,10 +40,10 @@ list Docker images on the system
 > Show digests.
 
 **-f**, **--filter** _filter_
-> Filter output based on conditions.
+> تصفية الإخراج على أساس الظروف.
 
 **--format** _string_
-> Format output using Go template.
+> ينسّق المخرجات باستخدام قالب Go.
 
 **--no-trunc**
 > Don't truncate output.

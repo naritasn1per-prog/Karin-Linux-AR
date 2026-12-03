@@ -4,7 +4,7 @@ checks for outdated and unused packages
 
 # TLDR
 
-**Check for updates**
+**تحقق من التحديثات**
 
 ```npm-check```
 
@@ -35,7 +35,7 @@ checks for outdated and unused packages
 # PARAMETERS
 
 **-u**
-> Interactive update mode.
+> وضع التحديث التفاعلي.
 
 **-g**
 > Check global packages.
@@ -50,7 +50,7 @@ checks for outdated and unused packages
 > Production deps only.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

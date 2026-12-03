@@ -36,7 +36,7 @@ PolicyKit authorization daemon
 > Set the syslog-style log level: emerg, alert, crit, err, warning, notice (default), info or debug.
 
 **-h**, **--help**
-> Show help options.
+> اعرض خيارات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ mycroft AI's open-source text-to-speech engine
 
 ```mimic -t "[Hello world]"```
 
-**Speak from file**
+**تحدث من ملف**
 
 ```mimic -f [input.txt]```
 
@@ -20,11 +20,11 @@ mycroft AI's open-source text-to-speech engine
 
 ```mimic -voice [slt] -t "[text]"```
 
-**Save to audio file**
+**حفظ إلى ملف صوتي**
 
 ```mimic -t "[text]" -o [output.wav]```
 
-**Adjust speech rate**
+**ضبط معدل الكلام**
 
 ```mimic -t "[text]" --setf duration_stretch=[1.5]```
 
@@ -41,7 +41,7 @@ mycroft AI's open-source text-to-speech engine
 > Input text file.
 
 **-o** _file_
-> Output audio file.
+> إخراج ملف الصوت.
 
 **-voice** _name_
 > Voice to use.

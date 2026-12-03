@@ -16,7 +16,7 @@ manages PlatformIO account authentication
 
 ```pio account logout```
 
-**Register new account**
+**تسجيل حساب جديد**
 
 ```pio account register```
 
@@ -27,7 +27,7 @@ manages PlatformIO account authentication
 # PARAMETERS
 
 **login**
-> Login to account.
+> تسجيل الدخول إلى الحساب.
 
 **logout**
 > Logout from account.
@@ -36,10 +36,10 @@ manages PlatformIO account authentication
 > Show account information.
 
 **register**
-> Register new account.
+> تسجيل حساب جديد.
 
 **forgot**
-> Request password reset.
+> طلب إعادة تعيين كلمة المرور.
 
 **-u**, **--username** _user_
 > Account username.

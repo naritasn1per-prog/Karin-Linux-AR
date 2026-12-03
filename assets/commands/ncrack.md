@@ -12,11 +12,11 @@ high-speed network authentication cracking tool
 
 ```ncrack [ssh://192.168.1.1,ftp://192.168.1.2]```
 
-**Use username list**
+**استخدم قائمة اسم المستخدم**
 
 ```ncrack -U [users.txt] -P [passwords.txt] [ssh://target]```
 
-**Set timing template**
+**ضبط قالب التوقيت**
 
 ```ncrack -T[4] [ssh://target]```
 
@@ -24,7 +24,7 @@ high-speed network authentication cracking tool
 
 ```ncrack -iL [hosts.txt] -p [22] --user [admin]```
 
-**Save results to file**
+**حفظ النتائج إلى ملف**
 
 ```ncrack -oN [results.txt] [ssh://target] -U [users.txt] -P [passwords.txt]```
 
@@ -59,7 +59,7 @@ high-speed network authentication cracking tool
 > XML output.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

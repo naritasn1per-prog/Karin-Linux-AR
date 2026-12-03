@@ -16,11 +16,11 @@ TUI for tracking GitHub pull requests from the terminal
 
 ```prs -m repos --repos='[owner/repo1,owner/repo2]'```
 
-**Limit number of results**
+**الحد من عدد النتائج**
 
 ```prs -q '[type:pr state:open]' -n [30]```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```prs --config-path [path/to/prs.yml]```
 
@@ -46,7 +46,7 @@ TUI for tracking GitHub pull requests from the terminal
 > Path to the YAML configuration file (default `~/.config/prs/prs.yml`).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # CONFIGURATION
 

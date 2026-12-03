@@ -4,7 +4,7 @@ command-line client for MPD
 
 # TLDR
 
-**Show current song**
+**اعرض الأغنية الحالية**
 
 ```mpc```
 
@@ -20,7 +20,7 @@ command-line client for MPD
 
 ```mpc prev```
 
-**Add file to playlist**
+**إضافة ملف إلى قائمة التشغيل**
 
 ```mpc add [path/to/song.mp3]```
 
@@ -40,7 +40,7 @@ command-line client for MPD
 
 ```mpc seek [+10]```
 
-**Toggle repeat mode**
+**تبديل تكرار نمط**
 
 ```mpc repeat```
 
@@ -60,10 +60,10 @@ command-line client for MPD
 > Port to connect to (default: MPD_PORT env or 6600).
 
 **-q**, **--quiet**, **--no-status**
-> Suppress current song status after commands.
+> قمع حالة الأغنية الحالية بعد الأوامر.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--wait**
 > Wait for operation to finish (e.g., database update).
@@ -86,7 +86,7 @@ command-line client for MPD
 > Skip to next track.
 
 **prev**
-> Go to previous track.
+> اذهب إلى المسار السابق.
 
 **seek** _value_
 > Seek within current song (e.g., +10, -5, 50%).
@@ -107,19 +107,19 @@ command-line client for MPD
 > Get or set crossfade between songs (0 disables).
 
 **add** _URI_
-> Add a song to the playlist.
+> أضف أغنية إلى قائمة التشغيل.
 
 **clear**
-> Clear the playlist.
+> امسح قائمة التشغيل.
 
 **playlist**
-> Print the current playlist.
+> اطبع قائمة التشغيل الحالية.
 
 **search** _type_ _query_
-> Search for songs in the database.
+> البحث عن الأغاني في قاعدة البيانات.
 
 **update** [_path_]
-> Scan for updated files in the music directory.
+> امسح بحثاً عن الملفات المحدثة في دليل الموسيقى.
 
 **status**
 > Display current playback status.

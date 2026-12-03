@@ -73,7 +73,7 @@ Write to **stdout**
 > Specify SMB workgroup/domain
 
 **-A, --authentication-file=FILE**
-> Read credentials from file
+> قراءة بيانات الاعتماد من الملف
 
 **--limit-rate=INT**
 > Limit download bandwidth in KB/s
@@ -82,7 +82,7 @@ Write to **stdout**
 > Suppress output messages
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-D, --dots**
 > Show progress dots

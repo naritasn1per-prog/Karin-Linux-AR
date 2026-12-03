@@ -20,7 +20,7 @@ SQL Server command-line query tool
 
 ```sqlcmd -S [server] -U [user] -P "[password]" -i [script.sql]```
 
-**Output results to a file**
+**نتائج الإخراج إلى ملف**
 
 ```sqlcmd -S [server] -U [user] -P "[password]" -Q "[query]" -o [output.txt]```
 
@@ -28,7 +28,7 @@ SQL Server command-line query tool
 
 ```sqlcmd -S [server] -E```
 
-**Connect with encryption optional**
+**الاتصال مع التشفير اختياري**
 
 ```sqlcmd -S [server] -U [user] -P "[password]" -No```
 
@@ -54,16 +54,16 @@ SQL Server command-line query tool
 > Initial database to use.
 
 **-Q** _query_
-> Execute query and exit.
+> تنفيذ الاستعلام والخروج.
 
 **-q** _query_
-> Execute query and enter interactive mode.
+> تنفيذ الاستعلام وإدخال الوضع التفاعلي.
 
 **-i** _file_
 > Input file containing SQL statements.
 
 **-o** _file_
-> Output file for results.
+> ملف الإخراج للنتائج.
 
 **-N** _mode_
 > Encryption mode: **o** (optional), **m** (mandatory, default in SQL Server 2025), **s** (strict/TDS 8.0).
@@ -72,7 +72,7 @@ SQL Server command-line query tool
 > Encryption optional (shorthand).
 
 **-C**
-> Trust server certificate.
+> شهادة خادم الثقة.
 
 **-t** _timeout_
 > Query timeout in seconds.
@@ -84,7 +84,7 @@ SQL Server command-line query tool
 > Rows between column headers (-1 to disable).
 
 **-s** _separator_
-> Column separator character.
+> حرف فاصل العمود.
 
 **-w** _width_
 > Screen width for output.

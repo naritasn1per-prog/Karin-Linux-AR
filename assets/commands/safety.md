@@ -53,7 +53,7 @@ Check Python dependencies for known vulnerabilities
 > Use a Safety API key for access to the full vulnerability database
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

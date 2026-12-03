@@ -28,7 +28,7 @@ Configure YubiKey authentication slots
 
 ```ykpersonalize -1 -a[hex_key]```
 
-**Set access code to protect configuration**
+**تعيين رمز الوصول لحماية التكوين**
 
 ```ykpersonalize -oaccess=[hex_code]```
 
@@ -48,7 +48,7 @@ Configure YubiKey authentication slots
 > Current access code to unlock.
 
 **-oaccess=** _code_
-> Set new access code.
+> تعيين رمز وصول جديد.
 
 **-ochal-resp**
 > Enable challenge-response mode.
@@ -57,13 +57,13 @@ Configure YubiKey authentication slots
 > Use HMAC-SHA1 for challenge-response.
 
 **-ostatic-ticket**
-> Enable static password mode.
+> مكّن ساكن كلمة مرور نمط.
 
 **-m** _mode_
 > Set USB mode (OTP, CCID, etc.).
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-y**
 > Auto-confirm operations.

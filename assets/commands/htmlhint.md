@@ -12,15 +12,15 @@ static code analysis tool for HTML
 
 ```htmlhint [*.html]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```htmlhint -c [.htmlhintrc] [file.html]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```htmlhint --format json [file.html]```
 
-**Ignore specific patterns**
+**تجاهل أنماط محددة**
 
 ```htmlhint --ignore [**/vendor/**] [file.html]```
 
@@ -42,7 +42,7 @@ _FILES_
 > HTML files to lint.
 
 **-c**, **--config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-f**, **--format** _FORMAT_
 > Output format: default, json, unix, sarif, markdown, junit, html, compact, checkstyle.
@@ -54,25 +54,25 @@ _FILES_
 > Rules to enable (comma-separated, e.g., tag-pair,attr-lowercase=true).
 
 **-R**, **--rulesdir** _PATH_
-> Load custom rules from file or folder.
+> حمّل قواعد مخصصة من الملف أو المجلد.
 
 **-l**, **--list**
-> Show all available rules.
+> إظهار جميع القواعد المتاحة.
 
 **--init**
 > Create a new .htmlhintrc config file with default rules.
 
 **--nocolor**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--warn**
 > Warn only, exit with code 0.
 
 **-V**, **--version**
-> Output the version number.
+> إخراج رقم الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,19 +8,19 @@ manages Nix channel subscriptions
 
 ```nix-channel --list```
 
-**Add a channel**
+**إضافة قناة**
 
 ```nix-channel --add [https://nixos.org/channels/nixpkgs-unstable] [nixpkgs]```
 
-**Update all channels**
+**تحديث جميع القنوات**
 
 ```nix-channel --update```
 
-**Update a specific channel**
+**تحديث قناة معينة**
 
 ```nix-channel --update [nixpkgs]```
 
-**Remove a channel**
+**إزالة قناة**
 
 ```nix-channel --remove [nixpkgs]```
 
@@ -48,7 +48,7 @@ manages Nix channel subscriptions
 > Download Nix expressions of subscribed channels and make them the default for nix-env operations. Optionally update only the named channels.
 
 **--remove** _NAME_
-> Unsubscribe from a channel.
+> إلغاء الاشتراك من قناة.
 
 **--rollback** [_GENERATION_]
 > Revert the previous call to `--update`. Optionally specify a generation number.
@@ -57,10 +57,10 @@ manages Nix channel subscriptions
 > Show channel generations.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

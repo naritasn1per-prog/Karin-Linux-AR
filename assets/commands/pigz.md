@@ -4,11 +4,11 @@ compresses files using multiple processors
 
 # TLDR
 
-**Compress file using multiple processors**
+**ضغط ملف باستخدام معالجات متعددة**
 
 ```pigz [file]```
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```pigz -d [file.gz]```
 
@@ -43,13 +43,13 @@ compresses files using multiple processors
 # PARAMETERS
 
 **-d**, **--decompress**
-> Decompress.
+> يفك الضغط.
 
 **-k**, **--keep**
-> Keep original file.
+> احتفظ بالملف الأصلي.
 
 **-c**, **--stdout**
-> Write to stdout.
+> يكتب إلى الإخراج القياسي stdout.
 
 **-p** _NUM_, **--processes** _NUM_
 > Number of compression threads.
@@ -61,7 +61,7 @@ compresses files using multiple processors
 > Force compression even if file exists.
 
 **-r**, **--recursive**
-> Process directories recursively.
+> يعالج المجلدات ومجلداتها الفرعية تكراريًا.
 
 **-t**, **--test**
 > Test compressed file integrity.
@@ -85,10 +85,10 @@ compresses files using multiple processors
 > Compress to single-entry zip.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

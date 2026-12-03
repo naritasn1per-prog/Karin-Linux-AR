@@ -39,7 +39,7 @@ Display **help**
 > Open config in editor
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

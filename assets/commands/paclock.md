@@ -56,10 +56,10 @@ Display **help**
 > Skip the identity key check before unlocking
 
 **--enoent-ok**
-> Do not treat a missing lock file as an error when unlocking
+> لا تعامل ملف القفل المفقود كخطأ عند إلغاء القفل
 
 **--lockfile** _path_
-> Use alternate lock file path
+> استخدم مسار ملف القفل البديل
 
 **--config** _file_
 > Use alternate pacman configuration file
@@ -71,10 +71,10 @@ Display **help**
 > Use alternate system root (see pacutils-sysroot(7))
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

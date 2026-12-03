@@ -15,10 +15,10 @@ GNOME Minesweeper puzzle game
 # PARAMETERS
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

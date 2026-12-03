@@ -8,7 +8,7 @@ Embedded development platform and build system
 
 ```pio init --board [uno]```
 
-**Build project**
+**بناء المشروع**
 
 ```pio run```
 
@@ -24,7 +24,7 @@ Embedded development platform and build system
 
 ```pio device list```
 
-**Install a library**
+**تثبيت مكتبة**
 
 ```pio pkg install --library "[library_name]"```
 
@@ -49,7 +49,7 @@ The tool supports Arduino, ESP32, STM32, and hundreds of other boards with integ
 # PARAMETERS
 
 **init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **run**
 > Build project.
@@ -67,7 +67,7 @@ The tool supports Arduino, ESP32, STM32, and hundreds of other boards with integ
 > Install packages (libraries, platforms, tools).
 
 **pkg install --library** _NAME_
-> Install a library dependency.
+> تثبيت تبعية المكتبة.
 
 **pkg search**
 > Search the PlatformIO Registry.
@@ -76,13 +76,13 @@ The tool supports Arduino, ESP32, STM32, and hundreds of other boards with integ
 > List supported boards.
 
 **check**
-> Run static code analysis.
+> تشغيل تحليل رمز ثابت.
 
 **debug**
 > Start debugger.
 
 **test**
-> Run unit tests.
+> يشغّل اختبارات الوحدات.
 
 **home**
 > Launch PlatformIO Home web UI.
@@ -91,7 +91,7 @@ The tool supports Arduino, ESP32, STM32, and hundreds of other boards with integ
 > Specific environment.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # CONFIGURATION
 

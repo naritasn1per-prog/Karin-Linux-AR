@@ -99,7 +99,7 @@ In a fresh clone, **restore** working files
 > Manage a saved path selection, send paths to different remotes, import files from another Git repository, or inspect and repair local Gat state.
 
 **--version**
-> Print the version.
+> يطبع الإصدار.
 
 **--help**
 > Display help. **-h** prints the short form.

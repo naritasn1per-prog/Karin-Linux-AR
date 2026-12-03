@@ -24,11 +24,11 @@ image metadata reader and editor for Exif, IPTC, and XMP
 
 ```exiv2 -M "set Exif.Photo.UserComment [text]" [image.jpg]```
 
-**Delete all metadata**
+**احذف كل البيانات الوصفية**
 
 ```exiv2 -da [image.jpg]```
 
-**Rename by date**
+**إعادة التسمية حسب التاريخ**
 
 ```exiv2 -r "%Y%m%d_%H%M%S" [*.jpg]```
 
@@ -39,7 +39,7 @@ image metadata reader and editor for Exif, IPTC, and XMP
 # PARAMETERS
 
 _FILES_
-> Image files to process.
+> ملفات الصور إلى معالجة.
 
 **-pa**
 > Print all metadata (Exif, IPTC, and XMP tags).
@@ -54,16 +54,16 @@ _FILES_
 > Modify metadata.
 
 **-da**
-> Delete all metadata.
+> احذف جميع البيانات الوصفية.
 
 **-r** _FORMAT_
-> Rename files by timestamp.
+> إعادة تسمية الملفات حسب الطابع الزمني.
 
 **-e** _FORMAT_
 > Extract thumbnail.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

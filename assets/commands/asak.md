@@ -24,7 +24,7 @@ Cross-platform audio recording/playback CLI tool with TUI
 
 ```asak monitor```
 
-**Monitor with a custom buffer size**
+**مراقب مع حجم المخزن المؤقت مخصص**
 
 ```asak monitor -b [2048]```
 
@@ -56,10 +56,10 @@ Cross-platform audio recording/playback CLI tool with TUI
 > Buffer size for audio input monitoring. Defaults to 1024. Higher values increase latency.
 
 **-h**, **--help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

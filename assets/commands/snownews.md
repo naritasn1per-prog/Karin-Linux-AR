@@ -39,13 +39,13 @@ Lightweight terminal RSS feed reader
 > Force a specific character set if auto-detection fails.
 
 **--cursor**
-> Always display the cursor on screen.
+> دائما عرض المؤشر على الشاشة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBINDINGS
 
@@ -59,7 +59,7 @@ Lightweight terminal RSS feed reader
 > Reload the highlighted feed.
 
 **R**
-> Reload all feeds.
+> أعد تحميل كلّ التلقيمات.
 
 **T**
 > Force refresh ignoring cache.

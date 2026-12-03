@@ -8,11 +8,11 @@ HTTP/HTTPS proxy for traffic capture
 
 ```proxify```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```proxify -p [8888]```
 
-**Output to directory**
+**إخراج إلى الدليل**
 
 ```proxify -o [logs/]```
 
@@ -28,7 +28,7 @@ HTTP/HTTPS proxy for traffic capture
 
 ```proxify -dump-resp```
 
-**Filter by content type**
+**تصفية حسب نوع المحتوى**
 
 ```proxify -match-resp-body "[text/html]"```
 
@@ -39,10 +39,10 @@ HTTP/HTTPS proxy for traffic capture
 # PARAMETERS
 
 **-p**, **--port** _PORT_
-> Listen port.
+> منفذ الاستماع.
 
 **-o**, **--output** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-upstream** _PROXY_
 > Upstream proxy.
@@ -63,7 +63,7 @@ HTTP/HTTPS proxy for traffic capture
 > Silent mode.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

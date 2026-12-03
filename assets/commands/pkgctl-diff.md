@@ -62,13 +62,13 @@ Show the diff **side by side** in color
 > Output 3 lines of unified context
 
 **-y**, **--side-by-side**
-> Output in two columns
+> الإخراج في عمودين
 
 **-W**, **--width**[=_NUM_]
 > Output at most _NUM_ print columns: _auto_ (default), _columns_ or a number
 
 **-h**, **--help**
-> Show help text
+> أظهر نص المساعدة
 
 # DESCRIPTION
 

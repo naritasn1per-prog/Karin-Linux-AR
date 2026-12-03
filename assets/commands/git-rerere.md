@@ -46,7 +46,7 @@ Reuse recorded resolution of conflicted merges
 > Prune old recordings.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ terminal audio player
 
 ```mocp```
 
-**Start server only**
+**ابدأ الخادم فقط**
 
 ```mocp -S```
 
@@ -16,7 +16,7 @@ terminal audio player
 
 ```mocp -l [file.mp3]```
 
-**Add to playlist**
+**أضف إلى قائمة التشغيل**
 
 ```mocp -a [file.mp3]```
 
@@ -39,7 +39,7 @@ terminal audio player
 # PARAMETERS
 
 _FILES_
-> Audio files to play.
+> ملفات صوتية لتشغيلها.
 
 **-S**
 > Start server.
@@ -48,7 +48,7 @@ _FILES_
 > Play file.
 
 **-a** _FILE_
-> Add to playlist.
+> أضف إلى قائمة التشغيل.
 
 **-G**
 > Toggle play/pause.
@@ -60,7 +60,7 @@ _FILES_
 > Stop server.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Manage Solo FIDO2 security keys
 
 # TLDR
 
-**Connect to device**
+**الاتصال بالجهاز**
 
 ```solo ls```
 
@@ -24,11 +24,11 @@ Manage Solo FIDO2 security keys
 
 ```solo key reset```
 
-**Generate random bytes**
+**توليد بايت عشوائي**
 
 ```solo key rng```
 
-**Show version**
+**عرض الإصدار**
 
 ```solo version```
 
@@ -48,7 +48,7 @@ Manage Solo FIDO2 security keys
 > Key operations.
 
 **version**
-> Show version.
+> يعرض الإصدار.
 
 **wink**
 > Flash LED.

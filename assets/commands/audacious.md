@@ -43,13 +43,13 @@ The player emphasizes customization through skins and plugins while maintaining 
 > Run without GUI
 
 **-t**, **--show-main-window**
-> Show main window
+> اعرض النافذة الرئيسية
 
 **-p**, **--play**
 > Start playback
 
 **-u**, **--pause**
-> Pause playback
+> يوقف التشغيل مؤقتًا
 
 **-s**, **--stop**
 > Stop playback

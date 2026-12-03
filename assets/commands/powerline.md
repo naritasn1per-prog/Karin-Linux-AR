@@ -12,11 +12,11 @@ Statusline plugin for shells and editors
 
 ```powerline-daemon -q && PROMPT_COMMAND="powerline-bash-prompt"```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```powerline-lint```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```powerline-daemon --kill && powerline-daemon```
 
@@ -29,7 +29,7 @@ Statusline plugin for shells and editors
 # PARAMETERS
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--replace**
 > Replace running daemon.

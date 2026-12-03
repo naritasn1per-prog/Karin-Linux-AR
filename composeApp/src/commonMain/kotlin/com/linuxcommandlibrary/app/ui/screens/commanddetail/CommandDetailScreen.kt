@@ -45,6 +45,7 @@ import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
 import com.linuxcommandlibrary.app.NavEvent
 import com.linuxcommandlibrary.app.data.CommandSectionInfo
@@ -237,7 +238,31 @@ private fun CommandSectionColumn(
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(
-            text = section.title.uppercase(),
+            text = when (section.title.uppercase()) {
+                "TLDR" -> "أمثلة عملية"
+                "SYNOPSIS" -> "صيغة الاستخدام"
+                "PARAMETERS", "OPTIONS", "COMMON OPTIONS" -> "المعاملات والخيارات"
+                "EXAMPLE", "EXAMPLES" -> "أمثلة"
+                "CONTROLS", "KEY BINDINGS", "KEYBINDINGS", "KEYBOARD SHORTCUTS" -> "التحكم واختصارات لوحة المفاتيح"
+                "EXIT STATUS", "EXIT CODES" -> "حالة الخروج"
+                "CONFIGURATION" -> "الإعدادات"
+                "COMMANDS", "SUBCOMMANDS" -> "الأوامر"
+                "ENVIRONMENT", "ENVIRONMENT VARIABLES" -> "متغيرات البيئة"
+                "WORKFLOW" -> "خطوات العمل"
+                "FEATURES" -> "الميزات"
+                "BEHAVIOR" -> "السلوك"
+                "COMMON USES" -> "الاستخدامات الشائعة"
+                "PREVIEW" -> "معاينة"
+                "OUTPUT" -> "المخرجات"
+                "OUTPUT FORMAT", "OUTPUT FORMATS" -> "تنسيقات المخرجات"
+                "DESCRIPTION" -> "الوصف"
+                "CAVEATS" -> "تنبيهات"
+                "HISTORY" -> "التاريخ"
+                "INSTALL" -> "التثبيت"
+                "SEE ALSO" -> "انظر أيضًا"
+                "RESOURCES" -> "المراجع"
+                else -> section.title
+            },
             style = MaterialTheme.typography.labelLarge,
             color = MaterialTheme.colorScheme.primary,
             modifier = Modifier.weight(1f),
@@ -269,7 +294,15 @@ private fun CommandSectionColumn(
                 )
 
                 section.title == "RESOURCES" && resources.isNotEmpty() -> ChipFlowRow(
-                    labels = resources.map { it.label },
+                    labels = resources.map { resource ->
+                        when (resource.label.trim().lowercase()) {
+                            "homepage", "website" -> "الموقع الرسمي"
+                            "source code" -> "الكود المصدري"
+                            "documentation" -> "التوثيق"
+                            "manual", "man page" -> "صفحة الدليل"
+                            else -> resource.label
+                        }
+                    },
                     onClick = { uriHandler.openUri(resources[it].url) },
                 )
 
@@ -342,7 +375,7 @@ private fun InstallEntryRow(entry: InstallEntry) {
         ) {
             Text(
                 text = entry.command,
-                style = MaterialTheme.typography.titleSmall.copy(fontFamily = FontFamily.Monospace),
+                style = MaterialTheme.typography.titleSmall.copy(fontFamily = FontFamily.Monospace, textDirection = TextDirection.Ltr),
                 color = MaterialTheme.colorScheme.primary,
                 modifier = Modifier
                     .weight(1f)

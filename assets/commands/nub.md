@@ -67,19 +67,19 @@ The companion **nubx** command runs package binaries from the registry or from l
 > Execute a package binary from the registry or from local node_modules/.bin.
 
 **nub install**
-> Install all project dependencies.
+> تثبيت جميع تبعيات المشروع.
 
 **nub ci**
 > Perform a clean install of dependencies.
 
 **nub add** _packages_
-> Add one or more packages to the project.
+> إضافة حزمة واحدة أو أكثر إلى المشروع.
 
 **nub remove** _package_
-> Remove a package from the project.
+> إزالة حزمة من المشروع.
 
 **nub update**
-> Update project dependencies.
+> تحديث تبعيات المشروع.
 
 **nub node install** _version_
 > Download and provision a specific Node.js version.

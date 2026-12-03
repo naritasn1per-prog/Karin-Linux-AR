@@ -48,13 +48,13 @@ Display **current status**
 > Try configuration changes with automatic rollback
 
 **get**
-> Get current configuration values
+> احصل على قيم التكوين الحالية
 
 **set**
 > Set configuration values
 
 **status**
-> Display current network status
+> عرض حالة الشبكة الحالية
 
 **info**
 > Show available features
@@ -68,7 +68,7 @@ Display **current status**
 # PARAMETERS
 
 **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **--root-dir** _path_
 > Use alternate root directory.
@@ -77,7 +77,7 @@ Display **current status**
 > Timeout for try command before rollback [default: 120].
 
 **--config-file** _path_
-> Use a specific configuration file.
+> استخدم ملف تكوين معين.
 
 # CONFIGURATION
 

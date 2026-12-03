@@ -43,7 +43,7 @@ Docker Compose is essential for local development environments where application
 # PARAMETERS
 
 **up** [**-d**]
-> Create and start containers
+> إنشاء وبدء الحاويات
 
 **down**
 > Stop and remove containers, networks

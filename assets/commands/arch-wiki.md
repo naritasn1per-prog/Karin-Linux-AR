@@ -8,11 +8,11 @@ Search the Arch Linux Wiki from the terminal
 
 ```arch-wiki [search_term]```
 
-**Search and open result in browser**
+**البحث وفتح النتيجة في المتصفح**
 
 ```arch-wiki -o [search_term]```
 
-**Search in a specific language**
+**البحث بلغة معينة**
 
 ```arch-wiki -l [de] [search_term]```
 
@@ -20,7 +20,7 @@ Search the Arch Linux Wiki from the terminal
 
 ```arch-wiki -r [search_term]```
 
-**Limit number of results**
+**الحد من عدد النتائج**
 
 ```arch-wiki -n [10] [search_term]```
 
@@ -31,7 +31,7 @@ Search the Arch Linux Wiki from the terminal
 # PARAMETERS
 
 **-o**, **--open**
-> Open the first result in the default web browser.
+> افتح النتيجة الأولى في متصفح الويب الافتراضي.
 
 **-l**, **--lang** _code_
 > Search in a specific language (e.g., de, es, fr, ja).
@@ -43,10 +43,10 @@ Search the Arch Linux Wiki from the terminal
 > Output raw results without color formatting.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

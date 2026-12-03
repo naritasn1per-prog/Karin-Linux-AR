@@ -20,11 +20,11 @@ HTTP load generator written in Rust, inspired by hey and rakyll/hey
 
 ```oha -m POST -d '[{"key":"value"}]' -T application/json [https://example.com/api]```
 
-**Use custom headers**
+**استخدم ترويسات مخصصة**
 
 ```oha -H "Authorization: Bearer [token]" [https://example.com]```
 
-**Set queries per second limit**
+**تعيين الاستعلامات لكل حد الثانية**
 
 ```oha -q [100] -z [30s] [https://example.com]```
 
@@ -32,7 +32,7 @@ HTTP load generator written in Rust, inspired by hey and rakyll/hey
 
 ```oha --insecure [https://example.com]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```oha -n [100] --json [https://example.com]```
 
@@ -73,7 +73,7 @@ HTTP load generator written in Rust, inspired by hey and rakyll/hey
 > Accept header value.
 
 **-t**, **--timeout** _secs_
-> Request timeout in seconds.
+> طلب مهلة في ثوان.
 
 **--latency-correction**
 > Enable coordinated omission correction.
@@ -82,10 +82,10 @@ HTTP load generator written in Rust, inspired by hey and rakyll/hey
 > Disable real-time terminal UI.
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--insecure**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **--http2**
 > Use HTTP/2.

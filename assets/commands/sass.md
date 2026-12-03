@@ -8,7 +8,7 @@ Compile Sass and SCSS stylesheets to CSS
 
 ```sass [input.scss] [output.css]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```sass --watch [input.scss]:[output.css]```
 
@@ -45,7 +45,7 @@ Compile Sass and SCSS stylesheets to CSS
 > Output style: expanded, compressed.
 
 **--source-map**
-> Generate source map.
+> توليد خريطة المصدر.
 
 **--no-source-map**
 > Disable source maps.
@@ -72,7 +72,7 @@ Compile Sass and SCSS stylesheets to CSS
 > Color output control.
 
 **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **--trace**
 > Show full stack trace on error.

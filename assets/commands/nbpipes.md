@@ -4,7 +4,7 @@ terminal pipe-connecting puzzle game
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```nbpipes```
 

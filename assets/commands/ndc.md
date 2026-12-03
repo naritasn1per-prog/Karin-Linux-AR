@@ -66,7 +66,7 @@ List the commands the **server supports**
 # COMMANDS
 
 **status**
-> Show server status.
+> أظهر حالة الخادم.
 
 **reload** [_zone_]
 > Reload configuration and zones, or only the named zone.

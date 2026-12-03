@@ -8,7 +8,7 @@ text editor
 
 ```ned [file.txt]```
 
-**Edit multiple files**
+**تحرير ملفات متعددة**
 
 ```ned [file1.txt] [file2.txt]```
 
@@ -23,13 +23,13 @@ text editor
 # PARAMETERS
 
 _FILES_
-> Files to edit.
+> الملفات المطلوب تحريرها.
 
 **-R**
-> Read-only mode.
+> وضع القراءة فقط.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

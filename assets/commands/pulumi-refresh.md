@@ -35,10 +35,10 @@ Sync stack state with cloud resources
 # PARAMETERS
 
 **-s**, **--stack** _name_
-> Target stack.
+> المكدّس المستهدف.
 
 **-y**, **--yes**
-> Skip confirmation.
+> يتجاوز طلب التأكيد.
 
 **--target** _urn_
 > Refresh specific resources.

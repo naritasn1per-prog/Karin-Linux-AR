@@ -35,7 +35,7 @@ Weather forecasts delivered to your terminal
 > Override the configured location for this query.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

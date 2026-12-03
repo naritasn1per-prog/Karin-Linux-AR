@@ -8,11 +8,11 @@ fingerprint reader daemon
 
 ```fprind```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```fprind -f```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```fprind -d```
 
@@ -27,16 +27,16 @@ fingerprint reader daemon
 # PARAMETERS
 
 **-f**, **--foreground**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--device** _PATH_
 > Fingerprint reader device.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

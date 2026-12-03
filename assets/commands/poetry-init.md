@@ -58,7 +58,7 @@ Initialize a new pyproject.toml file
 > Run init in a different directory.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

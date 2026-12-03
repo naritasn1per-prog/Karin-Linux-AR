@@ -16,7 +16,7 @@ X11 compatibility layer for Wayland
 
 ```Xwayland :1 -fullscreen```
 
-**Start with decorations**
+**ابدأ مع الزينة**
 
 ```Xwayland :1 -decorate```
 
@@ -77,7 +77,7 @@ X11 compatibility layer for Wayland
 > Set verbosity level.
 
 **-version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -65,7 +65,7 @@ Run with **full debug output**
 > Install firmware from a local cabinet (.cab) file
 
 **get-details** _FILE_
-> Show details about a firmware file
+> إظهار التفاصيل حول ملف البرامج الثابتة
 
 **verify** _DEVICE_
 > Verify firmware on a device
@@ -77,10 +77,10 @@ Run with **full debug output**
 > Convert firmware to different format
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # DESCRIPTION
 

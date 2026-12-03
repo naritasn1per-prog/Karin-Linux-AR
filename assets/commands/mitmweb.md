@@ -12,7 +12,7 @@ Man-in-the-middle proxy with a web interface
 
 ```mitmweb --listen-port [8080] --web-port [8081]```
 
-**Save intercepted flows to a file**
+**حفظ التدفقات المعترضة إلى ملف**
 
 ```mitmweb -w [flows.mitm]```
 
@@ -20,15 +20,15 @@ Man-in-the-middle proxy with a web interface
 
 ```mitmweb -r [flows.mitm]```
 
-**Run in upstream proxy mode**
+**تشغيل في وضع الوكيل المنبع**
 
 ```mitmweb --mode upstream:[http://proxy:8080]```
 
-**Run in transparent proxy mode**
+**تشغيل في وضع وكيل شفاف**
 
 ```mitmweb --mode transparent```
 
-**Run in reverse proxy mode**
+**تشغيل في وضع الوكيل العكسي**
 
 ```mitmweb --mode reverse:[https://target.example.com]```
 
@@ -55,10 +55,10 @@ Man-in-the-middle proxy with a web interface
 > Proxy listen port (default: 8080).
 
 **-w** _FILE_
-> Write flows to file.
+> اكتب التدفقات إلى ملف.
 
 **-r** _FILE_
-> Read flows from file.
+> قراءة التدفقات من الملف.
 
 **--mode** _MODE_
 > Proxy mode: regular, transparent, socks5, reverse:SPEC, upstream:SPEC, wireguard.
@@ -73,7 +73,7 @@ Man-in-the-middle proxy with a web interface
 > Do not verify upstream server SSL/TLS certificates.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Display GIF images and animations in an X11 window
 
 ```gifview [image.gif]```
 
-**View with animation**
+**عرض مع الرسوم المتحركة**
 
 ```gifview -a [image.gif]```
 
@@ -20,7 +20,7 @@ Display GIF images and animations in an X11 window
 
 ```gifview -U [image.gif]```
 
-**Disable interactive controls**
+**عطّل عناصر التحكم التفاعلية**
 
 ```gifview +e [image.gif]```
 
@@ -49,7 +49,7 @@ _FILES_
 > Delay for frames with unspecified delay, in centiseconds.
 
 **+e**, **--no-interactive**
-> Ignore mouse and keyboard input.
+> تجاهل إدخال الماوس ولوحة المفاتيح.
 
 **-w** _WINDOW_, **--window** _WINDOW_
 > Display in an existing X window (ID or 'root').
@@ -79,10 +79,10 @@ _FILES_
 > Set application name for resource lookup.
 
 **--version**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

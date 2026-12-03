@@ -44,7 +44,7 @@ Convert from **stdin** (name `dot2gxl` means GV → GXL)
 > Write to _outfile_ instead of standard output.
 
 **-?**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 _files_
 > Graph files in GV/DOT or GXL. With no files, read standard input.

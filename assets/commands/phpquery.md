@@ -42,7 +42,7 @@ List **enabled extensions** for version and SAPI
 > List enabled modules
 
 **-m _module_**
-> Check if specific module is enabled
+> تحقق مما إذا كان يتم تمكين وحدة نمطية محددة
 
 **-q**
 > Quiet mode, exit status only

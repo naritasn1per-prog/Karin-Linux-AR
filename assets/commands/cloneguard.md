@@ -64,7 +64,7 @@ Also scan **dependencies** (skipped by default)
 
 **version**
 
-> Print the version
+> يطبع الإصدار
 
 # DESCRIPTION
 

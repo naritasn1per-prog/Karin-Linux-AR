@@ -16,7 +16,7 @@ command-line interface for OpenAI language models
 
 ```cat [file.txt] | chatgpt "[Summarize this text]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```chatgpt --model [gpt-4] "[prompt]"```
 
@@ -28,7 +28,7 @@ command-line interface for OpenAI language models
 
 ```chatgpt --system "[You are a helpful coding assistant]" "[prompt]"```
 
-**Output response to a file**
+**استجابة الإخراج إلى ملف**
 
 ```chatgpt "[prompt]" > [response.txt]```
 
@@ -49,7 +49,7 @@ command-line interface for OpenAI language models
 > Set a system prompt to define assistant behavior.
 
 **--continue**, **-c**
-> Continue the previous conversation.
+> استمر في المحادثة السابقة.
 
 **--temperature**, **-t** _value_
 > Control randomness (0.0-2.0, default: 1.0).
@@ -58,7 +58,7 @@ command-line interface for OpenAI language models
 > Maximum tokens in the response.
 
 **--top-p** _value_
-> Nucleus sampling parameter.
+> معلمة أخذ العينات من النواة.
 
 **--stream**
 > Stream the response as it's generated.
@@ -70,16 +70,16 @@ command-line interface for OpenAI language models
 > OpenAI API key (or set OPENAI_API_KEY environment variable).
 
 **--config** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--list-models**
 > List available models.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

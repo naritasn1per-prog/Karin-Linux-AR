@@ -20,7 +20,7 @@ list, edit, and re-execute shell commands
 
 ```fc -s [15]```
 
-**Edit specific command**
+**تحرير أمر محدد**
 
 ```fc [20]```
 

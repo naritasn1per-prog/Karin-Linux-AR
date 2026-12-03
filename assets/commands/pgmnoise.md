@@ -31,10 +31,10 @@ create a PGM image filled with random grayscale pixels
 # PARAMETERS
 
 _width_
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 _height_
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **-randomseed** _n_
 > Seed for the random number generator, allowing reproducible output.

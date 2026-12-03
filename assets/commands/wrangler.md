@@ -8,7 +8,7 @@ Cloudflare Workers CLI tool
 
 ```wrangler init [project-name]```
 
-**Start local development server**
+**بدء خادم التنمية المحلية**
 
 ```wrangler dev```
 
@@ -79,7 +79,7 @@ Cloudflare Workers CLI tool
 > Manage D1 databases.
 
 **secret put** _name_
-> Create or update an encrypted secret.
+> إنشاء أو تحديث سر مشفر.
 
 **types**
 > Generate TypeScript types from wrangler.toml configuration.

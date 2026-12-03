@@ -49,7 +49,7 @@ Use **filter**
 > Manage tests
 
 **plan** [ls|show]
-> Manage test plans
+> إدارة خطط الاختبار
 
 **story** [ls|show]
 > Manage stories
@@ -61,7 +61,7 @@ Use **filter**
 > Validate tmt files
 
 **try**
-> Try tests interactively
+> جرب الاختبارات بشكل تفاعلي
 
 # PARAMETERS
 

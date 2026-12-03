@@ -8,7 +8,7 @@ transfers files via OBEX protocol
 
 ```obexftp -b [device_address] -l [/]```
 
-**Download file**
+**تنزيل ملف**
 
 ```obexftp -b [device_address] -g [remote_file]```
 
@@ -31,7 +31,7 @@ transfers files via OBEX protocol
 # PARAMETERS
 
 **-b** _ADDRESS_
-> Bluetooth device address.
+> عنوان جهاز بلوتوث.
 
 **-u** _DEVICE_
 > USB device.
@@ -46,10 +46,10 @@ transfers files via OBEX protocol
 > Put/upload file.
 
 **-s**
-> Search for devices.
+> البحث عن الأجهزة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

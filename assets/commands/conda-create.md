@@ -8,11 +8,11 @@ create isolated conda environments
 
 ```conda create --name [env_name] python=[3.11]```
 
-**Create with specific packages**
+**إنشاء مع حزم محددة**
 
 ```conda create --name [env_name] [numpy] [pandas]```
 
-**Create from environment file**
+**إنشاء من ملف البيئة**
 
 ```conda create --name [env_name] --file [requirements.txt]```
 
@@ -31,7 +31,7 @@ create isolated conda environments
 # PARAMETERS
 
 **-n**, **--name** _name_
-> Name of the new environment.
+> اسم البيئة الجديدة.
 
 **-p**, **--prefix** _path_
 > Full path to environment location.
@@ -43,7 +43,7 @@ create isolated conda environments
 > Clone an existing environment.
 
 **-c**, **--channel** _channel_
-> Additional channel to search for packages.
+> قناة إضافية للبحث عن الحزم.
 
 **-y**, **--yes**
 > Don't ask for confirmation.

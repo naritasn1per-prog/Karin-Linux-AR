@@ -27,7 +27,7 @@ Find and replace across tracked files
 # PARAMETERS
 
 _SEARCH_
-> Pattern to find.
+> نمط للعثور على.
 
 _REPLACEMENT_
 > Text to substitute in.

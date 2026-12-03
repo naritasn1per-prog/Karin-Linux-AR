@@ -59,28 +59,28 @@ Ultimate Packer for eXecutables
 > Even more exhaustive search (extremely slow).
 
 **-d**
-> Decompress.
+> يفك الضغط.
 
 **-t**
-> Test integrity.
+> يتحقّق من سلامة البيانات.
 
 **-l**
 > List compression info.
 
 **-k**
-> Keep backup file.
+> احتفظ بملف النسخ الاحتياطي.
 
 **-o** _FILE_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 **-f**
 > Force compression.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--no-backup**
 > Don't create backup.

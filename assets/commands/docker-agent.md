@@ -112,7 +112,7 @@ The same binary exposes HTTP, MCP, A2A, ACP, and OpenAI-compatible chat servers,
 > Call a tool directly, outside the LLM loop
 
 **version**
-> Print version and commit
+> طباعة النسخة والالتزام
 
 # CONFIGURATION
 

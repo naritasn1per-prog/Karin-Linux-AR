@@ -8,7 +8,7 @@ Update installed packages
 
 ```bun update```
 
-**Update a specific package**
+**تحديث حزمة محددة**
 
 ```bun update [package]```
 

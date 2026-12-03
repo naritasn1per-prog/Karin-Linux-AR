@@ -51,13 +51,13 @@ The command follows pacman's option syntax, making it familiar to Arch Linux use
 > Download fresh package databases
 
 **-u, --sysupgrade**
-> Upgrade installed packages
+> ترقية الحزم المثبتة
 
 **-s, --search**
 > Search for packages matching a pattern
 
 **-c, --clean**
-> Remove old packages from cache
+> إزالة الحزم القديمة من ذاكرة التخزين المؤقت
 
 **--noedit**
 > Do not show PKGBUILD changes before building
@@ -66,7 +66,7 @@ The command follows pacman's option syntax, making it familiar to Arch Linux use
 > Do not ask for confirmation
 
 **--remove**
-> Remove a package
+> إزالة حزمة
 
 **--recursive**
 > Remove dependencies not required by other packages

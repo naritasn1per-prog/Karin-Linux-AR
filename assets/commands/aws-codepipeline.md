@@ -8,7 +8,7 @@ Manage continuous delivery pipelines on AWS.
 
 ```aws codepipeline start-pipeline-execution --name [MyPipeline]```
 
-**Start with variables**
+**ابدأ بالمتغيرات**
 
 ```aws codepipeline start-pipeline-execution --name [MyPipeline] --variables name=VERSION,value=1.0.0```
 
@@ -46,7 +46,7 @@ Manage continuous delivery pipelines on AWS.
 > Manually trigger a pipeline run
 
 **get-pipeline**
-> Get pipeline definition and metadata
+> الحصول على تعريف خط الأنابيب والبيانات الوصفية
 
 **get-pipeline-state**
 > Get current state of all stages

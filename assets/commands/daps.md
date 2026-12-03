@@ -24,7 +24,7 @@ DocBook Authoring and Publishing Suite
 
 ```daps -d [DC-file] epub```
 
-**Show document status**
+**اعرض حالة المستند**
 
 ```daps -d [DC-file] status```
 
@@ -59,13 +59,13 @@ DocBook Authoring and Publishing Suite
 > Validate XML sources.
 
 **status**
-> Show document status and statistics.
+> إظهار حالة الوثيقة والإحصاءات.
 
 **--single**
 > Generate single-page HTML.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

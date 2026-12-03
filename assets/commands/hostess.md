@@ -8,7 +8,7 @@ idempotent command-line tool for managing /etc/hosts
 
 ```sudo hostess add [local.example.com] [127.0.0.1]```
 
-**Remove a host entry**
+**إزالة إدخال مضيف**
 
 ```sudo hostess rm [local.example.com]```
 
@@ -35,13 +35,13 @@ idempotent command-line tool for managing /etc/hosts
 # SUBCOMMANDS
 
 **add** _hostname_ _ip_
-> Add or update host entry.
+> إضافة أو تحديث إدخال المضيف.
 
 **rm** _hostname_
-> Remove host entry.
+> أزل إدخال المضيف.
 
 **ls**
-> List all entries.
+> قائمة بجميع الإدخالات.
 
 **on** _hostname_
 > Enable a disabled entry.

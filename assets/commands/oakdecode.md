@@ -20,7 +20,7 @@ decode an OAKT printer stream into human readable form
 
 ```oakdecode -o < [file.prn]```
 
-**Decode without displaying image records**
+**فك الترميز دون عرض سجلات الصور**
 
 ```oakdecode -i < [file.prn]```
 
@@ -37,7 +37,7 @@ decode an OAKT printer stream into human readable form
 > Save raw planes as .jbg files with specified basename.
 
 **-i**
-> Suppress display of image records in output.
+> قمع عرض سجلات الصور في الإخراج.
 
 **-o**
 > Include file offsets in the output.

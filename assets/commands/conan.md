@@ -8,19 +8,19 @@ C/C++ package manager for all platforms
 
 ```conan install [.]```
 
-**Install with specific profile**
+**تثبيت مع ملف تعريف محدد**
 
 ```conan install [.] --profile=[release]```
 
-**Create package from recipe**
+**إنشاء حزمة من وصفة**
 
 ```conan create [.]```
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```conan search "[boost/*]"```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```conan list "*"```
 
@@ -57,10 +57,10 @@ Conan uses a decentralized repository model similar to Git, where teams can host
 > Build and create package from recipe
 
 **build**
-> Build package locally
+> بناء حزمة محليا
 
 **search**
-> Search for packages
+> يبحث عن الحزم
 
 **list**
 > List packages in cache
@@ -75,7 +75,7 @@ Conan uses a decentralized repository model similar to Git, where teams can host
 > Download packages
 
 **export**
-> Export recipe to cache
+> تصدير الوصفة إلى ذاكرة التخزين المؤقت
 
 **profile**
 > Manage build profiles
@@ -84,7 +84,7 @@ Conan uses a decentralized repository model similar to Git, where teams can host
 > Manage Conan configuration
 
 **new**
-> Create new package template
+> إنشاء قالب حزمة جديد
 
 # PARAMETERS
 

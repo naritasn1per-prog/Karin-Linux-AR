@@ -38,7 +38,7 @@ Locate binaries with **unusual manual entries**
 > Search only for binaries
 
 **-m**
-> Search only for manual sections
+> البحث فقط عن الأقسام اليدوية
 
 **-s**
 > Search only for sources

@@ -52,10 +52,10 @@ _FILENAME_
 > Play _N_ times (requires **-p**).
 
 **--startup**
-> Show the startup screen.
+> اعرض شاشة بدء التشغيل.
 
 **-w**, **--wait**
-> Pause on the startup screen.
+> توقف مؤقتًا على شاشة بدء التشغيل.
 
 **--256color**
 > Force 256-color mode.
@@ -70,22 +70,22 @@ _FILENAME_
 > Set canvas width.
 
 **-H**, **--height** _N_
-> Set canvas height.
+> تعيين ارتفاع قماش.
 
 **-m**, **--max**
 > Use the largest canvas that fits the terminal.
 
 **--nomouse**
-> Disable mouse support.
+> تعطيل دعم الماوس.
 
 **--cursor** _STYLE_
 > Cursor style: block, underscore, or pipe.
 
 **--notheme**
-> Disable theme support.
+> تعطيل دعم الموضوع.
 
 **--theme** _FILE_
-> Load a custom theme file.
+> حمّل ملف سمة مخصص.
 
 **--cp437**
 > Use Code Page 437 encoding (beta).
@@ -97,10 +97,10 @@ _FILENAME_
 > Number of undo history states (default: 100).
 
 **-V**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 
@@ -114,7 +114,7 @@ Files are saved in durdraw's native JSON-based `.dur` format, which preserves an
 > Move cursor
 
 **Space**
-> Draw with selected brush
+> ارسم مع فرشاة مختارة
 
 **Tab**
 > Switch between foreground/background color
@@ -132,7 +132,7 @@ Files are saved in durdraw's native JSON-based `.dur` format, which preserves an
 > Save file
 
 **Ctrl+Q**
-> Quit
+> إنهاء التنفيذ
 
 **PgUp/PgDn**
 > Navigate animation frames

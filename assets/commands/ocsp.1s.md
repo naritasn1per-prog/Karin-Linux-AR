@@ -4,7 +4,7 @@ queries OCSP responders
 
 # TLDR
 
-**Check certificate status**
+**تحقق من حالة الشهادة**
 
 ```openssl ocsp -issuer [issuer.pem] -cert [cert.pem] -url [ocsp_url]```
 

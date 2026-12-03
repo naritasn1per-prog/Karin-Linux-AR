@@ -46,7 +46,7 @@ List known **services** from the services database
 > Network protocols (/etc/protocols)
 
 **networks**
-> Network names and addresses
+> أسماء وعناوين الشبكات
 
 **shadow**
 > Shadow password entries (requires root)

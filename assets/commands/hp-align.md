@@ -12,7 +12,7 @@ aligns print cartridges on HP printers
 
 ```hp-align -p [printer-name]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```hp-align -i```
 
@@ -37,7 +37,7 @@ aligns print cartridges on HP printers
 > Device URI (e.g. `hp:/usb/...`).
 
 **-i**, **--interactive**
-> Run in interactive mode.
+> تشغيل في الوضع التفاعلي.
 
 **-l** _LEVEL_, **--logging=**_LEVEL_
 > Logging level: none, info, error, warn, debug.
@@ -46,7 +46,7 @@ aligns print cartridges on HP printers
 > Debug mode (equivalent to `-l debug`).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

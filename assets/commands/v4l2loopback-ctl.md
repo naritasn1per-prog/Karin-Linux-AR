@@ -53,10 +53,10 @@ Control v4l2 loopback devices
 # PARAMETERS
 
 **-h**, **-?**, **--help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # ADD OPTIONS
 
@@ -64,16 +64,16 @@ Control v4l2 loopback devices
 > Number of buffers in the queue.
 
 **-w** _w_, **--max-width** _w_
-> Maximum frame width.
+> أقصى عرض الإطار.
 
 **-h** _h_, **--max-height** _h_
-> Maximum frame height.
+> أقصى ارتفاع الإطار.
 
 **--min-width** _w_
 > Minimum frame width.
 
 **--min-height** _h_
-> Minimum frame height.
+> الحد الأدنى لارتفاع الإطار.
 
 **-n** _name_, **--name** _name_
 > Device name shown in applications.

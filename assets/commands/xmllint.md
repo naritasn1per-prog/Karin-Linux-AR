@@ -84,7 +84,7 @@ Parse and validate XML documents
 > Enter interactive shell mode
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

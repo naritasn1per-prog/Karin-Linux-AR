@@ -24,7 +24,7 @@ Execute the default runscript of a container.
 
 ```apptainer run --containall [container.sif]```
 
-**Run with writable overlay**
+**تشغيل مع تراكب قابل للكتابة**
 
 ```apptainer run --overlay [overlay.img] [container.sif]```
 
@@ -32,7 +32,7 @@ Execute the default runscript of a container.
 
 ```apptainer run --fakeroot [container.sif]```
 
-**Run with custom environment variables**
+**تشغيل مع متغيرات البيئة المخصصة**
 
 ```apptainer run --env [KEY=value] [container.sif]```
 
@@ -46,7 +46,7 @@ Execute the default runscript of a container.
 > Bind mount a host path into the container.
 
 **--overlay**, **-o** _image_
-> Use an overlay image for a writable layer.
+> استخدم صورة تراكب لطبقة قابلة للكتابة.
 
 **--writable**, **-w**
 > Make the container filesystem read-write (default is read-only).
@@ -70,7 +70,7 @@ Execute the default runscript of a container.
 > Clean environment before running.
 
 **--env** _VAR=value_
-> Set an environment variable.
+> تعيين متغير البيئة.
 
 **--home**, **-H** _path_
 > Specify a custom home directory.

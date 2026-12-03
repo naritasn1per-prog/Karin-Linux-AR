@@ -44,7 +44,7 @@ The tool is essential for identifying protein families, finding homologs across 
 > Input file with query sequences in FASTA format
 
 **-subject** _file_
-> Subject sequence file for direct comparison
+> ملف تسلسل الموضوع للمقارنة المباشرة
 
 **-db** _name_
 > BLAST database name for searching
@@ -62,7 +62,7 @@ The tool is essential for identifying protein families, finding homologs across 
 > Output format (0=pairwise, 6=tabular, 7=tabular with headers, 11=BLAST archive)
 
 **-out** _file_
-> Output file name
+> اسم ملف المخرجات
 
 **-num_threads** _n_
 > Number of CPU threads to use

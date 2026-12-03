@@ -39,10 +39,10 @@ Create group with **initial members**
 > Allow creation with duplicate GID
 
 **-p, --password PASSWORD**
-> Set encrypted group password
+> تعيين كلمة سر المجموعة المشفرة
 
 **-r, --system**
-> Create a system group
+> إنشاء مجموعة نظام
 
 **-U, --users USER1,USER2**
 > Add users as group members
@@ -51,10 +51,10 @@ Create group with **initial members**
 > Apply changes in chroot environment
 
 **-P, --prefix PREFIX_DIR**
-> Apply changes in prefix directory
+> تطبيق التغييرات في دليل البادئة
 
 **-h, --help**
-> Display help message and exit
+> يعرض رسالة المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

@@ -41,7 +41,7 @@ environment specification exporter
 > Only include packages explicitly requested, omitting transitive dependencies.
 
 **-c**, **--channel** _channel_
-> Additional channel to include in the export.
+> قناة إضافية لتضمينها في التصدير.
 
 **--override-channels**
 > Do not include channels from .condarc.
@@ -55,10 +55,10 @@ environment specification exporter
 # CONFIGURATION
 
 **~/.condarc**
-> User-level conda configuration for channels, package settings, and solver options.
+> إعدادات conda على مستوى المستخدم للقنوات وإعدادات الحزم وخيارات محلّل التبعيات.
 
 **/opt/conda/.condarc**
-> System-wide conda configuration.
+> إعدادات conda على مستوى النظام.
 
 # DESCRIPTION
 

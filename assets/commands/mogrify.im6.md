@@ -39,7 +39,7 @@ ImageMagick 6 version of mogrify
 # PARAMETERS
 
 _FILES_
-> Image files to modify in place.
+> ملفات الصور لتعديلها في مكانها.
 
 **-resize** _GEOMETRY_
 > Resize image to fit within the given dimensions (e.g., 800x600, 50%).
@@ -48,7 +48,7 @@ _FILES_
 > Convert image to the specified format (e.g., png, gif, tiff). Output files are written alongside originals with a new extension.
 
 **-path** _DIRECTORY_
-> Write output files to the specified directory instead of overwriting originals.
+> اكتب ملفات الإخراج إلى الدليل المحدد بدلاً من الكتابة فوق النسخ الأصلية.
 
 **-rotate** _DEGREES_
 > Rotate image by the given number of degrees clockwise.
@@ -75,7 +75,7 @@ _FILES_
 > Resize and strip profiles, optimized for creating thumbnails.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ Lightweight X11 wallpaper setter
 
 ```xwallpaper --zoom [image.jpg]```
 
-**Stretch to fit screen**
+**تمتد لتناسب الشاشة**
 
 ```xwallpaper --stretch [image.jpg]```
 
@@ -39,13 +39,13 @@ Lightweight X11 wallpaper setter
 # PARAMETERS
 
 **--center** _file_
-> Center image without scaling.
+> صورة مركز دون تحجيم.
 
 **--zoom** _file_
 > Zoom to fill, cropping if needed.
 
 **--maximize** _file_
-> Scale to fit without cropping.
+> مقياس لتناسب دون الاقتصاص.
 
 **--stretch** _file_
 > Stretch to fill, ignoring aspect ratio.
@@ -78,10 +78,10 @@ Lightweight X11 wallpaper setter
 > Don't set wallpaper atoms.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

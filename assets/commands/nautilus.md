@@ -35,7 +35,7 @@ Open in a **new window**
 # PARAMETERS
 
 **--new-window**
-> Open a new window instead of using existing instance
+> افتح نافذة جديدة بدلاً من استخدام مثيل موجود
 
 **--select**
 > Select specified file or directory in parent folder
@@ -44,10 +44,10 @@ Open in a **new window**
 > Close all Nautilus instances
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help, -h**
-> Display help information
+> يعرض معلومات المساعدة
 
 # URI SCHEMES
 
@@ -58,10 +58,10 @@ Open in a **new window**
 > Browse filesystem as root (polkit authentication)
 
 **trash://**
-> View trash contents
+> عرض محتويات سلة المهملات
 
 **recent://**
-> View recently accessed files
+> عرض الملفات التي تم الوصول إليها مؤخرا
 
 **sftp://**
 > Browse remote SSH/SFTP servers

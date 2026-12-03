@@ -4,7 +4,7 @@ decentralized dependency manager for Cocoa projects
 
 # TLDR
 
-**Update and build dependencies**
+**تحديث وبناء التبعيات**
 
 ```carthage update```
 
@@ -24,7 +24,7 @@ decentralized dependency manager for Cocoa projects
 
 ```carthage update --no-build```
 
-**Build for specific platform**
+**بناء لمنصة محددة**
 
 ```carthage update --platform [iOS]```
 
@@ -47,7 +47,7 @@ Since version 0.37.0, Carthage supports building XCFrameworks, which bundle bina
 # COMMANDS
 
 **update**
-> Update and rebuild dependencies
+> تحديث وإعادة بناء التبعيات
 
 **bootstrap**
 > Build dependencies without updating
@@ -65,7 +65,7 @@ Since version 0.37.0, Carthage supports building XCFrameworks, which bundle bina
 > Copy frameworks to app bundle
 
 **version**
-> Show version
+> يعرض الإصدار
 
 # PARAMETERS
 
@@ -88,7 +88,7 @@ Since version 0.37.0, Carthage supports building XCFrameworks, which bundle bina
 > Directory containing Cartfile
 
 **--verbose**
-> Show detailed output
+> أظهر المخرجات التفصيلية
 
 # CARTFILE FORMAT
 

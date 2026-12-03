@@ -52,7 +52,7 @@ Display **help**
 > Remove user and home directory
 
 **passwd** _USER_
-> Change user password
+> تغيير كلمة مرور المستخدم
 
 **with** _USER_ **--** _CMD_
 > Run command with access to user's home
@@ -70,7 +70,7 @@ Display **help**
 > Show user record details
 
 **update** _USER_
-> Update user properties
+> تحديث خصائص المستخدم
 
 **--storage=**_TYPE_
 > Storage type: luks, directory, subvolume, fscrypt, cifs

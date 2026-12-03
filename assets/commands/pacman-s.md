@@ -29,7 +29,7 @@ View documentation for the original command
 > Display detailed information for packages in the sync database.
 
 **-c**, **--clean**
-> Remove old packages from the cache directory.
+> إزالة الحزم القديمة من دليل ذاكرة التخزين المؤقت.
 
 **-l**, **--list**
 > List all packages in the specified repositories.
@@ -38,7 +38,7 @@ View documentation for the original command
 > Display members of a package group.
 
 **-q**, **--quiet**
-> Show less information for query and search results.
+> إظهار معلومات أقل للاستعلام ونتائج البحث.
 
 **--needed**
 > Do not reinstall packages that are already up-to-date.
@@ -50,7 +50,7 @@ View documentation for the original command
 > Overwrite conflicting files matching the given glob pattern.
 
 **--downloadonly**, **-w**
-> Download packages without installing them.
+> تنزيل الحزم دون تثبيتها.
 
 **--ignore** _package_
 > Skip upgrades for the specified package.

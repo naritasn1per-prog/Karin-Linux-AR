@@ -40,19 +40,19 @@ The tool is a companion to bzip2 for extracting compressed files.
 > Keep compressed file
 
 **-f**, **--force**
-> Overwrite existing files
+> يستبدل الملفات الموجودة
 
 **-c**, **--stdout**
-> Write to standard output
+> اكتب إلى الإخراج القياسي
 
 **-t**, **--test**
 > Test file integrity
 
 **-v**, **--verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-q**, **--quiet**
-> Suppress warnings
+> يحجب التحذيرات
 
 **-s**, **--small**
 > Reduce memory usage at the cost of speed (uses about 2.5 MB per file)

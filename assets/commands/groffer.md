@@ -4,7 +4,7 @@ Universal groff document viewer
 
 # TLDR
 
-**View man page**
+**عرض صفحة الرجل**
 
 ```groffer [man-page]```
 
@@ -16,7 +16,7 @@ Universal groff document viewer
 
 ```groffer --pdf [file.roff]```
 
-**View as text in terminal**
+**عرض كنص في المحطة الطرفية**
 
 ```groffer --tty [file.roff]```
 
@@ -31,7 +31,7 @@ Universal groff document viewer
 # PARAMETERS
 
 _FILES_
-> Files or man pages to display.
+> الملفات أو صفحات الرجل لعرضها.
 
 **--pdf**
 > Output as PDF.
@@ -40,7 +40,7 @@ _FILES_
 > Output as PostScript.
 
 **--tty**
-> Output to terminal.
+> الإخراج إلى المحطة الطرفية.
 
 **--x**
 > Display in X window.
@@ -52,7 +52,7 @@ _FILES_
 > Display mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

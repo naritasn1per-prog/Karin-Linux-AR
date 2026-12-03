@@ -4,7 +4,7 @@ provides a unified interface to various spell checkers
 
 # TLDR
 
-**Check file with default checker**
+**تحقق من الملف مع المدقق الافتراضي**
 
 ```ispell-wrapper [file.txt]```
 
@@ -16,7 +16,7 @@ provides a unified interface to various spell checkers
 
 ```ispell-wrapper -l < [file.txt]```
 
-**Use specific dictionary**
+**استخدم قاموساً محدداً**
 
 ```ispell-wrapper -d [english] [file.txt]```
 
@@ -30,7 +30,7 @@ provides a unified interface to various spell checkers
 > Specify spell checker (aspell, hunspell, ispell).
 
 **-d** _DICT_
-> Dictionary to use.
+> القاموس لاستخدام.
 
 **-a**
 > Pipe mode.
@@ -39,7 +39,7 @@ provides a unified interface to various spell checkers
 > List mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

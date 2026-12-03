@@ -36,7 +36,7 @@ Scale PostScript images to poster size
 > Scale factor.
 
 **-c**
-> Add cut marks.
+> إضافة علامات قطع.
 
 **-o** _offset_
 > Offset pages.

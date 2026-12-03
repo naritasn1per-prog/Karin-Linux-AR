@@ -62,13 +62,13 @@ Install specific **version**
 > Display detailed package information
 
 **-c, --clean**
-> Remove old packages from the cache
+> إزالة الحزم القديمة من ذاكرة التخزين المؤقت
 
 **--noconfirm**
 > Skip confirmation prompts
 
 **--overwrite** _glob_
-> Overwrite conflicting files
+> الكتابة فوق الملفات المتضاربة
 
 **--downloadonly**
 > Download packages without installing

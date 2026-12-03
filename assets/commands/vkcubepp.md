@@ -8,7 +8,7 @@ Vulkan cube demo in C++
 
 ```vkcubepp```
 
-**Run with validation layers**
+**تشغيل مع طبقات التحقق من الصحة**
 
 ```vkcubepp --validate```
 
@@ -24,7 +24,7 @@ Vulkan cube demo in C++
 
 ```vkcubepp --suppress_popups```
 
-**Display help**
+**عرض المساعدة**
 
 ```vkcubepp --help```
 
@@ -56,7 +56,7 @@ Vulkan cube demo in C++
 > Window height in pixels.
 
 **--help**, **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

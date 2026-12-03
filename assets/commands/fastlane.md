@@ -42,10 +42,10 @@ iOS and Android app automation tool
 > Initialize Fastlane.
 
 **lanes**
-> List all lanes.
+> قائمة بجميع الممرات.
 
 **actions**
-> List all actions.
+> قائمة بجميع الإجراءات.
 
 **env**
 > Print environment info.
@@ -59,7 +59,7 @@ iOS and Android app automation tool
 # PARAMETERS
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--env** _environment_
 > Load environment-specific config.

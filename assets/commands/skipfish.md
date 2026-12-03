@@ -8,7 +8,7 @@ Web application security scanner
 
 ```skipfish -o [output_dir] [https://example.com]```
 
-**Scan with authentication**
+**المسح الضوئي مع المصادقة**
 
 ```skipfish -o [output_dir] -A [user]:[password] [https://example.com]```
 
@@ -24,7 +24,7 @@ Web application security scanner
 
 ```skipfish -o [output_dir] -X [/logout] [https://example.com]```
 
-**Limit requests per second**
+**طلبات الحد في الثانية**
 
 ```skipfish -o [output_dir] -l [10] [https://example.com]```
 
@@ -45,7 +45,7 @@ Web application security scanner
 > Wordlist file for dictionary-based probing
 
 **-S** _FILE_
-> Load additional scope rules
+> تحميل قواعد نطاق إضافية
 
 **-A** _USER:PASS_
 > HTTP authentication credentials
@@ -66,10 +66,10 @@ Web application security scanner
 > Maximum children per node (default: 512)
 
 **-r** _NUM_
-> Maximum total requests
+> الحد الأقصى لمجموع الطلبات
 
 **-l** _NUM_
-> Maximum requests per second
+> الحد الأقصى للطلبات في الثانية
 
 **-I** _STRING_
 > Only crawl URLs containing string
@@ -84,7 +84,7 @@ Web application security scanner
 > Skip fuzzing specified parameter
 
 **-N**
-> Do not accept new cookies
+> لا تقبل ملفات تعريف الارتباط الجديدة
 
 **-M**
 > Log mixed content (HTTP in HTTPS)
@@ -102,7 +102,7 @@ Web application security scanner
 > Quiet mode; suppress console output
 
 **-v**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 # DESCRIPTION
 

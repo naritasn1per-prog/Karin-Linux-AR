@@ -37,7 +37,7 @@ The tool is essential for interacting with Bitcoin Core nodes programmatically o
 # PARAMETERS
 
 **-conf=**_file_
-> Configuration file
+> ملف الإعدادات
 
 **-datadir=**_dir_
 > Data directory

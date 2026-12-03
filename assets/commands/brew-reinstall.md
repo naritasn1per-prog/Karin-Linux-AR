@@ -4,7 +4,7 @@ Uninstall and reinstall a Homebrew package
 
 # TLDR
 
-**Reinstall a formula**
+**أعد تثبيت صيغة**
 
 ```brew reinstall [formula]```
 
@@ -44,7 +44,7 @@ Uninstall and reinstall a Homebrew package
 > Compile formula from source even if a bottle exists.
 
 **--debug** **-d**
-> Enable debugging mode during installation.
+> تمكين وضع التصحيح أثناء التثبيت.
 
 **--interactive** **-i**
 > Open an interactive shell for debugging the build.
@@ -56,7 +56,7 @@ Uninstall and reinstall a Homebrew package
 > Install without checking for previously installed versions.
 
 **--verbose** **-v**
-> Print detailed installation output.
+> طباعة إخراج التثبيت مفصلة.
 
 # DESCRIPTION
 

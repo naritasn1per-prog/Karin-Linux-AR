@@ -8,7 +8,7 @@ Interactively browse and restore Amanda backups
 
 ```amrecover [config_name]```
 
-**Connect to a specific index server**
+**اتصل بخادم فهرس معين**
 
 ```amrecover -s [index_server] [config_name]```
 
@@ -47,7 +47,7 @@ extract
 > Host running the tape server daemon
 
 **-d** _tape-device_
-> Tape device to use on the tape server
+> جهاز الشريط لاستخدامه على خادم الشريط
 
 **-h** _hostname_
 > Hostname to restore; defaults to current system hostname
@@ -64,10 +64,10 @@ extract
 > Set the date to view the backup state
 
 **cd** _directory_
-> Change directory within the backup
+> تغيير الدليل داخل النسخة الاحتياطية
 
 **ls**
-> List contents of current backup directory with dates
+> قائمة محتويات الحالي النسخ الاحتياطي الدليل مع التواريخ
 
 **add** _pattern_
 > Add files or directories to restore list (supports wildcards)
@@ -79,7 +79,7 @@ extract
 > Display current restore list
 
 **clear**
-> Clear the restore list
+> امسح قائمة الاستعادة
 
 **extract**
 > Begin extraction of files in restore list

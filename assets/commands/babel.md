@@ -37,7 +37,7 @@ The tool is essential for modern JavaScript development, enabling use of latest 
 # PARAMETERS
 
 **-o**, **--out-file** _file_
-> Output file
+> ملف المخرجات
 
 **-d**, **--out-dir** _dir_
 > Output directory
@@ -55,7 +55,7 @@ The tool is essential for modern JavaScript development, enabling use of latest 
 > Transformation plugins
 
 **--config-file** _path_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **--no-babelrc**
 > Ignore .babelrc files

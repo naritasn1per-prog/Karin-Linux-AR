@@ -4,15 +4,15 @@ runtime control interface for dunst
 
 # TLDR
 
-**Show notification history**
+**أظهر تاريخ الإشعارات**
 
 ```dunstctl history-pop```
 
-**Close current notification**
+**أغلق الحالي إشعار**
 
 ```dunstctl close```
 
-**Close all notifications**
+**أغلق جميع الإشعارات**
 
 ```dunstctl close-all```
 
@@ -36,7 +36,7 @@ runtime control interface for dunst
 
 ```dunstctl history-clear```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```dunstctl reload```
 
@@ -47,10 +47,10 @@ runtime control interface for dunst
 # SUBCOMMANDS
 
 **close**
-> Close current notification.
+> أغلق الإشعار الحالي.
 
 **close-all**
-> Close all notifications.
+> أغلق جميع الإشعارات.
 
 **history-pop**
 > Show notification from history.
@@ -71,7 +71,7 @@ runtime control interface for dunst
 > Delete all notifications from history.
 
 **reload**
-> Reload configuration.
+> يعيد تحميل الإعدادات.
 
 **rule** _NAME_ _enable_|_disable_|_toggle_
 > Enable, disable, or toggle a named rule.
@@ -86,7 +86,7 @@ runtime control interface for dunst
 > Set pause level (0-100), combines with notification override_pause_level.
 
 **debug**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **context**
 > Open context menu with actions/URLs for open notifications.

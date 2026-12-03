@@ -39,7 +39,7 @@ Extract to **specific file**
 # COMMANDS
 
 **embed**
-> Hide data in a cover file
+> إخفاء البيانات في ملف الغلاف
 
 **extract**
 > Retrieve hidden data from stego file
@@ -53,7 +53,7 @@ Extract to **specific file**
 # PARAMETERS
 
 **-cf, --coverfile** _file_
-> Cover file for embedding
+> ملف الغلاف للتضمين
 
 **-ef, --embedfile** _file_
 > File to embed (stdin if omitted)
@@ -83,7 +83,7 @@ Extract to **specific file**
 > Don't embed original filename
 
 **-f, --force**
-> Overwrite existing files
+> يستبدل الملفات الموجودة
 
 **-v, --verbose**
 > Detailed output

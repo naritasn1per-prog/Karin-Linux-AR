@@ -8,7 +8,7 @@ data transformation workflow tool for analytics engineering
 
 ```dbt init [project_name]```
 
-**Run all models**
+**تشغيل جميع النماذج**
 
 ```dbt run```
 
@@ -60,7 +60,7 @@ _COMMAND_
 > Exclude specific models from run.
 
 **--target**, **-t** _TARGET_
-> Target profile to use.
+> الملف الشخصي الهدف لاستخدام.
 
 **--profiles-dir** _DIR_
 > Directory containing profiles.yml.
@@ -78,7 +78,7 @@ _COMMAND_
 > Pass variables as JSON.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

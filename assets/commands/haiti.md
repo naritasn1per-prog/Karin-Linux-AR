@@ -46,10 +46,10 @@ Hash type identifier for the command line
 > Show only John the Ripper references
 
 **-h**, **--help**
-> Print help
+> يطبع المساعدة
 
 **-V**, **--version**
-> Print version
+> يطبع الإصدار
 
 # DESCRIPTION
 

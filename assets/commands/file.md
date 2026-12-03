@@ -8,7 +8,7 @@ content-based file type identification
 
 ```file [filename]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```file [file1] [file2] [file3]```
 
@@ -20,7 +20,7 @@ content-based file type identification
 
 ```file -L [symlink]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [file] | file -```
 
@@ -46,13 +46,13 @@ _FILES_
 > Follow symlinks.
 
 **-z**, **--uncompress**
-> Look inside compressed files.
+> انظر داخل الملفات المضغوطة.
 
 **-f** _FILE_
 > Read filenames from file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -16,11 +16,11 @@ input method framework
 
 ```fcitx -r```
 
-**Replace existing instance**
+**استبدال مثيل موجود**
 
 ```fcitx --replace```
 
-**Show version**
+**عرض الإصدار**
 
 ```fcitx -v```
 
@@ -43,10 +43,10 @@ input method framework
 > Enable specific addon.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

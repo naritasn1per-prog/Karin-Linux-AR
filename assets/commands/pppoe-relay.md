@@ -8,11 +8,11 @@ Relay PPPoE traffic between interfaces
 
 ```pppoe-relay -S [eth0] -C [eth1]```
 
-**Relay with multiple interfaces**
+**ترحيل مع واجهات متعددة**
 
 ```pppoe-relay -S [eth0] -C [eth1] -C [eth2]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```pppoe-relay -n -S [eth0] -C [eth1]```
 

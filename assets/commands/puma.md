@@ -12,11 +12,11 @@ Concurrent Ruby web server
 
 ```puma -C [config/puma.rb]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```puma -p [3000]```
 
-**Start with workers**
+**ابدأ مع العمال**
 
 ```puma -w [4]```
 
@@ -31,16 +31,16 @@ Concurrent Ruby web server
 # PARAMETERS
 
 **-p**, **--port** _port_
-> Listen port.
+> منفذ الاستماع.
 
 **-b**, **--bind** _uri_
 > Bind URI.
 
 **-C**, **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-w**, **--workers** _n_
-> Number of workers.
+> عدد العمال.
 
 **-t**, **--threads** _min:max_
 > Thread pool size.

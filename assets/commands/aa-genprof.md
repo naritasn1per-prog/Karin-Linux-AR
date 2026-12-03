@@ -39,7 +39,7 @@ When the user selects **(S)can**, aa-genprof parses complain mode logs and itera
 > Specifies the location of the logfile; default locations are read from /etc/apparmor/logprof.conf
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CONFIGURATION
 

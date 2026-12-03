@@ -4,7 +4,7 @@ Download music with automatic metadata tagging
 
 # TLDR
 
-**Download song with metadata**
+**تحميل أغنية مع البيانات الوصفية**
 
 ```ytmdl [song name]```
 
@@ -12,7 +12,7 @@ Download music with automatic metadata tagging
 
 ```ytmdl [https://youtube.com/watch?v=VIDEO_ID]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```ytmdl -o [~/Music] [song name]```
 
@@ -40,10 +40,10 @@ Download music with automatic metadata tagging
 > Skip querying metadata and downloading default one
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--proxy** _URL_
-> Use proxy for downloads
+> استخدم الوكيل للتنزيلات
 
 **--level** _LEVEL_
 > Log level (DEBUG, INFO, WARNING, ERROR)

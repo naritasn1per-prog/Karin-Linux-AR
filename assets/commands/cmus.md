@@ -51,7 +51,7 @@ Toggle **shuffle** mode
 > Display usage information and exit
 
 **--version**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -82,10 +82,10 @@ cmus features gapless playback, ReplayGain support, and can be controlled remote
 > Switch views (library, sorted, playlist, queue, browser, filters, settings)
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 **:add** _path_
-> Add files to library
+> إضافة ملفات إلى المكتبة
 
 **/**_query_
 > Search

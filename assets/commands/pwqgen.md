@@ -8,7 +8,7 @@ Create secure dictionary-based passphrases
 
 ```pwqgen```
 
-**Generate with specific word count**
+**توليد مع عدد الكلمات محددة**
 
 ```pwqgen random=5```
 
@@ -23,7 +23,7 @@ Create secure dictionary-based passphrases
 # PARAMETERS
 
 **random=N**
-> Number of random words.
+> عدد الكلمات العشوائية.
 
 **count=N**
 > Number of passphrases.

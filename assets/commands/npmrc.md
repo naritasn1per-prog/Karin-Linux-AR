@@ -16,7 +16,7 @@ npm configuration file
 
 ```@myorg:registry=https://npm.myorg.com/```
 
-**Save exact versions**
+**احفظ الإصدارات الدقيقة**
 
 ```save-exact=true```
 
@@ -46,7 +46,7 @@ npm configuration file
 > Default registry URL.
 
 **save-exact**
-> Save exact versions.
+> احفظ الإصدارات الدقيقة.
 
 **save-prefix**
 > Version prefix (^, ~).

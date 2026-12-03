@@ -4,7 +4,7 @@ Virtual filesystem for process and kernel info
 
 # TLDR
 
-**View process information**
+**عرض معلومات العملية**
 
 ```cat /proc/[pid]/status```
 

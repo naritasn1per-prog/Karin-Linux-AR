@@ -12,7 +12,7 @@ WireGuard-based mesh VPN
 
 ```tailscale down```
 
-**Show status**
+**عرض الحالة**
 
 ```tailscale status```
 
@@ -49,7 +49,7 @@ WireGuard-based mesh VPN
 > Disconnect.
 
 **status**
-> Show network status.
+> أظهر حالة الشبكة.
 
 **ip** [_-4_] [_-6_]
 > Show IP addresses.
@@ -85,7 +85,7 @@ WireGuard-based mesh VPN
 > Advertise routes.
 
 **--exit-node** _NODE_
-> Use exit node.
+> استخدم عقدة الخروج.
 
 # DESCRIPTION
 

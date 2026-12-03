@@ -8,7 +8,7 @@ text-based web browser
 
 ```lynx [https://example.com]```
 
-**Browse local file**
+**تصفح الملف المحلي**
 
 ```lynx [file.html]```
 
@@ -20,7 +20,7 @@ text-based web browser
 
 ```lynx -accept_all_cookies [url]```
 
-**Download file**
+**تنزيل ملف**
 
 ```lynx -source [url] > [file]```
 
@@ -36,7 +36,7 @@ text-based web browser
 
 ```lynx -post_data [url] < [data_file]```
 
-**Set a custom user agent**
+**تعيين وكيل مستخدم مخصص**
 
 ```lynx -useragent="[MyAgent/1.0]" [url]```
 
@@ -50,7 +50,7 @@ _URL_
 > URL or file to browse.
 
 **-dump**
-> Output page as text.
+> صفحة الإخراج كنص.
 
 **-source**
 > Output page source.
@@ -59,7 +59,7 @@ _URL_
 > Accept all cookies.
 
 **-cfg** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-nolist**
 > Dump without list of references at end of document.
@@ -83,7 +83,7 @@ _URL_
 > Crawl links starting from the URL.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

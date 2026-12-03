@@ -8,15 +8,15 @@ Yazi file manager CLI companion
 
 ```ya pkg add [owner/repo]```
 
-**Update all installed packages**
+**تحديث جميع الحزم المثبتة**
 
 ```ya pkg upgrade```
 
-**Delete a package**
+**احذف حزمة**
 
 ```ya pkg delete [owner/repo]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```ya pkg list```
 
@@ -32,7 +32,7 @@ Yazi file manager CLI companion
 
 ```ya emit [command] [args]```
 
-**Show version**
+**عرض الإصدار**
 
 ```ya --version```
 
@@ -57,13 +57,13 @@ Yazi file manager CLI companion
 > Install packages (owner/repo format).
 
 **pkg upgrade**
-> Update all installed packages.
+> تحديث كل الحزم المثبتة.
 
 **pkg delete** _package_ [_package_...]
-> Remove installed packages.
+> إزالة الحزم المثبتة.
 
 **pkg list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **pkg install**
 > Install locked versions from package.toml.

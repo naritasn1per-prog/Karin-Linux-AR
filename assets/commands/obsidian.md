@@ -20,7 +20,7 @@ Markdown-based knowledge base and note-taking app
 
 ```obsidian "obsidian://new?vault=[vault_name]&name=[note_name]"```
 
-**Create a new note with content**
+**إنشاء ملاحظة جديدة مع المحتوى**
 
 ```obsidian "obsidian://new?vault=[vault_name]&name=[note_name]&content=[Hello world]"```
 
@@ -35,10 +35,10 @@ Markdown-based knowledge base and note-taking app
 # PARAMETERS
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--disable-gpu**
 > Disable GPU hardware acceleration.

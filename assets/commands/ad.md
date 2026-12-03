@@ -8,7 +8,7 @@ Adaptable modal text editor
 
 ```ad [path/to/file]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```ad [file1] [file2]```
 
@@ -37,7 +37,7 @@ Adaptable modal text editor
 > Load and execute an edit script from a file
 
 **-c**, **--config** _path_
-> Use a custom configuration file
+> استخدم ملف تكوين مخصص
 
 **--default-config**
 > Override user config and use defaults
@@ -49,10 +49,10 @@ Adaptable modal text editor
 > Clean up unresponsive socket files
 
 **-h**, **--help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 **-v**, **--version**
-> Show version details
+> إظهار تفاصيل الإصدار
 
 # DESCRIPTION
 

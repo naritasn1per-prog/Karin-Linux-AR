@@ -37,7 +37,7 @@ streams WAL from server to archive
 > Server hostname or socket directory.
 
 **-p**, **--port** _port_
-> Server port number.
+> رقم منفذ الخادم.
 
 **-U**, **--username** _name_
 > Username to connect as.

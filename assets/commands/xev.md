@@ -8,7 +8,7 @@ X11 event monitoring tool
 
 ```xev```
 
-**Show only keyboard events**
+**اعرض فقط أحداث لوحة المفاتيح**
 
 ```xev -event keyboard```
 
@@ -46,7 +46,7 @@ X11 event monitoring tool
 > Name to assign to the created window.
 
 **-geometry** _GEOM_
-> Window size and position.
+> حجم النافذة والموقف.
 
 **-bw** _PIXELS_
 > Border width for the window.
@@ -55,7 +55,7 @@ X11 event monitoring tool
 > Backing store type (NotUseful, WhenMapped, Always). Default NotUseful.
 
 **-rv**
-> Display window in reverse video.
+> عرض نافذة في الفيديو العكسي.
 
 # EVENT TYPES
 

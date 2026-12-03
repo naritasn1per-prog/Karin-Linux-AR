@@ -16,7 +16,7 @@ Convert PAM images to PNG format
 
 ```pamtopng -interlace [input.pam] > [output.png]```
 
-**Convert with transparency**
+**تحويل مع الشفافية**
 
 ```pamtopng -transparent [white] [input.pam] > [output.png]```
 
@@ -36,7 +36,7 @@ Convert PAM images to PNG format
 > Set fully transparent color.
 
 **-background** _color_
-> Background color for alpha blending.
+> لون الخلفية لمزج ألفا.
 
 **-gamma** _value_
 > Gamma value for the image.
@@ -48,7 +48,7 @@ Convert PAM images to PNG format
 > Add tEXt chunks from a text file.
 
 **-verbose**
-> Print detailed progress information to standard error.
+> طباعة معلومات التقدم التفصيلية إلى خطأ قياسي.
 
 # DESCRIPTION
 

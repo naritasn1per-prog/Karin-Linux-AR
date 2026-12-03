@@ -12,7 +12,7 @@ C source code beautifier
 
 ```cb -s < [path/to/source.c]```
 
-**Set maximum line length**
+**تعيين الحد الأقصى لطول الخط**
 
 ```cb -l [80] < [path/to/source.c]```
 
@@ -20,7 +20,7 @@ C source code beautifier
 
 ```cb -j < [path/to/source.c]```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```cb -V```
 
@@ -46,7 +46,7 @@ The tool performs lexical formatting without full syntactic analysis, adjusting 
 > Split lines that are longer than _length_
 
 **-V**
-> Print version information to standard error
+> طباعة معلومات الإصدار إلى خطأ قياسي
 
 # CAVEATS
 

@@ -27,7 +27,7 @@ Reduce PPM image color count
 # PARAMETERS
 
 **ncolors**
-> Maximum number of colors.
+> الحد الأقصى لعدد الألوان.
 
 **-fs**
 > Floyd-Steinberg dithering.
@@ -36,7 +36,7 @@ Reduce PPM image color count
 > Use colormap from file.
 
 **-spreadbrightness**
-> Spread by brightness.
+> انتشار من قبل سطوع.
 
 **-spreadluminosity**
 > Spread by luminosity.

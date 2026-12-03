@@ -47,7 +47,7 @@ By default, the tool runs continuously and displays services as they appear or d
 > Resolve discovered services to addresses and ports
 
 **-l, --ignore-local**
-> Ignore services on the local machine
+> تجاهل الخدمات على الجهاز المحلي
 
 **-t, --terminate**
 > Terminate after dumping a list (don't wait for more)
@@ -56,7 +56,7 @@ By default, the tool runs continuously and displays services as they appear or d
 > Output in parsable format for scripts
 
 **-D, --browse-domains**
-> Browse for domains instead of services
+> تصفح للنطاقات بدلاً من الخدمات
 
 **--domain** _domain_
 > Limit search to a specific domain
@@ -71,7 +71,7 @@ By default, the tool runs continuously and displays services as they appear or d
 > Dump the service type database
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 # CAVEATS
 

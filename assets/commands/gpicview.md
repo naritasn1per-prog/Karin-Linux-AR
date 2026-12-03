@@ -22,10 +22,10 @@ _file_
 > Image file to open.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

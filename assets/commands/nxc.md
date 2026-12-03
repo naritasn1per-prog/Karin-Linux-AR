@@ -12,11 +12,11 @@ netExec, a network service exploitation tool
 
 ```nxc smb [target] -u [user] -p [password] --shares```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```nxc smb [target] -u [user] -p [password] -x "[command]"```
 
-**Scan multiple hosts**
+**مسح مضيفين متعددين**
 
 ```nxc smb [targets.txt] -u [user] -p [password]```
 
@@ -34,13 +34,13 @@ _PROTOCOL_
 > Protocol module (smb, ssh, ldap, etc.).
 
 _TARGET_
-> Target host or file.
+> المضيف المستهدف أو الملف.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-H** _HASH_
 > NT hash for pass-the-hash.
@@ -49,10 +49,10 @@ _TARGET_
 > Enumerate shares.
 
 **-x** _COMMAND_
-> Execute command.
+> ينفّذ الأمر.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

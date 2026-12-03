@@ -8,7 +8,7 @@ Application launcher and window switcher
 
 ```rofi -show drun```
 
-**Show command launcher**
+**أظهر قاذفة الأوامر**
 
 ```rofi -show run```
 
@@ -35,7 +35,7 @@ Application launcher and window switcher
 # MODES
 
 **drun**
-> Desktop application launcher
+> قاذفة تطبيقات سطح المكتب
 
 **run**
 > Command launcher

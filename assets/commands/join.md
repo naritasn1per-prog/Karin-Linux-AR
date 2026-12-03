@@ -47,7 +47,7 @@ _FILE1_ _FILE2_
 > Output format specification.
 
 **-t** _CHAR_
-> Field delimiter.
+> محرف الفصل بين الحقول.
 
 **-i**
 > Ignore case differences.
@@ -56,7 +56,7 @@ _FILE1_ _FILE2_
 > Print unpairable lines.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

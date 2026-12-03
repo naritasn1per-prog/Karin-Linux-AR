@@ -24,7 +24,7 @@ Bind keys to commands in X11
 
 ```xbindkeys -s```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```killall -HUP xbindkeys```
 
@@ -42,7 +42,7 @@ Bind keys to commands in X11
 > Print default configuration to stdout.
 
 **-f**, **--file** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **-k**, **--key**
 > Identify a key (press key in window).
@@ -57,10 +57,10 @@ Bind keys to commands in X11
 > Don't run as daemon.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-X**, **--display** _display_
 > Set X display to use.
@@ -75,7 +75,7 @@ Bind keys to commands in X11
 > Use an alternative Guile configuration file.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

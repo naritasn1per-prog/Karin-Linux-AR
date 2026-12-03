@@ -4,15 +4,15 @@ Preview available FIGlet fonts
 
 # TLDR
 
-**Show all fonts**
+**اعرض كل الخطوط**
 
 ```showfigfonts```
 
-**Show specific text**
+**اعرض نصّاً محدداً**
 
 ```showfigfonts "[Hello]"```
 
-**Show fonts from directory**
+**اعرض الخطوط من الدليل**
 
 ```showfigfonts -d [/usr/share/figlet]```
 
@@ -26,7 +26,7 @@ Preview available FIGlet fonts
 > Font directory.
 
 _text_
-> Sample text to display.
+> نص عينة لعرضها.
 
 # DESCRIPTION
 

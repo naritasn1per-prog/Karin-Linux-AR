@@ -29,13 +29,13 @@ Create with **volume name**
 > Treat warnings as errors
 
 **-e EDITION**
-> Set edition number
+> تعيين رقم الطبعة
 
 **-b BLOCKSIZE**
 > Block size (default: PAGE_SIZE)
 
 **-s, --sortbyname**
-> Sort directory entries by name
+> فرز دليل إدخالات حسب الاسم
 
 # CAVEATS
 

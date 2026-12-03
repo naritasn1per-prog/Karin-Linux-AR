@@ -16,7 +16,7 @@ netExec WMI module
 
 ```nxc wmi [target] -u [user] -p [password] --wmi "[query]"```
 
-**Use hash authentication**
+**استخدم مصادقة التجزئة**
 
 ```nxc wmi [target] -u [user] -H [hash]```
 
@@ -30,13 +30,13 @@ _TARGET_
 > Windows host address.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-x** _COMMAND_
-> Execute command.
+> ينفّذ الأمر.
 
 **--wmi** _QUERY_
 > WMI query string.
@@ -45,7 +45,7 @@ _TARGET_
 > NT hash for pass-the-hash.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

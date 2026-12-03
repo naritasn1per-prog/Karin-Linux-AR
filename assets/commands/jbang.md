@@ -12,7 +12,7 @@ runs Java programs as scripts without build tools
 
 ```jbang init [script.java]```
 
-**Run with dependencies**
+**تشغيل مع التبعيات**
 
 ```jbang [script.java]```
 
@@ -20,7 +20,7 @@ runs Java programs as scripts without build tools
 
 ```jbang edit [script.java]```
 
-**Install as command**
+**تثبيت كأمر**
 
 ```jbang app install [script.java]```
 
@@ -53,7 +53,7 @@ runs Java programs as scripts without build tools
 > Use specific Java version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

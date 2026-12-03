@@ -20,7 +20,7 @@ penetration testing shell for WinRM
 
 ```upload [local_file] [remote_path]```
 
-**Download file**
+**تنزيل ملف**
 
 ```download [remote_file] [local_path]```
 
@@ -50,10 +50,10 @@ penetration testing shell for WinRM
 > Target IP address.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-H** _HASH_
 > NTLM hash for pass-the-hash.
@@ -62,10 +62,10 @@ penetration testing shell for WinRM
 > Enable SSL encrypted connection.
 
 **-c** _PATH_, **--pub-key** _PATH_
-> Local path to public key certificate.
+> المسار المحلي إلى شهادة المفتاح العام.
 
 **-k** _PATH_, **--priv-key** _PATH_
-> Local path to private key certificate.
+> المسار المحلي إلى شهادة المفتاح الخاص.
 
 **-s** _PATH_, **--scripts** _PATH_
 > PowerShell scripts local path.
@@ -89,7 +89,7 @@ penetration testing shell for WinRM
 > Log the WinRM session.
 
 **-n**, **--no-colors**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-N**, **--no-rpath-completion**
 > Disable remote path completion.
@@ -98,10 +98,10 @@ penetration testing shell for WinRM
 > Specify connection user-agent (default Microsoft WinRM Client).
 
 **-V**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

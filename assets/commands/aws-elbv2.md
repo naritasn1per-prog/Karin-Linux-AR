@@ -65,10 +65,10 @@ Both types use target groups to route requests to registered targets like EC2 in
 > List target groups.
 
 **create-target-group**
-> Create a new target group.
+> إنشاء مجموعة مستهدفة جديدة.
 
 **delete-target-group**
-> Remove a target group.
+> إزالة مجموعة مستهدفة.
 
 **describe-target-health**
 > Check health of targets in a group.
@@ -77,13 +77,13 @@ Both types use target groups to route requests to registered targets like EC2 in
 > Add targets to a group.
 
 **deregister-targets**
-> Remove targets from a group.
+> إزالة الأهداف من مجموعة.
 
 **describe-listeners**
 > List listeners on a load balancer.
 
 **create-listener**
-> Add a listener to a load balancer.
+> إضافة مستمع إلى موازن تحميل.
 
 **describe-rules**
 > List routing rules for a listener.

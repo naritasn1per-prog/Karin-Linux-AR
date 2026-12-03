@@ -28,7 +28,7 @@ Terminal-based automated file organizer
 
 ```hazelnut run --dir [~/Downloads] --apply```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```hazelnut --config [path/to/config.toml]```
 
@@ -44,13 +44,13 @@ Terminal-based automated file organizer
 > Initialize a new configuration file.
 
 **list**
-> List all configured rules.
+> قائمة كل القواعد المهيأة.
 
 **run**
 > Dry-run or apply rules on a directory.
 
 **update**
-> Check for updates.
+> تحقق من التحديثات.
 
 **--config** _path_
 > Specify a custom config file.

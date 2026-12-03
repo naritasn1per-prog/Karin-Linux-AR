@@ -12,7 +12,7 @@ Check Python code against PEP 8 style
 
 ```pycodestyle [src/]```
 
-**Show source code**
+**اعرض مصدر الكود**
 
 ```pycodestyle --show-source [script.py]```
 
@@ -20,7 +20,7 @@ Check Python code against PEP 8 style
 
 ```pycodestyle --show-pep8 [script.py]```
 
-**Ignore specific errors**
+**تجاهل أخطاء محددة**
 
 ```pycodestyle --ignore=[E501,W503] [script.py]```
 
@@ -32,7 +32,7 @@ Check Python code against PEP 8 style
 
 ```pycodestyle --max-line-length=[120] [script.py]```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```pycodestyle --statistics [src/]```
 
@@ -43,34 +43,34 @@ Check Python code against PEP 8 style
 # PARAMETERS
 
 **--ignore** _CODES_
-> Skip error codes.
+> رموز خطأ تخطي.
 
 **--select** _CODES_
-> Show only error codes.
+> اعرض رموز الخطأ فقط.
 
 **--max-line-length** _N_
 > Line length limit (default 79).
 
 **--show-source**
-> Show source code.
+> أظهر شفرة المصدر.
 
 **--show-pep8**
 > Show PEP8 documentation.
 
 **--statistics**
-> Show error statistics.
+> اعرض خطأ إحصائيات.
 
 **--count**
-> Print total errors.
+> طباعة مجموع الأخطاء.
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--first**
 > Show first error only.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **--benchmark**
 > Time the run.
@@ -84,7 +84,7 @@ Check Python code against PEP 8 style
 > Whitespace errors.
 
 **E3xx**
-> Blank line errors.
+> أخطاء سطر فارغ.
 
 **E4xx**
 > Import errors.

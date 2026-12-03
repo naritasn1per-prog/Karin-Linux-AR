@@ -4,6 +4,9 @@ import android.os.Bundle
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.appcompat.app.AppCompatActivity
 import com.linuxcommandlibrary.app.App
 
@@ -37,7 +40,9 @@ class MainActivity : AppCompatActivity() {
         )
         super.onCreate(savedInstanceState)
         setContent {
-            App(initialDeeplink = intent?.data?.toString())
+            CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
+                App(initialDeeplink = intent?.data?.toString())
+            }
         }
     }
 }

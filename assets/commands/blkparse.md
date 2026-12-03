@@ -16,11 +16,11 @@ Parse and display block I/O trace data
 
 ```blktrace -d [/dev/sda] -o - | blkparse -i -```
 
-**Output to a file**
+**إخراج إلى ملف**
 
 ```blkparse [sda] -o [output.txt]```
 
-**Show specific output fields**
+**اعرض حقول مخرجات محددة**
 
 ```blkparse -f "%D %a %S %n\n" [sda]```
 

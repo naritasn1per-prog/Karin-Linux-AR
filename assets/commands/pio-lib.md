@@ -4,7 +4,7 @@ manages PlatformIO libraries (deprecated, use pio pkg)
 
 # TLDR
 
-**Search for libraries**
+**البحث عن المكتبات**
 
 ```pio lib search [mqtt]```
 
@@ -12,7 +12,7 @@ manages PlatformIO libraries (deprecated, use pio pkg)
 
 ```pio lib install [PubSubClient]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```pio lib install "[email protected]"```
 
@@ -24,7 +24,7 @@ manages PlatformIO libraries (deprecated, use pio pkg)
 
 ```pio lib uninstall [PubSubClient]```
 
-**Update all installed libraries**
+**تحديث جميع المكتبات المثبتة**
 
 ```pio lib update```
 
@@ -62,7 +62,7 @@ manages PlatformIO libraries (deprecated, use pio pkg)
 > Show library statistics.
 
 **-d**, **--storage-dir** _dir_
-> Manage custom library storage directory.
+> إدارة دليل تخزين مكتبة مخصصة.
 
 **-g**, **--global**
 > Work with global PlatformIO library storage.

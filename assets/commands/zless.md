@@ -8,7 +8,7 @@ View compressed files with less pager
 
 ```zless [file.gz]```
 
-**View multiple compressed files sequentially**
+**عرض ملفات مضغوطة متعددة بالتتابع**
 
 ```zless [file1.gz] [file2.gz]```
 
@@ -33,7 +33,7 @@ then press **G**
 All parameters and commands available in **less** are also available in zless, including:
 
 **Space**
-> Scroll forward one screen.
+> التمرير إلى الأمام شاشة واحدة.
 
 **b**
 > Scroll backward one screen.
@@ -45,7 +45,7 @@ All parameters and commands available in **less** are also available in zless, i
 > Search backward for pattern.
 
 **n**
-> Repeat previous search.
+> كرر البحث السابق.
 
 **N**
 > Repeat previous search in reverse direction.
@@ -54,13 +54,13 @@ All parameters and commands available in **less** are also available in zless, i
 > Go to first line.
 
 **G**
-> Go to last line.
+> اذهب إلى السطر الأخير.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -12,11 +12,11 @@ interactive JSON query tool
 
 ```curl -s [https://api.example.com/data] | jid```
 
-**Explore with initial query**
+**استكشاف مع الاستعلام الأولي**
 
 ```jid -q ".[0].name" < [file.json]```
 
-**Output with monochrome**
+**الإخراج مع أحادية اللون**
 
 ```jid -M < [file.json]```
 
@@ -31,7 +31,7 @@ interactive JSON query tool
 # PARAMETERS
 
 **-q** _query_
-> Initial query string to start with.
+> سلسلة الاستعلام المبدئية للبدء بها.
 
 **-M**
 > Monochrome output (no colors).
@@ -40,10 +40,10 @@ interactive JSON query tool
 > Pretty print the output JSON.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBOARD COMMANDS
 
@@ -54,10 +54,10 @@ interactive JSON query tool
 > Delete word backward.
 
 **Ctrl+u**
-> Clear entire query line.
+> امسح كامل سطر الاستعلام.
 
 **Ctrl+f** / **Right**
-> Move cursor forward.
+> حرّك المؤشر للأمام.
 
 **Ctrl+b** / **Left**
 > Move cursor backward.
@@ -66,7 +66,7 @@ interactive JSON query tool
 > Jump to start of line.
 
 **Ctrl+e** / **End**
-> Jump to end of line.
+> القفز إلى نهاية الخط.
 
 **Ctrl+n** / **Down**
 > Next suggestion.
@@ -78,7 +78,7 @@ interactive JSON query tool
 > Accept and output result.
 
 **Ctrl+c**
-> Exit without output.
+> الخروج دون الإخراج.
 
 # QUERY SYNTAX
 

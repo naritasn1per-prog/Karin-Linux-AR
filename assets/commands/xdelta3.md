@@ -24,7 +24,7 @@ VCDIFF binary delta encoding
 
 ```xdelta3 printdelta [patch.xd3]```
 
-**Decode without source**
+**فك شفرة بدون مصدر**
 
 ```xdelta3 -d [patch.xd3] [output_file]```
 
@@ -41,13 +41,13 @@ VCDIFF binary delta encoding
 > Decompress the input. Also set by **-d**.
 
 **printdelta**
-> Print information about the entire delta.
+> طباعة معلومات عن الدلتا بأكملها.
 
 **printhdr**
-> Print information about the first window.
+> طباعة معلومات حول النافذة الأولى.
 
 **printhdrs**
-> Print information about all windows.
+> طباعة معلومات عن جميع النوافذ.
 
 **config**
 > Print xdelta3 configuration.
@@ -64,10 +64,10 @@ VCDIFF binary delta encoding
 > Decode (decompress/apply delta).
 
 **-s** _FILE_
-> Source file to copy from.
+> مصدر الملف إلى نسخ من.
 
 **-0** to **-9**
-> Compression level.
+> مستوى الضغط.
 
 **-f**
 > Force overwrite of existing files.
@@ -94,7 +94,7 @@ VCDIFF binary delta encoding
 > Disable checksum.
 
 **-V**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

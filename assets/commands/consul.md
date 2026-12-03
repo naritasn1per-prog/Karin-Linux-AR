@@ -4,7 +4,7 @@ service discovery and configuration tool
 
 # TLDR
 
-**Start agent in development mode**
+**ابدأ وكيل في وضع التطوير**
 
 ```consul agent -dev```
 

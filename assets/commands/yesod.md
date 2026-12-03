@@ -8,7 +8,7 @@ Haskell type-safe web framework CLI
 
 ```yesod init```
 
-**Run development server**
+**تشغيل خادم التطوير**
 
 ```yesod devel```
 
@@ -45,10 +45,10 @@ Haskell type-safe web framework CLI
 > Display yesod-bin version information.
 
 **-v, --verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

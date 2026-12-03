@@ -80,7 +80,7 @@ The tool handles HTTP/HTTPS, FTP, SFTP, BitTorrent, and Metalink, with extensive
 > Read URLs from file
 
 **-q**, **--quiet**
-> Quiet mode
+> الوضع الصامت
 
 # CONFIGURATION
 

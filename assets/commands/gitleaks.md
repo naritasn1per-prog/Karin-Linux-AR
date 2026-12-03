@@ -82,7 +82,7 @@ Detect secrets and sensitive data in Git repositories
 > Descend into archives (zip, tar, …) up to this depth.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -70,7 +70,7 @@ MCP server exposing PostgreSQL tools to AI assistants
 > PEM private key file for HTTPS
 
 **-V**, **--version**
-> Show version number
+> يعرض رقم الإصدار
 
 # DESCRIPTION
 

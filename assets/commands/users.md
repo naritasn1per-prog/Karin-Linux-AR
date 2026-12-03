@@ -8,7 +8,7 @@ List currently logged-in usernames
 
 ```users```
 
-**From specific file**
+**من ملف محدد**
 
 ```users [/var/log/wtmp]```
 
@@ -22,10 +22,10 @@ _file_
 > Alternate utmp file.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

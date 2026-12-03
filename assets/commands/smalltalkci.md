@@ -16,7 +16,7 @@ Continuous integration for Smalltalk projects
 
 ```smalltalkci -s [Pharo64-stable] --headful [path/to/.smalltalk.ston]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```smalltalkci -d [path/to/.smalltalk.ston]```
 
@@ -38,7 +38,7 @@ Continuous integration for Smalltalk projects
 > Overwrite the image selection (e.g., Squeak64-trunk, Pharo64-stable, GemStone64-3.7.x, Moose64-trunk).
 
 **-d**, **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **--headful**
 > Open the VM in headful mode and do not close the image.
@@ -50,7 +50,7 @@ Continuous integration for Smalltalk projects
 > Use a custom VM for the build (Squeak/Pharo).
 
 **--clean**
-> Clear the cache and delete builds.
+> مسح ذاكرة التخزين المؤقت وحذف يبني.
 
 **--force-cache**
 > Force use of the cache for all images (overrides **--overwrite-cache**).
@@ -68,7 +68,7 @@ Continuous integration for Smalltalk projects
 > Print all environment variables used by smalltalkCI.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--no-tracking**
 > Disable collection of anonymous build metrics (Travis CI and AppVeyor only).
@@ -77,7 +77,7 @@ Continuous integration for Smalltalk projects
 > Enable **set -x**.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

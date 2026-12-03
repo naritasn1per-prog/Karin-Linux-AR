@@ -8,7 +8,7 @@ VirusTotal command-line interface
 
 ```vt scan file [file]```
 
-**Get file report**
+**الحصول على تقرير الملف**
 
 ```vt file [hash]```
 
@@ -24,7 +24,7 @@ VirusTotal command-line interface
 
 ```vt search "[query]"```
 
-**Download file**
+**تنزيل ملف**
 
 ```vt download [hash]```
 
@@ -47,7 +47,7 @@ VirusTotal command-line interface
 > Search VT.
 
 **download**
-> Download file.
+> ينزّل الملف.
 
 **--apikey** _KEY_
 > API key.

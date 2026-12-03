@@ -84,10 +84,10 @@ Inspect and debug TLS certificate chains without OpenSSL
 > Increase log verbosity; can be repeated
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 **-V**, **--version**
-> Show the version
+> أظهر النسخة
 
 # DESCRIPTION
 

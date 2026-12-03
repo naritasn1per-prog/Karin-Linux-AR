@@ -27,10 +27,10 @@ Display remote disk usage via SNMP
 # PARAMETERS
 
 **-v** _version_
-> SNMP version (1, 2c, 3).
+> إصدار SNMP ‏(1, 2c, 3).
 
 **-c** _community_
-> Community string.
+> سلسلة المجموعة.
 
 **-Ch**
 > Human readable sizes (MiB, GiB, TiB).

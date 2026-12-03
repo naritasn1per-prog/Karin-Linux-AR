@@ -8,7 +8,7 @@ distributed C/C++ compilation across network hosts
 
 ```distcc [gcc] -c [file.c] -o [file.o]```
 
-**Set hosts for distribution**
+**تعيين المضيفين للتوزيع**
 
 ```export DISTCC_HOSTS="[host1] [host2] [localhost]"```
 
@@ -20,7 +20,7 @@ distributed C/C++ compilation across network hosts
 
 ```distccmon-text [1]```
 
-**Show host status**
+**اعرض حالة المضيف**
 
 ```distcc --show-hosts```
 
@@ -49,7 +49,7 @@ The tool acts as a compiler wrapper, deciding whether to compile locally or remo
 > Print the concurrency level (number of servers times per-host limit).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # ENVIRONMENT
 

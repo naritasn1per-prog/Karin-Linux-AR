@@ -16,7 +16,7 @@ lists account names from the journal
 
 ```hledger accounts [expenses]```
 
-**List with depth limit**
+**قائمة مع الحد من العمق**
 
 ```hledger accounts --depth [2]```
 
@@ -47,16 +47,16 @@ lists account names from the journal
 # PARAMETERS
 
 **-f**, **--file** _file_
-> Use specified journal file.
+> استخدم ملف دفتر اليومية المحدد.
 
 **--depth** _n_
 > Limit account depth shown.
 
 **--tree**
-> Show accounts as tree structure.
+> إظهار الحسابات كهيكل شجرة.
 
 **--used**
-> Show only accounts with transactions.
+> إظهار الحسابات التي تحتوي على معاملات فقط.
 
 **--declared**
 > Show only accounts declared with account directives.

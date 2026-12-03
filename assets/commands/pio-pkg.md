@@ -4,7 +4,7 @@ unified package manager for PlatformIO
 
 # TLDR
 
-**Install package**
+**تثبيت حزمة**
 
 ```pio pkg install -l [library_name]```
 
@@ -16,7 +16,7 @@ unified package manager for PlatformIO
 
 ```pio pkg install -t [openocd]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pio pkg list```
 
@@ -31,16 +31,16 @@ unified package manager for PlatformIO
 # PARAMETERS
 
 **install**
-> Install packages.
+> يثبّت الحزم.
 
 **uninstall**
-> Remove packages.
+> يزيل الحزم.
 
 **update**
-> Update packages.
+> يحدّث الحزم.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **show**
 > Show package details.

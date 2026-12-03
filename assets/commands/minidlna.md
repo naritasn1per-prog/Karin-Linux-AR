@@ -4,7 +4,7 @@ DLNA/UPnP media server
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```minidlnad```
 
@@ -20,7 +20,7 @@ DLNA/UPnP media server
 
 ```minidlnad -R```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```minidlnad -p [8200]```
 
@@ -35,7 +35,7 @@ DLNA/UPnP media server
 # PARAMETERS
 
 **-f** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-d**
 > Debug/foreground mode.
@@ -50,7 +50,7 @@ DLNA/UPnP media server
 > Force rescan.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

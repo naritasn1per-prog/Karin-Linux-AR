@@ -40,7 +40,7 @@ Remove user from **chroot** environment
 > Apply changes in a chroot environment
 
 **-P, --prefix PREFIX_DIR**
-> Apply changes in a prefix directory
+> تطبيق التغييرات في دليل البادئة
 
 **-Z, --selinux-user**
 > Remove any SELinux user mapping for the user
@@ -49,7 +49,7 @@ Remove user from **chroot** environment
 > Remove the SELinux MLS range mapping for the user
 
 **-h, --help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # CAVEATS
 

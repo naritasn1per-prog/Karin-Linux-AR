@@ -12,7 +12,7 @@ Format Haskell source code
 
 ```cat [source.hs] | brittany```
 
-**Format files in place**
+**تنسيق الملفات في المكان**
 
 ```brittany --write-mode=inplace [*.hs]```
 
@@ -53,10 +53,10 @@ The formatter uses ghc-exactprint as the parser, supporting full GHC Haskell inc
 > Indentation width (default: 2)
 
 **--config-file** _file_
-> Use specific configuration file
+> استخدم ملف تكوين محدد
 
 **--no-user-config**
-> Ignore user configuration file
+> تجاهل ملف تكوين المستخدم
 
 # CONFIGURATION
 

@@ -24,7 +24,7 @@ Remove files created by Rails generators
 
 ```rails destroy scaffold [Name] --pretend```
 
-**Use the short alias**
+**استخدم الاسم المستعار القصير**
 
 ```rails d model [Name]```
 

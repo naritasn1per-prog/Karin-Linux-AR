@@ -32,7 +32,7 @@ searches for processes by name or attributes, returning their PIDs
 
 ```pgrep -c [apache]```
 
-**Exact name match**
+**تطابق الاسم الدقيق**
 
 ```pgrep -x [bash]```
 
@@ -49,7 +49,7 @@ searches for processes by name or attributes, returning their PIDs
 > List PID and full command line.
 
 **-f**, **--full**
-> Match against full command line.
+> مباراة ضد خط الأوامر الكامل.
 
 **-x**, **--exact**
 > Match exactly (not substring).
@@ -73,7 +73,7 @@ searches for processes by name or attributes, returning their PIDs
 > Match real user ID.
 
 **-g** _GROUP_, **--pgroup** _GROUP_
-> Match process group.
+> مجموعة عملية المباراة.
 
 **-G** _GROUP_, **--group** _GROUP_
 > Match real group ID.
@@ -88,7 +88,7 @@ searches for processes by name or attributes, returning their PIDs
 > Invert match (negation).
 
 **-i**, **--ignore-case**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 # DESCRIPTION
 

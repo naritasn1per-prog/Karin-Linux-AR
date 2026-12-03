@@ -8,11 +8,11 @@ Caching HTTP proxy server
 
 ```squid```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```squid -k parse```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```squid -k reconfigure```
 
@@ -20,15 +20,15 @@ Caching HTTP proxy server
 
 ```squid -k shutdown```
 
-**Show version**
+**عرض الإصدار**
 
 ```squid -v```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```squid -N```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```squid -d [5]```
 
@@ -46,7 +46,7 @@ Caching HTTP proxy server
 > Send command to running squid.
 
 **-f** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-N**
 > No daemon mode.
@@ -55,10 +55,10 @@ Caching HTTP proxy server
 > Debug level.
 
 **-z**
-> Create swap directories.
+> إنشاء أدلة المبادلة.
 
 **-v**
-> Show version.
+> يعرض الإصدار.
 
 # COMMANDS
 

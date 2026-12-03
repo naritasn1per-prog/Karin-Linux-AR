@@ -50,7 +50,7 @@ A settings GUI is available via **--show-settings** for interactive configuratio
 > Display mouse button clicks
 
 **--show-settings**
-> Launch the settings menu
+> إطلاق قائمة الإعدادات
 
 **-p, --position POSITION**
 > Set display position (top, center, bottom, fixed)
@@ -68,13 +68,13 @@ A settings GUI is available via **--show-settings** for interactive configuratio
 > Set display font
 
 **--font-color COLOR**
-> Set font color
+> ضبط لون الخط
 
 **--opacity VALUE**
 > Set window opacity (0.0 to 1.0)
 
 **-t, --timeout SECONDS**
-> Time to display each key
+> الوقت لعرض كل مفتاح
 
 **--key-mode MODE**
 > Set key display mode (composed, translated, raw, keysyms)
@@ -83,7 +83,7 @@ A settings GUI is available via **--show-settings** for interactive configuratio
 > Do not show system tray icon
 
 **-d, --debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # CAVEATS
 

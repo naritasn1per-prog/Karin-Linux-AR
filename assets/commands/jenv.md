@@ -8,11 +8,11 @@ manages multiple Java JDK installations and sets JAVA_HOME automatically
 
 ```jenv add [/path/to/java/home]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```jenv versions```
 
-**Show current version**
+**اعرض النسخة الحالية**
 
 ```jenv version```
 
@@ -28,11 +28,11 @@ manages multiple Java JDK installations and sets JAVA_HOME automatically
 
 ```jenv shell [11.0.20]```
 
-**Enable a plugin**
+**مكّن ملحق**
 
 ```jenv enable-plugin [export]```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```jenv doctor```
 
@@ -46,13 +46,13 @@ manages multiple Java JDK installations and sets JAVA_HOME automatically
 > Add a JDK installation.
 
 **versions**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **version**
-> Show current active version.
+> اعرض النسخة الحالية النشطة.
 
 **global** _version_
-> Set global default version.
+> عيّن النسخة الافتراضية العالمية.
 
 **local** _version_
 > Set directory-specific version.
@@ -64,7 +64,7 @@ manages multiple Java JDK installations and sets JAVA_HOME automatically
 > Enable a plugin.
 
 **disable-plugin** _name_
-> Disable a plugin.
+> عطّل ملحق.
 
 **doctor**
 > Verify configuration.

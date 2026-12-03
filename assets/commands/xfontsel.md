@@ -31,13 +31,13 @@ Interactive X11 font selector
 # PARAMETERS
 
 **-pattern** _fontname_
-> Filter fonts matching pattern.
+> تصفية الخطوط مطابقة نمط.
 
 **-print**
 > Print selected font name to stdout on quit.
 
 **-sample** _text_
-> Custom sample text for preview.
+> نص عينة مخصص للمعاينة.
 
 **-sample16** _text_
 > Sample text for 16-bit fonts.
@@ -52,7 +52,7 @@ Interactive X11 font selector
 > Exclude scaled fonts from selection.
 
 **-display** _name_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ Binary delta compression and patching
 
 ```xdelta patch [patch.xdelta] [old_file] [new_file]```
 
-**Create with compression**
+**إنشاء مع ضغط**
 
 ```xdelta -9 delta [old_file] [new_file] [patch.xdelta]```
 
@@ -31,10 +31,10 @@ Binary delta compression and patching
 # PARAMETERS
 
 **delta**
-> Create delta file.
+> إنشاء ملف دلتا.
 
 **patch**
-> Apply delta file.
+> تطبيق ملف دلتا.
 
 **info**
 > Show patch info.
@@ -43,10 +43,10 @@ Binary delta compression and patching
 > Verify patch.
 
 **-0** to **-9**
-> Compression level.
+> مستوى الضغط.
 
 **-f**, **--force**
-> Force overwrite.
+> يفرض استبدال المحتوى الموجود.
 
 **-s** _SOURCE_
 > Source file.

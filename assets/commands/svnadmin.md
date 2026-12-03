@@ -4,7 +4,7 @@ Subversion repository administration tool
 
 # TLDR
 
-**Create a new repository**
+**أنشئ مستودعاً جديداً**
 
 ```svnadmin create [/path/to/repo]```
 
@@ -61,7 +61,7 @@ Subversion repository administration tool
 > Ignore UUID in dump stream.
 
 **--quiet**, **-q**
-> Suppress normal output.
+> يحجب المخرجات العادية.
 
 **--wait**
 > Wait for repository lock instead of failing.

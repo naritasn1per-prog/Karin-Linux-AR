@@ -61,10 +61,10 @@ Run a command each time the **clipboard changes**
 > Run command each time clipboard changes
 
 **-v**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

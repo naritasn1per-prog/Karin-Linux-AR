@@ -4,11 +4,11 @@ Create solid color PPM images
 
 # TLDR
 
-**Create solid color image**
+**إنشاء صورة ملونة صلبة**
 
 ```ppmmake [color] [width] [height] > [output.ppm]```
 
-**Create red image**
+**إنشاء أحمر صورة**
 
 ```ppmmake red 100 100 > [red.ppm]```
 
@@ -26,10 +26,10 @@ _COLOR_
 > Color specification: name (red, blue), hex (#rrggbb), or RGB triplet (rgb:rr/gg/bb).
 
 _WIDTH_
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 _HEIGHT_
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **-maxval** _val_
 > Maximum color component value in the output image (default 255).

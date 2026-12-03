@@ -4,7 +4,7 @@ Mistral AI command-line coding assistant
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```vibe```
 
@@ -44,7 +44,7 @@ Mistral AI command-line coding assistant
 
 ```vibe --worktree [feature-name]```
 
-**Reference a file in prompt**
+**مرجع ملف في موجه**
 
 ```vibe``` then ```@[path/to/file.py] [explain this code]```
 
@@ -122,7 +122,7 @@ Mistral AI command-line coding assistant
 > Disable specific tools after **--enabled-tools** filtering. Repeatable.
 
 **--workdir** _PATH_
-> Change to this directory before running.
+> غيّر إلى هذا الدليل قبل التشغيل.
 
 **--add-dir** _PATH_
 > Grant file access to an additional directory. Repeatable.
@@ -140,7 +140,7 @@ Mistral AI command-line coding assistant
 > Check for a Vibe update now and prompt to install it.
 
 **-v**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # INTERACTIVE CONTROLS
 

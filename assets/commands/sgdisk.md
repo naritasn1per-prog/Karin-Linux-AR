@@ -32,7 +32,7 @@ Scriptable GPT partition table manager
 
 ```sgdisk -b [backup.gpt] [/dev/sda]```
 
-**Restore partition table**
+**استعادة جدول التقسيم**
 
 ```sgdisk -l [backup.gpt] [/dev/sda]```
 
@@ -43,7 +43,7 @@ Scriptable GPT partition table manager
 # PARAMETERS
 
 **-p**, **--print**
-> Print partition table.
+> طباعة جدول التقسيم.
 
 **-o**, **--clear**
 > Create new GPT.

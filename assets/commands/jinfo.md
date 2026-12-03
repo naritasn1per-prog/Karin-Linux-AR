@@ -8,7 +8,7 @@ prints and modifies Java VM configuration
 
 ```jinfo [pid]```
 
-**Show system properties**
+**أظهر خصائص النظام**
 
 ```jinfo -sysprops [pid]```
 
@@ -24,7 +24,7 @@ prints and modifies Java VM configuration
 
 ```jinfo -flag -[PrintGC] [pid]```
 
-**Print all flags**
+**طباعة جميع الأعلام**
 
 ```jinfo -flags [pid]```
 
@@ -53,7 +53,7 @@ _PID_
 > Disable boolean flag.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

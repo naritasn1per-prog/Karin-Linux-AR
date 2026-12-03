@@ -84,7 +84,7 @@ bash builtin for declaring variables with attributes
 > Convert to uppercase on assignment.
 
 **-x**
-> Export to environment.
+> تصدير إلى البيئة.
 
 **-I**
 > Inherit attributes and value from variable of same name at surrounding scope (bash 5.1+).

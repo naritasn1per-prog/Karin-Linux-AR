@@ -4,15 +4,15 @@ puts an iOS device into recovery mode
 
 # TLDR
 
-**Enter recovery mode**
+**أدخل وضع الاسترداد**
 
 ```ideviceenterrecovery [udid]```
 
-**Enter recovery by name**
+**أدخل الاسترداد بالاسم**
 
 ```ideviceenterrecovery -n [device-name]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```ideviceenterrecovery -d [udid]```
 
@@ -26,13 +26,13 @@ _UDID_
 > Device UDID.
 
 **-n** _NAME_
-> Target by device name.
+> الهدف حسب اسم الجهاز.
 
 **-d**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

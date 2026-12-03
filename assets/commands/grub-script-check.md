@@ -30,10 +30,10 @@ Display **help**
 > Display each line of input after reading it
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

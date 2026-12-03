@@ -4,7 +4,7 @@ Manage Azure Table Storage tables
 
 # TLDR
 
-**Create a table**
+**إنشاء جدول**
 
 ```az storage table create --name [mytable] --account-name [mystorageaccount]```
 
@@ -12,7 +12,7 @@ Manage Azure Table Storage tables
 
 ```az storage table list --account-name [mystorageaccount]```
 
-**Delete a table**
+**احذف جدول**
 
 ```az storage table delete --name [mytable] --account-name [mystorageaccount]```
 
@@ -35,13 +35,13 @@ Manage Azure Table Storage tables
 # SUBCOMMANDS
 
 **create**
-> Create a table.
+> إنشاء طاولة.
 
 **delete**
-> Delete a table.
+> احذف طاولة.
 
 **list**
-> List tables in a storage account.
+> قم بإدراج الجداول في حساب تخزين.
 
 **exists**
 > Check if a table exists.
@@ -50,7 +50,7 @@ Manage Azure Table Storage tables
 > Generate a shared access signature for a table.
 
 **policy create / delete / list / show / update**
-> Manage stored access policies for a table.
+> إدارة سياسات الوصول المخزنة لجدول.
 
 **stats**
 > Retrieve replication statistics for the Table service (requires RA-GRS).

@@ -20,7 +20,7 @@ OAuth-enabled curl for Twitter API
 
 ```twurl accounts```
 
-**Set default account**
+**تعيين الحساب الافتراضي**
 
 ```twurl set default [username]```
 

@@ -44,7 +44,7 @@ Report a bug with specific **severity**
 > Query existing bugs without filing a report.
 
 **--attach** _file_
-> Attach a file to the bug report.
+> إرفاق ملف إلى تقرير علة.
 
 **--include** _file_
 > Include file contents in the message body.

@@ -53,7 +53,7 @@ _FILE_...
 > Add _DIR_ to the library search path.
 
 **--shared**, **--Bshareable**
-> Create a shared library.
+> إنشاء مكتبة مشتركة.
 
 **--static**
 > Do not link against shared libraries.
@@ -98,10 +98,10 @@ _FILE_...
 > Save the inputs and the command line in a tar next to the output (**path/to/output.tar**) so the link can be repeated. **MOLD_REPRO** does the same thing.
 
 **--perf**
-> Print performance statistics.
+> إحصاءات أداء الطباعة.
 
 **--stats**
-> Print input statistics.
+> إحصاءات مدخلات الطباعة.
 
 **--fork**, **--no-fork**
 > Do the link in a child process so the time the kernel spends tearing the process down is hidden. This is the default. **--no-fork** stays in the foreground so **time**(1) can report the linker's own resource use.
@@ -110,7 +110,7 @@ _FILE_...
 > Print version information. **-V** also prints the target.
 
 **--help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

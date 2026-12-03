@@ -45,7 +45,7 @@ By default, it binds to 0.0.0.0 and requires TLS.
 > Run without TLS encryption
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

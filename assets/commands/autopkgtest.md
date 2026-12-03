@@ -40,7 +40,7 @@ The tool separates the test specification from the execution environment using a
 > Run only the named test.
 
 **--skip-test=**_name_
-> Skip the named test.
+> تخطي الاختبار المسمى.
 
 **-B, --no-built-binaries**
 > Do not build the package before testing; use the provided binaries.

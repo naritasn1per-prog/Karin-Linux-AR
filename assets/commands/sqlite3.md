@@ -4,7 +4,7 @@ Interactive SQLite database shell
 
 # TLDR
 
-**Open or create a database**
+**فتح أو إنشاء قاعدة بيانات**
 
 ```sqlite3 [database.db]```
 
@@ -49,13 +49,13 @@ Interactive SQLite database shell
 > Set output mode to JSON
 
 **-column**
-> Set output mode to column format
+> ضبط نمط الإخراج إلى تنسيق عمود
 
 **-header**
 > Include column headers in output
 
 **-line**
-> Set output mode to one value per line
+> ضبط وضع الإخراج إلى قيمة واحدة لكل سطر
 
 **-separator** _sep_
 > Set field separator for CSV mode
@@ -70,7 +70,7 @@ Interactive SQLite database shell
 > Open database in read-only mode
 
 **-version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # DOT COMMANDS
 

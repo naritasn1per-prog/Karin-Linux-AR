@@ -37,7 +37,7 @@ The API is primarily used for building cost-estimation tools, budget forecasting
 # COMMANDS
 
 **describe-services**
-> Return service codes and attribute names used for filtering.
+> رموز خدمة الإرجاع وأسماء السمات المستخدمة للتصفية.
 
 **get-attribute-values**
 > Return valid values for a given service attribute.

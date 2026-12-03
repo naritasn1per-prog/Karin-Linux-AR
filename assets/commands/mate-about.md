@@ -25,10 +25,10 @@ Display information about the MATE desktop environment
 > Load an additional GTK module.
 
 **--display** _display_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

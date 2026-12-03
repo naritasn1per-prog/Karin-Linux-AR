@@ -38,10 +38,10 @@ manages GPU switching on laptops with Nvidia Optimus technology
 > Set the GPU mode for future logins: integrated, nvidia or hybrid. Logs out the current session.
 
 **--no-confirm**, **--now**
-> Skip the confirmation before logging out.
+> تخطي التأكيد قبل تسجيل الخروج.
 
 **--status**
-> Print the current status.
+> اطبع الحالة الحالية.
 
 **--print-mode**, **--current-mode**
 > Print the current GPU mode.
@@ -53,7 +53,7 @@ manages GPU switching on laptops with Nvidia Optimus technology
 > Print the GPU mode used at boot.
 
 **--temp-config** _PATH_
-> Use a temporary configuration file for the next boot only.
+> استخدم ملف تكوين مؤقت للتمهيد التالي فقط.
 
 **--unset-temp-config**
 > Revert **--temp-config**.
@@ -62,7 +62,7 @@ manages GPU switching on laptops with Nvidia Optimus technology
 > Remove auto-generated configuration files left over by the daemon.
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

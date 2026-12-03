@@ -74,19 +74,19 @@ Set **EXIF date to file** date
 > Delete thumbnail from EXIF header
 
 **-dc**
-> Delete comment field
+> احذف حقل التعليق
 
 **-te FILE**
 > Transfer EXIF header from another file
 
 **-ce**
-> Edit comment field in text editor
+> تحرير حقل التعليق في محرر النصوص
 
 **-cl STRING**
 > Set comment from command line
 
 **-st FILE**
-> Save thumbnail to file
+> احفظ الصورة المصغرة للملف
 
 **-rgt SIZE**
 > Regenerate thumbnail with specified size

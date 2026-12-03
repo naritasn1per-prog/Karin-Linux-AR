@@ -8,11 +8,11 @@ compresses files using the LZO library
 
 ```lzop [file]```
 
-**Decompress file**
+**فك ضغط ملف**
 
 ```lzop -d [file.lzo]```
 
-**Keep original file**
+**حافظ على الملف الأصلي**
 
 ```lzop -k [file]```
 
@@ -20,7 +20,7 @@ compresses files using the LZO library
 
 ```lzop -9 [file]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```lzop -t [file.lzo]```
 
@@ -28,7 +28,7 @@ compresses files using the LZO library
 
 ```lzop -c [file]```
 
-**Compress and delete original file**
+**ضغط وحذف الملف الأصلي**
 
 ```lzop -U [file]```
 
@@ -42,10 +42,10 @@ compresses files using the LZO library
 > Decompress files.
 
 **-k**, **--keep**
-> Keep input files.
+> أبقِ ملفات الإدخال.
 
 **-c**, **--stdout**
-> Write to standard output.
+> اكتب إلى الإخراج القياسي.
 
 **-t**, **--test**
 > Test archive integrity.

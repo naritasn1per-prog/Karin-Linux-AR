@@ -8,7 +8,7 @@ Open-source game engine and editor
 
 ```godot```
 
-**Open project**
+**فتح مشروع**
 
 ```godot --path [project-dir]```
 
@@ -20,7 +20,7 @@ Open-source game engine and editor
 
 ```godot --headless --export-release "[preset]" [output]```
 
-**Run script**
+**تشغيل سكربت**
 
 ```godot --script [script.gd]```
 
@@ -31,7 +31,7 @@ Open-source game engine and editor
 # PARAMETERS
 
 _SCENE_
-> Scene file to open.
+> ملف المشهد لفتحه.
 
 **--path** _DIR_
 > Project directory.
@@ -49,7 +49,7 @@ _SCENE_
 > Run script.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

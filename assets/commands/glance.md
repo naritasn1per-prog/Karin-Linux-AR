@@ -8,11 +8,11 @@ legacy command-line client for the OpenStack Image service (Glance)
 
 ```glance image-list```
 
-**Show image details**
+**اعرض تفاصيل الصورة**
 
 ```glance image-show [image-id]```
 
-**Create an image from a local file**
+**إنشاء صورة من ملف محلي**
 
 ```glance image-create --name [image-name] --disk-format [qcow2] --container-format [bare] --file [image.qcow2]```
 
@@ -20,11 +20,11 @@ legacy command-line client for the OpenStack Image service (Glance)
 
 ```glance image-download [image-id] --file [output.qcow2]```
 
-**Update an image**
+**تحديث صورة**
 
 ```glance image-update [image-id] --name [new-name]```
 
-**Delete an image**
+**احذف صورة**
 
 ```glance image-delete [image-id]```
 
@@ -47,13 +47,13 @@ legacy command-line client for the OpenStack Image service (Glance)
 > Update an image's metadata.
 
 **image-download** _image-id_
-> Download image data to a file.
+> تنزيل بيانات الصورة إلى ملف.
 
 **image-upload** _image-id_
 > Upload data for an existing image.
 
 **image-delete** _image-id_
-> Delete an image.
+> احذف صورة.
 
 **--file** _path_
 > Local file to upload or save downloaded data to.

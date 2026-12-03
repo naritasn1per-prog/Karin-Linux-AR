@@ -8,7 +8,7 @@ Encrypt and store secrets in a Git repository
 
 ```git secret init```
 
-**Add user by email**
+**إضافة مستخدم عن طريق البريد الإلكتروني**
 
 ```git secret tell [user@email.com]```
 
@@ -54,10 +54,10 @@ Encrypt and store secrets in a Git repository
 > Decrypt all secret files. Use **-p** _PASSWORD_ for non-interactive passphrase input.
 
 **remove** _FILE_
-> Remove a file from the secret list.
+> إزالة ملف من القائمة السرية.
 
 **list**
-> List all secret files.
+> قائمة بجميع الملفات السرية.
 
 **whoknows**
 > List users who have access to secrets.
@@ -72,7 +72,7 @@ Encrypt and store secrets in a Git repository
 > Remove a person from the secret access list.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

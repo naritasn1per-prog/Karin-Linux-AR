@@ -66,7 +66,7 @@ The tool scrapes anime streaming sites to find available content, presenting opt
 > Watch together with friends using Syncplay (mpv only)
 
 **-N**, **--non-interactive**
-> Disable the interactive menu
+> عطّل القائمة التفاعلية
 
 **-S** _index_, **--select-nth** _index_
 > Select nth search result without prompting
@@ -87,7 +87,7 @@ The tool scrapes anime streaming sites to find available content, presenting opt
 > Update ani-cli
 
 **-h**, **--help**
-> Show help information
+> اعرض معلومات المساعدة
 
 # CONFIGURATION
 

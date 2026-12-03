@@ -8,11 +8,11 @@ Cross-browser automation and testing framework
 
 ```npx playwright install```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```npx playwright test```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```npx playwright test [test.spec.ts]```
 

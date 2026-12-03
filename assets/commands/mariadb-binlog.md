@@ -64,7 +64,7 @@ Read and replay MariaDB binary log files
 > Write output to _file_ instead of stdout
 
 **--help**, **-?**
-> Show help and exit
+> اعرض المساعدة والخروج
 
 **--version**, **-V**
 > Show version and exit

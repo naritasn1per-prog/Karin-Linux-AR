@@ -8,11 +8,11 @@ Python 3.4 interpreter with asyncio and pathlib
 
 ```python3.4 [script.py]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```python3.4```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```python3.4 -c "[print('hello')]"```
 
@@ -27,13 +27,13 @@ Python 3.4 interpreter with asyncio and pathlib
 # PARAMETERS
 
 **-c** _command_
-> Execute command.
+> ينفّذ الأمر.
 
 **-m** _module_
 > Run library module.
 
 **-i**
-> Interactive after script.
+> التفاعلية بعد السيناريو.
 
 **-u**
 > Unbuffered I/O.
@@ -48,7 +48,7 @@ Python 3.4 interpreter with asyncio and pathlib
 > Verbose imports.
 
 **-V**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

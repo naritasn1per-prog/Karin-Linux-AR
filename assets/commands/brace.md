@@ -24,7 +24,7 @@ Shell syntax for grouping and expansion
 
 ```echo ${var}```
 
-**Create multiple files**
+**إنشاء ملفات متعددة**
 
 ```touch file{1,2,3}.txt```
 

@@ -8,11 +8,11 @@ Headless BitTorrent client daemon
 
 ```transmission-daemon```
 
-**Start with authentication**
+**ابدأ مع المصادقة**
 
 ```transmission-daemon --auth --username [user] --password [pass]```
 
-**Start with web interface port**
+**ابدأ مع منفذ واجهة الويب**
 
 ```transmission-daemon --port [9091]```
 
@@ -28,7 +28,7 @@ Headless BitTorrent client daemon
 
 ```transmission-daemon --watch-dir [/path/to/watch]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```transmission-daemon -f```
 
@@ -55,10 +55,10 @@ Headless BitTorrent client daemon
 > Require authentication.
 
 **-u**, **--username** _name_
-> Authentication username.
+> اسم المستخدم للمصادقة.
 
 **-v**, **--password** _pass_
-> Authentication password.
+> كلمة مرور المصادقة.
 
 **-p**, **--port** _port_
 > RPC/web interface port (default: 9091).
@@ -79,13 +79,13 @@ Headless BitTorrent client daemon
 > Prefer encrypted connections.
 
 **-f**, **--foreground**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **--dump-settings**
 > Dump current settings to stderr.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

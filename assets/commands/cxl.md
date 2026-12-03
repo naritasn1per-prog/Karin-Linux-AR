@@ -8,7 +8,7 @@ Compute Express Link device management utility
 
 ```cxl list```
 
-**Show detailed device information**
+**اعرض معلومات الجهاز التفصيلية**
 
 ```cxl list -vvv```
 
@@ -16,7 +16,7 @@ Compute Express Link device management utility
 
 ```cxl list -R```
 
-**Show device health**
+**إظهار الجهاز الصحة**
 
 ```cxl list -H```
 
@@ -38,10 +38,10 @@ Compute Express Link device management utility
 > List CXL devices, regions, or decoders.
 
 **enable-memdev** _device_
-> Enable a memory device.
+> تمكين جهاز الذاكرة.
 
 **disable-memdev** _device_
-> Disable a memory device.
+> عطّل جهاز الذاكرة.
 
 **create-region**
 > Create a memory region.

@@ -32,7 +32,7 @@ lists cluster events
 
 ```kubectl events --sort-by=[lastTimestamp]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```kubectl events -o json```
 
@@ -64,10 +64,10 @@ lists cluster events
 > Output format (wide, json, yaml, jsonpath, ...).
 
 **--no-headers**
-> Suppress the column header line.
+> قمع سطر رأس العمود.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

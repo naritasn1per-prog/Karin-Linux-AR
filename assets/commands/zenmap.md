@@ -29,7 +29,7 @@ Graphical interface for Nmap scanner
 > Start with specified scan profile
 
 **-f**, **--file** _file_
-> Open scan results file
+> فتح ملف نتائج المسح الضوئي
 
 **-n**, **--nmap** _path_
 > Path to nmap executable
@@ -38,7 +38,7 @@ Graphical interface for Nmap scanner
 > Increase verbosity
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

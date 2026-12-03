@@ -37,10 +37,10 @@ manage container registry authentication
 # PARAMETERS
 
 **-u**, **--username** _user_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p**, **--password** _pass_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **--password-stdin**
 > Read password from stdin.

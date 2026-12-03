@@ -24,7 +24,7 @@ SQL interface to MDB Tools for Access databases
 
 ```mdb-sql -d [,] -H [database.mdb]```
 
-**Write output to file**
+**اكتب الإخراج إلى ملف**
 
 ```mdb-sql -o [output.csv] [database.mdb]```
 
@@ -38,7 +38,7 @@ _DATABASE_
 > Microsoft Access database file (.mdb or .accdb).
 
 **-H**, **--no-header**
-> Suppress column header row.
+> قمع صف رأس العمود.
 
 **-F**, **--no-footer**
 > Suppress footer row.
@@ -53,7 +53,7 @@ _DATABASE_
 > Read SQL from input file.
 
 **-o**, **--output** _FILE_
-> Write results to output file.
+> اكتب النتائج إلى ملف الإخراج.
 
 **--version**
 > Print mdbtools version and exit.

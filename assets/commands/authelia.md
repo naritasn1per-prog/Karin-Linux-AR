@@ -12,7 +12,7 @@ Authentication and authorization server with multi-factor support
 
 ```authelia crypto hash generate argon2```
 
-**Generate random secret**
+**توليد سر عشوائي**
 
 ```authelia crypto rand --length [64]```
 
@@ -28,7 +28,7 @@ Authentication and authorization server with multi-factor support
 
 ```authelia crypto hash generate argon2 --password```
 
-**Show version**
+**عرض الإصدار**
 
 ```authelia --version```
 
@@ -52,7 +52,7 @@ Authentication and authorization server with multi-factor support
 > Database storage management and migrations.
 
 **access-control** check-policy
-> Test access control rules against requests.
+> اختبار قواعد التحكم في الوصول ضد الطلبات.
 
 **build-info**
 > Display build information.
@@ -63,10 +63,10 @@ Authentication and authorization server with multi-factor support
 > Generate password hash using specified algorithm.
 
 **crypto pair** rsa|ecdsa|ed25519
-> Generate cryptographic key pairs.
+> توليد أزواج مفتاح التشفير.
 
 **crypto rand**
-> Generate random bytes or strings.
+> توليد بايت عشوائي أو سلاسل.
 
 **crypto certificate** rsa|ecdsa|ed25519
 > Generate self-signed certificates.
@@ -80,7 +80,7 @@ Authentication and authorization server with multi-factor support
 > Path to configuration file(s).
 
 **--password**
-> Read password interactively.
+> قراءة كلمة المرور بشكل تفاعلي.
 
 **--length** _n_
 > Length for random generation.
@@ -92,10 +92,10 @@ Authentication and authorization server with multi-factor support
 > Hashing or encryption algorithm.
 
 **--help**, **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -42,10 +42,10 @@ List namespace with **verbose information**
 > Create a new namespace with specified mode
 
 **destroy-namespace**
-> Remove or reset namespace to initial state
+> إزالة أو إعادة تعيين مساحة الاسم إلى الحالة الأولية
 
 **check-namespace**
-> Check namespace for consistency
+> تحقق من مساحة الاسم من أجل الاتساق
 
 **list**
 > List namespaces, regions, buses, and dimms
@@ -57,7 +57,7 @@ List namespace with **verbose information**
 > Enable a disabled namespace
 
 **disable-namespace**
-> Disable an active namespace
+> عطّل مساحة اسم نشطة
 
 **enable-region**
 > Enable a region

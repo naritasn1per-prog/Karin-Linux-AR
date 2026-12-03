@@ -40,10 +40,10 @@ Remove and log to **syslog**
 > Print verbose information
 
 **-V, --version**
-> Display version
+> يعرض الإصدار
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # CAVEATS
 

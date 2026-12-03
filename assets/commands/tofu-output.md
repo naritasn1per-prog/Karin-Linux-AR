@@ -8,11 +8,11 @@ Display OpenTofu state output values
 
 ```tofu output```
 
-**Show specific output**
+**أظهر مخرجات محددة**
 
 ```tofu output [name]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```tofu output -json```
 
@@ -36,7 +36,7 @@ Display OpenTofu state output values
 > Read from a specific state file instead of the default.
 
 **-no-color**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 # DESCRIPTION
 

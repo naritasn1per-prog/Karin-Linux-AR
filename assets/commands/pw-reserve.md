@@ -29,7 +29,7 @@ Display **help**
 > Monitor device instead of reserving it
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

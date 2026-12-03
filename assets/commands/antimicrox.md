@@ -8,7 +8,7 @@ Map gamepad inputs to keyboard and mouse
 
 ```antimicrox```
 
-**Start with a specific profile**
+**ابدأ بملف تعريف محدد**
 
 ```antimicrox --profile [path/to/profile.gamecontroller.amgp]```
 
@@ -44,7 +44,7 @@ Map gamepad inputs to keyboard and mouse
 > Launch in the system tray only.
 
 **--hidden**
-> Launch without the main window.
+> الإطلاق بدون النافذة الرئيسية.
 
 **--no-tray**
 > Launch with the tray menu disabled.

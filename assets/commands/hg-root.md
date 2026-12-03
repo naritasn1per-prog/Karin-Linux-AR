@@ -22,10 +22,10 @@ prints the root directory of the Mercurial repository
 > Print the share source root instead, when the repository was created with the **share** extension.
 
 **-T**, **--template** _TEMPLATE_
-> Display output with the given template.
+> عرض الإخراج مع القالب المعطى.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

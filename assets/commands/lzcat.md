@@ -16,7 +16,7 @@ decompresses lzip files to standard output
 
 ```lzcat [archive.tar.lz] | tar -xf -```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```lzcat -v [file.lz]```
 
@@ -27,19 +27,19 @@ decompresses lzip files to standard output
 # PARAMETERS
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **-t**, **--test**
-> Test integrity.
+> يتحقّق من سلامة البيانات.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

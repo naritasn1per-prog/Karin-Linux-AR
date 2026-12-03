@@ -16,7 +16,7 @@ Define and manage Pixi project tasks
 
 ```pixi task remove [name]```
 
-**Add task with alias**
+**إضافة مهمة مع الاسم المستعار**
 
 ```pixi task alias [name] [existing_task]```
 
@@ -27,10 +27,10 @@ Define and manage Pixi project tasks
 # PARAMETERS
 
 **add** _name_ _command_
-> Add new task.
+> أضف مهمة جديدة.
 
 **list**
-> List all tasks.
+> قائمة بجميع المهام.
 
 **remove** _name_
 > Remove task.

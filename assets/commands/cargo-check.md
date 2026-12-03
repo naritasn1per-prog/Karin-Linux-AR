@@ -4,7 +4,7 @@ Check a Rust package for errors without compiling
 
 # TLDR
 
-**Check project for errors**
+**تحقق من المشروع للأخطاء**
 
 ```cargo check```
 
@@ -12,15 +12,15 @@ Check a Rust package for errors without compiling
 
 ```cargo check --release```
 
-**Check all workspace members**
+**تحقق من جميع أعضاء مساحة العمل**
 
 ```cargo check --workspace```
 
-**Check specific package**
+**تحقق من حزمة محددة**
 
 ```cargo check -p [package]```
 
-**Check all targets**
+**تحقق من جميع الأهداف**
 
 ```cargo check --all-targets```
 
@@ -28,7 +28,7 @@ Check a Rust package for errors without compiling
 
 ```cargo check --profile test```
 
-**Check with specific features**
+**تحقق مع ميزات محددة**
 
 ```cargo check --features [feature1,feature2]```
 
@@ -46,13 +46,13 @@ Check a Rust package for errors without compiling
 > Check with release profile optimizations
 
 **--profile** _name_
-> Check with specific profile
+> تحقق مع ملف تعريف محدد
 
 **-p**, **--package** _spec_
 > Check only specified packages
 
 **--workspace**
-> Check all workspace members
+> تحقق من جميع أعضاء مساحة العمل
 
 **--all-targets**
 > Check all targets (lib, bins, tests, benches, examples)
@@ -61,25 +61,25 @@ Check a Rust package for errors without compiling
 > Check library only
 
 **--bins**
-> Check all binaries
+> تحقق من كل الثنائيات
 
 **--tests**
 > Check test targets
 
 **--target** _triple_
-> Check for target platform
+> تحقق من وجود منصة مستهدفة
 
 **-j**, **--jobs** _n_
 > Parallel jobs
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 **--message-format** _FMT_
 > Error format: human, json, short

@@ -16,15 +16,15 @@ filesystem backup and restore tool
 
 ```sudo fsarchiver savefs [archive.fsa] [/dev/sda1] [/dev/sda2]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```fsarchiver archinfo [archive.fsa]```
 
-**Save with compression**
+**حفظ مع ضغط**
 
 ```sudo fsarchiver savefs -z9 [archive.fsa] [/dev/sda1]```
 
-**Save with encryption**
+**حفظ مع التشفير**
 
 ```sudo fsarchiver savefs -c [password] [archive.fsa] [/dev/sda1]```
 
@@ -41,7 +41,7 @@ filesystem backup and restore tool
 > Restore filesystem from archive.
 
 **archinfo**
-> Show archive information.
+> اعرض معلومات الأرشيف.
 
 **probe**
 > Show detected filesystems.
@@ -56,7 +56,7 @@ filesystem backup and restore tool
 > Encrypt archive.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-A**
 > Allow restoring to smaller filesystem.

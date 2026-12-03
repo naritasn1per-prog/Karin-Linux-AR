@@ -15,10 +15,10 @@ Terminal-based touch typing practice application
 # KEYBOARD CONTROLS
 
 **Ctrl+C** / **Esc**
-> Exit the application.
+> الخروج من التطبيق.
 
 **Ctrl+R**
-> Restart and generate new text.
+> أعد تشغيل النص الجديد وتوليده.
 
 **Ctrl+S**
 > Switch templates.
@@ -30,7 +30,7 @@ Terminal-based touch typing practice application
 > Toggle transparent background.
 
 **Ctrl+H** / **Left arrow**
-> Switch screen forward.
+> تبديل الشاشة إلى الأمام.
 
 **Ctrl+L** / **Right arrow**
 > Switch screen backward.

@@ -44,7 +44,7 @@ Manage Samba user passwords and accounts
 > Disable a Samba user account
 
 **-e**
-> Enable a previously disabled account
+> تمكين حساب معطل سابقا
 
 **-n**
 > Set null password (requires null passwords enabled)

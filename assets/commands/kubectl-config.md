@@ -12,7 +12,7 @@ manage kubeconfig files: clusters, users, and contexts
 
 ```kubectl config view --raw```
 
-**Show current context**
+**أظهر السياق الحالي**
 
 ```kubectl config current-context```
 
@@ -32,7 +32,7 @@ manage kubeconfig files: clusters, users, and contexts
 
 ```kubectl config set-cluster [name] --server=[https://api.example.com]```
 
-**Delete a context**
+**احذف سياقا**
 
 ```kubectl config delete-context [context-name]```
 
@@ -58,7 +58,7 @@ manage kubeconfig files: clusters, users, and contexts
 > Create or modify a context. Use **--current** to update the active context (commonly with **--namespace**).
 
 **rename-context** _OLD_ _NEW_
-> Rename a context.
+> إعادة تسمية السياق.
 
 **delete-context** _NAME_
 > Remove a context.
@@ -91,7 +91,7 @@ manage kubeconfig files: clusters, users, and contexts
 > Operate on a specific kubeconfig file instead of the default chain.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -53,7 +53,7 @@ Show **info** about an application
 > Show debug information (use -vv for more detail)
 
 **--version**
-> Print version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 **--default-arch**
 > Print the default architecture and exit

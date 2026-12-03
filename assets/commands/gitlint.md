@@ -88,13 +88,13 @@ Lint and enforce commit message conventions
 > Silent mode (no output). Takes precedence over -v.
 
 **-d**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # COMMANDS
 

@@ -70,7 +70,7 @@ GNU Windows resource compiler
 > Preprocessor program to use (default: gcc).
 
 **--preprocessor-arg** _arg_
-> Additional argument for preprocessor.
+> حجة إضافية للمعالج المسبق.
 
 **-c** _val_, **--codepage** _val_
 > Default codepage for rc files, in decimal or 0x-prefixed hexadecimal.
@@ -94,10 +94,10 @@ GNU Windows resource compiler
 > Enable verbose mode.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -36,7 +36,7 @@ Press **Alt+F4**
 > Type text string
 
 **mousemove** _X_ _Y_
-> Move mouse to position
+> نقل الماوس إلى الموضع
 
 # DESCRIPTION
 

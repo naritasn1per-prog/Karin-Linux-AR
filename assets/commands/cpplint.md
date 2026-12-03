@@ -8,7 +8,7 @@ Google C++ style guide checker
 
 ```cpplint [file.cpp]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```cpplint [file1.cpp] [file2.cpp]```
 
@@ -67,7 +67,7 @@ Originally developed by Google for internal use, cpplint is now maintained as an
 > Project root for header guard paths
 
 **--exclude**=_pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 # FILTER CATEGORIES
 

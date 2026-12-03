@@ -58,7 +58,7 @@ Show if **Secure Boot is enabled**
 > Add key (DER format) to enrollment queue
 
 **-d, --delete _keyfile_**
-> Queue key for removal
+> مفتاح قائمة الانتظار للإزالة
 
 **-x, --export**
 > Extract stored keys from MokListRT
@@ -79,7 +79,7 @@ Show if **Secure Boot is enabled**
 > Set MokManager password
 
 **-c, --clear-password**
-> Remove password protection
+> إزالة حماية كلمة المرور
 
 **-P, --root-pw**
 > Use root password hash from /etc/shadow

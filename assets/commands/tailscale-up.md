@@ -8,7 +8,7 @@ Connect device to Tailscale network
 
 ```tailscale up```
 
-**Connect with exit node**
+**الاتصال مع عقدة الخروج**
 
 ```tailscale up --exit-node=[node]```
 
@@ -61,7 +61,7 @@ Connect device to Tailscale network
 > Expose physical subnet routes to the tailnet.
 
 **--advertise-tags** _TAGS_
-> Give tagged permissions to this device.
+> إعطاء أذونات الموسومة لهذا الجهاز.
 
 **--force-reauth**
 > Force re-authentication.

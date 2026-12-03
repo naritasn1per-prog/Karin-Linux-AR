@@ -43,7 +43,7 @@ Install the CLI via Cargo with the **cli** feature (**cargo install edky --locke
 # PARAMETERS
 
 **list**
-> Print supported public key encoding format names.
+> طباعة مدعومة مفتاح عام ترميز أسماء التنسيق.
 
 **convert** [**-f** _FROM_] [**-t** _TO_] [_INPUTS_…]
 > Convert each input key from encoding _FROM_ to encoding _TO_. Defaults: **hex** → **hex**.
@@ -64,16 +64,16 @@ Install the CLI via Cargo with the **cli** feature (**cargo install edky --locke
 > Increase verbosity (repeatable).
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **--license**
-> Show license information.
+> اعرض معلومات الترخيص.
 
 **--color** _auto|always|never_
 > Control color output (default **auto**).
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 # CAVEATS
 

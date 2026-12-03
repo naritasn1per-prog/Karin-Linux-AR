@@ -20,7 +20,7 @@ Cryptocurrency mining software
 
 ```xmrig -o [pool:port] -u [wallet] -t [4]```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```xmrig -o [pool:port] -u [wallet] -B```
 
@@ -48,7 +48,7 @@ Cryptocurrency mining software
 > Mining pool URL (host:port)
 
 **-u** _WALLET_, **--user** _WALLET_
-> Wallet address or username
+> عنوان المحفظة أو اسم المستخدم
 
 **-p** _PASS_, **--pass** _PASS_
 > Password for pool
@@ -87,16 +87,16 @@ Cryptocurrency mining software
 > Run benchmark (1M to 10M hashes)
 
 **--stress**
-> Continuous stress test mode
+> وضع اختبار الإجهاد المستمر
 
 **--dry-run**
-> Test configuration without mining
+> تكوين اختبار دون التعدين
 
 **-V**, **--version**
-> Show version
+> يعرض الإصدار
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 

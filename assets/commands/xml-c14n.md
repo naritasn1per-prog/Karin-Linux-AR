@@ -24,7 +24,7 @@ Canonicalize XML documents (xmlstarlet c14n)
 
 ```xml c14n --without-comments [file.xml] [xpath.xml]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [file.xml] | xml c14n --with-comments -```
 

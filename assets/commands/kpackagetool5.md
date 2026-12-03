@@ -41,16 +41,16 @@ List **global** plasmoids (all users)
 > Package type (Plasma/Applet, Plasma/Theme, etc.)
 
 **-i**, **--install** _PATH_
-> Install package from directory
+> تثبيت حزمة من الدليل
 
 **-u**, **--upgrade** _PATH_
 > Update existing package
 
 **-r**, **--remove** _NAME_
-> Remove installed package
+> إزالة الحزمة المثبتة
 
 **-l**, **--list**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **-g**, **--global**
 > Operate on global (system-wide) packages

@@ -8,7 +8,7 @@ terminal minesweeper game
 
 ```freesweep```
 
-**Set board dimensions**
+**تعيين أبعاد المجلس**
 
 ```freesweep --height [16] --width [30]```
 
@@ -26,10 +26,10 @@ terminal minesweeper game
 > Number of rows.
 
 **-w**, **--width** _N_
-> Number of columns.
+> عدد الأعمدة.
 
 **-m**, **--mines** _N_
-> Number of mines.
+> عدد الألغام.
 
 **-%**, **--percent** _N_
 > Set mines as percentage of board squares.
@@ -50,7 +50,7 @@ terminal minesweeper game
 > Save the current command-line preferences.
 
 **-H**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

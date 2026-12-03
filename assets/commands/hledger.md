@@ -4,7 +4,7 @@ plain text accounting tool
 
 # TLDR
 
-**Show account balances**
+**اعرض أرصدة الحسابات**
 
 ```hledger balance```
 
@@ -20,11 +20,11 @@ plain text accounting tool
 
 ```hledger balancesheet```
 
-**Add a transaction interactively**
+**إضافة معاملة بشكل تفاعلي**
 
 ```hledger add```
 
-**Use a specific journal file**
+**استخدم ملف دفتر يوميات محدد**
 
 ```hledger -f [ledger.journal] balance```
 
@@ -47,13 +47,13 @@ plain text accounting tool
 # PARAMETERS
 
 **balance**, **bal**
-> Show account balances.
+> إظهار أرصدة الحسابات.
 
 **register**, **reg**
 > Show transaction register with running total.
 
 **print**
-> Print journal entries in standard format.
+> طباعة إدخالات دفتر اليومية في شكل قياسي.
 
 **add**
 > Add a transaction interactively.
@@ -65,7 +65,7 @@ plain text accounting tool
 > Show balance sheet (assets, liabilities, equity).
 
 **cashflow**, **cf**
-> Show cash flow statement.
+> اعرض بيان التدفق النقدي.
 
 **accounts**
 > List account names.
@@ -104,7 +104,7 @@ plain text accounting tool
 > Output format: txt, csv, json, html.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

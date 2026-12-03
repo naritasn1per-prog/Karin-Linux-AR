@@ -41,10 +41,10 @@ generates IVs files for testing WEP cracking
 > Seed used to setup the random generator.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

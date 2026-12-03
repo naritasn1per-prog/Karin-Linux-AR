@@ -28,7 +28,7 @@ crawl URLs for endpoints, secrets, and sensitive data
 
 ```cat [domains.txt] | cariddi -proxy [http://127.0.0.1:8080]```
 
-**Random user agent**
+**وكيل مستخدم عشوائي**
 
 ```cat [domains.txt] | cariddi -rua```
 
@@ -68,7 +68,7 @@ Designed for bug bounty hunting and authorized penetration testing, cariddi outp
 > Random browser user agent per request
 
 **-d** _depth_
-> Crawl depth limit
+> حد عمق الزحف
 
 **-c** _n_
 > Concurrent requests
@@ -77,7 +77,7 @@ Designed for bug bounty hunting and authorized penetration testing, cariddi outp
 > Request timeout
 
 **-o** _file_
-> Output file
+> ملف المخرجات
 
 **-json**
 > JSON output format

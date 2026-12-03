@@ -12,7 +12,7 @@ parses JSON in shell scripts
 
 ```echo '{"name":"test"}' | jshon -e name -u```
 
-**Get array element**
+**احصل على عنصر الصفيف**
 
 ```echo '[1,2,3]' | jshon -e 0```
 
@@ -68,7 +68,7 @@ parses JSON in shell scripts
 > Show type of current value (string, number, bool, null, object, array).
 
 **-l**
-> Show length of current object or array.
+> اعرض الطول من الحالي كائن أو صفيف.
 
 **-k**
 > Return newline-separated list of keys.
@@ -86,7 +86,7 @@ parses JSON in shell scripts
 > Insert a sub-element from the stack into the array/object underneath.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

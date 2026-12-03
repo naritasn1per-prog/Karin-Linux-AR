@@ -16,7 +16,7 @@ statically-typed compiled language with Ruby-inspired syntax
 
 ```crystal build --release [path/to/file.cr]```
 
-**Start a new project**
+**ابدأ مشروع جديد**
 
 ```crystal init app [project_name]```
 
@@ -79,7 +79,7 @@ statically-typed compiled language with Ruby-inspired syntax
 > Show compilation progress.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-D**, **--define** _flag_
 > Define a compile-time flag.

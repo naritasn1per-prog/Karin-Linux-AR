@@ -8,7 +8,7 @@ Rename files using Perl expressions
 
 ```prename 's/old/new/' [*.txt]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```prename -n 's/pattern/replacement/' [files]```
 
@@ -28,7 +28,7 @@ Rename files using Perl expressions
 
 ```prename 's/(\.[^.]+)$/_suffix$1/' [*]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```prename -v 's/old/new/' [files]```
 
@@ -45,13 +45,13 @@ Rename files using Perl expressions
 > Show renames.
 
 **-f**, **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **-0**, **--null**
 > Null-separated input.
 
 **-e** _EXPR_
-> Expression to apply.
+> التعبير لتطبيق.
 
 **-E** _EXPR_
 > Like -e but without warnings.

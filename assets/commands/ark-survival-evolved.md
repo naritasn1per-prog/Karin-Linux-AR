@@ -66,7 +66,7 @@ Server options use URL-style query parameters (joined with **?**) for gameplay s
 > Maximum number of players (1-70)
 
 **-ActiveEvent=**_event_
-> Enable a specific seasonal event
+> تمكين حدث موسمي محدد
 
 **-automanagedmods**
 > Enable automatic mod downloading and updating (Steam only)

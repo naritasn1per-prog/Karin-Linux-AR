@@ -97,7 +97,7 @@ Manage portable virtual development environments
 > List locally available boxes.
 
 **box remove** _BOX_
-> Remove a locally stored box.
+> إزالة مربع مخزنة محليا.
 
 **--provider** _NAME_
 > Specify the provider (virtualbox, vmware, etc.).

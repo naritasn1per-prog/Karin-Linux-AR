@@ -4,7 +4,7 @@ Auto-hide idle mouse cursor on X11
 
 # TLDR
 
-**Hide cursor after idle**
+**إخفاء المؤشر بعد الخمول**
 
 ```unclutter```
 
@@ -16,7 +16,7 @@ Auto-hide idle mouse cursor on X11
 
 ```unclutter -not [window-name]```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```unclutter -b```
 

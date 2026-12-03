@@ -4,7 +4,7 @@ Status and progress bar for rsync
 
 # TLDR
 
-**Sync files with a visual progress bar**
+**مزامنة الملفات مع شريط التقدم البصري**
 
 ```rsyncy -a [/source/] [/destination/]```
 

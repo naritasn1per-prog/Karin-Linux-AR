@@ -16,7 +16,7 @@ manipulates PDF pages using LaTeX and pdfpages
 
 ```pdfjam --angle [90] [input.pdf] -o [output.pdf]```
 
-**Two pages per sheet**
+**صفحتان لكل ورقة**
 
 ```pdfjam --nup 2x1 [input.pdf] -o [output.pdf]```
 
@@ -24,7 +24,7 @@ manipulates PDF pages using LaTeX and pdfpages
 
 ```pdfjam --scale [0.8] [input.pdf] -o [output.pdf]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```pdfjam --paper [a4paper] [input.pdf] -o [output.pdf]```
 
@@ -39,7 +39,7 @@ manipulates PDF pages using LaTeX and pdfpages
 # PARAMETERS
 
 **-o**, **--outfile** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **--nup** _COLxROW_
 > Pages per sheet.
@@ -54,10 +54,10 @@ manipulates PDF pages using LaTeX and pdfpages
 > Paper size.
 
 **--landscape**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **--frame** _true|false_
-> Frame around pages.
+> الإطار حول الصفحات.
 
 **--delta** _X Y_
 > Offset adjustment.

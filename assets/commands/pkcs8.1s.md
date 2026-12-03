@@ -8,11 +8,11 @@ Convert private keys to PKCS#8 format
 
 ```openssl pkcs8 -topk8 -in [key.pem] -out [key-pkcs8.pem]```
 
-**Convert with encryption**
+**تحويل مع التشفير**
 
 ```openssl pkcs8 -topk8 -in [key.pem] -out [key.p8] -v2 aes256```
 
-**Convert to unencrypted**
+**تحويل إلى غير مشفرة**
 
 ```openssl pkcs8 -topk8 -in [key.pem] -out [key.p8] -nocrypt```
 
@@ -30,10 +30,10 @@ Convert private keys to PKCS#8 format
 > Convert to PKCS#8.
 
 **-in** _FILE_
-> Input key file.
+> ملف مفتاح الإدخال.
 
 **-out** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-nocrypt**
 > No encryption.
@@ -45,7 +45,7 @@ Convert private keys to PKCS#8 format
 > Input format.
 
 **-outform** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-traditional**
 > Write a traditional format private key when **-topk8** is not used.

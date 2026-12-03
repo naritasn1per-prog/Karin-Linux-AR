@@ -4,11 +4,11 @@ remove stopped containers from the system
 
 # TLDR
 
-**Remove a container**
+**إزالة حاوية**
 
 ```docker rm [container]```
 
-**Remove multiple containers**
+**إزالة حاويات متعددة**
 
 ```docker rm [container1] [container2]```
 

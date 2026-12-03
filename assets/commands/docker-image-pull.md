@@ -12,7 +12,7 @@ Download images from a registry
 
 ```docker image pull [image]:[tag]```
 
-**Pull all tags**
+**اسحب كل الوسوم**
 
 ```docker image pull -a [image]```
 
@@ -38,7 +38,7 @@ Download images from a registry
 > Download all tagged images.
 
 **--disable-content-trust**
-> Skip image verification.
+> تخطي التحقق من الصورة.
 
 **--platform** _string_
 > Set platform (e.g., linux/amd64).

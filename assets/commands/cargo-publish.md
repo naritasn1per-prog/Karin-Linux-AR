@@ -16,7 +16,7 @@ Upload a package to a registry
 
 ```cargo publish --no-verify```
 
-**Allow uncommitted changes**
+**اسمح بالتغييرات غير الملتزم بها**
 
 ```cargo publish --allow-dirty```
 
@@ -24,7 +24,7 @@ Upload a package to a registry
 
 ```cargo publish --registry [my-registry]```
 
-**Publish specific package**
+**انشر حزمة محددة**
 
 ```cargo publish -p [crate_name]```
 
@@ -62,7 +62,7 @@ Publishes are permanent and cannot be deleted or overwritten. Once a version is 
 > Package to publish
 
 **--target** _triple_
-> Build target for verification
+> بناء الهدف للتحقق
 
 **-j**, **--jobs** _n_
 > Parallel jobs
@@ -71,7 +71,7 @@ Publishes are permanent and cannot be deleted or overwritten. Once a version is 
 > Enable features for verification
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 # CONFIGURATION
 

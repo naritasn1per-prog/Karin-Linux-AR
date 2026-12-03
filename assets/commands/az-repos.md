@@ -12,7 +12,7 @@ Manage Azure DevOps Git repositories and pull requests
 
 ```az repos show --repository [MyRepo] --project [MyProject]```
 
-**Create a new repository**
+**أنشئ مستودعاً جديداً**
 
 ```az repos create --name [MyRepo] --project [MyProject]```
 
@@ -53,19 +53,19 @@ Manage Azure DevOps Git repositories and pull requests
 > Show repository details.
 
 **create**
-> Create a repository.
+> إنشاء مستودع.
 
 **delete**
 > Delete a repository.
 
 **update**
-> Update a repository.
+> تحديث مستودع.
 
 **pr list**
 > List pull requests.
 
 **pr create**
-> Create a pull request.
+> إنشاء طلب سحب.
 
 **pr show**
 > Get the details of a pull request.
@@ -83,7 +83,7 @@ Manage Azure DevOps Git repositories and pull requests
 > Add, list, or remove pull request reviewers.
 
 **pr work-item**
-> Link or unlink work items to a pull request.
+> ربط أو فك ارتباط عناصر العمل إلى طلب سحب.
 
 **policy**
 > Manage branch policies (approver-count, build, comment-required, and more).

@@ -16,7 +16,7 @@ CLI for the Cradle PHP framework
 
 ```cradle server -h [127.0.0.1] -p [8888]```
 
-**Update all packages**
+**تحديث جميع الحزم**
 
 ```cradle update```
 
@@ -28,7 +28,7 @@ CLI for the Cradle PHP framework
 
 ```cradle sql build```
 
-**Connect to a configured server**
+**اتصل بخادم مهيأ**
 
 ```cradle connect [app-1]```
 
@@ -49,7 +49,7 @@ CLI for the Cradle PHP framework
 > Start a PHP server. Use `-h` for the host and `-p` for the port.
 
 **update**
-> Update all packages to their latest version.
+> تحديث جميع الحزم إلى أحدث إصدار لها.
 
 **connect** _NAME_
 > Connect to a server defined in `config/deploy.php`.
@@ -70,7 +70,7 @@ CLI for the Cradle PHP framework
 > List the available packages.
 
 **package** **remove** _PACKAGE_
-> Remove a package.
+> يزيل حزمة.
 
 **package** **search** _TERM_
 > Search Packagist for a package.

@@ -46,7 +46,7 @@ YouTube video knowledge engine with transcripts and vision
 > Add a YouTube video to the library; use --text-only to skip frame extraction
 
 **remove** _query_
-> Remove a video from the library
+> إزالة فيديو من المكتبة
 
 **list**
 > List all videos in the library
@@ -88,10 +88,10 @@ YouTube video knowledge engine with transcripts and vision
 > Display a wiki page
 
 **wiki search** _query_
-> Search wiki content
+> بحث محتوى ويكي
 
 **wiki toc**
-> Show wiki table of contents
+> اعرض جدول محتويات الويكي
 
 **wiki history** _slug_
 > Show the version history of a wiki page

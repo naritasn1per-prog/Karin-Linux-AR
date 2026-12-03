@@ -12,7 +12,7 @@ capture images from network traffic
 
 ```driftnet -i [eth0] -d [/tmp/images]```
 
-**Capture without display**
+**التقاط بدون عرض**
 
 ```driftnet -i [eth0] -a -d [/tmp/images]```
 
@@ -20,7 +20,7 @@ capture images from network traffic
 
 ```driftnet -f [capture.pcap]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```driftnet -v -i [eth0]```
 
@@ -46,13 +46,13 @@ capture images from network traffic
 > Don't put interface in promiscuous mode.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-b**
 > Beep when image captured.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

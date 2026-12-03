@@ -43,7 +43,7 @@ JFrog CLI for interacting with JFrog platform services
 # PARAMETERS
 
 **config** _CMD_
-> Configure server connections.
+> اضبط اتصالات الخادوم.
 
 **rt** _CMD_
 > Artifactory commands.
@@ -67,7 +67,7 @@ JFrog CLI for interacting with JFrog platform services
 > Server ID from configured servers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

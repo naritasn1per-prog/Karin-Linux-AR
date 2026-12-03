@@ -8,7 +8,7 @@ Convert BDF bitmap fonts to PCF format
 
 ```bdftopcf [font.bdf] > [font.pcf]```
 
-**Convert with output file**
+**تحويل مع ملف الإخراج**
 
 ```bdftopcf -o [font.pcf] [font.bdf]```
 

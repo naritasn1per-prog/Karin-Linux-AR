@@ -50,7 +50,7 @@ Display and manage IP routing table
 > Show numeric addresses instead of resolving hostnames; speeds up display by avoiding DNS lookups
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-e**
 > Display routing table in **netstat**(8) format; use **-ee** for extended output including MTU, window, and irtt columns
@@ -74,7 +74,7 @@ Display and manage IP routing table
 > Operate on the kernel FIB (Forwarding Information Base) routing table (default)
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **add**
 > Add a new route
@@ -83,10 +83,10 @@ Display and manage IP routing table
 > Delete a route
 
 **-net**
-> Target is a network address
+> الهدف هو عنوان الشبكة
 
 **-host**
-> Target is a single host address
+> الهدف هو عنوان مضيف واحد
 
 **gw** _gateway_
 > Route packets via the specified gateway; the gateway must already be reachable

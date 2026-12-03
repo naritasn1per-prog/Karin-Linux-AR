@@ -4,7 +4,7 @@ changes user passwords
 
 # TLDR
 
-**Change your password**
+**تغيير كلمة المرور الخاصة بك**
 
 ```passwd```
 
@@ -12,7 +12,7 @@ changes user passwords
 
 ```passwd [username]```
 
-**Lock a user account**
+**قفل حساب مستخدم**
 
 ```passwd -l [username]```
 
@@ -28,7 +28,7 @@ changes user passwords
 
 ```passwd -x [90] [username]```
 
-**Show password status**
+**أظهر حالة كلمة المرور**
 
 ```passwd -S [username]```
 
@@ -51,7 +51,7 @@ passwd also manages password aging, allowing administrators to force periodic pa
 # PARAMETERS
 
 **-l**, **--lock**
-> Lock the account password.
+> قفل كلمة مرور الحساب.
 
 **-u**, **--unlock**
 > Unlock the account password.
@@ -63,7 +63,7 @@ passwd also manages password aging, allowing administrators to force periodic pa
 > Force password change on next login.
 
 **-n** _days_, **--mindays** _days_
-> Minimum days between changes.
+> الحد الأدنى من الأيام بين التغييرات.
 
 **-x** _days_, **--maxdays** _days_
 > Maximum days before change required.
@@ -75,7 +75,7 @@ passwd also manages password aging, allowing administrators to force periodic pa
 > Days after expiry before account disabled.
 
 **-S**, **--status**
-> Show password status information.
+> اعرض كلمة مرور حالة معلومات.
 
 **-a**, **--all**
 > With -S, show status for all users.

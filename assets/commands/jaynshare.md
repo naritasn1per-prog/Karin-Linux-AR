@@ -119,7 +119,7 @@ The project is MIT-licensed, written by Jayn Labs, and is not made by, endorsed 
 > Apply a client kit to this installation.
 
 **uninstall**
-> Remove this client installation.
+> إزالة تثبيت العميل هذا.
 
 **trust-ca add** | **trust-ca remove**
 > Add or remove the pool's MITM CA from the OS trust store (always confirmed).
@@ -173,7 +173,7 @@ The project is MIT-licensed, written by Jayn Labs, and is not made by, endorsed 
 > Native systemd install. **install** writes a configuration when none exists and ends with an invite. **auto-update** **on**|**off** updates every night; clients follow on their next launch.
 
 **service install** | **remove** | **start** | **stop** | **restart** | **status**
-> Register or control the platform service.
+> تسجيل أو التحكم في خدمة المنصة.
 
 **serve**
 > Run the server in the foreground until stopped; **SIGHUP** reloads.

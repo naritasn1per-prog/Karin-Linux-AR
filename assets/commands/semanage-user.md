@@ -67,7 +67,7 @@ List only **customized** users
 > Labeling prefix used by genhomedircon for home directory contexts (default user)
 
 **-D, --deleteall**
-> Remove all local customizations
+> إزالة جميع التخصيصات المحلية
 
 **-E, --extract**
 > Extract customizable commands, for use within a transaction
@@ -82,7 +82,7 @@ List only **customized** users
 > List only local customizations
 
 **-n, --noheading**
-> Suppress column headings in output
+> قمع عناوين الأعمدة في الإخراج
 
 # CAVEATS
 

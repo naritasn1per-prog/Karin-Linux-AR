@@ -4,7 +4,7 @@ Privacy-minded internet radio terminal UI
 
 # TLDR
 
-**Launch the radio browser**
+**إطلاق متصفح الراديو**
 
 ```onda```
 
@@ -41,7 +41,7 @@ Privacy-minded internet radio terminal UI
 > Toggle favorite on the selected station.
 
 **F**
-> Show favorites list.
+> اعرض قائمة المفضلة.
 
 **s**
 > Stop playback.
@@ -65,7 +65,7 @@ Privacy-minded internet radio terminal UI
 > Open settings.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

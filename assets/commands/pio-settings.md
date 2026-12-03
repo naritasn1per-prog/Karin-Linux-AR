@@ -4,7 +4,7 @@ manages PlatformIO configuration settings
 
 # TLDR
 
-**Show all settings**
+**أظهر كل الإعدادات**
 
 ```pio settings get```
 

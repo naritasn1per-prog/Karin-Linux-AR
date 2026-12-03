@@ -16,11 +16,11 @@ simple pub-sub push notification service
 
 ```ntfy publish --tags "[warning,skull]" [topic] "[message]"```
 
-**Subscribe to a topic**
+**اشترك في موضوع**
 
 ```ntfy subscribe [topic]```
 
-**Subscribe and execute command on message**
+**الاشتراك وتنفيذ الأمر على الرسالة**
 
 ```ntfy subscribe [topic] "[command]"```
 
@@ -59,13 +59,13 @@ simple pub-sub push notification service
 > Specify ntfy server URL (default: ntfy.sh).
 
 **--user** _USER_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **--since** _TIME_
 > Receive messages since time or message ID (with subscribe).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

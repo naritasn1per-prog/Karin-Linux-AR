@@ -55,10 +55,10 @@ _FILES_
 > Display extended file metadata in long format.
 
 **-1**, **--oneline**
-> Display one entry per line.
+> عرض إدخال واحد لكل سطر.
 
 **-R**, **--recursive**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **--tree**
 > Display directory contents as a tree structure.
@@ -70,10 +70,10 @@ _FILES_
 > Sort by modification time.
 
 **-S**, **--sizesort**
-> Sort by file size.
+> ترتيب حسب حجم الملف.
 
 **-X**, **--extensionsort**
-> Sort by file extension.
+> رتّب حسب امتداد الملف.
 
 **-v**, **--versionsort**
 > Natural sort of version numbers within filenames.
@@ -82,7 +82,7 @@ _FILES_
 > Sort by: size, time, version, extension, or git.
 
 **-r**, **--reverse**
-> Reverse the sort order.
+> عكس ترتيب الفرز.
 
 **-U**, **--no-sort**
 > Do not sort; list entries in directory order.
@@ -148,7 +148,7 @@ _FILES_
 > Enable classic mode (no colors or icons, like plain ls).
 
 **--config-file** _PATH_
-> Use a custom configuration file.
+> استخدم ملف تكوين مخصص.
 
 **--ignore-config**
 > Ignore the configuration file and use defaults.

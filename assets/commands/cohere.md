@@ -47,7 +47,7 @@ terminal chat interface for Cohere AI models
 > Display current model information.
 
 **:h**
-> Show all available commands.
+> اعرض كل الأوامر المتاحة.
 
 **:c**
 > Clear terminal without losing conversation history.
@@ -56,7 +56,7 @@ terminal chat interface for Cohere AI models
 > Toggle debug mode to view API requests and responses.
 
 **:q**
-> Exit the application.
+> الخروج من التطبيق.
 
 # DESCRIPTION
 

@@ -28,7 +28,7 @@ Build Debian packages from Rust projects
 
 ```cargo deb --no-default-features```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```cargo deb --verbose```
 
@@ -45,10 +45,10 @@ Output placed in target/debian/<name>_<version>-<revision>_<arch>.deb
 # PARAMETERS
 
 **--install**
-> Build and install package immediately
+> بناء وتثبيت حزمة فورا
 
 **-o**, **--output** _path_
-> Custom output file path
+> مسار ملف الإخراج المخصص
 
 **--target** _triple_
 > Build for specified target
@@ -72,7 +72,7 @@ Output placed in target/debian/<name>_<version>-<revision>_<arch>.deb
 > Use variant-specific configuration
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # CONFIGURATION
 

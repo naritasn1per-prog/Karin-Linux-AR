@@ -8,11 +8,11 @@ identifies Kubernetes secrets that are not referenced by any pods
 
 ```k8s-unused-secret-detector```
 
-**Check specific namespace**
+**تحقق من مساحة اسم محددة**
 
 ```k8s-unused-secret-detector -n [namespace]```
 
-**Detect and delete unused secrets in a namespace**
+**كشف وحذف الأسرار غير المستخدمة في مساحة الاسم**
 
 ```k8s-unused-secret-detector -n [namespace] | xargs kubectl delete secret -n [namespace]```
 

@@ -51,10 +51,10 @@ Useful for preloading files before heavy read workloads, or for dropping pages a
 > Number of bytes to apply advice to (0 = entire file, default).
 
 **-h, --help**
-> Display help.
+> يعرض المساعدة.
 
 **-V, --version**
-> Display version.
+> يعرض الإصدار.
 
 # CAVEATS
 

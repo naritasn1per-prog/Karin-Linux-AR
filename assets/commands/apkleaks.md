@@ -36,7 +36,7 @@ The tool helps identify accidental exposure of credentials, private keys, URLs w
 > APK file to analyze
 
 **-o** _file_
-> Output file for results
+> ملف الإخراج للنتائج
 
 **-p** _file_
 > Custom patterns file (JSON)
@@ -45,7 +45,7 @@ The tool helps identify accidental exposure of credentials, private keys, URLs w
 > Additional arguments to pass to the jadx decompiler.
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **-v**, **--verbose**
 > Verbose output, including matched line numbers.

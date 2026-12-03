@@ -66,13 +66,13 @@ graphical and command-line package manager for Arch-based
 > Reinstall packages
 
 **remove**
-> Remove installed packages
+> إزالة الحزم المثبتة
 
 **checkupdates**
-> Check for available updates
+> تحقق من وجود تحديثات متوفرة
 
 **update**, **upgrade**
-> Upgrade installed packages
+> ترقية الحزم المثبتة
 
 **clone**
 > Clone the build files of AUR packages
@@ -98,7 +98,7 @@ graphical and command-line package manager for Arch-based
 > Show what would be done without doing it.
 
 **-w**, **--download-only**
-> Download packages without installing them.
+> تنزيل الحزم دون تثبيتها.
 
 **--ignore** _packages_
 > Ignore upgrades of the given packages (install, update, upgrade).
@@ -125,7 +125,7 @@ graphical and command-line package manager for Arch-based
 > With remove, only remove packages not required by others.
 
 **-i**, **--installed**
-> Limit search or list to installed packages.
+> حد البحث أو القائمة إلى الحزم المثبتة.
 
 **-e**, **--explicitly-installed**
 > List explicitly installed packages.
@@ -137,13 +137,13 @@ graphical and command-line package manager for Arch-based
 > List groups.
 
 **-r**, **--repos**
-> Search or list by repository.
+> البحث أو القائمة حسب المستودع.
 
 **-f**, **--files**
 > Search by file, or list a package's files.
 
 **-q**, **--quiet**
-> Print less information.
+> طباعة معلومات أقل.
 
 **-k**, **--keep** _number_
 > With clean, how many versions of each package to keep.

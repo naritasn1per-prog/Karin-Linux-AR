@@ -71,10 +71,10 @@ Set **LED** state
 > Force DPMS state immediately
 
 **b [volume [pitch [duration]]]**
-> Set bell parameters
+> ضبط معلمات الجرس
 
 **b on|off**
-> Enable or disable bell
+> تمكين أو تعطيل الجرس
 
 **r [keycode] on|off**
 > Enable or disable auto-repeat for keys
@@ -95,10 +95,10 @@ Set **LED** state
 > Set font path
 
 **fp default**
-> Reset font path to default
+> إعادة تعيين مسار الخط إلى افتراضي
 
 **q**
-> Query current settings
+> استعلام عن الإعدادات الحالية
 
 **-display display**
 > Specify X display

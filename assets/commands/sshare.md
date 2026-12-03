@@ -74,10 +74,10 @@ Show **all users**
 > Show partition names
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-V, --version**
-> Print version
+> يطبع الإصدار
 
 # OUTPUT FIELDS
 

@@ -71,10 +71,10 @@ Set font for a **specific console**
 > Restore the console font, size, and Unicode mapping to boot-up defaults.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

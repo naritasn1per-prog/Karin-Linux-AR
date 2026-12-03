@@ -4,11 +4,11 @@ powerful media player
 
 # TLDR
 
-**Play video file**
+**تشغيل ملف الفيديو**
 
 ```mplayer [video.mp4]```
 
-**Play audio file**
+**تشغيل ملف الصوت**
 
 ```mplayer [audio.mp3]```
 
@@ -39,16 +39,16 @@ powerful media player
 # PARAMETERS
 
 _FILE_
-> Media file to play.
+> ملف الوسائط للعب.
 
 **-fs**
 > Fullscreen mode.
 
 **-ao** _DRIVER_
-> Audio output driver.
+> سائق إخراج الصوت.
 
 **-vo** _DRIVER_
-> Video output driver.
+> سائق إخراج الفيديو.
 
 **-loop** _N_
 > Loop count (0=infinite).

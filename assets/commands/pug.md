@@ -12,7 +12,7 @@ Compile Pug templates to HTML
 
 ```pug [file.pug] -o [output/]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```pug -w [file.pug]```
 
@@ -31,7 +31,7 @@ Compile Pug templates to HTML
 # PARAMETERS
 
 **-o**, **--out** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-P**, **--pretty**
 > Pretty print output.

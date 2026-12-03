@@ -39,7 +39,7 @@ Convert HTML and CSS to PDF documents
 > Input format (auto, xml, html and others).
 
 **--input-list** _file_
-> Read the list of input files from a file.
+> اقرأ قائمة ملفات الإدخال من ملف.
 
 **--baseurl** _url_
 > Base URL for resolving relative links.
@@ -48,7 +48,7 @@ Convert HTML and CSS to PDF documents
 > PDF profile to produce.
 
 **--pdf-title** _title_
-> Set the document title.
+> قم بتعيين عنوان المستند.
 
 **--license-file** _file_
 > Use a license file from a non-standard location.

@@ -50,7 +50,7 @@ On a missing device it prints the XDMA / ID failures and hints to run **otpu-set
 > Use the Verilator board model instead of hardware (memory tests scaled to the model).
 
 **--dev** _path_
-> XDMA device prefix (default `/dev/xdma0`).
+> بادئة جهاز XDMA (القيمة الافتراضية `/dev/xdma0`).
 
 **--mem** _quick_|_full_
 > Memory tests. **full** also runs a march C- over every byte of both channels (default **quick**).

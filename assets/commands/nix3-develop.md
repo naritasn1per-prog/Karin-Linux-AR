@@ -46,7 +46,7 @@ _INSTALLABLE_
 > Flake reference and output. Defaults to devShells.<system>.default, then packages.<system>.default of the flake in the current directory.
 
 **-c**, **--command** _CMD_ _ARGS_
-> Run the command instead of an interactive shell.
+> تشغيل الأمر بدلا من صدفة تفاعلية.
 
 **--unpack**, **--configure**, **--build**, **--check**, **--install**, **--installcheck**
 > Run that stdenv phase directly.
@@ -67,7 +67,7 @@ _INSTALLABLE_
 > Keep the variable when using --ignore-env.
 
 **-s**, **--set-env-var** _NAME_ _VALUE_
-> Set an environment variable.
+> تعيين متغير البيئة.
 
 **-u**, **--unset-env-var** _NAME_
 > Unset an environment variable.
@@ -76,7 +76,7 @@ _INSTALLABLE_
 > Allow impure evaluation.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

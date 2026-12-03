@@ -28,7 +28,7 @@ command-line system information tool with ASCII art
 
 ```neofetch --off```
 
-**Save output to file**
+**احفظ المخرجات إلى ملف**
 
 ```neofetch --stdout > [neofetch.txt]```
 
@@ -57,7 +57,7 @@ command-line system information tool with ASCII art
 > Disable ASCII art entirely
 
 **--color_blocks** _on/off_
-> Enable or disable color blocks
+> تمكين أو تعطيل كتل الألوان
 
 **--colors** _x x x x x x_
 > Change text colors (title, @, underline, subtitle, colon, info)
@@ -66,7 +66,7 @@ command-line system information tool with ASCII art
 > Change ASCII art colors
 
 **--bold** _on/off_
-> Enable or disable bold text
+> مكّن أو عطّل نصاً غامقاً
 
 **--stdout**
 > Print output to stdout (useful for piping/saving)
@@ -78,10 +78,10 @@ command-line system information tool with ASCII art
 > Print current config to stdout
 
 **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

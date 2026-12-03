@@ -8,15 +8,15 @@ Test NAT traversal and external addressing
 
 ```stun [stun.example.com]```
 
-**Use specific port**
+**استخدم منفذًا محددًا**
 
 ```stun -p [3478] [stun.example.com]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```stun -v [stun.example.com]```
 
-**Local port binding**
+**ميناء محلي ملزم**
 
 ```stun -L [54321] [stun.example.com]```
 
@@ -27,19 +27,19 @@ Test NAT traversal and external addressing
 # PARAMETERS
 
 **-p** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **-L** _PORT_
 > Local port.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-t**
 > TCP mode.
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

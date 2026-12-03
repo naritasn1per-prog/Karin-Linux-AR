@@ -12,7 +12,7 @@ creates and runs pods
 
 ```kubectl run [pod-name] --image=[busybox] -it --rm -- [/bin/sh]```
 
-**Run with port**
+**تشغيل مع المنفذ**
 
 ```kubectl run [pod-name] --image=[nginx] --port=[80]```
 
@@ -24,7 +24,7 @@ creates and runs pods
 
 ```kubectl run [pod-name] --image=[nginx] --dry-run=client -o yaml```
 
-**Run with command**
+**تشغيل مع الأمر**
 
 ```kubectl run [pod-name] --image=[busybox] -- [echo hello]```
 
@@ -74,7 +74,7 @@ _NAME_
 > JSON merge patch applied to the generated PodSpec for fields not exposed as flags.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

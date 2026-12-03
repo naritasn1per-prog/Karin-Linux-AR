@@ -22,7 +22,7 @@ Convert PNM to Sun rasterfile format
 > Use RLE compression.
 
 **-standard**
-> Use standard format.
+> استخدم التنسيق القياسي.
 
 # DESCRIPTION
 

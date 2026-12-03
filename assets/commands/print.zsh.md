@@ -12,11 +12,11 @@ Zsh enhanced text output built-in
 
 ```print -u2 "Error"```
 
-**Print array elements**
+**اطبع عناصر الصفيف**
 
 ```print -l ${array[@]}```
 
-**Print with format**
+**طباعة مع تنسيق**
 
 ```print -f "%s: %d\n" "Count" [5]```
 
@@ -37,7 +37,7 @@ Zsh enhanced text output built-in
 > Ignore the escape conventions of echo.
 
 **-l**
-> One argument per line.
+> حجة واحدة لكل سطر.
 
 **-u** _N_
 > File descriptor.
@@ -52,16 +52,16 @@ Zsh enhanced text output built-in
 > Separate and terminate arguments with nulls.
 
 **-o**, **-O**
-> Sort arguments in ascending or descending order.
+> فرز الوسيطات بترتيب تصاعدي أو تنازلي.
 
 **-c**, **-C** _cols_
-> Print arguments in columns.
+> طباعة الوسيطات في الأعمدة.
 
 **-s**
 > Place the results in the history list.
 
 **-v** _name_
-> Store the output in a parameter.
+> تخزين الإخراج في معلمة.
 
 **-D**
 > Replace directory prefixes with ~ expressions.

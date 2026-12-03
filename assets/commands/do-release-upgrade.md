@@ -35,10 +35,10 @@ Upgrade the operating system to the latest release
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-d**, **--devel-release**
 > If using the latest supported release, upgrade to the development release.

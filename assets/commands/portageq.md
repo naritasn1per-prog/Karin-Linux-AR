@@ -56,7 +56,7 @@ List **files installed** by a package
 > List the names of all repositories.
 
 **get_repo_path** _root_ _repo_...
-> Print the path to the named repository.
+> اطبع المسار إلى المستودع المسمى.
 
 **metadata** _root_ _pkgtype_ _package_ _key_...
 > Print metadata values. pkgtype is ebuild, binary or installed.

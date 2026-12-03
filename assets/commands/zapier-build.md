@@ -12,7 +12,7 @@ Build Zapier integration for deployment
 
 ```zapier-platform build --disable-dependency-detection```
 
-**Build without reinstalling dependencies**
+**بناء دون إعادة تثبيت التبعيات**
 
 ```zapier-platform build --skip-dep-install```
 
@@ -29,7 +29,7 @@ Build Zapier integration for deployment
 > Skip installing a fresh copy of dependencies. Helpful for yarn, pnpm or local copies.
 
 **-d**, **--debug**
-> Show extra debugging output.
+> يعرض مخرجات إضافية لتصحيح الأخطاء.
 
 # DESCRIPTION
 

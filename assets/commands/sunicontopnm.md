@@ -8,7 +8,7 @@ Convert Sun icon images to PNM format
 
 ```sunicontopnm [input.icon] > [output.pnm]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```sunicontopnm < [input.icon] > [output.pnm]```
 

@@ -31,7 +31,7 @@ Display Git logical variables
 # PARAMETERS
 
 **-l**
-> List all variables.
+> قائمة بجميع المتغيرات.
 
 # DESCRIPTION
 

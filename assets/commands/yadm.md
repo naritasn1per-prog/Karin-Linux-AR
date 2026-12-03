@@ -36,7 +36,7 @@ Git-based dotfiles manager
 
 ```yadm list -a```
 
-**Encrypt sensitive files**
+**تشفير الملفات الحساسة**
 
 ```yadm encrypt```
 
@@ -65,16 +65,16 @@ Git-based dotfiles manager
 > Clone a remote dotfiles repository
 
 **add** _file_...
-> Add files to the repository
+> إضافة ملفات إلى المستودع
 
 **commit**
 > Record changes to the repository
 
 **push**
-> Upload changes to remote repository
+> تحميل التغييرات إلى مستودع بعيد
 
 **pull**
-> Download changes from remote repository
+> تنزيل التغييرات من المستودع البعيد
 
 **list** [**-a**]
 > List managed files (-a for all)

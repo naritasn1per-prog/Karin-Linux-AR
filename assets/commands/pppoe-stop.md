@@ -23,10 +23,10 @@ Terminate active PPPoE connection
 # PARAMETERS
 
 **-I** _interface_
-> Network interface.
+> واجهة الشبكة.
 
 **config-file**
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 # DESCRIPTION
 

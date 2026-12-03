@@ -57,7 +57,7 @@ The DHCP server provides dynamic and static address assignment with support for 
 > Keep in foreground, don't daemonize.
 
 **-C** _file_
-> Use specified configuration file.
+> يستخدم ملف الإعدادات المحدّد.
 
 **--test**
 > Check configuration syntax.
@@ -78,7 +78,7 @@ The DHCP server provides dynamic and static address assignment with support for 
 > Don't read /etc/hosts.
 
 **-H**, **--addn-hosts=** _file_
-> Additional hosts file.
+> ملف مضيفين إضافيين.
 
 **--local=** _domain_
 > Answer authoritatively for domain.

@@ -4,7 +4,7 @@ creates PBM images
 
 # TLDR
 
-**Create white bitmap**
+**إنشاء صورة نقطية بيضاء**
 
 ```pbmmake -white [100] [100] > [white.pbm]```
 
@@ -23,10 +23,10 @@ creates PBM images
 # PARAMETERS
 
 _WIDTH_
-> Image width in pixels.
+> عرض الصورة بالبكسل.
 
 _HEIGHT_
-> Image height in pixels.
+> ارتفاع الصورة بالبكسل.
 
 **-white**
 > White background.

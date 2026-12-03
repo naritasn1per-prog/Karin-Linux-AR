@@ -46,10 +46,10 @@ GDB TUI dashboard for remote and embedded debugging
 > Path to write log file (set RUST_LOG env variable to change log level)
 
 **-h**, **--help**
-> Print help
+> يطبع المساعدة
 
 **-V**, **--version**
-> Print version
+> يطبع الإصدار
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ post-exploitation tool for Windows/AD networks
 
 ```crackmapexec smb [hosts.txt] -u [user] -p [password]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```crackmapexec smb [target] -u [user] -p [password] -x "[whoami]"```
 
@@ -41,10 +41,10 @@ The tool supports SMB, WinRM, LDAP, MSSQL, SSH, RDP and FTP protocols. It's desi
 # PARAMETERS
 
 **-u** _user_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p** _password_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **-H** _hash_
 > NTLM hash for pass-the-hash.
@@ -53,7 +53,7 @@ The tool supports SMB, WinRM, LDAP, MSSQL, SSH, RDP and FTP protocols. It's desi
 > Domain name.
 
 **-x** _command_
-> Execute command.
+> ينفّذ الأمر.
 
 **-X** _command_
 > Execute PowerShell command.
@@ -71,7 +71,7 @@ The tool supports SMB, WinRM, LDAP, MSSQL, SSH, RDP and FTP protocols. It's desi
 > Dump LSA secrets.
 
 **--local-auth**
-> Use local authentication.
+> استخدم المصادقة المحلية.
 
 **-M** _module_
 > Run specific module.

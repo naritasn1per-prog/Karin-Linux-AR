@@ -28,7 +28,7 @@ Access SCSI device mode page information
 
 ```sudo sginfo -S -t [0x08] [/dev/sda]```
 
-**Output values in editable list format**
+**قيم الإخراج في تنسيق قائمة قابل للتحرير**
 
 ```sudo sginfo -X -t [0x08] [/dev/sda]```
 
@@ -60,7 +60,7 @@ Access SCSI device mode page information
 > Display error recovery page.
 
 **-f**
-> Display format page.
+> صفحة تنسيق العرض.
 
 **-g**
 > Display geometry page.
@@ -90,7 +90,7 @@ Access SCSI device mode page information
 > Replace mode page values from input file.
 
 **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

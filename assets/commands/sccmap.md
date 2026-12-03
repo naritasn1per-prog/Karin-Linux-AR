@@ -8,11 +8,11 @@ Find strongly connected components in Graphviz graphs
 
 ```sccmap [graph.dot]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```sccmap -o [output.dot] [graph.dot]```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```sccmap -v [graph.dot]```
 
@@ -31,7 +31,7 @@ Find strongly connected components in Graphviz graphs
 # PARAMETERS
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-v**
 > Verbose statistics.

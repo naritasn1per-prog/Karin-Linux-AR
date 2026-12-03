@@ -12,7 +12,7 @@ Supabase local development and deployment CLI
 
 ```supabase start```
 
-**Stop local services**
+**إيقاف الخدمات المحلية**
 
 ```supabase stop```
 
@@ -43,16 +43,16 @@ Supabase local development and deployment CLI
 # PARAMETERS
 
 **init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **start**
 > Start local stack.
 
 **stop**
-> Stop local stack.
+> أوقفوا المكدس المحلي.
 
 **link**
-> Link to remote project.
+> رابط لمشروع عن بعد.
 
 **db push**
 > Push migrations.
@@ -64,7 +64,7 @@ Supabase local development and deployment CLI
 > Create migration.
 
 **status**
-> Show status.
+> يعرض الحالة.
 
 **--project-ref** _ID_
 > Project reference.

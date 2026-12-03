@@ -8,7 +8,7 @@ Restricted login shell for Git-only SSH access
 
 ```chsh -s $(which git-shell) [git-user]```
 
-**Run allowed command**
+**تشغيل الأمر المسموح به**
 
 ```git-shell -c "git-receive-pack '/repo.git'"```
 
@@ -22,7 +22,7 @@ Restricted login shell for Git-only SSH access
 > Execute git command.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

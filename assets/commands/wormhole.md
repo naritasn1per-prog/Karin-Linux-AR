@@ -4,7 +4,7 @@ Secure file transfer with human-readable codes
 
 # TLDR
 
-**Send a file**
+**إرسال ملف**
 
 ```wormhole send [file]```
 
@@ -16,11 +16,11 @@ Secure file transfer with human-readable codes
 
 ```wormhole send --text "[message]"```
 
-**Send with a custom code**
+**إرسال مع رمز مخصص**
 
 ```wormhole send --code [custom-code] [file]```
 
-**Receive a file**
+**تلقي ملف**
 
 ```wormhole receive [code]```
 
@@ -42,10 +42,10 @@ Secure file transfer with human-readable codes
 > Send a file, directory, or text message.
 
 **receive**
-> Receive a file or text message.
+> تلقي ملف أو رسالة نصية.
 
 **--text**, **-t**
-> Send a text message instead of file.
+> إرسال رسالة نصية بدلاً من الملف.
 
 **--code** _code_
 > Use a specific wormhole code instead of generating one.
@@ -69,10 +69,10 @@ Secure file transfer with human-readable codes
 > Don't show progress bar during transfer.
 
 **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

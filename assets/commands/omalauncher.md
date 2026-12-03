@@ -77,7 +77,7 @@ Show the launcher **version** and available commands
 > Print `{version, versionCode, commands}`.
 
 **-h**, **--help**, **help**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 **--**
 > End of options: put it before a title, text or file that starts with `-`.

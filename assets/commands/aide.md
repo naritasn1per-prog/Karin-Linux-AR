@@ -60,7 +60,7 @@ Once an initial database is created, AIDE can compare the current state of the f
 > Traverse the file system and report matched entries without writing a database
 
 **-D, --config-check**
-> Stop after reading configuration file to check for errors
+> توقف بعد قراءة ملف التكوين للتحقق من وجود أخطاء
 
 **-c, --config file**
 > Specify alternate configuration file (use '-' for stdin)
@@ -78,7 +78,7 @@ Once an initial database is created, AIDE can compare the current state of the f
 > Set config parameters after file reading
 
 **-v, --version**
-> Print version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # CONFIGURATION
 

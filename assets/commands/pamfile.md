@@ -24,7 +24,7 @@ displays image file information
 
 ```pamfile -allimages [image.pam]```
 
-**Show multiple files**
+**اعرض ملفات متعددة**
 
 ```pamfile [image1.pam] [image2.pam]```
 

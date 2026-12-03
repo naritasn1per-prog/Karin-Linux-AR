@@ -8,7 +8,7 @@ Generate PHP API documentation from source code
 
 ```phpdox```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```phpdox -f [phpdox.xml]```
 
@@ -20,7 +20,7 @@ Generate PHP API documentation from source code
 
 ```phpdox -g```
 
-**Generate a skeleton configuration file**
+**توليد ملف تكوين هيكل عظمي**
 
 ```phpdox --skel > [phpdox.xml]```
 
@@ -66,7 +66,7 @@ Generate PHP API documentation from source code
 > Display application version.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,11 +12,11 @@ high-level, high-performance programming language for technical computing
 
 ```julia [script.jl]```
 
-**Run with multiple threads**
+**تشغيل مع المواضيع متعددة**
 
 ```julia --threads [4] [script.jl]```
 
-**Evaluate an expression**
+**تقييم تعبير ما**
 
 ```julia -e '[println("Hello")]'```
 
@@ -24,7 +24,7 @@ high-level, high-performance programming language for technical computing
 
 ```julia -q```
 
-**Start with a specific project**
+**ابدأ بمشروع محدد**
 
 ```julia --project=[path/to/project]```
 
@@ -43,7 +43,7 @@ high-level, high-performance programming language for technical computing
 # PARAMETERS
 
 **-e** _expr_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-E** _expr_
 > Evaluate and display result.
@@ -61,13 +61,13 @@ high-level, high-performance programming language for technical computing
 > Suppress startup banner.
 
 **-i**
-> Interactive mode after script.
+> الوضع التفاعلي بعد السيناريو.
 
 **-L**, **--load** _file_
 > Load file at startup.
 
 **-J**, **--sysimage** _file_
-> Use custom system image.
+> استخدم صورة نظام مخصصة.
 
 **--startup-file** _yes|no_
 > Load ~/.julia/config/startup.jl.
@@ -82,7 +82,7 @@ high-level, high-performance programming language for technical computing
 > Compilation mode.
 
 **--code-coverage** _none|user|all_
-> Enable code coverage.
+> تمكين تغطية التعليمات البرمجية.
 
 **--track-allocation** _none|user|all_
 > Track memory allocations.
@@ -91,10 +91,10 @@ high-level, high-performance programming language for technical computing
 > Deprecation warnings.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

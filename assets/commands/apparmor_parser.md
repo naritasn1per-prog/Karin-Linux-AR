@@ -87,7 +87,7 @@ Replace a profile while **skipping cache** reads
 > Check syntactic correctness; given twice, also dump the parser's interpretation.
 
 **--warn=n**
-> Enable specific compilation warnings.
+> تمكين تحذيرات تجميع محددة.
 
 **--abort-on-error**
 > Stop processing on the first error rather than continuing.

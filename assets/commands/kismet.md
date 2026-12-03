@@ -12,7 +12,7 @@ Wireless network detector, sniffer, and intrusion detection system
 
 ```kismet -c [wlan0]```
 
-**Start with multiple capture sources**
+**ابدأ بمصادر التقاط متعددة**
 
 ```kismet -c [wlan0] -c [wlan1]```
 
@@ -32,7 +32,7 @@ Wireless network detector, sniffer, and intrusion detection system
 
 ```kismet -T [kismet,pcapng]```
 
-**Use an alternate log directory**
+**استخدم دليل سجل بديل**
 
 ```kismet -p [path/to/logs]```
 
@@ -50,10 +50,10 @@ Wireless network detector, sniffer, and intrusion detection system
 > Define a data source (e.g., interface name). May be specified multiple times; takes priority over config file sources.
 
 **-f** _FILE_
-> Use an alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **-n**, **--no-logging**
-> Disable all logging.
+> عطّل كلّ قطع الأشجار.
 
 **-T** _TYPES_, **--log-types** _TYPES_
 > Override the log types to generate (e.g., kismet, pcapng).
@@ -77,7 +77,7 @@ Wireless network detector, sniffer, and intrusion detection system
 > Disable the ncurses wrapper, producing plain text output. Useful for scripts and services.
 
 **--no-line-wrap**
-> Disable line wrapping in terminal messages.
+> عطّل التفاف الخط في الرسائل الطرفية.
 
 **--no-plugins**
 > Do not load plugins. Useful when debugging a crashing plugin.
@@ -86,16 +86,16 @@ Wireless network detector, sniffer, and intrusion detection system
 > Enable debug mode: disables crash/backtrace handlers and the ncurses wrapper, for use under GDB.
 
 **--silent**
-> Do not print status messages to the console after startup.
+> لا تقم بطباعة رسائل الحالة إلى وحدة التحكم بعد بدء التشغيل.
 
 **--daemonize**
 > Fork to the background and run as a daemon.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

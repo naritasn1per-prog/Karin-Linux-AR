@@ -12,15 +12,15 @@ Send raw SCSI commands to devices
 
 ```sg_raw -r [36] [/dev/sg0] [12 00 00 00 24 00]```
 
-**Send with data out**
+**إرسال مع البيانات خارج**
 
 ```sg_raw -s [size] -i [file] [/dev/sg0] [command]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sg_raw -v [/dev/sg0] [command]```
 
-**Show binary response**
+**اعرض ثنائي استجابة**
 
 ```sg_raw -b [/dev/sg0] [command]```
 
@@ -37,13 +37,13 @@ Send raw SCSI commands to devices
 > Send LEN bytes.
 
 **-i** _FILE_
-> Input file.
+> ملف الإدخال.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **-b**
 > Binary output.

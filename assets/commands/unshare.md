@@ -35,7 +35,7 @@ Run in all **new namespaces**
 # NAMESPACE OPTIONS
 
 **-m, --mount[=file]**
-> Create new mount namespace
+> إنشاء جديد جبل مساحة الاسم
 
 **-u, --uts[=file]**
 > Create new UTS (hostname) namespace
@@ -44,7 +44,7 @@ Run in all **new namespaces**
 > Create new IPC namespace
 
 **-n, --net[=file]**
-> Create new network namespace
+> إنشاء مساحة اسم شبكة جديدة
 
 **-p, --pid[=file]**
 > Create new PID namespace
@@ -76,7 +76,7 @@ Run in all **new namespaces**
 > Set root directory
 
 **-w, --wd=DIR**
-> Set working directory
+> يضبط مجلد العمل
 
 **--propagation private|shared|slave|unchanged**
 > Set mount propagation

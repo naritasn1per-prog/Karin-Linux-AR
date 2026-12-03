@@ -4,11 +4,11 @@ Kill LSF batch jobs
 
 # TLDR
 
-**Kill a specific job**
+**قتل وظيفة محددة**
 
 ```bkill [job_id]```
 
-**Kill all your jobs**
+**اقتل كل وظائفك**
 
 ```bkill 0```
 
@@ -60,7 +60,7 @@ bkill is part of IBM Spectrum LSF workload management system used in HPC environ
 > Kill jobs matching name or name pattern. Without a job ID or **0**, only the most recent matching job is killed.
 
 **-q** _queue_
-> Kill jobs in specific queue.
+> قتل الوظائف في طابور محدد.
 
 **-m** _host_
 > Kill jobs on specific host or host group.
@@ -93,7 +93,7 @@ bkill is part of IBM Spectrum LSF workload management system used in HPC environ
 > Display the signal names supported by bkill on this platform.
 
 **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **-V**
 > Display LSF version information.

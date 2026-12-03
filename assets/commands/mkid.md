@@ -44,7 +44,7 @@ Display **statistics** after building the database
 > Include only these languages; default is "C C++ asm"
 
 **-x**, **--exclude** _LANGS_
-> Exclude these languages from indexing
+> استبعاد هذه اللغات من الفهرسة
 
 **-l**, **--lang-option** _L:OPT_
 > Pass OPT as a default for language L
@@ -56,7 +56,7 @@ Display **statistics** after building the database
 > Make LANG the default source language
 
 **-p**, **--prune** _NAMES_
-> Exclude the named files and directories
+> استبعاد الملفات والدلائل المسماة
 
 **--files0-from** _FILE_
 > Tokenize only the files named in FILE, NUL-terminated
@@ -68,10 +68,10 @@ Display **statistics** after building the database
 > Report statistics at end of run
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

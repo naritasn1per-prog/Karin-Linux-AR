@@ -4,11 +4,11 @@ provides a web interface for hledger
 
 # TLDR
 
-**Start web interface**
+**ابدأ واجهة الويب**
 
 ```hledger-web```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```hledger-web --port [5001]```
 
@@ -41,7 +41,7 @@ provides a web interface for hledger
 > Server port (default 5000).
 
 **--host** _HOST_
-> Listen address.
+> عنوان الاستماع.
 
 **--serve**
 > Serve without opening a web browser.
@@ -59,7 +59,7 @@ provides a web interface for hledger
 > Base URL for links (useful behind a reverse proxy).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

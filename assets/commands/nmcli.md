@@ -52,7 +52,7 @@ Show **password** for current Wi-Fi
 > Manage Wi-Fi and WWAN radio switches
 
 **connection**
-> Manage network connection profiles
+> إدارة ملفات تعريف اتصال الشبكة
 
 **device**
 > Manage network interfaces

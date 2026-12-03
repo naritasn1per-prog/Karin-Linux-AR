@@ -114,7 +114,7 @@ The command set depends on the controller and its plugins. **help** prints the l
 
 **who-am-i**
 
-> Print the authenticated user and granted authorities.
+> طباعة المستخدم المصادق عليه والسلطات الممنوحة.
 
 **version**
 

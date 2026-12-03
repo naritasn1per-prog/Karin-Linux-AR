@@ -8,7 +8,7 @@ compact open-source speech synthesizer
 
 ```espeak "[Hello world]"```
 
-**Speak from file**
+**تحدث من ملف**
 
 ```espeak -f [text.txt]```
 
@@ -42,13 +42,13 @@ _WORDS_
 > Text to speak.
 
 **-f** _FILE_
-> Read text from file.
+> قراءة النص من الملف.
 
 **-v** _VOICE_
 > Voice name or language.
 
 **-s** _SPEED_
-> Speed in words per minute.
+> السرعة في الكلمات في الدقيقة.
 
 **-p** _PITCH_
 > Pitch (0-99).
@@ -75,7 +75,7 @@ _WORDS_
 > Write WAV audio to standard output.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

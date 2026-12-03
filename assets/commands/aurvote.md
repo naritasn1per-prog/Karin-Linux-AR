@@ -55,10 +55,10 @@ Credentials are stored in **$XDG_CONFIG_HOME/aurvote** (usually **~/.config/aurv
 > Pass **--insecure** to curl.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

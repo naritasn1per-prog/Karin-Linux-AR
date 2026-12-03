@@ -12,11 +12,11 @@ Encrypted cloud storage and key-value database
 
 ```charm kv get [key]```
 
-**List all keys**
+**قائمة بجميع المفاتيح**
 
 ```charm kv list```
 
-**Delete a key**
+**احذف مفتاح**
 
 ```charm kv delete [key]```
 
@@ -53,16 +53,16 @@ Encrypted cloud storage and key-value database
 > Retrieve value for key.
 
 **kv list**
-> List all stored keys.
+> قائمة بجميع المفاتيح المخزنة.
 
 **kv delete** _key_
 > Delete a key-value pair.
 
 **crypt encrypt** _file_
-> Encrypt a file.
+> تشفير ملف.
 
 **crypt decrypt** _file_
-> Decrypt a file.
+> فك تشفير ملف.
 
 **sync**
 > Synchronize with Charm Cloud.
@@ -74,13 +74,13 @@ Encrypted cloud storage and key-value database
 > Link a new device to account.
 
 **backup-keys**
-> Export encryption keys.
+> تصدير مفاتيح التشفير.
 
 **fs**
 > Access Charm file system.
 
 **-o**, **--output** _file_
-> Output file for operations.
+> ملف الإخراج للعمليات.
 
 # DESCRIPTION
 

@@ -4,15 +4,15 @@ Elixir version manager
 
 # TLDR
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```exenv versions```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```exenv install --list```
 
-**Install a version**
+**تثبيت إصدار**
 
 ```exenv install [1.14.0]```
 
@@ -20,11 +20,11 @@ Elixir version manager
 
 ```exenv global [1.14.0]```
 
-**Set local version**
+**عيّن الإصدار المحلي**
 
 ```exenv local [1.14.0]```
 
-**Show current version**
+**اعرض النسخة الحالية**
 
 ```exenv version```
 
@@ -39,16 +39,16 @@ Elixir version manager
 # SUBCOMMANDS
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
-> Show current version.
+> اعرض النسخة الحالية.
 
 **install**
-> Install a version.
+> تثبيت إصدار.
 
 **uninstall**
-> Uninstall a version.
+> إلغاء تثبيت إصدار.
 
 **global**
 > Set global version.
@@ -63,7 +63,7 @@ Elixir version manager
 > Rehash exenv shims.
 
 **which**
-> Show path to executable.
+> إظهار المسار إلى قابل للتنفيذ.
 
 # DESCRIPTION
 

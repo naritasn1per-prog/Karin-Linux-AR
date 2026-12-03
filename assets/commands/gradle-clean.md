@@ -29,7 +29,7 @@ Gradle build artifact removal task
 > Info logging.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

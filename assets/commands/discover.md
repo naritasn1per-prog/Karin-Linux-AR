@@ -16,7 +16,7 @@ hardware identification system for Linux
 
 ```discover --list```
 
-**Show detailed information**
+**اعرض معلومات مفصلة**
 
 ```discover -v [device_type]```
 
@@ -37,16 +37,16 @@ _TYPE_
 > List available device types.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--data-version** _VERSION_
-> Output data format version.
+> إصدار تنسيق بيانات الإخراج.
 
 **--format** _FORMAT_
 > Output format (human, data, etc.).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

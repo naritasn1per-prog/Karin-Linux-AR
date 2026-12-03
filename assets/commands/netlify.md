@@ -16,11 +16,11 @@ login to Netlify
 
 ```netlify deploy --prod```
 
-**Create new site**
+**إنشاء موقع جديد**
 
 ```netlify sites:create```
 
-**Open site in browser**
+**افتح الموقع في المتصفح**
 
 ```netlify open```
 
@@ -32,7 +32,7 @@ login to Netlify
 
 ```netlify link```
 
-**Run development server**
+**تشغيل خادم التطوير**
 
 ```netlify dev```
 
@@ -52,19 +52,19 @@ _COMMAND_
 > Deploy site.
 
 **sites:create**
-> Create new site.
+> إنشاء موقع جديد.
 
 **open**
-> Open in browser.
+> يفتح في المتصفح.
 
 **dev**
 > Start dev server.
 
 **link**
-> Link to site.
+> رابط إلى الموقع.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

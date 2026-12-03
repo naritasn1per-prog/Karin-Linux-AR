@@ -39,13 +39,13 @@ Download container images from registries
 # PARAMETERS
 
 **--all-tags**
-> Pull all tagged images from the repository
+> اسحب جميع الصور الموسومة من المستودع
 
 **--arch** _ARCH_
 > Override the architecture of the image to pull
 
 **--authfile** _path_
-> Path to authentication file
+> المسار إلى ملف المصادقة
 
 **--creds** _[username[:password]]_
 > Credentials for registry authentication

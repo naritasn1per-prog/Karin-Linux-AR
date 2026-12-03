@@ -55,7 +55,7 @@ Run Android in a container on Linux
 > Launch an app by package name
 
 **session start|stop**
-> Start or stop the session
+> ابدأ أو أوقف الجلسة
 
 **container start|stop|restart|freeze|unfreeze**
 > Container management commands

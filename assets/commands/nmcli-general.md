@@ -46,7 +46,7 @@ Return the state in a form a **script can parse**
 > Show overall NetworkManager status (default if no subcommand)
 
 **hostname**
-> Show or set the system hostname
+> اعرض أو اضبط اسم مضيف النظام
 
 **permissions**
 > Display current user's NetworkManager permissions

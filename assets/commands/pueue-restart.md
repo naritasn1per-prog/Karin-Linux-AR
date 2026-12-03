@@ -8,15 +8,15 @@ Re-queue failed or completed pueue tasks
 
 ```pueue restart [task_id]```
 
-**Restart with new arguments**
+**إعادة بدء مع الحجج الجديدة**
 
 ```pueue restart --edit [task_id]```
 
-**Restart all failed tasks**
+**إعادة تشغيل جميع المهام الفاشلة**
 
 ```pueue restart --all-failed```
 
-**Restart in place**
+**إعادة التشغيل في المكان**
 
 ```pueue restart --in-place [task_id]```
 
@@ -30,16 +30,16 @@ Re-queue failed or completed pueue tasks
 > Edit command before restart.
 
 **--in-place**
-> Restart in same task slot.
+> إعادة التشغيل في نفس فتحة المهمة.
 
 **--all-failed**
-> Restart all failed tasks.
+> أعد تشغيل جميع المهام الفاشلة.
 
 **--stashed**
 > Restart as stashed.
 
 **-g**, **--group** _name_
-> Filter by group.
+> تصفية حسب المجموعة.
 
 # DESCRIPTION
 

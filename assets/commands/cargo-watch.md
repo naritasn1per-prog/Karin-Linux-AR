@@ -8,7 +8,7 @@ Watch source files and run Cargo commands on changes
 
 ```cargo watch```
 
-**Watch and run tests**
+**مشاهدة وتشغيل الاختبارات**
 
 ```cargo watch -x test```
 
@@ -28,7 +28,7 @@ Watch source files and run Cargo commands on changes
 
 ```cargo watch -w [src/] -w [tests/]```
 
-**Ignore specific patterns**
+**تجاهل أنماط محددة**
 
 ```cargo watch -i "*.txt" -i "target/"```
 
@@ -57,7 +57,7 @@ It watches all files that Cargo considers part of the project, including src/, t
 > Shell command to run.
 
 **-c**, **--clear**
-> Clear screen before each run.
+> شاشة واضحة قبل كل تشغيل.
 
 **-w** _path_
 > Watch specific path (can repeat).
@@ -69,7 +69,7 @@ It watches all files that Cargo considers part of the project, including src/, t
 > Debounce delay in seconds.
 
 **--poll**
-> Use polling instead of events.
+> استخدم الاقتراع بدلاً من الأحداث.
 
 **--postpone**
 > Postpone first run until change.

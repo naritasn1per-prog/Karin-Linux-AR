@@ -12,11 +12,11 @@ Display directory contents in tree format
 
 ```tree [path/to/directory]```
 
-**Include hidden files**
+**تضمين الملفات المخفية**
 
 ```tree -a```
 
-**Show only directories**
+**اعرض الدلائل فقط**
 
 ```tree -d```
 
@@ -32,7 +32,7 @@ Display directory contents in tree format
 
 ```tree -h```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```tree -J```
 
@@ -71,7 +71,7 @@ Display directory contents in tree format
 > Print full path prefix
 
 **-s**
-> Print size of each file
+> حجم طباعة كل ملف
 
 **-h**
 > Print sizes in human-readable format
@@ -80,16 +80,16 @@ Display directory contents in tree format
 > Print last modification date
 
 **-p**
-> Print file permissions
+> طباعة أذونات الملف
 
 **-u**
 > Print username
 
 **-g**
-> Print group name
+> اطبع اسم المجموعة
 
 **-I** _pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **-P** _pattern_
 > List only files matching pattern
@@ -104,13 +104,13 @@ Display directory contents in tree format
 > Turn off colorization
 
 **-r**
-> Sort output in reverse order
+> فرز الإخراج بترتيب عكسي
 
 **-t**
 > Sort by last modification time
 
 **-o** _filename_
-> Send output to filename
+> أرسل الإخراج إلى اسم الملف
 
 **--du**
 > Show cumulative directory sizes

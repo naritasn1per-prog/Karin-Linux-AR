@@ -54,7 +54,7 @@ HTTP load testing tool with real-time TUI charts
 > Request timeout (default: 30s)
 
 **-b**, **--body** _string_
-> Request body as a string
+> طلب هيئة كسلسلة
 
 **-B**, **--body-file** _file_
 > Path to file for request body

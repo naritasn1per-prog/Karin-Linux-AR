@@ -16,11 +16,11 @@ user-friendly HTTP client for the command line
 
 ```http -f POST [url] name=John email=john@example.com```
 
-**Add custom header**
+**إضافة ترويسة مخصصة**
 
 ```http [url] Authorization:"Bearer [token]"```
 
-**Download file**
+**تنزيل ملف**
 
 ```http --download [https://example.com/file.zip]```
 
@@ -36,7 +36,7 @@ user-friendly HTTP client for the command line
 
 ```http --verbose [url]```
 
-**Show only response headers**
+**أظهر ترويسات الاستجابة فقط**
 
 ```http --headers [url]```
 
@@ -56,13 +56,13 @@ _method_
 > Form data.
 
 **--headers**, **-h**
-> Print only headers.
+> اطبع ترويسات فقط.
 
 **--body**, **-b**
 > Print only body.
 
 **--download**, **-d**
-> Download file.
+> ينزّل الملف.
 
 **--follow**, **-F**
 > Follow redirects.
@@ -92,7 +92,7 @@ _method_
 > Exit with error on HTTP 3xx/4xx/5xx status codes.
 
 **--output**, **-o** _file_
-> Save response body to file.
+> حفظ هيئة الاستجابة إلى ملف.
 
 **--session** _name_
 > Named session for persisting cookies/auth/headers.

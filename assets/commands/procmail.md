@@ -8,7 +8,7 @@ Mail delivery agent with recipe-based filtering
 
 ```procmail < [email.txt]```
 
-**Test recipe file**
+**ملف وصفة الاختبار**
 
 ```procmail -m [VERBOSE=on] [recipe] < [email.txt]```
 
@@ -38,7 +38,7 @@ The tool can filter spam, sort mailing lists, forward mail, and execute scripts 
 > Fail if not run as daemon.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-f** _fromline_
 > Set From line.

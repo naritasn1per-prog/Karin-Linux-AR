@@ -29,66 +29,66 @@ class TipsViewModel(
         val sections = persistentListOf(
             TipSectionElement.Text(
                 persistentListOf(
-                    TextElement.Plain("Android 15+ includes a built-in Linux terminal running Debian. Here's how to enable it:"),
+                    TextElement.Plain("يتضمّن Android 15 والإصدارات اللاحقة طرفية Linux مدمجة تعمل بنظام Debian. لتفعيلها اتبع الخطوات التالية:"),
                 ),
             ),
             TipSectionElement.Text(
                 persistentListOf(
-                    TextElement.Plain("1. Open "),
-                    TextElement.Link("Settings", "settings"),
+                    TextElement.Plain("1. افتح "),
+                    TextElement.Link("الإعدادات", "settings"),
                 ),
             ),
             TipSectionElement.Text(
                 persistentListOf(
-                    TextElement.Plain("2. Scroll down and tap "),
-                    TextElement.Bold("System"),
+                    TextElement.Plain("2. مرّر لأسفل واضغط على "),
+                    TextElement.Bold("النظام"),
                 ),
             ),
             TipSectionElement.Text(
                 persistentListOf(
-                    TextElement.Plain("3. Tap "),
-                    TextElement.Bold("Developer options"),
+                    TextElement.Plain("3. اضغط على "),
+                    TextElement.Bold("خيارات المطوّرين"),
                 ),
             ),
             TipSectionElement.Text(
                 persistentListOf(
-                    TextElement.Plain("If not visible, go to "),
-                    TextElement.Bold("Settings > About phone"),
-                    TextElement.Plain(" and tap "),
-                    TextElement.Bold("Build number"),
-                    TextElement.Plain(" 7 times to unlock it"),
+                    TextElement.Plain("إذا لم تظهر هذه الخيارات، فانتقل إلى "),
+                    TextElement.Bold("الإعدادات ← لمحة عن الهاتف"),
+                    TextElement.Plain(" واضغط على "),
+                    TextElement.Bold("رقم الإصدار"),
+                    TextElement.Plain(" سبع مرات لإظهار خيارات المطوّرين."),
                 ),
             ),
             TipSectionElement.Text(
                 persistentListOf(
-                    TextElement.Plain("4. Scroll down to the "),
-                    TextElement.Bold("Linux terminal"),
-                    TextElement.Plain(" toggle and enable it"),
+                    TextElement.Plain("4. مرّر لأسفل حتى تصل إلى خيار "),
+                    TextElement.Bold("طرفية Linux"),
+                    TextElement.Plain(" ثم فعّله."),
                 ),
             ),
             TipSectionElement.Text(
                 persistentListOf(
-                    TextElement.Plain("5. Open the "),
-                    TextElement.Link("Terminal", "terminal"),
-                    TextElement.Plain(" app from your app drawer"),
+                    TextElement.Plain("5. افتح تطبيق "),
+                    TextElement.Link("الطرفية", "terminal"),
+                    TextElement.Plain(" من قائمة التطبيقات."),
                 ),
             ),
             TipSectionElement.Text(
                 persistentListOf(
-                    TextElement.Plain("6. Follow the on-screen setup to complete the installation"),
+                    TextElement.Plain("6. اتبع خطوات الإعداد على الشاشة لإكمال التثبيت."),
                 ),
             ),
             TipSectionElement.Text(
                 persistentListOf(
-                    TextElement.Plain("The terminal runs a Debian Linux environment with full package management via "),
+                    TextElement.Plain("تشغّل الطرفية بيئة Debian Linux وتتيح إدارة الحزم بالكامل باستخدام "),
                     TextElement.Bold("apt"),
-                    TextElement.Plain(". You can install tools, compilers, and servers just like on a regular Debian system."),
+                    TextElement.Plain(". يمكنك تثبيت الأدوات والمصرّفات والخوادم كما تفعل على نظام Debian عادي."),
                 ),
             ),
         )
         return TipInfo(
             id = -1,
-            title = "Set up the built-in Linux terminal",
+            title = "إعداد طرفية Linux المدمجة",
             sections = sections,
         )
     }

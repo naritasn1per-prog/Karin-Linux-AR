@@ -67,13 +67,13 @@ Delete the **downloaded archives**
 # COMMANDS
 
 **install _packages_**
-> Install packages or update to latest version
+> تثبيت الحزم أو التحديث إلى أحدث إصدار
 
 **remove _packages_**
-> Remove packages
+> يزيل الحزم
 
 **purge _packages_**
-> Remove packages and their configuration files
+> إزالة الحزم وملفات التكوين الخاصة بهم
 
 **update**
 > Update package list from repositories
@@ -85,10 +85,10 @@ Delete the **downloaded archives**
 > Search package names and descriptions using regex or glob
 
 **show _packages_**
-> Display package information
+> يعرض معلومات الحزمة
 
 **autoremove**
-> Remove unused packages and dependencies
+> إزالة الحزم والتبعيات غير المستخدمة
 
 **autopurge**
 > Autoremove with purge (removes config files)
@@ -111,16 +111,16 @@ Delete the **downloaded archives**
 > Download packages without installing
 
 **--no-install-recommends**
-> Do not install recommended packages
+> لا تقم بتثبيت الحزم الموصى بها
 
 **--install-suggests**
 > Also install suggested packages
 
 **--verbose, -v**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # DESCRIPTION
 

@@ -8,15 +8,15 @@ open-source voxel game engine and sandbox game similar to Minecraft
 
 ```minetest```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```minetest --address [server.example.com] --port [30000]```
 
-**Start with specific game**
+**ابدأ بلعبة محددة**
 
 ```minetest --gameid [minetest_game]```
 
-**Run in terminal mode**
+**تشغيل في وضع المحطة الطرفية**
 
 ```minetest --terminal```
 
@@ -27,7 +27,7 @@ open-source voxel game engine and sandbox game similar to Minecraft
 # PARAMETERS
 
 **--address** _host_
-> Server address to connect to.
+> عنوان الخادم للاتصال به.
 
 **--port** _port_
 > Server port (default 30000).
@@ -45,10 +45,10 @@ open-source voxel game engine and sandbox game similar to Minecraft
 > World directory.
 
 **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--terminal**
-> Run in terminal mode.
+> تشغيل في وضع المحطة الطرفية.
 
 **--go**
 > Disable main menu and connect directly to the specified server.
@@ -57,7 +57,7 @@ open-source voxel game engine and sandbox game similar to Minecraft
 > Run as a dedicated server (headless).
 
 **--map-dir** _path_
-> World map directory when running as server.
+> دليل خريطة العالم عند تشغيل كخادم.
 
 **--logfile** _file_
 > Log to file (in addition to console).
@@ -66,7 +66,7 @@ open-source voxel game engine and sandbox game similar to Minecraft
 > Run built-in unit tests and exit.
 
 **--videomodes**
-> Show available video modes.
+> إظهار أوضاع الفيديو المتاحة.
 
 **--speedtests**
 > Run speed tests and exit.

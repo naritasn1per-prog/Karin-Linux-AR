@@ -37,19 +37,19 @@ voice, video, and text communication platform
 > Ignore GPU hardware blocklist.
 
 **--disable-gpu**
-> Disable hardware acceleration.
+> عطّل تسريع الأجهزة.
 
 **--enable-logging**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **--no-sandbox**
 > Disable sandbox (not recommended).
 
 **--proxy-server** _URL_
-> Use specified proxy server.
+> استخدم خادوم البروكسي المحدد.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

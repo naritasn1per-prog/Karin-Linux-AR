@@ -144,7 +144,7 @@ Print the **version**
 > Half-move window for a deep pass (end exclusive).
 
 **--multipv** _N_
-> Lines to keep.
+> خطوط للحفاظ على.
 
 **--nodes** _N_
 > Per-position node budget.
@@ -189,7 +189,7 @@ Print the **version**
 > Build an anonymized, separate database for a read-only public demo.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ performs API endpoint discovery
 
 ```kr scan [url] -A apiroutes-210228```
 
-**Scan with authentication**
+**المسح الضوئي مع المصادقة**
 
 ```kr scan [url] -w [list] -H "Authorization: Bearer [token]"```
 
@@ -20,7 +20,7 @@ performs API endpoint discovery
 
 ```kr scan [url] -w [list] -x [50]```
 
-**Filter status codes**
+**رموز حالة الفلتر**
 
 ```kr scan [url] -w [list] --fail-status-codes 404,400```
 
@@ -40,16 +40,16 @@ _TARGET_
 > Assetnote knowledge base.
 
 **-H** _HEADER_
-> Add request header.
+> أضف ترويسة الطلب.
 
 **-x** _N_
 > Concurrent requests.
 
 **--fail-status-codes** _CODES_
-> Status codes to ignore.
+> رموز الحالة لتجاهلها.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

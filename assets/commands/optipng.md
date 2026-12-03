@@ -12,7 +12,7 @@ PNG optimizer that reduces file size without losing quality
 
 ```optipng -o7 [image.png]```
 
-**Optimize multiple files**
+**تحسين ملفات متعددة**
 
 ```optipng [*.png]```
 
@@ -57,19 +57,19 @@ The tool can also convert other formats (BMP, GIF, TIFF) to optimized PNG.
 > Dry run, don't modify.
 
 **-out** _file_
-> Output to different file.
+> إخراج إلى ملفّ مختلف.
 
 **-dir** _directory_
-> Output directory.
+> مجلد المخرجات.
 
 **-backup**
-> Keep backup of original.
+> الاحتفاظ بنسخة احتياطية من الأصل.
 
 **-quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-fix**
 > Fix corrupt data.

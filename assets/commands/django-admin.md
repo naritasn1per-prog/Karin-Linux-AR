@@ -4,7 +4,7 @@ Django command-line utility for administrative tasks
 
 # TLDR
 
-**Start a new project**
+**ابدأ مشروع جديد**
 
 ```django-admin startproject [project_name]```
 
@@ -12,7 +12,7 @@ Django command-line utility for administrative tasks
 
 ```django-admin startapp [app_name]```
 
-**Run development server**
+**تشغيل خادم التطوير**
 
 ```django-admin runserver```
 
@@ -48,7 +48,7 @@ _COMMAND_
 > Create new Django app.
 
 **runserver** [_PORT_]
-> Run development server.
+> تشغيل خادم التطوير.
 
 **makemigrations** [_APP_]
 > Create migration files.
@@ -57,7 +57,7 @@ _COMMAND_
 > Apply migrations.
 
 **createsuperuser**
-> Create admin user.
+> إنشاء مستخدم مشرف.
 
 **shell**
 > Open interactive Python shell with Django context.
@@ -66,7 +66,7 @@ _COMMAND_
 > Settings module to use.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

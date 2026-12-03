@@ -42,7 +42,7 @@ Convert PNM to FIASCO wavelet format
 > Verbosity level: 0 (no output), 1 (progress meter), 2 (detailed statistics). Default is 1.
 
 **-v, --version**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 **-h, --info**
 > Print brief help.

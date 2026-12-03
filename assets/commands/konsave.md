@@ -12,7 +12,7 @@ saves and restores KDE Plasma desktop customizations
 
 ```konsave -a [profile_name]```
 
-**Save and overwrite existing profile**
+**حفظ و الكتابة فوق الملف الشخصي الموجود**
 
 ```konsave -s [profile_name] -f```
 
@@ -39,7 +39,7 @@ saves and restores KDE Plasma desktop customizations
 # PARAMETERS
 
 **-s**, **--save** _NAME_
-> Save current configuration as named profile
+> احفظ التشكيل الحالي كملف شخصي مسمى
 
 **-a**, **--apply** _NAME_
 > Apply a saved profile
@@ -48,7 +48,7 @@ saves and restores KDE Plasma desktop customizations
 > List all saved profiles
 
 **-r**, **--remove** _NAME_
-> Remove a profile
+> إزالة ملف تعريف
 
 **-e**, **--export-profile** _NAME_
 > Export profile to .knsv file

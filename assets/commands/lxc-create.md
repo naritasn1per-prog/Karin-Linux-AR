@@ -31,7 +31,7 @@ Display **help**
 # PARAMETERS
 
 **-n, --name NAME**
-> Container name
+> اسم الحاوية
 
 **-t, --template TEMPLATE**
 > Template to use (download, ubuntu, debian, etc.)
@@ -46,7 +46,7 @@ Display **help**
 > Options passed to template (-d distro, -r release, -a arch)
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

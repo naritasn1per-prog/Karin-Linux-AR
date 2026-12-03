@@ -24,7 +24,7 @@ Deprecated Debian Python module manager
 > Limit output to the version numbers of the Python versions.
 
 **-h**, **--help**
-> Print help text.
+> طباعة نص المساعدة.
 
 # DESCRIPTION
 

@@ -12,19 +12,19 @@ Convert spaces to tabs in text files
 
 ```unexpand -a [file]```
 
-**Use a specific tab width**
+**استخدم عرض لسان معين**
 
 ```unexpand -t [4] [file]```
 
-**Convert and save to a new file**
+**تحويل وحفظ إلى ملف جديد**
 
 ```unexpand [input.txt] > [output.txt]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```unexpand [file1] [file2]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [file] | unexpand```
 
@@ -47,10 +47,10 @@ Convert spaces to tabs in text files
 > Convert only leading blanks (default behavior).
 
 **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

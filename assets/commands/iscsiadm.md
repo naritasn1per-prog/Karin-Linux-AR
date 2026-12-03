@@ -51,7 +51,7 @@ Configure **CHAP authentication**
 > Target iSCSI Qualified Name
 
 **-l**, **--login**
-> Log in to target
+> تسجيل الدخول إلى الهدف
 
 **-u**, **--logout**
 > Log out from target

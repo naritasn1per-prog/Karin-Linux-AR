@@ -4,7 +4,7 @@ WebAssembly package manager
 
 # TLDR
 
-**Install package**
+**تثبيت حزمة**
 
 ```wapm install [package]```
 
@@ -12,7 +12,7 @@ WebAssembly package manager
 
 ```wapm run [package]```
 
-**Search packages**
+**البحث عن الحزم**
 
 ```wapm search [query]```
 
@@ -35,7 +35,7 @@ WebAssembly package manager
 # PARAMETERS
 
 **install**
-> Install package.
+> يثبّت الحزمة.
 
 **run**
 > Run package.

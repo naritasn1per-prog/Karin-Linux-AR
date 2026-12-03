@@ -8,7 +8,7 @@ High-precision scientific calculator
 
 ```speedcrunch```
 
-**Open session file**
+**ملف جلسة مفتوحة**
 
 ```speedcrunch [session.sch]```
 
@@ -19,13 +19,13 @@ High-precision scientific calculator
 # PARAMETERS
 
 _file_
-> Session file to open.
+> ملف الجلسة لفتحه.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

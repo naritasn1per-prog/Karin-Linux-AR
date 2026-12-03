@@ -8,7 +8,7 @@ Web reconnaissance and OSINT framework
 
 ```recon-ng```
 
-**Create or load a workspace**
+**إنشاء أو تحميل مساحة عمل**
 
 ```recon-ng -w [workspace_name]```
 
@@ -20,11 +20,11 @@ Web reconnaissance and OSINT framework
 
 ```marketplace install [module_name]```
 
-**Load a module**
+**تحميل وحدة نمطية**
 
 ```modules load [module_name]```
 
-**Show module options**
+**اعرض خيارات الوحدة**
 
 ```options list```
 
@@ -45,7 +45,7 @@ Web reconnaissance and OSINT framework
 > Execute resource file (automation script)
 
 **--no-analytics**
-> Disable anonymous usage tracking
+> عطّل تتبع الاستخدام المجهول
 
 **--no-version**
 > Disable version check at startup
@@ -60,7 +60,7 @@ Web reconnaissance and OSINT framework
 > Use accessible output where available
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # CONSOLE COMMANDS
 
@@ -68,7 +68,7 @@ Web reconnaissance and OSINT framework
 > List available workspaces
 
 **workspaces create** _name_
-> Create a new workspace
+> إنشاء مساحة عمل جديدة
 
 **marketplace search** [_term_]
 > Search available modules in marketplace

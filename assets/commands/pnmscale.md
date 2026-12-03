@@ -27,16 +27,16 @@ Scale PNM images (obsoleted by pamscale)
 # PARAMETERS
 
 **-width** _n_
-> Output width.
+> عرض المخرجات.
 
 **-height** _n_
-> Output height.
+> ارتفاع المخرجات.
 
 **-xscale** _n_
-> Horizontal scale factor.
+> عامل المقياس الأفقي.
 
 **-yscale** _n_
-> Vertical scale factor.
+> عامل المقياس الرأسي.
 
 **-reduce** _n_
 > Reduce by integer factor.

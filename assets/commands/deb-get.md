@@ -69,28 +69,28 @@ Supports popular applications like Chrome, Discord, Slack, VS Code, and many oth
 # PARAMETERS
 
 **update**
-> Update package list
+> تحديث قائمة الحزم
 
 **search** _pattern_
-> Search for packages
+> يبحث عن الحزم
 
 **show** _package_
-> Display package information
+> يعرض معلومات الحزمة
 
 **install** _package_
-> Install or upgrade package
+> تثبيت أو ترقية حزمة
 
 **remove** _package_
-> Remove package
+> يزيل الحزمة
 
 **purge** _package_
-> Remove package and configuration
+> إزالة الحزمة والتكوين
 
 **reinstall** _package_
 > Reinstall package
 
 **upgrade**
-> Upgrade all packages
+> ترقية جميع الحزم
 
 **list** [_--installed_|_--not-installed_|_--raw_]
 > List available packages. Use --installed or --not-installed to filter, --raw to skip install status check.

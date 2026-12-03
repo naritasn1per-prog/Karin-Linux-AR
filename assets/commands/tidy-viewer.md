@@ -20,11 +20,11 @@ Cross-platform tabular data pretty-printer
 
 ```tidy-viewer -s $'\t' [path/to/file.tsv]```
 
-**Display with a specific color palette**
+**عرض مع لوحة ألوان محددة**
 
 ```tidy-viewer -c [3] [path/to/file.csv]```
 
-**Print all rows with color and page through output**
+**طباعة جميع الصفوف مع اللون والصفحة من خلال الإخراج**
 
 ```tidy-viewer -af [path/to/file.csv] | less -RS```
 
@@ -44,7 +44,7 @@ Cross-platform tabular data pretty-printer
 > Number of rows to display. Default: 25.
 
 **-t**, **--title** _TITLE_
-> Optional table title.
+> عنوان الجدول الاختياري.
 
 **-a**, **--color-always**
 > Force color output even when not a TTY.
@@ -59,10 +59,10 @@ Cross-platform tabular data pretty-printer
 > Significant digits for numbers (default 3, max 7).
 
 **-C**, **--config-details**
-> Show the active configuration.
+> أظهر التهيئة النشطة.
 
 **-h**, **--help**
-> Show help and example configuration.
+> اعرض المساعدة و مثال التكوين.
 
 # DESCRIPTION
 

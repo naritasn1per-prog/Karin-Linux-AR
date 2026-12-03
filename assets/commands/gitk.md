@@ -20,7 +20,7 @@ Graphical Git repository browser
 
 ```gitk [v1.0..v2.0]```
 
-**Show since date**
+**اعرض منذ التاريخ**
 
 ```gitk --since="[2 weeks ago]"```
 
@@ -87,7 +87,7 @@ _PATH_...
 > Select the given commit after loading the graph (default `HEAD`).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

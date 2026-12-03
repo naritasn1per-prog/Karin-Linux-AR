@@ -12,7 +12,7 @@ Summarize git log output grouped by author
 
 ```git shortlog -sn```
 
-**Show email addresses**
+**أظهر عناوين البريد الإلكتروني**
 
 ```git shortlog -sne```
 
@@ -37,10 +37,10 @@ _REVISION-RANGE_
 > Show counts only.
 
 **-n**, **--numbered**
-> Sort by count.
+> فرز حسب العد.
 
 **-e**, **--email**
-> Show email addresses.
+> إظهار عناوين البريد الإلكتروني.
 
 **-c**, **--committer**
 > Group by committer.
@@ -49,7 +49,7 @@ _REVISION-RANGE_
 > Group by field.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

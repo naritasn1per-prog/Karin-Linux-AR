@@ -16,7 +16,7 @@ discovers network hosts using ARP
 
 ```netdiscover -p```
 
-**Use specific interface**
+**استخدم واجهة محددة**
 
 ```netdiscover -i [eth0]```
 
@@ -41,16 +41,16 @@ discovers network hosts using ARP
 > Passive mode (listen only).
 
 **-i** _IFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-f**
 > Fast mode.
 
 **-l** _FILE_
-> Read ranges from file.
+> قراءة نطاقات من الملف.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

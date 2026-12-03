@@ -16,7 +16,7 @@ Lightweight static analysis for code security and quality
 
 ```semgrep scan --config p/[security-audit]```
 
-**Scan with a local rules file**
+**مسح مع ملف القواعد المحلية**
 
 ```semgrep scan --config [path/to/rules.yaml] [path/to/src/]```
 
@@ -24,7 +24,7 @@ Lightweight static analysis for code security and quality
 
 ```semgrep scan -e '[pattern]' --lang [python]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```semgrep scan --json --config auto```
 
@@ -56,7 +56,7 @@ Output formats include text, JSON, SARIF, GitLab SAST, JUnit XML, Emacs, and Vim
 > Target language for inline pattern matching.
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--sarif**
 > Output results in SARIF format (for GitHub Advanced Security, etc.).

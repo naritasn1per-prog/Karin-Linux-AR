@@ -20,7 +20,7 @@ read cgroup parameters
 
 ```cgget -g [cpu]:[path/to/cgroup]```
 
-**Display values only without parameter names**
+**عرض القيم فقط بدون أسماء المعلمات**
 
 ```cgget -v -r [memory.limit_in_bytes] [path/to/cgroup]```
 
@@ -56,7 +56,7 @@ If no controller or variable is specified, values for all available parameters a
 > Display specific parameter (can be used multiple times)
 
 **-n**
-> Do not print group name headers
+> لا تطبع ترويسات أسماء المجموعات
 
 **-v, --values-only**
 > Print only values without parameter names
@@ -71,7 +71,7 @@ If no controller or variable is specified, values for all available parameters a
 > Display controllers and their versions (can combine with -m)
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # CAVEATS
 

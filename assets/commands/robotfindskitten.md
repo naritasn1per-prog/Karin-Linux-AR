@@ -4,7 +4,7 @@ zen simulation game where a robot finds kitten
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```robotfindskitten```
 

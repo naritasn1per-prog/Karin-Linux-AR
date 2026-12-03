@@ -16,7 +16,7 @@ great Internet Mersenne Prime Search client
 
 ```mprime -t -W[1]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```mprime -d```
 
@@ -34,10 +34,10 @@ great Internet Mersenne Prime Search client
 > Torture test mode.
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-w** _n_
-> Number of workers.
+> عدد العمال.
 
 **-W** _type_
 > Torture test type.
@@ -46,7 +46,7 @@ great Internet Mersenne Prime Search client
 > Menu mode.
 
 **-v**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

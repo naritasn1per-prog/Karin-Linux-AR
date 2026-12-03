@@ -52,7 +52,7 @@ End-to-end encrypted secret manager for developers
 > Initialize Relic for the current project by selecting a project and writing a relic.toml config file.
 
 **projects**
-> List all owned and shared projects with environments and folders in a tree view.
+> قائمة بجميع المشاريع المملوكة والمشتركة مع البيئات والمجلدات في عرض شجرة.
 
 **whoami**
 > Show the currently authenticated user's name, email, and plan.
@@ -79,7 +79,7 @@ End-to-end encrypted secret manager for developers
 > Project ID. Defaults to relic.toml or **RELIC_PROJECT_ID** env var.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
 > Show available commands and options.

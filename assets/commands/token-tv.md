@@ -24,7 +24,7 @@ Ask each provider **now**
 
 ```token-tv doctor --live```
 
-**Start with the computer**
+**ابدأ مع الكمبيوتر**
 
 ```token-tv autostart on```
 
@@ -35,7 +35,7 @@ Ask each provider **now**
 # PARAMETERS
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--config** _path_
 > Config file. The default is **config.json** under the token-tv directory in the XDG config home, or **~/.config** when that variable is unset.

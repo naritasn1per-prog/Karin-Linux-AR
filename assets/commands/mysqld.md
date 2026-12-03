@@ -8,15 +8,15 @@ mySQL server daemon
 
 ```mysqld```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```mysqld --defaults-file=[/etc/mysql/my.cnf]```
 
-**Start with data directory**
+**ابدأ مع دليل البيانات**
 
 ```mysqld --datadir=[/var/lib/mysql]```
 
-**Run in safe mode**
+**تشغيل في الوضع الآمن**
 
 ```mysqld_safe```
 
@@ -24,7 +24,7 @@ mySQL server daemon
 
 ```mysqld --initialize```
 
-**Run with specific user**
+**تشغيل مع مستخدم معين**
 
 ```mysqld --user=[mysql]```
 
@@ -39,25 +39,25 @@ mySQL server daemon
 # PARAMETERS
 
 **--defaults-file** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--datadir** _DIR_
-> Data directory path.
+> مسار مجلد البيانات.
 
 **--user** _USER_
-> Run as user.
+> يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **--initialize**
 > Initialize data directory.
 
 **--port** _PORT_
-> Listen port.
+> منفذ الاستماع.
 
 **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

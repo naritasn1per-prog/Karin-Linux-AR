@@ -16,7 +16,7 @@ Ada source file preprocessor
 
 ```gnatprep -DDEBUG=True [input.adb] [output.adb]```
 
-**Replace preprocessor lines with blanks**
+**استبدل خطوط المعالجات المسبقة بفراغات**
 
 ```gnatprep -b [input.adb] [output.adb]```
 

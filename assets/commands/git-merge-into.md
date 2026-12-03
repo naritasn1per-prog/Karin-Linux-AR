@@ -32,7 +32,7 @@ _TARGET-BRANCH_
 > Refuse the merge unless it can be resolved as a fast-forward.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ i3-compatible tiling Wayland compositor
 
 ```sway```
 
-**Start with a custom configuration file**
+**ابدأ بملف تكوين مخصص**
 
 ```sway --config [path/to/config]```
 
@@ -53,10 +53,10 @@ i3-compatible tiling Wayland compositor
 > Allow running on unsupported GPUs (required for NVIDIA with driver 495+).
 
 **-v**, **--version**
-> Show the version number and exit.
+> اعرض رقم الإصدار و الخروج.
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

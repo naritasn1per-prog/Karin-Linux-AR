@@ -20,7 +20,7 @@ Upload files to Vagrant guest machines
 
 ```vagrant upload --compression-type zip [path/to/directory] [destination]```
 
-**Upload to a temporary location on the guest**
+**تحميل إلى موقع مؤقت على الضيف**
 
 ```vagrant upload --temporary [source]```
 

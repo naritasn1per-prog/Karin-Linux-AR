@@ -8,7 +8,7 @@ Lightweight, high-performance AMQP message broker
 
 ```lavinmq```
 
-**Start with a specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```lavinmq --config=[path/to/lavinmq.ini]```
 

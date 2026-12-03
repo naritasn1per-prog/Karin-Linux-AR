@@ -46,7 +46,7 @@ Useful for designers and developers to quickly sample colors from anywhere on sc
 > Output as RGB format
 
 **--notify**
-> Show as notification
+> اعرض كإشعار
 
 **--expire-time** _ms_
 > Notification expiry time in milliseconds

@@ -36,7 +36,7 @@ retrieve image content digest
 > Path to tarball containing the image.
 
 **--insecure**
-> Allow image references to be fetched without TLS.
+> يسمح بجلب مراجع الصور دون TLS.
 
 **-v**, **--verbose**
 > Enable debug logs.

@@ -52,13 +52,13 @@ This command is similar to `cargo doc` but provides fine-grained control over ru
 > Document specified example
 
 **--examples**
-> Document all examples
+> توثيق جميع الأمثلة
 
 **-p**, **--package** _spec_
 > Package to document
 
 **--target** _triple_
-> Document for target platform
+> وثيقة للمنصة المستهدفة
 
 **-j**, **--jobs** _n_
 > Parallel jobs
@@ -67,10 +67,10 @@ This command is similar to `cargo doc` but provides fine-grained control over ru
 > Enable features
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 # OUTPUT FORMATS
 

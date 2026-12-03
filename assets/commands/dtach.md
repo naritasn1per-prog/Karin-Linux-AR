@@ -4,7 +4,7 @@ minimal detachable terminal session manager
 
 # TLDR
 
-**Create new session**
+**إنشاء جلسة جديدة**
 
 ```dtach -c [/tmp/session.sock] [command]```
 
@@ -44,13 +44,13 @@ The minimalist approach makes dtach lighter than alternatives when only session 
 > Create new session and attach.
 
 **-n** _socket_
-> Create new session without attaching.
+> أنشئ جلسة جديدة بدون إرفاق.
 
 **-a** _socket_
 > Attach to existing session.
 
 **-A** _socket_
-> Attach or create if missing.
+> إرفاق أو إنشاء إذا مفقود.
 
 **-r** _method_
 > Redraw method (none, ctrl_l, winch).

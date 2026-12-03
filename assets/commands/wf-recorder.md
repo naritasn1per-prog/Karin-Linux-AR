@@ -43,10 +43,10 @@ Record and **overwrite** existing file
 # PARAMETERS
 
 **-f, --file** _PATH_
-> Output file path
+> مسار ملف المخرجات
 
 **-a, --audio**
-> Include audio in recording
+> تضمين الصوت في التسجيل
 
 **-g, --geometry** _WxH+X+Y_
 > Record specified region
@@ -85,10 +85,10 @@ Record and **overwrite** existing file
 > Force overwrite the output file without prompting
 
 **-h**
-> Print help information
+> يطبع معلومات المساعدة
 
 **-v**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

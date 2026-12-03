@@ -12,11 +12,11 @@ manages OpenDNSSEC components
 
 ```ods-control stop```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```ods-control status```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```ods-control reload```
 
@@ -37,10 +37,10 @@ manages OpenDNSSEC components
 > Stop services.
 
 **status**
-> Show status.
+> يعرض الحالة.
 
 **reload**
-> Reload configuration.
+> يعيد تحميل الإعدادات.
 
 **enforcer**
 > Control enforcer only.

@@ -32,7 +32,7 @@ HTTP load testing and benchmarking tool
 
 ```siege -g [https://example.com/]```
 
-**Show current configuration**
+**اعرض التشكيل الحالي**
 
 ```siege -C```
 
@@ -73,7 +73,7 @@ HTTP load testing and benchmarking tool
 > Override the User-Agent header
 
 **-H**, **--header** _"header: value"_
-> Add custom request header
+> إضافة مخصص طلب ترويسة
 
 **-T**, **--content-type** _type_
 > Override Content-Type header
@@ -91,7 +91,7 @@ HTTP load testing and benchmarking tool
 > Log a marker message before stats; useful for identifying test runs
 
 **-R**, **--rc** _file_
-> Use alternative configuration file
+> استخدم ملف التكوين البديل
 
 **--no-follow**
 > Do not follow 3xx redirects

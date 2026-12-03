@@ -32,7 +32,7 @@ Terminal minesweeper game from the nbsdgames collection
 > Number of mines (default: one sixth of the cells).
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

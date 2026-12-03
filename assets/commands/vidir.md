@@ -12,11 +12,11 @@ Edit filenames in a text editor
 
 ```vidir [*.txt]```
 
-**Edit directory contents**
+**تحرير محتويات الدليل**
 
 ```vidir [path/to/directory/]```
 
-**Use specific editor**
+**استخدم محررًا محددًا**
 
 ```EDITOR=[vim] vidir```
 
@@ -31,10 +31,10 @@ Edit filenames in a text editor
 # PARAMETERS
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 _files_
-> Files to edit.
+> الملفات المطلوب تحريرها.
 
 _directory_
 > Directory to edit.

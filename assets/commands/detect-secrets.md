@@ -8,11 +8,11 @@ detect secrets accidentally committed to repositories
 
 ```detect-secrets scan [path/to/directory]```
 
-**Scan and create baseline file**
+**مسح وإنشاء ملف خط الأساس**
 
 ```detect-secrets scan > [.secrets.baseline]```
 
-**Audit baseline file**
+**ملف خط الأساس لمراجعة الحسابات**
 
 ```detect-secrets audit [.secrets.baseline]```
 
@@ -63,10 +63,10 @@ detect secrets accidentally committed to repositories
 > List available detection plugins.
 
 **--no-verify**
-> Disable verification of detected secrets.
+> تعطيل التحقق من الأسرار المكتشفة.
 
 **-f**, **--force-use-all-plugins**
-> Enable all detection plugins.
+> تمكين جميع الإضافات الكشف.
 
 # DESCRIPTION
 

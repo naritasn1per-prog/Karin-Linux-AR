@@ -4,7 +4,7 @@ GNAT project-aware Ada builder
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```gprbuild -P [project.gpr]```
 
@@ -36,16 +36,16 @@ _PROJECT_
 > External variable.
 
 **-j** _N_
-> Parallel jobs.
+> المهام المتوازية.
 
 **--clean**
 > Clean before build.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

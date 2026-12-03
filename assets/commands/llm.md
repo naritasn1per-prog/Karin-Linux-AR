@@ -4,15 +4,15 @@ CLI for interacting with large language models
 
 # TLDR
 
-**Chat with default model**
+**الدردشة مع النموذج الافتراضي**
 
 ```llm "[prompt]"```
 
-**Use specific model**
+**استخدم نموذجًا محددًا**
 
 ```llm -m [gpt-4o] "[prompt]"```
 
-**Interactive chat session**
+**جلسة دردشة تفاعلية**
 
 ```llm chat```
 
@@ -28,7 +28,7 @@ CLI for interacting with large language models
 
 ```cat [file.txt] | llm "[summarize this]"```
 
-**Use a system prompt**
+**استخدم موجه النظام**
 
 ```llm -s "[Reply as a pirate]" "[Hi there]"```
 
@@ -64,7 +64,7 @@ _PROMPT_
 > Set a system prompt.
 
 **-t** _NAME_, **--template** _NAME_
-> Use a named prompt template.
+> استخدم قالب موجه مسمى.
 
 **-o** _KEY_ _VALUE_, **--option** _KEY_ _VALUE_
 > Pass a model-specific option (e.g. **-o temperature 0**).
@@ -81,7 +81,7 @@ _PROMPT_
 # SUBCOMMANDS
 
 **chat**
-> Open an interactive chat session.
+> افتح جلسة دردشة تفاعلية.
 
 **models** [**list** | **default** _name_]
 > List available models or set the default model.

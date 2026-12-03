@@ -35,13 +35,13 @@ portable archive file manager that provides a unified interface for numerous
 # COMMANDS
 
 **extract**
-> Extract files from archive
+> استخراج الملفات من الأرشيف
 
 **create**
 > Create new archive from files
 
 **list**
-> List archive contents
+> يسرد محتويات الأرشيف
 
 **diff**
 > Compare contents of two archives
@@ -53,12 +53,12 @@ portable archive file manager that provides a unified interface for numerous
 > Test archive integrity
 
 **repack**
-> Convert archive to different format
+> تحويل الأرشيف إلى تنسيق مختلف
 
 # PARAMETERS
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-n, --non-interactive**
 > Non-interactive mode

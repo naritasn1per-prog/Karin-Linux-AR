@@ -23,7 +23,7 @@ enables, disables, or verifies data checksums
 # PARAMETERS
 
 **-D**, **--pgdata** _dir_
-> Data directory.
+> مجلد البيانات.
 
 **-c**, **--check**
 > Verify checksums.
@@ -35,7 +35,7 @@ enables, disables, or verifies data checksums
 > Disable checksums.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-P**, **--progress**
 > Show progress.

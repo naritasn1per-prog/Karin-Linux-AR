@@ -40,7 +40,7 @@ Generate statistics from Git repositories
 > Maximum number of domains to show in domains by commits.
 
 **max_ext_length**
-> Maximum file extension length.
+> أقصى طول امتداد الملف.
 
 **commit_begin**
 > Starting commit for statistics range.

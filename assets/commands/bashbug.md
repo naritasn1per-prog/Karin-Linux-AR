@@ -21,7 +21,7 @@ By default stable releases send the report to **bug-bash@gnu.org**; an optional 
 # PARAMETERS
 
 **--help**
-> Print usage information and exit.
+> يطبع معلومات الاستخدام ثم ينهي التنفيذ.
 
 **--version**
 > Print the bashbug version and exit.

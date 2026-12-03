@@ -27,7 +27,7 @@ TUI disk space analyzer and cleanup tool
 # PARAMETERS
 
 **j, k, Down, Up**
-> Navigate up and down through directories
+> التنقل صعودا وهبوطا من خلال الدلائل
 
 **l, Right, Enter**
 > Enter a selected folder
@@ -48,7 +48,7 @@ TUI disk space analyzer and cleanup tool
 > Toggle trash mode (permanent vs. recoverable deletion)
 
 **q**
-> Exit the application
+> الخروج من التطبيق
 
 # DESCRIPTION
 

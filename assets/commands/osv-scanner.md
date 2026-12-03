@@ -16,7 +16,7 @@ Scan dependencies for known vulnerabilities using the OSV database
 
 ```osv-scanner scan --sbom [sbom.json]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```osv-scanner scan -r [directory] --format json```
 
@@ -68,7 +68,7 @@ Scan dependencies for known vulnerabilities using the OSV database
 > Set verbosity level: error, warn, info, verbose.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

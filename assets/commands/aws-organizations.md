@@ -16,7 +16,7 @@ Manage multi-account AWS environments
 
 ```aws organizations list-organizational-units-for-parent --parent-id [r-xxxx|ou-xxxx-xxxxxxxx]```
 
-**Create a new account**
+**إنشاء حساب جديد**
 
 ```aws organizations create-account --account-name "[Account Name]" --email [admin@example.com]```
 
@@ -66,7 +66,7 @@ The management account (formerly master) creates and controls the organization. 
 > List accounts directly in an OU.
 
 **create-account**
-> Create a new member account.
+> إنشاء حساب عضو جديد.
 
 **create-organizational-unit**
 > Create a new OU.
@@ -87,7 +87,7 @@ The management account (formerly master) creates and controls the organization. 
 > Remove policy from a target.
 
 **describe-account**
-> Get account details.
+> الحصول على تفاصيل الحساب.
 
 **--parent-id** _id_
 > Root or OU identifier.

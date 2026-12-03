@@ -12,7 +12,7 @@ Terminal system monitor with historical data
 
 ```zenith --refresh-rate [500]```
 
-**Start with specific database**
+**ابدأ بقاعدة بيانات محددة**
 
 ```zenith --db [/path/to/zenith.db]```
 
@@ -20,7 +20,7 @@ Terminal system monitor with historical data
 
 ```zenith --disable-gpu```
 
-**Use specific graphics mode**
+**استخدم وضع رسومات محددة**
 
 ```zenith --graphics-mode [plain]```
 
@@ -31,7 +31,7 @@ Terminal system monitor with historical data
 # PARAMETERS
 
 **-d**, **--db** _path_
-> History database path.
+> مسار قاعدة بيانات التاريخ.
 
 **-r**, **--refresh-rate** _ms_
 > Refresh rate in milliseconds (default: 2000).
@@ -58,15 +58,15 @@ Terminal system monitor with historical data
 > Disk chart height.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBOARD COMMANDS
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 **Tab**
 > Switch focus between sections.

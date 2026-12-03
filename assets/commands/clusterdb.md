@@ -24,7 +24,7 @@ PostgreSQL table reclustering utility
 
 ```clusterdb --verbose [database_name]```
 
-**Cluster using a specific index**
+**عنقود باستخدام فهرس محدد**
 
 ```clusterdb --table [table_name] --index [index_name] [database_name]```
 
@@ -72,13 +72,13 @@ PostgreSQL table reclustering utility
 > Never prompt for password.
 
 **-W**, **--password**
-> Force password prompt.
+> يفرض إظهار مطالبة إدخال كلمة المرور.
 
 **--maintenance-db** _dbname_
 > Database to connect to when using `-a`/`--all` (defaults to `postgres` or `template1`).
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-?**, **--help**
 > Show help about command-line arguments.

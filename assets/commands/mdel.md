@@ -8,15 +8,15 @@ deletes files from MS-DOS filesystems
 
 ```mdel [a:file.txt]```
 
-**Delete multiple files**
+**حذف ملفات متعددة**
 
 ```mdel [a:*.bak]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mdel -v [a:file.txt]```
 
-**Delete directory contents**
+**احذف محتويات الدليل**
 
 ```mdel [a:dirname/*]```
 
@@ -30,10 +30,10 @@ _FILES_
 > Files to delete on MS-DOS disk.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

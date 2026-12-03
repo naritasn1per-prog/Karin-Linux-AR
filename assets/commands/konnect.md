@@ -8,7 +8,7 @@ KiCad MCP server and guidance installer
 
 ```konnect --help```
 
-**Print the version**
+**طباعة النسخة**
 
 ```konnect --version```
 

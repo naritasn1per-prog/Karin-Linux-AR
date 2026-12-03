@@ -53,7 +53,7 @@ Show **normalized** priority factors
 > Display configured priority weight values
 
 **-o, --format** _format_
-> Customize output format
+> تخصيص تنسيق المخرجات
 
 **-S, --sort** _fields_
 > Sort results by specified fields
@@ -71,10 +71,10 @@ Show **normalized** priority factors
 > Show only local cluster jobs
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-V, --version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

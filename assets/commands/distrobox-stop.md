@@ -25,7 +25,7 @@ Stopped containers retain their state and can be restarted.
 # PARAMETERS
 
 **-n, --name** _name_
-> Container name
+> اسم الحاوية
 
 **-Y, --yes**
 > Skip confirmation prompt

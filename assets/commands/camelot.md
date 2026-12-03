@@ -12,7 +12,7 @@ Extract tables from PDF files
 
 ```camelot read -p [1] [document.pdf] -o [output.csv]```
 
-**Extract tables from multiple pages**
+**استخراج الجداول من صفحات متعددة**
 
 ```camelot read -p [1,2,3] [document.pdf]```
 
@@ -28,7 +28,7 @@ Extract tables from PDF files
 
 ```camelot read -p [1] -plot text [document.pdf]```
 
-**Export to multiple formats**
+**تصدير إلى تنسيقات متعددة**
 
 ```camelot read -p [1] -f [json] [document.pdf]```
 
@@ -45,7 +45,7 @@ Extract tables from PDF files
 > Page numbers to process (e.g., "1", "1-5", "1,3,5").
 
 **-o**, **--output** _file_
-> Output file path.
+> مسار ملف المخرجات.
 
 **-f**, **--format** _format_
 > Output format: csv, excel, html, json, markdown, sqlite.

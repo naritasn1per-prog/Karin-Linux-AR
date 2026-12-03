@@ -12,7 +12,7 @@ List tree object contents
 
 ```git ls-tree -r HEAD```
 
-**Show only names**
+**اعرض الأسماء فقط**
 
 ```git ls-tree --name-only HEAD```
 
@@ -46,16 +46,16 @@ _PATH_
 > Show only names.
 
 **--name-status**
-> Show names and status.
+> إظهار الأسماء والحالة.
 
 **-l**, **--long**
-> Show object sizes.
+> اعرض كائن الأحجام.
 
 **--abbrev** _N_
 > Abbreviate hashes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

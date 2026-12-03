@@ -8,7 +8,7 @@ Manage Pulumi stack configuration values
 
 ```pulumi config set [key] [value]```
 
-**Set secret value**
+**تعيين قيمة سرية**
 
 ```pulumi config set --secret [key] [value]```
 
@@ -16,7 +16,7 @@ Manage Pulumi stack configuration values
 
 ```pulumi config get [key]```
 
-**List all configuration**
+**قائمة كل التكوين**
 
 ```pulumi config```
 
@@ -49,10 +49,10 @@ Manage Pulumi stack configuration values
 > Store unencrypted.
 
 **-s**, **--stack** _name_
-> Target stack.
+> المكدّس المستهدف.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

@@ -8,11 +8,11 @@ lightweight web browser
 
 ```midori```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```midori [https://example.com]```
 
-**Open a private window**
+**افتح نافذة خاصة**
 
 ```midori --private-window [https://example.com]```
 
@@ -24,7 +24,7 @@ lightweight web browser
 
 ```midori --new-tab [https://example.com]```
 
-**Open a local file**
+**افتح ملف محلي**
 
 ```midori [file.html]```
 
@@ -60,10 +60,10 @@ _URLS_
 > Start with extensions disabled.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -40,7 +40,7 @@ creates a new PostgreSQL database cluster
 > Default locale.
 
 **-U**, **--username** _user_
-> Database superuser name.
+> اسم المستخدم الخارق لقاعدة البيانات.
 
 **-W**, **--pwprompt**
 > Prompt for superuser password.

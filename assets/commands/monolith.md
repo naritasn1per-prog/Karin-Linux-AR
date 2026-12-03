@@ -20,15 +20,15 @@ saves complete webpages as single HTML files
 
 ```monolith -I [https://example.com] -o [page.html]```
 
-**Set custom user agent**
+**تعيين وكيل مستخدم مخصص**
 
 ```monolith -u "[Mozilla/5.0...]" [https://example.com] -o [page.html]```
 
-**Save from local file**
+**حفظ من ملف محلي**
 
 ```monolith [file:///path/to/page.html] -o [output.html]```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```monolith -t [30] [https://example.com] -o [page.html]```
 
@@ -39,7 +39,7 @@ saves complete webpages as single HTML files
 # PARAMETERS
 
 **-o** _FILE_, **--output** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-j**, **--no-js**
 > Exclude JavaScript.
@@ -63,13 +63,13 @@ saves complete webpages as single HTML files
 > Exclude audio.
 
 **-I**, **--isolate**
-> Disable network requests.
+> تعطيل طلبات الشبكة.
 
 **-e**, **--ignore-errors**
 > Continue on resource errors.
 
 **-t** _SEC_, **--timeout** _SEC_
-> Request timeout.
+> المهلة الزمنية للطلب.
 
 **-u** _AGENT_, **--user-agent** _AGENT_
 > Custom User-Agent.
@@ -84,7 +84,7 @@ saves complete webpages as single HTML files
 > Accept invalid certificates.
 
 **-s**, **--silent**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

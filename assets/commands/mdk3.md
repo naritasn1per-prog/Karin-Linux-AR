@@ -49,7 +49,7 @@ _MODE_
 > Target BSSID.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -20,7 +20,7 @@ resizes PAM/PNM images using high-quality resampling
 
 ```pamscale -xsize [800] [input.pam] > [output.pam]```
 
-**High quality scaling**
+**تحجيم عالي الجودة**
 
 ```pamscale -filter=lanczos [0.5] [input.pam] > [output.pam]```
 
@@ -34,10 +34,10 @@ resizes PAM/PNM images using high-quality resampling
 > Scale factor (0.5 = half).
 
 **-width**, **-xsize** _n_
-> Output width.
+> عرض المخرجات.
 
 **-height**, **-ysize** _n_
-> Output height.
+> ارتفاع المخرجات.
 
 **-xyfit** _w_ _h_
 > Fit within box, keep aspect.

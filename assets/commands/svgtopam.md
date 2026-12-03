@@ -8,7 +8,7 @@ Convert SVG graphics to PAM raster format
 
 ```svgtopam [input.svg] > [output.pam]```
 
-**Convert with specific resolution**
+**تحويل مع قرار محدد**
 
 ```svgtopam -resolution [300] [input.svg] > [output.pam]```
 

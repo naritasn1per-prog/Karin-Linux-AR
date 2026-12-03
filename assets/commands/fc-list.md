@@ -4,7 +4,7 @@ list available fonts
 
 # TLDR
 
-**List all fonts**
+**قائمة بجميع الخطوط**
 
 ```fc-list```
 
@@ -20,7 +20,7 @@ list available fonts
 
 ```fc-list :spacing=mono family```
 
-**Show font file paths**
+**اعرض مسارات ملف الخط**
 
 ```fc-list : file family```
 
@@ -42,13 +42,13 @@ list available fonts
 > Verbose output with all properties.
 
 **-f** _format_
-> Custom output format.
+> تنسيق مخصّص للمخرجات.
 
 **-q**, **--quiet**
-> Suppress normal output.
+> يحجب المخرجات العادية.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 _pattern_
 > Font matching pattern.

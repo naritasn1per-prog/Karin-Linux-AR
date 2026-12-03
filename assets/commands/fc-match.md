@@ -12,11 +12,11 @@ find best matching font
 
 ```fc-match monospace```
 
-**Match with specific family**
+**مباراة مع عائلة محددة**
 
 ```fc-match "DejaVu Sans"```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```fc-match -v [pattern]```
 
@@ -35,13 +35,13 @@ find best matching font
 # PARAMETERS
 
 **-a**, **--all**
-> Show all matching fonts.
+> اعرض كل الخطوط المطابقة.
 
 **-s**, **--sort**
-> Sort output by priority.
+> فرز المخرجات حسب الأولوية.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--format** _format_
 > Format output string.

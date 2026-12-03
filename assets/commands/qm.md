@@ -42,7 +42,7 @@ Manage Proxmox VE virtual machines
 > List all virtual machines
 
 **create** _vmid_
-> Create a new virtual machine
+> إنشاء جهاز ظاهري جديد
 
 **config** _vmid_
 > Display VM configuration
@@ -51,7 +51,7 @@ Manage Proxmox VE virtual machines
 > Modify VM configuration
 
 **start** _vmid_
-> Start a virtual machine
+> بدء تشغيل جهاز ظاهري
 
 **stop** _vmid_
 > Stop a virtual machine (hard shutdown)

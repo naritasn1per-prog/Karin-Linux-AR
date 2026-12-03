@@ -36,7 +36,7 @@ Show **connection status**
 
 ```protonvpn disconnect```
 
-**Enable kill switch**
+**تمكين مفتاح القتل**
 
 ```protonvpn config set kill-switch standard```
 
@@ -66,7 +66,7 @@ Show **connection status**
 > Terminate the active VPN connection (you stay signed in).
 
 **status**
-> Show current connection status.
+> اعرض حالة الاتصال الحالية.
 
 **servers**
 > List available servers.
@@ -78,7 +78,7 @@ Show **connection status**
 > List cities with servers in a country.
 
 **config list**
-> Show current settings.
+> اعرض الحالي إعدادات.
 
 **config set** _option_ _value_
 > Change a setting: **kill-switch** _off_|_standard_, **netshield** _off_|_malware-only_|_malware-ads-trackers_, **custom-dns** _on_|_off_ [**--dns** _ips_], and _on_|_off_ toggles for **vpn-accelerator**, **moderate-nat**, **ipv6**, **port-forwarding** and **anonymous-crash-reports**.
@@ -89,7 +89,7 @@ Show **connection status**
 > Connect to the fastest server in a country (code such as _US_ or full name).
 
 **--city** _CITY_
-> Connect to the fastest server in a city.
+> الاتصال بأسرع خادم في المدينة.
 
 **--p2p**
 > Connect to the fastest P2P-optimized server.

@@ -66,10 +66,10 @@ View TeX/LaTeX package documentation from TeX Live
 > Print debug output to stderr.
 
 **-q**, **--quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-V**, **--version**
 > Show texdoc version.

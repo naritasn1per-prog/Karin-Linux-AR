@@ -23,7 +23,7 @@ Display **help**
 # PARAMETERS
 
 **-n, --name NAME**
-> Container name
+> اسم الحاوية
 
 **-e, --elevated-privileges**
 > Don't drop capabilities
@@ -32,13 +32,13 @@ Display **help**
 > Set architecture
 
 **-s, --namespaces PID|MNT|...**
-> Attach to specific namespaces only
+> إرفاق إلى مساحات أسماء محددة فقط
 
 **-- COMMAND**
 > Command to run inside container
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

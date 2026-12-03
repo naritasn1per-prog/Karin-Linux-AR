@@ -16,11 +16,11 @@ High-performance hex dumper
 
 ```fasthex -s 1KiB -n 512 [path/to/file]```
 
-**Display with colors**
+**عرض مع الألوان**
 
 ```fasthex --color=always [path/to/file]```
 
-**Show binary representation**
+**إظهار التمثيل الثنائي**
 
 ```fasthex -b [path/to/file]```
 
@@ -61,10 +61,10 @@ High-performance hex dumper
 > Convert a hex dump back to binary.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

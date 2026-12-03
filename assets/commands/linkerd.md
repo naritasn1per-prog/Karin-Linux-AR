@@ -74,7 +74,7 @@ CLI for Linkerd, a lightweight service mesh for Kubernetes
 > Troubleshooting and debugging commands.
 
 **completion**
-> Generate shell completion scripts.
+> توليد نصوص إكمال قذيفة.
 
 # VIZ EXTENSION COMMANDS
 
@@ -82,7 +82,7 @@ CLI for Linkerd, a lightweight service mesh for Kubernetes
 > Install observability extension.
 
 **viz dashboard**
-> Open web dashboard.
+> افتح لوحة معلومات الويب.
 
 **viz stat**
 > Display traffic statistics.
@@ -102,16 +102,16 @@ CLI for Linkerd, a lightweight service mesh for Kubernetes
 # PARAMETERS
 
 **--context** _name_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **--kubeconfig** _path_
-> Path to kubeconfig file.
+> مسار ملف kubeconfig.
 
 **--api-addr** _address_
 > Override API server address.
 
 **--namespace**, **-n** _namespace_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--linkerd-namespace** _namespace_
 > Linkerd control plane namespace.
@@ -123,7 +123,7 @@ CLI for Linkerd, a lightweight service mesh for Kubernetes
 > Path to values file for configuration.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--as** _user_
 > Impersonate a Kubernetes user.

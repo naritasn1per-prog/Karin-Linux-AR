@@ -16,7 +16,7 @@ free music notation software
 
 ```musescore [score.mscz] -o [output.pdf]```
 
-**Export to audio**
+**تصدير إلى الصوت**
 
 ```musescore [score.mscz] -o [output.mp3]```
 
@@ -38,7 +38,7 @@ _FILES_
 > Score files to open.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-j** _FILE_
 > Batch job file (JSON).
@@ -50,7 +50,7 @@ _FILES_
 > Style file to use.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

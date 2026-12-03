@@ -22,7 +22,7 @@ Install and update Void Linux packages
 > Synchronize repository index
 
 **-u, --update**
-> Update installed packages
+> تحديث الحزم المثبتة
 
 **-y, --yes**
 > Assume yes to all questions
@@ -37,10 +37,10 @@ Install and update Void Linux packages
 > Add repository to search
 
 **-D, --download-only**
-> Download packages only
+> تنزيل الحزم فقط
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # DESCRIPTION
 

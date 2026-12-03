@@ -4,7 +4,7 @@ Administer Rspamd spam filtering daemon
 
 # TLDR
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```rspamadm configtest```
 
@@ -16,7 +16,7 @@ Administer Rspamd spam filtering daemon
 
 ```rspamadm learn_spam [spam_folder/]```
 
-**Train ham filter**
+**قطار هام فلتر**
 
 ```rspamadm learn_ham [ham_folder/]```
 
@@ -40,7 +40,7 @@ Administer Rspamd spam filtering daemon
 > Control daemon.
 
 **learn_spam** _path_
-> Learn spam messages.
+> تعلم رسائل البريد المزعج.
 
 **learn_ham** _path_
 > Learn ham messages.

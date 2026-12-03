@@ -16,7 +16,7 @@ evicts pods from a node for maintenance
 
 ```kubectl drain [node-name] --force```
 
-**Drain and delete local data**
+**استنزاف وحذف البيانات المحلية**
 
 ```kubectl drain [node-name] --delete-emptydir-data```
 
@@ -35,7 +35,7 @@ evicts pods from a node for maintenance
 # PARAMETERS
 
 _NODE_
-> Node name to drain.
+> اسم العقدة لاستنزاف.
 
 **--ignore-daemonsets**
 > Ignore DaemonSet pods.
@@ -53,7 +53,7 @@ _NODE_
 > Pod termination grace.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

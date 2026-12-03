@@ -50,7 +50,7 @@ _PATH_
 > A .class file, a directory of classes, or a JAR file.
 
 **-s**, **-summary**
-> Print dependency summary only.
+> طباعة ملخص التبعية فقط.
 
 **-v**, **-verbose**
 > Print all class-level dependencies (same as **-verbose:class -filter:none**).
@@ -95,7 +95,7 @@ _PATH_
 > Print a comma-separated list of module dependencies, suitable for **jlink --add-modules**.
 
 **--ignore-missing-deps**
-> Ignore missing dependencies instead of failing.
+> تجاهل التبعيات المفقودة بدلاً من الفشل.
 
 **--missing-deps**
 > Find missing dependencies.
@@ -113,10 +113,10 @@ _PATH_
 > Write DOT files for graph visualization.
 
 **-q**, **-quiet**
-> Suppress warning messages.
+> يحجب رسائل التحذير.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

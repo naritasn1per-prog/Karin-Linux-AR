@@ -62,13 +62,13 @@ The tool can display existing metadata and modify fields like title, author, pub
 > Set series name.
 
 **--series-index** _n_
-> Set position in series.
+> تعيين الموقف في سلسلة.
 
 **--cover** _file_
 > Set cover from image.
 
 **--get-cover** _file_
-> Extract cover to file.
+> استخراج الغلاف إلى ملف.
 
 **--language** _lang_
 > Set language.

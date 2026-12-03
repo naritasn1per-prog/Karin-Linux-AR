@@ -20,7 +20,7 @@ TeX engine that produces PDF output directly
 
 ```pdftex -draftmode [document.tex]```
 
-**Show version**
+**عرض الإصدار**
 
 ```pdftex --version```
 
@@ -40,7 +40,7 @@ TeX engine that produces PDF output directly
 > No PDF output.
 
 **-output-directory** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-halt-on-error**
 > Stop on first error.
@@ -52,7 +52,7 @@ TeX engine that produces PDF output directly
 > Use the specified format file instead of the default.
 
 **-file-line-error**
-> Print error messages with file name and line number.
+> اطبع رسائل الخطأ مع اسم الملف ورقم السطر.
 
 **-synctex** _NUMBER_
 > Generate SyncTeX data for editor integration (1 to enable).

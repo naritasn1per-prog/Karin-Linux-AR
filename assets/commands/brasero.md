@@ -12,15 +12,15 @@ GNOME disc burning application
 
 ```brasero --audio```
 
-**Open a data project**
+**افتح مشروع بيانات**
 
 ```brasero --data```
 
-**Open specific project file**
+**افتح ملف مشروع محدد**
 
 ```brasero --project [project.brasero]```
 
-**Copy a disc**
+**انسخ قرصا**
 
 ```brasero --copy [/dev/sr0]```
 
@@ -32,7 +32,7 @@ GNOME disc burning application
 
 ```brasero --check```
 
-**Burn and remove project**
+**حرق وإزالة المشروع**
 
 ```brasero --burn-and-remove-project [project.brasero]```
 
@@ -52,7 +52,7 @@ The application features on-the-fly burning, multisession support, and automatic
 > Open the specified project
 
 **-a, --audio**
-> Open an empty audio project
+> افتح مشروع صوتي فارغ
 
 **-d, --data**
 > Open an empty data project

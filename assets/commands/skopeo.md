@@ -16,7 +16,7 @@ Container image operations without runtime
 
 ```skopeo list-tags docker://[registry/image]```
 
-**Copy to local directory**
+**نسخ إلى الدليل المحلي**
 
 ```skopeo copy docker://[image] dir:[local-dir]```
 

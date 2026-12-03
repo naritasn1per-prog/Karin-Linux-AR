@@ -58,7 +58,7 @@ Clone with **ncurses** interface
 > Clone partition to image file.
 
 **-r**, **--restore**
-> Restore partition from image file.
+> استعادة القسم من ملف الصورة.
 
 **-b**, **--dev-to-dev**
 > Device to device clone.
@@ -67,7 +67,7 @@ Clone with **ncurses** interface
 > Source device or image file.
 
 **-o** _output_, **--output** _output_
-> Output device or image file.
+> جهاز الإخراج أو ملف الصورة.
 
 **-L** _file_, **--logfile** _file_
 > Write log to file.

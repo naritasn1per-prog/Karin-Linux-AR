@@ -53,7 +53,7 @@ Unix shell with C-like syntax
 > Parse but don't execute commands (syntax check).
 
 **-s**
-> Read commands from standard input.
+> قراءة الأوامر من الإدخال القياسي.
 
 **-v**
 > Verbose mode; print commands before execution.

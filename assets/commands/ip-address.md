@@ -61,10 +61,10 @@ Print addresses as **JSON**
 > Add an IP address to an interface.
 
 **change** _address/prefix_ **dev** _device_
-> Change properties of an existing address.
+> تغيير خصائص عنوان موجود.
 
 **replace** _address/prefix_ **dev** _device_
-> Add or update an address on an interface.
+> إضافة أو تحديث عنوان على واجهة.
 
 **delete** _address/prefix_ **dev** _device_
 > Remove an IP address from an interface.

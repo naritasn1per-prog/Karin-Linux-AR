@@ -16,7 +16,7 @@ Google Cloud authentication management
 
 ```gcloud auth application-default login```
 
-**Activate service account**
+**تفعيل حساب الخدمة**
 
 ```gcloud auth activate-service-account --key-file=[key.json]```
 
@@ -68,7 +68,7 @@ _COMMAND_
 > Revoke credentials. **--all** revokes every credentialed account.
 
 **--key-file** _FILE_
-> Service account key file.
+> ملف مفتاح حساب الخدمة.
 
 **application-default**
 > Manage Application Default Credentials for local development and client libraries.
@@ -77,7 +77,7 @@ _COMMAND_
 > Register gcloud as a Docker credential helper for pushing/pulling to Artifact Registry and Container Registry.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

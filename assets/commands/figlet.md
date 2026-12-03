@@ -20,7 +20,7 @@ ASCII art text banner generator
 
 ```figlet -w [80] "[text]"```
 
-**Preview all available fonts**
+**معاينة جميع الخطوط المتاحة**
 
 ```showfigfonts```
 
@@ -37,7 +37,7 @@ _MESSAGE_
 > Font file to use.
 
 **-w** _WIDTH_
-> Output width.
+> عرض المخرجات.
 
 **-c**
 > Center output.
@@ -55,7 +55,7 @@ _MESSAGE_
 > Full width (no smushing).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

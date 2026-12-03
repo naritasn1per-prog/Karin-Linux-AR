@@ -38,7 +38,7 @@ Open **multiple** tabs
 > Set initial window title
 
 **--tab**
-> Open new tab
+> افتح لسان جديد
 
 **--command** _COMMAND_
 > Execute command in terminal
@@ -47,13 +47,13 @@ Open **multiple** tabs
 > Keep terminal open after command exits
 
 **--working-directory** _DIR_
-> Set working directory
+> يضبط مجلد العمل
 
 **--geometry** _WxH+X+Y_
 > Window geometry
 
 **--fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 # DESCRIPTION
 

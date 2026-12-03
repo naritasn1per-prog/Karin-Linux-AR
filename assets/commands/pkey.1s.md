@@ -16,7 +16,7 @@ Process and convert public and private keys with OpenSSL
 
 ```openssl pkey -in [key.pem] -text -noout```
 
-**Remove the passphrase from an encrypted key**
+**إزالة عبارة المرور من مفتاح مشفر**
 
 ```openssl pkey -in [encrypted.pem] -out [decrypted.pem]```
 
@@ -24,7 +24,7 @@ Process and convert public and private keys with OpenSSL
 
 ```openssl pkey -in [key.pem] -out [enc.pem] -aes-256-cbc```
 
-**Read a public key and convert its format**
+**اقرأ مفتاح عام وقم بتحويل تنسيقه**
 
 ```openssl pkey -pubin -in [pub.pem] -outform DER -out [pub.der]```
 
@@ -53,7 +53,7 @@ Process and convert public and private keys with OpenSSL
 > Output passphrase source for encryption.
 
 **-pubin**
-> Input file is a public key.
+> ملف الإدخال هو مفتاح عام.
 
 **-pubout**
 > Output a public key only.

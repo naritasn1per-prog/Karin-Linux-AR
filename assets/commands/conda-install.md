@@ -4,15 +4,15 @@ package installation manager
 
 # TLDR
 
-**Install a package**
+**تثبيت حزمة**
 
 ```conda install [package_name]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```conda install [package_name]=[version]```
 
-**Install from specific channel**
+**تثبيت من قناة محددة**
 
 ```conda install -c [conda-forge] [package_name]```
 
@@ -20,11 +20,11 @@ package installation manager
 
 ```conda install -n [env_name] [package_name]```
 
-**Install multiple packages**
+**تثبيت حزم متعددة**
 
 ```conda install [package1] [package2] [package3]```
 
-**Install without confirmation**
+**تثبيت بدون تأكيد**
 
 ```conda install -y [package_name]```
 
@@ -47,15 +47,15 @@ package installation manager
 > Don't update already-installed packages.
 
 **--update-deps**
-> Update dependencies.
+> يحدّث التبعيات.
 
 # CONFIGURATION
 
 **~/.condarc**
-> User-level conda configuration for channels, package settings, and solver options.
+> إعدادات conda على مستوى المستخدم للقنوات وإعدادات الحزم وخيارات محلّل التبعيات.
 
 **/opt/conda/.condarc**
-> System-wide conda configuration.
+> إعدادات conda على مستوى النظام.
 
 # DESCRIPTION
 

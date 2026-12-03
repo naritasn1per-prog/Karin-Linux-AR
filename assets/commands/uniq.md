@@ -4,11 +4,11 @@ Filter or count adjacent duplicate lines
 
 # TLDR
 
-**Remove adjacent duplicate lines**
+**إزالة الخطوط المكررة المجاورة**
 
 ```sort [file] | uniq```
 
-**Show only duplicate lines**
+**أظهر الخطوط المكررة فقط**
 
 ```sort [file] | uniq -d```
 

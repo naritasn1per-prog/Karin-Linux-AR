@@ -20,15 +20,15 @@ displays network connections, routing tables, interface statistics, masquerade
 
 ```sudo netstat -tulnp```
 
-**Show routing table**
+**اعرض جدول التوجيه**
 
 ```netstat -r```
 
-**Show network interface statistics**
+**إظهار إحصائيات واجهة الشبكة**
 
 ```netstat -i```
 
-**Show protocol statistics**
+**اعرض إحصائيات البروتوكول**
 
 ```netstat -s```
 
@@ -70,7 +70,7 @@ displays network connections, routing tables, interface statistics, masquerade
 > Display kernel routing table
 
 **-i**, **--interfaces**
-> Display network interface table
+> عرض جدول واجهة الشبكة
 
 **-g**, **--groups**
 > Display multicast group membership
@@ -91,7 +91,7 @@ displays network connections, routing tables, interface statistics, masquerade
 > Include networking timer information
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-W**, **--wide**
 > Don't truncate IP addresses

@@ -4,7 +4,7 @@ Python web scraping and crawling framework
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```scrapy startproject [project_name]```
 
@@ -16,11 +16,11 @@ Python web scraping and crawling framework
 
 ```scrapy crawl [spider_name]```
 
-**Run spider and save to file**
+**تشغيل العنكبوت وحفظ إلى ملف**
 
 ```scrapy crawl [spider_name] -o [output.json]```
 
-**Interactive shell for testing**
+**صدفة تفاعلية للاختبار**
 
 ```scrapy shell "[https://example.com]"```
 
@@ -52,7 +52,7 @@ Python web scraping and crawling framework
 > Run a spider.
 
 **shell** [_URL_]
-> Interactive shell for testing.
+> صدفة تفاعلية للاختبار.
 
 **list**
 > List available spiders.
@@ -70,7 +70,7 @@ Python web scraping and crawling framework
 > Parse URL with spider.
 
 **runspider** _FILE_
-> Run spider from file.
+> تشغيل العنكبوت من الملف.
 
 **-o** _FILE_, **--output** _FILE_
 > Append crawled items to a file. Format is inferred from the extension (json, jsonl, csv, xml).

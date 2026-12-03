@@ -76,7 +76,7 @@ CMake is the dominant build system for C and C++ projects, and also supports For
 > Clean before building.
 
 **-DCMAKE_INSTALL_PREFIX=**_path_
-> Set installation prefix directory.
+> ضبط تثبيت بادئة دليل.
 
 **-DCMAKE_CXX_COMPILER=**_compiler_
 > Specify the C++ compiler.

@@ -84,10 +84,10 @@ Vim-like dual-pane file manager
 > Enable logging to $VIFM/log or specified path.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 # KEY BINDINGS
 
@@ -113,7 +113,7 @@ Vim-like dual-pane file manager
 > Search.
 
 **:q**
-> Quit.
+> إنهاء التنفيذ.
 
 **Tab**
 > Switch pane.
@@ -122,7 +122,7 @@ Vim-like dual-pane file manager
 > Select file.
 
 **za**
-> Toggle hidden files.
+> تبديل مخفي ملفات.
 
 # DESCRIPTION
 

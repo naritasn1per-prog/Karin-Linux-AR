@@ -8,11 +8,11 @@ DJ mixing software
 
 ```mixxx```
 
-**Open specific file**
+**افتح ملفًا محددًا**
 
 ```mixxx [music.mp3]```
 
-**Full screen mode**
+**وضع ملء الشاشة**
 
 ```mixxx --fullScreen```
 
@@ -20,7 +20,7 @@ DJ mixing software
 
 ```mixxx --settingsPath [/path/to/config]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```mixxx --debugAssertBreak```
 
@@ -34,10 +34,10 @@ _FILE_
 > Music file to load.
 
 **--fullScreen**
-> Start full screen.
+> بدء ملء الشاشة.
 
 **--settingsPath** _DIR_
-> Configuration directory.
+> مجلد الإعدادات.
 
 **--midiDebug**
 > Enable MIDI debugging.
@@ -46,7 +46,7 @@ _FILE_
 > Resource path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

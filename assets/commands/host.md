@@ -20,7 +20,7 @@ simple DNS lookup utility
 
 ```host -t [MX] [example.com]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```host -v [example.com]```
 
@@ -98,7 +98,7 @@ The tool provides quick DNS queries without the complexity of dig, making it use
 > Memory debugging (record, usage, or trace).
 
 **-V**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

@@ -4,7 +4,7 @@ Remove untracked files from working tree
 
 # TLDR
 
-**Preview files to remove**
+**معاينة الملفات لإزالة**
 
 ```git clean -n```
 
@@ -34,7 +34,7 @@ Remove untracked files from working tree
 > Show what would be removed.
 
 **-f**, **--force**
-> Actually remove files.
+> في الواقع إزالة الملفات.
 
 **-d**
 > Remove untracked directories.
@@ -46,13 +46,13 @@ Remove untracked files from working tree
 > Remove only ignored files.
 
 **-i**, **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-e** _PATTERN_
 > Exclude pattern.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

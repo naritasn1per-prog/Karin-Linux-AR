@@ -8,11 +8,11 @@ View npm registry information for a package
 
 ```npm view [package]```
 
-**View a specific field**
+**عرض حقل معين**
 
 ```npm view [package] version```
 
-**View all published versions**
+**عرض جميع الإصدارات المنشورة**
 
 ```npm view [package] versions```
 
@@ -24,7 +24,7 @@ View npm registry information for a package
 
 ```npm view [package] repository.url```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```npm view [package] --json```
 
@@ -59,13 +59,13 @@ _FIELD.SUBFIELD_
 > List all published versions.
 
 **dependencies**
-> Show production dependencies.
+> إظهار تبعيات الإنتاج.
 
 **dist-tags**
 > Show distribution tags.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--registry** _url_
 > Query a custom registry URL.

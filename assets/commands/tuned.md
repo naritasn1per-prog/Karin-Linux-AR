@@ -16,7 +16,7 @@ Dynamic system performance tuning daemon
 
 ```tuned-adm list```
 
-**Show active profile**
+**اعرض ملف التعريف النشط**
 
 ```tuned-adm active```
 
@@ -24,7 +24,7 @@ Dynamic system performance tuning daemon
 
 ```sudo tuned-adm profile [throughput-performance]```
 
-**Get recommended profile**
+**الحصول على الملف الشخصي الموصى به**
 
 ```tuned-adm recommend```
 

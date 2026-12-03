@@ -8,7 +8,7 @@ generates various types of graphs in DOT format
 
 ```gvgen -s [5] > star.gv```
 
-**Generate a grid graph**
+**توليد رسم بياني الشبكة**
 
 ```gvgen -g [3],[4] > grid.gv```
 
@@ -101,10 +101,10 @@ generates various types of graphs in DOT format
 > Specify the seed for the random number generator.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-?**
-> Print usage information.
+> يطبع معلومات الاستخدام.
 
 # DESCRIPTION
 

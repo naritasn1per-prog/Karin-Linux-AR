@@ -8,11 +8,11 @@ Update TeX Live packages
 
 ```tlmgr update --self --all```
 
-**Update specific package**
+**تحديث حزمة محددة**
 
 ```tlmgr update [package]```
 
-**Check for updates**
+**تحقق من التحديثات**
 
 ```tlmgr update --list```
 
@@ -20,7 +20,7 @@ Update TeX Live packages
 
 ```tlmgr update --self```
 
-**Update everything except one package**
+**تحديث كل شيء باستثناء حزمة واحدة**
 
 ```tlmgr update --all --exclude [package]```
 
@@ -65,7 +65,7 @@ Update TeX Live packages
 > Reinstall packages removed earlier with **remove --force**.
 
 **--no-depends**
-> Do not check dependencies for updates.
+> لا تتحقق من التبعيات للحصول على التحديثات.
 
 **--no-depends-at-all**
 > Also skip platform-specific binary packages. Implies **--no-depends**.

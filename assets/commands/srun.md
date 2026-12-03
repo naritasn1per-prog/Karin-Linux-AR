@@ -74,7 +74,7 @@ Run parallel jobs under Slurm
 > Comma-delimited list of generic consumable resources (e.g., gpu:2)
 
 **-w, --nodelist _node_list_**
-> Request a specific list of hosts
+> طلب قائمة محددة من المضيفين
 
 **-x, --exclude _host_list_**
 > Exclude specific hosts from the allocation

@@ -4,7 +4,7 @@ console network traffic monitor
 
 # TLDR
 
-**Monitor all interfaces**
+**مراقبة جميع الواجهات**
 
 ```nload```
 
@@ -46,7 +46,7 @@ The tool shows current, average, minimum, and maximum traffic rates, making it e
 > Unit for display (h=human, b=bits, B=bytes, k=KB, m=MB, g=GB).
 
 **-U** _unit_
-> Unit for total traffic.
+> وحدة لمجموع حركة المرور.
 
 **-m**
 > Don't use multiple units.

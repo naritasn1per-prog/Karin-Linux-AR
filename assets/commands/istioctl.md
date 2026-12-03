@@ -8,11 +8,11 @@ CLI for Istio, a service mesh that provides traffic management
 
 ```istioctl install```
 
-**Install with specific profile**
+**تثبيت مع ملف تعريف محدد**
 
 ```istioctl install --set profile=[demo]```
 
-**Check proxy sync status**
+**تحقق من حالة مزامنة الوكيل**
 
 ```istioctl proxy-status```
 
@@ -90,13 +90,13 @@ CLI for Istio, a service mesh that provides traffic management
 > Target specific Istio revision.
 
 **--context** _name_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **--kubeconfig** _path_
-> Path to kubeconfig file.
+> مسار ملف kubeconfig.
 
 **--namespace**, **-n** _namespace_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--istioNamespace** _namespace_
 > Istio system namespace. Default: istio-system.
@@ -105,7 +105,7 @@ CLI for Istio, a service mesh that provides traffic management
 > Skip confirmation prompts.
 
 **--dry-run**
-> Preview without applying changes.
+> معاينة دون تطبيق التغييرات.
 
 # PROFILES
 

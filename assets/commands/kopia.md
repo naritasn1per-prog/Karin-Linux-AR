@@ -12,7 +12,7 @@ fast, secure backup tool with encryption, deduplication, and compression
 
 ```kopia repository connect filesystem --path [/path/to/repo]```
 
-**Create a backup snapshot**
+**إنشاء لقطة احتياطية**
 
 ```kopia snapshot create [/path/to/backup]```
 
@@ -20,7 +20,7 @@ fast, secure backup tool with encryption, deduplication, and compression
 
 ```kopia snapshot list```
 
-**Restore a snapshot to a directory**
+**استعادة لقطة إلى دليل**
 
 ```kopia restore [snapshot_id] [/path/to/restore]```
 
@@ -32,7 +32,7 @@ fast, secure backup tool with encryption, deduplication, and compression
 
 ```kopia repository status```
 
-**Set retention policy**
+**تعيين سياسة الاحتفاظ**
 
 ```kopia policy set --keep-latest [10] --keep-daily [7] [/path/to/backup]```
 
@@ -52,7 +52,7 @@ fast, secure backup tool with encryption, deduplication, and compression
 > Show repository connection status.
 
 **snapshot create** _path_
-> Create a backup snapshot.
+> إنشاء لقطة احتياطية.
 
 **snapshot list** [_path_]
 > List snapshots, optionally filtered by source.
@@ -64,7 +64,7 @@ fast, secure backup tool with encryption, deduplication, and compression
 > Mount snapshots as FUSE filesystem.
 
 **policy set** [_options_] [_path_]
-> Set backup and retention policies.
+> تعيين سياسات النسخ الاحتياطي والاحتفاظ.
 
 **policy show** [_path_]
 > Show effective policy.

@@ -52,10 +52,10 @@ The tool provides security, efficiency, and reliability for local and remote bac
 > Initialize repository
 
 **create**
-> Create new archive
+> إنشاء أرشيف جديد
 
 **extract**
-> Extract archive contents
+> استخراج محتويات أرشيف
 
 **list**
 > List archives or contents
@@ -67,7 +67,7 @@ The tool provides security, efficiency, and reliability for local and remote bac
 > Delete archive
 
 **prune**
-> Delete old archives by retention policy
+> حذف المحفوظات القديمة عن طريق سياسة الاحتفاظ
 
 **compact**
 > Free repository space freed by prune or delete (run after pruning)

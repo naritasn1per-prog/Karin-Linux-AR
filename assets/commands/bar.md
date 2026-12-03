@@ -77,7 +77,7 @@ Display progress bars for data transfers.
 > Toggle the completion summary.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
 > Display program version.

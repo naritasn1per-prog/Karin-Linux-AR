@@ -76,7 +76,7 @@ Display **help**
 > List each dependency only once. Implies --linear
 
 **-V, --version**
-> Display version
+> يعرض الإصدار
 
 **--config _file_**
 > Use alternate pacman configuration

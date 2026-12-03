@@ -4,7 +4,7 @@ ICU character encoding converter and transliterator
 
 # TLDR
 
-**Convert file from one encoding to another**
+**تحويل ملف من ترميز إلى آخر**
 
 ```uconv -f [ISO-8859-1] -t [UTF-8] [input.txt] -o [output.txt]```
 
@@ -41,7 +41,7 @@ ICU character encoding converter and transliterator
 > Target encoding.
 
 **-o**, **--output** _file_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **-x** _transliteration_
 > Apply transliteration rules.
@@ -80,10 +80,10 @@ ICU character encoding converter and transliterator
 > Display extra informative messages during execution.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

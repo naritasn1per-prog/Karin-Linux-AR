@@ -31,7 +31,7 @@ Open images from **stdin**
 # PARAMETERS
 
 **-f**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-r**
 > Load directories recursively
@@ -46,10 +46,10 @@ Open images from **stdin**
 > Scaling mode (none, shrink, full, crop)
 
 **-b** _COLOR_
-> Set background color
+> ضبط لون الخلفية
 
 **-d**
-> Show overlay with image information
+> أظهر التراكب مع معلومات الصورة
 
 # DESCRIPTION
 

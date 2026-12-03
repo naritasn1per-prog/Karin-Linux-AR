@@ -72,7 +72,7 @@ Screen-style terminal multiplexer built on libghostty
 
 **rename OLD NEW**
 
-> Rename a session.
+> إعادة تسمية جلسة.
 
 **kill NAME**
 
@@ -92,7 +92,7 @@ The prefix key is **Ctrl-a**, following GNU screen defaults.
 
 **C-a l**
 
-> Redraw the screen.
+> أعد رسم الشاشة.
 
 **C-a a**
 

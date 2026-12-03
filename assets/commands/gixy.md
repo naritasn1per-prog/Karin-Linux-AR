@@ -12,7 +12,7 @@ Nginx configuration security analyzer
 
 ```gixy --tests [http_splitting,ssrf] [/etc/nginx/nginx.conf]```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```gixy -f json [/etc/nginx/nginx.conf]```
 
@@ -46,19 +46,19 @@ _CONFIG_
 > Output format: text, json, console.
 
 **-o** _FILE_, **--output** _FILE_
-> Write report to a file.
+> اكتب تقريراً إلى ملف.
 
 **-c** _FILE_, **--config** _FILE_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-d, --debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **--disable-includes**
 > Disable processing of include directives.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

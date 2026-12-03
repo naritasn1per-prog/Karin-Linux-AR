@@ -38,7 +38,7 @@ _PATH_
 > File or directory to serve.
 
 **-p** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-u**
 > Enable uploads.
@@ -50,7 +50,7 @@ _PATH_
 > Interface to bind.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

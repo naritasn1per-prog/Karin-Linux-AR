@@ -33,10 +33,10 @@ Display **help**
 > Increase verbosity level (stackable)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

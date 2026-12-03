@@ -8,7 +8,7 @@ Find and fix security vulnerabilities
 
 ```snyk test```
 
-**Test specific file**
+**اختبار ملف معين**
 
 ```snyk test --file=[package.json]```
 
@@ -46,13 +46,13 @@ Find and fix security vulnerabilities
 > Test project for vulnerabilities.
 
 **monitor**
-> Record project snapshot for monitoring.
+> سجل لقطة المشروع للرصد.
 
 **container test** _IMAGE_
 > Test container image.
 
 **container monitor** _IMAGE_
-> Monitor container image.
+> مراقبة صورة الحاوية.
 
 **iac test** _PATH_
 > Test Infrastructure as Code.
@@ -85,13 +85,13 @@ Find and fix security vulnerabilities
 > Only report: low, medium, high, critical.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--sarif**
 > Output as SARIF.
 
 **--all-projects**
-> Test all projects in directory.
+> اختبار جميع المشاريع في الدليل.
 
 **--dev**
 > Include dev dependencies in the scan.
@@ -103,7 +103,7 @@ Find and fix security vulnerabilities
 > Prune repeated dependencies.
 
 **-d**, **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **--org** _ORG_
 > Specify organization.

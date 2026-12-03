@@ -8,7 +8,7 @@ converts Lisp Machine bitmap format to PGM grayscale
 
 ```lispmtopgm [input.lispm] > [output.pgm]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [input.lispm] | lispmtopgm > [output.pgm]```
 

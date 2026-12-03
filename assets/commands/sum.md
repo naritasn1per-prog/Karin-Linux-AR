@@ -16,7 +16,7 @@ Compute legacy file checksums and block counts
 
 ```sum -r [file]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [file] | sum```
 
@@ -33,10 +33,10 @@ Compute legacy file checksums and block counts
 > Use System V algorithm, use 512-byte blocks
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
-> Output version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

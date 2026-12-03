@@ -45,13 +45,13 @@ Scriptable partition table manipulator
 > Backup partition table sectors before changes
 
 **-f, --force**
-> Disable all consistency checks
+> عطّل كلّ تدقيقات الاتّساق
 
 **--verify**
 > Check partition table consistency
 
 **-J, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 # DESCRIPTION
 

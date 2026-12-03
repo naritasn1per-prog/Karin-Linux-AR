@@ -24,7 +24,7 @@ Manage Simple Notification Service topics and subscriptions.
 
 ```aws sns subscribe --topic-arn [arn:aws:sns:region:account:topic-name] --protocol lambda --notification-endpoint [arn:aws:lambda:region:account:function:name]```
 
-**Unsubscribe from a topic**
+**إلغاء الاشتراك من موضوع**
 
 ```aws sns unsubscribe --subscription-arn [arn:aws:sns:region:account:topic-name:subscription-id]```
 
@@ -32,7 +32,7 @@ Manage Simple Notification Service topics and subscriptions.
 
 ```aws sns list-subscriptions-by-topic --topic-arn [arn:aws:sns:region:account:topic-name]```
 
-**Delete a topic**
+**حذف موضوع**
 
 ```aws sns delete-topic --topic-arn [arn:aws:sns:region:account:topic-name]```
 

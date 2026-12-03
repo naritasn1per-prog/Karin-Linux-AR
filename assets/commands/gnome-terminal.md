@@ -27,16 +27,16 @@ Set the **title** of the new tab
 # PARAMETERS
 
 **--tab**
-> Open a new tab in existing window
+> افتح لسانا جديدا في نافذة موجودة
 
 **--window**
-> Open a new window
+> افتح نافذة جديدة
 
 **-t**, **--title** _TITLE_
 > Set initial terminal title
 
 **--working-directory** _DIR_
-> Set working directory
+> يضبط مجلد العمل
 
 **--geometry** _GEOMETRY_
 > Set window size and position (WIDTHxHEIGHT+X+Y)

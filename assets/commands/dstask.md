@@ -36,22 +36,22 @@ Git-powered terminal todo manager
 > Set priority: low, medium, high, critical
 
 **-t, --tag** _TAG_
-> Add tag to task
+> أضف وسم إلى المهمة
 
 **-n, --note** _NOTE_
-> Add note to task
+> إضافة ملاحظة إلى المهمة
 
 **--due** _DATE_
 > Set due date (YYYY-MM-DD)
 
 **-v, --verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -65,13 +65,13 @@ Tasks are stored as simple text files in a Git repository, making them portable 
 > Add a new task
 
 **edit** _ID_
-> Edit an existing task
+> تحرير مهمة موجودة
 
 **done** _ID_
 > Mark task as completed
 
 **rm** _ID_
-> Remove a task
+> أزل مهمة
 
 **list**
 > List tasks (default command)
@@ -80,10 +80,10 @@ Tasks are stored as simple text files in a Git repository, making them portable 
 > Show next actionable task
 
 **context** _CONTEXT_
-> Switch to context
+> التبديل إلى السياق
 
 **project** _PROJECT_
-> Switch to project view
+> التبديل إلى عرض المشروع
 
 **sync**
 > Sync with remote Git repository

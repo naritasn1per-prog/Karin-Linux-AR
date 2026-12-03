@@ -47,13 +47,13 @@ _ARGS_
 > Run library module.
 
 **-i**
-> Interactive after script.
+> التفاعلية بعد السيناريو.
 
 **-O**
 > Optimize bytecode.
 
 **-V**
-> Show version.
+> يعرض الإصدار.
 
 **-u**
 > Unbuffered output.

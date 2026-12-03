@@ -12,7 +12,7 @@ substitute environment variables in text
 
 ```envsubst < [template.txt] > [output.txt]```
 
-**Substitute only specific variables**
+**عوّض بمتغيرات محددة فقط**
 
 ```envsubst '$USER $HOME' < [template.txt]```
 
@@ -38,10 +38,10 @@ substitute environment variables in text
 > Output the variables occurring in SHELL-FORMAT or stdin.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 _SHELL-FORMAT_
 > Space-separated list of variables to substitute. If specified, only these variables are replaced; others remain as literal text.

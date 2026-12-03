@@ -8,15 +8,15 @@ restores MongoDB data from mongodump output
 
 ```mongorestore [dump/]```
 
-**Restore specific database**
+**استعادة قاعدة بيانات محددة**
 
 ```mongorestore --db=[database] [dump/database/]```
 
-**Restore to remote host**
+**استعد إلى المضيف البعيد**
 
 ```mongorestore --host=[hostname] --port=[27017] [dump/]```
 
-**Restore with drop**
+**استعادة مع قطرة**
 
 ```mongorestore --drop [dump/]```
 
@@ -31,7 +31,7 @@ restores MongoDB data from mongodump output
 # PARAMETERS
 
 **--db** _name_
-> Target database name.
+> اسم قاعدة بيانات الهدف.
 
 **--collection** _name_
 > Target collection.

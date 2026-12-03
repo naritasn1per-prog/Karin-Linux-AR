@@ -4,19 +4,19 @@ generates grayscale gradient images
 
 # TLDR
 
-**Create horizontal gradient**
+**إنشاء تدرج أفقي**
 
 ```pgmramp -lr [256] [256] > [gradient.pgm]```
 
-**Create vertical gradient**
+**إنشاء التدرج العمودي**
 
 ```pgmramp -tb [256] [256] > [gradient.pgm]```
 
-**Create diagonal gradient**
+**إنشاء تدرج قطري**
 
 ```pgmramp -diagonal [256] [256] > [gradient.pgm]```
 
-**Create circular gradient**
+**إنشاء تدرج دائري**
 
 ```pgmramp -ellipse [256] [256] > [gradient.pgm]```
 

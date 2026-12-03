@@ -39,7 +39,7 @@ Configurable TUI clipboard manager for Unix
 # PARAMETERS
 
 **-listen**
-> Run a background listener process that monitors clipboard changes.
+> تشغيل عملية مستمع الخلفية التي تراقب التغييرات الحافظة.
 
 **--listen-shell**
 > Run the listener in the current terminal for debugging.
@@ -51,7 +51,7 @@ Configurable TUI clipboard manager for Unix
 > Copy string to the system clipboard. Accepts stdin.
 
 **-p**
-> Print the current clipboard content to the console.
+> طباعة محتوى الحافظة الحالي إلى وحدة التحكم.
 
 **-output-all**
 > Print entire clipboard history to stdout.
@@ -78,13 +78,13 @@ Configurable TUI clipboard manager for Unix
 > Pause clipboard monitoring for a specified duration (e.g., 5m, 1h).
 
 **-v**
-> Print the version.
+> يطبع الإصدار.
 
 **keep**
 > Keep the TUI open after selecting an item to copy.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

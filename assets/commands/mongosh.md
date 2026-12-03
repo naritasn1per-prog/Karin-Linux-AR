@@ -4,7 +4,7 @@ modern MongoDB shell
 
 # TLDR
 
-**Connect to local database**
+**الاتصال بقاعدة البيانات المحلية**
 
 ```mongosh```
 
@@ -12,7 +12,7 @@ modern MongoDB shell
 
 ```mongosh [mongodb://host:27017/dbname]```
 
-**Connect with authentication**
+**الاتصال مع المصادقة**
 
 ```mongosh -u [user] -p [password] [dbname]```
 
@@ -20,7 +20,7 @@ modern MongoDB shell
 
 ```mongosh [dbname] [script.js]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```mongosh --eval "[db.collection.find()]"```
 
@@ -46,16 +46,16 @@ _CONNECTION_STRING_
 > MongoDB connection URI.
 
 **-u** _USER_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p** _PASSWORD_
-> Password for authentication.
+> كلمة مرور المصادقة.
 
 **--eval** _EXPR_
 > Evaluate JavaScript expression.
 
 **--nodb**
-> Start without database connection.
+> ابدأ بدون اتصال قاعدة البيانات.
 
 **--quiet**
 > Silence non-essential output.
@@ -76,7 +76,7 @@ _CONNECTION_STRING_
 > Force interactive shell after running files/eval.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

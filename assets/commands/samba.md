@@ -8,7 +8,7 @@ SMB/CIFS file sharing and Active Directory server
 
 ```samba -i```
 
-**Start with a specific configuration file**
+**ابدأ بملف تكوين محدد**
 
 ```samba -s [/etc/samba/smb.conf]```
 
@@ -43,13 +43,13 @@ SMB/CIFS file sharing and Active Directory server
 > Set debug logging level (0-10)
 
 **-s** _file_, **--configfile**=_file_
-> Use alternate configuration file
+> يستخدم ملف إعدادات بديلًا
 
 **--no-process-group**
 > Don't create a new process group
 
 **-V**, **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

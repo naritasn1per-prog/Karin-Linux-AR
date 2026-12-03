@@ -12,7 +12,7 @@ converts PAM/PNM images to TGA format
 
 ```pamtotga -cmap [input.pam] > [output.tga]```
 
-**Convert as monochrome**
+**تحويل كأحادي اللون**
 
 ```pamtotga -mono [input.pam] > [output.tga]```
 
@@ -49,7 +49,7 @@ converts PAM/PNM images to TGA format
 > Set the image ID in the TGA header.
 
 **-verbose**
-> Print information about the conversion process.
+> طباعة معلومات حول عملية التحويل.
 
 # DESCRIPTION
 

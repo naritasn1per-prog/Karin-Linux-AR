@@ -37,7 +37,7 @@ The command provides access to the C++ compiler with standard naming convention.
 # PARAMETERS
 
 **-o** _file_
-> Output file name
+> اسم ملف المخرجات
 
 **-c**
 > Compile without linking
@@ -52,7 +52,7 @@ The command provides access to the C++ compiler with standard naming convention.
 > C++ standard (c++11, c++14, c++17, c++20, c++23)
 
 **-Wall**
-> Enable all warnings
+> تمكين جميع التحذيرات
 
 **-Werror**
 > Treat warnings as errors
@@ -61,7 +61,7 @@ The command provides access to the C++ compiler with standard naming convention.
 > Add include directory
 
 **-L** _dir_
-> Add library directory
+> إضافة دليل المكتبة
 
 **-l** _lib_
 > Link library

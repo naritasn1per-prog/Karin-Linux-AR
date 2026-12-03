@@ -4,7 +4,7 @@ Line printer control program
 
 # TLDR
 
-**Show status of all printers**
+**اعرض حالة كل الطابعات**
 
 ```lpc status all```
 
@@ -12,7 +12,7 @@ Line printer control program
 
 ```lpc status [printer]```
 
-**Enter interactive mode**
+**أدخل الوضع التفاعلي**
 
 ```lpc```
 
@@ -23,7 +23,7 @@ Line printer control program
 # PARAMETERS
 
 _COMMAND_
-> Control command to execute.
+> أمر التحكم للتنفيذ.
 
 _PRINTER_
 > Printer name or "all" to apply to all printers.

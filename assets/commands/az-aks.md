@@ -69,7 +69,7 @@ AKS handles critical tasks like health monitoring, maintenance, and upgrades. Az
 # PARAMETERS
 
 **-g**, **--resource-group** _VALUE_
-> Name of the resource group.
+> اسم مجموعة الموارد.
 
 **-n**, **--name** _VALUE_
 > Name of the managed cluster.
@@ -78,7 +78,7 @@ AKS handles critical tasks like health monitoring, maintenance, and upgrades. Az
 > Kubernetes version for the cluster.
 
 **--node-count** _VALUE_
-> Number of nodes in the default node pool.
+> عدد العقد في تجمع العقدة الافتراضي.
 
 **--node-vm-size** _VALUE_
 > Size of virtual machines to create as Kubernetes nodes.

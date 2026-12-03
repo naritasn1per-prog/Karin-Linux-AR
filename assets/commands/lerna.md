@@ -12,11 +12,11 @@ manages JavaScript monorepos
 
 ```lerna bootstrap```
 
-**Run script in all packages**
+**تشغيل البرنامج النصي في جميع الحزم**
 
 ```lerna run [build]```
 
-**Run in specific package**
+**تشغيل في حزمة محددة**
 
 ```lerna run [build] --scope=[package-name]```
 
@@ -60,7 +60,7 @@ manages JavaScript monorepos
 > Target specific package.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

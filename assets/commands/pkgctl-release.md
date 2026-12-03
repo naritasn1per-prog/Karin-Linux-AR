@@ -8,7 +8,7 @@ Release Arch Linux package build artifacts
 
 ```pkgctl release -m "[commit message]"```
 
-**Release and automatically update the pacman database**
+**الافراج عن وتحديث تلقائيا قاعدة بيانات باكمان**
 
 ```pkgctl release --db-update -m "[commit message]"```
 
@@ -49,7 +49,7 @@ _PATH_
 > Release to the testing counterpart of the auto-detected repository.
 
 **-h**, **--help**
-> Show help text.
+> أظهر نص المساعدة.
 
 # DESCRIPTION
 

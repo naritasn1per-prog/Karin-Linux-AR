@@ -56,7 +56,7 @@ AI-powered agentic coding assistant CLI
 > Resume a specific conversation by session ID or name.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--model** _MODEL_
 > Specify the Claude model to use (aliases: sonnet, opus, haiku, or full model name).
@@ -119,7 +119,7 @@ AI-powered agentic coding assistant CLI
 > Skip permission prompts (use with caution in trusted environments).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # SLASH COMMANDS
 
@@ -130,10 +130,10 @@ AI-powered agentic coding assistant CLI
 > Reset conversation context.
 
 **/model**
-> Switch between available models.
+> التبديل بين النماذج المتاحة.
 
 **/compact**
-> Manually compress conversation history.
+> ضغط يدويا تاريخ المحادثة.
 
 **/cost**
 > Display session cost information.

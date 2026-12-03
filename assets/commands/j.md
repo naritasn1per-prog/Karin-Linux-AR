@@ -4,7 +4,7 @@ autojump shell function for quick directory navigation
 
 # TLDR
 
-**Jump to directory**
+**اقفز إلى الدليل**
 
 ```j [pattern]```
 
@@ -12,15 +12,15 @@ autojump shell function for quick directory navigation
 
 ```jc [pattern]```
 
-**Open directory in file manager**
+**افتح الدليل في مدير الملفات**
 
 ```jo [pattern]```
 
-**Show matching directories**
+**اعرض مطابقة الدلائل**
 
 ```j -s [pattern]```
 
-**Add directory to database**
+**إضافة دليل إلى قاعدة البيانات**
 
 ```j -a [/path/to/dir]```
 
@@ -31,19 +31,19 @@ autojump shell function for quick directory navigation
 # PARAMETERS
 
 _PATTERN_
-> Directory name pattern to match.
+> نمط اسم الدليل لمطابقة.
 
 **-s**
 > Show matching directories.
 
 **-a** _PATH_
-> Add path to database.
+> إضافة مسار إلى قاعدة البيانات.
 
 **-i**
 > Case-insensitive match.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

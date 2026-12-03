@@ -28,7 +28,7 @@ measures the latency and throughput of a web server by sending HTTP requests
 
 ```httping -Q [https://example.com]```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```httping -t [5] [https://example.com]```
 

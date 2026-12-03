@@ -79,7 +79,7 @@ TUI for reviewing diffs with inline annotations
 > Start with diffs collapsed
 
 **--line-numbers**
-> Show line numbers in gutter
+> أظهر أرقام الأسطر في المزراب
 
 **--blame**
 > Show blame gutter on startup
@@ -94,7 +94,7 @@ TUI for reviewing diffs with inline annotations
 > Disable all colors and syntax highlighting
 
 **--no-status-bar**
-> Hide the status bar
+> اخف شريط الحالة
 
 **--no-confirm-discard**
 > Skip confirmation when discarding annotations
@@ -112,7 +112,7 @@ TUI for reviewing diffs with inline annotations
 > Path to keybindings file
 
 **-V, --version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

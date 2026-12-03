@@ -76,10 +76,10 @@ Report the host's **firmware security attributes**
 > List available firmware updates for detected devices
 
 **update**
-> Download and install firmware updates
+> تنزيل وتثبيت تحديثات البرامج الثابتة
 
 **get-history**
-> Show firmware update history
+> أظهر تأريخ تحديث البرامج الثابتة
 
 **downgrade**
 > Downgrade firmware to older version

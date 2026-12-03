@@ -42,7 +42,7 @@ Show dependencies of **every installed** formula
 > List only dependencies declared directly by the formula.
 
 **--tree**
-> Print dependencies as a tree.
+> طباعة التبعيات كشجرة.
 
 **--union**
 > With several formulae, list a dependency if any of them needs it. The default is the intersection: a dependency listed only when every formula needs it.
@@ -57,7 +57,7 @@ Show dependencies of **every installed** formula
 > List dependencies of all installed formulae.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

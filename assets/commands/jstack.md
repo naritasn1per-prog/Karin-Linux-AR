@@ -36,7 +36,7 @@ prints Java thread stack traces for a given Java process
 > Print mixed mode (Java and native) stack traces.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

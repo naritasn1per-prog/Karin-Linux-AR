@@ -20,7 +20,7 @@ creates MS-DOS FAT filesystems
 
 ```mkdosfs -n "[LABEL]" [/dev/sdb1]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mkdosfs -v [/dev/sdb1]```
 
@@ -39,7 +39,7 @@ creates MS-DOS FAT filesystems
 # PARAMETERS
 
 _DEVICE_
-> Block device or image file.
+> جهاز كتلة أو ملف صورة.
 
 **-F** _SIZE_
 > FAT size (12, 16, or 32).
@@ -63,10 +63,10 @@ _DEVICE_
 > Number of bytes per logical sector (512, 1024, 2048, etc.).
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

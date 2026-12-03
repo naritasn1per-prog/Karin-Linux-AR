@@ -4,27 +4,27 @@ voxel game engine and sandbox game
 
 # TLDR
 
-**Start the game**
+**ابدأ اللعبة**
 
 ```luanti```
 
-**Start with specific game**
+**ابدأ بلعبة محددة**
 
 ```luanti --game [minetest_game]```
 
-**Start server only**
+**ابدأ الخادم فقط**
 
 ```luanti --server```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```luanti --address [server.example.com] --port [30000]```
 
-**Start with specific world**
+**ابدأ بعالم محدد**
 
 ```luanti --world [/path/to/world]```
 
-**Set player name**
+**تعيين اسم اللاعب**
 
 ```luanti --name [playername]```
 
@@ -43,7 +43,7 @@ voxel game engine and sandbox game
 # PARAMETERS
 
 **--server**
-> Run as dedicated server.
+> تشغيل كخادم مخصص.
 
 **--address** _ADDR_
 > Address to connect to or bind.
@@ -58,7 +58,7 @@ voxel game engine and sandbox game
 > World name in worlds directory.
 
 **--game**, **--gameid** _ID_
-> Game to use.
+> لعبة لاستخدام.
 
 **--name** _NAME_
 > Player name.
@@ -67,10 +67,10 @@ voxel game engine and sandbox game
 > Password for server.
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--info**
-> Print more information.
+> طباعة المزيد من المعلومات.
 
 **--verbose**
 > Print even more information.
@@ -82,10 +82,10 @@ voxel game engine and sandbox game
 > Migrate world to different backend.
 
 **--version**
-> Print version.
+> يطبع الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

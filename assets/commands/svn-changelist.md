@@ -8,7 +8,7 @@ Group Subversion working copy files
 
 ```svn changelist [mychangelist] [file1] [file2]```
 
-**Remove files from changelist**
+**إزالة الملفات من قائمة التغيير**
 
 ```svn changelist --remove [file1]```
 
@@ -42,7 +42,7 @@ _targets_
 > Read target paths from file, one per line.
 
 **--quiet**, **-q**
-> Suppress normal output.
+> يحجب المخرجات العادية.
 
 # DESCRIPTION
 

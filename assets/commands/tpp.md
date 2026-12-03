@@ -22,10 +22,10 @@ Terminal-based text presentations
 > Convert presentation to LaTeX format and write to output file
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version number
+> يعرض رقم الإصدار
 
 # DESCRIPTION
 
@@ -52,19 +52,19 @@ The tool supports animated text effects and real-time command execution, making 
 > Jump to start
 
 **e/E**
-> Jump to end
+> القفز إلى النهاية
 
 **l/L**
-> Reload current file
+> أعد تحميل الملف الحالي
 
 **c/C**
-> Open command line
+> افتح سطر الأوامر
 
 **q/Q**
-> Quit
+> إنهاء التنفيذ
 
 **?/h**
-> Show help
+> يعرض المساعدة
 
 # PRESENTATION FORMAT
 

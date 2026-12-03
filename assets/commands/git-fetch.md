@@ -28,7 +28,7 @@ Download objects and refs from remote repositories
 
 ```git fetch --tags```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```git fetch --dry-run```
 

@@ -68,7 +68,7 @@ Cost Explorer provides insights into spending patterns, forecasting, anomaly det
 > Set up automatic anomaly detection monitoring
 
 **create-anomaly-subscription**
-> Subscribe to alerts for a detected anomaly monitor
+> اشترك في التنبيهات للحصول على جهاز رصد الشذوذ المكتشف
 
 **create-cost-category-definition**
 > Define custom cost categorization rules

@@ -20,7 +20,7 @@ Fast fuzzy finder written in Rust
 
 ```sk -m```
 
-**Use as interactive command filter**
+**استخدم كمرشح أمر تفاعلي**
 
 ```sk -i -c '[rg --color=always {}]'```
 
@@ -76,7 +76,7 @@ Fast fuzzy finder written in Rust
 > Generate completions for bash, zsh, fish, powershell, elvish
 
 **-q**, **--query** _string_
-> Start with initial query string
+> ابدأ بسلسلة الاستعلام الأولية
 
 **--height** _lines_
 > Display height in lines or percentage

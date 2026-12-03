@@ -8,7 +8,7 @@ HTTP, HTTP2, and WebSocket protocol server for ASGI applications
 
 ```daphne [myproject.asgi]:application```
 
-**Run on specific host and port**
+**تشغيل على مضيف معين وميناء**
 
 ```daphne -b [0.0.0.0] -p [8000] [myproject.asgi]:application```
 
@@ -16,7 +16,7 @@ HTTP, HTTP2, and WebSocket protocol server for ASGI applications
 
 ```daphne -u [/tmp/daphne.sock] [myproject.asgi]:application```
 
-**Run with multiple worker threads**
+**تشغيل مع المواضيع عامل متعددة**
 
 ```daphne --threads [4] [myproject.asgi]:application```
 

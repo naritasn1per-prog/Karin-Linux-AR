@@ -62,10 +62,10 @@ PikaOS unified package manager
 > Specify a managed container name
 
 **--help**, **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**, **-v**
-> Show version number
+> يعرض رقم الإصدار
 
 # DESCRIPTION
 
@@ -79,7 +79,7 @@ pikman handles privilege escalation internally and must **not** be run with sudo
 > Install the specified package(s)
 
 **remove**, **r**
-> Remove an installed package
+> إزالة حزمة مثبتة
 
 **purge**
 > Fully purge a package including config files
@@ -94,16 +94,16 @@ pikman handles privilege escalation internally and must **not** be run with sudo
 > List installed packages (supports **--upgradable** and **--installed** filters)
 
 **update**
-> Update the list of available packages
+> تحديث قائمة الحزم المتاحة
 
 **upgrade**
 > Upgrade the system by installing/upgrading available packages
 
 **autoremove**
-> Remove all unused packages
+> إزالة جميع الحزم غير المستخدمة
 
 **clean**, **cl**
-> Clean the package manager cache
+> تنظيف مخبأ مدير الحزمة
 
 **init**
 > Initialize a managed container for cross-distro support
@@ -118,10 +118,10 @@ pikman handles privilege escalation internally and must **not** be run with sudo
 > Remove a program's desktop entry
 
 **log**
-> Show package manager logs
+> اعرض سجلات مدير الحزم
 
 **run**
-> Run a command inside a managed container
+> تشغيل أمر داخل حاوية مدارة
 
 **upgrades**
 > List the available upgrades on native and Flatpak targets (**--json** for JSON output)

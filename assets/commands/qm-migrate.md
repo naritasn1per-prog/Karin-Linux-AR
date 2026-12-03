@@ -40,7 +40,7 @@ Enable live **storage migration** for local disks
 > Use online/live migration for running VMs
 
 **--with-local-disks** _true|false_
-> Enable live storage migration for local disks
+> تمكين ترحيل التخزين المباشر للأقراص المحلية
 
 # DESCRIPTION
 

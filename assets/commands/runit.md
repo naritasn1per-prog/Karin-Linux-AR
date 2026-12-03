@@ -12,7 +12,7 @@ Cross-platform Unix init scheme with service supervision
 
 ```runsvdir -P [/etc/service]```
 
-**Check service status**
+**تحقق من حالة الخدمة**
 
 ```sv status [service_name]```
 

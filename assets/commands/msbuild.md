@@ -8,7 +8,7 @@ microsoft Build Engine
 
 ```msbuild [solution.sln]```
 
-**Build specific configuration**
+**بناء تكوين محدد**
 
 ```msbuild [project.csproj] /p:Configuration=[Release]```
 
@@ -57,7 +57,7 @@ _PROJECT_FILE_
 > Run restore before build.
 
 **/?**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

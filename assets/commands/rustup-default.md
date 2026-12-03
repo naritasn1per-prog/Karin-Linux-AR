@@ -12,11 +12,11 @@ Set the default Rust toolchain
 
 ```rustup default nightly```
 
-**Set specific version**
+**عيّن إصدارة محددة**
 
 ```rustup default [1.70.0]```
 
-**Show current default**
+**اعرض الحالي افتراضي**
 
 ```rustup default```
 

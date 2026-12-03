@@ -12,7 +12,7 @@ Query and set terminal capabilities
 
 ```tput setaf [2]```
 
-**Set background color**
+**ضبط لون الخلفية**
 
 ```tput setab [4]```
 
@@ -20,7 +20,7 @@ Query and set terminal capabilities
 
 ```tput sgr0```
 
-**Clear the screen**
+**امسح الشاشة**
 
 ```tput clear```
 
@@ -54,7 +54,7 @@ Query and set terminal capabilities
 # COMMON CAPABILITIES
 
 **bold**
-> Enable bold mode
+> مكّن الوضع الجريء
 
 **dim**
 > Enable half-bright/dim mode
@@ -63,7 +63,7 @@ Query and set terminal capabilities
 > Start/end underline mode
 
 **rev**
-> Enable reverse video mode
+> مكّن وضع الفيديو العكسي
 
 **blink**
 > Enable blinking text
@@ -78,19 +78,19 @@ Query and set terminal capabilities
 > Set foreground color (0-7 or 0-255)
 
 **setab** _n_
-> Set background color
+> ضبط لون الخلفية
 
 **clear**
-> Clear screen and move cursor home
+> امسح الشاشة وحرك المؤشر إلى المنزل
 
 **cup** _row_ _col_
-> Move cursor to position
+> حرّك المؤشر إلى الموضع
 
 **cols**
-> Print number of columns
+> طباعة عدد الأعمدة
 
 **lines**
-> Print number of lines
+> طباعة عدد الأسطر
 
 **sc** / **rc**
 > Save/restore cursor position

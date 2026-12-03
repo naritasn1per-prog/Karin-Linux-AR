@@ -19,7 +19,7 @@ Create printable paper globe strips
 # PARAMETERS
 
 _STRIPS_
-> Number of globe strips.
+> عدد من الشرائط الكرة الأرضية.
 
 _INPUT_
 > Input map image.

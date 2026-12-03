@@ -43,7 +43,7 @@ TUI to explore Crossplane traces like k9s
 > Kubernetes namespace to use.
 
 **--ctx**, **--context** _CONTEXT_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **--in**, **--stdin**
 > Read a JSON trace piped into stdin.
@@ -52,7 +52,7 @@ TUI to explore Crossplane traces like k9s
 > Command that generates the JSON trace (default: crossplane resource trace -o json).
 
 **--short**
-> Show short result columns for small screens.
+> اعرض أعمدة النتائج القصيرة للشاشات الصغيرة.
 
 **--nw**, **--no-watch**
 > Disable the automatic resource watcher.
@@ -69,7 +69,7 @@ TUI to explore Crossplane traces like k9s
 # KEY BINDINGS
 
 **j/k**, arrow keys
-> Move the cursor up or down.
+> حرك المؤشر لأعلى أو لأسفل.
 
 **enter**, **d**
 > Run kubectl describe on the resource.
@@ -93,10 +93,10 @@ TUI to explore Crossplane traces like k9s
 > Search and move between results.
 
 **h**, **?**
-> Show help.
+> يعرض المساعدة.
 
 **q**, **ctrl+c**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

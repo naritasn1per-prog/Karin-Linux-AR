@@ -61,10 +61,10 @@ Register mDNS/DNS-SD services and address mappings
 > Continue and reconnect if daemon becomes unavailable
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V, --version**
-> Show version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

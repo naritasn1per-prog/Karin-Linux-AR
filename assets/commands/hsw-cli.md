@@ -31,7 +31,7 @@ handshake wallet client
 # PARAMETERS
 
 _COMMAND_
-> Command to execute.
+> الأمر المطلوب تنفيذه.
 
 **get**
 > Get wallet info.
@@ -55,7 +55,7 @@ _COMMAND_
 > API key.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

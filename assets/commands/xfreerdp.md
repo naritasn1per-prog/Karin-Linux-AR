@@ -38,10 +38,10 @@ Connect with **shared** directory
 > Server hostname or IP address
 
 **/u:** _USERNAME_
-> Username for authentication
+> اسم المستخدم للمصادقة
 
 **/p:** _PASSWORD_
-> Password for authentication
+> كلمة المرور للمصادقة
 
 **/sound:** _DEVICE_
 > Enable audio redirection
@@ -50,13 +50,13 @@ Connect with **shared** directory
 > Enable dynamic resolution updates
 
 **+clipboard**
-> Enable clipboard redirection
+> مكّن إعادة توجيه الحافظة
 
 **/cert:ignore**
 > Ignore certificate warnings
 
 **/drive:** _PATH_,_NAME_
-> Share local directory
+> شارك الدليل المحلي
 
 **/f**
 > Fullscreen mode

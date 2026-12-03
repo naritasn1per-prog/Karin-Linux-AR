@@ -8,15 +8,15 @@ lists open files
 
 ```lsof```
 
-**Files opened by user**
+**الملفات التي فتحها المستخدم**
 
 ```lsof -u [username]```
 
-**Files opened by process**
+**الملفات التي فتحتها العملية**
 
 ```lsof -p [pid]```
 
-**Files using port**
+**الملفات باستخدام المنفذ**
 
 ```lsof -i :[port]```
 
@@ -24,7 +24,7 @@ lists open files
 
 ```lsof -i```
 
-**Files in directory**
+**الملفات في الدليل**
 
 ```lsof +D [/path/to/dir]```
 
@@ -51,19 +51,19 @@ lists open files
 # PARAMETERS
 
 _FILES_
-> Specific files to check.
+> ملفات محددة للتحقق.
 
 **-u** _USER_
-> Files opened by user.
+> الملفات التي يفتحها المستخدم.
 
 **-p** _PID_
-> Files opened by process.
+> الملفات التي تم فتحها بواسطة العملية.
 
 **-i** [_ADDR_]
 > Network connections.
 
 **+D** _DIR_
-> Files in directory.
+> الملفات في الدليل.
 
 **-c** _COMMAND_
 > Files opened by processes whose command name starts with _COMMAND_.
@@ -87,7 +87,7 @@ _FILES_
 > Show only files with link count less than 1 (i.e. unlinked but still open — useful for finding "deleted but open" files filling a disk).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

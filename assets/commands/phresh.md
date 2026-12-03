@@ -71,7 +71,7 @@ Human-readable output is the default for runtime commands. **--json** writes the
 # PARAMETERS
 
 **-v**, **--version**
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 **--json**
 > On runtime commands, write the result as one JSON value on stdout.

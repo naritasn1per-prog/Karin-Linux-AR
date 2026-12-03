@@ -41,7 +41,7 @@ The tool operates as a read-only utility and does not modify the filesystem. For
 # PARAMETERS
 
 **-V**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-d**, **--dentry-set=**_path_
 > Print directory entry information for a given path on the device.

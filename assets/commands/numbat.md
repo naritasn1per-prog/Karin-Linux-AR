@@ -4,11 +4,11 @@ High-precision scientific calculator with physical units
 
 # TLDR
 
-**Start the interactive calculator**
+**ابدأ الآلة الحاسبة التفاعلية**
 
 ```numbat```
 
-**Evaluate an expression**
+**تقييم تعبير ما**
 
 ```numbat -e "[expression]"```
 
@@ -27,7 +27,7 @@ High-precision scientific calculator with physical units
 # PARAMETERS
 
 **-e** _EXPRESSION_
-> Evaluate an expression and print the result.
+> تقييم التعبير وطباعة النتيجة.
 
 **--no-prelude**
 > Do not load the standard prelude (math functions, constants, unit definitions).

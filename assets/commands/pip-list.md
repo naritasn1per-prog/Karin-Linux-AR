@@ -4,7 +4,7 @@ List installed Python packages with versions
 
 # TLDR
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pip list```
 
@@ -28,7 +28,7 @@ List installed Python packages with versions
 
 ```pip list --not-required```
 
-**Exclude a package from output**
+**استبعاد حزمة من الإخراج**
 
 ```pip list --exclude [pip] --exclude [setuptools]```
 
@@ -45,13 +45,13 @@ List installed Python packages with versions
 > Show only up-to-date packages.
 
 **-e**, **--editable**
-> Show only editable packages.
+> اعرض الحزم القابلة للتحرير فقط.
 
 **-l**, **--local**
 > Show only virtualenv packages.
 
 **--user**
-> Show only user packages.
+> اعرض حزم المستخدم فقط.
 
 **--format** _format_
 > Output format (columns, freeze, json).
@@ -66,10 +66,10 @@ List installed Python packages with versions
 > Restrict to packages in specified installation path.
 
 **--exclude-editable**
-> Exclude editable packages from output.
+> استبعاد الحزم القابلة للتحرير من الإخراج.
 
 **--include-editable**
-> Include editable packages in output.
+> تضمين حزم قابلة للتحرير في الإخراج.
 
 # DESCRIPTION
 

@@ -32,7 +32,7 @@ Command-line language translator
 
 ```trans -id "[text]"```
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```trans -shell```
 
@@ -46,7 +46,7 @@ Command-line language translator
 > Brief mode; show only the translation.
 
 **-d**, **-dictionary**
-> Show dictionary definition of the word.
+> اعرض تعريف القاموس للكلمة.
 
 **-id**, **-identify**
 > Identify the language of the text.
@@ -55,7 +55,7 @@ Command-line language translator
 > Listen to translation via text-to-speech.
 
 **-speak**
-> Listen to the original text.
+> استمع إلى النص الأصلي.
 
 **-s**, **-source** _lang_
 > Specify source language.
@@ -64,10 +64,10 @@ Command-line language translator
 > Specify target language.
 
 **-i**, **-input** _file_
-> Read text from a file.
+> قراءة النص من ملف.
 
 **-o**, **-output** _file_
-> Write translation to a file.
+> اكتب ترجمة إلى ملف.
 
 **-shell**, **-interactive**
 > Start an interactive translation shell.
@@ -79,7 +79,7 @@ Command-line language translator
 > Print reference table of all supported languages.
 
 **-V**, **-version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-H**, **-help**
 > Print help message and exit.

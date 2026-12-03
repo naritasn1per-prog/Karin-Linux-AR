@@ -59,7 +59,7 @@ Efficiently clone, image, restore, or rescue an NTFS volume
 > Force cloning even if the volume is marked dirty.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

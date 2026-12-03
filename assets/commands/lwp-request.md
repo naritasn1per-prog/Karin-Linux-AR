@@ -24,15 +24,15 @@ command-line HTTP client from the LWP suite
 
 ```lwp-request -f [https://example.com/redirect]```
 
-**Use specific method**
+**استخدم طريقة محددة**
 
 ```lwp-request -m [DELETE] [https://api.example.com/resource]```
 
-**Set custom header**
+**ضبط ترويسة مخصصة**
 
 ```lwp-request -H 'Authorization: Bearer [token]' [https://api.example.com/]```
 
-**Save to file**
+**حفظ إلى ملف**
 
 ```lwp-request [https://example.com/file] > [output]```
 
@@ -49,7 +49,7 @@ command-line HTTP client from the LWP suite
 > Follow redirects.
 
 **-H** _HEADER_
-> Add custom header.
+> أضف ترويسة مخصصة.
 
 **-c** _TYPE_
 > Content-Type for request body.
@@ -61,28 +61,28 @@ command-line HTTP client from the LWP suite
 > Base URI for relative URLs.
 
 **-o** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-d**
 > Print request content/body.
 
 **-e**
-> Print response headers.
+> طباعة ترويسات الاستجابة.
 
 **-s**
-> Print response status.
+> حالة استجابة الطباعة.
 
 **-S**
 > Print request URL.
 
 **-U**
-> Print request headers.
+> طباعة ترويسات الطلب.
 
 **-t** _SECONDS_
 > Timeout.
 
 **-a**
-> Use text mode for content.
+> استخدم وضع النص للمحتوى.
 
 # DESCRIPTION
 

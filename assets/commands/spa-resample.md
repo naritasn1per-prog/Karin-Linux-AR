@@ -42,7 +42,7 @@ PipeWire resampler debugging utility
 > Verbose operation.
 
 **-h**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

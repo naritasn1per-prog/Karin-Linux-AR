@@ -60,7 +60,7 @@ displays a calendar in the Jalali format, similar to Unix **cal**
 > Display English names for weekdays.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -4,11 +4,11 @@ checks PostgreSQL database corruption using Access Method verification
 
 # TLDR
 
-**Check all databases**
+**تحقق من جميع قواعد البيانات**
 
 ```pg_amcheck --all```
 
-**Check a specific database**
+**تحقق من قاعدة بيانات محددة**
 
 ```pg_amcheck -d [database]```
 
@@ -20,7 +20,7 @@ checks PostgreSQL database corruption using Access Method verification
 
 ```pg_amcheck -d [database] --heapallindexed```
 
-**Check using multiple parallel connections**
+**تحقق باستخدام اتصالات متوازية متعددة**
 
 ```pg_amcheck --all --jobs [4]```
 
@@ -31,7 +31,7 @@ checks PostgreSQL database corruption using Access Method verification
 # PARAMETERS
 
 **-a**, **--all**
-> Check all databases.
+> تحقق من جميع قواعد البيانات.
 
 **-d**, **--database** _name_
 > Database to check.
@@ -40,7 +40,7 @@ checks PostgreSQL database corruption using Access Method verification
 > Check specific table.
 
 **-i**, **--index** _index_
-> Check specific index.
+> تحقق من فهرس معين.
 
 **-s**, **--schema** _schema_
 > Check tables and indexes in the specified schema only.

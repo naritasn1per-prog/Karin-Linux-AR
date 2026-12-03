@@ -8,11 +8,11 @@ Static module bundler for JavaScript
 
 ```webpack```
 
-**Build with a specific configuration file**
+**بناء مع ملف تكوين معين**
 
 ```webpack --config [webpack.config.js]```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```webpack --mode production```
 
@@ -24,11 +24,11 @@ Static module bundler for JavaScript
 
 ```webpack --watch```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```webpack --output-path [path/to/dist]```
 
-**Start the development server**
+**ابدأ خادم التطوير**
 
 ```webpack serve```
 
@@ -55,7 +55,7 @@ Static module bundler for JavaScript
 > Initialize a new webpack project.
 
 **info**, **i**
-> Output information about your system.
+> معلومات الإخراج حول النظام الخاص بك.
 
 **configtest**, **t**
 > Validate a webpack configuration file.
@@ -67,7 +67,7 @@ Static module bundler for JavaScript
 > Name of the configuration to use.
 
 **-m**, **--merge**
-> Merge multiple configurations.
+> دمج تكوينات متعددة.
 
 **--mode** _mode_
 > Set mode: **production**, **development**, or **none**.
@@ -85,10 +85,10 @@ Static module bundler for JavaScript
 > Stats output level: errors-only, minimal, normal, verbose.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

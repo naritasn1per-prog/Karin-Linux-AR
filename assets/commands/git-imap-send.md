@@ -8,7 +8,7 @@ Upload patches to IMAP drafts folder
 
 ```git format-patch origin | git imap-send```
 
-**Send from file**
+**إرسال من ملف**
 
 ```git imap-send < [patches.mbox]```
 
@@ -22,13 +22,13 @@ Upload patches to IMAP drafts folder
 > Use libcurl for IMAP.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

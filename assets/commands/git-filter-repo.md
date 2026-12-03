@@ -12,7 +12,7 @@ Fast, safe tool for rewriting Git repository history
 
 ```git filter-repo --path-rename [old/path:new/path]```
 
-**Remove large files**
+**إزالة الملفات الكبيرة**
 
 ```git filter-repo --strip-blobs-bigger-than [10M]```
 
@@ -73,7 +73,7 @@ Fast, safe tool for rewriting Git repository history
 > Skip the fresh-clone safety check.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

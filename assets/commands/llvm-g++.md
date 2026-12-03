@@ -8,7 +8,7 @@ Obsolete G++-based C++ front-end for LLVM, superseded by clang++
 
 ```llvm-g++ -o [program] [source.cpp]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```llvm-g++ -O2 -o [program] [source.cpp]```
 
@@ -31,7 +31,7 @@ Modern equivalent using **clang++**
 # PARAMETERS
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-O** _level_
 > Optimization level (0-3, s).
@@ -43,7 +43,7 @@ Modern equivalent using **clang++**
 > Compile only, no linking.
 
 **-S**
-> Generate assembly output.
+> توليد الناتج التجمع.
 
 **-std=** _standard_
 > C++ standard version (at most c++98 / gnu++98 and partial c++0x, as in GCC 4.2).
@@ -52,7 +52,7 @@ Modern equivalent using **clang++**
 > Add a directory to the header search path.
 
 **-L** _directory_
-> Add a directory to the library search path.
+> إضافة دليل إلى مسار البحث في المكتبة.
 
 **-l**_name_
 > Link with library _name_.
@@ -61,7 +61,7 @@ Modern equivalent using **clang++**
 > Include debug information.
 
 **--help**
-> Print a summary of command line options.
+> طباعة ملخص خيارات سطر الأوامر.
 
 # DESCRIPTION
 

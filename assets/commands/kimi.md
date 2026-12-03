@@ -51,7 +51,7 @@ Start in **Plan mode** for read-only exploration
 > Output format for non-interactive runs.
 
 **-c**, **--continue**
-> Resume the most recent session in the current directory.
+> استئناف أحدث جلسة في المجلد الحالي.
 
 **-S**, **--session** [_ID_]
 > Resume a previous session; without an ID a session picker opens.
@@ -78,10 +78,10 @@ Start in **Plan mode** for read-only exploration
 > Add an extra workspace directory (repeatable).
 
 **-V**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # COMMANDS
 
@@ -118,7 +118,7 @@ Start in **Plan mode** for read-only exploration
 > Toggle Plan mode
 
 **Ctrl+G**
-> Edit the input in an external editor
+> تحرير المدخلات في محرر خارجي
 
 **Esc**
 > Interrupt the current turn

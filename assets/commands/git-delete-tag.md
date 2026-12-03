@@ -4,11 +4,11 @@ Delete both local and remote tags
 
 # TLDR
 
-**Delete a local and remote tag**
+**حذف علامة محلية وبعيدة**
 
 ```git delete-tag [tag_name]```
 
-**Delete multiple tags at once**
+**حذف علامات متعددة في وقت واحد**
 
 ```git delete-tag [tag1] [tag2]```
 

@@ -8,7 +8,7 @@ creates a new GitHub repository and adds it as a remote
 
 ```hub create```
 
-**Create with description**
+**إنشاء مع الوصف**
 
 ```hub create -d "[description]"```
 
@@ -20,7 +20,7 @@ creates a new GitHub repository and adds it as a remote
 
 ```hub create [org/repo]```
 
-**Create and open in browser**
+**إنشاء وفتح في المتصفح**
 
 ```hub create --browse```
 
@@ -44,7 +44,7 @@ creates a new GitHub repository and adds it as a remote
 > Repository homepage URL.
 
 **-o**, **--browse**
-> Open the new repository in a web browser.
+> افتح المستودع الجديد في متصفح ويب.
 
 **-c**, **--copy**
 > Copy the new repository URL to the clipboard instead of printing.

@@ -4,7 +4,7 @@ Manage Azure Queue Storage and messages
 
 # TLDR
 
-**Create a queue**
+**إنشاء قائمة انتظار**
 
 ```az storage queue create --name [myqueue] --account-name [mystorageaccount]```
 
@@ -47,7 +47,7 @@ Manage Azure Queue Storage and messages
 > Delete a queue and any messages it contains.
 
 **list**
-> List queues in a storage account.
+> قائمة قوائم الانتظار في حساب تخزين.
 
 **exists**
 > Return a boolean indicating whether the queue exists.
@@ -65,7 +65,7 @@ Manage Azure Queue Storage and messages
 > Set user-defined metadata on the queue.
 
 **policy create / delete / list / show / update**
-> Manage stored access policies for the queue.
+> إدارة سياسات الوصول المخزنة لقائمة الانتظار.
 
 **message put / get / peek / delete / update / clear**
 > Manage queue messages. These live under **az storage message**, not **az storage queue**.

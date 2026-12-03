@@ -4,7 +4,7 @@ Deploy serverless functions to cloud providers
 
 # TLDR
 
-**Create new service**
+**إنشاء خدمة جديدة**
 
 ```serverless create --template [aws-nodejs] --name [my-service]```
 
@@ -20,7 +20,7 @@ Deploy serverless functions to cloud providers
 
 ```serverless invoke -f [functionName]```
 
-**View logs**
+**عرض السجلات**
 
 ```serverless logs -f [functionName]```
 
@@ -43,7 +43,7 @@ Deploy serverless functions to cloud providers
 # PARAMETERS
 
 **create**
-> Create new service.
+> إنشاء خدمة جديدة.
 
 **deploy**
 > Deploy service.
@@ -82,7 +82,7 @@ Deploy serverless functions to cloud providers
 > AWS region.
 
 **--config**, **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

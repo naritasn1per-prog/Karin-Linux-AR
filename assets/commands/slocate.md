@@ -16,7 +16,7 @@ Security-aware file location database
 
 ```slocate -u```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```slocate -S```
 
@@ -35,7 +35,7 @@ Security-aware file location database
 # PARAMETERS
 
 **-i**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 **-u**
 > Update database.

@@ -27,10 +27,10 @@ TUI podcast client for the terminal
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **--import** _PATH_
 > Path to an OPML file of feeds to import; adds subscriptions and exits.

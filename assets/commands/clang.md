@@ -39,7 +39,7 @@ The compiler supports modern language standards (C17, C++20, C++23), sanitizers 
 # PARAMETERS
 
 **-o** _file_
-> Output file name
+> اسم ملف المخرجات
 
 **-c**
 > Compile without linking
@@ -54,7 +54,7 @@ The compiler supports modern language standards (C17, C++20, C++23), sanitizers 
 > Language standard (c11, c17, c++17, c++20)
 
 **-Wall**
-> Enable common warnings
+> تمكين التحذيرات الشائعة
 
 **-Wextra**
 > Enable extra warnings
@@ -66,7 +66,7 @@ The compiler supports modern language standards (C17, C++20, C++23), sanitizers 
 > Add include directory
 
 **-L** _dir_
-> Add library directory
+> إضافة دليل المكتبة
 
 **-l** _lib_
 > Link library

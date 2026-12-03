@@ -34,16 +34,16 @@ Go to **line** number
 > Open files using specific character encoding
 
 **--list-encodings**
-> Print all supported encodings
+> اطبع كل الترميزات المدعومة
 
 **+**_LINE_
-> Go to specified line number
+> اذهب إلى رقم السطر المحدد
 
 **--new-window**
-> Open in new window
+> افتح في نافذة جديدة
 
 **--new-document**
-> Open new document
+> افتح مستند جديد
 
 # DESCRIPTION
 

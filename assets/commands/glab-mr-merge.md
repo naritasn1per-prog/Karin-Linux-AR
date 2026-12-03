@@ -8,11 +8,11 @@ Merge a GitLab merge request
 
 ```glab mr merge [number]```
 
-**Merge with squash**
+**دمج مع الاسكواش**
 
 ```glab mr merge [number] --squash```
 
-**Merge without deleting branch**
+**دمج دون حذف فرع**
 
 ```glab mr merge [number] --remove-source-branch=false```
 

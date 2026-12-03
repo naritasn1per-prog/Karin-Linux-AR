@@ -45,10 +45,10 @@ TUI for inspecting Sidekiq activity in the terminal
 > Write a CPU profile to file.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

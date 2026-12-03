@@ -8,7 +8,7 @@ node-based workflow system for Stable Diffusion
 
 ```python [main.py]```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```python [main.py] --port [8188]```
 
@@ -56,7 +56,7 @@ node-based workflow system for Stable Diffusion
 > Low VRAM mode for GPUs with limited memory.
 
 **--dont-print-server**
-> Suppress server output.
+> قمع إخراج الخادم.
 
 **--output-directory** _DIR_
 > Custom output directory.

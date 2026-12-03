@@ -51,7 +51,7 @@ Clippy integrates with Cargo and analyzes code during compilation, providing act
 > Check all targets including tests and examples.
 
 **--all-features**
-> Check with all features enabled.
+> تحقق مع تمكين جميع الميزات.
 
 **--release**
 > Check in release mode.

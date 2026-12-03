@@ -8,7 +8,7 @@ CSV to tab-separated values converter
 
 ```csv2tsv [input.csv] > [output.tsv]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [input.csv] | csv2tsv > [output.tsv]```
 
@@ -52,10 +52,10 @@ _FILE_
 > Quoting character in the CSV input (default: double quote).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

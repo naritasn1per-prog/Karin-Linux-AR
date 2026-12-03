@@ -4,7 +4,7 @@ Manage Pixi project settings and platforms
 
 # TLDR
 
-**Add a platform**
+**إضافة منصة**
 
 ```pixi project platform add [platform]```
 
@@ -12,7 +12,7 @@ Manage Pixi project settings and platforms
 
 ```pixi project platform list```
 
-**Add a channel**
+**إضافة قناة**
 
 ```pixi project channel add [channel]```
 
@@ -20,7 +20,7 @@ Manage Pixi project settings and platforms
 
 ```pixi project version bump [major|minor|patch]```
 
-**Set project description**
+**تعيين وصف المشروع**
 
 ```pixi project description set "[description]"```
 

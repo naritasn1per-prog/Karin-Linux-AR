@@ -20,7 +20,7 @@ Fast TypeScript execution with esbuild
 
 ```node --import tsx [script.ts]```
 
-**Run with environment variables**
+**تشغيل مع متغيرات البيئة**
 
 ```tsx [script.ts] --env-file [.env]```
 
@@ -49,10 +49,10 @@ Fast TypeScript execution with esbuild
 > Disable transform caching.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

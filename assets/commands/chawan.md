@@ -47,7 +47,7 @@ Text-mode web browser and terminal pager
 > Execute a JavaScript string or file; .mjs files run as ES modules.
 
 **-v**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-C**, **--config** _file_
 > Override the default configuration file search path.
@@ -68,7 +68,7 @@ Text-mode web browser and terminal pager
 > Start in visual mode, opening the configured home page.
 
 **-h**, **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Colorize text and print sharks with pride flag colors
 
 # TLDR
 
-**Display a colorful shark**
+**عرض سمكة قرش ملونة**
 
 ```blahaj --shark```
 
@@ -32,7 +32,7 @@ Colorize text and print sharks with pride flag colors
 
 ```blahaj --flags```
 
-**Use a random color scheme**
+**استخدم نظام ألوان عشوائي**
 
 ```echo "[text]" | blahaj --random```
 
@@ -58,7 +58,7 @@ The tool can colorize text by character, word, or line using various pride flag 
 > Color scheme to use (default: trans)
 
 **-r, --random**
-> Use a random color scheme
+> استخدم نظام ألوان عشوائي
 
 **-i, --individual**
 > Color individual characters
@@ -76,7 +76,7 @@ The tool can colorize text by character, word, or line using various pride flag 
 > List all available color schemes/flags
 
 **-h, --help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # AVAILABLE FLAGS
 

@@ -29,16 +29,16 @@ Show **global** manpath
 > Print debugging information
 
 **-q, --quiet**
-> Suppress warnings
+> يحجب التحذيرات
 
 **-c, --catpath**
 > Show catpath instead of manpath
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 # ENVIRONMENT
 

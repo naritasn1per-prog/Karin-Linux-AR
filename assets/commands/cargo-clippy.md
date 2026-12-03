@@ -12,7 +12,7 @@ Rust linter for catching common mistakes
 
 ```cargo clippy --all-targets```
 
-**Lint with all features**
+**لينت مع جميع الميزات**
 
 ```cargo clippy --all-features```
 
@@ -50,10 +50,10 @@ Rust linter for catching common mistakes
 > Lint all targets (lib, bin, tests, examples, benches)
 
 **--all-features**
-> Enable all available features
+> تمكين جميع الميزات المتاحة
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--release**
 > Lint in release mode

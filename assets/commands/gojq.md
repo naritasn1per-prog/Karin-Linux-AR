@@ -8,11 +8,11 @@ Pure Go implementation of jq JSON processor
 
 ```cat [file.json] | gojq .```
 
-**Extract a field**
+**استخراج حقل**
 
 ```cat [file.json] | gojq '.[field]'```
 
-**Filter array elements**
+**تصفية عناصر المصفوفة**
 
 ```cat [file.json] | gojq '.[] | select(.active == true)'```
 
@@ -20,7 +20,7 @@ Pure Go implementation of jq JSON processor
 
 ```cat [file.json] | gojq '[.[] | {name: .title, id: .uuid}]'```
 
-**Read from file directly**
+**قراءة من الملف مباشرة**
 
 ```gojq '.users[]' [file.json]```
 
@@ -52,7 +52,7 @@ Pure Go implementation of jq JSON processor
 > Don't read input; useful with --argjson.
 
 **-e**, **--exit-status**
-> Set exit code based on output.
+> اضبط رمز الخروج بناءً على الإخراج.
 
 **-s**, **--slurp**
 > Read all inputs into array.
@@ -64,10 +64,10 @@ Pure Go implementation of jq JSON processor
 > Force colored output.
 
 **-M**, **--monochrome-output**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--tab**
-> Use tabs for indentation.
+> استخدم الألسنة للمسافة البادئة.
 
 **--indent** _n_
 > Set indentation level.
@@ -79,7 +79,7 @@ Pure Go implementation of jq JSON processor
 > Output as YAML instead of JSON.
 
 **--arg** _name_ _value_
-> Set variable to string value.
+> اضبط المتغير إلى قيمة السلسلة.
 
 **--argjson** _name_ _json_
 > Set variable to JSON value.
@@ -91,10 +91,10 @@ Pure Go implementation of jq JSON processor
 > Set variable to raw file contents.
 
 **-f**, **--from-file** _file_
-> Read filter from file.
+> قراءة الفلتر من الملف.
 
 **-L** _path_
-> Add directory to module search path.
+> إضافة دليل إلى مسار البحث وحدة.
 
 # DESCRIPTION
 

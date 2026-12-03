@@ -20,11 +20,11 @@ GNU roff typesetting processor
 
 ```troff -v```
 
-**Enable all warnings**
+**تمكين جميع التحذيرات**
 
 ```troff -w all [file]```
 
-**Format with compatibility mode**
+**تنسيق مع وضع التوافق**
 
 ```troff -C [file]```
 
@@ -41,7 +41,7 @@ GNU roff typesetting processor
 > Print backtrace with each warning or error message.
 
 **-c**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **-C**
 > Enable compatibility mode with traditional troff.
@@ -56,7 +56,7 @@ GNU roff typesetting processor
 > Search directory for font files.
 
 **-i**
-> Read standard input after processing files.
+> قراءة المدخلات القياسية بعد معالجة الملفات.
 
 **-m** _name_
 > Include macro package (e.g., **man**, **ms**, **me**, **mom**).
@@ -77,13 +77,13 @@ GNU roff typesetting processor
 > Enable unsafe mode (allows dangerous requests).
 
 **-v**
-> Print version number.
+> طباعة رقم الإصدار.
 
 **-w** _name_
 > Enable warning name. Use **-w all** for most warnings.
 
 **-W** _name_
-> Disable warning name.
+> عطّل اسم التحذير.
 
 # DESCRIPTION
 

@@ -8,11 +8,11 @@ Display project dependency tree
 
 ```uv tree```
 
-**Show tree with depth limit**
+**اعرض شجرة مع عمق حد**
 
 ```uv tree --depth [n]```
 
-**Show inverted tree**
+**اعرض شجرة مقلوب**
 
 ```uv tree --invert```
 
@@ -30,10 +30,10 @@ Display project dependency tree
 > Limit tree depth.
 
 **--invert**
-> Show reverse dependencies.
+> إظهار التبعيات العكسية.
 
 **--package** _name_
-> Show specific package.
+> أظهر حزمة محددة.
 
 **--no-dev**
 > Exclude dev dependencies.

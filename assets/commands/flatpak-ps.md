@@ -27,7 +27,7 @@ List the **column names** this command accepts
 # PARAMETERS
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--verbose**
 > Print debug information while the command runs.

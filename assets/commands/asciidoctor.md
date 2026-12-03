@@ -40,7 +40,7 @@ AsciiDoc is a lightweight markup language for writing documentation, articles, b
 > Output backend (html5, docbook5, manpage)
 
 **-o** _file_
-> Output file
+> ملف المخرجات
 
 **-D** _dir_
 > Output directory
@@ -55,7 +55,7 @@ AsciiDoc is a lightweight markup language for writing documentation, articles, b
 > Safe mode (unsafe, safe, server, secure)
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **--trace**
 > Show backtrace on errors

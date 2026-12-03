@@ -4,7 +4,7 @@ interactive spell checker
 
 # TLDR
 
-**Check file interactively**
+**تحقق من الملف بشكل تفاعلي**
 
 ```ispell [file.txt]```
 
@@ -16,7 +16,7 @@ interactive spell checker
 
 ```ispell -l < [file.txt]```
 
-**Use specific dictionary**
+**استخدم قاموساً محدداً**
 
 ```ispell -d [american] [file.txt]```
 
@@ -41,7 +41,7 @@ interactive spell checker
 > List misspelled words only.
 
 **-d** _DICT_
-> Use specific dictionary.
+> استخدم قاموساً محدداً.
 
 **-t**
 > TeX/LaTeX mode.
@@ -86,7 +86,7 @@ interactive spell checker
 > Personal dictionary file.
 
 **-L** _LINES_
-> Number of context lines to display.
+> عدد خطوط السياق المراد عرضها.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Interactive REPL environment for Haskell
 
 # TLDR
 
-**Start interactive session**
+**بدء جلسة تفاعلية**
 
 ```ghci```
 
@@ -34,7 +34,7 @@ _FILES_
 > Haskell files to load.
 
 **:load** _FILE_
-> Load a module.
+> تحميل وحدة نمطية.
 
 **:reload**
 > Reload current modules.
@@ -61,10 +61,10 @@ _FILES_
 > Exit GHCi.
 
 **-i** _DIR1:...:DIRn_
-> Add directories to the source file search path.
+> إضافة الدلائل إلى مسار البحث عن الملف المصدر.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

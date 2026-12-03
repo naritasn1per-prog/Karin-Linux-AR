@@ -63,7 +63,7 @@ network tool for crafting TCP/IP packets
 > Port scan mode, e.g. `-8 1-1000`.
 
 **-V**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--flood**
 > Flood mode (fast as possible).

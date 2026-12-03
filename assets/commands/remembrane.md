@@ -61,7 +61,7 @@ Every store, forget, and reinforce operation is journaled, so **snapshot**, **di
 > List stored memories (optionally filtered by namespace).
 
 **forget** _memory_id_
-> Delete one memory by id.
+> حذف ذاكرة واحدة بواسطة معرف.
 
 **export** [**--namespace** _ns_]
 > Export memories as JSON to stdout.

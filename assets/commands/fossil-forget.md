@@ -4,11 +4,11 @@ untrack files without deleting them
 
 # TLDR
 
-**Forget a file**
+**انس ملف**
 
 ```fossil forget [file]```
 
-**Forget multiple files**
+**نسيان ملفات متعددة**
 
 ```fossil forget [file1] [file2]```
 

@@ -12,7 +12,7 @@ Play desktop sound events
 
 ```canberra-gtk-play --file [path/to/sound.ogg]```
 
-**Play a sound event with a description**
+**تشغيل حدث صوتي مع وصف**
 
 ```canberra-gtk-play --id [bell] --description "[Alert sound]"```
 

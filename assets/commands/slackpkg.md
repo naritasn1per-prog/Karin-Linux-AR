@@ -16,15 +16,15 @@ Automated Slackware package management tool
 
 ```slackpkg file-search [filename]```
 
-**Install a package**
+**تثبيت حزمة**
 
 ```slackpkg install [package_name]```
 
-**Upgrade a package**
+**ترقية حزمة**
 
 ```slackpkg upgrade [package_name]```
 
-**Upgrade all installed packages**
+**ترقية جميع الحزم المثبتة**
 
 ```slackpkg upgrade-all```
 
@@ -32,7 +32,7 @@ Automated Slackware package management tool
 
 ```slackpkg -batch=on -default_answer=y upgrade-all```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```slackpkg remove [package_name]```
 
@@ -108,10 +108,10 @@ Automated Slackware package management tool
 > Install all packages in a template from /etc/slackpkg/templates
 
 **remove-template** _name_
-> Remove all packages in a template
+> إزالة جميع الحزم في قالب
 
 **help**
-> Show actions with a short description
+> إظهار الإجراءات مع وصف قصير
 
 # DESCRIPTION
 

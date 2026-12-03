@@ -16,11 +16,11 @@ Stream database changes via change data capture
 
 ```sequin consumers create [name]```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```sequin status```
 
-**View logs**
+**عرض السجلات**
 
 ```sequin logs```
 
@@ -40,13 +40,13 @@ Stream database changes via change data capture
 > Manage consumers.
 
 **status**
-> Show status.
+> يعرض الحالة.
 
 **logs**
-> View logs.
+> يعرض السجلات.
 
 **--config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 # DESCRIPTION
 

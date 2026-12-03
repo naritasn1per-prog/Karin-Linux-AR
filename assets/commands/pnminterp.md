@@ -8,11 +8,11 @@ Enlarge PNM images by interpolation
 
 ```pnminterp [factor] [input.pnm] > [output.pnm]```
 
-**Double image size**
+**حجم الصورة مزدوج**
 
 ```pnminterp 2 [input.pnm] > [output.pnm]```
 
-**Triple image size**
+**حجم الصورة الثلاثي**
 
 ```pnminterp 3 [input.pnm] > [output.pnm]```
 
@@ -26,7 +26,7 @@ _N_
 > Scaling factor (integer multiplier).
 
 _FILE_
-> Input PNM file.
+> ملف PNM للإدخال.
 
 # DESCRIPTION
 

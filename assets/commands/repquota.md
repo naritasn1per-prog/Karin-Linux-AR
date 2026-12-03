@@ -41,7 +41,7 @@ Report filesystem disk quota usage
 > Report on user quotas (default)
 
 **-g, --group**
-> Report on group quotas
+> تقرير عن حصص المجموعات
 
 **-v, --verbose**
 > Include users/groups with no storage used

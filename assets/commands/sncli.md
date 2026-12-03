@@ -24,7 +24,7 @@ Terminal client for Simplenote
 
 ```sncli -t "[My Note Title]" create```
 
-**Edit a note by key**
+**تحرير ملاحظة بواسطة مفتاح**
 
 ```sncli -k [note_key] edit```
 
@@ -46,7 +46,7 @@ Terminal client for Simplenote
 > Do not perform a server sync on startup.
 
 **-r**, **--regex**
-> Treat search string as a regular expression.
+> تعامل مع سلسلة البحث كتعبير عادي.
 
 **-k** _KEY_, **--key** _KEY_
 > Specify note key for commands that operate on a single note.
@@ -58,7 +58,7 @@ Terminal client for Simplenote
 > Specify configuration file.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

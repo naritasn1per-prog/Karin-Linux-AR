@@ -31,10 +31,10 @@ Display **help**
 # PARAMETERS
 
 **-p, --playback**
-> Play audio file
+> تشغيل ملف الصوت
 
 **-r, --record**
-> Record to audio file
+> سجل إلى ملف صوتي
 
 **-q, --quality _level_**
 > Resampler quality (0-15, default 4)
@@ -46,10 +46,10 @@ Display **help**
 > Sample rate in Hz
 
 **--channels _num_**
-> Number of channels
+> عدد القنوات
 
 **--target _target_**
-> Target node to connect to
+> الهدف عقدة إلى اتصال إلى
 
 # DESCRIPTION
 

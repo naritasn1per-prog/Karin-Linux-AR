@@ -20,7 +20,7 @@ reformats C source code according to specified style guidelines
 
 ```indent -orig [source.c]```
 
-**Output to different file**
+**إخراج إلى ملفّ مختلف**
 
 ```indent [input.c] -o [output.c]```
 
@@ -51,16 +51,16 @@ reformats C source code according to specified style guidelines
 > Linux kernel style.
 
 **-ts** _N_
-> Set tab size.
+> ضبط لسان حجم.
 
 **-i** _N_
 > Set indentation level.
 
 **-l** _N_
-> Maximum line length.
+> أقصى طول للخط.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-npro**
 > Do not read .indent.pro profile files.
@@ -75,7 +75,7 @@ reformats C source code according to specified style guidelines
 > Do not force newlines after commas in declarations.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

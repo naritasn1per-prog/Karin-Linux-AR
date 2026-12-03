@@ -4,15 +4,15 @@ Update dependencies in Cargo.lock
 
 # TLDR
 
-**Update all dependencies**
+**تحديث جميع التبعيات**
 
 ```cargo update```
 
-**Update specific package**
+**تحديث حزمة محددة**
 
 ```cargo update -p [package]```
 
-**Update to specific version**
+**تحديث إلى إصدار محدد**
 
 ```cargo update -p [package] --precise [1.2.3]```
 
@@ -65,10 +65,10 @@ When used with `-p`, only the specified package is updated conservatively. The `
 > Equivalent to --locked --offline
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 # BEHAVIOR
 

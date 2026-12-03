@@ -16,7 +16,7 @@ Directory and DNS brute-forcing tool
 
 ```gobuster vhost -u [https://example.com] -w [wordlist.txt]```
 
-**With file extensions**
+**مع ملحقات الملفات**
 
 ```gobuster dir -u [https://example.com] -w [wordlist.txt] -x [php,html,txt]```
 
@@ -62,25 +62,25 @@ Directory and DNS brute-forcing tool
 > Wordlist file.
 
 **-t** _n_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **-x** _extensions_
-> File extensions to search.
+> امتدادات الملفات للبحث.
 
 **-r**
 > Follow redirects.
 
 **-k**
-> Skip TLS certificate verification.
+> يتجاوز التحقّق من شهادة TLS.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-s** _codes_
 > Status codes to consider valid.
 
 **-b** _codes_
-> Status codes to blacklist.
+> رموز الحالة إلى القائمة السوداء.
 
 # DESCRIPTION
 

@@ -40,13 +40,13 @@ Permissions can be specified in two ways: numeric (octal) mode using digits 0-7,
 > Change files and directories recursively
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-c**, **--changes**
 > Report only changes
 
 **--reference=**_file_
-> Use permissions from reference file
+> استخدام الأذونات من ملف مرجعي
 
 # NUMERIC MODE
 
@@ -112,7 +112,7 @@ chmod u=rwx,g=rx,o= private_script
 # SPECIAL MODES
 
 **Setuid (4000):**
-> Run as file owner
+> تشغيل كمالك الملف
 
 **Setgid (2000):**
 > Run as file group or inherit directory group

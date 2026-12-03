@@ -8,7 +8,7 @@ graphical client for the Soulseek peer-to-peer file sharing network
 
 ```nicotine```
 
-**Start with headless mode**
+**ابدأ مع وضع مقطوع الرأس**
 
 ```nicotine --headless```
 
@@ -20,7 +20,7 @@ graphical client for the Soulseek peer-to-peer file sharing network
 
 ```nicotine --config [/path/to/config]```
 
-**Show version**
+**عرض الإصدار**
 
 ```nicotine --version```
 
@@ -37,7 +37,7 @@ graphical client for the Soulseek peer-to-peer file sharing network
 > Start minimized to tray.
 
 **-c** _DIR_, **--config** _DIR_
-> Configuration directory.
+> مجلد الإعدادات.
 
 **-u** _USER_, **--user** _USER_
 > Username for login.
@@ -49,10 +49,10 @@ graphical client for the Soulseek peer-to-peer file sharing network
 > Rescan shared files.
 
 **--version**, **-v**
-> Show version.
+> يعرض الإصدار.
 
 **--help**, **-h**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

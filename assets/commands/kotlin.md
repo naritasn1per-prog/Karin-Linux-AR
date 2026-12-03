@@ -8,7 +8,7 @@ Run Kotlin scripts and provide a REPL
 
 ```kotlin script.kts```
 
-**Run a script with arguments**
+**تشغيل برنامج نصي مع الحجج**
 
 ```kotlin script.kts [arg1] [arg2]```
 
@@ -16,7 +16,7 @@ Run Kotlin scripts and provide a REPL
 
 ```kotlin```
 
-**Evaluate an expression**
+**تقييم تعبير ما**
 
 ```kotlin -e "println(\"Hello\")"```
 
@@ -38,7 +38,7 @@ _SCRIPT_
 > Kotlin script file (.kts).
 
 **-e** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **-cp** _PATH_
 > Classpath.
@@ -47,13 +47,13 @@ _SCRIPT_
 > Pass argument to JVM (e.g., -J-Xmx512m).
 
 **-nowarn**
-> Suppress warning messages.
+> يحجب رسائل التحذير.
 
 **-version**
 > Display the Kotlin version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

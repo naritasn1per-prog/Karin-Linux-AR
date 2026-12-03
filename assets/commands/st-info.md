@@ -4,7 +4,7 @@
 
 ```st-info --probe```
 
-**Show flash size**
+**اعرض حجم الفلاش**
 
 ```st-info --flash```
 
@@ -20,7 +20,7 @@
 
 ```st-info --descr```
 
-**Show serial number**
+**إظهار الرقم التسلسلي**
 
 ```st-info --serial```
 
@@ -34,7 +34,7 @@
 > Probe connected device.
 
 **--flash**
-> Flash memory size.
+> حجم ذاكرة فلاش.
 
 **--sram**
 > SRAM size.

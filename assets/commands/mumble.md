@@ -8,15 +8,15 @@ open-source voice chat application
 
 ```mumble```
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```mumble [mumble://server.example.com]```
 
-**Connect with username**
+**الاتصال مع اسم المستخدم**
 
 ```mumble [mumble://user@server.example.com]```
 
-**Connect to specific port**
+**الاتصال بمنفذ محدد**
 
 ```mumble [mumble://server.example.com:64738]```
 
@@ -43,7 +43,7 @@ _URL_
 > Disable text-to-speech.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

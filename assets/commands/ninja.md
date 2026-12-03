@@ -4,7 +4,7 @@ small, fast build system
 
 # TLDR
 
-**Build project**
+**بناء المشروع**
 
 ```ninja```
 
@@ -16,7 +16,7 @@ small, fast build system
 
 ```ninja -j [8]```
 
-**Build in a different directory**
+**بناء في دليل مختلف**
 
 ```ninja -C [build_dir]```
 
@@ -24,11 +24,11 @@ small, fast build system
 
 ```ninja -t clean```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```ninja -n```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```ninja -v```
 
@@ -87,7 +87,7 @@ _TARGETS_
 > Print ninja version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

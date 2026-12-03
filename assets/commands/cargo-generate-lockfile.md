@@ -4,7 +4,7 @@ Create or regenerate Cargo.lock for a Rust project
 
 # TLDR
 
-**Generate lock file**
+**توليد قفل ملفّ**
 
 ```cargo generate-lockfile```
 
@@ -31,7 +31,7 @@ Create or regenerate Cargo.lock for a Rust project
 # PARAMETERS
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **--lockfile-path** _path_
 > Custom lockfile path (must end with Cargo.lock)

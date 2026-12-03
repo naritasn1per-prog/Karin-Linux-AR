@@ -34,7 +34,7 @@ Convert GIF images to PNM format
 > Select specific image/frame.
 
 **--comments**
-> Print image comments.
+> طباعة تعليقات الصورة.
 
 **--all-images**
 > Output all frames.

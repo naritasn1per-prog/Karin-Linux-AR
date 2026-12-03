@@ -12,7 +12,7 @@ Manage Linode (Akamai) account information and billing
 
 ```linode-cli account view-billing```
 
-**Show account settings**
+**أظهر إعدادات الحساب**
 
 ```linode-cli account settings```
 
@@ -24,7 +24,7 @@ Manage Linode (Akamai) account information and billing
 
 ```linode-cli account invoices-list```
 
-**View a specific invoice**
+**عرض فاتورة محددة**
 
 ```linode-cli account invoice-view [invoice_id]```
 
@@ -46,13 +46,13 @@ Manage Linode (Akamai) account information and billing
 > View account contact information, balance, and active promotions.
 
 **view-billing**
-> View billing details including payment method and last payment.
+> عرض تفاصيل الفوترة بما في ذلك طريقة الدفع والدفع الأخير.
 
 **settings**
 > View account settings including network helper and backup defaults.
 
 **update**
-> Update account contact information.
+> تحديث معلومات الاتصال بالحساب.
 
 **events-list**
 > List account events (Linode creation, reboots, etc.).
@@ -81,10 +81,10 @@ Manage Linode (Akamai) account information and billing
 # PARAMETERS
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--text**
-> Output in plain text format.
+> الإخراج في شكل نص عادي.
 
 **--pretty**
 > Pretty-print JSON output.

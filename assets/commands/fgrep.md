@@ -8,7 +8,7 @@ fixed-string search without regex
 
 ```fgrep "[search string]" [file.txt]```
 
-**Search multiple files**
+**بحث في ملفات متعددة**
 
 ```fgrep "[pattern]" [file1.txt] [file2.txt]```
 
@@ -16,7 +16,7 @@ fixed-string search without regex
 
 ```fgrep -i "[pattern]" [file.txt]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```fgrep -n "[pattern]" [file.txt]```
 
@@ -34,13 +34,13 @@ _PATTERN_
 > Fixed string to search for.
 
 _FILES_
-> Files to search.
+> الملفات للبحث.
 
 **-i**, **--ignore-case**
 > Case insensitive matching.
 
 **-n**, **--line-number**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-r**, **--recursive**
 > Search directories recursively.
@@ -49,13 +49,13 @@ _FILES_
 > Show only filenames.
 
 **-c**, **--count**
-> Count matching lines.
+> عد خطوط مطابقة.
 
 **-v**, **--invert-match**
 > Show non-matching lines.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

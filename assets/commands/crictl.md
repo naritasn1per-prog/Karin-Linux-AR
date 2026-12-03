@@ -44,7 +44,7 @@ CRI-compatible container runtime CLI
 
 ```crictl rm [container-id]```
 
-**Stop and remove pod**
+**إيقاف وإزالة جراب**
 
 ```crictl stopp [pod-id] && crictl rmp [pod-id]```
 
@@ -82,7 +82,7 @@ Unlike docker or podman which are designed for general container management, cri
 > View container logs
 
 **attach**
-> Attach to container
+> إرفاق إلى حاوية
 
 **start/stop**
 > Start/stop container
@@ -126,7 +126,7 @@ Unlike docker or podman which are designed for general container management, cri
 > Location of the client config file (default: /etc/crictl.yaml).
 
 **-D**, **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # CONFIGURATION
 

@@ -12,11 +12,11 @@ Generate color palette from PNM images
 
 ```pnmcolormap -center [16] [image.ppm] > [colormap.ppm]```
 
-**Spread colors evenly**
+**انشر الألوان بالتساوي**
 
 ```pnmcolormap -spreadluminosity [256] [image.ppm] > [colormap.ppm]```
 
-**From multiple images**
+**من صور متعددة**
 
 ```pnmcolormap [256] [image1.ppm] [image2.ppm] > [colormap.ppm]```
 
@@ -39,7 +39,7 @@ Generate color palette from PNM images
 > Use mean weighted by pixel count.
 
 **-spreadbrightness**
-> Spread by brightness.
+> انتشار من قبل سطوع.
 
 **-spreadluminosity**
 > Spread by luminosity.

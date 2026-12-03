@@ -12,7 +12,7 @@ execute commands via QEMU guest agent in Proxmox VE
 
 ```qm agent [vmid] [command]```
 
-**Ping the guest agent to check if it is running**
+**بينغ وكيل ضيف للتحقق مما إذا كان قيد التشغيل**
 
 ```qm agent [vmid] ping```
 

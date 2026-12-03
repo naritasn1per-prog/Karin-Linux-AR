@@ -8,7 +8,7 @@ generates man pages from program --help and --version output
 
 ```help2man [program] > [program.1]```
 
-**Generate with a specific man page section number**
+**توليد مع رجل محدد رقم قسم الصفحة**
 
 ```help2man -s [1] [program] > [program.1]```
 
@@ -20,7 +20,7 @@ generates man pages from program --help and --version output
 
 ```help2man --include [extra.h2m] [program] > [program.1]```
 
-**Write output directly to a file**
+**اكتب الإخراج مباشرة إلى ملف**
 
 ```help2man -o [program.1] [program]```
 
@@ -53,7 +53,7 @@ _EXECUTABLE_
 > Suppress the "see also info page" pointer.
 
 **-o**, **--output** _FILE_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **-m**, **--manual** _TEXT_
 > Name of the manual (e.g., "User Commands").

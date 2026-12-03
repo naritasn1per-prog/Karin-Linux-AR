@@ -12,7 +12,7 @@ performs passive OS fingerprinting
 
 ```p0f -r [capture.pcap]```
 
-**Write to log file**
+**اكتب إلى سجل ملف**
 
 ```p0f -i [eth0] -o [log.txt]```
 
@@ -20,7 +20,7 @@ performs passive OS fingerprinting
 
 ```p0f -i [eth0] "port 80"```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```p0f -i [eth0] -d```
 
@@ -67,7 +67,7 @@ performs passive OS fingerprinting
 > List available capture interfaces and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

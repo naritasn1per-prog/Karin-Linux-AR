@@ -4,11 +4,11 @@ remove one or more containers
 
 # TLDR
 
-**Remove a container**
+**إزالة حاوية**
 
 ```docker container rm [container]```
 
-**Remove multiple containers**
+**إزالة حاويات متعددة**
 
 ```docker container rm [container1] [container2]```
 

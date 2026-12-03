@@ -24,7 +24,7 @@ Cryptographic Message Syntax operations via OpenSSL
 
 ```openssl cms -sign -in [file.txt] -out [signature.p7s] -signer [cert.pem] -inkey [key.pem] -nodetach```
 
-**Extract content from signed message**
+**استخراج المحتوى من رسالة موقعة**
 
 ```openssl cms -verify -in [signed.p7m] -out [content.txt] -noverify```
 
@@ -41,16 +41,16 @@ Cryptographic Message Syntax operations via OpenSSL
 > Verify a signed CMS message.
 
 **-encrypt**
-> Encrypt the input data for one or more recipients.
+> تشفير بيانات الإدخال لمستلم واحد أو أكثر.
 
 **-decrypt**
 > Decrypt a CMS encrypted message.
 
 **-in** _FILE_
-> Input file to process.
+> ملف الإدخال إلى معالجة.
 
 **-out** _FILE_
-> Output file for the result.
+> ملف الإخراج للنتيجة.
 
 **-signer** _FILE_
 > Certificate file to use for signing.
@@ -59,7 +59,7 @@ Cryptographic Message Syntax operations via OpenSSL
 > Recipient certificate for encryption or decryption.
 
 **-inkey** _FILE_
-> Private key file for signing or decryption.
+> ملف المفتاح الخاص للتوقيع أو فك التشفير.
 
 **-CAfile** _FILE_
 > File containing trusted CA certificates for verification.

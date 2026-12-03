@@ -41,7 +41,7 @@ _COMMAND_
 > Manage Linode instances.
 
 **volumes**
-> Manage block storage volumes.
+> إدارة أحجام تخزين كتلة.
 
 **domains**
 > Manage DNS domains.
@@ -50,7 +50,7 @@ _COMMAND_
 > Set up authentication.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

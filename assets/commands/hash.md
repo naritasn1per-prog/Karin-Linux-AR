@@ -40,7 +40,7 @@ shell built-in that manages the hash table of recently executed commands
 > Delete name from hash.
 
 **-t** _name_
-> Print path for name.
+> اطبع المسار للاسم.
 
 **-l**
 > List in reusable format.

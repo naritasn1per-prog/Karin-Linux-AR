@@ -37,13 +37,13 @@ _COMMAND_
 > Run as specified user.
 
 **-i**
-> Run login shell.
+> تشغيل صدفة تسجيل الدخول.
 
 **-l**
 > List allowed commands.
 
 **-s**
-> Run a shell instead of a specific command.
+> تشغيل صدفة بدلا من أمر معين.
 
 **-n**
 > Non-interactive (no password prompt).
@@ -58,7 +58,7 @@ _COMMAND_
 > Validate/extend credentials without running a command.
 
 **-V**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

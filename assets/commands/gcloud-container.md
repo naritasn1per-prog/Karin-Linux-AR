@@ -16,7 +16,7 @@ Google Kubernetes Engine cluster management
 
 ```gcloud container clusters get-credentials [name] --zone=[zone]```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```gcloud container clusters delete [name] --zone=[zone]```
 
@@ -40,7 +40,7 @@ _RESOURCE_
 > Node pool operations.
 
 **images** _CMD_
-> Container image operations.
+> عمليات صورة الحاوية.
 
 **get-credentials** _CLUSTER_
 > Configure kubectl for cluster.
@@ -49,7 +49,7 @@ _RESOURCE_
 > Cluster zone.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

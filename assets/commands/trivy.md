@@ -24,11 +24,11 @@ Comprehensive security vulnerability scanner
 
 ```trivy image --format json [image_name]```
 
-**Only show critical and high vulnerabilities**
+**إظهار نقاط الضعف الحرجة والعالية فقط**
 
 ```trivy image --severity CRITICAL,HIGH [image_name]```
 
-**Ignore unfixed vulnerabilities**
+**تجاهل نقاط الضعف غير الثابتة**
 
 ```trivy image --ignore-unfixed [image_name]```
 
@@ -43,7 +43,7 @@ Comprehensive security vulnerability scanner
 # PARAMETERS
 
 **image**, **i**
-> Scan a container image for vulnerabilities.
+> مسح صورة حاوية لنقاط الضعف.
 
 **filesystem**, **fs**
 > Scan a local filesystem or directory.
@@ -88,19 +88,19 @@ Comprehensive security vulnerability scanner
 > Comma-separated list of scanners: **vuln**, **misconfig**, **secret**, **license**.
 
 **--cache-dir** _dir_
-> Specify cache directory for database.
+> حدّد مخبأ دليل لـ قاعدة بيانات.
 
 **-q**, **--quiet**
 > Suppress progress bar and log output.
 
 **-d**, **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

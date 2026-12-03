@@ -46,13 +46,13 @@ Download **PKGBUILD** from AUR
 > Synchronize packages from repositories
 
 **-R, --remove**
-> Remove packages from the system
+> إزالة الحزم من النظام
 
 **-Q, --query**
 > Query the local package database
 
 **-U, --upgrade**
-> Upgrade from local package files
+> الترقية من ملفات الحزمة المحلية
 
 **-G, --getpkgbuild**
 > Download PKGBUILDs from AUR or ABS
@@ -63,22 +63,22 @@ Download **PKGBUILD** from AUR
 # COMMON OPTIONS
 
 **-u, --sysupgrade**
-> Upgrade installed packages
+> ترقية الحزم المثبتة
 
 **-a, --aur**
 > Limit operation to AUR packages
 
 **-s, --search**
-> Search for packages
+> يبحث عن الحزم
 
 **-i, --info**
-> Display package information
+> يعرض معلومات الحزمة
 
 **-c, --clean**
 > Remove unneeded dependencies
 
 **--devel**
-> Update development packages
+> تحديث حزم التطوير
 
 **--print**
 > Print PKGBUILD instead of saving

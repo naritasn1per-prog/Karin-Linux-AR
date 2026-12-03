@@ -16,7 +16,7 @@ official Clojure language launcher
 
 ```clojure -X [namespace/function]```
 
-**Run with additional dependencies**
+**تشغيل مع تبعيات إضافية**
 
 ```clojure -Sdeps '{:deps {org.clojure/data.json {:mvn/version "2.4.0"}}}'```
 
@@ -24,7 +24,7 @@ official Clojure language launcher
 
 ```clojure -A:[alias]```
 
-**Evaluate an expression**
+**تقييم تعبير ما**
 
 ```clojure -M -e '(println "Hello, World!")'```
 
@@ -61,19 +61,19 @@ official Clojure language launcher
 > Print the classpath and exit.
 
 **-Stree**
-> Print the dependency tree.
+> طباعة شجرة التبعية.
 
 **-Sdescribe**
 > Print environment and command info.
 
 **-e**, **--eval** _STRING_
-> Evaluate the given expression.
+> تقييم التعبير المعطى.
 
 **-r**, **--repl**
 > Run a REPL.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

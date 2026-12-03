@@ -4,11 +4,11 @@ subscribes to MQTT topics and prints received messages
 
 # TLDR
 
-**Subscribe to topic**
+**اشترك في الموضوع**
 
 ```mosquitto_sub -t [sensors/temperature]```
 
-**Subscribe to all topics**
+**اشترك في جميع المواضيع**
 
 ```mosquitto_sub -t '#'```
 
@@ -16,11 +16,11 @@ subscribes to MQTT topics and prints received messages
 
 ```mosquitto_sub -t '[sensors/+/temperature]'```
 
-**Connect to remote broker**
+**الاتصال بالوسيط البعيد**
 
 ```mosquitto_sub -h [broker.example.com] -t [topic]```
 
-**Subscribe with authentication**
+**الاشتراك مع المصادقة**
 
 ```mosquitto_sub -h [broker] -u [username] -P [password] -t [topic]```
 
@@ -28,7 +28,7 @@ subscribes to MQTT topics and prints received messages
 
 ```mosquitto_sub -h [broker] --cafile [ca.crt] -t [topic]```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```mosquitto_sub -v -t '[sensors/#]'```
 
@@ -52,10 +52,10 @@ subscribes to MQTT topics and prints received messages
 > Broker port (default 1883).
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-P** _PASSWORD_
-> Password.
+> كلمة المرور.
 
 **-i** _ID_
 > Client ID.
@@ -64,7 +64,7 @@ subscribes to MQTT topics and prints received messages
 > Verbose (print topic with message).
 
 **-C** _COUNT_
-> Exit after receiving count messages.
+> الخروج بعد تلقي رسائل العد.
 
 **-q** _QOS_
 > Quality of service (0, 1, 2).

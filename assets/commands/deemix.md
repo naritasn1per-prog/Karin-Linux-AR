@@ -8,15 +8,15 @@ download tool for Deezer music streaming service
 
 ```deemix [https://www.deezer.com/track/12345]```
 
-**Download an album**
+**تحميل ألبوم**
 
 ```deemix [https://www.deezer.com/album/12345]```
 
-**Download a playlist**
+**تحميل قائمة التشغيل**
 
 ```deemix [https://www.deezer.com/playlist/12345]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```deemix -p [/path/to/music] [url]```
 
@@ -42,7 +42,7 @@ _URL_
 > Deezer URL for track, album, playlist, or artist. Multiple URLs can be given.
 
 **-p**, **--path** _DIR_
-> Output directory for downloads.
+> دليل الإخراج للتنزيلات.
 
 **-b**, **--bitrate** _QUALITY_
 > Audio quality: 128, 320, flac.
@@ -51,7 +51,7 @@ _URL_
 > Create the config folder in the current directory instead of the user config directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

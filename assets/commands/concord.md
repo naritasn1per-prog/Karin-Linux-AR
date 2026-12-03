@@ -43,7 +43,7 @@ Concord workflow CLI for linting and running flows locally
 # PARAMETERS
 
 **-h**, **--help**
-> Show help text.
+> أظهر نص المساعدة.
 
 **-v**, **--verbose**
 > Verbose output (lint command).
@@ -52,7 +52,7 @@ Concord workflow CLI for linting and running flows locally
 > Directory used by the local secret resolver (default **$HOME/.concord/secrets**).
 
 **--version**
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 # DESCRIPTION
 

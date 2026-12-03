@@ -65,10 +65,10 @@ Show **detailed info** about a device
 > Lock an unlocked encrypted device
 
 **loop-setup**
-> Set up a loop device
+> إعداد جهاز حلقة
 
 **loop-delete**
-> Delete a loop device
+> احذف جهاز حلقة
 
 **power-off**
 > Safely power off a drive for removal

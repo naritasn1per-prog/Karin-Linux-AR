@@ -12,7 +12,7 @@ FUSE filesystem mount manager
 
 ```fusermount -uz [mountpoint]```
 
-**Show version**
+**عرض الإصدار**
 
 ```fusermount -V```
 
@@ -43,16 +43,16 @@ The tool enables non-root users to mount and unmount filesystems, subject to pro
 > Lazy unmount (like umount -l).
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-o** _options_
 > Mount options.
 
 **-V**
-> Display version.
+> يعرض الإصدار.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # CONFIGURATION
 

@@ -41,7 +41,7 @@ Show the **version**
 # PARAMETERS
 
 **-x**
-> Exit after processing the file.
+> الخروج بعد معالجة الملف.
 
 **-e** _expression_
 > Parse and run one expression.
@@ -62,10 +62,10 @@ Show the **version**
 > Default PostScript output name. The default is **out.ps**.
 
 **-V**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-?**
-> Print usage and exit.
+> يطبع طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

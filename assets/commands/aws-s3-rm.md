@@ -40,7 +40,7 @@ The command supports pattern matching with **--include** and **--exclude** optio
 > The S3 URI of the object or prefix to delete (s3://bucket-name/key)
 
 **--recursive**
-> Delete all objects under the specified prefix
+> احذف كل الكائنات الموجودة تحت البادئة المحددة
 
 **--dryrun**
 > Display operations that would be performed without executing them

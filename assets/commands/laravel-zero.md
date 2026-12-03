@@ -26,7 +26,7 @@ micro-framework for console applications built on Laravel components
 > Create a new Laravel Zero application.
 
 **--force**
-> Overwrite existing directory.
+> الكتابة فوق الدليل الموجود.
 
 # DESCRIPTION
 

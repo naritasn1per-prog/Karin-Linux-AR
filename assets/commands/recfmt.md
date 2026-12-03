@@ -26,10 +26,10 @@ Format GNU recutils records with templates
 > Load the template from a file instead of a command-line argument.
 
 **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

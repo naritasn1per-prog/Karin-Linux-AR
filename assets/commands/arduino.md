@@ -52,13 +52,13 @@ The command-line interface enables headless compilation and upload, useful for C
 > Set preference
 
 **--save-prefs**
-> Save preferences and exit
+> احفظ التفضيلات واخرج
 
 **--get-pref** _name_
-> Print preference value
+> قيمة تفضيل الطباعة
 
 **--install-boards** _package:platform_
-> Install board package
+> تثبيت حزمة المجلس
 
 **--install-library** _name_
 > Install library

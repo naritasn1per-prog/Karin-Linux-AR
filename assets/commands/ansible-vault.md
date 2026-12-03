@@ -45,10 +45,10 @@ Encrypted files can be edited, viewed, and used in playbooks without manual decr
 # PARAMETERS
 
 **create** _file_
-> Create new encrypted file
+> إنشاء ملف مشفر جديد
 
 **encrypt** _files_
-> Encrypt existing files
+> تشفير الملفات الموجودة
 
 **decrypt** _files_
 > Decrypt files

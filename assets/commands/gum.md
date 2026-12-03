@@ -8,7 +8,7 @@ tool for creating glamorous shell scripts
 
 ```gum input --placeholder "Enter name"```
 
-**Choose from options**
+**اختر من بين الخيارات**
 
 ```gum choose "Option 1" "Option 2" "Option 3"```
 
@@ -20,7 +20,7 @@ tool for creating glamorous shell scripts
 
 ```gum style --foreground 212 "Styled text"```
 
-**Spin while running**
+**تدور أثناء تشغيل**
 
 ```gum spin --title "Loading" -- sleep 5```
 
@@ -52,7 +52,7 @@ _COMMAND_
 > Prompt for long-form, multi-line text.
 
 **choose**
-> Choose one or more options from a list.
+> اختر خيارًا أو أكثر من قائمة.
 
 **confirm**
 > Ask a user to confirm an action (exit code 0 or 1).
@@ -85,7 +85,7 @@ _COMMAND_
 > Show a spinner while running a command.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

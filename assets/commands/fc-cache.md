@@ -53,7 +53,7 @@ build fontconfig cache files
 > Display fontconfig version and exit.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

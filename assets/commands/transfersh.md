@@ -4,15 +4,15 @@ Self-hosted file sharing via command-line uploads
 
 # TLDR
 
-**Upload a file**
+**رفع ملف**
 
 ```curl --upload-file [file.txt] https://[transfer.example.com]/[file.txt]```
 
-**Limit the number of downloads**
+**الحد من عدد التنزيلات**
 
 ```curl --upload-file [file.txt] -H "Max-Downloads: [1]" https://[transfer.example.com]/[file.txt]```
 
-**Set the number of days before deletion**
+**تعيين عدد الأيام قبل الحذف**
 
 ```curl --upload-file [file.txt] -H "Max-Days: [7]" https://[transfer.example.com]/[file.txt]```
 
@@ -28,7 +28,7 @@ Self-hosted file sharing via command-line uploads
 
 ```gpg -c -o - [file] | curl --upload-file - https://[transfer.example.com]/[file.gpg]```
 
-**Run a server with local storage**
+**تشغيل خادم مع التخزين المحلي**
 
 ```transfer.sh --provider local --basedir [/tmp/transfer]```
 

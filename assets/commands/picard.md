@@ -16,11 +16,11 @@ musicBrainz's music tagger application
 
 ```picard [/path/to/music/]```
 
-**Show version**
+**عرض الإصدار**
 
 ```picard --version```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```picard -d```
 
@@ -31,7 +31,7 @@ musicBrainz's music tagger application
 # PARAMETERS
 
 **-d**, **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-c** _FILE_, **--config-file** _FILE_
 > Use specific config file.
@@ -40,7 +40,7 @@ musicBrainz's music tagger application
 > Don't restore saved window state.
 
 **-M**, **--no-player**
-> Disable internal player.
+> تعطيل لاعب الداخلية.
 
 **-P**, **--no-plugins**
 > Disable plugins.
@@ -49,10 +49,10 @@ musicBrainz's music tagger application
 > Run plugin standalone.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

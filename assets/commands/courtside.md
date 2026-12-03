@@ -37,10 +37,10 @@ Navigation is entirely from the keyboard. Many tables are sortable: press **s** 
 > Switch between the Eastern and Western columns
 
 **PgUp**/**PgDn**
-> Turn the page on busy days
+> اقلب الصفحة في الأيام المزدحمة
 
 **Enter**
-> Open the selected game
+> افتح اللعبة المحددة
 
 **←**/**h**, **→**/**l**
 > Previous or next day
@@ -55,13 +55,13 @@ Navigation is entirely from the keyboard. Many tables are sortable: press **s** 
 > Open the full-season schedule
 
 **t**
-> Open the team browser
+> افتح متصفح الفريق
 
 **/**
 > Filter games
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # GAME DETAIL KEYS
 

@@ -34,10 +34,10 @@ Set with **fade** effect
 > Print current brightness percentage (default when no action given).
 
 **-set** _PERCENT_
-> Set brightness to percentage.
+> ضبط سطوع إلى نسبة مئوية.
 
 **-inc** _PERCENT_
-> Increase brightness by percentage.
+> زيادة السطوع بنسبة مئوية.
 
 **-dec** _PERCENT_
 > Decrease brightness by percentage.
@@ -49,10 +49,10 @@ Set with **fade** effect
 > Number of steps for fade.
 
 **-display** _DISPLAY_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

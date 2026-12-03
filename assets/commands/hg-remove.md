@@ -8,7 +8,7 @@ schedules files for removal from the repository
 
 ```hg remove [file]```
 
-**Remove with force**
+**إزالة مع القوة**
 
 ```hg remove -f [file]```
 
@@ -20,7 +20,7 @@ schedules files for removal from the repository
 
 ```hg remove [directory]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```hg remove -n [file]```
 
@@ -49,7 +49,7 @@ _FILES_
 > Show what would be done.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

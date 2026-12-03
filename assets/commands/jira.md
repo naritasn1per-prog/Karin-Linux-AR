@@ -44,7 +44,7 @@ Command-line client for Atlassian Jira
 
 ```jira issue assign [PROJ-123] $(jira me)```
 
-**Add a comment**
+**إضافة تعليق**
 
 ```jira issue comment add [PROJ-123] "[comment body]"```
 
@@ -69,7 +69,7 @@ Command-line client for Atlassian Jira
 > Issue management: create, view, list, edit, assign, move, comment, link, watch, etc.
 
 **project**
-> List and inspect projects.
+> قائمة وتفتيش المشاريع.
 
 **sprint**
 > Manage sprints (Jira Cloud / Software).
@@ -84,13 +84,13 @@ Command-line client for Atlassian Jira
 > List project versions (releases).
 
 **me**
-> Show the currently authenticated user.
+> اعرض المستخدم المصادق عليه حاليا.
 
 **open**
 > Open an issue in the default web browser.
 
 **completion**
-> Generate shell completion scripts.
+> توليد نصوص إكمال قذيفة.
 
 # PARAMETERS
 
@@ -104,7 +104,7 @@ Command-line client for Atlassian Jira
 > Enable verbose debug logging.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

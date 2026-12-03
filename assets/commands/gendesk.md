@@ -12,7 +12,7 @@
 
 ```gendesk -n --pkgname=[appname]```
 
-**Generate with a custom display name**
+**توليد مع اسم عرض مخصص**
 
 ```gendesk --name="[App Name]" --pkgname=[appname]```
 
@@ -43,7 +43,7 @@
 > Semicolon-separated application categories (e.g., Development;IDE).
 
 **--comment** _TEXT_
-> Short description comment.
+> وصف قصير تعليق.
 
 **--genericname** _NAME_
 > Generic name for the application (e.g., "Text Editor").
@@ -61,7 +61,7 @@
 > Don't include Name field if same as pkgname.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

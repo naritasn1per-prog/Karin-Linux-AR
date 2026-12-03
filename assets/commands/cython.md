@@ -56,7 +56,7 @@ Python to C/C++ compiler
 > Add include directory.
 
 **-w**, **--working** _DIR_
-> Set working directory.
+> ضبط دليل العمل.
 
 **--line-directives**
 > Emit source line directives.

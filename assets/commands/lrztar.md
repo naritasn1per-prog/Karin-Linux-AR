@@ -70,7 +70,7 @@ Compress with **verbose output** and **force** overwrite
 > Increase verbosity (-vv for more)
 
 **-D, --delete**
-> Delete source files after successful compression
+> حذف ملفات المصدر بعد ضغط ناجح
 
 # CAVEATS
 

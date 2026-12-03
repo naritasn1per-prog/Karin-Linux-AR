@@ -16,7 +16,7 @@ Unix pager designed for tables and PostgreSQL output
 
 ```pspg --tsv < [file.tsv]```
 
-**Open a file directly**
+**افتح ملفاً مباشرة**
 
 ```pspg -f [file.txt]```
 
@@ -28,7 +28,7 @@ Unix pager designed for tables and PostgreSQL output
 
 ```pspg --csv -c [2] < [file.csv]```
 
-**Exit if content fits on one screen**
+**الخروج إذا كان المحتوى يناسب على شاشة واحدة**
 
 ```pspg -F < [file.txt]```
 
@@ -46,7 +46,7 @@ Unix pager designed for tables and PostgreSQL output
 > Open specified file.
 
 **-F**, **--quit-if-one-screen**
-> Exit if content fits on one screen.
+> الخروج إذا كان المحتوى يناسب على شاشة واحدة.
 
 **--csv**
 > Read input as CSV format.
@@ -94,13 +94,13 @@ Unix pager designed for tables and PostgreSQL output
 > Show line number column.
 
 **--no-mouse**
-> Disable custom mouse handling.
+> تعطيل التعامل مع الماوس مخصص.
 
 **--no-bars**
 > Hide bottom and top bars.
 
 **--no-cursor**
-> Hide row cursor.
+> إخفاء صف مؤشر.
 
 **--no-scrollbar**
 > Hide scrollbar.
@@ -112,7 +112,7 @@ Unix pager designed for tables and PostgreSQL output
 > Display vertical column cursor.
 
 **--bold-labels**
-> Make row and column labels bold.
+> اجعل تسميات الصفوف والأعمدة جريئة.
 
 **--force-uniborder**
 > Replace ASCII borders with Unicode borders.
@@ -139,19 +139,19 @@ Unix pager designed for tables and PostgreSQL output
 > Specify database name for direct queries.
 
 **-h**, **--host** _HOST_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-p**, **--port** _PORT_
-> Database server port.
+> قاعدة بيانات خادم منفذ.
 
 **-U**, **--username** _USER_
 > Database user name.
 
 **-V**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

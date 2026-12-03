@@ -19,10 +19,10 @@ Terminal-based sequence editor for git interactive rebase
 # PARAMETERS
 
 **--version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -78,7 +78,7 @@ The tool makes it easier to manage complex rebases by providing a clear view of 
 > Redo
 
 **!**
-> Open in external editor
+> افتح في محرر خارجي
 
 **?**
 > Display built-in help

@@ -52,7 +52,7 @@ Show **index status** and failed jobs
 > List configured sites.
 
 **site remove** _url_
-> Remove a site from the index configuration.
+> إزالة موقع من تكوين الفهرس.
 
 **daemon**
 > Long-running process that polls feeds, fetches pages, chunks text, embeds, and writes to **pgvector**. Uses an advisory lock so only one daemon runs at a time.

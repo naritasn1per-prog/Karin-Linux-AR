@@ -12,7 +12,7 @@ Cross-platform TUI database management tool
 
 ```gobang -c [path/to/config.toml]```
 
-**Display help**
+**عرض المساعدة**
 
 ```gobang -h```
 
@@ -26,10 +26,10 @@ Cross-platform TUI database management tool
 > Set the config file path.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 
@@ -86,10 +86,10 @@ path = "/path/to/baz.db"
 > Hide popup
 
 **?**
-> Show help
+> يعرض المساعدة
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

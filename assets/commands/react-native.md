@@ -4,7 +4,7 @@ Build native mobile apps using React
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```npx @react-native-community/cli@latest init [ProjectName]```
 
@@ -20,7 +20,7 @@ Build native mobile apps using React
 
 ```npx react-native run-ios```
 
-**Run on specific device**
+**تشغيل على جهاز معين**
 
 ```npx react-native run-ios --device "[iPhone 15]"```
 
@@ -59,16 +59,16 @@ Build native mobile apps using React
 > Build and run on iOS.
 
 **doctor**
-> Check development environment.
+> تحقق من بيئة التطوير.
 
 **info**
-> Show environment and project information.
+> إظهار البيئة ومعلومات المشروع.
 
 **build-android**, **build-ios**
 > Build the native app without running it.
 
 **log-android**, **log-ios**
-> Show device logs.
+> اعرض سجلات الجهاز.
 
 **--simulator** _NAME_
 > Target iOS simulator.

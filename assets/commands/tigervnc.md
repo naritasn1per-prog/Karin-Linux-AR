@@ -8,7 +8,7 @@ TigerVNC remote desktop viewer
 
 ```vncviewer [hostname:display]```
 
-**Connect to specific port**
+**الاتصال بمنفذ محدد**
 
 ```vncviewer [hostname::5901]```
 
@@ -24,7 +24,7 @@ TigerVNC remote desktop viewer
 
 ```vncviewer -via [gateway] [hostname:1]```
 
-**Connect with password file**
+**الاتصال مع ملف كلمة المرور**
 
 ```vncviewer -passwd [~/.vnc/passwd] [hostname:1]```
 
@@ -47,16 +47,16 @@ TigerVNC remote desktop viewer
 # PARAMETERS
 
 **-FullScreen**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **-FullScreenAllMonitors**
 > Use all monitors in fullscreen.
 
 **-Maximize**
-> Maximize viewer window.
+> تعظيم نافذة المشاهد.
 
 **-ViewOnly**
-> Disable keyboard and mouse input.
+> عطّل إدخال لوحة المفاتيح والماوس.
 
 **-Shared**
 > Share desktop with existing connections.
@@ -68,10 +68,10 @@ TigerVNC remote desktop viewer
 > Tunnel through SSH gateway.
 
 **-passwd** _file_
-> Password file location.
+> موقع ملف كلمة المرور.
 
 **-geometry** _WxH+X+Y_
-> Initial window position and size.
+> موقف النافذة الأولية والحجم.
 
 **-PreferredEncoding** _encoding_
 > Encoding: Tight, ZRLE, hextile, raw.
@@ -89,10 +89,10 @@ TigerVNC remote desktop viewer
 > Auto-select encoding and format.
 
 **-AcceptClipboard**
-> Accept clipboard from server.
+> قبول الحافظة من الخادم.
 
 **-SendClipboard**
-> Send clipboard to server.
+> إرسال الحافظة إلى الخادم.
 
 **-X509CA** _file_
 > CA certificate for TLS.
@@ -101,7 +101,7 @@ TigerVNC remote desktop viewer
 > Debug logging configuration.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

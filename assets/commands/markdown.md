@@ -8,11 +8,11 @@ converts Markdown-formatted text to HTML
 
 ```markdown [file.md]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```echo "# Hello" | markdown```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```markdown [file.md] > [file.html]```
 
@@ -26,10 +26,10 @@ converts Markdown-formatted text to HTML
 > Use XHTML-style empty tags.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

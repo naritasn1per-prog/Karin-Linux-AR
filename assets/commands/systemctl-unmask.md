@@ -68,7 +68,7 @@ _UNIT_
 > Operate on unit files below an alternate root directory (e.g. a mounted image).
 
 **-q**, **--quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 # CAVEATS
 

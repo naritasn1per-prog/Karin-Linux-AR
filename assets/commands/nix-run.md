@@ -8,11 +8,11 @@ runs programs from Nix packages
 
 ```nix run nixpkgs#[hello]```
 
-**Run from flake**
+**تشغيل من تقشر**
 
 ```nix run [.#default]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```nix run nixpkgs#[cowsay] -- "[Hello]"```
 
@@ -34,13 +34,13 @@ _INSTALLABLE_
 > Flake reference to run.
 
 _ARGS_
-> Arguments to pass to program.
+> الحجج لتمرير إلى البرنامج.
 
 **--impure**
 > Allow impure evaluation.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

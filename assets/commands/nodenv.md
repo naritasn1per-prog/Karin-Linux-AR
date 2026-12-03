@@ -49,10 +49,10 @@ Manage your app's Node.js environment
 > Uninstall Node version.
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
-> Show current version.
+> اعرض النسخة الحالية.
 
 **global** [_VERSION_]
 > Set/show global version.
@@ -79,10 +79,10 @@ Manage your app's Node.js environment
 > Shell initialization.
 
 **install --list**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **install --list-all**
-> List all versions including old.
+> قائمة بجميع الإصدارات بما في ذلك القديمة.
 
 # DESCRIPTION
 

@@ -43,19 +43,19 @@ For most users, gsettings provides a higher-level, schema-validated interface. d
 # PARAMETERS
 
 **read** _key_
-> Read a key value
+> قراءة قيمة مفتاح
 
 **write** _key_ _value_
 > Write a key value
 
 **reset** _key_
-> Reset key to default
+> إعادة تعيين المفتاح إلى افتراضي
 
 **list** _dir_
 > List keys and subdirectories
 
 **watch** _path_
-> Watch for changes
+> راقب التغييرات
 
 **dump** _dir_
 > Dump directory as INI

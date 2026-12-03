@@ -38,16 +38,16 @@ Show package **info**
 > Sync/install package
 
 **-Ss**
-> Search for packages
+> يبحث عن الحزم
 
 **-Si**
-> Show package information
+> اعرض معلومات الحزمة
 
 **-Syua**
 > Sync databases and upgrade all AUR packages
 
 **-Rs**
-> Remove package with dependencies
+> إزالة الحزمة مع التبعيات
 
 **-Qe**
 > List explicitly installed packages

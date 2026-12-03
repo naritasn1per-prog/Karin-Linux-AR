@@ -30,7 +30,7 @@ _INPUTFILE_
 > POT or PO file input.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--force-po**
 > Write PO even if empty.
@@ -39,7 +39,7 @@ _INPUTFILE_
 > Set language code.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

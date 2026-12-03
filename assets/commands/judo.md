@@ -12,7 +12,7 @@ CLI integration testing framework driven by YAML
 
 ```judo [path/to/tests/]```
 
-**Run with a timeout**
+**تشغيل مع مهلة**
 
 ```judo [path/to/test.yml] --timeout [5000]```
 

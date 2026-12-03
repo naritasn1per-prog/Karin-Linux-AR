@@ -12,7 +12,7 @@ Headless multiplayer game server
 
 ```[path/to]/factorio --start-server [path/to/save_file.zip]```
 
-**Start server with settings**
+**ابدأ الخادم مع الإعدادات**
 
 ```[path/to]/factorio --start-server [path/to/save_file.zip] --server-settings [path/to/server-settings.json]```
 
@@ -41,10 +41,10 @@ Used for dedicated Factorio servers and automated testing.
 # PARAMETERS
 
 **--create** _file_
-> Create new save file
+> أنشئ ملف حفظ جديد
 
 **--start-server** _file_
-> Start server with save file
+> ابدأ الخادم مع حفظ الملف
 
 **--map-gen-settings** _file_
 > Map generation settings JSON
@@ -53,7 +53,7 @@ Used for dedicated Factorio servers and automated testing.
 > Map settings JSON
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 **--port** _number_
 > Server port number (default: 34197).

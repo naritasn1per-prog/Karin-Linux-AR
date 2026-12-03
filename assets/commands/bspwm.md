@@ -26,7 +26,7 @@ Hotkey binding is handled separately by tools like **sxhkd** (Simple X Hotkey Da
 > Path to configuration file (default: ~/.config/bspwm/bspwmrc)
 
 **-s** _socket_
-> Path to the socket file
+> المسار إلى ملف المقبس
 
 **-o** _count_
 > Number of monitors

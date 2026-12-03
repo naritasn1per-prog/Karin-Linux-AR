@@ -4,7 +4,7 @@ Clone a remote repository
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```git clone [https://github.com/owner/repo.git]```
 
@@ -34,7 +34,7 @@ _REPOSITORY_
 > Repository URL or path.
 
 _DIRECTORY_
-> Target directory name.
+> اسم الدليل الهدف.
 
 **--depth** _N_
 > Create shallow clone with N commits.
@@ -49,7 +49,7 @@ _DIRECTORY_
 > Create bare repository.
 
 **--mirror**
-> Create mirror clone.
+> خلق مرآة استنساخ.
 
 **--single-branch**
 > Clone only one branch.
@@ -64,7 +64,7 @@ _DIRECTORY_
 > Partial clone: fetch objects on demand, e.g. **--filter=blob:none**.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

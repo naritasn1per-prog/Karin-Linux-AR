@@ -4,7 +4,7 @@ displays paper size information
 
 # TLDR
 
-**Show default paper size**
+**اعرض افتراضي حجم ورقة**
 
 ```paperconf```
 
@@ -16,7 +16,7 @@ displays paper size information
 
 ```paperconf -h```
 
-**Show specific paper**
+**اعرض ورقة محددة**
 
 ```paperconf -p [a4]```
 
@@ -46,7 +46,7 @@ displays paper size information
 > Print the paper name with the first letter capitalized.
 
 **-s**
-> Print size as width followed by height.
+> حجم الطباعة كما العرض تليها الارتفاع.
 
 **-w**
 > Print width.

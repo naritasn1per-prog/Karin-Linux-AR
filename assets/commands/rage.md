@@ -4,11 +4,11 @@ Simple modern file encryption tool
 
 # TLDR
 
-**Encrypt file with passphrase**
+**تشفير الملف مع عبارة المرور**
 
 ```rage -p -o [encrypted.age] [file.txt]```
 
-**Encrypt with recipient**
+**تشفير مع المستلم**
 
 ```rage -r [age1...] -o [encrypted.age] [file.txt]```
 
@@ -16,7 +16,7 @@ Simple modern file encryption tool
 
 ```rage -d -i [key.txt] [encrypted.age]```
 
-**Generate new key**
+**توليد مفتاح جديد**
 
 ```rage-keygen -o [key.txt]```
 
@@ -28,11 +28,11 @@ Simple modern file encryption tool
 
 ```rage -a -r [age1...] [file.txt]```
 
-**Encrypt to multiple recipients**
+**تشفير إلى مستلمين متعددين**
 
 ```rage -r [age1...] -r [age1...] -o [encrypted.age] [file.txt]```
 
-**Decrypt with passphrase**
+**فك تشفير مع عبارة مرور**
 
 ```rage -d -p [encrypted.age]```
 
@@ -56,7 +56,7 @@ Simple modern file encryption tool
 > Recipient public key.
 
 **-R**, **--recipients-file** _FILE_
-> File with recipients.
+> الملف مع المستلمين.
 
 **-i**, **--identity** _FILE_
 > Identity/private key.

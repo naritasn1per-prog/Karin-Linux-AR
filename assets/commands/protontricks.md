@@ -50,7 +50,7 @@ Run **command** in game directory
 > Disable bubblewrap sandboxing
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

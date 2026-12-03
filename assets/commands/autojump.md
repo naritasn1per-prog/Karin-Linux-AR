@@ -37,13 +37,13 @@ Instead of typing full paths, you can jump to frequently used directories with s
 # PARAMETERS
 
 **directory**
-> Partial directory name to match.
+> اسم الدليل الجزئي لمطابقة.
 
 **-a** _path_, **--add** _path_
 > Manually add a path to the database.
 
 **-i** [_weight_], **--increase** [_weight_]
-> Increase the weight of the current directory.
+> زيادة وزن المجلد الحالي.
 
 **-d** [_weight_], **--decrease** [_weight_]
 > Decrease the weight of the current directory.
@@ -58,7 +58,7 @@ Instead of typing full paths, you can jump to frequently used directories with s
 > Show database entries and their key weights.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # ALIASES
 

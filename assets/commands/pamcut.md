@@ -27,7 +27,7 @@ extracts a rectangular region from a PAM or PNM image
 # PARAMETERS
 
 **-left** _x_
-> Left edge position.
+> وضع الحافة اليسرى.
 
 **-right** _x_
 > Right edge position.
@@ -39,10 +39,10 @@ extracts a rectangular region from a PAM or PNM image
 > Bottom edge position.
 
 **-width** _w_
-> Output width.
+> عرض المخرجات.
 
 **-height** _h_
-> Output height.
+> ارتفاع المخرجات.
 
 **-pad**
 > Pad with black if outside.

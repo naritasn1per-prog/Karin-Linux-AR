@@ -16,7 +16,7 @@ Steganography tool for hiding data within images
 
 ```openstego embed -mf [secret.txt] -cf [cover.png] -sf [output.png] -e -p [password]```
 
-**Extract with a password**
+**مقتطف مع كلمة مرور**
 
 ```openstego extract -sf [stego.png] -xd [output_dir] -p [password]```
 
@@ -60,7 +60,7 @@ Steganography tool for hiding data within images
 > Display supported input image formats.
 
 **writeformats**
-> Display supported output image formats.
+> عرض تنسيقات صور الإخراج المدعومة.
 
 **-mf**, **--messagefile** _file_
 > Message file to embed (reads from stdin if omitted).

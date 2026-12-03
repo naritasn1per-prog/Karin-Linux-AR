@@ -4,11 +4,11 @@ Compare or print out terminfo descriptions
 
 # TLDR
 
-**Show current terminal capabilities**
+**أظهر قدرات الطرفية الحالية**
 
 ```infocmp```
 
-**Show a specific terminal type**
+**اعرض نوع طرفي محدد**
 
 ```infocmp [xterm-256color]```
 
@@ -42,7 +42,7 @@ _termname_
 > Terminal type(s) to display or compare.
 
 **-d**
-> Show differences between two terminal descriptions.
+> اعرض الاختلافات بين وصفين طرفيين.
 
 **-c**
 > Show common capabilities between two terminals.

@@ -8,7 +8,7 @@ format Go source code to standard style
 
 ```go fmt [file.go]```
 
-**Format all files in current package**
+**تنسيق جميع الملفات في الحزمة الحالية**
 
 ```go fmt```
 

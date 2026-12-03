@@ -4,7 +4,7 @@ deletes a GitHub repository
 
 # TLDR
 
-**Delete a repository under your user**
+**حذف مستودع تحت المستخدم الخاص بك**
 
 ```hub delete [name]```
 
@@ -12,7 +12,7 @@ deletes a GitHub repository
 
 ```hub delete [organization]/[name]```
 
-**Skip the confirmation prompt**
+**تخطي موجه التأكيد**
 
 ```hub delete -y [user]/[name]```
 
@@ -29,7 +29,7 @@ deletes a GitHub repository
 > Skip the confirmation prompt and immediately delete the repository.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

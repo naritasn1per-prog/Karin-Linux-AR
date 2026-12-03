@@ -37,13 +37,13 @@ Convert **hexadecimal**
 > Set the bit width of the calculation
 
 **--no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 **-v, --version**
-> Print version information
+> يطبع معلومات الإصدار
 
 **-h, --help**
-> Show help message
+> يعرض رسالة المساعدة
 
 Values can be specified in different bases:
 > Decimal: plain numbers (123)

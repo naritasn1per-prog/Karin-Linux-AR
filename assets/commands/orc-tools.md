@@ -8,11 +8,11 @@ collection of utilities for working with Apache ORC files
 
 ```orc-metadata [file.orc]```
 
-**Show file contents**
+**اعرض محتويات الملف**
 
 ```orc-contents [file.orc]```
 
-**Get file statistics**
+**الحصول على إحصائيات الملفات**
 
 ```orc-statistics [file.orc]```
 
@@ -53,7 +53,7 @@ collection of utilities for working with Apache ORC files
 > Merge files.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 # DESCRIPTION
 

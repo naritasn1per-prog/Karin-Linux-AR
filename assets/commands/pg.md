@@ -19,7 +19,7 @@ Display **help**
 # PARAMETERS
 
 **-_number_**
-> Number of lines per page
+> عدد الأسطر في كل صفحة
 
 **-c**
 > Clear screen before displaying each page
@@ -28,13 +28,13 @@ Display **help**
 > Do not pause at end of file
 
 **-f**
-> Do not split long lines
+> لا تقسم الخطوط الطويلة
 
 **-n**
 > Accept commands without newline
 
 **-p _string_**
-> Use string as the prompt
+> استخدم السلسلة كموجه
 
 **-r**
 > Disallow the shell escape

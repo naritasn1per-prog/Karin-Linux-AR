@@ -27,7 +27,7 @@ Add GPG keys to the APT keyring
 # PARAMETERS
 
 **-h**, **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 **-v**, **--verbose**
 > Verbose mode; show each command before it is executed.

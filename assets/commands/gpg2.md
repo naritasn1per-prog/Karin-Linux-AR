@@ -4,7 +4,7 @@ GnuPG 2 encryption and digital signatures
 
 # TLDR
 
-**Generate key pair**
+**توليد زوج المفاتيح**
 
 ```gpg2 --full-generate-key```
 
@@ -28,11 +28,11 @@ GnuPG 2 encryption and digital signatures
 
 ```gpg2 --verify [file.sig]```
 
-**Export public key**
+**المفتاح العام للتصدير**
 
 ```gpg2 --armor --export [keyid] > [public.asc]```
 
-**Import a key**
+**استيراد مفتاح**
 
 ```gpg2 --import [public.asc]```
 
@@ -65,7 +65,7 @@ GnuPG 2 encryption and digital signatures
 > ASCII armored output.
 
 **--gen-key**
-> Generate key pair with default settings.
+> توليد زوج المفاتيح مع الإعدادات الافتراضية.
 
 **--full-generate-key**
 > Generate key pair with full options (algorithm, size, expiry).
@@ -77,7 +77,7 @@ GnuPG 2 encryption and digital signatures
 > List private keys.
 
 **--export** _keyid_
-> Export public key.
+> تصدير المفتاح العام.
 
 **--import** _file_
 > Import keys.
@@ -92,7 +92,7 @@ GnuPG 2 encryption and digital signatures
 > Keyserver to use.
 
 **-o**, **--output** _file_
-> Write output to file instead of stdout.
+> يكتب المخرجات إلى ملف بدلًا من الإخراج القياسي stdout.
 
 **--clearsign**
 > Make a cleartext signature.

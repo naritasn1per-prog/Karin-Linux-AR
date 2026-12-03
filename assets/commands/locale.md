@@ -40,7 +40,7 @@ Show **date format**
 > Print category names
 
 **-k, --keyword-name**
-> Print keyword names
+> طباعة أسماء الكلمات الرئيسية
 
 **-m, --charmaps**
 > List available character maps
@@ -48,7 +48,7 @@ Show **date format**
 # LOCALE CATEGORIES
 
 **LC_CTYPE**
-> Character classification and case conversion
+> تصنيف الأحرف وتحويل الحالة
 
 **LC_COLLATE**
 > String collation order

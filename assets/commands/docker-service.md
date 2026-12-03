@@ -4,7 +4,7 @@ manage containerized services in Docker Swarm
 
 # TLDR
 
-**Create a service**
+**إنشاء خدمة**
 
 ```docker service create --name [name] [image]```
 
@@ -20,7 +20,7 @@ manage containerized services in Docker Swarm
 
 ```docker service scale [service]=[replicas]```
 
-**Update service image**
+**تحديث صورة الخدمة**
 
 ```docker service update --image [image]:[tag] [service]```
 
@@ -28,7 +28,7 @@ manage containerized services in Docker Swarm
 
 ```docker service logs [service]```
 
-**Remove a service**
+**إزالة خدمة**
 
 ```docker service rm [service]```
 
@@ -39,7 +39,7 @@ manage containerized services in Docker Swarm
 # SUBCOMMANDS
 
 **create**
-> Create a new service.
+> إنشاء خدمة جديدة.
 
 **ls**
 > List services.
@@ -48,7 +48,7 @@ manage containerized services in Docker Swarm
 > Display detailed information.
 
 **update**
-> Update a service.
+> تحديث الخدمة.
 
 **scale**
 > Scale services.
@@ -80,7 +80,7 @@ manage containerized services in Docker Swarm
 > Attach the service to a swarm overlay network.
 
 **--env**, **-e** _KEY=VAL_ (create/update)
-> Set environment variables.
+> تعيين متغيرات البيئة.
 
 **--constraint** _expr_ (create)
 > Placement constraints (e.g. `node.role==worker`).

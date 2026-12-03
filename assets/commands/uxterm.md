@@ -8,7 +8,7 @@ Launch xterm with Unicode UTF-8 support
 
 ```uxterm```
 
-**Start with specific geometry**
+**ابدأ بهندسة محددة**
 
 ```uxterm -geometry [80x24]```
 
@@ -16,11 +16,11 @@ Launch xterm with Unicode UTF-8 support
 
 ```uxterm -fn [fixed]```
 
-**Start with custom title**
+**ابدأ بعنوان مخصص**
 
 ```uxterm -T "[My Terminal]"```
 
-**Start and run command**
+**بدء وتشغيل الأمر**
 
 ```uxterm -e [bash]```
 

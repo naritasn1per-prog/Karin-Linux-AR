@@ -83,10 +83,10 @@ Free the **download cache**
 # PARAMETERS
 
 **install** _package_
-> Install one or more packages
+> تثبيت حزمة واحدة أو أكثر
 
 **remove** _package_
-> Remove one or more packages
+> إزالة حزمة واحدة أو أكثر
 
 **upgrade**
 > Upgrade all installed packages to newest versions
@@ -101,13 +101,13 @@ Free the **download cache**
 > Display detailed information about a package
 
 **list**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **depends** _package_
-> Show package dependencies
+> أظهر تبعيات الحزمة
 
 **rdepends** _package_
-> Show reverse dependencies
+> أظهر التبعيات العكسية
 
 **files** _package_
 > List files in the specified package
@@ -119,7 +119,7 @@ Free the **download cache**
 > Fix broken dependencies
 
 **pick** _package_
-> Install a specific version of a package
+> تثبيت إصدار معين من حزمة
 
 **mark** _package_
 > Mark package status (manual, auto, hold, unhold)
@@ -131,10 +131,10 @@ Free the **download cache**
 > Show package operation history
 
 **clean**
-> Clean downloaded package cache
+> تنظيف مخبأ حزمة تحميلها
 
 **help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

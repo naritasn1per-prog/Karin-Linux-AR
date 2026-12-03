@@ -24,7 +24,7 @@ Script-based 3D CAD modeler for parametric design
 
 ```openscad --preview -o [output.png] [model.scad]```
 
-**Export with camera angle and image size**
+**تصدير مع زاوية الكاميرا وحجم الصورة**
 
 ```openscad -o [output.png] --camera [0,0,0,25,0,35,500] --imgsize [1920,1080] [model.scad]```
 
@@ -42,10 +42,10 @@ _FILE_
 > OpenSCAD source file.
 
 **-o** _OUTPUT_
-> Output file.
+> ملف المخرجات.
 
 **-D** _ASSIGNMENT_
-> Set variable value.
+> اضبط القيمة المتغيرة.
 
 **--preview**
 > Preview render mode.
@@ -72,10 +72,10 @@ _FILE_
 > Color scheme for rendering.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

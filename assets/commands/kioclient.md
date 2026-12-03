@@ -88,7 +88,7 @@ Open KDE's **file properties** dialog
 # PARAMETERS
 
 **--commands**
-> Print the list of available commands.
+> طباعة قائمة الأوامر المتاحة.
 
 **--overwrite**
 > Overwrite destination files when copying or moving.
@@ -103,7 +103,7 @@ Open KDE's **file properties** dialog
 > Choose the Qt Platform Abstraction plugin (e.g. _xcb_, _wayland_, _offscreen_).
 
 **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 **--version**
 > Print the program version.

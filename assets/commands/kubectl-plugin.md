@@ -8,7 +8,7 @@ Manage kubectl plugins
 
 ```kubectl plugin list```
 
-**List only plugin binary names without paths**
+**قائمة فقط المساعد أسماء ثنائية دون مسارات**
 
 ```kubectl plugin list --name-only```
 
@@ -25,7 +25,7 @@ Manage kubectl plugins
 > Show only the binary name of each plugin, rather than its full path.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

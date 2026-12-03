@@ -36,7 +36,7 @@ privacy-focused VS Code without Microsoft telemetry
 
 ```[command] | codium -```
 
-**Open in new window**
+**افتح في نافذة جديدة**
 
 ```codium -n [path/to/project]```
 
@@ -74,7 +74,7 @@ privacy-focused VS Code without Microsoft telemetry
 > Open with the named profile, creating it if it does not exist.
 
 **--locale** _locale_
-> Set display language.
+> ضبط لغة العرض.
 
 **--user-data-dir** _dir_
 > Specify directory for user data; enables isolated instances.
@@ -98,10 +98,10 @@ privacy-focused VS Code without Microsoft telemetry
 > Print verbose output.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 # EXTENSION COMMANDS
 

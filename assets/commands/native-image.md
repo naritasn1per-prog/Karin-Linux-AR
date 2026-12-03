@@ -20,7 +20,7 @@ high-performance JDK with ahead-of-time native compilation and polyglot support
 
 ```graalpy [script.py]```
 
-**Install additional language**
+**تثبيت لغة إضافية**
 
 ```gu install [python]```
 
@@ -49,7 +49,7 @@ high-performance JDK with ahead-of-time native compilation and polyglot support
 # NATIVE-IMAGE OPTIONS
 
 **-o** _name_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-jar** _file_
 > Input JAR file.
@@ -79,7 +79,7 @@ high-performance JDK with ahead-of-time native compilation and polyglot support
 > Generate diagnostic information.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # GU COMMANDS
 
@@ -96,7 +96,7 @@ high-performance JDK with ahead-of-time native compilation and polyglot support
 > List available components.
 
 **update**
-> Update installed components.
+> تحديث المكونات المثبتة.
 
 **rebuild-images**
 > Rebuild native launchers.

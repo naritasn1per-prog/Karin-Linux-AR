@@ -26,16 +26,16 @@ Run command with **custom file limit**
 > Process ID to query or modify
 
 **-n, --nofile _limit_**
-> Maximum number of open files
+> الحد الأقصى لعدد الملفات المفتوحة
 
 **-u, --nproc _limit_**
 > Maximum number of processes
 
 **-s, --stack _limit_**
-> Maximum stack size
+> الحد الأقصى لحجم المكدس
 
 **-v, --as _limit_**
-> Maximum virtual memory size
+> الحد الأقصى لحجم الذاكرة الظاهرية
 
 **-m, --rss _limit_**
 > Maximum resident set size

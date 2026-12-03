@@ -34,7 +34,7 @@ PHP static analyzer
 > Directory to analyze.
 
 **--config-file** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--save-baseline** _FILE_
 > Save baseline.
@@ -43,10 +43,10 @@ PHP static analyzer
 > Load baseline.
 
 **--output-mode** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

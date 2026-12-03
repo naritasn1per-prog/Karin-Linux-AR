@@ -86,7 +86,7 @@ Apache Pulsar cluster administration tool
 > Authentication parameters.
 
 **--request-timeout** _seconds_
-> Request timeout in seconds.
+> طلب مهلة في ثوان.
 
 **--tls-trust-cert-path** _path_
 > Path to the TLS trust certificate file.
@@ -98,7 +98,7 @@ Apache Pulsar cluster administration tool
 > Enable TLS hostname verification.
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

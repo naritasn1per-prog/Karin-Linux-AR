@@ -8,15 +8,15 @@ Create a new PostgreSQL database
 
 ```createdb```
 
-**Create a database with a specific name**
+**إنشاء قاعدة بيانات باسم معين**
 
 ```createdb [dbname]```
 
-**Create a database with a specific owner**
+**إنشاء قاعدة بيانات مع مالك معين**
 
 ```createdb -O [owner] [dbname]```
 
-**Create a database with a specific encoding**
+**إنشاء قاعدة بيانات مع ترميز معين**
 
 ```createdb -E [UTF8] [dbname]```
 
@@ -24,7 +24,7 @@ Create a new PostgreSQL database
 
 ```createdb -T [template0] [dbname]```
 
-**Create a database on a remote server**
+**إنشاء قاعدة بيانات على خادم بعيد**
 
 ```createdb -h [hostname] -p [5432] -U [user] [dbname]```
 
@@ -75,7 +75,7 @@ Create a new PostgreSQL database
 > Server hostname or socket directory.
 
 **-p** _port_, **--port** _port_
-> Server port number.
+> رقم منفذ الخادم.
 
 **-U** _user_, **--username** _user_
 > User name to connect as.
@@ -84,7 +84,7 @@ Create a new PostgreSQL database
 > Never prompt for password.
 
 **-W**, **--password**
-> Force password prompt.
+> يفرض إظهار مطالبة إدخال كلمة المرور.
 
 **--maintenance-db** _db_
 > Database to connect to when creating the new database. Defaults to postgres, or template1 if postgres does not exist.

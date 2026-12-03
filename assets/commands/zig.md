@@ -24,7 +24,7 @@ Systems programming language and compiler
 
 ```zig fmt [file.zig]```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```zig test [file.zig]```
 
@@ -54,7 +54,7 @@ Systems programming language and compiler
 > Compile and run immediately
 
 **test**
-> Run unit tests
+> تشغيل اختبارات وحدة
 
 **fmt**
 > Format source code

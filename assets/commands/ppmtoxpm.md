@@ -8,7 +8,7 @@ Convert PPM to X11 pixmap format
 
 ```ppmtoxpm [input.ppm] > [output.xpm]```
 
-**Convert with custom name**
+**تحويل مع اسم مخصص**
 
 ```ppmtoxpm -name [icon] [input.ppm] > [icon.xpm]```
 
@@ -19,7 +19,7 @@ Convert PPM to X11 pixmap format
 # PARAMETERS
 
 **-name** _name_
-> Variable name in output.
+> اسم متغير في الإخراج.
 
 **-hexonly**
 > Use hex color codes only.

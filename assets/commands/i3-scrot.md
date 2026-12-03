@@ -51,7 +51,7 @@ Capture full screen with a **delay** in seconds
 > Copy the screenshot to the clipboard instead of only saving to file.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

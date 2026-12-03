@@ -55,7 +55,7 @@ Displays bar graphs of current ink or toner supply levels for HP printers
 > Run with debug-level logging (equivalent to **-l debug**).
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

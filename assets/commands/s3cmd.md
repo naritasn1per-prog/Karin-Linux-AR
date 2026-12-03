@@ -16,15 +16,15 @@ Command-line tool for Amazon S3 management
 
 ```s3cmd ls s3://[bucket_name]```
 
-**Create a bucket**
+**إنشاء دلو**
 
 ```s3cmd mb s3://[bucket_name]```
 
-**Upload a file**
+**رفع ملف**
 
 ```s3cmd put [file] s3://[bucket_name]/```
 
-**Download a file**
+**تحميل ملف**
 
 ```s3cmd get s3://[bucket_name]/[file]```
 
@@ -32,7 +32,7 @@ Command-line tool for Amazon S3 management
 
 ```s3cmd sync [local_dir]/ s3://[bucket_name]/[path]/```
 
-**Delete a file**
+**احذف ملف**
 
 ```s3cmd del s3://[bucket_name]/[file]```
 
@@ -104,13 +104,13 @@ Command-line tool for Amazon S3 management
 > Show what would be done
 
 **--acl-public**
-> Make uploaded files public
+> جعل الملفات التي تم تحميلها عامة
 
 **--acl-private**
-> Make uploaded files private
+> جعل الملفات التي تم تحميلها خاصة
 
 **--exclude** _pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **--include** _pattern_
 > Include files matching pattern
@@ -125,7 +125,7 @@ Command-line tool for Amazon S3 management
 > Skip files that already exist at destination
 
 **--verbose**, **-v**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--limit-rate** _RATE_
 > Throttle upload/download speed

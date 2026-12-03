@@ -8,7 +8,7 @@ Output installed package metadata as JSON
 
 ```pip inspect```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```pip inspect --local```
 

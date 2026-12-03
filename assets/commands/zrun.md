@@ -4,7 +4,7 @@ Run commands on compressed files by auto-decompressing arguments
 
 # TLDR
 
-**Run command on compressed file**
+**تشغيل الأمر على الملف المضغوط**
 
 ```zrun [command] [file.gz]```
 

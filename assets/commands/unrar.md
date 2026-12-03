@@ -4,11 +4,11 @@ Extract RAR archive files
 
 # TLDR
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```unrar x [archive.rar]```
 
-**Extract to directory**
+**استخراج إلى الدليل**
 
 ```unrar x [archive.rar] [destination/]```
 
@@ -24,11 +24,11 @@ Extract RAR archive files
 
 ```unrar t [archive.rar]```
 
-**Extract with password**
+**استخراج مع كلمة المرور**
 
 ```unrar x -p[password] [archive.rar]```
 
-**Extract and overwrite**
+**استخراج والكتابة فوق**
 
 ```unrar x -o+ [archive.rar]```
 
@@ -56,7 +56,7 @@ Extract RAR archive files
 # PARAMETERS
 
 **-p** [_PASSWORD_]
-> Password.
+> كلمة المرور.
 
 **-o+**
 > Overwrite existing.
@@ -74,7 +74,7 @@ Extract RAR archive files
 > Exclude files.
 
 **-n** _PATTERN_
-> Include only files.
+> تضمين الملفات فقط.
 
 **-v**
 > List verbosely.

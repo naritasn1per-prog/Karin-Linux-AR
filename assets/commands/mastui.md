@@ -8,7 +8,7 @@ Modern Mastodon TUI client for the terminal
 
 ```mastui```
 
-**Add another account**
+**إضافة حساب آخر**
 
 ```mastui --add-account```
 
@@ -31,10 +31,10 @@ Modern Mastodon TUI client for the terminal
 # PARAMETERS
 
 **--add-account**
-> Add a new account.
+> إضافة حساب جديد.
 
 **--debug**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **--no-ssl-verify**
 > Disable SSL verification.
@@ -55,7 +55,7 @@ Modern Mastodon TUI client for the terminal
 > Do not automatically open a web browser.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -24,7 +24,7 @@ Set or dump IEC958 (S/PDIF) status bits on ALSA devices
 
 ```iecset rate [48000]```
 
-**Use a specific sound card**
+**استخدم بطاقة صوت محددة**
 
 ```iecset -c [1]```
 
@@ -63,7 +63,7 @@ Set or dump IEC958 (S/PDIF) status bits on ALSA devices
 > Sample bits: 2 = 20bit, 4 = 24bit, 6 = undefined (professional mode only).
 
 **-c** _CARD_
-> Sound card index number.
+> رقم فهرس بطاقة الصوت.
 
 **-D** _DEVICE_
 > Device name.

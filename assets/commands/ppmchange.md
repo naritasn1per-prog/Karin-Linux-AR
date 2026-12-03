@@ -4,7 +4,7 @@ Replace specific colors in PPM images
 
 # TLDR
 
-**Change specific color**
+**تغيير لون معين**
 
 ```ppmchange [oldcolor] [newcolor] [input.ppm] > [output.ppm]```
 
@@ -29,10 +29,10 @@ _NEWCOLOR_
 > Replacement color.
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 **-closeness** _N_
-> Color matching tolerance.
+> اللون مطابقة التسامح.
 
 # DESCRIPTION
 

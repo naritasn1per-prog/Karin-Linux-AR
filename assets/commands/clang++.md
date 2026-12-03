@@ -43,7 +43,7 @@ LLVM C++ compiler frontend
 # PARAMETERS
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-c**
 > Compile only, don't link.
@@ -58,7 +58,7 @@ LLVM C++ compiler frontend
 > Generate debug information.
 
 **-Wall**
-> Enable most warnings.
+> تمكين معظم التحذيرات.
 
 **-Wextra**
 > Enable extra warnings.
@@ -67,16 +67,16 @@ LLVM C++ compiler frontend
 > Add include directory.
 
 **-L** _path_
-> Add library search path.
+> إضافة مسار بحث المكتبة.
 
 **-l** _library_
 > Link with library.
 
 **-D** _macro=value_
-> Define preprocessor macro.
+> يعرّف ماكرو للمعالج المسبق.
 
 **-Werror**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-Wpedantic**
 > Issue warnings demanded by strict ISO C++ compliance.

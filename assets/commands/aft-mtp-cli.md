@@ -46,7 +46,7 @@ Show **debug** output
 > Show this help and exit.
 
 **-v**, **--verbose**
-> Show debug output.
+> أظهر مخرجات التصحيح.
 
 **-i**, **--interactive**
 > Force interactive mode even when stdin is not a terminal.
@@ -73,7 +73,7 @@ Show **debug** output
 > List matching MTP devices and exit.
 
 **-V**, **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # INTERACTIVE COMMANDS
 
@@ -83,7 +83,7 @@ When stdin is a terminal (or **-i** is given) and no command arguments remain, *
 > List the current or given directory. **-r** is recursive; **lsext** adds object id, storage, format, size, and date.
 
 **cd** _path_, **pwd**
-> Change or print the current object directory.
+> تغيير أو طباعة دليل الكائن الحالي.
 
 **put** _file_ [_dir_], **get** _file_ [_dst_]
 > Upload a local file (or directory) / download a device object. **get** of a folder copies it recursively.

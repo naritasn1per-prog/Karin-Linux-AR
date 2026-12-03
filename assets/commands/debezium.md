@@ -16,7 +16,7 @@ distributed platform for change data capture
 
 ```curl -X POST http://localhost:8083/connectors -H "Content-Type: application/json" -d @[mysql-connector.json]```
 
-**Check connector status**
+**تحقق من حالة الموصل**
 
 ```curl http://localhost:8083/connectors/[connector-name]/status```
 

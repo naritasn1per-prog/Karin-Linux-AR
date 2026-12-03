@@ -4,11 +4,11 @@ manage group membership
 
 # TLDR
 
-**Add user to group**
+**إضافة مستخدم إلى المجموعة**
 
 ```sudo groupmems -g [group] -a [user]```
 
-**Remove user from group**
+**إزالة المستخدم من المجموعة**
 
 ```sudo groupmems -g [group] -d [user]```
 
@@ -30,7 +30,7 @@ manage group membership
 > Target group name. Required for superuser; regular users operate on their primary group.
 
 **-a**, **--add** _USER_
-> Add user to group.
+> إضافة مستخدم إلى المجموعة.
 
 **-d**, **--delete** _USER_
 > Delete user from group.
@@ -45,7 +45,7 @@ manage group membership
 > Apply changes in the specified chroot directory.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

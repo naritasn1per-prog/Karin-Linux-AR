@@ -64,7 +64,7 @@ _MODE_
 > Packet fuzzer with configurable sources and modifiers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

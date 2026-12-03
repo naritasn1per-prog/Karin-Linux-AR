@@ -45,7 +45,7 @@ Write **EOF mark** at current position
 > List available commands
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # OPERATIONS
 

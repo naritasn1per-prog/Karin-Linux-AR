@@ -8,11 +8,11 @@ Cache credentials in memory temporarily
 
 ```git config credential.helper cache```
 
-**Cache for specific duration**
+**ذاكرة التخزين المؤقت لمدة محددة**
 
 ```git config credential.helper 'cache --timeout=[3600]'```
 
-**Cache with custom socket path**
+**ذاكرة التخزين المؤقت مع مسار مأخذ مخصص**
 
 ```git config credential.helper 'cache --socket=[~/.git-credential-cache/socket]'```
 

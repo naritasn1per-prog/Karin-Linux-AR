@@ -16,7 +16,7 @@ fast reverse proxy server
 
 ```frps --bind_port [7000]```
 
-**Show version**
+**عرض الإصدار**
 
 ```frps -v```
 
@@ -30,13 +30,13 @@ _COMMAND_
 > Operation: verify.
 
 **-c** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--bind_port** _PORT_
 > Bind port for client connections.
 
 **--dashboard_port** _PORT_
-> Web dashboard port.
+> منفذ لوحة معلومات الويب.
 
 **--token** _STRING_
 > Authentication token.
@@ -45,7 +45,7 @@ _COMMAND_
 > Verify configuration file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -53,7 +53,7 @@ Useful for debugging DNS issues and understanding DNS delegation.
 > Number of retries on failure
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-o**
 > Overview of all received answers

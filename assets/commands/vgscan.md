@@ -4,7 +4,7 @@ Scan for LVM volume groups
 
 # TLDR
 
-**Scan for all volume groups**
+**مسح لجميع مجموعات وحدة التخزين**
 
 ```sudo vgscan```
 
@@ -48,7 +48,7 @@ On modern LVM2 systems, volume group scans happen automatically when changes are
 > Continue with read-only metadata operations after locking failures.
 
 **-t**, **--test**
-> Run in test mode without updating metadata.
+> تشغيل في وضع الاختبار دون تحديث البيانات الوصفية.
 
 **-d**, **--debug**
 > Set debug level. Repeat up to 6 times to increase detail.

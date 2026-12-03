@@ -16,7 +16,7 @@ F5 BIG-IP SSL VPN client
 
 ```sudo f5fpc -o```
 
-**Connect with username and password**
+**الاتصال مع اسم المستخدم وكلمة المرور**
 
 ```sudo f5fpc -s -t [https://host.example.com] -u [username] -p [password]```
 
@@ -37,22 +37,22 @@ F5 BIG-IP SSL VPN client
 > Stop VPN connection
 
 **-i**, **--info**
-> Display connection status
+> حالة اتصال العرض
 
 **-t**, **--host** _url_
 > VPN server URL [https://]hostname[:port] (required for --start)
 
 **-u**, **--user** _username_
-> Username for authentication
+> اسم المستخدم للمصادقة
 
 **-p**, **--password** _password_
-> Password for authentication
+> كلمة المرور للمصادقة
 
 **-r**, **--cert** _file_
-> Client certificate file
+> ملف شهادة العميل
 
 **-k**, **--key** _file_
-> Client certificate key file
+> ملف مفتاح شهادة العميل
 
 **-a**, **--cacert** _file_
 > Trusted CA certificate
@@ -64,7 +64,7 @@ F5 BIG-IP SSL VPN client
 > Non-blocking mode
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

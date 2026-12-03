@@ -4,11 +4,11 @@ Scala programming language interpreter and REPL
 
 # TLDR
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```scala```
 
-**Run script**
+**تشغيل سكربت**
 
 ```scala [script.scala]```
 
@@ -16,7 +16,7 @@ Scala programming language interpreter and REPL
 
 ```scala -cp [lib.jar] [script.scala]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```scala -e "println(1 + 2)"```
 
@@ -28,7 +28,7 @@ Scala programming language interpreter and REPL
 
 ```scala -J-Xmx[2g] [script.scala]```
 
-**Run in explain mode**
+**تشغيل في وضع شرح**
 
 ```scala -explain [script.scala]```
 
@@ -42,7 +42,7 @@ Scala programming language interpreter and REPL
 > Set classpath for class files and libraries.
 
 **-e** _EXPR_
-> Evaluate expression and print the result.
+> تقييم التعبير وطباعة النتيجة.
 
 **-J** _FLAG_
 > Pass flag to JVM (e.g., -J-Xmx2g).
@@ -51,19 +51,19 @@ Scala programming language interpreter and REPL
 > Show deprecation warnings.
 
 **-explain**
-> Explain errors in detail with additional context.
+> شرح الأخطاء بالتفصيل مع سياق إضافي.
 
 **-feature**
-> Show feature warnings for advanced language features.
+> إظهار تحذيرات الميزات لخصائص اللغة المتقدمة.
 
 **-help**
-> Show help.
+> يعرض المساعدة.
 
 **-version**
-> Show version.
+> يعرض الإصدار.
 
 **-X**
-> Show advanced compiler options.
+> اعرض خيارات المُجمّع المتقدمة.
 
 **-Y**
 > Show private compiler options.

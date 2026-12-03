@@ -12,11 +12,11 @@ Safely edit files with elevated privileges
 
 ```SUDO_EDITOR=[vim] sudoedit [/etc/fstab]```
 
-**Edit multiple files**
+**تحرير ملفات متعددة**
 
 ```sudoedit [/etc/file1] [/etc/file2]```
 
-**Edit as another user**
+**تحرير كمستخدم آخر**
 
 ```sudoedit -u [username] [file]```
 
@@ -27,16 +27,16 @@ Safely edit files with elevated privileges
 # PARAMETERS
 
 **-u**, **--user** _USER_
-> Edit as user.
+> تحرير كمستخدم.
 
 **-g**, **--group** _GROUP_
-> Edit with group.
+> تحرير مع مجموعة.
 
 **-H**
 > Set HOME.
 
 **-n**, **--non-interactive**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 # ENVIRONMENT
 

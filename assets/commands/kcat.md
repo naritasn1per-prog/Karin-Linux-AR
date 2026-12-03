@@ -16,11 +16,11 @@ generic non-JVM producer and consumer for Apache Kafka
 
 ```kcat -b [localhost:9092] -L```
 
-**Consume with custom format**
+**تستهلك مع تنسيق مخصص**
 
 ```kcat -b [localhost:9092] -t [topic] -C -f '%k: %s\n'```
 
-**Consume from beginning**
+**تستهلك من البداية**
 
 ```kcat -b [localhost:9092] -t [topic] -C -o beginning```
 
@@ -50,7 +50,7 @@ generic non-JVM producer and consumer for Apache Kafka
 > Producer mode.
 
 **-L**
-> Metadata list mode.
+> نمط قائمة البيانات الوصفية.
 
 **-Q**
 > Query offsets by timestamp.
@@ -62,7 +62,7 @@ generic non-JVM producer and consumer for Apache Kafka
 > Starting offset (beginning, end, stored, or numeric; negative counts from end).
 
 **-e**
-> Exit after consuming the last message.
+> الخروج بعد استهلاك الرسالة الأخيرة.
 
 **-q**
 > Quiet mode, no informational output.

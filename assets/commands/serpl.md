@@ -8,7 +8,7 @@ VS Code-style search and replace TUI for the terminal
 
 ```serpl```
 
-**Search and replace in a specific project directory**
+**البحث والاستبدال في دليل مشروع محدد**
 
 ```serpl --project-root [/path/to/project]```
 

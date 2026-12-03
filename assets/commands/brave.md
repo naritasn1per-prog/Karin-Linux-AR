@@ -59,7 +59,7 @@ The browser emphasizes speed, privacy, and security while maintaining compatibil
 > Use specified HTTP/SOCKS4/SOCKS5 proxy server for requests
 
 **--disable-extensions**
-> Disable all browser extensions
+> عطّل كل ملحقات المتصفح
 
 **--no-proxy-server**
 > Don't use a proxy server, always make direct connections

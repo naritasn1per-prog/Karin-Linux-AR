@@ -32,7 +32,7 @@ Manage simplified virtual servers, databases, and storage.
 
 ```aws lightsail allocate-static-ip --static-ip-name [my-ip] && aws lightsail attach-static-ip --static-ip-name [my-ip] --instance-name [my-instance]```
 
-**Create a managed database**
+**إنشاء قاعدة بيانات مدارة**
 
 ```aws lightsail create-relational-database --relational-database-name [my-db] --availability-zone [us-east-1a] --relational-database-blueprint-id [mysql_8_0] --relational-database-bundle-id [micro_2_0] --master-database-name [mydb] --master-username [admin]```
 
@@ -64,25 +64,25 @@ Lightsail offers instances, containers, managed databases, object storage, load 
 > Stop a running instance
 
 **reboot-instance**
-> Restart an instance
+> إعادة تشغيل مثيل
 
 **create-instance-snapshot**
-> Create a backup snapshot
+> إنشاء لقطة احتياطية
 
 **allocate-static-ip**
 > Reserve a static IP address
 
 **create-relational-database**
-> Create a managed database
+> إنشاء قاعدة بيانات مدارة
 
 **create-bucket**
 > Create object storage bucket
 
 **create-load-balancer**
-> Create a load balancer
+> إنشاء موازن تحميل
 
 **open-instance-public-ports**
-> Open firewall ports on an instance
+> فتح منافذ جدار الحماية على مثيل
 
 **delete-instance**
 > Delete an instance

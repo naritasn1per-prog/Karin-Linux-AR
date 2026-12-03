@@ -12,11 +12,11 @@ Send patches as emails via SMTP
 
 ```git send-email --to=[maintainer@project.org] [patch]```
 
-**Send with cover letter**
+**إرسال مع غطاء الرسالة**
 
 ```git send-email --cover-letter [*.patch]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```git send-email --dry-run [patch]```
 
@@ -60,7 +60,7 @@ _PATCHES_
 > Thread the patches as replies to a given message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 
@@ -77,7 +77,7 @@ The command handles SMTP configuration, threading, and patch formatting. It inte
 > SMTP username for authentication.
 
 **sendemail.to**
-> Default recipient address.
+> عنوان المستلم الافتراضي.
 
 # CAVEATS
 

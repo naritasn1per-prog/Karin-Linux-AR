@@ -27,16 +27,16 @@ manages MCUboot firmware images
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **create**
-> Create signed image.
+> إنشاء صورة موقعة.
 
 **sign**
 > Sign existing image.
 
 **getinfo**
-> Show image information.
+> اعرض صورة معلومات.
 
 **keygen**
 > Generate signing keys.
@@ -45,7 +45,7 @@ _COMMAND_
 > Key file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

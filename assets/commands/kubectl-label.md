@@ -4,7 +4,7 @@ adds or updates labels on Kubernetes resources
 
 # TLDR
 
-**Add label to resource**
+**إضافة تسمية إلى مورد**
 
 ```kubectl label [pod/name] [key]=[value]```
 
@@ -12,7 +12,7 @@ adds or updates labels on Kubernetes resources
 
 ```kubectl label [pod/name] [key]-```
 
-**Overwrite existing label**
+**الكتابة فوق التسمية الموجودة**
 
 ```kubectl label --overwrite [pod/name] [key]=[newvalue]```
 
@@ -36,7 +36,7 @@ adds or updates labels on Kubernetes resources
 > Label selector for filtering.
 
 **-n**, **--namespace** _name_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ converts Docker Compose files to Kubernetes resources
 
 ```kompose convert```
 
-**Convert specific file**
+**تحويل ملف معين**
 
 ```kompose convert -f [docker-compose.yml]```
 
@@ -24,7 +24,7 @@ converts Docker Compose files to Kubernetes resources
 
 ```kompose convert --json --stdout```
 
-**Convert with replicas**
+**تحويل مع النسخ المتماثلة**
 
 ```kompose convert --replicas [3]```
 
@@ -54,7 +54,7 @@ converts Docker Compose files to Kubernetes resources
 > Output Helm chart.
 
 **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--replicas** _N_
 > Set replica count (default 1).
@@ -75,7 +75,7 @@ converts Docker Compose files to Kubernetes resources
 > Target provider (kubernetes, openshift). Default kubernetes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ COPR build system client
 
 # TLDR
 
-**Show the authenticated user**
+**اعرض المستخدم المصادق عليه**
 
 ```copr-cli whoami```
 
@@ -40,11 +40,11 @@ COPR build system client
 
 ```copr-cli cancel [build_id]```
 
-**Download built packages**
+**تحميل حزم بنيت**
 
 ```copr-cli download-build [build_id]```
 
-**Delete a project**
+**احذف مشروع**
 
 ```copr-cli delete [project_name]```
 
@@ -67,10 +67,10 @@ COPR build system client
 > Create a new COPR project (requires at least one --chroot).
 
 **modify** _PROJECT_
-> Modify settings of an existing project.
+> تعديل إعدادات مشروع قائم.
 
 **delete** _PROJECT_
-> Delete a project.
+> حذف مشروع.
 
 **build** _PROJECT_ _SRPM_|_URL_
 > Submit a build from a local SRPM or an SRPM URL.

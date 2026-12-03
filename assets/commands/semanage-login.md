@@ -61,7 +61,7 @@ List only **customized** mappings
 > MLS/MCS security range (e.g., s0-s0:c0.c1023). Defaults to the range of the SELinux user record.
 
 **-C**, **--locallist**
-> Show only local customizations.
+> اعرض فقط التخصيصات المحلية.
 
 **-n**, **--noheading**
 > Do not print heading when listing.
@@ -73,13 +73,13 @@ List only **customized** mappings
 > Select an alternate SELinux policy store to manage.
 
 **-D**, **--deleteall**
-> Remove all local customizations.
+> إزالة جميع التخصيصات المحلية.
 
 **-E**, **--extract**
 > Extract customizable commands, for use within a transaction.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Command-line interface for Plesk hosting panel
 
 # TLDR
 
-**Show version**
+**عرض الإصدار**
 
 ```plesk version```
 
@@ -57,7 +57,7 @@ Command-line interface for Plesk hosting panel
 > Edit a configuration file such as panel.ini.
 
 **daily** [_TASK_]
-> Run the daily maintenance script.
+> تشغيل برنامج نصي الصيانة اليومية.
 
 **installer**
 > Run the Plesk installer.
@@ -66,10 +66,10 @@ Command-line interface for Plesk hosting panel
 > Run an internal utility.
 
 **version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

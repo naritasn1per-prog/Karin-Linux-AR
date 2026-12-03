@@ -4,7 +4,7 @@ Normalize contrast in PNM images
 
 # TLDR
 
-**Normalize image contrast**
+**تطبيع تباين الصورة**
 
 ```pnmnorm [input.pnm] > [output.pnm]```
 
@@ -23,7 +23,7 @@ Normalize contrast in PNM images
 # PARAMETERS
 
 _FILE_
-> Input PNM file.
+> ملف PNM للإدخال.
 
 **-bpercent** _N_
 > Black point percentage.

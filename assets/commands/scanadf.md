@@ -49,7 +49,7 @@ Batch scan from automatic document feeder
 > Output filename format; %d is replaced with the page number. Default: image-%04d
 
 **-s** _num_, **--start-count**=_num_
-> Page number of first scanned image
+> رقم الصفحة للصورة الممسوحة ضوئيا الأولى
 
 **-e** _num_, **--end-count**=_num_
 > Last page number to scan

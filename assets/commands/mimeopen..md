@@ -4,7 +4,7 @@ open files by mimetype
 
 # TLDR
 
-**Open file with default application**
+**افتح الملف مع التطبيق الافتراضي**
 
 ```mimeopen [file.pdf]```
 
@@ -53,10 +53,10 @@ open files by mimetype
 > Print debug information about how the mimetype was determined.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-u**, **--usage**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 **-v**, **--version**
 > Print program version.

@@ -68,7 +68,7 @@ play the game of Go against the computer
 > Print the board after each move.
 
 **--quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 # PREVIEW
 

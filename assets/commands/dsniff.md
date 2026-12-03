@@ -8,11 +8,11 @@ network password sniffer
 
 ```sudo dsniff -i [eth0]```
 
-**Read from capture file**
+**قراءة من ملف الالتقاط**
 
 ```dsniff -p [capture.pcap]```
 
-**Write to file**
+**اكتب إلى ملف**
 
 ```sudo dsniff -i [eth0] -w [output.txt]```
 
@@ -49,7 +49,7 @@ dsniff was designed for authorized network security auditing and penetration tes
 > Read from pcap file.
 
 **-w** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 **-m**
 > Enable automatic protocol detection.
@@ -70,7 +70,7 @@ dsniff was designed for authorized network security auditing and penetration tes
 > Load triggers from a comma-separated list, specified as port/proto=service.
 
 **-r** _savefile_
-> Read previously captured sessions from a saved file.
+> اقرأ الجلسات التي تم التقاطها مسبقًا من ملف محفوظ.
 
 **-d**
 > Enable debugging.

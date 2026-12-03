@@ -41,13 +41,13 @@ The command is useful when installing a new printcap configuration or cleaning u
 # PARAMETERS
 
 **-a**
-> Do not create accounting files
+> لا تقم بإنشاء ملفات محاسبية
 
 **-f**
 > Fix mode: create missing files and fix permissions. May need multiple runs
 
 **-l**
-> Do not create log files
+> لا تنشئ ملفات سجل
 
 **-p**
 > Print verbose printcap information
@@ -56,7 +56,7 @@ The command is useful when installing a new printcap configuration or cleaning u
 > Remove junk or job files older than age (requires -A)
 
 **-s**
-> Do not create filter status files
+> لا تنشئ ملفات حالة الفلتر
 
 **-A** _age_
 > Report files older than age. Suffix: D (days), H (hours), M (minutes), S (seconds). Default: days
@@ -68,7 +68,7 @@ The command is useful when installing a new printcap configuration or cleaning u
 > Truncate log files to size in K (kilobytes) or M (megabytes, default)
 
 **-V**
-> Print version information
+> يطبع معلومات الإصدار
 
 # CONFIGURATION
 

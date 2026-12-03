@@ -4,7 +4,7 @@ Vue-powered static documentation generator
 
 # TLDR
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```vuepress dev [docs]```
 
@@ -20,7 +20,7 @@ Vue-powered static documentation generator
 
 ```vuepress build [docs] --debug```
 
-**Build to a custom output directory**
+**بناء إلى دليل إخراج مخصص**
 
 ```vuepress build [docs] --dest [dist]```
 
@@ -45,7 +45,7 @@ Vue-powered static documentation generator
 > Build the site as static HTML files for deployment.
 
 **info**
-> Display information about the system and dependencies.
+> عرض معلومات حول النظام والتبعيات.
 
 **-c**, **--config** _file_
 > Set path to config file.
@@ -60,7 +60,7 @@ Vue-powered static documentation generator
 > Set the output directory for build (default: .vuepress/dist). Build only.
 
 **-t**, **--temp** _dir_
-> Set the directory for temporary files.
+> ضبط دليل لـ مؤقت ملفات.
 
 **--cache** _dir_
 > Set the directory for cache files.

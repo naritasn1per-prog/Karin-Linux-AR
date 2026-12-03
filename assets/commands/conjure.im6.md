@@ -20,7 +20,7 @@ ImageMagick MSL script interpreter
 
 ```conjure.im6 -debug all [script.msl]```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```conjure.im6 -version```
 
@@ -46,7 +46,7 @@ ImageMagick MSL script interpreter
 > Suppress all warning messages.
 
 **-regard-warnings**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-seed** _VALUE_
 > Seed a pseudo-random number generator.
@@ -55,7 +55,7 @@ ImageMagick MSL script interpreter
 > Enable verbose output during execution.
 
 **-version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

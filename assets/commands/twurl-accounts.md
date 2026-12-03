@@ -8,7 +8,7 @@ Manage twurl Twitter API accounts
 
 ```twurl accounts```
 
-**Set default account**
+**تعيين الحساب الافتراضي**
 
 ```twurl accounts -d [username]```
 

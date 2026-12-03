@@ -12,11 +12,11 @@ switches the default Kubernetes namespace
 
 ```kubens [namespace]```
 
-**Switch to previous**
+**التبديل إلى السابق**
 
 ```kubens -```
 
-**Show current namespace**
+**اعرض مساحة الاسم الحالي**
 
 ```kubens -c```
 
@@ -27,16 +27,16 @@ switches the default Kubernetes namespace
 # PARAMETERS
 
 _NAMESPACE_
-> Namespace to switch to.
+> مساحة الاسم للتبديل إليها.
 
 **-**
 > Switch to previous namespace.
 
 **-c**
-> Show current namespace.
+> اعرض مساحة الاسم الحالية.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

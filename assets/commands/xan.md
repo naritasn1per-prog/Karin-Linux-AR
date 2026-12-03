@@ -8,7 +8,7 @@ CSV magician for terminal data manipulation
 
 ```xan view [data.csv]```
 
-**Search for records in a column**
+**البحث عن السجلات في عمود**
 
 ```xan search -s [name] "[pattern]" [data.csv]```
 

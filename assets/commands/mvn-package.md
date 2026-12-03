@@ -4,7 +4,7 @@ builds the project and creates a distributable package
 
 # TLDR
 
-**Build package**
+**بناء حزمة**
 
 ```mvn package```
 
@@ -12,7 +12,7 @@ builds the project and creates a distributable package
 
 ```mvn package -DskipTests```
 
-**Build with profile**
+**بناء مع الملف الشخصي**
 
 ```mvn package -P [production]```
 

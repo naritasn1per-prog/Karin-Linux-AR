@@ -42,7 +42,7 @@ Intuitive find-and-replace command-line tool
 > Treat find and replace patterns as literal strings, not regular expressions
 
 **-p**, **--preview**
-> Preview changes without modifying files
+> معاينة التغييرات دون تعديل الملفات
 
 **-f**, **--flags** _FLAGS_
 > Regex flags: c (case-sensitive), i (case-insensitive), m (multiline), s (dotall)

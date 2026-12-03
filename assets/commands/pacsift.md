@@ -55,16 +55,16 @@ Combine filters with **exact** matching
 > Search only sync databases
 
 **--name _pattern_**
-> Filter by package name
+> تصفية حسب اسم الحزمة
 
 **--group _name_**
-> Filter by group membership
+> تصفية حسب عضوية المجموعة
 
 **--provides _pkg_**
-> Filter packages that provide something
+> حزم تصفية التي توفر شيئا
 
 **--depends _pkg_**
-> Filter packages that depend on something
+> حزم تصفية التي تعتمد على شيء
 
 **--exact**
 > Match values exactly

@@ -28,7 +28,7 @@ automatically restarts Node
 
 ```nodemon --delay [2] [app.js]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```nodemon --config [nodemon.json]```
 
@@ -42,13 +42,13 @@ _SCRIPT_
 > Script to run.
 
 **-e** _EXT_
-> File extensions to watch.
+> امتدادات الملفات لمشاهدة.
 
 **--watch** _DIR_
 > Directories to watch.
 
 **--ignore** _PATTERN_
-> Patterns to ignore.
+> أنماط لتجاهل.
 
 **--exec** _CMD_
 > Execution command.
@@ -57,7 +57,7 @@ _SCRIPT_
 > Restart delay.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

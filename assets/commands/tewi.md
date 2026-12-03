@@ -20,7 +20,7 @@ Text-based interface for BitTorrent clients
 
 ```tewi --host [192.168.1.10] --port [9091]```
 
-**Use a specific configuration profile**
+**استخدم ملف تعريف تكوين معين**
 
 ```tewi --profile [myprofile]```
 
@@ -49,7 +49,7 @@ Text-based interface for BitTorrent clients
 > Maximum badge count displayed in torrent cards
 
 **--badge-max-length** _N_
-> Maximum badge length in torrent cards
+> الحد الأقصى لطول الشارة في بطاقات التورنت
 
 **--search-providers** _providers_
 > Specify enabled search providers/indexers

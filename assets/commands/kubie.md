@@ -43,10 +43,10 @@ manages Kubernetes contexts with isolated shells
 # PARAMETERS
 
 **ctx** [_CONTEXT_]
-> Switch or list contexts.
+> تبديل أو قائمة السياقات.
 
 **ns** [_NAMESPACE_]
-> Switch or list namespaces.
+> تبديل أو قائمة مساحات الأسماء.
 
 **-n** _NAMESPACE_
 > Specify namespace.
@@ -58,7 +58,7 @@ manages Kubernetes contexts with isolated shells
 > Show current context (ctx) or namespace (ns).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

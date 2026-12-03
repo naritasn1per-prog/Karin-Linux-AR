@@ -48,10 +48,10 @@ SELinux persistent policy management tool
 > Manage port type definitions.
 
 **interface**
-> Manage network interface type definitions.
+> إدارة تعريفات نوع واجهة الشبكة.
 
 **node**
-> Manage network node type definitions.
+> إدارة تعريفات نوع عقدة الشبكة.
 
 **login**
 > Manage mappings between Linux users and SELinux confined users.
@@ -69,10 +69,10 @@ SELinux persistent policy management tool
 > Toggle dontaudit rules in the policy.
 
 **export**
-> Export local customizations.
+> تصدير التخصيصات المحلية.
 
 **import**
-> Import local customizations.
+> استيراد التخصيصات المحلية.
 
 **ibpkey**
 > Manage InfiniBand pkey type definitions.
@@ -81,13 +81,13 @@ SELinux persistent policy management tool
 > Manage InfiniBand end port type definitions.
 
 **-a**, **--add**
-> Add a new record.
+> أضف رقماً قياسياً جديداً.
 
 **-m**, **--modify**
-> Modify an existing record.
+> تعديل سجل موجود.
 
 **-d**, **--delete**
-> Delete a record.
+> احذف سجلا.
 
 **-l**, **--list**
 > List records.

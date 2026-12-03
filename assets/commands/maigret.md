@@ -12,7 +12,7 @@ OSINT tool for collecting information about usernames across social
 
 ```maigret [username] --site [twitter] --site [github]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```maigret [username] -o [report.txt]```
 
@@ -27,7 +27,7 @@ OSINT tool for collecting information about usernames across social
 # PARAMETERS
 
 **-o** _file_
-> Output results to file.
+> نتائج الإخراج إلى ملف.
 
 **--html**
 > Generate HTML report.
@@ -39,7 +39,7 @@ OSINT tool for collecting information about usernames across social
 > Check specific site only.
 
 **--timeout** _seconds_
-> Request timeout.
+> المهلة الزمنية للطلب.
 
 **--tor**
 > Use Tor network.

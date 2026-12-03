@@ -78,7 +78,7 @@ framebuffer and terminal image viewer
 > Perform a quick sanity check before starting.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # KEYBINDINGS
 
@@ -98,7 +98,7 @@ framebuffer and terminal image viewer
 > Toggle output console visualization.
 
 **q**, **ESC**
-> Quit.
+> إنهاء التنفيذ.
 
 # CONFIGURATION
 

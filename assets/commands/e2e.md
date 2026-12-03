@@ -94,7 +94,7 @@ Default results directory is **.e2e** (`report.json`, artifacts, sessions, repla
 > Anonymous usage telemetry (commands and engines, not test content). Default action **status**.
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # CONFIGURATION
 

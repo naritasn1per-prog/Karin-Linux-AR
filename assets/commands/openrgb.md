@@ -12,7 +12,7 @@ Open source RGB lighting control
 
 ```openrgb -l```
 
-**Set color on device**
+**ضبط اللون على الجهاز**
 
 ```openrgb -d [0] -c [FF0000]```
 
@@ -32,7 +32,7 @@ Open source RGB lighting control
 
 ```openrgb --server```
 
-**Start server on custom port**
+**بدء الخادم على منفذ مخصص**
 
 ```openrgb --server --server-port [1234]```
 
@@ -61,7 +61,7 @@ Open source RGB lighting control
 > Set zone size (for resizable zones).
 
 **-p** _PROFILE_
-> Load a saved profile.
+> حمّل ملف تعريف محفوظ.
 
 **--server**
 > Start the SDK server (default port 6742).
@@ -79,7 +79,7 @@ Open source RGB lighting control
 > Start the GUI minimized to system tray.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

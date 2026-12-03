@@ -42,7 +42,7 @@ Cygwin diagnostic and package query tool
 > Generate comprehensive system information report.
 
 **-c** [_PACKAGE_], **--check-setup**
-> Check installed packages for problems.
+> تحقق من الحزم المثبتة للمشاكل.
 
 **-f** _FILE_, **--find-package**
 > Find which package installed a file.
@@ -60,10 +60,10 @@ Cygwin diagnostic and package query tool
 > Include registry information in report.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

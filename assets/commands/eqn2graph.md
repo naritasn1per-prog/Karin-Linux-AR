@@ -12,7 +12,7 @@ Equation description to graphic image converter
 
 ```echo "[equation]" | eqn2graph --format [svg]```
 
-**Set font size**
+**ضبط حجم الخط**
 
 ```echo "[equation]" | eqn2graph -s [14]```
 
@@ -29,10 +29,10 @@ Equation description to graphic image converter
 > Font point size.
 
 **-unsafe**
-> Allow unsafe operations.
+> السماح بعمليات غير آمنة.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

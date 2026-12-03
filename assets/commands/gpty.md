@@ -105,10 +105,10 @@ Print **version** and protocol
 > Inject text into every terminal pane that carries one of the given tags.
 
 **concept list**
-> List concept triggers and whether each is enabled.
+> مشغلات مفهوم القائمة وما إذا كان كل منها مفعلا.
 
 **concept toggle** _NAME_
-> Enable or disable a concept by name.
+> تمكين أو تعطيل مفهوم بالاسم.
 
 **layout save** _NAME_ / **layout load** _NAME_ / **layout list**
 > Save, restore, or list named workspace layouts. Loading an untrusted profile over the control socket is refused (a CLI caller cannot answer the Workspace Trust dialog).

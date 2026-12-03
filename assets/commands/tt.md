@@ -28,7 +28,7 @@ Terminal-based typing speed test
 
 ```tt -theme [gruvbox]```
 
-**Use a custom word list**
+**استخدم قائمة كلمات مخصصة**
 
 ```tt -words [english1000]```
 
@@ -49,7 +49,7 @@ Terminal-based typing speed test
 > Time limit for the test in seconds
 
 **-g** _number_
-> Group words into segments of specified size
+> كلمات المجموعة إلى شرائح من حجم محدد
 
 **-quotes** _name_
 > Enable quote mode with specified quote list
@@ -64,13 +64,13 @@ Terminal-based typing speed test
 > Output results in CSV format
 
 **-raw**
-> Raw output mode for scripting
+> وضع الإخراج الخام للبرمجة النصية
 
 **-showwpm**
 > Display live WPM while typing
 
 **-help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 
@@ -85,7 +85,7 @@ Custom themes and word lists can be placed in **~/.tt/themes** and **~/.tt/words
 # KEY BINDINGS
 
 **Escape**
-> Restart current test
+> إعادة تشغيل الاختبار الحالي
 
 **Ctrl+C**
 > Exit

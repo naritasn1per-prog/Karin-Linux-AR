@@ -4,11 +4,11 @@ open repository pages in web browser
 
 # TLDR
 
-**Open repository in browser**
+**افتح المستودع في المتصفح**
 
 ```gh browse```
 
-**Open specific file**
+**افتح ملفًا محددًا**
 
 ```gh browse [path/to/file]```
 
@@ -24,11 +24,11 @@ open repository pages in web browser
 
 ```gh browse --releases```
 
-**Open specific branch**
+**فتح فرع محدد**
 
 ```gh browse --branch [branch_name]```
 
-**Open a specific repository**
+**افتح مستودعًا محددًا**
 
 ```gh browse --repo [owner/repo]```
 
@@ -46,7 +46,7 @@ open repository pages in web browser
 > Open repository Actions page.
 
 **-b**, **--branch** _branch_
-> Select branch by name.
+> اختر الفرع بالاسم.
 
 **-c**, **--commit** _sha_
 > Select commit by SHA (defaults to the last commit).
@@ -64,13 +64,13 @@ open repository pages in web browser
 > Select another repository.
 
 **-s**, **--settings**
-> Open repository settings.
+> افتح إعدادات المستودع.
 
 **-w**, **--wiki**
 > Open repository wiki.
 
 **--blame**
-> Open the blame view for a file.
+> افتح طريقة عرض اللوم لملف.
 
 # DESCRIPTION
 

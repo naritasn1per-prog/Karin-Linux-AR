@@ -12,7 +12,7 @@ Animated Wayland wallpaper manager
 
 ```awww img -o [output1,output2] [path/to/image]```
 
-**Set wallpaper with a transition effect**
+**تعيين خلفية مع تأثير الانتقال**
 
 ```awww img --transition-type [wipe] --transition-duration [1] [path/to/image]```
 
@@ -101,7 +101,7 @@ Animated Wayland wallpaper manager
 > Target a specific Wayland namespace.
 
 **-a, --all**
-> Target all active namespaces.
+> استهدف جميع مساحات الأسماء النشطة.
 
 # DESCRIPTION
 

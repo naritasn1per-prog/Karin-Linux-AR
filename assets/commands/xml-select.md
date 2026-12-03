@@ -8,7 +8,7 @@ Query XML documents with XPath
 
 ```xml select -t -v "[//element]" [file.xml]```
 
-**Extract multiple values**
+**استخراج قيم متعددة**
 
 ```xml select -t -m "[//item]" -v "[@name]" -n [file.xml]```
 
@@ -42,10 +42,10 @@ Query XML documents with XPath
 > Output newline.
 
 **-N** _prefix=uri_
-> Define namespace prefix.
+> تعريف مساحة الاسم بادئة.
 
 **-T**
-> Text output mode.
+> وضع إخراج النص.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Merge pull requests using GitHub API
 
 ```gh pr merge```
 
-**Merge with squash**
+**دمج مع الاسكواش**
 
 ```gh pr merge --squash```
 
@@ -49,13 +49,13 @@ _PR-NUMBER_
 > Enable auto-merge when requirements met.
 
 **--admin**
-> Merge with admin privileges.
+> دمج مع امتيازات المشرف.
 
 **--body** _TEXT_
 > Custom merge commit message.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

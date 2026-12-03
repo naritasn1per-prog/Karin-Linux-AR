@@ -12,11 +12,11 @@ Modern HTTP benchmarking tool
 
 ```wrk -t [12] -c [400] -d [30s] [http://localhost:8080/]```
 
-**Show detailed latency statistics**
+**اعرض إحصائيات الكمون التفصيلية**
 
 ```wrk -t [4] -c [100] -d [10s] --latency [http://localhost:8080/]```
 
-**Add custom headers**
+**إضافة ترويسات مخصصة**
 
 ```wrk -H "Authorization: Bearer [token]" [http://localhost:8080/]```
 
@@ -35,7 +35,7 @@ Modern HTTP benchmarking tool
 # PARAMETERS
 
 **-t**, **--threads** _n_
-> Number of threads to use.
+> عدد الخيوط التي يجب استخدامها.
 
 **-c**, **--connections** _n_
 > Number of HTTP connections to keep open.
@@ -56,7 +56,7 @@ Modern HTTP benchmarking tool
 > Socket/request timeout duration.
 
 **-v**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Explore files in container image layers interactively
 
 # TLDR
 
-**Explore a local container image**
+**استكشاف صورة حاوية محلية**
 
 ```sou [nginx:latest]```
 

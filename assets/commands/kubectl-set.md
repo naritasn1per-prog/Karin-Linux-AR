@@ -31,22 +31,22 @@ updates resource fields
 # PARAMETERS
 
 **image** _RESOURCE_ _CONTAINER=IMAGE_
-> Update container image.
+> تحديث صورة الحاوية.
 
 **env** _RESOURCE_ _VAR=VALUE_
-> Set environment variables.
+> تعيين متغيرات البيئة.
 
 **resources** _RESOURCE_
-> Set resource limits.
+> تعيين حدود الموارد.
 
 **serviceaccount** _RESOURCE_ _SA_
-> Set service account.
+> تعيين حساب الخدمة.
 
 **selector** _RESOURCE_ _LABELS_
 > Set selector.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -42,7 +42,7 @@ Python 3 programming language interpreter
 > Execute Python code passed as a string
 
 **-m** _module_
-> Run library module as a script
+> تشغيل وحدة المكتبة كبرنامج نصي
 
 **-i**
 > Inspect interactively after running script

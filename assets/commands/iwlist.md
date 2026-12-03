@@ -46,7 +46,7 @@ Show **power** management
 > List access points and ad-hoc cells in range with detailed info
 
 **frequency**
-> Show available frequencies and channels
+> إظهار الترددات والقنوات المتاحة
 
 **rate**
 > Show supported bit rates

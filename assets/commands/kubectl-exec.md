@@ -8,7 +8,7 @@ executes a command in a container running in a pod
 
 ```kubectl exec [pod-name] -- [command]```
 
-**Open interactive shell**
+**فتح قذيفة التفاعلية**
 
 ```kubectl exec -it [pod-name] -- /bin/sh```
 
@@ -36,7 +36,7 @@ executes a command in a container running in a pod
 > Allocate TTY.
 
 **-n**, **--namespace** _name_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 # DESCRIPTION
 

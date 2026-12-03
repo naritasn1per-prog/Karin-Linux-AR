@@ -8,11 +8,11 @@ command-line webcam image capture
 
 ```fswebcam [image.jpg]```
 
-**Capture from specific device**
+**التقاط من جهاز معين**
 
 ```fswebcam -d [/dev/video0] [image.jpg]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```fswebcam -r [1280x720] [image.jpg]```
 
@@ -59,7 +59,7 @@ command-line webcam image capture
 > Set banner subtitle.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **--png** _level_
 > Save as PNG with compression level (0-9, or -1 for automatic).
@@ -82,7 +82,7 @@ command-line webcam image capture
 # CONFIGURATION
 
 **~/.fswebcam**
-> Optional configuration file for default settings.
+> ملف التكوين الاختياري للإعدادات الافتراضية.
 
 # DESCRIPTION
 

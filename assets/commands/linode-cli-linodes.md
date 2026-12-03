@@ -65,7 +65,7 @@ _SUBCOMMAND_
 > OS image to deploy.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

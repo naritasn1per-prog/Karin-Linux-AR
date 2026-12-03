@@ -12,7 +12,7 @@ Perform quality checks on Sailfish OS projects
 
 ```sfdk check --list-suites```
 
-**Also run unit tests**
+**أيضا تشغيل اختبارات وحدة**
 
 ```sfdk check --levels +unit```
 
@@ -20,7 +20,7 @@ Perform quality checks on Sailfish OS projects
 
 ```sfdk check --levels package```
 
-**Check specific package files**
+**تحقق من ملفات حزمة محددة**
 
 ```sfdk check [path/to/package.rpm]```
 

@@ -40,22 +40,22 @@ Manage pip configuration files and settings
 > Set configuration value.
 
 **unset** _key_
-> Remove configuration value.
+> أزِل قيمة التهيئة.
 
 **edit**
 > Edit config file in editor.
 
 **debug**
-> Show configuration files and values.
+> اعرض ملفات التهيئة والقيم.
 
 **--global**
-> Use global configuration file.
+> استخدم ملف التكوين العالمي.
 
 **--user**
-> Use user configuration file.
+> استخدم ملف تكوين المستخدم.
 
 **--site**
-> Use site configuration file.
+> استخدم ملف تكوين الموقع.
 
 # DESCRIPTION
 

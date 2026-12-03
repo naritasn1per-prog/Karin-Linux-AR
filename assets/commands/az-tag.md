@@ -55,10 +55,10 @@ Manage tags on Azure resources
 > Selectively update tags on a resource using Merge, Replace, or Delete.
 
 **add-value**
-> Create a predefined tag value for a predefined tag name.
+> أنشئ قيمة علامة محددة مسبقًا لاسم علامة محدد مسبقًا.
 
 **remove-value**
-> Delete a predefined tag value for a predefined tag name.
+> احذف قيمة علامة محددة مسبقا لاسم علامة محددة مسبقا.
 
 # PARAMETERS
 

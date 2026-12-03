@@ -16,7 +16,7 @@ Docker container management commands
 
 ```docker container run -it [image] [command]```
 
-**Run a container in the background**
+**تشغيل حاوية في الخلفية**
 
 ```docker container run -d -p [host_port]:[container_port] --name [name] [image]```
 
@@ -71,19 +71,19 @@ Docker container management commands
 > Display detailed information.
 
 **cp**
-> Copy files between container and host.
+> نسخ الملفات بين الحاوية والمضيف.
 
 **stats**
 > Display resource usage statistics.
 
 **restart**
-> Restart one or more containers.
+> أعد تشغيل حاوية واحدة أو أكثر.
 
 **rename**
-> Rename a container.
+> إعادة تسمية حاوية.
 
 **prune**
-> Remove all stopped containers.
+> إزالة جميع الحاويات المتوقفة.
 
 **top**
 > Display running processes of a container.

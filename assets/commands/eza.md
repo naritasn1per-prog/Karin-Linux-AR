@@ -12,7 +12,7 @@ modern ls replacement with git integration
 
 ```eza -l --git```
 
-**Show hidden files**
+**اعرض الملفات المخفية**
 
 ```eza -a```
 
@@ -43,7 +43,7 @@ _FILES_
 > Display as tree structure.
 
 **--level** _N_
-> Tree depth limit.
+> حد عمق الشجرة.
 
 **--git**
 > Show git status for each file.
@@ -52,19 +52,19 @@ _FILES_
 > Display file type icons.
 
 **-h**, **--header**
-> Show column headers.
+> أظهر ترويسات الأعمدة.
 
 **--sort** _FIELD_
 > Sort by: name, size, modified, accessed, created.
 
 **-r**, **--reverse**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **--group-directories-first**
 > List directories before files.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

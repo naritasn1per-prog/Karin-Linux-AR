@@ -16,7 +16,7 @@ manage database cluster firewall rules
 
 ```doctl databases firewalls append [cluster_id] --rule droplet:[droplet_id]```
 
-**Remove firewall rule**
+**إزالة قاعدة جدار الحماية**
 
 ```doctl databases firewalls remove [cluster_id] [rule_uuid]```
 
@@ -30,10 +30,10 @@ manage database cluster firewall rules
 > List firewall rules.
 
 **append**
-> Add firewall rule.
+> إضافة قاعدة جدار الحماية.
 
 **remove**
-> Remove firewall rule.
+> إزالة قاعدة جدار الحماية.
 
 # DESCRIPTION
 

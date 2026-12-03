@@ -32,7 +32,7 @@ tiny, statically linked reimplementation of the conda package manager
 
 ```micromamba env remove -n [myenv]```
 
-**Update all packages**
+**تحديث جميع الحزم**
 
 ```micromamba update --all```
 
@@ -43,7 +43,7 @@ tiny, statically linked reimplementation of the conda package manager
 # PARAMETERS
 
 **create**
-> Create new environment.
+> خلق بيئة جديدة.
 
 **activate** _ENV_
 > Activate environment.
@@ -52,16 +52,16 @@ tiny, statically linked reimplementation of the conda package manager
 > Deactivate current environment.
 
 **install** _PACKAGES_
-> Install packages.
+> يثبّت الحزم.
 
 **remove** _PACKAGES_
-> Remove packages.
+> يزيل الحزم.
 
 **update** _PACKAGES_
-> Update packages.
+> يحدّث الحزم.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **env list**
 > List environments.
@@ -73,7 +73,7 @@ tiny, statically linked reimplementation of the conda package manager
 > Search for packages.
 
 **clean**
-> Clean package cache.
+> مخبأ حزمة نظيفة.
 
 **-n** _NAME_, **--name** _NAME_
 > Environment name.
@@ -91,7 +91,7 @@ tiny, statically linked reimplementation of the conda package manager
 > Don't install dependencies.
 
 **-q**, **--quiet**
-> Quiet output.
+> مخرجات مقتضبة.
 
 # DESCRIPTION
 

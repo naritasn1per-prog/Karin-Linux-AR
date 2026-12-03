@@ -4,7 +4,7 @@ Midnight Commander's file manager mode
 
 # TLDR
 
-**Start file manager**
+**ابدأ مدير الملفات**
 
 ```mc```
 
@@ -65,7 +65,7 @@ _PATH1_ _PATH2_
 > Use the specified skin.
 
 **-d**, **--nomouse**
-> Disable mouse support.
+> تعطيل دعم الماوس.
 
 **-a**, **--stickchars**
 > Use plain ASCII characters to draw lines.
@@ -95,10 +95,10 @@ _PATH1_ _PATH2_
 > Print information about the directories mc uses.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

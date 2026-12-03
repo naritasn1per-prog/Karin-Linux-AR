@@ -35,7 +35,7 @@ MLT command-line video editor
 # PARAMETERS
 
 _INPUT_
-> Input media file.
+> ملف وسائط الإدخال.
 
 **-consumer** _TYPE_
 > Output consumer.
@@ -50,7 +50,7 @@ _INPUT_
 > Transition frames.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

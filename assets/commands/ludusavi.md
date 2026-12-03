@@ -4,7 +4,7 @@ backs up and restores video game save data
 
 # TLDR
 
-**Backup all known games**
+**النسخ الاحتياطي جميع الألعاب المعروفة**
 
 ```ludusavi backup```
 
@@ -12,11 +12,11 @@ backs up and restores video game save data
 
 ```ludusavi backup --by-title "[Game Name]"```
 
-**Restore all backups**
+**استعادة جميع النسخ الاحتياطية**
 
 ```ludusavi restore```
 
-**Restore specific game**
+**استعادة لعبة محددة**
 
 ```ludusavi restore --by-title "[Game Name]"```
 
@@ -64,7 +64,7 @@ backs up and restores video game save data
 > Show what would happen without doing it.
 
 **--force**
-> Overwrite without confirmation.
+> الكتابة فوق دون تأكيد.
 
 **--compression** _TYPE_
 > Compression type (none, deflate, bzip2, zstd).
@@ -76,13 +76,13 @@ backs up and restores video game save data
 > Merge with existing backup.
 
 **manifest update**
-> Update game database.
+> تحديث قاعدة بيانات اللعبة.
 
 **--config** _FILE_
 > Use custom config file.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

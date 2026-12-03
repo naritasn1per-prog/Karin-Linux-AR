@@ -28,7 +28,7 @@ _FILES_
 > DOT files to open.
 
 **-V**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-f**
 > Load and reformat the graph even if it already has layout coordinates.

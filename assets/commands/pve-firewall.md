@@ -46,22 +46,22 @@ Trace it with **full detail**
 > Compile and print all firewall rules
 
 **localnet**, **l**
-> Show local network information
+> اعرض معلومات الشبكة المحلية
 
 **restart**, **r**
-> Restart the firewall service
+> إعادة تشغيل خدمة جدار الحماية
 
 **start**
-> Start the firewall service
+> ابدأ خدمة جدار الحماية
 
 **stop**
-> Stop the firewall service
+> أوقف خدمة جدار الحماية
 
 **simulate**, **si**
 > Simulate firewall rules without applying
 
 **status**
-> Show firewall service status
+> أظهر حالة خدمة جدار الحماية
 
 # DESCRIPTION
 

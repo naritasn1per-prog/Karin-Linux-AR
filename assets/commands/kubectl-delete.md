@@ -41,13 +41,13 @@ _NAME_
 > Resource name.
 
 **-f** _FILE_
-> Delete from file.
+> حذف من الملف.
 
 **-l** _SELECTOR_
 > Label selector.
 
 **--all**
-> Delete all resources.
+> حذف جميع الموارد.
 
 **--force**
 > Force deletion.
@@ -56,7 +56,7 @@ _NAME_
 > Grace period seconds.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

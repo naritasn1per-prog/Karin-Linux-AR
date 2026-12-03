@@ -4,11 +4,11 @@ File Transfer Protocol client
 
 # TLDR
 
-**Connect to server**
+**الاتصال بالخادم**
 
 ```ftp [ftp.example.com]```
 
-**Connect with username**
+**الاتصال مع اسم المستخدم**
 
 ```ftp [username]@[ftp.example.com]```
 
@@ -16,7 +16,7 @@ File Transfer Protocol client
 
 ```ftp -n [ftp.example.com]```
 
-**Download file**
+**تنزيل ملف**
 
 ```ftp> get [remote_file] [local_file]```
 
@@ -40,22 +40,22 @@ _HOST_
 > No interactive prompts for multiple transfers.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-p**
 > Passive mode.
 
 **get** _FILE_
-> Download file.
+> ينزّل الملف.
 
 **put** _FILE_
 > Upload file.
 
 **mget** _FILES_
-> Download multiple files.
+> تنزيل ملفات متعددة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -16,7 +16,7 @@ daemon-based virus scanner client
 
 ```clamdscan --move=[/quarantine] [/path/to/scan]```
 
-**Remove infected files**
+**إزالة الملفات المصابة**
 
 ```clamdscan --remove [/path/to/scan]```
 
@@ -50,28 +50,28 @@ clamdscan requires a running clamd daemon and inherits most scan settings from t
 > Be verbose
 
 **-l** _file_, **--log** _file_
-> Save scan report to file
+> احفظ تقرير المسح الضوئي إلى ملف
 
 **-f** _file_, **--file-list** _file_
 > Scan files listed in file
 
 **--remove**
-> Remove infected files
+> إزالة الملفات المصابة
 
 **--move** _dir_
 > Move infected files to directory
 
 **--copy** _dir_
-> Copy infected files to directory
+> نسخ الملفات المصابة إلى الدليل
 
 **-m**, **--multiscan**
-> Parallel scanning using multiple threads
+> المسح المتوازي باستخدام خيوط متعددة
 
 **-i**, **--infected**
 > Only print infected files
 
 **--no-summary**
-> Disable summary at end
+> عطّل الملخص في النهاية
 
 **--fdpass**
 > Pass file descriptor to clamd

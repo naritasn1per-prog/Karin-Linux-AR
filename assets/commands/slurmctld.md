@@ -60,10 +60,10 @@ Run in the **foreground** with verbose logging
 > Verbose logging (can be repeated up to 6 times)
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

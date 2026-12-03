@@ -40,7 +40,7 @@ manage the rollout of deployments, daemonsets, and statefulsets
 
 ```kubectl rollout restart deployment/[name]```
 
-**Restart deployments matching a label selector**
+**إعادة تشغيل عمليات النشر مطابقة محدد التسمية**
 
 ```kubectl rollout restart deployment --selector=[app=nginx]```
 
@@ -90,7 +90,7 @@ manage the rollout of deployments, daemonsets, and statefulsets
 > Process the directory used in -f recursively.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

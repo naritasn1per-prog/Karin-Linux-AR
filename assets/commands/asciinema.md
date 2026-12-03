@@ -80,7 +80,7 @@ Unlike video screen recording, asciinema recordings are text-based, allowing cop
 > Playback speed multiplier
 
 **--cols** _n_ / **--rows** _n_
-> Override terminal dimensions
+> تجاوز أبعاد المحطة الطرفية
 
 # CONFIGURATION
 

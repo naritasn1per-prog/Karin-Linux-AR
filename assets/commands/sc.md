@@ -8,7 +8,7 @@ Terminal-based spreadsheet calculator
 
 ```sc```
 
-**Open an existing spreadsheet file**
+**افتح ملف جدول بيانات موجود**
 
 ```sc [file.sc]```
 
@@ -40,10 +40,10 @@ Terminal-based spreadsheet calculator
 > No prompting for commands
 
 **-C**
-> Start with color disabled
+> ابدأ مع تعطيل اللون
 
 **-q**
-> Quiet mode
+> الوضع الصامت
 
 # KEYBOARD COMMANDS
 
@@ -54,16 +54,16 @@ Terminal-based spreadsheet calculator
 > Go to specified cell (e.g., gA1, gD3)
 
 **e**
-> Enter edit mode for current cell
+> أدخل وضع التحرير للخلية الحالية
 
 **=**
-> Enter a formula
+> أدخل صيغة
 
 **x**
 > Delete current cell contents
 
 **dd**
-> Delete entire row
+> احذف الصف بأكمله
 
 **yy**
 > Yank (copy) row

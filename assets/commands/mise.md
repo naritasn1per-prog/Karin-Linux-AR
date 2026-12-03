@@ -20,7 +20,7 @@ manages development tool versions
 
 ```mise use -g [python@3.11]```
 
-**Run with tool**
+**تشغيل مع أداة**
 
 ```mise exec [node@18] -- node [script.js]```
 
@@ -44,7 +44,7 @@ _COMMAND_
 > Set tool version.
 
 **list**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **exec**
 > Run with specified version.
@@ -53,7 +53,7 @@ _COMMAND_
 > Shell activation.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

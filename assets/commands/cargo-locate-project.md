@@ -16,11 +16,11 @@ Print the path to a project's Cargo.toml
 
 ```cargo locate-project --message-format plain```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```cargo locate-project --message-format json```
 
-**Locate project from a specific directory**
+**حدد موقع المشروع من دليل معين**
 
 ```cargo locate-project --manifest-path [path/to/Cargo.toml]```
 
@@ -41,10 +41,10 @@ Print the path to a project's Cargo.toml
 > Output format: json (default), plain
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
 > Suppress log messages

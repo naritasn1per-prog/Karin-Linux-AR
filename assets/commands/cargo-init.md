@@ -64,10 +64,10 @@ Create a new Rust package in an existing directory
 > Force overwrite of existing Cargo.toml or src directory.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # GENERATED FILES
 

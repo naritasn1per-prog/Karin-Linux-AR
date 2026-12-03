@@ -8,7 +8,7 @@ Generate documentation for a Rust package
 
 ```cargo doc```
 
-**Build and open in browser**
+**بناء وفتح في المتصفح**
 
 ```cargo doc --open```
 
@@ -28,7 +28,7 @@ Generate documentation for a Rust package
 
 ```cargo doc --release```
 
-**Build with all features**
+**بناء مع جميع الميزات**
 
 ```cargo doc --all-features```
 
@@ -55,13 +55,13 @@ Generate documentation for a Rust package
 > Build with release profile
 
 **--workspace**
-> Document all workspace members
+> توثيق جميع أعضاء مساحة العمل
 
 **--exclude** _spec_
 > Exclude packages (with --workspace)
 
 **-p**, **--package** _spec_
-> Document specific packages
+> حزم محددة وثيقة
 
 **--lib**
 > Document library only
@@ -70,19 +70,19 @@ Generate documentation for a Rust package
 > Document all binaries
 
 **--target** _triple_
-> Document for target architecture
+> وثيقة لعمارة الهدف
 
 **-j**, **--jobs** _n_
 > Parallel jobs (default: CPU count)
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
-> Disable default features
+> يعطّل الميزات الافتراضية
 
 # ENVIRONMENT
 

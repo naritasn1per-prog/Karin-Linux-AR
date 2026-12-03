@@ -55,10 +55,10 @@ Resize ext2/3/4 **offline**
 > Force operation without confirmation
 
 **-v, --verbose**
-> Verbose mode
+> وضع المخرجات المفصّلة
 
 **-y, --yes**
-> Answer yes to all prompts
+> يجيب بنعم عن جميع المطالبات
 
 # CAVEATS
 

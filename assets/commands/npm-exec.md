@@ -8,7 +8,7 @@ Run a command from a local or remote npm package
 
 ```npm exec [command]```
 
-**Run a command with arguments**
+**تشغيل أمر مع الحجج**
 
 ```npm exec -- [command] [args]```
 
@@ -16,11 +16,11 @@ Run a command from a local or remote npm package
 
 ```npm exec -p [package] -- [command]```
 
-**Run a specific package version**
+**تشغيل إصدار حزمة محددة**
 
 ```npm exec -p [package]@[version] -- [command]```
 
-**Run with multiple packages available**
+**تشغيل مع حزم متعددة المتاحة**
 
 ```npm exec -p [pkg1] -p [pkg2] -- [command]```
 

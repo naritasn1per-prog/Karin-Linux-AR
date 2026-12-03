@@ -12,7 +12,7 @@ copies files to/from MS-DOS filesystems
 
 ```mcopy [a:file.txt] [.]```
 
-**Copy multiple files**
+**نسخ ملفات متعددة**
 
 ```mcopy [*.txt] [a:]```
 
@@ -20,7 +20,7 @@ copies files to/from MS-DOS filesystems
 
 ```mcopy -m [file] [a:]```
 
-**Overwrite without prompt**
+**الكتابة فوق دون موجه**
 
 ```mcopy -o [file] [a:]```
 
@@ -35,7 +35,7 @@ copies files to/from MS-DOS filesystems
 # PARAMETERS
 
 _SOURCE_
-> Source file or directory.
+> ملف المصدر أو الدليل.
 
 _TARGET_
 > Target location.
@@ -53,7 +53,7 @@ _TARGET_
 > No confirmation.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

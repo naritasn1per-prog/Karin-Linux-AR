@@ -20,7 +20,7 @@ Fast terminal Excel viewer with interactive TUI
 
 ```xleak [data.xlsx] --export json > [output.json]```
 
-**List all tables in a workbook**
+**قائمة بجميع الجداول في مصنف**
 
 ```xleak [workbook.xlsx] --list-tables```
 
@@ -56,7 +56,7 @@ Fast terminal Excel viewer with interactive TUI
 > Extract a specific named Excel table (.xlsx only).
 
 **--list-tables**
-> List all tables in the workbook and exit.
+> قائمة بجميع الجداول في المصنف والخروج.
 
 **--config** _PATH_
 > Use a custom configuration file instead of the default at `~/.config/xleak/config.toml`.
@@ -79,7 +79,7 @@ Fast terminal Excel viewer with interactive TUI
 > Copy cell value to clipboard.
 
 **C**
-> Copy entire row to clipboard.
+> انسخ الصف بأكمله إلى الحافظة.
 
 **Tab** / **Shift+Tab**
 > Switch between sheets.
@@ -91,10 +91,10 @@ Fast terminal Excel viewer with interactive TUI
 > Cycle through colour themes.
 
 **?**
-> Display help.
+> يعرض المساعدة.
 
 **q**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

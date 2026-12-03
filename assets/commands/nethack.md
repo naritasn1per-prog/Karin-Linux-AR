@@ -4,23 +4,23 @@ classic roguelike dungeon exploration game
 
 # TLDR
 
-**Start new game**
+**ابدأ لعبة جديدة**
 
 ```nethack```
 
-**Start with specific role**
+**ابدأ بدور محدد**
 
 ```nethack -p [Wizard]```
 
-**Start with specific race**
+**ابدأ بسباق محدد**
 
 ```nethack -r [Elf]```
 
-**Restore saved game**
+**استعادة اللعبة المحفوظة**
 
 ```nethack -u [playername]```
 
-**Show version**
+**عرض الإصدار**
 
 ```nethack --version```
 
@@ -46,7 +46,7 @@ The game features permadeath, ASCII graphics, and an incredibly deep gameplay sy
 > Player name.
 
 **-s**
-> Show high scores.
+> اظهر درجات عالية.
 
 **-n**
 > Start with no stripes (simpler display).

@@ -8,15 +8,15 @@ Enhanced interactive Python shell
 
 ```ipython```
 
-**Run script**
+**تشغيل سكربت**
 
 ```ipython [script.py]```
 
-**Start with specific profile**
+**ابدأ بملف تعريف محدد**
 
 ```ipython --profile=[name]```
 
-**Run code and enter interactive shell**
+**تشغيل رمز وأدخل صدفة تفاعلية**
 
 ```ipython -i -c "[import numpy as np; arr = np.array([1,2,3])]"```
 
@@ -24,11 +24,11 @@ Enhanced interactive Python shell
 
 ```ipython --no-banner```
 
-**Create a named profile**
+**إنشاء ملف تعريف مسمى**
 
 ```ipython profile create [name]```
 
-**Start the debugger on exceptions**
+**ابدأ مصحح الأخطاء على الاستثناءات**
 
 ```ipython --pdb```
 
@@ -63,7 +63,7 @@ A distinguishing feature is IPython's system of magic commands -- special direct
 > Enable calling magic commands without the % prefix.
 
 **--pdb**
-> Start debugger on exception.
+> ابدأ مصحح الأخطاء على الاستثناء.
 
 **--pylab** [_backend_]
 > Load numpy and matplotlib.

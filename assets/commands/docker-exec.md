@@ -4,23 +4,23 @@ execute commands in a running container
 
 # TLDR
 
-**Run command in container**
+**تشغيل الأمر في الحاوية**
 
 ```docker exec [container] [command]```
 
-**Open interactive shell**
+**فتح قذيفة التفاعلية**
 
 ```docker exec -it [container] /bin/bash```
 
-**Run as specific user**
+**تشغيل كمستخدم محدد**
 
 ```docker exec -u [root] [container] [command]```
 
-**Set environment variable**
+**تعيين متغير البيئة**
 
 ```docker exec -e [VAR=value] [container] [command]```
 
-**Run in specific directory**
+**تشغيل في دليل محدد**
 
 ```docker exec -w [/path] [container] [command]```
 
@@ -31,7 +31,7 @@ execute commands in a running container
 # PARAMETERS
 
 **-d**, **--detach**
-> Run command in background.
+> تشغيل الأمر في الخلفية.
 
 **-i**, **--interactive**
 > Keep STDIN open.
@@ -46,10 +46,10 @@ execute commands in a running container
 > Working directory inside container.
 
 **-e**, **--env** _list_
-> Set environment variables.
+> تعيين متغيرات البيئة.
 
 **--env-file** _file_
-> Read environment variables from a file.
+> قراءة متغيرات البيئة من ملف.
 
 **--detach-keys** _sequence_
 > Override the key sequence for detaching from the container.

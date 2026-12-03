@@ -4,7 +4,7 @@ Copy files using the GVFS virtual file system (removed, use gio copy)
 
 # TLDR
 
-**Copy a local file**
+**انسخ ملف محلي**
 
 ```gvfs-copy [source] [destination]```
 
@@ -16,11 +16,11 @@ Copy files using the GVFS virtual file system (removed, use gio copy)
 
 ```gvfs-copy ftp://server/path/file.txt [local-file]```
 
-**Copy with progress indicator**
+**نسخ مع مؤشر التقدم**
 
 ```gvfs-copy -p [source] [destination]```
 
-**Prompt before overwriting an existing file**
+**موجه قبل الكتابة فوق ملف موجود**
 
 ```gvfs-copy -i [source] [destination]```
 
@@ -51,22 +51,22 @@ _DESTINATION_
 > Show a progress indicator during the copy operation.
 
 **-i**, **--interactive**
-> Prompt before overwriting an existing destination file.
+> موجه قبل الكتابة فوق ملف الوجهة الموجودة.
 
 **--preserve**
 > Preserve all attributes of copied files.
 
 **-b**, **--backup**
-> Create a backup of the destination file if it already exists.
+> إنشاء نسخة احتياطية من الملف الوجهة إذا كان موجودا بالفعل.
 
 **-P**, **--no-dereference**
-> Never follow symbolic links.
+> لا تتبع الروابط الرمزية أبداً.
 
 **--version**
-> Show program version.
+> يعرض إصدار البرنامج.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

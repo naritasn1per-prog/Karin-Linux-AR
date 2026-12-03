@@ -8,11 +8,11 @@ Manage TeX Live platform binaries (old name of tlmgr platform)
 
 ```tlmgr arch list```
 
-**Add platform binaries**
+**إضافة ثنائيات منصة**
 
 ```tlmgr arch add [aarch64-linux]```
 
-**Remove platform binaries**
+**إزالة ثنائيات منصة**
 
 ```tlmgr arch remove [i386-linux]```
 
@@ -32,7 +32,7 @@ Manage TeX Live platform binaries (old name of tlmgr platform)
 > List platforms available at the repository; installed ones are marked with (i). This is the default.
 
 **add** _platform_...
-> Add platform binaries.
+> إضافة ثنائيات منصة.
 
 **remove** _platform_...
 > Remove platform binaries; the currently running platform is always kept.
@@ -41,7 +41,7 @@ Manage TeX Live platform binaries (old name of tlmgr platform)
 > Always use the given platform, or return to auto detection.
 
 **--dry-run**
-> Print the actions without installing anything.
+> طباعة الإجراءات دون تثبيت أي شيء.
 
 # DESCRIPTION
 

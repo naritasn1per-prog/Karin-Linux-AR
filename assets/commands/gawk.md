@@ -16,7 +16,7 @@ GNU implementation of AWK text processor
 
 ```gawk '{sum += $1} END {print sum}' [file]```
 
-**Filter lines matching a pattern**
+**خطوط تصفية مطابقة نمط**
 
 ```gawk '/pattern/ {print}' [file]```
 
@@ -28,7 +28,7 @@ GNU implementation of AWK text processor
 
 ```gawk -f [program.awk] [file]```
 
-**Use variables from command line**
+**استخدم المتغيرات من سطر الأوامر**
 
 ```gawk -v name="[value]" '{print name, $0}' [file]```
 
@@ -46,7 +46,7 @@ GNU implementation of AWK text processor
 > Set field separator (default: whitespace).
 
 **-f** _progfile_
-> Read program from file instead of command line.
+> قراءة البرنامج من الملف بدلا من سطر الأوامر.
 
 **-v** _var=value_
 > Assign value to variable before program execution.
@@ -61,7 +61,7 @@ GNU implementation of AWK text processor
 > Specify program text (can use multiple -e options).
 
 **-i** _file_
-> Include library file.
+> تضمين ملف المكتبة.
 
 **-l** _lib_
 > Load extension library.
@@ -79,10 +79,10 @@ GNU implementation of AWK text processor
 > Disable system commands and file access.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

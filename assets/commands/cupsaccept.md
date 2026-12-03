@@ -19,13 +19,13 @@ allow printer queues to accept jobs
 # PARAMETERS
 
 **-E**
-> Encrypt connection to server.
+> تشفير اتصال إلى خادم.
 
 **-r** _reason_
 > Set reason message for accepting.
 
 **-h** _server[:port]_
-> Connect to specific server.
+> الاتصال بخادم معين.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Manage Amazon Elastic File System resources
 
 ```aws efs describe-file-systems```
 
-**Create a new file system**
+**إنشاء نظام ملفات جديد**
 
 ```aws efs create-file-system --creation-token [unique_token]```
 
@@ -24,7 +24,7 @@ Manage Amazon Elastic File System resources
 
 ```aws efs describe-mount-targets --file-system-id [fs-xxxxxxxx]```
 
-**Delete a file system**
+**حذف نظام الملفات**
 
 ```aws efs delete-file-system --file-system-id [fs-xxxxxxxx]```
 

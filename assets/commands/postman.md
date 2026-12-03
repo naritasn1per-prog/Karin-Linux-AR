@@ -12,7 +12,7 @@ API development and testing platform
 
 ```newman run [collection.json]```
 
-**Run with environment**
+**تشغيل مع البيئة**
 
 ```newman run [collection.json] -e [environment.json]```
 
@@ -44,7 +44,7 @@ API development and testing platform
 > Output reporters.
 
 **--timeout** _ms_
-> Request timeout.
+> المهلة الزمنية للطلب.
 
 # DESCRIPTION
 

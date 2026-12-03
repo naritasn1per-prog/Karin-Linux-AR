@@ -8,27 +8,27 @@ Manage GitHub Actions workflows from the command line
 
 ```gh workflow list```
 
-**View workflow details**
+**عرض تفاصيل سير العمل**
 
 ```gh workflow view [workflow-name]```
 
-**Run a workflow**
+**تشغيل سير عمل**
 
 ```gh workflow run [workflow-name]```
 
-**Enable a workflow**
+**مكّن سير عمل**
 
 ```gh workflow enable [workflow-name]```
 
-**Disable a workflow**
+**عطّل سير عمل**
 
 ```gh workflow disable [workflow-name]```
 
-**Run a workflow with input parameters**
+**تشغيل سير العمل مع معلمات الإدخال**
 
 ```gh workflow run [workflow-name] -f [key]=[value]```
 
-**Run a workflow on a specific branch**
+**تشغيل سير عمل على فرع معين**
 
 ```gh workflow run [workflow-name] --ref [branch-name]```
 
@@ -55,7 +55,7 @@ Manage GitHub Actions workflows from the command line
 > Enable a workflow.
 
 **disable** _WORKFLOW_
-> Disable a workflow.
+> عطّل سير العمل.
 
 **-r** _REF_, **--ref** _REF_
 > Branch or tag for workflow run.
@@ -67,7 +67,7 @@ Manage GitHub Actions workflows from the command line
 > Input parameters from file or stdin (use @file or - for stdin).
 
 **-w**, **--web**
-> Open workflow in the web browser.
+> افتح سير العمل في متصفح الويب.
 
 **-a**, **--all**
 > Include disabled workflows when listing.

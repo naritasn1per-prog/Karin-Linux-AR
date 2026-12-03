@@ -51,7 +51,7 @@ Display a **countdown** of 10 seconds before taking screenshot
 > Wait _sec_ seconds before taking shot
 
 **-c**, **--count**
-> Display countdown when using delay
+> عرض العد التنازلي عند استخدام التأخير
 
 **-q**, **--quality** _num_
 > Image quality (1-100) for JPEG
@@ -69,10 +69,10 @@ Display a **countdown** of 10 seconds before taking screenshot
 > Don't exit selection mode on keyboard input
 
 **-p**, **--pointer**
-> Include mouse pointer in screenshot
+> تضمين مؤشر الماوس في لقطة الشاشة
 
 **-o**, **--overwrite**
-> Overwrite file if it exists
+> الكتابة فوق الملف إذا كان موجودا
 
 # DESCRIPTION
 

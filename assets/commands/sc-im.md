@@ -53,7 +53,7 @@ Vim-like terminal spreadsheet calculator
 > Suppress info, error, and debug messages.
 
 **--autocalc**
-> Enable automatic recalculation.
+> تمكين إعادة الحساب التلقائي.
 
 **--numeric**
 > Digit starts numeric value instead of command multiplier.
@@ -65,7 +65,7 @@ Vim-like terminal spreadsheet calculator
 > Cursor movement after entry (j for down, l for right).
 
 **--external_functions**
-> Enable external functions.
+> تمكين الوظائف الخارجية.
 
 **--xlsx_readformulas**
 > Import formulas from XLSX rather than final cell values.

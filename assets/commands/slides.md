@@ -41,16 +41,16 @@ Terminal-based markdown presentation tool
 # NAVIGATION
 
 **h**, **Left**, **Page Up**, **Backspace**
-> Go to previous slide.
+> انتقل إلى الشريحة السابقة.
 
 **l**, **Right**, **Page Down**, **Space**, **Enter**
-> Go to next slide.
+> اذهب إلى الشريحة التالية.
 
 **g**, **Home**
-> Jump to first slide.
+> القفز إلى الشريحة الأولى.
 
 **G**, **End**
-> Jump to last slide.
+> القفز إلى الشريحة الأخيرة.
 
 **1**-**9**
 > Jump to slide number N.

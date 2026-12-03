@@ -86,7 +86,7 @@ Show the **possible states** for filtering
 > Talk to the user's service manager instead of the system one
 
 **--no-pager**
-> Disable pager output
+> عطّل مخرجات جهاز النداء
 
 **--no-legend**
 > Suppress header and footer (useful for scripts)

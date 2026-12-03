@@ -22,7 +22,7 @@ prints the node_modules directory path
 > Global node_modules.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

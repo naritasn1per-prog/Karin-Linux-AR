@@ -4,11 +4,11 @@ package updater
 
 # TLDR
 
-**Update all packages**
+**تحديث جميع الحزم**
 
 ```conda update --all```
 
-**Update specific package**
+**تحديث حزمة محددة**
 
 ```conda update [package_name]```
 
@@ -16,11 +16,11 @@ package updater
 
 ```conda update conda```
 
-**Update in specific environment**
+**التحديث في بيئة محددة**
 
 ```conda update -n [env_name] [package_name]```
 
-**Update without confirmation**
+**تحديث بدون تأكيد**
 
 ```conda update -y [package_name]```
 
@@ -31,10 +31,10 @@ package updater
 # PARAMETERS
 
 **--all**
-> Update all installed packages.
+> تحديث كل الحزم المثبتة.
 
 **-n**, **--name** _name_
-> Update in named environment.
+> تحديث في بيئة مسمى.
 
 **-c**, **--channel** _channel_
 > Additional channel to search.
@@ -43,15 +43,15 @@ package updater
 > Don't ask for confirmation.
 
 **--update-deps**
-> Update dependencies.
+> يحدّث التبعيات.
 
 # CONFIGURATION
 
 **~/.condarc**
-> User-level conda configuration for channels, package settings, and solver options.
+> إعدادات conda على مستوى المستخدم للقنوات وإعدادات الحزم وخيارات محلّل التبعيات.
 
 **/opt/conda/.condarc**
-> System-wide conda configuration.
+> إعدادات conda على مستوى النظام.
 
 # DESCRIPTION
 

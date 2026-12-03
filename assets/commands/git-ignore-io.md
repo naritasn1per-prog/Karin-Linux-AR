@@ -8,7 +8,7 @@ Generate gitignore from templates
 
 ```git ignore-io [Python]```
 
-**Generate for multiple types**
+**توليد لأنواع متعددة**
 
 ```git ignore-io [Python] [macOS] [vim]```
 
@@ -59,7 +59,7 @@ _TEMPLATES_
 > Update the cached type list.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

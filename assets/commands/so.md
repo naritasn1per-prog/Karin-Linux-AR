@@ -4,7 +4,7 @@ Terminal interface for Stack Overflow
 
 # TLDR
 
-**Search with default settings**
+**البحث مع الإعدادات الافتراضية**
 
 ```so [how do i reverse a list in python]```
 

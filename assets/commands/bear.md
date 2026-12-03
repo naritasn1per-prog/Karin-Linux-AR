@@ -38,10 +38,10 @@ The tool works with any build system by recording actual compiler invocations. F
 > Read settings (output formatting, compiler/source filters) from a configuration file
 
 **-h**, **--help**
-> Print help information
+> يطبع معلومات المساعدة
 
 **-V**, **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # WORKFLOW
 

@@ -58,7 +58,7 @@ The tool is part of the **util-linux** package and operates via the **sched_sets
 > Show minimum and maximum valid priorities for each policy
 
 **-v, --verbose**
-> Show status information
+> اعرض معلومات الحالة
 
 **-R, --reset-on-fork**
 > Children do not inherit privileged scheduling policies

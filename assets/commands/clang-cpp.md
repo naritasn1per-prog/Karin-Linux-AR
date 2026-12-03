@@ -16,7 +16,7 @@ Clang C/C++ preprocessor
 
 ```clang-cpp -I[/path/to/includes] [source.c]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```clang-cpp [source.c] -o [output.i]```
 
@@ -36,7 +36,7 @@ Clang C/C++ preprocessor
 > Add include search path.
 
 **-o** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 **-E**
 > Preprocess only (implied).

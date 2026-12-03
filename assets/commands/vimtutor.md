@@ -46,7 +46,7 @@ _LANGUAGE_
 > List available language codes and exit.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ configures NVIDIA graphics driver settings
 
 ```nvidia-settings -q GPUCoreTemp```
 
-**Set fan speed**
+**تعيين سرعة مروحة**
 
 ```nvidia-settings -a "[gpu:0]/GPUFanControlState=1" -a "[fan:0]/GPUTargetFanSpeed=[70]"```
 
@@ -41,7 +41,7 @@ configures NVIDIA graphics driver settings
 > Assign attribute.
 
 **-c** _display_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **--load-config-only**
 > Load config, exit.
@@ -50,7 +50,7 @@ configures NVIDIA graphics driver settings
 > Terse output.
 
 **-V** _attr_
-> Show valid values.
+> اعرض قيم صالحة.
 
 # DESCRIPTION
 

@@ -61,7 +61,7 @@ Manage GitHub pull requests from the command line
 > Add a review to a PR.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

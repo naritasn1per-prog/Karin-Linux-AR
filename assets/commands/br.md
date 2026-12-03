@@ -42,10 +42,10 @@ See **broot** for all available options. Common options:
 > Display file and directory sizes
 
 **-h, --hidden**
-> Show hidden files and directories
+> اعرض الملفات المخفية والدلائل
 
 **-f, --only-folders**
-> Show only directories
+> اعرض الدلائل فقط
 
 **-p, --permissions**
 > Display file permissions

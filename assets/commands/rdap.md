@@ -16,7 +16,7 @@ Query domain and IP registration data
 
 ```rdap [AS15169]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```rdap -j [example.com]```
 
@@ -24,7 +24,7 @@ Query domain and IP registration data
 
 ```rdap -w [example.com]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```rdap -v [example.com]```
 

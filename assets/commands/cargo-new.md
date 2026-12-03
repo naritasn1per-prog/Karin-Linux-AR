@@ -4,11 +4,11 @@ Create a new Cargo package
 
 # TLDR
 
-**Create new binary project**
+**إنشاء مشروع ثنائي جديد**
 
 ```cargo new [project_name]```
 
-**Create new library**
+**إنشاء مكتبة جديدة**
 
 ```cargo new [project_name] --lib```
 
@@ -16,11 +16,11 @@ Create a new Cargo package
 
 ```cargo new [project_name] --vcs none```
 
-**Create with specific edition**
+**إنشاء مع طبعة محددة**
 
 ```cargo new [project_name] --edition [2021]```
 
-**Create with custom name**
+**إنشاء مع اسم مخصص**
 
 ```cargo new [path] --name [custom_name]```
 
@@ -55,10 +55,10 @@ The generated Cargo.toml includes the package name, version, and Rust edition. T
 > Registry for publishing
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--color** _when_
 > Coloring: auto, always, never.

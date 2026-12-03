@@ -24,7 +24,7 @@ Convert ANSI escape sequences to HTML
 
 ```command | aha --css style.css --word-wrap > output.html```
 
-**Use pink background**
+**استخدم خلفية وردية**
 
 ```command | aha --pink > output.html```
 
@@ -46,10 +46,10 @@ aha supports several output customizations such as forcing a black or pink backg
 > Read input from _file_ instead of stdin.
 
 **-b**, **--black**
-> Use a black background with white text.
+> استخدم خلفية سوداء مع نص أبيض.
 
 **-p**, **--pink**
-> Use a pink background.
+> استخدم خلفية وردية.
 
 **-t**, **--title** _title_
 > Set the HTML `<title>` (default: stdin or the input filename).
@@ -61,7 +61,7 @@ aha supports several output customizations such as forcing a black or pink backg
 > Use a stylesheet instead of inline styles.
 
 **-w**, **--word-wrap**
-> Enable word wrapping to avoid horizontal scrollbars.
+> تمكين التفاف الكلمات لتجنب أشرطة التمرير الأفقية.
 
 **-l**, **--line-fix**
 > Fix inputs that use control sequences to change the cursor position (needed for tools like htop). Hot fix; may not work with every program.
@@ -85,10 +85,10 @@ aha supports several output customizations such as forcing a black or pink backg
 > Use HTML doctype instead of XML (may help older browsers).
 
 **-v**, **--version**
-> Print version number and exit.
+> يطبع رقم الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # CAVEATS
 

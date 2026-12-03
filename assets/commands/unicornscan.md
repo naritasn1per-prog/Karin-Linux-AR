@@ -12,7 +12,7 @@ Asynchronous stateless network port scanner
 
 ```unicornscan [192.168.1.1]:[22,80,443]```
 
-**Scan port range**
+**مسح نطاق منفذ**
 
 ```unicornscan [192.168.1.1]:[1-1000]```
 
@@ -55,7 +55,7 @@ Asynchronous stateless network port scanner
 > Immediate mode: display results as found.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-H**
 > Resolve hostnames in output.
@@ -73,7 +73,7 @@ Asynchronous stateless network port scanner
 > Global ports to scan.
 
 **-B** _port_
-> Source port for scanning.
+> منفذ المصدر للمسح الضوئي.
 
 **-b** _layer_
 > Send broken CRC: T (transport), N (network), TN (both).
@@ -85,10 +85,10 @@ Asynchronous stateless network port scanner
 > Process error responses (ICMP, RST).
 
 **-Q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # SCAN MODES
 

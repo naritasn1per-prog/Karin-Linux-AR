@@ -61,7 +61,7 @@ Remove package and clean up **orphaned dependencies**
 > Select all packages matching the expression.
 
 **-v, --verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

@@ -44,7 +44,7 @@ Brute-force password recovery for archives
 > Characters to use in brute-force attempts. Narrowing this reduces search space significantly.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -57,7 +57,7 @@ Server performance depends on player count, tick rate, and available system reso
 > Map group to use (e.g., mg_active, mg_allclassic)
 
 **-maxplayers** _count_
-> Maximum number of players
+> الحد الأقصى لعدد اللاعبين
 
 **-ip** _address_
 > Server IP address to bind
@@ -92,10 +92,10 @@ Server performance depends on player count, tick rate, and available system reso
 > Shut down the server
 
 **changelevel** _map_
-> Change to a different map
+> تغيير إلى خريطة مختلفة
 
 **status**
-> Show server status
+> اعرض حالة الخادوم
 
 # CONFIGURATION
 

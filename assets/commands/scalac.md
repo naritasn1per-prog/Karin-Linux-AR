@@ -20,7 +20,7 @@ Scala source code compiler
 
 ```scalac -verbose [Source.scala]```
 
-**Compile with additional warnings**
+**تجميع مع تحذيرات إضافية**
 
 ```scalac -Xlint [Source.scala]```
 
@@ -66,7 +66,7 @@ Scala source code compiler
 > Enable recommended additional warnings
 
 **-version**
-> Print product version and exit
+> طباعة إصدار المنتج والخروج
 
 **-help**
 > Print synopsis of standard options

@@ -4,7 +4,7 @@ checks PostgreSQL server connection readiness
 
 # TLDR
 
-**Check if server is ready**
+**تحقق مما إذا كان الخادم جاهزًا**
 
 ```pg_isready```
 
@@ -12,11 +12,11 @@ checks PostgreSQL server connection readiness
 
 ```pg_isready -h [host] -p [port]```
 
-**Check with timeout**
+**تحقق مع المهلة**
 
 ```pg_isready -t [seconds]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```pg_isready -q```
 
@@ -27,19 +27,19 @@ checks PostgreSQL server connection readiness
 # PARAMETERS
 
 **-h**, **--host** _host_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-p**, **--port** _port_
-> Server port.
+> منفذ الخادم.
 
 **-t**, **--timeout** _seconds_
-> Connection timeout.
+> المهلة الزمنية للاتصال.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-d**, **--dbname** _name_
-> Database name.
+> اسم قاعدة البيانات.
 
 # DESCRIPTION
 

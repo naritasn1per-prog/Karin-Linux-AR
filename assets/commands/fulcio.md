@@ -50,7 +50,7 @@ certificate authority for keyless code signing
 > Certificate transparency log URL.
 
 **version**
-> Show version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

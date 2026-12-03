@@ -56,7 +56,7 @@ Convert from **stdin**
 > Disable charset conversion (only works for 8-bit character sets)
 
 **--verbose**
-> Print additional processing information
+> طباعة معلومات معالجة إضافية
 
 **--quiet**
 > Suppress leading comments in the output
@@ -71,7 +71,7 @@ Convert from **stdin**
 > Print program version
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ provides fast file synchronization and network forwarding for development
 
 # TLDR
 
-**Create sync session**
+**أنشئ جلسة مزامنة**
 
 ```mutagen sync create [/local/path] [user@host:/remote/path]```
 
@@ -24,7 +24,7 @@ provides fast file synchronization and network forwarding for development
 
 ```mutagen sync terminate [session_name]```
 
-**Create with ignore patterns**
+**إنشاء مع أنماط تجاهل**
 
 ```mutagen sync create --ignore "*.log" [/local] [remote:/path]```
 
@@ -43,7 +43,7 @@ provides fast file synchronization and network forwarding for development
 # PARAMETERS
 
 **sync create** _LOCAL_ _REMOTE_
-> Create synchronization session.
+> إنشاء جلسة التزامن.
 
 **sync list**
 > List sync sessions.
@@ -61,13 +61,13 @@ provides fast file synchronization and network forwarding for development
 > Flush pending changes.
 
 **sync terminate** _SESSION_
-> End sync session.
+> جلسة مزامنة نهاية.
 
 **forward create** _LOCAL_ _REMOTE_
 > Create port forwarding.
 
 **--ignore** _PATTERN_
-> Ignore matching files.
+> تجاهل الملفات المطابقة.
 
 **--sync-mode** _MODE_
 > Sync mode (two-way-safe, one-way-safe, etc.).

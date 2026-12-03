@@ -8,11 +8,11 @@ terminal Space Invaders game
 
 ```ninvaders```
 
-**Set skill level**
+**تعيين مستوى المهارة**
 
 ```ninvaders -l [5]```
 
-**Show version**
+**عرض الإصدار**
 
 ```ninvaders -v```
 
@@ -26,10 +26,10 @@ terminal Space Invaders game
 > Starting skill level.
 
 **-v**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

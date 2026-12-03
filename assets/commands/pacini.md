@@ -35,7 +35,7 @@ Display **help**
 # PARAMETERS
 
 **--section-list**
-> List all sections in the configuration file
+> قائمة بجميع الأقسام في ملف التكوين
 
 **--section** _name_
 > Query directives only from the specified section
@@ -44,10 +44,10 @@ Display **help**
 > Always show directive names even if only one directive is given
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

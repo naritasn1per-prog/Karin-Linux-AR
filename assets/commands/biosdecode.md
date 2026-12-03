@@ -12,7 +12,7 @@ Decode and display BIOS data structures
 
 ```sudo biosdecode --dev-mem [bios.bin]```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```biosdecode --version```
 
@@ -32,10 +32,10 @@ For more detailed SMBIOS/DMI output, use **dmidecode** instead.
 > Read memory from device FILE instead of default /dev/mem
 
 **-V**, **--version**
-> Display version information and exit
+> يعرض معلومات الإصدار ثم ينهي التنفيذ
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # CAVEATS
 

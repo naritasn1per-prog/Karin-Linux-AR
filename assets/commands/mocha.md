@@ -4,7 +4,7 @@ JavaScript test framework
 
 # TLDR
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```mocha```
 
@@ -35,7 +35,7 @@ JavaScript test framework
 # PARAMETERS
 
 _FILES_
-> Test files to run.
+> اختبار الملفات لتشغيل.
 
 **--watch**
 > Watch for changes.
@@ -44,7 +44,7 @@ _FILES_
 > Filter tests.
 
 **--reporter** _NAME_
-> Output format.
+> تنسيق المخرجات.
 
 **--recursive**
 > Include subdirectories.
@@ -53,7 +53,7 @@ _FILES_
 > Test timeout.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

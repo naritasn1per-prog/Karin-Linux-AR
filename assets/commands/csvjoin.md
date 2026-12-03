@@ -47,16 +47,16 @@ SQL-style joins for CSV files
 > Perform a full outer join (keep all rows from both files).
 
 **-d** _CHAR_, **--delimiter** _CHAR_
-> Field delimiter (default: comma).
+> محرف الفصل بين الحقول (الفاصلة افتراضيًا).
 
 **-e** _ENCODING_, **--encoding** _ENCODING_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 **-H**, **--no-inference**
 > Disable type inference.
 
 **--no-header-row**
-> Files have no header row.
+> الملفات ليس لها صف ترويسي.
 
 # DESCRIPTION
 

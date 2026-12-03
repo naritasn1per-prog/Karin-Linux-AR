@@ -4,11 +4,11 @@ Fast remote-first multi-host TUI log viewer with timeline histogram
 
 # TLDR
 
-**View logs from a remote host**
+**عرض السجلات من مضيف بعيد**
 
 ```nerdlog [user]@[host]```
 
-**View logs from multiple hosts**
+**عرض السجلات من مضيفين متعددين**
 
 ```nerdlog [user]@[host1] [user]@[host2]```
 

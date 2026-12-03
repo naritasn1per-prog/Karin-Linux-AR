@@ -52,10 +52,10 @@ Read a process's affinity **as a mask**
 > Set/get affinity of all tasks (threads)
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

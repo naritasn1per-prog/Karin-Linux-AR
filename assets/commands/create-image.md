@@ -25,10 +25,10 @@ The tool packages directory contents into the CPIO archive format commonly used 
 # PARAMETERS
 
 **-o, --output** _file_
-> Output file path
+> مسار ملف المخرجات
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

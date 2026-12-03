@@ -8,7 +8,7 @@ terminal user interface for git commands that simplifies common git workflows
 
 ```lazygit```
 
-**Open in specific repository**
+**افتح في مستودع محدد**
 
 ```lazygit -p [/path/to/repo]```
 
@@ -24,7 +24,7 @@ terminal user interface for git commands that simplifies common git workflows
 
 ```lazygit -c```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```lazygit -v```
 
@@ -44,13 +44,13 @@ Beyond everyday staging and committing, lazygit makes Git's more advanced operat
 > Repository path to open.
 
 **-f** _path_, **--filter** _path_
-> Filter files by path in status panel.
+> تصفية الملفات حسب المسار في لوحة الحالة.
 
 **-g** _path_, **--git-dir** _path_
 > Custom git directory.
 
 **-w** _path_, **--work-tree** _path_
-> Custom work tree.
+> شجرة العمل المخصصة.
 
 **-c**, **--config**
 > Print default config.
@@ -59,7 +59,7 @@ Beyond everyday staging and committing, lazygit makes Git's more advanced operat
 > Run with debug logging.
 
 **-v**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # KEYBOARD SHORTCUTS
 

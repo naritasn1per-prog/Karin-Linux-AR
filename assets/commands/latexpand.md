@@ -16,7 +16,7 @@ Flatten LaTeX source by expanding \input and \include directives
 
 ```latexpand --expand-bbl [input.bbl] [input.tex]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```latexpand -o [output.tex] [input.tex]```
 
@@ -28,7 +28,7 @@ Flatten LaTeX source by expanding \input and \include directives
 
 ```latexpand --expand-usepackage [input.tex]```
 
-**Also expand biber bibliography**
+**أيضا توسيع ثبت المراجع بيبر**
 
 ```latexpand --biber [input.bcf] [input.tex]```
 
@@ -87,7 +87,7 @@ Flatten LaTeX source by expanding \input and \include directives
 > Specify output file encoding using PerlIO syntax.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

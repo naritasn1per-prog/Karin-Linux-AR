@@ -78,7 +78,7 @@ Render HTML and CSS to PDF and PNG
 > Input encoding.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

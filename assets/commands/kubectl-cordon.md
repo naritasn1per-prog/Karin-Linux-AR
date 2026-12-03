@@ -12,11 +12,11 @@ marks a node as unschedulable
 
 ```kubectl cordon [node1] [node2]```
 
-**Cordon with selector**
+**كوردون مع محدد**
 
 ```kubectl cordon -l [key=value]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```kubectl cordon [node-name] --dry-run=client```
 
@@ -36,7 +36,7 @@ _NODE_
 > Simulate operation.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

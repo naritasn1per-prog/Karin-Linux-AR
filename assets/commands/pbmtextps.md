@@ -22,7 +22,7 @@ renders text as PBM bitmap using PostScript fonts via Ghostscript
 > PostScript font name.
 
 **-fontsize** _n_
-> Font size in points.
+> حجم الخط بالنقاط.
 
 **-resolution** _n_
 > Output resolution in DPI.

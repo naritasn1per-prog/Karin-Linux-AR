@@ -16,11 +16,11 @@ extends git with GitHub integration
 
 ```hub fork```
 
-**Create issue with title and message**
+**إنشاء مشكلة مع العنوان والرسالة**
 
 ```hub issue create -m "[title]"```
 
-**Browse repository in browser**
+**تصفح مستودع في المتصفح**
 
 ```hub browse```
 
@@ -45,7 +45,7 @@ _COMMAND_
 > Clone repository.
 
 **pull-request**
-> Create pull request.
+> إنشاء طلب سحب.
 
 **fork**
 > Fork repository.
@@ -54,7 +54,7 @@ _COMMAND_
 > Issue operations.
 
 **browse**
-> Open in browser.
+> يفتح في المتصفح.
 
 **release**
 > Release management.
@@ -69,7 +69,7 @@ _COMMAND_
 > Make GitHub API requests directly.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

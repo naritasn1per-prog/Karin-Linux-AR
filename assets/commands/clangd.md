@@ -16,7 +16,7 @@ C/C++ language server for IDE features
 
 ```clangd --background-index --clang-tidy```
 
-**Reduce memory pressure on large projects**
+**تقليل ضغط الذاكرة على المشاريع الكبيرة**
 
 ```clangd --pch-storage=memory -j=[4]```
 
@@ -28,7 +28,7 @@ C/C++ language server for IDE features
 
 ```clangd --log=verbose --pretty```
 
-**Check version**
+**التحقّق من الإصدار**
 
 ```clangd --version```
 
@@ -98,7 +98,7 @@ The server communicates over stdin/stdout using JSON-RPC, making it compatible w
 > Parse a single file in isolation instead of running as a server; useful for reproducing crashes or diagnosing setup.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
 > Display available options (use `--help-hidden` to include experimental flags).

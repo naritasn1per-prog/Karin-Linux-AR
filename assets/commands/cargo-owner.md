@@ -33,10 +33,10 @@ There are two types of owners: named users and teams. Named users have full righ
 # PARAMETERS
 
 **-a**, **--add** _login_
-> Add user or team as owner
+> إضافة مستخدم أو فريق كمالك
 
 **-r**, **--remove** _login_
-> Remove user or team as owner
+> إزالة المستخدم أو الفريق كمالك
 
 **-l**, **--list**
 > List current owners
@@ -51,10 +51,10 @@ There are two types of owners: named users and teams. Named users have full righ
 > API token for authentication
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 # CONFIGURATION
 

@@ -49,10 +49,10 @@ _IMAGE_
 > Minimum efficiency for CI pass.
 
 **--json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

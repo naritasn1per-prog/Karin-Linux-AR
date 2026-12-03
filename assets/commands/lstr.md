@@ -59,7 +59,7 @@ Fast minimalist directory tree viewer
 > Render paths as clickable hyperlinks in supported terminals.
 
 **-L**, **--level** _DEPTH_
-> Limit the depth of the tree.
+> الحد من عمق الشجرة.
 
 **-p**, **--permissions**
 > Show file permissions (Unix-like systems).
@@ -80,10 +80,10 @@ Fast minimalist directory tree viewer
 > Use version-aware ("natural") sort ordering.
 
 **-r**, **--reverse**
-> Reverse the sort order.
+> عكس ترتيب الفرز.
 
 **--dotfiles-first**
-> Sort hidden files and folders first.
+> فرز الملفات والمجلدات المخفية أولا.
 
 **--color** _WHEN_
 > Colorize output (**always**, **auto**, **never**).

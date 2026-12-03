@@ -4,7 +4,7 @@ Factory.ai terminal coding agent
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```droid```
 

@@ -57,13 +57,13 @@ Packages are installed in isolated subsystems based on Podman containers. Applic
 > Enter a subsystem's shell
 
 **install**
-> Install packages in a subsystem
+> تثبيت الحزم في نظام فرعي
 
 **remove**
-> Remove packages from a subsystem
+> إزالة الحزم من نظام فرعي
 
 **run**
-> Run a command in a subsystem
+> تشغيل أمر في نظام فرعي
 
 **search**
 > Search for packages in a subsystem
@@ -75,10 +75,10 @@ Packages are installed in isolated subsystems based on Podman containers. Applic
 > Upgrade installed packages in a subsystem
 
 **export**
-> Export an application or binary from a subsystem to the host system
+> تصدير تطبيق أو ثنائي من نظام فرعي إلى النظام المضيف
 
 **unexport**
-> Remove a previously exported application or binary
+> إزالة تطبيق تصديرها سابقا أو ثنائي
 
 # CONFIGURATION
 

@@ -12,11 +12,11 @@ Add comments to pull requests
 
 ```gh pr comment [number]```
 
-**Comment from file**
+**التعليق من الملف**
 
 ```gh pr comment [number] -F [comment.md]```
 
-**Edit last comment**
+**تحرير التعليق الأخير**
 
 ```gh pr comment [number] --edit-last -b "[new text]"```
 
@@ -30,10 +30,10 @@ Add comments to pull requests
 > Comment body.
 
 **-F**, **--body-file** _file_
-> Read body from file.
+> قراءة الجسم من الملف.
 
 **--edit-last**
-> Edit last comment.
+> تحرير التعليق الأخير.
 
 **-R**, **--repo** _owner/repo_
 > Repository.

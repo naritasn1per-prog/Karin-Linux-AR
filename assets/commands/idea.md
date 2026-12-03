@@ -4,11 +4,11 @@ command-line launcher for IntelliJ IDEA
 
 # TLDR
 
-**Open project**
+**فتح مشروع**
 
 ```idea [project-directory]```
 
-**Open file**
+**فتح ملف**
 
 ```idea [file.java]```
 
@@ -49,7 +49,7 @@ command-line launcher for IntelliJ IDEA
 # PARAMETERS
 
 _FILES_
-> Files or projects to open.
+> الملفات أو المشاريع لفتح.
 
 **--line** _NUM_
 > Open the file with the cursor at the given line number.

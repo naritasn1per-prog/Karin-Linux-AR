@@ -12,7 +12,7 @@ Generate language bindings for C/C++ code
 
 ```swig -c++ -python [interface.i]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```swig -python -o [wrap.c] [interface.i]```
 
@@ -43,7 +43,7 @@ Generate language bindings for C/C++ code
 > C++ mode.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-I** _DIR_
 > Include path.

@@ -4,7 +4,7 @@ Wallet server and CLI for managing Cardano wallets
 
 # TLDR
 
-**Start the wallet server**
+**ابدأ تشغيل خادم المحفظة**
 
 ```cardano-wallet serve --port [8090] --node-socket [/path/to/node.socket] --database [/path/to/wallet-db] --mainnet```
 
@@ -20,15 +20,15 @@ Wallet server and CLI for managing Cardano wallets
 
 ```cardano-wallet wallet get --id [wallet_id]```
 
-**Generate a receiving address**
+**توليد عنوان استقبال**
 
 ```cardano-wallet address list --id [wallet_id]```
 
-**Create a transaction**
+**إنشاء معاملة**
 
 ```cardano-wallet transaction create --id [wallet_id] --payment [addr1...@amount]```
 
-**Submit a transaction**
+**تقديم معاملة**
 
 ```cardano-wallet transaction submit --id [wallet_id] --transaction [tx_binary]```
 
@@ -59,7 +59,7 @@ Wallets are restored from 15 or 24-word recovery phrases following BIP39/CIP11 s
 > Get wallet details.
 
 **wallet delete**
-> Delete a wallet.
+> احذف محفظة.
 
 **address list**
 > List wallet addresses.
@@ -68,7 +68,7 @@ Wallets are restored from 15 or 24-word recovery phrases following BIP39/CIP11 s
 > Build a transaction.
 
 **transaction submit**
-> Submit a signed transaction.
+> تقديم معاملة موقعة.
 
 **transaction list**
 > List wallet transactions.

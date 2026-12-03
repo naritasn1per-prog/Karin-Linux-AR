@@ -16,7 +16,7 @@ Single-file executable for portable LLM inference
 
 ```./[model].llamafile --cli -p "[prompt]"```
 
-**Run interactive chat mode**
+**تشغيل وضع الدردشة التفاعلية**
 
 ```./[model].llamafile --chat```
 
@@ -28,7 +28,7 @@ Single-file executable for portable LLM inference
 
 ```./[model].llamafile -c [8192] -t [8] -p "[prompt]"```
 
-**Run server on a specific host and port**
+**تشغيل الخادم على مضيف ومنفذ معين**
 
 ```./[model].llamafile --server --host [0.0.0.0] --port [8080]```
 

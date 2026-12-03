@@ -35,10 +35,10 @@ Exactly one command is required. Options match **fmtutil** / **fmtutil-sys**.
 # PARAMETERS
 
 **--all**
-> Recreate all format files in the user tree
+> إعادة إنشاء جميع ملفات التنسيق في شجرة المستخدم
 
 **--missing**
-> Create all missing format files
+> إنشاء كل ملفات التنسيق المفقودة
 
 **--byfmt** _FORMAT_
 > (Re)create format FORMAT
@@ -68,7 +68,7 @@ Exactly one command is required. Options match **fmtutil** / **fmtutil-sys**.
 > Be silent
 
 **--version**, **--help**
-> Show version or help and exit
+> اعرض الإصدار أو المساعدة والخروج
 
 # CAVEATS
 

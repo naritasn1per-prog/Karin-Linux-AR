@@ -8,7 +8,7 @@ Customizable Chromium-based web browser
 
 ```vivaldi```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```vivaldi [https://example.com]```
 
@@ -31,13 +31,13 @@ Customizable Chromium-based web browser
 # PARAMETERS
 
 **--new-window**
-> Open a new browser window.
+> افتح نافذة متصفح جديدة.
 
 **--incognito**
-> Open a new window in private browsing mode.
+> افتح نافذة جديدة في وضع التصفح الخاص.
 
 **--profile-directory** _DIR_
-> Use the specified profile directory.
+> استخدم دليل الملف الشخصي المحدد.
 
 **--app** _URL_
 > Launch URL in app mode (minimal UI, no tabs or address bar).
@@ -46,10 +46,10 @@ Customizable Chromium-based web browser
 > Disable the security sandbox.
 
 **--user-data-dir** _DIR_
-> Use a custom user data directory.
+> استخدم دليل بيانات مستخدم مخصص.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

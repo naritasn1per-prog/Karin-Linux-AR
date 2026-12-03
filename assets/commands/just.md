@@ -12,11 +12,11 @@ command runner similar to make but focused on running project-specific
 
 ```just```
 
-**Run a specific recipe**
+**تشغيل وصفة محددة**
 
 ```just [recipe_name]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```just [recipe_name] [arg1] [arg2]```
 
@@ -28,11 +28,11 @@ command runner similar to make but focused on running project-specific
 
 ```just --dry-run [recipe]```
 
-**Evaluate and print all variables**
+**تقييم وطباعة جميع المتغيرات**
 
 ```just --evaluate```
 
-**Run recipe in specific directory**
+**تشغيل وصفة في دليل محدد**
 
 ```just --working-directory [path] [recipe]```
 
@@ -49,13 +49,13 @@ command runner similar to make but focused on running project-specific
 > Print what would be executed without running.
 
 **--evaluate**
-> Evaluate and print all variables.
+> تقييم وطباعة جميع المتغيرات.
 
 **-f**, **--justfile** _path_
 > Use specified justfile.
 
 **-d**, **--working-directory** _path_
-> Run from specified directory.
+> تشغيل من الدليل المحدد.
 
 **--set** _var value_
 > Override variable value.
@@ -67,7 +67,7 @@ command runner similar to make but focused on running project-specific
 > Select recipe with chooser.
 
 **-s**, **--show** _recipe_
-> Show recipe definition.
+> اعرض تعريف الوصفة.
 
 **--summary**
 > List recipes one per line.
@@ -85,7 +85,7 @@ command runner similar to make but focused on running project-specific
 > Suppress echoing of recipe lines.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--color** _when_
 > Color output: auto, always, never.

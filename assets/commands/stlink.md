@@ -8,7 +8,7 @@ Open-source STM32 programming toolset
 
 ```st-flash write [firmware.bin] 0x08000000```
 
-**Read flash memory to file**
+**قراءة ذاكرة فلاش إلى ملف**
 
 ```st-flash read [output.bin] 0x08000000 [size]```
 
@@ -20,7 +20,7 @@ Open-source STM32 programming toolset
 
 ```st-info --probe```
 
-**Flash with reset before and after programming**
+**فلاش مع إعادة تعيين قبل وبعد البرمجة**
 
 ```st-flash --reset write [firmware.bin] 0x08000000```
 
@@ -65,22 +65,22 @@ Open-source STM32 programming toolset
 > Enable ignore ending empty bytes optimization.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--probe** (st-info)
-> Display information about connected programmer and target.
+> عرض معلومات حول مبرمج متصل والهدف.
 
 **--chipid** (st-info)
 > Display chip ID of connected target.
 
 **--descr** (st-info)
-> Display description of connected target.
+> عرض وصف الهدف المتصل.
 
 **--flash** (st-info)
-> Display amount of flash memory available.
+> عرض كمية الذاكرة فلاش المتاحة.
 
 **--sram** (st-info)
 > Display amount of SRAM available.

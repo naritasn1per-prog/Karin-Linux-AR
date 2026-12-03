@@ -12,7 +12,7 @@ Unified code quality linting and formatting
 
 ```trunk check```
 
-**Check all files in the repository**
+**تحقق من جميع الملفات في المستودع**
 
 ```trunk check --all```
 
@@ -24,7 +24,7 @@ Unified code quality linting and formatting
 
 ```trunk fmt```
 
-**Format all files in the repository**
+**تنسيق جميع الملفات في المستودع**
 
 ```trunk fmt --all```
 
@@ -52,7 +52,7 @@ Unified code quality linting and formatting
 
 ```trunk check list```
 
-**Upgrade trunk and all managed tools**
+**ترقية الجذع وجميع الأدوات المدارة**
 
 ```trunk upgrade```
 
@@ -87,7 +87,7 @@ Unified code quality linting and formatting
 > Authenticate with the Trunk platform, or log out.
 
 **version**
-> Output the version.
+> إخراج النسخة.
 
 **-a**, **--all**
 > Check or format all files in the repository, not just changed files.
@@ -117,13 +117,13 @@ Unified code quality linting and formatting
 > Show existing issues otherwise hidden by hold-the-line.
 
 **-j**, **--jobs** _N_
-> Number of concurrent jobs.
+> عدد الوظائف المتزامنة.
 
 **--upstream** _branch_
 > Explicitly set the upstream branch for change detection (auto-detected by default).
 
 **--no-progress**
-> Suppress progress reporting during checks.
+> قمع الإبلاغ عن التقدم أثناء الشيكات.
 
 **--ci**
 > Run in non-interactive mode designed for CI environments.

@@ -67,10 +67,10 @@ Mark a medium as **ignored** without updating it
 > Force update of GPG keys.
 
 **-q**, **--quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--limit-rate** _rate_
 > Limit download speed in bytes/sec (suffixes k, m accepted).
@@ -94,7 +94,7 @@ Mark a medium as **ignored** without updating it
 > Use specified HTTP proxy. The port defaults to 1080.
 
 **--proxy-user** _user:pass_
-> Proxy authentication credentials.
+> بيانات اعتماد مصادقة الوكيل.
 
 # DESCRIPTION
 

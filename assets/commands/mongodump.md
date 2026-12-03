@@ -46,19 +46,19 @@ creates binary exports of MongoDB databases
 > MongoDB connection URI.
 
 **--host** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **--port** _PORT_
-> Server port.
+> منفذ الخادم.
 
 **--db**, **-d** _DATABASE_
-> Database to dump.
+> قاعدة بيانات إلى تفريغ.
 
 **--collection**, **-c** _COLL_
 > Collection to dump.
 
 **--out**, **-o** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **--archive**[=_FILE_]
 > Output as archive file.
@@ -70,13 +70,13 @@ creates binary exports of MongoDB databases
 > Filter documents.
 
 **--queryFile** _FILE_
-> Query filter from file.
+> استعلام عن الفلتر من الملف.
 
 **--username**, **-u** _USER_
-> Authentication username.
+> اسم المستخدم للمصادقة.
 
 **--password**, **-p** _PASS_
-> Authentication password.
+> كلمة مرور المصادقة.
 
 **--authenticationDatabase** _DB_
 > Authentication database.
@@ -88,7 +88,7 @@ creates binary exports of MongoDB databases
 > Include users and roles.
 
 **--numParallelCollections** _N_
-> Parallel collection dumps.
+> مكبات جمع موازية.
 
 **-j** _N_
 > Parallel document dumps.

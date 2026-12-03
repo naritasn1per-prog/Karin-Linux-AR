@@ -43,10 +43,10 @@ Web Application Firewall detection tool
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Print the current version and exit.
+> طباعة النسخة الحالية والخروج.
 
 **-v**, **--verbose**
 > Enable verbosity. Can be repeated (e.g. **-vv**) for more detail.

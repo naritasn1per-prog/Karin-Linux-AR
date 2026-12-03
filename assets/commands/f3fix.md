@@ -8,7 +8,7 @@ partition table fix for counterfeit flash drives
 
 ```f3fix --last-sec [size] [/dev/sdb]```
 
-**Calculate correct size**
+**احسب الحجم الصحيح**
 
 ```f3fix --last-sec $(f3probe --destructive [/dev/sdb] | grep 'last usable sector')```
 
@@ -26,10 +26,10 @@ _DEVICE_
 > Block device to fix (e.g., /dev/sdb).
 
 **--last-sec** _SECTOR_
-> Set last usable sector number.
+> تعيين آخر رقم قطاع قابل للاستخدام.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

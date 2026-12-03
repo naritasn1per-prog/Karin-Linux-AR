@@ -20,7 +20,7 @@ Display mail sender information from a mailbox
 
 ```from -c```
 
-**Check a specific mailbox file**
+**تحقق من ملف صندوق بريد معين**
 
 ```from -f [/var/mail/user]```
 

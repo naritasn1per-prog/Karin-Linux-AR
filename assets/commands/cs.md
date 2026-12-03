@@ -20,7 +20,7 @@ Scala artifact fetcher and application launcher
 
 ```cs fetch [com.lihaoyi::ammonite:2.5.9]```
 
-**Update installed applications**
+**تحديث التطبيقات المثبتة**
 
 ```cs update```
 
@@ -39,7 +39,7 @@ Scala artifact fetcher and application launcher
 # PARAMETERS
 
 **install** _APP_
-> Install an application from the default channels.
+> تثبيت تطبيق من القنوات الافتراضية.
 
 **launch** _COORDS_
 > Launch an application by Maven coordinates.
@@ -51,7 +51,7 @@ Scala artifact fetcher and application launcher
 > Download artifacts for dependencies.
 
 **update**
-> Update all installed applications.
+> تحديث جميع التطبيقات المثبتة.
 
 **list**
 > List installed applications.
@@ -60,7 +60,7 @@ Scala artifact fetcher and application launcher
 > Initial setup, installing common Scala tools.
 
 **uninstall** _APP_
-> Remove an installed application.
+> إزالة تطبيق مثبت.
 
 **java**
 > Manage Java installations.

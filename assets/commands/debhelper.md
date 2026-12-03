@@ -8,11 +8,11 @@ collection of programs automating Debian package building
 
 ```dh_clean```
 
-**Install files to package directory**
+**تثبيت الملفات إلى دليل الحزمة**
 
 ```dh_install```
 
-**Generate package dependencies**
+**توليد تبعيات الحزمة**
 
 ```dh_shlibdeps```
 
@@ -50,7 +50,7 @@ collection of programs automating Debian package building
 > Install into debian/tmp.
 
 **dh_auto_test**
-> Run upstream test suite.
+> تشغيل جناح اختبار المنبع.
 
 **dh_auto_clean**
 > Clean upstream build.
@@ -65,7 +65,7 @@ collection of programs automating Debian package building
 > Install man pages.
 
 **dh_compress**
-> Compress files in packages.
+> ضغط الملفات في الحزم.
 
 **dh_fixperms**
 > Fix file permissions.
@@ -74,7 +74,7 @@ collection of programs automating Debian package building
 > Calculate shared library dependencies.
 
 **dh_gencontrol**
-> Generate control file.
+> توليد ملف التحكم.
 
 **dh_builddeb**
 > Build the .deb file.

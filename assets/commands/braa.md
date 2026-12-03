@@ -35,13 +35,13 @@ Mass SNMP scanner for querying multiple hosts
 > Retry count before giving up (default: 3).
 
 **-d** _USECS_
-> Microsecond delay between packets.
+> تأخير ميكروثانية بين الحزم.
 
 **-f** _FILE_
 > Load queries from file.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

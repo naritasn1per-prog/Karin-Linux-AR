@@ -20,11 +20,11 @@ container image analysis and comparison
 
 ```container-diff diff [image1] [image2] --type=file```
 
-**Compare multiple analyzers**
+**مقارنة محللات متعددة**
 
 ```container-diff diff [image1] [image2] --type=apt --type=pip --type=node```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```container-diff diff [image1] [image2] --type=apt -j```
 
@@ -47,10 +47,10 @@ Developed by Google as part of their Container Tools suite, container-diff helps
 # COMMANDS
 
 **analyze**
-> Analyze single image
+> تحليل صورة واحدة
 
 **diff**
-> Compare two images
+> قارن صورتين
 
 # PARAMETERS
 
@@ -58,10 +58,10 @@ Developed by Google as part of their Container Tools suite, container-diff helps
 > Analyzer type: apt, rpm, pip, node, file, size, history.
 
 **-j**, **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **-o**, **--order**
-> Sort results by size in descending order.
+> فرز النتائج حسب الحجم بترتيب تنازلي.
 
 **-q**, **--quiet**
 > Suppress output to stderr.
@@ -70,7 +70,7 @@ Developed by Google as part of their Container Tools suite, container-diff helps
 > Cache directory.
 
 **--filename** _path_
-> Compare specific file.
+> قارن ملف معين.
 
 # IMAGE SOURCES
 

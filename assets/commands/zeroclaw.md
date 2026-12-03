@@ -80,7 +80,7 @@ Autonomous AI agent runtime built in Rust
 > Authenticate via OAuth or device code flow.
 
 **auth status** | **logout** _PROFILE_ID_
-> Show or remove authentication profiles.
+> اعرض أو أزل ملفات تعريف المصادقة.
 
 **memory stats** | **list** | **search** _QUERY_ | **delete** _KEY_ | **prune**
 > Manage the built-in memory system.
@@ -89,7 +89,7 @@ Autonomous AI agent runtime built in Rust
 > Schedule a recurring task with a cron expression.
 
 **cron list** | **remove** _NAME_
-> List or remove scheduled tasks.
+> قائمة أو إزالة المهام المجدولة.
 
 **skills list** | **install** _NAME_ | **remove** _NAME_
 > Manage agent skills and extensions.
@@ -104,7 +104,7 @@ Autonomous AI agent runtime built in Rust
 > List all supported LLM providers and aliases.
 
 **estop** [**--resume**]
-> Engage or resume from emergency stop.
+> الانخراط أو استئناف من التوقف في حالات الطوارئ.
 
 # DESCRIPTION
 

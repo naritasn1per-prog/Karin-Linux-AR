@@ -20,7 +20,7 @@ takes a list of domains from stdin and probes for working HTTP and HTTPS servers
 
 ```cat [subdomains.txt] | httprobe -s```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```cat [subdomains.txt] | httprobe -t [5000]```
 

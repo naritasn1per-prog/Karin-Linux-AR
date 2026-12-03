@@ -12,7 +12,7 @@ Source code tag index generator
 
 ```ctags -R```
 
-**Generate tags for specific files**
+**توليد علامات لملفات محددة**
 
 ```ctags [file1.c] [file2.c]```
 
@@ -50,13 +50,13 @@ Modern editors like Vim, Emacs, and many IDEs use ctags files for features like 
 > Recurse into directories
 
 **-f** _file_, **-o** _file_
-> Output tags to file
+> علامات الإخراج إلى ملف
 
 **-a**, **--append**
 > Append to existing tags file
 
 **-L** _file_, **--file-list** _file_
-> Read file names from file
+> قراءة أسماء الملفات من الملف
 
 **--languages** _list_
 > Restrict to languages
@@ -65,7 +65,7 @@ Modern editors like Vim, Emacs, and many IDEs use ctags files for features like 
 > Force specific language
 
 **--exclude** _pattern_
-> Exclude files matching pattern
+> يستبعد الملفات المطابقة للنمط
 
 **--extras** _flags_
 > Extra tag entries

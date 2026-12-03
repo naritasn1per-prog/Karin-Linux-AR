@@ -37,10 +37,10 @@ Hold forwards **without the UI**
 > List hosts, including which ones are pinned and where they came from.
 
 **host add** _host_
-> Add a host by hand and pin it.
+> إضافة مضيف باليد ودبوس ذلك.
 
 **host remove** _host_
-> Remove a host that was added by hand.
+> إزالة مضيف تمت إضافته باليد.
 
 **host pin** _host_
 > List this host first.
@@ -84,7 +84,7 @@ Hold forwards **without the UI**
 > Print JSON instead of text. This flag is accepted on every command.
 
 **-v**, **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

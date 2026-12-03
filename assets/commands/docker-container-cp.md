@@ -4,11 +4,11 @@ copy files between container and host
 
 # TLDR
 
-**Copy file from container to host**
+**نسخ الملف من الحاوية إلى المضيف**
 
 ```docker container cp [container]:[/path/in/container] [/local/path]```
 
-**Copy file from host to container**
+**نسخ الملف من المضيف إلى الحاوية**
 
 ```docker container cp [/local/file] [container]:[/path/in/container]```
 
@@ -26,7 +26,7 @@ copy files between container and host
 > Archive mode (preserve permissions).
 
 **-L**, **--follow-link**
-> Follow symbolic links.
+> اتبع الروابط الرمزية.
 
 # DESCRIPTION
 

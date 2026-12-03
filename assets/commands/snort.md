@@ -39,10 +39,10 @@ Network intrusion detection and prevention system
 # PARAMETERS
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-i** _INTERFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-l** _DIR_
 > Log directory.
@@ -60,7 +60,7 @@ Network intrusion detection and prevention system
 > Test configuration.
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **-d**
 > Dump packet data.
@@ -82,7 +82,7 @@ Snort can operate inline as an IPS to actively block detected threats, or passiv
 > Main configuration file defining network variables, preprocessors, output plugins, and rule paths.
 
 **/etc/snort/rules/**
-> Directory containing detection rule files loaded by the configuration.
+> دليل يحتوي على ملفات قواعد الكشف المحملة بواسطة التكوين.
 
 # CAVEATS
 

@@ -24,7 +24,7 @@ Bundle JavaScript and TypeScript for production
 
 ```bun build [./src/index.ts] --outdir [./dist] --target [node]```
 
-**Mark packages as external**
+**علّم الحزم كخارجية**
 
 ```bun build [./src/index.ts] --outdir [./dist] --external [react]```
 

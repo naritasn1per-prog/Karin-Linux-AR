@@ -35,7 +35,7 @@ Create and install libvirt virtual machines
 # PARAMETERS
 
 **-n**, **--name** _NAME_
-> Unique name for the new virtual machine.
+> اسم فريد للجهاز الظاهري الجديد.
 
 **--memory** _SIZE_
 > Guest memory in MiB (or use suboptions like memory=2048,currentMemory=1024).

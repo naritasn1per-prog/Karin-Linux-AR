@@ -4,7 +4,7 @@ Terminal number-eating puzzle game
 
 # TLDR
 
-**Start a new game**
+**ابدأ لعبة جديدة**
 
 ```greed```
 
@@ -19,10 +19,10 @@ Terminal number-eating puzzle game
 # PARAMETERS
 
 **-s**
-> Show high score list.
+> إظهار قائمة النقاط العالية.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

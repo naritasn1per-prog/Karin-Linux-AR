@@ -8,7 +8,7 @@ Convert Perl POD documentation to plain text
 
 ```pod2text [file.pod]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```pod2text [file.pod] > [output.txt]```
 

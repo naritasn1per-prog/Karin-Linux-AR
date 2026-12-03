@@ -16,7 +16,7 @@ Fast and secure deduplicated backup tool
 
 ```restic -r [/path/to/repo] snapshots```
 
-**Restore from latest snapshot**
+**استعادة من أحدث لقطة**
 
 ```restic -r [/path/to/repo] restore latest --target [/path/to/restore]```
 
@@ -58,19 +58,19 @@ Restore operations can target the entire snapshot or specific files. The mount c
 > Repository location.
 
 **-p** _file_, **--password-file** _file_
-> File containing repository password.
+> ملف يحتوي على كلمة مرور المستودع.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **init**
 > Initialize a new repository.
 
 **backup**
-> Create a new snapshot.
+> أنشئ لقطة جديدة.
 
 **restore**
-> Extract files from a snapshot.
+> استخراج الملفات من لقطة.
 
 **snapshots**
 > List all snapshots.
@@ -88,7 +88,7 @@ Restore operations can target the entire snapshot or specific files. The mount c
 > Mount repository as FUSE filesystem.
 
 **--exclude** _pattern_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **--keep-last** _n_
 > Keep last n snapshots.

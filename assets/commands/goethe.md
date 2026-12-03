@@ -120,7 +120,7 @@ Print the API address and a sample request
 
 **--version**
 
-> Print the version
+> يطبع الإصدار
 
 # DESCRIPTION
 

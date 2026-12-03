@@ -12,7 +12,7 @@ Verify PNG file integrity and structure
 
 ```pngcheck -v [image.png]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```pngcheck [*.png]```
 
@@ -45,7 +45,7 @@ _FILE_
 > Verbose mode; show details of each chunk.
 
 **-c**
-> Colorize text output.
+> تلوين إخراج النص.
 
 **-f**
 > Force continuation after major errors.
@@ -69,7 +69,7 @@ _FILE_
 > Print tEXt chunks in 7-bit clean ASCII (escape high bytes).
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

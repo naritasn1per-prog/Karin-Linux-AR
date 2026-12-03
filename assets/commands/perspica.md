@@ -71,16 +71,16 @@ _OLD_FILE_ _NEW_FILE_
 > Shorthand for **--format json**.
 
 **--web**
-> Open results in a local browser viewer.
+> افتح النتائج في عارض متصفح محلي.
 
 **--port** _PORT_
 > Port for the web viewer (default: **7890**; the next free port is used if taken).
 
 **--no-open**
-> Do not open a browser tab in web mode.
+> لا تفتح علامة تبويب المتصفح في وضع الويب.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--show-noise**
 > Show mechanical hunks (formatting, renames, moves) in full in the terminal.
@@ -119,10 +119,10 @@ _OLD_FILE_ _NEW_FILE_
 > Run the LLM analysis again even if a saved one matches this diff.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # CAVEATS
 

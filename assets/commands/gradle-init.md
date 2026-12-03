@@ -4,7 +4,7 @@ Gradle project scaffolding generator
 
 # TLDR
 
-**Create new project interactively**
+**إنشاء مشروع جديد بشكل تفاعلي**
 
 ```gradle init```
 
@@ -16,7 +16,7 @@ Gradle project scaffolding generator
 
 ```gradle init --type java-application --dsl kotlin```
 
-**Create library with test framework**
+**إنشاء مكتبة مع إطار الاختبار**
 
 ```gradle init --type java-library --test-framework junit-jupiter```
 
@@ -44,7 +44,7 @@ Gradle project scaffolding generator
 > Test framework: junit, junit-jupiter, spock, testng.
 
 **--project-name** _name_
-> Project name.
+> اسم المشروع.
 
 **--package** _package_
 > Source package name.

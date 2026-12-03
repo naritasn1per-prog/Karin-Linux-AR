@@ -8,7 +8,7 @@ icarus Verilog compiler
 
 ```iverilog -o [output] [input.v]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```iverilog -o [output] [file1.v] [file2.v]```
 
@@ -35,7 +35,7 @@ icarus Verilog compiler
 # PARAMETERS
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-s** _MODULE_
 > Specify top-level module.
@@ -44,7 +44,7 @@ icarus Verilog compiler
 > Add include directory.
 
 **-D** _MACRO_
-> Define preprocessor macro.
+> يعرّف ماكرو للمعالج المسبق.
 
 **-g** _STANDARD_
 > Verilog standard (2001, 2005, 2009, 2012).
@@ -53,7 +53,7 @@ icarus Verilog compiler
 > Target format (vvp, null).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

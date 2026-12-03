@@ -44,7 +44,7 @@ Diagnose and tune PostgreSQL and MySQL queries from the terminal
 
 ```rdst web```
 
-**Show the version**
+**أظهر النسخة**
 
 ```rdst version```
 
@@ -164,11 +164,11 @@ With no command, **rdst** opens a numbered menu of these commands. **rdst** _COM
 
 **--config** _FILE_
 
-> Path to the configuration file.
+> مسار ملف الإعدادات.
 
 **-v**, **--verbose**
 
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--version**
 
@@ -208,11 +208,11 @@ With no command, **rdst** opens a numbered menu of these commands. **rdst** _COM
 
 **-f** _FILE_, **--file** _FILE_
 
-> Read the statement from a file.
+> اقرأ البيان من ملف.
 
 **--stdin**
 
-> Read the statement from standard input.
+> قراءة البيان من المدخلات القياسية.
 
 **--hash** _HASH_, **--name** _NAME_
 

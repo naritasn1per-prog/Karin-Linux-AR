@@ -4,11 +4,11 @@ general-purpose command-line fuzzy finder
 
 # TLDR
 
-**Interactive file finder**
+**مكتشف الملفات التفاعلية**
 
 ```find . -type f | fzf```
 
-**Select with preview**
+**حدد مع المعاينة**
 
 ```fzf --preview 'cat {}'```
 
@@ -43,13 +43,13 @@ general-purpose command-line fuzzy finder
 # PARAMETERS
 
 **-m**, **--multi**
-> Enable multiple selection.
+> مكّن تحديد متعدد.
 
 **--preview** _CMD_
 > Preview command.
 
 **-q** _QUERY_, **--query** _QUERY_
-> Initial search query.
+> استعلام البحث الأولي.
 
 **--height** _HEIGHT_
 > Display height (rows or percentage).
@@ -103,10 +103,10 @@ general-purpose command-line fuzzy finder
 > Enable cyclic scrolling.
 
 **--print-query**
-> Print the query as the first output line.
+> طباعة الاستعلام كخط الإخراج الأول.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

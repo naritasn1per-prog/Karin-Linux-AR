@@ -49,7 +49,7 @@ Remove **unused** networks
 > Create a network. With no **--subnet**, Podman picks a free network from `10.89.0.0/24` upward. **--driver** selects `bridge`, `macvlan`, or `ipvlan`. **--gateway**, **--ip-range**, **--ipv6**, **--internal**, **--disable-dns**, and **--label** set the usual options.
 
 **inspect** _name_...
-> Print the configuration of one or more networks.
+> طباعة تكوين واحد أو أكثر من الشبكات.
 
 **connect** _network_ _container_
 > Attach a container. **--alias** adds a DNS name.

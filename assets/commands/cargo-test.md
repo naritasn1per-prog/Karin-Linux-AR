@@ -4,11 +4,11 @@ Run unit and integration tests
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```cargo test```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```cargo test [test_name]```
 
@@ -58,25 +58,25 @@ Arguments after `--` are passed directly to the test harness rather than to Carg
 > Run documentation tests only
 
 **--lib**
-> Test library only
+> مكتبة الاختبار فقط
 
 **--bins**
 > Test all binaries
 
 **--tests**
-> Test all test targets
+> اختبار جميع أهداف الاختبار
 
 **--benches**
 > Test all benchmarks
 
 **--all-targets**
-> Test all targets
+> اختبار جميع الأهداف
 
 **-p**, **--package** _spec_
 > Test specified packages
 
 **--workspace**
-> Test all workspace members
+> اختبار جميع أعضاء مساحة العمل
 
 **-j**, **--jobs** _n_
 > Parallel build jobs
@@ -88,7 +88,7 @@ Arguments after `--` are passed directly to the test harness rather than to Carg
 > Enable features
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 # TEST BINARY OPTIONS
 
@@ -99,7 +99,7 @@ Arguments after `--` are passed directly to the test harness rather than to Carg
 > Show stdout from passing tests
 
 **-- --test-threads** _n_
-> Number of parallel test threads
+> عدد خيوط الاختبار المتوازية
 
 **-- --nocapture**
 > Don't capture test output

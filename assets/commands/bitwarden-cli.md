@@ -12,7 +12,7 @@ Manage passwords and secrets from the terminal
 
 ```bw unlock```
 
-**List all items**
+**قائمة بجميع العناصر**
 
 ```bw list items```
 
@@ -24,15 +24,15 @@ Manage passwords and secrets from the terminal
 
 ```bw get item [item_id]```
 
-**Get password for an item**
+**احصل على كلمة مرور لعنصر**
 
 ```bw get password [item_id]```
 
-**Create a new login item**
+**أنشئ عنصر تسجيل دخول جديد**
 
 ```echo '[json]' | bw create item```
 
-**Generate a password**
+**توليد كلمة مرور**
 
 ```bw generate -ulns --length [20]```
 
@@ -74,7 +74,7 @@ Manage passwords and secrets from the terminal
 > Delete an item. Use **--permanent** to bypass the trash.
 
 **restore** _object_ _id_
-> Restore an item from the trash.
+> استعادة عنصر من سلة المهملات.
 
 **import** _format_ _path_
 > Import data from a third-party format or JSON export.

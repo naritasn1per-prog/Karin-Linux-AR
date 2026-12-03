@@ -38,7 +38,7 @@ System-level event capture and analysis
 > Write captured events to file
 
 **-r, --read _file_**
-> Read events from file
+> قراءة الأحداث من الملف
 
 **-c, --chisel _name_**
 > Run specified chisel
@@ -56,10 +56,10 @@ System-level event capture and analysis
 > Stop after num events
 
 **-p _format_**
-> Custom output format
+> تنسيق مخصّص للمخرجات
 
 **-j, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-A, --print-ascii**
 > Print event buffers as ASCII (skip non-printable bytes).

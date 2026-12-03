@@ -60,7 +60,7 @@ _exchange_id_ **markets**
 > List all available markets on the exchange.
 
 _exchange_id_ **currencies**
-> Show available currencies and their properties.
+> إظهار العملات المتاحة وممتلكاتهم.
 
 _exchange_id_ **fetchTicker** _symbol_
 > Fetch current ticker data for a trading pair.

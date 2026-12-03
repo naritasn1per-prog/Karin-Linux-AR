@@ -63,7 +63,7 @@ Run **store optimisation** after garbage collection
 > Only print what would be done, without doing it.
 
 **-a**, **--ask**
-> Ask for confirmation before proceeding.
+> اطلب تأكيد قبل المتابعة.
 
 **--no-gc**
 > Don't run nix store gc after removing generations.

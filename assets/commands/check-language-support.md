@@ -38,7 +38,7 @@ This includes translations, input methods, fonts, and spelling dictionaries.
 > Check for all languages
 
 **--package** _pkg_
-> Check language support for specific package
+> تحقق من دعم اللغة لحزمة محددة
 
 # CAVEATS
 

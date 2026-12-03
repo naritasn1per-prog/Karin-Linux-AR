@@ -12,11 +12,11 @@ Mozilla email and calendar client
 
 ```thunderbird -compose "[to='email@example.com',subject='Hello']"```
 
-**Open profile manager**
+**افتح مدير الملف الشخصي**
 
 ```thunderbird -ProfileManager```
 
-**Use specific profile**
+**استخدم ملف تعريف محدد**
 
 ```thunderbird -P [profile-name]```
 
@@ -28,7 +28,7 @@ Mozilla email and calendar client
 
 ```thunderbird -mail```
 
-**Open address book**
+**دفتر العناوين المفتوح**
 
 ```thunderbird -addressbook```
 
@@ -45,22 +45,22 @@ Mozilla email and calendar client
 > Start with the specified profile.
 
 **-ProfileManager**
-> Open the profile manager to create or select profiles.
+> افتح مدير الملف الشخصي لإنشاء أو تحديد ملفات تعريف.
 
 **-safe-mode**
 > Start in safe mode with all extensions disabled for troubleshooting.
 
 **-mail**
-> Open the mail client and check for new messages.
+> افتح عميل البريد وتحقق من الرسائل الجديدة.
 
 **-addressbook**
-> Open the address book.
+> افتح دفتر العناوين.
 
 **-no-remote**
 > Do not accept or send remote commands; run a new instance.
 
 **-search**
-> Open the global search tab.
+> افتح علامة التبويب البحث العالمية.
 
 # DESCRIPTION
 

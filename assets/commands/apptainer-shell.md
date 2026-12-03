@@ -20,7 +20,7 @@ Open an interactive shell inside a container
 
 ```apptainer shell --nv [container.sif]```
 
-**Open shell with clean environment**
+**فتح صدفة مع بيئة نظيفة**
 
 ```apptainer shell --cleanenv [container.sif]```
 
@@ -28,7 +28,7 @@ Open an interactive shell inside a container
 
 ```apptainer shell --containall [container.sif]```
 
-**Start shell with writable overlay**
+**ابدأ صدفة مع تراكب قابل للكتابة**
 
 ```apptainer shell --overlay [overlay.img] [container.sif]```
 
@@ -46,7 +46,7 @@ Open an interactive shell inside a container
 > Bind mount a host path into the container.
 
 **--overlay**, **-o** _image_
-> Use an overlay image for a writable layer.
+> استخدم صورة تراكب لطبقة قابلة للكتابة.
 
 **--writable**, **-w**
 > Make the container filesystem read-write (default is read-only).

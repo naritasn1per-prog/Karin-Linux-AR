@@ -12,7 +12,7 @@ Edit and delete Telegram messages from the command line
 
 ```tgutil -n [session] -u [me] -m edit --text "[old text]" --newtext "[new text]"```
 
-**Edit all matching messages**
+**تحرير جميع الرسائل المطابقة**
 
 ```tgutil -n [session] -u [chat_id] -m editall --text "[old text]" --newtext "[new text]"```
 

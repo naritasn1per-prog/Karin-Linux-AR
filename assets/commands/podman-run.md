@@ -12,11 +12,11 @@ Create and start containers from images
 
 ```podman run -it [image] [/bin/bash]```
 
-**Run in background**
+**تشغيل في الخلفية**
 
 ```podman run -d [image]```
 
-**Run with port mapping**
+**تشغيل مع تعيين المنفذ**
 
 ```podman run -p [8080:80] [image]```
 
@@ -24,11 +24,11 @@ Create and start containers from images
 
 ```podman run -v [/host/path:/container/path] [image]```
 
-**Run with name**
+**تشغيل مع الاسم**
 
 ```podman run --name [mycontainer] [image]```
 
-**Run with environment variable**
+**تشغيل مع متغير البيئة**
 
 ```podman run -e [VAR=value] [image]```
 
@@ -36,7 +36,7 @@ Create and start containers from images
 
 ```podman run --rm -it [image] [command]```
 
-**Run with custom network**
+**تشغيل مع شبكة مخصصة**
 
 ```podman run --network [network_name] [image]```
 
@@ -53,7 +53,7 @@ _IMAGE_
 > Interactive terminal.
 
 **-d**, **--detach**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 **-p**, **--publish** _PORT_
 > Port mapping.
@@ -68,7 +68,7 @@ _IMAGE_
 > Environment variable.
 
 **--rm**
-> Remove container after exit.
+> إزالة الحاوية بعد الخروج.
 
 **--network** _MODE_
 > Set network mode (bridge, host, none, or custom network name).

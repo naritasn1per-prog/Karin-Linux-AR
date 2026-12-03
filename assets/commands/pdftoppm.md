@@ -34,7 +34,7 @@ Generate a **PNG file** instead of PPM
 > First page to convert
 
 **-l _n_**
-> Last page to convert
+> الصفحة الأخيرة لتحويلها
 
 **-singlefile**
 > Write only the first page, don't add page number suffix
@@ -64,7 +64,7 @@ Generate a **PNG file** instead of PPM
 > Y resolution
 
 **-scale-to _size_**
-> Scale to specified size
+> مقياس إلى حجم مُحدّد
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ utility functions for ffmpeg processing
 
 ```ffprobe -show_streams [input.mp4]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```ffprobe -print_format json -show_format [input.mp4]```
 
@@ -44,7 +44,7 @@ _INPUT_
 > Display stream information.
 
 **-show_frames**
-> Display frame information.
+> عرض معلومات الإطار.
 
 **-print_format** _FORMAT_
 > Output format: json, xml, csv, flat.
@@ -71,7 +71,7 @@ _INPUT_
 > Count the number of frames per stream (requires decoding, slow).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

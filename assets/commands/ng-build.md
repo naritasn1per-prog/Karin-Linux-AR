@@ -4,11 +4,11 @@ Compile an Angular application
 
 # TLDR
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```ng build --configuration production```
 
-**Build with source maps**
+**بناء مع خرائط المصدر**
 
 ```ng build --source-map```
 
@@ -118,7 +118,7 @@ _PROJECT_
 > Customize the base path for URLs of resources in index.html and component stylesheets.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ Varnish HTTP reverse proxy cache daemon
 
 ```varnishd -a :80 -f /etc/varnish/default.vcl```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```varnishd -F -a :80 -b localhost:8080```
 
@@ -20,7 +20,7 @@ Varnish HTTP reverse proxy cache daemon
 
 ```varnishd -a :80 -b localhost:8080 -s malloc,[256m]```
 
-**Enable management interface**
+**تمكين واجهة الإدارة**
 
 ```varnishd -a :80 -b localhost:8080 -T localhost:6082```
 
@@ -66,7 +66,7 @@ Varnish HTTP reverse proxy cache daemon
 > Instance name and working directory.
 
 **-p** _param=value_
-> Set runtime parameter.
+> ضبط وقت التشغيل معلمة.
 
 **-r** _param[,param...]_
 > Make parameters read-only.

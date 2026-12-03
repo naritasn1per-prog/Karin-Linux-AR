@@ -8,7 +8,7 @@ Lightweight Bitcoin wallet with SPV verification
 
 ```electrum```
 
-**Create a new wallet**
+**أنشئ محفظة جديدة**
 
 ```electrum create```
 
@@ -56,10 +56,10 @@ Lightweight Bitcoin wallet with SPV verification
 > Select user interface (qt, text)
 
 **-s**, **--server** _HOST:PORT:PROTOCOL_
-> Set server address
+> تعيين عنوان الخادم
 
 **-p**, **--proxy** _TYPE:HOST:PORT_
-> Set proxy server
+> تعيين خادم الوكيل
 
 **-v**, **--verbose**
 > Show debugging information
@@ -88,7 +88,7 @@ Lightweight Bitcoin wallet with SPV verification
 # COMMANDS
 
 **create**
-> Create a new wallet
+> أنشئ محفظة جديدة
 
 **restore**
 > Restore wallet from seed
@@ -103,13 +103,13 @@ Lightweight Bitcoin wallet with SPV verification
 > Generate a new receiving address
 
 **getaddresshistory** _ADDRESS_
-> Show transaction history for an address
+> اعرض سجل المعاملات لعنوان
 
 **history**
-> Show wallet transaction history
+> أظهر تاريخ معاملات المحفظة
 
 **payto** _ADDRESS_ _AMOUNT_
-> Create and send a transaction
+> إنشاء وإرسال معاملة
 
 **broadcast** _TX_
 > Broadcast a signed transaction
@@ -134,10 +134,10 @@ For command-line operations, the daemon can run in the background handling netwo
 # CONFIGURATION
 
 **~/.electrum/config**
-> Main configuration file for wallet settings and server preferences.
+> ملف التكوين الرئيسي لإعدادات المحفظة وتفضيلات الخادم.
 
 **~/.electrum/wallets/**
-> Directory containing encrypted wallet files.
+> دليل يحتوي على ملفات محفظة مشفرة.
 
 **~/.electrum/daemon**
 > Daemon socket and process information.

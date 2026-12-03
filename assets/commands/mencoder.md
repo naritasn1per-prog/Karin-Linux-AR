@@ -31,10 +31,10 @@ encodes video from MPlayer
 # PARAMETERS
 
 _INPUT_
-> Input media file.
+> ملف وسائط الإدخال.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-ovc** _CODEC_
 > Video codec.
@@ -46,7 +46,7 @@ _INPUT_
 > Video filters.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

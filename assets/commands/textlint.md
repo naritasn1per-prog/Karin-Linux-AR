@@ -28,7 +28,7 @@ Pluggable natural language linter
 
 ```cat [README.md] | textlint --stdin --stdin-filename "README.md"```
 
-**Output in JSON format**
+**إخراج النتائج بتنسيق JSON**
 
 ```textlint --format json [docs/]```
 
@@ -43,7 +43,7 @@ Pluggable natural language linter
 # PARAMETERS
 
 **-c**, **--config** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--ignore-path** _file_
 > File with patterns to ignore (default: .textlintignore).
@@ -52,7 +52,7 @@ Pluggable natural language linter
 > Create configuration file if not exists.
 
 **--fix**
-> Automatically fix problems.
+> إصلاح المشاكل تلقائيا.
 
 **--dry-run**
 > Preview fixes without writing.
@@ -73,13 +73,13 @@ Pluggable natural language linter
 > Output format: stylish, json, checkstyle, compact, junit, tap, unix.
 
 **-o**, **--output-file** _file_
-> Write report to file.
+> اكتب تقرير إلى ملف.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--quiet**
-> Report errors only.
+> الإبلاغ عن الأخطاء فقط.
 
 **--no-textlintrc**
 > Disable .textlintrc loading.
@@ -97,10 +97,10 @@ Pluggable natural language linter
 > Only check changed files.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

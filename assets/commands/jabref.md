@@ -12,11 +12,11 @@ open-source bibliography reference manager
 
 ```jabref [library.bib]```
 
-**Import from file**
+**استيراد من ملف**
 
 ```jabref -i [refs.ris]```
 
-**Export to a file**
+**تصدير إلى ملف**
 
 ```jabref -i [library.bib] -o [output.html]```
 
@@ -62,7 +62,7 @@ _file_
 > Suppress the GUI and exit after processing commands.
 
 **-v**, **--version**
-> Display the version number.
+> عرض رقم الإصدار.
 
 **--debug**
 > Enable debug-level logging.

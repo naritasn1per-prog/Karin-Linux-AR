@@ -8,7 +8,7 @@ schedule files for removal
 
 ```fossil rm [file]```
 
-**Remove with force**
+**إزالة مع القوة**
 
 ```fossil rm -f [file]```
 

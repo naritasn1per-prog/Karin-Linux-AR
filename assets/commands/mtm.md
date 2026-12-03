@@ -8,7 +8,7 @@ minimal terminal multiplexer
 
 ```mtm```
 
-**Start with specific shell**
+**ابدأ مع صدفة محددة**
 
 ```mtm -s [/bin/zsh]```
 
@@ -52,7 +52,7 @@ minimal terminal multiplexer
 > Focus terminal in direction.
 
 **Ctrl-G w**
-> Delete current terminal.
+> احذف الحالي محطة.
 
 **Ctrl-G Ctrl-G**
 > Send Ctrl-G to terminal.

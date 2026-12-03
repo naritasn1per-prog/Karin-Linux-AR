@@ -4,11 +4,11 @@ runs commands with file locking
 
 # TLDR
 
-**Run with lock**
+**تشغيل مع قفل**
 
 ```lckdo [/var/lock/mylock] [command]```
 
-**Wait for lock**
+**انتظر القفل**
 
 ```lckdo -W [lockfile] [command]```
 
@@ -30,19 +30,19 @@ _LOCKFILE_
 > Lock file path.
 
 _COMMAND_
-> Command to execute.
+> الأمر المطلوب تنفيذه.
 
 **-n**
 > Non-blocking (fail if locked).
 
 **-W**
-> Wait forever for lock.
+> انتظر إلى الأبد للقفل.
 
 **-w** _SECONDS_
 > Wait timeout.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

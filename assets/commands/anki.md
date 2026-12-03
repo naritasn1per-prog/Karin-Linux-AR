@@ -39,7 +39,7 @@ The application supports text, images, audio, and video on cards, with extensive
 > Use alternate base directory
 
 **-l** _lang_
-> Interface language code
+> رمز لغة الواجهة
 
 **--syncserver** _url_
 > Custom sync server URL

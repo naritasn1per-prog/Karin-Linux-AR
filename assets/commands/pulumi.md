@@ -4,7 +4,7 @@ Infrastructure as code with general-purpose languages
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```pulumi new [template]```
 
@@ -45,7 +45,7 @@ The tool provisions resources across AWS, Azure, GCP, Kubernetes, and many other
 # PARAMETERS
 
 **new**
-> Create new project.
+> ينشئ مشروعًا جديدًا.
 
 **up**
 > Deploy changes.
@@ -63,10 +63,10 @@ The tool provisions resources across AWS, Azure, GCP, Kubernetes, and many other
 > Manage configuration.
 
 **logs**
-> View logs.
+> يعرض السجلات.
 
 **-s** _stack_
-> Target stack.
+> المكدّس المستهدف.
 
 **-y**, **--yes**
 > Skip confirmations.

@@ -12,7 +12,7 @@ Terminal-based data exploration spreadsheet
 
 ```vd [file.json]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```vd [file1.csv] [file2.xlsx]```
 
@@ -89,13 +89,13 @@ Terminal-based data exploration spreadsheet
 > Auto-accept all confirmation prompts, including file overwrite.
 
 **-ro**
-> Do not overwrite existing files.
+> لا تقم بالكتابة فوق الملفات الموجودة.
 
 **-N**, **--nothing**
 > Do not load .visidatarc or plugin addons.
 
 **-n**, **--nonglobal**
-> Apply subsequent options only to the paths given on the command line.
+> تطبيق الخيارات اللاحقة فقط على المسارات المعطاة على سطر الأوامر.
 
 **-g**, **--global**
 > Apply subsequent options globally (default).
@@ -104,10 +104,10 @@ Terminal-based data exploration spreadsheet
 > Start with the given subsheet on top and the cursor at the given column and row. All parts are optional.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEYBOARD COMMANDS
 
@@ -154,7 +154,7 @@ Terminal-based data exploration spreadsheet
 > Open the Sheets sheet to switch between open sheets.
 
 **e**
-> Edit current cell.
+> حرّر الخلية الحالية.
 
 **U**/**R**
 > Undo/redo the last modification.

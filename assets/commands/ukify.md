@@ -61,7 +61,7 @@ The tool exposes three verbs: **build** assembles and optionally signs the image
 > Path to the **systemd-stub** EFI stub to use.
 
 **--config=** _PATH_
-> Read build settings from a configuration file.
+> اقرأ إعدادات البناء من ملف التكوين.
 
 **--secureboot-private-key=** _KEY_
 > Private key used to sign the resulting binary for Secure Boot.

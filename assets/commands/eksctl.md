@@ -16,7 +16,7 @@ AWS EKS cluster management CLI
 
 ```eksctl get clusters```
 
-**Delete cluster**
+**حذف عنقود**
 
 ```eksctl delete cluster --name [cluster_name]```
 
@@ -74,7 +74,7 @@ _COMMAND_
 > List clusters.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

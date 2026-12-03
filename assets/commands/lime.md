@@ -8,11 +8,11 @@ open-source text editor inspired by Sublime Text
 
 ```lime```
 
-**Open file**
+**فتح ملف**
 
 ```lime [file.txt]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```lime [file1.txt] [file2.txt]```
 
@@ -27,13 +27,13 @@ open-source text editor inspired by Sublime Text
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 # DESCRIPTION
 

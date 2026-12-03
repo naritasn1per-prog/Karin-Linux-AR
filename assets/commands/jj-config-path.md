@@ -25,7 +25,7 @@ displays the file system path to Jujutsu configuration files
 > Show repository-level configuration file path (.jj/repo/config.toml).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

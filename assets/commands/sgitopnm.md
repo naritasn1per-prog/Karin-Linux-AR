@@ -26,7 +26,7 @@ Convert SGI images to PNM format
 > Extract specific channel (0=red, 1=green, 2=blue).
 
 **-verbose**
-> Print image information.
+> طباعة معلومات الصورة.
 
 # DESCRIPTION
 

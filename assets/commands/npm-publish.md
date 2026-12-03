@@ -4,7 +4,7 @@ Upload a package to the npm registry
 
 # TLDR
 
-**Publish the package in the current directory**
+**انشر الحزمة في المجلد الحالي**
 
 ```npm publish```
 
@@ -60,7 +60,7 @@ _package-spec_
 > Attach a pre-generated provenance bundle instead of creating one.
 
 **-w**, **--workspace** _NAME_
-> Publish a specific workspace package.
+> نشر حزمة مساحة عمل محددة.
 
 **--workspaces**
 > Publish every configured workspace.
@@ -69,7 +69,7 @@ _package-spec_
 > Also include the workspace root when `--workspaces` is used.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

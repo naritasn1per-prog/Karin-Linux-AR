@@ -41,19 +41,19 @@ _command_
 > Set the theme; use **?** to list available themes
 
 **--navigation**, **--no-navigation**
-> Show or hide the navigation panel on startup
+> اعرض أو أخفِ لوحة التنقل عند بدء التشغيل
 
 **-b**, **--bindings**
 > List commands that can have their key bindings changed
 
 **--license**, **--licence**
-> Show license information
+> اعرض معلومات الترخيص
 
 **-v**, **--version**
-> Show version information
+> يعرض معلومات الإصدار
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 

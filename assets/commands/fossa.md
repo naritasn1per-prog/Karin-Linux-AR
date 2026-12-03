@@ -48,13 +48,13 @@ dependency license and security scanner
 # PARAMETERS
 
 **--project** _name_
-> Project name.
+> اسم المشروع.
 
 **--revision** _rev_
 > Project revision.
 
 **--config** _file_
-> Config file path.
+> مسار ملف الإعدادات.
 
 # CONFIGURATION
 

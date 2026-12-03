@@ -4,7 +4,7 @@ Non-interactive network file downloader
 
 # TLDR
 
-**Download a file**
+**تحميل ملف**
 
 ```wget [https://example.com/file]```
 
@@ -28,7 +28,7 @@ Non-interactive network file downloader
 
 ```wget -r [url]```
 
-**Download with authentication**
+**تحميل مع المصادقة**
 
 ```wget --user=[username] --password=[password] [url]```
 
@@ -56,7 +56,7 @@ Non-interactive network file downloader
 > Resume partial download
 
 **-b**, **--background**
-> Go to background after starting
+> انتقل إلى الخلفية بعد البدء
 
 **-q**, **--quiet**
 > Quiet mode (no output)

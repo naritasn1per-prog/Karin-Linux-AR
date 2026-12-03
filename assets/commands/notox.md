@@ -41,7 +41,7 @@ Output **only errors** as JSON
 > Print nothing.
 
 **-j**, **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **-p**, **--json-pretty**
 > Output results as pretty-printed JSON.
@@ -50,10 +50,10 @@ Output **only errors** as JSON
 > Output only the errors as JSON.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show the version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

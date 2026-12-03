@@ -42,7 +42,7 @@ Install in **interactive** mode
 > Use alternate pacman configuration file
 
 **-c**
-> Use package cache on host instead of target
+> استخدم ذاكرة التخزين المؤقت للحزمة على المضيف بدلاً من الهدف
 
 **-G**
 > Avoid copying host's pacman keyring to target
@@ -57,7 +57,7 @@ Install in **interactive** mode
 > Avoid copying host's mirrorlist to target
 
 **-N**
-> Run in unshare mode as regular user
+> تشغيل في وضع إلغاء المشاركة كمستخدم منتظم
 
 **-P**
 > Copy host's pacman config to target

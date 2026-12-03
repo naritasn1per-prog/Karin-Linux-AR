@@ -47,7 +47,7 @@ Add an **update** medium
 > Mark the medium as containing updates; with --distrib, add only media flagged "update"
 
 **--raw**
-> Add the medium to the configuration without updating it
+> إضافة الوسيط إلى التكوين دون تحديثه
 
 **--no-verify-rpm**
 > Disable rpm signature checking for the new medium

@@ -20,7 +20,7 @@ converts Japanese text encodings
 
 ```nkf -w --guess [input.txt]```
 
-**Convert in place**
+**تحويل في المكان**
 
 ```nkf -w --overwrite [file.txt]```
 
@@ -50,10 +50,10 @@ _FILES_
 > Detect encoding.
 
 **--overwrite**
-> Modify file in place.
+> تعديل الملف في مكانه.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

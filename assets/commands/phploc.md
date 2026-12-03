@@ -8,7 +8,7 @@ measures PHP project size and complexity
 
 ```phploc [src/]```
 
-**Output as CSV**
+**إخراج النتائج بتنسيق CSV**
 
 ```phploc --log-csv [stats.csv] [src/]```
 
@@ -59,10 +59,10 @@ _DIRECTORIES_
 > Comma-separated list of file names to exclude.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

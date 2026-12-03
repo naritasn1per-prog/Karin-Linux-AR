@@ -8,7 +8,7 @@ WPA/WPA2 wireless network authentication
 
 ```wpa_supplicant -i [wlan0] -c [/etc/wpa_supplicant.conf]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```wpa_supplicant -i [wlan0] -c [config.conf] -d```
 
@@ -16,7 +16,7 @@ WPA/WPA2 wireless network authentication
 
 ```wpa_supplicant -i [wlan0] -c [config.conf] -B```
 
-**Use specific driver**
+**استخدم برنامج تشغيل محدد**
 
 ```wpa_supplicant -i [wlan0] -c [config.conf] -D [nl80211]```
 
@@ -30,7 +30,7 @@ WPA/WPA2 wireless network authentication
 > Interface name.
 
 **-c** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **-B**
 > Background mode.
@@ -39,7 +39,7 @@ WPA/WPA2 wireless network authentication
 > Driver backend.
 
 **-d**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-P** _FILE_
 > PID file.

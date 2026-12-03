@@ -46,7 +46,7 @@ Requires Spotify API credentials (client id/secret) configured on first run; con
 
 **playback** [**--toggle**] [**--like**] [**--shuffle**] ...
 
-> Control the active player.
+> السيطرة على اللاعب النشط.
 
 **list** [**--liked**] [**--limit** *n*]
 
@@ -54,7 +54,7 @@ Requires Spotify API credentials (client id/secret) configured on first run; con
 
 **search** *query* **--tracks**|**--playlists**|... [**--format** *fmt*] [**--limit** *n*]
 
-> Search the catalog.
+> ابحث في الكتالوج.
 
 **--completions** *shell*
 

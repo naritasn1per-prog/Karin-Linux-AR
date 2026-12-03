@@ -8,7 +8,7 @@ blocks until conditions are met
 
 ```kubectl wait --for=condition=Ready pod/[pod-name]```
 
-**Wait for deletion**
+**انتظر الحذف**
 
 ```kubectl wait --for=delete pod/[pod-name]```
 
@@ -24,7 +24,7 @@ blocks until conditions are met
 
 ```kubectl wait --for=condition=Available deployment/[name]```
 
-**Wait with label selector across resources**
+**انتظر مع محدد التسمية عبر الموارد**
 
 ```kubectl wait --for=condition=Ready pods -l [app=myapp]```
 
@@ -67,13 +67,13 @@ _RESOURCE_
 > Identify the resource(s) via a manifest file or directory.
 
 **-n**, **--namespace** _NS_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **-o**, **--output** _FORMAT_
 > Output format (json, yaml, name, go-template, jsonpath, ...).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

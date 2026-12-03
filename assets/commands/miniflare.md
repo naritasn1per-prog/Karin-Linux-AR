@@ -4,11 +4,11 @@ simulator for Cloudflare Workers
 
 # TLDR
 
-**Start local worker**
+**بدء عامل محلي**
 
 ```miniflare [worker.js]```
 
-**Specify port**
+**تحديد المنفذ**
 
 ```miniflare [worker.js] --port [8787]```
 
@@ -20,11 +20,11 @@ simulator for Cloudflare Workers
 
 ```miniflare [worker.js] --d1 [DB]```
 
-**With environment variables**
+**مع متغيرات البيئة**
 
 ```miniflare [worker.js] --env [.env]```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```miniflare [worker.js] --watch```
 

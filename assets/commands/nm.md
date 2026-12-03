@@ -12,7 +12,7 @@ lists symbols from object files
 
 ```nm -g [binary]```
 
-**Show undefined symbols**
+**اعرض الرموز غير المعرفة**
 
 ```nm -u [binary]```
 
@@ -60,7 +60,7 @@ _FILES_
 > Print symbol sizes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,11 +8,11 @@ Point-to-Point Protocol connection daemon
 
 ```pppd [device] [speed]```
 
-**Connect with options**
+**الاتصال مع خيارات**
 
 ```pppd call [provider]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```pppd debug [device] [speed]```
 

@@ -16,11 +16,11 @@ runs scripts defined in package
 
 ```npm run```
 
-**Run a script in every workspace**
+**تشغيل البرنامج النصي في كل مساحة عمل**
 
 ```npm run [script] --workspaces```
 
-**Run a script in one workspace**
+**تشغيل برنامج نصي في مساحة عمل واحدة**
 
 ```npm run [script] -w [package-name]```
 

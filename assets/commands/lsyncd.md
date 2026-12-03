@@ -12,7 +12,7 @@ watches directories for changes and synchronizes them in real-time
 
 ```lsyncd -rsyncssh [/local/] [user@host] [/remote/]```
 
-**Use configuration file**
+**استخدم ملف التكوين**
 
 ```lsyncd [config.lua]```
 
@@ -59,10 +59,10 @@ watches directories for changes and synchronizes them in real-time
 > Keep trying on startup errors.
 
 **-version**
-> Show version.
+> يعرض الإصدار.
 
 **-help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

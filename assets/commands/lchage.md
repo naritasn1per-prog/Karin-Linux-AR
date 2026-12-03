@@ -41,13 +41,13 @@ Set **warning days** before expiry
 > Set last password change date (-1 to disable expiration)
 
 **-m, --mindays DAYS**
-> Minimum days between password changes
+> الحد الأدنى من الأيام بين تغييرات كلمة المرور
 
 **-M, --maxdays DAYS**
 > Maximum days before password change required
 
 **-W, --warndays DAYS**
-> Days to warn before password expires
+> أيام للتحذير قبل انتهاء صلاحية كلمة المرور
 
 **-I, --inactive DAYS**
 > Days after expiry before account is disabled

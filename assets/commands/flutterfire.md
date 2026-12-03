@@ -36,7 +36,7 @@ _COMMAND_
 > Firebase project ID.
 
 **--platforms** _LIST_
-> Platforms to configure.
+> منصات لتكوين.
 
 **--yes**
 > Accept defaults without prompts.
@@ -45,7 +45,7 @@ _COMMAND_
 > Output configuration file path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

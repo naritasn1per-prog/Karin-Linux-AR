@@ -57,7 +57,7 @@ Certificate and key management CLI
 > Print the configured step path (default ~/.step).
 
 **context**
-> Manage certificate authority contexts.
+> إدارة سياقات سلطة الشهادة.
 
 **completion**
 > Print shell completion scripts (bash, zsh, fish).

@@ -24,7 +24,7 @@ Display available Gradle project tasks
 
 ```gradle tasks --group [build]```
 
-**Get help on a specific task**
+**الحصول على مساعدة في مهمة محددة**
 
 ```gradle help --task [taskName]```
 

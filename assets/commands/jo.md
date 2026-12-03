@@ -16,11 +16,11 @@ creates JSON from shell arguments
 
 ```jo name=[test] config=$(jo debug:=[true])```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "[value]" | jo name=@-```
 
-**Read from file**
+**قراءة من ملف**
 
 ```jo content=@[file.txt]```
 
@@ -41,19 +41,19 @@ _KEY:=VALUE_
 > Non-string value (number, boolean, null).
 
 **-a**
-> Create array instead of object.
+> أنشئ صفيف بدلاً من كائن.
 
 **-p**
 > Pretty print output.
 
 **@**_FILE_
-> Read value from file.
+> قراءة القيمة من الملف.
 
 **@-**
 > Read value from stdin.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

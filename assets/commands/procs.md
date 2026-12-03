@@ -8,7 +8,7 @@ Modern Rust-based process viewer
 
 ```procs```
 
-**Search for process by name**
+**البحث عن عملية بالاسم**
 
 ```procs [nginx]```
 
@@ -16,7 +16,7 @@ Modern Rust-based process viewer
 
 ```procs --watch```
 
-**Show tree view**
+**اعرض عرض الشجرة**
 
 ```procs --tree```
 
@@ -24,7 +24,7 @@ Modern Rust-based process viewer
 
 ```procs --sortd cpu```
 
-**Sort by memory usage**
+**فرز حسب استخدام الذاكرة**
 
 ```procs --sortd mem```
 
@@ -52,7 +52,7 @@ Modern Rust-based process viewer
 > Refresh interval in seconds.
 
 **--sortd** _COLUMN_
-> Sort descending by column.
+> فرز تنازلي حسب العمود.
 
 **--sorta** _COLUMN_
 > Sort ascending by column.
@@ -82,7 +82,7 @@ Modern Rust-based process viewer
 > Color theme.
 
 **--no-header**
-> Hide column headers.
+> اخف ترويسات الأعمدة.
 
 # DESCRIPTION
 

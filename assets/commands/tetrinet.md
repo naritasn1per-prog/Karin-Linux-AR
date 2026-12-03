@@ -8,7 +8,7 @@ Multiplayer terminal Tetris game
 
 ```tetrinet [nickname] [server.example.com]```
 
-**Connect with fancy graphics**
+**تواصل مع الرسومات الهوى**
 
 ```tetrinet -fancy [nickname] [server]```
 
@@ -16,7 +16,7 @@ Multiplayer terminal Tetris game
 
 ```tetrinet -fast [nickname] [server]```
 
-**Use custom window size**
+**استخدم حجم نافذة مخصص**
 
 ```tetrinet -log [logfile] [nickname] [server]```
 
@@ -46,7 +46,7 @@ Multiplayer terminal Tetris game
 > Enable piece sliding after landing.
 
 **-noshadow**
-> Disable shadow piece.
+> عطّل قطعة الظل.
 
 **-noslide**
 > Disable piece sliding.

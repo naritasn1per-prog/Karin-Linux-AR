@@ -49,7 +49,7 @@ _COMMAND_
 > IP restriction.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

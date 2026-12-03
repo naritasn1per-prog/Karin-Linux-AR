@@ -30,7 +30,7 @@ Record data to CDs and DVDs
 > Specify the recording device
 
 **--devices**
-> Scan for available drives
+> مسح لمحركات الأقراص المتاحة
 
 **-data**
 > Write data track
@@ -51,7 +51,7 @@ Record data to CDs and DVDs
 > Set recording speed
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-dummy**
 > Simulate recording (dry run)

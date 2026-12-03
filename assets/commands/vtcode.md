@@ -73,10 +73,10 @@ Semantic AI coding agent with multi-provider LLM support
 > Increase log verbosity.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Show usage information.
+> يعرض معلومات الاستخدام.
 
 # SLASH COMMANDS
 

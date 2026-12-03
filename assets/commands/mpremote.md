@@ -4,7 +4,7 @@ microPython remote control tool
 
 # TLDR
 
-**Connect to device**
+**الاتصال بالجهاز**
 
 ```mpremote```
 
@@ -12,15 +12,15 @@ microPython remote control tool
 
 ```mpremote exec "[print('hello')]"```
 
-**Copy file to device**
+**انسخ الملف إلى الجهاز**
 
 ```mpremote cp [local.py] :[remote.py]```
 
-**Copy file from device**
+**نسخ الملف من الجهاز**
 
 ```mpremote cp :[remote.py] [local.py]```
 
-**Run script on device**
+**تشغيل البرنامج النصي على الجهاز**
 
 ```mpremote run [script.py]```
 
@@ -32,7 +32,7 @@ microPython remote control tool
 
 ```mpremote ls```
 
-**Mount local directory**
+**جبل الدليل المحلي**
 
 ```mpremote mount [.]```
 
@@ -43,7 +43,7 @@ microPython remote control tool
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **connect** _DEVICE_
 > Connect to specific device.
@@ -55,13 +55,13 @@ _COMMAND_
 > Copy files (: prefix for device).
 
 **run** _FILE_
-> Run local script on device.
+> تشغيل البرنامج النصي المحلي على الجهاز.
 
 **repl**
 > Enter interactive REPL.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

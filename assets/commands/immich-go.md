@@ -24,7 +24,7 @@ go-based alternative CLI for Immich
 
 ```immich-go upload --server [url] --api-key [api-key] [/path/to/photos]```
 
-**Upload with date range filter**
+**ارفع مع مرشح نطاق التاريخ**
 
 ```immich-go upload --date-range [2023-01-01,2023-12-31] [/path/to/photos]```
 
@@ -65,7 +65,7 @@ go-based alternative CLI for Immich
 > Upload only photos within a date range.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

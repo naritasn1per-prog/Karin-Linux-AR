@@ -8,7 +8,7 @@ Common Workflow Language executor
 
 ```cwl-runner [workflow.cwl] [inputs.yml]```
 
-**Run with specific input values**
+**تشغيل مع قيم إدخال محددة**
 
 ```cwl-runner [workflow.cwl] --[input_name] [value]```
 
@@ -28,7 +28,7 @@ Common Workflow Language executor
 
 ```cwl-runner --make-template [workflow.cwl]```
 
-**Run in parallel**
+**تشغيل بالتوازي**
 
 ```cwl-runner --parallel [workflow.cwl] [inputs.yml]```
 
@@ -60,7 +60,7 @@ Common Workflow Language executor
 > Prefix for temporary directories.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--quiet**
 > Only print warnings and errors.
@@ -69,10 +69,10 @@ Common Workflow Language executor
 > Don't delete temporary directories.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--make-template**
-> Generate template input object.
+> توليد قالب إدخال كائن.
 
 **--on-error** _action_
 > Workflow behavior when a step fails: stop (default) or continue.

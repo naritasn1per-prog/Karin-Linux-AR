@@ -27,10 +27,10 @@ List the **options** it accepts
 # PARAMETERS
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

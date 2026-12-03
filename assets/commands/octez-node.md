@@ -28,7 +28,7 @@ tezos blockchain node
 
 ```octez-node snapshot export [snapshot.full]```
 
-**Import from snapshot**
+**استيراد من اللقطة**
 
 ```octez-node snapshot import [snapshot.full]```
 
@@ -39,7 +39,7 @@ tezos blockchain node
 # PARAMETERS
 
 **run**
-> Run the node.
+> تشغيل العقدة.
 
 **config init**
 > Initialize configuration.

@@ -30,7 +30,7 @@ Compute transitive reduction of directed graphs
 > Verbose output. Print information about removed edges to stderr.
 
 **-?**
-> Print usage information and exit.
+> يطبع معلومات الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

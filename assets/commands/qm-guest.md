@@ -50,7 +50,7 @@ Execute with **stdin** forwarding
 > Subcommand: cmd, exec, exec-status, passwd
 
 **vmid**
-> The numeric ID of the virtual machine
+> المعرّف الرقمي للآلة الافتراضية
 
 **--timeout** _seconds_
 > Timeout for command execution

@@ -4,11 +4,11 @@ fastest asynchronous Internet port scanner
 
 # TLDR
 
-**Scan single port**
+**مسح منفذ واحد**
 
 ```sudo masscan [192.168.1.0/24] -p [80]```
 
-**Scan port range**
+**مسح نطاق منفذ**
 
 ```sudo masscan [192.168.1.0/24] -p [1-65535]```
 
@@ -20,7 +20,7 @@ fastest asynchronous Internet port scanner
 
 ```sudo masscan [192.168.1.0/24] -p [80] --rate [10000]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```sudo masscan [192.168.1.0/24] -p [80] -oL [results.txt]```
 
@@ -53,7 +53,7 @@ The tool is designed for large-scale network reconnaissance during authorized se
 > List output.
 
 **-oJ** _file_
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **-oG** _file_
 > Grepable output.
@@ -65,13 +65,13 @@ The tool is designed for large-scale network reconnaissance during authorized se
 > Exclude addresses.
 
 **--adapter** _name_
-> Network interface.
+> واجهة الشبكة.
 
 **-c** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--wait** _seconds_
-> Wait after sending.
+> انتظر بعد الإرسال.
 
 # CAVEATS
 

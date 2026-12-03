@@ -74,7 +74,7 @@ _COMMAND_
 > Back up or restore account data.
 
 **--config** _FILE_
-> Use a specific configuration file.
+> استخدم ملف تكوين معين.
 
 **--instance** _NAME_
 > Select which sr.ht instance to use.

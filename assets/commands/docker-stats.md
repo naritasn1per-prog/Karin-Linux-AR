@@ -16,7 +16,7 @@ display live container resource usage statistics
 
 ```docker stats --no-stream```
 
-**Custom output format**
+**تنسيق مخصّص للمخرجات**
 
 ```docker stats --format "table {{.Name}}\t{{.CPUPerc}}\t{{.MemUsage}}"```
 
@@ -40,7 +40,7 @@ display live container resource usage statistics
 > Don't truncate output.
 
 **--format** _string_
-> Format output using Go template.
+> ينسّق المخرجات باستخدام قالب Go.
 
 # DESCRIPTION
 

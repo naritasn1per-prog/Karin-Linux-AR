@@ -16,7 +16,7 @@ interactive Ruby shell
 
 ```irb -r [library]```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```irb -e "[puts 'hello']"```
 
@@ -38,13 +38,13 @@ interactive Ruby shell
 > Require library before starting.
 
 **-e** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **--noprompt**
 > Suppress prompt.
 
 **--simple-prompt**
-> Use simple prompt.
+> استخدم موجه بسيط.
 
 **--inf-ruby-mode**
 > Emacs inf-ruby compatibility.
@@ -53,7 +53,7 @@ interactive Ruby shell
 > Add to load path.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

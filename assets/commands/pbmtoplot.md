@@ -8,7 +8,7 @@ Convert a PBM image to Unix plot format
 
 ```pbmtoplot [input.pbm] > [output.plot]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```cat [input.pbm] | pbmtoplot > [output.plot]```
 

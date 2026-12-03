@@ -64,7 +64,7 @@ Set the default policy for **update --add-new** (installation default is **skip*
 > Extended syntax: use **app** in place of **port**. Do not specify a protocol alongside a profile
 
 **--dry-run**
-> Show what would change without applying it
+> يعرض التغييرات المتوقعة دون تطبيقها
 
 # DESCRIPTION
 

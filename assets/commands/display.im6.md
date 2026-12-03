@@ -64,7 +64,7 @@ _FILE_
 > Displayed image cannot be modified.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

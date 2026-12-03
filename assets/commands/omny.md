@@ -40,7 +40,7 @@ Inside the TUI the number keys switch views (**1** dashboard, **2** file manager
 
 **-c** _file_, **--config** _file_
 
-> Use the given configuration file instead of the default.
+> استخدم ملف التكوين المعطى بدلاً من الافتراضي.
 
 **-t** _theme_, **--theme** _theme_
 
@@ -48,15 +48,15 @@ Inside the TUI the number keys switch views (**1** dashboard, **2** file manager
 
 **-v**, **--verbose**
 
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 **-h**, **--help**
 
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
 
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # CONFIGURATION
 

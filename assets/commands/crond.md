@@ -57,10 +57,10 @@ Enable **clustering** support
 > Enable clustering support for shared crontabs
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V**
-> Display version number
+> يعرض رقم الإصدار
 
 # CONFIGURATION
 

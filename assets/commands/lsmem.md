@@ -39,10 +39,10 @@ Select specific **output columns**
 # PARAMETERS
 
 **-J, --json**
-> Output in JSON format
+> يعرض المخرجات بتنسيق JSON
 
 **-b, --bytes**
-> Print sizes in bytes
+> أحجام الطباعة في بايت
 
 **-o, --output COLUMNS**
 > Specify output columns

@@ -20,7 +20,7 @@ saves changes to the repository as a new changeset
 
 ```hg commit --amend```
 
-**Close a branch**
+**إغلاق فرع**
 
 ```hg commit --close-branch -m "[message]"```
 
@@ -31,7 +31,7 @@ saves changes to the repository as a new changeset
 # PARAMETERS
 
 **-m**, **--message** _text_
-> Commit message.
+> رسالة الالتزام.
 
 **-A**, **--addremove**
 > Add/remove files before committing.
@@ -52,10 +52,10 @@ saves changes to the repository as a new changeset
 > Interactively select which changes to include.
 
 **-I**, **--include** _PATTERN_
-> Include only files matching the given pattern.
+> تضمين ملفات مطابقة للنمط المعطى فقط.
 
 **-X**, **--exclude** _PATTERN_
-> Exclude files matching the given pattern.
+> استبعاد الملفات المطابقة للنمط المعطى.
 
 **-l**, **--logfile** _FILE_
 > Read commit message from file.

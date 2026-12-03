@@ -8,11 +8,11 @@ personal Ethereum blockchain for development
 
 ```ganache```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```ganache -p [8545]```
 
-**Start with specific accounts**
+**ابدأ بحسابات محددة**
 
 ```ganache -a [20]```
 
@@ -28,7 +28,7 @@ personal Ethereum blockchain for development
 
 ```ganache -d```
 
-**Mine a block every few seconds**
+**الألغام كتلة كل بضع ثوان**
 
 ```ganache -b [10]```
 

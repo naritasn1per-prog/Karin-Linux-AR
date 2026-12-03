@@ -4,7 +4,7 @@ Generate rainbow tables for password cracking
 
 # TLDR
 
-**Generate rainbow table**
+**توليد طاولة قوس قزح**
 
 ```rtgen [hash_algorithm] [charset] [min_len] [max_len] [table_index] [chain_len] [chain_num] [part_index]```
 
@@ -33,19 +33,19 @@ Generate rainbow tables for password cracking
 > Character set (loweralpha, numeric, etc.).
 
 **min_len**
-> Minimum password length.
+> الحد الأدنى لطول كلمة المرور.
 
 **max_len**
-> Maximum password length.
+> الحد الأقصى لطول كلمة المرور.
 
 **table_index**
-> Table index for multiple tables.
+> فهرس الجدول لجداول متعددة.
 
 **chain_len**
 > Reduction chain length.
 
 **chain_num**
-> Number of chains.
+> عدد السلاسل.
 
 **part_index**
 > Part index.

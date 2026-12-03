@@ -4,7 +4,7 @@ multimedia packager from the GPAC framework
 
 # TLDR
 
-**Add audio track to video**
+**إضافة مسار صوتي إلى الفيديو**
 
 ```mp4box -add [audio.m4a] [video.mp4]```
 
@@ -16,7 +16,7 @@ multimedia packager from the GPAC framework
 
 ```mp4box -raw [1] [input.mp4]```
 
-**Add subtitles to video**
+**إضافة ترجمات إلى الفيديو**
 
 ```mp4box -add [subtitles.srt] [video.mp4]```
 
@@ -24,7 +24,7 @@ multimedia packager from the GPAC framework
 
 ```mp4box -info [file.mp4]```
 
-**Split file at intervals**
+**تقسيم الملف على فترات**
 
 ```mp4box -split [60] [input.mp4]```
 
@@ -58,16 +58,16 @@ multimedia packager from the GPAC framework
 > Display file or track information.
 
 **-new** _file_
-> Create new output file.
+> أنشئ ملف إخراج جديد.
 
 **-out** _file_
-> Specify output file name.
+> حدّد مخرجات ملفّ الاسم.
 
 **-split** _seconds_
 > Split file at time intervals.
 
 **-split-size** _KB_
-> Split file by size.
+> تقسيم الملف حسب الحجم.
 
 **-dash** _ms_
 > Create DASH segments with duration in ms.

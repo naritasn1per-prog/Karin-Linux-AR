@@ -4,7 +4,7 @@ Terminal app for structured JSON log streaming
 
 # TLDR
 
-**Stream logs from a file**
+**دفق السجلات من ملف**
 
 ```loggo stream -f [path/to/logfile]```
 

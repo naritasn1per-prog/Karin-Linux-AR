@@ -46,7 +46,7 @@ Open with **x-ray** mode (group by file type first)
 > Do not automatically skip any files; only overrides apply
 
 **-H**, **--include-hidden**
-> Include hidden files and folders
+> تضمين الملفات والمجلدات المخفية
 
 **-I**, **--include-ignored**
 > Include files matching **.ignore** rules
@@ -58,10 +58,10 @@ Open with **x-ray** mode (group by file type first)
 > Include files listed in **.git/info/exclude**
 
 **-h**, **--help**
-> Print help
+> يطبع المساعدة
 
 **-V**, **--version**
-> Print version
+> يطبع الإصدار
 
 # DESCRIPTION
 

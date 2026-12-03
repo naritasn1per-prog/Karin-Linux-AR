@@ -28,7 +28,7 @@ _variable_|_file_
 > The boot variable name, or a file path when **-f** is used.
 
 **-f**, **--file**
-> Treat the arguments as files containing raw variable data rather than variable names.
+> تعامل مع الوسيطات كملفات تحتوي على بيانات متغيرة خام بدلاً من أسماء متغيرات.
 
 # CAVEATS
 

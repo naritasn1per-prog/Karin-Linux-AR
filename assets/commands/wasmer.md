@@ -16,7 +16,7 @@ WebAssembly runtime and package manager
 
 ```wasmer run [python/python]```
 
-**Install a package globally**
+**تثبيت حزمة على مستوى العالم**
 
 ```wasmer install -g [package]```
 
@@ -80,13 +80,13 @@ WebAssembly runtime and package manager
 > Compiler backend: cranelift, llvm, singlepass.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

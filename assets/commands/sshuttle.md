@@ -4,7 +4,7 @@ Transparent VPN-like tunnel over a plain SSH connection
 
 # TLDR
 
-**Tunnel all traffic**
+**نفق جميع حركة المرور**
 
 ```sshuttle -r [user@host] 0/0```
 
@@ -48,7 +48,7 @@ Transparent VPN-like tunnel over a plain SSH connection
 > Exclude subnet.
 
 **-l** _ADDR_
-> Listen address.
+> عنوان الاستماع.
 
 **--auto-nets**
 > Auto-detect server networks.
@@ -63,10 +63,10 @@ Transparent VPN-like tunnel over a plain SSH connection
 > SSH command line to use (default: `ssh`).
 
 **-v**
-> Verbose.
+> يعرض مخرجات مفصّلة.
 
 **--daemon**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **--pidfile** _FILE_
 > PID file.

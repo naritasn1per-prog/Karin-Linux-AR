@@ -16,7 +16,7 @@ Perform pixel arithmetic on PNM images
 
 ```pnmarith -multiply [image1.pnm] [image2.pnm] > [result.pnm]```
 
-**Take minimum values**
+**خذ القيم الدنيا**
 
 ```pnmarith -minimum [image1.pnm] [image2.pnm] > [result.pnm]```
 
@@ -27,13 +27,13 @@ Perform pixel arithmetic on PNM images
 # PARAMETERS
 
 **-add**
-> Add pixel values.
+> أضف قيم بكسل.
 
 **-subtract**
-> Subtract pixel values.
+> اطرح قيم بكسل.
 
 **-multiply**
-> Multiply pixel values.
+> اضرب قيم البكسل.
 
 **-difference**
 > Absolute difference.

@@ -22,7 +22,7 @@ Enable Uncomplicated Firewall and load rules on boot
 > Enable the firewall, load configured rules, and activate them on boot
 
 **--dry-run**
-> Show what would change without applying it
+> يعرض التغييرات المتوقعة دون تطبيقها
 
 # DESCRIPTION
 

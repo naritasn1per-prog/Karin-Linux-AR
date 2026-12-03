@@ -8,7 +8,7 @@ TypeScript execution environment for Node.js
 
 ```ts-node [script.ts]```
 
-**Start REPL**
+**بدء جلسة REPL**
 
 ```ts-node```
 

@@ -43,7 +43,7 @@ _URL_
 > Delete all local mr/ branches.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ Terminal coding agent for open and low-cost language models
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```interpreter```
 
@@ -12,7 +12,7 @@ Terminal coding agent for open and low-cost language models
 
 ```interpreter "[fix the failing test]"```
 
-**Use a specific model**
+**استخدام نموذج محدّد**
 
 ```interpreter --model [model]```
 
@@ -93,7 +93,7 @@ _PROMPT_
 > Bypass approvals and sandboxing. Dangerous.
 
 **resume**
-> Resume an interactive session.
+> استئناف جلسة تفاعلية.
 
 **fork**
 > Fork an interactive session.

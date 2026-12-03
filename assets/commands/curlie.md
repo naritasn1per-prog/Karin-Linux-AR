@@ -20,7 +20,7 @@ Send request with **custom header**
 
 ```curlie [httpbin.org/get] [X-Custom-Header:value]```
 
-**Upload a file**
+**رفع ملف**
 
 ```curlie post [httpbin.org/post] < [file.json]```
 
@@ -47,7 +47,7 @@ _url_
 > Target URL
 
 **key=value**
-> String data field
+> حقل بيانات السلسلة
 
 **key:=value**
 > Raw JSON data field

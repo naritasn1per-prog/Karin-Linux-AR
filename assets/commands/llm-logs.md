@@ -69,7 +69,7 @@ Print the **logs.db** path
 > With **-q**, sort newest first instead of by relevance.
 
 **-m**, **--model** _id_
-> Filter by model id or alias.
+> تصفية حسب معرف النموذج أو الاسم المستعار.
 
 **-c**, **--current**
 > Current conversation only.

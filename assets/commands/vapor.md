@@ -8,7 +8,7 @@ Server-side Swift web framework toolbox
 
 ```vapor new [ProjectName]```
 
-**Create project with a custom template**
+**إنشاء مشروع مع قالب مخصص**
 
 ```vapor new [ProjectName] --template [https://github.com/user/template.git]```
 
@@ -16,7 +16,7 @@ Server-side Swift web framework toolbox
 
 ```vapor new [ProjectName] -n```
 
-**Create project in a specific output directory**
+**إنشاء مشروع في دليل إخراج محدد**
 
 ```vapor new [ProjectName] --output [path/to/directory]```
 
@@ -49,7 +49,7 @@ Server-side Swift web framework toolbox
 > Initialize Git but skip the initial commit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

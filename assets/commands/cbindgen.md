@@ -24,7 +24,7 @@ generate C/C++ headers from Rust FFI libraries
 
 ```cbindgen --crate [crate_name] -o [header.h]```
 
-**Show help**
+**عرض المساعدة**
 
 ```cbindgen --help```
 
@@ -41,7 +41,7 @@ Developed by Mozilla, it ensures generated headers match Rust's type layout and 
 # PARAMETERS
 
 **-o**, **--output** _file_
-> Output header file path
+> مسار ملف رأس الإخراج
 
 **--lang** _language_
 > Output language: c or c++ (default: c++)
@@ -56,16 +56,16 @@ Developed by Mozilla, it ensures generated headers match Rust's type layout and 
 > Cargo profile to use
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--verify**
 > Verify existing header matches generated
 
 **--help**
-> Show help
+> يعرض المساعدة
 
 # CONFIGURATION
 

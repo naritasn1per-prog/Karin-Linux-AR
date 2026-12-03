@@ -12,7 +12,7 @@ Flutter version manager
 
 ```fvm use [3.0.0]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```fvm list```
 
@@ -43,16 +43,16 @@ _COMMAND_
 > Set global default.
 
 **list**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **releases**
-> Show available versions.
+> اعرض الإصدارات المتاحة.
 
 **remove** _VERSION_
 > Uninstall version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

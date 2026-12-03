@@ -8,7 +8,7 @@ Export dependencies to requirements format
 
 ```uv export > requirements.txt```
 
-**Export to a specific file**
+**تصدير إلى ملف معين**
 
 ```uv export --output-file [requirements.txt]```
 

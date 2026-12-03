@@ -12,11 +12,11 @@ CLI command organizer for saving and recalling snippets
 
 ```hoard list```
 
-**Edit a saved command**
+**حرّر الأمر المحفوظ**
 
 ```hoard edit```
 
-**Remove a saved command**
+**إزالة أمر محفوظ**
 
 ```hoard remove```
 

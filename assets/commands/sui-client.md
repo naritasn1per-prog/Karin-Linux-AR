@@ -4,7 +4,7 @@ Sui blockchain wallet and transaction client
 
 # TLDR
 
-**Check active address**
+**تحقق من العنوان النشط**
 
 ```sui client active-address```
 
@@ -31,13 +31,13 @@ Sui blockchain wallet and transaction client
 # PARAMETERS
 
 **active-address**
-> Show current address.
+> اعرض العنوان الحالي.
 
 **objects**
 > List owned objects.
 
 **switch**
-> Switch environment or address.
+> تبديل البيئة أو العنوان.
 
 **faucet**
 > Request tokens from faucet.

@@ -66,7 +66,7 @@ Connect with username and **password**
 > Maximum SMB protocol (NT1, SMB2, SMB3)
 
 **-A, --authentication-file** _file_
-> Read credentials from file
+> قراءة بيانات الاعتماد من الملف
 
 **-T, --tar** _options_
 > Tar backup mode with flags
@@ -80,25 +80,25 @@ Connect with username and **password**
 # INTERACTIVE COMMANDS
 
 **get** _remote_ [_local_]
-> Download file from share
+> تحميل الملف من حصة
 
 **put** _local_ [_remote_]
-> Upload file to share
+> تحميل الملف للمشاركة
 
 **ls** [_pattern_]
 > List directory contents
 
 **cd** _directory_
-> Change remote directory
+> تغيير الدليل البعيد
 
 **lcd** _directory_
-> Change local directory
+> تغيير الدليل المحلي
 
 **mkdir** _directory_
-> Create remote directory
+> إنشاء دليل بعيد
 
 **rm** _file_
-> Delete remote file
+> احذف الملف البعيد
 
 **exit**
 > Close connection

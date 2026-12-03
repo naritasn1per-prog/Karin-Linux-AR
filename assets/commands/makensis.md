@@ -28,7 +28,7 @@ compiles NSIS installer scripts
 
 ```makensis /WX [script.nsi]```
 
-**Show help for a command**
+**أظهر المساعدة لأمر**
 
 ```makensis /CMDHELP [command]```
 
@@ -63,7 +63,7 @@ _SCRIPT_
 > Disable changing directory to the .nsi file location.
 
 **/WX**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **/P** _LEVEL_
 > Compiler priority: 0=idle, 1=below normal, 2=normal, 3=above normal, 4=high, 5=realtime.

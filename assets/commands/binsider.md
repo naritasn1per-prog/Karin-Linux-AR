@@ -36,10 +36,10 @@ TUI tool for analyzing ELF binaries
 > Accent color of the application
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

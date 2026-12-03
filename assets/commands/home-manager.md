@@ -36,11 +36,11 @@ nix-based tool for managing user environment configuration declaratively
 
 ```home-manager expire-generations "[30 days ago]"```
 
-**Edit configuration file**
+**تحرير ملف التكوين**
 
 ```home-manager edit```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```home-manager packages```
 
@@ -51,7 +51,7 @@ nix-based tool for managing user environment configuration declaratively
 # PARAMETERS
 
 **switch**
-> Build and activate new configuration.
+> بناء وتفعيل التكوين الجديد.
 
 **build**
 > Build configuration without activating.
@@ -78,19 +78,19 @@ nix-based tool for managing user environment configuration declaratively
 > Show news entries about configuration.
 
 **packages**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **uninstall**
 > Remove Home Manager from the user environment.
 
 **option** _name_
-> Show value of configuration option.
+> إظهار قيمة خيار التهيئة.
 
 **--flake** _flake-uri_
 > Use flake-based configuration.
 
 **-f**, **--file** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-A** _attribute_
 > Attribute to build from configuration.
@@ -102,7 +102,7 @@ nix-based tool for managing user environment configuration declaratively
 > Show what would be done without doing it.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **--show-trace**
 > Show detailed location information for errors.

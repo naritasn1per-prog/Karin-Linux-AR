@@ -12,7 +12,7 @@ Groff HTML output driver
 
 ```grohtml [file] > output.html```
 
-**Generate with images**
+**توليد مع الصور**
 
 ```groff -Thtml -P-i [file.roff] > output.html```
 
@@ -38,7 +38,7 @@ _FILE_
 > Font directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ GNOME window manager
 
 ```mutter --wayland```
 
-**Run in nested mode**
+**تشغيل في وضع متداخل**
 
 ```mutter --nested```
 
@@ -40,10 +40,10 @@ GNOME window manager
 > Run nested in another session.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -49,7 +49,7 @@ Refresh mirrors for a **specific country**
 > Filter by protocol (https, http)
 
 **--help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 # DESCRIPTION
 

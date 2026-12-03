@@ -43,7 +43,7 @@ Tag-based file organization system
 # PARAMETERS
 
 **tag**
-> Add tags to files or directories.
+> إضافة علامات إلى الملفات أو الدلائل.
 
 **tags** [_file_]
 > List all tags, or list tags for a specific file.
@@ -52,16 +52,16 @@ Tag-based file organization system
 > Query files matching tag expressions (supports and, or, not).
 
 **untag**
-> Remove tags from files.
+> إزالة العلامات من الملفات.
 
 **mount** _mountpoint_
 > Mount a FUSE virtual filesystem organized by tags.
 
 **rename** _old_ _new_
-> Rename a tag.
+> إعادة تسمية علامة.
 
 **delete** _tag_
-> Delete a tag and all its file associations.
+> حذف علامة وجميع رابطات الملفات الخاصة بها.
 
 **merge** _tags_ _target_
 > Merge multiple tags into a single tag.

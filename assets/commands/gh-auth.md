@@ -12,7 +12,7 @@ manage GitHub CLI authentication and credentials
 
 ```gh auth login --hostname [github.example.com]```
 
-**Check authentication status**
+**تحقق من حالة المصادقة**
 
 ```gh auth status```
 
@@ -49,13 +49,13 @@ manage GitHub CLI authentication and credentials
 > GitHub hostname (for Enterprise).
 
 **--web**
-> Open browser for authentication.
+> افتح المتصفح للمصادقة.
 
 **--with-token**
 > Read token from stdin.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

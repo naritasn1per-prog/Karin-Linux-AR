@@ -108,10 +108,10 @@ The DMI data is read from /dev/mem or sysfs, depending on system availability.
 > Display OEM string number N, or use "count" to show the total.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # CAVEATS
 

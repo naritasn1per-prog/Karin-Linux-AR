@@ -40,7 +40,7 @@ EOF```
 > Notify all configured helpers to erase matching credentials. No output is emitted.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

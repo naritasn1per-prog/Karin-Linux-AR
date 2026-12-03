@@ -12,7 +12,7 @@ Run commands on file system changes
 
 ```watchexec -w [src] -w [tests] [command]```
 
-**Filter by file extensions**
+**تصفية حسب ملحقات الملف**
 
 ```watchexec -e rs,toml [cargo build]```
 
@@ -24,7 +24,7 @@ Run commands on file system changes
 
 ```watchexec -c [command]```
 
-**Ignore specific paths**
+**تجاهل مسارات محددة**
 
 ```watchexec -i [node_modules] -i [*.log] [command]```
 
@@ -70,7 +70,7 @@ Run commands on file system changes
 > Ignore changes while command is running.
 
 **--postpone**
-> Wait for first change before running command.
+> انتظر التغيير الأول قبل تشغيل الأمر.
 
 **--no-vcs-ignore**
 > Don't use .gitignore files.
@@ -85,7 +85,7 @@ Run commands on file system changes
 > Print debugging information.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 **-h**, **--help**
 > Print help message.

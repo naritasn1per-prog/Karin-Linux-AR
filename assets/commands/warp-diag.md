@@ -31,7 +31,7 @@ Cloudflare WARP diagnostic and troubleshooting tool
 # PARAMETERS
 
 **--output** _directory_
-> Save diagnostic zip file to the specified directory.
+> حفظ ملف الرمز البريدي التشخيصي إلى الدليل المحدد.
 
 **--add-ts**
 > Add a timestamp to the output filename.

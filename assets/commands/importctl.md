@@ -44,13 +44,13 @@ manages disk images for systemd containers and system extensions
 > Import local tarball into image directory
 
 **import-raw** _FILE_ _NAME_
-> Import local raw disk image
+> استيراد صورة القرص الخام المحلية
 
 **export-tar** _NAME_ _FILE_
 > Export container as tarball
 
 **export-raw** _NAME_ _FILE_
-> Export container as raw disk image
+> حاوية التصدير كصورة قرص خام
 
 **list-transfers**
 > Show currently running transfers

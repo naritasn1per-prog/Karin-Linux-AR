@@ -8,7 +8,7 @@ checks whether files contain valid UTF-8 encoded text
 
 ```isutf8 [file]```
 
-**Check multiple files**
+**فحص عدة ملفات**
 
 ```isutf8 [file1] [file2] [file3]```
 
@@ -33,7 +33,7 @@ checks whether files contain valid UTF-8 encoded text
 > List files that are not valid UTF-8.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

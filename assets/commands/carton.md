@@ -8,11 +8,11 @@ Perl module dependency manager
 
 ```carton install```
 
-**Update all dependencies**
+**تحديث جميع التبعيات**
 
 ```carton update```
 
-**Run a command with local dependencies**
+**تشغيل أمر مع التبعيات المحلية**
 
 ```carton exec [perl script.pl]```
 
@@ -20,7 +20,7 @@ Perl module dependency manager
 
 ```carton exec plackup [app.psgi]```
 
-**Show installed modules**
+**اعرض الوحدات المثبّتة**
 
 ```carton list```
 
@@ -28,7 +28,7 @@ Perl module dependency manager
 
 ```carton tree```
 
-**Check if all dependencies are satisfied**
+**تحقق مما إذا كانت جميع التبعيات راضية**
 
 ```carton check```
 
@@ -54,7 +54,7 @@ Perl module dependency manager
 > Install dependencies specified in cpanfile.
 
 **update** [_modules_]
-> Update dependencies to latest versions.
+> تحديث التبعيات إلى أحدث الإصدارات.
 
 **exec** _command_
 > Execute command with local lib paths.

@@ -36,7 +36,7 @@ Vite-native JavaScript testing framework
 
 ```vitest -t "[pattern]"```
 
-**Run tests in a specific directory**
+**تشغيل الاختبارات في دليل معين**
 
 ```vitest [path/to/tests]```
 
@@ -88,13 +88,13 @@ Vite-native JavaScript testing framework
 > Update snapshot files (accepts a boolean, new, all or none).
 
 **-w**, **--watch**
-> Enable watch mode.
+> مكّن راقب نمط.
 
 **--run**
 > Disable watch mode.
 
 **--changed** [_since_]
-> Run tests affected by changed files.
+> تشغيل الاختبارات المتأثرة بالملفات التي تم تغييرها.
 
 **--reporter** _name_
 > Specify reporter: default, agent, minimal, blob, verbose, dot, json, tap, tap-flat, junit, tree, hanging-process, github-actions.
@@ -121,13 +121,13 @@ Vite-native JavaScript testing framework
 > Worker pool, such as forks or threads (default: forks).
 
 **--maxWorkers** _n_
-> Maximum number or percentage of workers.
+> الحد الأقصى لعدد أو نسبة العمال.
 
 **--retry** _times_
 > Retry failing tests (default: 0).
 
 **--browser**
-> Run tests in browser mode.
+> تشغيل الاختبارات في وضع المتصفح.
 
 **--passWithNoTests**
 > Exit successfully even if no tests are found.

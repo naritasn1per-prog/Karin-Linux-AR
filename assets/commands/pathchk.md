@@ -40,10 +40,10 @@ checks pathnames for validity and portability
 > Check for portability to all POSIX systems (equivalent to -p -P).
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

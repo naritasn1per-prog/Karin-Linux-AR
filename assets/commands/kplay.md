@@ -36,7 +36,7 @@ Inspect messages in a Kafka topic from the terminal
 
 ```kplay serve [profile_name] -O```
 
-**Use a custom config file**
+**استخدام ملف إعدادات مخصّص**
 
 ```kplay tui [profile_name] -c [path/to/config.yaml]```
 

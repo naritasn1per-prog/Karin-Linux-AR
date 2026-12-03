@@ -16,11 +16,11 @@ HTML-native static site generator
 
 ```soupault --force```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```soupault --verbose```
 
-**Show version**
+**عرض الإصدار**
 
 ```soupault --version```
 
@@ -35,22 +35,22 @@ HTML-native static site generator
 # PARAMETERS
 
 **--config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **--force**
 > Force rebuild all.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **--site-dir** _DIR_
 > Site directory.
 
 **--build-dir** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

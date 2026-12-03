@@ -4,7 +4,7 @@ cryptocurrency trading engine with CLI client
 
 # TLDR
 
-**Start the trading engine**
+**بدء تشغيل محرك التداول**
 
 ```gocryptotrader```
 
@@ -32,7 +32,7 @@ cryptocurrency trading engine with CLI client
 
 ```gctcli getportfoliosummary```
 
-**Enable or disable an exchange**
+**تمكين أو تعطيل تبادل**
 
 ```gctcli enableexchange --exchange [binance]```
 
@@ -49,7 +49,7 @@ cryptocurrency trading engine with CLI client
 # PARAMETERS
 
 **-config** _FILE_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **-datadir** _DIR_
 > Default data directory for GoCryptoTrader files.
@@ -58,7 +58,7 @@ cryptocurrency trading engine with CLI client
 > Dry run the bot without saving the config file.
 
 **-enableallexchanges**
-> Enable all exchanges.
+> تمكين جميع التبادلات.
 
 **-enableallpairs**
 > Enable all pairs for enabled exchanges.
@@ -73,13 +73,13 @@ cryptocurrency trading engine with CLI client
 > Enable the gRPC proxy server.
 
 **-verbose**
-> Increase logging verbosity.
+> يزيد مستوى تفصيل السجل.
 
 **-version**
-> Display version.
+> يعرض الإصدار.
 
 **-help**
-> Display help.
+> يعرض المساعدة.
 
 **--rpchost** _HOST:PORT_
 > gRPC host and port (gctcli, default: localhost:9052).

@@ -56,7 +56,7 @@ Download source and **deps only**
 > Clean up work files after build
 
 **-f, --force**
-> Overwrite existing package
+> الكتابة فوق الحزمة الموجودة
 
 **--skipchecksums**
 > Skip source checksum verification
@@ -77,7 +77,7 @@ Download source and **deps only**
 > Remove installed dependencies after a successful build
 
 **-g, --geninteg**
-> Generate integrity checks for source files
+> توليد سلامة الشيكات لملفات المصدر
 
 **-p** _buildscript_
 > Read package script instead of PKGBUILD

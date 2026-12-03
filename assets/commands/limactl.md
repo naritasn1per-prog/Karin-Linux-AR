@@ -51,7 +51,7 @@ manages Lima Linux virtual machines
 # PARAMETERS
 
 **create** _NAME_|_FILE.yaml_|_URL_
-> Create an instance without starting it.
+> إنشاء مثيل دون البدء به.
 
 **start** [_NAME_|_FILE.yaml_|_URL_]
 > Create and start a VM.
@@ -81,7 +81,7 @@ manages Lima Linux virtual machines
 > Clone an instance.
 
 **rename** _old_ _new_
-> Rename an instance.
+> إعادة تسمية مثيل.
 
 **snapshot** _subcommand_
 > Manage instance snapshots (apply, create, delete, list).
@@ -96,13 +96,13 @@ manages Lima Linux virtual machines
 > Remove protection from an instance.
 
 **factory-reset** _name_
-> Factory reset an instance.
+> مصنع إعادة تعيين مثيل.
 
 **template** _subcommand_
 > Manage templates (experimental).
 
 **info**
-> Show diagnostic information.
+> اعرض معلومات تشخيصية.
 
 **prune**
 > Prune garbage objects.
@@ -123,7 +123,7 @@ manages Lima Linux virtual machines
 > Disable interactive prompts for automation.
 
 **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 # DESCRIPTION
 

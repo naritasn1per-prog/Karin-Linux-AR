@@ -12,7 +12,7 @@ KDE drop-down terminal emulator
 
 ```yakuake --version```
 
-**Show help**
+**عرض المساعدة**
 
 ```yakuake --help```
 
@@ -23,7 +23,7 @@ KDE drop-down terminal emulator
 # PARAMETERS
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--help-qt**
 > Display Qt-specific options.
@@ -32,10 +32,10 @@ KDE drop-down terminal emulator
 > Display KDE-specific options.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--author**
-> Show authors and credits.
+> إظهار المؤلفين والائتمانات.
 
 **--license**
 > Display licensing information.
@@ -49,7 +49,7 @@ KDE drop-down terminal emulator
 > Open a new session (tab).
 
 **Ctrl+Shift+W**
-> Close the current session.
+> أغلق الجلسة الحالية.
 
 **Ctrl+(**
 > Split the current session left/right.
@@ -58,16 +58,16 @@ KDE drop-down terminal emulator
 > Split the current session top/bottom.
 
 **Ctrl+Shift+X**
-> Close the active split.
+> أغلق الانقسام النشط.
 
 **Shift+Left / Shift+Right**
 > Switch to the previous/next session tab.
 
 **Ctrl+Alt+S**
-> Rename the current session.
+> إعادة تسمية الدورة الحالية.
 
 **Ctrl+Shift+,**
-> Open the configuration dialog.
+> افتح مربع حوار التكوين.
 
 # DESCRIPTION
 

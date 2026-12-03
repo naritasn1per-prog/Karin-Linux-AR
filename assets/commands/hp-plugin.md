@@ -27,7 +27,7 @@ installs the HP proprietary plugin
 # PARAMETERS
 
 **-i**, **--interactive**
-> Interactive mode.
+> الوضع التفاعلي.
 
 **-a**, **--auto**
 > Automatic mode.
@@ -42,7 +42,7 @@ installs the HP proprietary plugin
 > Force reinstall.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

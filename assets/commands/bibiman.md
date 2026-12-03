@@ -48,7 +48,7 @@ Enable colors optimized for **light terminal** backgrounds
 > Display help information and exit
 
 **-v**, **--version**
-> Print the installed version and exit
+> اطبع النسخة المثبتة و اخرج
 
 **-c**, **--config-file** _path_
 > Specify a custom configuration file location

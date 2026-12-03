@@ -4,11 +4,11 @@ full-stack JavaScript framework
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```meteor create [project-name]```
 
-**Run development server**
+**تشغيل خادم التطوير**
 
 ```meteor```
 
@@ -16,11 +16,11 @@ full-stack JavaScript framework
 
 ```meteor add [package-name]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```meteor remove [package-name]```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```meteor build [output-dir]```
 
@@ -38,13 +38,13 @@ _COMMAND_
 > Meteor command.
 
 **create** _NAME_
-> Create new project.
+> ينشئ مشروعًا جديدًا.
 
 **add** _PKG_
 > Add package.
 
 **remove** _PKG_
-> Remove package.
+> يزيل الحزمة.
 
 **build** _DIR_
 > Build for production.
@@ -53,7 +53,7 @@ _COMMAND_
 > Deploy application.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

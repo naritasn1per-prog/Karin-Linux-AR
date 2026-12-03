@@ -36,7 +36,7 @@ Data is OpenStreetMap, © OpenStreetMap contributors, ODbL, and every answer say
 # PARAMETERS
 
 **-h**, **--help**
-> Print usage and exit 0. Any other argument exits 2.
+> يطبع طريقة الاستخدام وينهي التنفيذ بحالة الخروج 0. عند تمرير أي معامل آخر ينهي التنفيذ بحالة الخروج 2.
 
 # CONFIGURATION
 

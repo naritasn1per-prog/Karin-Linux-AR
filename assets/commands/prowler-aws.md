@@ -16,7 +16,7 @@ AWS cloud security assessment
 
 ```prowler aws -s [s3] [iam]```
 
-**Run with compliance framework**
+**تشغيل مع إطار الامتثال**
 
 ```prowler aws --compliance [cis_2.0_aws]```
 
@@ -39,16 +39,16 @@ AWS cloud security assessment
 # PARAMETERS
 
 **-c**, **--checks** _checks_
-> Specific checks to run.
+> عمليات فحص محددة لتشغيل.
 
 **-s**, **--services** _services_
 > Services to check (iam, s3, ec2, etc.).
 
 **-e**, **--excluded-checks** _checks_
-> Exclude specific checks from execution.
+> استبعاد الشيكات المحددة من التنفيذ.
 
 **--excluded-services** _services_
-> Exclude specific services from scanning.
+> استبعاد خدمات محددة من المسح الضوئي.
 
 **--compliance** _framework_
 > Compliance framework (cis, gdpr, hipaa, etc.).
@@ -60,7 +60,7 @@ AWS cloud security assessment
 > Output format (csv, json-asff, json-ocsf, html).
 
 **-o**, **--output-directory** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-l**, **--list-checks**
 > List all available checks.

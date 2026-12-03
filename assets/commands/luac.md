@@ -28,7 +28,7 @@ compiles Lua source code into bytecode
 
 ```luac -s -o [stripped.luac] [script.lua]```
 
-**Show version**
+**عرض الإصدار**
 
 ```luac -v```
 
@@ -51,7 +51,7 @@ compiles Lua source code into bytecode
 > Strip debug information.
 
 **-v**
-> Print version.
+> يطبع الإصدار.
 
 **--**
 > Stop handling options.

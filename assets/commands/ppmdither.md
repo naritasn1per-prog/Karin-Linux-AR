@@ -23,16 +23,16 @@ Reduce colors with dithering patterns
 # PARAMETERS
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 **-red** _N_
-> Red channel levels.
+> مستويات القناة الحمراء.
 
 **-green** _N_
-> Green channel levels.
+> مستويات القناة الخضراء.
 
 **-blue** _N_
-> Blue channel levels.
+> مستويات القناة الزرقاء.
 
 **-fs**
 > Floyd-Steinberg dithering.

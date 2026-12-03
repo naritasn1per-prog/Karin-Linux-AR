@@ -8,7 +8,7 @@ Search TeX Live packages
 
 ```tlmgr search [keyword]```
 
-**Search the repository instead of the local installation**
+**ابحث في المستودع بدلاً من التثبيت المحلي**
 
 ```tlmgr search --global [keyword]```
 

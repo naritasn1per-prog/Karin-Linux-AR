@@ -16,7 +16,7 @@ web directory brute-force scanner
 
 ```dirb [https://example.org] -r```
 
-**Scan with authentication**
+**المسح الضوئي مع المصادقة**
 
 ```dirb [https://example.org] -u [admin:password]```
 
@@ -24,7 +24,7 @@ web directory brute-force scanner
 
 ```dirb [https://example.org] -X [.php,.html,.txt]```
 
-**Save results to a file**
+**حفظ النتائج إلى ملف**
 
 ```dirb [https://example.org] -o [results.txt]```
 
@@ -50,7 +50,7 @@ It is commonly used in penetration testing to find unlinked content, backup file
 > Set a cookie for HTTP requests.
 
 **-E** _certfile_
-> Use the specified client certificate file.
+> استخدم ملف شهادة العميل المحدد.
 
 **-f**
 > Fine-tune NOT_FOUND (404) detection.
@@ -68,7 +68,7 @@ It is commonly used in penetration testing to find unlinked content, backup file
 > Ignore responses with this HTTP code.
 
 **-o** _file_
-> Save output to disk.
+> احفظ الإخراج إلى القرص.
 
 **-p** _proxy_[_:port_]
 > Use this proxy (default port: 1080).
@@ -104,7 +104,7 @@ It is commonly used in penetration testing to find unlinked content, backup file
 > Amplify search with these extensions (e.g., ".php,.html").
 
 **-z** _ms_
-> Add delay in milliseconds between requests.
+> إضافة تأخير في ميلي ثانية بين الطلبات.
 
 # CAVEATS
 

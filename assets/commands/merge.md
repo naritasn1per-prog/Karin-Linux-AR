@@ -8,11 +8,11 @@ performs three-way file merge
 
 ```merge [file] [base] [other]```
 
-**Output to different file**
+**إخراج إلى ملفّ مختلف**
 
 ```merge -p [file] [base] [other] > [merged]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```merge -q [file] [base] [other]```
 
@@ -31,19 +31,19 @@ performs three-way file merge
 # PARAMETERS
 
 _FILE1_
-> File to receive changes.
+> ملف لتلقي التغييرات.
 
 _FILE2_
 > Common ancestor file.
 
 _FILE3_
-> File with changes.
+> الملف مع التغييرات.
 
 **-p**
 > Print to stdout.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-A**
 > Output conflicts using diff3 -A style (most verbose).

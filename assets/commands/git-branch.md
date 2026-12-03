@@ -12,7 +12,7 @@ List, create, rename, and delete branches
 
 ```git branch -a```
 
-**Create a new branch**
+**إنشاء فرع جديد**
 
 ```git branch [branch_name]```
 
@@ -20,7 +20,7 @@ List, create, rename, and delete branches
 
 ```git branch [branch_name] && git checkout [branch_name]```
 
-**Delete a local branch**
+**احذف فرع محلي**
 
 ```git branch -d [branch_name]```
 
@@ -28,7 +28,7 @@ List, create, rename, and delete branches
 
 ```git branch -D [branch_name]```
 
-**Rename the current branch**
+**إعادة تسمية الفرع الحالي**
 
 ```git branch -m [new_name]```
 
@@ -59,19 +59,19 @@ List, create, rename, and delete branches
 > Force delete a branch regardless of merge status.
 
 **-m**, **--move**
-> Rename a branch.
+> إعادة تسمية فرع.
 
 **-M**
 > Force rename even if target name exists.
 
 **-c**, **--copy**
-> Copy a branch.
+> انسخ فرعاً.
 
 **-u**, **--set-upstream-to**=_UPSTREAM_
 > Set upstream tracking branch.
 
 **--unset-upstream**
-> Remove upstream tracking information.
+> إزالة معلومات تتبع المنبع.
 
 **-v**, **--verbose**
 > Show SHA1 and commit subject for each branch.

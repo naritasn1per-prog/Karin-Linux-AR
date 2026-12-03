@@ -35,16 +35,16 @@ processes RSA keys
 # PARAMETERS
 
 **-in** _file_
-> Input file.
+> ملف الإدخال.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-pubout**
 > Output public key.
 
 **-pubin**
-> Input is public key.
+> المدخلات هي المفتاح العام.
 
 **-text**
 > Print components.

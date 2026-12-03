@@ -4,11 +4,11 @@ Rebuild packages with native addons
 
 # TLDR
 
-**Rebuild all packages**
+**أعد بناء كل الحزم**
 
 ```npm rb```
 
-**Rebuild specific package**
+**إعادة بناء حزمة محددة**
 
 ```npm rb [package-name]```
 
@@ -16,7 +16,7 @@ Rebuild packages with native addons
 
 ```npm rb -g```
 
-**Rebuild multiple specific packages**
+**إعادة بناء حزم محددة متعددة**
 
 ```npm rb [package1] [package2]```
 
@@ -33,7 +33,7 @@ _PACKAGES_
 > Rebuild global packages.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

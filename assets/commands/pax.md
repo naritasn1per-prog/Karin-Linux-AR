@@ -8,11 +8,11 @@ POSIX archiver
 
 ```pax -wf [archive.pax] [directory]```
 
-**Extract archive**
+**استخراج الأرشيف**
 
 ```pax -rf [archive.pax]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```pax -f [archive.pax]```
 
@@ -20,7 +20,7 @@ POSIX archiver
 
 ```pax -rw [source] [destination]```
 
-**Create compressed archive**
+**إنشاء أرشيف مضغوط**
 
 ```pax -wf - [directory] | gzip > [archive.pax.gz]```
 
@@ -40,7 +40,7 @@ POSIX archiver
 > Archive file.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-d**
 > Match directories only.

@@ -12,7 +12,7 @@ analyzes LLVM bitcode files
 
 ```llvm-bcanalyzer --dump [file.bc]```
 
-**Show only statistics**
+**اعرض الإحصائيات فقط**
 
 ```llvm-bcanalyzer --dump-blockinfo [file.bc]```
 

@@ -12,7 +12,7 @@ lock-free cloud backup with deduplication
 
 ```duplicacy init [snapshot_id] [s3://bucket/path]```
 
-**Create a backup**
+**إنشاء نسخة احتياطية**
 
 ```duplicacy backup```
 
@@ -46,7 +46,7 @@ lock-free cloud backup with deduplication
 > Initialize a new repository with the specified snapshot ID and storage location.
 
 **backup** [_-stats_] [_-threads n_] [_-hash_] [_-t tag_]
-> Create a new backup snapshot.
+> إنشاء لقطة احتياطية جديدة.
 
 **restore** [_-r revision_] [_-overwrite_] [_-delete_]
 > Restore files from a snapshot.
@@ -64,22 +64,22 @@ lock-free cloud backup with deduplication
 > Show differences between snapshots.
 
 **cat** _file_ [_-r revision_]
-> Print contents of a file from a snapshot.
+> طباعة محتويات ملف من لقطة.
 
 **-encrypt**
-> Enable encryption for the repository.
+> تمكين التشفير للمستودع.
 
 **-threads** _n_
 > Number of concurrent threads.
 
 **-stats**
-> Show detailed statistics.
+> إظهار إحصائيات مفصلة.
 
 **-verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-d**
-> Enable debug logging.
+> يفعّل تسجيل معلومات تصحيح الأخطاء.
 
 # DESCRIPTION
 

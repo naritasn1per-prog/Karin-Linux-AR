@@ -26,10 +26,10 @@ Launch with an **API key** for authenticated features
 > Disable auto-refresh on startup.
 
 **-h**, **--help**
-> Print help.
+> يطبع المساعدة.
 
 **-V**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

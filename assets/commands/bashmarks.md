@@ -37,7 +37,7 @@ The tool adds convenient shell functions for managing and navigating to bookmark
 # FUNCTIONS
 
 **s** _name_
-> Save current directory as bookmark
+> احفظ المجلد الحالي كعلامة مرجعية
 
 **g** _name_
 > Go to bookmarked directory
@@ -49,7 +49,7 @@ The tool adds convenient shell functions for managing and navigating to bookmark
 > Delete bookmark
 
 **p** _name_
-> Print bookmark path
+> اطبع مسار الإشارة المرجعية
 
 # FEATURES
 

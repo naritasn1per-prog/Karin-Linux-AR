@@ -4,7 +4,7 @@ static site generator
 
 # TLDR
 
-**Create new site**
+**إنشاء موقع جديد**
 
 ```jekyll new [site_name]```
 
@@ -20,11 +20,11 @@ static site generator
 
 ```jekyll serve --livereload```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```JEKYLL_ENV=production jekyll build```
 
-**Build with drafts**
+**بناء مع المسودات**
 
 ```jekyll serve --drafts```
 
@@ -35,7 +35,7 @@ static site generator
 # PARAMETERS
 
 **new** _NAME_
-> Create new site.
+> إنشاء موقع جديد.
 
 **build**
 > Build site to _site/.
@@ -53,7 +53,7 @@ static site generator
 > Destination directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

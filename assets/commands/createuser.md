@@ -12,7 +12,7 @@ PostgreSQL user creation utility
 
 ```createuser -s [username]```
 
-**Create user with password prompt**
+**إنشاء مستخدم مع موجه كلمة المرور**
 
 ```createuser -P [username]```
 
@@ -20,7 +20,7 @@ PostgreSQL user creation utility
 
 ```createuser -d [username]```
 
-**Create user with connection options**
+**إنشاء مستخدم مع خيارات الاتصال**
 
 ```createuser -h [localhost] -p [5432] -U [admin] [username]```
 
@@ -63,16 +63,16 @@ The tool can create users with various privileges including superuser status, da
 > Show generated SQL.
 
 **-h** _host_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-p** _port_
-> Database server port.
+> قاعدة بيانات خادم منفذ.
 
 **-U** _user_
 > Connect as user.
 
 **-W**
-> Force password prompt.
+> يفرض إظهار مطالبة إدخال كلمة المرور.
 
 **-i**, **--inherit**
 > Role inherits privileges (default).
@@ -99,7 +99,7 @@ The tool can create users with various privileges including superuser status, da
 > Maximum concurrent connections for the role (-1 for unlimited).
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

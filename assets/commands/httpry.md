@@ -8,7 +8,7 @@ specialized HTTP packet sniffer
 
 ```sudo httpry -i [eth0]```
 
-**Filter by port**
+**تصفية حسب المنفذ**
 
 ```sudo httpry -i [eth0] 'port 8080'```
 
@@ -20,7 +20,7 @@ specialized HTTP packet sniffer
 
 ```httpry -r [capture.pcap]```
 
-**Custom output format**
+**تنسيق مخصّص للمخرجات**
 
 ```sudo httpry -i [eth0] -f [method,host,request-uri]```
 
@@ -67,7 +67,7 @@ _FILTER_
 > Drop privileges to the given user after opening the capture device.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ Receive FM radio with RTL-SDR USB dongle
 
 ```rtl_fm -f [1000k] -M am -s 12000 | aplay -f S16_LE -r 12000```
 
-**Save to file**
+**حفظ إلى ملف**
 
 ```rtl_fm -f [100.1M] -M wbfm -s 200000 > [radio.raw]```
 

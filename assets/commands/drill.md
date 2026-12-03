@@ -39,7 +39,7 @@ DNS lookup tool with DNSSEC support
 # PARAMETERS
 
 _NAME_
-> Domain name to query.
+> اسم المجال إلى استعلام.
 
 @_SERVER_
 > DNS server to query.
@@ -66,7 +66,7 @@ _TYPE_
 > Trust anchor file for DNSSEC.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

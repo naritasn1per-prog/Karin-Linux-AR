@@ -4,7 +4,7 @@ Create thumbnail contact sheets from images
 
 # TLDR
 
-**Create image index**
+**أنشئ فهرس صور**
 
 ```pnmindex [image1.pnm] [image2.pnm] [image3.pnm] > [index.pnm]```
 
@@ -36,10 +36,10 @@ Create thumbnail contact sheets from images
 > Maximum number of colors in the output image. Default: 256.
 
 **-title** _title_
-> Add a title string at the top of the image.
+> أضف سلسلة عنوان في أعلى الصورة.
 
 **-black**
-> Use black background with white labels instead of the default white background with black labels.
+> استخدم الخلفية السوداء مع التسميات البيضاء بدلاً من الخلفية البيضاء الافتراضية مع التسميات السوداء.
 
 **-noquant**
 > Disable color quantization. By default, colors are reduced for PPM input.
@@ -48,7 +48,7 @@ Create thumbnail contact sheets from images
 > Enable color quantization (default for PPM input).
 
 **-quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 # DESCRIPTION
 

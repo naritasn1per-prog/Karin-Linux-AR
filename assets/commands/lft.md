@@ -8,7 +8,7 @@ layer Four Traceroute
 
 ```lft [hostname]```
 
-**Use specific port**
+**استخدم منفذًا محددًا**
 
 ```lft -d [80] [hostname]```
 
@@ -56,7 +56,7 @@ _HOST_
 > No DNS resolution.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

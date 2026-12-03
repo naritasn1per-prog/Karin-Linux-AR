@@ -24,7 +24,7 @@ Manage business intelligence dashboards and analytics
 
 ```aws quicksight generate-embed-url-for-registered-user --aws-account-id [account-id] --user-arn [arn:aws:quicksight:region:account:user/default/username] --experience-configuration Dashboard={InitialDashboardId=[dashboard-id]}```
 
-**Register a new user**
+**تسجيل مستخدم جديد**
 
 ```aws quicksight register-user --aws-account-id [account-id] --namespace default --email [user@example.com] --identity-type IAM --user-role READER --iam-arn [arn:aws:iam::account:user/username]```
 
@@ -47,7 +47,7 @@ QuickSight supports connections to various data sources including S3, Athena, Re
 > Get dashboard details
 
 **create-data-source**
-> Create a connection to a data source
+> إنشاء اتصال بمصدر بيانات
 
 **create-data-set**
 > Define a dataset from a source
@@ -56,7 +56,7 @@ QuickSight supports connections to various data sources including S3, Athena, Re
 > Create an analysis for exploration
 
 **create-dashboard**
-> Publish an analysis as a dashboard
+> نشر تحليل كلوحة معلومات
 
 **register-user**
 > Add a QuickSight user
@@ -74,13 +74,13 @@ QuickSight supports connections to various data sources including S3, Athena, Re
 > List all datasets in the account
 
 **delete-dashboard**
-> Delete a dashboard
+> احذف لوحة معلومات
 
 **update-dashboard**
-> Update an existing dashboard
+> تحديث لوحة معلومات موجودة
 
 **describe-data-source**
-> Get data source details
+> الحصول على تفاصيل مصدر البيانات
 
 # CAVEATS
 

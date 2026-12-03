@@ -87,10 +87,10 @@ _PASSWORD_
 > Maximum characters per field (default: 300).
 
 **-q**
-> Wrap character fields in double quotes.
+> لف حقول الأحرف في اقتباسات مزدوجة.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

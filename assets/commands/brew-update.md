@@ -16,7 +16,7 @@ Fetch the latest Homebrew and package definitions
 
 ```brew update-if-needed```
 
-**Always do a full update check**
+**قم دائمًا بإجراء فحص كامل للتحديث**
 
 ```brew update --force```
 

@@ -20,7 +20,7 @@ generates private keys for various algorithms
 
 ```openssl genpkey -algorithm RSA -out [private.key] -aes256```
 
-**Generate with custom parameters**
+**توليد مع المعلمات المخصصة**
 
 ```openssl genpkey -algorithm RSA -out [key.pem] -pkeyopt rsa_keygen_bits:2048 -pkeyopt rsa_keygen_pubexp:65537```
 
@@ -34,7 +34,7 @@ generates private keys for various algorithms
 > Key algorithm.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-outform** _format_
 > Output format (PEM, DER).

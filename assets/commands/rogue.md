@@ -4,7 +4,7 @@ Classic dungeon crawling adventure game
 
 # TLDR
 
-**Start a new game**
+**ابدأ لعبة جديدة**
 
 ```rogue```
 
@@ -23,7 +23,7 @@ Classic dungeon crawling adventure game
 # PARAMETERS
 
 **-r** _FILE_
-> Restore a previously saved game
+> استعادة لعبة تم حفظها مسبقًا
 
 **-s**
 > Display the high score list
@@ -34,7 +34,7 @@ Classic dungeon crawling adventure game
 > Display help and list of commands
 
 **/**
-> Identify symbols on screen
+> تحديد الرموز على الشاشة
 
 **h j k l**
 > Move left, down, up, right
@@ -46,7 +46,7 @@ Classic dungeon crawling adventure game
 > Rest one turn
 
 **s**
-> Search for traps and secret doors
+> البحث عن الفخاخ والأبواب السرية
 
 **>**
 > Go down stairs
@@ -70,7 +70,7 @@ Classic dungeon crawling adventure game
 > Take off armor
 
 **P**
-> Put on a ring
+> وضع على خاتم
 
 **R**
 > Remove a ring
@@ -79,7 +79,7 @@ Classic dungeon crawling adventure game
 > Quaff a potion
 
 **r**
-> Read a scroll
+> قراءة التمرير
 
 **z**
 > Zap a wand
@@ -88,7 +88,7 @@ Classic dungeon crawling adventure game
 > Throw an object
 
 **d**
-> Drop an object
+> إسقاط كائن
 
 **,**
 > Pick up object

@@ -24,7 +24,7 @@ Bidirectional Git-Perforce integration
 
 ```git p4 rebase```
 
-**Clone with branch detection**
+**استنساخ مع الكشف عن فرع**
 
 ```git p4 clone --detect-branches //depot/path@all```
 
@@ -68,10 +68,10 @@ Bidirectional Git-Perforce integration
 > Conflict handling during submit (default: ask).
 
 **--verbose**
-> Provide more detailed output.
+> توفير إخراج أكثر تفصيلا.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

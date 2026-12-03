@@ -31,7 +31,7 @@ manages named references to revisions in Jujutsu
 # SUBCOMMANDS
 
 **create** _name_
-> Create new bookmark.
+> أنشئ إشارة مرجعية جديدة.
 
 **delete** _name_
 > Delete bookmark.

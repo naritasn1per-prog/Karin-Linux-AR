@@ -4,7 +4,7 @@ GNU Chess engine
 
 # TLDR
 
-**Start an interactive chess game**
+**ابدأ لعبة شطرنج تفاعلية**
 
 ```gnuchess```
 
@@ -42,7 +42,7 @@ GNU Chess engine
 > Display usage help.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-u**
 > Two-player mode (user vs user).

@@ -16,7 +16,7 @@ Zero-configuration CPAN installer
 
 ```cpanm --installdeps .```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```cpanm [Module::Name]@[1.23]```
 
@@ -24,7 +24,7 @@ Zero-configuration CPAN installer
 
 ```cpanm [git://github.com/user/repo.git]```
 
-**Uninstall a module**
+**إلغاء تثبيت وحدة نمطية**
 
 ```cpanm -U [Module::Name]```
 
@@ -43,7 +43,7 @@ Zero-configuration CPAN installer
 # PARAMETERS
 
 **-l**, **--local-lib** _path_
-> Install modules to local directory.
+> تثبيت وحدات إلى الدليل المحلي.
 
 **-L**, **--local-lib-contained** _path_
 > Install to directory with contained dependencies.
@@ -52,10 +52,10 @@ Zero-configuration CPAN installer
 > Skip running tests.
 
 **-q**, **--quiet**
-> Quiet output.
+> مخرجات مقتضبة.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-f**, **--force**
 > Force install even if tests fail.
@@ -64,7 +64,7 @@ Zero-configuration CPAN installer
 > Uninstall module.
 
 **--installdeps**
-> Install dependencies only.
+> تثبيت التبعيات فقط.
 
 **--info**
 > Show module information without installing.

@@ -8,11 +8,11 @@ Display Varnish HTTP request logs
 
 ```varnishlog```
 
-**Include only specific tag**
+**تضمين علامة محددة فقط**
 
 ```varnishlog -i [ReqURL]```
 
-**Filter by query**
+**تصفية حسب الاستعلام**
 
 ```varnishlog -q "[RespStatus == 500]"```
 
@@ -59,10 +59,10 @@ Display Varnish HTTP request logs
 > Grouping mode (raw, vxid, request, session).
 
 **-d**
-> Process old log entries first.
+> معالجة إدخالات السجل القديمة أولاً.
 
 **-w** _FILENAME_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 # DESCRIPTION
 

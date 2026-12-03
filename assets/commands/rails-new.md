@@ -28,7 +28,7 @@ Create a new Ruby on Rails application
 
 ```rails _[version]_ new [app_name]```
 
-**Create an application in the current directory**
+**إنشاء تطبيق في المجلد الحالي**
 
 ```rails new .```
 
@@ -69,7 +69,7 @@ Create a new Ruby on Rails application
 > Skip Action Cable files
 
 **--skip-asset-pipeline**
-> Skip asset pipeline
+> تخطي خط أنابيب الأصول
 
 **--skip-javascript**
 > Skip JavaScript files
@@ -81,7 +81,7 @@ Create a new Ruby on Rails application
 > Skip jbuilder gem
 
 **--skip-test**
-> Skip test files
+> تخطي ملفات الاختبار
 
 **--skip-bundle**
 > Don't run bundle install

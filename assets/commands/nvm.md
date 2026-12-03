@@ -12,19 +12,19 @@ node Version Manager
 
 ```nvm install --lts```
 
-**Use specific version**
+**استخدم إصدارًا محددًا**
 
 ```nvm use [version]```
 
-**List installed versions**
+**سرد الإصدارات المثبّتة**
 
 ```nvm ls```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```nvm ls-remote```
 
-**Set default version**
+**عيّن الإصدار الافتراضي**
 
 ```nvm alias default [version]```
 
@@ -41,10 +41,10 @@ node Version Manager
 > Switch to version.
 
 **ls**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **ls-remote**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **alias** _NAME_ _VERSION_
 > Create version alias.
@@ -53,7 +53,7 @@ node Version Manager
 > Remove version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

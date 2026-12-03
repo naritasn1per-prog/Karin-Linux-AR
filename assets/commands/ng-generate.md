@@ -20,15 +20,15 @@ creates Angular artifacts using schematics
 
 ```ng generate component [name] --skip-tests --style scss```
 
-**Generate with shorthand**
+**توليد مع الاختزال**
 
 ```ng g c [name]```
 
-**Generate in specific path**
+**توليد في مسار محدد**
 
 ```ng generate component [path/name]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```ng generate component [name] --dry-run```
 
@@ -74,7 +74,7 @@ creates Angular artifacts using schematics
 > Disable interactive prompts for options that have a default.
 
 **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **--skip-tests**
 > Do not generate .spec.ts test files.
@@ -110,7 +110,7 @@ creates Angular artifacts using schematics
 > Export the generated declaration from its NgModule (non-standalone only).
 
 **--project** _name_
-> Target a specific project in the workspace.
+> استهدف مشروعًا محددًا في مساحة العمل.
 
 # DESCRIPTION
 

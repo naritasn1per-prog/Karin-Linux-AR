@@ -4,7 +4,7 @@ general purpose syntax highlighter
 
 # TLDR
 
-**Highlight source file**
+**تسليط الضوء على ملف المصدر**
 
 ```chroma [file.go]```
 
@@ -20,7 +20,7 @@ general purpose syntax highlighter
 
 ```chroma --list```
 
-**Use specific style**
+**استخدم أسلوبًا محددًا**
 
 ```chroma -s monokai [file.rb]```
 

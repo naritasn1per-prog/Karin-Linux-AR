@@ -8,7 +8,7 @@ Convert Unix line endings to DOS format
 
 ```u2d [path/to/file]```
 
-**Convert multiple files**
+**تحويل ملفات متعددة**
 
 ```u2d [file1] [file2] [file3]```
 
@@ -20,7 +20,7 @@ Convert Unix line endings to DOS format
 
 ```u2d -f [path/to/file]```
 
-**Convert and write to a new file**
+**تحويل وكتابة إلى ملف جديد**
 
 ```u2d -n [input_file] [output_file]```
 
@@ -37,7 +37,7 @@ Convert Unix line endings to DOS format
 > Convert file in place, overwriting the original. This is the default behavior.
 
 **-n**, **--newfile** _infile_ _outfile_
-> Write converted output to a new file instead of modifying the original.
+> اكتب الإخراج المحول إلى ملف جديد بدلاً من تعديل الأصل.
 
 **-s**, **--safe**
 > Skip binary files. This is the default behavior.
@@ -49,10 +49,10 @@ Convert Unix line endings to DOS format
 > Quiet mode. Suppress informational messages.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

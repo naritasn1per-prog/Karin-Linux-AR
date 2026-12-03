@@ -56,7 +56,7 @@ By default b4 adds a cryptographic attestation so reviewers can verify the patch
 > Do not add cryptographic attestation to the messages.
 
 **-e**, **--edit-cover**
-> Edit the cover letter before sending.
+> تحرير رسالة الغلاف قبل الإرسال.
 
 **--preview-to** _ADDR_
 > Send a preview copy to the given address(es).

@@ -39,13 +39,13 @@ Opinionated Lua code formatter
 # PARAMETERS
 
 **--check**
-> Check without formatting.
+> تحقق من دون تنسيق.
 
 **--diff**
 > Show diff without formatting.
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--search-parent-directories**
 > Search for config in parents.
@@ -84,7 +84,7 @@ Opinionated Lua code formatter
 > Respect .styluaignore rules even for files passed directly on the command line.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

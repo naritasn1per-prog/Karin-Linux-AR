@@ -44,7 +44,7 @@ compare repository state between two Jujutsu operations
 > End operation of the comparison.
 
 **-p**, **--patch**
-> Show a patch of modifications to changes.
+> إظهار رقعة من التعديلات على التغييرات.
 
 **-s**, **--summary**
 > For each path, show only whether it was modified, added, or deleted.
@@ -68,7 +68,7 @@ compare repository state between two Jujutsu operations
 > Generate the diff with an external command, or a builtin such as `:git`.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

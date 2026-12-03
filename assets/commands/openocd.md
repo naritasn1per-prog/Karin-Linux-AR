@@ -43,7 +43,7 @@ provides debugging, in-system programming, and boundary-scan testing for embedde
 # PARAMETERS
 
 **-f** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-c** _CMD_
 > Run command.
@@ -61,10 +61,10 @@ provides debugging, in-system programming, and boundary-scan testing for embedde
 > Use pipes for GDB communication instead of TCP.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ Zsh plugin manager with parallel loading
 
 ```zplug "plugins/[git]", from:oh-my-zsh```
 
-**Load with specific command**
+**تحميل مع أمر محدد**
 
 ```zplug "[user/repo]", as:command```
 
@@ -70,7 +70,7 @@ Zsh plugin manager with parallel loading
 # SUBCOMMANDS
 
 **install**
-> Install plugins not yet installed
+> تثبيت الإضافات لم يتم تثبيتها بعد
 
 **update**
 > Update all plugins
@@ -82,13 +82,13 @@ Zsh plugin manager with parallel loading
 > List installed plugins
 
 **clean**
-> Remove unused plugins
+> إزالة الإضافات غير المستخدمة
 
 **status**
 > Check plugin update status
 
 **check**
-> Check if plugin is installed
+> تحقق مما إذا كان البرنامج المساعد مثبتًا
 
 # DESCRIPTION
 

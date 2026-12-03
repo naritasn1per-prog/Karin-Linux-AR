@@ -33,7 +33,7 @@ CLI typing game with source code challenges
 > Difficulty: easy, medium, hard
 
 **--duration** _SECONDS_
-> Set challenge duration
+> تعيين مدة التحدي
 
 **--stats**
 > Show typing statistics
@@ -42,10 +42,10 @@ CLI typing game with source code challenges
 > List available languages
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

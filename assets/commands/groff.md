@@ -20,7 +20,7 @@ GNU document formatting system
 
 ```groff -Tutf8 [file.roff] | less```
 
-**Process with table and equation preprocessors**
+**عملية مع الجدول والمعادلة المعالجات المسبقة**
 
 ```groff -t -e -ms [file.ms] > output.ps```
 
@@ -90,7 +90,7 @@ _FILES_
 > Shorthand for -m ms. Use ms macros.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Fast, drop-in replacement for the conda package manager
 
 ```mamba create -n [myenv] [python=3.10]```
 
-**Install package**
+**تثبيت حزمة**
 
 ```mamba install [numpy]```
 
@@ -16,7 +16,7 @@ Fast, drop-in replacement for the conda package manager
 
 ```mamba update [package]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```mamba remove [package]```
 
@@ -43,25 +43,25 @@ Fast, drop-in replacement for the conda package manager
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **create**
-> Create new environment.
+> خلق بيئة جديدة.
 
 **install**
-> Install packages.
+> يثبّت الحزم.
 
 **update**
-> Update packages.
+> يحدّث الحزم.
 
 **remove**
-> Remove packages.
+> يزيل الحزم.
 
 **search**
 > Search for packages in configured channels.
 
 **list**
-> List packages in active environment.
+> قائمة الحزم في بيئة نشطة.
 
 **clean**
 > Remove cached package files and unused caches.
@@ -76,7 +76,7 @@ _COMMAND_
 > Environment name.
 
 **-c** _CHANNEL_
-> Additional channel to search for packages.
+> قناة إضافية للبحث عن الحزم.
 
 **-y**, **--yes**
 > Do not ask for confirmation.
@@ -88,7 +88,7 @@ _COMMAND_
 > Suppress the mamba banner.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

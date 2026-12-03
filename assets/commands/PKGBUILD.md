@@ -4,11 +4,11 @@ Arch Linux package build script format
 
 # TLDR
 
-**Build package**
+**بناء حزمة**
 
 ```makepkg```
 
-**Build and install**
+**بناء وتثبيت**
 
 ```makepkg -si```
 

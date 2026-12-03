@@ -8,7 +8,7 @@ CLI for Keycloak, an open-source identity and access management
 
 ```kc.sh start-dev```
 
-**Start in production mode**
+**ابدأ في وضع الإنتاج**
 
 ```kc.sh start --hostname=[auth.example.com]```
 
@@ -28,7 +28,7 @@ CLI for Keycloak, an open-source identity and access management
 
 ```kc.sh start --help```
 
-**Show version**
+**عرض الإصدار**
 
 ```kc.sh --version```
 
@@ -86,7 +86,7 @@ CLI for Keycloak, an open-source identity and access management
 > Database password.
 
 **--features** _list_
-> Enable feature flags.
+> تمكين أعلام الميزة.
 
 **--health-enabled** _bool_
 > Enable health endpoints.
@@ -101,7 +101,7 @@ CLI for Keycloak, an open-source identity and access management
 > Log level: fatal, error, warn, info, debug, trace.
 
 **--help**, **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

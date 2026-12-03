@@ -12,11 +12,11 @@ ncurses-based MPD client
 
 ```ncmpcpp -h [localhost] -p [6600]```
 
-**Start with specific screen**
+**ابدأ بشاشة محددة**
 
 ```ncmpcpp -s [playlist]```
 
-**Show current song**
+**اعرض الأغنية الحالية**
 
 ```ncmpcpp --current-song```
 
@@ -39,7 +39,7 @@ The tool offers vim-like keybindings, a spectrum visualizer, and extensive custo
 > MPD server port.
 
 **-c** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-b** _file_, **--bindings** _file_
 > Use a specified key bindings file.
@@ -57,7 +57,7 @@ The tool offers vim-like keybindings, a spectrum visualizer, and extensive custo
 > Suppress messages.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # KEY BINDINGS
 

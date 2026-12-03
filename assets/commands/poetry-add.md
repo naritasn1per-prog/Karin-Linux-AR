@@ -8,7 +8,7 @@ Add dependencies to a Poetry project
 
 ```poetry add [package]```
 
-**Add specific version**
+**إضافة إصدارة محددة**
 
 ```poetry add [package]@[1.0.0]```
 

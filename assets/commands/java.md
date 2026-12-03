@@ -24,11 +24,11 @@ launches Java applications
 
 ```java -D[property=value] [ClassName]```
 
-**Show version**
+**عرض الإصدار**
 
 ```java -version```
 
-**Run single source file**
+**تشغيل ملف مصدر واحد**
 
 ```java [Source.java]```
 
@@ -67,13 +67,13 @@ _CLASS_
 > Enable preview language features.
 
 **-verbose** _:class|:gc|:jni_
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

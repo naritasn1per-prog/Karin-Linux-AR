@@ -43,7 +43,7 @@ Interactive Alpine Linux system installer
 > **Quick** mode: configure only keymap, hostname, DHCP networking, /etc/hosts and the default repositories.
 
 **-h**
-> Show usage and exit.
+> يعرض طريقة الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

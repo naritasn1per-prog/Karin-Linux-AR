@@ -4,7 +4,7 @@ Verify TeX Live installation integrity
 
 # TLDR
 
-**Check all aspects of the installation**
+**تحقق من جميع جوانب التثبيت**
 
 ```tlmgr check all```
 
@@ -12,7 +12,7 @@ Verify TeX Live installation integrity
 
 ```tlmgr check files```
 
-**Check for missing dependencies**
+**تحقق من وجود تبعيات مفقودة**
 
 ```tlmgr check depends```
 

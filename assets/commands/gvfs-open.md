@@ -8,15 +8,15 @@ opens files and URIs with their default applications (removed, use gio open)
 
 ```gvfs-open [file.pdf]```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```gvfs-open [https://example.com]```
 
-**Open remote file**
+**افتح ملف بعيد**
 
 ```gvfs-open smb://server/share/document.docx```
 
-**Open directory in file manager**
+**افتح الدليل في مدير الملفات**
 
 ```gvfs-open [directory]```
 
@@ -34,10 +34,10 @@ _FILE_
 > File, directory, or URI to open.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

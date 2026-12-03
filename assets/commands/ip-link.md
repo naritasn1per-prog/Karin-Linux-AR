@@ -56,7 +56,7 @@ It is part of the **iproute2** suite that replaces the older **ifconfig** utilit
 > Display interface information. Without _device_, all interfaces are shown. Combine with **-s** for statistics, **-d** for detailed driver info.
 
 **set** _device_
-> Modify properties of an existing interface.
+> تعديل خصائص واجهة موجودة.
 
 **add** [_link DEV_] **name** _NAME_ **type** _TYPE_
 > Create a virtual interface of the given type (bridge, vlan, veth, dummy, bond, vxlan, ...).
@@ -65,7 +65,7 @@ It is part of the **iproute2** suite that replaces the older **ifconfig** utilit
 > Remove a virtual interface.
 
 **up** | **down**
-> Bring the interface administratively up or down.
+> جلب واجهة إداريا صعودا أو هبوطا.
 
 **address** _LLADDR_
 > Set the link-layer (MAC) address. Usually requires the interface to be down first.

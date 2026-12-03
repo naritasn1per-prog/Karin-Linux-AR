@@ -119,7 +119,7 @@ Local AI security scanner for source code
 > Dashboard port (default 6969).
 
 **--no-open**
-> Start the dashboard without opening a browser.
+> ابدأ تشغيل لوحة المعلومات دون فتح متصفح.
 
 **--home** _DIRECTORY_
 > Use a different workspace instead of ~/.openhack.

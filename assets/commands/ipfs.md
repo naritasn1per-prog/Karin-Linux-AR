@@ -28,7 +28,7 @@ InterPlanetary File System distributed peer-to-peer CLI
 
 ```ipfs cat [CID]```
 
-**Pin a file**
+**دبوس ملف**
 
 ```ipfs pin add [CID]```
 
@@ -62,7 +62,7 @@ InterPlanetary File System distributed peer-to-peer CLI
 > Display file contents.
 
 **pin add** _cid_
-> Pin content locally.
+> محتوى الدبوس محليا.
 
 **pin ls**
 > List pinned content.

@@ -4,11 +4,11 @@ Python testing framework with fixtures and plugins
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```pytest```
 
-**Run specific test file**
+**تشغيل ملف اختبار محدد**
 
 ```pytest [test_file.py]```
 
@@ -20,7 +20,7 @@ Python testing framework with fixtures and plugins
 
 ```pytest -k "[keyword]"```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```pytest -v```
 
@@ -47,7 +47,7 @@ Python testing framework with fixtures and plugins
 # PARAMETERS
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
 > Decrease verbosity.
@@ -62,7 +62,7 @@ Python testing framework with fixtures and plugins
 > Run tests matching keyword expression.
 
 **-m** _MARKER_
-> Run tests with specific marker.
+> تشغيل الاختبارات مع علامة محددة.
 
 **--collect-only**
 > List tests without running.

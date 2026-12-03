@@ -50,10 +50,10 @@ The tool uses a domain-command structure where domains include node (windows), d
 > Configure monitors and their desktops
 
 **config**
-> Get or set configuration options
+> الحصول على أو تعيين خيارات التكوين
 
 **rule**
-> Manage window rules
+> إدارة قواعد النافذة
 
 **query**
 > Query tree state
@@ -70,7 +70,7 @@ The tool uses a domain-command structure where domains include node (windows), d
 > Focus the selected node/desktop
 
 **-c, --close**
-> Close the selected node
+> أغلق العقدة المحددة
 
 **-t, --state** _state_
 > Set node state (tiled, floating, fullscreen)

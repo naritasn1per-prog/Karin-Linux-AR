@@ -8,7 +8,7 @@ Web technology fingerprinting and identification
 
 ```whatweb [https://example.com]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```whatweb -v [url]```
 

@@ -4,7 +4,7 @@ Manage Git repositories hosted on AWS CodeCommit.
 
 # TLDR
 
-**Create a new repository**
+**أنشئ مستودعاً جديداً**
 
 ```aws codecommit create-repository --repository-name [my-repo] --repository-description "[Description]"```
 
@@ -57,7 +57,7 @@ CodeCommit supports standard Git functionality including branches, commits, and 
 > Get metadata about a repository, including its clone URLs
 
 **create-branch**
-> Create a new branch
+> إنشاء فرع جديد
 
 **create-pull-request**
 > Create a pull request between branches
@@ -66,7 +66,7 @@ CodeCommit supports standard Git functionality including branches, commits, and 
 > Merge a pull request using fast-forward
 
 **put-file**
-> Add or update a file in a repository
+> إضافة أو تحديث ملف في مستودع
 
 **get-file**
 > Retrieve file contents as base64

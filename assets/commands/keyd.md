@@ -61,10 +61,10 @@ Create a **temporary binding**
 > Input the supplied text as keyboard events. If no arguments are given, read from stdin. Timeout in microseconds sets delay between emitted events.
 
 **-v**, **--version**
-> Print the current version and exit.
+> طباعة النسخة الحالية والخروج.
 
 **-h**, **--help**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

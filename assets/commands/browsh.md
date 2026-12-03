@@ -76,7 +76,7 @@ The browser supports HTML5, CSS3, JavaScript, images, WebGL content, and video p
 > Quit browsh
 
 **F1**
-> Display help
+> يعرض المساعدة
 
 # REQUIREMENTS
 

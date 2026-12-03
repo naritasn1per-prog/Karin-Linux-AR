@@ -20,7 +20,7 @@ scalable overlay networking tool for connecting hosts across networks
 
 ```nebula -config [/etc/nebula/config.yaml]```
 
-**Print certificate details**
+**طباعة تفاصيل الشهادة**
 
 ```nebula-cert print -path [host.crt]```
 
@@ -41,16 +41,16 @@ scalable overlay networking tool for connecting hosts across networks
 # NEBULA OPTIONS
 
 **-config** _path_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-test**
-> Test configuration and exit.
+> اختبار التكوين والخروج.
 
 **-print-default**
-> Print default configuration.
+> اطبع التكوين الافتراضي.
 
 **-version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # NEBULA-CERT COMMANDS
 
@@ -61,7 +61,7 @@ scalable overlay networking tool for connecting hosts across networks
 > Sign a host certificate.
 
 **print**
-> Print certificate details.
+> طباعة تفاصيل الشهادة.
 
 **verify**
 > Verify certificate against CA.
@@ -98,7 +98,7 @@ scalable overlay networking tool for connecting hosts across networks
 > CA key path.
 
 **-out-crt** _path_
-> Host certificate output.
+> مخرجات شهادة المضيف.
 
 **-out-key** _path_
 > Host key output.

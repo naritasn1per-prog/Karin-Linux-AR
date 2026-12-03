@@ -34,7 +34,7 @@ _FILES_
 > Images to display.
 
 **-F**, **--fullscreen**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **-D** _SEC_, **--slideshow-delay** _SEC_
 > Slideshow delay in seconds.
@@ -52,22 +52,22 @@ _FILES_
 > Scale to fit without cropping (may leave borders).
 
 **--bg-center** _IMAGE_
-> Center image without scaling.
+> صورة مركز دون تحجيم.
 
 **--bg-tile** _IMAGE_
-> Tile image across screen.
+> صورة البلاط عبر الشاشة.
 
 **-g** _WxH_, **--geometry** _WxH_
 > Limit window size.
 
 **-Z**, **--auto-zoom**
-> Zoom to fit window.
+> تكبير لتناسب النافذة.
 
 **-r**, **--recursive**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

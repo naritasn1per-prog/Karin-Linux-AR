@@ -4,7 +4,7 @@ Launch Zed code editor from terminal
 
 # TLDR
 
-**Open file**
+**فتح ملف**
 
 ```zeditor [file]```
 
@@ -12,7 +12,7 @@ Launch Zed code editor from terminal
 
 ```zeditor [file]:[line]:[column]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```zeditor [file1] [file2]```
 
@@ -20,7 +20,7 @@ Launch Zed code editor from terminal
 
 ```zeditor --new [file]```
 
-**Add a folder to the open workspace**
+**إضافة مجلد إلى مساحة العمل المفتوحة**
 
 ```zeditor --add [folder]```
 
@@ -32,7 +32,7 @@ Launch Zed code editor from terminal
 
 ```zeditor --diff [old_file] [new_file]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```ps axf | zeditor -```
 
@@ -43,10 +43,10 @@ Launch Zed code editor from terminal
 # PARAMETERS
 
 **-n**, **--new**
-> Create a new workspace.
+> إنشاء مساحة عمل جديدة.
 
 **-a**, **--add**
-> Add files to the currently open workspace.
+> إضافة ملفات إلى مساحة العمل المفتوحة حاليًا.
 
 **-e**, **--existing**
 > Open in an existing Zed window.
@@ -61,7 +61,7 @@ Launch Zed code editor from terminal
 > Run Zed in the foreground, useful for debugging.
 
 **--user-data-dir** _dir_
-> Set a custom directory for all user data.
+> تعيين دليل مخصص لجميع بيانات المستخدم.
 
 **--dev-container**
 > Open the project in a dev container.
@@ -79,7 +79,7 @@ Launch Zed code editor from terminal
 > Print the version and the app path.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

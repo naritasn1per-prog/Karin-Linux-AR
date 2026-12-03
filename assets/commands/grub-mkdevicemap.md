@@ -8,11 +8,11 @@ create GRUB device mapping file
 
 ```sudo grub-mkdevicemap```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```sudo grub-mkdevicemap -m /boot/grub/device.map```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sudo grub-mkdevicemap -v```
 
@@ -32,10 +32,10 @@ create GRUB device mapping file
 > Also probe the second floppy drive.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

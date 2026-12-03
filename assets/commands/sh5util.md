@@ -74,7 +74,7 @@ Keep node files after **merging**
 > List available data items in a series
 
 **-h, --help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 # DESCRIPTION
 

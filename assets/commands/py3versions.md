@@ -8,11 +8,11 @@ List installed Python 3 interpreter versions
 
 ```py3versions -i```
 
-**Show supported versions**
+**اعرض الإصدارات المدعومة**
 
 ```py3versions -s```
 
-**Show default version**
+**اعرض النسخة المبدئية**
 
 ```py3versions -d```
 

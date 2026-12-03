@@ -33,7 +33,7 @@ Check whether two GIF images display identically
 > Ignore differences that only affect how frames are redrawn. Two animations that render identically but encode redraws differently are still treated as equal.
 
 **-h**, **--help**
-> Print usage information and exit.
+> يطبع معلومات الاستخدام ثم ينهي التنفيذ.
 
 **-v**, **--version**
 > Print the gifdiff version and exit.

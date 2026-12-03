@@ -41,7 +41,7 @@ The tool supports multiple languages, personal dictionaries, and has better sugg
 # PARAMETERS
 
 **check** _file_
-> Interactively check file
+> تحقق بشكل تفاعلي من الملف
 
 **list**
 > List misspelled words from stdin

@@ -4,7 +4,7 @@ Go package testing framework
 
 # TLDR
 
-**Run tests in current package**
+**تشغيل الاختبارات في الحزمة الحالية**
 
 ```go test```
 
@@ -20,7 +20,7 @@ Go package testing framework
 
 ```go test -bench .```
 
-**Run with race detector**
+**تشغيل مع كاشف السباق**
 
 ```go test -race```
 
@@ -28,11 +28,11 @@ Go package testing framework
 
 ```go test -cover```
 
-**Generate coverage profile**
+**توليد ملف تعريف التغطية**
 
 ```go test -coverprofile=[coverage.out]```
 
-**Run tests in all packages**
+**تشغيل الاختبارات في جميع الحزم**
 
 ```go test ./...```
 
@@ -43,7 +43,7 @@ Go package testing framework
 # PARAMETERS
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-run** _regexp_
 > Run only tests matching pattern.
@@ -52,16 +52,16 @@ Go package testing framework
 > Run benchmarks matching pattern.
 
 **-cover**
-> Enable coverage analysis.
+> تمكين تحليل التغطية.
 
 **-coverprofile** _file_
-> Write coverage to file.
+> اكتب التغطية إلى ملف.
 
 **-race**
-> Enable race detector.
+> تمكين كاشف السباق.
 
 **-count** _n_
-> Run each test n times.
+> تشغيل كل اختبار ن مرات.
 
 **-timeout** _d_
 > Test timeout (default 10m).
@@ -70,10 +70,10 @@ Go package testing framework
 > Tell tests to shorten long operations.
 
 **-parallel** _n_
-> Max parallel test execution.
+> ماكس موازية اختبار التنفيذ.
 
 **-json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 # DESCRIPTION
 

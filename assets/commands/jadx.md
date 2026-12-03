@@ -38,7 +38,7 @@ _FILE_
 > APK, DEX, or AAR file to decompile.
 
 **-d** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-e** _DIR_
 > Export as Gradle project.
@@ -53,7 +53,7 @@ _FILE_
 > Thread count.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

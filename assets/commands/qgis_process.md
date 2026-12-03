@@ -47,7 +47,7 @@ Run QGIS Processing algorithms from the command line
 > List available and active processing provider plugins.
 
 **plugins enable** _name_
-> Activate a specific plugin provider.
+> تفعيل مزود ملحق معين.
 
 **plugins disable** _name_
 > Deactivate a specific plugin provider.
@@ -65,10 +65,10 @@ Run QGIS Processing algorithms from the command line
 > Skip loading plugins for faster startup.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Show version details.
+> يعرض تفاصيل الإصدار.
 
 # DESCRIPTION
 

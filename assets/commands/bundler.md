@@ -12,7 +12,7 @@ Ruby dependency manager
 
 ```bundle add [gem]```
 
-**Update all gems**
+**تحديث جميع الأحجار الكريمة**
 
 ```bundle update```
 
@@ -28,7 +28,7 @@ Ruby dependency manager
 
 ```bundle init```
 
-**Show installed gems**
+**اعرض الأحجار الكريمة المثبتة**
 
 ```bundle list```
 
@@ -67,7 +67,7 @@ Since Ruby 2.6, Bundler is part of Ruby's standard library.
 > Generate a simple Gemfile
 
 **list**
-> Show all installed gems
+> إظهار كل الأحجار الكريمة المثبتة
 
 **show**
 > Show gem installation location
@@ -79,21 +79,21 @@ Since Ruby 2.6, Bundler is part of Ruby's standard library.
 > Remove unused gems
 
 **doctor**
-> Display warnings about common problems
+> عرض تحذيرات حول المشاكل الشائعة
 
 **gem**
 > Create a simple gem skeleton
 
 **platform**
-> Display platform compatibility information
+> عرض معلومات توافق منصة النظام الأساسي
 
 # PARAMETERS
 
 **--no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--path** _directory_
 > Install gems to specified directory
@@ -102,7 +102,7 @@ Since Ruby 2.6, Bundler is part of Ruby's standard library.
 > Exclude gem groups from installation
 
 **--deployment**
-> Install in deployment mode
+> تثبيت في وضع النشر
 
 # CONFIGURATION
 

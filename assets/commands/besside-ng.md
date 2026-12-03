@@ -24,7 +24,7 @@ Automated WiFi security auditing tool
 
 ```besside-ng -s [wpa.darkircop.org] [wlan0mon]```
 
-**Set flood rate**
+**تعيين معدل الفيضانات**
 
 ```besside-ng -p [300] [wlan0mon]```
 
@@ -59,7 +59,7 @@ The tool requires a wireless interface in monitor mode. Captured WPA handshakes 
 > Verbose mode; repeat (-vv, -vvv) for more detail
 
 **-h**
-> Show the help screen
+> اعرض شاشة المساعدة
 
 # OUTPUT FILES
 

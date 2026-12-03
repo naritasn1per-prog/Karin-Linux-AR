@@ -46,10 +46,10 @@ Show machine **status**
 > List running machines
 
 **status NAME**
-> Show machine runtime status
+> اعرض حالة وقت تشغيل الآلة
 
 **show NAME**
-> Show machine properties
+> اعرض خصائص الآلة
 
 **start NAME**
 > Start a machine as systemd service
@@ -58,7 +58,7 @@ Show machine **status**
 > Stop a running machine
 
 **poweroff NAME**
-> Power off a machine
+> السلطة قبالة آلة
 
 **reboot NAME**
 > Reboot a machine
@@ -91,13 +91,13 @@ Show machine **status**
 > Show image status
 
 **pull-raw URL [NAME]**
-> Download raw disk image
+> تحميل صورة القرص الخام
 
 **pull-tar URL [NAME]**
 > Download tar image
 
 **import-raw FILE [NAME]**
-> Import raw disk image
+> استيراد صورة القرص الخام
 
 **import-tar FILE [NAME]**
 > Import tar archive
@@ -117,19 +117,19 @@ Show machine **status**
 # PARAMETERS
 
 **-p, --property**
-> Show specific property
+> اعرض خاصيّة معيّنة
 
 **-a, --all**
 > Show all properties
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--uid USER**
 > User to run shell command as
 
 **-E, --setenv VAR=VALUE**
-> Set environment variable in shell
+> تعيين متغير البيئة في صدفة
 
 **-H**, **--host** _USER@HOST_
 > Execute on remote host via SSH.
@@ -138,7 +138,7 @@ Show machine **status**
 > Execute in local container.
 
 **-h**, **--help**
-> Print a short help text and exit.
+> يطبع نص مساعدة موجزًا ثم ينهي التنفيذ.
 
 **--version**
 > Print a short version string and exit.

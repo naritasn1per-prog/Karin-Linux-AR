@@ -22,7 +22,7 @@ Print a **system summary** (OS, kernel, hardware)
 > Force colored output
 
 **-n, --no-color**
-> Disable colored output
+> يعطّل تلوين المخرجات
 
 # CONFIGURATION
 

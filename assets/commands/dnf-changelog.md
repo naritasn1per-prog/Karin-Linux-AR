@@ -33,16 +33,16 @@ Changelogs are maintained by package maintainers and provide insight into what h
 # PARAMETERS
 
 **--since** _date_
-> Show entries after specified date
+> اعرض الإدخالات بعد التاريخ المحدد
 
 **--count** _n_
 > Show last n entries
 
 **--upgrades**
-> Show only new entries for available upgrades
+> اعرض الإدخالات الجديدة فقط للترقيات المتاحة
 
 **--help-cmd**
-> Display help
+> يعرض المساعدة
 
 # CAVEATS
 

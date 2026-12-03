@@ -16,7 +16,7 @@ converts and filters OpenStreetMap data files
 
 ```osmconvert [input.pbf] -b=[lon1,lat1,lon2,lat2] -o=[output.pbf]```
 
-**Filter by polygon**
+**تصفية حسب المضلع**
 
 ```osmconvert [input.pbf] -B=[polygon.poly] -o=[output.pbf]```
 
@@ -24,7 +24,7 @@ converts and filters OpenStreetMap data files
 
 ```osmconvert [file1.pbf] [file2.pbf] -o=[merged.pbf]```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```osmconvert [input.pbf] --out-statistics```
 
@@ -35,7 +35,7 @@ converts and filters OpenStreetMap data files
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **-b** _bbox_
 > Bounding box filter.

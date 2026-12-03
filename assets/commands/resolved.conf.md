@@ -16,7 +16,7 @@ Configure systemd-resolved DNS resolver
 
 ```sudo systemctl restart systemd-resolved```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```resolvectl status```
 

@@ -45,7 +45,7 @@ List processes on local and remote devices using Frida
 > Include all installed applications (requires **-a**).
 
 **-j**, **--json**
-> Output results as JSON.
+> يطبع النتائج بتنسيق JSON.
 
 **-e**, **--exclude-icons**
 > Exclude icons from the output.
@@ -78,7 +78,7 @@ List processes on local and remote devices using Frida
 > Text file containing additional command-line options.
 
 **--version**
-> Show the version number.
+> اعرض رقم الإصدار.
 
 # DESCRIPTION
 

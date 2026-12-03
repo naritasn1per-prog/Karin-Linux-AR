@@ -122,7 +122,7 @@ The desktop **Audionaut** binary accepts the same verbs headlessly and then quit
 > One machine-readable envelope on stdout; logs on stderr.
 
 **--quiet**
-> Suppress log output.
+> قمع إخراج سجل.
 
 **--help**, **-h**
 > List verbs and usage.

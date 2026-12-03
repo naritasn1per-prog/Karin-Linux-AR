@@ -8,7 +8,7 @@ starts a local Kubernetes cluster
 
 ```minikube start```
 
-**Start with specific driver**
+**ابدأ مع سائق محدد**
 
 ```minikube start --driver=[docker]```
 
@@ -16,11 +16,11 @@ starts a local Kubernetes cluster
 
 ```minikube start --kubernetes-version=[v1.28.0]```
 
-**Start with more resources**
+**ابدأ بموارد أكثر**
 
 ```minikube start --cpus=[4] --memory=[8192]```
 
-**Start with specific profile**
+**ابدأ بملف تعريف محدد**
 
 ```minikube start -p [profile-name]```
 
@@ -37,7 +37,7 @@ starts a local Kubernetes cluster
 > Kubernetes version.
 
 **--cpus** _count_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--memory** _mb_
 > Memory in MB.

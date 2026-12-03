@@ -73,7 +73,7 @@ Zsh plugin manager inspired by Vundle
 > Update Antigen itself to the latest version
 
 **cleanup**
-> Remove plugins that are no longer loaded in configuration
+> إزالة الإضافات التي لم تعد محملة في التكوين
 
 **purge** _bundle_
 > Remove a specific bundle from the system

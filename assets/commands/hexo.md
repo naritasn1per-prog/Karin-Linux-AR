@@ -4,7 +4,7 @@ fast, simple static blog framework
 
 # TLDR
 
-**Create new blog**
+**إنشاء مدونة جديدة**
 
 ```hexo init [blog-name]```
 
@@ -12,11 +12,11 @@ fast, simple static blog framework
 
 ```hexo new [post-title]```
 
-**Generate static files**
+**توليد ملفات ثابت**
 
 ```hexo generate```
 
-**Start local server**
+**بدء خادم محلي**
 
 ```hexo server```
 
@@ -44,13 +44,13 @@ _COMMAND_
 > Create new post/page.
 
 **generate**, **g**
-> Generate static files.
+> توليد ملفات ثابتة.
 
 **publish** _TITLE_
 > Move a draft into the posts folder as a published post.
 
 **server**, **s**
-> Start local server.
+> بدء الخادم المحلي.
 
 **deploy**, **d**
 > Deploy to remote.
@@ -68,7 +68,7 @@ _COMMAND_
 > Watch for file changes (with `generate` or `server`).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

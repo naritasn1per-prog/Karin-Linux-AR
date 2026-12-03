@@ -46,10 +46,10 @@ Display **help**
 > Set log priority (FATAL, CRIT, WARN, ERROR, NOTICE, INFO, DEBUG).
 
 **-o**, **--logfile** _FILE_
-> Output to alternate log file.
+> الإخراج إلى ملف سجل بديل.
 
 **-?**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

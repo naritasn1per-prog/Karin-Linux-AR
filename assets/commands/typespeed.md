@@ -4,15 +4,15 @@ Terminal typing speed game
 
 # TLDR
 
-**Start the game**
+**ابدأ اللعبة**
 
 ```typespeed```
 
-**Start with specific word list**
+**ابدأ بقائمة كلمات محددة**
 
 ```typespeed -w [wordlist]```
 
-**Start network game as server**
+**ابدأ لعبة الشبكة كخادم**
 
 ```typespeed -n s```
 
@@ -20,7 +20,7 @@ Terminal typing speed game
 
 ```typespeed -n c -o [hostname]```
 
-**Play in training mode**
+**اللعب في وضع التدريب**
 
 ```typespeed -r training```
 
@@ -31,7 +31,7 @@ Terminal typing speed game
 # PARAMETERS
 
 **-w** _wordlist_
-> Use specified word list file.
+> استخدم ملف قائمة الكلمات المحدد.
 
 **-n** _mode_
 > Network mode: s for server, c for client.
@@ -43,10 +43,10 @@ Terminal typing speed game
 > Game rules: default, classic, or training.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 **-v**
-> Display version.
+> يعرض الإصدار.
 
 # GAMEPLAY
 

@@ -20,7 +20,7 @@ Plot as **X Y DY** with log scales on both axes
 
 ```qtgrace -log xy -settype xydy [path/to/file.dat]```
 
-**Show help**
+**عرض المساعدة**
 
 ```qtgrace -help```
 
@@ -46,7 +46,7 @@ Data files are typically whitespace-separated columns. Options control axis scal
 > Data set type (for example **xy**, **xydy**)
 
 **-help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # HISTORY
 

@@ -4,7 +4,7 @@ creates a new package
 
 # TLDR
 
-**Initialize new project**
+**تهيئة مشروع جديد**
 
 ```npm init```
 

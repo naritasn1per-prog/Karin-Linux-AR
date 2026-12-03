@@ -36,7 +36,7 @@ _device_
 > Same as --normal but using the 0.x compatibility interface.
 
 **--event**
-> Print events as they come in.
+> طباعة الأحداث كما تأتي في.
 
 **--nonblock**
 > Same as --event but in non-blocking mode.

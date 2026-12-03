@@ -16,7 +16,7 @@ Show pyATS framework version information
 
 ```pyats version update --yes```
 
-**Update to a specific version**
+**تحديث إلى إصدار معين**
 
 ```pyats version update [version]```
 
@@ -39,7 +39,7 @@ Show pyATS framework version information
 > Replace pyATS packages with the given version, or the latest.
 
 **update --yes**
-> Skip the confirmation prompt.
+> تخطي تأكيد موجه.
 
 **-v**, **--verbose**
 > More output, repeatable up to 3 times.

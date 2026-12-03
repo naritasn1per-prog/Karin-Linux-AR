@@ -8,7 +8,7 @@ Manage gitignore entries
 
 ```git ignore [pattern]```
 
-**Add multiple patterns**
+**إضافة أنماط متعددة**
 
 ```git ignore "*.log" "*.tmp"```
 
@@ -43,7 +43,7 @@ _PATTERNS_
 > Add to private exclude file (.git/info/exclude).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

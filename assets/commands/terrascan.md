@@ -24,11 +24,11 @@ Static security scanner for IaC
 
 ```terrascan scan -i k8s -d [/path/to/manifests]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```terrascan scan -o json```
 
-**Skip specific rules**
+**تخطي قواعد محددة**
 
 ```terrascan scan --skip-rules "[AC_AWS_001,AC_AWS_002]"```
 
@@ -55,7 +55,7 @@ Static security scanner for IaC
 # PARAMETERS
 
 **-c**, **--config-path** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-d**, **--iac-dir** _path_
 > Directory to scan.

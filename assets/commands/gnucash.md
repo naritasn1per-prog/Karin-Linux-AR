@@ -8,19 +8,19 @@ personal and small-business financial accounting
 
 ```gnucash```
 
-**Open a specific file**
+**افتح ملفاً محدداً**
 
 ```gnucash [file.gnucash]```
 
-**Launch without loading last file**
+**إطلاق دون تحميل الملف الأخير**
 
 ```gnucash --nofile```
 
-**Enable debugging mode**
+**مكّن وضع التصحيح**
 
 ```gnucash --debug```
 
-**Show version**
+**عرض الإصدار**
 
 ```gnucash --version```
 
@@ -35,7 +35,7 @@ personal and small-business financial accounting
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 **-v**, **--version**
 > Show GnuCash version.

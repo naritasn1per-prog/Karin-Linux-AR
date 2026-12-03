@@ -8,7 +8,7 @@ Software defined radio receiver
 
 ```gqrx```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```gqrx -c [config.conf]```
 
@@ -27,7 +27,7 @@ Software defined radio receiver
 # PARAMETERS
 
 **-c** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-r**, **--reset**
 > Reset settings to defaults.

@@ -8,7 +8,7 @@ Next-generation Zabbix monitoring agent
 
 ```zabbix_agent2 -f```
 
-**Start with config file**
+**التشغيل باستخدام ملف إعدادات**
 
 ```zabbix_agent2 -c [/etc/zabbix/zabbix_agent2.conf]```
 
@@ -16,7 +16,7 @@ Next-generation Zabbix monitoring agent
 
 ```zabbix_agent2 -t [system.cpu.load]```
 
-**Print all supported items**
+**طباعة جميع العناصر المدعومة**
 
 ```zabbix_agent2 -p```
 
@@ -24,11 +24,11 @@ Next-generation Zabbix monitoring agent
 
 ```zabbix_agent2 -T```
 
-**Change log level at runtime**
+**تغيير مستوى السجل في وقت التشغيل**
 
 ```zabbix_agent2 -R [log_level_increase]```
 
-**Reload user parameters at runtime**
+**أعد تحميل معلمات المستخدم في وقت التشغيل**
 
 ```zabbix_agent2 -R userparameter_reload```
 
@@ -42,7 +42,7 @@ Next-generation Zabbix monitoring agent
 > Use alternate configuration file instead of the default one.
 
 **-f**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-p**, **--print**
 > Print known items and exit.
@@ -57,10 +57,10 @@ Next-generation Zabbix monitoring agent
 > Perform administrative functions. Options: log_level_increase, log_level_decrease, userparameter_reload, metrics, version, help.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

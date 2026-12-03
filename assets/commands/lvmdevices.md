@@ -65,7 +65,7 @@ Work on a **named devices file** instead of the default
 > Verify the devices file and report problems
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

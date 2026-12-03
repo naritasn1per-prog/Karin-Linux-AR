@@ -24,7 +24,7 @@ Memory forensics analysis framework
 
 ```volatility -f [memory.img] --profile=[LinuxProfile] linux_pslist```
 
-**Show network connections**
+**اعرض شبكة الاتصالات**
 
 ```volatility -f [memory.img] --profile=[Profile] linux_netstat```
 
@@ -67,7 +67,7 @@ Memory forensics analysis framework
 > Enable debug output (Volatility 2)
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 **-p** _PID_
 > Filter by process ID (Volatility 2 plugin option)
@@ -121,7 +121,7 @@ Volatility 2 names are shown. Volatility 3 uses dotted names such as **linux.psl
 > Recover bash command history
 
 **linux_netstat**
-> Show network connections
+> اعرض شبكة الاتصالات
 
 **linux_lsof**
 > List open file descriptors

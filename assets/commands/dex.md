@@ -51,7 +51,7 @@ Useful for window managers that don't have built-in autostart support.
 > Colon-separated search paths
 
 **-e, --environment** _env_
-> Filter by desktop environment
+> تصفية حسب بيئة سطح المكتب
 
 **-d, --dry-run**
 > Preview without executing
@@ -60,7 +60,7 @@ Useful for window managers that don't have built-in autostart support.
 > Create a desktop entry
 
 **-p, --property** _name_
-> Show property value
+> اعرض قيمة الخاصية
 
 **--term** _terminal_
 > Terminal to use for Terminal=true entries

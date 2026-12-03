@@ -16,7 +16,7 @@ convert tab characters to spaces in text files
 
 ```expand -t [4,8,12] [file.txt]```
 
-**Process multiple files**
+**معالجة عدة ملفات**
 
 ```expand [file1.txt] [file2.txt]```
 
@@ -24,7 +24,7 @@ convert tab characters to spaces in text files
 
 ```expand -i [file.txt]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [file.txt] | expand```
 
@@ -47,10 +47,10 @@ _FILES_
 > Only convert tabs before non-blank characters on each line.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Output version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

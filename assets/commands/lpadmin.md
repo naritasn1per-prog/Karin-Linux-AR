@@ -20,11 +20,11 @@ configures CUPS printers
 
 ```lpadmin -p [printer] -E```
 
-**Set printer option**
+**اضبط خيار الطابعة**
 
 ```lpadmin -p [printer] -o [option=value]```
 
-**Add network printer**
+**إضافة شبكة طابعة**
 
 ```lpadmin -p [printer] -v ipp://[host]/printers/[name] -m everywhere```
 
@@ -56,7 +56,7 @@ configures CUPS printers
 > Set option.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

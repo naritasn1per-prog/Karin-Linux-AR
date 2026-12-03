@@ -4,7 +4,7 @@ retrieve container image configuration
 
 # TLDR
 
-**Get image configuration**
+**الحصول على تكوين الصورة**
 
 ```crane config [image]```
 

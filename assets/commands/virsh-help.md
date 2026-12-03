@@ -12,7 +12,7 @@ Display virsh command help
 
 ```virsh help [start]```
 
-**List all domain management commands**
+**قائمة بجميع أوامر إدارة النطاق**
 
 ```virsh help domain```
 
@@ -37,13 +37,13 @@ _command_
 > Domain (virtual machine) management commands.
 
 **interface**
-> Host interface commands.
+> أوامر واجهة المضيف.
 
 **network**
-> Virtual network commands.
+> أوامر الشبكة الافتراضية.
 
 **nodedev**
-> Host device commands.
+> أوامر جهاز المضيف.
 
 **pool**
 > Storage pool commands.
@@ -52,7 +52,7 @@ _command_
 > Storage volume commands.
 
 **snapshot**
-> Domain snapshot commands.
+> أوامر لقطة المجال.
 
 **monitor**
 > Connection and event monitoring commands.

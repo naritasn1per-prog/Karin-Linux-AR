@@ -4,11 +4,11 @@ Live-reloading development server with browser synchronization
 
 # TLDR
 
-**Start server in current directory**
+**خادم ابدأ في المجلد الحالي**
 
 ```browser-sync start --server```
 
-**Start server from specific directory**
+**بدء الخادم من دليل معين**
 
 ```browser-sync start --server [app]```
 
@@ -24,15 +24,15 @@ Live-reloading development server with browser synchronization
 
 ```browser-sync start --proxy "[localhost:8080]"```
 
-**Create configuration file**
+**أنشئ ملف التكوين**
 
 ```browser-sync init```
 
-**Send reload event**
+**إرسال حدث إعادة التحميل**
 
 ```browser-sync reload```
 
-**Start with custom port**
+**ابدأ مع منفذ مخصص**
 
 ```browser-sync start --server --port [3000]```
 
@@ -52,7 +52,7 @@ The tool works by injecting an asynchronous script tag after the body tag during
 > Start Browsersync server
 
 **init**
-> Create a configuration file
+> أنشئ ملف تكوين
 
 **reload**
 > Send a reload event over HTTP protocol
@@ -81,10 +81,10 @@ The tool works by injecting an asynchronous script tag after the body tag during
 > Browser to open (chrome, firefox, etc.)
 
 **--config** _file_
-> Path to configuration file
+> المسار إلى ملف التكوين
 
 **--reload-delay** _ms_
-> Milliseconds to wait before reloading
+> ميلي ثانية للانتظار قبل إعادة التحميل
 
 # CONFIGURATION
 

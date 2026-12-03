@@ -16,7 +16,7 @@ show Jujutsu's operation log
 
 ```jj op log --reversed```
 
-**Show without the graph**
+**اعرض بدون الرسم البياني**
 
 ```jj op log --no-graph```
 
@@ -62,7 +62,7 @@ show Jujutsu's operation log
 > Restrict operation diffs to matching revisions.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

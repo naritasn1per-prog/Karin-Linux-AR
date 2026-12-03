@@ -31,13 +31,13 @@ Open with specific **window size**
 # PARAMETERS
 
 **--tabs**
-> Open directories in tabs instead of windows
+> افتح الدلائل في علامات التبويب بدلاً من النوافذ
 
 **--geometry _WxH_**
 > Set initial window size (width x height)
 
 **--new-window**
-> Always open a new window
+> افتح دائما نافذة جديدة
 
 **--quit, -q**
 > Close all Nemo windows
@@ -49,10 +49,10 @@ Open with specific **window size**
 > Only create windows for explicitly specified URIs
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

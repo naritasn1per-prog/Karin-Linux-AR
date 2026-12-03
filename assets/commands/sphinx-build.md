@@ -16,11 +16,11 @@ Generate documentation from reStructuredText
 
 ```sphinx-build -E -b html [source/] [build/html]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sphinx-build -v -b html [source/] [build/html]```
 
-**Build with warnings as errors**
+**بناء مع التحذيرات كأخطاء**
 
 ```sphinx-build -W -b html [source/] [build/html]```
 
@@ -28,7 +28,7 @@ Generate documentation from reStructuredText
 
 ```sphinx-build -b linkcheck [source/] [build/linkcheck]```
 
-**Set configuration option**
+**ضبط خيار الإعدادات**
 
 ```sphinx-build -D [key=value] -b html [source/] [build/]```
 
@@ -39,19 +39,19 @@ Generate documentation from reStructuredText
 # PARAMETERS
 
 **-b** _BUILDER_
-> Output format builder.
+> منشئ تنسيق المخرجات.
 
 **-E**
-> Rebuild all files.
+> إعادة بناء جميع الملفات.
 
 **-a**
-> Rebuild changed files.
+> إعادة بناء الملفات التي تم تغييرها.
 
 **-W**
-> Warnings as errors.
+> التحذيرات كأخطاء.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-D** _KEY=VALUE_
 > Override config.
@@ -60,7 +60,7 @@ Generate documentation from reStructuredText
 > Config directory.
 
 **-j** _N_
-> Parallel jobs.
+> المهام المتوازية.
 
 # BUILDERS
 

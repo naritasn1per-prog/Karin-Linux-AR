@@ -12,7 +12,7 @@ BDD testing framework for PHP
 
 ```behat```
 
-**Run tests for a specific feature file**
+**تشغيل اختبارات لملف ميزة محددة**
 
 ```behat [features/login.feature]```
 
@@ -64,7 +64,7 @@ Behat allows teams to describe application behavior in plain language that devel
 > Write output to a file or directory
 
 **--snippets-for** _value_
-> Generate step definition snippets for undefined steps
+> توليد مقتطفات تعريف خطوة للخطوات غير المحددة
 
 **--append-snippets**
 > Append generated snippets to context files
@@ -79,7 +79,7 @@ Behat allows teams to describe application behavior in plain language that devel
 > Run only the specified test suite
 
 **-p, --profile** _value_
-> Use a specific configuration profile
+> استخدم ملف تعريف تكوين معين
 
 **-c, --config** _value_
 > Use a specific configuration file (default: behat.yml or behat.yml.dist)

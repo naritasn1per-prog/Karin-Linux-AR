@@ -12,7 +12,7 @@ data warehouse system for Hadoop
 
 ```hive -e "SELECT * FROM [table]"```
 
-**Run script file**
+**تشغيل ملف البرنامج النصي**
 
 ```hive -f [script.hql]```
 
@@ -49,7 +49,7 @@ data warehouse system for Hadoop
 > Initialization file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

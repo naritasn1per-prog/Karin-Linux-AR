@@ -4,7 +4,7 @@ short form of **pacman --remove**, which removes packages from the system
 
 # TLDR
 
-**Remove a package**
+**إزالة حزمة**
 
 ```sudo pacman -R [package]```
 
@@ -44,7 +44,7 @@ View documentation for the original command
 > Remove dependencies not required by other packages.
 
 **-u**, **--unneeded**
-> Remove targets only if they are not required by any other packages.
+> إزالة الأهداف فقط إذا لم تكن مطلوبة من قبل أي حزم أخرى.
 
 **-p**, **--print**
 > Print targets instead of performing the operation.

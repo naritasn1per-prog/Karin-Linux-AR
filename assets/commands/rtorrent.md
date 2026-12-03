@@ -41,7 +41,7 @@ Terminal-based BitTorrent client
 > Do not load the ~/.rtorrent.rc configuration file on startup.
 
 **-o** _key=value_
-> Set a configuration option directly from the command line.
+> تعيين خيار الإعدادات مباشرة من سطر الأوامر.
 
 **-s** _directory_
 > Session directory for saving torrent state between restarts.

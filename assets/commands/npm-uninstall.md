@@ -12,11 +12,11 @@ removes packages from node_modules and optionally from package
 
 ```npm uninstall --save [package-name]```
 
-**Uninstall global package**
+**إلغاء تثبيت الحزمة العالمية**
 
 ```npm uninstall -g [package-name]```
 
-**Uninstall multiple packages**
+**إلغاء تثبيت حزم متعددة**
 
 ```npm uninstall [pkg1] [pkg2]```
 
@@ -27,7 +27,7 @@ removes packages from node_modules and optionally from package
 # PARAMETERS
 
 **-g**, **--global**
-> Uninstall global package.
+> إلغاء تثبيت الحزمة العالمية.
 
 **--save**
 > Remove from dependencies.

@@ -12,7 +12,7 @@ kotlin compiler
 
 ```kotlinc [file.kt] -d [output_dir]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```kotlinc [file1.kt] [file2.kt] -d [output.jar]```
 
@@ -28,7 +28,7 @@ kotlin compiler
 
 ```java -jar [output.jar]```
 
-**Evaluate a script**
+**تقييم نص برمجي**
 
 ```kotlinc -script [script.kts]```
 
@@ -112,7 +112,7 @@ _FILES_
 > Display the compiler version.
 
 **-help**, **-h**
-> Display usage information.
+> يعرض معلومات الاستخدام.
 
 # DESCRIPTION
 

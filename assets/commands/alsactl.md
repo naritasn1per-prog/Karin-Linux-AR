@@ -45,7 +45,7 @@ The tool is typically called automatically during system startup and shutdown to
 # PARAMETERS
 
 **store** [_card_]
-> Save current state to file
+> احفظ الحالة الحالية إلى ملف
 
 **restore** [_card_]
 > Restore state from file

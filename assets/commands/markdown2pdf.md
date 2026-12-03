@@ -16,7 +16,7 @@ converts Markdown documents to PDF
 
 ```markdown2pdf -p [input.md] --theme [github] -o [output.pdf]```
 
-**Add page numbers**
+**إضافة أرقام الصفحات**
 
 ```markdown2pdf -p [input.md] --page-numbers -o [output.pdf]```
 
@@ -24,7 +24,7 @@ converts Markdown documents to PDF
 
 ```markdown2pdf -u [https://example.com/readme.md] -o [output.pdf]```
 
-**Preview the effective configuration without rendering**
+**معاينة التكوين الفعال دون تقديم**
 
 ```markdown2pdf -p [input.md] --dry-run```
 
@@ -50,7 +50,7 @@ converts Markdown documents to PDF
 > Use a built-in theme such as github or academic.
 
 **--page-numbers**
-> Add page numbers to the output.
+> إضافة أرقام الصفحات إلى الإخراج.
 
 **-c** _file_
 > Load settings from a TOML configuration file.
@@ -62,10 +62,10 @@ converts Markdown documents to PDF
 > Show what would be rendered without writing a PDF.
 
 **--print-effective-config**
-> Print the merged configuration and exit.
+> اطبع التشكيل المدمج و اخرج.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--quiet**
 > Suppress non-error output.

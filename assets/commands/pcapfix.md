@@ -12,11 +12,11 @@ repairs corrupted packet captures
 
 ```pcapfix -o [fixed.pcap] [corrupted.pcap]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```pcapfix -v [corrupted.pcap]```
 
-**Deep scan mode**
+**وضع المسح العميق**
 
 ```pcapfix -d [corrupted.pcap]```
 
@@ -30,10 +30,10 @@ _FILE_
 > Corrupted pcap file.
 
 **-o** _OUTPUT_
-> Output file.
+> ملف المخرجات.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-d**
 > Deep scan.

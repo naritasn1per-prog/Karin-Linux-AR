@@ -42,7 +42,7 @@ official command-line interface for Hugging Face Hub
 > Log in to Hugging Face Hub with access token.
 
 **auth logout**
-> Log out and remove stored tokens.
+> تسجيل الخروج وإزالة الرموز المخزنة.
 
 **auth whoami**
 > Display current user and organizations.
@@ -51,7 +51,7 @@ official command-line interface for Hugging Face Hub
 > Download files from the Hub to local cache.
 
 **upload** _repo_id_ _local_path_ _path_in_repo_
-> Upload files or folders to a repository.
+> تحميل الملفات أو المجلدات إلى مستودع.
 
 **repo create** _repo_id_
 > Create a new repository on the Hub.
@@ -101,7 +101,7 @@ official command-line interface for Hugging Face Hub
 > Specific revision (branch, tag, or commit hash).
 
 **--local-dir** _path_
-> Download to specific local directory instead of cache.
+> قم بالتنزيل إلى دليل محلي محدد بدلاً من ذاكرة التخزين المؤقت.
 
 **--include** _pattern_
 > Include files matching glob pattern.

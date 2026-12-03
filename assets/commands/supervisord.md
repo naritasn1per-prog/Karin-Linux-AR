@@ -8,19 +8,19 @@ Process control and auto-restart daemon
 
 ```supervisord```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```supervisord -c [/etc/supervisor/supervisord.conf]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```supervisord -n```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```supervisord -e debug```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```supervisord -c [supervisord.conf] -t```
 
@@ -31,10 +31,10 @@ Process control and auto-restart daemon
 # PARAMETERS
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **-n**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **-e** _LEVEL_
 > Log level.
@@ -46,7 +46,7 @@ Process control and auto-restart daemon
 > Working directory.
 
 **-u** _USER_
-> Run as user.
+> يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **-j** _FILE_
 > Pidfile path.

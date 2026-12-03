@@ -75,10 +75,10 @@ Display system info with ASCII distro logo
 > Suppress errors
 
 **-V**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 

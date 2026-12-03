@@ -20,7 +20,7 @@ instantiates Nix expressions, producing store derivations
 
 ```nix-instantiate --parse [expression.nix]```
 
-**Use expression from command line**
+**استخدم التعبير من سطر الأوامر**
 
 ```nix-instantiate --eval -E '1 + 2'```
 
@@ -31,10 +31,10 @@ instantiates Nix expressions, producing store derivations
 # PARAMETERS
 
 **--eval**
-> Evaluate and print result.
+> تقييم وطباعة النتيجة.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--strict**
 > Evaluate strictly.
@@ -43,7 +43,7 @@ instantiates Nix expressions, producing store derivations
 > Parse only.
 
 **-E** _expr_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **--arg** _name_ _value_
 > Pass argument.

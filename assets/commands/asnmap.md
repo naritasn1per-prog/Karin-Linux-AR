@@ -50,7 +50,7 @@ This is useful for reconnaissance, network mapping, and understanding organizati
 > Get IP ranges for ASN
 
 **-org** _name_
-> Search by organization name
+> البحث حسب اسم المنظمة
 
 **-f**, **-file** _file_
 > Read targets to lookup from a file
@@ -68,7 +68,7 @@ This is useful for reconnaissance, network mapping, and understanding organizati
 > Display silent output (results only)
 
 **-o**, **-output** _file_
-> Write output to a file
+> اكتب الإخراج إلى ملف
 
 **-up**, **-update**
 > Update asnmap to the latest version

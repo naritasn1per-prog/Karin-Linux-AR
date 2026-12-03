@@ -20,7 +20,7 @@ Manage Bluetooth devices interactively
 
 ```bluetoothctl devices```
 
-**Pair with a device**
+**زوج مع جهاز**
 
 ```bluetoothctl pair [MAC_address]```
 
@@ -32,11 +32,11 @@ Manage Bluetooth devices interactively
 
 ```bluetoothctl trust [MAC_address]```
 
-**Disconnect a device**
+**افصل جهاز**
 
 ```bluetoothctl disconnect [MAC_address]```
 
-**Remove a paired device**
+**إزالة جهاز مقترن**
 
 ```bluetoothctl remove [MAC_address]```
 
@@ -65,7 +65,7 @@ Manage Bluetooth devices interactively
 > Mark device as trusted (auto-connect).
 
 **untrust** _MAC_
-> Remove trusted status from device.
+> إزالة الحالة الموثوق بها من الجهاز.
 
 **connect** _MAC_
 > Connect to a paired device.
@@ -74,10 +74,10 @@ Manage Bluetooth devices interactively
 > Disconnect from device.
 
 **remove** _MAC_
-> Remove device from known devices.
+> إزالة الجهاز من الأجهزة المعروفة.
 
 **info** _MAC_
-> Show detailed device information.
+> اعرض معلومات الجهاز المفصلة.
 
 **block** / **unblock** _MAC_
 > Block or unblock a device.

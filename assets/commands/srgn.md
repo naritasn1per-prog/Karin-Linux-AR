@@ -4,7 +4,7 @@ Syntax-aware grep and code editing tool
 
 # TLDR
 
-**Replace matching text**
+**استبدل النص المطابق**
 
 ```echo 'Hello World!' | srgn '[wW]orld' -- 'there'```
 
@@ -12,7 +12,7 @@ Syntax-aware grep and code editing tool
 
 ```echo 'hello' | srgn --upper '.*'```
 
-**Delete matching characters**
+**احذف الأحرف المطابقة**
 
 ```echo 'Hello World!' | srgn --delete '[!]'```
 

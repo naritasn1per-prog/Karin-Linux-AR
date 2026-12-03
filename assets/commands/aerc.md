@@ -20,7 +20,7 @@ Terminal email client with tabs and embedded terminal
 
 ```aerc mbox:[path/to/file.mbox]```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```aerc -C [path/to/aerc.conf]```
 
@@ -34,7 +34,7 @@ Terminal email client with tabs and embedded terminal
 > Show usage help and exit
 
 **-v**, **--version**
-> Print the installed version and exit
+> اطبع النسخة المثبتة و اخرج
 
 **-a** _name_, **--account** _name_
 > Load only the named account(s); comma-separated or repeated

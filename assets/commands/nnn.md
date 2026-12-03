@@ -4,7 +4,7 @@ terminal file manager
 
 # TLDR
 
-**Start file manager**
+**ابدأ مدير الملفات**
 
 ```nnn```
 
@@ -12,7 +12,7 @@ terminal file manager
 
 ```nnn [/path/to/dir]```
 
-**Show hidden files**
+**اعرض الملفات المخفية**
 
 ```nnn -H```
 
@@ -24,7 +24,7 @@ terminal file manager
 
 ```nnn -c```
 
-**Open with editor**
+**افتح مع المحرر**
 
 ```nnn -e```
 
@@ -42,7 +42,7 @@ _DIRECTORY_
 > Starting directory.
 
 **-H**
-> Show hidden files.
+> يعرض الملفات المخفية.
 
 **-d**
 > Detail mode.
@@ -51,13 +51,13 @@ _DIRECTORY_
 > No color.
 
 **-e**
-> Open text files in editor.
+> افتح ملفات نصية في المحرر.
 
 **-b** _FILE_
 > Bookmark file.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

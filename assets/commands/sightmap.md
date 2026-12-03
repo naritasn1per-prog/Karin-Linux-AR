@@ -78,7 +78,7 @@ Install via npm (**@sightmap/sightmap**) or build from the Go sources in the mon
 
 **version**
 
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 # CAVEATS
 

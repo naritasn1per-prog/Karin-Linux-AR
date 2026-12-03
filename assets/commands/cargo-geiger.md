@@ -39,7 +39,7 @@ Detect unsafe Rust code in dependency tree
 > Output format: ascii-tree (default) or json.
 
 **--no-default-features**
-> Do not activate the default feature.
+> لا تقم بتنشيط الميزة الافتراضية.
 
 **--features** _FEATURES_
 > Space or comma separated list of features to activate.

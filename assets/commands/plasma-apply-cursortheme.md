@@ -29,7 +29,7 @@ Show **help**
 > Name of cursor theme to apply
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

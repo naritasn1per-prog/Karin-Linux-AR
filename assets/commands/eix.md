@@ -43,7 +43,7 @@ Run `eix-update` to update the local package cache before searching.
 > Search in package descriptions
 
 **--license** _license_
-> Search by license
+> البحث عن طريق الترخيص
 
 **--not**
 > Negate the following condition
@@ -52,7 +52,7 @@ Run `eix-update` to update the local package cache before searching.
 > Compact output format
 
 **-e, --exact**
-> Exact name match
+> تطابق الاسم الدقيق
 
 # CAVEATS
 

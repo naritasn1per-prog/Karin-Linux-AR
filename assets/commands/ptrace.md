@@ -8,7 +8,7 @@ System call for process tracing and debugging
 
 ```strace [command]```
 
-**Attach to process**
+**إرفاق إلى عملية**
 
 ```strace -p [pid]```
 

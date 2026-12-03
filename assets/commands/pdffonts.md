@@ -42,10 +42,10 @@ lists fonts used in PDF documents
 > User password.
 
 **-v**
-> Print version.
+> يطبع الإصدار.
 
 **-h**
-> Print help.
+> يطبع المساعدة.
 
 # OUTPUT COLUMNS
 

@@ -30,7 +30,7 @@ _TEXT_
 > Text to convert. Standard input is read if omitted.
 
 **-d**
-> Decode paper tape from standard input.
+> فك شفرة الشريط الورقي من الإدخال القياسي.
 
 # DESCRIPTION
 

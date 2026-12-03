@@ -16,11 +16,11 @@ extracts and analyzes VBA macros
 
 ```olevba -d [document.doc]```
 
-**JSON output**
+**مخرجات بتنسيق JSON**
 
 ```olevba --json [document.docm]```
 
-**Analyze all files in directory**
+**تحليل جميع الملفات في الدليل**
 
 ```olevba [directory/]```
 
@@ -46,7 +46,7 @@ _FILE_
 > Show all information.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

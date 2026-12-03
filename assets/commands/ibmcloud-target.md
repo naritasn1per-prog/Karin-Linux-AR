@@ -4,7 +4,7 @@ sets or displays the targeted account, region, and resource group
 
 # TLDR
 
-**Show current target**
+**اعرض الهدف الحالي**
 
 ```ibmcloud target```
 

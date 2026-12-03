@@ -27,16 +27,16 @@ initializes the MariaDB data directory and system tables
 # PARAMETERS
 
 **--user** _user_
-> User for database files.
+> مستخدم لملفات قاعدة البيانات.
 
 **--datadir** _dir_
-> Data directory path.
+> مسار مجلد البيانات.
 
 **--basedir** _dir_
 > MariaDB base directory.
 
 **--defaults-file** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--auth-root-authentication-method** _method_
 > Root authentication method.

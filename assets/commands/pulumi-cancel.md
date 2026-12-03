@@ -4,11 +4,11 @@ Cancel an ongoing Pulumi stack update
 
 # TLDR
 
-**Cancel current update**
+**إلغاء التحديث الحالي**
 
 ```pulumi cancel```
 
-**Cancel in specific stack**
+**إلغاء في كومة محددة**
 
 ```pulumi cancel -s [stack]```
 
@@ -23,10 +23,10 @@ Cancel an ongoing Pulumi stack update
 # PARAMETERS
 
 **-s**, **--stack** _name_
-> Target stack.
+> المكدّس المستهدف.
 
 **-y**, **--yes**
-> Skip confirmation.
+> يتجاوز طلب التأكيد.
 
 # DESCRIPTION
 

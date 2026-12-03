@@ -8,7 +8,7 @@ Convert PNM to Utah RLE format
 
 ```pnmtorle [input.pnm] > [output.rle]```
 
-**Add alpha channel**
+**إضافة قناة ألفا**
 
 ```pnmtorle -alpha [mask.pgm] [input.pnm] > [output.rle]```
 
@@ -19,10 +19,10 @@ Convert PNM to Utah RLE format
 # PARAMETERS
 
 **-alpha** _file_
-> Alpha mask file.
+> ملف قناع ألفا.
 
 **-verbose**
-> Print progress information.
+> طباعة معلومات التقدم.
 
 # DESCRIPTION
 

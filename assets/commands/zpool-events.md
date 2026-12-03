@@ -12,7 +12,7 @@ Display ZFS pool event log
 
 ```zpool events -v```
 
-**Show events for specific pool**
+**اعرض أحداث لبركة محددة**
 
 ```zpool events [poolname]```
 
@@ -20,7 +20,7 @@ Display ZFS pool event log
 
 ```zpool events -f```
 
-**Clear event log**
+**امسح سجل الأحداث**
 
 ```zpool events -c```
 

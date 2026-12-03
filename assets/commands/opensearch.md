@@ -8,7 +8,7 @@ open-source search and analytics engine derived from Elasticsearch 7
 
 ```opensearch```
 
-**Start with specific config**
+**التشغيل بإعدادات محدّدة**
 
 ```opensearch -E path.data=[/data] -E path.logs=[/logs]```
 
@@ -43,7 +43,7 @@ open-source search and analytics engine derived from Elasticsearch 7
 > Suppress normal output to stdout.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

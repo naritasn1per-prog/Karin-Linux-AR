@@ -27,7 +27,7 @@ YAML/JSON diff tool for configuration files
 # PARAMETERS
 
 **between** _FILE1_ _FILE2_
-> Compare two files
+> قارن ملفين
 
 **-k, --kubernetes**
 > Compare Kubernetes manifests (ignore metadata timestamps)
@@ -51,10 +51,10 @@ YAML/JSON diff tool for configuration files
 > Disable table output styling
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -65,7 +65,7 @@ The tool is particularly useful for comparing Kubernetes manifests, configuratio
 # COMMANDS
 
 **between** _FILE1_ _FILE2_
-> Compare two files and show differences
+> قارن بين ملفين واظهر الاختلافات
 
 **json** _FILE_
 > Parse and validate JSON file
@@ -74,7 +74,7 @@ The tool is particularly useful for comparing Kubernetes manifests, configuratio
 > Parse and validate YAML file
 
 **version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

@@ -68,7 +68,7 @@ Remove files with a **specific original location**
 > Ignore nonexistent files
 
 **-v**, **--verbose**
-> Explain what is being done
+> شرح ما يجري القيام به
 
 **--trash-dir** _dir_
 > Use specified trash directory instead of the default.

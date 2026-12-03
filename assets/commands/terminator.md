@@ -59,13 +59,13 @@ Move between the **split panes**
 # PARAMETERS
 
 **-f, --fullscreen**
-> Start in fullscreen mode
+> يبدأ في وضع ملء الشاشة
 
 **-m, --maximise**
 > Start maximized
 
 **-b, --borderless**
-> Start without window decorations
+> ابدأ بدون ديكورات النوافذ
 
 **-T, --title _title_**
 > Set window title
@@ -74,7 +74,7 @@ Move between the **split panes**
 > Run command in the terminal
 
 **-l, --layout _layout_**
-> Load a specific layout
+> تحميل تخطيط معين
 
 **-p, --profile _profile_**
 > Use specified profile

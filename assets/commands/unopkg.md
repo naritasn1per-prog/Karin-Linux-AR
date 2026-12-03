@@ -34,13 +34,13 @@ Open **GUI** dialog
 > Add and deploy an extension
 
 **remove**
-> Remove an extension
+> إزالة امتداد
 
 **list**
 > List deployed extensions
 
 **gui**
-> Open extensions dialog
+> فتح مربع حوار الامتدادات
 
 **reinstall**
 > Reinstall all deployed extensions
@@ -48,7 +48,7 @@ Open **GUI** dialog
 # PARAMETERS
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

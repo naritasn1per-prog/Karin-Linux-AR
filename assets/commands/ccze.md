@@ -8,7 +8,7 @@ A robust log colorizer
 
 ```cat [/var/log/syslog] | ccze```
 
-**Follow log with colors**
+**اتبع سجل مع الألوان**
 
 ```tail -f [/var/log/syslog] | ccze```
 
@@ -84,7 +84,7 @@ Output defaults to ncurses mode but the `-A` flag produces raw ANSI output suita
 > Remove syslog-ng facility level information from log lines.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
 > Display usage summary and exit.

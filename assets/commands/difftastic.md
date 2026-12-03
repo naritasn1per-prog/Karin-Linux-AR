@@ -48,16 +48,16 @@ Structural diff tool with syntax awareness
 > Tab width for display (default: 4)
 
 **--width** _N_
-> Maximum width of output display
+> أقصى عرض لعرض الإخراج
 
 **--list-languages**
-> Print all supported languages
+> طباعة جميع اللغات المدعومة
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **-V, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

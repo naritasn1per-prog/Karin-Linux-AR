@@ -43,7 +43,7 @@ Multiple tones can be sequenced using the **-n** (new) option to separate distin
 > Duration in milliseconds (default: 200 ms)
 
 **-r** _count_
-> Number of repetitions
+> عدد التكرار
 
 **-d** _delay_
 > Delay between repetitions in milliseconds (default: 100 ms, not applied after the last repetition)
@@ -64,13 +64,13 @@ Multiple tones can be sequenced using the **-n** (new) option to separate distin
 > Read from stdin and beep after each character
 
 **-h**, **--help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 **-v**, **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--verbose**, **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # CAVEATS
 

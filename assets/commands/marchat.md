@@ -4,11 +4,11 @@ Lightweight real-time terminal chat with E2E encryption
 
 # TLDR
 
-**Start the chat server interactively**
+**ابدأ خادم الدردشة بشكل تفاعلي**
 
 ```marchat-server --interactive```
 
-**Start the server with the admin panel enabled**
+**بدء تشغيل الخادم مع تمكين لوحة المشرف**
 
 ```marchat-server --admin-panel```
 
@@ -24,11 +24,11 @@ Lightweight real-time terminal chat with E2E encryption
 
 ```marchat-client --server [ws://host:8080/ws] --username [name] --e2e --keystore-passphrase [passphrase]```
 
-**Reconnect using a saved profile**
+**أعد الاتصال باستخدام ملف تعريف محفوظ**
 
 ```marchat-client --quick-start```
 
-**Show server diagnostics**
+**أظهر تشخيصات الخادم**
 
 ```marchat-server --doctor```
 

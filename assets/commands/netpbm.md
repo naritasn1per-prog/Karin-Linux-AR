@@ -52,13 +52,13 @@ toolkit for image manipulation
 > Scale (resize) images.
 
 **pamflip**
-> Flip or rotate images.
+> قلب أو تدوير الصور.
 
 **pnmcrop**
 > Crop whitespace from edges.
 
 **ppmbrighten**
-> Adjust brightness and saturation.
+> ضبط السطوع والتشبع.
 
 **pnmcat**
 > Concatenate images side by side or vertically.

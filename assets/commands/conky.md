@@ -4,7 +4,7 @@ lightweight system monitor
 
 # TLDR
 
-**Start with default configuration**
+**ابدأ مع التكوين الافتراضي**
 
 ```conky```
 
@@ -12,7 +12,7 @@ lightweight system monitor
 
 ```conky -C```
 
-**Use a specific configuration file**
+**استخدم ملف تكوين معين**
 
 ```conky -c [path/to/config]```
 
@@ -48,7 +48,7 @@ lightweight system monitor
 > Run as daemon in background
 
 **-o, --own-window**
-> Create a separate window
+> أنشئ نافذة منفصلة
 
 **-p, --pause SECONDS**
 > Pause before startup
@@ -69,7 +69,7 @@ lightweight system monitor
 > Set Y position
 
 **-v, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CONFIGURATION
 

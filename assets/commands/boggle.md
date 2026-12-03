@@ -12,7 +12,7 @@ Word search game on a grid of letter cubes
 
 ```boggle -t [180]```
 
-**Set minimum word length**
+**حدّد الحد الأدنى لطول الكلمة**
 
 ```boggle -w [4]```
 
@@ -70,7 +70,7 @@ Type **?** during play for help. Words containing 'q' must have 'u' immediately 
 > Allow cubes to be reused, but not consecutively
 
 **++**
-> Allow cubes to be considered adjacent to themselves
+> السماح مكعبات أن تعتبر المجاورة لأنفسهم
 
 **boardspec**
 > Specify starting board as 16 letters, left-to-right, top-to-bottom

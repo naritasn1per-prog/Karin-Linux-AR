@@ -12,7 +12,7 @@ Enhanced interactive OCaml toplevel REPL
 
 ```utop -init [file.ml]```
 
-**Start with specific library**
+**ابدأ بمكتبة محددة**
 
 ```utop -require [lwt]```
 
@@ -46,10 +46,10 @@ Enhanced interactive OCaml toplevel REPL
 > Run in Emacs mode.
 
 **-stdin**
-> Read input from standard input.
+> قراءة المدخلات من المدخلات القياسية.
 
 **-help**
-> Display help.
+> يعرض المساعدة.
 
 # COMMANDS
 

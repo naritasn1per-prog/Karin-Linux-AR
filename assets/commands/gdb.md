@@ -12,11 +12,11 @@ interactive debugger for compiled programs
 
 ```gdb [program] [core]```
 
-**Attach to process**
+**إرفاق إلى عملية**
 
 ```gdb -p [pid]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```gdb --args [program] [arg1] [arg2]```
 
@@ -34,13 +34,13 @@ _PROGRAM_
 > Executable to debug.
 
 _CORE_
-> Core dump file.
+> ملف تفريغ الأساسية.
 
 **-p** _PID_
 > Attach to running process.
 
 **--args**
-> Pass arguments to program.
+> تمرير الحجج إلى البرنامج.
 
 **-x** _FILE_
 > Execute GDB commands from file.
@@ -49,10 +49,10 @@ _CORE_
 > Suppress startup messages.
 
 **--tui**
-> Enable text user interface.
+> تمكين واجهة مستخدم النص.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

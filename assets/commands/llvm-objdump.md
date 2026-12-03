@@ -8,11 +8,11 @@ displays information about object files
 
 ```llvm-objdump -d [file.o]```
 
-**Show all headers**
+**أظهر كل الترويسات**
 
 ```llvm-objdump -x [file]```
 
-**Show section headers**
+**أظهر ترويسات القسم**
 
 ```llvm-objdump -h [file]```
 
@@ -41,10 +41,10 @@ displays information about object files
 > Disassemble all sections.
 
 **-S**, **--source**
-> Show source with disassembly.
+> اعرض المصدر مع التفكيك.
 
 **-h**, **--headers**
-> Show section headers.
+> أظهر ترويسات القسم.
 
 **-x**, **--all-headers**
 > Show all headers.

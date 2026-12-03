@@ -39,7 +39,7 @@ Show progress of running coreutils commands
 # PARAMETERS
 
 **-M**, **--monitor**
-> Continuous monitoring mode.
+> وضع المراقبة المستمرة.
 
 **-w**, **--wait**
 > Wait for processes to complete.
@@ -51,7 +51,7 @@ Show progress of running coreutils commands
 > Monitor specific PID.
 
 **-i** _SEC_, **--interval** _SEC_
-> Update interval in seconds.
+> تحديث الفاصل الزمني في ثوان.
 
 **-a**, **--additional-command** _CMD_
 > Add custom command to monitor.
@@ -63,10 +63,10 @@ Show progress of running coreutils commands
 > Quieter output.
 
 **-v**, **--version**
-> Show version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ DNS zone validator and debugger
 
 ```dnswalk -l [domain.com.]```
 
-**Debug mode**
+**وضع تصحيح الأخطاء**
 
 ```dnswalk -d [domain.com.]```
 
@@ -52,7 +52,7 @@ _DOMAIN_
 > Turn on all warning flags.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

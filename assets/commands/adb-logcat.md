@@ -53,7 +53,7 @@ Filter expressions allow you to select which log messages to display based on ta
 > Dump log and exit (don't block)
 
 **-f** _file_
-> Write output to file
+> اكتب الإخراج إلى ملف
 
 **-g**
 > Print the size of the specified log buffer and exit

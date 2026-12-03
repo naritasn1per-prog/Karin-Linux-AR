@@ -4,7 +4,7 @@ manage MaxCompute (ODPS) resources
 
 # TLDR
 
-**List all resources in the current project**
+**قائمة بجميع الموارد في المشروع الحالي**
 
 ```list resources;```
 
@@ -28,7 +28,7 @@ manage MaxCompute (ODPS) resources
 
 ```desc resource [resource_name];```
 
-**Download a resource to a local path**
+**تنزيل مورد إلى مسار محلي**
 
 ```get resource [resource_name] [path/to/output];```
 
@@ -58,7 +58,7 @@ manage MaxCompute (ODPS) resources
 > Resource name to use instead of the file or table name. Not supported for jar and py.
 
 **comment** '_TEXT_'
-> Add a comment to the resource.
+> إضافة تعليق إلى المورد.
 
 **partition** (_SPEC_)
 > Add only the given partition of a table.

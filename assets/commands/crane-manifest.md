@@ -26,7 +26,7 @@ retrieve container image manifest
 > Specifies the platform in the form os/arch[/variant][:osversion] (e.g. linux/amd64). Default: all.
 
 **--insecure**
-> Allow image references to be fetched without TLS.
+> يسمح بجلب مراجع الصور دون TLS.
 
 **-v**, **--verbose**
 > Enable debug logs.

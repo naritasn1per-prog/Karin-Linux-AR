@@ -8,15 +8,15 @@ Simple serial device terminal emulator
 
 ```tio [/dev/ttyUSB0]```
 
-**Connect with baud rate**
+**الاتصال مع معدل الباود**
 
 ```tio -b [115200] [/dev/ttyUSB0]```
 
-**Connect with settings**
+**الاتصال مع الإعدادات**
 
 ```tio -b [9600] -d [8] -s [1] -p [none] [/dev/ttyUSB0]```
 
-**Enable local echo**
+**مكّن الصدى المحلي**
 
 ```tio -e [/dev/ttyUSB0]```
 
@@ -43,10 +43,10 @@ Simple serial device terminal emulator
 > Parity (none, odd, even).
 
 **-e**
-> Enable local echo.
+> مكّن الصدى المحلي.
 
 **-l** _file_
-> Log to file.
+> يكتب رسائل السجل إلى ملف.
 
 **-t**
 > Enable timestamps.

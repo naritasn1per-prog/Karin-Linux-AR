@@ -4,11 +4,11 @@ Generate beautiful images of source code
 
 # TLDR
 
-**Generate image from file**
+**توليد صورة من ملف**
 
 ```carbon-now [file.js]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```carbon-now [file.py] --interactive```
 
@@ -16,7 +16,7 @@ Generate beautiful images of source code
 
 ```carbon-now [file.rs] --save-to [~/images]```
 
-**Save with custom name**
+**حفظ باسم مخصّص**
 
 ```carbon-now [file.go] --save-as [my-code]```
 
@@ -28,7 +28,7 @@ Generate beautiful images of source code
 
 ```echo '[code]' | carbon-now```
 
-**Copy result to clipboard**
+**انسخ النتيجة إلى الحافظة**
 
 ```carbon-now [file.ts] --to-clipboard```
 
@@ -36,7 +36,7 @@ Generate beautiful images of source code
 
 ```carbon-now [file.js] --preset [my-preset]```
 
-**Specific line range**
+**نطاق خط محدد**
 
 ```carbon-now [file.py] --start [5] --end [15]```
 
@@ -54,7 +54,7 @@ The tool uses a headless browser (Playwright) to render images through the Carbo
 # PARAMETERS
 
 **-i**, **--interactive**
-> Customize settings before generating
+> تخصيص الإعدادات قبل توليد
 
 **-s**, **--start** _line_
 > Starting line of input
@@ -72,13 +72,13 @@ The tool uses a headless browser (Playwright) to render images through the Carbo
 > Image filename without extension
 
 **--from-clipboard**
-> Read input from clipboard
+> قراءة المدخلات من الحافظة
 
 **--to-clipboard**
-> Copy image to clipboard
+> نسخ الصورة إلى الحافظة
 
 **--open-in-browser**
-> Open in browser instead of saving
+> افتح في المتصفح بدلاً من الحفظ
 
 **--config** _path_
 > Use a different, local config file (read-only)

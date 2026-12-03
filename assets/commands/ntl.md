@@ -4,7 +4,7 @@ netlify CLI shorthand
 
 # TLDR
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```ntl dev```
 
@@ -16,7 +16,7 @@ netlify CLI shorthand
 
 ```ntl deploy --prod```
 
-**Open site in browser**
+**افتح الموقع في المتصفح**
 
 ```ntl open```
 
@@ -31,7 +31,7 @@ netlify CLI shorthand
 # PARAMETERS
 
 **dev**
-> Start local development server.
+> بدء خادم التنمية المحلية.
 
 **deploy**
 > Deploy site to Netlify.
@@ -40,7 +40,7 @@ netlify CLI shorthand
 > Deploy to production.
 
 **open**
-> Open site in browser.
+> افتح الموقع في المتصفح.
 
 **sites:list**
 > List all sites.
@@ -49,7 +49,7 @@ netlify CLI shorthand
 > Authenticate with Netlify.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -4,7 +4,7 @@ identifies outdated dependencies in package.json
 
 # TLDR
 
-**Check for updates**
+**تحقق من التحديثات**
 
 ```ncu```
 
@@ -12,7 +12,7 @@ identifies outdated dependencies in package.json
 
 ```ncu -u```
 
-**Check specific packages**
+**تحقق من حزم محددة**
 
 ```ncu [lodash] [react]```
 
@@ -63,13 +63,13 @@ Check **globally installed** packages
 > Only include package names matching a string, glob, list or /regex/.
 
 **-x**, **--reject** _PATTERN_
-> Exclude matching packages.
+> استبعاد حزم مطابقة.
 
 **--dep** _SECTIONS_
 > Check only these dependency sections: dev, optional, peer, prod, packageManager.
 
 **-g**, **--global**
-> Check global packages instead of the current project.
+> تحقق من الحزم العالمية بدلاً من المشروع الحالي.
 
 **-p**, **--packageManager** _PM_
 > npm (default), yarn, pnpm, deno, bun or staticRegistry.

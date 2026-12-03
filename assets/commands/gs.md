@@ -57,7 +57,7 @@ List available **devices**
 > Do not pause between pages
 
 **-dBATCH**
-> Exit after processing files
+> الخروج بعد معالجة الملفات
 
 **-dQUIET or -q**
 > Suppress normal output messages
@@ -75,7 +75,7 @@ List available **devices**
 > Set paper size (a4, letter, legal, etc.)
 
 **-I DIRECTORIES**
-> Add library search paths
+> إضافة مسارات بحث المكتبة
 
 **-h or -?**
 > Display help and available devices

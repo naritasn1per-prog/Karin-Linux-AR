@@ -4,11 +4,11 @@ Simple but flexible terminal text editor
 
 # TLDR
 
-**Open a file**
+**فتح ملف**
 
 ```ox [path/to/file]```
 
-**Open multiple files**
+**فتح عدة ملفات**
 
 ```ox [file1] [file2]```
 

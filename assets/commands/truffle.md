@@ -16,7 +16,7 @@ Ethereum smart contract development framework
 
 ```truffle migrate```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```truffle test```
 
@@ -55,7 +55,7 @@ Ethereum smart contract development framework
 # PARAMETERS
 
 **init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **compile**
 > Compile contracts.
@@ -64,7 +64,7 @@ Ethereum smart contract development framework
 > Deploy contracts.
 
 **test**
-> Run tests.
+> يشغّل الاختبارات.
 
 **console**
 > Interactive console.

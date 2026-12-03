@@ -4,23 +4,23 @@ manage Docker system resources and disk usage
 
 # TLDR
 
-**Show disk usage**
+**أظهر استخدام القرص**
 
 ```docker system df```
 
-**Show detailed disk usage**
+**أظهر استخدام القرص التفصيلي**
 
 ```docker system df -v```
 
-**Remove unused data**
+**إزالة البيانات غير المستخدمة**
 
 ```docker system prune```
 
-**Remove all unused data including volumes**
+**إزالة جميع البيانات غير المستخدمة بما في ذلك وحدات التخزين**
 
 ```docker system prune -a --volumes```
 
-**Show system information**
+**اعرض معلومات النظام**
 
 ```docker system info```
 

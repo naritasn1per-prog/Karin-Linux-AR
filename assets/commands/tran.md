@@ -12,11 +12,11 @@ Securely transfer files between computers with TUI
 
 ```tran --start-dir [/path/to/dir]```
 
-**Send a file or directory to a remote computer**
+**إرسال ملف أو دليل إلى جهاز كمبيوتر بعيد**
 
 ```tran send [file_or_directory]```
 
-**Receive files from a remote computer**
+**استقبال الملفات من جهاز كمبيوتر عن بعد**
 
 ```tran receive [password]```
 
@@ -40,10 +40,10 @@ Securely transfer files between computers with TUI
 # SUBCOMMANDS
 
 **send** _file_or_directory_
-> Send a file or directory to a remote computer.
+> إرسال ملف أو دليل إلى جهاز كمبيوتر بعيد.
 
 **receive** _password_
-> Receive files from a remote computer using a password.
+> تلقي الملفات من جهاز كمبيوتر بعيد باستخدام كلمة مرور.
 
 **auth login**
 > Authenticate with GitHub.

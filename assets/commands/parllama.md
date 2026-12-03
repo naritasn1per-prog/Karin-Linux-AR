@@ -58,7 +58,7 @@ Run **without saving** settings or chats for this session
 > Auto-name sessions using the LLM. Default: 0.
 
 **--restore-defaults**
-> Restore default settings and theme.
+> استعد الإعدادات الافتراضية والسمة.
 
 **--purge-cache**
 > Purge cached data.
@@ -70,13 +70,13 @@ Run **without saving** settings or chats for this session
 > Purge all custom prompts.
 
 **--no-save**
-> Do not save settings for this session.
+> لا تقم بحفظ الإعدادات لهذه الجلسة.
 
 **--no-chat-save**
-> Do not save chats for this session.
+> لا تحفظ الدردشات لهذه الجلسة.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

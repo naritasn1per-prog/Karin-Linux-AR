@@ -42,7 +42,7 @@ Show current **secure boot status**
 > Show secure boot status
 
 **create-keys**
-> Generate custom secure boot keys
+> توليد مفاتيح التمهيد آمنة مخصصة
 
 **enroll-keys**
 > Enroll keys into UEFI firmware

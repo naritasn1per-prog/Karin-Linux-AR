@@ -28,7 +28,7 @@ API documentation generator for PHP
 
 ```doctum update [doctum.php] --ignore-parse-errors --no-progress```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```doctum update -v [doctum.php]```
 
@@ -54,31 +54,31 @@ _CONFIG-FILE_
 > Parse source without rendering.
 
 **version**
-> Show version data.
+> اعرض بيانات الإصدارة.
 
 **--force**
-> Rebuild from scratch.
+> إعادة البناء من الصفر.
 
 **--only-version** _VERSION_
-> Restrict build to the specified version only.
+> تقييد البناء إلى الإصدار المحدد فقط.
 
 **--no-progress**
-> Disable the progress bar.
+> عطّل شريط التقدّم.
 
 **--ignore-parse-errors**
 > Ignore parse errors and exit with code 0.
 
 **--output-format** _FORMAT_
-> Format used to display errors.
+> تنسيق يستخدم لعرض الأخطاء.
 
 **--print-frozen-errors**
 > Print errors for frozen versions.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

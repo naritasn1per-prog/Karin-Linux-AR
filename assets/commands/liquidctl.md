@@ -12,11 +12,11 @@ controls liquid coolers and RGB devices
 
 ```liquidctl initialize```
 
-**Set pump speed**
+**تعيين سرعة مضخة**
 
 ```liquidctl set pump speed [50]```
 
-**Set fan curve**
+**تعيين منحنى مروحة**
 
 ```liquidctl set fan speed 20 30 30 50 40 70 50 100```
 
@@ -24,7 +24,7 @@ controls liquid coolers and RGB devices
 
 ```liquidctl set led color fixed [ff0000]```
 
-**Show device status**
+**اعرض حالة الجهاز**
 
 ```liquidctl status```
 
@@ -35,7 +35,7 @@ controls liquid coolers and RGB devices
 # PARAMETERS
 
 _COMMAND_
-> Operation to perform.
+> العملية المطلوب تنفيذها.
 
 **list**
 > List supported devices.
@@ -44,16 +44,16 @@ _COMMAND_
 > Initialize device.
 
 **status**
-> Show device status.
+> اعرض حالة الجهاز.
 
 **set** _CHANNEL_ _MODE_ _VALUE_
-> Configure device settings.
+> اضبط إعدادات الجهاز.
 
 **--match** _PATTERN_
-> Match specific device.
+> تطابق جهاز معين.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

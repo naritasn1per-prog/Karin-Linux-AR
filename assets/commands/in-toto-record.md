@@ -73,13 +73,13 @@ creates supply chain attestations for build steps
 > Generate metadata using DSSE (experimental).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Suppress all output.
+> قمع كل الإخراج.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

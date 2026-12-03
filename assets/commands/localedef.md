@@ -33,10 +33,10 @@ Display **help**
 > Locale definition input file
 
 **-f, --charmap FILE**
-> Character map file
+> ملف خريطة الحرف
 
 **-c, --force**
-> Create output even with warnings
+> إنشاء الإخراج حتى مع التحذيرات
 
 **--delete-from-archive**
 > Delete locale from archive
@@ -45,7 +45,7 @@ Display **help**
 > Add compiled locale to archive
 
 **-?, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

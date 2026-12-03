@@ -28,11 +28,11 @@ List, create, or delete database branches
 
 ```dolt branch -D [name]```
 
-**Rename the current branch**
+**إعادة تسمية الفرع الحالي**
 
 ```dolt branch -m [new_name]```
 
-**Copy a branch**
+**انسخ فرع**
 
 ```dolt branch -c [old_name] [new_name]```
 
@@ -65,10 +65,10 @@ List, create, or delete database branches
 > Shortcut for **--delete --force**.
 
 **-m**, **--move**
-> Rename a branch.
+> إعادة تسمية فرع.
 
 **-c**, **--copy**
-> Copy a branch to a new name.
+> انسخ فرعاً إلى اسم جديد.
 
 **-f**, **--force**
 > Reset a branch to a start point even if it already exists, force rename/copy even if the target name exists, or allow deleting an unmerged branch.
@@ -83,7 +83,7 @@ List, create, or delete database branches
 > Show commit hash and subject line for each branch. Use **-vv** to also show upstream branch name.
 
 **-t**, **--track**
-> Set up upstream tracking for a remote branch.
+> إعداد تتبع المنبع لفرع بعيد.
 
 **--show-current**
 > Print the name of the current active branch.

@@ -37,7 +37,7 @@ _PATH_
 > Search path.
 
 **-i**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 **-l**
 > Files only.

@@ -12,7 +12,7 @@ privacy-focused Firefox fork with enhanced security defaults
 
 ```librewolf [https://example.com]```
 
-**Open in private browsing mode**
+**افتح في وضع التصفح الخاص**
 
 ```librewolf --private-window```
 
@@ -24,11 +24,11 @@ privacy-focused Firefox fork with enhanced security defaults
 
 ```librewolf --new-tab [url]```
 
-**Use specific profile**
+**استخدم ملف تعريف محدد**
 
 ```librewolf -P [profile-name]```
 
-**Start profile manager**
+**ابدأ مدير الملف الشخصي**
 
 ```librewolf --ProfileManager```
 
@@ -55,7 +55,7 @@ privacy-focused Firefox fork with enhanced security defaults
 > Use specified profile.
 
 **--ProfileManager**
-> Open profile manager.
+> افتح مدير الملف الشخصي.
 
 **--safe-mode**
 > Start with add-ons disabled.
@@ -64,7 +64,7 @@ privacy-focused Firefox fork with enhanced security defaults
 > Run without GUI.
 
 **--search** _term_
-> Search using default search engine.
+> البحث باستخدام محرك البحث الافتراضي.
 
 **--screenshot** _file_
 > Take screenshot of a URL (use with --headless).

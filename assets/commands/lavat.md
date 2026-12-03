@@ -63,7 +63,7 @@ Terminal lava lamp animation with metaballs
 > Number of metaballs. Default is _10_.
 
 **-F** _chars_
-> Custom character set used to render density levels.
+> مجموعة أحرف مخصصة تستخدم لتقديم مستويات الكثافة.
 
 **-C**
 > Confine metaballs inside the terminal bounds.
@@ -72,7 +72,7 @@ Terminal lava lamp animation with metaballs
 > Enable one of three preset party (color-cycling) modes.
 
 **-h**
-> Print help and exit.
+> يطبع المساعدة ثم ينهي التنفيذ.
 
 # RUNTIME KEYS
 
@@ -95,7 +95,7 @@ Terminal lava lamp animation with metaballs
 > Toggle party mode.
 
 **q** or **Esc**
-> Quit.
+> إنهاء التنفيذ.
 
 # DESCRIPTION
 

@@ -8,11 +8,11 @@ Shadowsocks local SOCKS5 proxy client
 
 ```ss-local -s [server] -p [8388] -l [1080] -k [password] -m [aes-256-gcm]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```ss-local -c [/etc/shadowsocks/config.json]```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```ss-local -c [config.json] -v```
 
@@ -28,7 +28,7 @@ Shadowsocks local SOCKS5 proxy client
 
 ```ss-local -c [config.json] --plugin [v2ray-plugin] --plugin-opts "[tls;host=example.com]"```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```ss-local -c [config.json] -f [/var/run/ss-local.pid]```
 
@@ -42,7 +42,7 @@ Shadowsocks local SOCKS5 proxy client
 > Remote server hostname or IP.
 
 **-p** _PORT_
-> Remote server port.
+> منفذ الخادم البعيد.
 
 **-l** _PORT_
 > Local SOCKS5 listening port.
@@ -60,7 +60,7 @@ Shadowsocks local SOCKS5 proxy client
 > Local bind address.
 
 **-i** _INTERFACE_
-> Outgoing network interface.
+> واجهة الشبكة الصادرة.
 
 **-t** _SECONDS_
 > Socket timeout (default: 60).
@@ -84,7 +84,7 @@ Shadowsocks local SOCKS5 proxy client
 > Prefer IPv6 for hostname resolution.
 
 **-v**
-> Verbose logging.
+> التسجيل المفصّل.
 
 **--fast-open**
 > Enable TCP Fast Open.
@@ -114,7 +114,7 @@ Shadowsocks local SOCKS5 proxy client
 > Pre-shared key as Base64 (alternative to -k).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

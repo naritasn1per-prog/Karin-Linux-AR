@@ -30,10 +30,10 @@ Create user on a **remote** homeserver
 > Path to Synapse homeserver.yaml configuration
 
 **--user** _name_
-> Username for the new account
+> اسم المستخدم للحساب الجديد
 
 **--password** _password_
-> Password for the new account
+> كلمة المرور للحساب الجديد
 
 **--admin**
 > Create an administrator account
@@ -48,7 +48,7 @@ Create user on a **remote** homeserver
 > User type as specified in synapse.api.constants.UserTypes.
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **server_url**
 > Homeserver URL (default: https://localhost:8448).

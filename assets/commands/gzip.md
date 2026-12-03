@@ -61,19 +61,19 @@ gzip is widely supported and commonly used for compressing individual files, cre
 > Write to stdout, keep original files.
 
 **-k**, **--keep**
-> Keep original files.
+> احتفظ بالملفات الأصلية.
 
 **-l**, **--list**
 > List compression info.
 
 **-t**, **--test**
-> Test integrity.
+> يتحقّق من سلامة البيانات.
 
 **-f**, **--force**
 > Force compression/decompression.
 
 **-r**, **--recursive**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **-n**, **--no-name**
 > Don't save original name/timestamp.
@@ -91,10 +91,10 @@ gzip is widely supported and commonly used for compressing individual files, cre
 > Fastest compression (-1).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-q**, **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 # CAVEATS
 

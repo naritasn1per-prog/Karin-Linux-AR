@@ -4,15 +4,15 @@ Package Electron apps for distribution
 
 # TLDR
 
-**Package for current platform**
+**حزمة للمنصة الحالية**
 
 ```electron-packager [.] [app_name]```
 
-**Package for specific platform**
+**حزمة لمنصة محددة**
 
 ```electron-packager [.] [app_name] --platform=[darwin] --arch=[x64]```
 
-**Package for all platforms**
+**حزمة لجميع المنصات**
 
 ```electron-packager [.] [app_name] --all```
 
@@ -20,7 +20,7 @@ Package Electron apps for distribution
 
 ```electron-packager [.] [app_name] --icon=[icon.icns]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```electron-packager [.] [app_name] --out=[dist]```
 
@@ -41,16 +41,16 @@ Package Electron apps for distribution
 > Target architecture (x64, arm64, ia32).
 
 **--all**
-> Build for all platforms.
+> بناء لجميع المنصات.
 
 **--icon** _path_
 > Application icon.
 
 **--out** _directory_
-> Output directory.
+> مجلد المخرجات.
 
 **--overwrite**
-> Overwrite existing output.
+> يستبدل المخرجات الموجودة.
 
 **--asar**
 > Package as ASAR archive.

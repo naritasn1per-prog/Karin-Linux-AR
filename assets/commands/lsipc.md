@@ -51,7 +51,7 @@ Output as **JSON**
 > Show details for specific resource ID
 
 **-o, --output COLUMNS**
-> Select output columns
+> انتقِ مخرجات أعمدة
 
 **-J, --json**
 > JSON output format

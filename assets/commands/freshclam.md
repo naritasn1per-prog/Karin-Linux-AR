@@ -4,7 +4,7 @@ ClamAV virus database updater
 
 # TLDR
 
-**Update virus definitions**
+**تحديث تعريفات الفيروسات**
 
 ```freshclam```
 
@@ -16,7 +16,7 @@ ClamAV virus database updater
 
 ```freshclam -d```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```freshclam -v```
 
@@ -37,13 +37,13 @@ ClamAV virus database updater
 > Daily checks when running as daemon.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--check**
-> Check for updates without downloading.
+> تحقق من وجود تحديثات دون تنزيل.
 
 **--config-file** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-l** _FILE_, **--log** _FILE_
 > Log file path.
@@ -61,13 +61,13 @@ ClamAV virus database updater
 > Write all log output to stdout.
 
 **--show-progress**
-> Show a progress bar during downloads.
+> أظهر شريط تقدم أثناء التنزيلات.
 
 **--quiet**
 > Only print error messages.
 
 **--no-warnings**
-> Suppress warning messages.
+> يحجب رسائل التحذير.
 
 **--update-db** _NAME_
 > Only update the named database (`main`, `daily`, `bytecode`).
@@ -79,10 +79,10 @@ ClamAV virus database updater
 > Run _CMD_ when an update fails.
 
 **-V**, **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

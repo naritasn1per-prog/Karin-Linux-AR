@@ -54,10 +54,10 @@ Highly configurable modal text editor
 > Recovery mode (recover from swap file)
 
 **-p**
-> Open files in tabs
+> افتح الملفات في الألسنة
 
 **-o**
-> Open files in horizontal splits
+> فتح الملفات في انقسامات أفقية
 
 **-O**
 > Open files in vertical splits
@@ -69,7 +69,7 @@ Highly configurable modal text editor
 > Binary mode
 
 **-x**
-> Edit encrypted file
+> تحرير ملف مشفر
 
 **-u** _vimrc_
 > Use specified vimrc file

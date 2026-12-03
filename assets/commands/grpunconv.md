@@ -22,7 +22,7 @@ revert from shadow group format
 > Chroot directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

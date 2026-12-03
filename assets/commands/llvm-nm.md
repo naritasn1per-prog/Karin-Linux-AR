@@ -12,7 +12,7 @@ lists symbols from object files, archives, and executables
 
 ```llvm-nm --extern-only [file.o]```
 
-**Show only undefined symbols**
+**أظهر الرموز غير المعرفة فقط**
 
 ```llvm-nm --undefined-only [file.o]```
 
@@ -34,7 +34,7 @@ lists symbols from object files, archives, and executables
 > Show only external symbols.
 
 **--undefined-only**
-> Show only undefined symbols.
+> اعرض الرموز غير المعرفة فقط.
 
 **--defined-only**
 > Show only defined symbols.

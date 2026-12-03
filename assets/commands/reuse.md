@@ -8,7 +8,7 @@ Manage FSFE REUSE software licensing compliance
 
 ```reuse lint```
 
-**Add license header**
+**أضف ترويسة الترخيص**
 
 ```reuse annotate --license [MIT] --copyright "[Author]" [file]```
 
@@ -24,7 +24,7 @@ Manage FSFE REUSE software licensing compliance
 
 ```reuse init```
 
-**Show file status**
+**اعرض حالة الملف**
 
 ```reuse status```
 
@@ -38,16 +38,16 @@ Manage FSFE REUSE software licensing compliance
 > Check compliance.
 
 **annotate**
-> Add license headers.
+> أضف ترويسات الترخيص.
 
 **download**
-> Get license text.
+> احصل على نص الترخيص.
 
 **spdx**
 > Generate SPDX file.
 
 **init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **--license** _ID_
 > SPDX license identifier.

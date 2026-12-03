@@ -20,7 +20,7 @@ alias or variant of HTTPie for HTTPS requests
 
 ```https [url] Authorization:"Bearer token"```
 
-**Download file**
+**تنزيل ملف**
 
 ```https --download [url]```
 
@@ -82,7 +82,7 @@ _DATA_
 > Build and print the request without sending it over the network.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

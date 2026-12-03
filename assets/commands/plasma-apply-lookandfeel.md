@@ -36,7 +36,7 @@ Display **help**
 > Platform plugin (offscreen for headless)
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

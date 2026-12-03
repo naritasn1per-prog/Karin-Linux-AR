@@ -38,7 +38,7 @@ Prune unreachable objects from the object database
 > Do not remove anything, just report what would be removed.
 
 **-v**, **--verbose**
-> Report all removed objects.
+> الإبلاغ عن جميع الكائنات التي تمت إزالتها.
 
 **--progress**
 > Show progress while pruning.
@@ -47,7 +47,7 @@ Prune unreachable objects from the object database
 > Only prune loose objects older than _time_ (e.g. `now`, `2.weeks.ago`).
 
 **--**
-> Treat the remaining arguments as heads rather than options.
+> تعامل مع الحجج المتبقية كرؤوس بدلاً من الخيارات.
 
 _heads_
 > Additional refs whose reachable objects should be kept, in addition to all packed refs.

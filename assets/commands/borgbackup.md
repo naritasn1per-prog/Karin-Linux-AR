@@ -8,11 +8,11 @@ Deduplicating backup with compression and encryption
 
 ```borg init --encryption=repokey [/path/to/repo]```
 
-**Create a backup**
+**إنشاء نسخة احتياطية**
 
 ```borg create [/path/to/repo]::[archive_name] [/path/to/source]```
 
-**Create backup with compression and statistics**
+**إنشاء نسخة احتياطية مع ضغط والإحصاءات**
 
 ```borg create --stats --compression lz4 [/path/to/repo]::[archive_name] [/path/to/source]```
 
@@ -24,7 +24,7 @@ Deduplicating backup with compression and encryption
 
 ```borg list [/path/to/repo]::[archive_name]```
 
-**Extract an archive**
+**استخراج أرشيف**
 
 ```borg extract [/path/to/repo]::[archive_name]```
 
@@ -50,13 +50,13 @@ Deduplicating backup with compression and encryption
 > Initialize a new backup repository.
 
 **create**
-> Create a new backup archive.
+> إنشاء أرشيف نسخ احتياطي جديد.
 
 **list**
 > List repository contents or archive files.
 
 **extract**
-> Extract files from an archive.
+> استخراج الملفات من أرشيف.
 
 **delete**
 > Delete archives.
@@ -68,7 +68,7 @@ Deduplicating backup with compression and encryption
 > Mount/unmount archive as FUSE filesystem.
 
 **info**
-> Show archive or repository information.
+> إظهار معلومات الأرشيف أو المستودع.
 
 **check**
 > Verify repository consistency.
@@ -80,13 +80,13 @@ Deduplicating backup with compression and encryption
 > Compression: none, lz4, zstd, zlib, lzma.
 
 **--exclude** _pattern_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **--progress**
 > Show progress during operations.
 
 **-v**, **--verbose**
-> Increase output verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **--stats**
 > Print statistics about the created archive (file count, size, dedup ratio).

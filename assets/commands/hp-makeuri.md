@@ -39,10 +39,10 @@ _IP-ADDRESS_
 > Network port.
 
 **-s** _SERIAL_
-> Serial number filter.
+> مرشح الرقم التسلسلي.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

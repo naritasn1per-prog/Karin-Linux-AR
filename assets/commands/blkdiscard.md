@@ -49,7 +49,7 @@ Discard in **512 MiB** steps (avoids long uninterruptible operations)
 > Disable exclusive-open check, allowing operation on mounted devices. Use with caution.
 
 **-q, --quiet**
-> Suppress warning messages.
+> يحجب رسائل التحذير.
 
 **-v, --verbose**
 > Print aligned offset and length values and progress information.

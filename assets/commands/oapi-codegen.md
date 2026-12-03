@@ -12,7 +12,7 @@ generates Go code from OpenAPI 3
 
 ```oapi-codegen -generate client -package [api] [spec.yaml] > [client.go]```
 
-**Generate types only**
+**توليد أنواع فقط**
 
 ```oapi-codegen -generate types -package [api] [spec.yaml] > [types.go]```
 
@@ -20,7 +20,7 @@ generates Go code from OpenAPI 3
 
 ```oapi-codegen --config [config.yaml] [spec.yaml]```
 
-**Generate all components**
+**توليد جميع المكونات**
 
 ```oapi-codegen -generate server,client,types -package [api] [spec.yaml]```
 
@@ -37,10 +37,10 @@ generates Go code from OpenAPI 3
 > Go package name.
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **--config** _file_
-> Config file.
+> ملف الإعدادات.
 
 **-include-tags** _tags_
 > Include only these tags.

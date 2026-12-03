@@ -93,7 +93,7 @@ Incremental bisect-style merging
 > Force start even if one is already in progress.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

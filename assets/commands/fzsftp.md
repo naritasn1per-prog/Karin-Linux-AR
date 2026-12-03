@@ -4,7 +4,7 @@ SFTP connection handler of FileZilla
 
 # TLDR
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```fzsftp -V```
 
@@ -16,11 +16,11 @@ SFTP connection handler of FileZilla
 
 ```fzsftp -P [2222] [user@host]```
 
-**Use a specific private key file**
+**استخدم ملف مفتاح خاص محدد**
 
 ```fzsftp -i [key.ppk] [user@host]```
 
-**Run commands from a batch file**
+**تشغيل الأوامر من ملف دفعة**
 
 ```fzsftp -b [commands.txt] [user@host]```
 
@@ -35,7 +35,7 @@ SFTP connection handler of FileZilla
 # PARAMETERS
 
 **-V**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-P** _port_
 > Connect to specified port.
@@ -47,13 +47,13 @@ SFTP connection handler of FileZilla
 > Login with specified password (insecure).
 
 **-i** _keyfile_
-> Private key file for user authentication.
+> ملف المفتاح الخاص لمصادقة المستخدم.
 
 **-b** _file_
 > Use specified batch file.
 
 **-bc**
-> Output batch file commands.
+> إخراج أوامر ملف دفعة.
 
 **-be**
 > Don't stop batch file processing on errors.

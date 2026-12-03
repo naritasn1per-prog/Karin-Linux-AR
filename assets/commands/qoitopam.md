@@ -8,7 +8,7 @@ Convert QOI images to PAM format
 
 ```qoitopam [input.qoi] > [output.pam]```
 
-**Convert from stdin**
+**تحويل البيانات المقروءة من الإدخال القياسي stdin**
 
 ```qoitopam < [input.qoi] > [output.pam]```
 

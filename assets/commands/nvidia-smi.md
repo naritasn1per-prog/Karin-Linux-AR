@@ -60,7 +60,7 @@ command-line utility for monitoring and managing NVIDIA GPU devices
 
 ```sudo nvidia-smi -i [0] -r```
 
-**Show driver version**
+**أظهر إصدارة برنامج التشغيل**
 
 ```nvidia-smi --query-gpu=driver_version --format=csv,noheader```
 

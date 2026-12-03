@@ -8,11 +8,11 @@ captures and displays HTTP traffic in real-time
 
 ```sudo httpflow -i [eth0]```
 
-**Filter by port**
+**تصفية حسب المنفذ**
 
 ```sudo httpflow -i [eth0] 'port 80'```
 
-**Save to file**
+**حفظ إلى ملف**
 
 ```sudo httpflow -i [eth0] -w [output]```
 
@@ -30,13 +30,13 @@ _FILTER_
 > BPF filter expression.
 
 **-i** _INTERFACE_
-> Network interface.
+> واجهة الشبكة.
 
 **-r** _FILE_
 > Read from pcap file.
 
 **-w** _DIR_
-> Write output directory.
+> اكتب دليل الإخراج.
 
 **-u** _URL_
 > Filter by URL pattern.
@@ -45,7 +45,7 @@ _FILTER_
 > Print debug info.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

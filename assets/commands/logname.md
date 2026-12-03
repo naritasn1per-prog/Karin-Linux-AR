@@ -1,10 +1,10 @@
 # TAGLINE
 
-prints the user's login name
+يطبع اسم تسجيل دخول المستخدم
 
 # TLDR
 
-**Print login name**
+**طباعة اسم تسجيل الدخول**
 
 ```logname```
 
@@ -15,24 +15,24 @@ prints the user's login name
 # PARAMETERS
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 
-**logname** prints the name of the user who originally logged in on the controlling terminal. It uses the `getlogin` system call, which determines the login name from the session's utmp record rather than from environment variables (which cannot be trusted).
+**logname** يطبع اسم المستخدم الذي سجّل دخوله أصلًا على الطرفية المتحكّمة. يستخدم استدعاء النظام `getlogin` الذي يستخرج اسم تسجيل الدخول من سجل utmp الخاص بالجلسة بدلًا من متغيرات البيئة التي لا يمكن الوثوق بها.
 
-Unlike **whoami**, which reports the current effective user, **logname** keeps showing the original login name after **su** or **sudo** switch the effective user.
+يعرض **whoami** المستخدم الفعلي الحالي، بينما يظل **logname** يعرض اسم تسجيل الدخول الأصلي حتى بعد تبديل المستخدم الفعلي باستخدام **su** أو **sudo**.
 
 # CAVEATS
 
-Fails with "no login name" when there is no controlling terminal (for example in some cron jobs or daemons). Differs from **whoami** after **su**. POSIX standard command.
+يُخفق ويُظهر الرسالة "no login name" عند غياب طرفية متحكّمة، مثل بعض مهام cron أو الخدمات الخلفية. تختلف نتيجته عن **whoami** بعد استخدام **su**. وهو أمر معياري في POSIX.
 
 # HISTORY
 
-logname is a traditional **Unix** command from POSIX, showing the name used to log into the system.
+أمر logname من أوامر **Unix** التقليدية التي يحدّدها POSIX. يعرض الاسم المُستخدم لتسجيل الدخول إلى النظام.
 
 # INSTALL
 

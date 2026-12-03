@@ -4,11 +4,11 @@ generates process core dumps
 
 # TLDR
 
-**Generate core dump**
+**توليد تفريغ الأساسية**
 
 ```gcore [pid]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```gcore -o [corefile] [pid]```
 
@@ -32,7 +32,7 @@ _PID_
 > Dump all threads.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ transport simulation
 
 ```openttd -c [config.cfg]```
 
-**Start a dedicated server**
+**ابدأ خادم مخصص**
 
 ```openttd -D```
 
@@ -24,7 +24,7 @@ transport simulation
 
 ```openttd -G [12345]```
 
-**Connect to a network game**
+**الاتصال إلى لعبة شبكة**
 
 ```openttd -n [host:3979]```
 
@@ -73,7 +73,7 @@ transport simulation
 > Select a blitter (graphics renderer).
 
 **-v** _DRIVER_
-> Select the video driver.
+> اختر سائق الفيديو.
 
 **-s** _DRIVER_
 > Select the sound driver.
@@ -97,7 +97,7 @@ transport simulation
 > Do not automatically save the configuration on exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

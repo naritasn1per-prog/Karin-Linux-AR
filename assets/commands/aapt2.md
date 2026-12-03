@@ -4,7 +4,7 @@ next-generation Android resource compiler and packager
 
 # TLDR
 
-**Compile a single resource file**
+**تجميع ملف مورد واحد**
 
 ```aapt2 compile [path/to/resource.xml] -o [output_directory]```
 
@@ -65,7 +65,7 @@ next-generation Android resource compiler and packager
 > Specify the AndroidManifest.xml file during linking.
 
 **-v**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--help**
 > Display help for a specific command.

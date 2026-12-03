@@ -47,7 +47,7 @@ _output_
 > Resource ID of the icon group (integer or string)
 
 **-v**, **--verbose**
-> Enable debug logging
+> يفعّل تسجيل معلومات تصحيح الأخطاء
 
 **-V**, **--version**
 > Print the program version and exit

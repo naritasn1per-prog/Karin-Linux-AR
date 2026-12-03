@@ -16,7 +16,7 @@ Display file and filesystem metadata
 
 ```stat -f [file]```
 
-**Custom format output**
+**إخراج تنسيق مخصص**
 
 ```stat -c "%n: %s bytes" [file]```
 
@@ -36,7 +36,7 @@ Display file and filesystem metadata
 
 ```stat [file1] [file2] [file3]```
 
-**Follow symbolic links**
+**اتبع الروابط الرمزية**
 
 ```stat -L [symlink]```
 
@@ -58,13 +58,13 @@ stat is useful for scripting when specific file attributes are needed, or for in
 > Display filesystem status instead of file.
 
 **-L**, **--dereference**
-> Follow symbolic links.
+> اتبع الروابط الرمزية.
 
 **-t**, **--terse**
 > Print terse output.
 
 **-c** _format_, **--format=** _format_
-> Use custom format string.
+> استخدم سلسلة تنسيق مخصصة.
 
 **--printf=** _format_
 > Like --format, but interpret backslash escapes and no trailing newline.

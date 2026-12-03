@@ -132,7 +132,7 @@ Show **rule documentation** (list all rules if omitted)
 > Print a completion script (`bash`, `zsh`, `fish`, `powershell`, `elvish`).
 
 **version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ Flash disk images efficiently using block maps
 
 ```sudo bmaptool copy [image.img] [/dev/sdX]```
 
-**Copy a compressed image**
+**انسخ صورة مضغوطة**
 
 ```sudo bmaptool copy [image.img.xz] [/dev/sdX]```
 

@@ -20,7 +20,7 @@ HashiCorp's tool for creating machine images across multiple platforms
 
 ```packer fmt [template.pkr.hcl]```
 
-**Build with variables**
+**بناء مع المتغيرات**
 
 ```packer build -var "[key]=[value]" [template.pkr.hcl]```
 
@@ -43,7 +43,7 @@ HashiCorp's tool for creating machine images across multiple platforms
 # PARAMETERS
 
 **build**
-> Build image from template.
+> بناء صورة من قالب.
 
 **validate**
 > Check template syntax.
@@ -61,7 +61,7 @@ HashiCorp's tool for creating machine images across multiple platforms
 > Interactive HCL console.
 
 **-var** _key=value_
-> Set variable value.
+> اضبط القيمة المتغيرة.
 
 **-var-file** _file_
 > Variable definitions file.

@@ -34,7 +34,7 @@ ALGOL-style Standard Lisp dialect used by REDUCE
 > Show help text and exit.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-v**
 > Print extended startup banner; verbose mode.

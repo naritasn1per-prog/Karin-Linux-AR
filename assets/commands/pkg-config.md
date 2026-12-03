@@ -12,7 +12,7 @@ Query library compiler and linker flags
 
 ```pkg-config --libs [library]```
 
-**Get all flags**
+**احصل على جميع الأعلام**
 
 ```pkg-config --cflags --libs [library]```
 
@@ -24,7 +24,7 @@ Query library compiler and linker flags
 
 ```pkg-config --modversion [library]```
 
-**List all packages**
+**قائمة جميع الحزم**
 
 ```pkg-config --list-all```
 
@@ -47,7 +47,7 @@ _PACKAGES_
 > Check existence.
 
 **--modversion**
-> Show version.
+> يعرض الإصدار.
 
 **--list-all**
 > List packages.
@@ -56,7 +56,7 @@ _PACKAGES_
 > Exit successfully if version is at least VERSION.
 
 **--exact-version** _VERSION_
-> Exit successfully if version matches exactly.
+> الخروج بنجاح إذا تطابق الإصدار بالضبط.
 
 **--max-version** _VERSION_
 > Exit successfully if version is at most VERSION.
@@ -77,7 +77,7 @@ _PACKAGES_
 > Output for static linking (include private dependencies).
 
 **--print-errors**
-> Show errors when package not found.
+> اعرض الأخطاء عند عدم العثور على الحزمة.
 
 **--silence-errors**
 > Suppress error output.

@@ -4,7 +4,7 @@ TUI packet visualizer, tcpdump for humans
 
 # TLDR
 
-**Capture packets on a network interface**
+**التقاط الحزم على واجهة الشبكة**
 
 ```tcpterm -i [eth0]```
 
@@ -23,7 +23,7 @@ TUI packet visualizer, tcpdump for humans
 # PARAMETERS
 
 **-i** _INTERFACE_
-> Network interface to capture packets from.
+> واجهة الشبكة لالتقاط الحزم من.
 
 **-r** _FILE_
 > Read packets from a pcap file.
@@ -32,10 +32,10 @@ TUI packet visualizer, tcpdump for humans
 > Snapshot length per packet (default 65535).
 
 **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 _expression_
 > Optional BPF filter expression (positional), e.g. `port 80`.

@@ -4,7 +4,7 @@ automated penetration testing framework
 
 # TLDR
 
-**Port scan a target**
+**ميناء مسح هدف**
 
 ```nettacker -i [target.com] -m port_scan```
 
@@ -54,7 +54,7 @@ automated penetration testing framework
 > Comma-separated targets (IP, range, CIDR, hostname, URL).
 
 **-l**, **--targets-list** _FILE_
-> Read targets from a file.
+> قراءة الأهداف من ملف.
 
 **-m**, **--modules** _MODULES_
 > Modules to run (comma-separated, or all).
@@ -87,7 +87,7 @@ automated penetration testing framework
 > Number of modules to run in parallel.
 
 **-T**, **--timeout** _SEC_
-> Request timeout in seconds.
+> طلب مهلة في ثوان.
 
 **-w**, **--time-sleep-between-requests** _SEC_
 > Delay between requests.
@@ -108,7 +108,7 @@ automated penetration testing framework
 > Find and scan subdomains.
 
 **-d**, **--skip-service-discovery**
-> Skip service discovery and run modules directly.
+> تخطي اكتشاف الخدمة وتشغيل وحدات مباشرة.
 
 **-H**, **--add-http-header** _HEADER_
 > Add a custom HTTP header to requests.
@@ -129,7 +129,7 @@ automated penetration testing framework
 > Interface language.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

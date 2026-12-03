@@ -75,7 +75,7 @@ Enhanced C shell with editing
 > Set echo mode before reading ~/.tcshrc.
 
 **-b**
-> Force a break from option processing.
+> فرض استراحة من معالجة الخيار.
 
 **-m**
 > Load ~/.tcshrc even if it doesn't belong to the effective user.
@@ -87,7 +87,7 @@ Enhanced C shell with editing
 > Print help message and exit.
 
 **--version**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

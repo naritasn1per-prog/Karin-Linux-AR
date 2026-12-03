@@ -12,7 +12,7 @@ WezTerm terminal control CLI
 
 ```wezterm ssh [user@host]```
 
-**Connect to serial port**
+**الاتصال بالمنفذ التسلسلي**
 
 ```wezterm serial [/dev/ttyUSB0]```
 
@@ -44,7 +44,7 @@ WezTerm terminal control CLI
 > Serial port connection.
 
 **cli spawn**
-> Create new tab.
+> أنشئ لسانا جديدا.
 
 **cli split-pane**
 > Split current pane.

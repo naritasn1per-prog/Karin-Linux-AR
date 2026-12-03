@@ -60,7 +60,7 @@ Pick **columns**
 > Columns to print. Repeat the option or list fields with commas. Append `:s`, `:m`, `:e`, or `:f` to control ellipsis (start, middle, end, full). Field names may be abbreviated to a unique prefix. Use **help** to list columns, **all** to show every column.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--verbose**
 > Print debug information during command processing.

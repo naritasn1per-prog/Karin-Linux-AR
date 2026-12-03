@@ -8,7 +8,7 @@ multi-threaded antivirus scanning daemon
 
 ```clamd```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```clamd --foreground```
 
@@ -51,10 +51,10 @@ clamd is commonly used with mail transfer agents (Postfix, Exim, Sendmail), web 
 > Read configuration, check for errors, and exit.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

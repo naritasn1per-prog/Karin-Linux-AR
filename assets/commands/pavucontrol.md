@@ -4,7 +4,7 @@ PulseAudio Volume Control
 
 # TLDR
 
-**Open volume control**
+**التحكم في مستوى الصوت المفتوح**
 
 ```pavucontrol```
 
@@ -28,10 +28,10 @@ PulseAudio Volume Control
 > Retry if the PulseAudio connection fails.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

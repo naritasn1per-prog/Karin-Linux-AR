@@ -74,10 +74,10 @@ Install via Homebrew (**huahaiy/brew/datalevin**), release binaries, Docker (**h
 > Run an MCP server over stdio. **-w**/**--allow-writes** enables write tools (off by default).
 
 **help** [_command_]
-> Show usage.
+> يعرض طريقة الاستخدام.
 
 **-d**, **--dir** _PATH_
-> Database directory path.
+> مسار دليل قاعدة البيانات.
 
 **-f**, **--file** _PATH_
 > Input/output file for dump/load and related operations.

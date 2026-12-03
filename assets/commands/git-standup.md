@@ -20,7 +20,7 @@ Show recent commits for standup meetings
 
 ```git standup -a "[author]"```
 
-**Show with date range**
+**أظهر مع نطاق التاريخ**
 
 ```git standup -D "[2024-01-01]" -U "[2024-01-07]"```
 

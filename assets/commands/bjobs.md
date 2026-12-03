@@ -16,7 +16,7 @@ Display information about LSF batch jobs
 
 ```bjobs -l [job_id]```
 
-**Show jobs in a specific queue**
+**اعرض الوظائف في قائمة انتظار محددة**
 
 ```bjobs -q [queue_name]```
 
@@ -28,7 +28,7 @@ Display information about LSF batch jobs
 
 ```bjobs -p```
 
-**Show jobs with wide output**
+**اعرض الوظائف ذات المخرجات الواسعة**
 
 ```bjobs -w```
 
@@ -69,7 +69,7 @@ bjobs is part of IBM Spectrum LSF, a workload management platform for scheduling
 > Show only recently finished jobs.
 
 **-l**
-> Long format with detailed information.
+> تنسيق طويل مع معلومات مفصلة.
 
 **-p**
 > Show pending jobs only, with the reasons they were not dispatched.
@@ -111,7 +111,7 @@ bjobs is part of IBM Spectrum LSF, a workload management platform for scheduling
 > Show jobs on specific execution host.
 
 **-J** _name_
-> Show jobs with matching job name.
+> إظهار الوظائف مع مطابقة اسم الوظيفة.
 
 **-g** _group_
 > Show jobs in specific job group.

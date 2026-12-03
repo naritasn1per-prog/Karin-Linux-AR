@@ -4,11 +4,11 @@ CLI for Kubernetes-native Java framework
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```quarkus create app [com.example:myapp]```
 
-**Start development mode**
+**ابدأ وضع التطوير**
 
 ```quarkus dev```
 
@@ -32,7 +32,7 @@ CLI for Kubernetes-native Java framework
 
 ```quarkus build```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```quarkus test```
 
@@ -43,13 +43,13 @@ CLI for Kubernetes-native Java framework
 # PARAMETERS
 
 **create app** _NAME_
-> Create new application.
+> إنشاء تطبيق جديد.
 
 **create cli**
 > Create CLI application.
 
 **dev**
-> Development mode with live reload.
+> وضع التنمية مع إعادة تحميل الحية.
 
 **build**
 > Build application.
@@ -58,7 +58,7 @@ CLI for Kubernetes-native Java framework
 > Build native executable.
 
 **test**
-> Run tests.
+> يشغّل الاختبارات.
 
 **extension add** _EXT_
 > Add extension.
@@ -73,13 +73,13 @@ CLI for Kubernetes-native Java framework
 > Deploy application.
 
 **image build**
-> Build container image.
+> بناء صورة حاوية.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

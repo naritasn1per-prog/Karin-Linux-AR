@@ -4,11 +4,11 @@ Display commit activity and development effort per file
 
 # TLDR
 
-**Show effort for all files**
+**اعرض جهد لكل الملفات**
 
 ```git effort```
 
-**Show effort for a specific directory**
+**اعرض جهد لدليل محدد**
 
 ```git effort [src/]```
 
@@ -33,7 +33,7 @@ _PATH_
 > Only show files with more than N commits. Useful for filtering out low-activity files.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

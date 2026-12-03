@@ -54,7 +54,7 @@ List packages that **can be upgraded**
 > Download package information from configured sources
 
 **upgrade**
-> Install available upgrades without removing packages
+> تثبيت الترقيات المتاحة دون إزالة الحزم
 
 **full-upgrade**
 > Perform upgrades, removing packages if necessary
@@ -69,7 +69,7 @@ List packages that **can be upgraded**
 > Remove specified packages
 
 **purge package**
-> Remove packages and their configuration files
+> إزالة الحزم وملفات التكوين الخاصة بهم
 
 **autoremove**
 > Remove packages that were automatically installed but are no longer needed
@@ -78,7 +78,7 @@ List packages that **can be upgraded**
 > Search for packages matching a pattern
 
 **show package**
-> Display package information
+> يعرض معلومات الحزمة
 
 **list**
 > List packages matching criteria (use **--installed**, **--upgradable**, or **--all-versions**)
@@ -104,10 +104,10 @@ List packages that **can be upgraded**
 # CONFIGURATION
 
 **/etc/apt/sources.list**
-> Main list of package repositories.
+> قائمة رئيسية من مستودعات الحزمة.
 
 **/etc/apt/sources.list.d/**
-> Directory for additional repository list files.
+> دليل لملفات قائمة مستودع إضافية.
 
 **/etc/apt/apt.conf**
 > Main APT configuration file.

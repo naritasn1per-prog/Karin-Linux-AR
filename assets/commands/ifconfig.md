@@ -4,11 +4,11 @@ configures network interfaces
 
 # TLDR
 
-**Show all interfaces**
+**اعرض كل الواجهات**
 
 ```ifconfig```
 
-**Show specific interface**
+**اعرض واجهة محددة**
 
 ```ifconfig [eth0]```
 
@@ -65,7 +65,7 @@ _INTERFACE_
 > Enable or disable ARP protocol on the interface.
 
 **multicast** / **-multicast**
-> Enable or disable multicast flag.
+> تمكين أو تعطيل علم الإرسال المتعدد.
 
 **add** _ADDR_/_PREFIX_
 > Add an IPv6 address to the interface.
@@ -74,7 +74,7 @@ _INTERFACE_
 > Remove an IPv6 address from the interface.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

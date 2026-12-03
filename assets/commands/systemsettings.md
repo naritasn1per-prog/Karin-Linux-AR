@@ -26,7 +26,7 @@ Display **help**
 > List all available KCM (KDE Control Module) modules
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

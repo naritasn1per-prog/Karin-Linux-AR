@@ -49,10 +49,10 @@ Push to a new **GitHub repository**
 # PARAMETERS
 
 _NAME_
-> Project name.
+> اسم المشروع.
 
 **-e**, **--editor** _EDITOR_
-> Editor command to run in the project directory after creation.
+> أمر المحرر للتشغيل في دليل المشروع بعد الإنشاء.
 
 **-p**, **--path** _PATH_
 > Directory in which to create the project.
@@ -100,7 +100,7 @@ _NAME_
 > Options for the created GitHub repository.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

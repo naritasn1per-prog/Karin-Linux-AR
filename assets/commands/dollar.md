@@ -16,7 +16,7 @@ shell expansion operator for variables and commands
 
 ```echo $((1 + 2))```
 
-**Parameter expansion with default**
+**توسع المعلمة مع الافتراضي**
 
 ```echo ${VAR:-[default]}```
 
@@ -34,7 +34,7 @@ shell expansion operator for variables and commands
 # PARAMETERS
 
 **${var}**
-> Value of variable.
+> قيمة المتغير.
 
 **${var:-default}**
 > Use default if var is unset or empty.
@@ -58,10 +58,10 @@ shell expansion operator for variables and commands
 > Remove longest suffix match.
 
 **${var#pattern}**
-> Remove shortest prefix match.
+> إزالة أقصر مباراة البادئة.
 
 **${var##pattern}**
-> Remove longest prefix match.
+> إزالة أطول مباراة البادئة.
 
 **${var/old/new}**
 > Replace first occurrence of old with new.
@@ -88,7 +88,7 @@ shell expansion operator for variables and commands
 > Positional parameters.
 
 **$@**
-> All positional parameters as separate words.
+> جميع المعلمات الموضعية ككلمات منفصلة.
 
 **$***
 > All positional parameters as a single word.

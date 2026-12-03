@@ -27,16 +27,16 @@ List and inspect PolicyKit authorization actions
 # PARAMETERS
 
 **--action-id**, **-a** _id_
-> Show specific action.
+> أظهر إجراء محدد.
 
 **--verbose**, **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

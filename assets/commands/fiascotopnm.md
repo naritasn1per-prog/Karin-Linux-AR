@@ -8,7 +8,7 @@ wavelet compression to PNM converter
 
 ```fiascotopnm [input.fiasco] > [output.pnm]```
 
-**Convert with specific frame**
+**تحويل مع إطار محدد**
 
 ```fiascotopnm --frame [5] [input.fiasco] > [output.pnm]```
 

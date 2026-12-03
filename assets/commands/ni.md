@@ -12,7 +12,7 @@ Uses the right package manager automatically
 
 ```ni [package-name] -D```
 
-**Add a package globally**
+**إضافة حزمة على مستوى العالم**
 
 ```ni -g [package-name]```
 
@@ -87,7 +87,7 @@ Interactive menus are available when _fzf_ is on the PATH: **nr** without argume
 > Print the **ni** version.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 # CONFIGURATION
 

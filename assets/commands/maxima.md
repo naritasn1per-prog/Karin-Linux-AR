@@ -8,15 +8,15 @@ computer algebra system for symbolic mathematics
 
 ```maxima```
 
-**Evaluate expression**
+**تقييم تعبير**
 
 ```maxima --batch-string="[expand((x+1)^3)];"```
 
-**Run script file**
+**تشغيل ملف البرنامج النصي**
 
 ```maxima -b [script.mac]```
 
-**Use quiet mode**
+**استخدم الوضع الهادئ**
 
 ```maxima -q```
 
@@ -64,7 +64,7 @@ computer algebra system for symbolic mathematics
 > Display Lisp invocation in maxima wrapper script.
 
 **--version**
-> Display the installed version.
+> عرض النسخة المثبتة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ alias for fossil init
 
 ```fossil new [repo.fossil]```
 
-**Create with project name**
+**إنشاء مع اسم المشروع**
 
 ```fossil new --project-name "[name]" [repo.fossil]```
 
@@ -16,11 +16,11 @@ alias for fossil init
 
 ```fossil new -A [username] [repo.fossil]```
 
-**Create using settings from an existing repository as template**
+**إنشاء باستخدام الإعدادات من مستودع موجود كقالب**
 
 ```fossil new --template [existing.fossil] [repo.fossil]```
 
-**Create with project name and description**
+**إنشاء مع اسم المشروع والوصف**
 
 ```fossil new --project-name "[name]" --project-desc "[description]" [repo.fossil]```
 

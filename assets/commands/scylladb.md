@@ -12,7 +12,7 @@ High-performance Cassandra-compatible NoSQL database
 
 ```cqlsh [hostname] [9042]```
 
-**Connect with authentication**
+**الاتصال مع المصادقة**
 
 ```cqlsh -u [username] -p [password]```
 
@@ -24,7 +24,7 @@ High-performance Cassandra-compatible NoSQL database
 
 ```cqlsh -e "[DESCRIBE KEYSPACES;]"```
 
-**Check node status**
+**تحقق من حالة العقدة**
 
 ```nodetool status```
 
@@ -55,10 +55,10 @@ High-performance Cassandra-compatible NoSQL database
 # CQLSH PARAMETERS
 
 **-u**, **--username** _user_
-> Authentication username.
+> اسم المستخدم للمصادقة.
 
 **-p**, **--password** _pass_
-> Authentication password.
+> كلمة مرور المصادقة.
 
 **-k**, **--keyspace** _keyspace_
 > Initial keyspace.
@@ -87,7 +87,7 @@ High-performance Cassandra-compatible NoSQL database
 > Show cluster node status.
 
 **info**
-> Node information and metrics.
+> معلومات العقدة والمقاييس.
 
 **ring**
 > Token ring information.

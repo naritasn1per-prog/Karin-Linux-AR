@@ -30,7 +30,7 @@ handles RFC 3161 Time Stamping Authority operations
 > Create timestamp request.
 
 **-reply**
-> Create timestamp response.
+> إنشاء استجابة الطابع الزمني.
 
 **-verify**
 > Verify timestamp response.
@@ -39,10 +39,10 @@ handles RFC 3161 Time Stamping Authority operations
 > Data file to timestamp.
 
 **-in** _file_
-> Input file.
+> ملف الإدخال.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-text**
 > Print in human-readable form.

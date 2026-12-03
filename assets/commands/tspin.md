@@ -8,11 +8,11 @@ Log file syntax highlighter and viewer
 
 ```tspin [logfile.log]```
 
-**Tail and highlight**
+**الذيل وتسليط الضوء**
 
 ```tspin -f [logfile.log]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```cat [log] | tspin```
 
@@ -33,10 +33,10 @@ Log file syntax highlighter and viewer
 > Disable pager.
 
 **--config** _FILE_
-> Config file.
+> ملف الإعدادات.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -4,11 +4,11 @@ robust toolkit for cryptographic operations, SSL/TLS protocols
 
 # TLDR
 
-**Generate a private key**
+**توليد مفتاح خاص**
 
 ```openssl genrsa -out [private.key] [2048]```
 
-**Generate a certificate signing request**
+**توليد طلب توقيع شهادة**
 
 ```openssl req -new -key [private.key] -out [request.csr]```
 
@@ -16,7 +16,7 @@ robust toolkit for cryptographic operations, SSL/TLS protocols
 
 ```openssl req -x509 -newkey rsa:4096 -keyout [key.pem] -out [cert.pem] -days [365] -nodes```
 
-**View certificate details**
+**عرض تفاصيل الشهادة**
 
 ```openssl x509 -in [certificate.crt] -text -noout```
 
@@ -32,15 +32,15 @@ robust toolkit for cryptographic operations, SSL/TLS protocols
 
 ```openssl s_client -connect [host:443]```
 
-**Encrypt a file**
+**تشفير ملف**
 
 ```openssl enc -aes-256-cbc -salt -in [plaintext.txt] -out [encrypted.enc]```
 
-**Decrypt a file**
+**فك تشفير ملف**
 
 ```openssl enc -aes-256-cbc -d -in [encrypted.enc] -out [decrypted.txt]```
 
-**Generate random bytes**
+**توليد بايت عشوائي**
 
 ```openssl rand -base64 [32]```
 
@@ -86,7 +86,7 @@ OpenSSL is essential for system administrators managing certificates, developers
 > Certificate verification.
 
 **rand**
-> Random number generation.
+> جيل الأرقام العشوائية.
 
 **pkcs12**
 > PKCS#12 operations.
@@ -97,10 +97,10 @@ OpenSSL is essential for system administrators managing certificates, developers
 # PARAMETERS
 
 **-in** _file_
-> Input file.
+> ملف الإدخال.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-noout**
 > No output (for viewing).
@@ -112,7 +112,7 @@ OpenSSL is essential for system administrators managing certificates, developers
 > No DES encryption of private key.
 
 **-days** _n_
-> Certificate validity period.
+> فترة صلاحية الشهادة.
 
 **-subj** _subject_
 > Certificate subject DN.

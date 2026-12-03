@@ -20,7 +20,7 @@ next-generation web crawling and spidering framework by ProjectDiscovery
 
 ```katana -u [https://example.com] -depth [3]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```katana -u [https://example.com] -o [output.txt]```
 
@@ -50,10 +50,10 @@ next-generation web crawling and spidering framework by ProjectDiscovery
 > Enable JavaScript file crawling.
 
 **-o** _file_
-> Output file for results.
+> ملف الإخراج للنتائج.
 
 **-json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-silent**
 > Silent mode, minimal output.

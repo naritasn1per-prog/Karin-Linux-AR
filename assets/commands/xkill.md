@@ -4,7 +4,7 @@ Force-close X11 windows by clicking
 
 # TLDR
 
-**Kill window by clicking**
+**نافذة قتل بالنقر فوق**
 
 ```xkill```
 
@@ -16,7 +16,7 @@ Force-close X11 windows by clicking
 
 ```xkill -frame```
 
-**Show button to use**
+**أظهر الزر للاستخدام**
 
 ```xkill -button any```
 
@@ -33,7 +33,7 @@ Force-close X11 windows by clicking
 > Button to use (any, 1, 2, 3).
 
 **-frame**
-> Include window frame.
+> تضمين إطار النافذة.
 
 **-all**
 > Kill all matching clients.

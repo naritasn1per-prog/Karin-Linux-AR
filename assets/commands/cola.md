@@ -8,7 +8,7 @@ graphical Git interface
 
 ```cola```
 
-**Open a specific repository**
+**افتح مستودعًا محددًا**
 
 ```cola --repo [/path/to/repo]```
 

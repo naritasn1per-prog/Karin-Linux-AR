@@ -12,7 +12,7 @@ graph stream editor, similar to awk for graphs
 
 ```gvpr 'N[color=="red"]' [input.gv]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```gvpr -o [output.gv] -f [script.gvpr] [input.gv]```
 
@@ -51,13 +51,13 @@ _FILES_
 > Disable graph read-ahead (affects the **$NG** variable).
 
 **-q**
-> Suppress warning messages.
+> يحجب رسائل التحذير.
 
 **-V**
-> Print version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 **-?**
-> Display usage information and exit.
+> يعرض معلومات الاستخدام ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

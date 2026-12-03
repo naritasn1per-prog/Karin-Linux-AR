@@ -8,7 +8,7 @@ Extract files from ZIP archives
 
 ```unzip [archive.zip]```
 
-**Extract to specific directory**
+**مقتطف إلى دليل محدد**
 
 ```unzip [archive.zip] -d [/path/to/directory]```
 
@@ -16,11 +16,11 @@ Extract files from ZIP archives
 
 ```unzip -l [archive.zip]```
 
-**Extract specific files**
+**استخراج ملفات محددة**
 
 ```unzip [archive.zip] [file1.txt] [file2.txt]```
 
-**Extract with pattern**
+**استخراج مع نمط**
 
 ```unzip [archive.zip] "*.txt"```
 
@@ -32,7 +32,7 @@ Extract files from ZIP archives
 
 ```unzip -o [archive.zip]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```unzip -t [archive.zip]```
 
@@ -55,7 +55,7 @@ unzip is part of the InfoZip project and is the standard ZIP extraction tool on 
 # PARAMETERS
 
 **-l**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **-v**
 > Verbose listing with compression info.
@@ -67,13 +67,13 @@ unzip is part of the InfoZip project and is the standard ZIP extraction tool on 
 > Extract to specified directory.
 
 **-o**
-> Overwrite existing files without prompt.
+> الكتابة فوق الملفات الموجودة دون موجه.
 
 **-n**
 > Never overwrite existing files.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-qq**
 > Very quiet mode.
@@ -85,13 +85,13 @@ unzip is part of the InfoZip project and is the standard ZIP extraction tool on 
 > Extract to stdout (pipe).
 
 **-P** _password_
-> Use password for encrypted files.
+> استخدم كلمة المرور للملفات المشفرة.
 
 **-x** _files_
 > Exclude specified files.
 
 **-C**
-> Case-insensitive matching.
+> المطابقة دون تمييز حالة الأحرف.
 
 **-a**
 > Convert text file line endings.

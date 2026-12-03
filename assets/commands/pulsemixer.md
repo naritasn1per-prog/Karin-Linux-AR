@@ -43,13 +43,13 @@ CLI and TUI mixer for PulseAudio
 # PARAMETERS
 
 **--get-volume**
-> Print current volume.
+> اطبع الحالي وحدة التخزين.
 
 **--set-volume** _n_
 > Set volume (0-100).
 
 **--get-mute**
-> Print mute status.
+> اطبع حالة كتم الصوت.
 
 **--toggle-mute**
 > Toggle mute.

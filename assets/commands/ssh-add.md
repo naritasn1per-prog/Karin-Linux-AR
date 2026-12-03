@@ -54,7 +54,7 @@ adds private key identities to the OpenSSH authentication agent
 > Set maximum lifetime for added keys (in seconds or sshd_config time format)
 
 **-x**
-> Lock the agent with a password
+> قفل الوكيل بكلمة مرور
 
 **-X**
 > Unlock the agent

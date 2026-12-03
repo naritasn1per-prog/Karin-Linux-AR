@@ -8,7 +8,7 @@ Install prebuilt Rust binaries from crates.io
 
 ```cargo binstall [ripgrep]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```cargo binstall [tokei@12.1.0]```
 
@@ -16,7 +16,7 @@ Install prebuilt Rust binaries from crates.io
 
 ```cargo binstall --only-signed [package]```
 
-**Install without confirmation**
+**تثبيت بدون تأكيد**
 
 ```cargo binstall -y [package]```
 
@@ -24,7 +24,7 @@ Install prebuilt Rust binaries from crates.io
 
 ```cargo binstall cargo-binstall```
 
-**Install from specific target**
+**تثبيت من هدف محدد**
 
 ```cargo binstall --targets [x86_64-unknown-linux-gnu] [package]```
 

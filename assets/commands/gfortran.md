@@ -8,7 +8,7 @@ GNU Fortran compiler
 
 ```gfortran [source.f90] -o [output]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```gfortran -O3 [source.f90] -o [output]```
 
@@ -34,7 +34,7 @@ _FILES_
 > Fortran source files (.f, .f90, .f95).
 
 **-o** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-c**
 > Compile only, no linking.
@@ -52,7 +52,7 @@ _FILES_
 > Link library.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

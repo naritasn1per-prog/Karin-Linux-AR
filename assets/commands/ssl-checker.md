@@ -29,7 +29,7 @@ Collect and analyze SSL/TLS certificate information
 > File containing hostnames to check.
 
 **-j**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **-a**
 > Analyze host for security vulnerabilities.

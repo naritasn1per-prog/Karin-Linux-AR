@@ -31,16 +31,16 @@ Display **version**
 # PARAMETERS
 
 **-c, --current**
-> Lock only the current virtual console
+> قفل فقط وحدة التحكم الافتراضية الحالية
 
 **-a, --all**
 > Lock all virtual consoles
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

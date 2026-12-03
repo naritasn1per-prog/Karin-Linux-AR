@@ -26,16 +26,16 @@ Display **help**
 > Output format: plain, xml, json, keyvalue
 
 **-a**
-> Show all interfaces including hidden
+> اعرض جميع الواجهات بما في ذلك المخفية
 
 **-C PATTERN**
 > Configure specific settings
 
 **-L LOCATION**
-> Set location information
+> تعيين معلومات الموقع
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

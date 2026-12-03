@@ -8,7 +8,7 @@ benchmarks various fsync methods
 
 ```pg_test_fsync```
 
-**Test with specific file**
+**اختبار مع ملف معين**
 
 ```pg_test_fsync -f [testfile]```
 
@@ -19,7 +19,7 @@ benchmarks various fsync methods
 # PARAMETERS
 
 **-f**, **--filename** _file_
-> Test file path.
+> مسار ملف الاختبار.
 
 **-s**, **--secs-per-test** _n_
 > Seconds per test.

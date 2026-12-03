@@ -56,7 +56,7 @@ The clap program name is **skillshub-cli**. Top-level commands are **skills**, *
 > List library entries. **--tag**, **--source**, and **--agent** are repeatable. **--untagged** conflicts with **--tag**
 
 **skills show** _skill_
-> Show one skill
+> أظهر مهارة واحدة
 
 **skills search** _query_ [**--limit** _n_]
 > Search. **--limit** is a positive integer

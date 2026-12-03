@@ -8,7 +8,7 @@ Data-driven workflow orchestration for scalable scientific pipelines
 
 ```nextflow run [pipeline.nf]```
 
-**Run with parameters**
+**تشغيل مع المعلمات**
 
 ```nextflow run [pipeline.nf] --input [data.txt]```
 
@@ -54,7 +54,7 @@ Data-driven workflow orchestration for scalable scientific pipelines
 > Execute a pipeline project (local path, script, or GitHub repo).
 
 **pull** _PROJECT_
-> Download or update a remote project.
+> تنزيل أو تحديث مشروع بعيد.
 
 **info** [_PROJECT_]
 > Show system or pipeline info.
@@ -66,7 +66,7 @@ Data-driven workflow orchestration for scalable scientific pipelines
 > Clean up work directories from past executions.
 
 **drop** _PROJECT_
-> Delete a local project cache.
+> احذف مخبأ مشروع محلي.
 
 **list**
 > List downloaded pipeline projects.
@@ -111,13 +111,13 @@ Data-driven workflow orchestration for scalable scientific pipelines
 > Generate a workflow DAG diagram.
 
 **-bg**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 **-r** _REV_
 > Use a specific Git revision/branch/tag.
 
 **-h**, **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

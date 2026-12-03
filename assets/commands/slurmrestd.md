@@ -57,7 +57,7 @@ Change **user ID** before processing
 > Change user ID before processing requests
 
 **-t** _count_
-> Number of processing threads
+> عدد خيوط المعالجة
 
 **--max-connections** _count_
 > Maximum concurrent connections (default: 124)
@@ -78,10 +78,10 @@ Change **user ID** before processing
 > Verbose mode (up to 6 levels with -vvvvvv)
 
 **-V**
-> Print version information
+> يطبع معلومات الإصدار
 
 **-h**
-> Display help
+> يعرض المساعدة
 
 # DESCRIPTION
 

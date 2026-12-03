@@ -20,11 +20,11 @@ measures network throughput and latency
 
 ```netperf -H [hostname] -l [30]```
 
-**Specify message size**
+**حدّد حجم الرسالة**
 
 ```netperf -H [hostname] -- -m [1024]```
 
-**Run with multiple connections**
+**تشغيل مع اتصالات متعددة**
 
 ```netperf -H [hostname] -C -c```
 
@@ -69,10 +69,10 @@ measures network throughput and latency
 > Message size for test.
 
 **-- -s** _SIZE_
-> Local socket buffer size.
+> حجم المخزن المؤقت المقبس المحلي.
 
 **-- -S** _SIZE_
-> Remote socket buffer size.
+> حجم المخزن المؤقت المقبس البعيد.
 
 # DESCRIPTION
 

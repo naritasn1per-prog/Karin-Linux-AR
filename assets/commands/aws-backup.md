@@ -66,13 +66,13 @@ The service integrates with **AWS Organizations** for centralized backup policie
 > List all backup vaults in the account
 
 **create-backup-plan**
-> Create a backup plan with rules and schedules
+> إنشاء خطة احتياطية مع القواعد والجداول الزمنية
 
 **update-backup-plan**
-> Modify an existing backup plan
+> تعديل خطة احتياطية موجودة
 
 **delete-backup-plan**
-> Remove a backup plan
+> إزالة خطة احتياطية
 
 **list-backup-plans**
 > List all backup plans
@@ -96,10 +96,10 @@ The service integrates with **AWS Organizations** for centralized backup policie
 > List resources that are backed up by AWS Backup
 
 **start-restore-job**
-> Restore a resource from a recovery point
+> استعادة مورد من نقطة الاسترداد
 
 **list-restore-jobs**
-> View restore job history and status
+> عرض استعادة تاريخ الوظيفة والحالة
 
 **list-recovery-points-by-backup-vault**
 > List all recovery points in a vault
@@ -114,13 +114,13 @@ The service integrates with **AWS Organizations** for centralized backup policie
 > Create compliance framework for backup auditing
 
 **create-report-plan**
-> Generate reports on backup activity and compliance
+> إنشاء تقارير عن نشاط النسخ الاحتياطي والامتثال
 
 **create-legal-hold**
 > Apply legal hold to prevent deletion of recovery points
 
 **put-backup-vault-access-policy**
-> Configure vault access permissions
+> اضبط أذونات الوصول إلى القبو
 
 **tag-resource**
 > Add tags to backup resources for organization

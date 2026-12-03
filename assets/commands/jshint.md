@@ -12,7 +12,7 @@ JavaScript code quality tool
 
 ```jshint [file1.js] [file2.js]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```jshint --config [.jshintrc] [file.js]```
 
@@ -20,7 +20,7 @@ JavaScript code quality tool
 
 ```jshint [src/]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```jshint --verbose [file.js]```
 
@@ -32,7 +32,7 @@ JavaScript code quality tool
 
 ```jshint --exclude [node_modules/,vendor/] [src/]```
 
-**Use a custom reporter**
+**استخدم مراسل مخصص**
 
 ```jshint --reporter [checkstyle] [src/]```
 
@@ -76,10 +76,10 @@ _FILE_
 > Show additional analysis data (functions, globals).
 
 **--version**
-> Print the installed version.
+> طباعة النسخة المثبتة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

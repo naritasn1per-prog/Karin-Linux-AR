@@ -56,7 +56,7 @@ The tool is ubiquitous in scripts, CI/CD pipelines, and system administration.
 > Send POST data
 
 **-H**, **--header** _header_
-> Add custom header
+> إضافة ترويسة مخصصة
 
 **-u**, **--user** _user:pass_
 > Authentication
@@ -65,7 +65,7 @@ The tool is ubiquitous in scripts, CI/CD pipelines, and system administration.
 > Fetch headers only
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-s**, **--silent**
 > Silent mode

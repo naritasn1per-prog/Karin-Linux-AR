@@ -8,11 +8,11 @@ List and access registered Sailfish OS devices
 
 ```sfdk device list```
 
-**Open a shell on the configured device**
+**افتح صدفة على الجهاز المُهيّأ**
 
 ```sfdk device exec```
 
-**Run a command on a specific device**
+**تشغيل أمر على جهاز معين**
 
 ```sfdk device exec [name_or_index] [command]```
 
@@ -20,7 +20,7 @@ List and access registered Sailfish OS devices
 
 ```sfdk device exec -t [command]```
 
-**Select the device used by other commands**
+**حدد الجهاز المستخدم بواسطة الأوامر الأخرى**
 
 ```sfdk config device=[device_name]```
 

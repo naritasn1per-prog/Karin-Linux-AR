@@ -4,15 +4,15 @@ Visualize and analyze profiling data
 
 # TLDR
 
-**Start web interface**
+**ابدأ واجهة الويب**
 
 ```pprof -http=[localhost:8080] [profile.pb.gz]```
 
-**Show top functions**
+**اعرض أعلى الدوال**
 
 ```pprof -top [profile.pb.gz]```
 
-**Show call graph as text**
+**أظهر رسم بياني للمكالمة كنص**
 
 ```pprof -text [profile.pb.gz]```
 
@@ -39,7 +39,7 @@ Visualize and analyze profiling data
 # PARAMETERS
 
 **-http** _ADDR_
-> Start web server.
+> ابدأ خادم الويب.
 
 **-top**
 > Show top functions.
@@ -57,13 +57,13 @@ Visualize and analyze profiling data
 > PNG output.
 
 **-web**
-> Open in browser.
+> يفتح في المتصفح.
 
 **-focus** _REGEX_
 > Focus on matching functions.
 
 **-ignore** _REGEX_
-> Ignore matching functions.
+> تجاهل دالات المطابقة.
 
 **-base** _PROFILE_
 > Compare against baseline.

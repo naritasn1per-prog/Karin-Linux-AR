@@ -8,11 +8,11 @@ removes old WAL archive files no longer needed by standby servers
 
 ```pg_archivecleanup [archive_dir] [oldest_kept_wal]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```pg_archivecleanup -n [archive_dir] [oldest_kept_wal]```
 
-**Clean with extension**
+**نظيفة مع التمديد**
 
 ```pg_archivecleanup -x .gz [archive_dir] [oldest_kept_wal]```
 
@@ -23,7 +23,7 @@ removes old WAL archive files no longer needed by standby servers
 # PARAMETERS
 
 **-b**, **--clean-backup-history**
-> Remove backup history files as well.
+> قم بإزالة ملفات تاريخ النسخ الاحتياطي أيضًا.
 
 **-d**, **--debug**
 > Print debug logging output on stderr.
@@ -32,13 +32,13 @@ removes old WAL archive files no longer needed by standby servers
 > Print the names of files that would be removed (dry run).
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-x**, **--strip-extension** _extension_
 > Strip this extension from filenames before deciding if they should be deleted. Useful for compressed archives (e.g., .gz, .bz2).
 
 **-?**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

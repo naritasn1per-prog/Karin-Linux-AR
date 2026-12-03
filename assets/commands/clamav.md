@@ -51,7 +51,7 @@ open-source antivirus toolkit
 > Move infected files to the specified quarantine directory.
 
 **--copy**=_DIR_
-> Copy infected files to the specified directory.
+> نسخ الملفات المصابة إلى الدليل المحدد.
 
 **-v**, **--verbose**
 > Be verbose during scanning.
@@ -72,7 +72,7 @@ open-source antivirus toolkit
 > Skip files larger than the specified size (default 100M).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

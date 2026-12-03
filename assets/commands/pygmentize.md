@@ -12,7 +12,7 @@ Syntax highlight source code
 
 ```pygmentize -f [html] [file.py]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```pygmentize -o [output.html] [file.py]```
 
@@ -35,16 +35,16 @@ Syntax highlight source code
 # PARAMETERS
 
 _FILE_
-> Input file.
+> ملف الإدخال.
 
 **-f** _FORMATTER_
-> Output format.
+> تنسيق المخرجات.
 
 **-l** _LEXER_
 > Language lexer.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-S** _STYLE_
 > Syntax style.

@@ -39,7 +39,7 @@ The tool is part of GNU coreutils and provides similar functionality to md5sum a
 > Digest length in bits, a multiple of 8 (default: 512). Ignored when verifying.
 
 **-b**, **--binary**
-> Read in binary mode.
+> قراءة في وضع ثنائي.
 
 **-t**, **--text**
 > Read in text mode (default).

@@ -8,11 +8,11 @@ Switch branches or restore working tree files
 
 ```git checkout [branch-name]```
 
-**Create and switch to branch**
+**إنشاء والتبديل إلى فرع**
 
 ```git checkout -b [new-branch]```
 
-**Restore a file**
+**استعادة ملف**
 
 ```git checkout -- [file.txt]```
 
@@ -34,7 +34,7 @@ _BRANCH_
 > Branch to switch to.
 
 **-b** _BRANCH_
-> Create and switch to new branch.
+> إنشاء والتبديل إلى فرع جديد.
 
 **-t**, **--track**
 > Set up tracking for remote branch.
@@ -58,7 +58,7 @@ _BRANCH_
 > Create orphan branch.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

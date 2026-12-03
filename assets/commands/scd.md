@@ -16,7 +16,7 @@ Smart directory changer with learning
 
 ```scd -ar [path/to/directory]```
 
-**Create a directory alias**
+**أنشئ اسماً مستعاراً للدليل**
 
 ```scd --alias=[name]```
 
@@ -53,7 +53,7 @@ Smart directory changer with learning
 > Display directory rank in the selection menu.
 
 **-h, --help**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # DESCRIPTION
 

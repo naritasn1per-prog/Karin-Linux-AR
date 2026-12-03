@@ -62,7 +62,7 @@ _LOCATION_
 > Show extra information for **--list** and **--monitor**.
 
 **-h**, **--help**
-> Print a short help text and exit.
+> يطبع نص مساعدة موجزًا ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

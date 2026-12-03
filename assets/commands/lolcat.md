@@ -4,7 +4,7 @@ Rainbow coloring for text console display
 
 # TLDR
 
-**Print text in rainbow colors**
+**طباعة النص بألوان قوس قزح**
 
 ```echo "Hello World" | lolcat```
 
@@ -62,10 +62,10 @@ Rainbow coloring for text console display
 > Force color output even when stdout is not a terminal
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-v**, **--version**
-> Print version and exit
+> يطبع الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

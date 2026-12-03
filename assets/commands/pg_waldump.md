@@ -26,7 +26,7 @@ displays WAL file contents in human-readable format
 > WAL directory.
 
 **-r**, **--rmgr** _name_
-> Filter by resource manager.
+> تصفية بواسطة مدير الموارد.
 
 **-s**, **--start** _lsn_
 > Start LSN.

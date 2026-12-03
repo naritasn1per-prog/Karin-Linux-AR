@@ -8,7 +8,7 @@ merge two incremental patches into one
 
 ```combinediff [patch1.diff] [patch2.diff]```
 
-**Combine with custom context**
+**الجمع مع سياق مخصص**
 
 ```combinediff -U [5] [patch1.diff] [patch2.diff]```
 
@@ -44,7 +44,7 @@ merge two incremental patches into one
 > No context for files matching pattern
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **-i**, **--ignore-case**
 > Case-insensitive comparison
@@ -65,10 +65,10 @@ merge two incremental patches into one
 > Run as interdiff instead
 
 **--help**
-> Display help
+> يعرض المساعدة
 
 **--version**
-> Show version
+> يعرض الإصدار
 
 # REQUIREMENTS
 

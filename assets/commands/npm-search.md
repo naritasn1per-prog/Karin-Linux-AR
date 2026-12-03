@@ -4,15 +4,15 @@ searches the npm registry for packages matching the given terms
 
 # TLDR
 
-**Search for packages**
+**البحث عن الحزم**
 
 ```npm search [query]```
 
-**Search with multiple terms**
+**البحث مع مصطلحات متعددة**
 
 ```npm search [react] [router]```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```npm search --json [query]```
 
@@ -20,7 +20,7 @@ searches the npm registry for packages matching the given terms
 
 ```npm search --searchlimit=[20] [query]```
 
-**Long format output**
+**إخراج تنسيق طويل**
 
 ```npm search --long [query]```
 
@@ -31,7 +31,7 @@ searches the npm registry for packages matching the given terms
 # PARAMETERS
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--long**
 > Extended information.

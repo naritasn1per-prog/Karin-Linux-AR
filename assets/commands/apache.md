@@ -66,7 +66,7 @@ Control the Apache HTTP web server
 > Display full server status (requires **mod_status** and a text-based browser).
 
 **-v**
-> Show version number.
+> يعرض رقم الإصدار.
 
 **-V**
 > Show version and build parameters.

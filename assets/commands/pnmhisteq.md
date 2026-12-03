@@ -8,7 +8,7 @@ Equalize histogram of PNM images
 
 ```pnmhisteq [input.pnm] > [output.pnm]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```pnmhisteq -verbose [input.pnm] > [output.pnm]```
 

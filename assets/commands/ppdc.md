@@ -12,7 +12,7 @@ Compile CUPS PPD printer driver files
 
 ```ppdc -d [output_dir] [driver.drv]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```ppdc -v [driver.drv]```
 
@@ -23,13 +23,13 @@ Compile CUPS PPD printer driver files
 # PARAMETERS
 
 _SOURCE_
-> Driver source file.
+> ملف مصدر السائق.
 
 **-d** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-I** _DIR_
 > Include directory.

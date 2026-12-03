@@ -61,7 +61,7 @@ The tool compares responses against a signature database to fingerprint applicat
 > Quiet: do not report closed or timed-out ports as unidentified
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-H**
 > Skip potentially harmful triggers

@@ -16,7 +16,7 @@ random quotation and fortune display
 
 ```fortune -o```
 
-**Use specific database**
+**استخدم قاعدة بيانات محددة**
 
 ```fortune [literature]```
 
@@ -55,7 +55,7 @@ _DATABASES_
 > Match pattern in fortunes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

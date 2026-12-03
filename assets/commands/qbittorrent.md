@@ -8,7 +8,7 @@ Open-source BitTorrent client with web interface
 
 ```qbittorrent```
 
-**Open torrent file**
+**افتح ملف التورنت**
 
 ```qbittorrent [file.torrent]```
 
@@ -38,10 +38,10 @@ Open-source BitTorrent client with web interface
 > Run as daemon in the background (nox only).
 
 **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

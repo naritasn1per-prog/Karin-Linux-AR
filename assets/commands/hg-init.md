@@ -4,11 +4,11 @@ creates a new Mercurial repository in the specified directory or current
 
 # TLDR
 
-**Create repository in current directory**
+**إنشاء مستودع في المجلد الحالي**
 
 ```hg init```
 
-**Create repository in new directory**
+**إنشاء مستودع في دليل جديد**
 
 ```hg init [project-name]```
 
@@ -31,7 +31,7 @@ _DEST_
 > Do not verify the server certificate.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

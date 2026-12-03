@@ -45,7 +45,7 @@ The shell is a limited Unix environment with access to Android-specific commands
 > Force PTY allocation
 
 **-x**
-> Disable remote exit codes
+> عطّل رموز الخروج عن بعد
 
 # CAVEATS
 

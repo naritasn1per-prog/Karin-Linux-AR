@@ -24,6 +24,7 @@ import androidx.compose.ui.input.pointer.pointerHoverIcon
 import androidx.compose.ui.unit.dp
 import com.linuxcommandlibrary.app.NavEvent
 import com.linuxcommandlibrary.app.data.BasicCategory
+import com.linuxcommandlibrary.app.ui.arabicCategoryTitle
 import com.linuxcommandlibrary.app.ui.composables.WithScrollbar
 import com.linuxcommandlibrary.app.ui.composables.debouncedClickable
 import com.linuxcommandlibrary.app.ui.composables.getIconId
@@ -104,7 +105,7 @@ private fun BasicCategoryRow(
             modifier = Modifier.size(40.dp),
         )
         Text(
-            text = basicCategory.title,
+            text = arabicCategoryTitle(basicCategory.title),
             style = MaterialTheme.typography.bodyLarge,
             modifier = Modifier
                 .weight(1f)

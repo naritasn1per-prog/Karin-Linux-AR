@@ -69,16 +69,16 @@ Reinstall **over an existing copy**
 > Show information about an extension
 
 **enable** _UUID_
-> Enable an extension
+> مكّن امتداد
 
 **disable** _UUID_
-> Disable an extension
+> عطّل التمديد
 
 **uninstall** _UUID_
-> Remove an extension
+> إزالة امتداد
 
 **create**
-> Create a new extension from template
+> أنشئ امتدادا جديدا من القالب
 
 **pack**
 > Package extension for distribution

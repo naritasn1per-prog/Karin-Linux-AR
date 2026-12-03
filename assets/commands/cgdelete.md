@@ -41,7 +41,7 @@ cgdelete is part of libcgroup-tools, which provides user-space utilities for man
 > Recursively delete child cgroups.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

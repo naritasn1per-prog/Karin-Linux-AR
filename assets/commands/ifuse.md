@@ -42,7 +42,7 @@ _MOUNTPOINT_
 > FUSE options.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

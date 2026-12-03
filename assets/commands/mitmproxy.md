@@ -12,7 +12,7 @@ interactive man-in-the-middle proxy for HTTP and HTTPS traffic
 
 ```mitmproxy -p [8888]```
 
-**Start in reverse proxy mode**
+**ابدأ في وضع الوكيل العكسي**
 
 ```mitmproxy -m reverse:https://[example.com]```
 
@@ -24,11 +24,11 @@ interactive man-in-the-middle proxy for HTTP and HTTPS traffic
 
 ```mitmproxy -s [path/to/script.py]```
 
-**Read flows from a file**
+**قراءة التدفقات من ملف**
 
 ```mitmproxy -r [flows.mitm]```
 
-**Ignore specific hosts**
+**تجاهل مضيفين محددين**
 
 ```mitmproxy --ignore-hosts '^example\.com$'```
 
@@ -53,7 +53,7 @@ interactive man-in-the-middle proxy for HTTP and HTTPS traffic
 > Proxy mode: regular, transparent, socks5, reverse:SPEC, upstream:SPEC
 
 **-T**, **--transparent**
-> Enable transparent proxy mode
+> مكّن نمط الوكيل الشفاف
 
 **--socks**
 > Enable SOCKS5 proxy mode
@@ -92,7 +92,7 @@ interactive man-in-the-middle proxy for HTTP and HTTPS traffic
 > Disable HTTP/2 support
 
 **-q**, **--quiet**
-> Quiet mode
+> الوضع الصامت
 
 **-n**, **--no-server**
 > Don't start a proxy server
@@ -101,7 +101,7 @@ interactive man-in-the-middle proxy for HTTP and HTTPS traffic
 > Dump all options as YAML
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

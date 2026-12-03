@@ -12,7 +12,7 @@ manage cloud-hosted development environments
 
 ```gh codespace create```
 
-**Create for specific repo**
+**إنشاء لريبو محددة**
 
 ```gh codespace create -r [owner/repo]```
 
@@ -20,7 +20,7 @@ manage cloud-hosted development environments
 
 ```gh codespace ssh```
 
-**Stop a codespace**
+**أوقف مساحة الكود**
 
 ```gh codespace stop -c [codespace_name]```
 
@@ -51,7 +51,7 @@ manage cloud-hosted development environments
 > Open in VS Code.
 
 **stop**
-> Stop a codespace.
+> أوقفوا فضاء الشفرة.
 
 **delete**
 > Delete a codespace.
@@ -60,7 +60,7 @@ manage cloud-hosted development environments
 > Manage ports.
 
 **logs**
-> View logs.
+> يعرض السجلات.
 
 # PARAMETERS
 

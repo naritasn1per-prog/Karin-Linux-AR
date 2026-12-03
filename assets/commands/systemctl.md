@@ -56,7 +56,7 @@ Show **contents** of a unit file
 > Show all units including inactive ones
 
 **--user**
-> Manage user services instead of system services
+> إدارة خدمات المستخدم بدلاً من خدمات النظام
 
 **--no-block**
 > Return immediately without waiting for operation to complete
@@ -68,13 +68,13 @@ Show **contents** of a unit file
 > Override safety checks or symlink conflicts
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 **-n, --lines=NUM**
-> Number of journal lines to show with status
+> عدد خطوط دفتر اليومية لإظهار مع الحالة
 
 **--no-pager**
-> Do not pipe output into a pager
+> يمنع تمرير المخرجات إلى عارض الصفحات
 
 **-o, --output=FORMAT**
 > Control journal output format (short, verbose, json, etc.)

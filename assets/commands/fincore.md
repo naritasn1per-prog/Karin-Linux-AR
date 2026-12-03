@@ -61,7 +61,7 @@ Useful for understanding memory usage and cache behavior.
 > Specify output columns (use _+list_ to extend defaults).
 
 **--output-all**
-> Show all available columns.
+> اعرض كل الأعمدة المتاحة.
 
 **-r**, **--raw**
 > Produce output in raw format.
@@ -70,13 +70,13 @@ Useful for understanding memory usage and cache behavior.
 > Use JSON output format.
 
 **-R**, **--recursive**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # CAVEATS
 

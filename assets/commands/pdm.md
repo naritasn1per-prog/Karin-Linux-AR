@@ -16,7 +16,7 @@ python package manager following PEP standards
 
 ```pdm add -d [pytest]```
 
-**Install all dependencies**
+**تثبيت جميع التبعيات**
 
 ```pdm install```
 
@@ -28,11 +28,11 @@ python package manager following PEP standards
 
 ```pdm run [python] [script.py]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```pdm list```
 
-**Build package**
+**بناء حزمة**
 
 ```pdm build```
 
@@ -52,10 +52,10 @@ python package manager following PEP standards
 > Remove dependencies.
 
 **install**
-> Install dependencies from lock file.
+> تثبيت التبعيات من ملف القفل.
 
 **update** [_packages_]
-> Update dependencies.
+> يحدّث التبعيات.
 
 **lock**
 > Generate or update lock file.
@@ -67,10 +67,10 @@ python package manager following PEP standards
 > Run command in project environment.
 
 **list**
-> List installed packages.
+> يسرد الحزم المثبّتة.
 
 **build**
-> Build distribution packages.
+> بناء حزم التوزيع.
 
 **publish**
 > Publish to PyPI.
@@ -99,7 +99,7 @@ python package manager following PEP standards
 > Dependency group.
 
 **-L**, **--lockfile** _file_
-> Custom lock file path.
+> مسار ملف قفل مخصص.
 
 **--no-sync**
 > Don't sync after adding.
@@ -114,10 +114,10 @@ python package manager following PEP standards
 > Project directory.
 
 **-v**, **--verbose**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

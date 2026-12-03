@@ -16,7 +16,7 @@ runs TPC-B-like benchmarks on PostgreSQL databases
 
 ```pgbench -c [10] -T [60] [database]```
 
-**Run with custom script**
+**تشغيل مع البرنامج النصي المخصص**
 
 ```pgbench -f [script.sql] [database]```
 
@@ -24,7 +24,7 @@ runs TPC-B-like benchmarks on PostgreSQL databases
 
 ```pgbench -S -c [10] -T [30] [database]```
 
-**Run with multiple threads**
+**تشغيل مع المواضيع متعددة**
 
 ```pgbench -c [20] -j [4] -T [60] [database]```
 
@@ -45,16 +45,16 @@ runs TPC-B-like benchmarks on PostgreSQL databases
 > Scale factor for initialization.
 
 **-c** _CLIENTS_
-> Number of concurrent clients.
+> عدد العملاء المتزامنين.
 
 **-t** _TRANSACTIONS_
 > Transactions per client (default: 10).
 
 **-T** _SECONDS_
-> Duration in seconds.
+> المدة بالثواني.
 
 **-j** _THREADS_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 **-f** _FILE_
 > Custom SQL script.

@@ -39,7 +39,7 @@ extended regex pattern searcher
 # PARAMETERS
 
 _PATTERN_
-> Extended regular expression.
+> التعبير العادي الموسع.
 
 _FILE_
 > File(s) to search.
@@ -48,7 +48,7 @@ _FILE_
 > Case-insensitive search.
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-r**, **-R**
 > Recursive search.
@@ -57,7 +57,7 @@ _FILE_
 > Show only filenames.
 
 **-c**
-> Count matching lines.
+> عد خطوط مطابقة.
 
 **-v**
 > Invert match (non-matching lines).
@@ -66,7 +66,7 @@ _FILE_
 > Show only matched parts.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

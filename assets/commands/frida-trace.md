@@ -85,7 +85,7 @@ Dynamic function call tracer using Frida
 > Add module name to generated onEnter log statement
 
 **-q**, **--quiet**
-> Do not format output messages
+> لا تقم بتنسيق رسائل الإخراج
 
 **-o** _FILE_, **--output** _FILE_
 > Dump messages to file
@@ -103,7 +103,7 @@ Dynamic function call tracer using Frida
 > Attach to frontmost application
 
 **-n** _NAME_, **--attach-name** _NAME_
-> Attach to process by name
+> إرفاق إلى عملية بواسطة الاسم
 
 **-N** _IDENTIFIER_, **--attach-identifier** _IDENTIFIER_
 > Attach to process by identifier
@@ -130,7 +130,7 @@ Dynamic function call tracer using Frida
 > Script runtime to use
 
 **-O** _FILE_, **--options-file** _FILE_
-> Text file containing additional command line options
+> ملف نصي يحتوي على خيارات سطر الأوامر الإضافية
 
 **-P** _JSON_, **--parameters** _JSON_
 > Parameters as JSON, exposed as a global named 'parameters'

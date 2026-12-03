@@ -8,7 +8,7 @@ Encapsulated PostScript to PDF converter
 
 ```epstopdf [image.eps]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```epstopdf --outfile=[output.pdf] [image.eps]```
 
@@ -78,7 +78,7 @@ The tool handles bounding box calculations, font embedding, and produces PDF out
 > Toggle output compression.
 
 **--gray**, **--nogray**
-> Convert output to grayscale.
+> تحويل الإخراج إلى تدرج الرمادي.
 
 **--autorotate=** _MODE_
 > Set page rotation behavior (None, All, or PageByPage).
@@ -93,16 +93,16 @@ The tool handles bounding box calculations, font embedding, and produces PDF out
 > Toggle Ghostscript safety restrictions.
 
 **--quiet**, **--noquiet**
-> Suppress or show output messages.
+> قمع أو إظهار رسائل الإخراج.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # CAVEATS
 

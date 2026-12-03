@@ -31,7 +31,7 @@ Use **SYSV** traditional mode
 # PARAMETERS
 
 **-A, --auto-reference**
-> Generate automatic index references
+> توليد مراجع الفهرس التلقائي
 
 **-r, --references**
 > Use first field as index reference
@@ -43,7 +43,7 @@ Use **SYSV** traditional mode
 > Read list of words to index
 
 **-i, --ignore-file _file_**
-> Read list of words to ignore
+> قراءة قائمة الكلمات التي يجب تجاهلها
 
 **-G, --traditional**
 > SYSV-compatible behavior

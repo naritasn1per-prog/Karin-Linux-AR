@@ -12,7 +12,7 @@ Tcl/Tk graphical interpreter
 
 ```wish [script.tcl]```
 
-**Run script with arguments**
+**تشغيل البرنامج النصي مع الحجج**
 
 ```wish [script.tcl] [arg1] [arg2]```
 
@@ -30,7 +30,7 @@ Tcl/Tk graphical interpreter
 > Use new private colormap.
 
 **-display** _display_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **-geometry** _geometry_
 > Initial window geometry.
@@ -42,7 +42,7 @@ Tcl/Tk graphical interpreter
 > Execute X server requests synchronously.
 
 **-visual** _visual_
-> Visual type for main window.
+> نوع مرئي للنافذة الرئيسية.
 
 **-use** _id_
 > Embed in window with given id.

@@ -8,7 +8,7 @@ Command-line WebDAV client
 
 ```cadaver [http://dav.example.com/]```
 
-**Connect with specific port**
+**الاتصال مع منفذ معين**
 
 ```cadaver [http://example.com:8080/path/]```
 
@@ -46,10 +46,10 @@ Operation is similar to ftp(1) and smbclient(1).
 > Connect through proxy server
 
 **-V**, **--version**
-> Show version
+> يعرض الإصدار
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # INTERACTIVE COMMANDS
 
@@ -60,7 +60,7 @@ Operation is similar to ftp(1) and smbclient(1).
 > Change to collection
 
 **pwd**
-> Show current collection
+> اعرض المجموعة الحالية
 
 **get** _file_
 > Download file
@@ -81,7 +81,7 @@ Operation is similar to ftp(1) and smbclient(1).
 > Move resource
 
 **edit** _file_
-> Edit file in place
+> حرر الملف في مكانه
 
 # CONFIGURATION
 

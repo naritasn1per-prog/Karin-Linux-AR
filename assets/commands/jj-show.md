@@ -24,7 +24,7 @@ Display details of a change
 
 ```jj show --git```
 
-**Use a custom output template**
+**استخدم قالب إخراج مخصص**
 
 ```jj show -T "[template]"```
 
@@ -68,7 +68,7 @@ _REVSETS_
 > Number of lines of context to show.
 
 **-w**, **--ignore-all-space**
-> Ignore whitespace when comparing lines.
+> تجاهل الفراغ الأبيض عند مقارنة الأسطر.
 
 **-b**, **--ignore-space-change**
 > Ignore changes in amount of whitespace when comparing lines.

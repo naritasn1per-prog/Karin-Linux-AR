@@ -49,7 +49,7 @@ displays system information with ASCII art
 > Color for info.
 
 **PF_COL3**
-> Color for title.
+> اللون للعنوان.
 
 # AVAILABLE INFO FIELDS
 

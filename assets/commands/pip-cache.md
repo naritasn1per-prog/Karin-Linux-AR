@@ -4,7 +4,7 @@ Inspect and manage pip's wheel cache
 
 # TLDR
 
-**Show cache directory**
+**اعرض دليل ذاكرة التخزين المؤقت**
 
 ```pip cache dir```
 
@@ -31,10 +31,10 @@ Inspect and manage pip's wheel cache
 # PARAMETERS
 
 **dir**
-> Print the cache directory path.
+> اطبع مسار دليل ذاكرة التخزين المؤقت.
 
 **info**
-> Show cache size and location.
+> أظهر حجم ذاكرة التخزين المؤقت والموقع.
 
 **list** [_pattern_]
 > List wheels currently in the cache, optionally filtered by glob _pattern_ or package name.

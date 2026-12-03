@@ -12,7 +12,7 @@ LLVM-based D compiler
 
 ```ldc2 -of=[output] [source.d]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```ldc2 -O2 [source.d]```
 
@@ -38,7 +38,7 @@ _FILES_
 > D source files.
 
 **-of** _FILE_
-> Output filename.
+> اسم ملف المخرجات.
 
 **-O** _LEVEL_
 > Optimization level.
@@ -53,7 +53,7 @@ _FILES_
 > Compile only, no link.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

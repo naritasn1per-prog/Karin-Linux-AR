@@ -4,7 +4,7 @@ Scaffold new projects from templates
 
 # TLDR
 
-**Create project from template**
+**إنشاء مشروع من قالب**
 
 ```bun create [template] [project-name]```
 
@@ -20,7 +20,7 @@ Scaffold new projects from templates
 
 ```bun create [github-user/repo] [project-name]```
 
-**Create from local template**
+**إنشاء من قالب محلي**
 
 ```bun create [./path/to/template] [project-name]```
 

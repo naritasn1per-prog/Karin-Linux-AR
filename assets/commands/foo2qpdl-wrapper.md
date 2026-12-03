@@ -8,7 +8,7 @@ PostScript/PDF to QPDL wrapper script
 
 ```foo2qpdl-wrapper [file.ps]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```foo2qpdl-wrapper -p [a4] [file.ps]```
 
@@ -16,7 +16,7 @@ PostScript/PDF to QPDL wrapper script
 
 ```foo2qpdl-wrapper -c [file.ps]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```foo2qpdl-wrapper -n [3] [file.ps]```
 
@@ -27,7 +27,7 @@ PostScript/PDF to QPDL wrapper script
 # PARAMETERS
 
 _FILES_
-> PostScript or PDF files to print.
+> ملفات PostScript أو PDF المطلوب طباعتها.
 
 **-p** _PAPER_
 > Paper size (letter, legal, a4, a5, a6, b5, etc.).

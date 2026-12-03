@@ -68,7 +68,7 @@ A jq-like command-line tool for querying and transforming Markdown files
 > Colorize Markdown output.
 
 **-S** _query_, **--separator** _query_
-> Query to insert between files when processing multiple inputs.
+> استعلام لإدراج بين الملفات عند معالجة مدخلات متعددة.
 
 **-L** _dir_, **--directory** _dir_
 > Search path for modules.

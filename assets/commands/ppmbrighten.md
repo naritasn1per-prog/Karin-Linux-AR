@@ -33,7 +33,7 @@ Adjust PPM image brightness and saturation
 > Saturation change (-100 to 100).
 
 **-n**
-> Normalize value range first.
+> تطبيع نطاق القيمة أولاً.
 
 # DESCRIPTION
 

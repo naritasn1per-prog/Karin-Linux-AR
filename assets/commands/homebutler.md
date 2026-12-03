@@ -66,7 +66,7 @@ Same commands as **JSON** for scripts
 > Force machine-readable JSON instead of terminal text. Persistent; accepted on most commands. Colour is dropped automatically when output is piped, redirected, or run from cron.
 
 **-v**, **--verbose**
-> Show detailed error information.
+> اعرض معلومات الخطأ التفصيلية.
 
 **--config** _path_
 > Config file. Resolution order is this flag, then **$HOMEBUTLER_CONFIG**, then **~/.config/homebutler/config.yaml**, then **./homebutler.yaml**. If none exist, built-in defaults are used. A **--config** path that does not exist also falls back to defaults rather than failing (except **config validate**).
@@ -80,7 +80,7 @@ Same commands as **JSON** for scripts
 # COMMANDS
 
 **init**
-> Interactive wizard that creates or updates the configuration file.
+> معالج تفاعلي يقوم بإنشاء ملف التكوين أو تحديثه.
 
 **status**
 > CPU, memory, disk, and uptime.

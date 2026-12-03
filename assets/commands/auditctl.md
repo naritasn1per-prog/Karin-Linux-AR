@@ -55,7 +55,7 @@ Rules can monitor specific files and directories for access, track system calls 
 > List all currently loaded audit rules
 
 **-D**
-> Delete all audit rules
+> تحذف جميع قواعد مراجعة الحسابات
 
 **-b** _backlog_
 > Set max number of outstanding audit buffers (kernel default: 64)

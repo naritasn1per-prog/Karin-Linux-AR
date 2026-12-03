@@ -44,13 +44,13 @@ The tool can adjust brightness using absolute values or percentages, with suppor
 > List all devices with controllable brightness
 
 **get** (or **g**)
-> Get current brightness value
+> احصل على قيمة السطوع الحالية
 
 **set** (or **s**)
-> Set brightness to a value or percentage
+> اضبط السطوع على قيمة أو نسبة مئوية
 
 **max** (or **m**)
-> Get maximum brightness value
+> الحصول على أقصى قيمة سطوع
 
 # PARAMETERS
 
@@ -67,7 +67,7 @@ The tool can adjust brightness using absolute values or percentages, with suppor
 > Restore saved state
 
 **-q, --quiet**
-> Suppress output
+> يحجب المخرجات
 
 # CAVEATS
 

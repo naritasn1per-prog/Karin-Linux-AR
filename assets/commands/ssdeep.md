@@ -16,7 +16,7 @@
 
 ```ssdeep -m [known_hashes.txt] [files_to_check]```
 
-**Compare two hash files**
+**مقارنة ملفين تجزئة**
 
 ```ssdeep -k [known.txt] [computed.txt]```
 
@@ -62,7 +62,7 @@
 > Use bare filenames (no path) in output.
 
 **-l**
-> Use relative paths in output.
+> استخدم المسارات النسبية في الإخراج.
 
 **-c**
 > Output in CSV format.

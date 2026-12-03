@@ -4,7 +4,7 @@ end-to-end encrypted cloud storage CLI
 
 # TLDR
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```filen```
 
@@ -12,11 +12,11 @@ end-to-end encrypted cloud storage CLI
 
 ```filen ls -l [/Documents]```
 
-**Upload a file or directory to the cloud**
+**تحميل ملف أو دليل إلى السحابة**
 
 ```filen upload [local_path] [/cloud/path]```
 
-**Download a file or directory from the cloud**
+**تنزيل ملف أو دليل من السحابة**
 
 ```filen download [/cloud/path] [local_destination]```
 
@@ -68,31 +68,31 @@ end-to-end encrypted cloud storage CLI
 > Run any Rclone command with the drive available as the **filen** remote.
 
 **mkdir** _PATH_
-> Create a directory in the cloud.
+> إنشاء دليل في السحابة.
 
 **rm** _PATH_
 > Move a file or directory to the trash. Use **-p** to delete permanently.
 
 **mv** _FROM_ _TO_
-> Move a file or directory.
+> انقل ملفًا أو دليلًا.
 
 **cp** _FROM_ _TO_
-> Copy a file or directory.
+> نسخ ملف أو دليل.
 
 **stat** _PATH_
-> Display information about a file or directory.
+> عرض معلومات حول ملف أو دليل.
 
 **cat**, **head**, **tail**, **touch**, **write**, **edit**, **open**, **tree**, **du**, **search**, **versions**
 > Further file operations.
 
 **public-link** _PATH_
-> Create or edit a public link.
+> إنشاء أو تحرير رابط عام.
 
 **whoami**
 > Print the email of the logged-in account.
 
 **logout**
-> Delete saved credentials and exit.
+> احذف بيانات الاعتماد المحفوظة واخرج.
 
 **export-auth-config** [_PATH_]
 > Export an auth config for use with **--auth-config-path**.

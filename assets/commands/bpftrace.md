@@ -79,13 +79,13 @@ Programs can attach to tracepoints, kprobes, uprobes, and other probe types to c
 > Add directory to the C header search path (repeatable)
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-q**
 > Quiet mode; suppress non-error messages
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--unsafe**
 > Allow unsafe operations like `system()` calls

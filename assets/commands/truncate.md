@@ -49,10 +49,10 @@ Shrink or extend file size
 > Use RFILE's size as the reference size
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # SIZE SUFFIXES
 

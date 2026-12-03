@@ -4,7 +4,7 @@ Extract Microsoft cabinet archives
 
 # TLDR
 
-**Extract cabinet file**
+**استخراج ملف مجلس الوزراء**
 
 ```cabextract [file.cab]```
 
@@ -12,11 +12,11 @@ Extract Microsoft cabinet archives
 
 ```cabextract -l [file.cab]```
 
-**Extract to specific directory**
+**مقتطف إلى دليل محدد**
 
 ```cabextract -d [output_dir] [file.cab]```
 
-**Test archive integrity**
+**التحقّق من سلامة الأرشيف**
 
 ```cabextract -t [file.cab]```
 
@@ -70,7 +70,7 @@ Extract Microsoft cabinet archives
 > Suppress normal output
 
 **-v**, **--version**
-> Show version
+> يعرض الإصدار
 
 # MULTI-PART CABINETS
 

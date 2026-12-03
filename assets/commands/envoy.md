@@ -4,7 +4,7 @@ high-performance L4/L7 proxy and service mesh data plane
 
 # TLDR
 
-**Start with configuration file**
+**ابدأ بملف التكوين**
 
 ```envoy -c [/path/to/config.yaml]```
 
@@ -63,10 +63,10 @@ high-performance L4/L7 proxy and service mesh data plane
 > Log level: trace, debug, info, warning, error, critical, off.
 
 **--log-path** _path_
-> Path to log file.
+> مسار إلى سجل ملف.
 
 **--log-format** _format_
-> Log message format string.
+> سلسلة تنسيق رسالة السجل.
 
 **--component-log-level** _config_
 > Per-component log levels.
@@ -87,7 +87,7 @@ high-performance L4/L7 proxy and service mesh data plane
 > File buffer flush interval in milliseconds.
 
 **--drain-time-s** _seconds_
-> Time to drain connections during hot restart.
+> الوقت لاستنزاف الاتصالات أثناء إعادة التشغيل الساخنة.
 
 **--parent-shutdown-time-s** _seconds_
 > Time before parent shuts down during hot restart.
@@ -102,10 +102,10 @@ high-performance L4/L7 proxy and service mesh data plane
 > Write the admin address and port to the given path after binding.
 
 **--version**, **-v**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**, **-h**
-> Show help message.
+> يعرض رسالة المساعدة.
 
 # CONFIGURATION
 

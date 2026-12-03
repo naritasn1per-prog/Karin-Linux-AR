@@ -8,11 +8,11 @@ Command-line interface for the Cardano blockchain
 
 ```cardano-cli query tip --mainnet```
 
-**Generate payment keys**
+**توليد مفاتيح الدفع**
 
 ```cardano-cli address key-gen --verification-key-file [payment.vkey] --signing-key-file [payment.skey]```
 
-**Build a payment address**
+**بناء عنوان الدفع**
 
 ```cardano-cli address build --payment-verification-key-file [payment.vkey] --out-file [payment.addr] --mainnet```
 
@@ -32,7 +32,7 @@ Command-line interface for the Cardano blockchain
 
 ```cardano-cli latest transaction sign --tx-body-file [tx.raw] --signing-key-file [payment.skey] --mainnet --out-file [tx.signed]```
 
-**Submit a transaction**
+**تقديم معاملة**
 
 ```cardano-cli latest transaction submit --tx-file [tx.signed] --mainnet```
 
@@ -90,7 +90,7 @@ Cardano uses an extended UTxO (EUTxO) model where transactions consume and produ
 > Governance commands: actions, DRep registration, committee, and voting.
 
 **latest genesis**
-> Genesis file commands.
+> أوامر ملف جينيسيس.
 
 **version**
 > Show the CLI version.
@@ -105,13 +105,13 @@ Cardano uses an extended UTxO (EUTxO) model where transactions consume and produ
 > Path to node socket (defaults to CARDANO_NODE_SOCKET_PATH env).
 
 **--out-file** _file_
-> Output file for results.
+> ملف الإخراج للنتائج.
 
 **--signing-key-file** _file_
 > Private key for signing.
 
 **--verification-key-file** _file_
-> Public key file.
+> ملف المفتاح العام.
 
 # CAVEATS
 

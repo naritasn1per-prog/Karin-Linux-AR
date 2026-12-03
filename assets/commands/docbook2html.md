@@ -50,7 +50,7 @@ Convert **DocBook XML** with the XSL stylesheets instead
 > Add an extra SGML Open Catalog.
 
 **-n**, **--nostd**
-> Do not use the standard catalogs.
+> لا تستخدم الكتالوجات القياسية.
 
 **-l**, **--dcl** _file_
 > Use a custom SGML declaration.
@@ -68,13 +68,13 @@ Convert **DocBook XML** with the XSL stylesheets instead
 > Enable a warning type, or disable it with a **no-** prefix.
 
 **-e**, **--error** _type_|_list_
-> Disable an error type.
+> عطّل نوع الخطأ.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

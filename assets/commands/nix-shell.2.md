@@ -4,11 +4,11 @@ provides ad-hoc development environments
 
 # TLDR
 
-**Quick package shell**
+**حزمة سريعة صدفة**
 
 ```nix-shell -p [package]```
 
-**Shell with multiple packages**
+**شل مع حزم متعددة**
 
 ```nix-shell -p [git] [curl] [jq]```
 
@@ -33,10 +33,10 @@ provides ad-hoc development environments
 > Run command and exit.
 
 **-E** _EXPR_
-> Evaluate expression.
+> يقيّم التعبير.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

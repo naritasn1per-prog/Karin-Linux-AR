@@ -4,7 +4,7 @@ Clang-based C++ linter and static analyzer
 
 # TLDR
 
-**Run checks on file**
+**تشغيل الشيكات على الملف**
 
 ```clang-tidy [file.cpp] -- -I[include/path]```
 
@@ -24,7 +24,7 @@ Clang-based C++ linter and static analyzer
 
 ```clang-tidy --fix [file.cpp]```
 
-**Export fixes to file**
+**إصلاحات التصدير إلى ملف**
 
 ```clang-tidy --export-fixes=[fixes.yaml] [file.cpp]```
 

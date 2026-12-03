@@ -35,7 +35,7 @@ Display **help**
 # PARAMETERS
 
 **-u, --upgrade-all**
-> Upgrade all packages across all package managers
+> ترقية جميع الحزم عبر جميع مديري الحزم
 
 **-i, --install _package_**
 > Install package (prompts for source if available in multiple)
@@ -44,10 +44,10 @@ Display **help**
 > Remove package (prompts for source if in multiple)
 
 **-c, --check-update**
-> Check for updates across all managers
+> تحقق من وجود تحديثات عبر جميع المديرين
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

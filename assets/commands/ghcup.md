@@ -50,7 +50,7 @@ Universal installer for the Haskell toolchain
 > Install tool.
 
 **set**
-> Set default version.
+> عيّن النسخة الافتراضية.
 
 **list**
 > List versions.
@@ -65,10 +65,10 @@ Universal installer for the Haskell toolchain
 > Interactive interface.
 
 **whereis**
-> Show tool location.
+> أظهر موقع الأداة.
 
 **run**
-> Run a command with a specific toolchain version.
+> تشغيل أمر مع إصدار سلسلة أدوات محددة.
 
 **gc**
 > Garbage collect old versions.

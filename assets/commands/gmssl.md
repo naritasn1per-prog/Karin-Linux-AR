@@ -20,7 +20,7 @@ Chinese national cryptographic algorithms toolkit
 
 ```gmssl sm4 -decrypt -in [ciphertext.bin] -out [plaintext.txt]```
 
-**Generate random bytes**
+**توليد بايت عشوائي**
 
 ```gmssl rand -hex [32]```
 
@@ -56,18 +56,18 @@ Chinese national cryptographic algorithms toolkit
 > SM4 encryption/decryption.
 
 **rand**
-> Generate random data.
+> توليد بيانات عشوائية.
 
 **version**
-> Display version.
+> يعرض الإصدار.
 
 # PARAMETERS
 
 **-in** _file_
-> Input file.
+> ملف الإدخال.
 
 **-out** _file_
-> Output file.
+> ملف المخرجات.
 
 **-pass** _password_
 > Key password.
@@ -82,7 +82,7 @@ Chinese national cryptographic algorithms toolkit
 > Decrypt mode.
 
 **-hex**
-> Output in hexadecimal.
+> الناتج في سداسي عشري.
 
 # DESCRIPTION
 

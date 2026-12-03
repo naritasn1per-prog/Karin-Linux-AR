@@ -4,7 +4,7 @@ Show current Pulumi user and backend
 
 # TLDR
 
-**Show current user**
+**أظهر المستخدم الحالي**
 
 ```pulumi whoami```
 
@@ -26,7 +26,7 @@ Show current Pulumi user and backend
 > Show detailed information.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

@@ -8,15 +8,15 @@ lightweight SSH server
 
 ```dropbear```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```dropbear -p [2222]```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```dropbear -F```
 
-**Start with specific host key**
+**ابدأ بمفتاح مضيف محدد**
 
 ```dropbear -r [/etc/dropbear/dropbear_ed25519_host_key]```
 
@@ -87,7 +87,7 @@ It is normally started as a daemon at boot, but it can equally be run from **ine
 > Disable local port forwarding (including unix stream forwards), or remote port forwarding.
 
 **-b** _banner_
-> Display the contents of this file before the user logs in.
+> عرض محتويات هذا الملف قبل تسجيل المستخدم الدخول.
 
 **-m**
 > Do not display the message of the day.

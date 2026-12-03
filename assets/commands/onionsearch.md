@@ -8,7 +8,7 @@ searches Tor hidden service search engines for content
 
 ```onionsearch "[query]"```
 
-**Search only specific engines**
+**البحث فقط محركات محددة**
 
 ```onionsearch "[query]" --engines [tor66] [deeplink] [phobos]```
 
@@ -39,7 +39,7 @@ searches Tor hidden service search engines for content
 # PARAMETERS
 
 _search_
-> The search string or phrase.
+> سلسلة البحث أو العبارة.
 
 **--proxy** _HOST:PORT_
 > Tor SOCKS proxy (default: localhost:9050). Connections always use socks5h.
@@ -51,7 +51,7 @@ _search_
 > Write progressively to the output file (default: False).
 
 **--limit** _N_
-> Maximum number of pages to load per engine.
+> الحد الأقصى لعدد الصفحات المراد تحميلها لكل محرك.
 
 **--engines** _NAME_...
 > Engines to request (default: full list).

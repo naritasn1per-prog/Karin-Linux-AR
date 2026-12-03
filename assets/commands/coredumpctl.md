@@ -67,10 +67,10 @@ This centralized approach to core dump management makes it much easier to track 
 > Show only the most recent core dump
 
 **-S, --since TIME**
-> Filter by start time
+> تصفية حسب وقت البدء
 
 **-U, --until TIME**
-> Filter by end time
+> تصفية حسب وقت النهاية
 
 **-r, --reverse**
 > Show newest entries first
@@ -79,7 +79,7 @@ This centralized approach to core dump management makes it much easier to track 
 > Print all values of specified field
 
 **-D, --directory DIR**
-> Use journal files from directory
+> استخدم ملفات المجلات من الدليل
 
 **--debugger DEBUGGER**
 > Use specific debugger (default: gdb)

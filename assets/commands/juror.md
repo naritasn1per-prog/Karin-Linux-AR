@@ -4,7 +4,7 @@ Multi-model AI pull request review CLI with cost receipts
 
 # TLDR
 
-**Review the current branch against a base**
+**مراجعة الفرع الحالي مقابل قاعدة**
 
 ```juror review --base [main]```
 

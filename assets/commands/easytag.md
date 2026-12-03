@@ -8,7 +8,7 @@ graphical audio file metadata editor
 
 ```easytag```
 
-**Open with specific directory**
+**افتح مع دليل محدد**
 
 ```easytag [/path/to/music]```
 
@@ -22,10 +22,10 @@ _directory_
 > Music directory to open.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # CONFIGURATION
 

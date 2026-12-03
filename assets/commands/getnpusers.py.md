@@ -48,7 +48,7 @@ AS-REP roasting tool for domain user enumeration
 > IP address of the domain controller.
 
 **-no-pass**
-> Use empty password or no password.
+> استخدم كلمة مرور فارغة أو لا كلمة مرور.
 
 **-hashes** _LMHASH_:_NTHASH_
 > Use NTLM hash for pass-the-hash authentication.
@@ -57,7 +57,7 @@ AS-REP roasting tool for domain user enumeration
 > Use Kerberos authentication from ccache (set KRB5CCNAME).
 
 **-debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

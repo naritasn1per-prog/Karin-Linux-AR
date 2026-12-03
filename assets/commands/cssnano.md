@@ -20,7 +20,7 @@ modular CSS minifier built on PostCSS
 
 ```cssnano [input.css] [output.css] -s```
 
-**Disable a specific optimization**
+**عطّل تحسينًا محددًا**
 
 ```cssnano [input.css] [output.css] --no-[featureName]```
 
@@ -40,10 +40,10 @@ modular CSS minifier built on PostCSS
 > Disable advanced optimizations that are not always safe.
 
 **--version, -v**
-> Output the version number.
+> إخراج رقم الإصدار.
 
 **--help, -h**
-> Output the help screen.
+> إخراج شاشة المساعدة.
 
 # PRESETS
 

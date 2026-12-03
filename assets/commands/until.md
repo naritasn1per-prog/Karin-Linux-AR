@@ -8,7 +8,7 @@ Shell loop executing until condition becomes true
 
 ```until [condition]; do [commands]; done```
 
-**Wait for file**
+**انتظر الملف**
 
 ```until [ -f [file] ]; do sleep 1; done```
 

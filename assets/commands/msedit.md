@@ -31,10 +31,10 @@ Microsoft terminal-based text editor
 # PARAMETERS
 
 **-h**, **--help**
-> Print help information
+> يطبع معلومات المساعدة
 
 **-v**, **--version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # DESCRIPTION
 

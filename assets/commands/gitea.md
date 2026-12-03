@@ -12,11 +12,11 @@ Self-hosted Git service with web interface
 
 ```gitea --config [/etc/gitea/app.ini]```
 
-**Generate a secret key**
+**توليد مفتاح سري**
 
 ```gitea generate secret [INTERNAL_TOKEN]```
 
-**Create admin user**
+**إنشاء مستخدم المشرف**
 
 ```gitea admin user create --username [admin] --password [password] --email [admin@example.com] --admin```
 
@@ -28,7 +28,7 @@ Self-hosted Git service with web interface
 
 ```gitea dump```
 
-**Run pending database migrations**
+**تشغيل انتظار قاعدة بيانات الترحيلات**
 
 ```gitea migrate```
 
@@ -39,7 +39,7 @@ Self-hosted Git service with web interface
 # PARAMETERS
 
 **web**
-> Start the web server.
+> ابدأ تشغيل خادم الويب.
 
 **admin**
 > Perform admin operations: manage users (**user**), auth sources (**auth**), or regenerate hooks/keys (**regenerate**).
@@ -75,16 +75,16 @@ Self-hosted Git service with web interface
 > Gitea's base working directory.
 
 **-C**, **--custom-path** _PATH_
-> Path to the custom folder.
+> المسار إلى المجلد المخصص.
 
 **--port** _PORT_
 > Server port (web command).
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

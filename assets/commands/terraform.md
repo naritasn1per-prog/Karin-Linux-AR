@@ -53,7 +53,7 @@ Infrastructure as code provisioning tool
 > Create execution plan showing proposed changes
 
 **apply**
-> Apply changes to reach desired state
+> تطبيق التغييرات للوصول إلى الحالة المطلوبة
 
 **destroy**
 > Destroy all managed infrastructure
@@ -86,7 +86,7 @@ Infrastructure as code provisioning tool
 > Set input variable
 
 **-var-file** _file_
-> Load variables from file
+> تحميل المتغيرات من الملف
 
 **-target** _resource_
 > Target specific resource

@@ -4,7 +4,7 @@ JUCE audio framework project manager
 
 # TLDR
 
-**Open project**
+**فتح مشروع**
 
 ```Projucer [project.jucer]```
 
@@ -24,7 +24,7 @@ JUCE audio framework project manager
 
 ```Projucer --bump-version [project.jucer]```
 
-**Show status**
+**عرض الحالة**
 
 ```Projucer --status [project.jucer]```
 
@@ -53,13 +53,13 @@ JUCE audio framework project manager
 > Generate a project from a PIP file. Module paths are optional and override the global paths.
 
 **--status** _FILE_
-> Show project status.
+> إظهار حالة المشروع.
 
 **--set-global-search-path** _OS KEY PATH_
 > Set module path.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

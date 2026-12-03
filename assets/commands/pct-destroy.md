@@ -27,10 +27,10 @@ Destroy and **purge** references
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the container
+> المعرّف الرقمي للحاوية
 
 **--force**
-> Destroy even if the container is running
+> تدمير حتى لو كانت الحاوية قيد التشغيل
 
 **--purge**
 > Remove the container from all related configurations, such as backup jobs, replication jobs and HA

@@ -43,7 +43,7 @@ _COMMAND_
 > Verbose output, printing what triggered each restart.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

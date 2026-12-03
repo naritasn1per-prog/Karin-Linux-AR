@@ -28,11 +28,11 @@ Manage entities in Azure Table Storage
 
 ```az storage entity merge --table-name [MyTable] --entity PartitionKey=[pk] RowKey=[rk] Property=[newvalue] --account-name [mystorageaccount]```
 
-**Replace an entity**
+**استبدال كيان**
 
 ```az storage entity replace --table-name [MyTable] --entity PartitionKey=[pk] RowKey=[rk] Property=[newvalue] --account-name [mystorageaccount]```
 
-**Delete an entity**
+**حذف كيان**
 
 ```az storage entity delete --table-name [MyTable] --partition-key [pk] --row-key [rk] --account-name [mystorageaccount]```
 
@@ -46,7 +46,7 @@ Manage entities in Azure Table Storage
 > Insert an entity into a table.
 
 **delete**
-> Delete an entity from a table.
+> حذف كيان من جدول.
 
 **merge**
 > Update an entity by merging properties.
@@ -81,7 +81,7 @@ Manage entities in Azure Table Storage
 > Space-separated list of properties to return.
 
 **--num-results** _N_
-> Number of entities returned per service request.
+> عدد الكيانات التي تم إرجاعها لكل طلب خدمة.
 
 **--marker** _NEXTPK=... NEXTRK=..._
 > Continuation marker for paged queries.

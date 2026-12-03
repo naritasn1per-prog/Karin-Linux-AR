@@ -12,7 +12,7 @@ X11 authorization credential management
 
 ```xauth info```
 
-**Add an authorization entry**
+**إضافة إدخال تفويض**
 
 ```xauth add [display_name] [protocol_name] [hex_key]```
 
@@ -28,11 +28,11 @@ X11 authorization credential management
 
 ```xauth extract [path/to/file] $DISPLAY```
 
-**Merge entries from a file**
+**دمج إدخالات من ملف**
 
 ```xauth merge [path/to/file]```
 
-**Use a specific authority file**
+**استخدم ملف سلطة معين**
 
 ```xauth -f [path/to/file] list```
 
@@ -64,7 +64,7 @@ X11 authorization credential management
 > Extract entries in numeric format for non-binary transmission.
 
 **merge** _FILE_...
-> Read and merge authorization entries from files.
+> قراءة ودمج إدخالات التفويض من الملفات.
 
 **nmerge** _FILE_...
 > Merge entries in numeric format.
@@ -76,10 +76,10 @@ X11 authorization credential management
 > Display information about the authority file.
 
 **exit**
-> Save changes and exit.
+> حفظ التغييرات والخروج.
 
 **quit**
-> Exit without saving changes.
+> الخروج دون حفظ التغييرات.
 
 **help**
 > List available commands.

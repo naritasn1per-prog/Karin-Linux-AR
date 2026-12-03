@@ -20,11 +20,11 @@
 
 ```dotnet tool uninstall -g [tool-name]```
 
-**Install local tool**
+**تثبيت أداة محلية**
 
 ```dotnet tool install [tool-name]```
 
-**Restore local tools**
+**استعادة الأدوات المحلية**
 
 ```dotnet tool restore```
 
@@ -44,7 +44,7 @@ _COMMAND_
 > List installed tools.
 
 **update** _PACKAGE_
-> Update tool to latest version.
+> تحديث الأداة إلى أحدث إصدار.
 
 **uninstall** _PACKAGE_
 > Remove tool.
@@ -59,7 +59,7 @@ _COMMAND_
 > Custom installation directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

@@ -43,7 +43,7 @@ Network scanner sharing daemon
 > Negotiate a data port range with the client
 
 **-u**
-> Run as user after binding to port
+> تشغيل كمستخدم بعد ملزمة إلى المنفذ
 
 **-e**
 > Exit after first client disconnects (debug mode only)

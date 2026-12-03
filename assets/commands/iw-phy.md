@@ -47,7 +47,7 @@ Targeting a named PHY (for example **phy0**) lets you query it with **info** or 
 > Set the operating channel, optionally with a width specifier.
 
 **set freq** _FREQ_
-> Set the operating frequency directly.
+> قم بتعيين تردد التشغيل مباشرة.
 
 **set txpower** _auto_|_fixed_|_limit_ _[mBm]_
 > Control transmit power, fixed or capped at the given level.

@@ -16,11 +16,11 @@ Lightweight XMPP/Jabber chat server
 
 ```prosodyctl adduser [user@domain]```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```prosodyctl check```
 
-**Show status**
+**عرض الحالة**
 
 ```prosodyctl status```
 
@@ -31,16 +31,16 @@ Lightweight XMPP/Jabber chat server
 # PARAMETERS
 
 **start**
-> Start the server.
+> ابدأ تشغيل الخادم.
 
 **stop**
-> Stop the server.
+> أوقف الخادم.
 
 **restart**
-> Restart the server.
+> أعد تشغيل الخادم.
 
 **status**
-> Show server status.
+> أظهر حالة الخادم.
 
 **adduser** _jid_
 > Add XMPP user.

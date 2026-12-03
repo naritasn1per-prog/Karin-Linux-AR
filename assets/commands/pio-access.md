@@ -26,7 +26,7 @@ manages access permissions for PlatformIO Registry packages
 > Grant access (guest, maintainer, admin) to a user or team.
 
 **revoke** _user|org:team_ _urn_
-> Remove access from a user or team.
+> إزالة الوصول من مستخدم أو فريق.
 
 **list** [_owner_]
 > List resources and their permissions.

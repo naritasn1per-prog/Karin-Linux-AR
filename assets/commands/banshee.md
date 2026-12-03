@@ -29,16 +29,16 @@ The application uses Mono and GTK+ to provide a feature-rich media experience.
 # PARAMETERS
 
 **--import** _path_
-> Import media from directory
+> استيراد الوسائط من الدليل
 
 **--play**
 > Start playback
 
 **--pause**
-> Pause playback
+> يوقف التشغيل مؤقتًا
 
 **--next**
-> Skip to next track
+> تخطي إلى المسار التالي
 
 **--previous**
 > Previous track
@@ -47,7 +47,7 @@ The application uses Mono and GTK+ to provide a feature-rich media experience.
 > Set volume (0-100)
 
 **--show-import-media**
-> Show import dialog
+> اعرض حوار الاستيراد
 
 # FEATURES
 

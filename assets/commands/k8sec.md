@@ -49,7 +49,7 @@ Work in a specific **namespace and context**
 > Set keys in a secret. With **--base64**, values are taken as already base64-encoded.
 
 **unset** _NAME_ _KEY_...
-> Remove keys from a secret.
+> إزالة المفاتيح من السر.
 
 **load** [**-f** _FILE_] _NAME_
 > Load keys from dotenv (key=value) text, read from a file or stdin.
@@ -63,13 +63,13 @@ Work in a specific **namespace and context**
 > Kubernetes namespace (default: default).
 
 **--context** _CONTEXT_
-> Kubernetes context to use.
+> سياق Kubernetes المطلوب استخدامه.
 
 **--kubeconfig** _PATH_
 > Path to kubeconfig (default: ~/.kube/config).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

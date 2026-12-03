@@ -44,7 +44,7 @@ dm-tool communicates with LightDM via D-Bus, sending commands that control the d
 > Switch to specified user
 
 **add-seat** _type_ _options_
-> Add dynamic seat
+> إضافة مقعد ديناميكي
 
 **list-seats**
 > List available seats

@@ -8,7 +8,7 @@ Manage uv's package download and build cache
 
 ```uv cache dir```
 
-**Remove all cached data**
+**إزالة جميع البيانات المخزنة مؤقتا**
 
 ```uv cache clean```
 

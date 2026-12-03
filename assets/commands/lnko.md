@@ -12,7 +12,7 @@ Simple stow-like dotfile linker
 
 ```lnko link -d [~/dotfiles] -t [~] [package_name]```
 
-**Unlink a package**
+**فك ارتباط حزمة**
 
 ```lnko unlink [package_name]```
 
@@ -20,7 +20,7 @@ Simple stow-like dotfile linker
 
 ```lnko link -n [package_name]```
 
-**Show status of all packages**
+**أظهر حالة كل الحزم**
 
 ```lnko status```
 
@@ -68,7 +68,7 @@ Simple stow-like dotfile linker
 > Show what would be done without making changes (link, unlink, clean).
 
 **-v**, **--verbose**
-> Output detailed debugging information.
+> إخراج معلومات مفصلة التصحيح.
 
 **-b**, **--backup**
 > Auto-resolve conflicts by backing up existing files to _target_/.lnko-backup/ (link).
@@ -98,10 +98,10 @@ Simple stow-like dotfile linker
 > Use a specific config file instead of .lnkorc in the source directory (also settable via LNKO_CONFIG).
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

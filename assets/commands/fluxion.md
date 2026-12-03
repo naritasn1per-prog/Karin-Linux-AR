@@ -8,11 +8,11 @@ WiFi security auditing tool using social engineering
 
 ```fluxion```
 
-**Run with language**
+**تشغيل مع اللغة**
 
 ```fluxion -l [en]```
 
-**Restore from session**
+**استعادة من الدورة**
 
 ```fluxion --restore```
 
@@ -33,13 +33,13 @@ WiFi security auditing tool using social engineering
 > Attack type to launch.
 
 **--restore**
-> Restore previous session.
+> استعادة الجلسة السابقة.
 
 **-d**, **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

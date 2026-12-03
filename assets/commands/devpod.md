@@ -4,7 +4,7 @@ reproducible development environments on any infrastructure
 
 # TLDR
 
-**Create a new workspace**
+**إنشاء مساحة عمل جديدة**
 
 ```devpod up [github.com/user/repo]```
 
@@ -20,15 +20,15 @@ reproducible development environments on any infrastructure
 
 ```devpod ssh [workspace_name]```
 
-**Stop a workspace**
+**أوقف مساحة عمل**
 
 ```devpod stop [workspace_name]```
 
-**Delete a workspace**
+**احذف مساحة عمل**
 
 ```devpod delete [workspace_name]```
 
-**Add a provider**
+**إضافة مزود**
 
 ```devpod provider add [kubernetes]```
 
@@ -57,13 +57,13 @@ _COMMAND_
 > SSH into workspace.
 
 **stop** _WORKSPACE_
-> Stop running workspace.
+> توقف عن تشغيل مساحة العمل.
 
 **delete** _WORKSPACE_
 > Delete workspace.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

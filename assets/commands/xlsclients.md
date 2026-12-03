@@ -8,7 +8,7 @@ List connected X11 client applications
 
 ```xlsclients```
 
-**Show all windows**
+**اعرض كل النوافذ**
 
 ```xlsclients -a```
 

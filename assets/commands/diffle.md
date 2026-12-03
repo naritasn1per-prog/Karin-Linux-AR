@@ -154,7 +154,7 @@ Language servers start for languages in the diff when a matching program is on *
 > Trusted public HTTP(S) origin behind a reverse proxy, without a path (for example `https://proxy.example`)
 
 **--no-open**
-> Do not open a browser
+> لا تفتح متصفحاً
 
 **--keep-alive**
 > Keep the server running after all browser tabs close
@@ -172,7 +172,7 @@ Language servers start for languages in the diff when a matching program is on *
 > Language-server command for one language for this run (repeatable). Default: the diff's languages, resolved on PATH
 
 **--no-lsp**
-> Do not start any language server
+> لا تبدأ أي خادم لغة
 
 **--timing**
 > Print startup phase timings to stderr
@@ -181,7 +181,7 @@ Language servers start for languages in the diff when a matching program is on *
 > Serve the client through Vite (development). Also on when **DIFFLE_DEV=1**
 
 **-v**, **--version**
-> Print the version and exit
+> طباعة النسخة والخروج
 
 **-h**, **--help**
 > Print usage

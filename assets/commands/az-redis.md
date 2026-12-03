@@ -24,7 +24,7 @@ Manage Azure Cache for Redis instances
 
 ```az redis regenerate-keys --name [MyCache] --resource-group [MyResourceGroup] --key-type [Primary]```
 
-**Update cache settings**
+**تحديث إعدادات ذاكرة التخزين المؤقت**
 
 ```az redis update --name [MyCache] --resource-group [MyResourceGroup] --set redisConfiguration.maxmemory-policy=allkeys-lru```
 
@@ -103,7 +103,7 @@ Manage Azure Cache for Redis instances
 > Name of the Redis cache.
 
 **--resource-group** **-g**
-> Name of resource group.
+> اسم مجموعة الموارد.
 
 **--sku**
 > SKU tier: Basic, Standard, or Premium.

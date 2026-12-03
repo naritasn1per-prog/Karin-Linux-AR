@@ -8,7 +8,7 @@ opens package homepage in browser
 
 ```npm home [package-name]```
 
-**Open current project homepage**
+**افتح الصفحة الرئيسية الحالية للمشروع**
 
 ```npm home```
 
@@ -26,7 +26,7 @@ _PACKAGES_
 > Package names.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

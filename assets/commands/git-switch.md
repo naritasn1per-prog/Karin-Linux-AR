@@ -8,7 +8,7 @@ Switch between branches
 
 ```git switch [branch]```
 
-**Create and switch**
+**إنشاء والتبديل**
 
 ```git switch -c [new_branch]```
 
@@ -39,10 +39,10 @@ Switch between branches
 # PARAMETERS
 
 **-c**, **--create** _branch_
-> Create new branch.
+> إنشاء فرع جديد.
 
 **-C**
-> Create or reset branch.
+> إنشاء أو إعادة تعيين فرع.
 
 **-d**, **--detach**
 > Detach HEAD.
@@ -54,7 +54,7 @@ Switch between branches
 > Force switch.
 
 **--guess**
-> Guess remote branch.
+> خمن فرع بعيد.
 
 **--no-guess**
 > Don't guess remote.

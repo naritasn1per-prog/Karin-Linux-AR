@@ -60,7 +60,7 @@ Clone with a **descriptive note**
 > Clone from the given snapshot
 
 **--pool** _pool_
-> Add the new container to the specified resource pool
+> إضافة الحاوية الجديدة إلى مجموعة الموارد المحددة
 
 **--description** _text_
 > Description for the new container

@@ -74,7 +74,7 @@ converts Portable Document Format files to plain text
 > Quiet mode, suppress messages and errors
 
 **-v**
-> Print version information
+> يطبع معلومات الإصدار
 
 **-h**
 > Print usage information

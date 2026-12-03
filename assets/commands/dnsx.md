@@ -66,13 +66,13 @@ fast multi-purpose DNS toolkit
 > Custom DNS resolver.
 
 **-json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-rate-limit** _N_
 > Max queries per second.
 
 **-help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

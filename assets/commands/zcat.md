@@ -16,7 +16,7 @@ View gzip-compressed file contents
 
 ```zcat [file.gz] | grep "[pattern]"```
 
-**Display with line numbers**
+**عرض مع أرقام الأسطر**
 
 ```zcat [file.gz] | nl```
 
@@ -44,10 +44,10 @@ View gzip-compressed file contents
 > Display filename and compression ratio for each file.
 
 **-h**, **--help**
-> Display help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

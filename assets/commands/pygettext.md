@@ -8,7 +8,7 @@ Extract translatable strings from Python code
 
 ```pygettext [script.py]```
 
-**Specify output file**
+**تحديد ملف المخرجات**
 
 ```pygettext -o [messages.pot] [script.py]```
 
@@ -27,13 +27,13 @@ Extract translatable strings from Python code
 # PARAMETERS
 
 **-o**, **--output** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-d**, **--default-domain** _name_
 > Write to name.pot instead of messages.pot.
 
 **-p**, **--output-dir** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **-D**, **--docstrings**
 > Extract docstrings.
@@ -42,7 +42,7 @@ Extract translatable strings from Python code
 > Additional keyword to look for. Repeatable.
 
 **-K**, **--no-default-keywords**
-> Disable the default keywords.
+> تعطيل الكلمات الرئيسية الافتراضية.
 
 **-c**_TAG_, **--add-comments**=_TAG_
 > Extract translator comments starting with TAG.

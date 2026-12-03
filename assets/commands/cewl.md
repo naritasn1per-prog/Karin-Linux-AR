@@ -50,7 +50,7 @@ The tool follows links to a configurable depth and extracts unique words meeting
 > Minimum word length (default: 3)
 
 **--with-numbers**
-> Include words with numbers
+> تضمين الكلمات مع الأرقام
 
 **-c**, **--count**
 > Show the count for each word found
@@ -59,13 +59,13 @@ The tool follows links to a configurable depth and extracts unique words meeting
 > Include email addresses found in the page
 
 **-a**, **--meta**
-> Include metadata from the page
+> تضمين البيانات الوصفية من الصفحة
 
 **-u**, **--ua** _AGENT_
 > Set the user agent string
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--auth_type** _type_
 > Authentication type: basic or digest

@@ -20,7 +20,7 @@ Re-encode FLAC audio files
 
 ```reflac --preserve-modtime [path/to/music]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```reflac --dry-run [path/to/music]```
 
@@ -35,7 +35,7 @@ Re-encode FLAC audio files
 # PARAMETERS
 
 **-0** to **-8**
-> Compression level.
+> مستوى الضغط.
 
 **--verify**
 > Verify after encode.
@@ -50,7 +50,7 @@ Re-encode FLAC audio files
 > Process subdirectories.
 
 **-j** _N_
-> Parallel jobs.
+> المهام المتوازية.
 
 # DESCRIPTION
 

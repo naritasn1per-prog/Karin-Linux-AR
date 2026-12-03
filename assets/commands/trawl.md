@@ -8,11 +8,11 @@ Print network interface information
 
 ```trawl```
 
-**Show with column names**
+**أظهر مع أسماء الأعمدة**
 
 ```trawl -n```
 
-**Filter interface names by regular expression**
+**تصفية أسماء واجهة بواسطة التعبير العادي**
 
 ```trawl -f [eth]```
 
@@ -24,7 +24,7 @@ Print network interface information
 
 ```trawl -l```
 
-**Show one interface**
+**اعرض واجهة واحدة**
 
 ```trawl [eth0]```
 

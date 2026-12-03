@@ -64,10 +64,10 @@ cryptocurrency trading bot framework
 > Additional strategy lookup path
 
 **-d**, **--datadir**, **--data-dir** _PATH_
-> Path to historical data directory
+> المسار إلى دليل البيانات التاريخية
 
 **--userdir**, **--user-data-dir** _PATH_
-> Path to user data directory
+> المسار إلى دليل بيانات المستخدم
 
 **-v**, **--verbose**
 > Verbose mode (-vv for more, -vvv for all)
@@ -91,10 +91,10 @@ cryptocurrency trading bot framework
 > Timeframe for backtesting and hyperopt, e.g. _5m_, _1h_
 
 **-V**, **--version**
-> Show version number
+> يعرض رقم الإصدار
 
 **-h**, **--help**
-> Show help message
+> يعرض رسالة المساعدة
 
 # CONFIGURATION
 
@@ -131,13 +131,13 @@ cryptocurrency trading bot framework
 > Create new configuration interactively
 
 **new-strategy**
-> Create a new strategy from a template
+> إنشاء استراتيجية جديدة من قالب
 
 **show-config**
 > Print the resolved configuration
 
 **create-userdir**
-> Create user data directory structure
+> إنشاء هيكل دليل بيانات المستخدم
 
 **list-exchanges**
 > Print available exchanges
@@ -152,7 +152,7 @@ cryptocurrency trading bot framework
 > Show the pairs the configured pairlist would produce
 
 **list-strategies**
-> Print available strategies
+> طباعة الاستراتيجيات المتاحة
 
 **list-timeframes**
 > Print available timeframes

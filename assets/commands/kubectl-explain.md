@@ -12,7 +12,7 @@ shows resource and field documentation
 
 ```kubectl explain [pod.spec]```
 
-**Explain nested field**
+**اشرح الحقل المتداخل**
 
 ```kubectl explain [pod.spec.containers]```
 
@@ -31,7 +31,7 @@ shows resource and field documentation
 # PARAMETERS
 
 _RESOURCE_
-> Resource type and optional field path.
+> نوع المورد ومسار الحقل الاختياري.
 
 **--recursive**
 > Show all fields recursively.
@@ -40,7 +40,7 @@ _RESOURCE_
 > Explain specific API version.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

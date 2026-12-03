@@ -8,7 +8,7 @@ Screen locker for Sway Wayland compositor
 
 ```swaylock```
 
-**With solid color**
+**مع لون صلب**
 
 ```swaylock -c [1a1a2e]```
 
@@ -39,13 +39,13 @@ Screen locker for Sway Wayland compositor
 # PARAMETERS
 
 **-c**, **--color** _COLOR_
-> Background color.
+> لون الخلفية.
 
 **-i**, **--image** _IMAGE_
 > Background image.
 
 **-f**, **--daemonize**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-s**, **--scaling** _MODE_
 > Image scaling.

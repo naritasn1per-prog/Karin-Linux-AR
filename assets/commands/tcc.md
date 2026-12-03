@@ -24,7 +24,7 @@ Tiny C Compiler
 
 ```tcc -o [program] [program.c] -l[m]```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```tcc -run [program.c] -- [arg1] [arg2]```
 
@@ -42,13 +42,13 @@ Tiny C Compiler
 > Compile and run immediately.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-c**
 > Compile to object file only.
 
 **-shared**
-> Create shared library.
+> إنشاء مكتبة مشتركة.
 
 **-l** _LIB_
 > Link library.
@@ -57,10 +57,10 @@ Tiny C Compiler
 > Library search path.
 
 **-I** _DIR_
-> Include search path.
+> تضمين مسار البحث.
 
 **-D** _NAME_
-> Define preprocessor macro.
+> يعرّف ماكرو للمعالج المسبق.
 
 **-g**
 > Generate debug info.
@@ -72,7 +72,7 @@ Tiny C Compiler
 > Enable warnings.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

@@ -59,7 +59,7 @@ CSV format and delimiter converter
 > Set output line terminator.
 
 **-E**, **--skip-header**
-> Do not output a header row.
+> لا تُخرج صف ترويسة.
 
 **-K** _n_, **--skip-lines** _n_
 > Skip first n lines of the input.
@@ -68,7 +68,7 @@ CSV format and delimiter converter
 > Input field delimiter (default: comma).
 
 **-e** _ENCODING_, **--encoding** _ENCODING_
-> Input file encoding.
+> ترميز ملف الإدخال.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ Search for ROP and JOP gadgets in binaries
 
 ```ropper -f [binary] --string "[/bin/sh]"```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```ropper```
 

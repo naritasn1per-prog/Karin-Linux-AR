@@ -60,7 +60,7 @@ Override for the **current user** only, and drop a socket
 > Change the per-user installation. Without this option the system installation is changed.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

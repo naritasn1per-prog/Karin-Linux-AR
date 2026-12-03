@@ -4,11 +4,11 @@ generates random passwords suitable for user accounts
 
 # TLDR
 
-**Generate random password**
+**توليد كلمة مرور عشوائية**
 
 ```makepasswd```
 
-**Generate multiple passwords**
+**توليد كلمات مرور متعددة**
 
 ```makepasswd --count [5]```
 
@@ -16,7 +16,7 @@ generates random passwords suitable for user accounts
 
 ```makepasswd --chars [16]```
 
-**Generate with specific character set**
+**توليد مع مجموعة أحرف محددة**
 
 ```makepasswd --string '[A-Za-z0-9!@#]'```
 
@@ -51,7 +51,7 @@ generates random passwords suitable for user accounts
 > Maximum length.
 
 **--string** _CHARS_
-> Characters to use.
+> شخصيات لاستخدامها.
 
 **--crypt**
 > Output DES-crypted password.

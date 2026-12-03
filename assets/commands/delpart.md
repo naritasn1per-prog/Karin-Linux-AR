@@ -12,7 +12,7 @@ ask kernel to forget about a partition
 
 ```sudo delpart [/dev/nvme0n1] [3]```
 
-**Show help**
+**عرض المساعدة**
 
 ```delpart --help```
 
@@ -35,10 +35,10 @@ _partition_
 > The partition number to remove from the kernel's view.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 # CAVEATS
 

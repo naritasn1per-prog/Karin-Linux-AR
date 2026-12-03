@@ -4,11 +4,11 @@ Distributed version control system for tracking code changes
 
 # TLDR
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```git clone [https://github.com/owner/repo.git]```
 
-**Stage and commit changes**
+**مرحلة وارتكاب التغييرات**
 
 ```git add . && git commit -m "[message]"```
 
@@ -40,10 +40,10 @@ Distributed version control system for tracking code changes
 > Stage files for commit.
 
 **commit**
-> Record changes to repository.
+> سجل التغييرات إلى مستودع.
 
 **status**
-> Show working tree status.
+> إظهار حالة شجرة العمل.
 
 **diff**
 > Show changes between commits, the working tree, and the index.
@@ -67,7 +67,7 @@ Distributed version control system for tracking code changes
 > List, create, or delete branches.
 
 **merge**
-> Join two or more development histories together.
+> انضم إلى تاريخين أو أكثر من تاريخ التنمية معًا.
 
 **rebase**
 > Reapply commits on top of another base tip.
@@ -97,7 +97,7 @@ Distributed version control system for tracking code changes
 > Set the path to the working tree.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

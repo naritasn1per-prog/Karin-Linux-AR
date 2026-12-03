@@ -51,7 +51,7 @@ automated WEP key recovery tool
 > Determine Internet IP only.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

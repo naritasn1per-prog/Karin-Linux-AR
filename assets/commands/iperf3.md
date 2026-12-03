@@ -4,7 +4,7 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 
 # TLDR
 
-**Start a server**
+**ابدأ خادم**
 
 ```iperf3 -s```
 
@@ -24,7 +24,7 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 
 ```iperf3 -c [server_ip] -u```
 
-**Use multiple parallel streams**
+**استخدم تيارات متوازية متعددة**
 
 ```iperf3 -c [server_ip] -P [4]```
 
@@ -43,7 +43,7 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 # PARAMETERS
 
 **-s**, **--server**
-> Run in server mode.
+> تشغيل في وضع الخادم.
 
 **-c**, **--client** _host_
 > Run as client, connect to server.
@@ -73,16 +73,16 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 > Seconds between periodic reports.
 
 **-n**, **--bytes** _n[KMG]_
-> Number of bytes to transmit.
+> عدد وحدات البايت للإرسال.
 
 **-J**, **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-l**, **--length** _n[KMG]_
 > Buffer/packet size.
 
 **-w**, **--window** _n[KMG]_
-> Socket buffer size.
+> حجم المخزن المؤقت المقبس.
 
 **-B**, **--bind** _addr_
 > Bind to specific address.
@@ -94,7 +94,7 @@ network throughput testing tool that measures maximum TCP and UDP bandwidth
 > Run server as daemon.
 
 **--logfile** _file_
-> Write output to file.
+> يكتب المخرجات إلى ملف.
 
 # DESCRIPTION
 

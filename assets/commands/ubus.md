@@ -30,10 +30,10 @@ Display **help**
 > List available ubus objects
 
 **call** _OBJECT_ _METHOD_
-> Call a method on an object
+> استدعاء طريقة على كائن
 
 **subscribe** _EVENT_
-> Subscribe to event notifications
+> الاشتراك في إشعارات الحدث
 
 **send** _EVENT_
 > Send an event

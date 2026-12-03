@@ -4,15 +4,15 @@ Manage package repository sources
 
 # TLDR
 
-**Add package source**
+**إضافة مصدر الحزمة**
 
 ```poetry source add [name] [url]```
 
-**Remove package source**
+**إزالة مصدر الحزمة**
 
 ```poetry source remove [name]```
 
-**Show configured sources**
+**اعرض المصادر المهيأة**
 
 ```poetry source show```
 

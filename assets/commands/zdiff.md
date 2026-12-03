@@ -16,7 +16,7 @@ Compare gzip-compressed files line-by-line
 
 ```zdiff -c [file1.gz] [file2.gz]```
 
-**Compare side by side**
+**قارن جنبا إلى جنب**
 
 ```zdiff -y [file1.gz] [file2.gz]```
 
@@ -33,7 +33,7 @@ Compare gzip-compressed files line-by-line
 All options are passed directly to **diff**(1). Common options include:
 
 **-u**
-> Unified output format.
+> تنسيق المخرجات الموحد.
 
 **-c**
 > Context output format.
@@ -48,7 +48,7 @@ All options are passed directly to **diff**(1). Common options include:
 > Ignore case differences.
 
 **-w**
-> Ignore all white space.
+> تجاهل كل المساحات البيضاء.
 
 # DESCRIPTION
 

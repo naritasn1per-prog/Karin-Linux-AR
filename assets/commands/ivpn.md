@@ -16,7 +16,7 @@ command-line client for IVPN service
 
 ```ivpn disconnect```
 
-**Show status**
+**عرض الحالة**
 
 ```ivpn status```
 
@@ -49,7 +49,7 @@ command-line client for IVPN service
 > Disconnect from VPN.
 
 **status**
-> Show connection status.
+> اعرض حالة الاتصال.
 
 **servers**
 > List available servers.
@@ -61,7 +61,7 @@ command-line client for IVPN service
 > Country code for server.
 
 **-fastest**
-> Connect to fastest server.
+> الاتصال بأسرع خادم.
 
 **login** _ACCOUNT_ID_
 > Authenticate with IVPN account.
@@ -70,7 +70,7 @@ command-line client for IVPN service
 > Log out from IVPN account.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

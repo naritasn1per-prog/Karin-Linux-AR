@@ -66,7 +66,7 @@ Add metadata to commits
 > Append new content to an existing note.
 
 **copy** _from_ _to_
-> Copy the note from one object to another.
+> انسخ الملاحظة من كائن إلى آخر.
 
 **remove**
 > Remove notes for the given objects.
@@ -78,7 +78,7 @@ Add metadata to commits
 > Merge notes from another notes ref.
 
 **get-ref**
-> Print the current notes ref.
+> طباعة الملاحظات الحالية المرجع.
 
 **-m** _MSG_
 > Use given message as the note text.

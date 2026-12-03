@@ -8,11 +8,11 @@ Batch rename files using zsh patterns
 
 ```zmv '(*)' '${(U)1}'```
 
-**Add prefix to all files**
+**إضافة بادئة إلى كل الملفات**
 
 ```zmv '(*)' 'prefix_$1'```
 
-**Change file extension**
+**تغيير ملحق الملف**
 
 ```zmv '(*).txt' '$1.md'```
 

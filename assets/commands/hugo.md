@@ -4,7 +4,7 @@ fast static site generator written in Go
 
 # TLDR
 
-**Create new site**
+**إنشاء موقع جديد**
 
 ```hugo new site [site-name]```
 
@@ -12,15 +12,15 @@ fast static site generator written in Go
 
 ```hugo```
 
-**Create new content**
+**إنشاء محتوى جديد**
 
 ```hugo new content [posts/my-post.md]```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```hugo server```
 
-**Build with drafts included**
+**البناء مع المسودات المدرجة**
 
 ```hugo --buildDrafts```
 
@@ -28,7 +28,7 @@ fast static site generator written in Go
 
 ```hugo --minify```
 
-**Build to a specific directory**
+**بناء إلى دليل محدد**
 
 ```hugo -d [/path/to/output]```
 
@@ -39,7 +39,7 @@ fast static site generator written in Go
 # PARAMETERS
 
 **new content**
-> Create new content file.
+> أنشئ ملف محتوى جديد.
 
 **new site**
 > Create a new site scaffold.
@@ -54,7 +54,7 @@ fast static site generator written in Go
 > Include content marked as draft.
 
 **-E**, **--buildExpired**
-> Include expired content.
+> تضمين محتوى منتهي الصلاحية.
 
 **-F**, **--buildFuture**
 > Include content with future publish dates.
@@ -69,7 +69,7 @@ fast static site generator written in Go
 > Run cleanup tasks after the build (remove unused cache files).
 
 **--cleanDestinationDir**
-> Remove files from destination not found in static directories.
+> إزالة الملفات من الوجهة غير موجود في الدلائل الثابتة.
 
 **-t**, **--theme** _THEME_
 > Theme to use.

@@ -16,7 +16,7 @@ Next generation multiplayer space combat
 
 ```xpilot-ng-x11 -join [server.example.com]```
 
-**Start local server**
+**بدء خادم محلي**
 
 ```xpilot-ng-server```
 

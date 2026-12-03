@@ -8,15 +8,15 @@ creates device files in /dev
 
 ```MAKEDEV std```
 
-**Create specific device**
+**إنشاء جهاز محدد**
 
 ```MAKEDEV [sda]```
 
-**Create all devices**
+**إنشاء كل الأجهزة**
 
 ```MAKEDEV generic```
 
-**Create console devices**
+**إنشاء أجهزة وحدة التحكم**
 
 ```MAKEDEV console```
 
@@ -46,7 +46,7 @@ _DEVICE_
 > Device directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

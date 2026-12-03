@@ -8,15 +8,15 @@ tests SSH credentials and executes commands
 
 ```nxc ssh [192.168.1.0/24] -u [user] -p [password]```
 
-**Test with key file**
+**اختبار مع ملف مفتاح**
 
 ```nxc ssh [target] -u [user] --key-file [id_rsa]```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```nxc ssh [target] -u [user] -p [password] -x [id]```
 
-**Test password list**
+**قائمة كلمات المرور للاختبار**
 
 ```nxc ssh [target] -u [user] -p [passwords.txt]```
 
@@ -27,16 +27,16 @@ tests SSH credentials and executes commands
 # PARAMETERS
 
 **-u** _user_
-> Username or file.
+> اسم المستخدم أو الملف.
 
 **-p** _pass_
-> Password or file.
+> كلمة المرور أو الملف.
 
 **--key-file** _file_
 > SSH private key.
 
 **-x** _cmd_
-> Execute command.
+> ينفّذ الأمر.
 
 **--port** _port_
 > SSH port (default: 22).

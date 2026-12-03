@@ -8,7 +8,7 @@ Remote execution and configuration management system
 
 ```salt '*' test.ping```
 
-**Run command on minions**
+**تشغيل الأمر على التوابع**
 
 ```salt '*' cmd.run '[command]'```
 
@@ -24,7 +24,7 @@ Remote execution and configuration management system
 
 ```salt '*' state.apply [webserver]```
 
-**Install package**
+**تثبيت حزمة**
 
 ```salt '*' pkg.install [nginx]```
 
@@ -67,7 +67,7 @@ _FUNCTION_
 > Command timeout.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

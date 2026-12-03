@@ -8,11 +8,11 @@ web browser
 
 ```opera```
 
-**Open URL**
+**فتح عنوان URL**
 
 ```opera [https://example.com]```
 
-**Open in new window**
+**افتح في نافذة جديدة**
 
 ```opera --new-window [url]```
 
@@ -20,7 +20,7 @@ web browser
 
 ```opera --private```
 
-**Start with specific profile**
+**ابدأ بملف تعريف محدد**
 
 ```opera --user-data-dir=[/path/to/profile]```
 
@@ -34,16 +34,16 @@ _URL_
 > URL to open.
 
 **--new-window**
-> Open in new window.
+> افتح في نافذة جديدة.
 
 **--private**
-> Private browsing mode.
+> وضع التصفح الخاص.
 
 **--user-data-dir** _DIR_
 > Profile directory.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

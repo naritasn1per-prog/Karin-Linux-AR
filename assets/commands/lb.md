@@ -24,15 +24,15 @@ creates Debian live system images
 
 ```sudo lb clean --purge```
 
-**Configure a distribution and archive areas**
+**اضبط مناطق التوزيع والأرشيف**
 
 ```lb config --distribution [trixie] --archive-areas "[main contrib non-free-firmware]"```
 
-**Build a specific image type**
+**بناء نوع صورة محدد**
 
 ```lb config --binary-image [iso-hybrid]```
 
-**Set boot parameters for the live system**
+**ضبط التمهيد معلمات لـ حيّ نظام**
 
 ```lb config --bootappend-live "[boot=live components quiet]"```
 
@@ -97,19 +97,19 @@ creates Debian live system images
 > Show debug information.
 
 **--color**, **--no-color**
-> Enable or disable color in messages.
+> تمكين أو تعطيل اللون في الرسائل.
 
 **--quiet**
-> Suppress output messages.
+> قمع رسائل الإخراج.
 
 **--verbose**
-> Show detailed output.
+> أظهر المخرجات التفصيلية.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

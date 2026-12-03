@@ -32,7 +32,7 @@ Show **all** commands
 > Custom CSS stylesheet
 
 **--conf** _FILE_
-> Configuration file
+> ملف الإعدادات
 
 # DESCRIPTION
 

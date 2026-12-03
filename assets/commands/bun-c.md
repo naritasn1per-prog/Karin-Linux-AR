@@ -4,7 +4,7 @@ Scaffold new projects from templates (alias of bun create)
 
 # TLDR
 
-**Create a project from a template**
+**إنشاء مشروع من قالب**
 
 ```bun c [template] [destination]```
 
@@ -12,7 +12,7 @@ Scaffold new projects from templates (alias of bun create)
 
 ```bun c [github-user/repo] [destination]```
 
-**Create without installing dependencies**
+**إنشاء دون تثبيت التبعيات**
 
 ```bun c [template] [destination] --no-install```
 
@@ -20,7 +20,7 @@ Scaffold new projects from templates (alias of bun create)
 
 ```bun c [template] [destination] --no-git```
 
-**Overwrite existing files**
+**الكتابة فوق الملفات الموجودة**
 
 ```bun c [template] [destination] --force```
 
@@ -31,7 +31,7 @@ Scaffold new projects from templates (alias of bun create)
 # PARAMETERS
 
 **--force**
-> Overwrite existing files.
+> يستبدل الملفات الموجودة.
 
 **--no-install**
 > Skip installing node_modules and tasks.

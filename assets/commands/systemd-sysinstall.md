@@ -28,11 +28,11 @@ Install a root **SSH authorized key**
 
 ```sudo systemd-sysinstall --load-credential ssh.authorized_keys.root:[path/to/key] /dev/disk/by-id/[disk]```
 
-**Show help**
+**عرض المساعدة**
 
 ```systemd-sysinstall -h```
 
-**Show the version**
+**أظهر النسخة**
 
 ```systemd-sysinstall --version```
 
@@ -88,10 +88,10 @@ Install a root **SSH authorized key**
 > Hide kernel and service-manager logs on this console while the installer runs. The default is no.
 
 **-h**, **--help**
-> Show help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

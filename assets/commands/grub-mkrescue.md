@@ -46,7 +46,7 @@ Display **help**
 > Disable GRUB command-line interface in the generated image
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

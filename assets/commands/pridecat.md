@@ -63,13 +63,13 @@ Pipe command output through **pridecat**
 > Use asexual pride flag colors
 
 **-b, --background**
-> Apply colors to background instead of text
+> تطبيق الألوان على الخلفية بدلا من النص
 
 **-f, --force**
 > Force color output even when not a terminal
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

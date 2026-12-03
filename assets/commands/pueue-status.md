@@ -27,10 +27,10 @@ Display pueue task queue state
 # PARAMETERS
 
 **-g**, **--group** _name_
-> Show specific group.
+> اعرض مجموعة محددة.
 
 **--json**
-> Output as JSON.
+> يعرض المخرجات بتنسيق JSON.
 
 **--full**
 > Display full task information with expanded output.

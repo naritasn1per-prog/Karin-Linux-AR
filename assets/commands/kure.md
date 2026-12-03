@@ -16,7 +16,7 @@ CLI password manager with sessions
 
 ```kure copy [entry_name]```
 
-**Generate a random password**
+**توليد كلمة مرور عشوائية**
 
 ```kure gen```
 
@@ -24,7 +24,7 @@ CLI password manager with sessions
 
 ```kure session```
 
-**Export the database**
+**تصدير قاعدة البيانات**
 
 ```kure export```
 

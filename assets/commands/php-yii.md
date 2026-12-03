@@ -8,7 +8,7 @@ Yii framework console command runner
 
 ```php yii help```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```php yii migrate```
 
@@ -20,7 +20,7 @@ Yii framework console command runner
 
 ```php yii migrate/down```
 
-**Generate model from table**
+**توليد نموذج من الجدول**
 
 ```php yii gii/model --tableName=[table] --modelClass=[ModelName]```
 
@@ -58,7 +58,7 @@ Yii framework console command runner
 > Redo migrations (down then up).
 
 **gii/model**
-> Generate model class from database table.
+> توليد فئة نموذج من جدول قاعدة البيانات.
 
 **gii/crud**
 > Generate CRUD controller and views.
@@ -67,7 +67,7 @@ Yii framework console command runner
 > Generate controller class.
 
 **cache/flush-all**
-> Clear all application caches.
+> مسح جميع مخابئ التطبيق.
 
 **cache/flush** _component_
 > Flush a specific cache component.

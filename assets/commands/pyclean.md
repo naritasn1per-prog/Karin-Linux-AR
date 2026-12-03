@@ -56,7 +56,7 @@ _DIRECTORY_
 > Delete files or folders matching a glob pattern. Interactive unless **--yes** is used.
 
 **-f**, **--folders**
-> Remove empty directories.
+> أزل الدلائل الفارغة.
 
 **-g**, **--git-clean**
 > Run git clean to remove untracked files. Interactive unless **--yes** is used.
@@ -77,7 +77,7 @@ _DIRECTORY_
 > Assume yes for interactive questions. Only valid with **--erase** or **--git-clean**.
 
 **--version**
-> Show the version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -12,11 +12,11 @@ Show logged-in users
 
 ```who am i```
 
-**Show with column headers**
+**أظهر مع رؤوس الأعمدة**
 
 ```who -H```
 
-**Show login time and idle time**
+**أظهر وقت تسجيل الدخول ووقت الخمول**
 
 ```who -u```
 
@@ -39,7 +39,7 @@ Show logged-in users
 # PARAMETERS
 
 **-a**, **--all**
-> Print all available information
+> طباعة جميع المعلومات المتاحة
 
 **-b**, **--boot**
 > Time of last system boot
@@ -48,7 +48,7 @@ Show logged-in users
 > Print dead processes
 
 **-H**, **--heading**
-> Print column headers
+> اطبع ترويسات الأعمدة
 
 **-l**, **--login**
 > Print system login processes

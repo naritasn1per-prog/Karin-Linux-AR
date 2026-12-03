@@ -4,7 +4,7 @@ configure database cluster maintenance schedules
 
 # TLDR
 
-**Get maintenance window**
+**الحصول على نافذة الصيانة**
 
 ```doctl databases maintenance-window get [cluster_id]```
 
@@ -19,7 +19,7 @@ configure database cluster maintenance schedules
 # SUBCOMMANDS
 
 **get**
-> Get maintenance window.
+> الحصول على نافذة الصيانة.
 
 **update**
 > Update maintenance window.

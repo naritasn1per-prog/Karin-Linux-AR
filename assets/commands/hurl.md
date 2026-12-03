@@ -12,23 +12,23 @@ Run and test HTTP requests with plain text
 
 ```hurl --test [path/to/file.hurl]```
 
-**Run with verbose output**
+**التشغيل مع مخرجات مفصّلة**
 
 ```hurl --verbose [path/to/file.hurl]```
 
-**Run with a variable**
+**تشغيل مع متغير**
 
 ```hurl --variable [name]=[value] [path/to/file.hurl]```
 
-**Run multiple files in parallel**
+**تشغيل ملفات متعددة بالتوازي**
 
 ```hurl --parallel [path/to/file1.hurl] [path/to/file2.hurl]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```hurl --json [path/to/file.hurl]```
 
-**Run with retry on failure**
+**تشغيل مع إعادة المحاولة على الفشل**
 
 ```hurl --retry [3] [path/to/file.hurl]```
 
@@ -39,7 +39,7 @@ Run and test HTTP requests with plain text
 # PARAMETERS
 
 **-u, --user** _user:password_
-> Add basic authentication credentials
+> إضافة بيانات اعتماد المصادقة الأساسية
 
 **-H, --header** _header_
 > Add a custom HTTP header
@@ -51,7 +51,7 @@ Run and test HTTP requests with plain text
 > Activate test mode with progress reporting
 
 **--json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 **--parallel**
 > Run files concurrently
@@ -66,7 +66,7 @@ Run and test HTTP requests with plain text
 > Define a template variable
 
 **--variables-file** _file_
-> Load variables from a file
+> تحميل المتغيرات من ملف
 
 **--secret** _name=value_
 > Define a redacted variable (hidden from logs)

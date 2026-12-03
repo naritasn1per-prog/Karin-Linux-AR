@@ -42,10 +42,10 @@ Report CPU frequency, power, and idle statistics
 > Hide specified columns
 
 **--out _file_**
-> Write output to file
+> اكتب الإخراج إلى ملف
 
 **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 # DESCRIPTION
 

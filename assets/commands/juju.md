@@ -16,7 +16,7 @@ orchestrates application deployment and management
 
 ```juju add-machine```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```juju status```
 
@@ -41,10 +41,10 @@ orchestrates application deployment and management
 > Deploy charm.
 
 **add-machine**
-> Add machine to model.
+> إضافة آلة إلى نموذج.
 
 **status**
-> Show model status.
+> أظهر حالة النموذج.
 
 **add-relation** _APP1_ _APP2_
 > Connect applications.
@@ -53,7 +53,7 @@ orchestrates application deployment and management
 > SSH to unit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

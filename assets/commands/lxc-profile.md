@@ -67,13 +67,13 @@ Attach a **device** to a profile
 > Create a new empty profile
 
 **delete _profile_**
-> Remove a profile
+> إزالة ملف تعريف
 
 **copy _source_ _dest_**
-> Copy a profile to a new name
+> انسخ ملفًا شخصيًا إلى اسم جديد
 
 **rename _old_ _new_**
-> Rename a profile
+> إعادة تسمية ملف تعريف
 
 **assign _instance_ _profiles_**
 > Set the profiles for an instance (comma-separated list)
@@ -82,7 +82,7 @@ Attach a **device** to a profile
 > Add a profile to an instance's existing profiles
 
 **remove _instance_ _profile_**
-> Remove a profile from an instance
+> إزالة ملف تعريف من مثيل
 
 **set _profile_ _key_ _value_**
 > Set a profile configuration key
@@ -91,10 +91,10 @@ Attach a **device** to a profile
 > Get a profile configuration value
 
 **device add _profile_ _device_ _type_ [_options_]**
-> Add a device to a profile
+> إضافة جهاز إلى ملف شخصي
 
 **device remove _profile_ _device_**
-> Remove a device from a profile
+> إزالة جهاز من ملف تعريف
 
 # DESCRIPTION
 

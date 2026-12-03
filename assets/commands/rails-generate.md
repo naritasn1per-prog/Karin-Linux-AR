@@ -28,7 +28,7 @@ Scaffold Rails application components from templates
 
 ```rails generate```
 
-**Use the short alias**
+**استخدم الاسم المستعار القصير**
 
 ```rails g model [Name] [field:type]```
 
@@ -51,7 +51,7 @@ Scaffold Rails application components from templates
 > Generate migration.
 
 **-p**, **--pretend**
-> Preview without creating.
+> معاينة دون إنشاء.
 
 **-f**, **--force**
 > Overwrite files that already exist.

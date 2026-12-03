@@ -4,7 +4,7 @@ Replace a resource by filename or stdin
 
 # TLDR
 
-**Replace resource from file**
+**استبدل المورد من الملف**
 
 ```kubectl replace -f [manifest.yaml]```
 
@@ -24,7 +24,7 @@ Replace a resource by filename or stdin
 
 ```kubectl replace -k [directory/]```
 
-**Replace resources from multiple files**
+**استبدال الموارد من ملفات متعددة**
 
 ```kubectl replace -f [file1.yaml] -f [file2.yaml]```
 

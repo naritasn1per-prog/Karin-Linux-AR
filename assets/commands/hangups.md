@@ -12,7 +12,7 @@ terminal-based Google Hangouts client (defunct: Hangouts was shut down in 2022)
 
 ```hangups --manual-login```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```hangups --config [hangups.conf]```
 
@@ -24,7 +24,7 @@ terminal-based Google Hangouts client (defunct: Hangouts was shut down in 2022)
 
 ```hangups --key-quit [ctrl q]```
 
-**Show the installed version**
+**اعرض النسخة المثبتة**
 
 ```hangups --version```
 
@@ -35,7 +35,7 @@ terminal-based Google Hangouts client (defunct: Hangouts was shut down in 2022)
 # PARAMETERS
 
 **-c**, **--config** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-d**, **--debug**
 > Log detailed debugging messages.
@@ -50,7 +50,7 @@ terminal-based Google Hangouts client (defunct: Hangouts was shut down in 2022)
 > Log file path.
 
 **-D**, **--discreet-notifications**
-> Hide message details in desktop notifications.
+> إخفاء تفاصيل الرسالة في إشعارات سطح المكتب.
 
 **--notification-type** _TYPE_
 > Type of desktop notifications to create.
@@ -68,7 +68,7 @@ terminal-based Google Hangouts client (defunct: Hangouts was shut down in 2022)
 > Print the installed hangups version.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

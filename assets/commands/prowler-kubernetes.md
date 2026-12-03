@@ -8,7 +8,7 @@ Kubernetes cluster security assessment
 
 ```prowler kubernetes```
 
-**Run with specific context**
+**تشغيل مع سياق محدد**
 
 ```prowler kubernetes --context [my-cluster]```
 
@@ -27,22 +27,22 @@ Kubernetes cluster security assessment
 # PARAMETERS
 
 **--checks** _checks_
-> Specific checks to run.
+> عمليات فحص محددة لتشغيل.
 
 **--context** _name_
 > Kubernetes context.
 
 **--namespace** _name_
-> Target namespace.
+> حيّز الأسماء المستهدف.
 
 **--compliance** _framework_
 > Compliance framework.
 
 **-M**, **--output-modes** _format_
-> Output format.
+> تنسيق المخرجات.
 
 **-o**, **--output-directory** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 # DESCRIPTION
 

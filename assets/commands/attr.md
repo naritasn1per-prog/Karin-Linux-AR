@@ -47,7 +47,7 @@ Manipulate extended attributes on filesystem objects
 > Get and print to stdout the value associated with the named attribute.
 
 **-r** _attrname_
-> Remove the named attribute if it exists.
+> إزالة السمة المسماة إذا كانت موجودة.
 
 **-l**
 > List the names of all attributes on the object together with the number of bytes in each value.

@@ -29,10 +29,10 @@ Display **help**
 > Display output with colors
 
 **-h** _HOST_
-> Filter by host
+> تصفية حسب المضيف
 
 **-p** _PORT_
-> Filter by port
+> تصفية حسب المنفذ
 
 **-r** _FILE_
 > Read from pcap file

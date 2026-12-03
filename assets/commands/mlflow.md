@@ -43,7 +43,7 @@ CLI for MLflow, an open-source platform for machine learning lifecycle
 # COMMANDS
 
 **server**
-> Start tracking server.
+> ابدأ تتبع الخادم.
 
 **ui**
 > Start local tracking UI.

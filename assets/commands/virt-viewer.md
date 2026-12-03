@@ -34,7 +34,7 @@ Display VM graphical console
 > Connection URI.
 
 **--full-screen**
-> Full screen mode.
+> وضع ملء الشاشة.
 
 **--wait**
 > Wait for VM.

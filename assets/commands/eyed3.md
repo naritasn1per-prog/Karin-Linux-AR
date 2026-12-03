@@ -36,7 +36,7 @@ Useful for organizing music libraries and batch tagging MP3 collections.
 > Set track title.
 
 **-A, --album** _text_
-> Set album name.
+> تعيين اسم الألبوم.
 
 **-a, --artist** _text_
 > Set artist name.
@@ -60,13 +60,13 @@ Useful for organizing music libraries and batch tagging MP3 collections.
 > Set release year.
 
 **-c, --comment** _text_
-> Add a comment.
+> أضف تعليقاً.
 
 **--add-image** _path:type[:description]_
 > Add an image (APIC frame); TYPE from `--list-image-types` (e.g. FRONT_COVER).
 
 **--remove-all-images**
-> Remove all embedded images.
+> إزالة جميع الصور المضمنة.
 
 **--write-images** _dir_
 > Extract images to a directory.
@@ -81,7 +81,7 @@ Useful for organizing music libraries and batch tagging MP3 collections.
 > Keep original file modification timestamps.
 
 **-Q, --quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # CAVEATS
 

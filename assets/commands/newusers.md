@@ -4,11 +4,11 @@ creates multiple users at once
 
 # TLDR
 
-**Create users from file**
+**إنشاء مستخدمين من الملف**
 
 ```newusers [users.txt]```
 
-**Read from stdin**
+**القراءة من الإدخال القياسي stdin**
 
 ```echo "[user:password:uid:gid:gecos:home:shell]" | newusers```
 
@@ -27,16 +27,16 @@ creates multiple users at once
 # PARAMETERS
 
 _FILE_
-> File with user entries.
+> ملف مع إدخالات المستخدم.
 
 **-c** _METHOD_
 > Encryption method.
 
 **-r**
-> Create system accounts.
+> إنشاء حسابات النظام.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

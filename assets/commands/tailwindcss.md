@@ -53,7 +53,7 @@ Utility-first CSS framework CLI
 > Content files to scan for class usage
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # SUBCOMMANDS
 
@@ -61,7 +61,7 @@ Utility-first CSS framework CLI
 > Create a tailwind.config.js file
 
 **init --full**
-> Create configuration with all default values
+> أنشئ تكوينًا مع كل القيم الافتراضية
 
 # DESCRIPTION
 

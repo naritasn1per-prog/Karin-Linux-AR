@@ -8,7 +8,7 @@ Build and install Rust binary crates
 
 ```cargo install [ripgrep]```
 
-**Install specific version**
+**تثبيت إصدار محدّد**
 
 ```cargo install [tokei@12.1.0]```
 
@@ -24,7 +24,7 @@ Build and install Rust binary crates
 
 ```cargo install --force [package]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```cargo install --list```
 
@@ -64,16 +64,16 @@ Build and install Rust binary crates
 > Installation directory
 
 **-f**, **--force**
-> Overwrite existing binaries
+> الكتابة فوق الثنائيات الموجودة
 
 **--list**
-> List installed packages
+> يسرد الحزم المثبّتة
 
 **--bins**
-> Install all binaries
+> تثبيت جميع الثنائيات
 
 **--examples**
-> Install all examples
+> تثبيت جميع الأمثلة
 
 **--no-track**
 > Don't save tracking information
@@ -85,10 +85,10 @@ Build and install Rust binary crates
 > Parallel build jobs
 
 **--features** _features_
-> Enable specified features
+> يفعّل الميزات المحدّدة
 
 **--all-features**
-> Enable all features
+> يفعّل جميع الميزات
 
 **--no-default-features**
 > Disable the package's default feature set.

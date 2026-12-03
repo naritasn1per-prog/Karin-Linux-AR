@@ -38,7 +38,7 @@ mail header extraction and manipulation tool
 > Extract specific header.
 
 **-X** _header_
-> Extract header with continuation lines.
+> استخراج رأس مع خطوط استمرار.
 
 **-a** _header_
 > Add header if not present.
@@ -53,10 +53,10 @@ mail header extraction and manipulation tool
 > Make header unique.
 
 **-r**
-> Generate reply headers.
+> توليد ترويسات الرد.
 
 **-s** _command_
-> Split and process with command.
+> تقسيم وعملية مع الأمر.
 
 **-b**
 > Don't escape body "From " lines.

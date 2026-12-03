@@ -48,7 +48,7 @@ Alternative TUI for GDB debugger
 > Read debug symbols from the given file.
 
 **-d**, **--directory** _dir_
-> Add a directory to the source file search path.
+> إضافة دليل إلى مسار البحث عن ملف المصدر.
 
 **-c**, **--core** _file_
 > Use a core dump file for examination.

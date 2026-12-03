@@ -12,7 +12,7 @@ Display internal yadm information
 
 ```yadm introspect configs```
 
-**Show repo location**
+**أظهر موقع الريبو**
 
 ```yadm introspect repo```
 
@@ -33,7 +33,7 @@ Display internal yadm information
 > List supported configuration options.
 
 **repo**
-> Show repo path.
+> أظهر مسار الريبو.
 
 **switches**
 > List available command-line switches.

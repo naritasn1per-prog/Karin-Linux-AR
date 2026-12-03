@@ -43,13 +43,13 @@ manages multiple Erlang/OTP installations
 # PARAMETERS
 
 **list releases**
-> Show available versions.
+> اعرض الإصدارات المتاحة.
 
 **list builds**
 > Show completed builds.
 
 **list installations**
-> Show installed versions.
+> أظهر الإصدارات المثبتة.
 
 **build** _VSN_ _NAME_
 > Build Erlang version.
@@ -58,7 +58,7 @@ manages multiple Erlang/OTP installations
 > Install build to path.
 
 **delete** _TYPE_ _NAME_
-> Delete build or installation.
+> حذف بناء أو التثبيت.
 
 **update releases**
 > Fetch up-to-date list of available releases.
@@ -73,7 +73,7 @@ manages multiple Erlang/OTP installations
 > Print path of active or named installation.
 
 **active**
-> Print the currently active installation.
+> طباعة التثبيت النشط حاليا.
 
 **cleanup** _NAME_
 > Remove compilation artifacts for a build.

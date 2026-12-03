@@ -8,7 +8,7 @@ generate kernel module dependency files
 
 ```depmod```
 
-**Generate for a specific kernel version**
+**توليد لنسخة نواة محددة**
 
 ```depmod [6.8.0-generic]```
 
@@ -77,10 +77,10 @@ _KERNEL_VERSION_
 > Override the default configuration file or directory.
 
 **-V**, **--version**
-> Show version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

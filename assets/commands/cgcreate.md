@@ -57,7 +57,7 @@ Set **directory permissions**
 > Set tasks file permissions in octal notation
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

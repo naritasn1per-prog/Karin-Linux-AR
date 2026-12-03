@@ -64,7 +64,7 @@ Typed at the prompt (prefix **/**). Unknown commands open a searchable palette.
 > Toggle YOLO auto-approve, project memory, pure-black theme, startup update checks, and max agent iterations.
 
 **/model** / **/provider**
-> Switch model or provider for this session.
+> تبديل نموذج أو مزود لهذه الجلسة.
 
 **/compact**
 > Summarize the conversation to free context tokens.

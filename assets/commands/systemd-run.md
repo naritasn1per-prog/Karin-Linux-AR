@@ -43,7 +43,7 @@ Run commands in transient units
 # PARAMETERS
 
 **--user**
-> Run under user service manager
+> تشغيل تحت مدير خدمة المستخدم
 
 **-u, --unit _name_**
 > Unit name for the transient service
@@ -55,7 +55,7 @@ Run commands in transient units
 > Keep unit after process exits
 
 **--set-env _name=value_**
-> Set environment variables
+> تعيين متغيرات البيئة
 
 **--on-calendar _spec_**
 > Create a timer unit
@@ -76,7 +76,7 @@ Run commands in transient units
 > Run interactively with a PTY attached (alias variant).
 
 **-q, --quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **--scope**
 > Create a transient .scope unit instead of a .service unit.

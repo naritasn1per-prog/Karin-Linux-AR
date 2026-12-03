@@ -12,7 +12,7 @@ Remove a single file via the unlink(2) system call
 
 ```unlink [symlink]```
 
-**Display version information**
+**عرض معلومات الإصدار**
 
 ```unlink --version```
 
@@ -31,7 +31,7 @@ _FILE_
 > Display a brief help message and exit.
 
 **--version**
-> Output version information and exit.
+> يطبع معلومات الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

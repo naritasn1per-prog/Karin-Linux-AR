@@ -4,11 +4,11 @@ smart meter security testing framework
 
 # TLDR
 
-**Start an interactive session**
+**ابدأ جلسة تفاعلية**
 
 ```termineter```
 
-**Start with a specific resource file**
+**ابدأ بملف مورد محدد**
 
 ```termineter -r [script.rc]```
 
@@ -23,10 +23,10 @@ smart meter security testing framework
 # PARAMETERS
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 **-v**, **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 **-L** _LEVEL_, **--log** _LEVEL_
 > Set the logging level (DEBUG, INFO, WARNING, ERROR, CRITICAL).

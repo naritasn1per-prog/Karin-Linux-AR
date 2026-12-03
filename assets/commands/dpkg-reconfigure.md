@@ -40,7 +40,7 @@ Different frontends (dialog, readline, noninteractive) control how questions are
 > Reconfigure all packages
 
 **--default-priority**
-> Use default priority
+> استخدم الأولوية الافتراضية
 
 # CAVEATS
 

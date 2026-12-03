@@ -4,11 +4,11 @@ Package manager for the Haxe programming language
 
 # TLDR
 
-**Install a library**
+**تثبيت مكتبة**
 
 ```haxelib install [library]```
 
-**Install a specific version**
+**تثبيت إصدار معين**
 
 ```haxelib install [library] [version]```
 
@@ -20,7 +20,7 @@ Package manager for the Haxe programming language
 
 ```haxelib update [library]```
 
-**Update all installed libraries**
+**تحديث جميع المكتبات المثبتة**
 
 ```haxelib update```
 
@@ -28,11 +28,11 @@ Package manager for the Haxe programming language
 
 ```haxelib list```
 
-**Search for libraries**
+**البحث عن المكتبات**
 
 ```haxelib search [query]```
 
-**Remove a library**
+**إزالة مكتبة**
 
 ```haxelib remove [library]```
 
@@ -60,7 +60,7 @@ Package manager for the Haxe programming language
 > Update every installed library to the latest version.
 
 **remove** _name_ [_version_]
-> Remove an installed library.
+> إزالة مكتبة مثبتة.
 
 **list**
 > List installed libraries and their versions.
@@ -69,7 +69,7 @@ Package manager for the Haxe programming language
 > Search the haxelib repository for libraries matching _query_.
 
 **info** _name_
-> Show information about a library.
+> اعرض معلومات عن مكتبة.
 
 **run** _name_ [_args..._]
 > Execute a library's run script.
@@ -99,10 +99,10 @@ Package manager for the Haxe programming language
 > Configure the haxelib repository path.
 
 **newrepo**
-> Create a local repository in the current directory.
+> إنشاء مستودع محلي في المجلد الحالي.
 
 **deleterepo**
-> Remove the local repository in the current directory.
+> إزالة مستودع محلي في المجلد الحالي.
 
 **selfupdate**
 > Update haxelib itself.

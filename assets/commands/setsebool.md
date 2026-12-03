@@ -33,7 +33,7 @@ Set SELinux boolean values at runtime
 > Don't reload policy after change
 
 **-V**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # DESCRIPTION
 

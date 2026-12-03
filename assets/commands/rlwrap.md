@@ -8,11 +8,11 @@ Add readline editing to any command
 
 ```rlwrap [command]```
 
-**With history file**
+**مع ملف التاريخ**
 
 ```rlwrap -H [~/.command_history] [command]```
 
-**With completion file**
+**مع ملف الإكمال**
 
 ```rlwrap -f [completions.txt] [command]```
 
@@ -72,7 +72,7 @@ Add readline editing to any command
 > History size.
 
 **--no-warnings**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 # DESCRIPTION
 

@@ -8,15 +8,15 @@ Generate fake X11 input events
 
 ```xte 'key [Return]'```
 
-**Type a string**
+**اكتب سلسلة**
 
 ```xte 'str [Hello World]'```
 
-**Click left mouse button**
+**انقر فوق زر الماوس الأيسر**
 
 ```xte 'mouseclick 1'```
 
-**Move mouse to absolute position**
+**انقل الماوس إلى الموضع المطلق**
 
 ```xte 'mousemove [100] [200]'```
 
@@ -28,7 +28,7 @@ Generate fake X11 input events
 
 ```xte 'keydown Control_L' 'key c' 'keyup Control_L'```
 
-**Sleep between actions**
+**النوم بين الأفعال**
 
 ```xte 'mousemove 100 100' 'sleep 1' 'mouseclick 1'```
 

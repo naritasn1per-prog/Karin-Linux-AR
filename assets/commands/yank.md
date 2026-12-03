@@ -4,7 +4,7 @@ Interactively select and copy terminal output
 
 # TLDR
 
-**Select and copy**
+**اختر وانسخ**
 
 ```echo "[text]" | yank```
 
@@ -27,7 +27,7 @@ Interactively select and copy terminal output
 # PARAMETERS
 
 **-d** _DELIM_
-> Field delimiter.
+> محرف الفصل بين الحقول.
 
 **-x**
 > X clipboard.

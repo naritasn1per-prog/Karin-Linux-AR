@@ -8,7 +8,7 @@ Remove files and directories
 
 ```rm [file]```
 
-**Remove multiple files**
+**إزالة ملفات متعددة**
 
 ```rm [file1] [file2] [file3]```
 
@@ -58,7 +58,7 @@ Remove files and directories
 > Remove empty directories
 
 **-v**, **--verbose**
-> Explain what is being done
+> شرح ما يجري القيام به
 
 **--no-preserve-root**
 > Do not treat '/' specially (dangerous)

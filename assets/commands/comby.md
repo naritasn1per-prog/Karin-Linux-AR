@@ -8,7 +8,7 @@ structural code search and replace tool
 
 ```comby 'console.log(:[arg])' 'logger.info(:[arg])' [.js]```
 
-**Replace in directory**
+**استبدل في الدليل**
 
 ```comby 'foo(:[x])' 'bar(:[x])' [src/] -matcher [.py]```
 
@@ -45,13 +45,13 @@ structural code search and replace tool
 > Only show matches, don't rewrite
 
 **-in-place**
-> Modify files in place
+> تعديل الملفات في مكانها
 
 **-diff**
 > Show unified diff output
 
 **-review**
-> Interactive review mode
+> وضع المراجعة التفاعلية
 
 **-stdin**
 > Read from stdin
@@ -68,13 +68,13 @@ structural code search and replace tool
 # HOLE SYNTAX
 
 **:[name]**
-> Match any expression
+> تطابق أي تعبير
 
 **:[name:e]**
-> Match balanced expression
+> تطابق التعبير المتوازن
 
 **:[[name]]**
-> Match across lines
+> مباراة عبر خطوط
 
 **:[_]**
 > Anonymous hole (discard)

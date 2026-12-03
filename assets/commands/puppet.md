@@ -73,7 +73,7 @@ Declarative configuration management tool
 > Simulate changes without applying them (dry run).
 
 **--verbose**
-> Enable verbose logging.
+> يفعّل التسجيل المفصّل.
 
 **--debug**
 > Enable full debug logging.

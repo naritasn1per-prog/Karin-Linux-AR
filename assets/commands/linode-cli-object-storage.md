@@ -8,11 +8,11 @@ manages Linode Object Storage
 
 ```linode-cli object-storage keys-list```
 
-**Create access key**
+**إنشاء مفتاح الوصول**
 
 ```linode-cli object-storage keys-create --label [my-key]```
 
-**Delete access key**
+**احذف مفتاح الوصول**
 
 ```linode-cli object-storage keys-delete [key_id]```
 
@@ -45,13 +45,13 @@ manages Linode Object Storage
 # PARAMETERS
 
 **keys-list**, **keys-view** _keyId_
-> List access keys or show one.
+> قائمة مفاتيح الوصول أو إظهار واحد.
 
 **keys-create**
 > Create access key. Takes **--label**, and optionally **--regions** or bucket-limited access.
 
 **keys-update** _keyId_
-> Update an access key.
+> تحديث مفتاح الوصول.
 
 **keys-delete** _keyId_
 > Revoke an access key.

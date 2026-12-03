@@ -8,7 +8,7 @@ remove groups from the system
 
 ```sudo delgroup [groupname]```
 
-**Remove user from group**
+**إزالة المستخدم من المجموعة**
 
 ```sudo delgroup [username] [groupname]```
 
@@ -16,7 +16,7 @@ remove groups from the system
 
 ```sudo delgroup --system [groupname]```
 
-**Delete only if empty**
+**احذف فقط إذا كان فارغا**
 
 ```sudo delgroup --only-if-empty [groupname]```
 
@@ -56,7 +56,7 @@ When called with just a group name, it deletes the group. With both user and gro
 > Print debugging output (same as **--stdoutmsglevel=debug**). Deprecated.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
 > Display version and copyright information.

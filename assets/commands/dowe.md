@@ -74,11 +74,11 @@ Dowe Source Format is a compiler input, not a JavaScript application runtime: No
 
 **upgrade**
 
-> Upgrade through the official release channel.
+> الترقية من خلال قناة الإصدار الرسمية.
 
 **version**
 
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 # CAVEATS
 

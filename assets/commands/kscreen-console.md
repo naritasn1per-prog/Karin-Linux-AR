@@ -48,19 +48,19 @@ Display **help**
 > Show current configuration in JSON format.
 
 **monitor**
-> Monitor for display configuration changes.
+> مراقب لتغييرات تكوين العرض.
 
 **bug**
 > Generate output suitable for bug reports.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help-all**
 > Display help including Qt-specific options.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

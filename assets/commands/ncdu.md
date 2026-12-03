@@ -28,7 +28,7 @@ interactive disk usage analyzer with an ncurses interface
 
 ```ncdu -f [scan.json]```
 
-**Enable file deletion**
+**مكّن حذف الملف**
 
 ```ncdu [/path] && ncdu```
 
@@ -57,7 +57,7 @@ ncdu is particularly useful for identifying large files on servers, cleaning up 
 > Stay on one filesystem.
 
 **--exclude** _pattern_
-> Exclude files matching pattern.
+> يستبعد الملفات المطابقة للنمط.
 
 **-X** _file_, **--exclude-from** _file_
 > Read exclude patterns from file.

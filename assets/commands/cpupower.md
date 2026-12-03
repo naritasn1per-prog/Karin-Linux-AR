@@ -36,10 +36,10 @@ Subcommands include frequency-info, frequency-set, idle-info, idle-set, and moni
 > Specify CPU(s) to operate on (e.g., 0, 1-3, all)
 
 **frequency-info**
-> Show current frequency settings.
+> اعرض الحالي تردد خصائص.
 
 **frequency-set**
-> Modify frequency settings.
+> تعديل إعدادات التردد.
 
 **idle-info**
 > Show idle state information.

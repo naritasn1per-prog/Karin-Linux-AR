@@ -4,11 +4,11 @@ Apply configuration from Puppet server
 
 # TLDR
 
-**Run agent once**
+**تشغيل وكيل مرة واحدة**
 
 ```puppet agent --test```
 
-**Run in foreground**
+**التشغيل في المقدّمة**
 
 ```puppet agent --no-daemonize --verbose```
 
@@ -16,7 +16,7 @@ Apply configuration from Puppet server
 
 ```puppet agent --test --noop```
 
-**Run with specific server**
+**تشغيل مع خادم معين**
 
 ```puppet agent --test --server [puppet.example.com]```
 
@@ -44,19 +44,19 @@ Apply configuration from Puppet server
 > Puppet server.
 
 **--no-daemonize**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **--enable**
 > Enable agent runs.
 
 **--disable** _MSG_
-> Disable with message.
+> عطّل مع الرسالة.
 
 **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 # DESCRIPTION
 

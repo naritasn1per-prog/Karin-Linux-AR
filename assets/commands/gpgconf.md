@@ -57,7 +57,7 @@ GnuPG component configuration utility
 > Apply default values.
 
 **--reload** _component_
-> Reload a component.
+> أعد تحميل مكون.
 
 **--kill** _component_
 > Kill a running component.
@@ -66,7 +66,7 @@ GnuPG component configuration utility
 > Launch a component.
 
 **--check-programs**
-> Check installed programs.
+> تحقق من البرامج المثبتة.
 
 # DESCRIPTION
 

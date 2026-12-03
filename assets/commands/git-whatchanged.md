@@ -20,7 +20,7 @@ Show commit logs with file-level diff information
 
 ```git whatchanged -n [10]```
 
-**Show since date**
+**اعرض منذ التاريخ**
 
 ```git whatchanged --since="[2 weeks ago]"```
 

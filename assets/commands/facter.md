@@ -4,11 +4,11 @@ system fact gathering tool for Puppet
 
 # TLDR
 
-**Show all facts**
+**اظهار كل الحقائق**
 
 ```facter```
 
-**Show specific fact**
+**اظهار حقيقة محددة**
 
 ```facter [os.family]```
 
@@ -24,7 +24,7 @@ system fact gathering tool for Puppet
 
 ```facter --list```
 
-**Show timing information**
+**اعرض معلومات التوقيت**
 
 ```facter --timing```
 
@@ -39,7 +39,7 @@ system fact gathering tool for Puppet
 # PARAMETERS
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--yaml**
 > Output in YAML format.
@@ -51,10 +51,10 @@ system fact gathering tool for Puppet
 > Show timing for each fact.
 
 **--debug**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **--no-custom-facts**
-> Disable custom facts.
+> تعطيل الحقائق المخصصة.
 
 **--external-dir** _dir_
 > Directory for external facts.

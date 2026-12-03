@@ -42,7 +42,7 @@ installer CLI for creating new Laravel PHP framework applications
 > Skip Git initialization.
 
 **--force**
-> Overwrite existing directory.
+> الكتابة فوق الدليل الموجود.
 
 # DESCRIPTION
 

@@ -16,7 +16,7 @@ Count source lines and estimate effort
 
 ```sloccount --duplicates [src/]```
 
-**Wide output format**
+**تنسيق المخرجات على نطاق واسع**
 
 ```sloccount --wide [src/]```
 
@@ -40,7 +40,7 @@ The tool helps measure project size, estimate development effort, and track code
 > Show per-file details.
 
 **--duplicates**
-> Count duplicate files.
+> عد الملفات المكررة.
 
 **--crossdups**
 > Count cross-directory duplicates.
@@ -61,13 +61,13 @@ The tool helps measure project size, estimate development effort, and track code
 > Overhead rate.
 
 **--cached**
-> Use cached results from a previous run instead of recalculating.
+> استخدم النتائج المخزنة مؤقتًا من تشغيل سابق بدلاً من إعادة الحساب.
 
 **--append**
 > Add to existing data directory instead of clearing it.
 
 **--follow**
-> Follow symbolic links.
+> اتبع الروابط الرمزية.
 
 **--autogen**
 > Count auto-generated source files (normally excluded).

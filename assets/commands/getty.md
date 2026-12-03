@@ -12,11 +12,11 @@ terminal login session manager
 
 ```getty -a [username] [tty1]```
 
-**With specific term**
+**مع مصطلح محدد**
 
 ```getty -T [linux] [tty1] [38400]```
 
-**Wait for carrier**
+**انتظر الناقل**
 
 ```getty -w [ttyS0] [9600]```
 
@@ -45,7 +45,7 @@ _BAUD_
 > Wait for carrier/carriage return.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

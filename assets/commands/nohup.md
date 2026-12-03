@@ -8,15 +8,15 @@ Run a command immune to hangups
 
 ```nohup [command] &```
 
-**Run with output to file**
+**تشغيل مع الإخراج إلى ملف**
 
 ```nohup [command] > [output.log] 2>&1 &```
 
-**Run script in background**
+**تشغيل البرنامج النصي في الخلفية**
 
 ```nohup [./script.sh] &```
 
-**Run with custom output**
+**تشغيل مع إخراج مخصص**
 
 ```nohup [command] > [custom.out] &```
 
@@ -35,10 +35,10 @@ _ARGUMENTS_
 > Command arguments.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Output version information.
+> معلومات إصدار الإخراج.
 
 # DESCRIPTION
 

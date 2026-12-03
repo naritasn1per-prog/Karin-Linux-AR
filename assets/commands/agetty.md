@@ -56,7 +56,7 @@ Do not display the **pre-login issue** file
 > Control carrier detect requirement
 
 **-m, --extract-baud**
-> Extract baud rate from modem status messages
+> استخراج معدل الباود من رسائل حالة المودم
 
 **-n, --skip-login**
 > Don't prompt for login name

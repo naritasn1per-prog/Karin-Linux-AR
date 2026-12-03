@@ -77,7 +77,7 @@ Translate GNU metafiles to other graphics formats
 > Output human-readable GNU metafile format instead of binary.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 **--help-fonts**
 > Show available fonts for the selected output format.
@@ -86,7 +86,7 @@ Translate GNU metafiles to other graphics formats
 > List available fonts in a single column.
 
 **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

@@ -95,10 +95,10 @@ Convert a **JSON file to TOML** with **indented output**
 > Attempt to parse keys as objects or numeric types (YAML output only)
 
 **-h**
-> Show help
+> يعرض المساعدة
 
 **-v**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

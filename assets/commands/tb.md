@@ -8,7 +8,7 @@ Terminal task and note board
 
 ```tb```
 
-**Create a new task**
+**أنشئ مهمة جديدة**
 
 ```tb -t [Buy groceries]```
 
@@ -20,7 +20,7 @@ Create a **high-priority** task
 
 ```tb -t [Fix issue 42] p:3```
 
-**Create a note**
+**أنشئ ملاحظة**
 
 ```tb -n [Remember to call John]```
 
@@ -48,7 +48,7 @@ Create a **high-priority** task
 
 ```tb -d [1] [2]```
 
-**Search for items**
+**البحث عن العناصر**
 
 ```tb -f [keyword]```
 
@@ -70,13 +70,13 @@ Create a **high-priority** task
 > Create a new task; use @board to assign to boards
 
 **-n**, **--note** _body_
-> Create a new note
+> أنشئ ملاحظة جديدة
 
 **-c**, **--check** _ids_
 > Toggle completion status of tasks
 
 **-b**, **--begin** _ids_
-> Start or pause tasks
+> بدء أو إيقاف المهام مؤقتا
 
 **-s**, **--star** _ids_
 > Star or unstar items
@@ -91,7 +91,7 @@ Create a **high-priority** task
 > Delete items (moves to archive)
 
 **-e**, **--edit** @_id_ _description_
-> Edit item description
+> تحرير وصف البند
 
 **-f**, **--find** _keywords_
 > Search items by keywords
@@ -109,7 +109,7 @@ Create a **high-priority** task
 > Delete all checked (completed) tasks
 
 **-y**, **--copy** _ids_
-> Copy item descriptions to clipboard
+> انسخ أوصاف العنصر إلى الحافظة
 
 **-i**, **--timeline**
 > Display items grouped by creation date
@@ -118,10 +118,10 @@ Create a **high-priority** task
 > Use a custom taskbook storage directory (also settable with the **TASKBOOK_DIR** environment variable)
 
 **-h**, **--help**
-> Show help information
+> اعرض معلومات المساعدة
 
 **-v**, **--version**
-> Show version number
+> يعرض رقم الإصدار
 
 # DESCRIPTION
 

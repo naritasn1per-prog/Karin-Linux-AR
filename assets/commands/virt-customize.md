@@ -12,7 +12,7 @@ Customize VM disk images offline
 
 ```virt-customize -a [image.qcow2] --install [nginx,vim]```
 
-**Upload file to image**
+**تحميل الملف إلى الصورة**
 
 ```virt-customize -a [image.qcow2] --upload [local.conf]:[/etc/app.conf]```
 
@@ -43,25 +43,25 @@ Customize VM disk images offline
 # PARAMETERS
 
 **-a**, **--add** _file_
-> Disk image file to customize.
+> ملف صورة القرص لتخصيص.
 
 **--root-password** _method:arg_
 > Set root password.
 
 **--password** _user:method:arg_
-> Set user password.
+> ضبط مستخدم كلمة مرور.
 
 **--install** _packages_
 > Install packages (comma-separated).
 
 **--uninstall** _packages_
-> Remove packages.
+> يزيل الحزم.
 
 **--update**
-> Update all packages.
+> تحديث جميع الحزم.
 
 **--upload** _local:remote_
-> Upload file to image.
+> رفع الملف إلى الصورة.
 
 **--copy-in** _local:remotedir_
 > Copy files/dirs into image.
@@ -85,13 +85,13 @@ Customize VM disk images offline
 > Edit file with Perl expression.
 
 **--delete** _path_
-> Delete file or directory.
+> حذف ملف أو دليل.
 
 **--commands-from-file** _file_
-> Read commands from file.
+> قراءة الأوامر من الملف.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

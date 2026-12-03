@@ -24,11 +24,11 @@ Log in with a **service account** client secret
 
 ```kcadm.sh get users -r [realm] -q username=[user] --fields id,username,email```
 
-**Update a user**
+**تحديث المستخدم**
 
 ```kcadm.sh update users/[id] -r [realm] -s email=[email]```
 
-**Set a temporary password**
+**تعيين كلمة مرور مؤقتة**
 
 ```kcadm.sh set-password -r [realm] --username [user] --new-password [pass] --temporary```
 
@@ -56,13 +56,13 @@ Log in with a **service account** client secret
 > Create a resource (realms, users, clients, groups, roles, ...).
 
 **get** _ENDPOINT_
-> Get one or more resources.
+> احصل على واحد أو أكثر من الموارد.
 
 **update** _ENDPOINT_
-> Update a resource.
+> تحديث مورد.
 
 **delete** _ENDPOINT_
-> Delete a resource.
+> حذف مورد.
 
 **get-roles**, **add-roles**, **remove-roles**
 > List, add or remove realm or client roles of a user, group or composite role.
@@ -97,7 +97,7 @@ Log in with a **service account** client secret
 > Read the JSON body from a file, or stdin with **-**.
 
 **-q**, **--query** _NAME=VALUE_
-> Add a query parameter to the request.
+> أضف معلمة استعلام إلى الطلب.
 
 **-F**, **--fields** _FILTER_
 > Output only the given JSON fields.

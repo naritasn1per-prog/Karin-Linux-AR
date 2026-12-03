@@ -24,7 +24,7 @@ Display details about a Homebrew package
 
 ```brew info --analytics [formula]```
 
-**Show installed formula sizes**
+**أظهر أحجام الصيغ المثبتة**
 
 ```brew info --sizes [formula]```
 

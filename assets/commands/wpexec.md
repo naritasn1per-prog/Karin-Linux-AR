@@ -8,11 +8,11 @@ run a WirePlumber Lua script outside of the daemon
 
 ```wpexec [path/to/script.lua]```
 
-**Run a script with arguments**
+**تشغيل برنامج نصي مع الحجج**
 
 ```wpexec [path/to/script.lua] [arg1] [arg2]```
 
-**Show help**
+**عرض المساعدة**
 
 ```wpexec --help```
 
@@ -29,7 +29,7 @@ _ARGUMENTS_
 > Positional arguments passed to the script and accessible via the **arg** Lua table.
 
 **-h**, **--help**
-> Display help information and exit.
+> يعرض معلومات المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

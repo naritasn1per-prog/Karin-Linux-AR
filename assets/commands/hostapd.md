@@ -12,7 +12,7 @@ user-space daemon for wireless access points and authentication servers
 
 ```sudo hostapd -d [hostapd.conf]```
 
-**Start in background**
+**ابدأ في الخلفية**
 
 ```sudo hostapd -B [hostapd.conf]```
 
@@ -36,16 +36,16 @@ The tool transforms a wireless interface into an access point, handling client c
 > Run in background (daemon).
 
 **-d**
-> Debug output.
+> مخرجات تصحيح الأخطاء.
 
 **-dd**
 > More verbose debug.
 
 **-t**
-> Include timestamps in debug output.
+> تضمين الطوابع الزمنية في إخراج التصحيح.
 
 **-v**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **-K**
 > Include key data in debug output.
@@ -57,7 +57,7 @@ The tool transforms a wireless interface into an access point, handling client c
 > PID file path.
 
 **-f** _logfile_
-> Redirect output to log file.
+> إعادة توجيه الإخراج إلى ملف السجل.
 
 **-e** _entropy_file_
 > File for storing entropy (to speed up restart).

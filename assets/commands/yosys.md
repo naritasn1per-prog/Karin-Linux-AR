@@ -8,7 +8,7 @@ Open source Verilog RTL synthesis framework
 
 ```yosys -p "synth -top [module]" [design.v]```
 
-**Start interactive shell**
+**ابدأ قذيفة تفاعلية**
 
 ```yosys```
 

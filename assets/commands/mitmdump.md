@@ -4,15 +4,15 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 
 # TLDR
 
-**Start proxy on default port**
+**ابدأ الوكيل على المنفذ الافتراضي**
 
 ```mitmdump```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```mitmdump -p [8888]```
 
-**Save traffic to file**
+**حفظ حركة المرور إلى ملف**
 
 ```mitmdump -w [traffic.mitm]```
 
@@ -20,7 +20,7 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 
 ```mitmdump -r [traffic.mitm]```
 
-**Run with script**
+**تشغيل مع البرنامج النصي**
 
 ```mitmdump -s [script.py]```
 
@@ -28,11 +28,11 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 
 ```mitmdump --set flow_detail=3 "~u example.com"```
 
-**Transparent proxy mode**
+**وضع الوكيل الشفاف**
 
 ```mitmdump --mode transparent```
 
-**Ignore specific hosts**
+**تجاهل مضيفين محددين**
 
 ```mitmdump --ignore-hosts "^example\.com$"```
 
@@ -46,10 +46,10 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 > Proxy listen port (default: 8080).
 
 **-w** _FILE_
-> Write flows to file.
+> اكتب التدفقات إلى ملف.
 
 **-r** _FILE_
-> Read flows from file.
+> قراءة التدفقات من الملف.
 
 **-s** _SCRIPT_
 > Run Python script.
@@ -70,7 +70,7 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 > Intercept flows matching filter.
 
 **--modify-body** _SPEC_
-> Modify response body.
+> تعديل هيئة الاستجابة.
 
 **--modify-headers** _SPEC_
 > Modify headers.
@@ -82,7 +82,7 @@ command-line companion to mitmproxy, a powerful HTTPS proxy
 > Output detail level (0-3).
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-k**, **--insecure**
 > Don't verify upstream SSL.

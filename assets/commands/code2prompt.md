@@ -12,7 +12,7 @@ source code to LLM prompt converter
 
 ```code2prompt [path] -t [template.hbs]```
 
-**Write output to a file**
+**اكتب الإخراج إلى ملف**
 
 ```code2prompt [path] --output-file [prompt.txt]```
 
@@ -60,7 +60,7 @@ source code to LLM prompt converter
 > Tokenizer to use: cl100k (default), p50k, p50k_edit, r50k_base.
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--diff**
 > Include the git diff of staged files.

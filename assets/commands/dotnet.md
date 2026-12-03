@@ -4,11 +4,11 @@ cross-platform .NET development CLI
 
 # TLDR
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```dotnet new [console] -n [MyApp]```
 
-**Build project**
+**بناء المشروع**
 
 ```dotnet build```
 
@@ -16,7 +16,7 @@ cross-platform .NET development CLI
 
 ```dotnet run```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```dotnet test```
 
@@ -46,7 +46,7 @@ _COMMAND_
 > Operation: new, build, run, test, publish, add, restore, etc.
 
 **new** _TEMPLATE_
-> Create project from template.
+> إنشاء مشروع من قالب.
 
 **build**
 > Build the project.
@@ -55,7 +55,7 @@ _COMMAND_
 > Build and run the project.
 
 **test**
-> Run unit tests.
+> يشغّل اختبارات الوحدات.
 
 **publish**
 > Publish for deployment.
@@ -70,7 +70,7 @@ _COMMAND_
 > Build configuration (Debug, Release).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

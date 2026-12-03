@@ -4,7 +4,7 @@ web-based file management interface
 
 # TLDR
 
-**Start web file browser**
+**ابدأ متصفح ملف الويب**
 
 ```filebrowser```
 
@@ -16,11 +16,11 @@ web-based file management interface
 
 ```filebrowser -a [0.0.0.0] -p [8080]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```filebrowser -c [config.json]```
 
-**Create admin user**
+**إنشاء مستخدم المشرف**
 
 ```filebrowser users add [admin] [password] --perm.admin```
 
@@ -38,16 +38,16 @@ web-based file management interface
 > Root directory to serve.
 
 **-a**, **--address** _addr_
-> Listen address.
+> عنوان الاستماع.
 
 **-p**, **--port** _port_
-> Listen port.
+> منفذ الاستماع.
 
 **-d**, **--database** _file_
-> Database file path.
+> مسار ملف قاعدة البيانات.
 
 **-c**, **--config** _file_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **-b**, **--baseURL** _path_
 > Base URL for the application.

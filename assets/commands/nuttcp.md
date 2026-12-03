@@ -4,7 +4,7 @@ network performance measurement tool
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```nuttcp -S```
 
@@ -20,7 +20,7 @@ network performance measurement tool
 
 ```nuttcp -R [100M] [server_ip]```
 
-**Test for specific duration**
+**اختبار لمدة محددة**
 
 ```nuttcp -T [30] [server_ip]```
 
@@ -28,7 +28,7 @@ network performance measurement tool
 
 ```nuttcp -r [server_ip]```
 
-**Use multiple parallel streams**
+**استخدم تيارات متوازية متعددة**
 
 ```nuttcp -N [4] [server_ip]```
 
@@ -73,7 +73,7 @@ network performance measurement tool
 > Number of parallel data streams (default 1, max 128).
 
 **-i** _interval_
-> Interval reporting in seconds.
+> الإبلاغ الفاصل في ثوان.
 
 **-l** _buflen_
 > Length of network read/write buffer in bytes.

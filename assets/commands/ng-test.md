@@ -4,7 +4,7 @@ Runs unit tests for an Angular project
 
 # TLDR
 
-**Run unit tests**
+**تشغيل اختبارات وحدة**
 
 ```ng test```
 
@@ -16,7 +16,7 @@ Runs unit tests for an Angular project
 
 ```ng test --no-watch```
 
-**Run tests with code coverage**
+**تشغيل الاختبارات مع تغطية التعليمات البرمجية**
 
 ```ng test --code-coverage```
 
@@ -56,7 +56,7 @@ _project_
 > Glob pattern of files to include in testing.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

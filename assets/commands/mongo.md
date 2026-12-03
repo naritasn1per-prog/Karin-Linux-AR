@@ -4,15 +4,15 @@ legacy MongoDB shell
 
 # TLDR
 
-**Connect to local database**
+**الاتصال بقاعدة البيانات المحلية**
 
 ```mongo```
 
-**Connect to remote database**
+**الاتصال بقاعدة بيانات عن بعد**
 
 ```mongo [mongodb://host:27017/dbname]```
 
-**Connect with authentication**
+**الاتصال مع المصادقة**
 
 ```mongo --host [host] -u [user] -p --authenticationDatabase admin [dbname]```
 
@@ -48,7 +48,7 @@ _DB_ADDRESS_
 > Server port (default 27017).
 
 **-u**, **--username** _USER_
-> Username for authentication.
+> اسم المستخدم للمصادقة.
 
 **-p**, **--password** [_PASSWORD_]
 > Password for authentication. Prompts if the value is omitted.
@@ -63,7 +63,7 @@ _DB_ADDRESS_
 > Suppress the startup banner and most log output.
 
 **--nodb**
-> Start the shell without connecting to a database.
+> ابدأ تشغيل القشرة دون الاتصال بقاعدة بيانات.
 
 **--shell**
 > Enter the interactive shell after running the given files or **--eval**.
@@ -72,7 +72,7 @@ _DB_ADDRESS_
 > Use a TLS connection (MongoDB 4.2+). **--ssl** is the older, deprecated alias.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

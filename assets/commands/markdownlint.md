@@ -16,11 +16,11 @@ style checker and linter for Markdown files
 
 ```markdownlint --fix [file.md]```
 
-**Use config file**
+**استخدام ملف إعدادات**
 
 ```markdownlint --config [.markdownlint.json] [file.md]```
 
-**Ignore specific rules**
+**تجاهل قواعد محددة**
 
 ```markdownlint --disable [MD013] [MD033] -- [file.md]```
 
@@ -38,7 +38,7 @@ style checker and linter for Markdown files
 > Fix issues automatically.
 
 **-c**, **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **-d**, **--disable** _rules_
 > Disable rules.
@@ -50,10 +50,10 @@ style checker and linter for Markdown files
 > Ignore files.
 
 **-o**, **--output** _file_
-> Output file.
+> ملف المخرجات.
 
 **-j**, **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 # DESCRIPTION
 

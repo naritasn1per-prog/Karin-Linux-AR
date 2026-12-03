@@ -16,7 +16,7 @@ framework for managing Zsh configuration
 
 ```omz theme set [robbyrussell]```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```omz plugin list```
 
@@ -24,11 +24,11 @@ framework for managing Zsh configuration
 
 ```omz plugin enable [git]```
 
-**Disable a plugin**
+**عطّل ملحق**
 
 ```omz plugin disable [git]```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```omz theme list```
 
@@ -70,7 +70,7 @@ framework for managing Zsh configuration
 > Show the changelog.
 
 **version**
-> Show the current version.
+> اعرض النسخة الحالية.
 
 **doctor**
 > Diagnose common issues.

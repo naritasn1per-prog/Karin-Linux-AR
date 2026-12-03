@@ -8,15 +8,15 @@ PostScript/PDF to HBPL2 wrapper script
 
 ```foo2hbpl2-wrapper [file.ps]```
 
-**Set paper size**
+**ضبط حجم الورق**
 
 ```foo2hbpl2-wrapper -p [a4] [file.ps]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```foo2hbpl2-wrapper -n [3] [file.ps]```
 
-**Set resolution**
+**ضبط الدقة**
 
 ```foo2hbpl2-wrapper -r [600] [file.ps]```
 
@@ -27,25 +27,25 @@ PostScript/PDF to HBPL2 wrapper script
 # PARAMETERS
 
 _FILES_
-> PostScript or PDF files to print.
+> ملفات PostScript أو PDF المطلوب طباعتها.
 
 **-p** _PAPER_
-> Paper size (letter, a4, legal).
+> حجم الورق (letter, a4, legal).
 
 **-r** _DPI_
 > Resolution (300, 600, 1200).
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-m** _MEDIA_
-> Media type.
+> نوع الوسائط.
 
 **-d** _DUPLEX_
 > Duplex printing mode.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

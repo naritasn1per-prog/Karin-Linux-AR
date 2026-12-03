@@ -20,7 +20,7 @@ Enable disk quota enforcement on filesystems
 
 ```sudo quotaon -g [/home]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```sudo quotaon -v [/home]```
 
@@ -34,16 +34,16 @@ Enable disk quota enforcement on filesystems
 > Enable all filesystems in /etc/fstab.
 
 **-u**
-> Enable user quotas.
+> تمكين حصص المستخدم.
 
 **-g**
 > Enable group quotas.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-p**
-> Print status only.
+> حالة الطباعة فقط.
 
 **-f**
 > Force enable.

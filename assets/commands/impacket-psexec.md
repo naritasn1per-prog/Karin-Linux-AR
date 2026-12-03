@@ -8,7 +8,7 @@ executes commands on remote Windows systems via SMB
 
 ```impacket-psexec [domain]/[user]:[password]@[target] [command]```
 
-**Get interactive shell**
+**الحصول على صدفة تفاعلية**
 
 ```impacket-psexec [domain]/[user]:[password]@[target]```
 
@@ -54,7 +54,7 @@ executes commands on remote Windows systems via SMB
 > Output codec used to decode remote stdout (default: locale-aware).
 
 **-debug**
-> Enable verbose debug output.
+> يفعّل مخرجات تصحيح الأخطاء المفصّلة.
 
 # DESCRIPTION
 

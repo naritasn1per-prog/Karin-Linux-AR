@@ -16,7 +16,7 @@ GPU-accelerated terminal emulator with modern features
 
 ```ghostty --working-directory=[/path/to/directory]```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```ghostty --config-file=[path/to/config]```
 
@@ -32,7 +32,7 @@ GPU-accelerated terminal emulator with modern features
 
 ```ghostty -o [font-size=14]```
 
-**List available themes**
+**سرد السمات المتاحة**
 
 ```ghostty +list-themes```
 
@@ -53,19 +53,19 @@ GPU-accelerated terminal emulator with modern features
 # PARAMETERS
 
 **-e** _command_
-> Execute command instead of the default shell.
+> تنفيذ الأمر بدلاً من الصدفة الافتراضية.
 
 **-o** _option=value_
 > Override a configuration option.
 
 **--config-file** _path_
-> Use alternate configuration file.
+> يستخدم ملف إعدادات بديلًا.
 
 **--working-directory** _path_
 > Set initial working directory.
 
 **--fullscreen**
-> Start in fullscreen mode.
+> يبدأ في وضع ملء الشاشة.
 
 **--title** _string_
 > Set window title.
@@ -74,10 +74,10 @@ GPU-accelerated terminal emulator with modern features
 > Set window class (Wayland/X11).
 
 **--help**
-> Show help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **+list-actions**
 > List available actions for keybindings.
@@ -98,7 +98,7 @@ GPU-accelerated terminal emulator with modern features
 > Show current configuration with all resolved values.
 
 **+validate**
-> Validate configuration file for errors.
+> التحقق من صحة ملف التكوين للأخطاء.
 
 **+crash-report**
 > Show details of the most recent crash.

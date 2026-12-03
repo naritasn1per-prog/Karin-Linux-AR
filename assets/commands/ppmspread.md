@@ -4,7 +4,7 @@ Randomly displace pixels for noise effect
 
 # TLDR
 
-**Spread pixels randomly**
+**انشر البكسلات عشوائيا**
 
 ```ppmspread [amount] [input.ppm] > [output.ppm]```
 
@@ -26,7 +26,7 @@ _AMOUNT_
 > Spread radius in pixels.
 
 _FILE_
-> Input PPM file.
+> ملف PPM للإدخال.
 
 # DESCRIPTION
 

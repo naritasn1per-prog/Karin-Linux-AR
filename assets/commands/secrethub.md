@@ -8,7 +8,7 @@ Encrypted secret management service CLI
 
 ```echo "[value]" | secrethub write [org/repo/secret]```
 
-**Write secret from a file**
+**كتابة سر من ملف**
 
 ```secrethub write -i [path/to/file] [org/repo/secret]```
 
@@ -24,7 +24,7 @@ Encrypted secret management service CLI
 
 ```secrethub run --envar [DB_PASSWORD]=[org/repo/db_password] -- [command]```
 
-**Generate a random secret**
+**توليد سر عشوائي**
 
 ```secrethub generate [org/repo/secret]```
 
@@ -32,7 +32,7 @@ Encrypted secret management service CLI
 
 ```secrethub repo init [org/repo]```
 
-**Inject secrets to file**
+**احقن الأسرار إلى ملف**
 
 ```secrethub inject -i [template.env] -o [.env]```
 

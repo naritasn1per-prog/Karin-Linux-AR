@@ -65,7 +65,7 @@ It orchestrates existing agent CLIs (for example **claude**, **codex**, or **pi*
 > Label for the agent run.
 
 **--prompt** _text_
-> Task instructions passed to the agent.
+> تعليمات المهمة التي تم تمريرها إلى الوكيل.
 
 **--from** _source_
 > Notification source label (used with **notify**).

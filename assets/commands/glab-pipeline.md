@@ -16,7 +16,7 @@ Manage GitLab CI/CD pipelines
 
 ```glab pipeline run```
 
-**Run with variables**
+**تشغيل مع المتغيرات**
 
 ```glab pipeline run --variables [KEY:VALUE]```
 
@@ -44,7 +44,7 @@ Manage GitLab CI/CD pipelines
 > Trigger pipeline.
 
 **status**
-> Show pipeline status.
+> أظهر حالة خط الأنابيب.
 
 **delete**
 > Delete pipeline.
@@ -58,7 +58,7 @@ Manage GitLab CI/CD pipelines
 > Pipeline variables.
 
 **--branch** _branch_
-> Branch to run on.
+> الفرع لتشغيل على.
 
 # DESCRIPTION
 

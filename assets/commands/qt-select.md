@@ -8,7 +8,7 @@ Switch between Qt installation versions
 
 ```qtchooser -print-env```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```qtchooser -l```
 
@@ -30,10 +30,10 @@ Switch between Qt installation versions
 > List available Qt versions.
 
 **-print-env**
-> Print environment settings.
+> إعدادات بيئة الطباعة.
 
 **-run-tool=**_tool_
-> Run specific tool.
+> تشغيل أداة محددة.
 
 **-qt=**_version_
 > Select Qt version.

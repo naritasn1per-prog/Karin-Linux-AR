@@ -178,7 +178,7 @@ _command_...
 
 **--upstream-proxy-auth-file** _PATH_
 
-> Proxy credentials file.
+> ملف بيانات اعتماد الوكيل.
 
 **--upstream-proxy-auth-allow-insecure**
 

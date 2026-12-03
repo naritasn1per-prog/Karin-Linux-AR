@@ -4,7 +4,7 @@ searches Nix packages interactively
 
 # TLDR
 
-**Search packages**
+**البحث عن الحزم**
 
 ```nh search [query]```
 
@@ -22,7 +22,7 @@ _query_
 > Search query.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **--channel** _channel_
 > Nixpkgs channel.

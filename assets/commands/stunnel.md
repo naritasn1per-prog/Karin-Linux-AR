@@ -16,7 +16,7 @@ Universal TLS/SSL tunneling proxy
 
 ```stunnel -version```
 
-**Show available socket options**
+**اعرض خيارات المقبس المتاحة**
 
 ```stunnel -sockets```
 
@@ -24,7 +24,7 @@ Universal TLS/SSL tunneling proxy
 
 ```stunnel -options```
 
-**Display help**
+**عرض المساعدة**
 
 ```stunnel -help```
 
@@ -35,19 +35,19 @@ Universal TLS/SSL tunneling proxy
 # PARAMETERS
 
 **configfile**
-> Path to the configuration file to use
+> المسار إلى ملف التكوين إلى استخدام
 
 **-fd** _n_
 > Read configuration from file descriptor _n_ (Unix only)
 
 **-help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-version**
 > Display version information and compile-time defaults
 
 **-sockets**
-> Show default socket options
+> اعرض خيارات المقبس المبدئية
 
 **-options**
 > Show supported TLS/SSL options compiled into OpenSSL

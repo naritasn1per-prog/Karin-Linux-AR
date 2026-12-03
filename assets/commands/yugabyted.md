@@ -8,7 +8,7 @@ Manage YugabyteDB distributed SQL clusters
 
 ```yugabyted start```
 
-**Start with specific data directory**
+**ابدأ بدليل بيانات محدد**
 
 ```yugabyted start --base_dir=[/data/yb]```
 
@@ -65,12 +65,12 @@ Manage YugabyteDB distributed SQL clusters
 > Gather logs for troubleshooting.
 
 **version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # YUGABYTED OPTIONS
 
 **--base_dir** _path_
-> Data directory.
+> مجلد البيانات.
 
 **--listen** _address_
 > Listen address for the node.
@@ -90,7 +90,7 @@ Manage YugabyteDB distributed SQL clusters
 # YSQLSH PARAMETERS
 
 **-h**, **--host** _host_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-p**, **--port** _port_
 > Database port. Default: 5433.
@@ -99,7 +99,7 @@ Manage YugabyteDB distributed SQL clusters
 > Database username.
 
 **-d**, **--dbname** _database_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-c** _command_
 > Execute single command.

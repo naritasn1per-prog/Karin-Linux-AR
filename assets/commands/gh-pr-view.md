@@ -34,7 +34,7 @@ _PR-NUMBER_
 > Pull request number (defaults to current branch).
 
 **--web**
-> Open in browser instead of terminal.
+> افتح في المتصفح بدلاً من المحطة الطرفية.
 
 **--comments**
 > Show PR comments.
@@ -49,7 +49,7 @@ _PR-NUMBER_
 > Format output using a Go template.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

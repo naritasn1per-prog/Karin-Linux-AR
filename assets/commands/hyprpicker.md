@@ -43,7 +43,7 @@ Store picked color in a **shell variable**
 > Render (freeze) inactive displays
 
 **-z**, **--no-zoom**
-> Disable the zoom lens
+> عطّل عدسة التكبير
 
 **-q**, **--quiet**
 > Disable most logging output
@@ -52,7 +52,7 @@ Store picked color in a **shell variable**
 > Disable fractional scaling support
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

@@ -35,7 +35,7 @@ Install **without** prompting
 # PARAMETERS
 
 **-U, --upgrade**
-> Upgrade or install from package files
+> ترقية أو تثبيت من ملفات الحزمة
 
 **-d, --nodeps**
 > Skip dependency version checks

@@ -37,13 +37,13 @@ KDE remote desktop client
 > Display help text listing available options.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **--author**
-> Show author information.
+> اعرض معلومات المؤلف.
 
 **--license**
-> Show license information.
+> اعرض معلومات الترخيص.
 
 # DESCRIPTION
 

@@ -49,7 +49,7 @@ Web search from the terminal
 > Search using providers filtered by tag (e.g., video, images, code)
 
 **-b**, **--binary** _path_
-> Browser or application to open search results
+> متصفح أو تطبيق لفتح نتائج البحث
 
 **-o**, **--output**
 > Output-only mode; prints the URL without launching a browser
@@ -73,13 +73,13 @@ Web search from the terminal
 > Path to TLS key file for server mode
 
 **-v**, **--verbose**
-> Enable verbose output
+> يفعّل المخرجات المفصّلة
 
 **--completion** _shell_
 > Generate shell completion scripts (bash, zsh, fish)
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

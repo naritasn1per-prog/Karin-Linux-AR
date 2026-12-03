@@ -72,7 +72,7 @@ Colima supports multiple runtime profiles, allowing separate instances with diff
 > Run nerdctl (containerd)
 
 **version**
-> Show version
+> يعرض الإصدار
 
 # START OPTIONS
 

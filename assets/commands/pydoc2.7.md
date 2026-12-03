@@ -23,7 +23,7 @@ Python 2.7 documentation viewer
 # PARAMETERS
 
 _MODULE_
-> Module to document.
+> الوحدة النمطية إلى المستند.
 
 **-k** _KEYWORD_
 > Search keyword.

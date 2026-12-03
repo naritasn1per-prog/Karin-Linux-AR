@@ -60,7 +60,7 @@ multimedia conversion and processing tool
 > Target audio bitrate (e.g. 128k).
 
 **-r** _FPS_
-> Output frame rate.
+> معدل إطار الإخراج.
 
 **-s** _WxH_
 > Set output frame size (e.g. 1280x720).
@@ -78,13 +78,13 @@ multimedia conversion and processing tool
 > Stop writing at the given absolute time.
 
 **-t** _DURATION_
-> Limit output to the given duration.
+> حدّد الناتج إلى المدة المعطاة.
 
 **-vn**
-> Disable video output.
+> عطّل مخرجات الفيديو.
 
 **-an**
-> Disable audio output.
+> عطّل الصوت مخرج.
 
 **-map** _SPEC_
 > Explicit stream mapping from inputs to outputs.
@@ -93,7 +93,7 @@ multimedia conversion and processing tool
 > Force container format.
 
 **-y**
-> Overwrite output files without asking.
+> الكتابة فوق ملفات الإخراج دون أن تسأل.
 
 **-n**
 > Never overwrite output files.

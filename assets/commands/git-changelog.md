@@ -8,7 +8,7 @@ Generate formatted changelogs from commit history
 
 ```git changelog```
 
-**Write the changelog to a specific file**
+**اكتب سجل التغيير إلى ملف معين**
 
 ```git changelog [CHANGELOG.md]```
 
@@ -65,10 +65,10 @@ _FILE_
 > Replace the existing changelog file instead of appending to it.
 
 **-x**, **--stdout**
-> Write to standard output instead of a file.
+> اكتب إلى الإخراج القياسي بدلاً من ملف.
 
 **-h**, **--help**, **?**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

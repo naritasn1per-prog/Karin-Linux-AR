@@ -8,19 +8,19 @@ Create a new GitLab merge request
 
 ```glab mr create```
 
-**Create with title**
+**إنشاء مع العنوان**
 
 ```glab mr create -t "[title]"```
 
-**Create as draft**
+**إنشاء كمسودة**
 
 ```glab mr create --draft -t "[title]"```
 
-**Create with reviewers**
+**إنشاء مع المراجعين**
 
 ```glab mr create -t "[title]" --reviewer [user1],[user2]```
 
-**Create to specific branch**
+**إنشاء إلى فرع محدد**
 
 ```glab mr create --target-branch [main]```
 
@@ -49,7 +49,7 @@ Create a new GitLab merge request
 > MR description. Use `-` to open an editor.
 
 **--draft**, **--wip**
-> Mark the merge request as a draft.
+> ضع علامة على طلب الدمج كمسودة.
 
 **-a**, **--assignee** _users_
 > Assign the MR to users by username; comma-separate or repeat the flag.

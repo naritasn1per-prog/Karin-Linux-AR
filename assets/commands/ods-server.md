@@ -43,13 +43,13 @@ openDNSSEC signer engine daemon
 > Print the parsed configuration and exit (debugging).
 
 **-v**
-> Increase verbosity.
+> يزيد مستوى تفصيل المخرجات.
 
 **-V**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -53,7 +53,7 @@ Render **multiple inputs** into one picture
 > Generate 3D coordinates for molecules
 
 **-e**
-> Continue with next object after error
+> تابع مع الكائن التالي بعد الخطأ
 
 **-z**
 > Compress output with gzip
@@ -62,7 +62,7 @@ Render **multiple inputs** into one picture
 > Display help; use **-H**_format_ for format-specific help
 
 **-V**
-> Display version number
+> يعرض رقم الإصدار
 
 **-a**_option_
 > Input format-specific option

@@ -4,7 +4,7 @@ Alias for stack deployment history
 
 # TLDR
 
-**Show stack history**
+**أظهر تأريخ المكدس**
 
 ```pulumi stack history```
 
@@ -12,7 +12,7 @@ Alias for stack deployment history
 
 ```pulumi stack history --json```
 
-**Show specific entries**
+**اعرض إدخالات محددة**
 
 ```pulumi stack history --page-size [n]```
 

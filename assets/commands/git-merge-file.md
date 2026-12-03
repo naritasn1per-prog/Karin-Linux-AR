@@ -16,7 +16,7 @@ Three-way file merging
 
 ```git merge-file -p [current] [base] [other]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```git merge-file -q [current] [base] [other]```
 
@@ -42,7 +42,7 @@ _OTHER_
 > Include base in conflicts.
 
 **-q**, **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **--ours**
 > Resolve conflicts in favor of the "current" version.
@@ -57,7 +57,7 @@ _OTHER_
 > Provide a label for a file (pass up to three times for current/base/other).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

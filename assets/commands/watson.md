@@ -12,7 +12,7 @@ Command-line time tracking tool
 
 ```watson stop```
 
-**Show current status**
+**اعرض الحالة الحالية**
 
 ```watson status```
 
@@ -28,11 +28,11 @@ Command-line time tracking tool
 
 ```watson report```
 
-**Edit last entry**
+**حرّر آخر إدخال**
 
 ```watson edit```
 
-**Cancel current tracking**
+**إلغاء التتبع الحالي**
 
 ```watson cancel```
 
@@ -64,7 +64,7 @@ Command-line time tracking tool
 > Cancel current.
 
 **add**
-> Add past entry.
+> إضافة إدخال الماضي.
 
 **remove**
 > Delete entry.

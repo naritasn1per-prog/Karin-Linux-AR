@@ -31,10 +31,10 @@ Databricks CLI extensions for workflow development
 # PARAMETERS
 
 **configure**
-> Configure the project in the current directory.
+> اضبط المشروع في المجلد الحالي.
 
 **init**
-> Generate a new project skeleton from a template.
+> توليد هيكل عظمي مشروع جديد من قالب.
 
 **deploy** _workflow_
 > Deploy a workflow definition and its artifacts to the Databricks workspace.

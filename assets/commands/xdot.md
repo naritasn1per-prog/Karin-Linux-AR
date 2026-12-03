@@ -8,7 +8,7 @@ Interactive Graphviz graph viewer
 
 ```xdot [path/to/graph.dot]```
 
-**Open with a specific filter**
+**افتح باستخدام فلتر معين**
 
 ```xdot -f [neato] [path/to/graph.dot]```
 
@@ -16,7 +16,7 @@ Interactive Graphviz graph viewer
 
 ```[command] | xdot```
 
-**Open with a custom window size**
+**افتح مع حجم نافذة مخصص**
 
 ```xdot -g [800x600] [path/to/graph.dot]```
 
@@ -44,10 +44,10 @@ Interactive Graphviz graph viewer
 > Set the initial window geometry (width x height).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

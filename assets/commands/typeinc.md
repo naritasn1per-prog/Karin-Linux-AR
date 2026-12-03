@@ -8,7 +8,7 @@ Terminal typing speed trainer
 
 ```typeinc```
 
-**Practice with file**
+**الممارسة مع الملف**
 
 ```typeinc [text.txt]```
 
@@ -27,7 +27,7 @@ Terminal typing speed trainer
 # PARAMETERS
 
 **-t** _SEC_
-> Duration in seconds.
+> المدة بالثواني.
 
 **-w** _COUNT_
 > Word count.
@@ -36,7 +36,7 @@ Terminal typing speed trainer
 > Language.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

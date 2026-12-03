@@ -4,7 +4,7 @@ Go programming language toolchain
 
 # TLDR
 
-**Run a program**
+**تشغيل برنامج**
 
 ```go run [main.go]```
 
@@ -12,7 +12,7 @@ Go programming language toolchain
 
 ```go build```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```go test```
 
@@ -34,16 +34,16 @@ Go programming language toolchain
 > Compile packages and dependencies.
 
 **run**
-> Compile and run program.
+> تجميع وتشغيل البرنامج.
 
 **test**
-> Run tests.
+> يشغّل الاختبارات.
 
 **mod**
 > Module maintenance.
 
 **get**
-> Download and install packages.
+> تنزيل الحزم وتثبيتها.
 
 **fmt**
 > Format source code.
@@ -58,7 +58,7 @@ Go programming language toolchain
 > Compile and install packages.
 
 **generate**
-> Run code generators.
+> تشغيل مولدات رمز.
 
 **clean**
 > Remove build cache and binaries.
@@ -67,7 +67,7 @@ Go programming language toolchain
 > Print Go environment variables.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

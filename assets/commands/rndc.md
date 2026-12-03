@@ -12,7 +12,7 @@ Control BIND DNS server remotely
 
 ```rndc reload [example.com]```
 
-**Show server status**
+**اعرض حالة الخادوم**
 
 ```rndc status```
 
@@ -34,13 +34,13 @@ Control BIND DNS server remotely
 > Server address.
 
 **-p** _port_
-> Port number.
+> رقم المنفذ.
 
 **-k** _keyfile_
 > Key file.
 
 **-c** _config_
-> Config file.
+> ملف الإعدادات.
 
 # COMMANDS
 

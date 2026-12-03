@@ -79,7 +79,7 @@ command-line tool for manipulating PDF documents
 > Apply PDF as foreground stamp.
 
 **output**
-> Specify output file.
+> حدّد مخرجات ملفّ.
 
 **input_pw** _PASS_
 > Input file password.

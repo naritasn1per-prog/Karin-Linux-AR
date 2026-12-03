@@ -51,7 +51,7 @@ By default, sync compares file size and last modified time to determine which fi
 > Display operations that would be performed without executing them
 
 **--quiet**
-> Suppress all output except errors
+> قمع كل الإخراج باستثناء الأخطاء
 
 **--no-overwrite**
 > Only transfer files not present at the destination

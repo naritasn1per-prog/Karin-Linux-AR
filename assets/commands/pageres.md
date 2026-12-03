@@ -4,7 +4,7 @@ captures screenshots of websites at specified viewport sizes
 
 # TLDR
 
-**Screenshot a website**
+**لقطة شاشة موقع على شبكة الانترنت**
 
 ```pageres [https://example.com]```
 
@@ -24,7 +24,7 @@ captures screenshots of websites at specified viewport sizes
 
 ```pageres [https://example.com] [1366x768] --filename='<%= date %> - <%= url %>'```
 
-**Delay before capture**
+**تأخير قبل الالتقاط**
 
 ```pageres [https://example.com] --delay=[3]```
 
@@ -95,7 +95,7 @@ captures screenshots of websites at specified viewport sizes
 > HTTP basic auth password.
 
 **--transparent**
-> Use a transparent background instead of white.
+> استخدم خلفية شفافة بدلاً من الأبيض.
 
 **--darkMode**
 > Emulate the user's dark color scheme preference.

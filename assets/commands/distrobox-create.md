@@ -16,7 +16,7 @@ Create non-interactively, **pulling the image** and installing extra packages
 
 ```distrobox-create -Y -n [dev] -i [fedora:latest] -ap "[git vim]"```
 
-**Show compatible images**
+**اعرض الصور المتوافقة**
 
 ```distrobox-create --compatibility```
 
@@ -34,7 +34,7 @@ Create non-interactively, **pulling the image** and installing extra packages
 > Container image to use
 
 **-n, --name** _name_
-> Container name
+> اسم الحاوية
 
 **-c, --clone** _container_
 > Clone existing container
@@ -49,7 +49,7 @@ Create non-interactively, **pulling the image** and installing extra packages
 > Non-interactive; pull images without asking
 
 **-ap, --additional-packages** _packages_
-> Additional packages to install during initial setup
+> حزم إضافية لتثبيت أثناء الإعداد الأولي
 
 **--volume** _spec_
 > Additional volume to mount into the container

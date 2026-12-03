@@ -12,7 +12,7 @@ compresses and decompresses archives
 
 ```ouch decompress [archive.zip]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```ouch list [archive.tar.gz]```
 
@@ -36,13 +36,13 @@ compresses and decompresses archives
 > List contents.
 
 **-d** _DIR_
-> Output directory.
+> مجلد المخرجات.
 
 **-y**
 > Yes to all prompts.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

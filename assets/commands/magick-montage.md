@@ -8,11 +8,11 @@ creates composite images from multiple images arranged in a grid
 
 ```magick montage [*.jpg] [output.png]```
 
-**Set tile layout**
+**تعيين تخطيط البلاط**
 
 ```magick montage -tile [3x3] [*.jpg] [output.png]```
 
-**Set thumbnail size**
+**ضبط حجم الصورة المصغرة**
 
 ```magick montage -geometry [200x200+5+5] [*.jpg] [output.png]```
 
@@ -20,7 +20,7 @@ creates composite images from multiple images arranged in a grid
 
 ```magick montage -label '%f' [*.jpg] [output.png]```
 
-**Set background color**
+**ضبط لون الخلفية**
 
 ```magick montage -background white [*.jpg] [output.png]```
 
@@ -41,16 +41,16 @@ creates composite images from multiple images arranged in a grid
 > Thumbnail size and spacing.
 
 **-label** _string_
-> Add label to thumbnails.
+> أضف الملصق إلى الصور المصغرة.
 
 **-background** _color_
-> Background color.
+> لون الخلفية.
 
 **-border** _geometry_
 > Border around thumbnails.
 
 **-frame** _geometry_
-> Frame around thumbnails.
+> إطار حول الصور المصغرة.
 
 **-shadow**
 > Add soft shadow beneath each thumbnail.
@@ -59,10 +59,10 @@ creates composite images from multiple images arranged in a grid
 > Title for the montage image.
 
 **-font** _name_
-> Font for labels and title.
+> الخط للتسميات والعنوان.
 
 **-pointsize** _value_
-> Font size for labels and title.
+> حجم الخط للتسميات والعنوان.
 
 **-mode** _type_
 > Framing style: Frame, Unframe, or Concatenate.

@@ -59,7 +59,7 @@ display real-time celestial maps in the terminal
 > Animation speed multiplier (default: 1.0).
 
 **-c**, **--color**
-> Enable terminal colors.
+> تمكين ألوان الطرفية.
 
 **-C**, **--constellations**
 > Draw constellation stick figures.
@@ -71,7 +71,7 @@ display real-time celestial maps in the terminal
 > Use Unicode characters for rendering.
 
 **-m**, **--metadata**
-> Display metadata information.
+> عرض معلومات البيانات الوصفية.
 
 **-r**, **--aspect-ratio** _float_
 > Override the calculated terminal cell aspect ratio.
@@ -83,7 +83,7 @@ display real-time celestial maps in the terminal
 > Print help message.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

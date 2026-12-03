@@ -32,7 +32,7 @@ Node.js version manager for PowerShell
 
 ```Install-NodeVersion```
 
-**Remove a version**
+**إزالة إصدار**
 
 ```Remove-NodeVersion [v18.0.0]```
 

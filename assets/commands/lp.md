@@ -8,11 +8,11 @@ prints files to a printer
 
 ```lp [file.pdf]```
 
-**Print to specific printer**
+**طباعة إلى طابعة محددة**
 
 ```lp -d [printer_name] [file]```
 
-**Print multiple copies**
+**طباعة عدة نسخ**
 
 ```lp -n [3] [file]```
 
@@ -20,7 +20,7 @@ prints files to a printer
 
 ```lp -o sides=two-sided-long-edge [file]```
 
-**Print specific pages**
+**طباعة صفحات محددة**
 
 ```lp -o page-ranges=[1-5] [file]```
 
@@ -41,7 +41,7 @@ _FILES_
 > Destination printer.
 
 **-n** _COPIES_
-> Number of copies.
+> عدد النسخ.
 
 **-o** _OPTION_
 > Printer option.
@@ -53,7 +53,7 @@ _FILES_
 > Job priority (1-100).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

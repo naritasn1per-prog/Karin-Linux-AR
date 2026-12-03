@@ -8,7 +8,7 @@ executes an Architect target defined in angular
 
 ```ng run [project]:[target]```
 
-**Run with configuration**
+**تشغيل مع التكوين**
 
 ```ng run [project]:[target]:[configuration]```
 

@@ -41,13 +41,13 @@ The tool emphasizes speed and reliability, with parallel downloading capabilitie
 # PARAMETERS
 
 **search** _query_
-> Search for anime
+> البحث عن أنيمي
 
 **stream** _query_
 > Stream anime episodes
 
 **download** _query_
-> Download anime episodes
+> تحميل حلقات أنيمي
 
 **-r** _range_, **--range** _range_
 > Episode range (e.g., 1-10, 5, 1-5,7,9)
@@ -62,7 +62,7 @@ The tool emphasizes speed and reliability, with parallel downloading capabilitie
 > Specific provider to use
 
 **--index** _n_
-> Select search result by index
+> حدد نتيجة البحث حسب الفهرس
 
 **-a**, **--auto**
 > Auto-select first result

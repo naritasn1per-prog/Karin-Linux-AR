@@ -20,7 +20,7 @@ Search packages by binaries, modules, and other attributes on openSUSE
 
 ```scout python [module_name]```
 
-**Search using a specific repository**
+**البحث باستخدام مستودع معين**
 
 ```scout -r [repo_name] bin [command_name]```
 

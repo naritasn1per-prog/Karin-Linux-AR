@@ -49,7 +49,7 @@ The tool is designed for documentation, README files, and other written content,
 > Search for and treat input as MDX (.mdx) files
 
 **--config** _file_
-> Configuration file path
+> مسار ملف الإعدادات
 
 **--reporter** _type_
 > Output format: json, compact, or default
@@ -64,7 +64,7 @@ The tool is designed for documentation, README files, and other written content,
 > Ignore unchanged lines (useful in CI to only report on the diff)
 
 **-v**, **--version**
-> Display version
+> يعرض الإصدار
 
 **-h**, **--help**
 > Display help text

@@ -43,10 +43,10 @@ Display **help**
 > Show object IDs
 
 **-d, --disconnect**
-> Disconnect ports instead of connecting
+> افصل المنافذ بدلاً من الاتصال
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

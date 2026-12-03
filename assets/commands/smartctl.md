@@ -4,7 +4,7 @@ Monitor and control SMART disk health data
 
 # TLDR
 
-**Show drive information**
+**اعرض معلومات محرك الأقراص**
 
 ```smartctl -i /dev/[sda]```
 
@@ -36,7 +36,7 @@ Monitor and control SMART disk health data
 
 ```smartctl -s on /dev/[sda]```
 
-**Scan for drives**
+**مسح لمحركات الأقراص**
 
 ```smartctl --scan```
 

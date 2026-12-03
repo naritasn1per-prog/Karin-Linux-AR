@@ -61,10 +61,10 @@ Verification can use PGP public keys, X.509 certificates, or keys fetched from a
 # PARAMETERS
 
 **--key** _file_
-> Path to a public key file for verification
+> المسار إلى ملف مفتاح عام للتحقق
 
 **--certificate** _file_
-> Path to a certificate file for verification
+> المسار إلى ملف شهادة للتحقق
 
 **-a, --all**
 > Verify all objects in the SIF image
@@ -76,7 +76,7 @@ Verification can use PGP public keys, X.509 certificates, or keys fetched from a
 > Verify only a specific object by ID
 
 **-j, --json**
-> Output results in JSON format
+> يطبع النتائج بتنسيق JSON
 
 **-l, --local**
 > Only verify with local key(s) in keyring

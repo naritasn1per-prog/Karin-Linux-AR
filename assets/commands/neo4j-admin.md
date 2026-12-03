@@ -12,7 +12,7 @@ administers Neo4j databases
 
 ```neo4j-admin database load --from-path=[/backups] [neo4j]```
 
-**Set the initial admin password**
+**تعيين كلمة مرور المشرف الأولية**
 
 ```neo4j-admin dbms set-initial-password [password]```
 
@@ -41,7 +41,7 @@ _COMMAND_
 > Dump a database to a single-file archive for offline backup.
 
 **database load**
-> Load a database from a dump file.
+> تحميل قاعدة بيانات من ملف تفريغ.
 
 **database import full**
 > Bulk import data from CSV files into a new database.
@@ -50,7 +50,7 @@ _COMMAND_
 > Check database consistency and integrity.
 
 **dbms set-initial-password**
-> Set the initial admin password before first startup.
+> اضبط كلمة مرور المشرف الأولية قبل بدء التشغيل الأول.
 
 **server memory-recommendation**
 > Print heuristic memory recommendations for heap and pagecache.
@@ -62,10 +62,10 @@ _COMMAND_
 > Allow command expansion in config values.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

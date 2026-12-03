@@ -55,7 +55,7 @@ Transparent file-level encryption for Git, powered by age
 > Revoke a recipient, optionally limited to specific paths.
 
 **config remove -i** _identity_
-> Forget a local identity.
+> انسوا الهوية المحلية.
 
 **config list**
 > Print the configured recipients (per-path) and registered local identities.
@@ -73,13 +73,13 @@ Transparent file-level encryption for Git, powered by age
 > Internal helper used by **git diff** to render encrypted blobs as plaintext for diffing without leaking ciphertext into the working copy.
 
 **-v**, **--verbose**
-> Increase logging verbosity.
+> يزيد مستوى تفصيل السجل.
 
 **--help**
 > Print help for the chosen subcommand.
 
 **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

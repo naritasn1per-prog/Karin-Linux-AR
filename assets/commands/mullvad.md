@@ -28,7 +28,7 @@ command-line interface for Mullvad VPN, a privacy-focused VPN service
 
 ```mullvad auto-connect set on```
 
-**Enable kill switch**
+**تمكين مفتاح القتل**
 
 ```mullvad lockdown-mode set on```
 
@@ -52,7 +52,7 @@ command-line interface for Mullvad VPN, a privacy-focused VPN service
 > Reconnect to VPN.
 
 **status**
-> Show current connection status.
+> اعرض حالة الاتصال الحالية.
 
 **account** _subcommand_
 > Manage account (login, logout, get, set).
@@ -61,7 +61,7 @@ command-line interface for Mullvad VPN, a privacy-focused VPN service
 > Configure relay/server selection.
 
 **tunnel** _subcommand_
-> Configure tunnel protocol options.
+> اضبط خيارات بروتوكول النفق.
 
 **dns** _subcommand_
 > Configure DNS settings.
@@ -85,7 +85,7 @@ command-line interface for Mullvad VPN, a privacy-focused VPN service
 > Configure bridge mode for censored networks.
 
 **version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

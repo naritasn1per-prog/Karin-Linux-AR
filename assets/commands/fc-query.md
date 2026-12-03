@@ -4,15 +4,15 @@ extract font file information
 
 # TLDR
 
-**Query font file**
+**استعلام عن ملف الخط**
 
 ```fc-query [font.ttf]```
 
-**Show specific property**
+**اعرض خاصيّة معيّنة**
 
 ```fc-query --format '%{family}\n' [font.ttf]```
 
-**List all properties**
+**قائمة بجميع الخصائص**
 
 ```fc-query --format '%{=unparse}\n' [font.ttf]```
 
@@ -39,7 +39,7 @@ _FONT-FILE_
 > Ignore blank glyphs when computing supported languages.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

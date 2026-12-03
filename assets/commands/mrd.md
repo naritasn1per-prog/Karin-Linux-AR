@@ -8,11 +8,11 @@ removes directories from MS-DOS filesystems
 
 ```mrd [a:/dirname]```
 
-**Remove from specific drive**
+**إزالة من محرك أقراص معين**
 
 ```mrd [b:/path/to/dir]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```mrd -v [a:/dirname]```
 
@@ -26,7 +26,7 @@ _MSDOSDIRECTORY_
 > MS-DOS directory to remove.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-V**
 > Display the version of mtools.

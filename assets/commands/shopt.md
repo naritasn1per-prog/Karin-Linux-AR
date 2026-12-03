@@ -12,7 +12,7 @@ Toggle Bash shell behavior options
 
 ```shopt -s [optname]```
 
-**Disable a shell option**
+**عطّل خيار صدفة**
 
 ```shopt -u [optname]```
 
@@ -66,7 +66,7 @@ Toggle Bash shell behavior options
 > Include files starting with . in glob patterns
 
 **extglob**
-> Enable extended pattern matching operators
+> تمكين مشغلي مطابقة الأنماط الموسعة
 
 **globstar**
 > Enable ** recursive directory matching

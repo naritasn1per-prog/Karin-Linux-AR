@@ -8,7 +8,7 @@ infrastructure automation and configuration management platform
 
 ```chef generate cookbook [cookbook_name]```
 
-**Generate a new recipe**
+**توليد وصفة جديدة**
 
 ```chef generate recipe [cookbook_name] [recipe_name]```
 
@@ -20,7 +20,7 @@ infrastructure automation and configuration management platform
 
 ```chef-client --local-mode --runlist "[recipe[cookbook::recipe]]"```
 
-**Show installed version**
+**أظهر النسخة المثبتة**
 
 ```chef --version```
 
@@ -66,10 +66,10 @@ Cookbooks contain recipes written in Ruby DSL that describe desired system state
 > Push policy to Chef Server.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

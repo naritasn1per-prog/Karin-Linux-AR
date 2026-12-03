@@ -34,10 +34,10 @@ _FILES_
 > Input files.
 
 **-h** _HEADER_
-> Page header text.
+> نص ترويسة الصفحة.
 
 **-NUM**
-> Number of columns.
+> عدد الأعمدة.
 
 **-d**
 > Double space.
@@ -52,7 +52,7 @@ _FILES_
 > Page width.
 
 **-m**
-> Merge files side by side.
+> دمج الملفات جنبا إلى جنب.
 
 **-t**
 > Omit headers and footers.

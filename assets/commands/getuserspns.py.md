@@ -42,7 +42,7 @@ _DOMAIN/USER_
 > Output file for hashes.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

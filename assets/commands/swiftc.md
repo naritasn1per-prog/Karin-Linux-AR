@@ -12,7 +12,7 @@ Compile Swift source code to executables
 
 ```swiftc -o [program] [file.swift]```
 
-**Compile multiple source files**
+**تجميع ملفات متعددة المصدر**
 
 ```swiftc [main.swift] [utils.swift] -o [program]```
 
@@ -20,7 +20,7 @@ Compile Swift source code to executables
 
 ```swiftc -g [file.swift] -o [program]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```swiftc -O [file.swift] -o [program]```
 
@@ -85,16 +85,16 @@ Compile Swift source code to executables
 > Define a conditional compilation flag
 
 **-I** _path_
-> Add import search path
+> إضافة استيراد بحث مسار
 
 **-L** _path_
-> Add library search path
+> إضافة مكتبة بحث مسار
 
 **-l** _library_
 > Link with specified library
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

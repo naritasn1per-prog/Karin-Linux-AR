@@ -76,7 +76,7 @@ Official command-line interface for bunny.net
 > Send a raw request to **https://api.bunny.net**.
 
 **completion**
-> Print a shell completion script.
+> يطبع سكربت الإكمال التلقائي للصدفة.
 
 **-p**, **--profile** _NAME_
 > Configuration profile to use (default **default**).
@@ -88,13 +88,13 @@ Official command-line interface for bunny.net
 > API key; takes priority over the profile and environment.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--help**
 > Print help for the CLI or a specific subcommand.
 
 **-V**, **--version**
-> Print version information.
+> يطبع معلومات الإصدار.
 
 # DESCRIPTION
 
@@ -117,7 +117,7 @@ After **bunny login**, profiles and API keys are stored in **~/.config/bunnynet.
 > API base URL (default **https://api.bunny.net**).
 
 **NO_COLOR**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 # HISTORY
 

@@ -39,7 +39,7 @@ Audio synthesis programming language interpreter
 # PARAMETERS
 
 **-d** _path_
-> Set runtime directory.
+> ضبط وقت التشغيل دليل.
 
 **-D**
 > Enter daemon mode (no user input).
@@ -48,7 +48,7 @@ Audio synthesis programming language interpreter
 > Set heap growth size (default 256k). Suffix with k or m.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-l** _path_
 > Set library configuration file.

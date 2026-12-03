@@ -20,7 +20,7 @@ manages the initial RAM filesystem on Debian-based systems
 
 ```sudo update-initramfs -d -k [5.10.0-1]```
 
-**Show verbose output**
+**عرض مخرجات مفصّلة**
 
 ```sudo update-initramfs -u -v```
 
@@ -43,10 +43,10 @@ manages the initial RAM filesystem on Debian-based systems
 > Kernel version (or "all").
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-b** _directory_
-> Set boot directory.
+> ضبط دليل الإقلاع.
 
 # CONFIGURATION
 

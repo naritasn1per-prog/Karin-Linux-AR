@@ -4,11 +4,11 @@ project template generator
 
 # TLDR
 
-**Create project from template**
+**إنشاء مشروع من قالب**
 
 ```cookiecutter [https://github.com/user/template]```
 
-**Create from local template**
+**إنشاء من قالب محلي**
 
 ```cookiecutter [/path/to/template]```
 
@@ -16,7 +16,7 @@ project template generator
 
 ```cookiecutter --no-input [template]```
 
-**Override template variables**
+**تجاوز متغيرات القالب**
 
 ```cookiecutter [template] [project_name]="[MyProject]"```
 
@@ -28,7 +28,7 @@ project template generator
 
 ```cookiecutter --replay [template]```
 
-**Output to specific directory**
+**الإخراج إلى دليل محدد**
 
 ```cookiecutter -o [/output/path] [template]```
 
@@ -56,7 +56,7 @@ The tool has spawned a large ecosystem of community templates for frameworks lik
 > Git branch or tag to checkout.
 
 **-v**, **--verbose**
-> Print debug information.
+> يطبع معلومات تصحيح الأخطاء.
 
 **--replay**
 > Use previously entered values.
@@ -74,7 +74,7 @@ The tool has spawned a large ecosystem of community templates for frameworks lik
 > List installed templates.
 
 **--config-file** _file_
-> User configuration file.
+> ملف تكوين المستخدم.
 
 # CAVEATS
 

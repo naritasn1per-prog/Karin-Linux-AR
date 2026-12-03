@@ -16,7 +16,7 @@ Text-based console interface for the Deluge BitTorrent client
 
 ```deluge-console "add [file.torrent]"```
 
-**Pause a torrent**
+**أوقف مؤقتاً التورنت**
 
 ```deluge-console "pause [torrent_id]"```
 
@@ -24,11 +24,11 @@ Text-based console interface for the Deluge BitTorrent client
 
 ```deluge-console "resume [torrent_id]"```
 
-**Remove a torrent**
+**إزالة سيل**
 
 ```deluge-console "rm [torrent_id]"```
 
-**Show torrent details**
+**اعرض تفاصيل التورنت**
 
 ```deluge-console "info -v [torrent_id]"```
 
@@ -52,7 +52,7 @@ _COMMAND_
 > Show torrent information. Use **-v** for verbose details.
 
 **add** _TORRENT_
-> Add a torrent file or magnet link.
+> إضافة ملف تورنت أو رابط مغناطيس.
 
 **pause** _ID_
 > Pause a torrent.
@@ -70,7 +70,7 @@ _COMMAND_
 > Move a torrent's download location.
 
 **recheck** _ID_
-> Force a recheck of torrent data.
+> فرض إعادة فحص بيانات التورنت.
 
 **reannounce** _ID_
 > Force a reannounce to trackers.
@@ -85,7 +85,7 @@ _COMMAND_
 > Shut down the connected daemon.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

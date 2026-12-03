@@ -30,7 +30,7 @@ Display help including **Qt options**
 > Replace currently running plasmashell instance
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **--help-all**
 > Display help including Qt options

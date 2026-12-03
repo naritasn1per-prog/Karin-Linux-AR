@@ -19,13 +19,13 @@ Calculate a **specific expression**
 # PARAMETERS
 
 **-s**, **--solve** _expression_
-> Calculate the given expression and display the result.
+> احسب التعبير المعطى واعرض النتيجة.
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

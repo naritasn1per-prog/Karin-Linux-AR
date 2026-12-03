@@ -12,7 +12,7 @@ Schedule restic backup profile jobs
 
 ```resticprofile schedule --all```
 
-**Schedule with specific command**
+**جدولة مع أمر محدد**
 
 ```resticprofile schedule [profile] --[backup]```
 

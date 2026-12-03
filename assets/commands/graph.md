@@ -16,7 +16,7 @@
 
 ```graph -T png [data.txt] > [plot.png]```
 
-**Plot with title**
+**مؤامرة مع عنوان**
 
 ```graph --title-font-size [0.05] -L "[My Graph]" [data.txt] > [plot.ps]```
 

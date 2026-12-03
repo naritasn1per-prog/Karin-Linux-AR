@@ -16,7 +16,7 @@ Safely edit sudoers configuration
 
 ```sudo visudo -c```
 
-**Check specific file**
+**تحقق من ملف معين**
 
 ```sudo visudo -c -f [/etc/sudoers.d/custom]```
 
@@ -52,7 +52,7 @@ Safely edit sudoers configuration
 > Show a short help message and exit.
 
 **-V**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

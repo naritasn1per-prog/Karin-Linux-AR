@@ -16,11 +16,11 @@ Generate Haskell FFI bindings from C headers
 
 ```c2hs -C -D[MACRO=value] [bindings.chs]```
 
-**Specify output directory**
+**تحديد مجلد المخرجات**
 
 ```c2hs -o [output_dir] [bindings.chs]```
 
-**Show help**
+**عرض المساعدة**
 
 ```c2hs --help```
 
@@ -55,10 +55,10 @@ The tool processes .chs files containing Haskell code with embedded hooks that r
 > Keep intermediate files
 
 **--help**
-> Show help
+> يعرض المساعدة
 
 **--version**
-> Show version
+> يعرض الإصدار
 
 # WORKFLOW
 

@@ -20,7 +20,7 @@ openShift CLI
 
 ```oc project [project_name]```
 
-**View logs**
+**عرض السجلات**
 
 ```oc logs [pod_name]```
 
@@ -53,7 +53,7 @@ openShift CLI
 > Execute in pod.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

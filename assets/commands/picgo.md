@@ -48,25 +48,25 @@ Upload images to various image hosting services
 > List available plugins or uploaders.
 
 **install** _plugin_
-> Install a plugin.
+> تثبيت ملحق.
 
 **uninstall** _plugin_
-> Remove a plugin.
+> أزل ملحق.
 
 **set** _type_
 > Interactively configure uploader settings.
 
 **config**
-> Show current configuration.
+> اعرض الحالي تشكيل.
 
 **-v**, **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 **-d**, **--debug**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-s**, **--silent**
-> Enable silent mode.
+> مكّن وضع صامت.
 
 **-c** _path_, **--config** _path_
 > Set a custom config file path.
@@ -75,7 +75,7 @@ Upload images to various image hosting services
 > Set a proxy for uploading.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 # UPLOADERS
 

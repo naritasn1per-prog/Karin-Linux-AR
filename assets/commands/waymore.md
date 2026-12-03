@@ -66,13 +66,13 @@ Find archived URLs from multiple sources
 > Check estimated request count and time without running.
 
 **-ow**, **--output-overwrite**
-> Overwrite output file instead of appending.
+> الكتابة فوق ملف الإخراج بدلا من إلحاق.
 
 **-f** _REGEX_
 > Filter URLs with keyword regex.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

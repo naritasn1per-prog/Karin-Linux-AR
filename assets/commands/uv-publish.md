@@ -20,7 +20,7 @@ Publish Python packages to PyPI
 
 ```uv publish --token [pypi-token]```
 
-**Publish specific files**
+**انشر ملفات محددة**
 
 ```uv publish [dist/package-1.0.tar.gz] [dist/package-1.0-py3-none-any.whl]```
 

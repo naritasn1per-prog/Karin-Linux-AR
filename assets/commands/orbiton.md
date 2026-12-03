@@ -4,7 +4,7 @@ Configuration-free terminal text editor and minimal IDE
 
 # TLDR
 
-**Open a file**
+**فتح ملف**
 
 ```o [path/to/file]```
 

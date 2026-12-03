@@ -53,7 +53,7 @@ Generate .gitignore files from community-maintained templates
 > Print the current gibo version.
 
 **help**
-> Display help text.
+> يعرض نص المساعدة.
 
 # DESCRIPTION
 

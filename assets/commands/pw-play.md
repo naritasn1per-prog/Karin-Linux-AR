@@ -37,7 +37,7 @@ Play audio files through PipeWire
 > Sample rate in Hz.
 
 **--channels** _num_
-> Number of audio channels.
+> عدد القنوات الصوتية.
 
 **-q**, **--quality** _level_
 > Resampler quality (0-15, default 4).

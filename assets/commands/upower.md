@@ -40,13 +40,13 @@ Display **version**
 > Watch for power status changes
 
 **--monitor-detail**
-> Watch with detailed output
+> مشاهدة مع الإخراج مفصل
 
 **-i** _DEVICE_
 > Show information about specific device
 
 **-v, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

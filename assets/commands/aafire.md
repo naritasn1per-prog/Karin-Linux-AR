@@ -16,7 +16,7 @@ ASCII art fire animation
 
 ```aafire -driver slang```
 
-**Display with specific dimensions**
+**عرض مع أبعاد محددة**
 
 ```aafire -width [80] -height [25]```
 
@@ -36,13 +36,13 @@ ASCII art fire animation
 > Set display height in characters
 
 **-bold**
-> Enable bold font for brighter output
+> مكّن الخط الغامق لإخراج أكثر إشراقا
 
 **-dim**
 > Use dim characters for darker appearance
 
 **-reverse**
-> Use reverse video mode
+> استخدم وضع الفيديو العكسي
 
 **-normal**
 > Use normal rendering mode

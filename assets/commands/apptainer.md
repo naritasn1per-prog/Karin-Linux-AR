@@ -84,7 +84,7 @@ Key features include GPU and MPI support, cryptographic container signing, overl
 > Run the container's default runscript
 
 **shell**
-> Start an interactive shell in the container
+> ابدأ صدفة تفاعلية في الحاوية
 
 **pull**
 > Download a container image from a registry

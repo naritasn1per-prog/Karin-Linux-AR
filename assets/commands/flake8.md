@@ -12,11 +12,11 @@ Python code linter and style checker
 
 ```flake8 [src/]```
 
-**Show specific errors**
+**أظهر أخطاء محددة**
 
 ```flake8 --select=[E,W] [file.py]```
 
-**Ignore specific errors**
+**تجاهل أخطاء محددة**
 
 ```flake8 --ignore=[E501] [file.py]```
 
@@ -37,7 +37,7 @@ _FILES_
 > Check only specific error codes.
 
 **--ignore** _ERRORS_
-> Ignore specific error codes.
+> تجاهل رموز خطأ محددة.
 
 **--max-line-length** _N_
 > Maximum line length (default 79).
@@ -46,13 +46,13 @@ _FILES_
 > Exclude matching files/directories.
 
 **--config** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--format** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

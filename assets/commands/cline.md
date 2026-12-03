@@ -8,7 +8,7 @@ Model-agnostic AI coding agent for the terminal
 
 ```cline```
 
-**Run a task with a prompt**
+**تشغيل مهمة مع موجه**
 
 ```cline "[fix the login bug]"```
 
@@ -55,13 +55,13 @@ Model-agnostic AI coding agent for the terminal
 > Specify the model to use.
 
 **-i**, **--images** _PATHS_
-> Attach image files to the prompt.
+> إرفاق ملفات الصور إلى موجه.
 
 **--json**
 > Stream structured JSON output for programmatic consumption.
 
 **--thinking**
-> Enable extended thinking mode.
+> تمكين وضع التفكير الموسع.
 
 **--timeout** _SECONDS_
 > Set a timeout for the task.
@@ -76,13 +76,13 @@ Model-agnostic AI coding agent for the terminal
 > Custom configuration directory.
 
 **-c**, **--cwd** _PATH_
-> Set the working directory.
+> ضبط دليل العمل.
 
 **-v**, **--verbose**
-> Show detailed output.
+> أظهر المخرجات التفصيلية.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # SUBCOMMANDS
 
@@ -99,7 +99,7 @@ Model-agnostic AI coding agent for the terminal
 > Install the latest CLI version.
 
 **version**
-> Display the installed version number.
+> عرض رقم الإصدار المثبت.
 
 # DESCRIPTION
 

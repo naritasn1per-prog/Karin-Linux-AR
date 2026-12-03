@@ -4,7 +4,7 @@ Set default file creation permission mask
 
 # TLDR
 
-**Show current mask**
+**أظهر القناع الحالي**
 
 ```umask```
 

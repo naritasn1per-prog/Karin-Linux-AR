@@ -48,25 +48,25 @@ IAM is global (not region-specific) and provides fine-grained access control thr
 > Create a new IAM user
 
 **delete-user**
-> Remove a user
+> إزالة مستخدم
 
 **create-access-key**
-> Generate access key credentials
+> توليد بيانات اعتماد مفتاح الوصول
 
 **create-role**
 > Create a role for service or cross-account access
 
 **attach-user-policy**
-> Attach a managed policy to a user
+> إرفاق سياسة مدارة إلى مستخدم
 
 **attach-role-policy**
-> Attach a managed policy to a role
+> إرفاق سياسة مدارة بدور
 
 **create-policy**
 > Create a custom managed policy
 
 **create-group**
-> Create a user group
+> إنشاء مجموعة مستخدمين
 
 **add-user-to-group**
 > Add user to a group
@@ -75,10 +75,10 @@ IAM is global (not region-specific) and provides fine-grained access control thr
 > List all IAM users
 
 **get-user**
-> Get user details
+> الحصول على تفاصيل المستخدم
 
 **simulate-principal-policy**
-> Test policy permissions
+> أذونات سياسة الاختبار
 
 # CAVEATS
 

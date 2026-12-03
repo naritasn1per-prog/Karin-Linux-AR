@@ -24,7 +24,7 @@ Manage GitLab issues from the command line
 
 ```glab issue reopen [number]```
 
-**Create with title**
+**إنشاء مع العنوان**
 
 ```glab issue create -t "[title]" -d "[description]"```
 
@@ -88,7 +88,7 @@ Manage GitLab issues from the command line
 > Create as a confidential issue.
 
 **-w**, **--web**
-> Open in browser.
+> يفتح في المتصفح.
 
 # DESCRIPTION
 

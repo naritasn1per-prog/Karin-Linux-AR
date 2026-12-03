@@ -56,7 +56,7 @@ Display **help**
 > Kill sessions in progress
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # CAVEATS
 

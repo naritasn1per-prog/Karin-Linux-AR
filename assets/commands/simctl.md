@@ -84,7 +84,7 @@ Manage Apple iOS simulators
 > Clone an existing device.
 
 **rename** _device_ _name_
-> Rename a device.
+> إعادة تسمية جهاز.
 
 **delete** _device_...|**unavailable**|**all**
 > Delete simulators, those unsupported by the current Xcode, or all of them.
@@ -111,7 +111,7 @@ Manage Apple iOS simulators
 > Launch an application on a simulator. **--console** blocks and prints its output.
 
 **listapps** _device_
-> Show the installed applications.
+> إظهار التطبيقات المثبتة.
 
 **appinfo** _device_ _bundle_id_
 > Show information about an installed application.

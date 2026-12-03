@@ -8,11 +8,11 @@ JIT-compiled Python interpreter for speed
 
 ```pypy [script.py]```
 
-**Start interactive mode**
+**بدء الوضع التفاعلي**
 
 ```pypy```
 
-**Run with arguments**
+**التشغيل مع تمرير معاملات**
 
 ```pypy [script.py] [arg1] [arg2]```
 
@@ -55,7 +55,7 @@ _ARGS_
 > Run module.
 
 **-i**
-> Interactive after script.
+> التفاعلية بعد السيناريو.
 
 **-O**
 > Optimize mode: removes assert statements and sets __debug__ to False.

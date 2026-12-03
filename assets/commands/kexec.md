@@ -27,13 +27,13 @@ Load kernel with **current boot parameters**
 # PARAMETERS
 
 **-l**, **--load** _KERNEL_
-> Load a new kernel into memory
+> تحميل نواة جديدة في الذاكرة
 
 **-e**, **--exec**
 > Execute the currently loaded kernel
 
 **-u**, **--unload**
-> Unload the loaded kernel
+> أزل تحميل النواة المحملة
 
 **--initrd** _FILE_
 > Specify initramfs/initrd image

@@ -67,10 +67,10 @@ Reclaim disk space by **emptying the downloaded .deb cache**
 > Install or upgrade specified packages
 
 **remove package**
-> Remove packages
+> يزيل الحزم
 
 **purge package**
-> Remove packages and configuration files
+> إزالة الحزم وملفات التكوين
 
 **autoremove**
 > Remove automatically installed packages no longer needed
@@ -117,7 +117,7 @@ Reclaim disk space by **emptying the downloaded .deb cache**
 # CONFIGURATION
 
 **/etc/apt/sources.list**
-> Package source repositories.
+> مستودعات مصدر الحزمة.
 
 **/etc/apt/apt.conf**
 > Main APT configuration file.

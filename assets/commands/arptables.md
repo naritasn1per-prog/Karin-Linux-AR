@@ -51,7 +51,7 @@ Set **default policy**
 > Replace an existing rule by number
 
 **-D, --delete**
-> Delete matching rule or rule by number
+> تحذف قاعدة مطابقة أو قاعدة بالرقم
 
 **-F, --flush**
 > Flush all rules

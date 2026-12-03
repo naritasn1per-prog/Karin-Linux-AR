@@ -68,7 +68,7 @@ Maintaining an accurate MSRV is important for library authors who want to suppor
 > Use linear search instead of binary
 
 **--min** _version_
-> Minimum version to consider
+> الحد الأدنى من الإصدار للنظر
 
 **--max** _version_
 > Maximum version to consider
@@ -77,7 +77,7 @@ Maintaining an accurate MSRV is important for library authors who want to suppor
 > Target platform
 
 **--manifest-path** _path_
-> Path to Cargo.toml
+> مسار الملف Cargo.toml
 
 **--write-msrv**
 > Write found MSRV to Cargo.toml after find

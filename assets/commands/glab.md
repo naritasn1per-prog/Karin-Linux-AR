@@ -8,7 +8,7 @@ Official GitLab CLI tool
 
 ```glab auth login```
 
-**Create a merge request**
+**أنشئ طلب دمج**
 
 ```glab mr create```
 
@@ -16,7 +16,7 @@ Official GitLab CLI tool
 
 ```glab mr list```
 
-**View a merge request**
+**اعرض طلب الدمج**
 
 ```glab mr view [number]```
 
@@ -24,7 +24,7 @@ Official GitLab CLI tool
 
 ```glab issue create```
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```glab repo clone [owner/repo]```
 
@@ -67,13 +67,13 @@ Official GitLab CLI tool
 > Make authenticated API requests to GitLab.
 
 **snippet** _subcommand_
-> Create and manage code snippets.
+> إنشاء وإدارة مقتطفات التعليمات البرمجية.
 
 **variable** _subcommand_
 > Manage CI/CD variables.
 
 **label** _subcommand_
-> Manage project labels.
+> إدارة تسميات المشروع.
 
 **-R** _repo_, **--repo** _repo_
 > Target repository (owner/repo format).

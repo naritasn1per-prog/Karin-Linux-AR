@@ -26,13 +26,13 @@ Manage X server resource database
 > Load resources from file, replacing existing values
 
 **-merge**
-> Merge resources from file with existing values
+> دمج الموارد من الملف مع القيم الموجودة
 
 **-query**
 > Display current resources
 
 **-remove**
-> Remove all resources
+> إزالة جميع الموارد
 
 **-symbols**
 > Print preprocessor symbols

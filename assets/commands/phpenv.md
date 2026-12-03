@@ -8,7 +8,7 @@ manages multiple PHP versions per-project
 
 ```phpenv versions```
 
-**Show current version**
+**اعرض النسخة الحالية**
 
 ```phpenv version```
 
@@ -28,7 +28,7 @@ manages multiple PHP versions per-project
 
 ```phpenv install [8.2.0]```
 
-**List available versions**
+**سرد الإصدارات المتاحة**
 
 ```phpenv install --list```
 
@@ -46,13 +46,13 @@ manages multiple PHP versions per-project
 > Install PHP version.
 
 **install --list**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **versions**
-> List installed versions.
+> يسرد الإصدارات المثبّتة.
 
 **version**
-> Show current version.
+> اعرض النسخة الحالية.
 
 **global** [_VERSION_]
 > Set/show global version.

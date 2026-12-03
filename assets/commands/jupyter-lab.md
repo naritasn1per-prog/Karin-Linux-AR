@@ -8,11 +8,11 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 
 ```jupyter lab```
 
-**Start on specific port**
+**التشغيل على منفذ محدّد**
 
 ```jupyter lab --port [8889]```
 
-**Start without opening browser**
+**ابدأ بدون فتح المتصفح**
 
 ```jupyter lab --no-browser```
 
@@ -24,7 +24,7 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 
 ```jupyter lab --ip [0.0.0.0]```
 
-**Generate configuration file**
+**توليد ملفّ تشكيل**
 
 ```jupyter lab --generate-config```
 
@@ -32,7 +32,7 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 
 ```jupyter lab list```
 
-**Stop a server**
+**أوقف الخادم**
 
 ```jupyter lab stop [8888]```
 
@@ -57,7 +57,7 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 > List running JupyterLab servers.
 
 **jupyter lab stop** _port_
-> Stop server on port.
+> أوقف الخادم على المنفذ.
 
 **jupyter lab path**
 > Show JupyterLab paths.
@@ -86,10 +86,10 @@ CLI for JupyterLab, the next-generation web interface for Project Jupyter
 > Generate default configuration file.
 
 **--config** _file_
-> Path to configuration file.
+> مسار ملف الإعدادات.
 
 **--ContentsManager.allow_hidden** _bool_
-> Allow access to hidden files.
+> السماح بالوصول إلى الملفات المخفية.
 
 **--ServerApp.token** _token_
 > Authentication token.

@@ -28,7 +28,7 @@ adds an OCR text layer to scanned PDFs, making them searchable and selectable
 
 ```ocrmypdf --force-ocr [input.pdf] [output.pdf]```
 
-**Skip pages with text**
+**تخطي الصفحات مع النص**
 
 ```ocrmypdf --skip-text [input.pdf] [output.pdf]```
 
@@ -58,7 +58,7 @@ adds an OCR text layer to scanned PDFs, making them searchable and selectable
 > Rotate pages to correct orientation.
 
 **--remove-background**
-> Remove background from pages.
+> إزالة الخلفية من الصفحات.
 
 **--force-ocr**
 > OCR all pages, replacing existing text.
@@ -79,13 +79,13 @@ adds an OCR text layer to scanned PDFs, making them searchable and selectable
 > Compression: jpeg, lossless.
 
 **-j** _NUM_, **--jobs** _NUM_
-> Number of parallel jobs.
+> عدد الوظائف الموازية.
 
 **--image-dpi** _DPI_
 > DPI for images without metadata.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-v**, **--verbose** [_LEVEL_]
 > Verbose output (0-2).

@@ -16,7 +16,7 @@ Dart package dependency manager for Flutter
 
 ```flutter pub add [package_name]```
 
-**Remove package**
+**إزالة حزمة**
 
 ```flutter pub remove [package_name]```
 
@@ -37,13 +37,13 @@ _COMMAND_
 > Install dependencies from pubspec.yaml.
 
 **upgrade**
-> Update to latest compatible versions.
+> التحديث إلى أحدث الإصدارات المتوافقة.
 
 **add** _PACKAGE_
-> Add package to dependencies.
+> إضافة حزمة إلى التبعيات.
 
 **remove** _PACKAGE_
-> Remove package from dependencies.
+> إزالة الحزمة من التبعيات.
 
 **run** _SCRIPT_
 > Run package script.
@@ -52,7 +52,7 @@ _COMMAND_
 > Show outdated packages.
 
 **deps**
-> Show the dependency tree.
+> اعرض شجرة التبعية.
 
 **publish**
 > Publish the package to **pub.dev**.
@@ -64,7 +64,7 @@ _COMMAND_
 > Inspect, repair, or clean the local pub package cache.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

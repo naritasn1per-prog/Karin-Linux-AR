@@ -16,7 +16,7 @@ Build and execute commands from stdin
 
 ```find . -name "*.txt" | xargs -I {} cp {} [/backup/]```
 
-**Run in parallel**
+**تشغيل بالتوازي**
 
 ```find . -name "*.jpg" | xargs -P [4] -I {} convert {} {}.png```
 
@@ -73,7 +73,7 @@ Build and execute commands from stdin
 > Maximum command line length.
 
 **-a** _FILE_, **--arg-file** _FILE_
-> Read arguments from file.
+> قراءة الحجج من الملف.
 
 **-x**, **--exit**
 > Exit if command line too long.

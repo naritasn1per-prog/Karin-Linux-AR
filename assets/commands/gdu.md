@@ -32,7 +32,7 @@ Fast disk usage analyzer with interactive TUI
 
 ```gdu -x [/]```
 
-**Show version information**
+**عرض معلومات الإصدار**
 
 ```gdu -v```
 
@@ -55,7 +55,7 @@ Fast disk usage analyzer with interactive TUI
 > Comma-separated paths to ignore.
 
 **-I**, **--ignore-dirs-pattern** _regex_
-> Ignore paths matching the given regular expression.
+> تجاهل المسارات المطابقة للتعبير العادي المعطى.
 
 **-m**, **--max-cores** _n_
 > Set the maximum number of CPU cores to use.
@@ -67,7 +67,7 @@ Fast disk usage analyzer with interactive TUI
 > Read from exported JSON file instead of scanning.
 
 **-c**, **--no-color**
-> Disable color output.
+> يعطّل تلوين المخرجات.
 
 **-d**, **--show-disks**
 > Show all mounted disks.
@@ -88,7 +88,7 @@ Fast disk usage analyzer with interactive TUI
 > Use SI units (powers of 1000) instead of binary.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

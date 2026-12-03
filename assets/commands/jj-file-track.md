@@ -8,7 +8,7 @@ starts tracking specified paths in the Jujutsu working copy
 
 ```jj file track```
 
-**Track a file or directory**
+**تتبع ملف أو دليل**
 
 ```jj file track [path/to/file]```
 

@@ -30,7 +30,7 @@ Maximum likelihood phylogenetic tree inference
 > Alignment file (PHYLIP format).
 
 **-n** _name_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-m** _model_
 > Substitution model.

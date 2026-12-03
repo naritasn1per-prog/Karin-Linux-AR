@@ -12,7 +12,7 @@ Command-line interface for Redis servers
 
 ```redis-cli -h [hostname] -p [port]```
 
-**Connect with password authentication**
+**الاتصال مع مصادقة كلمة المرور**
 
 ```redis-cli -a [password]```
 
@@ -24,11 +24,11 @@ Command-line interface for Redis servers
 
 ```redis-cli [command] [arguments]```
 
-**Get a key value**
+**احصل على قيمة مفتاح**
 
 ```redis-cli GET [key]```
 
-**Set a key value**
+**تعيين قيمة مفتاح**
 
 ```redis-cli SET [key] "[value]"```
 
@@ -40,7 +40,7 @@ Command-line interface for Redis servers
 
 ```redis-cli MONITOR```
 
-**Get server statistics**
+**الحصول على إحصاءات الخادم**
 
 ```redis-cli INFO```
 

@@ -65,10 +65,10 @@ Show for **specific cluster**
 > Show errors only
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-V, --version**
-> Print version
+> يطبع الإصدار
 
 # REPORT TYPES
 
@@ -93,10 +93,10 @@ Show for **specific cluster**
 > Report period end (default: previous day 23:59)
 
 **Accounts** _list_
-> Filter by accounts
+> تصفية حسب الحسابات
 
 **Users** _list_
-> Filter by users
+> تصفية حسب المستخدمين
 
 # DESCRIPTION
 

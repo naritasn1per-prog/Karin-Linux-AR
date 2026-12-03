@@ -34,10 +34,10 @@ Show **version**
 > Connect to specific remote PipeWire instance (default: local instance)
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

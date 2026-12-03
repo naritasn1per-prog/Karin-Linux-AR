@@ -8,7 +8,7 @@ Terminal interface for viewing Git repositories
 
 ```grv```
 
-**Open a specific repository**
+**افتح مستودعًا محددًا**
 
 ```grv -repoFilePath [path/to/repo]```
 
@@ -36,7 +36,7 @@ GRV reads the repository directly using libgit2 rather than shelling out to git 
 > Repository file path (default: ".")
 
 **-workTreeFilePath** _path_
-> Work tree file path
+> مسار ملف شجرة العمل
 
 **-logFile** _path_
 > Log file path (default: "grv.log")
@@ -48,7 +48,7 @@ GRV reads the repository directly using libgit2 rather than shelling out to git 
 > Run grv in read-only mode
 
 **-version**
-> Print version information
+> يطبع معلومات الإصدار
 
 # KEY BINDINGS
 

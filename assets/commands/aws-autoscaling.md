@@ -12,7 +12,7 @@ Automatically scale EC2 instance groups based on demand
 
 ```aws autoscaling describe-auto-scaling-groups```
 
-**Update group capacity**
+**تحديث قدرة المجموعة**
 
 ```aws autoscaling update-auto-scaling-group --auto-scaling-group-name [my-asg] --desired-capacity [3]```
 
@@ -55,7 +55,7 @@ Automatically scale EC2 instance groups based on demand
 > Delete an Auto Scaling group
 
 **put-scaling-policy**
-> Create or update a scaling policy
+> إنشاء أو تحديث سياسة التحجيم
 
 **describe-scaling-activities**
 > View scaling activity history
@@ -70,7 +70,7 @@ Automatically scale EC2 instance groups based on demand
 > Set the desired number of instances
 
 **attach-load-balancer-target-groups**
-> Attach target groups to the group
+> إرفاق المجموعات المستهدفة بالمجموعة
 
 **create-launch-configuration**
 > Create a launch configuration (legacy)

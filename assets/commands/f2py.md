@@ -8,7 +8,7 @@ Fortran to Python interface generator
 
 ```f2py -c [module.f90] -m [module_name]```
 
-**Create signature file**
+**أنشئ ملف توقيع**
 
 ```f2py [module.f90] -h [module.pyf]```
 
@@ -20,7 +20,7 @@ Fortran to Python interface generator
 
 ```f2py -c [module.f90] -m [module_name] -l[blas]```
 
-**Show available compilers**
+**اعرض المُجمّعين المتوفرين**
 
 ```f2py --help-fcompiler```
 
@@ -40,7 +40,7 @@ _FORTRAN-FILES_
 > Set module name.
 
 **-h** _FILE_
-> Generate signature file.
+> توليد توقيع ملفّ.
 
 **--fcompiler** _NAME_
 > Specify Fortran compiler.
@@ -52,13 +52,13 @@ _FORTRAN-FILES_
 > Library search path.
 
 **-I** _PATH_
-> Include search path.
+> تضمين مسار البحث.
 
 **--help-fcompiler**
 > List available Fortran compilers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

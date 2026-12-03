@@ -64,10 +64,10 @@ simple text formatter that rewraps paragraphs
 > Preserve indentation of first line.
 
 **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

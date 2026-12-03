@@ -8,7 +8,7 @@ sends and reads email
 
 ```mail -s "[Subject]" [recipient@example.com]```
 
-**Send with body**
+**إرسال مع الجسم**
 
 ```echo "[message]" | mail -s "[Subject]" [recipient@example.com]```
 
@@ -16,7 +16,7 @@ sends and reads email
 
 ```mail -s "[Subject]" [recipient@example.com] < [message.txt]```
 
-**Send with attachment**
+**إرسال مع المرفق**
 
 ```mail -s "[Subject]" -A [file.pdf] [recipient@example.com]```
 
@@ -24,7 +24,7 @@ sends and reads email
 
 ```mail```
 
-**Check specific mailbox**
+**تحقق من صندوق بريد معين**
 
 ```mail -f [/var/mail/user]```
 
@@ -50,10 +50,10 @@ _RECIPIENTS_
 > BCC recipients.
 
 **-f** _FILE_
-> Read from mailbox.
+> اقرأ من صندوق البريد.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

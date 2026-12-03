@@ -37,10 +37,10 @@ Show **help**
 > Change the card previewer (default: bat, fallback: cat)
 
 **-h**
-> Display help message
+> يعرض رسالة المساعدة
 
 **-v**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

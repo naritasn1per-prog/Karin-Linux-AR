@@ -12,7 +12,7 @@ download container images from registries
 
 ```docker pull [image]:[tag]```
 
-**Pull all tags**
+**اسحب كل الوسوم**
 
 ```docker pull -a [image]```
 
@@ -38,7 +38,7 @@ download container images from registries
 > Download all tagged images in the repository.
 
 **--disable-content-trust**
-> Skip image verification.
+> تخطي التحقق من الصورة.
 
 **--platform** _string_
 > Set platform (e.g., linux/amd64, linux/arm64).

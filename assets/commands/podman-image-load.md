@@ -12,7 +12,7 @@ Load container images from tar archives
 
 ```cat [image.tar] | podman image load```
 
-**Load with quiet output**
+**تحميل مع إخراج هادئ**
 
 ```podman image load -q -i [image.tar]```
 
@@ -23,10 +23,10 @@ Load container images from tar archives
 # PARAMETERS
 
 **-i**, **--input** _file_
-> Read from archive file.
+> قراءة من ملف الأرشيف.
 
 **-q**, **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 # DESCRIPTION
 

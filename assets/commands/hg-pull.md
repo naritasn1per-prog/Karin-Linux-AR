@@ -24,7 +24,7 @@ fetches changesets from a remote repository into the local repository
 
 ```hg pull -b [branch]```
 
-**Pull from source and force even if unrelated**
+**سحب من المصدر والقوة حتى لو لا علاقة لها**
 
 ```hg pull -f [https://example.com/repo]```
 
@@ -44,7 +44,7 @@ fetches changesets from a remote repository into the local repository
 > Pull specific branch.
 
 **-B**, **--bookmark** _bookmark_
-> Pull a specific bookmark from the remote repository.
+> اسحب إشارة مرجعية محددة من المستودع البعيد.
 
 **-f**, **--force**
 > Pull even from unrelated repository.

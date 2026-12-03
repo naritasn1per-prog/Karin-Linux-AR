@@ -4,7 +4,7 @@ POSIX-compliant command interpreter
 
 # TLDR
 
-**Start an interactive shell**
+**ابدأ صدفة تفاعلية**
 
 ```sh```
 
@@ -35,7 +35,7 @@ POSIX-compliant command interpreter
 # PARAMETERS
 
 **-a**
-> Export all variables that are modified or created to the environment
+> تصدير جميع المتغيرات التي يتم تعديلها أو إنشاؤها للبيئة
 
 **-C**
 > Prevent output redirection from overwriting existing files (noclobber)

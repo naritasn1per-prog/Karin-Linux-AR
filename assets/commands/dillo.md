@@ -35,7 +35,7 @@ lightweight minimalist web browser
 # PARAMETERS
 
 _URL_
-> Web address to open.
+> عنوان الويب لفتح.
 
 _FILE_
 > Local HTML file to open.
@@ -50,10 +50,10 @@ _FILE_
 > Don't load remote images or stylesheets, or follow redirections.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

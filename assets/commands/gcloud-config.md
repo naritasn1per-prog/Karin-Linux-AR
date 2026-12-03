@@ -16,11 +16,11 @@ gcloud CLI configuration management
 
 ```gcloud config get [project]```
 
-**Unset a property**
+**ألغِ تعيين خاصية**
 
 ```gcloud config unset [compute/zone]```
 
-**List all properties in the active configuration**
+**قائمة بجميع الخصائص في التكوين النشط**
 
 ```gcloud config list```
 
@@ -40,7 +40,7 @@ gcloud CLI configuration management
 
 ```gcloud config configurations list```
 
-**Rename a configuration**
+**أعد تسمية إعداد**
 
 ```gcloud config configurations rename [name] --new-name=[new_name]```
 
@@ -57,7 +57,7 @@ gcloud CLI configuration management
 > Print the value of a property from the active configuration.
 
 **unset** _SECTION/PROPERTY_ [**--installation**]
-> Clear a property.
+> أخلوا العقار.
 
 **list** [_SECTION/PROPERTY_] [**--all**]
 > Show properties of the active configuration. **--all** includes unset properties.
@@ -66,7 +66,7 @@ gcloud CLI configuration management
 > Create a new named configuration and activate it, unless **--no-activate** is given.
 
 **configurations activate** _NAME_
-> Switch to a named configuration.
+> التبديل إلى تكوين مسمى.
 
 **configurations delete** _NAME_
 > Delete a named configuration. Cannot delete the active configuration.
@@ -81,7 +81,7 @@ gcloud CLI configuration management
 > Rename a named configuration.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

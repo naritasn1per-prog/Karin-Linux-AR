@@ -62,7 +62,7 @@ wideband spectrum scanner for RTL-SDR USB dongles
 > Enable offset tuning (useful with some tuners to push away DC spike).
 
 **-d** _index_
-> Device index for systems with multiple dongles.
+> فهرس الجهاز للأنظمة مع دونجل متعددة.
 
 **-e** _duration_
 > Exit after the given time (e.g. `30s`, `15m`, `1h`, `1d`).

@@ -8,15 +8,15 @@ Encrypt or sign files into a GPG archive (deprecated)
 
 ```gpg-zip --symmetric --output [archive.gpg] [directory]```
 
-**Encrypt for a recipient**
+**تشفير لمستلم**
 
 ```gpg-zip --encrypt --output [archive.gpg] --gpg-args "-r [recipient]" [directory]```
 
-**Decrypt an archive**
+**فك تشفير أرشيف**
 
 ```gpg-zip --decrypt [archive.gpg]```
 
-**List archive contents**
+**سرد محتويات الأرشيف**
 
 ```gpg-zip --list-archive [archive.gpg]```
 
@@ -43,10 +43,10 @@ Encrypt or sign files into a GPG archive (deprecated)
 > Sign data.
 
 **--list-archive**
-> List archive contents.
+> يسرد محتويات الأرشيف.
 
 **-o**, **--output** _file_
-> Output file.
+> ملف المخرجات.
 
 **--gpg-args** _args_
 > Pass options to gpg.

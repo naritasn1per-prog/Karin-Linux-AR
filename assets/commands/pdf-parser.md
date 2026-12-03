@@ -20,11 +20,11 @@ analyzes PDF file structure
 
 ```pdf-parser -d [output.bin] -o [5] [file.pdf]```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```pdf-parser -a [file.pdf]```
 
-**Filter by object type**
+**تصفية حسب نوع الكائن**
 
 ```pdf-parser -t [/JavaScript] [file.pdf]```
 
@@ -45,16 +45,16 @@ analyzes PDF file structure
 > Select object by ID.
 
 **-t** _TYPE_
-> Filter by type.
+> تصفية حسب النوع.
 
 **-f**
-> Apply stream filters.
+> تطبيق تيار مرشحات.
 
 **-d** _FILE_
 > Dump stream to file.
 
 **-a**
-> Statistics and analysis.
+> الإحصاءات والتحليل.
 
 **-w**
 > Raw output.
@@ -66,7 +66,7 @@ analyzes PDF file structure
 > Content stream.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

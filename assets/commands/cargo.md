@@ -41,13 +41,13 @@ The tool is essential for Rust development and comes bundled with Rust.
 # PARAMETERS
 
 **new** _name_
-> Create new project
+> إنشاء مشروع جديد
 
 **build** [**--release**]
 > Compile project
 
 **run**
-> Build and run
+> بناء وتشغيل
 
 **test**
 > Run tests

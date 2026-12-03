@@ -82,7 +82,7 @@ Targets can be process names (substring match by default), PIDs, ports, open fil
 
 **--env**
 
-> Include environment variables for the process.
+> تضمين متغيرات البيئة للعملية.
 
 **--verbose**
 
@@ -98,11 +98,11 @@ Targets can be process names (substring match by default), PIDs, ports, open fil
 
 **-h**, **--help**
 
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
 
-> Show version.
+> يعرض الإصدار.
 
 # CAVEATS
 

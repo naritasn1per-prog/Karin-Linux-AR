@@ -36,7 +36,7 @@ manages user-defined functions
 > Delete function.
 
 **desc** _NAME_
-> Show function details.
+> أظهر تفاصيل الدالة.
 
 **--class** _NAME_
 > Java class name.
@@ -45,7 +45,7 @@ manages user-defined functions
 > Resource dependency.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

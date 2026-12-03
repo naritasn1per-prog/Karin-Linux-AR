@@ -4,7 +4,7 @@ CLI for managing development containers
 
 # TLDR
 
-**Build a dev container**
+**بناء حاوية ديف**
 
 ```devcontainer build --workspace-folder [.]```
 
@@ -52,10 +52,10 @@ _COMMAND_
 > Build the dev container image.
 
 **up**
-> Create and start the container.
+> إنشاء وبدء الحاوية.
 
 **exec** _COMMAND_
-> Run command in container.
+> تشغيل الأمر في الحاوية.
 
 **read-configuration**
 > Output resolved configuration.
@@ -70,10 +70,10 @@ _COMMAND_
 > Run user commands (postCreateCommand, etc.) in the container.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -58,13 +58,13 @@ Display **version**
 > Generate shellcode
 
 **checksec** _file_
-> Check binary security settings
+> تحقق من إعدادات الأمان الثنائية
 
 **update**
-> Check for updates
+> تحقق من التحديثات
 
 **version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

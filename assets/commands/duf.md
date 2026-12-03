@@ -12,7 +12,7 @@ modern disk usage and free space utility
 
 ```duf --only local```
 
-**Show specific mount points**
+**اعرض نقاط جبل محددة**
 
 ```duf [/] [/home]```
 
@@ -24,7 +24,7 @@ modern disk usage and free space utility
 
 ```duf --hide-fs tmpfs,devtmpfs```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```duf --json```
 
@@ -85,7 +85,7 @@ duf automatically handles various filesystem types and units, displaying sizes i
 > Colour theme: `dark`, `light`, or `ansi`.
 
 **--width** _n_
-> Maximum output width.
+> أقصى عرض الإخراج.
 
 **--avail-threshold** _sizes_
 > Colouring thresholds (yellow, red) for the available column. Defaults to `10G,1G`.

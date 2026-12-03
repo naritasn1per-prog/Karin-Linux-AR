@@ -22,10 +22,10 @@ _MSG_
 > Output file for commit message.
 
 _PATCH_
-> Output file for patch.
+> ملف الإخراج للرقعة.
 
 **-k**
-> Keep subject line intact.
+> حافظ على سطر الموضوع سليماً.
 
 **-b**
 > Strip bracketed strings from subject.
@@ -34,10 +34,10 @@ _PATCH_
 > Encode as UTF-8.
 
 **--scissors**
-> Remove text before scissors line.
+> إزالة النص قبل سطر المقص.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ python WSGI HTTP server for Unix
 
 ```gunicorn [myapp:app]```
 
-**Run on a specific host and port**
+**تشغيل على مضيف معين وميناء**
 
 ```gunicorn --bind [0.0.0.0:8000] [myapp:app]```
 
@@ -16,7 +16,7 @@ python WSGI HTTP server for Unix
 
 ```gunicorn --workers [4] [myapp:app]```
 
-**Run with automatic worker restart**
+**تشغيل مع إعادة تشغيل العامل التلقائي**
 
 ```gunicorn --reload [myapp:app]```
 
@@ -79,7 +79,7 @@ python WSGI HTTP server for Unix
 > Logging level: debug, info, warning, error, critical.
 
 **-c**, **--config** _FILE_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--preload**
 > Load application code before forking workers.

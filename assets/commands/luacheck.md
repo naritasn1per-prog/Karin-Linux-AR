@@ -16,7 +16,7 @@ static analyzer and linter for Lua
 
 ```luacheck --std [lua53] [file.lua]```
 
-**Ignore specific warning codes**
+**تجاهل رموز تحذير محددة**
 
 ```luacheck --ignore [211] [file.lua]```
 
@@ -24,11 +24,11 @@ static analyzer and linter for Lua
 
 ```luacheck --codes [file.lua]```
 
-**Output in a specific format**
+**الإخراج في شكل محدد**
 
 ```luacheck --formatter [TAP|JUnit|plain|visual_studio] [file.lua]```
 
-**Check multiple files in parallel**
+**تحقق من ملفات متعددة بالتوازي**
 
 ```luacheck -j [4] [file1.lua] [file2.lua]```
 
@@ -46,16 +46,16 @@ static analyzer and linter for Lua
 > Set standard globals (lua51, lua52, lua53, lua54, luajit, ngx_lua, love, busted, min, max, none).
 
 **-g**, **--no-global**
-> Exclude warnings about global variables.
+> استبعاد التحذيرات حول المتغيرات العالمية.
 
 **-u**, **--no-unused**
-> Exclude warnings about unused variables and values.
+> استبعاد التحذيرات حول المتغيرات والقيم غير المستخدمة.
 
 **-r**, **--no-redefined**
-> Exclude warnings about redefined variables.
+> استبعاد التحذيرات حول المتغيرات المعاد تعريفها.
 
 **-a**, **--no-unused-args**
-> Exclude warnings about unused arguments and loop variables.
+> استبعاد التحذيرات حول الوسيطات غير المستخدمة ومتغيرات الحلقة.
 
 **-s**, **--no-unused-secondaries**
 > Exclude warnings about unused variables set alongside used ones.
@@ -70,7 +70,7 @@ static analyzer and linter for Lua
 > Filter out warnings matching patterns.
 
 **-o**, **--only** _patt_ ...
-> Show only warnings matching patterns.
+> إظهار التحذيرات فقط مطابقة الأنماط.
 
 **-e**, **--enable** _patt_ ...
 > Re-enable warnings matching patterns.
@@ -91,10 +91,10 @@ static analyzer and linter for Lua
 > Output format (default, TAP, JUnit, visual_studio, plain).
 
 **--codes**
-> Show warning codes in output.
+> أظهر رموز التحذير في المخرجات.
 
 **--ranges**
-> Show column ranges for warnings.
+> اعرض نطاقات الأعمدة للتحذيرات.
 
 **-q**, **--quiet**
 > Suppress output for files without warnings. Use **-qq** or **-qqq** for less output.
@@ -109,7 +109,7 @@ static analyzer and linter for Lua
 > Path to custom configuration file (default: .luacheckrc).
 
 **--no-config**
-> Disable configuration file loading.
+> عطّل تحميل ملفّ التكوين.
 
 **--no-color**
 > Disable colorized output.

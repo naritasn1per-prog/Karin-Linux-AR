@@ -74,7 +74,7 @@ A fleet is formed by pointing nodes at the same bucket. Peers discover each othe
 > Show the full option list and advanced tuning switches.
 
 **--version**
-> Print the binary version.
+> طباعة النسخة الثنائية.
 
 # CONFIGURATION
 
@@ -100,7 +100,7 @@ A fleet is formed by pointing nodes at the same bucket. Peers discover each othe
 > Path to **esbuild** for Worker deploys.
 
 **RUST_LOG**
-> Runtime log filter.
+> عامل تصفية سجل وقت التشغيل.
 
 # CAVEATS
 

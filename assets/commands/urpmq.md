@@ -43,7 +43,7 @@ List available **packages**
 # PARAMETERS
 
 **-i**
-> Display package information
+> يعرض معلومات الحزمة
 
 **--requires**
 > Show package requires

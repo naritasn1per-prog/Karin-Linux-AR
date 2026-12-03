@@ -55,7 +55,7 @@ Display a **progress bar** (gauge)
 > Display yes/no dialog
 
 **--inputbox** _text_ _height_ _width_ [_init_]
-> Text input dialog
+> حوار إدخال النص
 
 **--passwordbox** _text_ _height_ _width_
 > Password input (hidden text)
@@ -67,13 +67,13 @@ Display a **progress bar** (gauge)
 > Multiple choice checklist
 
 **--radiolist** _text_ _height_ _width_ _list-height_ [_tag_ _item_ _status_]...
-> Radio button list
+> قائمة زر راديو راديو
 
 **--gauge** _text_ _height_ _width_ _percent_
 > Progress bar
 
 **--yes-button** _text_
-> Custom yes button label
+> مخصص نعم زر التسمية
 
 **--no-button** _text_
 > Custom no button label
@@ -109,7 +109,7 @@ Display a **progress bar** (gauge)
 > Direct output to given file descriptor instead of stderr
 
 **--textbox** _file_ _height_ _width_
-> Display contents of a file in a scrollable box
+> عرض محتويات ملف في مربع قابل للتمرير
 
 **--infobox** _text_ _height_ _width_
 > Display message without waiting for input

@@ -8,7 +8,7 @@ Open-source Geographic Information System
 
 ```qgis```
 
-**Open a specific project file**
+**افتح ملف مشروع محدد**
 
 ```qgis --project [path/to/project.qgs]```
 
@@ -28,7 +28,7 @@ Open-source Geographic Information System
 
 ```qgis --dxf-export [output.dxf] --project [project.qgs]```
 
-**Use a specific user profile**
+**استخدم ملف تعريف مستخدم معين**
 
 ```qgis --profile [profilename]```
 
@@ -106,10 +106,10 @@ Open-source Geographic Information System
 > Symbology mode for DXF export: none, symbollayer, or feature.
 
 **-v**, **--version**
-> Display version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help text.
+> يعرض نص المساعدة.
 
 # DESCRIPTION
 

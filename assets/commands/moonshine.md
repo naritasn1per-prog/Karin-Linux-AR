@@ -44,7 +44,7 @@ _config.toml_
 
 **-V**, **--version**
 
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # CONFIGURATION
 

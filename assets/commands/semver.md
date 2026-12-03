@@ -4,7 +4,7 @@ Validate and manipulate semantic version strings
 
 # TLDR
 
-**Check if version is valid**
+**تحقق مما إذا كان الإصدار صالحًا**
 
 ```semver [1.2.3]```
 
@@ -46,7 +46,7 @@ Validate and manipulate semantic version strings
 > Increment version by specified level. Default level is patch.
 
 **-r**, **--range** _RANGE_
-> Print versions that match the specified range.
+> طباعة الإصدارات التي تطابق النطاق المحدد.
 
 **-c**, **--coerce**
 > Coerce a string into a valid semver if possible.

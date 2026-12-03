@@ -50,7 +50,7 @@ The tool downloads audio, adds metadata and cover art, creating properly tagged 
 > Audio bitrate.
 
 **-o** _dir_, **--output-dir** _dir_
-> Output directory.
+> مجلد المخرجات.
 
 **--threads** _n_
 > Download threads.

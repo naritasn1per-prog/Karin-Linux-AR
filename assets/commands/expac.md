@@ -39,7 +39,7 @@ Useful for scripting, package analysis, and generating custom package reports. P
 # PARAMETERS
 
 **-S, --sync**
-> Query sync database
+> قاعدة بيانات مزامنة الاستعلام
 
 **-Q, --query**
 > Query local database

@@ -39,7 +39,7 @@ Show **help**
 > Output to a directory instead of a compressed tarball
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

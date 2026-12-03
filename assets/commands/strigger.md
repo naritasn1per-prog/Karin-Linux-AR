@@ -43,7 +43,7 @@ Register **permanent** trigger
 > Display registered triggers
 
 **--clear**
-> Remove a trigger
+> إزالة الزناد
 
 **-j, --jobid** _id_
 > Target specific job
@@ -61,7 +61,7 @@ Register **permanent** trigger
 > Trigger flags (PERM = permanent)
 
 **-u, --user** _name_
-> Filter by trigger creator
+> تصفية بواسطة الخالق الزناد
 
 **-v, --verbose**
 > Detailed output

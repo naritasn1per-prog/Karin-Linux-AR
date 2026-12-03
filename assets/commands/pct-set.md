@@ -39,10 +39,10 @@ Set **tags**
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the container
+> المعرّف الرقمي للحاوية
 
 **--onboot** _boolean_
-> Start container on host boot
+> ابدأ الحاوية على التمهيد المضيف
 
 **--memory** _megabytes_
 > Memory limit in MB
@@ -51,7 +51,7 @@ Set **tags**
 > CPU time limit (e.g., 4 for 4 cores worth)
 
 **--net**_N_ _config_
-> Network interface configuration
+> تكوين واجهة الشبكة
 
 **--mp**_N_ _config_
 > Mount point configuration for bind mounts

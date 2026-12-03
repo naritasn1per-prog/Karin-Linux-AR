@@ -36,13 +36,13 @@ Display **version**
 > Edit the shadow password file (/etc/shadow) or shadow group file (/etc/gshadow) when combined with -g.
 
 **-q, --quiet**
-> Quiet mode.
+> الوضع الصامت.
 
 **-h, --help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 **-V, --version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

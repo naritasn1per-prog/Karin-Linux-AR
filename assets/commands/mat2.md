@@ -12,11 +12,11 @@ removes metadata from files to protect privacy
 
 ```mat2 --show [file.pdf]```
 
-**Remove metadata in place**
+**إزالة البيانات الوصفية في المكان**
 
 ```mat2 --inplace [file.docx]```
 
-**Process all files in directory**
+**معالجة جميع الملفات في الدليل**
 
 ```mat2 [*.jpg]```
 
@@ -48,7 +48,7 @@ removes metadata from files to protect privacy
 > Remove some metadata, trading thoroughness for the guarantee that file data is not modified.
 
 **-l**, **--list**
-> List all supported file formats.
+> قائمة بجميع تنسيقات الملفات المدعومة.
 
 **--check-dependencies**
 > Check if mat2 has all the dependencies it needs.
@@ -63,10 +63,10 @@ removes metadata from files to protect privacy
 > Show more verbose status information.
 
 **-v**, **--version**
-> Show version number and exit.
+> يعرض رقم الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Show help message and exit.
+> يعرض رسالة المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

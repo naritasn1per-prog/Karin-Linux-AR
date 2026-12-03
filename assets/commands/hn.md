@@ -4,7 +4,7 @@ browse Hacker News from the terminal (haxor-news)
 
 # TLDR
 
-**Show top posts**
+**اعرض أعلى المشاركات**
 
 ```hn top```
 
@@ -12,7 +12,7 @@ browse Hacker News from the terminal (haxor-news)
 
 ```hn new [20]```
 
-**Show best posts**
+**اعرض أفضل المشاركات**
 
 ```hn best```
 

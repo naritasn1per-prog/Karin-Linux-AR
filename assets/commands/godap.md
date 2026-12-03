@@ -41,13 +41,13 @@ TUI for LDAP directory browsing
 > Use StartTLS
 
 **-x, --simple-auth**
-> Use simple authentication
+> استخدم مصادقة بسيطة
 
 **-v, --version**
-> Display version and exit
+> يعرض الإصدار ثم ينهي التنفيذ
 
 **-h, --help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 # DESCRIPTION
 
@@ -73,7 +73,7 @@ The tool supports various LDAP authentication methods, TLS/SSL connections, and 
 > Go back
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # CAVEATS
 

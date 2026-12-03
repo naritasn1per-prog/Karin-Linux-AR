@@ -53,13 +53,13 @@ Hacker News client for the terminal
 > Set comment width in characters (default: 70).
 
 **-e**, **--disable-emojis**
-> Disable emoji conversion in output.
+> عطّل تحويل الرموز التعبيرية في الإخراج.
 
 **-d**, **--disable-history**
 > Disable marking submissions as read.
 
 **-t**, **--hide-indent**
-> Hide indentation guide bars in comments.
+> إخفاء أشرطة دليل المسافة البادئة في التعليقات.
 
 **-n**, **--nerdfonts**
 > Enable Nerd Fonts icons.
@@ -71,7 +71,7 @@ Hacker News client for the terminal
 > Disable syntax highlighting in headlines.
 
 **-v**, **--version**
-> Display version number.
+> عرض رقم الإصدارة.
 
 # SUBCOMMANDS
 
@@ -88,7 +88,7 @@ Hacker News client for the terminal
 > Open any URL in Reader Mode.
 
 **clear**
-> Delete browsing history.
+> احذف تاريخ التصفح.
 
 # DESCRIPTION
 

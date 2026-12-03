@@ -8,7 +8,7 @@ Identity and Access Management for Google Cloud
 
 ```gcloud iam service-accounts list```
 
-**Create a service account**
+**إنشاء حساب خدمة**
 
 ```gcloud iam service-accounts create [name] --display-name="[description]"```
 
@@ -20,7 +20,7 @@ Identity and Access Management for Google Cloud
 
 ```gcloud iam service-accounts keys list --iam-account=[email]```
 
-**List all predefined roles**
+**قائمة بجميع الأدوار المحددة مسبقا**
 
 ```gcloud iam roles list```
 
@@ -55,7 +55,7 @@ Identity and Access Management for Google Cloud
 > Manage workload identity pools for external identity federation.
 
 **workforce-pools** _CMD_
-> Create and manage workforce pools.
+> إنشاء وإدارة تجمعات القوى العاملة.
 
 **access-policies**, **policy-bindings**, **principal-access-boundary-policies** _CMD_
 > Manage access policies, policy bindings and principal access boundary policies.
@@ -76,7 +76,7 @@ Identity and Access Management for Google Cloud
 > Service account email (used with service-accounts keys subcommands).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

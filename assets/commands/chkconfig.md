@@ -50,7 +50,7 @@ This tool is primarily used on CentOS 6 and older RHEL systems. Modern systems u
 > Add a new service for management
 
 **--del** _name_
-> Remove a service from management
+> إزالة خدمة من الإدارة
 
 # CONFIGURATION
 

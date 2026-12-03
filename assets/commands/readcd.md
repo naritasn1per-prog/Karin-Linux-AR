@@ -49,7 +49,7 @@ Read data from CD/DVD optical discs
 > Read the whole disc including all sub-channel data and the full table of contents (saved with a .toc file).
 
 **-fulltoc**
-> Retrieve and print the full table of contents in hex.
+> استرجاع وطباعة الجدول الكامل للمحتويات في عرافة.
 
 **-c2scan**
 > Scan the disc for C2 (uncorrectable) errors.

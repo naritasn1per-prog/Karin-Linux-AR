@@ -8,15 +8,15 @@ Copy files from index to working directory
 
 ```git checkout-index -a```
 
-**Copy specific file**
+**انسخ ملفًا محددًا**
 
 ```git checkout-index [file]```
 
-**Copy with force**
+**نسخ مع القوة**
 
 ```git checkout-index -f [file]```
 
-**Copy to different directory**
+**نسخ إلى دليل مختلف**
 
 ```git checkout-index --prefix=[dir/] -a```
 
@@ -34,7 +34,7 @@ Copy files from index to working directory
 > Check out all files.
 
 **-f**, **--force**
-> Force overwrite.
+> يفرض استبدال المحتوى الموجود.
 
 **--prefix** _string_
 > Output prefix.

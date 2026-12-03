@@ -8,11 +8,11 @@ command-line interface for LastPass password manager
 
 ```lpass login [user@example.com]```
 
-**Show password for a site**
+**اعرض كلمة سر لموقع**
 
 ```lpass show --password [sitename]```
 
-**Copy password to clipboard**
+**انسخ كلمة المرور إلى الحافظة**
 
 ```lpass show --clip --password [sitename]```
 
@@ -20,15 +20,15 @@ command-line interface for LastPass password manager
 
 ```lpass ls```
 
-**Search for entries**
+**البحث عن الإدخالات**
 
 ```lpass show -G [pattern]```
 
-**Add a new password**
+**إضافة كلمة مرور جديدة**
 
 ```lpass add [Folder/sitename]```
 
-**Generate a password**
+**توليد كلمة مرور**
 
 ```lpass generate [sitename] [20]```
 
@@ -55,7 +55,7 @@ command-line interface for LastPass password manager
 > List entries, optionally filtered by group.
 
 **add** _NAME_
-> Add new entry interactively.
+> إضافة إدخال جديد بشكل تفاعلي.
 
 **edit** _NAME_
 > Modify existing entry.
@@ -64,10 +64,10 @@ command-line interface for LastPass password manager
 > Delete entry.
 
 **generate** _NAME_ _LENGTH_
-> Generate and store random password.
+> توليد وتخزين كلمة مرور عشوائية.
 
 **sync**
-> Synchronize local cache with server.
+> مزامنة ذاكرة التخزين المؤقت المحلية مع الخادم.
 
 **export**
 > Export vault as CSV.
@@ -76,10 +76,10 @@ command-line interface for LastPass password manager
 > Import entries from CSV.
 
 **--password**
-> Show only password field.
+> اعرض حقل كلمة المرور فقط.
 
 **--username**
-> Show only username field.
+> اعرض حقل اسم المستخدم فقط.
 
 **--url**
 > Show only URL field.

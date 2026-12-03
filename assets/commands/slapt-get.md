@@ -38,13 +38,13 @@ APT-like package manager for Slackware
 > Update package list from sources
 
 **--install**, **-i _package_**
-> Install or upgrade a package
+> تثبيت أو ترقية حزمة
 
 **--remove _package_**
-> Remove an installed package
+> إزالة حزمة مثبتة
 
 **--upgrade**
-> Upgrade all installed packages
+> ترقية جميع الحزم المثبتة
 
 **--install-set _disk_set_**
 > Install all packages from the given disk sets
@@ -53,10 +53,10 @@ APT-like package manager for Slackware
 > Search package names, versions, locations, and descriptions with a regular expression
 
 **--show _package_**
-> Display package information
+> يعرض معلومات الحزمة
 
 **--clean**
-> Clean package cache
+> مخبأ حزمة نظيفة
 
 **--autoclean**
 > Remove only cached packages that can no longer be downloaded
@@ -74,16 +74,16 @@ APT-like package manager for Slackware
 > List all currently installed packages
 
 **--filelist _package_**
-> Show files installed by a package
+> إظهار الملفات المثبتة بواسطة حزمة
 
 **--remove-obsolete**
 > Remove packages no longer available from configured sources (used with --remove or --dist-upgrade)
 
 **--reinstall**
-> Install a package even if it is already installed
+> تثبيت حزمة حتى لو تم تثبيته بالفعل
 
 **--download-only**, **-d**
-> Download packages without installing them
+> تنزيل الحزم دون تثبيتها
 
 **--simulate**, **-s**
 > Simulate the operation without installing or downloading anything
@@ -107,7 +107,7 @@ APT-like package manager for Slackware
 > Install a package without upgrading a previous version, e.g. for kernels
 
 **--allow-unauthenticated**
-> Allow unauthenticated packages
+> اسمح بحزم غير مصادقة
 
 **--print-uris**
 > Print URIs of packages to stdout without downloading
@@ -122,7 +122,7 @@ APT-like package manager for Slackware
 > Use an alternate configuration file
 
 **--show-stats**, **-S**
-> Show download statistics
+> اعرض إحصائيات التنزيل
 
 # DESCRIPTION
 

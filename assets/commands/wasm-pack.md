@@ -12,7 +12,7 @@ Build Rust projects for WebAssembly
 
 ```wasm-pack build --target bundler```
 
-**Build for web browser**
+**بناء لمتصفح الويب**
 
 ```wasm-pack build --target web```
 
@@ -32,7 +32,7 @@ Build Rust projects for WebAssembly
 
 ```wasm-pack publish```
 
-**Create new project from template**
+**إنشاء مشروع جديد من قالب**
 
 ```wasm-pack new [project-name]```
 
@@ -81,16 +81,16 @@ Build Rust projects for WebAssembly
 > Build mode: normal, no-install, force.
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **--quiet**
-> Suppress output.
+> يحجب المخرجات.
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-V**, **--version**
-> Display version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

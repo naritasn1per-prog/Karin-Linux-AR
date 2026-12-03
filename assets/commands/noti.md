@@ -63,7 +63,7 @@ _COMMAND_
 > Notify via Pushover.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

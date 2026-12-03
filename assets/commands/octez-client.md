@@ -4,7 +4,7 @@ tezos blockchain client
 
 # TLDR
 
-**Get account balance**
+**احصل على رصيد الحساب**
 
 ```octez-client get balance for [address]```
 
@@ -16,7 +16,7 @@ tezos blockchain client
 
 ```octez-client gen keys [alias]```
 
-**Show account address**
+**أظهر عنوان الحساب**
 
 ```octez-client show address [alias]```
 
@@ -31,13 +31,13 @@ tezos blockchain client
 # PARAMETERS
 
 **get balance for** _ADDRESS_
-> Show account balance.
+> أظهر رصيد الحساب.
 
 **transfer** _AMOUNT_ **from** _SRC_ **to** _DST_
 > Send tokens.
 
 **gen keys** _ALIAS_
-> Create new account.
+> إنشاء حساب جديد.
 
 **show address** _ALIAS_
 > Display address.
@@ -52,7 +52,7 @@ tezos blockchain client
 > Full node RPC endpoint URI (replaces -A/-P).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

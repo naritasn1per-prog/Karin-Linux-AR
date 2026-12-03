@@ -95,7 +95,7 @@ The tool can add repositories from URLs (creating .repo files automatically), en
 > Remove a DNF variable.
 
 **enable** _repoid_...
-> Enable repositories via the override file.
+> تمكين المستودعات عبر ملف التجاوز.
 
 **disable** _repoid_...
 > Disable repositories via the override file.

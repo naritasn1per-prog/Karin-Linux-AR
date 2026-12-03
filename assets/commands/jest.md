@@ -4,7 +4,7 @@ JavaScript testing framework with focus on simplicity
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```npx jest```
 
@@ -12,7 +12,7 @@ JavaScript testing framework with focus on simplicity
 
 ```npx jest [path/to/test.js]```
 
-**Run tests whose name matches a pattern**
+**اختبارات التشغيل التي يتطابق اسمها مع نمط**
 
 ```npx jest -t "[pattern]"```
 
@@ -20,7 +20,7 @@ JavaScript testing framework with focus on simplicity
 
 ```npx jest --watch```
 
-**Generate coverage report**
+**توليد تقرير التغطية**
 
 ```npx jest --coverage```
 
@@ -63,7 +63,7 @@ The tool features snapshot testing, parallel execution in worker processes, and 
 > Watch files and rerun all tests when something changes.
 
 **--coverage**
-> Collect code coverage.
+> جمع تغطية الرمز.
 
 **-t**, **--testNamePattern** _regex_
 > Run only tests whose name matches.
@@ -96,13 +96,13 @@ The tool features snapshot testing, parallel execution in worker processes, and 
 > Stop after the first (or _n_) failing test suites.
 
 **--verbose**
-> Display individual test results with the test hierarchy.
+> عرض نتائج الاختبار الفردية مع التسلسل الهرمي للاختبار.
 
 **--silent**
 > Suppress console output from tests.
 
 **-c**, **--config** _file_
-> Configuration file.
+> ملف الإعدادات.
 
 **--ci**
 > CI mode: new snapshots fail instead of being written automatically.
@@ -114,7 +114,7 @@ The tool features snapshot testing, parallel execution in worker processes, and 
 > Report handles that prevent Jest from exiting.
 
 **--passWithNoTests**
-> Exit successfully when no tests are found.
+> الخروج بنجاح عندما لا يتم العثور على اختبارات.
 
 **--shard** _n_/_total_
 > Run only one shard of the test suite.

@@ -47,10 +47,10 @@ screen color temperature adjuster
 > One-shot mode with temperature.
 
 **-x**
-> Reset and exit.
+> إعادة تعيين والخروج.
 
 **-g** _R:G:B_
-> Additional gamma correction to apply.
+> تصحيح جاما إضافية لتطبيق.
 
 **-m** _method_
 > Adjustment method: randr, wayland, drm (use -m list to see options).
@@ -68,10 +68,10 @@ screen color temperature adjuster
 > Reset existing gamma ramps before applying.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-V**
-> Show program version.
+> يعرض إصدار البرنامج.
 
 **-r**
 > Disable fading between color temperatures.

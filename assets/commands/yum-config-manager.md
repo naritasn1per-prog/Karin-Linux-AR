@@ -43,7 +43,7 @@ Manage yum repository configuration
 # PARAMETERS
 
 **-h, --help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **--save**
 > Save the current options (useful with **--setopt**).

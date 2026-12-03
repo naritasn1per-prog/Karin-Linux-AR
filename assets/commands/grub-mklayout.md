@@ -4,15 +4,15 @@ create GRUB keyboard layout files
 
 # TLDR
 
-**Create keyboard layout**
+**إنشاء تخطيط لوحة المفاتيح**
 
 ```grub-mklayout -o [layout.gkb] < [layout.ckb]```
 
-**Convert from console layout**
+**تحويل من وحدة التحكم تخطيط**
 
 ```ckbcomp [us] | grub-mklayout -o [us.gkb]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```grub-mklayout -v -o [layout.gkb] < [input]```
 
@@ -26,10 +26,10 @@ create GRUB keyboard layout files
 > Output GKB file.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

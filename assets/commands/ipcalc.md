@@ -20,7 +20,7 @@ Calculate IP network information
 
 ```ipcalc -c [192.168.1.100] [192.168.1.0/24]```
 
-**Show binary representation**
+**إظهار التمثيل الثنائي**
 
 ```ipcalc -b [192.168.1.0/24]```
 
@@ -37,16 +37,16 @@ _netmask_
 > Subnet mask (if not CIDR).
 
 **-b**, **--broadcast**
-> Show broadcast address.
+> اعرض عنوان البث.
 
 **-n**, **--network**
-> Show network address.
+> إظهار عنوان الشبكة.
 
 **-h**, **--hostname**
 > Show hostname.
 
 **-s** _size_...
-> Split into subnets of size.
+> تقسيم إلى شبكات فرعية من الحجم.
 
 **-c**, **--check**
 > Validate address.
@@ -55,7 +55,7 @@ _netmask_
 > Show address class (A, B, C, D, or E).
 
 **--minaddr**
-> Show minimum host address.
+> أظهر الحد الأدنى لعنوان المضيف.
 
 **--maxaddr**
 > Show maximum host address.

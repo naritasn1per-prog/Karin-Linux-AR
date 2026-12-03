@@ -4,7 +4,7 @@ command correction suggester
 
 # TLDR
 
-**Fix previous command**
+**إصلاح الأمر السابق**
 
 ```fuck```
 
@@ -12,7 +12,7 @@ command correction suggester
 
 ```fuck --yeah```
 
-**Use specific correction**
+**استخدم تصحيحاً محدداً**
 
 ```fuck --yes [number]```
 
@@ -30,7 +30,7 @@ command correction suggester
 > Confirm fix immediately.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

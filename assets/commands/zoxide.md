@@ -16,11 +16,11 @@ Smarter cd command that learns directory habits
 
 ```zi [pattern]```
 
-**Add a directory to the database**
+**إضافة دليل إلى قاعدة البيانات**
 
 ```zoxide add [/path/to/dir]```
 
-**Remove a directory from the database**
+**إزالة دليل من قاعدة البيانات**
 
 ```zoxide remove [/path/to/dir]```
 
@@ -47,10 +47,10 @@ Smarter cd command that learns directory habits
 # SUBCOMMANDS
 
 **add** _path_
-> Add directory to database
+> إضافة دليل إلى قاعدة البيانات
 
 **edit**
-> Edit database interactively
+> تحرير قاعدة البيانات بشكل تفاعلي
 
 **import** _file_
 > Import from autojump/z database
@@ -62,7 +62,7 @@ Smarter cd command that learns directory habits
 > Search database
 
 **remove** _path_
-> Remove directory from database
+> إزالة الدليل من قاعدة البيانات
 
 # PARAMETERS (query)
 

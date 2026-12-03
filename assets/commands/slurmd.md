@@ -98,10 +98,10 @@ Slurm compute node daemon
 > Use when started by systemd, so that slurmd can notify it of the new PID on `scontrol reconfigure`
 
 **-h**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-V**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

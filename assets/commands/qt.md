@@ -31,7 +31,7 @@ Qt framework tools and utilities
 # TOOLS
 
 **qmake**
-> Build system generator.
+> بناء مولد النظام.
 
 **moc**
 > Meta-Object Compiler.

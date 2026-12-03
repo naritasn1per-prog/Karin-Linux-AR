@@ -4,11 +4,11 @@ Manage the authentik identity provider
 
 # TLDR
 
-**Start the server**
+**ابدأ الخادم**
 
 ```ak server```
 
-**Run database migrations**
+**تشغيل ترحيلات قاعدة البيانات**
 
 ```ak migrate```
 
@@ -28,7 +28,7 @@ Manage the authentik identity provider
 
 ```ak create_recovery_key [minutes] [username]```
 
-**Show version**
+**عرض الإصدار**
 
 ```ak version```
 
@@ -67,7 +67,7 @@ Manage the authentik identity provider
 > Import configuration from blueprint file.
 
 **version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **repair**
 > Run diagnostic and repair routines.
@@ -84,7 +84,7 @@ Manage the authentik identity provider
 > Address for server to listen on.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

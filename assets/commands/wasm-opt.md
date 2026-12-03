@@ -55,7 +55,7 @@ Optimize WebAssembly binary modules
 > Optimize aggressively for code size.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **--print**
 > Print module in text format.
@@ -70,10 +70,10 @@ Optimize WebAssembly binary modules
 > Preserve debug info in output.
 
 **-ism** _FILE_
-> Read input source map.
+> قراءة خريطة مصدر الإدخال.
 
 **-osm** _FILE_
-> Write output source map.
+> اكتب خريطة مصدر الإخراج.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ Command-line client for Review Board code review
 
 ```rbt post [revision]```
 
-**Update an existing review request**
+**تحديث طلب مراجعة موجود**
 
 ```rbt post -u```
 
@@ -39,7 +39,7 @@ Command-line client for Review Board code review
 # PARAMETERS
 
 **post**
-> Create or update a review request with local changes
+> إنشاء أو تحديث طلب مراجعة مع التغييرات المحلية
 
 **patch**
 > Apply the diff from a review request to the local tree
@@ -72,10 +72,10 @@ Command-line client for Review Board code review
 > Publish the review request immediately
 
 **-d**, **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 # DESCRIPTION
 

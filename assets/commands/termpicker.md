@@ -36,7 +36,7 @@ Use custom **preview text**
 > Text used to preview colors as foreground and background. An empty string disables the preview. Also read from **TERMPICKER_PREVIEW_STRING**.
 
 **--bg, --background-sample** _COLOR_
-> Background color used when previewing the target color as text.
+> لون الخلفية المستخدمة عند معاينة لون الهدف كنص.
 
 **--fg, --foreground-sample** _COLOR_
 > Text color used when previewing the target color as a background.
@@ -48,10 +48,10 @@ Use custom **preview text**
 > Log level: debug, info, warn, or error. Also read from **TERMPICKER_LOG_LEVEL**.
 
 **--help**
-> Show help.
+> يعرض المساعدة.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

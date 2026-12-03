@@ -24,7 +24,7 @@ AI toolkit for building and maintaining browser automations
 
 ```npx libretto exec "[await page.click('button.submit')]"```
 
-**Run a saved workflow file**
+**تشغيل ملف سير عمل محفوظ**
 
 ```npx libretto run [./integration.ts] --headless```
 
@@ -36,7 +36,7 @@ AI toolkit for building and maintaining browser automations
 
 ```npx libretto close --session [name]```
 
-**Check workspace readiness**
+**تحقق من جاهزية مساحة العمل**
 
 ```npx libretto status```
 
@@ -62,7 +62,7 @@ AI toolkit for building and maintaining browser automations
 > Attach to an existing browser through its Chrome DevTools Protocol endpoint.
 
 **pages**
-> List the open pages in the session.
+> قم بسرد الصفحات المفتوحة في الجلسة.
 
 **snapshot** [_ref_]
 > Capture a screenshot and a compact accessibility snapshot; pass an element ref to show only that subtree.
@@ -121,7 +121,7 @@ AI toolkit for building and maintaining browser automations
 > Run a workflow against an existing browser instead of launching one (**run**).
 
 **-v**, **--version**
-> Print the version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

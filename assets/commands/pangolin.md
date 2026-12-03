@@ -24,11 +24,11 @@ command-line client for the Pangolin tunneled reverse proxy and VPN platform
 
 ```sudo pangolin service install client --id [client_id] --secret [client_secret] --endpoint [https://pangolin.example.com]```
 
-**Stop the connection**
+**أوقف الاتصال**
 
 ```pangolin down```
 
-**Display help**
+**عرض المساعدة**
 
 ```pangolin --help```
 
@@ -56,7 +56,7 @@ command-line client for the Pangolin tunneled reverse proxy and VPN platform
 > Stop a connection.
 
 **status**
-> Show connection status.
+> اعرض حالة الاتصال.
 
 **logs**
 > View client logs.
@@ -80,7 +80,7 @@ command-line client for the Pangolin tunneled reverse proxy and VPN platform
 > Update Pangolin CLI to the latest version.
 
 **version**
-> Print the version number.
+> طباعة رقم الإصدار.
 
 **--id** _ID_
 > Client ID for machine clients.
@@ -110,13 +110,13 @@ command-line client for the Pangolin tunneled reverse proxy and VPN platform
 > Name of the tunnel interface (default: pangolin).
 
 **--disable-relay**
-> Disable relay connections.
+> عطّل اتصالات التتابع.
 
 **--exit-node** _NICE-ID_
 > Route all traffic through this exit node for the connection. Requires being logged in.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

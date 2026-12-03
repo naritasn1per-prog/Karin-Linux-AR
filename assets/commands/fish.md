@@ -8,11 +8,11 @@ friendly interactive shell
 
 ```fish```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```fish -c "[echo hello]"```
 
-**Run script**
+**تشغيل سكربت**
 
 ```fish [script.fish]```
 
@@ -31,7 +31,7 @@ friendly interactive shell
 # PARAMETERS
 
 _FILE_
-> Script file to execute.
+> ملف سكربت إلى نفّذ.
 
 **-c** _COMMAND_
 > Execute command and exit.
@@ -40,7 +40,7 @@ _FILE_
 > Syntax check only.
 
 **--no-config**
-> Skip configuration files.
+> تخطي ملفات التكوين.
 
 **-i**, **--interactive**
 > Force interactive mode.
@@ -49,10 +49,10 @@ _FILE_
 > Act as login shell.
 
 **-p**, **--profile** _FILE_
-> Output profiling data.
+> بيانات تحديد ملامح المخرجات.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 

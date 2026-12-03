@@ -12,7 +12,7 @@ Record and recover reference movements
 
 ```git reflog [branch]```
 
-**Show with timestamps**
+**اعرض مع الطوابع الزمنية**
 
 ```git reflog --date=relative```
 
@@ -20,7 +20,7 @@ Record and recover reference movements
 
 ```git reflog expire --expire=[90.days] --all```
 
-**Delete specific entry**
+**حذف إدخال محدد**
 
 ```git reflog delete HEAD@{2}```
 
@@ -37,7 +37,7 @@ Record and recover reference movements
 > Prune old reflog entries.
 
 **delete**
-> Delete specific entries.
+> حذف إدخالات محددة.
 
 **--all**
 > Process all refs.
@@ -49,10 +49,10 @@ Record and recover reference movements
 > Date format.
 
 **-n** _NUM_
-> Limit entries shown.
+> إدخالات الحدّ الموضّحة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

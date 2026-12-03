@@ -12,7 +12,7 @@ Package manager for compiled binaries from GitHub
 
 ```stew search [ripgrep]```
 
-**Upgrade all installed binaries**
+**ترقية جميع الثنائيات المثبتة**
 
 ```stew upgrade --all```
 

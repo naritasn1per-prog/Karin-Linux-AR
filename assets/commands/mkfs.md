@@ -47,7 +47,7 @@ Show **verbose** output
 > Display help text
 
 **-V, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # COMMON FILESYSTEM TYPES
 

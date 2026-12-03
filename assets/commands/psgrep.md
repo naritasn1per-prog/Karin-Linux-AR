@@ -12,7 +12,7 @@ Search for processes by name pattern
 
 ```psgrep -i [pattern]```
 
-**Show full command line**
+**أظهر سطر الأوامر الكامل**
 
 ```psgrep -f [pattern]```
 
@@ -26,7 +26,7 @@ _PATTERN_
 > Process name pattern.
 
 **-i**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 **-f**
 > Full command line.

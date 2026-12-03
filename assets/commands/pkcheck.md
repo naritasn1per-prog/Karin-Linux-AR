@@ -8,11 +8,11 @@ Check PolicyKit authorization for actions
 
 ```pkcheck --action-id [org.freedesktop.action] --process [pid]```
 
-**Check with user**
+**تحقق مع المستخدم**
 
 ```pkcheck --action-id [action] --user [username]```
 
-**Allow user interaction**
+**السماح بتفاعل المستخدم**
 
 ```pkcheck --action-id [action] --process [pid] --allow-user-interaction```
 
@@ -44,7 +44,7 @@ Check PolicyKit authorization for actions
 > Pass extra detail key/value pairs to the polkit policy (used by some action rules).
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

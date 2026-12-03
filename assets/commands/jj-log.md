@@ -50,7 +50,7 @@ displays the revision history
 > Disable graph display.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

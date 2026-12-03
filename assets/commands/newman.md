@@ -8,7 +8,7 @@ Run Postman collections from the command line
 
 ```newman run [collection.json]```
 
-**Run with environment**
+**تشغيل مع البيئة**
 
 ```newman run [collection.json] -e [environment.json]```
 
@@ -24,11 +24,11 @@ Run Postman collections from the command line
 
 ```newman run [collection.json] -n [10]```
 
-**Run with data file**
+**تشغيل مع ملف البيانات**
 
 ```newman run [collection.json] -d [data.csv]```
 
-**Set timeout**
+**ضبط المهلة الزمنية**
 
 ```newman run [collection.json] --timeout-request [5000]```
 
@@ -81,7 +81,7 @@ _COLLECTION_
 > Control color output: on, off, or auto (default).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

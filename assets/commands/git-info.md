@@ -29,7 +29,7 @@ Display comprehensive repository information
 > Do not display configuration info section.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

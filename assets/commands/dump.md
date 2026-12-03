@@ -8,7 +8,7 @@ ext2/ext3/ext4 filesystem backup utility
 
 ```dump -0uf [/backup/root.dump] [/dev/sda1]```
 
-**Backup with compression**
+**النسخ الاحتياطي مع ضغط**
 
 ```dump -0uf - [/] | gzip > [backup.dump.gz]```
 
@@ -37,7 +37,7 @@ ext2/ext3/ext4 filesystem backup utility
 > Update /etc/dumpdates after successful dump.
 
 **-f** _file_
-> Output file or device.
+> ملف الإخراج أو الجهاز.
 
 **-a**
 > Auto-size; bypass tape length calculation.

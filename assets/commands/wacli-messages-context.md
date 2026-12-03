@@ -12,7 +12,7 @@ Show messages surrounding a specific WhatsApp message (context)
 
 ```wacli messages context --chat 491234567890@s.whatsapp.net --id ABC123 --before 3 --after 3 --json```
 
-**Use a different store**
+**استخدم متجر مختلف**
 
 ```wacli messages context --chat 491234567890@s.whatsapp.net --id ABC123 --json --store ~/.wacli-work```
 
@@ -41,7 +41,7 @@ Default store path is `~/.local/state/wacli` on Linux and `~/.wacli` elsewhere.
 > Number of following messages to include.
 
 **--json**
-> JSON output.
+> مخرجات بتنسيق JSON.
 
 **--store** _dir_
 > Alternate store path (default `~/.local/state/wacli` on Linux, `~/.wacli` elsewhere).

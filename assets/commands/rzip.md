@@ -60,10 +60,10 @@ Long-range compression for large files
 > Compression level from fastest (0) to best (9). Default is 6.
 
 **-V**
-> Show version number.
+> يعرض رقم الإصدار.
 
 **-h**
-> Print a help summary.
+> طباعة ملخص المساعدة.
 
 # DESCRIPTION
 

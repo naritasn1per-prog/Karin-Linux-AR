@@ -23,7 +23,7 @@ converts compiled gettext MO files back to human-readable PO format
 # PARAMETERS
 
 **-o** _file_
-> Output file.
+> ملف المخرجات.
 
 **--java**
 > Java ResourceBundle mode.
@@ -35,16 +35,16 @@ converts compiled gettext MO files back to human-readable PO format
 > Locale for Java mode.
 
 **--output-encoding** _enc_
-> Output character encoding.
+> إخراج حرف ترميز.
 
 **--no-wrap**
 > Do not break long message lines.
 
 **--sort-output**
-> Generate sorted output.
+> توليد الناتج فرزها.
 
 **-v, --verbose**
-> Increase verbosity level.
+> يزيد مستوى تفصيل المخرجات.
 
 # DESCRIPTION
 

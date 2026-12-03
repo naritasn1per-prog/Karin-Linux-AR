@@ -8,7 +8,7 @@ Configure system authentication sources via profiles
 
 ```authselect list```
 
-**Show current configuration**
+**اعرض التشكيل الحالي**
 
 ```authselect current```
 
@@ -32,7 +32,7 @@ Configure system authentication sources via profiles
 
 ```sudo authselect backup [backup-name]```
 
-**Restore from backup**
+**استعادة من النسخ الاحتياطي**
 
 ```sudo authselect backup-restore [backup-name]```
 
@@ -52,7 +52,7 @@ Configure system authentication sources via profiles
 > Show currently selected profile and features
 
 **select** _profile_ [_features_]
-> Activate a profile with optional features
+> تفعيل ملف تعريف مع ميزات اختيارية
 
 **enable-feature** _feature_
 > Enable a feature on the current profile
@@ -61,10 +61,10 @@ Configure system authentication sources via profiles
 > Disable a feature on the current profile
 
 **backup** [_name_]
-> Backup current system configuration
+> النسخ الاحتياطي الحالي تكوين النظام
 
 **backup-restore** _name_
-> Restore configuration from backup
+> استعادة التكوين من النسخ الاحتياطي
 
 **backup-list**
 > List available backups
@@ -76,7 +76,7 @@ Configure system authentication sources via profiles
 > Overwrite existing non-authselect configuration
 
 **-b**, **--backup**
-> Create backup before making changes
+> إنشاء نسخة احتياطية قبل إجراء تغييرات
 
 **-q**, **--quiet**
 > Suppress output messages
@@ -98,13 +98,13 @@ Configure system authentication sources via profiles
 # COMMON FEATURES
 
 **with-mkhomedir**
-> Automatically create home directories on first login
+> إنشاء أدلة المنزل تلقائيا عند تسجيل الدخول الأول
 
 **with-fingerprint**
-> Enable fingerprint authentication
+> مكّن مصادقة بصمة الإصبع
 
 **with-smartcard**
-> Enable smart card authentication
+> تمكين مصادقة البطاقة الذكية
 
 **with-faillock**
 > Enable account lockout after failed attempts

@@ -22,7 +22,7 @@ Run the demo on a **specific X display**
 > X display to use (standard GTK option).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

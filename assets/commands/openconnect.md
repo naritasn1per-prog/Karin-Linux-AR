@@ -8,7 +8,7 @@ SSL VPN client
 
 ```openconnect [vpn.example.com]```
 
-**Connect with username**
+**الاتصال مع اسم المستخدم**
 
 ```openconnect -u [username] [vpn.example.com]```
 
@@ -34,7 +34,7 @@ _SERVER_
 > VPN server address.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-c** _CERT_
 > Client certificate.
@@ -43,10 +43,10 @@ _SERVER_
 > VPN protocol.
 
 **-b**
-> Run in background.
+> يشغّل العملية في الخلفية.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

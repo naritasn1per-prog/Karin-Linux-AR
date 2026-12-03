@@ -4,7 +4,7 @@ copies files while setting permissions and ownership
 
 # TLDR
 
-**Copy file with specific permissions**
+**نسخ الملف مع أذونات محددة**
 
 ```install -m [755] [source] [dest]```
 

@@ -51,7 +51,7 @@ Inspect package index version information
 > Only use wheels compatible with the specified ABI tag.
 
 **--no-binary** _format_control_
-> Do not use binary packages.
+> لا تستخدم الحزم الثنائية.
 
 # DESCRIPTION
 

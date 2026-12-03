@@ -36,7 +36,7 @@ Terminal user interface for viewing and controlling Docker containers
 > Attempt to colorize logs.
 
 **-t**
-> Remove timestamps from log entries.
+> إزالة الطوابع الزمنية من إدخالات السجل.
 
 **--host** _STRING_
 > Custom Docker socket connection path.

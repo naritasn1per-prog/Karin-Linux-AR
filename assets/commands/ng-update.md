@@ -16,7 +16,7 @@ update Angular packages and run automatic migrations
 
 ```ng update @angular/core@[19] @angular/cli@[19]```
 
-**Update a specific package**
+**تحديث حزمة محددة**
 
 ```ng update [package-name]```
 
@@ -78,7 +78,7 @@ The command refuses to run by default if the repository has uncommitted changes;
 > Show additional execution details.
 
 **--help**
-> Print help.
+> يطبع المساعدة.
 
 # CAVEATS
 

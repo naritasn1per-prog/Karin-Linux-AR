@@ -16,7 +16,7 @@ Build books and documentation from Markdown
 
 ```gitbook build```
 
-**Build to specific output directory**
+**بناء إلى دليل إخراج محدد**
 
 ```gitbook build [.] [output_dir]```
 
@@ -44,7 +44,7 @@ Build books and documentation from Markdown
 
 ```gitbook ls-remote```
 
-**Install a specific version**
+**تثبيت إصدار معين**
 
 ```gitbook fetch [version]```
 
@@ -82,7 +82,7 @@ Build books and documentation from Markdown
 > List remote versions available on NPM.
 
 **fetch** _version_
-> Download and install a specific version.
+> قم بتنزيل وتثبيت إصدار معين.
 
 **current**
 > Display the currently activated version.
@@ -94,7 +94,7 @@ Build books and documentation from Markdown
 > Update to the latest GitBook version.
 
 **uninstall** _version_
-> Remove a specific installed version.
+> إزالة إصدار مثبت معين.
 
 **-v**, **--gitbook** _version_
 > Force a specific GitBook version for the command.

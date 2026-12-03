@@ -4,15 +4,15 @@ flexible Mail Transfer Agent
 
 # TLDR
 
-**Start mail queue processing**
+**بدء معالجة قائمة انتظار البريد**
 
 ```exim -q```
 
-**Send test message**
+**إرسال رسالة الاختبار**
 
 ```echo "Test" | exim [user@example.com]```
 
-**Show mail queue**
+**اعرض قائمة انتظار البريد**
 
 ```exim -bp```
 
@@ -24,7 +24,7 @@ flexible Mail Transfer Agent
 
 ```exim -M [message_id]```
 
-**Remove message from queue**
+**احذف الرسالة من قائمة الانتظار**
 
 ```exim -Mrm [message_id]```
 
@@ -32,7 +32,7 @@ flexible Mail Transfer Agent
 
 ```exim -bt [user@example.com]```
 
-**Check configuration**
+**التحقّق من الإعدادات**
 
 ```exim -bV```
 
@@ -49,7 +49,7 @@ flexible Mail Transfer Agent
 > List messages in queue.
 
 **-bpc**
-> Count messages in queue.
+> عد الرسائل في قائمة الانتظار.
 
 **-bt** _address_
 > Test address routing.
@@ -61,7 +61,7 @@ flexible Mail Transfer Agent
 > Force delivery of message.
 
 **-Mrm** _id_
-> Remove message from queue.
+> أزل الرسالة من قائمة الانتظار.
 
 **-Mvh** _id_
 > View message headers.
@@ -70,7 +70,7 @@ flexible Mail Transfer Agent
 > View message body.
 
 **-d**
-> Enable debug mode.
+> يفعّل وضع تصحيح الأخطاء.
 
 **-C** _file_
 > Use alternate configuration.

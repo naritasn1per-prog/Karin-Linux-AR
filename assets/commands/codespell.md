@@ -20,7 +20,7 @@ spelling checker for source code and text files
 
 ```codespell -w [path/to/directory]```
 
-**Ignore specific words**
+**تجاهل كلمات محددة**
 
 ```codespell -I [wordlist.txt] [path/to/directory]```
 
@@ -39,7 +39,7 @@ spelling checker for source code and text files
 # PARAMETERS
 
 **-w**, **--write-changes**
-> Automatically write corrections to files.
+> اكتب التصحيحات تلقائياً على الملفات.
 
 **-i** _N_, **--interactive** _N_
 > Interactive mode: 0=no, 1=ask, 2=ask+confirm, 3=ask+show context.
@@ -57,7 +57,7 @@ spelling checker for source code and text files
 > Only check files matching these glob patterns.
 
 **-d**, **--disable-colors**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **--builtin** _DICT_
 > Specify which built-in dictionaries to use.
@@ -69,7 +69,7 @@ spelling checker for source code and text files
 > Print only the count of misspellings.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

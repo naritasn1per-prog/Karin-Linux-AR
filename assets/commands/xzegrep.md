@@ -50,10 +50,10 @@ Search xz files with extended regex
 > Select non-matching lines.
 
 **-h**, **--no-filename**
-> Suppress filename prefix in output.
+> قمع اسم الملف البادئة في الإخراج.
 
 **-H**, **--with-filename**
-> Always print filename prefix.
+> دائما طباعة اسم الملف البادئة.
 
 **-r**, **--recursive**
 > Recursively search directories.

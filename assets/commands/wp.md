@@ -24,7 +24,7 @@ WordPress command-line management tool
 
 ```wp plugin install [plugin-name]```
 
-**Install and activate plugin**
+**تثبيت وتفعيل البرنامج المساعد**
 
 ```wp plugin install [plugin-name] --activate```
 
@@ -122,7 +122,7 @@ WordPress command-line management tool
 > Show debugging output, optionally for one group.
 
 **--quiet**
-> Suppress informational messages.
+> يحجب الرسائل الإعلامية.
 
 **--allow-root**
 > Allow running as root (not recommended).

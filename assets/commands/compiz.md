@@ -12,7 +12,7 @@ compositing window manager with 3D effects
 
 ```compiz --replace [cube] [rotate] [wobbly]```
 
-**Replace current window manager**
+**استبدال مدير النوافذ الحالي**
 
 ```compiz --replace```
 
@@ -40,16 +40,16 @@ compositing window manager with 3D effects
 > Use loose texture binding.
 
 **--sm-disable**
-> Disable session management.
+> تعطيل إدارة الجلسة.
 
 **--no-fbo**
 > Disable framebuffer objects.
 
 **--display** _display_
-> X display to use.
+> شاشة X المطلوب استخدامها.
 
 **--debug**
-> Enable debug output.
+> يفعّل مخرجات تصحيح الأخطاء.
 
 # CONFIGURATION
 

@@ -8,7 +8,7 @@ creates a base backup of a PostgreSQL cluster
 
 ```pg_basebackup -D [backup_dir] -h [host] -U [user]```
 
-**Backup with progress**
+**النسخ الاحتياطي مع التقدم**
 
 ```pg_basebackup -D [backup_dir] -P```
 
@@ -30,7 +30,7 @@ creates a base backup of a PostgreSQL cluster
 > Backup destination.
 
 **-h**, **--host** _host_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-U**, **--username** _user_
 > Database user.
@@ -48,7 +48,7 @@ creates a base backup of a PostgreSQL cluster
 > Compress tar output.
 
 **-Z** _level_
-> Compression level.
+> مستوى الضغط.
 
 # DESCRIPTION
 

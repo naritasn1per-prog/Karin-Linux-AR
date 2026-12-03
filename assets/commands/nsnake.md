@@ -31,10 +31,10 @@ Show the **in-game help**
 # PARAMETERS
 
 **-h, --help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v, --version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # PREVIEW
 

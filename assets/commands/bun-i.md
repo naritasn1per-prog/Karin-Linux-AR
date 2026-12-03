@@ -8,7 +8,7 @@ Install packages (alias for bun install)
 
 ```bun i```
 
-**Install a specific package**
+**تثبيت حزمة محددة**
 
 ```bun i [package]```
 
@@ -16,11 +16,11 @@ Install packages (alias for bun install)
 
 ```bun i -d [package]```
 
-**Install a specific version**
+**تثبيت إصدار معين**
 
 ```bun i [package]@[version]```
 
-**Install packages globally**
+**تثبيت الحزم عالميا**
 
 ```bun i -g [package]```
 
@@ -38,7 +38,7 @@ Install packages (alias for bun install)
 > Install as a development dependency.
 
 **-g**, **--global**
-> Install packages globally.
+> تثبيت حزم على مستوى العالم.
 
 **--frozen-lockfile**
 > Don't update the lockfile.

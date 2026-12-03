@@ -35,10 +35,10 @@ Opinionated multi-language code formatter
 # PARAMETERS
 
 _FILES_
-> Files to format.
+> الملفات إلى تنسيق.
 
 **--write**
-> Edit files in place.
+> تحرير الملفات في مكانها.
 
 **--check**
 > Check if formatted.
@@ -47,7 +47,7 @@ _FILES_
 > Force parser.
 
 **--config** _FILE_
-> Config file path.
+> مسار ملف الإعدادات.
 
 **--single-quote**
 > Use single quotes.

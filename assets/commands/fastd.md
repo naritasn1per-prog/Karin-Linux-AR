@@ -8,7 +8,7 @@ fast and secure VPN daemon
 
 ```fastd --config [/etc/fastd/fastd.conf]```
 
-**Generate key pair**
+**توليد زوج المفاتيح**
 
 ```fastd --generate-key```
 
@@ -16,7 +16,7 @@ fast and secure VPN daemon
 
 ```fastd --show-key --secret [secret.key]```
 
-**Start in foreground**
+**التشغيل في المقدّمة**
 
 ```fastd --config [config] --log-level debug```
 
@@ -35,16 +35,16 @@ fast and secure VPN daemon
 # PARAMETERS
 
 **--config** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **--generate-key**
-> Generate new key pair.
+> توليد زوج مفاتيح جديد.
 
 **--show-key**
-> Show public key.
+> إظهار المفتاح العمومي.
 
 **--secret** _file_
-> Secret key file.
+> ملف المفتاح السري.
 
 **--log-level** _level_
 > Log level (fatal, error, warn, info, verbose, debug).
@@ -53,7 +53,7 @@ fast and secure VPN daemon
 > Verify configuration syntax.
 
 **--daemon**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **--pid-file** _file_
 > Write PID to file.

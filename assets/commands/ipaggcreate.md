@@ -16,11 +16,11 @@ creates IP address aggregates from network traffic dumps or pcap files
 
 ```ipaggcreate --flows -r [capture.pcap]```
 
-**Count bytes instead of packets**
+**عد البايتات بدلاً من الحزم**
 
 ```ipaggcreate --bytes [capture.pcap]```
 
-**Read from a live interface**
+**قراءة من واجهة حية**
 
 ```ipaggcreate -i [eth0] -o [output.agg]```
 
@@ -32,7 +32,7 @@ creates IP address aggregates from network traffic dumps or pcap files
 
 ```ipaggcreate -t [60s] -r [capture.pcap]```
 
-**Split output into one file per minute**
+**تقسيم الإخراج إلى ملف واحد في الدقيقة الواحدة**
 
 ```ipaggcreate --split-time [60s] -o [file%03d.agg] -r [capture.pcap]```
 
@@ -109,7 +109,7 @@ creates IP address aggregates from network traffic dumps or pcap files
 > Write output to file instead of stdout
 
 **-b**, **--binary**
-> Write output in a compressed binary format
+> كتابة الإخراج في تنسيق ثنائي مضغوط
 
 **-w**, **--write-tcpdump** _FILE_
 > Also write processed packets to a tcpdump file, or stdout with a single dash
@@ -130,10 +130,10 @@ creates IP address aggregates from network traffic dumps or pcap files
 > Produce more verbose error messages
 
 **-h**, **--help**
-> Display help information
+> يعرض معلومات المساعدة
 
 **-v**, **--version**
-> Display version information
+> يعرض معلومات الإصدار
 
 # DESCRIPTION
 

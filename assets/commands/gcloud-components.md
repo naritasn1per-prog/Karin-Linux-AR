@@ -12,7 +12,7 @@ Google Cloud SDK component manager
 
 ```gcloud components install [kubectl]```
 
-**Update all components**
+**تحديث جميع المكونات**
 
 ```gcloud components update```
 
@@ -20,7 +20,7 @@ Google Cloud SDK component manager
 
 ```gcloud components remove [component-id]```
 
-**Install multiple components**
+**تثبيت مكونات متعددة**
 
 ```gcloud components install [kubectl] [gke-gcloud-auth-plugin]```
 
@@ -73,7 +73,7 @@ _COMMAND_
 > Disable interactive prompts.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

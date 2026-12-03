@@ -28,7 +28,7 @@ performs static analysis on PHP code, finding bugs without running the code
 
 ```phpstan clear-result-cache```
 
-**Show version**
+**عرض الإصدار**
 
 ```phpstan --version```
 
@@ -45,7 +45,7 @@ performs static analysis on PHP code, finding bugs without running the code
 > Rule level (0-9 or max).
 
 **-c** _FILE_
-> Configuration file.
+> ملف الإعدادات.
 
 **--configuration** _FILE_
 > Configuration file (long form).
@@ -54,10 +54,10 @@ performs static analysis on PHP code, finding bugs without running the code
 > Memory limit.
 
 **--debug**
-> Debug mode.
+> وضع تصحيح الأخطاء.
 
 **--generate-baseline**
-> Generate error baseline.
+> توليد خطّ أساس خطأ.
 
 **-b** _FILE_
 > Baseline file.
@@ -66,10 +66,10 @@ performs static analysis on PHP code, finding bugs without running the code
 > Output format (table, json, raw, etc.).
 
 **--no-progress**
-> Disable progress bar.
+> عطّل شريط التقدّم.
 
 **clear-result-cache**
-> Clear analysis cache.
+> مخبأ تحليل واضح.
 
 # DESCRIPTION
 

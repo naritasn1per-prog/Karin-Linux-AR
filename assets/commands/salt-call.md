@@ -16,7 +16,7 @@ Run Salt modules locally on a minion
 
 ```salt-call cmd.run 'uname -a'```
 
-**Run in local mode**
+**تشغيل في الوضع المحلي**
 
 ```salt-call --local grains.items```
 
@@ -63,7 +63,7 @@ Run Salt modules locally on a minion
 > Exit with the Salt command return code, useful for scripting.
 
 **--no-color**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 # DESCRIPTION
 

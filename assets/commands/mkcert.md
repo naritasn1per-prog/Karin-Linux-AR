@@ -52,10 +52,10 @@ _DOMAINS_
 > Uninstall local CA.
 
 **-key-file** _FILE_
-> Key output file.
+> ملف إخراج المفتاح.
 
 **-cert-file** _FILE_
-> Certificate output file.
+> ملف إخراج الشهادة.
 
 **-p12-file** _FILE_
 > PKCS#12 output file (used with **-pkcs12**).
@@ -76,7 +76,7 @@ _DOMAINS_
 > Print the CA certificate and key storage location.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

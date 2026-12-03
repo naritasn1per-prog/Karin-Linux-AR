@@ -34,7 +34,7 @@ Plan, run, and verify coding-agent tasks from a goal
 
 ```ordewell web --daemon```
 
-**Print the installed version**
+**طباعة النسخة المثبتة**
 
 ```ordewell --version```
 
@@ -123,7 +123,7 @@ Plan, run, and verify coding-agent tasks from a goal
 > Start a task now, ignoring dependencies.
 
 **run-task** _id_
-> Run only one task.
+> تشغيل مهمة واحدة فقط.
 
 **retry** _id_
 > Re-run a failed task.
@@ -162,7 +162,7 @@ Plan, run, and verify coding-agent tasks from a goal
 > Show which providers have a key, or store one in `.env` (never echoed back).
 
 **runners** [_id_ **on**|**off**]
-> Enable or disable runners.
+> تمكين أو تعطيل العدائين.
 
 **allowlist** **set**|**clear**|**show**
 > Limit which models a runner may use.

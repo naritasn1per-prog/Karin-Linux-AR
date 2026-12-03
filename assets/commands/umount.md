@@ -69,7 +69,7 @@ Detach filesystems from mount points
 > Unmount only filesystems with the specified options in /etc/fstab.
 
 **-v**, **--verbose**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 # DESCRIPTION
 

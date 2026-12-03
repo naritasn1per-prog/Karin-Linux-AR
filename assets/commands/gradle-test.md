@@ -4,7 +4,7 @@ Gradle unit test runner
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```gradle test```
 

@@ -8,7 +8,7 @@ compiles MPI C++ programs
 
 ```mpic++ -o [program] [source.cpp]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```mpic++ -O2 -o [program] [source.cpp]```
 
@@ -23,7 +23,7 @@ compiles MPI C++ programs
 # PARAMETERS
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-O** _level_
 > Optimization level.

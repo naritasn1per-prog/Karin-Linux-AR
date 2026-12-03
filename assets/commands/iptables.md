@@ -91,7 +91,7 @@ Add a **NAT masquerade** rule
 > Target for rule (ACCEPT, DROP, REJECT, MASQUERADE, etc.)
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-n, --numeric**
 > Numeric output (don't resolve names)
@@ -100,7 +100,7 @@ Add a **NAT masquerade** rule
 > Expand numbers (display exact packet and byte counters)
 
 **-i, --in-interface name**
-> Input interface name
+> اسم واجهة الإدخال
 
 **-o, --out-interface name**
 > Output interface name
@@ -109,7 +109,7 @@ Add a **NAT masquerade** rule
 > Load extended match module (e.g., state, conntrack, multiport)
 
 **--line-numbers**
-> Show line numbers
+> يعرض أرقام الأسطر
 
 # CAVEATS
 

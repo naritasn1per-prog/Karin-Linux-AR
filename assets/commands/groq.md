@@ -47,10 +47,10 @@ LPU-powered terminal coding assistant
 > Configure proxy for API requests. Supports HTTP, HTTPS, and SOCKS5 protocols.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Show version number.
+> يعرض رقم الإصدار.
 
 # DESCRIPTION
 

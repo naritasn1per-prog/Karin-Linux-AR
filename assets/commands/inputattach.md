@@ -48,7 +48,7 @@ List **supported devices**
 Mode flags (select one):
 
 **--microsoft**, **--mouseman**, **--intellimouse**, **--mousesystems**
-> Common serial mouse protocols.
+> بروتوكولات الفأرة التسلسلية الشائعة.
 
 **--elo**, **--mtouch**, **--touchit213**, **--fujitsu**
 > Serial touchscreen protocols.
@@ -63,7 +63,7 @@ Mode flags (select one):
 > 6-DOF serial input devices.
 
 **--sunkbd**, **--lkkbd**, **--stowaway**
-> Serial keyboard protocols.
+> بروتوكولات لوحة المفاتيح التسلسلية.
 
 # DESCRIPTION
 

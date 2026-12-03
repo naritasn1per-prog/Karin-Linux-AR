@@ -12,7 +12,7 @@ LLVM debugger
 
 ```lldb -- [program] [arg1] [arg2]```
 
-**Attach to process**
+**إرفاق إلى عملية**
 
 ```lldb -p [pid]```
 
@@ -50,7 +50,7 @@ _PROGRAM_
 > Execute command on start.
 
 **-s** _FILE_
-> Source commands from file after loading.
+> أوامر المصدر من الملف بعد التحميل.
 
 **-O** _CMD_
 > Execute command before loading the file.
@@ -68,10 +68,10 @@ _PROGRAM_
 > Don't automatically parse .lldbinit files.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

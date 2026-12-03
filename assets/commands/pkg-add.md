@@ -8,7 +8,7 @@ Install packages on OpenBSD and NetBSD
 
 ```pkg_add [package]```
 
-**Install specific package file**
+**تثبيت ملف حزمة محددة**
 
 ```pkg_add [/path/to/package.tgz]```
 
@@ -27,13 +27,13 @@ Install packages on OpenBSD and NetBSD
 # PARAMETERS
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-D**
 > Force installation.
 
 **-I**
-> Non-interactive mode.
+> الوضع غير التفاعلي.
 
 **-u**
 > Update mode.

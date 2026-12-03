@@ -4,11 +4,11 @@ modern media player based on MPlayer and mplayer2
 
 # TLDR
 
-**Play video file**
+**تشغيل ملف الفيديو**
 
 ```mpv [video.mp4]```
 
-**Play audio file**
+**تشغيل ملف الصوت**
 
 ```mpv [audio.mp3]```
 
@@ -24,7 +24,7 @@ modern media player based on MPlayer and mplayer2
 
 ```mpv --loop [video.mp4]```
 
-**Set start time**
+**ضبط وقت البدء**
 
 ```mpv --start=[00:01:30] [video.mp4]```
 
@@ -61,7 +61,7 @@ _FILE_
 > Set volume percentage.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

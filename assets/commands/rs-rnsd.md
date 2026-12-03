@@ -29,7 +29,7 @@ Turn a **Python Reticulum** config file into TOML
 > Read a Python Reticulum config file and write TOML. This subcommand does not start the daemon.
 
 **--version**
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

@@ -49,12 +49,12 @@ Specify **refresh rate** in seconds
 > Sort by sent data
 
 **-a**
-> Monitor all devices
+> مراقبة جميع الأجهزة
 
 # INTERACTIVE COMMANDS
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 **s**
 > Sort by sent bytes

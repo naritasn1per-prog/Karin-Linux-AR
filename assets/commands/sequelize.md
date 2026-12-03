@@ -32,7 +32,7 @@ Sequelize ORM migration and model CLI
 
 ```npx sequelize-cli migration:generate --name [add-column]```
 
-**Create the configured database**
+**إنشاء قاعدة البيانات التي تم تكوينها**
 
 ```npx sequelize-cli db:create```
 
@@ -55,7 +55,7 @@ Sequelize ORM migration and model CLI
 # PARAMETERS
 
 **init**
-> Initialize project.
+> يهيّئ المشروع.
 
 **model:generate**
 > Create model.
@@ -73,16 +73,16 @@ Sequelize ORM migration and model CLI
 > List the status of all migrations.
 
 **db:create**
-> Create the database specified by the configuration.
+> إنشاء قاعدة البيانات المحددة من قبل التكوين.
 
 **db:drop**
-> Drop the database specified by the configuration.
+> إسقاط قاعدة البيانات المحددة من قبل التكوين.
 
 **seed:generate**
-> Create seed file.
+> إنشاء ملف البذور.
 
 **db:seed:all**
-> Run all seeds.
+> تشغيل جميع البذور.
 
 **db:seed:undo**
 > Undo the most recent seed, or a specific one with **--seed**.
@@ -112,7 +112,7 @@ Sequelize ORM migration and model CLI
 > Override the default project directories.
 
 **--options-path** _FILE_
-> Path to a file with additional options.
+> المسار إلى ملف مع خيارات إضافية.
 
 **--debug**
 > Show additional debug information when available.

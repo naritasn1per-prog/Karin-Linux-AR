@@ -43,7 +43,7 @@ controls PulseAudio and PipeWire volume from the command line
 # PARAMETERS
 
 **--get-volume**
-> Print current volume.
+> اطبع الحالي وحدة التخزين.
 
 **--set-volume** _N_
 > Set volume percentage.
@@ -64,7 +64,7 @@ controls PulseAudio and PipeWire volume from the command line
 > Toggle mute state.
 
 **--get-mute**
-> Print mute status.
+> اطبع حالة كتم الصوت.
 
 **--sink** _ID_
 > Select sink (output).
@@ -73,7 +73,7 @@ controls PulseAudio and PipeWire volume from the command line
 > Select source (input).
 
 **--default-source**
-> Use default source.
+> استخدم المصدر الافتراضي.
 
 **--list-sinks**
 > List available sinks.

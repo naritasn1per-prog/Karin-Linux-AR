@@ -8,11 +8,11 @@ Preview GitHub-flavored Markdown in a browser
 
 ```gh markdown-preview [README.md]```
 
-**Preview in dark mode**
+**معاينة في الوضع المظلم**
 
 ```gh markdown-preview --dark-mode [file.md]```
 
-**Preview on a specific port**
+**معاينة على منفذ معين**
 
 ```gh markdown-preview --port [8080] [file.md]```
 
@@ -48,7 +48,7 @@ Preview GitHub-flavored Markdown in a browser
 > Show verbose output.
 
 **--version**
-> Show version.
+> يعرض الإصدار.
 
 # DESCRIPTION
 

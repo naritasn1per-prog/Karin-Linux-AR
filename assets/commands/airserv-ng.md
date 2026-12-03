@@ -4,11 +4,11 @@ Wireless card server for remote access over TCP/IP
 
 # TLDR
 
-**Start the wireless server on an interface with a specific channel and port**
+**بدء تشغيل الخادم اللاسلكي على واجهة مع قناة محددة ومنفذ**
 
 ```sudo airserv-ng -d [wlan0mon] -c [6] -p [666]```
 
-**Start the server on the default port**
+**ابدأ الخادم على المنفذ الافتراضي**
 
 ```sudo airserv-ng -d [wlan0mon]```
 
@@ -35,7 +35,7 @@ Wireless card server for remote access over TCP/IP
 > Debug level. Level 1 shows client connect/disconnect (default), higher levels show more detail.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

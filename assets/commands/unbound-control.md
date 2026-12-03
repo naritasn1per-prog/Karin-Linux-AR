@@ -4,7 +4,7 @@ Remote control interface for Unbound DNS resolver
 
 # TLDR
 
-**Check server status**
+**تحقق من حالة الخادم**
 
 ```unbound-control status```
 
@@ -12,7 +12,7 @@ Remote control interface for Unbound DNS resolver
 
 ```unbound-control stats```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```unbound-control reload```
 
@@ -81,16 +81,16 @@ Remote control interface for Unbound DNS resolver
 # PARAMETERS
 
 **-c** _file_
-> Configuration file path.
+> مسار ملف الإعدادات.
 
 **-s** _server_
-> Server address to connect to.
+> عنوان الخادم للاتصال به.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

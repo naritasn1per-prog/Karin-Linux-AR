@@ -8,7 +8,7 @@ secure password and key storage daemon
 
 ```gnome-keyring-daemon --start```
 
-**Start with specific components**
+**ابدأ بمكونات محددة**
 
 ```gnome-keyring-daemon --start --components=secrets,ssh```
 
@@ -40,10 +40,10 @@ secure password and key storage daemon
 > Components: secrets, pkcs11, ssh.
 
 **--daemonize**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-f**, **--foreground**
-> Run in foreground.
+> يشغّل العملية في المقدّمة.
 
 **--unlock**
 > Read a password from stdin and unlock the login keyring, or create it if it does not exist.
@@ -55,7 +55,7 @@ secure password and key storage daemon
 > Directory for creating communication sockets.
 
 **-V**, **--version**
-> Print version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

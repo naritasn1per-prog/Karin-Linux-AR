@@ -12,7 +12,7 @@ Manage GitHub project boards and work items
 
 ```gh project view [number]```
 
-**Create a project**
+**إنشاء مشروع**
 
 ```gh project create --title "[title]"```
 
@@ -20,7 +20,7 @@ Manage GitHub project boards and work items
 
 ```gh project item-add [number] --url [issue_url]```
 
-**Delete a project**
+**احذف مشروع**
 
 ```gh project delete [number]```
 
@@ -37,25 +37,25 @@ Manage GitHub project boards and work items
 > View a project.
 
 **create**
-> Create a project.
+> إنشاء مشروع.
 
 **copy**
-> Copy a project.
+> انسخ مشروع.
 
 **edit**
 > Edit project settings.
 
 **close**
-> Close a project.
+> أغلق مشروع.
 
 **delete**
-> Delete a project.
+> حذف مشروع.
 
 **link** / **unlink**
-> Link or unlink a repository or team to a project.
+> ربط أو إلغاء ربط مستودع أو فريق بمشروع.
 
 **mark-template**
-> Mark a project as a template.
+> ضع علامة على مشروع كقالب.
 
 **item-add**
 > Add an existing issue or PR to a project.

@@ -16,7 +16,7 @@ terminal SOS game
 
 ```nbsos -1 h -2 h```
 
-**Set board dimensions**
+**تعيين أبعاد المجلس**
 
 ```nbsos -l [10] -w [10]```
 
@@ -45,7 +45,7 @@ terminal SOS game
 > Disable replay prompts at game end.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # PREVIEW
 

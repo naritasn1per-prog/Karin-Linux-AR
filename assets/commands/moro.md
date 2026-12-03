@@ -32,7 +32,7 @@ command-line work hours tracker
 
 ```moro config --break [45]```
 
-**Clear all recorded data**
+**مسح جميع البيانات المسجلة**
 
 ```moro clear```
 
@@ -49,7 +49,7 @@ command-line work hours tracker
 > Clock out. Optionally specify a past end time.
 
 **break** _MINUTES_
-> Set break time in minutes.
+> حدد وقت الاستراحة في دقائق.
 
 **report** [**--all**]
 > Display work report. Use --all to show all days.
@@ -58,10 +58,10 @@ command-line work hours tracker
 > Set default break time.
 
 **clear**
-> Clear all recorded data.
+> مسح جميع البيانات المسجلة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -22,7 +22,7 @@ import Git refs from the backing repository into Jujutsu
 > Do not snapshot or update the working copy. In a colocated workspace, **jj git import** is otherwise a no-op because import already runs automatically; this flag forces an import.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

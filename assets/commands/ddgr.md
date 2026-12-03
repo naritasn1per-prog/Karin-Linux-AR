@@ -28,7 +28,7 @@ DuckDuckGo search from the command line
 
 ```ddgr ![w] [wikipedia search]```
 
-**Output results as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```ddgr --json [search terms]```
 
@@ -64,22 +64,22 @@ DuckDuckGo search from the command line
 > Route traffic through HTTP proxy.
 
 **--unsafe**
-> Disable safe search.
+> تعطيل البحث الآمن.
 
 **--json**
 > Output results as JSON; implies --noprompt.
 
 **--np**, **--noprompt**
-> Search and exit without interactive prompt.
+> البحث والخروج دون موجه التفاعلية.
 
 **--colors**=_COLORS_
 > Set custom output color scheme.
 
 **-C**, **--nocolor**
-> Disable colored output.
+> يعطّل تلوين المخرجات.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # OMNIPROMPT
 
@@ -87,7 +87,7 @@ DuckDuckGo search from the command line
 > Navigate to next, previous, or first page.
 
 _index_
-> Open result number in browser.
+> افتح رقم النتيجة في المتصفح.
 
 **o** [_index_|_range_|**a**]
 > Open result(s) in browser.

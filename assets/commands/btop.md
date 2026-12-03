@@ -64,10 +64,10 @@ Start in **TTY mode** (16 colors, ANSI graph symbols)
 > Start in debug mode with additional logs
 
 **-V**, **--version**
-> Show version
+> يعرض الإصدار
 
 **-h**, **--help**
-> Show help
+> يعرض المساعدة
 
 # DESCRIPTION
 
@@ -112,10 +112,10 @@ The tool provides comprehensive system monitoring with GPU support, mouse intera
 > I/O activity, space usage
 
 **Network**
-> Bandwidth by interface
+> عرض النطاق الترددي بواسطة واجهة
 
 **Processes**
-> Detailed sortable list
+> قائمة مفصلة قابلة للفرز
 
 # CONFIGURATION
 

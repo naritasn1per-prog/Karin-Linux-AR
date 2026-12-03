@@ -51,7 +51,7 @@ Full cancellation starting from a **subtask** (admin only)
 > With **--full**, allow a subtask ID to be given instead of requiring the top-level task.
 
 **-h, --help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CAVEATS
 

@@ -16,7 +16,7 @@ Remove a Rust binary installed by cargo install
 
 ```cargo uninstall [package] --root [~/.local]```
 
-**Uninstall multiple packages**
+**إلغاء تثبيت حزم متعددة**
 
 ```cargo uninstall [pkg1] [pkg2]```
 
@@ -33,7 +33,7 @@ The installation root is determined by the `--root` flag, the `CARGO_INSTALL_ROO
 # PARAMETERS
 
 **-p**, **--package** _spec_
-> Package to uninstall
+> حزمة لإلغاء تثبيت
 
 **--bin** _name_
 > Only uninstall specified binary
@@ -48,7 +48,7 @@ The installation root is determined by the `--root` flag, the `CARGO_INSTALL_ROO
 > Verbose output (use twice for very verbose)
 
 **-q**, **--quiet**
-> Suppress output
+> يحجب المخرجات
 
 **--color** _when_
 > Control colored output: auto, always, or never

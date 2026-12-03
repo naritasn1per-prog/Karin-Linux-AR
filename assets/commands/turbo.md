@@ -12,11 +12,11 @@ High-performance monorepo build system
 
 ```turbo run [build] [test]```
 
-**Run with filter**
+**تشغيل مع مرشح**
 
 ```turbo run [build] --filter=[package-name]```
 
-**Run in parallel**
+**تشغيل بالتوازي**
 
 ```turbo run [build] --parallel```
 
@@ -71,7 +71,7 @@ High-performance monorepo build system
 > Display tasks without executing.
 
 **--cache-dir** _DIR_
-> Set filesystem cache directory.
+> ضبط نظام الملفات مخبأ دليل.
 
 **--concurrency** _num_
 > Limit parallel task execution (number or percentage).

@@ -8,7 +8,7 @@ plugin manager for fish shell
 
 ```fisher install [jorgebucaran/nvm.fish]```
 
-**List installed plugins**
+**سرد الإضافات المثبّتة**
 
 ```fisher list```
 
@@ -20,7 +20,7 @@ plugin manager for fish shell
 
 ```fisher remove [jorgebucaran/nvm.fish]```
 
-**Update specific plugin**
+**تحديث ملحقة محددة**
 
 ```fisher update [jorgebucaran/nvm.fish]```
 
@@ -43,7 +43,7 @@ _PLUGINS_
 > Uninstall plugins.
 
 **update**
-> Update installed plugins.
+> تحديث الإضافات المثبتة.
 
 **list**
 > List installed plugins.

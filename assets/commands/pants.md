@@ -8,7 +8,7 @@ scalable build system for monorepos
 
 ```pants list ::```
 
-**Run tests**
+**تشغيل الاختبارات**
 
 ```pants test ::```
 
@@ -20,7 +20,7 @@ scalable build system for monorepos
 
 ```pants lint ::```
 
-**Build package**
+**بناء حزمة**
 
 ```pants package [path/to:target]```
 
@@ -60,7 +60,7 @@ scalable build system for monorepos
 > Format source files in-place using configured formatters.
 
 **lint**
-> Run lint checks on matching targets.
+> تشغيل الوبر الشيكات على مطابقة الأهداف.
 
 **check**
 > Run type/compilation checks (e.g. mypy, javac).
@@ -111,7 +111,7 @@ scalable build system for monorepos
 > Disable the local build cache for the run.
 
 **--no-remote-cache-read**, **--no-remote-cache-write**
-> Disable reading from or writing to the remote cache.
+> تعطيل القراءة من أو الكتابة إلى ذاكرة التخزين المؤقت البعيد.
 
 **--no-pantsd**
 > Run without the pantsd daemon.

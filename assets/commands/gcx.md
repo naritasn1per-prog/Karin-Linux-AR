@@ -131,7 +131,7 @@ Grafana Cloud CLI optimized for agentic usage
 > Output format: _json_ or _yaml_.
 
 **--dry-run**
-> Preview changes without applying them.
+> معاينة التغييرات دون تطبيقها.
 
 **--on-error** _MODE_
 > Error-handling strategy: _abort_, _fail_, or _ignore_.

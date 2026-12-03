@@ -4,11 +4,11 @@ localized fake data generation library CLI
 
 # TLDR
 
-**Generate fake name**
+**توليد اسم مزيف**
 
 ```faker name```
 
-**Generate fake email**
+**توليد بريد إلكتروني مزيف**
 
 ```faker email```
 
@@ -20,7 +20,7 @@ localized fake data generation library CLI
 
 ```faker -r [10] name```
 
-**Generate specific type**
+**توليد نوع محدد**
 
 ```faker phone_number```
 
@@ -46,7 +46,7 @@ _PROVIDER_
 > Output format: csv, json, tab.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

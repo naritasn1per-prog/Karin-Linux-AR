@@ -8,7 +8,7 @@ Search inside ZIP archives
 
 ```zipgrep [pattern] [archive.zip]```
 
-**Search specific file**
+**ابحث في ملف محدد**
 
 ```zipgrep [pattern] [archive.zip] [file.txt]```
 
@@ -16,7 +16,7 @@ Search inside ZIP archives
 
 ```zipgrep -i [pattern] [archive.zip]```
 
-**Show line numbers**
+**عرض أرقام الأسطر**
 
 ```zipgrep -n [pattern] [archive.zip]```
 
@@ -28,7 +28,7 @@ Search inside ZIP archives
 
 ```zipgrep -l [pattern] [archive.zip]```
 
-**Search but exclude files in subdirectories**
+**البحث ولكن استبعاد الملفات في الدلائل الفرعية**
 
 ```zipgrep [pattern] [archive.zip] *.[ch] -x */*```
 
@@ -39,10 +39,10 @@ Search inside ZIP archives
 # PARAMETERS
 
 **-i**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 **-n**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-c**
 > Count matches.
@@ -51,7 +51,7 @@ Search inside ZIP archives
 > List files only.
 
 **-h**
-> No filename prefix.
+> لا اسم ملف بادئة.
 
 **-v**
 > Invert match.

@@ -95,10 +95,10 @@ Filecoin storage provider CLI
 > Miner repo path (default **~/.lotusminer**, env **LOTUS_MINER_PATH**).
 
 **--help**, **-h**
-> Show help.
+> يعرض المساعدة.
 
 **--version**, **-v**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

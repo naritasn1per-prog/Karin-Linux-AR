@@ -73,7 +73,7 @@ MSK supports both provisioned and serverless deployment modes, SASL/SCRAM and IA
 > Upgrade Kafka version
 
 **create-configuration**
-> Create a custom broker configuration
+> إنشاء تكوين وسيط مخصص
 
 **reboot-broker**
 > Restart a specific broker

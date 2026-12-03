@@ -44,7 +44,7 @@ Show a single named **attribute** for a device
 > Show information for a specific module.
 
 **-a**
-> Show attributes of the requested resource.
+> إظهار سمات المورد المطلوب.
 
 **-v**
 > Show all attributes with values.
@@ -53,7 +53,7 @@ Show a single named **attribute** for a device
 > Show the value of a single named attribute for the requested resource.
 
 **-d**
-> Show only devices.
+> إظهار الأجهزة فقط.
 
 **-D**
 > Show only drivers.
@@ -65,7 +65,7 @@ Show a single named **attribute** for a device
 > Show the absolute sysfs path to the resource.
 
 **-h**
-> Show usage.
+> يعرض طريقة الاستخدام.
 
 # DESCRIPTION
 

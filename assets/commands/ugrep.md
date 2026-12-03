@@ -12,7 +12,7 @@ Ultra-fast grep with interactive query mode
 
 ```ugrep -r "[pattern]"```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```ugrep -Q "[pattern]"```
 
@@ -47,7 +47,7 @@ Ultra-fast grep with interactive query mode
 > Fuzzy matching.
 
 **-i**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 **--bool**
 > Boolean queries.

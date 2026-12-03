@@ -24,11 +24,11 @@ Secure identity-based remote access to infrastructure.
 
 ```boundary sessions list -recursive```
 
-**Read target details**
+**اقرأ تفاصيل الهدف**
 
 ```boundary targets read -id [ttcp_1234567890]```
 
-**Cancel a session**
+**إلغاء جلسة**
 
 ```boundary sessions cancel -id [s_1234567890]```
 
@@ -79,10 +79,10 @@ Secure identity-based remote access to infrastructure.
 > View users.
 
 **logout**
-> Clear stored credentials.
+> امسح بيانات الاعتماد المخزنة.
 
 **version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # PARAMETERS
 

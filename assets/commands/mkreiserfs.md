@@ -20,7 +20,7 @@ creates ReiserFS filesystems
 
 ```mkreiserfs -u [uuid] [/dev/sdb1]```
 
-**Quiet mode**
+**الوضع الصامت**
 
 ```mkreiserfs -q [/dev/sdb1]```
 
@@ -43,10 +43,10 @@ _DEVICE_
 > Set UUID.
 
 **-q**
-> Quiet mode.
+> الوضع الصامت.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

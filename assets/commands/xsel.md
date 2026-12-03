@@ -50,7 +50,7 @@ Output **primary** selection
 > Use primary selection (middle click)
 
 **-s, --secondary**
-> Use secondary selection
+> استخدم الاختيار الثانوي
 
 **-a, --append**
 > Append to selection

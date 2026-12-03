@@ -42,7 +42,7 @@ _METHOD_
 > Use session bus.
 
 **--literal**
-> Print literal reply.
+> طباعة الرد الحرفي.
 
 # DESCRIPTION
 

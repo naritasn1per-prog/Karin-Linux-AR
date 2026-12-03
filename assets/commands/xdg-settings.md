@@ -31,13 +31,13 @@ Manage XDG default application settings
 # PARAMETERS
 
 **get _property_**
-> Get the current value of a property
+> احصل على القيمة الحالية للعقار
 
 **set _property_ _value_**
-> Set the value of a property
+> تعيين قيمة العقار
 
 **check _property_ _value_**
-> Check if a property has a specific value
+> تحقق مما إذا كان للعقار قيمة محددة
 
 **default-web-browser**
 > Default web browser property

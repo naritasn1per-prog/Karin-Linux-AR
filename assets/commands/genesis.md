@@ -41,7 +41,7 @@ Prepare a **review** against a revision
 > Report whether the skill is installed.
 
 **version**
-> Print the version.
+> يطبع الإصدار.
 
 **map size**
 > Count the source files **prepare** would read, and estimate how long it takes. **--base** and **--head** select a review range. **--include-untracked** counts new files. **--exclude** skips a path from the repository root and may be repeated. **--max-files** is the limit prepare will use.

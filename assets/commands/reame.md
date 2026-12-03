@@ -45,7 +45,7 @@ Run with an explicit **config** file
 # PARAMETERS
 
 **list**
-> Show model catalog and local downloads
+> إظهار كتالوج الطراز والتنزيلات المحلية
 
 **run** _model_ [_prompt_]
 > Chat or one-shot; **--serve** for API mode; **--best-of** _N_ for majority voting

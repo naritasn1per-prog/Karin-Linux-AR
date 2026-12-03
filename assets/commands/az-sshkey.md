@@ -55,7 +55,7 @@ Manage SSH public key resources in Azure
 > Name of the SSH public key resource.
 
 **--resource-group** **-g**
-> Name of the resource group.
+> اسم مجموعة الموارد.
 
 **--public-key**
 > SSH public key content, or `@filename` to read from a file. If omitted on create, a key pair is generated. A provided key must be at least 2048-bit and in ssh-rsa format.

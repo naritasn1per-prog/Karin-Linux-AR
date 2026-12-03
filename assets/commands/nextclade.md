@@ -20,11 +20,11 @@ analyzes viral genome sequences, assigning clades, calling mutations
 
 ```nextclade dataset list --search [flu]```
 
-**Download a dataset**
+**نزّل مجموعة بيانات**
 
 ```nextclade dataset get -n [nextstrain/sars-cov-2/wuhan-hu-1/orfs] -o [dataset/]```
 
-**Run with a local dataset**
+**تشغيل مع مجموعة بيانات محلية**
 
 ```nextclade run -D [dataset/] -O [output/] [sequences.fasta]```
 

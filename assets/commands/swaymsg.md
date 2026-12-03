@@ -16,11 +16,11 @@ Send IPC commands to Sway compositor
 
 ```swaymsg -t get_outputs```
 
-**Get focused window**
+**الحصول على نافذة مركزة**
 
 ```swaymsg -t get_tree | jq '.. | select(.focused?)'```
 
-**Reload configuration**
+**إعادة تحميل الإعدادات**
 
 ```swaymsg reload```
 

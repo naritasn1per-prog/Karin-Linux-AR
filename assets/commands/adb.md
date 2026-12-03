@@ -51,7 +51,7 @@ The tool operates through a client-server architecture where the adb server runs
 > Direct command to the only running emulator
 
 **-s** _serial_
-> Direct command to device with specified serial number
+> الأمر المباشر إلى الجهاز مع الرقم التسلسلي المحدد
 
 **-t** _transport_id_
 > Direct command to device with given transport ID
@@ -78,7 +78,7 @@ The tool operates through a client-server architecture where the adb server runs
 > Copy file from device to computer
 
 **shell**
-> Open interactive shell or run command on device
+> افتح صدفة تفاعلية أو قم بتشغيل الأمر على الجهاز
 
 **logcat**
 > View device log output
@@ -87,7 +87,7 @@ The tool operates through a client-server architecture where the adb server runs
 > Set up port forwarding
 
 **reverse** _remote_ _local_
-> Set up reverse port forwarding
+> إعداد إعادة توجيه المنفذ العكسي
 
 **reboot**
 > Reboot the device (bootloader, recovery options available)

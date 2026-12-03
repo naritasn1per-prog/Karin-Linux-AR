@@ -51,7 +51,7 @@ Configure VirtualBox VM settings
 > RAM size in MB.
 
 **--cpus**=_n_
-> Number of CPUs.
+> عدد وحدات المعالجة المركزية.
 
 **--cpu-execution-cap**=_percent_
 > Limit CPU time per virtual CPU.
@@ -72,7 +72,7 @@ Configure VirtualBox VM settings
 > Video memory.
 
 **--graphicscontroller**=**none**|**vboxvga**|**vmsvga**|**vboxsvga**|**qemuramfb**
-> Virtual graphics controller.
+> تحكم الرسومات الظاهري.
 
 **--accelerate-3d**=**on**|**off**
 > 3D acceleration. Requires Guest Additions.
@@ -93,7 +93,7 @@ Configure VirtualBox VM settings
 > MAC address of the adapter.
 
 **--cable-connected**_N_=**on**|**off**
-> Virtual cable state.
+> دولة الكابل الظاهري.
 
 **--clipboard-mode**=**disabled**|**hosttoguest**|**guesttohost**|**bidirectional**
 > Clipboard sharing. Requires Guest Additions.

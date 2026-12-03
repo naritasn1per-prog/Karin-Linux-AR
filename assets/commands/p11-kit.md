@@ -71,7 +71,7 @@ manages PKCS#11 modules
 > Run in verbose mode with debug output.
 
 **-q, --quiet**
-> Run in quiet mode without warnings.
+> تشغيل في وضع هادئ دون تحذيرات.
 
 # DESCRIPTION
 

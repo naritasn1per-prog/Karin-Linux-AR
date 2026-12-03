@@ -1,12 +1,12 @@
 # TAGLINE
 
-automatic bug reporting tool alias
+اسم مستعار لأداة الإبلاغ التلقائي عن الأخطاء
 
 # TLDR
 
-This command is an **alias** of abrt-cli
+هذا الأمر **اسم مستعار** للأمر abrt-cli
 
-View documentation for the original command
+عرض توثيق الأمر الأصلي
 
 ```tldr abrt-cli```
 
@@ -16,7 +16,7 @@ View documentation for the original command
 
 # DESCRIPTION
 
-**abrt** is an alias for **abrt-cli**, the command-line interface for the Automatic Bug Reporting Tool. See **abrt-cli** for full documentation.
+**abrt** اسم مستعار للأمر **abrt-cli**، وهو واجهة سطر الأوامر لأداة الإبلاغ التلقائي عن الأخطاء. ارجع إلى **abrt-cli** للاطلاع على التوثيق الكامل.
 
 # INSTALL
 

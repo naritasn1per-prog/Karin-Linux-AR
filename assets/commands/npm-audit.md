@@ -16,7 +16,7 @@ scans for security vulnerabilities
 
 ```npm audit fix --force```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```npm audit --json```
 
@@ -39,13 +39,13 @@ scans for security vulnerabilities
 # PARAMETERS
 
 **fix**
-> Automatically install compatible updates to fix vulnerabilities.
+> تثبيت التحديثات المتوافقة تلقائيا لإصلاح نقاط الضعف.
 
 **--force**
 > Force updates to latest version, even with breaking changes.
 
 **--json**
-> Output results in JSON format.
+> يعرض النتائج بتنسيق JSON.
 
 **--omit** _TYPE_
 > Omit dependency type from audit (dev, optional, or peer). Replaces deprecated --production flag.
@@ -63,7 +63,7 @@ scans for security vulnerabilities
 > Display vulnerabilities in parseable output format.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

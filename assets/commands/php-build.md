@@ -27,10 +27,10 @@ builds PHP versions from source for use with phpenv or standalone
 # PARAMETERS
 
 **--definitions**
-> List available versions.
+> يسرد الإصدارات المتاحة.
 
 **-v**
-> Verbose mode.
+> وضع المخرجات المفصّلة.
 
 **-i** _file_
 > Read custom definitions.

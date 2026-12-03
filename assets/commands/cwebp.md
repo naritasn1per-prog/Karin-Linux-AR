@@ -79,7 +79,7 @@ Google WebP image encoder
 > Use multi-threading if available.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

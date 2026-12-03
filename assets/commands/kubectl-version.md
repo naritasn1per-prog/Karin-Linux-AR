@@ -8,11 +8,11 @@ shows client and server versions
 
 ```kubectl version```
 
-**Client version only**
+**إصدار العميل فقط**
 
 ```kubectl version --client```
 
-**Output as JSON**
+**إخراج النتائج بتنسيق JSON**
 
 ```kubectl version -o json```
 
@@ -37,10 +37,10 @@ shows client and server versions
 > Output format (json, yaml).
 
 **--short**
-> Short output format.
+> تنسيق المخرجات القصير.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

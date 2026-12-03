@@ -12,7 +12,7 @@ Generate allocation-free JSON methods for Go types
 
 ```jsongen -write Reply,Item -read Request```
 
-**Choose the output file**
+**اختر ملف الإخراج**
 
 ```jsongen -write Reply -o [out.go]```
 

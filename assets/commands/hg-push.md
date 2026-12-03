@@ -53,7 +53,7 @@ _DEST_
 > Push bookmark.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

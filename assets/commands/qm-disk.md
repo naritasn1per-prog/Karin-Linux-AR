@@ -45,7 +45,7 @@ Rescan for a **specific VM**
 > Move disk to different storage or different VM.
 
 **import** _vmid_ _source_ _storage_
-> Import external disk image as unused disk.
+> استيراد صورة قرص خارجي كقرص غير مستخدم.
 
 **rescan** [_options_]
 > Rescan storages for disk changes.

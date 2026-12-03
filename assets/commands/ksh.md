@@ -12,7 +12,7 @@ Korn shell, combining features of sh and csh
 
 ```ksh [script.ksh]```
 
-**Run a command string**
+**تشغيل سلسلة أوامر**
 
 ```ksh -c "[command]"```
 
@@ -39,7 +39,7 @@ Korn shell, combining features of sh and csh
 # PARAMETERS
 
 _SCRIPT_
-> Script file to execute.
+> ملف سكربت إلى نفّذ.
 
 **-c** _CMD_
 > Execute command string.
@@ -51,7 +51,7 @@ _SCRIPT_
 > Restricted shell (limits `cd`, path changes, and redirections). Equivalent to invoking as `rksh`.
 
 **-s**
-> Read commands from standard input.
+> قراءة الأوامر من الإدخال القياسي.
 
 **-o** _OPTION_
 > Set shell option (e.g., `vi`, `emacs`, `posix`, `noclobber`, `errexit`, `noglob`, `pipefail`).

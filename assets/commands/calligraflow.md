@@ -8,7 +8,7 @@ Diagramming and flowcharting application
 
 ```calligraflow```
 
-**Open a diagram file**
+**افتح ملف رسم تخطيطي**
 
 ```calligraflow [diagram.odg]```
 
@@ -25,10 +25,10 @@ Diagramming and flowcharting application
 > Show all options including Qt and KDE specific.
 
 **--author**
-> Show author information.
+> اعرض معلومات المؤلف.
 
 **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

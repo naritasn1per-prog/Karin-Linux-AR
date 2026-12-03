@@ -40,13 +40,13 @@ displays memory statistics for NUMA systems
 > Compact output.
 
 **-n**
-> Show original format.
+> اعرض تنسيق أصلي.
 
 **-s** _node_
-> Sort by node.
+> ترتيب حسب العقدة.
 
 **-z**
-> Skip zero values.
+> تخطي قيم الصفر.
 
 # DESCRIPTION
 

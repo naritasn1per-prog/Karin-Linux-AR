@@ -22,7 +22,7 @@ Count commits in repository
 > Count commits per author.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

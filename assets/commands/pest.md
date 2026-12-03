@@ -4,11 +4,11 @@ elegant PHP testing framework
 
 # TLDR
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```pest```
 
-**Run specific test**
+**تشغيل اختبار محدّد**
 
 ```pest --filter [test_name]```
 
@@ -16,7 +16,7 @@ elegant PHP testing framework
 
 ```pest --coverage```
 
-**Run in parallel**
+**تشغيل بالتوازي**
 
 ```pest --parallel```
 
@@ -24,11 +24,11 @@ elegant PHP testing framework
 
 ```pest --bail```
 
-**Watch for changes**
+**مراقبة التغييرات**
 
 ```pest --watch```
 
-**Show test list**
+**اعرض قائمة الاختبار**
 
 ```pest --list-tests```
 
@@ -43,13 +43,13 @@ elegant PHP testing framework
 # PARAMETERS
 
 **--filter** _PATTERN_
-> Filter tests by name.
+> اختبارات التصفية حسب الاسم.
 
 **--parallel**
-> Run in parallel.
+> تشغيل بالتوازي.
 
 **--coverage**
-> Generate coverage report.
+> توليد تقرير التغطية.
 
 **--bail**
 > Stop on first failure.
@@ -70,7 +70,7 @@ elegant PHP testing framework
 > Exclude test group.
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 # DESCRIPTION
 

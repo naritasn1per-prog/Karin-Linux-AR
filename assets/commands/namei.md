@@ -53,13 +53,13 @@ Show **all information** (long, modes, owners)
 > Vertical alignment of modes and owners
 
 **-Z, --context**
-> Show security context of each file
+> أظهر السياق الأمني لكل ملف
 
 **-h, --help**
-> Display help
+> يعرض المساعدة
 
 **-V, --version**
-> Display version
+> يعرض الإصدار
 
 # DESCRIPTION
 

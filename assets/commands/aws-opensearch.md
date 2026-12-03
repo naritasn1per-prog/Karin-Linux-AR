@@ -12,19 +12,19 @@ Manage OpenSearch Service domains for search and analytics.
 
 ```aws opensearch describe-domain --domain-name [domain_name]```
 
-**Get domain configuration**
+**الحصول على تكوين المجال**
 
 ```aws opensearch describe-domain-config --domain-name [domain_name]```
 
-**Create a new domain**
+**إنشاء نطاق جديد**
 
 ```aws opensearch create-domain --domain-name [domain_name] --engine-version OpenSearch_2.11 --cluster-config InstanceType=t3.small.search,InstanceCount=1```
 
-**Update domain configuration**
+**تحديث تكوين المجال**
 
 ```aws opensearch update-domain-config --domain-name [domain_name] --cluster-config InstanceType=r6g.large.search```
 
-**Delete a domain**
+**احذف نطاق**
 
 ```aws opensearch delete-domain --domain-name [domain_name]```
 
@@ -51,19 +51,19 @@ The service supports use cases including log analytics, full-text search, applic
 # PARAMETERS
 
 **list-domain-names**
-> List all domains in the account.
+> قم بإدراج جميع النطاقات في الحساب.
 
 **describe-domain**
-> Get domain status and configuration.
+> الحصول على حالة المجال والتكوين.
 
 **describe-domain-config**
-> Get detailed configuration settings.
+> الحصول على إعدادات التكوين مفصلة.
 
 **create-domain**
 > Create a new OpenSearch domain.
 
 **update-domain-config**
-> Modify domain settings.
+> تعديل إعدادات المجال.
 
 **delete-domain**
 > Remove a domain.

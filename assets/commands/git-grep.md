@@ -8,7 +8,7 @@ Search patterns in tracked files
 
 ```git grep "[pattern]"```
 
-**Search with line numbers**
+**البحث مع أرقام الأسطر**
 
 ```git grep -n "[pattern]"```
 
@@ -37,10 +37,10 @@ _REVISION_
 > Commit/branch to search.
 
 **-n**, **--line-number**
-> Show line numbers.
+> يعرض أرقام الأسطر.
 
 **-i**, **--ignore-case**
-> Case insensitive.
+> دون تمييز حالة الأحرف.
 
 **-l**, **--files-with-matches**
 > Show only filenames.
@@ -73,7 +73,7 @@ _REVISION_
 > Pattern argument; combine multiple **-e** with **--and**/**--or**/**--not**.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

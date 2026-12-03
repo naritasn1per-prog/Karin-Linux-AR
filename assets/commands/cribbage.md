@@ -4,7 +4,7 @@ classic cribbage card game against the computer
 
 # TLDR
 
-**Start a game**
+**بدء لعبة**
 
 ```cribbage```
 

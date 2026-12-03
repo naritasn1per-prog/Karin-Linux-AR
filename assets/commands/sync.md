@@ -33,10 +33,10 @@ Flush filesystem buffers to disk
 > Sync the file systems containing the specified files
 
 **--help**
-> Display help and exit
+> يعرض المساعدة ثم ينهي التنفيذ
 
 **--version**
-> Output version information and exit
+> يطبع معلومات الإصدار ثم ينهي التنفيذ
 
 # DESCRIPTION
 

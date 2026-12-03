@@ -47,7 +47,7 @@ _OUTPUT_
 > Number of decoding threads.
 
 **--frame** _N_
-> Extract specific frame from animation.
+> استخراج إطار معين من الرسوم المتحركة.
 
 **--jpeg**
 > Reconstruct exact JPEG if losslessly recompressed.
@@ -56,7 +56,7 @@ _OUTPUT_
 > Output bit depth.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

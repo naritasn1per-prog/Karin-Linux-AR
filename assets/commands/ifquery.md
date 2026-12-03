@@ -55,10 +55,10 @@ _INTERFACE_
 > Force the operation (used with some queries in ifupdown2).
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

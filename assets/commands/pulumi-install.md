@@ -8,7 +8,7 @@ Install Pulumi project dependencies and plugins
 
 ```pulumi install```
 
-**Install without language dependencies**
+**تثبيت بدون تبعيات اللغة**
 
 ```pulumi install --no-dependencies```
 
@@ -24,7 +24,7 @@ Install Pulumi project dependencies and plugins
 
 ```pulumi install --parallel [8]```
 
-**Use language version tools to set up the runtime**
+**استخدم أدوات إصدار اللغة لإعداد وقت التشغيل**
 
 ```pulumi install --use-language-version-tools```
 
@@ -35,7 +35,7 @@ Install Pulumi project dependencies and plugins
 # PARAMETERS
 
 **--no-dependencies**
-> Skip installing language dependencies.
+> تخطي تثبيت تبعيات اللغة.
 
 **--no-plugins**
 > Skip installing plugins.

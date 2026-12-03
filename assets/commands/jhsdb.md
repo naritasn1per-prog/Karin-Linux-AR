@@ -41,10 +41,10 @@ java HotSpot Serviceability Agent debugger
 > GUI HotSpot debugger.
 
 **jstack**
-> Print stack traces.
+> طباعة آثار كومة.
 
 **jmap**
-> Memory map tool.
+> أداة خريطة الذاكرة.
 
 **jinfo**
 > Configuration info.
@@ -53,10 +53,10 @@ java HotSpot Serviceability Agent debugger
 > Target process ID.
 
 **--core** _FILE_
-> Core dump file.
+> ملف تفريغ الأساسية.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

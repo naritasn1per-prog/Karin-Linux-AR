@@ -8,7 +8,7 @@ Convert PostScript to Encapsulated PostScript
 
 ```ps2epsi [input.ps] [output.epsi]```
 
-**Convert with preview**
+**تحويل مع المعاينة**
 
 ```ps2epsi [input.ps]```
 

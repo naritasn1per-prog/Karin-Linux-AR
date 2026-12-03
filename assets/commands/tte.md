@@ -66,7 +66,7 @@ _effect_
 
 **--no-color**
 
-> Draw the effect without color.
+> ارسم التأثير بدون لون.
 
 **--xterm-colors**
 
@@ -118,7 +118,7 @@ _effect_
 
 **-v**, **--version**
 
-> Print the version and exit.
+> يطبع الإصدار ثم ينهي التنفيذ.
 
 **--print-completion** _bash|zsh|powershell_
 

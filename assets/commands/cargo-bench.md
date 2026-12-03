@@ -109,7 +109,7 @@ Arguments after `--` are forwarded to the compiled benchmark binary, which is ho
 > Require `Cargo.lock` to remain unchanged.
 
 **--offline**
-> Do not access the network.
+> لا تدخل إلى الشبكة.
 
 # BENCHMARKING FRAMEWORKS
 

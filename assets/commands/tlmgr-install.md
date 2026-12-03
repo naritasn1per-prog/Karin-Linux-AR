@@ -4,11 +4,11 @@ Install TeX Live packages
 
 # TLDR
 
-**Install package**
+**تثبيت حزمة**
 
 ```tlmgr install [package]```
 
-**Install multiple packages**
+**تثبيت حزم متعددة**
 
 ```tlmgr install [package1] [package2]```
 
@@ -16,11 +16,11 @@ Install TeX Live packages
 
 ```tlmgr install --reinstall --with-doc --with-src [package]```
 
-**Dry run**
+**محاكاة التشغيل دون تطبيق التغييرات**
 
 ```tlmgr install --dry-run [package]```
 
-**Install from a local package file**
+**تثبيت من ملف حزمة محلية**
 
 ```tlmgr install --file [package.tar.xz]```
 
@@ -46,7 +46,7 @@ Install TeX Live packages
 > Reinstall even if the package already seems to be installed.
 
 **--no-depends**
-> Do not install dependencies.
+> لا تقم بتثبيت التبعيات.
 
 **--no-depends-at-all**
 > Also skip the platform-specific binary package. Implies **--no-depends**.

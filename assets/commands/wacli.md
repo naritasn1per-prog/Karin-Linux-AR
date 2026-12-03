@@ -60,7 +60,7 @@ WhatsApp CLI for local sync, search, and messaging
 > Download media for a specific message
 
 **send text** **--to** _recipient_ **--message** _text_
-> Send a text message to a contact or group
+> إرسال رسالة نصية إلى جهة اتصال أو مجموعة
 
 **send file** **--to** _recipient_ **--file** _path_ [_--caption text_] [_--filename name_]
 > Send a file with optional caption and display name override
@@ -72,7 +72,7 @@ WhatsApp CLI for local sync, search, and messaging
 > List all groups
 
 **groups rename** **--jid** _group_jid_ **--name** _new_name_
-> Rename a group
+> إعادة تسمية مجموعة
 
 **doctor**
 > Run diagnostics on the local store

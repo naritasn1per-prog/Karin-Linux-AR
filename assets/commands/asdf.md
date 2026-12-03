@@ -49,7 +49,7 @@ Note: the 0.16 release rewrote asdf in Go and removed the separate **global** an
 > List installed plugins
 
 **install** _plugin_ _version_
-> Install specific version
+> تثبيت إصدار معين
 
 **uninstall** _plugin_ _version_
 > Remove version
@@ -73,7 +73,7 @@ Note: the 0.16 release rewrote asdf in Go and removed the separate **global** an
 > Show the newest stable version available
 
 **current** [_plugin_]
-> Show current versions
+> اعرض الإصدارات الحالية
 
 **which** _command_
 > Show the path to the executable that would run

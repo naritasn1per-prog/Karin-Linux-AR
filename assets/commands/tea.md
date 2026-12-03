@@ -32,7 +32,7 @@ Gitea command-line client
 
 ```tea repos```
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```tea clone [owner/repo]```
 
@@ -79,16 +79,16 @@ Gitea command-line client
 > Track time on issues
 
 **notifications**
-> View and manage notifications
+> عرض وإدارة الإشعارات
 
 **comment**
 > Add comments to issues or pull requests
 
 **open**
-> Open repository in web browser
+> مستودع مفتوح في متصفح الويب
 
 **clone**
-> Clone a repository
+> استنسخ مستودعا
 
 # PARAMETERS
 
@@ -105,7 +105,7 @@ Gitea command-line client
 > Show help for command
 
 **--version**, **-v**
-> Show version
+> يعرض الإصدار
 
 # DESCRIPTION
 

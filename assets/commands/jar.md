@@ -55,7 +55,7 @@ Java Archive tool
 # PARAMETERS
 
 **-c**, **--create**
-> Create new archive.
+> إنشاء أرشيف جديد.
 
 **-x**, **--extract**
 > Extract archive.
@@ -67,7 +67,7 @@ Java Archive tool
 > Update existing archive.
 
 **-d**, **--describe-module**
-> Print the module descriptor or automatic module name.
+> طباعة واصف وحدة أو اسم وحدة التلقائي.
 
 **--validate**
 > Validate the contents of the JAR file.
@@ -82,7 +82,7 @@ Java Archive tool
 > Set entry point (main class).
 
 **-v**, **--verbose**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-0**, **--no-compress**
 > Store only (no compression).

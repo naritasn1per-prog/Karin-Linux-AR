@@ -8,11 +8,11 @@ ncurses based sudoku game
 
 ```nudoku```
 
-**Start a game with a specific difficulty**
+**ابدأ لعبة بصعوبة محددة**
 
 ```nudoku -d [easy|normal|hard]```
 
-**Start a game in black and white mode**
+**ابدأ اللعبة في وضع الأسود والأبيض**
 
 ```nudoku -c```
 
@@ -53,10 +53,10 @@ ncurses based sudoku game
 > Output a single puzzle to a PNG image file.
 
 **-h**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # PREVIEW
 

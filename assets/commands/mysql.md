@@ -4,7 +4,7 @@ command-line client
 
 # TLDR
 
-**Connect to database**
+**اتصل بقاعدة البيانات**
 
 ```mysql -u [username] -p [database]```
 
@@ -20,7 +20,7 @@ command-line client
 
 ```mysql -u [user] -p [database] < [script.sql]```
 
-**Connect with specific port**
+**الاتصال مع منفذ معين**
 
 ```mysql -h [host] -P [3306] -u [user] -p```
 
@@ -35,25 +35,25 @@ command-line client
 # PARAMETERS
 
 _DATABASE_
-> Database name.
+> اسم قاعدة البيانات.
 
 **-h** _HOST_
-> Server hostname.
+> اسم مضيف الخادم.
 
 **-u** _USER_
-> Username.
+> اسم المستخدم.
 
 **-p** [_PASSWORD_]
 > Password (prompts if empty).
 
 **-P** _PORT_
-> Port number.
+> رقم المنفذ.
 
 **-e** _COMMAND_
 > Execute SQL and exit.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

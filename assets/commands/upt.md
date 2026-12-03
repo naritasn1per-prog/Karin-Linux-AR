@@ -4,11 +4,11 @@ Unified command interface for native package managers
 
 # TLDR
 
-**Install a package**
+**تثبيت حزمة**
 
 ```upt install [package]```
 
-**Remove a package**
+**إزالة حزمة**
 
 ```upt remove [package]```
 
@@ -16,11 +16,11 @@ Unified command interface for native package managers
 
 ```upt upgrade [package]```
 
-**Upgrade all packages**
+**ترقية جميع الحزم**
 
 ```upt upgrade```
 
-**Update the package index**
+**تحديث فهرس الحزمة**
 
 ```upt update```
 
@@ -28,11 +28,11 @@ Unified command interface for native package managers
 
 ```upt search [query]```
 
-**List installed packages**
+**سرد الحزم المثبّتة**
 
 ```upt list```
 
-**Show package information**
+**اعرض معلومات الحزمة**
 
 ```upt info [package]```
 
@@ -47,10 +47,10 @@ Unified command interface for native package managers
 # PARAMETERS
 
 **install**
-> Install a package.
+> تثبيت حزمة.
 
 **remove**, **uninstall**
-> Remove a package.
+> يزيل حزمة.
 
 **upgrade** [_PACKAGE_]
 > Upgrade one package, or all packages when none is given.
@@ -62,7 +62,7 @@ Unified command interface for native package managers
 > Find packages.
 
 **list**
-> Show installed packages.
+> أظهر الحزم المثبتة.
 
 **info**, **show**
 > Show package details.

@@ -60,10 +60,10 @@ display information from a connected iOS device (libimobiledevice)
 > Verbose debugging output from libimobiledevice.
 
 **-h**, **--help**
-> Show help.
+> يعرض المساعدة.
 
 **-v**, **--version**
-> Show version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

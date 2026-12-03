@@ -16,7 +16,7 @@ Lightweight terminal-based database management TUI
 
 ```rainfrog --url sqlite://[path/to/db.sqlite]```
 
-**Connect with a specific driver**
+**التواصل مع سائق معين**
 
 ```rainfrog --url [connection_string] --driver [postgres]```
 
@@ -45,7 +45,7 @@ Lightweight terminal-based database management TUI
 > Database port.
 
 **--database** _NAME_
-> Database name.
+> اسم قاعدة البيانات.
 
 # DESCRIPTION
 

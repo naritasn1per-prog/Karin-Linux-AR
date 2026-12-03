@@ -24,11 +24,11 @@ Weblate translation management client
 
 ```wlc lock [project/component]```
 
-**Push changes to repository**
+**دفع التغييرات إلى مستودع**
 
 ```wlc push [project/component]```
 
-**Show component stats**
+**اعرض احصائيات المكوّن**
 
 ```wlc stats [project/component]```
 
@@ -70,7 +70,7 @@ Weblate translation management client
 > Output format (text, csv, json, html).
 
 **-o** _file_
-> Output to file.
+> يرسل المخرجات إلى ملف.
 
 # DESCRIPTION
 

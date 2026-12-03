@@ -20,15 +20,15 @@ NetExec FTP protocol module
 
 ```nxc ftp [target] -u [user] -p [password] --ls [/path]```
 
-**Print a remote file**
+**طباعة ملف بعيد**
 
 ```nxc ftp [target] -u [user] -p [password] --cat [/path/to/file]```
 
-**Download a file**
+**تحميل ملف**
 
 ```nxc ftp [target] -u [user] -p [password] --get [file]```
 
-**Upload a file**
+**رفع ملف**
 
 ```nxc ftp [target] -u [user] -p [password] --put [local_file] [remote_file]```
 
@@ -60,13 +60,13 @@ _target_
 > List all files, including hidden ones, in a directory (default **.**).
 
 **--cat** _file_
-> Display the contents of a remote file.
+> عرض محتويات ملف بعيد.
 
 **--get** _file_
-> Download a file.
+> تنزيل ملف.
 
 **--put** _local_file_ _remote_file_
-> Upload a file.
+> رفع ملف.
 
 # DESCRIPTION
 

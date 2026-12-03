@@ -16,7 +16,7 @@ interactive JSON viewer and jq filter editor
 
 ```jnv --default-filter '.[0]' [path/to/data.json]```
 
-**Use a custom configuration file**
+**استخدام ملف إعدادات مخصّص**
 
 ```jnv -c [path/to/config.toml] [path/to/data.json]```
 
@@ -43,10 +43,10 @@ _INPUT_
 > Write the current JSON result to stdout when exiting.
 
 **-h**, **--help**
-> Print help information.
+> يطبع معلومات المساعدة.
 
 **-V**, **--version**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

@@ -12,7 +12,7 @@ converts PAM/PNM images to GIF format
 
 ```pamtogif -interlace [input.pam] > [output.gif]```
 
-**Set transparent color**
+**تعيين لون شفاف**
 
 ```pamtogif -transparent [#ffffff] [input.pam] > [output.gif]```
 

@@ -77,13 +77,13 @@ gunzip preserves the original file's name, timestamp, and permissions stored in 
 > Restore original name/timestamp (default).
 
 **-q**, **--quiet**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **-r**, **--recursive**
-> Recurse into directories.
+> يعالج المجلدات الفرعية تكراريًا.
 
 **-t**, **--test**
-> Test integrity.
+> يتحقّق من سلامة البيانات.
 
 **-S** _suffix_, **--suffix** _suffix_
 > Use the given suffix instead of .gz.

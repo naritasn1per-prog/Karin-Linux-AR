@@ -20,7 +20,7 @@ NVMe storage command line interface utility
 
 ```sudo nvme smart-log [/dev/nvme0]```
 
-**Show error log entries**
+**اعرض إدخالات سجل الخطأ**
 
 ```sudo nvme error-log [/dev/nvme0]```
 
@@ -28,7 +28,7 @@ NVMe storage command line interface utility
 
 ```sudo nvme format [/dev/nvme0n1]```
 
-**Download firmware to a device**
+**تنزيل البرامج الثابتة إلى جهاز**
 
 ```sudo nvme fw-download [/dev/nvme0] --fw=[firmware.bin]```
 
@@ -67,7 +67,7 @@ NVMe storage command line interface utility
 > Download firmware image to the device.
 
 **fw-activate** _DEVICE_
-> Activate a downloaded firmware image.
+> تفعيل صورة البرامج الثابتة التي تم تنزيلها.
 
 **sanitize** _DEVICE_
 > Perform a sanitize operation (secure erase).

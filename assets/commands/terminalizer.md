@@ -28,7 +28,7 @@ Record terminal sessions as GIF
 
 ```terminalizer render [filename.yml] -q [50] -s [2] -o [output.gif]```
 
-**Play at double speed**
+**اللعب بسرعة مضاعفة**
 
 ```terminalizer play [filename.yml] -s [0.5]```
 
@@ -96,7 +96,7 @@ Record terminal sessions as GIF
 > Multiply the frame delays by this factor (play, default: 1).
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

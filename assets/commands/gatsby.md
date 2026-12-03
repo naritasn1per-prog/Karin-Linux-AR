@@ -12,7 +12,7 @@ React-based static site generator
 
 ```gatsby new [site-name] [https://github.com/user/starter]```
 
-**Start development server**
+**تشغيل خادم التطوير**
 
 ```gatsby develop```
 
@@ -20,7 +20,7 @@ React-based static site generator
 
 ```gatsby develop -H [0.0.0.0] -p [8000]```
 
-**Build for production**
+**البناء لبيئة الإنتاج**
 
 ```gatsby build```
 
@@ -43,10 +43,10 @@ React-based static site generator
 # SUBCOMMANDS
 
 **new** [_rootPath_] [_starter_]
-> Create new site.
+> إنشاء موقع جديد.
 
 **develop**
-> Start development server.
+> يشغّل خادم التطوير.
 
 **build**
 > Build production site.
@@ -67,7 +67,7 @@ React-based static site generator
 > Commands relating to Gatsby plugins.
 
 **telemetry** [_--enable|--disable_]
-> Enable or disable anonymous analytics collection.
+> تمكين أو تعطيل جمع التحليلات المجهولة.
 
 **feedback** [_--enable|--disable_]
 > Opt in or out of feedback requests.
@@ -84,7 +84,7 @@ React-based static site generator
 > Set port for develop/serve (default: 8000 for develop, 9000 for serve).
 
 **-o**, **--open**
-> Open the site in the default browser.
+> افتح الموقع في المتصفح الافتراضي.
 
 **-S**, **--https**
 > Use HTTPS for the development server.
@@ -114,7 +114,7 @@ React-based static site generator
 > Turn on verbose output.
 
 **--no-color**
-> Turn off the color in output.
+> إيقاف تشغيل اللون في الإخراج.
 
 **--json**
 > Turn on the JSON logger.

@@ -36,7 +36,7 @@ switches Bluetooth USB dongles between HID and HCI modes
 > Device path relative to /sys, as in udev's %p (e.g. /devices/pci0000:00/...). Required.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

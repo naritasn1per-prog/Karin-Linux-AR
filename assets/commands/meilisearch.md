@@ -4,7 +4,7 @@ fast, typo-tolerant search engine
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```meilisearch```
 
@@ -37,13 +37,13 @@ fast, typo-tolerant search engine
 > Database directory.
 
 **--http-addr** _addr_
-> Listen address.
+> عنوان الاستماع.
 
 **--env** _mode_
 > Environment (development/production).
 
 **--max-indexing-memory** _size_
-> Memory limit for indexing.
+> حد الذاكرة للفهرسة.
 
 **--log-level** _level_
 > Logging level.

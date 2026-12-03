@@ -48,10 +48,10 @@ Perform low-level public key operations
 > Recover the original data from a signature. RSA only.
 
 **-encrypt**
-> Encrypt the input data using a public key.
+> تشفير بيانات الإدخال باستخدام مفتاح عام.
 
 **-decrypt**
-> Decrypt the input data using a private key.
+> فك تشفير بيانات الإدخال باستخدام مفتاح خاص.
 
 **-derive**
 > Derive a shared secret using a peer public key (ECDH/DH).

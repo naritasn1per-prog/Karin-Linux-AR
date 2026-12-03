@@ -45,7 +45,7 @@ Process bibliographic references in troff documents
 > Bare mode; suppress automatic numbering
 
 **-c** _fields_
-> Capitalize fields as specified
+> رسملة الحقول كما هو محدد
 
 **-k** _field_
 > Use specified field as citation key

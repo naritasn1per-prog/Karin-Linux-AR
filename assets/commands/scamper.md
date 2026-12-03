@@ -16,7 +16,7 @@ Internet measurement tool for traceroute and probing
 
 ```scamper -c "trace" -f [targets.txt]```
 
-**Output to file**
+**كتابة المخرجات إلى ملف**
 
 ```scamper -c "trace" -o [output.warts] -i [target]```
 
@@ -48,7 +48,7 @@ Internet measurement tool for traceroute and probing
 > Target file.
 
 **-o** _FILE_
-> Output file.
+> ملف المخرجات.
 
 **-p** _RATE_
 > Packets per second.

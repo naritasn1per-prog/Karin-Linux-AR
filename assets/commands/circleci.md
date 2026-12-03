@@ -20,7 +20,7 @@ CLI for CircleCI continuous integration platform
 
 ```circleci config process [.circleci/config.yml]```
 
-**Create new project**
+**إنشاء مشروع جديد**
 
 ```circleci project create```
 
@@ -78,7 +78,7 @@ Local execution requires Docker and runs individual jobs in containers that mirr
 > Manage pipelines
 
 **version**
-> Show version
+> يعرض الإصدار
 
 # PARAMETERS
 
@@ -89,7 +89,7 @@ Local execution requires Docker and runs individual jobs in containers that mirr
 > CircleCI host URL
 
 **--debug**
-> Enable debug output
+> يفعّل مخرجات تصحيح الأخطاء
 
 **--skip-update-check**
 > Skip update check

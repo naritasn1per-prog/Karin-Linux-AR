@@ -33,7 +33,7 @@ Launch MOC in a **specific directory**
 ```mocp --play```
 ```mocp --stop```
 
-**Stop the server**
+**أوقف الخادم**
 
 ```mocp -x```
 
@@ -59,7 +59,7 @@ Launch MOC in a **specific directory**
 > Stop playback
 
 **-P, --pause**
-> Pause playback
+> يوقف التشغيل مؤقتًا
 
 **-U, --unpause**
 > Resume from pause
@@ -68,19 +68,19 @@ Launch MOC in a **specific directory**
 > Toggle between play and pause states
 
 **-f, --next**
-> Play next song
+> تشغيل الأغنية التالية
 
 **-r, --previous**
-> Play previous song
+> تشغيل الأغنية السابقة
 
 **-q, --enqueue**
-> Add files to queue without starting interface
+> إضافة ملفات إلى قائمة الانتظار دون بدء واجهة
 
 **-a, --append**
 > Append files, directories, or playlists
 
 **-c, --clear**
-> Clear the playlist
+> امسح قائمة التشغيل
 
 **-k _N_, --seek _N_**
 > Seek forward/backward by N seconds (use +/- prefix)
@@ -95,7 +95,7 @@ Launch MOC in a **specific directory**
 > Load specified theme file
 
 **-C _file_, --config**
-> Use alternate configuration file
+> يستخدم ملف إعدادات بديلًا
 
 **-m, --music-dir**
 > Start in configured MusicDir

@@ -60,10 +60,10 @@ Interactive emoji guide for commit messages
 > Sync emoji list with the repo.
 
 **-v**, **--version**
-> Print installed version.
+> طباعة النسخة المثبتة.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

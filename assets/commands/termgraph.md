@@ -16,7 +16,7 @@ Draw graphs in the terminal
 
 ```termgraph --color [red] [data.txt]```
 
-**Create vertical bar chart**
+**إنشاء شريط عمودي الرسم البياني**
 
 ```termgraph --vertical [data.txt]```
 
@@ -55,7 +55,7 @@ Draw graphs in the terminal
 > String appended to all data points.
 
 **--no-labels**
-> Hide label column.
+> إخفاء عمود التسمية.
 
 **--no-values**
 > Hide values at end of bars.
@@ -67,7 +67,7 @@ Draw graphs in the terminal
 > Bar color(s): red, blue, green, magenta, yellow, black, cyan.
 
 **--vertical**
-> Display vertical bars.
+> عرض أشرطة عمودية.
 
 **--stacked**
 > Display stacked bar chart.
@@ -94,7 +94,7 @@ Draw graphs in the terminal
 > Custom delimiter (default: comma or space).
 
 **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 # DESCRIPTION
 

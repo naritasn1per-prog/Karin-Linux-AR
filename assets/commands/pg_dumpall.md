@@ -27,13 +27,13 @@ extracts all PostgreSQL databases including cluster-wide objects like roles
 # PARAMETERS
 
 **-h**, **--host** _host_
-> Database server host.
+> مضيف خادم قاعدة البيانات.
 
 **-U**, **--username** _name_
 > Connect as user.
 
 **-p**, **--port** _port_
-> Server port.
+> منفذ الخادم.
 
 **-g**, **--globals-only**
 > Only roles and tablespaces.
@@ -48,7 +48,7 @@ extracts all PostgreSQL databases including cluster-wide objects like roles
 > Add DROP statements.
 
 **-f** _file_
-> Output file.
+> ملف المخرجات.
 
 # DESCRIPTION
 

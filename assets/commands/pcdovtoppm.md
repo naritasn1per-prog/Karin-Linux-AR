@@ -45,7 +45,7 @@ Create an index image for a Kodak Photo CD
 > Use black background (default).
 
 **-w**
-> Use white background.
+> استخدم الخلفية البيضاء.
 
 # DESCRIPTION
 

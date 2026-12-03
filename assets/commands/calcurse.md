@@ -58,7 +58,7 @@ The interactive interface shows a monthly calendar, appointments list, and todo 
 > Print appointments for specified date
 
 **-n, --next**
-> Print next appointment
+> اطبع الموعد التالي
 
 **-r, --range** _days_
 > Print appointments within range of days

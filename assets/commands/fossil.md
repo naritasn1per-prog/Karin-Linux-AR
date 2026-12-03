@@ -8,15 +8,15 @@ distributed version control with integrated project management
 
 ```fossil init [repo.fossil]```
 
-**Clone a repository**
+**استنساخ مستودع**
 
 ```fossil clone [url] [repo.fossil]```
 
-**Open repository in directory**
+**افتح المستودع في الدليل**
 
 ```fossil open [repo.fossil]```
 
-**Check status**
+**التحقّق من الحالة**
 
 ```fossil status```
 
@@ -43,16 +43,16 @@ distributed version control with integrated project management
 # SUBCOMMANDS
 
 **init**
-> Create new repository.
+> أنشئ مستودعاً جديداً.
 
 **clone**
-> Clone a repository.
+> استنسخ مستودعاً.
 
 **open**
 > Open repository checkout.
 
 **status**
-> Show working copy status.
+> إظهار حالة نسخة العمل.
 
 **add**
 > Add files.
@@ -70,7 +70,7 @@ distributed version control with integrated project management
 > Revert files to their committed state.
 
 **branch**
-> Create or list branches.
+> إنشاء أو قائمة الفروع.
 
 **pull**
 > Pull from remote.
@@ -93,7 +93,7 @@ distributed version control with integrated project management
 > SQLite database file containing repository, wiki, tickets, and all metadata.
 
 **~/.fossil**
-> User settings and global ignore patterns.
+> إعدادات المستخدم وأنماط تجاهل عالمية.
 
 # DESCRIPTION
 

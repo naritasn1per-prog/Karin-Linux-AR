@@ -12,7 +12,7 @@ bitmap font to SFNT converter
 
 ```fonttosfnt -o [output.otb] [input.pcf]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```fonttosfnt -v -o [output.ttf] [input.bdf]```
 
@@ -30,19 +30,19 @@ _INPUT-FILES_
 > BDF or PCF font files.
 
 **-o** _FILE_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-g** _N_
-> Gamma correction value.
+> قيمة تصحيح جاما.
 
 **-m**
 > Merge glyphs into single font.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

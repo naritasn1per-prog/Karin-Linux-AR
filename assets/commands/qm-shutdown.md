@@ -35,13 +35,13 @@ Shutdown with **timeout**
 # PARAMETERS
 
 **vmid**
-> The numeric ID of the virtual machine
+> المعرّف الرقمي للآلة الافتراضية
 
 **--timeout** _seconds_
 > Maximum time to wait for the VM to shut down
 
 **--keepActive** _boolean_
-> Do not deactivate storage volumes after shutdown
+> لا تقم بإلغاء تنشيط أحجام التخزين بعد إيقاف التشغيل
 
 **--skiplock** _boolean_
 > Skip lock check (root only)

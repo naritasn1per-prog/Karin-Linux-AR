@@ -65,19 +65,19 @@ website copier that downloads websites to a local directory for offline browsing
 > Set link depth limit (default: unlimited for mirror mode)
 
 **-m** _N_, **--max-files** _N_
-> Maximum number of files to download
+> الحد الأقصى لعدد الملفات المراد تنزيلها
 
 **-M** _N_, **--max-size** _N_
-> Maximum total size in bytes
+> الحد الأقصى لإجمالي الحجم بالبايت
 
 **-E** _N_, **--max-time** _N_
-> Maximum mirror time in seconds
+> الحد الأقصى لوقت المرآة بالثواني
 
 **-A** _N_, **--max-rate** _N_
 > Maximum transfer rate (bytes/second)
 
 **-c** _N_, **--sockets** _N_
-> Number of simultaneous connections
+> عدد الاتصالات المتزامنة
 
 **-T** _N_, **--timeout** _N_
 > Connection timeout in seconds
@@ -86,13 +86,13 @@ website copier that downloads websites to a local directory for offline browsing
 > Number of retry attempts
 
 **-P**, **--proxy** _HOST:PORT_
-> Use proxy server
+> استخدم خادم الوكيل
 
 **-K** _N_, **--keep-links** _N_
 > Keep original link format (0=relative, 2=absolute)
 
 **-x**, **--replace-external**
-> Replace external links with error page
+> استبدال الروابط الخارجية بصفحة الخطأ
 
 **-n**, **--near**
 > Get non-HTML files near links
@@ -104,7 +104,7 @@ website copier that downloads websites to a local directory for offline browsing
 > Quiet mode, no output
 
 **-v**, **--verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-s0**, **--robots=0**
 > Ignore robots.txt
@@ -116,10 +116,10 @@ website copier that downloads websites to a local directory for offline browsing
 > Structure type for saved files naming convention
 
 **-%c** _N_
-> Maximum number of connections per second
+> الحد الأقصى لعدد الاتصالات في الثانية
 
 **-h**, **--help**
-> Display help
+> يعرض المساعدة
 
 # FILTERS
 

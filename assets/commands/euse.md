@@ -79,10 +79,10 @@ The tool edits the **USE** variable in **/etc/portage/make.conf**, or **/etc/por
 > Suboption: show only local (package-specific) USE flags.
 
 **-h, --help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-v, -V, --version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # CONFIGURATION
 

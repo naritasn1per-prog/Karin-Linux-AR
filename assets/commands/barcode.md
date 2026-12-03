@@ -28,7 +28,7 @@ Generate barcodes in PostScript format.
 
 ```barcode -b "[data]" -n -o [output.ps]```
 
-**Set custom dimensions**
+**تعيين أبعاد مخصصة**
 
 ```barcode -b "[data]" -g [100x50] -o [output.ps]```
 

@@ -16,7 +16,7 @@ Qt-based audio player with Winamp skins
 
 ```qmmp --enqueue [files]```
 
-**Play and exit**
+**اللعب والخروج**
 
 ```qmmp --play [file.mp3]```
 
@@ -39,7 +39,7 @@ Qt-based audio player with Winamp skins
 # PARAMETERS
 
 **--enqueue**
-> Add to queue.
+> أضف إلى قائمة الانتظار.
 
 **--play**
 > Start playback.

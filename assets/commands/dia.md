@@ -8,7 +8,7 @@ diagram and flowchart creation program
 
 ```dia```
 
-**Open a diagram file**
+**افتح ملف رسم تخطيطي**
 
 ```dia [diagram.dia]```
 
@@ -53,7 +53,7 @@ _FILE_
 > Start without splash screen.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

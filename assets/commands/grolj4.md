@@ -26,7 +26,7 @@ _FILE_
 > Groff intermediate output.
 
 **-c** _N_
-> Number of copies.
+> عدد النسخ.
 
 **-d** _DUPLEX_
 > Duplex mode (1=long, 2=short).
@@ -35,7 +35,7 @@ _FILE_
 > Font directory.
 
 **-l**
-> Landscape orientation.
+> الاتجاه الأفقي.
 
 **-p** _SIZE_
 > Paper size.
@@ -44,10 +44,10 @@ _FILE_
 > Line thickness in thousandths of an em (default 40).
 
 **-v**, **--version**
-> Show version information and exit.
+> يعرض معلومات الإصدار ثم ينهي التنفيذ.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

@@ -8,7 +8,7 @@ GNOME personal information management application
 
 ```evolution```
 
-**Start with specific component**
+**ابدأ بمكون محدد**
 
 ```evolution --component=[mail|calendar|contacts]```
 
@@ -49,7 +49,7 @@ GNOME personal information management application
 > Start in express mode.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -20,7 +20,7 @@ package repository searcher
 
 ```conda search --info [package_name]```
 
-**Search for a specific platform**
+**البحث عن منصة محددة**
 
 ```conda search --platform [linux-64] [package_name]```
 
@@ -43,7 +43,7 @@ package repository searcher
 > Do not search default or .condarc channels; only search specified channels.
 
 **--json**
-> Output in JSON format.
+> يعرض المخرجات بتنسيق JSON.
 
 **-v**, **--verbose**
 > Use once for info, twice for debug, three times for trace.
@@ -51,10 +51,10 @@ package repository searcher
 # CONFIGURATION
 
 **~/.condarc**
-> User-level conda configuration for channels, package settings, and solver options.
+> إعدادات conda على مستوى المستخدم للقنوات وإعدادات الحزم وخيارات محلّل التبعيات.
 
 **/opt/conda/.condarc**
-> System-wide conda configuration.
+> إعدادات conda على مستوى النظام.
 
 # DESCRIPTION
 

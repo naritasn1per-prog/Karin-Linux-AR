@@ -8,7 +8,7 @@ Convert source code to syntax-highlighted output
 
 ```source-highlight -i [file.java] -o [file.html]```
 
-**Highlight with automatic language detection**
+**تسليط الضوء مع الكشف التلقائي عن اللغة**
 
 ```source-highlight [file.py]```
 
@@ -16,7 +16,7 @@ Convert source code to syntax-highlighted output
 
 ```source-highlight -s [cpp] -i [file.cc]```
 
-**Output to a different format**
+**الإخراج إلى تنسيق مختلف**
 
 ```source-highlight -f [latex] -i [file.c] -o [file.tex]```
 
@@ -61,7 +61,7 @@ Convert source code to syntax-highlighted output
 > List all supported source languages.
 
 **--outlang-list**
-> List all supported output formats.
+> قائمة جميع تنسيقات الإخراج المدعومة.
 
 **--lang-def** _file_
 > Use custom language definition file.
@@ -76,7 +76,7 @@ Convert source code to syntax-highlighted output
 > Set tab width (default: 8).
 
 **--title** _string_
-> Set document title.
+> تعيين عنوان المستند.
 
 **--css** _file_
 > Use CSS file for HTML output.
@@ -85,10 +85,10 @@ Convert source code to syntax-highlighted output
 > Create a standalone document.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

@@ -16,11 +16,11 @@ GNU C/C++ compiler collection
 
 ```gcc -g [source.c] -o [output]```
 
-**Compile with optimization**
+**التصريف مع تفعيل التحسين**
 
 ```gcc -O2 [source.c] -o [output]```
 
-**Compile multiple files**
+**تصريف عدة ملفات**
 
 ```gcc [file1.c] [file2.c] -o [output]```
 
@@ -36,7 +36,7 @@ GNU C/C++ compiler collection
 
 ```gcc -std=c11 [source.c] -o [output]```
 
-**Include header directory**
+**تضمين رأس الدليل**
 
 ```gcc -I[/path/to/headers] [source.c] -o [output]```
 
@@ -58,19 +58,19 @@ GCC is the standard compiler on most Unix-like systems and supports extensive op
 > Compile to object file, don't link.
 
 **-o** _file_
-> Output file name.
+> اسم ملف المخرجات.
 
 **-g**
 > Include debugging information.
 
 **-Wall**
-> Enable common warnings.
+> تمكين التحذيرات الشائعة.
 
 **-Wextra**
-> Enable additional warnings.
+> تمكين تحذيرات إضافية.
 
 **-Werror**
-> Treat warnings as errors.
+> يعامل التحذيرات كأخطاء.
 
 **-O** _level_
 > Optimization level (0, 1, 2, 3, s, fast).
@@ -79,13 +79,13 @@ GCC is the standard compiler on most Unix-like systems and supports extensive op
 > Add include directory.
 
 **-L** _dir_
-> Add library search directory.
+> إضافة مكتبة البحث الدليل.
 
 **-l** _lib_
 > Link with library.
 
 **-D** _name_[=_value_]
-> Define preprocessor macro.
+> يعرّف ماكرو للمعالج المسبق.
 
 **-std=** _standard_
 > C language standard (c89, c99, c11, c17, c23).
@@ -97,10 +97,10 @@ GCC is the standard compiler on most Unix-like systems and supports extensive op
 > Compile to assembly, don't assemble.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-static**
-> Prevent linking with shared libraries.
+> منع الربط مع المكتبات المشتركة.
 
 # CAVEATS
 

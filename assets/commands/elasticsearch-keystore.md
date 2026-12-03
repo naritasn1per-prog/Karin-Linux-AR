@@ -60,10 +60,10 @@ Manage encrypted Elasticsearch secure settings
 > Add one or more settings (prompts for values).
 
 **add-file** (_setting_ _path_)...
-> Add one or more settings from files.
+> إضافة واحد أو أكثر من الإعدادات من الملفات.
 
 **remove** _settings_...
-> Remove one or more settings.
+> إزالة واحد أو أكثر من الإعدادات.
 
 **show** [**-o** _file_] _setting_
 > Display the value of a single setting.
@@ -92,7 +92,7 @@ Manage encrypted Elasticsearch secure settings
 > Write the setting to a file (used with show).
 
 **-h**, **--help**
-> Display help.
+> يعرض المساعدة.
 
 **-s**, **--silent**
 > Show minimal output.

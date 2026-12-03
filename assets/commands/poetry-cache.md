@@ -8,7 +8,7 @@ Manage Poetry's package download cache
 
 ```poetry cache list```
 
-**Clear cache for specific package**
+**امسح ذاكرة التخزين المؤقت لحزمة محددة**
 
 ```poetry cache clear [cache_name] --all```
 
@@ -29,7 +29,7 @@ Manage Poetry's package download cache
 > Clear a specific cache.
 
 **--all**
-> Clear all entries in cache.
+> مسح جميع الإدخالات في ذاكرة التخزين المؤقت.
 
 # DESCRIPTION
 

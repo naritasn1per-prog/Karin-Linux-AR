@@ -8,11 +8,11 @@ No-frills time tracking toolkit for the command line
 
 ```hours```
 
-**View a time tracking report**
+**عرض تقرير تتبع الوقت**
 
 ```hours report```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```hours stats```
 

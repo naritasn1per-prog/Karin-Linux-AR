@@ -71,7 +71,7 @@ Branches parallel git: each Capy branch holds its own secret state and access li
 > Pull a credential from a linked provider into `.env`.
 
 **rotate** [_var_]
-> Rotate a managed credential.
+> قم بتدوير اعتماد مُدار.
 
 **invite** _email_
 > Invite a teammate (code travels out-of-band).
@@ -83,10 +83,10 @@ Branches parallel git: each Capy branch holds its own secret state and access li
 > Remove a teammate with cryptographic revocation.
 
 **users**
-> Interactive member management.
+> إدارة الأعضاء التفاعلية.
 
 **org**
-> List or switch organizations.
+> قائمة أو تبديل المنظمات.
 
 **branch**, **checkout** _branch_
 > List/switch Capy branches; **checkout -b** creates.

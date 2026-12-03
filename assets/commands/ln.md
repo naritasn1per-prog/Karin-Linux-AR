@@ -4,11 +4,11 @@ creates links between files
 
 # TLDR
 
-**Create symbolic link**
+**إنشاء رابط رمزي**
 
 ```ln -s [target] [linkname]```
 
-**Create hard link**
+**إنشاء رابط الثابت**
 
 ```ln [target] [linkname]```
 
@@ -16,15 +16,15 @@ creates links between files
 
 ```ln -sf [target] [linkname]```
 
-**Create link in directory**
+**إنشاء رابط في الدليل**
 
 ```ln -s [target] [directory/]```
 
-**Create relative symbolic link**
+**إنشاء ارتباط رمزي نسبي**
 
 ```ln -sr [target] [linkname]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```ln -sv [target] [linkname]```
 
@@ -47,16 +47,16 @@ _LINKNAME_
 > Force, overwrite existing.
 
 **-r**
-> Create relative symbolic link.
+> إنشاء ارتباط رمزي نسبي.
 
 **-v**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-n**
 > Don't dereference symlinks.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

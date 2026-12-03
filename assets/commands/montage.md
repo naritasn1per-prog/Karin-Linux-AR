@@ -12,7 +12,7 @@ creates composite images by joining multiple images together
 
 ```montage [*.jpg] -tile [3x2] [output.jpg]```
 
-**Set thumbnail size**
+**ضبط حجم الصورة المصغرة**
 
 ```montage [*.jpg] -geometry [200x200+5+5] [output.jpg]```
 
@@ -20,7 +20,7 @@ creates composite images by joining multiple images together
 
 ```montage [*.jpg] -label "%f" [output.jpg]```
 
-**Set background color**
+**ضبط لون الخلفية**
 
 ```montage [*.jpg] -background [white] [output.jpg]```
 
@@ -47,13 +47,13 @@ The tool is useful for creating contact sheets, thumbnails galleries, and image 
 > Thumbnail size and spacing.
 
 **-label** _string_
-> Label for each image.
+> تسمية لكل صورة.
 
 **-title** _string_
 > Title for montage.
 
 **-background** _color_
-> Background color.
+> لون الخلفية.
 
 **-border** _geometry_
 > Border size.

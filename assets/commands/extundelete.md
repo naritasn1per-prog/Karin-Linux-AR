@@ -36,10 +36,10 @@ Works best when run immediately after deletion before journal wraps.
 > Restore all recoverable files
 
 **--restore-file** _path_
-> Restore specific file
+> استعادة ملف معين
 
 **--restore-directory** _path_
-> Restore specific directory
+> استعادة دليل محدد
 
 **--after** _time_
 > Only restore files deleted after Unix timestamp

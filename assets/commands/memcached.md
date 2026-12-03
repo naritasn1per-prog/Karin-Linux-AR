@@ -8,7 +8,7 @@ high-performance, distributed memory caching system
 
 ```memcached```
 
-**Start with specific memory**
+**ابدأ بذاكرة محددة**
 
 ```memcached -m [256]```
 
@@ -16,11 +16,11 @@ high-performance, distributed memory caching system
 
 ```memcached -p [11211]```
 
-**Run as daemon**
+**التشغيل كخدمة في الخلفية**
 
 ```memcached -d -u [memcache]```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```memcached -vv```
 
@@ -38,25 +38,25 @@ high-performance, distributed memory caching system
 > TCP port (default 11211).
 
 **-m** _MB_
-> Memory limit in megabytes.
+> حد الذاكرة بالميغابايت.
 
 **-c** _connections_
 > Max simultaneous connections.
 
 **-d**
-> Run as daemon.
+> يشغّل البرنامج كخدمة في الخلفية.
 
 **-u** _user_
-> Run as user.
+> يشغّل العملية بصلاحيات المستخدم المحدّد.
 
 **-l** _ip_
-> Listen address.
+> عنوان الاستماع.
 
 **-v**, **-vv**
-> Verbose output.
+> يعرض مخرجات مفصّلة.
 
 **-t** _threads_
-> Number of threads.
+> عدد خيوط التنفيذ.
 
 # DESCRIPTION
 

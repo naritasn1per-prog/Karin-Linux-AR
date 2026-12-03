@@ -4,7 +4,7 @@ Control running xscreensaver daemon
 
 # TLDR
 
-**Activate screensaver immediately**
+**تفعيل شاشة التوقف على الفور**
 
 ```xscreensaver-command -activate```
 
@@ -24,7 +24,7 @@ Control running xscreensaver daemon
 
 ```xscreensaver-command -exit```
 
-**Show current status**
+**اعرض الحالة الحالية**
 
 ```xscreensaver-command -time```
 
@@ -45,7 +45,7 @@ Control running xscreensaver daemon
 > Simulate user activity; unblank screen.
 
 **-lock**
-> Lock screen immediately.
+> قفل الشاشة على الفور.
 
 **-cycle**
 > Switch to next screensaver hack.

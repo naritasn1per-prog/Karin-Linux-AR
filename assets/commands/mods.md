@@ -12,11 +12,11 @@ AI assistant for the command line by Charm
 
 ```cat [file.py] | mods "[review this code for bugs]"```
 
-**Select a specific model**
+**اختر نموذجًا محددًا**
 
 ```mods -m [gpt-4o] "[summarise this]"```
 
-**Continue the last conversation**
+**أكمل المحادثة الأخيرة**
 
 ```mods -C "[and how would I test that?]"```
 
@@ -70,10 +70,10 @@ _PROMPT_
 > Include the CLI prompt arguments in the response.
 
 **--max-tokens** _N_
-> Limit the response length.
+> الحد من طول الاستجابة.
 
 **--no-limit**
-> Do not restrict the response length.
+> لا تقيد طول الاستجابة.
 
 **--word-wrap** _WIDTH_
 > Wrap output at the given column (default: 80).
@@ -91,7 +91,7 @@ _PROMPT_
 > Resume the most recent conversation.
 
 **-s**, **--show** _NAME_
-> Print a saved conversation.
+> اطبع محادثة محفوظة.
 
 **--no-cache**
 > Do not persist the conversation to the cache.

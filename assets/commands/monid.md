@@ -92,7 +92,7 @@ Print the **authenticated identity**
 > Show help for the CLI or a subcommand.
 
 **-V**, **--version**
-> Print the CLI version.
+> يطبع إصدار واجهة سطر الأوامر.
 
 # DESCRIPTION
 

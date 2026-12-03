@@ -8,11 +8,11 @@ Manage ZeroTier cryptographic identities
 
 ```zerotier-idtool generate```
 
-**Generate identity files**
+**توليد ملفات الهوية**
 
 ```zerotier-idtool generate [identity.secret] [identity.public]```
 
-**Generate an identity with a vanity address prefix**
+**توليد هوية مع بادئة عنوان الغرور**
 
 ```zerotier-idtool generate [identity.secret] [identity.public] [abc]```
 
@@ -24,7 +24,7 @@ Manage ZeroTier cryptographic identities
 
 ```zerotier-idtool validate [identity.secret]```
 
-**Sign a file**
+**وقع ملفا**
 
 ```zerotier-idtool sign [identity.secret] [file] > [file.sig]```
 

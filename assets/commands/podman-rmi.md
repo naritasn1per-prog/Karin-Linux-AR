@@ -8,7 +8,7 @@ Remove container images from local storage
 
 ```podman rmi [image]```
 
-**Remove multiple images**
+**إزالة صور متعددة**
 
 ```podman rmi [image1] [image2]```
 
@@ -16,7 +16,7 @@ Remove container images from local storage
 
 ```podman rmi -f [image]```
 
-**Remove all unused images**
+**إزالة جميع الصور غير المستخدمة**
 
 ```podman rmi -a```
 
@@ -33,7 +33,7 @@ _IMAGE_
 > Force removal.
 
 **-a**, **--all**
-> Remove all images.
+> إزالة جميع الصور.
 
 **--ignore**
 > Ignore missing images.

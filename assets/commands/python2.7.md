@@ -8,11 +8,11 @@ Legacy Python 2.7 interpreter
 
 ```python2.7 [script.py]```
 
-**Interactive mode**
+**الوضع التفاعلي**
 
 ```python2.7```
 
-**Execute command**
+**تنفيذ أمر**
 
 ```python2.7 -c "[print 'hello']"```
 
@@ -27,13 +27,13 @@ Legacy Python 2.7 interpreter
 # PARAMETERS
 
 **-c** _command_
-> Execute command.
+> ينفّذ الأمر.
 
 **-m** _module_
 > Run library module.
 
 **-i**
-> Interactive after script.
+> التفاعلية بعد السيناريو.
 
 **-u**
 > Unbuffered I/O.
@@ -45,7 +45,7 @@ Legacy Python 2.7 interpreter
 > Verbose imports.
 
 **-V**
-> Print version.
+> يطبع الإصدار.
 
 # DESCRIPTION
 

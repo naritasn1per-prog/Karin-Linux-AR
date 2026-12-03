@@ -8,7 +8,7 @@ intelligent archive extraction tool
 
 ```dtrx [archive.tar.gz]```
 
-**Extract multiple archives**
+**استخراج أرشيفات متعددة**
 
 ```dtrx [*.tar.gz]```
 

@@ -57,7 +57,7 @@ Take **snapshot**
 > List available images
 
 **init**
-> Create container from image
+> إنشاء حاوية من صورة
 
 **start**
 > Start container
@@ -111,7 +111,7 @@ Take **snapshot**
 > Force using the local unix socket
 
 **-h**, **--help**
-> Print help
+> يطبع المساعدة
 
 **--project** _PROJECT_
 > Override the source project

@@ -15,7 +15,7 @@ Terminal Tetris clone
 # PARAMETERS
 
 **Arrow Left/Right**
-> Move piece horizontally
+> نقل قطعة أفقيا
 
 **Arrow Down**
 > Soft drop
@@ -33,7 +33,7 @@ Terminal Tetris clone
 > Pause/unpause
 
 **q**
-> Quit
+> إنهاء التنفيذ
 
 # DESCRIPTION
 

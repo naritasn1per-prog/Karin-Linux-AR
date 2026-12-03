@@ -16,7 +16,7 @@ Control Omnibus GitLab services
 
 ```sudo gitlab-ctl restart```
 
-**Show status**
+**عرض الحالة**
 
 ```sudo gitlab-ctl status```
 
@@ -24,7 +24,7 @@ Control Omnibus GitLab services
 
 ```sudo gitlab-ctl reconfigure```
 
-**View logs**
+**عرض السجلات**
 
 ```sudo gitlab-ctl tail```
 
@@ -39,22 +39,22 @@ Control Omnibus GitLab services
 # SUBCOMMANDS
 
 **start**
-> Start all services.
+> ابدأ جميع الخدمات.
 
 **stop**
-> Stop all services.
+> أوقفوا جميع الخدمات.
 
 **restart**
-> Restart all services.
+> إعادة تشغيل جميع الخدمات.
 
 **status**
-> Show service status.
+> إظهار حالة الخدمة.
 
 **reconfigure**
 > Apply configuration.
 
 **tail**
-> View logs.
+> يعرض السجلات.
 
 **hup**
 > Send HUP signal.

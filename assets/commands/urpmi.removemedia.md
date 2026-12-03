@@ -23,7 +23,7 @@ Remove with **fuzzy** match
 # PARAMETERS
 
 **-a**
-> Remove all media
+> إزالة جميع الوسائط
 
 **-y**
 > Fuzzy match on media names

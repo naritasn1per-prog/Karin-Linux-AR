@@ -8,7 +8,7 @@ Multi-pod Kubernetes log tailing
 
 ```stern [pod-query]```
 
-**Tail with namespace**
+**ذيل مع مساحة الاسم**
 
 ```stern -n [namespace] [pod-query]```
 
@@ -43,7 +43,7 @@ Multi-pod Kubernetes log tailing
 # PARAMETERS
 
 **-n**, **--namespace** _NS_
-> Kubernetes namespace.
+> حيّز أسماء Kubernetes.
 
 **--all-namespaces**, **-A**
 > All namespaces.
@@ -58,13 +58,13 @@ Multi-pod Kubernetes log tailing
 > Show timestamps.
 
 **-o**, **--output** _FORMAT_
-> Output format.
+> تنسيق المخرجات.
 
 **-s**, **--selector** _SELECTOR_
 > Label selector.
 
 **--tail** _N_
-> Lines per container.
+> خطوط لكل حاوية.
 
 # DESCRIPTION
 

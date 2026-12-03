@@ -31,7 +31,7 @@ Command-line tool for useful command examples
 # PARAMETERS
 
 **--list**
-> List all available commands with examples.
+> قائمة بجميع الأوامر المتاحة مع أمثلة.
 
 **--color**
 > Colorize output.
@@ -49,10 +49,10 @@ Command-line tool for useful command examples
 > Use custom user-provided examples directory.
 
 **-v**, **--version**
-> Display version and exit.
+> يعرض الإصدار ثم ينهي التنفيذ.
 
 **-h**, **--help**
-> Display help and exit.
+> يعرض المساعدة ثم ينهي التنفيذ.
 
 # DESCRIPTION
 

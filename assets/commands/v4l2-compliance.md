@@ -16,19 +16,19 @@ Test Video4Linux2 driver API compliance
 
 ```v4l2-compliance -s```
 
-**Test all video formats**
+**اختبار جميع صيغ الفيديو**
 
 ```v4l2-compliance -f```
 
-**Test color formats**
+**تنسيقات ألوان الاختبار**
 
 ```v4l2-compliance -c```
 
-**Verbose output**
+**مخرجات مفصّلة**
 
 ```v4l2-compliance -v```
 
-**Run all tests**
+**تشغيل جميع الاختبارات**
 
 ```v4l2-compliance -s -f -c```
 
@@ -45,13 +45,13 @@ Test Video4Linux2 driver API compliance
 > Run basic streaming tests.
 
 **-f**, **--stream-all-formats**
-> Test all supported video formats.
+> اختبار جميع صيغ الفيديو المدعومة.
 
 **-c**, **--stream-all-colors**
-> Test all color formats.
+> اختبار جميع تنسيقات الألوان.
 
 **-v**, **--verbose**
-> Enable verbose output.
+> يفعّل المخرجات المفصّلة.
 
 **-w**, **--wrapper**
 > Use libv4l2 wrapper.
@@ -60,10 +60,10 @@ Test Video4Linux2 driver API compliance
 > Trace ioctl calls.
 
 **-n**, **--no-warnings**
-> Suppress warnings.
+> يحجب التحذيرات.
 
 **--help**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

@@ -4,11 +4,11 @@ AES-based file encryption and decryption
 
 # TLDR
 
-**Encrypt a file**
+**تشفير ملف**
 
 ```ccrypt [file.txt]```
 
-**Decrypt a file**
+**فك تشفير ملف**
 
 ```ccrypt -d [file.txt.cpt]```
 
@@ -24,7 +24,7 @@ AES-based file encryption and decryption
 
 ```ccrypt -k [keyfile] [file.txt]```
 
-**Force overwrite**
+**فرض استبدال المحتوى الموجود**
 
 ```ccrypt -f [file.txt]```
 
@@ -61,7 +61,7 @@ Keys are prompted interactively by default and must be entered twice for encrypt
 > Change encryption key
 
 **-k** _file_, **--keyfile** _file_
-> Read key from file
+> قراءة المفتاح من الملف
 
 **-K** _key_, **--key** _key_
 > Specify key on command line (unsafe)
@@ -73,10 +73,10 @@ Keys are prompted interactively by default and must be entered twice for encrypt
 > Print progress info
 
 **-q**, **--quiet**
-> Suppress warnings
+> يحجب التحذيرات
 
 **-b**, **--brave**
-> Ask for key only once
+> اطلب المفتاح مرة واحدة فقط
 
 **-S** _suf_, **--suffix** _suf_
 > Use suffix instead of .cpt

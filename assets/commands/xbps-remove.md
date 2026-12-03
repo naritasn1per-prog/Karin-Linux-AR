@@ -45,7 +45,7 @@ Remove Void Linux packages
 > Force removal
 
 **-v, --verbose**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 # DESCRIPTION
 

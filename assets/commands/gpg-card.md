@@ -24,7 +24,7 @@ OpenPGP and PIV smartcard management
 
 ```gpg-card fetch```
 
-**Generate keys on card**
+**توليد مفاتيح على بطاقة**
 
 ```gpg-card generate```
 
@@ -42,13 +42,13 @@ OpenPGP and PIV smartcard management
 > List available cards and readers.
 
 **info**
-> Display card information.
+> عرض معلومات البطاقة.
 
 **name**
 > Set cardholder name.
 
 **lang**
-> Set language preference.
+> تعيين تفضيل اللغة.
 
 **url**
 > Set public key URL.
@@ -60,7 +60,7 @@ OpenPGP and PIV smartcard management
 > Change PIN, Admin PIN, or Reset Code.
 
 **generate**
-> Generate keys on card.
+> توليد مفاتيح على بطاقة.
 
 **keytocard**
 > Transfer key to card.

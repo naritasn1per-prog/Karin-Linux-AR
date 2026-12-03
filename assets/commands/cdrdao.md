@@ -49,7 +49,7 @@ A typical workflow involves reading a disc with `read-cd` to create a TOC file a
 > Write image to disc
 
 **copy**
-> Copy disc to disc
+> انسخ القرص إلى القرص
 
 **simulate**
 > Simulate write operation
@@ -75,10 +75,10 @@ A typical workflow involves reading a disc with `read-cd` to create a TOC file a
 > Read in raw mode (preserves all data)
 
 **--driver** _name_
-> Use specific device driver
+> استخدم برنامج تشغيل جهاز محدد
 
 **--speed** _n_
-> Set write speed
+> ضبط سرعة الكتابة
 
 **--source-device** _device_
 > Source CD device path (for copy command)

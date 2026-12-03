@@ -62,7 +62,7 @@ _INSTALLABLE_
 > Print strings without quotes or escaping. The result must be a string.
 
 **--apply** _FUNC_
-> Apply function to result.
+> تطبيق الدالة إلى نتيجة.
 
 **--write-to** _PATH_
 > Write a string, or a nested attribute set of strings, as files under PATH.
@@ -77,10 +77,10 @@ _INSTALLABLE_
 > Pass arguments to Nix functions.
 
 **--debugger**
-> Start an interactive debugger if evaluation fails.
+> ابدأ مصحح أخطاء تفاعلي إذا فشل التقييم.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

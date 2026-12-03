@@ -8,7 +8,7 @@ CLI/TUI for launching VS Code dev containers
 
 ```vscli open```
 
-**Open a specific project directory**
+**افتح دليل مشروع محدد**
 
 ```vscli open [path/to/project]```
 
@@ -38,7 +38,7 @@ CLI/TUI for launching VS Code dev containers
 > Open a project in VS Code. Auto-detects dev container configuration. Defaults to current directory.
 
 **recent**
-> Open an interactive list of recently used workspaces.
+> افتح قائمة تفاعلية بمساحات العمل المستخدمة مؤخرًا.
 
 # PARAMETERS
 
@@ -55,16 +55,16 @@ CLI/TUI for launching VS Code dev containers
 > Show what would be launched without actually opening the editor.
 
 **-v**, **--verbose**
-> Increase logging verbosity.
+> يزيد مستوى تفصيل السجل.
 
 **-q**, **--quiet**
 > Decrease logging verbosity.
 
 **-h**, **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 **-V**, **--version**
-> Display version information.
+> يعرض معلومات الإصدار.
 
 # DESCRIPTION
 

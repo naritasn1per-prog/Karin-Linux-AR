@@ -19,7 +19,7 @@ removes configuration values from Jujutsu config files
 # PARAMETERS
 
 **--user**
-> Remove from user configuration.
+> إزالة من المستخدم التكوين.
 
 **--repo**
 > Remove from repository configuration.

@@ -51,7 +51,7 @@ Set transfer **mode** (interactive)
 > Use IPv4 only
 
 **-v**
-> Verbose output
+> يعرض مخرجات مفصّلة
 
 **-V**
 > Print version and configuration, then exit
@@ -62,7 +62,7 @@ Set transfer **mode** (interactive)
 # INTERACTIVE COMMANDS
 
 **get** _file_
-> Download file from server
+> تحميل الملف من الخادم
 
 **put** _file_
 > Upload file to server
@@ -71,7 +71,7 @@ Set transfer **mode** (interactive)
 > Set transfer mode
 
 **status**
-> Show current status
+> اعرض الحالة الحالية
 
 **ascii**
 > Shorthand for "mode ascii"

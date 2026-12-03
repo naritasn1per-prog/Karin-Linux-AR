@@ -8,11 +8,11 @@ Convert PNM images to PNG format
 
 ```pnmtopng [input.pnm] > [output.png]```
 
-**Convert with compression**
+**تحويل مع ضغط**
 
 ```pnmtopng -compression [9] [input.pnm] > [output.png]```
 
-**Add alpha channel**
+**إضافة قناة ألفا**
 
 ```pnmtopng -alpha [alpha.pgm] [input.ppm] > [output.png]```
 

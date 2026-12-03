@@ -50,7 +50,7 @@ performs SMB protocol operations for security testing
 > Username or username file (prefix with **@** to read from file).
 
 **-p** _PASS_
-> Password or password file.
+> كلمة المرور أو ملف كلمة المرور.
 
 **-H** _HASH_
 > NTLM hash (LM:NT or just NT).
@@ -86,7 +86,7 @@ performs SMB protocol operations for security testing
 > List users currently logged on to the target.
 
 **--pass-pol**
-> Retrieve the effective password policy.
+> استرجاع سياسة كلمة المرور الفعالة.
 
 **--sam**
 > Dump the local SAM hash database (requires admin).

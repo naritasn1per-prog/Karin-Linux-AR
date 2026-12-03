@@ -53,7 +53,7 @@ The internal table is always named **tmp**. Results are sent to standard output 
 # KEYBOARD SHORTCUTS
 
 **Tab**
-> Switch between query input and table view
+> التبديل بين إدخال الاستعلام وعرض الجدول
 
 **Enter**
 > Execute the current query
@@ -68,7 +68,7 @@ The internal table is always named **tmp**. Results are sent to standard output 
 > Scroll rows in table view
 
 **h/l** or **←/→**
-> Scroll columns in table view
+> أعمدة التمرير في عرض الجدول
 
 # HISTORY
 

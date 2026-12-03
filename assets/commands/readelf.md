@@ -104,7 +104,7 @@ Display the contents of a **section** as printable strings
 > Decompress sections before displaying their contents
 
 **-H, --help**
-> Display usage information
+> يعرض معلومات الاستخدام
 
 # CAVEATS
 

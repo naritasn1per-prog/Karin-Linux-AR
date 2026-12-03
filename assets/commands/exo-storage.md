@@ -8,7 +8,7 @@ Exoscale S3-compatible object storage management
 
 ```exo storage list```
 
-**Create a bucket**
+**إنشاء دلو**
 
 ```exo storage mb --zone [ch-gva-2] sos://[bucket-name]```
 
@@ -16,7 +16,7 @@ Exoscale S3-compatible object storage management
 
 ```exo storage upload [file] sos://[bucket]/[path]```
 
-**Download file**
+**تنزيل ملف**
 
 ```exo storage download sos://[bucket]/[file] [local_path]```
 
@@ -41,7 +41,7 @@ Exoscale S3-compatible object storage management
 > Create (make) a bucket.
 
 **rb**
-> Remove a bucket.
+> أزل دلواً.
 
 **upload**
 > Upload files to a bucket.
@@ -50,7 +50,7 @@ Exoscale S3-compatible object storage management
 > Download files from a bucket.
 
 **delete**
-> Delete an object.
+> احذف كائنا.
 
 **show**
 > Show bucket or object details.

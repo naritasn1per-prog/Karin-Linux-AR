@@ -20,7 +20,7 @@ graphical front-end for retro gaming emulators
 
 ```emulationstation --force-full```
 
-**Show help**
+**عرض المساعدة**
 
 ```emulationstation --help```
 
@@ -70,7 +70,7 @@ graphical front-end for retro gaming emulators
 > Enable debug output and extra logging.
 
 **--help**, **-h**
-> Display help.
+> يعرض المساعدة.
 
 # DESCRIPTION
 

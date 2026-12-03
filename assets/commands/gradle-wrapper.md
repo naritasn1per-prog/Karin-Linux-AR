@@ -47,7 +47,7 @@ Gradle version-pinning wrapper generator
 > SHA-256 checksum for distribution verification.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

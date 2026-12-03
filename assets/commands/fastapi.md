@@ -4,15 +4,15 @@ modern Python web framework CLI
 
 # TLDR
 
-**Run development server**
+**تشغيل خادم التطوير**
 
 ```fastapi dev [main.py]```
 
-**Run with specific host and port**
+**تشغيل مع مضيف معين ومنفذ**
 
 ```fastapi dev [main.py] --host [0.0.0.0] --port [8080]```
 
-**Run production server**
+**تشغيل خادم الإنتاج**
 
 ```fastapi run [main.py]```
 
@@ -66,7 +66,7 @@ modern Python web framework CLI
 > Trust X-Forwarded headers.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

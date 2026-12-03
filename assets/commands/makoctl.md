@@ -53,7 +53,7 @@ Use an external **menu** program to select a notification action
 > Retrieve a list of dismissed notifications.
 
 **reload**
-> Reload the configuration file.
+> أعد تحميل ملف التكوين.
 
 **restore**
 > Restore the most recently expired notification from the history buffer.

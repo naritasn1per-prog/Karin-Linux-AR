@@ -80,7 +80,7 @@ Install shell **completions**
 > Seal the disk and stop compute. Returns when the save has started; **--wait** until it is durable.
 
 **fork** _id_
-> Branch a new workspace from the last save.
+> فرع مساحة عمل جديدة من آخر حفظ.
 
 **archive** _id_
 > Free the live slot. Must be paused first (else exit 5). Snapshots are kept but the workspace can no longer be used.

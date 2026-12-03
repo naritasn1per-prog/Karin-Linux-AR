@@ -16,7 +16,7 @@ display command documentation and usage
 
 ```gh help [pr] [create]```
 
-**Show environment variables**
+**اعرض متغيرات البيئة**
 
 ```gh help environment```
 
@@ -37,16 +37,16 @@ _SUBCOMMAND_
 > Subcommand to get help for.
 
 **environment**
-> Show environment variables.
+> إظهار متغيرات البيئة.
 
 **formatting**
-> Show output formatting options.
+> اعرض مخرجات تنسيق خيارات.
 
 **mintty**
 > Show MinTTY configuration help.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

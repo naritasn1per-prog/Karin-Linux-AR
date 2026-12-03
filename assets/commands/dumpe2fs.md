@@ -59,7 +59,7 @@ Display block numbers in **hexadecimal**
 > Display block numbers in hexadecimal format
 
 **-V**
-> Display version information
+> يعرض معلومات الإصدار
 
 # CAVEATS
 

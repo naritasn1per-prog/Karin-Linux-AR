@@ -49,10 +49,10 @@ Generate graph and **render to PNG** image
 > Show all object types
 
 **-s**, **--smart**
-> Show only linked objects
+> اعرض فقط الكائنات المرتبطة
 
 **-d**, **--detail**
-> Show all object properties
+> اعرض كل خصائص الكائن
 
 **-r**, **--remote** _name_
 > Connect to remote PipeWire instance
@@ -67,7 +67,7 @@ Generate graph and **render to PNG** image
 > Use 90-degree angles for edges
 
 **-h**, **--help**
-> Display help message
+> يعرض رسالة المساعدة
 
 # DESCRIPTION
 

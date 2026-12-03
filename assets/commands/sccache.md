@@ -4,11 +4,11 @@ Shared compilation cache for C/C++ and Rust
 
 # TLDR
 
-**Start server**
+**تشغيل الخادم**
 
 ```sccache --start-server```
 
-**Show statistics**
+**عرض الإحصاءات**
 
 ```sccache --show-stats```
 
@@ -46,16 +46,16 @@ Shared compilation cache for C/C++ and Rust
 > Start the server daemon.
 
 **--stop-server**
-> Stop the server.
+> أوقف الخادم.
 
 **--show-stats**
-> Show cache statistics.
+> اعرض إحصائيات ذاكرة التخزين المؤقت.
 
 **--zero-stats**
 > Reset statistics.
 
 **--show-adv-stats**
-> Show advanced statistics.
+> إظهار الإحصاءات المتقدمة.
 
 **--dist-auth** _TOKEN_
 > Authenticate to dist server.
@@ -87,7 +87,7 @@ Shared compilation cache for C/C++ and Rust
 > Memcached server URL for shared caching (e.g., "tcp://hostname:port").
 
 **SCCACHE_ERROR_LOG**
-> Path to redirect server error log output.
+> مسار إلى إعادة توجيه خادم خطأ سجل مخرجات.
 
 **SCCACHE_LOG**
 > Logging level for the server (e.g., "debug", "trace").

@@ -8,7 +8,7 @@ bootstraps Kubernetes clusters
 
 ```sudo kubeadm init```
 
-**Join worker node**
+**انضم إلى عقدة العامل**
 
 ```sudo kubeadm join [control-plane:6443] --token [token] --discovery-token-ca-cert-hash [hash]```
 
@@ -53,7 +53,7 @@ bootstraps Kubernetes clusters
 > Manage configuration.
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # DESCRIPTION
 

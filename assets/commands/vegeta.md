@@ -8,7 +8,7 @@ HTTP load testing tool
 
 ```echo "GET http://localhost:8080/" | vegeta attack -rate=[50] | vegeta report```
 
-**Attack with duration**
+**الهجوم مع المدة**
 
 ```echo "GET http://localhost/" | vegeta attack -rate=[100] -duration=[30s] | vegeta report```
 
@@ -47,7 +47,7 @@ HTTP load testing tool
 > Convert format.
 
 **-rate** _N_
-> Requests per second.
+> طلبات في الثانية.
 
 **-duration** _D_
 > Attack duration.

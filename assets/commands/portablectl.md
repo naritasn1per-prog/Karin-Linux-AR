@@ -36,13 +36,13 @@ Check if image is **attached**
 > List discovered portable service images
 
 **attach**
-> Attach image to system
+> إرفاق صورة إلى النظام
 
 **detach**
 > Detach image from system
 
 **inspect**
-> Show image details and metadata
+> اعرض تفاصيل الصورة والبيانات الوصفية
 
 **is-attached**
 > Check attachment status
@@ -56,7 +56,7 @@ Check if image is **attached**
 > Copy mode: auto, copy, symlink
 
 **--profile _profile_**
-> Use specific profile
+> استخدم ملف تعريف محدد
 
 **--now**
 > Start/stop units immediately

@@ -16,7 +16,7 @@ enhanced ls with colors and icons
 
 ```colorls -l```
 
-**List with directory tree view**
+**قائمة مع عرض شجرة الدليل**
 
 ```colorls --tree```
 
@@ -24,7 +24,7 @@ enhanced ls with colors and icons
 
 ```colorls -t```
 
-**List only directories**
+**قائمة فقط الدلائل**
 
 ```colorls -d```
 
@@ -49,7 +49,7 @@ enhanced ls with colors and icons
 > Display long format with permissions, owner, size, and date.
 
 **-r**, **--reverse**
-> Reverse sort order.
+> يعكس ترتيب الفرز.
 
 **-t**, **--sort-time**
 > Sort by modification time (newest first).
@@ -58,13 +58,13 @@ enhanced ls with colors and icons
 > Show only directories.
 
 **-f**, **--files**
-> Show only files.
+> اعرض الملفات فقط.
 
 **-s**, **--sort-size**
-> Sort by file size.
+> ترتيب حسب حجم الملف.
 
 **-1**
-> One entry per line.
+> مدخل واحد لكل سطر.
 
 **--tree** [_depth_]
 > Show directory tree (optional depth limit).
@@ -76,10 +76,10 @@ enhanced ls with colors and icons
 > Show git status for each file.
 
 **--sd**, **--sort-dirs**
-> Sort directories first.
+> ترتيب الدلائل أولاً.
 
 **--sf**, **--sort-files**
-> Sort files first.
+> فرز الملفات أولاً.
 
 **-h**, **--human-readable**
 > Show file sizes in human-readable format (K, M, G).
@@ -91,7 +91,7 @@ enhanced ls with colors and icons
 > Use dark color scheme (default).
 
 **--help**
-> Display help information.
+> يعرض معلومات المساعدة.
 
 # CONFIGURATION
 
