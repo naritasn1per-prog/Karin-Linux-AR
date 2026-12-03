@@ -26,6 +26,8 @@ def draft_line(source, translate):
 
     masked = PROTECTED.sub(mask, source)
     translated = translate(masked)
+    if not localizer.ARABIC.search(translated):
+        raise ValueError("the model returned no Arabic text")
     references = re.findall(r"KARINKEEP\d+", translated)
     labels = [f"KARINKEEP{number:04d}" for number in range(1, len(protected) + 1)]
     if references != labels:
